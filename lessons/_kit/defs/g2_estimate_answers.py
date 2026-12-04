@@ -513,7 +513,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 300 + 500 with your number cards.', choices=[700, 800, 900], answer=800, correct_when='Shows 800 (number cards, arrow cards or base ten): 800', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 100, 'labels': 'all', 'jumps': [[300, 800, '+500']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is 599 closer to 500 or 600?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: 600', tool={'k': 'numberline', 'from': 500, 'to': 600, 'step': 10, 'labels': [500, 550, 600], 'marks': [599]}),
+        dict(mode='hold_up', card='number', prompt='Is 599 closer to 500 or 600?', choices=[500, 600], answer=600, correct_when='Shows 600 (the number cards): 600', tool={'k': 'numberline', 'from': 500, 'to': 600, 'step': 10, 'labels': [500, 550, 600], 'marks': [599]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 700 − 200 with your number cards.', choices=[400, 500, 600], answer=500, correct_when='Shows 500 (number cards, arrow cards or base ten): 500', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 100, 'labels': 'all', 'jumps': [[700, 500, '−200']]}),
     ],
     "ido": [

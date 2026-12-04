@@ -327,7 +327,8 @@ def bal(left, right, tip="level", W_=400, fs=24, caps=(None, None)):
         for i, t in enumerate(items):
             rr, cc = divmod(i, per)
             inrow = min(per, n - rr * per)
-            b += wt(x + (cc - (inrow - 1) / 2) * 62 * s, y + 12 - rr * 50 * s, t if n <= 3 else "", s)
+            # stacked rows sit a whole weight (with its handle) apart, so 10 small weights read as 2 rows of 5 (audit G2)
+            b += wt(x + (cc - (inrow - 1) / 2) * 64 * s, y + 12 - rr * (50 if n <= 3 else 76) * s, t if n <= 3 else "", s)
     for x, y, cap in ((lx, ly, caps[0]), (rx, ry, caps[1])):
         if cap:
             b += T(x, cy + 128, cap, fs + 4, fill=BLU)

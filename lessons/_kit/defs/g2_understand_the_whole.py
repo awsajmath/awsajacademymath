@@ -385,7 +385,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the parts of the circle equal?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No', tool={'k': 'fractionbar', 'den': 3, 'shaded': 0}),
         dict(mode='hold_up', card='fingers', prompt='Show how many equal parts on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
-        dict(mode='hold_up', card='word', prompt='Show the card: half or a?', choices=['half', 'a'], answer='a', correct_when='Shows a: a half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
+        dict(mode='hold_up', card='word', prompt='1 of 2 equal parts is shaded: show the card, a half or a third?', choices=['a half', 'a third'], answer='a half', correct_when='Shows a half: a half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
     ],
     "ido": [
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 third', '2 thirds', '3 thirds'], answer='3 thirds', correct_when='Points to or taps 3 thirds: 3 thirds = 1 whole', tool={'k': 'fractionbar', 'den': 3, 'shaded': 3}),

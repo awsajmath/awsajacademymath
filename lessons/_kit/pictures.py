@@ -22,6 +22,7 @@ KINDS = {
     'cow': 'cow', 'sheep': 'sheep', 'camel': 'camel', 'ant': 'ant', 'banana': 'banana', 'giraffe': 'giraffe',
     'wolf': 'wolf', 'cakeslice': 'shortcake', 'date': 'date', 'sandwich': 'sandwich',
 }
+KINDS.update({'icecream': 'soft_ice_cream', 'parcel': 'package'})      # G2 picture fixes (find change, measure mass)
 
 _cache = {}
 

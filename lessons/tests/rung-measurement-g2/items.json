@@ -107,15 +107,6 @@
      "tested": false
     },
     {
-     "id": "G2_Measure_set_of_objects_nearest_unit",
-     "title": "Measure lengths of a set of objects to the nearest whole unit",
-     "week": "W17",
-     "codes": [
-      "2.MD.D.9"
-     ],
-     "tested": false
-    },
-    {
      "id": "G2_Show_measurement_data_on_a_line_plot",
      "title": "Show measurement data on a line plot",
      "week": "W18",
@@ -227,7 +218,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 25,
+    "warn": 24,
     "findings": [
      {
       "level": "WARN",
@@ -329,12 +320,6 @@
       "level": "WARN",
       "where": "RUNG.measurement.G2 Rung",
       "rule": "sampled",
-      "msg": "\"Measure lengths of a set of objects to the nearest whole unit\" (G2_Measure_set_of_objects_nearest_unit, W17) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.G2 Rung",
-      "rule": "sampled",
       "msg": "\"Solve 'shorter by' problems using bar models\" (G2_Solve_shorter_by_problems_bar_models, W18) has no item: the 8-minute test samples the lessons"
      },
      {
@@ -396,6 +381,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 43 + 25. Draw the jumps.",
        "form_prompt": "Find 43 + 25. Draw the jumps. 43 + 25 = ___",
        "form": "as on paper",
@@ -411,6 +398,8 @@
        "help": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 43 + 25. Draw the jumps.\" Point to the picture. Read the answer line: \"43 + 25 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "43 + 25 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-1.png",
        "source_lesson": {
@@ -430,6 +419,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the lengths that the arrows point to.",
        "form_prompt": "Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -440,12 +431,14 @@
         "9; 33",
         "9, 33"
        ],
-       "paper_answer": "A = 9 mm",
+       "paper_answer": "33 mm",
        "answer_full": "A = 9 mm · B = 33 mm",
        "points": 1,
        "help": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A = ___ mm B = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-2.png",
        "source_lesson": {
@@ -469,6 +462,8 @@
         "2.MD.A.1",
         "2.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
        "prompt": "Find the length of the straw.",
        "form_prompt": "Find the length of the straw. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -485,6 +480,8 @@
        "help": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the length of the straw.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm and ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-3.png",
        "source_lesson": {
@@ -504,14 +501,16 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 170 cm ___ 2 m",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "<",
+       "answer": "200",
        "accept": [
-        "<"
+        "200"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",
@@ -519,6 +518,8 @@
        "help": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"170 cm blank 2 m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "170 cm ___ 2 m",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-4.png",
        "source_lesson": {
@@ -538,6 +539,8 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "Count the crayons that are 5 inches long.",
        "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
        "form": "as on paper",
@@ -553,6 +556,8 @@
        "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-5.png",
        "source_lesson": {
@@ -572,6 +577,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "Find how much longer the marker is than the eraser.",
        "form_prompt": "Find how much longer the marker is than the eraser. 6 + / − 2 = ? ? = ___ in",
        "form": "as on paper",
@@ -587,6 +594,8 @@
        "help": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much longer the marker is than the eraser.\" Point to the picture. Read the answer line: \"6 + / − 2 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "6 + / − 2 = ? ? = ___ in",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-6.png",
        "source_lesson": {
@@ -606,6 +615,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.8",
        "prompt": "Count the money.",
        "form_prompt": "Count the money. (a) ___ riyals and (b) ___ dirhams Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -622,6 +633,8 @@
        "help": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Count the money.\" Point to the picture. Read the answer line: \"blank riyals and blank dirhams\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ riyals and ___ dirhams",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-7.png",
        "source_lesson": {
@@ -641,6 +654,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -657,6 +672,8 @@
        "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-pre-8.png",
        "source_lesson": {
@@ -688,6 +705,8 @@
         "2.MD.B.6",
         "2.NBT.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.B.5",
        "prompt": "Find 86 − 34. Draw the jumps back.",
        "form_prompt": "Find 86 − 34. Draw the jumps back. 86 − 34 = ___",
        "form": "as on paper",
@@ -703,6 +722,8 @@
        "help": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 86 − 34. Draw the jumps back.\" Point to the picture. Read the answer line: \"86 − 34 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "86 − 34 = ___",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-1.png",
        "source_lesson": {
@@ -722,6 +743,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
        "prompt": "Find the lengths that the arrows point to.",
        "form_prompt": "Find the lengths that the arrows point to. A = (a) ___ mm B = (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -732,12 +755,14 @@
         "7; 23",
         "7, 23"
        ],
-       "paper_answer": "A = 7 mm",
+       "paper_answer": "23 mm",
        "answer_full": "A = 7 mm · B = 23 mm",
        "points": 1,
        "help": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the lengths that the arrows point to.\" Point to the picture. Read the answer line: \"A = blank mm B = blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "A = ___ mm B = ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-2.png",
        "source_lesson": {
@@ -761,6 +786,8 @@
         "2.MD.A.1",
         "2.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
        "prompt": "Find the length of the pencil.",
        "form_prompt": "Find the length of the pencil. (a) ___ cm and (b) ___ mm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -777,6 +804,8 @@
        "help": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm and blank mm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ cm and ___ mm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-3.png",
        "source_lesson": {
@@ -796,6 +825,8 @@
        "ccss": [
         "2.MD.A.4"
        ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
        "prompt": "Order the lengths. Start with the longest.",
        "form_prompt": "Order the lengths. Start with the longest. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -811,6 +842,8 @@
        "help": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Order the lengths. Start with the longest.\" Read the answer line: \"60 mm · 8 cm · 7 cm blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "60 mm · 8 cm · 7 cm ___ , ___ , ___",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-4.png",
        "source_lesson": {
@@ -830,6 +863,8 @@
        "ccss": [
         "2.MD.D.9"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
        "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
        "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
        "form": "as on paper",
@@ -846,6 +881,8 @@
        "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-5.png",
        "source_lesson": {
@@ -865,6 +902,8 @@
        "ccss": [
         "2.MD.B.5"
        ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
        "prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.",
        "form_prompt": "The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is. 15 + / − 8 = ? ? = ___ cm",
        "form": "as on paper",
@@ -880,6 +919,8 @@
        "help": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"The crayon is 8 cm. The pencil is 15 cm. Find how much longer the pencil is.\" Point to the picture. Read the answer line: \"15 + / − 8 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "15 + / − 8 = ? ? = ___ cm",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-6.png",
        "source_lesson": {
@@ -899,6 +940,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.8",
        "prompt": "True or false? You can make 1 riyal with coins.",
        "form_prompt": "True or false? You can make 1 riyal with coins.",
        "form": "as on paper",
@@ -915,6 +958,8 @@
        "help": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"True or false? You can make 1 riyal with coins.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-7.png",
        "source_lesson": {
@@ -934,6 +979,8 @@
        "ccss": [
         "2.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
        "prompt": "Write the time on the digital clock.",
        "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -950,6 +997,8 @@
        "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-g2/paper/RUNG_measurement_G2-rung-post-8.png",
        "source_lesson": {
@@ -1052,16 +1101,6 @@
    "connection": false,
    "lessons": [
     "G2_Subtract_lengths"
-   ]
-  },
-  {
-   "step": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
-   "title": "Measure lengths of a set of objects to the nearest whole unit",
-   "ccss": "2.MD.D.9",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "G2_Measure_set_of_objects_nearest_unit"
    ]
   },
   {

@@ -8,6 +8,8 @@ clearly in black and white.
 
 Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`).
 
+Also (G2 picture fixes, Dec 2026): `soft_ice_cream.svg` ("Soft ice cream", kind `icecream`), `package.svg` ("Package", kind `parcel`).
+
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 
 ```

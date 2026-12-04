@@ -28,10 +28,10 @@ L = dict(
     tools=["numberline", "numbertrack", "pvchart", "partwhole", "rod", "flat"],
     grade="Grade 2",
     title="Subtract 10s across a 100",
-    ican="I can subtract 10s across a 100. I jump back to the hundred first.",
+    ican="I can subtract 10s across a 100. I jump back to the hundred, or just past it, first.",
     ccss="2.NBT.B.7",
     wrm="WRM Year 3 · Autumn Block 2 · Step 9",
-    student_intro="In this lesson we will subtract 10s across a 100. We will jump back to the hundred first.",
+    student_intro="In this lesson we will subtract 10s across a 100. We will jump back to the hundred, or just past it, first.",
     warm4=[
         W(big("15 − 8 ="), "7", "15 − 8 = ___", "Subtract facts", "fluency", calc=True),
         W(big("38 + 50 ="), "88", "38 + 50 = ___", "Add 10s", "last week", calc=True),
@@ -49,7 +49,7 @@ L = dict(
         vocab=[("multiple of 100", "100, 200, 300, 400 ..."), ("partition", "split a number: 80 = 30 + 50"),
                ("count back", "go down: 430, 420, 410")],
         svg=back(430, 80, 400, boxes=False, Wd=520),
-        rule="Jump back to the hundred first. Then subtract the rest of the tens. The ones digit stays the same.",
+        rule="Jump back in tens to the hundred, or just past it. Then subtract the rest of the tens. The ones digit stays the same.",
         stem="The hundred before ___ is ___. ___ is ___ and ___.",
     ),
     ido=[
@@ -98,7 +98,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 9 · Subtract 10s across a 100"
 L["guide_url"] = "https://drive.google.com/file/d/19TagL7qWG5CjR_WgqwLCGUTK3tBDFQmw/view"
 L["guide"] = guide(
-    one="Taking away tens can cross a hundred, so the hundreds digit changes too; jump back to the hundred first, then take away the rest: “The hundred before 430 is 400. 80 is 30 and 50.”",
+    one="Taking away tens can cross a hundred, so the hundreds digit changes too; jump back to the hundred (or just past it) first, then take away the rest: “The hundred before 430 is 400. 80 is 30 and 50.”",
     dnm="partition the tens so the first jump lands on the hundred (80 = 30 + 50). We take away tens only, so the ones digit never changes (728 − 50 = 678, not 723).",
     model="An empty number line with two jumps back, backed by a 10s track and base 10 (1 flat swaps for 10 rods).",
     avoid="The column method. Counting back one ten at a time once the two-jump method is shown.",

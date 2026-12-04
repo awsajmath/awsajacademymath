@@ -20,7 +20,7 @@ D500 = dict(maxv=500, major=50, minor=10, r=150, fs=28)
 
 WARM4 = [
     calc("5 × 4 =", "20", "Multiplication facts", "fluency"),
-    Wm(wq("Read the jug.", jugw(300, h=220, w=110, fs=26)) + fr("{B} mL"), "300 mL", "Read the jug. How many milliliters?", "Capacity", "last week"),
+    Wm(wq("Read the jug.", jugw(300, maxv=500, n=5, labels="all", h=300, w=150, fs=34)) + fr("{B} mL"), "300 mL", "Read the jug. How many milliliters?", "Capacity", "last week"),
     calc("30 ÷ 5 =", "6", "Divide by 5", "last month"),
     calc("52 + 40 =", "92", "Add tens", "last term"),
 ]
@@ -50,7 +50,7 @@ L = dict(
              notes="The scale goes from 0 g to 1,000 g in 100s. Count 100, 200, 300. The arrow is on 300: 300 g."),
         dict(prompt="What is the mass of the apples?", svg=dscale("apple", 650, **D1000), work=fr("{B} g"), a="650 g",
              notes="The arrow is halfway between 600 and 700. Halfway is 650: 650 g."),
-        dict(prompt="What is the mass of the box? Find 1 interval first.", svg=dscale("book", 30, **D500),
+        dict(prompt="What is the mass of the box? Find 1 interval first.", svg=dscale("parcel", 30, **D500),
              work=frs("50 ÷ 5 = {B} g", "The mass is {B} g"), a="10 g; 30 g",
              notes="From 0 to 50 there are 5 intervals. 50 ÷ 5 = 10, so it counts in 10s: 10, 20, 30. 30 g."),
     ],
@@ -81,7 +81,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Find 1 interval. Then find the mass.", svg=dscale("eraser", 40, **D500),
              work=frs("1 interval = {B} g", "The mass is {B} g"), a="10 g; 40 g"),
-        dict(wide=True, prompt="The arrow is halfway between 600&nbsp;g and 700&nbsp;g. Find the mass.", work=fr("{B} g"), a="650 g"),
+        dict(wide=True, prompt="The arrow is halfway between 600&nbsp;g and 700&nbsp;g. Find the mass.", svg=dscale(None, 650, **D1000), work=fr("{B} g"), a="650 g"),
     ],
 )
 L["student_intro"] = "In this lesson we will read scales. We measure mass in grams."
@@ -301,7 +301,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[200, 300, 400], answer=300, correct_when='Shows 300 g (number cards, arrow cards or base ten): 300 g', tool={'k': 'scale', 'mode': 'dial', 'value': 300, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[640, 650, 660], answer=650, correct_when='Shows 650 g (number cards, arrow cards or base ten): 650 g', tool={'k': 'scale', 'mode': 'dial', 'value': 650, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 and ___.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 30 g', tool={'k': 'scale', 'mode': 'dial', 'value': 30, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
+        dict(mode='hold_up', card='fingers', prompt='Read the scale and show each answer, one at a time.', steps=[{'prompt': 'How many grams is 1 interval?', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': 'What is the mass of the box?', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 30 g', tool={'k': 'scale', 'mode': 'dial', 'value': 30, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[700, 800, 900], answer=800, correct_when='Shows 800 g (number cards, arrow cards or base ten): 800 g', tool={'k': 'scale', 'mode': 'dial', 'value': 800, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
@@ -312,15 +312,15 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[100, 200, 300], answer=200, correct_when='Shows 200 g (number cards, arrow cards or base ten): 200 g', tool={'k': 'scale', 'mode': 'dial', 'value': 200, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[440, 450, 460], answer=450, correct_when='Shows 450 g (number cards, arrow cards or base ten): 450 g', tool={'k': 'scale', 'mode': 'dial', 'value': 450, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 and ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 60 g', tool={'k': 'scale', 'mode': 'dial', 'value': 60, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
+        dict(mode='hold_up', card='fingers', prompt='Read the scale on your page and show each answer, one at a time.', steps=[{'prompt': 'How many grams is 1 interval?', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': 'What is the mass of the eraser?', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 60 g', tool={'k': 'scale', 'mode': 'dial', 'value': 60, 'max': 500, 'step': 50, 'minor': 2, 'unit': 'g'}),
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['2 g', '200 g', '2,000 g'], answer='200 g', correct_when='Points to or taps 200 g: b) 200 g', tool={'k': 'scale', 'mode': 'dial', 'value': 200, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show how many grams with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 g (the number cards): 68 g'),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. The arrow is halfway between 600 g and 700 g: 650 g.', tool={'k': 'scale', 'mode': 'dial', 'value': 650, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 100 + 50 with your number cards.', choices=[140, 150, 160], answer=150, correct_when='Shows 150 (number cards, arrow cards or base ten): 150 g; 150 ÷ 3 = 50 g', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 150, 'parts': [50, 50, 50], 'unit': 'g'}),
+        dict(mode='hold_up', card='number', prompt='3 equal boxes balance 100 g and 50 g: show each answer, one at a time.', steps=[{'prompt': '100 g + 50 g = ___ g', 'choices': [140, 150, 160], 'answer': 150, 'card': 'number'}, {'prompt': '1 box is ___ g.', 'choices': [40, 50, 60], 'answer': 50, 'card': 'number'}], correct_when='Shows 150, then 50: 150 g; 150 ÷ 3 = 50 g', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 150, 'parts': [50, 50, 50], 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 250 + 140 with your number cards.', choices=[380, 390, 400], answer=390, correct_when='Shows 390 (number cards, arrow cards or base ten): 390 g; 390 − 90 = 300 g', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 390, 'parts': [90, '?'], 'unit': 'g'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 and ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 40 g', tool={'k': 'scale', 'mode': 'dial', 'value': 40, 'max': 500, 'step': 50, 'minor': 5, 'unit': 'g'}),
+        dict(mode='hold_up', card='fingers', prompt='Read the scale and show each answer, one at a time.', steps=[{'prompt': 'How many grams is 1 interval?', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': 'What is the mass of the eraser?', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 10 g; 40 g', tool={'k': 'scale', 'mode': 'dial', 'value': 40, 'max': 500, 'step': 50, 'minor': 5, 'unit': 'g'}),
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[640, 650, 660], answer=650, correct_when='Points to or taps 650: 650 g', tool={'k': 'scale', 'mode': 'dial', 'value': 650, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'g'}),
     ],
 })

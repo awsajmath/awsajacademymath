@@ -14,6 +14,7 @@ from defs._k_w09 import trk
 
 G2 = "Grade 2"
 C = lambda *v: coins_svg(list(v), grade=G2)
+EQ = svg._svg(40, 60, '<text x="20" y="44" font-family="Andika, sans-serif" font-size="44" font-weight="700" text-anchor="middle">=</text>')
 CG = lambda *g: coins_svg([list(x) for x in g], grade=G2, sep=46)
 M = lambda notes=(), coins=(): money_svg(list(notes), list(coins), grade=G2)
 RD = "QR {B} and {B} dh"
@@ -48,7 +49,8 @@ L = dict(
     ],
     intro=dict(
         vocab=[("riyal", "QR 1 is 100 dirhams"), ("dirham", "dh: the smaller unit"), ("convert", "write it a new way, same value")],
-        svg=row_of([CG((50, 50), (25, 25, 25, 25)), notes_svg([1], w=110, h=60)], 40),
+        # each group of coins = QR 1 on its own row (audit: both groups beside one QR 1 note read as 200 dh = QR 1)
+        svg=svg.stack(row_of([CG((50, 50)), EQ, notes_svg([1], w=110, h=60)], 24), row_of([CG((25, 25, 25, 25)), EQ, notes_svg([1], w=110, h=60)], 24), gap=18),
         rule="QR 1 = 100 dh. Each 100 dh makes 1 riyal. The dirhams left stay dirhams.",
         stem="There are ___ riyals and ___ dirhams. That is ___ dirhams.",
     ),
@@ -375,19 +377,19 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['155 dh', '165 dh', '175 dh'], answer='165 dh', correct_when='Points to or taps 165 dh: 165 dh', tool={'k': 'coins', 'bills': [1], 'coins': [], 'grade': 'Grade 2'}),
     ],
     "wedo": [
-        dict(mode='say', prompt='Tell me your answer.', frame='QR 2 and 66 dh = ___ dh.', correct_when='Says it (or points while the adult says it): QR 2 and 66 dh = 266 dh', tool={'k': 'coins', 'bills': [1, 1], 'coins': [25, 25, 10, 5, 1], 'grade': 'Grade 2'}),
+        dict(mode='say', prompt='QR 1, QR 1, 25 dh, 25 dh, 10 dh, 5 dh and 1 dh: tell me how much money in dirhams.', frame='It is ___ dh.', correct_when='Says it (or points while the adult says it): QR 2 and 66 dh = 266 dh', tool={'k': 'coins', 'bills': [1, 1], 'coins': [25, 25, 10, 5, 1], 'grade': 'Grade 2'}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['297 dh', '307 dh', '317 dh'], answer='307 dh', correct_when='Points to or taps 307 dh: 307 dh', tool={'k': 'coins', 'bills': [1, 1, 1], 'coins': [], 'grade': 'Grade 2'}),
-        dict(mode='point', prompt='Point to the one: which is equal to 150 dh?', correct_when='Points to a) QR 1 and 50 dh', tool={'k': 'pvchart', 'digits': 150, 'cols': ['H', 'T', 'O']}),
+        dict(mode='tap', card='word', prompt='Point to the one that is equal to 150 dh.', choices=['QR 1 and 50 dh', 'QR 15', 'QR 1 and 5 dh'], answer='QR 1 and 50 dh', correct_when='Points to a) QR 1 and 50 dh', tool={'k': 'pvchart', 'digits': 150, 'cols': ['H', 'T', 'O']}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. QR 5 is 500 dh, so it is 501 dh.', tool={'k': 'coins', 'bills': [1, 1, 1, 1, 1], 'coins': [], 'grade': 'Grade 2'}),
     ],
     "youdo": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['342 dh', '352 dh', '362 dh'], answer='352 dh', correct_when='Points to or taps 352 dh: 352 dh', tool={'k': 'coins', 'bills': [1, 1, 1], 'coins': [], 'grade': 'Grade 2'}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 7 and 8 dh', 'QR 7 and 18 dh', 'QR 7 and 28 dh'], answer='QR 7 and 18 dh', correct_when='Points to or taps QR 7 and 18 dh: QR 7 and 18 dh', tool={'k': 'pvchart', 'digits': 718, 'cols': ['H', 'T', 'O']}),
-        dict(mode='tap', card='word', prompt='Point to how much money.', choices=['150 dh', '160 dh', '170 dh'], answer='160 dh', correct_when='Points to or taps 160 dh: 160 dh = QR 1 and 60 dh', tool={'k': 'coins', 'bills': [], 'coins': [50, 50, 25, 25, 10], 'grade': 'Grade 2'}),
-        dict(mode='say', prompt='Tell me your answer.', frame='QR 6 and 86 dh = ___ dh.', correct_when='Says it (or points while the adult says it): QR 6 and 86 dh = 686 dh', tool={'k': 'coins', 'bills': [5, 1], 'coins': [50, 25, 10, 1], 'grade': 'Grade 2'}),
+        dict(mode='tap', card='word', prompt='The coins are 50 dh, 50 dh, 25 dh, 25 dh and 10 dh: point to how much money.', choices=['150 dh', '160 dh', '170 dh'], answer='160 dh', correct_when='Points to or taps 160 dh: 160 dh = QR 1 and 60 dh', tool={'k': 'coins', 'bills': [], 'coins': [50, 50, 25, 25, 10], 'grade': 'Grade 2'}),
+        dict(mode='say', prompt='QR 5, QR 1, 50 dh, 25 dh, 10 dh and 1 dh: tell me how much money, 2 ways.', frame='It is QR ___ and ___ dh, or ___ dh.', correct_when='Says it (or points while the adult says it): QR 6 and 86 dh = 686 dh', tool={'k': 'coins', 'bills': [5, 1], 'coins': [50, 25, 10, 1], 'grade': 'Grade 2'}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 4 and 8 dh', 'QR 4 and 9 dh', 'QR 4 and 10 dh'], answer='QR 4 and 9 dh', correct_when='Points to or taps QR 4 and 9 dh: QR 4 and 9 dh', tool={'k': 'pvchart', 'digits': 409, 'cols': ['H', 'T', 'O']}),
-        dict(mode='point', prompt='Point to the one: which is equal to QR 5 and 50 dh?', correct_when='Points to b) 550 dh', tool={'k': 'coins', 'bills': [1, 1, 1, 1, 1], 'coins': [], 'grade': 'Grade 2'}),
-        dict(mode='say', prompt='Tell me your answer.', frame='The ___.', correct_when='Says it (or points while the adult says it): The game. 165 dh and 650 dh: 650 − 165 = 485 dh more (QR 4 and 85 dh).', tool={'k': 'pvchart', 'digits': 165, 'cols': ['H', 'T', 'O']}),
+        dict(mode='tap', card='word', prompt='Point to the one that is equal to QR 5 and 50 dh.', choices=['505 dh', '550 dh', '5,050 dh'], answer='550 dh', correct_when='Points to b) 550 dh', tool={'k': 'coins', 'bills': [1, 1, 1, 1, 1], 'coins': [], 'grade': 'Grade 2'}),
+        dict(mode='say', prompt='Crayons cost QR 1 and 65 dh and a game costs 650 dh: tell me which costs more and how much more.', frame='The ___ costs ___ dh more.', correct_when='Says it (or points while the adult says it): The game. 165 dh and 650 dh: 650 − 165 = 485 dh more (QR 4 and 85 dh).', tool={'k': 'pvchart', 'digits': 165, 'cols': ['H', 'T', 'O']}),
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 6 coins. 2 coins make QR 1, so QR 3 needs 3 × 2 = 6.', tool={'k': 'coins', 'bills': [], 'coins': [50, 50, 50, 50, 50, 50], 'grade': 'Grade 2'}),
     ],
     "exit": [

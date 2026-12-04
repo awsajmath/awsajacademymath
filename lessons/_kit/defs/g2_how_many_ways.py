@@ -42,7 +42,7 @@ L = dict(
     ),
     ido=[
         dict(wide=True, prompt="3 hats. 2 scarves. Pick 1 hat and 1 scarf. How many ways?",
-             svg=row(groups2("hat", ["red", "blue", "green"], "scarf", ["red", "blue"], s=60),
+             svg=svg.stack(groups2("hat", ["red", "blue", "green"], "scarf", ["red", "blue"], s=60),
                      ctable("Hat", "Scarf", [("red", "red"), ("red", "blue"), ("blue", "red"), ("blue", "blue"), ("green", "red"), ("green", "blue")], fs=22, w1=120, w2=120, rh=40), gap=40),
              work=frame(f'2 + 2 + 2 = {BOX} &nbsp; 3 × 2 = {BOX}'),
              a="6 ways. 2 + 2 + 2 = 6. 3 × 2 = 6.",

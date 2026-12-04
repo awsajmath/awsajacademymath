@@ -46,7 +46,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="What is each interval?", svg=NL(4), work=EACH(), a="1/4 (4 equal parts)"),
-        dict(prompt="What is each interval?", svg=NL(5), work=EACH(), a="1/5 (5 equal parts)"),
+        dict(wide=True, prompt="What is each interval?", svg=NL(5), work=EACH(), a="1/5 (5 equal parts)"),
         dict(prompt="Tiny wants 4 equal parts. How many lines go inside 0 and 1?", svg=NL(4, blank=True, guides=4),
              work=choices(["3 lines", "4 lines", "5 lines"]), a="3 lines"),
     ],
@@ -60,14 +60,14 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="What is each interval?", svg=NL(6), work=EACH(), a="1/6 (6 equal parts)"),
         dict(stars=1, prompt="Write the fraction over each interval.", svg=NL(2, over="box"), work="", a="1/2 over each interval"),
-        dict(stars=1, prompt="What is each interval?", svg=NL(10, w=400), work=EACH(), a="1/10"),
+        dict(wide=True, stars=1, prompt="What is each interval?", svg=NL(10, w=400), work=EACH(), a="1/10"),
         dict(stars=2, prompt="To make 6 equal parts, how many lines go inside 0 and 1?", svg="", work=choices(["5 lines", "6 lines", "7 lines"]), a="5 lines"),
         dict(stars=2, prompt="Draw lines to split the line into 4 equal parts.", svg=NL(4, blank=True, guides=4), work="", a="3 lines at the dots"),
-        dict(stars=2, prompt="The line is split into fifths. Which letter shows 1/5?", svg=NL(5, letters={3: "A", 1: "B", 4: "C"}),
+        dict(wide=True, stars=2, prompt="The line is split into fifths. Which letter shows 1/5?", svg=NL(5, letters={3: "A", 1: "B", 4: "C"}),
              work=choices(["A", "B", "C"]), a="B"),
         dict(stars=3, prompt="1. Split the line into 6 equal parts. 2. Mark 5/6 as point A.", svg=NL(6, blank=True, guides=6), work="",
              a="5 lines at the dots. A on the 5th line from 0."),
-        dict(stars=3, prompt="Tom says each interval is 1/6. Is Tom right?", svg=NL(5),
+        dict(wide=True, stars=3, prompt="Tom says each interval is 1/6. Is Tom right?", svg=NL(5),
              work=choices(["Yes", "No"]) + choices(["Tom counted the marks.", "Tom counted the gaps."]), a="No. 5 equal gaps, so 1/5. Tom counted the 6 marks."),
     ],
     exit=[

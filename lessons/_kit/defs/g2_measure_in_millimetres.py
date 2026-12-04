@@ -76,7 +76,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Write how many millimeters are in 1 centimeter.", svg=units_scale().replace(">10 mm<", "> <"), work=MM(), a="10 mm"),
-        dict(prompt="Find the length of the line in millimeters.", svg=on_ruler(7.5, color="blue", n=10), work=MM(), a="75 mm"),
+        dict(wide=True, prompt="Find the length of the line in millimeters.", svg=on_ruler(7.5, color="blue", n=10), work=MM(), a="75 mm"),
     ],
 )
 

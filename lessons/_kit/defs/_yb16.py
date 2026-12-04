@@ -67,7 +67,9 @@ def draw_on(n, ppc=44, labels="cm", mm=True):
 
 def arrows_mm(points, n=20, ppu=26):
     """a 0 to n mm scale (a long mark every 10 mm labeled "0 mm / 10 mm / 20 mm" below and "0 cm / 1 cm / 2 cm" above),
-    with lettered arrows pointing down to marks: points = [("A", 15), ...] in mm."""
+    with lettered arrows pointing down to marks: points = [("A", 15), ...] in mm. The scale grows to the next whole cm past
+    the largest point (an assessment copy with new numbers, B = 23 mm or 33 mm, drew B off the end of a 20 mm scale)."""
+    n = max(n, max([-(-v // 10) * 10 for _, v in points] or [0]))
     x0, y = 40, 70
     b = f'<line x1="{x0-10}" y1="{y}" x2="{x0+n*ppu+10}" y2="{y}" stroke="{INK}" stroke-width="2.6"/>'
     for i in range(n + 1):
@@ -185,8 +187,8 @@ def units_scale():
         x = x0 + i * ppm
         b += f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+(40 if i in (0, 10) else 18)}" stroke="{INK}" stroke-width="{2 if i in (0, 10) else 1.4}"/>'
     b += f'<text x="{x0+5*ppm}" y="{y-12}" {F} font-size="22" font-weight="700" text-anchor="middle">1 cm</text>'
-    for i in range(10):
-        b += f'<text x="{x0+i*ppm+ppm/2}" y="{y+64}" {F} font-size="14" text-anchor="middle">1</text>'
+    for i in range(11):                      # count the marks 0 to 10 (a "1" in every gap read as 1 1 1 1 ...: audit G2)
+        b += f'<text x="{x0+i*ppm}" y="{y+64}" {F} font-size="15" text-anchor="middle">{i}</text>'
     b += f'<text x="{x0+5*ppm}" y="{y+90}" {F} font-size="20" text-anchor="middle">10 mm</text>'
     return svg._svg(10 * ppm + 60, y + 100, b)
 

@@ -20,8 +20,9 @@ def clock(h, m):
         b += (f'<line x1="{50 + r1 * math.sin(a):.1f}" y1="{50 - r1 * math.cos(a):.1f}" x2="{50 + 42 * math.sin(a):.1f}" '
               f'y2="{50 - 42 * math.cos(a):.1f}" stroke="#111" stroke-width="{3 if i % 3 == 0 else 1.6}"/>')
     am = math.radians(m * 6); ah = math.radians((h % 12) * 30 + m * 0.5)
-    b += f'<line x1="50" y1="50" x2="{50 + 34 * math.sin(am):.1f}" y2="{50 - 34 * math.cos(am):.1f}" stroke="#111" stroke-width="4" stroke-linecap="round"/>'
-    b += f'<line x1="50" y1="50" x2="{50 + 22 * math.sin(ah):.1f}" y2="{50 - 22 * math.cos(ah):.1f}" stroke="#111" stroke-width="7" stroke-linecap="round"/>'
+    # hour hand clearly shorter and thicker than the minute hand (audit G2: the two hands read as the same length)
+    b += f'<line x1="50" y1="50" x2="{50 + 37 * math.sin(am):.1f}" y2="{50 - 37 * math.cos(am):.1f}" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>'
+    b += f'<line x1="50" y1="50" x2="{50 + 19 * math.sin(ah):.1f}" y2="{50 - 19 * math.cos(ah):.1f}" stroke="#111" stroke-width="8" stroke-linecap="round"/>'
     return _svg(b + '<circle cx="50" cy="50" r="4" fill="#111"/>')
 
 
@@ -65,6 +66,10 @@ def pic(word):
     if m and m.group(2) in DEN:
         n = 1 if m.group(1) in ('a', 'an', 'one') else int(m.group(1)); d = DEN[m.group(2)]
         if 0 <= n <= d: return bar(n, d)
-    if re.fullmatch(r'qr \d+( and \d+ dh)?', lw): return money(True)
-    if re.fullmatch(r'\d+ (dh|dirhams?)', lw): return money(False)
+    # a note or coin only when the amount IS one note or coin: one plain coin beside "52 dirhams" or "QR 4 and 35 dh"
+    # does not show the amount (audit G2 complements-to-100 cards), so those stay words only
+    m = re.fullmatch(r'qr (\d+)', lw)
+    if m and int(m.group(1)) in (1, 5, 10, 50, 100, 200, 500): return money(True)
+    m = re.fullmatch(r'(\d+) (dh|dirhams?)', lw)
+    if m and int(m.group(1)) in (1, 5, 10, 25, 50): return money(False)
     return None

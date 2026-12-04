@@ -286,11 +286,11 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 32 ÷ 8 on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. 8.', tool={'k': 'barmodel', 'mode': 'group', 'total': 32, 'each': 8, 'groups': '?'}),
         dict(mode='tap', card='number', prompt='Point to the right answer.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: b) 7', tool={'k': 'barmodel', 'mode': 'group', 'total': 56, 'each': 8, 'groups': '?'}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 72 ÷ 8 on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9 boxes', tool={'k': 'barmodel', 'mode': 'group', 'total': 72, 'each': 8, 'groups': '?'}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. False (36 does not divide by 8 exactly). False (8 ÷ 8 = 1).', tool={'k': 'multchart', 'col': 8}),
+        dict(mode='hold_up', card='word', prompt='Show true or false for each one, one at a time.', steps=[{'prompt': '80 ÷ 8 = 10', 'choices': ['true', 'false'], 'answer': 'true', 'card': 'word'}, {'prompt': '36 ÷ 8 = 4', 'choices': ['true', 'false'], 'answer': 'false', 'card': 'word'}, {'prompt': '8 ÷ 8 = 0', 'choices': ['true', 'false'], 'answer': 'false', 'card': 'word'}], correct_when='Shows true, false, false: True. False (36 does not divide by 8 exactly). False (8 ÷ 8 = 1).', tool={'k': 'multchart', 'col': 8}),
         dict(mode='hold_up', card='fingers', prompt='Show how many boxes on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 boxes after the steps: 50 − 2 = 48; 48 ÷ 8 = 6 boxes', tool={'k': 'barmodel', 'mode': 'group', 'total': 48, 'each': 8, 'groups': '?'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 32 ÷ 8 on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'barmodel', 'mode': 'share', 'total': 32, 'groups': 8, 'each': '?'}),
-        dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 5. 5 groups of 8 make 40.', tool={'k': 'array', 'rows': 5, 'cols': 8, 'showTotal': True}),
+        dict(mode='say', prompt='5 × 8 = 40, so tell me 40 ÷ 8 and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 5. 5 groups of 8 make 40.', tool={'k': 'array', 'rows': 5, 'cols': 8, 'showTotal': True}),
     ],
 })

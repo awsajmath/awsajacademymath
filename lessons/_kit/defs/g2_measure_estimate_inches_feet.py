@@ -65,7 +65,7 @@ L = dict(
              notes="DO: Point to 0. SAY: “The pencil starts at 0.” Slide your finger to the tip: 5. SAY: “The pencil is 5 inches long.”"),
         dict(prompt="Circle the better unit for a classroom door.", work=UNIT, a="feet",
              notes="THINK ALOUD: “A door is much longer than my hand. Feet is the bigger unit.” Hold up a 1-foot ruler beside the door."),
-        dict(prompt="A ruler is 1 foot long. How many inches is 1 foot?", svg=ruler(12, 30), work=IN, a="12 inches",
+        dict(prompt="A ruler is 1 foot long. How many inches is 1 foot?", svg=ruler(12, 48), work=IN, a="12 inches",
              notes="DO: Count the inches on a real 12-inch ruler: 1 to 12. SAY: “1 foot is 12 inches.”"),
     ],
     wedo=[

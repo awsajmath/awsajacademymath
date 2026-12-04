@@ -17,7 +17,7 @@ DH = lambda rows: ctable(["days", "hours"], rows, cw=[200, 200])
 
 WARM4 = [
     calc("5 × 4 =", "20", "Multiply", "fluency"),
-    Wm(wq("Write the time.", clock(4, 25, r=96)) + big("{B}"), "4:25", "Write the time: the clock shows 4:25.", "Time", "last week"),
+    Wm(wq("Write the time.", clock(4, 25, r=96)) + big("{B}"), "4:25", "Write the time. The short hand is just past 4. The long hand is on 5.", "Time", "last week"),
     dict(q='<p class="big">63 + 28</p>', a="91", slide="63 + 28 = ___ (column method)", strand="Add 2-digit numbers", when="last term", calc=True),
     Wm(wq("Circle the better estimate. A door is about 2 ___ tall.") + choices(["cm", "m"]), "m", "A door is about 2 ___ tall: cm or m?", "Length", "last month"),   # off-grade audit 27 Nov: was 1 kg = 1,000 g (4.MD.A.1)
 ]
@@ -379,7 +379,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 48 + 24 with your number cards.', choices=[71, 72, 73], answer=72, correct_when='Shows 72 (the number cards): 72 hours', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1, 2, 3]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': 'then ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): evening 4, morning 1, midday 2, afternoon 3', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False (1 day is 24 hours)', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),
-        dict(mode='say', prompt='Tell me your answer.', frame='We cannot tell (___ a.m.', correct_when='Says it (or points while the adult says it): We cannot tell (11 a.m. or 11 p.m.)', tool={'k': 'clock', 'time': '11:00'}),
+        dict(mode='tap', card='word', prompt='Huda gets home at 11 o’clock and Omar says it is night: point to the answer.', choices=['Omar is right', 'Omar is wrong', 'We cannot tell'], answer='We cannot tell', correct_when='Points to We cannot tell (11 a.m. or 11 p.m.)', tool={'k': 'clock', 'time': '11:00'}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[23, 24, 25], answer=24, correct_when='Shows 24 (the number cards): 24', tool={'k': 'convert', 'pair': 'd-h', 'rows': [1]}),

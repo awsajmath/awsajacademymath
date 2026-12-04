@@ -18,6 +18,35 @@ TU = lambda q, d="clockwise", s="up": {"k": "turns", "start": s, "turn": q, "dir
 CL = lambda t: {"k": "clock", "time": t}
 
 
+def hand_turn(frm, to, r=90, fs=22):
+    """the minute hand's turn on a clock face (audit G2: a plain clock at 12:45 did not show the turn from 12): a faded
+    dashed hand where it starts, the blue minute hand where it ends, an orange arrow round the edge clockwise. No hour hand."""
+    import math as _m
+    from defs._yb54 import T as _T, INK as _I
+    import svg as _s
+    c = r + 14
+    b = f'<circle cx="{c}" cy="{c}" r="{r}" fill="white" stroke="{_I}" stroke-width="4"/>'
+    for k in range(1, 13):
+        a = _m.radians(90 - k * 30)
+        b += _T(c + (r - 22) * _m.cos(a), c - (r - 22) * _m.sin(a) + fs * 0.36, k, fs)
+    pt = lambda mins, rr: (c + rr * _m.cos(_m.radians(90 - mins * 6)), c - rr * _m.sin(_m.radians(90 - mins * 6)))
+    x0, y0 = pt(frm, r - 32); x1, y1 = pt(to, r - 32)
+    b += f'<line x1="{c}" y1="{c}" x2="{x0:.1f}" y2="{y0:.1f}" stroke="#8fb3e6" stroke-width="6" stroke-dasharray="7 6" stroke-linecap="round"/>'
+    b += f'<line x1="{c}" y1="{c}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="#2f6fd1" stroke-width="6" stroke-linecap="round"/>'
+    ra = r + 7
+    ax0, ay0 = pt(frm, ra); ax1, ay1 = pt(to - 1.5, ra)
+    large = 1 if (to - frm) % 60 > 30 else 0
+    b += f'<path d="M{ax0:.1f},{ay0:.1f} A{ra},{ra} 0 {large} 1 {ax1:.1f},{ay1:.1f}" fill="none" stroke="#e07b1a" stroke-width="4"/>'
+    tx, ty = pt(to, ra)
+    ang = _m.radians(90 - to * 6)
+    dx, dy = _m.sin(ang), _m.cos(ang)              # clockwise direction at the end (screen y down)
+    nx, ny = _m.cos(ang), -_m.sin(ang)
+    b += (f'<polygon points="{tx + dx * 4:.1f},{ty + dy * 4:.1f} {tx - dx * 12 + nx * 8:.1f},{ty - dy * 12 + ny * 8:.1f} '
+          f'{tx - dx * 12 - nx * 8:.1f},{ty - dy * 12 - ny * 8:.1f}" fill="#e07b1a"/>')
+    b += f'<circle cx="{c}" cy="{c}" r="6" fill="{_I}"/>'
+    return _s._svg(2 * c, 2 * c, b)
+
+
 def quarters_circle(r=70):
     """a circle cut into 4 quarters."""
     import svg
@@ -85,7 +114,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Aisha faces N. She makes a quarter turn clockwise. Circle where she faces now.", work=DIR, a="E"),
-        dict(wide=True, prompt="The minute hand turns from 12 to 9. Circle the turn.", svg=BIG(clock(12, 45)),
+        dict(wide=True, prompt="The minute hand turns from 12 to 9. Circle the turn.", svg=BIG(hand_turn(0, 45)),
              work=mc(["quarter turn clockwise", "half turn clockwise", "three-quarter turn clockwise"]), a="c) three-quarter turn clockwise"),
     ],
 )

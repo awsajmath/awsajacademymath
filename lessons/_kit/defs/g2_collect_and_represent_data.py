@@ -332,14 +332,14 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 8 + 7 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 8, 'count2': 7, 'frames': 2}),
-        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'barchart', 'mode': 'picture', 'cats': ['Red', 'Blue'], 'vals': [6, 4], 'key': 1, 'unit': 'child'}),
+        dict(mode='tap', card='fingers', prompt='Compare the rows and point to how many more chose red than blue.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'barchart', 'mode': 'picture', 'cats': ['Red', 'Blue'], 'vals': [6, 4], 'key': 1, 'unit': 'child'}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['65 dh', '75 dh', '85 dh'], answer='75 dh', correct_when='Points to or taps 75 dh: 75 dh', tool={'k': 'coins', 'coins': [50, 25]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 46 + 27 with your number cards.', choices=[72, 73, 74], answer=73, correct_when='Shows 73 (the number cards): 73', tool={'k': 'bundles', 'tens': 7, 'ones': 3}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='number', prompt='Show how many tally marks with your number cards.', choices=[10, 11, 12], answer=11, correct_when='Shows 11 (the number cards): 11', tool={'k': 'tally', 'n': 11, 'hide': True}),
+        dict(mode='tap', card='number', prompt='Count the tally marks and point to how many.', choices=[10, 11, 12], answer=11, correct_when='Shows 11 (the number cards): 11', tool={'k': 'tally', 'n': 11, 'hide': True}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 15, 20', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 5, 'labels': 'all'}),
-        dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'pictogram', 'cats': ['Red', 'Blue'], 'vals': [4, 6], 'key': 1}),
+        dict(mode='tap', card='fingers', prompt='Read the picture graph and point to how many chose blue.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'pictogram', 'cats': ['Red', 'Blue'], 'vals': [4, 6], 'key': 1}),
     ],
     "ido": [
         dict(mode='build', prompt='Use tally marks to show a tally chart for the shapes.', correct_when='Builds it: square 5, circle 3, triangle 4', tool={'k': 'tally', 'cats': ['square', 'circle', 'triangle'], 'counts': [0, 0, 0]}),
@@ -349,7 +349,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'They are ___.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'Show the 3rd missing number.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or points to them): 7, 5, 0, 3', tool={'k': 'tally', 'cats': ['Cat', 'Dog', 'Fish', 'Bird'], 'counts': [7, 5, 0, 3], 'hide': True}),
         dict(mode='build', prompt='Use the tool to make a picture graph.', correct_when='Builds it: 5, 3 and 6 circles', tool={'k': 'pictogram', 'cats': ['A', 'B', 'C'], 'vals': [5, 3, 6], 'key': 1}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}, {'prompt': '14 and ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 14; 3', tool={'k': 'pictogram', 'cats': ['Swim', 'Run', 'Jump'], 'vals': [5, 3, 6], 'key': 1}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. One key is for the whole graph.', tool={'k': 'tally', 'cats': ['Bus', 'Car'], 'counts': [3, 5]}),
+        dict(mode='hold_up', card='word', prompt='Dev says each row needs a different key picture: true or false?', choices=['true', 'false'], answer='false', correct_when='Shows false: False. One key is for the whole graph.', tool={'k': 'tally', 'cats': ['Bus', 'Car'], 'counts': [3, 5]}),
     ],
     "youdo": [
         dict(mode='build', prompt='Use tally marks to show 8 with tally marks.', correct_when='Builds it: 1 group of 5 and 3 more', tool={'k': 'tally', 'n': 0}),
