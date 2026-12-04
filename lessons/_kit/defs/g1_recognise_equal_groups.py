@@ -426,7 +426,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'counters', 'n': 5}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 12 and 15 (or holds up the cards): 12, 15', tool={'k': 'numbertrack', 'from': 0, 'to': 15, 'hide': [12, 15]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [11, 12, 13], 'answer': 12, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [14, 15, 16], 'answer': 15, 'card': 'number'}], correct_when='Says 12 and 15 (or holds up the cards): 12, 15', tool={'k': 'numbertrack', 'from': 0, 'to': 15, 'hide': [12, 15]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no.', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes (4 and 4)', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8}),
     ],
     "ido": [

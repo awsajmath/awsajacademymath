@@ -314,7 +314,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 cubes. “The mass of the apple is 3 cubes.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube', 'cube', 'cube']}),
-        dict(mode='point', prompt='Point to the scale that is balanced.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to The first scale is not balanced (it tips). The second is balanced.', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),
+        dict(mode='point', prompt='Point to the scale that is balanced.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to The first scale is not balanced (it tips). The second is balanced.', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cubes on your fingers.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): 1 cube. “The mass of the strawberry is 1 cube.”', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['cube']}),

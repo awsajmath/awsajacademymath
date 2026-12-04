@@ -350,6 +350,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the number track to show what happens finally.', correct_when='Builds it: a chick drawn in the last box', tool={'k': 'numbertrack', 'from': 1, 'to': 3, 'marker': 2, 'hide': [3]}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” ...', tool={'k': 'numbertrack', 'from': 1, 'to': 3}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to First the bread, then the cheese, finally the sandwich. Then: “Which day comes after Tuesday?” ...', tool={'k': 'numbertrack', 'from': 1, 'to': 3}),
     ],
 })

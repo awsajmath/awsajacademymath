@@ -356,7 +356,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[15, 16, 17], answer=16, correct_when='Points to or taps 16: 16 comes after 15 and before 17', tool={'k': 'numbertrack', 'from': 14, 'to': 18, 'marker': 16}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[11, 12, 13], answer=12, correct_when='Points to or taps 12: 12 comes after 11 and before 13', tool={'k': 'numbertrack', 'from': 10, 'to': 14, 'marker': 12}),
-        dict(mode='point', prompt='Point to show your answer.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 14, 15, 16, 17 (shortest first)', tool={'k': 'cube', 'towers': [16, 14, 17, 15]}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 14, 15, 16, 17 (shortest first)', tool={'k': 'cube', 'towers': [16, 14, 17, 15]}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 16 is missing: 15, 16, 17', tool={'k': 'numcards', 'from': 14, 'to': 18, 'hide': [16]}),
     ],
     "youdo": [
