@@ -46,7 +46,7 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .band{color:#fff;font-family:Lexend;font-weight:700;font-size:16px;padding:1.6mm 4mm;margin:1mm 0 2mm;display:flex;justify-content:space-between;align-items:center}
 .score{font-family:Andika;font-weight:400;font-size:14px;display:flex;align-items:center;gap:2mm}
 .score b{display:inline-flex;width:10mm;height:8mm;background:#fff;border:2px solid #222;border-radius:3px;color:RED;align-items:center;justify-content:center;font-size:16px}
-.row{display:flex;gap:2.5mm;align-items:flex-start}
+.row{display:flex;gap:2.5mm;align-items:stretch}
 .row .ans{margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5mm}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -65,7 +65,7 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .ans{display:flex;justify-content:center;align-items:flex-end;white-space:nowrap;margin-top:auto;padding-top:1.5mm}
 .jb{display:inline-flex;border:2.5px solid #222;border-radius:3px;background:#fff}
 .dc{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:RED}
-.dc .cm{position:absolute;left:-1.3mm;bottom:.9mm;font-size:24px;line-height:1;color:#111;font-weight:700;z-index:2;background:#fff;padding:0 .2mm}
+.dc .cm{position:absolute;left:0;bottom:0;transform:translate(-50%,-14%);line-height:1;color:#111;font-weight:700;z-index:2;font-family:Andika,sans-serif}
 .ch{margin-top:auto;display:flex;flex-direction:column;gap:1.2mm;padding-top:1.5mm}
 .opt{display:flex;align-items:center;gap:3.5mm;font-size:23px}
 .lt{display:inline-flex;width:8mm;height:8mm;border-radius:50%;border:1.6px solid BLUE;color:BLUE;font-family:Lexend;font-weight:700;font-size:13px;align-items:center;justify-content:center;flex:none}
@@ -118,7 +118,7 @@ def boxes(value, size, key):
         if ch in ',.':
             comma = ch; continue
         div = '' if not cells else 'border-left:2px dashed #888;'
-        cm = f'<span class="cm">{comma}</span>' if comma else ''
+        cm = f'<span class="cm" style="font-size:{size * 3.1:.0f}px">{comma}</span>' if comma else ''
         cells.append(f'<span class="dc" style="width:{size:.1f}mm;height:{size:.1f}mm;font-size:{size * 1.9:.0f}px;{div}">{cm}{ch if key else ""}</span>')
         comma = False
     return f'<span class="jb">{"".join(cells)}</span>'
@@ -272,6 +272,7 @@ def home_page(H, key):
     g = H['grade']; size = BOXMM[g]
     nf = len(H['facts'])
     hp = 78 if g in ('PK', 'K') else (80 if H['level'] == 'Support' else 80)
+    if any(f.get('form') in ('div-bar', 'div-bracket') for f in H['facts']): hp -= 14   # taller fact cards: smaller pictures below
     cols = nf if g in ('PK', 'K') else (4 if nf == 8 else 3)
     body = (f'<div class="sec"><span class="t" style="background:{ORANGE}">1</span>Facts</div>' + facts_row(H['facts'], g, key, cols, 34))
     n0 = nf
