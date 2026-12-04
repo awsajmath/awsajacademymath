@@ -8,13 +8,18 @@
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { clamp, num, NS, P2S, HELPBTN, elC, size } = TK.util;
-  const W = 960, X0 = 110, X1 = 900;
-  const geo = s => { const big = s.rows.length > 2, r = big ? 19 : 33, D = 2 * r + 2, rh = big ? 46 : 88; return { r, D, rh, H: 30 + s.rows.length * rh }; };
-  const bx = (G, j, c) => j < c ? X0 + G.r + j * G.D + (j >= 5 ? 10 : 0) : X1 - G.r - (9 - j) * G.D - (j < 5 ? 10 : 0);
+  // the rails are as long as 10 beads and a slide's room (no wide empty frame); the rows spread out to fill a taller room
+  // (fluid: s._rh is the row height draw picks for the room's shape)
+  const X0 = 66;
+  const geo = s => {
+    const big = s.rows.length > 2, r = big ? 19 : 33, D = 2 * r + 2, X1 = X0 + 10 * D + 10 + Math.round(1.6 * D), W = X1 + 36;
+    const rh = s._rh || (big ? 46 : 88); return { r, D, rh, X1, W, H: 30 + s.rows.length * rh };
+  };
+  const bx = (G, j, c) => j < c ? X0 + G.r + j * G.D + (j >= 5 ? 10 : 0) : G.X1 - G.r - (9 - j) * G.D - (j < 5 ? 10 : 0);
   const fill = (nr, n) => Array.from({ length: nr }, (_, i) => clamp(n - i * 10, 0, 10));
   const total = s => s.rows.reduce((a, b) => a + b, 0);
   const def = {
-    key: 'rekenrek', title: 'Rekenrek', icon: '🧮', place: 'band', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-rekenrek',
+    key: 'rekenrek', title: 'Rekenrek', icon: '🧮', place: 'band', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-rekenrek', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) { const nr = num(cfg.beads) >= 100 ? 10 : 2; return { rows: fill(nr, clamp(Math.round(num(cfg.show)) || 0, 0, nr * 10)) }; },
     read: ctx => [{ k: 'n', label: 'Beads on the left', val: String(total(ctx.s)), big: true }],
@@ -42,12 +47,16 @@
     },
     summary: ctx => ({ rows: ctx.s.rows.slice(), total: total(ctx.s), beads: ctx.s.rows.length * 10, coloured: Object.keys(ctx.s.col).length, ink: ctx.s.ink.length }),
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s), sel = ctx.sel || {};
+      const { s, v } = ctx, sel = ctx.sel || {}, rm = ctx.room(), big = s.rows.length > 2;
+      Object.defineProperty(s, '_rh', { value: 0, writable: true, configurable: true, enumerable: false });
+      const G0 = geo(s), Ht = rm.w > 40 && rm.h > 40 ? G0.W * rm.h / rm.w : 0;
+      s._rh = Ht ? clamp(Math.floor((Ht - 30) / s.rows.length), Math.round(G0.r * (big ? 2.15 : 2.6)), Math.round(G0.r * (big ? 3 : 6))) : G0.rh;
+      const G = geo(s), W = G.W, X1 = G.X1;
       let g = `<rect class="rk-frame" x="${X0 - 60}" y="6" width="${X1 - X0 + 90}" height="${G.H - 12}" rx="14"/>`;
       s.rows.forEach((c, i) => {
         const y = 15 + i * G.rh + G.rh / 2, col = s.col['r' + i], on = ctx.shown('r' + i);
         g += `<line class="rk-rail" x1="${X0 - 4}" y1="${y}" x2="${X1 + 20}" y2="${y}"/>`;
-        g += `<g data-row="${i}"><rect class="w3-hit${sel.row === i ? ' sel' : ''}" x="${X0 - 58}" y="${y - G.rh / 2 + 2}" width="52" height="${G.rh - 4}" rx="10"/><text class="${on ? 'w3-mut' : 'qtxt'}" x="${X0 - 32}" y="${y + 1}" font-size="${Math.min(30, G.rh * 0.56)}" text-anchor="middle" dominant-baseline="middle">${on ? c : '?'}</text></g>`;
+        g += `<g data-row="${i}"><rect class="w3-hit${sel.row === i ? ' sel' : ''}" x="${X0 - 58}" y="${y - G.rh / 2 + 2}" width="52" height="${G.rh - 4}" rx="10"/><text class="${on ? 'w3-mut' : 'qtxt'}" x="${X0 - 32}" y="${y + 1}" font-size="${Math.min(G.r * 1.2, G.rh * 0.56)}" text-anchor="middle" dominant-baseline="middle">${on ? c : '?'}</text></g>`;
         for (let j = 0; j < 10; j++) g += `<circle class="rk-b ${j < 5 ? 'r' : 'w'}" data-bead="${i}:${j}" cx="${bx(G, j, c)}" cy="${y}" r="${G.r}"${j < 5 && col ? ` style="fill:${col}"` : ''}/>`;
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Rekenrek, ${total(s)} on the left">${g}</svg>`;

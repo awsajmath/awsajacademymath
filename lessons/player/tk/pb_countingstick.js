@@ -22,7 +22,9 @@
     document.head.appendChild(st);
   }
   // W / X1: the stick is laid out for its room so the numbers show at the kit's readable size (tool_read; draw sets them)
-  let W = 1100, X1 = 1010, X0 = 90; const SY = 140, SH = 58, FS = 36;
+  // SY / SH: the stick's top and thickness (draw sets them: room above for the jumps only when there are jumps, and a
+  // thicker stick to fill a taller room)
+  let W = 1100, X1 = 1010, X0 = 90, SY = 140, SH = 58; const FS = 36;
   // a number as a / b (b a power of 10 for decimals); null when it cannot be read
   function rat(v) {
     if (typeof v === 'number' && isFinite(v)) { const t = String(v), k = t.includes('.') ? t.split('.')[1].length : 0; return { a: Math.round(v * 10 ** k), b: 10 ** k, dec: k }; }
@@ -110,11 +112,13 @@
     count(ctx, n) { const s = ctx.s; s.cnt = clamp(n, 0, s.N); for (let i = 1; i <= s.cnt; i++) if (s.m[i] === 'off') s.m[i] = 'on'; },
     summary: ctx => { const s = ctx.s; return { step: stepText(s), from: valText(s, 0), N: s.N, cnt: s.cnt, shown: s.m.map((x, i) => x === 'on' ? i : -1).filter(i => i >= 0), ask: s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i >= 0), vals: s.m.map((x, i) => valText(s, i)), mid: s.mid, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      // the numbers at the readable size (txtPx), bigger (up to 1.5 x) when the panel has the height for it
+      // the numbers at the readable size (txtPx), bigger (up to 1.9 x) when the panel has the height for it
       // the side margins: half the widest end number (the stick as long as it can be)
       const est = t => String(t).replace(/ \d+\/\d+/, ' 00').length * 0.56 * FS; X0 = clamp(Math.max(est(valText(ctx.s, 0)), est(valText(ctx.s, ctx.s.N))) / 2 + 12, 40, 90);
-      const rm = ctx.room(), T0 = ctx.txtPx(), lay = t => { W = rm.w > 60 ? clamp(Math.round(rm.w * FS / t), 640, 2600) : 1100; X1 = W - X0; };
-      lay(T0); if (rm.w > 60 && rm.h > 60) lay(clamp(rm.h * FS / H(ctx.s), T0, T0 * 1.5));
+      SY = ctx.s.cnt ? 140 : 16; SH = 58;
+      const rm = ctx.room(), T0 = ctx.txtPx(), lay = t => { W = rm.w > 60 ? clamp(Math.round(rm.w * FS / t), 420, 2600) : 1100; X1 = W - X0; };
+      lay(T0); if (rm.w > 60 && rm.h > 60) lay(clamp(rm.h * FS / H(ctx.s), T0, T0 * 1.9));
+      if (rm.w > 60 && rm.h > 60) { const Ht = W * rm.h / rm.w; SH = clamp(Math.floor(Ht - (H(ctx.s) - SH)), 58, Math.max(58, Math.min(170, (X1 - X0) / ctx.s.N * 3))); }
       const s = ctx.s, L = layoutLabels(s), sp = (X1 - X0) / s.N, hh = H(s);
       let mf = FS;
       let g = `<rect class="w2-hit" data-bg="1" x="0" y="0" width="${W}" height="${hh}"/>`;

@@ -19,13 +19,15 @@
   const MAXB = 6, MAXW = 8;
   const arr = m => m.on.split('').map(Number);
   const cnt = m => m.on.split('').filter(x => x === '1').length;
-  const X = 150, BW = 1000, BH = 104, RH = 124, GAP = 42, Y0 = 26;
+  // the bars grow taller to fill a tall room (fluid): BH is each bar's height, laid out in draw for the room's shape
+  const X = 150, BW = 1000, GAP = 36, Y0 = 12, BH0 = 104;
   function geo(s) {
+    const BH = s._bh || BH0, RH = BH + Math.round(BH * 0.16);
     const capH = s.cap ? 74 : 0, tops = []; let y = Y0 + capH;
     s.m.forEach(m => { tops.push(y); y += m.nb * RH - (RH - BH) + GAP; });
-    const H = y - GAP + 20;
+    const H = y - GAP + 12;
     const rect = (b, i) => { const m = s.m[b], k = Math.floor(i / m.d), j = i % m.d; return [X + j * BW / m.d, tops[b] + k * RH, BW / m.d, BH]; };
-    return { W: X + BW + 30, H, tops, rect, capH };
+    return { W: X + BW + 12, H, tops, rect, capH, BH, RH };
   }
   // one bar (model) from a set-up
   function bar(c) {
@@ -39,7 +41,7 @@
   const isHid = (ctx, b) => ctx.s.m[b].tgt != null && !ctx.shown('f' + b);
 
   const def = {
-    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', ctrlAt: 'under', headH: 0, winId: 'p-fractionbar', models: true,
+    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', ctrlAt: 'under', headH: 0, winId: 'p-fractionbar', models: true, fluid: 'both',
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg) {
       const has = Object.keys(cfg).some(k => k !== 'k');
@@ -124,7 +126,13 @@
     },
     summary: ctx => { const s = ctx.s; return { bars: s.m.map(m => ({ den: m.d, wholes: m.nb, shaded: cnt(m) })), den: s.m[0].d, shaded: cnt(s.m[0]), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s), tz = ctx.z || 1;
+      const { s, v } = ctx, tz = ctx.z || 1, rm = ctx.room();
+      // the bars' height for the room's shape: one bar is one tall bar, two bars are two big bars (Tim: no thin bar in white)
+      const rows = s.m.reduce((n, m) => n + m.nb, 0), extra = s.m.reduce((n, m) => n + (m.nb - 1) * 0.16, 0);
+      const Ht = rm.w > 40 && rm.h > 40 ? (X + BW + 12) * rm.h / rm.w : 0;
+      const bh = Ht ? clamp(Math.floor((Ht - Y0 - 12 - (s.cap ? 74 : 0) - (s.m.length - 1) * GAP) / (rows + extra)), BH0, 720) : BH0;
+      Object.defineProperty(s, '_bh', { value: bh, writable: true, configurable: true, enumerable: false });
+      const G = geo(s), BH = G.BH, RH = G.RH, ls = clamp(BH * 0.4, 40, 64) * Math.min(tz, 1.2);
       let g = '';
       // the caption's "?"s are the bars' fractions in order, each one shown once its bar is shown
       if (s.cap) { let q = 0; const cap = s.cap.replace(/\?/g, () => { const b = q++, m = s.m[b]; return m && m.tgt != null && !isHid(ctx, b) ? String(cnt(m)) : '?'; });
@@ -133,13 +141,14 @@
         const a = arr(m), y0 = G.tops[b], hid = isHid(ctx, b), c = cnt(m), cur = s.b === b && s.m.length > 1;
         // the bar's fraction at its left: its name ("1/2"), or what is shaded now; a "?" while it is the question
         const lab = hid ? `?/${m.d}` : (m.name || `${c}/${m.d}`), fy = y0 + BH / 2;
-        g += `<g class="fb-l" data-bl="${b}"><rect class="${hid ? 'qbox' : 'fb-lab' + (cur ? ' on' : '')}" x="4" y="${y0 + 4}" width="${X - 20}" height="${BH - 8}" rx="16"/>` +
-          (hid ? `<text x="${(X - 12) / 2}" y="${fy - 18}" font-size="${34 * Math.min(tz, 1.2)}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + 26}" font-size="${30 * Math.min(tz, 1.2)}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
-            : W1.textSVG((X - 12) / 2, fy, lab, Math.min(46, 40 * tz), 't-ink')) + '</g>';
+        const lh = Math.min(BH - 8, ls * 3.2), ly = fy - lh / 2;
+        g += `<g class="fb-l" data-bl="${b}"><rect class="${hid ? 'qbox' : 'fb-lab' + (cur ? ' on' : '')}" x="4" y="${ly}" width="${X - 20}" height="${lh}" rx="16"/>` +
+          (hid ? `<text x="${(X - 12) / 2}" y="${fy - ls * 0.55}" font-size="${ls * 0.9}" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text><line x1="30" x2="${X - 42}" y1="${fy + 2}" y2="${fy + 2}" class="w1-fbar"/><text x="${(X - 12) / 2}" y="${fy + ls * 0.7}" font-size="${ls * 0.8}" text-anchor="middle" dominant-baseline="middle" class="t-ink" font-weight="700">${m.d}</text>`
+            : W1.textSVG((X - 12) / 2, fy, lab, ls, 't-ink')) + '</g>';
         for (let i = 0; i < a.length; i++) {
           const [x, yy, w] = G.rect(b, i), cc = s.col[b + ':' + i];
           g += `<rect class="fb-part${a[i] ? ' on' : ''}" data-i="${b}:${i}" x="${x.toFixed(2)}" y="${yy}" width="${w.toFixed(2)}" height="${BH}" stroke-width="${m.d > 40 ? 1 : 2.5}"${cc ? ` style="fill:${esc(cc)}"` : ''}/>`;
-          if (s.lab && w >= 34) g += W1.fracSVG(x + w / 2, yy + BH / 2, 1, m.d, clamp(w / 3, 14, 26));
+          if (s.lab && w >= 34) g += W1.fracSVG(x + w / 2, yy + BH / 2, 1, m.d, clamp(Math.min(w / 3, BH / 4), 14, 40));
         }
         for (let k = 0; k < m.nb; k++) {
           const y = y0 + k * RH;
@@ -188,7 +197,7 @@
       'Cut each part in 2 (in the gear): the shading stays, so 1/2 = 2/4 is seen.',
       'Color 2 parts one color and 1 part another with the pen\'s Color parts to show 2/5 + 1/5.'],
     coach: [
-      { at: ctx => { const G = geo(ctx.s), [x, y] = G.rect(0, 0); return R2S(ctx, x, y, BW * 0.4, BH); }, say: 'Tap a part to shade it, or drag across the bar.', side: 'below' },
+      { at: ctx => { const G = geo(ctx.s), [x, y] = G.rect(0, 0); return R2S(ctx, x, y, BW * 0.4, G.BH); }, say: 'Tap a part to shade it, or drag across the bar.', side: 'below' },
       HELPBTN],
     cnt, geo,
   };

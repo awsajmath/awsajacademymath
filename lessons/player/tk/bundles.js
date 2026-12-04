@@ -29,12 +29,14 @@
   // columns in drawing units: [x, width]; the bucket column only when it shows
   const cols = s => s.showH ? { h: [0, 380], t: [400, 520], o: [940, 290], W: 1230 } : { t: [0, 520], o: [540, 290], W: 830 };
   const rows = s => Math.max(s.showH ? 3 : 1, Math.ceil(s.t / 4), Math.ceil(s.o / 10));
-  const Hh = s => TOP + 24 + rows(s) * 135;
+  // the sticks grow longer to fill a taller room (fluid: s._sh, the stick length draw picks for the room's shape)
+  const SL = s => s._sh || 112, RS = s => SL(s) + 23;
+  const Hh = s => TOP + 24 + rows(s) * RS(s);
   const BY = TOP + 175;
   function box(s, c, k) {
     const C = cols(s);
-    if (c === 't') return [C.t[0] + 22 + (k % 4) * 124, TOP + 20 + Math.floor(k / 4) * 135, 108, 112];
-    if (c === 'o') return [C.o[0] + 18 + (k % 10) * 26, TOP + 20 + Math.floor(k / 10) * 135, 14, 112];
+    if (c === 't') return [C.t[0] + 22 + (k % 4) * 124, TOP + 20 + Math.floor(k / 4) * RS(s), 108, SL(s)];
+    if (c === 'o') return [C.o[0] + 18 + (k % 10) * 26, TOP + 20 + Math.floor(k / 10) * RS(s), 14, SL(s)];
     const bw = 300, bx = 40, row = Math.floor(k / 2), col = k % 2;
     return [bx + 28 + col * (bw - 56 - 110) + (row % 2) * 10, BY - 40 - row * 13, 110, 60];
   }
@@ -45,8 +47,8 @@
   };
   // a count that is the problem's "?" shows as "?" until it is shown (Show answer, Show steps, or a tap on its "?")
   const hid = (ctx, c) => !!(ctx.s.hq && ctx.s.hq[c]) && !ctx.shown('q' + c);
-  const stick = (x, y, w = 10) => `<rect class="st-stick" x="${x}" y="${y}" width="${w}" height="112" rx="3"/>`;
-  function ten(x, y) { let g = ''; for (let j = 0; j < 10; j++) g += stick(x + j * 10.6, y); return g + `<rect class="st-b10" x="${x - 4}" y="${y + 50}" width="114" height="15" rx="4"/>`; }
+  const stick = (x, y, w = 10, h = 112) => `<rect class="st-stick" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>`;
+  function ten(x, y, h = 112) { let g = ''; for (let j = 0; j < 10; j++) g += stick(x + j * 10.6, y, 10, h); return g + `<rect class="st-b10" x="${x - 4}" y="${y + h / 2 - 6}" width="114" height="15" rx="4"/>`; }
   function hundred() {
     let g = '';
     for (let k = 0; k < 10; k++) { const bx = k * 21; for (let j = 0; j < 4; j++) g += `<rect class="st-stick" x="${bx + j * 4.5}" y="0" width="4" height="120" rx="1.5"/>`; g += `<rect class="st-b10" x="${bx - 1}" y="30" width="20" height="8" rx="2"/>`; }
@@ -77,8 +79,8 @@
       g += `<rect class="pail-plate" x="${cx - 88}" y="${ly - 46}" width="176" height="88" rx="14" pointer-events="none"/><g pointer-events="none">` + T(cx, ly, val, 58, 't-acc') +
         (o.hideH ? '' : T(cx, ly + 76, `${s.h} hundred${s.h === 1 ? '' : 's'}`, 24, 't-ink')) + '</g>';
     }
-    for (let k = 0; k < s.t; k++) { const [x, y] = box(s, 't', k); g += `<g class="it ten${sel.has('t' + k) ? ' sel' : ''}${isNew('t', k)}" data-it="t" data-k="${k}">${ten(x, y)}<rect class="hit" x="${x - 8}" y="${y - 6}" width="124" height="124" rx="10"/></g>`; }
-    for (let k = 0; k < s.o; k++) { const [x, y] = box(s, 'o', k); g += `<g class="it one${sel.has('o' + k) ? ' sel' : ''}${isNew('o', k)}" data-it="o" data-k="${k}">${stick(x, y, 12)}<rect class="hit" x="${x - 6}" y="${y - 6}" width="24" height="124" rx="6"/></g>`; }
+    for (let k = 0; k < s.t; k++) { const [x, y] = box(s, 't', k); g += `<g class="it ten${sel.has('t' + k) ? ' sel' : ''}${isNew('t', k)}" data-it="t" data-k="${k}">${ten(x, y, SL(s))}<rect class="hit" x="${x - 8}" y="${y - 6}" width="124" height="${SL(s) + 12}" rx="10"/></g>`; }
+    for (let k = 0; k < s.o; k++) { const [x, y] = box(s, 'o', k); g += `<g class="it one${sel.has('o' + k) ? ' sel' : ''}${isNew('o', k)}" data-it="o" data-k="${k}">${stick(x, y, 12, SL(s))}<rect class="hit" x="${x - 6}" y="${y - 6}" width="24" height="${SL(s) + 12}" rx="6"/></g>`; }
     s.seen = { h: s.h, t: s.t, o: s.o };
     return { svg: `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Hundreds, tens and ones">${g}</svg>`, W, H };
   }
@@ -86,7 +88,7 @@
   const stepHtml = (ctx, c) => hid(ctx, c) ? '?' : String(ctx.s[c]);
 
   const def = {
-    key: 'bundles', title: 'Hundreds, tens and ones', icon: '🥢', place: 'tab', kit: 'Counting', headH: 0,
+    key: 'bundles', title: 'Hundreds, tens and ones', icon: '🥢', place: 'tab', kit: 'Counting', headH: 0, fluid: 'both',
     winW: (ctx, AW) => Math.min(ctx.s.showH ? 1000 : 820, AW * 0.62),
     init(cfg) {
       const c = Object.keys(cfg).length ? cfg : { tens: 2, ones: 4 };
@@ -179,7 +181,9 @@
       s[c] = v; if (c === 'h') s.showH = true; if (d > 0) s.col[c].push(null); else s.col[c].pop();
     },
     draw(ctx) {
-      const { s, v } = ctx; this.sync(s);
+      const { s, v } = ctx, rm = ctx.room(); this.sync(s);
+      Object.defineProperty(s, '_sh', { value: 0, writable: true, configurable: true, enumerable: false });
+      if (rm.w > 40 && rm.h > 40) s._sh = clamp(Math.floor((cols(s).W * rm.h / rm.w - TOP - 24) / rows(s) - 23), 112, 260);
       const sel = new Set(ctx.sel && ctx.sel.ids ? ctx.sel.ids.map(k => ctx.sel.c + k) : []);
       const out = render(s, { sel, hi: '', hideH: hid(ctx, 'h') }); v.box.innerHTML = out.svg;
       size(ctx, out.W, out.H);

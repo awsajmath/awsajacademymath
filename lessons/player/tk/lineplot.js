@@ -10,14 +10,19 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
   const { esc, clamp, int, num, NS, P2S, R2S, elC, HELPBTN, size, grade, fracHTML } = TK.util;
-  const W = 900, X0 = 76, LW = 748, MAXC = 12;
+  const W = 900, X0 = 66, LW = 768, MAXC = 12;
   const n = s => Math.round((s.z - s.a) * s.D);
   const gap = s => LW / Math.max(1, n(s));
   const xOf = (s, k) => X0 + k * gap(s);
-  const xs = s => Math.min(gap(s) * 0.8, 46);
+  // the X size: as big as its column allows, and (fluid) as big as the room's height allows (s._xs, set in draw)
+  const xs = s => Math.min(gap(s) * 0.85, s._xs || 46);
+  // its height: up to 1.4 times its width when the room is tall (the column is as wide as it can be already)
+  const xv = s => s._xv || xs(s);
   const per = () => MAXC;
-  // the line's height: room for the tallest column and one more X (at least 5)
-  const base = s => { const m = Math.max(0, ...Object.values(s.cnt)); return 30 + Math.max(5, m + 1) * (xs(s) + 4) + 28; };
+  // the line's height: room for the tallest column and a little more (at least 3 X marks)
+  const rowsOf = s => Math.max(3, Math.max(0, ...Object.values(s.cnt)) + 0.15);
+  const base = s => 10 + rowsOf(s) * (xv(s) + 4) + 22;
+  const LAB = 64;
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   // the value at tick k as text: whole, a/b or w a/b (simplest form)
   function valTxt(s, k) {
@@ -28,7 +33,7 @@
   const total = s => Object.values(s.cnt).reduce((a, b) => a + b, 0);
   const modes = s => { const m = Math.max(0, ...Object.values(s.cnt)); return m ? Object.keys(s.cnt).filter(k => s.cnt[k] === m).map(Number).sort((a, b) => a - b) : []; };
   const def = {
-    key: 'lineplot', title: 'Line plot', icon: '✕', place: 'band', kit: 'Line', headH: 0, winId: 'p-lineplot', ctrlAt: 'under',
+    key: 'lineplot', title: 'Line plot', icon: '✕', place: 'band', kit: 'Line', headH: 0, winId: 'p-lineplot', ctrlAt: 'under', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.62, 900),
     init(cfg) {
       const g45 = /^G[45]/.test(grade()), s = { a: num(cfg.from, 0), z: num(cfg.to, NaN), D: clamp(int(cfg.den, g45 ? 8 : 2), 1, 16), cnt: {}, cn: {}, title: cfg.title ? String(cfg.title) : '', rev: {} };
@@ -86,27 +91,33 @@
       return out;
     },
     summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, den: s.D, cnt: Object.assign({}, s.cnt), total: total(s), mode: modes(s).map(k => valTxt(s, k)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    Hh: s => base(s) + (s.title ? 124 : 86),
+    Hh: s => base(s) + (s.title ? LAB + 38 : LAB),
     draw(ctx) {
-      const { s, v } = ctx, N = n(s), G = gap(s), sel = ctx.sel || {}, x1 = xs(s), B = base(s);
+      const { s, v } = ctx, N = n(s), G = gap(s), sel = ctx.sel || {}, rm = ctx.room();
+      const Ht = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
+      const fitV = Ht ? (Ht - 32 - (s.title ? LAB + 38 : LAB)) / rowsOf(s) - 4 : 46;
+      Object.defineProperty(s, '_xs', { value: clamp(fitV, 46, 90), writable: true, configurable: true, enumerable: false });
+      Object.defineProperty(s, '_xv', { value: 0, writable: true, configurable: true, enumerable: false });
+      s._xv = clamp(fitV, xs(s), xs(s) * 1.4);
+      const x1 = xs(s), x2 = xv(s), B = base(s);
       let g = '';
       for (let k = 0; k <= N; k++) {
         const x = xOf(s, k), c = s.cnt[k] || 0, col = s.col['c' + k];
         g += `<g data-col="${k}"><rect class="w4-colhit${sel.col === k ? ' hi' : ''}" x="${x - G / 2}" y="4" width="${G}" height="${B - 8}"/>`;
-        for (let j = 0; j < c; j++) { const y = B - 14 - x1 / 2 - j * (x1 + 4), h = x1 / 2; g += `<g class="w4-x" data-x="${k}"${col ? ` style="stroke:${col}"` : ''}><line x1="${x - h}" y1="${y - h}" x2="${x + h}" y2="${y + h}"/><line x1="${x - h}" y1="${y + h}" x2="${x + h}" y2="${y - h}"/></g>`; }
-        if (s.cn[k] && c) g += W2.qbox(x, B - 14 - c * (x1 + 4) - 20, Math.min(64, G - 4), 44, 'c' + k, true, String(c), 30);
+        for (let j = 0; j < c; j++) { const y = B - 14 - x2 / 2 - j * (x2 + 4), h = x1 / 2, hv = x2 / 2; g += `<g class="w4-x" data-x="${k}"${col ? ` style="stroke:${col}"` : ''}><line x1="${x - h}" y1="${y - hv}" x2="${x + h}" y2="${y + hv}"/><line x1="${x - h}" y1="${y + hv}" x2="${x + h}" y2="${y - hv}"/></g>`; }
+        if (s.cn[k] && c) g += W2.qbox(x, B - 14 - c * (x2 + 4) - 20, Math.min(64, G - 4), 44, 'c' + k, true, String(c), 30);
         g += '</g>';
       }
       g += W2.arrow(X0 + LW / 2, B, X0 + LW + 46, B, { w: 4, head: 20, cls: 'w4-axis' }) + W2.arrow(X0 + LW / 2, B, X0 - 46, B, { w: 4, head: 20, cls: 'w4-axis' });
       for (let k = 0; k <= N; k++) {
-        const x = xOf(s, k), t = valTxt(s, k), whole = !/\//.test(t), fs = G < 36 ? 18 : 26;
+        const x = xOf(s, k), t = valTxt(s, k), whole = !/\//.test(t), fs = G < 36 ? 18 : G < 60 ? 26 : 30;
         g += `<line class="w4-tick" x1="${x}" y1="${B - (whole ? 16 : 10)}" x2="${x}" y2="${B + (whole ? 16 : 10)}" stroke-width="${whole ? 4 : 3}"/>`;
-        if (this.labOn(s, k)) g += `<g data-lab="${k}"><rect class="w2-hit" x="${x - G / 2}" y="${B + 20}" width="${G}" height="64"/>${W1.textSVG(x, B + 52, t, whole ? fs + 4 : fs, 'w4-t')}</g>`;
+        if (this.labOn(s, k)) g += `<g data-lab="${k}"><rect class="w2-hit" x="${x - G / 2}" y="${B + 20}" width="${G}" height="${LAB - 8}"/>${W1.textSVG(x, B + 42, t, whole ? fs + 4 : fs, 'w4-t')}</g>`;
       }
-      if (s.title) g += W4.txt(W / 2, B + 106, s.title, W4.fitSize(s.title, W - 40, 26), 'w4-t');
+      if (s.title) g += W4.txt(W / 2, B + LAB + 18, s.title, W4.fitSize(s.title, W - 40, 26), 'w4-t');
       const H = this.Hh(s);
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Line plot">${g}</svg>`;
-      ctx.minFs = G < 36 ? 18 : 26;  // the number labels stay readable: the band asks for the height they need (tool audit D15)
+      ctx.minFs = G < 36 ? 18 : G < 60 ? 26 : 30;  // the number labels stay readable: the band asks for the height they need (tool audit D15)
       size(ctx, W, H);
     },
     add(ctx, k, d) {

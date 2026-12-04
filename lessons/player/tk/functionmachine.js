@@ -10,8 +10,16 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, W4 = window.AwsajW4; if (!TK || !W1 || !W2 || !W4) return;
   const { num, NS, P2S, R2S, elC, HELPBTN, size, fmt } = TK.util;
-  const BW = 150, AG = 64, CY = 116, H = 194;
-  const geo = s => { const n = s.rules.length, MW = Math.min(230, (900 - 2 * BW - 40 - (n + 1) * AG) / n), Wd = 20 + 2 * BW + n * MW + (n + 1) * AG + 20; return { n, MW, W: Wd, mx: i => 20 + BW + AG + i * (MW + AG), ox: 20 + BW + n * MW + (n + 1) * AG }; };
+  /* laid out for its room (fluid): one row (In, the machines, Out), or, when that draws bigger, Out under the last machine
+     (s._L); the boxes grow taller to fill a taller room (s._bh, the In / Out box height; a machine is 28 taller) */
+  const BW = 150, AG = 64, LT = 46, AV = 60, BH0 = 112;
+  const geo = s => {
+    const n = s.rules.length, L = !!s._L, BH = s._bh || BH0, MH = BH + 28, cy = LT + MH / 2;
+    const MW = L ? (n > 2 ? 170 : 220) : Math.min(230, (900 - 2 * BW - 40 - (n + 1) * AG) / n), mx = i => 20 + BW + AG + i * (MW + AG);
+    if (!L) { const ox = 20 + BW + n * MW + (n + 1) * AG; return { n, L, BH, MH, cy, MW, mx, ox, oy: cy, W: ox + BW + 20, H: cy + MH / 2 + 10 }; }
+    const ox = mx(n - 1) + MW / 2 - BW / 2, oy = cy + MH / 2 + AV + BH / 2;
+    return { n, L, BH, MH, cy, MW, mx, ox, oy, W: mx(n - 1) + MW + 20, H: oy + BH / 2 + 10 };
+  };
   function vals(s) {
     const rq = s.rules.map(W4.isQ), iq = W4.isQ(s.inp), oq = s.out == null || s.out === '' || W4.isQ(s.out);
     const ops = s.rules.map(r => W4.isQ(r) ? null : W4.parseRule(r)), all = ops.every(Boolean) ? [].concat(...ops) : null;
@@ -28,7 +36,7 @@
   const opOf = r => { const o = W4.isQ(r) ? [] : W4.parseRule(r); return o.length === 1 ? [o[0][0] === '-' ? '−' : o[0][0] === '*' ? '×' : o[0][0] === '/' ? '÷' : o[0][0], o[0][1]] : null; };
   const N = v => { const x = num(v, NaN); return Number.isFinite(x) ? x : null; };
   const def = {
-    key: 'functionmachine', title: 'Function machine', icon: '⚙', place: 'band', kit: 'Table', headH: 0, winId: 'p-functionmachine', ctrlAt: 'under',
+    key: 'functionmachine', title: 'Function machine', icon: '⚙', place: 'band', kit: 'Table', headH: 0, winId: 'p-functionmachine', ctrlAt: 'under', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.62, 900),
     init(cfg) {
       const rules = (Array.isArray(cfg.rules) ? cfg.rules : cfg.rules != null ? [cfg.rules] : cfg.rule != null ? [cfg.rule] : ['× 3']).slice(0, 3).map(String);
@@ -113,22 +121,30 @@
     },
     summary: ctx => { const s = ctx.s, V = vals(s); return { input: V.inV, rules: V.rV, output: V.outV, shown: Object.keys(s.rev).filter(k => s.rev[k]).sort(), hidden: Object.keys(s.hr).map(Number), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, V = vals(s), G = geo(s), pk = this.pick(ctx);
-      const box = (key, x, val, q, cls, lab) => { const on = !this.hid(ctx, key), t = on ? val : '?', c = s.col[key];
-        return W4.txt(x + BW / 2, CY - 88, lab, 26, 'w4-lab') + `<g data-box="${key}"><rect class="w4-io ${cls}${pk === key ? ' hi' : ''}${!on ? ' q' : ''}" x="${x}" y="${CY - 56}" width="${BW}" height="112" rx="16"${c ? ` style="fill:${c}"` : ''}/>` +
-          W4.txt(x + BW / 2, CY + 2, t, W4.fitSize(t, BW, 52), q ? (on ? 'w4-tok' : 'w4-tq') : on ? 'w4-t' : 'w4-tq') + '</g>'; };
-      let g = box('in', 20, V.inV, V.iq, 'w4-rin', 'IN');
+      const { s, v } = ctx, V = vals(s), pk = this.pick(ctx), rm = ctx.room();
+      // the layout that draws biggest in this room (one row, or Out under the last machine), then taller boxes to fill it
+      const set = (L, bh) => { ['_L', '_bh'].forEach((k, j) => Object.defineProperty(s, k, { value: j ? bh : L, writable: true, configurable: true, enumerable: false })); return geo(s); };
+      const ok = rm.w > 40 && rm.h > 40, kOf = G => Math.min(rm.w / G.W, rm.h / G.H);
+      const L = ok && s.rules.length > 1 && kOf(set(true, BH0)) > kOf(set(false, BH0)) * 1.05;
+      let G = set(L, BH0);
+      if (ok) { const Ht = G.W * rm.h / rm.w; if (Ht > G.H) G = set(L, Math.min(L ? 170 : 220, BH0 + (Ht - G.H) / (L ? 2 : 1))); }
+      const BH = G.BH, MH = G.MH, CY = G.cy, kz = Math.min(1.5, BH / BH0);
+      const box = (key, x, y, val, q, cls, lab, side) => { const on = !this.hid(ctx, key), t = on ? val : '?', c = s.col[key];
+        return (side ? W4.txt(x - 14, y, lab, 26, 'w4-lab', 'end') : W4.txt(x + BW / 2, y - BH / 2 - 24, lab, 26, 'w4-lab')) + `<g data-box="${key}"><rect class="w4-io ${cls}${pk === key ? ' hi' : ''}${!on ? ' q' : ''}" x="${x}" y="${y - BH / 2}" width="${BW}" height="${BH}" rx="16"${c ? ` style="fill:${c}"` : ''}/>` +
+          W4.txt(x + BW / 2, y + 2, t, W4.fitSize(t, BW - 16, 52 * kz), q ? (on ? 'w4-tok' : 'w4-tq') : on ? 'w4-t' : 'w4-tq') + '</g>'; };
+      let g = box('in', 20, CY, V.inV, V.iq, 'w4-rin', 'IN');
       s.rules.forEach((r, i) => {
         const x = G.mx(i), on = !hidR(s, i) || ctx.shown('r' + i), t = on ? V.rV[i] : '?', c = s.col['m' + i];
         g += W2.arrow(x - AG + 6, CY, x - 6, CY, { w: 5, head: 18 });
-        g += `<g data-m="${i}"><rect class="w4-mach${pk === 'm' + i ? ' hi' : ''}${on ? '' : ' q'}" x="${x}" y="${CY - 70}" width="${G.MW}" height="140" rx="20"${c ? ` style="fill:${c}"` : ''}/>` +
-          `<circle class="w4-gear" cx="${x + 22}" cy="${CY - 48}" r="9"/><circle class="w4-gear" cx="${x + G.MW - 22}" cy="${CY + 48}" r="9"/>` +
-          W4.txt(x + G.MW / 2, CY + 2, t, W4.fitSize(t, G.MW - 30, 48), on ? (W4.isQ(s.rules[i]) ? 'w4-tok' : 'w4-t') : 'w4-tq') + '</g>';
+        g += `<g data-m="${i}"><rect class="w4-mach${pk === 'm' + i ? ' hi' : ''}${on ? '' : ' q'}" x="${x}" y="${CY - MH / 2}" width="${G.MW}" height="${MH}" rx="20"${c ? ` style="fill:${c}"` : ''}/>` +
+          `<circle class="w4-gear" cx="${x + 22}" cy="${CY - MH / 2 + 22}" r="9"/><circle class="w4-gear" cx="${x + G.MW - 22}" cy="${CY + MH / 2 - 22}" r="9"/>` +
+          W4.txt(x + G.MW / 2, CY + 2, t, W4.fitSize(t, G.MW - 30, 48 * kz), on ? (W4.isQ(s.rules[i]) ? 'w4-tok' : 'w4-t') : 'w4-tq') + '</g>';
       });
-      g += W2.arrow(G.ox - AG + 6, CY, G.ox - 6, CY, { w: 5, head: 18 });
-      g += box('out', G.ox, V.outV, V.oq, 'w4-rout', 'OUT');
-      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${H}" xmlns="${NS}" role="img" aria-label="Function machine">${g}</svg>`;
-      size(ctx, G.W, H);
+      if (G.L) { const ax = G.ox + BW / 2; g += W2.arrow(ax, CY + MH / 2 + 6, ax, G.oy - BH / 2 - 6, { w: 5, head: 18 }); }
+      else g += W2.arrow(G.ox - AG + 6, CY, G.ox - 6, CY, { w: 5, head: 18 });
+      g += box('out', G.ox, G.oy, V.outV, V.oq, 'w4-rout', 'OUT', G.L);
+      v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="Function machine">${g}</svg>`;
+      size(ctx, G.W, G.H);
     },
     run(ctx, back) {
       const s = ctx.s, V = vals(s), key = back ? 'in' : 'out';
@@ -148,7 +164,7 @@
       if (m) { const i = +m.dataset.m; if (hidR(s, i) && !ctx.shown('r' + i)) return ctx.act(() => { s.rev['r' + i] = true; ctx.sel = { m: i }; }); ctx.sel = { m: i }; return ctx.draw(); }
     },
     mount(ctx) {
-      const inM = p => { const G = geo(ctx.s); for (let i = 0; i < G.n; i++) { const x = G.mx(i); if (p[0] > x - 20 && p[0] < x + G.MW + 20 && p[1] > CY - 90 && p[1] < CY + 90) return true; } return false; };
+      const inM = p => { const G = geo(ctx.s); for (let i = 0; i < G.n; i++) { const x = G.mx(i); if (p[0] > x - 20 && p[0] < x + G.MW + 20 && p[1] > G.cy - G.MH / 2 - 20 && p[1] < G.cy + G.MH / 2 + 20) return true; } return false; };
       W1.gestures(ctx, {
         grab: el => { const b = el.closest && el.closest('[data-box]'); return b && !this.hid(ctx, b.dataset.box) ? { k: b.dataset.box } : null; },
         over: (ref, p) => inM(p) ? { text: ref.k === 'in' ? 'Put it in' : 'Run it backwards', go: true } : { text: 'Drag into a machine' },
@@ -156,8 +172,8 @@
         noRing: () => true,
       });
     },
-    boxC(ctx, k) { const G = geo(ctx.s); return P2S(ctx, (k === 'in' ? 20 : G.ox) + BW / 2, CY); },
-    machC(ctx, i) { const G = geo(ctx.s); return P2S(ctx, G.mx(i) + G.MW / 2, CY); },
+    boxC(ctx, k) { const G = geo(ctx.s); return P2S(ctx, (k === 'in' ? 20 : G.ox) + BW / 2, k === 'in' ? G.cy : G.oy); },
+    machC(ctx, i) { const G = geo(ctx.s); return P2S(ctx, G.mx(i) + G.MW / 2, G.cy); },
     help: [
       { demo: 'drag', say: 'Drag the In number into the machine. Out comes the answer.', show: ctx => ({ pts: [def.boxC(ctx, 'in'), def.machC(ctx, 0)] }) },
       { demo: 'tap', say: 'Tap a ? to show it.', show: ctx => ({ tap: true, pts: [def.boxC(ctx, 'out')] }) },
@@ -169,8 +185,8 @@
       'Run it backwards: tap Out and use Out − / +; In becomes a ? to find (the inverse operations).',
       'The gear adds a machine for two-step rules, or hides every rule.'],
     coach: [
-      { at: ctx => R2S(ctx, 20, CY - 56, BW, 112), say: 'Drag the In number into the machine.', side: 'below' },
-      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.mx(0), CY - 70, G.MW, 140); }, say: 'Tap the machine to change its rule.', side: 'below' },
+      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, 20, G.cy - G.BH / 2, BW, G.BH); }, say: 'Drag the In number into the machine.', side: 'below' },
+      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.mx(0), G.cy - G.MH / 2, G.MW, G.MH); }, say: 'Tap the machine to change its rule.', side: 'below' },
       HELPBTN],
     vals,
   };
