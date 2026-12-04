@@ -15,6 +15,17 @@ Branch `player-requests`, from origin/main after simplify-player landed.
    so the new tab shows "Tap to go full screen" over the lesson; one tap and it is full screen. The F key still makes the
    current tab full screen. Screenshots `4-fullscreen-new-tab-*.png`.
 
+5. **Tap a picture -> the picture big** (`player.js` openPicture): a picture on a slide (e.g. the coins in G1 The 5
+   times table warm-up) opens big (up to 6x) in the same big view; the pen draws on it with its own ink; Close, Esc or
+   a tap outside closes it. A tap elsewhere in the problem box shows the whole problem big. Off while Magic color or
+   Magic answer is on. Screenshots `5-tap-picture-big-*.png`.
+6. **The pen menu does not move the slide** (`aplus.js`): with the simple toolbar the A+ pen menu floats over the stage
+   edge above the Pen button (kept on screen) and no longer shrinks the slide. Screenshot `6-pen-menu-no-shift-g2-aplus.png`.
+   Test `player_requests_test.js`: the stage rect is identical before / after the pen menu and More, both layouts.
+
+## Waiting
+- Magic color ON by default: asked the coordinator (A: on the toolbar by default, recommended; B: the active tool on open).
+
 ## Tests
 See the coordinator message (head commit) for the numbers.
 

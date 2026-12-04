@@ -225,6 +225,9 @@ body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(
 #ydpop .ypi{position:relative;display:flow-root;padding-bottom:12px;transform-origin:top center}
 #ydpop.ypcell .ypi{transform-origin:0 0;padding:0;display:block}
 #ydpop.ypcell .ypgrid > *{position:relative}
+#ydpop.yppic .ypi{transform-origin:0 0;padding:0;display:block}
+#ydpop.yppic .yppicbox{display:inline-block}
+#ydhead.yppic .ypp,#ydhead.yppic .ypf{display:none}
 #ydpop .ypb{position:relative;margin-top:78px;height:calc(100% - 78px);overflow:hidden}
 #ydpop .badge.pb{position:absolute;left:28px;top:28px;background:#C0392B;width:70px;height:70px;font-size:36px}
 #ydpop .prompt{font-size:54px;margin:34px 110px 0}
