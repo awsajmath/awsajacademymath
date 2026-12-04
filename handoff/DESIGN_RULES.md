@@ -43,6 +43,14 @@
 - **× and ÷ by 10ⁿ:** number-line **hops** on one digit (variant 1b), with a visible gap between hops. No arrowhead touches the next arc. Hop labels never give away the answer.
 - **Hands:** the approved hand set, original drawings (never the reference art). Light, brown and dark brown, mixed on every page. Finger order: 1 index; 2 adds middle; 3 adds ring; 4 adds little; 5 open hand.
 
+## 4b. Show answer and Show steps (Tim, 4 Dec)
+- **Show steps teaches the problem one step at a time, like a teacher would.** Each press of **Next step** reveals ONE step only. A step is a short plain-English sentence plus **an action on the picture itself**: the blocks being counted light up, a ten is added and glows, a hop appears on the number line, a digit moves into its place value column. Earlier steps stay visible but dimmed; the current step is highlighted.
+- **Buttons:** Next step, Back a step, Start over. The step counter reads "Step 2 of 4".
+- **Teacher wording follows the steps:** the Guide panel shows the Say line for the current step.
+- **The answer comes last:** the final step fills the joined answer box (red on keys). Never show the full list of steps at once.
+- **Show answer** is separate: it shows only the final answer in the answer box, for checking.
+- This applies everywhere there is a Show steps or Show answer: lessons, tools, warm-ups, homework, quizzes, assessments (key view), review lessons and Example mode in Regenerate.
+
 ## 5. Language (beginning English learners)
 - **Beginning level only:** very short sentences, present tense, familiar Qatar settings and names, and the same question verbs every time ("How many in all?", "How many are left?"). **Simpler English, the same math.**
 - **Key words** are part of the lesson. Give them good pictures on the slides. Keep them off the student sheets.
