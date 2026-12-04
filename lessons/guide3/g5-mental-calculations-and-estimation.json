@@ -34,7 +34,7 @@
    "ask": "What is 39 to the nearest 10?",
    "look_for": {
     "right": "A: 40 · B: 36 · C: 53",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: keeps the tens digit and does not see 39 is closer to 40."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is double 18?",
    "look_for": {
     "right": "A: 40 · B: 36 · C: 53",
-    "mistake": "Writing 26 or 316."
+    "mistake": "Writes 26: doubles the 8 to 16 but does not double the 10."
    }
   },
   {

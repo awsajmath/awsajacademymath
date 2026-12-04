@@ -97,7 +97,7 @@
    "ask": "Is 2 : 3 the same as 3 : 2?",
    "look_for": {
     "right": "False. The first number is the first amount named; 2 : 3 and 3 : 2 compare different things.",
-    "mistake": "Saying true."
+    "mistake": "Says true: thinks a ratio, like a sum, can be read in any order."
    }
   },
   {
