@@ -146,3 +146,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Drive layout (Tim, 4 Dec)
 - Fit the new resources into the existing White Rose Maths Primary folders: lessons in Lessons > Year > existing Block folder > NN Lesson; assessments in Training > Assessments 2026-27; new top-level folders Intervention pathway and Weekly quizzes. Upload when everything is finished.
+
+## Tool window placement (Tim, 4 Dec)
+- Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
