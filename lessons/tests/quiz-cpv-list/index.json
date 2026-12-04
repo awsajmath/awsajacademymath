@@ -1,0 +1,4412 @@
+{
+ "about": "Weekly quizzes (pilot, Counting and Place Value). Not read by assess.js yet: see handoff/WEEKLY_QUIZ_PILOT_REPORT.md.",
+ "generated": "2026-12-04",
+ "counts": {
+  "quizzes": 228,
+  "questions": 1512,
+  "week": 1031,
+  "review": 481,
+  "reused": 282,
+  "new": 1230,
+  "as_is": 1219
+ },
+ "quizzes": [
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-pk-match-sort-compare/standard-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-match-sort-compare/standard-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-match-sort-compare/items.json",
+   "path": "versions.standard.forms.w01.items",
+   "questions": 6,
+   "lessons": [
+    "Match objects",
+    "Match pictures and objects",
+    "Identify a set"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-pk-match-sort-compare/standard-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-match-sort-compare/standard-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-match-sort-compare/items.json",
+   "path": "versions.standard.forms.w02.items",
+   "questions": 6,
+   "lessons": [
+    "Sort objects to a type",
+    "Explore sorting techniques",
+    "Create sorting rules",
+    "Compare amounts"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-pk-match-sort-compare/priority-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-match-sort-compare/priority-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-match-sort-compare/items.json",
+   "path": "versions.priority.forms.w01.items",
+   "questions": 6,
+   "lessons": [
+    "Match objects",
+    "Match pictures and objects",
+    "Identify a set"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-pk-match-sort-compare/priority-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-match-sort-compare/priority-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-match-sort-compare/items.json",
+   "path": "versions.priority.forms.w02.items",
+   "questions": 6,
+   "lessons": [
+    "Sort objects to a type",
+    "Explore sorting techniques",
+    "Create sorting rules",
+    "Compare amounts"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-pk-match-sort-compare/essential-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-match-sort-compare/essential-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-match-sort-compare/items.json",
+   "path": "versions.essential.forms.w01.items",
+   "questions": 6,
+   "lessons": [
+    "Match objects",
+    "Sort objects to a type"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-pk-match-sort-compare/essential-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-match-sort-compare/essential-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-match-sort-compare/items.json",
+   "path": "versions.essential.forms.w02.items",
+   "questions": 6,
+   "lessons": [
+    "Compare amounts"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/standard-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/standard-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.standard.forms.w10.items",
+   "questions": 6,
+   "lessons": [
+    "Introduce zero",
+    "Find 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 11,
+   "label": "Weekly quiz W11",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/standard-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/standard-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.standard.forms.w11.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 0 to 5",
+    "Represent 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/standard-w12.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/standard-w12-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.standard.forms.w12.items",
+   "questions": 6,
+   "lessons": [
+    "Composition",
+    "Conceptual subitising to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/priority-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/priority-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.priority.forms.w10.items",
+   "questions": 6,
+   "lessons": [
+    "Introduce zero",
+    "Find 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 11,
+   "label": "Weekly quiz W11",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/priority-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/priority-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.priority.forms.w11.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 0 to 5",
+    "Represent 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/priority-w12.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/priority-w12-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.priority.forms.w12.items",
+   "questions": 6,
+   "lessons": [
+    "Composition",
+    "Conceptual subitising to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/essential-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/essential-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.essential.forms.w10.items",
+   "questions": 6,
+   "lessons": [
+    "Introduce zero",
+    "Find 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 11,
+   "label": "Weekly quiz W11",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/essential-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/essential-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.essential.forms.w11.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 0 to 5",
+    "Represent 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/essential-w12.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/essential-w12-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-0-to-5/items.json",
+   "path": "versions.essential.forms.w12.items",
+   "questions": 6,
+   "lessons": [
+    "Composition",
+    "Conceptual subitising to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/standard-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/standard-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.standard.forms.w04.items",
+   "questions": 6,
+   "lessons": [
+    "Find 1, 2 and 3",
+    "Subitise 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/standard-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/standard-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.standard.forms.w05.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 1, 2 and 3",
+    "1 more",
+    "1 less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/standard-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/standard-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.standard.forms.w06.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/priority-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/priority-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.priority.forms.w04.items",
+   "questions": 6,
+   "lessons": [
+    "Find 1, 2 and 3",
+    "Subitise 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/priority-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/priority-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.priority.forms.w05.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 1, 2 and 3",
+    "1 more"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/priority-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/priority-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.priority.forms.w06.items",
+   "questions": 6,
+   "lessons": [
+    "1 less",
+    "Composition of 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/essential-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/essential-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.essential.forms.w04.items",
+   "questions": 6,
+   "lessons": [
+    "Find 1, 2 and 3",
+    "Subitise 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/essential-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/essential-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.essential.forms.w05.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 1, 2 and 3",
+    "1 more"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/essential-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/essential-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-1-2-3/items.json",
+   "path": "versions.essential.forms.w06.items",
+   "questions": 6,
+   "lessons": [
+    "1 less",
+    "Composition of 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.standard.forms.w07.items",
+   "questions": 6,
+   "lessons": [
+    "Find 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.standard.forms.w08.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 4 and 5",
+    "Represent 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.standard.forms.w09.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 4 and 5",
+    "Composition of 1 - 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.priority.forms.w07.items",
+   "questions": 6,
+   "lessons": [
+    "Find 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.priority.forms.w08.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 4 and 5",
+    "Represent 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.priority.forms.w09.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 4 and 5",
+    "Composition of 1 - 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.essential.forms.w07.items",
+   "questions": 6,
+   "lessons": [
+    "Find 4 and 5",
+    "Subitise 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.essential.forms.w08.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-4-5/items.json",
+   "path": "versions.essential.forms.w09.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 4 and 5",
+    "Composition of 1 - 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.standard.forms.w13.items",
+   "questions": 6,
+   "lessons": [
+    "Find 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 16,
+   "label": "Weekly quiz W16",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w16.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w16-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.standard.forms.w16.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 17,
+   "label": "Weekly quiz W17",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w17.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w17-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.standard.forms.w17.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 6, 7 and 8",
+    "Make pairs-odd and even",
+    "Double to 8 (find a double)",
+    "Double to 8 (make a double)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 18,
+   "label": "Weekly quiz W18",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/standard-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.standard.forms.w18.items",
+   "questions": 6,
+   "lessons": [
+    "Combine 2 groups",
+    "Conceptual subitising"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.priority.forms.w13.items",
+   "questions": 6,
+   "lessons": [
+    "Find 6, 7 and 8",
+    "Represent 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 16,
+   "label": "Weekly quiz W16",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w16.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w16-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.priority.forms.w16.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 17,
+   "label": "Weekly quiz W17",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w17.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w17-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.priority.forms.w17.items",
+   "questions": 6,
+   "lessons": [
+    "Make pairs-odd and even",
+    "Double to 8 (find a double)",
+    "Double to 8 (make a double)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 18,
+   "label": "Weekly quiz W18",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/priority-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.priority.forms.w18.items",
+   "questions": 6,
+   "lessons": [
+    "Combine 2 groups",
+    "Conceptual subitising"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.essential.forms.w13.items",
+   "questions": 6,
+   "lessons": [
+    "Find 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 16,
+   "label": "Weekly quiz W16",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w16.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w16-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.essential.forms.w16.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 17,
+   "label": "Weekly quiz W17",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w17.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w17-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.essential.forms.w17.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 6, 7 and 8",
+    "Make pairs-odd and even"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 18,
+   "label": "Weekly quiz W18",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/essential-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-6-7-8-doubles/items.json",
+   "path": "versions.essential.forms.w18.items",
+   "questions": 6,
+   "lessons": [
+    "Double to 8 (find a double)",
+    "Combine 2 groups"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 20,
+   "label": "Weekly quiz W20",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.standard.forms.w20.items",
+   "questions": 6,
+   "lessons": [
+    "Find 9 and 10",
+    "Compare numbers to 10",
+    "Represent 9 and 10",
+    "Conceptual subitising to 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 22,
+   "label": "Weekly quiz W22",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w22.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w22-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.standard.forms.w22.items",
+   "questions": 6,
+   "lessons": [
+    "Composition to 10",
+    "Bonds to 10 (2 parts)",
+    "Make arrangements of 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 23,
+   "label": "Weekly quiz W23",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w23.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w23-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.standard.forms.w23.items",
+   "questions": 6,
+   "lessons": [
+    "Bonds to 10 (3 parts)",
+    "Doubles to 10 (find a double)",
+    "Doubles to 10 (make a double)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 24,
+   "label": "Weekly quiz W24",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w24.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/standard-w24-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.standard.forms.w24.items",
+   "questions": 6,
+   "lessons": [
+    "Explore even and odd"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 20,
+   "label": "Weekly quiz W20",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.priority.forms.w20.items",
+   "questions": 6,
+   "lessons": [
+    "Find 9 and 10",
+    "Compare numbers to 10",
+    "Represent 9 and 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 21,
+   "label": "Weekly quiz W21",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w21.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w21-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.priority.forms.w21.items",
+   "questions": 6,
+   "lessons": [
+    "Conceptual subitising to 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 22,
+   "label": "Weekly quiz W22",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w22.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w22-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.priority.forms.w22.items",
+   "questions": 6,
+   "lessons": [
+    "Composition to 10",
+    "Bonds to 10 (2 parts)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 23,
+   "label": "Weekly quiz W23",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w23.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w23-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.priority.forms.w23.items",
+   "questions": 6,
+   "lessons": [
+    "Make arrangements of 10",
+    "Bonds to 10 (3 parts)",
+    "Doubles to 10 (find a double)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 24,
+   "label": "Weekly quiz W24",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w24.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w24-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.priority.forms.w24.items",
+   "questions": 6,
+   "lessons": [
+    "Doubles to 10 (make a double)",
+    "Explore even and odd"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 20,
+   "label": "Weekly quiz W20",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.essential.forms.w20.items",
+   "questions": 6,
+   "lessons": [
+    "Find 9 and 10",
+    "Compare numbers to 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 21,
+   "label": "Weekly quiz W21",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w21.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w21-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.essential.forms.w21.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 9 and 10",
+    "Conceptual subitising to 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 23,
+   "label": "Weekly quiz W23",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w23.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w23-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.essential.forms.w23.items",
+   "questions": 6,
+   "lessons": [
+    "Composition to 10",
+    "Bonds to 10 (2 parts)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 24,
+   "label": "Weekly quiz W24",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w24.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/essential-w24-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
+   "path": "versions.essential.forms.w24.items",
+   "questions": 6,
+   "lessons": [
+    "Make arrangements of 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 27,
+   "label": "Weekly quiz W27",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/standard-w27.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/standard-w27-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/items.json",
+   "path": "versions.standard.forms.w27.items",
+   "questions": 6,
+   "lessons": [
+    "Build numbers beyond 10 (10 -13)",
+    "Continue patterns beyond 10 (10-13)",
+    "Build numbers beyond 10 (14-20)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 28,
+   "label": "Weekly quiz W28",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/standard-w28.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/standard-w28-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/items.json",
+   "path": "versions.standard.forms.w28.items",
+   "questions": 6,
+   "lessons": [
+    "Continue patterns beyond 10 (14-20)",
+    "Verbal counting beyond 20",
+    "Verbal counting patterns"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 27,
+   "label": "Weekly quiz W27",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/priority-w27.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/priority-w27-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/items.json",
+   "path": "versions.priority.forms.w27.items",
+   "questions": 6,
+   "lessons": [
+    "Build numbers beyond 10 (10 -13)",
+    "Continue patterns beyond 10 (10-13)",
+    "Build numbers beyond 10 (14-20)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 28,
+   "label": "Weekly quiz W28",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/priority-w28.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/priority-w28-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/items.json",
+   "path": "versions.priority.forms.w28.items",
+   "questions": 6,
+   "lessons": [
+    "Continue patterns beyond 10 (14-20)",
+    "Verbal counting beyond 20",
+    "Verbal counting patterns"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 27,
+   "label": "Weekly quiz W27",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/essential-w27.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/essential-w27-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/items.json",
+   "path": "versions.essential.forms.w27.items",
+   "questions": 6,
+   "lessons": [
+    "Build numbers beyond 10 (10 -13)",
+    "Continue patterns beyond 10 (10-13)",
+    "Build numbers beyond 10 (14-20)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 28,
+   "label": "Weekly quiz W28",
+   "paper": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/essential-w28.pdf",
+   "key": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/essential-w28-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-pk-numbers-beyond-10-to-20-beyond/items.json",
+   "path": "versions.essential.forms.w28.items",
+   "questions": 6,
+   "lessons": [
+    "Continue patterns beyond 10 (14-20)",
+    "Verbal counting beyond 20",
+    "Verbal counting patterns"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.standard.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Count objects",
+    "Count objects from a larger group",
+    "Represent objects"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.standard.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Count on from any number",
+    "1 more"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.standard.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Count backwards within 10",
+    "1 less",
+    "Compare groups by matching",
+    "Fewer, more, same"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.standard.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Less than, greater than, equal to",
+    "Compare numbers",
+    "Order objects and numbers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 21,
+   "label": "Weekly quiz W21",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w21.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/standard-w21-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.standard.forms.w21.items",
+   "questions": 7,
+   "lessons": [
+    "Sort objects"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.priority.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Count objects",
+    "Count objects from a larger group",
+    "Represent objects"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.priority.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Count on from any number",
+    "1 more"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.priority.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Count backwards within 10",
+    "1 less",
+    "Compare groups by matching",
+    "Fewer, more, same"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.priority.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Less than, greater than, equal to",
+    "Compare numbers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.priority.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Order objects and numbers",
+    "The number line",
+    "Count within 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 21,
+   "label": "Weekly quiz W21",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w21.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/priority-w21-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.priority.forms.w21.items",
+   "questions": 7,
+   "lessons": [
+    "Partition into tens and ones",
+    "Sort objects"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.essential.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Count objects",
+    "Count objects from a larger group"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.essential.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Represent objects",
+    "Count on from any number",
+    "1 more"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.essential.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Count backwards within 10",
+    "1 less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.essential.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Compare groups by matching",
+    "Less than, greater than, equal to"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-10/essential-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-10/items.json",
+   "path": "versions.essential.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers",
+    "The number line"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-100/standard-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-100/standard-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-100/items.json",
+   "path": "versions.standard.forms.w09.items",
+   "questions": 7,
+   "lessons": [
+    "Count from 50 to 100",
+    "Tens to 100",
+    "The number line to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-100/priority-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-100/priority-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-100/items.json",
+   "path": "versions.priority.forms.w10.items",
+   "questions": 7,
+   "lessons": [
+    "Tens to 100",
+    "The number line to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-100/essential-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-100/essential-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-100/items.json",
+   "path": "versions.essential.forms.w10.items",
+   "questions": 7,
+   "lessons": [
+    "Tens to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.standard.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "The number line",
+    "Count within 20",
+    "1 more and 1 less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.standard.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "The number line to 20",
+    "Use a number line to 20",
+    "Estimate on a number line to 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.standard.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers to 20",
+    "Order numbers to 20",
+    "Count from 20 to 50",
+    "20, 30, 40 and 50"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 18,
+   "label": "Weekly quiz W18",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.standard.forms.w18.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 10",
+    "Understand 11, 12 and 13",
+    "Understand 14, 15 and 16"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 19,
+   "label": "Weekly quiz W19",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w19.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/standard-w19-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.standard.forms.w19.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 17, 18 and 19",
+    "Understand 20",
+    "Count by making groups of tens"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.priority.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "1 more and 1 less",
+    "The number line to 20",
+    "Use a number line to 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.priority.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "Estimate on a number line to 20",
+    "Compare numbers to 20",
+    "Order numbers to 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 18,
+   "label": "Weekly quiz W18",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.priority.forms.w18.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 10",
+    "Understand 11, 12 and 13"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 19,
+   "label": "Weekly quiz W19",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w19.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/priority-w19-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.priority.forms.w19.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 14, 15 and 16",
+    "Understand 17, 18 and 19",
+    "Understand 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.essential.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Count within 20",
+    "1 more and 1 less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.essential.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "The number line to 20",
+    "Compare numbers to 20",
+    "Order numbers to 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 18,
+   "label": "Weekly quiz W18",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.essential.forms.w18.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 10",
+    "Understand 11, 12 and 13"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 19,
+   "label": "Weekly quiz W19",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w19.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-20/essential-w19-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-20/items.json",
+   "path": "versions.essential.forms.w19.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 14, 15 and 16",
+    "Understand 17, 18 and 19",
+    "Understand 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/standard-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/standard-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.standard.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "The number line to 50",
+    "Estimate on a number line to 50",
+    "1 more, 1 less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 20,
+   "label": "Weekly quiz W20",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/standard-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/standard-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.standard.forms.w20.items",
+   "questions": 7,
+   "lessons": [
+    "Groups of tens and ones",
+    "Partition into tens and ones"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/priority-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/priority-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.priority.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "Count from 20 to 50",
+    "20, 30, 40 and 50",
+    "The number line to 50",
+    "Estimate on a number line to 50"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/priority-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/priority-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.priority.forms.w09.items",
+   "questions": 7,
+   "lessons": [
+    "1 more, 1 less",
+    "Count from 50 to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 20,
+   "label": "Weekly quiz W20",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/priority-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/priority-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.priority.forms.w20.items",
+   "questions": 7,
+   "lessons": [
+    "Count by making groups of tens",
+    "Groups of tens and ones"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/essential-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/essential-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.essential.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "Count from 20 to 50",
+    "20, 30, 40 and 50"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/essential-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/essential-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.essential.forms.w09.items",
+   "questions": 7,
+   "lessons": [
+    "1 more, 1 less",
+    "Count from 50 to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 20,
+   "label": "Weekly quiz W20",
+   "paper": "lessons/tests/quiz-cpv-k-place-value-within-50/essential-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-k-place-value-within-50/essential-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-k-place-value-within-50/items.json",
+   "path": "versions.essential.forms.w20.items",
+   "questions": 7,
+   "lessons": [
+    "Count by making groups of tens",
+    "Groups of tens and ones",
+    "Partition into tens and ones"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/standard-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/standard-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.standard.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 20",
+    "Count objects to 100 by making 10s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/standard-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/standard-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.standard.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Use a place value chart",
+    "Partition numbers to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/standard-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/standard-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.standard.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Write numbers to 100 in words",
+    "Flexibly partition numbers to 100",
+    "Write numbers to 100 in expanded form",
+    "10s on the number line to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/standard-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/standard-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.standard.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "10s and 1s on the number line to 100",
+    "Estimate numbers on a number line",
+    "Compare objects",
+    "Compare numbers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/standard-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/standard-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.standard.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "Order objects and numbers",
+    "Count in 2s, 5s and 10s",
+    "Count in 3s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/standard-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/standard-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.standard.forms.w09.items",
+   "questions": 7,
+   "lessons": [
+    "Count on to 120"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 20",
+    "Count objects to 100 by making 10s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Use a place value chart",
+    "Partition numbers to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Write numbers to 100 in words",
+    "Flexibly partition numbers to 100",
+    "Write numbers to 100 in expanded form",
+    "10s on the number line to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "10s and 1s on the number line to 100",
+    "Estimate numbers on a number line",
+    "Compare numbers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "Order objects and numbers",
+    "Count in 2s, 5s and 10s",
+    "Count in 3s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 9,
+   "label": "Weekly quiz W09",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w09.items",
+   "questions": 7,
+   "lessons": [
+    "Count on to 120"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 38,
+   "label": "Weekly quiz W38",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/priority-w38.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/priority-w38-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.priority.forms.w38.items",
+   "questions": 7,
+   "lessons": [
+    "Compare objects"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/essential-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/essential-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.essential.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 20",
+    "Count objects to 100 by making 10s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/essential-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/essential-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.essential.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Use a place value chart"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/essential-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/essential-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.essential.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Partition numbers to 100",
+    "Flexibly partition numbers to 100",
+    "10s on the number line to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/essential-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/essential-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.essential.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "10s and 1s on the number line to 100",
+    "Compare numbers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 8,
+   "label": "Weekly quiz W08",
+   "paper": "lessons/tests/quiz-cpv-g1-place-value/essential-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-g1-place-value/essential-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g1-place-value/items.json",
+   "path": "versions.essential.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "Order objects and numbers",
+    "Count in 2s, 5s and 10s",
+    "Count on to 120"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/standard-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/standard-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.standard.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 100",
+    "Partition numbers to 100",
+    "Hundreds",
+    "Represent numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/standard-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/standard-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.standard.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Partition numbers to 1,000",
+    "Flexible partitioning of numbers to 1,000",
+    "Read and write numbers to 1,000 in words, numerals and expanded form",
+    "Hundreds, tens and ones",
+    "Find 1, 10 or 100 more or less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/standard-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/standard-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.standard.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers to 1,000",
+    "Order numbers to 1,000",
+    "Count in 50s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/standard-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/standard-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.standard.forms.w13.items",
+   "questions": 7,
+   "lessons": [
+    "Number line to 100",
+    "Number line to 1,000",
+    "Estimate on a number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/priority-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.priority.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 100",
+    "Partition numbers to 100",
+    "Hundreds",
+    "Represent numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/priority-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.priority.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Partition numbers to 1,000",
+    "Flexible partitioning of numbers to 1,000",
+    "Read and write numbers to 1,000 in words, numerals and expanded form"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/priority-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.priority.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Hundreds, tens and ones",
+    "Find 1, 10 or 100 more or less",
+    "Compare numbers to 1,000",
+    "Order numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/priority-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.priority.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Count in 50s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/priority-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.priority.forms.w13.items",
+   "questions": 7,
+   "lessons": [
+    "Number line to 100",
+    "Number line to 1,000",
+    "Estimate on a number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/essential-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.essential.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 100",
+    "Partition numbers to 100",
+    "Hundreds"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/essential-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.essential.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 1,000",
+    "Partition numbers to 1,000",
+    "Read and write numbers to 1,000 in words, numerals and expanded form"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/essential-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.essential.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Hundreds, tens and ones",
+    "Find 1, 10 or 100 more or less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/essential-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.essential.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-g2-place-value/essential-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
+   "path": "versions.essential.forms.w13.items",
+   "questions": 7,
+   "lessons": [
+    "Number line to 1,000",
+    "Estimate on a number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 11,
+   "label": "Weekly quiz W11",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/standard-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.standard.forms.w11.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w12.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/standard-w12-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.standard.forms.w12.items",
+   "questions": 7,
+   "lessons": [
+    "Partition numbers to 1,000",
+    "Number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 14,
+   "label": "Weekly quiz W14",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w14.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/standard-w14-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.standard.forms.w14.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10",
+    "Round to the nearest 100",
+    "Round to the nearest 10, 100 or 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 11,
+   "label": "Weekly quiz W11",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/priority-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.priority.forms.w11.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 1,000",
+    "Partition numbers to 1,000",
+    "Number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/priority-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.priority.forms.w13.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10",
+    "Round to the nearest 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 14,
+   "label": "Weekly quiz W14",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w14.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/priority-w14-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.priority.forms.w14.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10, 100 or 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 11,
+   "label": "Weekly quiz W11",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/essential-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/essential-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.essential.forms.w11.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 1,000",
+    "Partition numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/essential-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-g3-place-value/essential-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.essential.forms.w13.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10",
+    "Round to the nearest 100",
+    "Round to the nearest 10, 100 or 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/standard-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/standard-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.standard.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 10,000",
+    "Numbers to 100,000",
+    "Numbers to 1,000,000",
+    "Read and write numbers to 1,000,000",
+    "Powers of 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/standard-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/standard-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.standard.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+    "Partition numbers to 1,000,000",
+    "Number line to 1,000,000",
+    "Compare and order numbers to 100,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/standard-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/standard-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.standard.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Compare and order numbers to 1,000,000",
+    "Round to the nearest 10, 100 or 1,000",
+    "Round within 100,000",
+    "Round within 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 5,
+   "label": "Weekly quiz W05",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/standard-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/standard-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.standard.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Place value: 10 times and one tenth of a digit's value"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/standard-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/standard-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.standard.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/priority-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/priority-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.priority.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 10,000",
+    "Numbers to 100,000",
+    "Numbers to 1,000,000",
+    "Read and write numbers to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/priority-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/priority-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.priority.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Powers of 10",
+    "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+    "Partition numbers to 1,000,000",
+    "Number line to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/priority-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/priority-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.priority.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Compare and order numbers to 100,000",
+    "Compare and order numbers to 1,000,000",
+    "Round to the nearest 10, 100 or 1,000",
+    "Round within 100,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 4,
+   "label": "Weekly quiz W04",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/priority-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/priority-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.priority.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Round within 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/priority-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/priority-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.priority.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Place value: 10 times and one tenth of a digit's value"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/priority-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/priority-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.priority.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/essential-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.essential.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 10,000",
+    "Numbers to 100,000",
+    "Numbers to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/essential-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.essential.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Powers of 10",
+    "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+    "Partition numbers to 1,000,000",
+    "Number line to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/essential-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.essential.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Compare and order numbers to 1,000,000",
+    "Round to the nearest 10, 100 or 1,000",
+    "Round within 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 6,
+   "label": "Weekly quiz W06",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/essential-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.essential.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Place value: 10 times and one tenth of a digit's value"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 7,
+   "label": "Weekly quiz W07",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/essential-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.essential.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 32,
+   "label": "Weekly quiz W32",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w32.pdf",
+   "key": "lessons/tests/quiz-cpv-g4-place-value/essential-w32-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
+   "path": "versions.essential.forms.w32.items",
+   "questions": 7,
+   "lessons": [
+    "Read and write numbers to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/standard-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/standard-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.standard.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 1,000,000",
+    "Numbers to 10,000,000",
+    "Read and write numbers to 10,000,000",
+    "Powers of 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/standard-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/standard-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.standard.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Number line to 10,000,000",
+    "Compare and order any integers",
+    "Round any integer"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/priority-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/priority-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.priority.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 1,000,000",
+    "Numbers to 10,000,000",
+    "Read and write numbers to 10,000,000",
+    "Powers of 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/priority-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/priority-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.priority.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Number line to 10,000,000",
+    "Compare and order any integers",
+    "Round any integer"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 1,
+   "label": "Weekly quiz W01",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/essential-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/essential-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.essential.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 1,000,000",
+    "Numbers to 10,000,000",
+    "Read and write numbers to 10,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 2,
+   "label": "Weekly quiz W02",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/essential-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/essential-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.essential.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Powers of 10",
+    "Number line to 10,000,000",
+    "Compare and order any integers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "essential",
+   "week": 3,
+   "label": "Weekly quiz W03",
+   "paper": "lessons/tests/quiz-cpv-g5-place-value/essential-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-g5-place-value/essential-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-g5-place-value/items.json",
+   "path": "versions.essential.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Round any integer"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 6,
+   "lessons": [
+    "Match objects",
+    "Sort objects to a type"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 6,
+   "lessons": [
+    "Compare amounts",
+    "Find 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 1, 2 and 3",
+    "Represent 1, 2 and 3"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 4,
+   "label": "Weekly quiz Week 4",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w04.items",
+   "questions": 6,
+   "lessons": [
+    "1 more",
+    "1 less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 5,
+   "label": "Weekly quiz Week 5",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w05.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 1, 2 and 3",
+    "Find 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 6,
+   "label": "Weekly quiz Week 6",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w06.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 4 and 5",
+    "Represent 4 and 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 7,
+   "label": "Weekly quiz Week 7",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w07.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 4 and 5",
+    "Composition of 1 - 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 8,
+   "label": "Weekly quiz Week 8",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w08.items",
+   "questions": 6,
+   "lessons": [
+    "Introduce zero",
+    "Find 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 9,
+   "label": "Weekly quiz Week 9",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w09.items",
+   "questions": 6,
+   "lessons": [
+    "Subitise 0 to 5",
+    "Represent 0 to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 10,
+   "label": "Weekly quiz Week 10",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w10.items",
+   "questions": 6,
+   "lessons": [
+    "Composition",
+    "Conceptual subitising to 5"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 11,
+   "label": "Weekly quiz Week 11",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w11.items",
+   "questions": 6,
+   "lessons": [
+    "Find 6, 7 and 8",
+    "Represent 6, 7 and 8"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 12,
+   "label": "Weekly quiz Week 12",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w12.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w12-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w12.items",
+   "questions": 6,
+   "lessons": [
+    "Composition of 6, 7 and 8",
+    "Make pairs-odd and even"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 13,
+   "label": "Weekly quiz Week 13",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w13.items",
+   "questions": 6,
+   "lessons": [
+    "Double to 8 (find a double)",
+    "Combine 2 groups"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 14,
+   "label": "Weekly quiz Week 14",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w14.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w14-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w14.items",
+   "questions": 6,
+   "lessons": [
+    "Find 9 and 10",
+    "Compare numbers to 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 15,
+   "label": "Weekly quiz Week 15",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w15.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w15-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w15.items",
+   "questions": 6,
+   "lessons": [
+    "Represent 9 and 10",
+    "Conceptual subitising to 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 16,
+   "label": "Weekly quiz Week 16",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w16.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w16-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w16.items",
+   "questions": 6,
+   "lessons": [
+    "Composition to 10",
+    "Bonds to 10 (2 parts)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 17,
+   "label": "Weekly quiz Week 17",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w17.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w17-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w17.items",
+   "questions": 6,
+   "lessons": [
+    "Make arrangements of 10",
+    "Build numbers beyond 10 (10 -13)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 18,
+   "label": "Weekly quiz Week 18",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w18.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w18-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w18.items",
+   "questions": 6,
+   "lessons": [
+    "Continue patterns beyond 10 (10-13)",
+    "Build numbers beyond 10 (14-20)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 19,
+   "label": "Weekly quiz Week 19",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w19.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w19-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w19.items",
+   "questions": 6,
+   "lessons": [
+    "Continue patterns beyond 10 (14-20)",
+    "Verbal counting beyond 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.PK",
+   "grade": "PK",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 20,
+   "label": "Weekly quiz Week 20",
+   "paper": "lessons/tests/quiz-cpv-rung-pk/rung-w20.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-pk/rung-w20-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-pk/items.json",
+   "path": "versions.rung.forms.w20.items",
+   "questions": 6,
+   "lessons": [
+    "Verbal counting patterns"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Count objects",
+    "Count objects from a larger group"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Represent objects",
+    "Count on from any number"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "1 more",
+    "Count backwards within 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 4,
+   "label": "Weekly quiz Week 4",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "1 less",
+    "Compare groups by matching"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 5,
+   "label": "Weekly quiz Week 5",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Less than, greater than, equal to",
+    "Compare numbers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 6,
+   "label": "Weekly quiz Week 6",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "The number line",
+    "Count within 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 7,
+   "label": "Weekly quiz Week 7",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "1 more and 1 less",
+    "The number line to 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 8,
+   "label": "Weekly quiz Week 8",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w08.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w08-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w08.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers to 20",
+    "Order numbers to 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 9,
+   "label": "Weekly quiz Week 9",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w09.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w09-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w09.items",
+   "questions": 7,
+   "lessons": [
+    "Count from 20 to 50",
+    "20, 30, 40 and 50"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 10,
+   "label": "Weekly quiz Week 10",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w10.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w10-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w10.items",
+   "questions": 7,
+   "lessons": [
+    "1 more, 1 less",
+    "Count from 50 to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 11,
+   "label": "Weekly quiz Week 11",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w11.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w11-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w11.items",
+   "questions": 7,
+   "lessons": [
+    "Tens to 100",
+    "Understand 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 12,
+   "label": "Weekly quiz Week 12",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w12.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w12-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w12.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 11, 12 and 13",
+    "Understand 14, 15 and 16"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 13,
+   "label": "Weekly quiz Week 13",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w13.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w13-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w13.items",
+   "questions": 7,
+   "lessons": [
+    "Understand 17, 18 and 19",
+    "Understand 20"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.K",
+   "grade": "K",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 14,
+   "label": "Weekly quiz Week 14",
+   "paper": "lessons/tests/quiz-cpv-rung-k/rung-w14.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-k/rung-w14-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-k/items.json",
+   "path": "versions.rung.forms.w14.items",
+   "questions": 7,
+   "lessons": [
+    "Count by making groups of tens",
+    "Groups of tens and ones",
+    "Partition into tens and ones"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-g1/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g1/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g1/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 20",
+    "Count objects to 100 by making 10s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-g1/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g1/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g1/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Recognize tens and ones",
+    "Use a place value chart"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-g1/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g1/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g1/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Partition numbers to 100",
+    "Flexibly partition numbers to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 4,
+   "label": "Weekly quiz Week 4",
+   "paper": "lessons/tests/quiz-cpv-rung-g1/rung-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g1/rung-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g1/items.json",
+   "path": "versions.rung.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "10s on the number line to 100",
+    "10s and 1s on the number line to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 5,
+   "label": "Weekly quiz Week 5",
+   "paper": "lessons/tests/quiz-cpv-rung-g1/rung-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g1/rung-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g1/items.json",
+   "path": "versions.rung.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers",
+    "Count on to 120"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G1",
+   "grade": "G1",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 6,
+   "label": "Weekly quiz Week 6",
+   "paper": "lessons/tests/quiz-cpv-rung-g1/rung-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g1/rung-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g1/items.json",
+   "path": "versions.rung.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Order objects and numbers",
+    "Count in 2s, 5s and 10s"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G2",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-g2/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g2/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g2/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 100",
+    "Partition numbers to 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G2",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-g2/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g2/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g2/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Hundreds",
+    "Represent numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G2",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-g2/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g2/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g2/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Read and write numbers to 1,000 in words, numerals and expanded form",
+    "Partition numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G2",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 4,
+   "label": "Weekly quiz Week 4",
+   "paper": "lessons/tests/quiz-cpv-rung-g2/rung-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g2/rung-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g2/items.json",
+   "path": "versions.rung.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Hundreds, tens and ones",
+    "Find 1, 10 or 100 more or less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G2",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 5,
+   "label": "Weekly quiz Week 5",
+   "paper": "lessons/tests/quiz-cpv-rung-g2/rung-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g2/rung-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g2/items.json",
+   "path": "versions.rung.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Compare numbers to 1,000",
+    "Number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G2",
+   "grade": "G2",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 6,
+   "label": "Weekly quiz Week 6",
+   "paper": "lessons/tests/quiz-cpv-rung-g2/rung-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g2/rung-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g2/items.json",
+   "path": "versions.rung.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Estimate on a number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G3",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-g3/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g3/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g3/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 1,000",
+    "Partition numbers to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G3",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-g3/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g3/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g3/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10",
+    "Round to the nearest 100"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G3",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-g3/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g3/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g3/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10, 100 or 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 10,000",
+    "Numbers to 100,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 1,000,000",
+    "Read and write numbers to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Powers of 10",
+    "10 / 100 / 1,000 / 10,000 / 100,000 more or less"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 4,
+   "label": "Weekly quiz Week 4",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Partition numbers to 1,000,000",
+    "Number line to 1,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 5,
+   "label": "Weekly quiz Week 5",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w05.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w05-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w05.items",
+   "questions": 7,
+   "lessons": [
+    "Compare and order numbers to 1,000,000",
+    "Round to the nearest 10, 100 or 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 6,
+   "label": "Weekly quiz Week 6",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w06.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w06-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w06.items",
+   "questions": 7,
+   "lessons": [
+    "Round within 1,000,000",
+    "Place value: 10 times and one tenth of a digit's value"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G4",
+   "grade": "G4",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 7,
+   "label": "Weekly quiz Week 7",
+   "paper": "lessons/tests/quiz-cpv-rung-g4/rung-w07.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g4/rung-w07-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g4/items.json",
+   "path": "versions.rung.forms.w07.items",
+   "questions": 7,
+   "lessons": [
+    "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G5",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 1,
+   "label": "Weekly quiz Week 1",
+   "paper": "lessons/tests/quiz-cpv-rung-g5/rung-w01.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g5/rung-w01-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g5/items.json",
+   "path": "versions.rung.forms.w01.items",
+   "questions": 7,
+   "lessons": [
+    "Numbers to 1,000,000",
+    "Numbers to 10,000,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G5",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 2,
+   "label": "Weekly quiz Week 2",
+   "paper": "lessons/tests/quiz-cpv-rung-g5/rung-w02.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g5/rung-w02-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g5/items.json",
+   "path": "versions.rung.forms.w02.items",
+   "questions": 7,
+   "lessons": [
+    "Read and write numbers to 10,000,000",
+    "Powers of 10"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G5",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 3,
+   "label": "Weekly quiz Week 3",
+   "paper": "lessons/tests/quiz-cpv-rung-g5/rung-w03.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g5/rung-w03-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g5/items.json",
+   "path": "versions.rung.forms.w03.items",
+   "questions": 7,
+   "lessons": [
+    "Number line to 10,000,000",
+    "Compare and order any integers"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "rung",
+   "unit": "RUNG.counting-place-value.G5",
+   "grade": "G5",
+   "strand": "counting-place-value",
+   "version": "rung",
+   "week": 4,
+   "label": "Weekly quiz Week 4",
+   "paper": "lessons/tests/quiz-cpv-rung-g5/rung-w04.pdf",
+   "key": "lessons/tests/quiz-cpv-rung-g5/rung-w04-key.pdf",
+   "items_json": "lessons/tests/quiz-cpv-rung-g5/items.json",
+   "path": "versions.rung.forms.w04.items",
+   "questions": 7,
+   "lessons": [
+    "Round any integer"
+   ]
+  }
+ ]
+}
