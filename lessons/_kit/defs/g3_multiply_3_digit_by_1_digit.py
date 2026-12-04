@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="The column method before the counters show the exchange. × a 2-digit number (a later step).",
     strands=["add and subtract", "fractions", "measurement", "shapes"],
     checks=["2-digit × 1-digit: 34 × 3 = 102.", "Facts: 7 × 6 = 42.", "Exchange: 10 tens = 1 hundred."],
-    gate="if 2-digit × 1-digit with an exchange is not secure, stay there. Run the TA pre-teach with counters first.",
+    gate="if 2-digit × 1-digit with an exchange is not secure, stay there. Run the instructional assistant pre-teach with counters first.",
     vocab=[("exchange", "swap 10 ones for 1 ten, or 10 tens for 1 hundred"), ("column method", "line up ones under ones; start with the ones"),
            ("product", "the answer when we multiply")],
     words=["“Start with the ones. How many ones? Multiply.”", "“10 ones: exchange for 1 ten. Write it under the tens.”",
@@ -140,7 +140,7 @@ _NOTES = {
         N("In this problem we exchange 10 tens.", "10 tens make 1 hundred. That is the exchange in the tens place.",
           ["Count 10 ten counters.", "Swap them for 1 hundred.", "Write 1."], "Frame: “10 tens = ___ hundred.”", "Swap 10 rods for 1 flat.",
           "Writing 10 or 100. Response: “How many hundreds did we get?”", tools=[PV(100), {"k": "bundles", "tens": 10, "ones": 0}],
-          stuck="Gate: if exchange is not secure, run the TA pre-teach first."),
+          stuck="Gate: if exchange is not secure, run the instructional assistant pre-teach first."),
     ],
     "ido": [
         N("In this problem we work out 243 × 4 with counters.", "4 groups of 243. Multiply each place. 12 ones and 16 tens need an exchange. 972.",

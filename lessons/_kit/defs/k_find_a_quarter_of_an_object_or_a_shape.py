@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The ¼ symbol. A quarter of a group of objects (next step). Coloring more than 1 part.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: doubles (fluency), length (last term), compare (last month), counting back (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the equal parts: 4.</li><li>Equal or not equal parts.</li><li>Recognize a quarter (yesterday).</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot tell equal from unequal parts, stay here. Run the TA pre-teach: fold and cut paper into 4 equal parts and lay them on top of each other.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot tell equal from unequal parts, stay here. Run the instructional assistant pre-teach: fold and cut paper into 4 equal parts and lay them on top of each other.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>quarter</b> = 1 of 4 equal parts</li><li><b>equal parts</b> = parts that are the same size</li><li><b>whole</b> = all of it</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts do we need for quarters?”</li><li>“Are all 4 parts equal? How do you know?”</li><li>“Color just 1 part. That is a quarter.”</li></ul>
 <h4>Routine</h4><p>Fold it twice, open it, count 4 equal parts, color 1, say the stem. Choral, partner, on your own.</p>""",
@@ -137,7 +137,7 @@ notes = {
           "Frame: “There are 4 equal parts.”", "Fold a paper square twice and count.", "Counting the lines. Response: “Count the parts.”", [SHP("square")]),
         N("In this problem we check if the parts are equal.", ["Look at the middle part.", "Is it bigger? Yes.", "Circle No."], "Equal parts are the same size.",
           "Show equal with level hands.", "Cut the parts out and stack them.", "Saying yes because there are parts. Response: “Is one part bigger?”",
-          [SHP("rectangle")], stuck="Gate: if equal parts is shaky, run the TA pre-teach (fold and cut paper) first."),
+          [SHP("rectangle")], stuck="Gate: if equal parts is shaky, run the instructional assistant pre-teach (fold and cut paper) first."),
         N("In this problem we check if a quarter is colored.", ["Count the parts: 4.", "Are they equal? Yes.", "1 is colored: circle Yes."],
           "1 of 4 equal parts is a quarter.", "Frame: “1 of 4 equal parts is colored.”", "Fold a paper circle twice.", "Saying no. Response: “How many parts are colored?”",
           [SHP("circle")]),

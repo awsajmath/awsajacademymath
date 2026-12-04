@@ -108,7 +108,7 @@ L["guide"] = guide(
     avoid="Reading the scale in 1s when it goes up in 2s, 5s or 10s. Saying a value between points cannot be found (estimate it).",
     strands=["multiply facts (fluency)", "rounding (last week)", "fractions (last month)", "add (last term)"],
     checks=["Count in 5s.", "A scale in 2s: 0, 2, 4, 6, 8.", "35 − 20 = 15."],
-    gate="if students cannot say which axis is time and which is the amount, compare a bar graph and a line graph and label both axes first (TA pre-teach).",
+    gate="if students cannot say which axis is time and which is the amount, compare a bar graph and a line graph and label both axes first (instructional assistant pre-teach).",
     vocab=[("axis", "the number line across or up the side of a graph"), ("scale", "the numbers along the side"), ("estimate", "a careful guess")],
     words=["“Which axis shows the time? Which shows the amount?”", "“What does the scale go up in?”", "“Go up to the line, then across.”",
            "“Go across to the line, then down.”", "“Is there a point here? Then we estimate.”"],

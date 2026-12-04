@@ -1,0 +1,2763 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "unit",
+ "unit": "PK.CC.3",
+ "name": "Numbers 4 & 5",
+ "grade": "PK",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-pk-numbers-4-5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "forms": {
+    "w07": {
+     "name": "Weekly quiz W07",
+     "week": 7,
+     "paper": "quiz-cpv-pk-numbers-4-5/standard-w07.json",
+     "key": "quiz-cpv-pk-numbers-4-5/standard-w07.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w07.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Find_4_and_5",
+       "title": "Find 4 and 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W07 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w07-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 balls.",
+       "form_prompt": "Color 4 balls. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 balls colored, 1 ball left white",
+       "answer_full": "4 balls colored, 1 ball left white",
+       "points": 1,
+       "help": "Say: \"Color 4 balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the box with 5 stars.",
+       "form_prompt": "Circle the box with 5 stars. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom box",
+       "answer_full": "the bottom box (5 small stars)",
+       "points": 1,
+       "help": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 6",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w07-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many ducks? Circle the number.",
+       "form_prompt": "How many ducks? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w07-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 1,
+        "lesson": "PK_Composition_of_1_2_and_3"
+       },
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Count all the apples. Circle the number.",
+       "form_prompt": "Count all the apples. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count all the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the apples. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w07-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 2,
+        "lesson": "PK_Represent_1_2_and_3"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Put 3 counters on the five frame.",
+       "form_prompt": "Put 3 counters on the five frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 counters; touch-counts: “There are 3 in all.”",
+       "answer_full": "3 counters; touch-counts: “There are 3 in all.”",
+       "points": 1,
+       "help": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put 3 counters on the five frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_1_2_and_3",
+        "title": "Represent 1, 2 and 3",
+        "url": "/lessons/pk-represent-1-2-and-3/",
+        "problem": "Exit ticket 1",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w08": {
+     "name": "Weekly quiz W08",
+     "week": 8,
+     "paper": "quiz-cpv-pk-numbers-4-5/standard-w08.json",
+     "key": "quiz-cpv-pk-numbers-4-5/standard-w08.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w08.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Subitise_4_and_5",
+       "title": "Subitize 4 and 5"
+      },
+      {
+       "id": "PK_Represent_4_and_5",
+       "title": "Represent 4 and 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W08 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W08 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W08 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W08 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W08 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w08-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Look at the dots. Show how many on your fingers.",
+       "form_prompt": "Look at the dots. Show how many on your fingers.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (the slant), then 5 (the scattered plate), shown on fingers without counting",
+       "points": 1,
+       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Color the plate with 4 dots.",
+       "form_prompt": "Color the plate with 4 dots. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the first plate",
+       "answer_full": "the first plate (4 dots)",
+       "points": 1,
+       "help": "Say: \"Color the plate with 4 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the plate with 4 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w08-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 boxes. Leave 1 gap.",
+       "form_prompt": "Color 4 boxes. Leave 1 gap. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 boxes colored, 1 box left white",
+       "answer_full": "4 boxes colored, 1 box left white",
+       "points": 1,
+       "help": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w08-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many camels? Circle the number.",
+       "form_prompt": "How many camels? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (the 4 circled)",
+       "points": 1,
+       "help": "Say: \"How many camels? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many camels? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w08-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 1,
+        "lesson": "PK_Find_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the box with 5 stars.",
+       "form_prompt": "Circle the box with 5 stars. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom box",
+       "answer_full": "the bottom box (5 small stars)",
+       "points": 1,
+       "help": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 6",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w08-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 2,
+        "lesson": "PK_Composition_of_1_2_and_3"
+       },
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Color the counters red and yellow.",
+       "form_prompt": "Color the counters red and yellow. How many do you color? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "any split of 3 into red and yellow, e.g",
+       "answer_full": "any split of 3 into red and yellow, e.g. 2 red and 1 yellow",
+       "points": 1,
+       "help": "Say: \"Color the counters red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the counters red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_2_and_3",
+        "title": "Composition of 1, 2 and 3",
+        "url": "/lessons/pk-composition-of-1-2-and-3/",
+        "problem": "You Do 5",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w09": {
+     "name": "Weekly quiz W09",
+     "week": 9,
+     "paper": "quiz-cpv-pk-numbers-4-5/standard-w09.json",
+     "key": "quiz-cpv-pk-numbers-4-5/standard-w09.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/standard-w09.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Composition_of_4_and_5",
+       "title": "Composition of 4 and 5"
+      },
+      {
+       "id": "PK_Composition_of_1_5",
+       "title": "Composition of 1 - 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W09 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W09 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W09 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W09 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W09 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 standard W09 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w09-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 frogs drawn in the pool",
+       "accept": [
+        "2 frogs drawn in the pool"
+       ],
+       "paper_answer": "2 frogs drawn in the pool",
+       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
+       "points": 1,
+       "help": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Color the five frame red and yellow.",
+       "form_prompt": "Color the five frame red and yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any 2 parts of 5, e.g",
+       "answer_full": "any 2 parts of 5, e.g. 3 red and 2 yellow",
+       "points": 1,
+       "help": "Say: \"Color the five frame red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the five frame red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w09-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Count all the beanbags. Circle the number.",
+       "form_prompt": "Count all the beanbags. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 4. Color 2 parts.",
+       "form_prompt": "The whole is 4. Color 2 parts.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "any 2 parts of 4 in 2 colors, e.g",
+       "accept": [
+        "any 2 parts of 4 in 2 colors, e.g"
+       ],
+       "paper_answer": "any 2 parts of 4 in 2 colors, e.g",
+       "answer_full": "any 2 parts of 4 in 2 colors, e.g. 1 and 3 or 2 and 2",
+       "points": 1,
+       "help": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "problem": "You Do 4",
+        "helper": "train"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w09-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "PK_Subitise_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Match each plate to a hand.",
+       "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the cross of 5 to 5 fingers, the line of 3 to 3 fingers",
+       "answer_full": "the cross of 5 to 5 fingers, the line of 3 to 3 fingers",
+       "points": 1,
+       "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-standard-w09-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 2,
+        "lesson": "PK_Find_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "forms": {
+    "w07": {
+     "name": "Weekly quiz W07",
+     "week": 7,
+     "paper": "quiz-cpv-pk-numbers-4-5/priority-w07.json",
+     "key": "quiz-cpv-pk-numbers-4-5/priority-w07.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w07.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Find_4_and_5",
+       "title": "Find 4 and 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W07 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w07-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 balls.",
+       "form_prompt": "Color 4 balls. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 balls colored, 1 ball left white",
+       "answer_full": "4 balls colored, 1 ball left white",
+       "points": 1,
+       "help": "Say: \"Color 4 balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the box with 5 stars.",
+       "form_prompt": "Circle the box with 5 stars. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom box",
+       "answer_full": "the bottom box (5 small stars)",
+       "points": 1,
+       "help": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 6",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w07-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many ducks? Circle the number.",
+       "form_prompt": "How many ducks? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many ducks? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w07-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 1,
+        "lesson": "PK_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w07-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 2,
+        "lesson": "PK_1_more"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 more date on the dish.",
+       "form_prompt": "Draw 1 more date on the dish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 date drawn; now there are 4 dates",
+       "answer_full": "1 date drawn; now there are 4 dates",
+       "points": 1,
+       "help": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w08": {
+     "name": "Weekly quiz W08",
+     "week": 8,
+     "paper": "quiz-cpv-pk-numbers-4-5/priority-w08.json",
+     "key": "quiz-cpv-pk-numbers-4-5/priority-w08.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w08.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Subitise_4_and_5",
+       "title": "Subitize 4 and 5"
+      },
+      {
+       "id": "PK_Represent_4_and_5",
+       "title": "Represent 4 and 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W08 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W08 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W08 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W08 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W08 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w08-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Look at the dots. Show how many on your fingers.",
+       "form_prompt": "Look at the dots. Show how many on your fingers.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (the slant), then 5 (the scattered plate), shown on fingers without counting",
+       "points": 1,
+       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Color the plate with 4 dots.",
+       "form_prompt": "Color the plate with 4 dots. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the first plate",
+       "answer_full": "the first plate (4 dots)",
+       "points": 1,
+       "help": "Say: \"Color the plate with 4 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the plate with 4 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w08-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 boxes. Leave 1 gap.",
+       "form_prompt": "Color 4 boxes. Leave 1 gap. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 boxes colored, 1 box left white",
+       "answer_full": "4 boxes colored, 1 box left white",
+       "points": 1,
+       "help": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w08-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many camels? Circle the number.",
+       "form_prompt": "How many camels? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (the 4 circled)",
+       "points": 1,
+       "help": "Say: \"How many camels? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many camels? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w08-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 1,
+        "lesson": "PK_Find_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the box with 5 stars.",
+       "form_prompt": "Circle the box with 5 stars. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom box",
+       "answer_full": "the bottom box (5 small stars)",
+       "points": 1,
+       "help": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the box with 5 stars.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 6",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w08-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 2,
+        "lesson": "PK_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Match each group to 1 less.",
+       "form_prompt": "Match each group to 1 less. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5 frogs to 4 frogs; 3 frogs to 2 frogs",
+       "answer_full": "5 frogs to 4 frogs; 3 frogs to 2 frogs",
+       "points": 1,
+       "help": "Say: \"Match each group to 1 less.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each group to 1 less.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w09": {
+     "name": "Weekly quiz W09",
+     "week": 9,
+     "paper": "quiz-cpv-pk-numbers-4-5/priority-w09.json",
+     "key": "quiz-cpv-pk-numbers-4-5/priority-w09.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/priority-w09.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Composition_of_4_and_5",
+       "title": "Composition of 4 and 5"
+      },
+      {
+       "id": "PK_Composition_of_1_5",
+       "title": "Composition of 1 - 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W09 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W09 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W09 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W09 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W09 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 priority W09 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w09-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 frogs drawn in the pool",
+       "accept": [
+        "2 frogs drawn in the pool"
+       ],
+       "paper_answer": "2 frogs drawn in the pool",
+       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
+       "points": 1,
+       "help": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Color the five frame red and yellow.",
+       "form_prompt": "Color the five frame red and yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any 2 parts of 5, e.g",
+       "answer_full": "any 2 parts of 5, e.g. 3 red and 2 yellow",
+       "points": 1,
+       "help": "Say: \"Color the five frame red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the five frame red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w09-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Count all the beanbags. Circle the number.",
+       "form_prompt": "Count all the beanbags. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 4. Color 2 parts.",
+       "form_prompt": "The whole is 4. Color 2 parts.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "any 2 parts of 4 in 2 colors, e.g",
+       "accept": [
+        "any 2 parts of 4 in 2 colors, e.g"
+       ],
+       "paper_answer": "any 2 parts of 4 in 2 colors, e.g",
+       "answer_full": "any 2 parts of 4 in 2 colors, e.g. 1 and 3 or 2 and 2",
+       "points": 1,
+       "help": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "problem": "You Do 4",
+        "helper": "train"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w09-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "PK_Subitise_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Match each plate to a hand.",
+       "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the cross of 5 to 5 fingers, the line of 3 to 3 fingers",
+       "answer_full": "the cross of 5 to 5 fingers, the line of 3 to 3 fingers",
+       "points": 1,
+       "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-priority-w09-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 2,
+        "lesson": "PK_Find_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "forms": {
+    "w07": {
+     "name": "Weekly quiz W07",
+     "week": 7,
+     "paper": "quiz-cpv-pk-numbers-4-5/essential-w07.json",
+     "key": "quiz-cpv-pk-numbers-4-5/essential-w07.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w07.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Find_4_and_5",
+       "title": "Find 4 and 5"
+      },
+      {
+       "id": "PK_Subitise_4_and_5",
+       "title": "Subitize 4 and 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W07 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W07 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w07-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the cookies out loud. How many?",
+       "form_prompt": "Count the cookies out loud. How many?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (touches each cookie once and says “5 in all”)",
+       "points": 1,
+       "help": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cookies out loud. How many?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "line_of"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 balls.",
+       "form_prompt": "Color 4 balls. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 balls colored, 1 ball left white",
+       "answer_full": "4 balls colored, 1 ball left white",
+       "points": 1,
+       "help": "Say: \"Color 4 balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 balls.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Find_4_and_5",
+        "title": "Find 4 and 5",
+        "url": "/lessons/pk-find-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Look at the dots. Show how many on your fingers.",
+       "form_prompt": "Look at the dots. Show how many on your fingers.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (the slant), then 5 (the scattered plate), shown on fingers without counting",
+       "points": 1,
+       "help": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Look at the dots. Show how many on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w07-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Color the plate with 4 dots.",
+       "form_prompt": "Color the plate with 4 dots. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "first",
+       "accept": [
+        "first"
+       ],
+       "paper_answer": "the first plate",
+       "answer_full": "the first plate (4 dots)",
+       "points": 1,
+       "help": "Say: \"Color the plate with 4 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the plate with 4 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w07-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 1,
+        "lesson": "PK_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form_prompt": "1 car drives away. How many cars now? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 car drives away. How many cars now? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w07-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 2,
+        "lesson": "PK_1_more"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 more date on the dish.",
+       "form_prompt": "Draw 1 more date on the dish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 date drawn; now there are 4 dates",
+       "answer_full": "1 date drawn; now there are 4 dates",
+       "points": 1,
+       "help": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 more date on the dish.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_1_more",
+        "title": "1 more",
+        "url": "/lessons/pk-1-more/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w08": {
+     "name": "Weekly quiz W08",
+     "week": 8,
+     "paper": "quiz-cpv-pk-numbers-4-5/essential-w08.json",
+     "key": "quiz-cpv-pk-numbers-4-5/essential-w08.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w08.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Represent_4_and_5",
+       "title": "Represent 4 and 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 3",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 4",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W08 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w08-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 boxes. Leave 1 gap.",
+       "form_prompt": "Color 4 boxes. Leave 1 gap. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 boxes colored, 1 box left white",
+       "answer_full": "4 boxes colored, 1 box left white",
+       "points": 1,
+       "help": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many camels? Circle the number.",
+       "form_prompt": "How many camels? Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (the 4 circled)",
+       "points": 1,
+       "help": "Say: \"How many camels? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many camels? Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w08-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Draw 5 candles on the cake.",
+       "form_prompt": "Draw 5 candles on the cake. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5 candles drawn on the cake",
+       "answer_full": "5 candles drawn on the cake",
+       "points": 1,
+       "help": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 5 candles on the cake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w08-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "How many counters? Show me the same number on your fingers.",
+       "form_prompt": "How many counters? Show me the same number on your fingers.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (the five frame is full); shows 5 fingers",
+       "points": 1,
+       "help": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many counters? Show me the same number on your fingers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "Exit ticket 1",
+        "helper": "fiveframe"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w08-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 1,
+        "lesson": "PK_Subitise_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Match each plate to a hand.",
+       "form_prompt": "Match each plate to a hand. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the cross of 5 to 5 fingers, the line of 3 to 3 fingers",
+       "answer_full": "the cross of 5 to 5 fingers, the line of 3 to 3 fingers",
+       "points": 1,
+       "help": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each plate to a hand.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w08-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 2,
+        "lesson": "PK_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Match each group to 1 less.",
+       "form_prompt": "Match each group to 1 less. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5 frogs to 4 frogs; 3 frogs to 2 frogs",
+       "answer_full": "5 frogs to 4 frogs; 3 frogs to 2 frogs",
+       "points": 1,
+       "help": "Say: \"Match each group to 1 less.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match each group to 1 less.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w09": {
+     "name": "Weekly quiz W09",
+     "week": 9,
+     "paper": "quiz-cpv-pk-numbers-4-5/essential-w09.json",
+     "key": "quiz-cpv-pk-numbers-4-5/essential-w09.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-4-5/essential-w09.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "PK_Composition_of_4_and_5",
+       "title": "Composition of 4 and 5"
+      },
+      {
+       "id": "PK_Composition_of_1_5",
+       "title": "Composition of 1 - 5"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W09 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W09 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W09 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W09 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W09 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-pk-numbers-4-5 essential W09 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w09-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form_prompt": "The whole is 4. Draw the frogs in the pool.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 frogs drawn in the pool",
+       "accept": [
+        "2 frogs drawn in the pool"
+       ],
+       "paper_answer": "2 frogs drawn in the pool",
+       "answer_full": "2 frogs drawn in the pool (2 and 2 make 4)",
+       "points": 1,
+       "help": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Draw the frogs in the pool.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Color the five frame red and yellow.",
+       "form_prompt": "Color the five frame red and yellow. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any 2 parts of 5, e.g",
+       "answer_full": "any 2 parts of 5, e.g. 3 red and 2 yellow",
+       "points": 1,
+       "help": "Say: \"Color the five frame red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the five frame red and yellow.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_4_and_5",
+        "title": "Composition of 4 and 5",
+        "url": "/lessons/pk-composition-of-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "ff"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w09-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Count all the beanbags. Circle the number.",
+       "form_prompt": "Count all the beanbags. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the beanbags. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "The whole is 4. Color 2 parts.",
+       "form_prompt": "The whole is 4. Color 2 parts.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "any 2 parts of 4 in 2 colors, e.g",
+       "accept": [
+        "any 2 parts of 4 in 2 colors, e.g"
+       ],
+       "paper_answer": "any 2 parts of 4 in 2 colors, e.g",
+       "answer_full": "any 2 parts of 4 in 2 colors, e.g. 1 and 3 or 2 and 2",
+       "points": 1,
+       "help": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 4. Color 2 parts.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Composition_of_1_5",
+        "title": "Composition of 1 - 5",
+        "url": "/lessons/pk-composition-of-1-5/",
+        "problem": "You Do 4",
+        "helper": "train"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w09-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "PK_Represent_4_and_5"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Color 4 boxes. Leave 1 gap.",
+       "form_prompt": "Color 4 boxes. Leave 1 gap. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "4 boxes colored, 1 box left white",
+       "answer_full": "4 boxes colored, 1 box left white",
+       "points": 1,
+       "help": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 4 boxes. Leave 1 gap.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Represent_4_and_5",
+        "title": "Represent 4 and 5",
+        "url": "/lessons/pk-represent-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-pk-numbers-4-5-essential-w09-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 2,
+        "lesson": "PK_Subitise_4_and_5"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the 2 plates with 5 dots.",
+       "form_prompt": "Circle the 2 plates with 5 dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the ring of 5 and the 2 and 3 plate",
+       "answer_full": "the ring of 5 and the 2 and 3 plate (both 5)",
+       "points": 1,
+       "help": "Say: \"Circle the 2 plates with 5 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 plates with 5 dots.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Subitise_4_and_5",
+        "title": "Subitize 4 and 5",
+        "url": "/lessons/pk-subitise-4-and-5/",
+        "problem": "You Do 5",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -29,7 +29,8 @@ L = dict(
     id="PK_Conceptual_subitising", warm_h=30, check_h=46,
     tools=["partwhole", "tenframe", "counters"],
     grade="PK4",
-    title="Conceptual subitising",
+    title="Conceptual subitizing",
+    slug="pk-conceptual-subitising",  # old title "Conceptual subitising" (UK spelling): the slug keeps the live URL
     ican="I can see the parts in 6, 7 and 8.",
     ccss="K.CC.B.5, K.OA.A.3",
     wrm="WRM Reception · Spring Block 3 · Step 10",
@@ -37,7 +38,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'How many dots? Do not count.{V(die(5, s=90))}', a="5", slide="How many dots? Do not count."),
-        dict(q=f'2 here and 3 here. How many altogether?{V(parts(2, 3, step=34, r=13))}', a="5", slide="2 here and 3 here. How many altogether?"),
+        dict(q=f'2 here and 3 here. How many in all?{V(parts(2, 3, step=34, r=13))}', a="5", slide="2 here and 3 here. How many in all?"),
     ],
     intro=dict(
         vocab=[("part", "a small group you can see"), ("whole", "all the dots"), ("how many", "count them: the last number we say")],
@@ -86,7 +87,7 @@ L["student_intro"] = "In this lesson we will see the parts in 6, 7 and 8 without
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B3 Step 10), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 10 · Conceptual subitising"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 10 · Conceptual subitizing"
 L["guide_url"] = "https://drive.google.com/file/d/1mUPwFVwNOX9KdUVHFCJviQoZS15Wt7vW/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We see 6, 7 and 8 as small groups we know without counting: “___ is a part and ___ is a part. The whole is ___.”</p>
@@ -95,7 +96,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting in ones as the first move. + and = signs.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), doubles (last week), 1 less (last month), shapes (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>See 5 on a dice without counting.</li><li>Combine 2 and 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot subitise up to 5 at a glance, they cannot yet see the parts of 6 to 8. Practice 2, 3, 4, 5 on dice first.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot subitize up to 5 at a glance, they cannot yet see the parts of 6 to 8. Practice 2, 3, 4, 5 on dice first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = a small group you can see</li><li><b>whole</b> = all the dots</li><li><b>how many</b> = count them: the last number we say</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“Can you see it in a different way?”</li></ul>
 <h4>Routine</h4><p>Flash, see the parts, say the parts, say the whole, show again to check.</p>
@@ -128,12 +129,12 @@ attach(L,
             point="We know the dice 5 without counting: 4 corners and 1 in the middle.", say="“How many? Do not count. How did you know?”", ell="Frame: “I see 5.”",
             tier2="Flash real dice for 2 to 5.",
             watch="Counting each dot. Response: “It is a dice pattern: 4 corners and 1 in the middle. You know it.”",
-            stuck="Gate: if subitising to 5 is not instant, practice dice and finger patterns before the lesson."),
-        _gd(intro="In this problem we put 2 groups together.", steps=["See 2.", "See 3.", "Say: “5 altogether.”"],
+            stuck="Gate: if subitizing to 5 is not instant, practice dice and finger patterns before the lesson."),
+        _gd(intro="In this problem we put 2 groups together.", steps=["See 2.", "See 3.", "Say: “5 in all.”"],
             tools=[{"k": "partwhole", "whole": 5, "parts": [2, 3]}],
-            point="2 and 3 make 5. Altogether means both groups.", say="“How many altogether? How do you know?”", ell="Frame: “There are 2 here and 3 here.”",
+            point="2 and 3 make 5. “In all” means both groups.", say="“How many in all? How do you know?”", ell="Frame: “There are 2 here and 3 here.”",
             tier2="Push 2 real groups of counters together.",
-            watch="Saying 3. Response: “That is one group. Altogether means all of them: 2 and 3.”"),
+            watch="Saying 3. Response: “That is one group. “In all” means all of them: 2 and 3.”"),
     ],
     ido=[
         _gd(intro="In this problem we see 4 and 2.", steps=["Flash the dots.", "See 4: a dice pattern.", "See 2.", "Say: “The whole is 6.”"],
@@ -150,7 +151,7 @@ attach(L,
     wedo=[
         _gd(intro="In this problem we see 2 and 6.", steps=["See 2.", "See 6: 2 rows of 3.", "Say: “The whole is 8.”"],
             tools=[{"k": "partwhole", "whole": 8, "parts": [2, 6]}],
-            point="8 is 2 and 6. We see 6 as 3 and 3, then 2 more.", say="“How did you see 6? How many altogether?”", student="“2 is a part and 6 is a part. The whole is 8.”",
+            point="8 is 2 and 6. We see 6 as 3 and 3, then 2 more.", say="“How did you see 6? How many in all?”", student="“2 is a part and 6 is a part. The whole is 8.”",
             ell="Frame: “___ is a part.”", tier2="Build it with counters in 2 colors.",
             watch="Counting the 6 in ones. Response: “Look: 3 and 3. We know that is 6.”"),
         _gd(intro="In this problem we see 8 a different way.", steps=["See 5: a dice.", "See 3: a line.", "Say: “The whole is 8.”"],
@@ -234,7 +235,7 @@ _add26(L, {
            ["Look at the dice: 4 corners and 1 in the middle.", "Say 5 without counting."], "“4 corners and 1 in the middle: 5.”",
            [{"k": "dotcards", "n": 5, "layout": "dice", "flash": 2}, {"k": "dice", "n": 1, "value": 5}]),
         _S(["Put 2 counters on one mat and 3 on another.", "Push the mats together. Count all: 5."], ["Point to the 2, then the 3.", "Count on from 2: 3, 4, 5."],
-           "“2 and 3 make 5. There are 5 altogether.”", [{"k": "partwhole", "whole": 5, "parts": [2, 3]}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [2, 3]}]),
+           "“2 and 3 make 5. There are 5 in all.”", [{"k": "partwhole", "whole": 5, "parts": [2, 3]}, {"k": "dotcards", "n": 5, "layout": "frame", "parts": [2, 3]}]),
     ],
     "ido": [_see(4, 2, "a dice 4", "a pair"), _see(3, 3, "a line", "a line")],
     "wedo": [_see(2, 6, "a pair", "2 rows of 3"), _see(5, 3, "a dice 5", "a line"), _see(5, 2, "a dice 5", "a pair"), _see(4, 3, "a dice 4", "a triangle")],
@@ -344,3 +345,46 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the parts and the whole.', frame='6 is a part and 1 is a part. The whole is ___.', correct_when='Says it (or points while the adult says it): “6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 ...', tool={'k': 'dotcards', 'n': 7, 'layout': 'frame', 'parts': [6, 1], 'flash': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the first part is seen and said (4); students say the other part and the whole
+add_problem(L, "wedo", dict(prompt="What do you see? How do you see it?", svg=parts(4, 4, step=56, r=21, gap=40),
+                            work=_fr("4 is a part.") + _fr("___ is a part. The whole is ___."), a="“4 is a part and 4 is a part. The whole is 8.”",
+                            notes="Partly worked: the first part is already seen and said: 4, like a dice. Students see the other part (4), say the whole (8) and the stem."),
+            dict(intro="In this problem we finish the last step.", point="8 is 4 and 4. One part is said: 4. The other part is 4 too. The whole is 8.",
+                 steps=["Read the first line: 4 is a part.", "Look at the other box: 4, like a dice.", "Say the stem with the whole: 8."],
+                 say="“This part is 4. What is the other part? What is the whole?”", student="“4 is a part and 4 is a part. The whole is 8.”",
+                 ell="Cover one part: “a part”. Sweep both: “the whole”.", tier2="Make 4 and 4 with counters in 2 colors.",
+                 watch="Saying 4 for the whole. Response: “4 is one part. Put both parts together: the whole.”",
+                 stuck="Reteach the prerequisite: see 4 without counting. Flash a dice of 4: a square, 4.", tools=[{"k": "partwhole", "whole": 8, "parts": [4, 4]}]),
+            _see(4, 4, "a dice 4", "a dice 4"), best=_SB(8, 4), tools=_SS(8, 4),
+            nopencil=dict(mode='say', prompt='How do you see it?', frame='4 is a part and ___ is a part. The whole is ___.',
+                          correct_when='Says it (or points while the adult says it): “4 is a part and 4 is a part. The whole is 8.”',
+                          tool={'k': 'dotcards', 'n': 8, 'layout': 'frame', 'parts': [4, 4], 'flash': 2}), at=0)
+# decision 7: 3 ★ problems of one type in a row (find the parts, circle the whole): 5 and 1, a new 5 and 2, a new 2 and 6
+for _k1, _k2, _a, _c, _h1, _h2, _at in ((5, "2row", 5, 2, "a dice 5", "a pair", 1), ("2col", 6, 2, 6, "a pair", "a dice 6", 2)):
+    _wh = _a + _c
+    add_problem(L, "youdo", dict(stars=1, prompt="Find the parts. Circle the whole.", svg=_w(side(parts(_k1, _k2, step=40, r=15, gap=26), _nums(6, 7, 8), gap=40)), a=f"{_wh} ({_a} and {_c})"),
+                dict(intro="In this problem we find the parts and the whole.", steps=[f"See the parts: {_a} and {_c}.", f"Put them together: {_wh}.", f"Circle {_wh}."],
+                     tools=[{"k": "partwhole", "whole": _wh, "parts": [_a, _c]}],
+                     point=f"★ See each part without counting: {_a} and {_c}. Together they make {_wh}.", ell=f"Frame: “{_a} is a part and {_c} is a part. The whole is {_wh}.”",
+                     tier2="Copy the dots with counters.", tell="“Find the parts first.”", watch=f"Circling {_a} (one part). Response: “That is a part. Put both parts together.”",
+                     stuck=f"Reteach the prerequisite: see small groups without counting. Flash {_h1} and {_h2}. Say each one."),
+                _see(_a, _c, _h1, _h2), best=_SB(_wh, _a), tools=_SS(_wh, _a),
+                nopencil=dict(mode='point', prompt='Point to the whole.', correct_when=f'Points to {_wh} ({_a} and {_c})',
+                              tool={'k': 'dotcards', 'n': _wh, 'layout': 'frame', 'parts': [_a, _c], 'flash': 2}), at=_at)
+set_stars(L["youdo"][3], 2)     # "Draw a loop around each part." follows as ★★
+_S5 = "Reteach the prerequisite: see small groups to 5 without counting. Flash dice faces 1 to 5. Say each one."
+_P2 = "Reteach the prerequisite: part and whole. Cover one group with your hand: a part. Lift your hand: the whole."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: put 2 groups together. Make 2 and 3 with counters. Push them together and count: 5.")],
+    "ido": [(None, _S5), (None, _P2)],
+    "wedo": [(None, None), (None, _S5), (None, _P2), (None, _S5), (None, _P2)],
+    "youdo": [(None, _S5), (None, _S5), (None, _S5), (None, _P2), (None, "Reteach the prerequisite: 2 colors show 2 parts. Make 7 with 4 red and 3 blue counters."),
+              (None, "Reteach the prerequisite: 4 and 4 make 8. Show 4 fingers on each hand.")],
+    "exit": [("“What do you see? Say the parts, then the whole.”", _S5)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the ★ "Find the parts. Circle the whole." problems

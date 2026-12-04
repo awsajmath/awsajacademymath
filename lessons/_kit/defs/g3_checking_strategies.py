@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Teaching a new column method: the calculation is given, the job is checking it.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times facts (fluency), rounding (last month), subtract (last week), fractions (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Part, part, whole: 150 and 50 make 200.</li><li>The inverse of add is subtract.</li><li>5 + 3 = 3 + 5 (add in any order).</li></ul>
-<div class="dnm"><b>Gate:</b> if part and whole are shaky, run the TA pre-teach: build 150 + 50 = 200, then write all 4 facts.</div>""",
+<div class="dnm"><b>Gate:</b> if part and whole are shaky, run the instructional assistant pre-teach: build 150 + 50 = 200, then write all 4 facts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite operation: − undoes +</li><li><b>estimate</b> = a close answer from round numbers</li><li><b>fact family</b> = 2 add facts and 2 subtract facts from one bar</li></ul>
 <h4>Teacher words</h4><ul><li>“What are the parts? What is the whole?”</li><li>“Given one fact, what other facts can you write?”</li><li>“To check, don't do it again: use the inverse and an estimate.”</li></ul>
 <h4>Routine</h4><p>Estimate, calculate, then check with the inverse (whole − part, or part + part).</p>""",
@@ -145,7 +145,7 @@ _NOTES = {
         dict(intro="In this problem we find the whole.", point="The 2 parts join to make the whole: 150 + 50 = 200.",
              steps=["Read the parts: 150 and 50.", "Add them.", "Write 200."], ell="Frame: “150 and 50 make 200.”",
              tier2="Base 10: 1 hundred and 5 tens, then 5 tens.", watch="Writing 100 (150 − 50). Response: “The whole is all of it. Join the parts.”",
-             stuck="Gate: if part and whole are shaky, run the TA pre-teach first.", tools=[BM(200, [150, 50])]),
+             stuck="Gate: if part and whole are shaky, run the instructional assistant pre-teach first.", tools=[BM(200, [150, 50])]),
         dict(intro="In this problem we find the inverse of add.", point="Subtract undoes add: 5 + 3 = 8, and 8 − 3 = 5.",
              steps=["Think: 5 + 3 = 8.", "What takes us back to 5?", "Circle subtract."], ell="Gesture: step forward (add), step back (subtract).",
              tier2="Number line: hop on 3, hop back 3.", watch="Circling add. Response: “Does add take us back?”",

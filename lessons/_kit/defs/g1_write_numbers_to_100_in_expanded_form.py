@@ -62,7 +62,7 @@ L = dict(
         dict(prompt="How many tens? How many ones? Write the number.", svg=TO(8, 1),
              work=frs("{B} tens {B} ones", "{B} + {B} = {B}"), a="8 tens 1 one; 80 + 1 = 81"),
         dict(prompt="Complete.", svg=PW(44, [40, 4], r=50), work=big("44 = {B} + {B}"), a="40 + 4"),
-        dict(prompt="Alex says the missing number is 48. Circle True or False. Find the number.", work=TF + big("{B} = 4 + 80"),
+        dict(prompt="Salma says the missing number is 48. Circle True or False. What is the number?", work=TF + big("{B} = 4 + 80"),
              a="False. 4 + 80 = 84."),
     ],
     youdo=[
@@ -105,12 +105,12 @@ L["guide"] = guide(
            "Say “53 is equal to 50 plus 3.”", "Match the part-whole model to the sentence (We Do).", "Then + on either side: 84 = 4 + 80."],
     ido_watch=["<b>45 = 4 + 5:</b> “The 4 is in the tens. What is it worth? 40.”", "<b>Says “makes”:</b> “= means is equal to. Say it again.”"],
     talk="Partner A points to the tens and says the value. Partner B points to the ones and says the value. Both say the sentence.",
-    wedo_watch=["<b>Agrees with Alex (48):</b> “Read 4 + 80. What is 80 + 4?”", "<b>Swaps tens and ones (18 for 81):</b> “Count the rods first.”"],
+    wedo_watch=["<b>Agrees with Salma (48):</b> “Read 4 + 80. What is 80 + 4?”", "<b>Swaps tens and ones (18 for 81):</b> “Count the rods first.”"],
     stuck="Use tens rods and ones cubes. Write “___ tens + ___ ones” first, then the values.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud.",
     skip="Protect: 53 = 50 + 3 said and written. Leave the Explain why and the multiple choice (★★★) until it is secure.",
     exits=["68 = 60 + 8.", "7 + 60 = 76 is False (7 + 60 = 67)."],
-    show="Show “___ = 4 + 80” and Alex's answer 48. “Is Alex right? What is the missing number?”",
+    show="Show “___ = 4 + 80” and Salma's answer 48. “Is Salma right? What is the missing number?”",
     stems="“___ is equal to ___ plus ___.” “The ___ is worth ___.” “___ is a part, ___ is a part, the whole is ___.”",
     support="Tens rods and ones cubes, a part-whole mat, a place value chart, a hundred square.",
 )
@@ -146,8 +146,8 @@ attach(L, {
         N("In this problem we use a part-whole model.", "44 has parts 40 and 4. 44 = 40 + 4.", ["Read the parts.", "Write the sentence."],
           "Frame: “44 is equal to ___ plus ___.”", "Part-whole mat with rods and cubes.", "Writing 4 + 4. Response: “Which 4 is the tens?”",
           tools=[PWT(44, [40, 4])]),
-        N("In this problem we test Alex.", "4 + 80: 80 is 8 tens, 4 is 4 ones. That is 84, not 48.", ["Read each part.", "Tens first: 80.", "84. Circle False."],
-          "Frame: “Alex is wrong because ___.”", "Build 80 and 4 with rods and cubes.", "Agreeing with Alex. Response: “Which part is the tens?”",
+        N("In this problem we check Salma.", "4 + 80: 80 is 8 tens, 4 is 4 ones. That is 84, not 48.", ["Read each part.", "Tens first: 80.", "84. Circle False."],
+          "Frame: “Salma is wrong because ___.”", "Build 80 and 4 with rods and cubes.", "Agreeing with Salma. Response: “Which part is the tens?”",
           tools=[BUN(8, 4)]),
     ],
     "youdo": [
@@ -178,7 +178,7 @@ attach(L, {
     "exit": [
         N("In this problem we write 68 in expanded form.", "68 = 60 + 8.", ["Tens, then ones."], "Read the question aloud.", "Read aloud; no prompting.",
           "Writing 6 + 8. Note it.", reveals="Writes values, not digits."),
-        N("In this problem we test a sentence.", "7 + 60 is 67, not 76.", ["Find 7 + 60.", "Compare with 76."], "Read the question aloud.", "Read aloud.",
+        N("In this problem we check a sentence.", "7 + 60 is 67, not 76.", ["Find 7 + 60.", "Compare with 76."], "Read the question aloud.", "Read aloud.",
           "Circling True. Note it.", reveals="Reads both sides of = by value."),
     ],
 })
@@ -361,3 +361,41 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 7 + 60 = 67.', tool={'k': 'arrowcards', 'n': 67, 'split': True}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_V = "Reteach the prerequisite: the value of the tens. Count the rods in 10s: 4 rods is 10, 20, 30, 40. Write 40, not 4."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the tens and ones are counted; students write the values
+add_problem(L, "wedo", dict(prompt="How many tens? How many ones? Complete.", svg=TO(6, 4), work=fr("64 = 6 tens + 4 ones") + fr("64 = {B} + {B}"),
+                            a="60 + 4", notes="Partly worked: 64 = 6 tens + 4 ones is written. Students write the values: 60 + 4."),
+            dict(intro="In this problem we finish the last step.", point="64 is 6 tens and 4 ones. 6 tens is worth 60, so 64 = 60 + 4.",
+                 steps=["Read the first line: 6 tens + 4 ones.", "6 tens is worth 60.", "Students write 60 + 4."],
+                 say="“6 tens and 4 ones is done. What are 6 tens worth? Write the values.”", student="“64 is equal to 60 plus 4.”",
+                 ell="Frame: “64 is equal to ___ plus ___.”", tier2="Build 64 with tens rods and ones cubes. Count the rods in 10s.",
+                 watch="Writing 6 + 4. Response: “6 + 4 is 10, not 64. What are 6 tens worth?”", stuck=_V, tools=[BUN(6, 4), PWT(64, [60, 4])]),
+            _ex(6, 4), best=[BUN(6, 4), PWT(64, [60, 4]), PV(64)], tools=(BUN(6, 4), PWT(64, [60, 4])),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                          steps=[{'prompt': '64 = ___ + 4.', 'choices': [6, 40, 60], 'answer': 60, 'card': 'number'}, {'prompt': '64 = 60 + ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}],
+                          correct_when='Shows 60 and 4 (or holds up the cards): 60 + 4', tool=PWT(64, [60, 4])), at=0)
+# decision 7: 3 ★ problems of one type in a row (a picture, then ___ = ___ + ___): 36, a new 42, 29
+add_problem(L, "youdo", dict(stars=1, prompt="Complete.", svg=TO(4, 2), work=big("42 = {B} + {B}"), a="40 + 2"),
+            dict(intro="In this problem we write 42.", point="4 tens is 40, 2 ones is 2. 42 = 40 + 2.", steps=["Count the tens.", "Count the ones.", "Write the values."],
+                 tell="“Write what each digit is worth.”", ell="Frame: “42 is equal to ___ plus ___.”", tier2="Tens rods and ones cubes.",
+                 watch="Writing 4 + 2. Response: “What are 4 tens worth?”", stuck=_V, tools=[BUN(4, 2)]),
+            _ex(4, 2), best=[BUN(4, 2), PWT(42, [40, 2]), PV(42)], tools=(BUN(4, 2), PWT(42, [40, 2])),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                          steps=[{'prompt': '42 = ___ + 2.', 'choices': [4, 20, 40], 'answer': 40, 'card': 'number'}, {'prompt': '42 = 40 + ___.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}],
+                          correct_when='Shows 40 and 2 (or holds up the cards): 40 + 2', tool=PWT(42, [40, 2])), at=1)
+_PWR = "Reteach the prerequisite: a part-whole model. Put the rods in one part and the cubes in the other, then push them together: the whole."
+fill_teacher(L, {
+    "prereq": [("“Count the rods. Count the cubes.”", "Reteach the prerequisite: a rod is 1 ten. Lay 10 cubes next to a rod: the same."),
+               ("“50 is 5 tens. 3 more ones. What number?”", _V), ("“Count the rods in 10s.”", "Reteach the prerequisite: count in 10s to 100 on a hundred square.")],
+    "ido": [(None, _V), ("“7 tens. What are they worth?”", _V)],
+    "wedo": [(None, None), ("“Count the rods first. Then the cubes.”", _V), ("“Read the parts. Which part is the tens?”", _PWR),
+             ("“Which part is the tens? Tens first.”", "Reteach the prerequisite: the tens part ends in 0. Build 80 and 4 with rods and cubes and count it.")],
+    "youdo": [(None, _V), (None, None), (None, _PWR), (None, _V), (None, _V), (None, "Reteach the prerequisite: a stick is 10, a dot is 1. Build 47, then draw each rod as a stick."),
+              (None, "Reteach the prerequisite: the parts can swap places. Build 50 and 8, then swap them: still 58."), (None, _V), (None, _V)],
+    "exit": [("“Read it yourself. What is each digit worth?”", _V), ("“Read it yourself. Which part is the tens?”", _V)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "picture, then ___ = ___ + ___" problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

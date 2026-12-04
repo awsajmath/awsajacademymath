@@ -100,10 +100,10 @@ L["guide"] = {
 <h4>Routine</h4><p>Name each thing, ask “Does it belong?”, say the stem.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Unpack a real lunch box and name each item.</li><li>“They go together. This is a set.”</li><li>Compare two lunch boxes item by item.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks any group is a set:</b> “Do they go together? Do we eat a pencil?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Fix a wrong lunch box, find what is missing, make a button set (red, blue, yellow), then find the set that does not match.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the first lunch box is checked (the ball is crossed out: not a set); children check the second box and circle it. Then fix a wrong lunch box, find what is missing, make a button set (red, blue, yellow), then find the set that does not match.</p>
 <h4>Watch for</h4><ul><li><b>Does not notice a missing item:</b> check item by item: “Sandwich? Apple? Drink?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Real lunch items or pictures on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: find the lunch set, spot what does not belong. Leave the ★★★ button sets until this is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (circle the lunch box that is a set). Leave the missing apple, the odd one out and the button sets (Extra Practice) until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Show the lunch box with a pencil. “Is it a set?” Child says no and takes out the pencil.</li><li>If time: “Point to a set. Say: These are a set because ___.”</li></ul>
 <h4>Show call</h4><p>Show a cup, a spoon and a toy car. “Is this a set for breakfast? What do we change?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -328,3 +328,84 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it a set?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): no. The pencil does not belong. Take it out and put in a drink.', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 1}, {'kind': 'star', 'n': 1}], 'label': 'Sandwich, apple, pencil (star)'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+
+
+def _crossed(items, cross, W=270, H=170, s=62):
+    """a lunch box (the def's own lunchbox) with item number cross already crossed out in red: it does not belong."""
+    t = lunchbox(items, W=W, H=H, s=s)
+    gap = (W - 40 - len(items) * s) / max(len(items) - 1, 1)
+    cx, cy, r = 20 + s / 2 + cross * (s + gap), H * 0.58 - s / 2, s * 0.5
+    x = (f'<line x1="{cx-r}" y1="{cy-r}" x2="{cx+r}" y2="{cy+r}" stroke="#d33" stroke-width="7" stroke-linecap="round"/>'
+         f'<line x1="{cx+r}" y1="{cy-r}" x2="{cx-r}" y2="{cy+r}" stroke="#d33" stroke-width="7" stroke-linecap="round"/>')
+    return t[:t.rfind("</svg>")] + x + "</svg>"
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type, find the lunch set): box 1 is checked (the ball is crossed out); children check box 2 and circle it
+add_problem(L, "wedo", dict(prompt="Circle the lunch box that is a set.",
+                            svg=side(_crossed(["sandwich", "ball", "juice"], 1, W=330, H=200, s=76), lunchbox(LB, W=330, H=200, s=76), gap=50),
+                            a="the second lunch box (sandwich, apple, drink)",
+                            notes="Partly worked: the first box is checked. The ball is crossed out: we do not eat a ball, so it is not a set. Children check the second box and circle it."),
+            dict(intro="In this problem we finish the last step.", point="The first box is checked: the ball does not belong, so it is not a lunch set. In the second box we eat every thing: it is a set.",
+                 steps=["Look at the first box: the ball is crossed out. Not a set.", "Check the second box: sandwich? apple? drink? We eat them all.", "Children circle the second box."],
+                 say="“The first box has a ball. We do not eat a ball. Now check the second box. Is it a set?”", student="“The sandwich, the apple and the drink are a set.”",
+                 ell="Thumbs up or down for each thing in the second box.", tier2="Pack 2 real lunch boxes, one with a ball.",
+                 watch="Circling the first box. Response: “Look: the ball is crossed out. Do we eat a ball?”",
+                 stuck="Reteach the prerequisite: name the lunch things. Hold up a real sandwich, apple and drink: “Do we eat it?”",
+                 tools=[_O([_it("ball"), _it("cup")], "Box 1: sandwich, ball, drink"), _O(_LUNCH, "Box 2: sandwich, apple, drink")]),
+            _S(["Pack 2 lunch boxes: one with a ball, one with an apple.", "Take out the ball: “We do not eat it.”", "Check the other box: we eat every thing."],
+               ["Point to the crossed-out ball.", "Point to each thing in the second box. Circle it."], "“We eat every thing in it. It is a set.”",
+               [_O([_it("ball"), _it("cup")], "Box 1: sandwich, ball, drink"), _O(_LUNCH, "Box 2: sandwich, apple, drink")]),
+            best=[V(["sandwich", "ball", "drink", "sandwich", "apple", "drink"]), _O(_LUNCH, "Box 2: sandwich, apple, drink")],
+            tools=(_O(_LUNCH, "Box 2: sandwich, apple, drink"), V(["sandwich", "ball", "drink"])),
+            nopencil=dict(mode='point', prompt='Point to the lunch box that is a set.', choices=['left', 'right'], answer='right', at='right',
+                          correct_when='Points to the second lunch box (sandwich, apple, drink)', tool=_O(_LUNCH, "Box 2: sandwich, apple, drink")),
+            at=0)
+
+
+def _setbox(left, right, odd, at):
+    """a You Do ★ "Circle the lunch box that is a set." with its note, support card, best tools and No writing way; odd = the thing we do not eat."""
+    good = "left" if left == LB else "right"
+    bad_items = right if good == "left" else left
+    lab_bad = "Box: " + ", ".join("drink" if k == "juice" else k for k in bad_items)
+    add_problem(L, "youdo", dict(stars=1, prompt="Circle the lunch box that is a set.",
+                                 svg=side(lunchbox(left, W=270, H=170, s=72), lunchbox(right, W=270, H=170, s=72), gap=40),
+                                 a=f"the {'first' if good == 'left' else 'second'} lunch box (sandwich, apple, drink)"),
+                dict(intro="Look at 2 lunch boxes. One is a set.", steps=["Look in each box.", f"Find the {odd}.", "Circle the box with sandwich, apple, drink."],
+                     point="★ The lunch set has only things we eat.", ell="Frame: “This is a set.”", tier2="Cover one box at a time.",
+                     tell="“Do we eat everything in it?”", watch=f"Circling the box with the {odd}. Response: “Do we eat a {odd}? Then it does not go in a lunch set.”",
+                     stuck="Reteach the prerequisite: name the lunch things. Hold up a real sandwich, apple and drink: “Do we eat it?”",
+                     tools=[_O([_it(odd), _it("cup")], lab_bad), _O(_LUNCH, "Lunch set: sandwich, apple, drink")]),
+                _S([f"Pack 2 lunch boxes: one with a toy {odd}, one with an apple.", "Ask: “Do we eat it?”"], ["Point to each thing in each box.", "Circle the box with only lunch things."],
+                   "“Sandwich, apple, drink: a lunch set.”", [_O([_it(odd), _it("cup")], lab_bad), _O(_LUNCH, "Lunch set: sandwich, apple, drink")]),
+                best=[V(["sandwich", "apple", "drink", odd]), _O(_LUNCH, "Lunch set: sandwich, apple, drink")],
+                tools=(_O(_LUNCH, "Lunch set: sandwich, apple, drink"), V(["sandwich", "apple", "drink", odd])),
+                nopencil=dict(mode='point', prompt='Point to the lunch box that is a set.', choices=['left', 'right'], answer=good, at=good,
+                              correct_when=f"Points to the {'first' if good == 'left' else 'second'} lunch box (sandwich, apple, drink)",
+                              tool=_O(_LUNCH, "Lunch set: sandwich, apple, drink")),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (circle the lunch box that is a set): 3 new ones (a pencil, a duck, a teddy), then the car box
+# (★, taller on the sheet: it goes to Extra Practice)
+_setbox(LB, ["sandwich", "pencil", "juice"], "pencil", 0)
+_setbox(["duck", "apple", "juice"], LB, "duck", 1)
+_setbox(LB, ["sandwich", "teddy", "juice"], "teddy", 2)
+set_stars(L["youdo"][4], 2)          # "Draw the missing apple" follows as ★★
+_N = "Reteach the prerequisite: name the lunch things. Hold up a real sandwich, apple and drink: “Do we eat it?”"
+_M = "Reteach the prerequisite: same and not the same. Hold up 2 cups, then a cup and a ball: “Same?”"
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: match the same thing. Hold 2 real cups and an apple: “Find one the same.”")],
+    "ido": [(None, _N), (None, _M)],
+    "wedo": [(None, None), (None, _N), (None, "Reteach the prerequisite: what is missing. Show a full lunch box, then take the apple out: “What is gone?”"),
+             (None, "Reteach the prerequisite: name the colors red, blue and yellow. Hold up a cube of each color."),
+             (None, _M)],
+    "youdo": [(None, None), (None, None), (None, None), (None, _N),
+              (None, "Reteach the prerequisite: what is missing. Show a full lunch box, then take the apple out: “What is gone?”"),
+              (None, _N), (None, _M)],
+    "exit": [("“Is it a set? Say why.”", _N)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the lunch box that is a set" problems

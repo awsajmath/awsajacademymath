@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-identify-a-set",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-identify-a-set/warmup-core.json",
+    "support": "lessons/papers/pk-identify-a-set/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-identify-a-set/homework-core.json",
+    "support": "lessons/papers/pk-identify-a-set/homework-support.json"
+   }
+  }
+ ]
+}

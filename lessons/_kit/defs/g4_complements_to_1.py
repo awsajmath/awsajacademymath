@@ -82,7 +82,7 @@ L["guide"] = guide(
     avoid="Formal column subtraction: reason with bonds and the hundred square.",
     strands=["multiplication facts (fluency)", "time (last term)", "symmetry (last month)", "fractions and decimals (last term)"],
     checks=["7 + 3 = 10.", "21 + 79 = 100.", "0.2 = 20 hundredths."],
-    gate="if bonds to 100 are not fluent, practise “21 + ? = 100” on a hundred square first. Then name the same square in hundredths.",
+    gate="if bonds to 100 are not fluent, practice “21 + ? = 100” on a hundred square first. Then name the same square in hundredths.",
     vocab=[("whole", "all of it: 1"), ("complement", "what we add to make 1 whole"), ("hundredths", "1 of 100 equal parts: 0.01")],
     words=["“The whole square is 1. How much is shaded?”", "“How many hundredths do we still need to make 1?”",
            "“What is the bond to 100? So what is the bond to 1?”", "“Do the hundredths make 100? How do you know?”"],

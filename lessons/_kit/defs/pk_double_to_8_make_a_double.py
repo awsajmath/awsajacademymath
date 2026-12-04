@@ -156,7 +156,7 @@ attach(L,
     wedo=[
         _gd(intro="In this problem we put 3 cubes into the doubling pot.", steps=["3 goes in.", "Predict: 3 and 3.", "Count all: 6.", "Say: “Double 3 is 6.”"],
             tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}],
-            point="Double 3 is 6: 3 on one hand and 3 on the other.", say="“Show me with your fingers. How many altogether? Why?”", student="“Double 3 is 6.”",
+            point="Double 3 is 6: 3 on one hand and 3 on the other.", say="“Show me with your fingers. How many in all? Why?”", student="“Double 3 is 6.”",
             ell="3 fingers on each hand.", tier2="Build 3 and 3 with real cubes.",
             watch="Counting only 3. Response: “3 is one hand. A double has the same again. Count all of them.”"),
         _gd(intro="In this problem we put 2 apples into the doubling pot.", steps=["2 goes in.", "Predict: 2 and 2.", "Count all: 4.", "Say: “Double 2 is 4.”"],
@@ -350,3 +350,45 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many in all.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (the 8 card): 4 more in the bottom row: double 4 is 8; then makes double 3 with ...', tool={'k': 'tenframe', 'count': 4, 'count2': 4}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_SAME = "Reteach the prerequisite: make the same: put 2 counters, then put 1 counter under each one. Match them one to one: the same."
+_CNT = "Reteach the prerequisite: count all to 8: touch each one once and say one number. The last number is how many."
+_DBL = "Reteach the prerequisite: double or not double: show 2 fingers on each hand. The same on each hand: a double."
+# a partly worked We Do 1 (the I Do 1 type, the doubling pot): 2 dots go in and the first 2 dots are out; children make the same again and count all
+add_problem(L, "wedo", dict(prompt="Put 2 dots into the doubling pot. What comes out?", svg=_pot(die(2, s=80), out=side(die(2, s=70), qbox(70), gap=10)),
+                            a="2 dots and 2 dots: 4. “Double 2 is 4.”",
+                            notes="Partly worked: 2 dots go in and the first dice of 2 is out. Children make the same again (2 fingers or 2 counters), count all: 4, and say “Double 2 is 4.”"),
+            dict(intro="In this problem we finish the last step.", point="The first 2 is out. The same again is 2 more. 2 and 2 is 4.",
+                 steps=["Point: 2 dots go in.", "Point: 2 dots come out first.", "Children make the same again: 2 more.", "Count all: 4. Say: “Double 2 is 4.”"],
+                 say="“2 is out. What is the same again? Count all.”", student="“Double 2 is 4.”",
+                 ell="Frame: “Double ___ is ___.”", tier2="Put 2 counters on the dice, then 2 more under them.",
+                 watch="Saying 3 (1 more). Response: “The same again: 2 more. Count all: 4.”", stuck=_SAME, tools=[{"k": "partwhole", "whole": 4, "parts": [2, 2]}]),
+            dict(concrete=["Put 2 counters in a bowl.", "Take out 2, then the same again: 2 more.", "Count all: 4."], visual=["Draw 2 dots, then 2 dots.", "Count all: 4."],
+                 say="“2 and the same again: double 2 is 4.”", tools=[{"k": "partwhole", "whole": 4, "parts": [2, 2]}]),
+            best=[b.DC(4, "domino", parts=[2, 2]), b.ML(2, 2, "dot", "dot"), b.PW(4, [2, 2])],
+            tools=(b.ML(2, 2, "counter", "counter"), b.DC(4, "domino", parts=[2, 2])),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[3, 4, 5], answer=4,
+                          correct_when='Points to or taps 4: 2 dots and 2 dots. “Double 2 is 4.”', tool={'k': 'dotcards', 'n': 4, 'layout': 'domino', 'parts': [2, 2]}), at=0)
+# 3 ★ of one type in a row (make the double: draw the same again): double 2 (apples), double 3 (ten frame), and a new double 4 (strawberries)
+add_problem(L, "youdo", dict(stars=1, prompt="Draw the same again. Make double 4.", svg=_w(stack(F(grid_of("strawberry", 4, per=2, s=64, gap=20)), _empty(240, 150), gap=24)),
+                             a="4 strawberries drawn: double 4 is 8"),
+            dict(intro="In this problem we draw the same again.", steps=["Count the strawberries: 4.", "Draw 4 in the box.", "Count all: 8."],
+                 point="★ Double 4: draw the same again, 4 more. 4 and 4 is 8.", tell="“Draw the same.”", ell="Frame: “I have made double 4.”",
+                 tier2="Put 4 real counters, then 4 more under them.", watch="Drawing 5 (1 more). Response: “Count the first box: 4. A double is the same: draw 4.”",
+                 stuck=_SAME, tools=[{"k": "partwhole", "whole": 8, "parts": [4, 4]}]),
+            dict(concrete=["Put 4 counters in a line.", "Put 1 counter under each one: 4 more.", "Count all: 8."], visual=["Draw a dot for each strawberry: 4.", "Count all: 8."],
+                 say="“4 and the same again: double 4 is 8.”", tools=[b.ML(4, 4, "strawberry", "strawberry"), b.TF(4, 4)]),
+            best=_MK(4, "strawberry"), tools=(b.ML(4, 4, "counter", "counter"), b.TF(4, 4)),
+            nopencil=dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 4 strawberries drawn: double 4 is 8',
+                          tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'strawberry', 'kind_b': 'strawberry'}), at=2)
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count to 3: touch each cube once: 1, 2, 3. Stop at 3.")],
+    "ido": [(None, _SAME), (None, _CNT)],
+    "wedo": [(None, None), (None, _SAME), (None, _SAME), (None, _SAME)],
+    "youdo": [(None, _SAME), (None, _SAME), (None, None), (None, _DBL), (None, _SAME)],
+    "exit": [("“Make the same on the bottom row. Count all.”", _SAME)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "draw the same again" problems

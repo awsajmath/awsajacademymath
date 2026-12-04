@@ -57,7 +57,7 @@ def rung_unit(s, r):
     for st in steps:
         for c in re.split(r'[,;]\s*', st.get('ccss') or ''):
             if c and c not in codes: codes.append(c)
-    RU.EXTRA_UNITS[rid] = dict(unit=rid, grade=g, strand=s['name'], strand_slug=s['id'], kind='rung', kind_title='Rung test',
+    RU.EXTRA_UNITS[rid] = dict(unit=rid, grade=g, strand=s['name'], strand_slug=s['id'], kind='rung', kind_title='Rung assessment',
                                name=f'{s["name"]}, {RU.GNAME[g]}', code=f'{s["name"]} rung {g}', slug=f'rung-{s["id"]}-{g.lower()}',
                                ccss=codes, weeks='')
     ls, left = [], []
@@ -90,8 +90,8 @@ def run_rung(s, r, check_only, fc, report):
     by, tw = {'rung': ls}, {'rung': 99}
     forms, untested = RU.build_items(rid, 'rung', by, tw)
     if not forms['pre']:
-        print(f'NO TEST  {name}: no critical lesson problem makes a test item', flush=True)
-        return dict(rung=rid, test=False, fail=0, why='no critical lesson problem makes a test item')
+        print(f'NO TEST  {name}: no critical lesson problem makes an assessment item', flush=True)
+        return dict(rung=rid, test=False, fail=0, why='no critical lesson problem makes an assessment item')
     F = RU.gate(rid, 'rung', forms, by, tw, untested)
     nf = sum(f['level'] == 'FAIL' for f in F)
     nnum = sum(it['how'] == 'numbers changed' for it in forms['pre'])
@@ -109,7 +109,7 @@ def run_rung(s, r, check_only, fc, report):
     data = RU.forms_json(rid, {'rung': P})
     u = RU.EXTRA_UNITS[rid]
     data.update(kind='rung', unit=rid, strand=s['name'], strand_slug=s['id'], rung=r['grade'],
-                about='Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. '
+                about='Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. '
                       'Built only from the rung\'s critical path (critical and connection steps of lessons/intervention/pathways.json).',
                 critical_steps=[dict(step=st['step'], title=st['title'], ccss=st.get('ccss'), critical=bool(st.get('critical')),
                                      connection=bool(st.get('connection')), lessons=st.get('lessons') or []) for st in steps],
@@ -168,17 +168,17 @@ def write_page():
     have = {(d['strand_slug'], d['rung']) for d in B_}
     missing = [f'{s["name"]} {r["grade"]}' for s in P['strands'] for r in s['rungs'] if (s['id'], r['grade']) not in have]
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>Rung Tests Review</title><meta name="robots" content="noindex"><style>{RT.PILOT_CSS}</style></head><body><main>'
-            f'<h1>Intervention pathway: rung tests</h1><p class="sub">One pre-test and one post-test per strand rung, built only from the '
+            f'<title>Rung Assessments Review</title><meta name="robots" content="noindex"><style>{RT.PILOT_CSS}</style></head><body><main>'
+            f'<h1>Intervention pathway: rung assessments</h1><p class="sub">One pre-assessment and one post-assessment per strand rung, built only from the '
             f'rung\'s critical path (power standard steps and the steps they need). Every question is a problem from one of those lessons, '
             f'with the lesson\'s own picture and new numbers; CCSS on every question; about 8 minutes. {len(B_)} rungs. '
-            f'Built {time.strftime("%Y-%m-%d")}.</p><div class="wrap"><table><tr><th>Strand</th><th>Rung</th><th>Tests</th></tr>{"".join(rows)}</table></div>'
+            f'Built {time.strftime("%Y-%m-%d")}.</p><div class="wrap"><table><tr><th>Strand</th><th>Rung</th><th>Assessments</th></tr>{"".join(rows)}</table></div>'
             f'<h2>Rungs with no test</h2><p>{H.escape(", ".join(missing)) or "None."}</p></main></body></html>')
     open(os.path.join(OUT, 'rung-tests.html'), 'w', encoding='utf-8').write(page)
     p = os.path.join(OUT, 'index.json')
     data = json.load(open(p, encoding='utf-8')) if os.path.isfile(p) else {}
     data['rung_tests'] = dict(
-        about='Intervention pathway rung tests: per strand and grade rung, pre and post, only from the rung\'s critical path. '
+        about='Intervention pathway rung assessments: per strand and grade rung, pre and post, only from the rung\'s critical path. '
               'Built by lessons/_kit/render_rung_test.py.', generated=time.strftime('%Y-%m-%d'),
         rungs=[dict(kind='rung', strand=d['strand_slug'], strand_name=d['strand'], grade=d['rung'], items=f'{d["slug"]}/items.json',
                     critical_steps=[st['step'] for st in d['critical_steps']], lessons=[l['id'] for l in d['versions']['rung']['lessons']],

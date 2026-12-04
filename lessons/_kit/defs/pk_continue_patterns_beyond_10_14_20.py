@@ -369,3 +369,44 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[12, 13, 14], answer=13, correct_when='Points to or taps 13: 13: “13 comes after 12 and before 14.” Then: after 18 is 19; before ...', tool={'k': 'numbertrack', 'from': 11, 'to': 15, 'hide': [13]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the count to the gap is done (10, 11, 12, then a gap); students name the missing tower
+add_problem(L, "wedo", dict(prompt="The kangaroo takes a tower. Which tower is missing?", svg=stairs(10, 20, missing=(13,), s=18, gap=16),
+                            work=_fr("10, 11, 12, then a gap. ___ is missing."), a="13. “13 comes after 12 and before 14.”",
+                            notes="Partly worked: the count along the towers is already done to the gap: 10, 11, 12. Students say the missing tower: 13."),
+            dict(intro="In this problem we finish the last step.", point="We count in order to find the gap: 12, then 13 is missing, then 14.",
+                 steps=["Read the count with the class: 10, 11, 12.", "The next tower is missing. Say the next number: 13.", "Say: “13 comes after 12 and before 14.”"],
+                 say="“10, 11, 12 ... then a gap. Which number is missing?”", student="“13 comes after 12 and before 14.”",
+                 ell="Frame: “___ comes after 12.”", tier2="Build the towers with cubes and take 13 away.",
+                 watch="Guessing by size. Response: “Count along: 10, 11, 12 ... What comes next?”",
+                 stuck="Reteach the prerequisite: count from 10 to 20. Walk along a floor number track and say each number.", tools=[NT(10, 20, hide=[13]), BU(13)]),
+            _gap(13, 10, 20), best=[b.NT(10, 20, hide=[13]), _ST(10, 20), _TT(3)], tools=(_ST(10, 20), b.NT(10, 20, hide=[13])),
+            nopencil=dict(mode='point', prompt='Point to the tower that is missing.', correct_when='Points to 13. “13 comes after 12 and before 14.”',
+                          tool={'k': 'numbertrack', 'from': 10, 'to': 20, 'hide': [13]}), at=0)
+# decision 7: 3 ★ problems of one type in a row (find the missing tower, circle its number): 14, a new 16, a new 19
+for _m, _a, _z, _cs, _at in ((16, 15, 19, [16, 18], 1), (19, 16, 20, [17, 19], 2)):
+    add_problem(L, "youdo", dict(stars=1, prompt="Find the missing tower. Circle its number.",
+                                 svg=stack(stairs(_a, _z, missing=(_m,), s=20, gap=26), cards(_cs, w=88, h=100, fs=60, gap=60), gap=30, write=True),
+                                 a=f"{_m}" + (" (on the right)" if _cs[1] == _m else "")),
+                dict(intro="In this problem we find the missing tower.", steps=[f"Count along the towers: {', '.join(str(x) for x in range(_a, _m))}.", f"The next one is missing: {_m}.", f"Circle {_m}."],
+                     tools=[NT(_a, _z, hide=[_m]), BU(_m)], point=f"★ Count in order: {_m - 1}, then {_m} is missing, then {_m + 1}.", ell=f"Frame: “{_m} comes after {_m - 1}.”",
+                     tier2="Build the towers with cubes.", tell="“Count along the towers.”", watch=f"Circling {_cs[0] if _cs[1] == _m else _cs[1]}. Response: “Count along to the gap. What comes next?”",
+                     stuck="Reteach the prerequisite: count from 10 to 20. Walk along a floor number track and say each number."),
+                _gap(_m, _a, _z), best=[b.NT(_a, _z, hide=[_m]), _ST(_a, _z), _TT(_m - 10)], tools=(_ST(_a, _z), b.NT(_a, _z, hide=[_m])),
+                nopencil=dict(mode='point', prompt='Point to its number.', correct_when=f'Points to {_m}', tool={'k': 'numbertrack', 'from': _a, 'to': _z, 'hide': [_m]}), at=_at)
+set_stars(L["youdo"][3], 2)     # "Circle the number that comes after 19." follows as ★★
+_N = "Reteach the prerequisite: count from 10 to 20. Walk along a floor number track and say each number."
+_B = "Reteach the prerequisite: before and after. Stand on a number on a floor track. Step back: before. Step on: after."
+_T = "Reteach the prerequisite: teen numbers are 10 and some more. Build 14 with a ten tower and 4 cubes."
+fill_teacher(L, {
+    "prereq": [(None, _T), (None, None)],
+    "ido": [(None, _N), (None, _N)],
+    "wedo": [(None, None), (None, _B), (None, _B), (None, _T), (None, _N)],
+    "youdo": [(None, _N), (None, _N), (None, _N), (None, _B), (None, _B), (None, _T)],
+    "exit": [("“Count along the towers. Which one is missing?”", _N)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Find the missing tower." problems

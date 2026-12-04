@@ -123,7 +123,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Jumping to the 10th shape before the repeating part is named. Symmetrical patterns (WRM slides 14 to 17) are left for later.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract facts, counting, place value, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a 2D shape.</li><li>Name a cone.</li><li>Continue a word pattern: up, down.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot name the shapes, they cannot say the pattern. Name the tiles and solids first, then run the TA pre-teach: a row of shapes, “What shape comes next?”</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot name the shapes, they cannot say the pattern. Name the tiles and solids first, then run the instructional assistant pre-teach: a row of shapes, “What shape comes next?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = shapes that repeat in the same order</li><li><b>repeat</b> = happen again and again</li><li><b>repeating part</b> = the part that repeats</li></ul>
 <h4>Teacher words</h4><ul><li>“What shapes can you see?”</li><li>“What is the repeating part? Show me.”</li><li>“What is the next shape? How do you know?”</li><li>“What is the 10th shape? How do you know?”</li></ul>
 <h4>Routine</h4><p>See it, touch each shape, say the repeating part, build the next part. Chant the repeating part: choral, partner, alone.</p>""",
@@ -146,7 +146,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the flat shape.", steps=["Look at A and B.", "Which is flat?", "Circle A: the triangle."], tools=[SH("triangle"), S3("square pyramid")],
         point="A 2D shape is flat; a 3D shape is solid.", say="“Which one is flat?”", ell="Gesture: flat hand for 2D, two hands round a solid for 3D.",
         tier2="Hold a triangle tile and a real pyramid.", watch="Circling the pyramid (same color). Response: “Is it flat or solid?”",
-        stuck="Gate: if naming is not secure, run the TA pre-teach first."),
+        stuck="Gate: if naming is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find the cone.", steps=["Name each solid.", "Find the one with a point and a round face.", "Circle B."], tools=[S3("cylinder", "cone", "square pyramid")],
         point="Name 3D shapes: a cone has a round face and a point.", say="“Which is the cone?”", ell="Word cards: cylinder, cone, pyramid.",
         tier2="Hold the real cone and pyramid.", watch="Choosing the pyramid. Response: “Is the bottom round or square?”"),

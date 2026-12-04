@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Subtracting a part from a part. Redoing the same calculation as a “check”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, shapes, multiply, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from parts.</li><li>A related fact (5 + 8 = 13, so 13 − 8).</li><li>+10 then −10.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot find a missing part or whole, run the TA pre-teach (50 and 3, then missing parts) before fact families.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot find a missing part or whole, run the instructional assistant pre-teach (50 and 3, then missing parts) before fact families.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite, it undoes</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“What are the parts? What is the whole?”</li><li>“What is the inverse of add?”</li><li>“How can you check without doing the same sum again?”</li></ul>
 <h4>Routine</h4><p>Read it, label the bar, say the parts and whole, write the facts, check.</p>""",
@@ -135,7 +135,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “The whole is ___.”",
         tier2="Build 5 tens and 3 ones.",
         watch="Writing 8 (5 + 3). Response: “50 is 5 tens. 50 and 3 is 53.”",
-        stuck="Gate: if parts and wholes are not secure, run the TA pre-teach first."),
+        stuck="Gate: if parts and wholes are not secure, run the instructional assistant pre-teach first."),
     _gd(point="One fact gives a related fact.", say="“5 + 8 = 13. So 13 − 8 = ?”",
         ell="Frame: “13 take away 8 is ___.”",
         tier2="13 counters: 5 red, 8 blue. Take the blue away.",

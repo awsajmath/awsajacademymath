@@ -154,7 +154,7 @@ attach(L,
     wedo=[
         _gd(intro="In this problem we see a dice of 4, then two dice of 4.", steps=["Count each dice: 4 and 4.", "Same: thumbs up.", "Count all: 8.", "Say: “Double 4 is 8.”"],
             tools=[{"k": "tenframe", "count": 8}],
-            point="Double 4 is 8: 4 and the same 4 again make 8.", say="“How do you know it is a double? How many altogether?”", student="“Double 4 is 8.”",
+            point="Double 4 is 8: 4 and the same 4 again make 8.", say="“How do you know it is a double? How many in all?”", student="“Double 4 is 8.”",
             ell="Frame: “Double ___ is ___.”", tier2="Build 4 and 4 on a ten frame.",
             watch="Counting one dice only. Response: “A double has 2 groups. Count both dice.”"),
         _gd(intro="In this problem we look at pencil pots.", steps=["Count the pots: 3 and 2.", "Not the same.", "Thumbs down: not double."],
@@ -164,7 +164,7 @@ attach(L,
             watch="Thumbs up because there are 2 pots. Response: “2 pots is not enough. Count each pot. 3 and 2: the same?”"),
         _gd(intro="In this problem we see a dice of 3, then two dice of 3.", steps=["Count each dice: 3 and 3.", "Same: thumbs up.", "Count all: 6.", "Say: “Double 3 is 6.”"],
             tools=[{"k": "partwhole", "whole": 6, "parts": [3, 3]}],
-            point="Double 3 is 6: 3 and the same 3 again.", say="“Double or not double? How many altogether? How do you know?”", student="“Double 3 is 6.”",
+            point="Double 3 is 6: 3 and the same 3 again.", say="“Double or not double? How many in all? How do you know?”", student="“Double 3 is 6.”",
             ell="Frame: “Double ___ is ___.”", tier2="Roll real dice with a partner.",
             watch="Saying 5. Response: “Count all the dots again, one touch each: 6.”"),
     ],
@@ -360,3 +360,63 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the double.', correct_when='Points to the 3 and 3 domino; double 4 is 8 (two hands of 4)', tool={'k': 'dotcards', 'n': 6, 'layout': 'domino', 'parts': [3, 3]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+from defs._pk_a import caption  # noqa: E402
+_YN = lambda a, c, k, ans: dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it a double?', choices=['yes', 'no'], answer=ans,
+                                correct_when=f'Shows {ans} (card or thumb {"up" if ans == "yes" else "down"}): {a} and {c}', tool={'k': 'matchline', 'a': a, 'b': c, 'kind_a': k, 'kind_b': k})
+_DBL = "Reteach the prerequisite: the same or not the same: put 2 groups of counters in 2 lines and match them one to one. None left over: the same."
+_CNT = "Reteach the prerequisite: count to 8: touch each dot once and say one number. The last number is how many."
+# a partly worked We Do 1 (the I Do 1 type): the dice of 2 and the first dice of the pair are counted; children count the last dice and decide
+add_problem(L, "wedo", dict(prompt="Double or not double?", svg=_dbl(caption(die(2, s=100), "2", fs=40), side(caption(die(2, s=100), "2", fs=40), caption(die(2, s=100), "?", fs=40), gap=12)),
+                            a="double: 2 and 2. “Double 2 is 4.”",
+                            notes="Partly worked: the first dice and the first dice of the pair are counted (2 and 2). Children count the last dice, show thumbs up or down and say “Double 2 is 4.”"),
+            dict(intro="In this problem we finish the last step.", point="2 and 2 are the same, so it is a double. Double 2 is 4.",
+                 steps=["Point to the 2 under the first dice.", "Point to the 2 under the next dice.", "Children count the last dice: 2.", "Same: thumbs up. Say: “Double 2 is 4.”"],
+                 say="“We counted 2 and 2. Count the last dice. Double or not double?”", student="“Double 2 is 4.”",
+                 ell="Frame: “2 and 2. It is a double.”", tier2="Put 2 counters on each dice.",
+                 watch="Thumbs up before counting. Response: “Count the last dice first. Is it 2?”", stuck=_DBL, tools=[{"k": "dice", "n": 2, "values": [2, 2]}]),
+            dict(concrete=["Put 2 counters on each dice.", "Line up the 2 rows. None left over: the same."], visual=["Draw 2 dots and 2 dots.", "Same: a double. Count all: 4."],
+                 say="“2 and 2 are the same: double 2 is 4.”", tools=[{"k": "dice", "n": 2, "values": [2, 2]}]),
+            best=[b.DI(2, 2), b.ML(2, 2, "dot", "dot"), b.DC(4, "domino", parts=[2, 2])],
+            tools=(b.ML(2, 2, "counter", "counter"), b.DC(4, "domino", parts=[2, 2])),
+            nopencil=_YN(2, 2, 'dot', 'yes'), at=0)
+
+
+def _ynp(kind, a, c, col=None):
+    """the You Do 2 layout: 2 framed groups, then thumbs up and thumbs down to circle."""
+    return _w(stack(F(grid_of(kind, a, per=3, s=64, col=col), pad=10), F(grid_of(kind, c, per=3, s=64, col=col), pad=10), _yn(80), gap=20))
+
+
+def _ynote(kind, a, c, ans):
+    same = a == c
+    return (dict(intro=f"In this problem we decide: double or not double?", steps=[f"Count each group: {a} and {c}.", "Same: double." if same else "Not the same: not double.",
+                                                                                     f"Circle thumbs {'up' if same else 'down'}."],
+                 point=f"★ {a} and {c} {'are the same: a double' if same else 'are not the same: not a double'}.", tell="“Count each group.”",
+                 ell=f"Frame: “It is {'a double' if same else 'not a double'}.”", tier2=f"Put a counter on each {kind}.",
+                 watch=(f"Circling thumbs down. Response: “Count each group: {a} and {c}. The same?”" if same else
+                        f"Circling thumbs up because there are 2 groups. Response: “Count each group: {a} and {c}. The same?”"),
+                 stuck=_DBL, tools=[{"k": "matchline", "a": a, "b": c, "kind_a": kind, "kind_b": kind}]),
+            dict(concrete=[f"Put {a} counters and {c} counters in 2 lines.", "Match them one to one. " + ("None left over: the same." if same else "1 is left over: not the same.")],
+                 visual=[f"Count each group: {a} and {c}.", f"Circle thumbs {'up' if same else 'down'}."],
+                 say=f"“{a} and {c} {'are the same: a double' if same else 'are not the same: not a double'}.”", tools=[{"k": "matchline", "a": a, "b": c, "kind_a": kind, "kind_b": kind}]))
+
+
+# 3 ★ of one type in a row (double or not double? circle the thumb): fish 3 and 3, strawberries 2 and 2, ducks 2 and 3
+add_problem(L, "youdo", dict(stars=1, prompt="Double or not double? Circle.", svg=_ynp("fish", 3, 3), a="double (thumb up): 3 and 3"), *_ynote("fish", 3, 3, "yes"),
+            best=[b.ML(3, 3, "fish", "fish"), b.DC(6, "domino", parts=[3, 3]), b.PW(6, [3, 3])], tools=(b.ML(3, 3, "counter", "counter"), b.DC(6, "domino", parts=[3, 3])),
+            nopencil=_YN(3, 3, 'fish', 'yes'), at=0)
+move(L, "youdo", 2, 1)          # the strawberries 2 and 2 (★) come second; "Circle the double" (dominoes) follows
+add_problem(L, "youdo", dict(stars=1, prompt="Double or not double? Circle.", svg=_ynp("duck", 2, 3), a="not double (thumb down): 2 and 3"), *_ynote("duck", 2, 3, "no"),
+            best=[b.ML(2, 3, "duck", "duck"), b.DC(5, "domino", parts=[2, 3]), b.CT(2, 3)], tools=(b.ML(2, 3, "counter", "counter"), b.DC(5, "domino", parts=[2, 3])),
+            nopencil=_YN(2, 3, 'duck', 'no'), at=2)
+fill_teacher(L, {
+    "prereq": [(None, _CNT), (None, None)],
+    "ido": [(None, _DBL), (None, "Reteach the prerequisite: double 1 is 2: show 1 finger on each hand. Then put 3 next to it: 3 is not 2.")],
+    "wedo": [(None, None), (None, _CNT), (None, _DBL), (None, _CNT)],
+    "youdo": [(None, None), (None, _DBL), (None, None), (None, _DBL), (None, _DBL), (None, _CNT)],
+    "exit": [("“Point to the double. Then show double 4 on your hands.”", _DBL)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Double or not double?" problems

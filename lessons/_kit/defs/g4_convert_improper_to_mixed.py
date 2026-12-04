@@ -121,7 +121,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Do not teach the ÷ shortcut before the grouped picture is understood. Do not let students move the first digit across (32/3 is not 3 2/3).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, money, shapes, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>What one whole is: 4 quarters make 1 whole.</li><li>Improper fraction or mixed number: 2 1/3 is the mixed number.</li><li>Divide with a remainder: 17 ÷ 5 = 3 r 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if “one whole = denominator parts” is not secure, stay here. Run the TA pre-teach: 9 halves, circle groups of 2, 4 wholes and 1 half (9/2 = 4 1/2). If remainders are shaky, skip count in the denominator up to the numerator.</div>""",
+<div class="dnm"><b>Gate:</b> if “one whole = denominator parts” is not secure, stay here. Run the instructional assistant pre-teach: 9 halves, circle groups of 2, 4 wholes and 1 half (9/2 = 4 1/2). If remainders are shaky, skip count in the denominator up to the numerator.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>improper fraction</b> = numerator bigger than (or equal to) the denominator</li><li><b>mixed number</b> = a whole number and a fraction</li><li><b>remaining</b> = the parts left over</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts make one whole?”</li><li>“How many whole groups can you circle? How many are left?”</li><li>“What does 32 ÷ 7 tell us? What is the remainder?”</li><li>“Does the denominator change? Why not?”</li></ul>
 <h4>Routine</h4><p>Read it, model it (circle the wholes), say the structure, solve it (divide), justify it (denominator unchanged). Rehearse the stem: choral, partner, on your own.</p>""",
@@ -144,7 +144,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to “quarters” and “whole”. Frame: “4 quarters make 1 whole.” Chorus it, then partners.",
         tier2="Build 1 whole from 4 quarter strips. Touch and count each quarter: 1, 2, 3, 4.",
         watch="Writing 1 (one circle) instead of 4. “Count the parts in one whole.”",
-        stuck="Gate: if this fails, run the TA pre-teach (9 halves, circle groups of 2) before the main lesson."),
+        stuck="Gate: if this fails, run the instructional assistant pre-teach (9 halves, circle groups of 2) before the main lesson."),
     _gd(point="Improper fraction vs mixed number.", say="“Which one has a whole number?”",
         ell="Match each card to a picture: 7/3 and 2 1/3 show the same amount. Chorus each word. Frame: “2 1/3 is the mixed number. It has a whole number.”",
         tier2="Forced choice with your finger on the whole number: “Is there a whole number here? Yes or no?”",
@@ -175,7 +175,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Group halves into wholes: 9/2 = 4 1/2.", say="“How many halves make one whole?”",
         ell="Partners ring and count together, then say the stem: “There are 2 parts in one whole, so there are 4 groups of 2 and 1 remaining.”",
-        tier2="This is the TA pre-teach picture: use real half circles if needed.",
+        tier2="This is the instructional assistant pre-teach picture: use real half circles if needed.",
         watch="Writing 9 1/2 or 4 1/9. “The 4 is the rings. The bottom number is still 2.”"),
     _gd(point="Quarters in bars: 11/4 = 2 3/4.", say="“Does the denominator change?”",
         ell="Point to “quarters”. Partner A says “2 full bars”, partner B says “3 quarters left”.",

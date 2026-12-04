@@ -295,7 +295,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rulers, centimeters and meters. Gaps or overlaps between cubes.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, shapes, place value, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Measure with cubes (touching, no gaps).</li><li>Length or height.</li><li>Count on in 1s: 1 to 7.</li></ul>
-<div class="dnm"><b>Gate:</b> if students leave gaps between cubes or count a cube twice, stay here: measure real objects with cubes that touch (WR TA Pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if students leave gaps between cubes or count a cube twice, stay here: measure real objects with cubes that touch (WR instructional assistant Pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unit</b> = a same-size thing we count to measure (here: a cube)</li><li><b>no gaps</b> = the cubes touch, end to end</li><li><b>length</b> = how long it is (<b>height</b> = how tall)</li></ul>
 <h4>Teacher words</h4><ul><li>“Line up the first cube with the start.”</li><li>“Do the cubes touch? Any gaps? Any overlaps?”</li><li>“Which cubes are under the object? Count only those.”</li></ul>
 <h4>Routine</h4><p>Line it up, count it, say it, write it. Choral, partner, alone.</p>""",

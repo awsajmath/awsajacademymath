@@ -91,7 +91,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Subtracting the numerator from the whole number; leaving an improper answer.</p>""",
     "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>1 whole = 5/5.</li><li>8/8 − 2/8 = 6/8.</li><li>8/4 = 2 wholes.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot say “1 = 8/8”, stay here. Run the TA pre-teach: shade 6/6 = 1 whole, then 8/4 = 2 wholes.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot say “1 = 8/8”, stay here. Run the instructional assistant pre-teach: shade 6/6 = 1 whole, then 8/4 = 2 wholes.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = one complete amount</li><li><b>improper fraction</b> = numerator bigger than denominator</li><li><b>remaining</b> = what is left</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts are in 1 whole? So 1 = what fraction?”</li><li>“Draw one bar for each whole number.”</li><li>“Is the fraction bigger than 1 whole? Then exchange a whole bar first.”</li><li>“How many wholes and how many parts are left?”</li></ul>
 <h4>Routine</h4><p>Read it, draw bars, cross off parts, say “First there was ___. Then ___ was subtracted. Now there is ___ remaining.”</p>""",
@@ -114,7 +114,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “1 whole is ___ fifths.” Gesture a circle for “whole”.",
         tier2="Fold a strip into 5.",
         watch="Writing 1/5. Response: “Count all the fifths in the whole strip.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (6/6 = 1, 8/4 = 2)."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (6/6 = 1, 8/4 = 2)."),
     _gd(point="Subtract same-denominator fractions (Step 13).", say="“Cross off 2 eighths. How many are left?”",
         ell="Say it in unit words: “8 eighths minus 2 eighths is 6 eighths.” Students echo.",
         tier2="Cross out 2 parts on an eighths strip and count the rest.",

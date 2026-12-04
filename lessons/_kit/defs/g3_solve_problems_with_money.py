@@ -95,7 +95,7 @@ L["guide"] = guide(
     avoid="Key-word tricks without the picture (“more” does not always mean add). Calculating before reading the whole question.",
     strands=["multiplication (fluency)", "money (last week)", "length (last month)", "division (last term)"],
     checks=["QR 1 − 50 dh = 50 dh.", "35 dh + 65 dh = QR 1.", "3 × QR 2 = QR 6."],
-    gate="if bonds to QR 1 (35 + 65) are not quick, change and difference problems fail: run the TA pre-teach (bonds to 100) first.",
+    gate="if bonds to QR 1 (35 + 65) are not quick, change and difference problems fail: run the instructional assistant pre-teach (bonds to 100) first.",
     vocab=[("each", "for every one"), ("total", "all the amounts together"), ("difference", "how much more one amount is")],
     words=["“What do we know? What do we find?”", "“Draw the bar. Is it parts of a whole, equal parts or 2 bars?”",
            "“First I need to ___. Then I need to ___.”", "“Does the answer make sense? Check with an estimate.”"],
@@ -127,7 +127,7 @@ attach(L, {
         N("In this problem we make QR 1.", "35 and 65 make 100, so 35 dh + 65 dh = QR 1.", ["Count up from 35 to 40: 5.", "40 to 100: 60.", "65."],
           "Frame: “35 and 65 make 100.”", "Use a bead string of 100.", "Writing 75. Response: “Count up from 35.”", tools=[C((), (25, 10))]),
         N("In this problem we multiply riyals.", "3 lots of QR 2 is QR 6.", ["2, 4, 6.", "QR 6."], "Frame: “3 × QR 2 = QR 6.”", "Count out 3 groups of QR 2.",
-          "Writing QR 5 (adds). Response: “3 lots of 2.”", stuck="Gate: if bonds to 100 are not secure, run the TA pre-teach first.", tools=[EQ(3, 200)]),
+          "Writing QR 5 (adds). Response: “3 lots of 2.”", stuck="Gate: if bonds to 100 are not secure, run the instructional assistant pre-teach first.", tools=[EQ(3, 200)]),
     ],
     "ido": [
         N("In this problem the book costs more.", "“More than” the pen: the book's bar is the pen's bar and QR 3 more, so add.",

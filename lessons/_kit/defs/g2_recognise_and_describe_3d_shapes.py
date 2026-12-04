@@ -83,7 +83,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 3D shapes. We count their faces, edges and vertices."
 finish_warm(L, WARM4, "Make 4 groups of 5 with cubes; count in 4s on a hundred square; trace a hexagon card; add with base ten.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 9 · Recognise and describe 3-D shapes"
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 9 · Recognize and describe 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1lW1FLaHIDGGy_o-hIzebT-3Y1AUoEPTV/view"
 L["guide"] = guide(
     one="We name 3D shapes and describe them by faces, edges and vertices: “A ___ has ___ faces, ___ edges and ___ vertices.”",
@@ -157,7 +157,7 @@ attach(L, {
           ["1. Find the top circle: 1.", "2. Turn it: the bottom circle: 2.", "3. Write 2."],
           "Frame: “A cylinder has 2 flat faces.”", "Hold a real cylinder; press each end on paper.", "Writing 1 or 3. Response: " + TC + " “Is the curved part flat?”",
           tell=TC, tools=[S3("cylinder")]),
-        N("In this problem we choose the cylinder.", "B has 2 circle faces and a curved surface: a cylinder (a test format: circle 1 answer).",
+        N("In this problem we choose the cylinder.", "B has 2 circle faces and a curved surface: a cylinder (an assessment format: circle 1 answer).",
           ["1. Look at each shape.", "2. Find 2 circle faces.", "3. Circle b."], "Read the choices aloud.", "Match a real cylinder.",
           "Circling the cone. Response: “How many circle faces?”", tell="“A cylinder has 2 circle faces.”", tools=[S3("cylinder", "cone")]),
         N("In this problem we describe a triangular prism.", "★★ 2 triangle faces and 3 rectangle faces: 5; edges 3, 3 and 3: 9; vertices 3 and 3: 6.",

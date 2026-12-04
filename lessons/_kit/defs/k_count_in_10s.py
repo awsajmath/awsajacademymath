@@ -8,8 +8,8 @@ from lessons import SBOX, BOX, choices, yes_no, _gd
 from defs._k_w09 import tfn, trk, trays, beads, hwin, fr, frs, TF
 from defs._g1_w10 import rows10, packs10
 
-GRP = "There are {B} groups of 10. There are {B} altogether."
-STEM = "There are {S} groups of 10. There are {S} altogether."
+GRP = "There are {B} groups of 10. There are {B} in all."
+STEM = "There are {S} groups of 10. There are {S} in all."
 
 L = dict(
     id="K_Count_in_10s", warm_h=30, check_h=46,
@@ -36,18 +36,18 @@ L = dict(
         dict(q=f'Count in 10s.<div class="vis">{trk([10, 20, 30, None], cell=50, h=48, fs=24)}</div>', a="40", slide="10, 20, 30, ___"),
     ],
     intro=dict(
-        vocab=[("ten frame", "holds 10"), ("groups of 10", "10 in each group"), ("altogether", "the whole amount")],
+        vocab=[("ten frame", "holds 10"), ("groups of 10", "10 in each group"), ("in all", "the whole amount")],
         svg=tfn(30, cell=40, per=3),
         rule="Each full ten frame is 10. Count in 10s: 10, 20, 30. 3 groups of 10 are equal to 30.",
-        stem="There are ___ groups of 10. There are ___ altogether.",
+        stem="There are ___ groups of 10. There are ___ in all.",
     ),
     ido=[
         dict(prompt="Use the bead string. Count in 10s.", svg=beads(5, s=22, per=2), work=fr("10, 20, {B}, {B}, {B}"), a="10, 20, 30, 40, 50",
              notes="DO: Touch each color block. SAY: 'Each color is 10 beads. I count the tens: 10, 20, 30, 40, 50.' Do not count the beads in 1s."),
         dict(prompt="How many counters?", svg=tfn(40, cell=30, per=2), work=frs("I have {B} full ten frames.", "I have {B} in total."), a="4 full ten frames. 40 in total.",
              notes="DO: Touch each full frame. SAY: '10, 20, 30, 40. I have 4 full ten frames. I have 40 in total.' ASK: 'Is it 4 or 40?' (4 frames, 40 counters)."),
-        dict(prompt="How many bread rolls?", svg=rows10(3, s=30), work=fr(GRP), a="3 groups of 10. 30 altogether.",
-             notes="DO: Point to each row. SAY: 'Each row has 10. 10, 20, 30. There are 3 groups of 10. There are 30 altogether.'"),
+        dict(prompt="How many bread rolls?", svg=rows10(3, s=30), work=fr(GRP), a="3 groups of 10. 30 in all.",
+             notes="DO: Point to each row. SAY: 'Each row has 10. 10, 20, 30. There are 3 groups of 10. There are 30 in all.'"),
     ],
     wedo=[
         dict(prompt="Complete the number track.", svg=trk([0, 10, None, None, 40, 50], cell=64, h=58, fs=28), a="20, 30",
@@ -63,7 +63,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="How many muffins?", svg=trays(3, "muffin", s=30, per=2), work=fr("There are {B} trays of 10.") + fr("There are {B} muffins."), a="3 trays. 30 muffins."),
-        dict(stars=1, prompt="How many apples?", svg=trays(2, "apple", s=30), work=fr(GRP), a="2 groups of 10. 20 altogether."),
+        dict(stars=1, prompt="How many apples?", svg=trays(2, "apple", s=30), work=fr(GRP), a="2 groups of 10. 20 in all."),
         dict(stars=1, prompt="How many counters?", svg=tfn(20, cell=30, per=2), work=frs("I have {B} full ten frames.", "I have {B} in total."), a="2 frames. 20 in total."),
         dict(stars=2, prompt="Complete the number track.", svg=trk([10, 20, None, None, None], cell=66, h=58, fs=28), a="30, 40, 50"),
         dict(stars=2, prompt="Count back in 10s. Complete the track.", svg=trk([None, 40, None, 20, None, 0], cell=66, h=58, fs=28), a="50, 30, 10"),
@@ -84,14 +84,14 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 2 · Count in 10s"
 L["guide_url"] = "https://drive.google.com/file/d/1Ma62qQccr5sZwUjOFDzx5bS0uIvIkWf_/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Counting in 10s adds one full ten each time: “There are ___ groups of 10. There are ___ altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Counting in 10s adds one full ten each time: “There are ___ groups of 10. There are ___ in all.”</p>
 <div class="dnm"><b>Do not miss:</b> one full ten frame (or group) is 10. Each step on the track is a whole ten, forwards or back. Count the tens, not the frames: 4 frames is 40, not 4.</div>
 <h4>Key model</h4><p>Full ten frames and groups of 10, then a 0 to 50 tens track.</p>
 <h4>Avoid</h4><p>The × sign (later). Counting the objects in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A full ten frame is 10.</li><li>“ty” and “teen”: fifty is 50.</li><li>Say 10, 20, 30, 40.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say 10, 20, 30, 40, 50 unaided, stop. Run the TA pre-teach: fill 5 ten frames from bags of 10 counters.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten frame</b> = holds 10</li><li><b>groups of 10</b> = 10 in each group</li><li><b>altogether</b> = the whole amount</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot say 10, 20, 30, 40, 50 unaided, stop. Run the instructional assistant pre-teach: fill 5 ten frames from bags of 10 counters.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten frame</b> = holds 10</li><li><b>groups of 10</b> = 10 in each group</li><li><b>in all</b> = the whole amount</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 10 are there? What number is this?”</li><li>“When you count in 10s, what comes after ___? Before ___?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Chant 10 to 50 and back: choral, partner, alone.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Fill a ten frame: one full frame is 10.</li><li>Add frames or groups one at a time: 10, 20, 30.</li><li>Say “___ groups of 10 are equal to ___.”</li><li>Move to the track, then count back.</li></ol>
@@ -103,7 +103,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 40, 30, 20, 10. Shows: counts back in 10s.</li><li>Sam: 6, 16, 26, 36, 46. Yes, Sam says 26. Shows: sees the pattern, not just reciting.</li></ul>
 <h4>Show call</h4><p>“4 groups of 10 is equal to 40. True or false?” (True: 10, 20, 30, 40.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“There are ___ groups of 10. There are ___ altogether.” “I have ___ full ten frames. I have ___ in total.”</p><h4>Support</h4><p>Ten frames, bags of 10 counters and a 0 to 50 track on the tables.</p>""",
+<h4>Sentence stems</h4><p>“There are ___ groups of 10. There are ___ in all.” “I have ___ full ten frames. I have ___ in total.”</p><h4>Support</h4><p>Ten frames, bags of 10 counters and a 0 to 50 track on the tables.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Let students point to the answer before writing. Help: step one place on the number track for 1 more or 1 less; find both numbers on the number track to compare; trace each shape with a finger; line up real pencils or cube towers to compare.")
 for p, g in zip(L["prereq"], [
@@ -112,10 +112,10 @@ for p, g in zip(L["prereq"], [
     _gd(point="“ty” is not “teen”: fifty is 50.", say="“Fif-TEEN. Fif-TY. Which is 50?”", ell="Say both, stretching the ending; students echo.",
         tier2="Show 5 full ten frames for 50, and 1 full frame and 5 more for 15.", watch="Circling 15. Response: “Fifty ends in TY: 5 tens.”"),
     _gd(point="Count in 10s to 50.", say="“10, 20, 30, what comes next?”", ell="Stretch the ending: “for-TY.”", tier2="Put a full ten frame on each box as you count.",
-        watch="Saying 31 (counting on 1). Response: “1 more ten: 40.”", stuck="Gate: if 10 to 50 is not fluent, run the TA pre-teach first."),
+        watch="Saying 31 (counting on 1). Response: “1 more ten: 40.”", stuck="Gate: if 10 to 50 is not fluent, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, altogether. Sweep both hands round all the frames for “altogether”.",
-                       student="“There are ___ groups of 10. There are ___ altogether.” Rehearse: choral, partner, on your own.",
+L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, in all. Sweep both hands round all the frames for “in all”.",
+                       student="“There are ___ groups of 10. There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill real ten frames from bags of 10, touch each frame as you say the ten.")
 for p, g in zip(L["ido"], [
     _gd(point="A bead string shows tens in color blocks.", say="“Each color is 10 beads.”", student="“10, 20, 30, 40, 50.”",
@@ -124,7 +124,7 @@ for p, g in zip(L["ido"], [
     _gd(point="4 full ten frames is 40, not 4.", say="“I have 4 full ten frames. I have 40 in total.”", student="“I have 4 full ten frames. I have 40 in total.”",
         ell="Point and say “frames” for 4, “counters” for 40.", tier2="Forced choice: “Is it 4 or 40?”",
         watch="Writing 4 in both boxes. Response: “4 frames. Each is 10. 10, 20, 30, 40.”"),
-    _gd(point="Groups of 10 in real objects.", say="“Each row has 10.”", student="“There are 3 groups of 10. There are 30 altogether.”",
+    _gd(point="Groups of 10 in real objects.", say="“Each row has 10.”", student="“There are 3 groups of 10. There are 30 in all.”",
         ell="Teach “row”: run your finger along it.", tier2="Cover all but the first row, then show one row at a time.",
         watch="Counting rolls in 1s. Response: “Each row is 10. Count the rows in 10s.”"),
 ]): p["guide"] = g
@@ -143,8 +143,8 @@ for p, g in zip(L["youdo"], [
         steps=["Each tray has 10.", "Count the trays: 3.", "Count in 10s: 10, 20, 30."], tell="“Do not count every muffin. Each tray is 10.”",
         watch="Writing 3 for muffins. Response: “3 trays. How many muffins?”"),
     _gd(point="Groups of 10 apples.", ell="Point to each tray: “group.”", tier2="Count one tray in 1s to check it is 10, then count in 10s.",
-        steps=["Count the groups: 2.", "Count in 10s: 10, 20.", "Write 2 and 20."], tell="“Groups first, then altogether.”",
-        watch="Writing 2 in both boxes. Response: “2 groups. How many apples altogether?”"),
+        steps=["Count the groups: 2.", "Count in 10s: 10, 20.", "Write 2 and 20."], tell="“Groups first, then in all.”",
+        watch="Writing 2 in both boxes. Response: “2 groups. How many apples in all?”"),
     _gd(point="Full frames: count in 10s.", ell="Frame: “I have 2 full ten frames. I have 20 in total.”", tier2="Forced choice: “2 or 20?”",
         steps=["Count the frames: 2.", "Touch each: 10, 20."], tell="“Look: are all the frames full?”", watch="Writing 2 in total. Response: “Each frame is 10.”"),
     _gd(point="★★ Tens track forwards.", ell="Say the count aloud before writing.", tier2="Give a tens track with ten frames to copy.",
@@ -215,7 +215,7 @@ add_tools(L, "youdo", [[{"k": "counters", "n": 30, "rows": 10}], [{"k": "counter
 add_tools(L, "exit", [[HS([10, 20, 30, 40, 50])], [HS([6, 16, 26, 36, 46])]])
 big_boxes(L)
 # layout: short frames (big digits beside the boxes), smaller pictures in the check row
-G2 = frs("{B} groups of 10", "{B} altogether")
+G2 = frs("{B} groups of 10", "{B} in all")
 L["ido"][2]["work"] = G2
 L["youdo"][0]["work"] = frs("{B} trays of 10", "{B} muffins")
 L["youdo"][1]["work"] = G2
@@ -422,7 +422,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many muffins with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 trays. 30 muffins.', tool={'k': 'equalgroups', 'groups': 3, 'each': 10, 'total': '?', 'answer': 30, 'item': 'muffins'}),
-        dict(mode='hold_up', card='number', prompt='Hold up the number card for how many apples.', choices=[19, 20, 21], answer=20, correct_when='Shows the 20 card: 2 groups of 10. 20 altogether.', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'total': '?', 'answer': 20, 'item': 'apples'}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card for how many apples.', choices=[19, 20, 21], answer=20, correct_when='Shows the 20 card: 2 groups of 10. 20 in all.', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'total': '?', 'answer': 20, 'item': 'apples'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 frames. 20 in total.', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'total': '?', 'answer': 20, 'item': 'counters'}),
         dict(mode='say', prompt='Say the numbers.', frame='30, 40, ___', correct_when='Says it (or points while the adult says it): 30, 40, 50', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='say', prompt='Say the answer.', frame='50, 30, ___', correct_when='Says it (or points while the adult says it): 50, 30, 10', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),

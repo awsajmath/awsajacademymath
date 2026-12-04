@@ -74,9 +74,9 @@ L = dict(
         dict(prompt="Tiny says: “20 − 7 = 23 and 30 − 7 = 33.” What mistake has Tiny made? Write the answers.",
              work=eqs("20 − 7 = {B}", "30 − 7 = {B}"), a="Tiny forgot the tens. Take away makes it smaller: 13 and 23.",
              notes="ASK: '20 take away 7. Can the answer be more than 20?' (no). 'Tiny has not thought about the tens.' 10 − 7 = 3, so 20 − 7 = 13 and 30 − 7 = 23."),
-        dict(prompt="Dora has 6 packs of 10 sweets. Dora gives 3 to Jack and 4 to Kim. 1. Find how many Dora gives. 2. Find how many are left.", svg=packs10(6),
+        dict(prompt="Dora has 6 packs of 10 candies. Dora gives 3 to Jack and 4 to Kim. 1. Find how many Dora gives. 2. Find how many are left.", svg=packs10(6),
              work=True, a="3 + 4 = 7 given away. 60 − 7 = 53.",
-             notes="ASK: 'How many sweets? 60. How many given away? 3 and 4 is 7.' 'If 10 − 7 = 3, then 60 − 7 = 53.' ASK: 'Did everyone use the same method?'"),
+             notes="ASK: 'How many candies? 60. How many given away? 3 and 4 is 7.' 'If 10 − 7 = 3, then 60 − 7 = 53.' ASK: 'Did everyone use the same method?'"),
     ],
     youdo=[
         dict(stars=1, prompt="Use the ten frame.", svg=tf_take(1, 0, cell=34),
@@ -112,7 +112,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting back in ones for big numbers. Base 10 (a rod cannot be broken here). Column subtraction.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Each box reviews an earlier skill (last week, last month, last term, fluency).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bond to 10: 4 + 6 = 10.</li><li>Subtract within 10: 10 − 5 = 5.</li><li>Tens in a multiple of 10: 50 = 5 tens.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not instant, stay here. Run the TA pre-teach: ten frame 10 − 3, then two ten frames 20 − 3.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not instant, stay here. Run the instructional assistant pre-teach: ten frame 10 − 3, then two ten frames 20 − 3.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>bond to 10</b> = 2 numbers that make 10</li><li><b>multiple of 10</b> = 10, 20, 30 ...</li><li><b>ten fewer</b> = 1 ten less</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the bond to 10 for this number?”</li><li>“The ones come from the bond. There is one ten fewer.”</li><li>“Do we need to count in ones? Is there a quicker way?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say the bond, write the fact. Rehearse: choral, partner, on your own.</p>""",
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
         tier2="Cover the crossed counters and count the rest.", watch="Counting the crossed counters. Response: “Count only the ones that are left.”"),
     _gd(point="A multiple of 10 is a number of tens.", say="“How many tens make 50?”", ell="Count in 10s together, holding up a finger per ten.",
         tier2="Show 5 ten rods and count them in tens.", watch="Saying 50 or 0. Response: “Count the rods: 10, 20, 30, 40, 50. How many rods?”",
-        stuck="Gate: if bonds to 10 are not instant, run the TA pre-teach (10 − 3, then 20 − 3 on ten frames) first."),
+        stuck="Gate: if bonds to 10 are not instant, run the instructional assistant pre-teach (10 − 3, then 20 − 3 on ten frames) first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="The bond to 10 gives the ones; there is one ten fewer.",
                        ell="Pre-teach 3 words only: bond to 10, multiple of 10, ten fewer. Point to the full frame for “a ten”.",
@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
         ell="Pre-teach “mistake”. Frame: “Tiny is wrong because ___.”", tier2="Show 20 on 2 ten frames and take away 7.",
         watch="Agreeing with Tiny (23). Response: “Point to the minus sign. Bigger or smaller?”"),
     _gd(point="Solve a story: add what is given away, then subtract.", say="“How many altogether? How many given away?”", ell="Read the story twice. Teach “gives” and “left”.",
-        tier2="Chunk it: first 3 + 4 = 7, then 60 − 7.", watch="Doing 60 − 3 only. Response: “Kim got sweets too. How many in all were given?”",
+        tier2="Chunk it: first 3 + 4 = 7, then 60 − 7.", watch="Doing 60 − 3 only. Response: “Kim got candies too. How many in all were given?”",
         stuck="Jump back 3, then 4, on the number line."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -238,7 +238,7 @@ upall(L, {
     "wedo": [
         dict(intro="In this problem Rosie works out 80 − 4.", tools=[NL(70, 80, [(80, 76)])], steps=["10 − 4 = 6.", "One ten fewer: the 70s.", "76."]),
         dict(intro="In this problem we find Tiny's mistake.", tools=[TF(10, 10)], steps=["20 − 7: smaller than 20.", "10 − 7 = 3.", "One ten stays: 13."]),
-        dict(intro="In this problem Dora gives sweets away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
+        dict(intro="In this problem Dora gives candies away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
              steps=["Gives 3 + 4 = 7.", "60 − 7.", "10 − 7 = 3, so 53.", "Write both steps on the grid."]),
     ],
     "youdo": [
@@ -281,7 +281,7 @@ add_support(L, {
         _from10(8, 4),
         S(["Build 20 with 2 rods.", "Swap 1 rod for 10 cubes. Take 7: 3 left. 13.", "Do the same for 30: 23."], ["Draw a number line.", "Jump back 7 from 20 and from 30."],
           "“Take away makes it smaller. 13 and 23.”", [TF(10, 10), NL(10, 30, [20, 13, "−7"], [30, 23, "−7"], labels="all")]),
-        S(["Build 6 rods: 60 sweets.", "Dora gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
+        S(["Build 6 rods: 60 candies.", "Dora gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
           "“Add what she gives: 7. Then 60 − 7.”", [BUN(60), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [3, 4, "?"]}, NL(50, 60, [60, 53, "−7"], labels="all")]),
     ],
     "youdo": [

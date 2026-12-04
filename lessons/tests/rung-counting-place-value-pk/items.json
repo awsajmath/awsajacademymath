@@ -87,7 +87,7 @@
     },
     {
      "id": "PK_Subitise_1_2_and_3",
-     "title": "Subitise 1, 2 and 3",
+     "title": "Subitize 1, 2 and 3",
      "week": "W04",
      "codes": [
       "K.CC.B.5"
@@ -143,7 +143,7 @@
     },
     {
      "id": "PK_Subitise_4_and_5",
-     "title": "Subitise 4 and 5",
+     "title": "Subitize 4 and 5",
      "week": "W08",
      "codes": [
       "K.CC.B.5"
@@ -200,7 +200,7 @@
     },
     {
      "id": "PK_Subitise_0_to_5",
-     "title": "Subitise 0 to 5",
+     "title": "Subitize 0 to 5",
      "week": "W11",
      "codes": [
       "K.CC.B.5"
@@ -228,7 +228,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_5",
-     "title": "Conceptual subitising to 5",
+     "title": "Conceptual subitizing to 5",
      "week": "W12",
      "codes": [
       "K.CC.B.5",
@@ -332,7 +332,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W20",
      "codes": [
       "K.CC.B.5",
@@ -591,7 +591,7 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Subitise 1, 2 and 3\" (PK_Subitise_1_2_and_3, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 1, 2 and 3\" (PK_Subitise_1_2_and_3, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -627,7 +627,7 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Subitise 4 and 5\" (PK_Subitise_4_and_5, W08) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 4 and 5\" (PK_Subitise_4_and_5, W08) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -657,7 +657,7 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Subitise 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -717,7 +717,7 @@
       "level": "WARN",
       "where": "RUNG.counting-place-value.PK Rung",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -832,7 +832,7 @@
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "Exit ticket 1",
@@ -1124,7 +1124,7 @@
        "image": "/lessons/tests/rung-counting-place-value-pk/paper/RUNG_counting-place-value_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "You Do 1",
@@ -1417,7 +1417,7 @@
   },
   {
    "step": "pk-subitise-1-2-and-3",
-   "title": "Subitise 1, 2 and 3",
+   "title": "Subitize 1, 2 and 3",
    "ccss": "K.CC.B.5",
    "critical": true,
    "connection": false,
@@ -1477,7 +1477,7 @@
   },
   {
    "step": "pk-subitise-4-and-5",
-   "title": "Subitise 4 and 5",
+   "title": "Subitize 4 and 5",
    "ccss": "K.CC.B.5",
    "critical": true,
    "connection": false,
@@ -1537,7 +1537,7 @@
   },
   {
    "step": "pk-subitise-0-to-5",
-   "title": "Subitise 0 to 5",
+   "title": "Subitize 0 to 5",
    "ccss": "K.CC.B.5",
    "critical": true,
    "connection": false,
@@ -1567,7 +1567,7 @@
   },
   {
    "step": "pk-conceptual-subitising-to-5",
-   "title": "Conceptual subitising to 5",
+   "title": "Conceptual subitizing to 5",
    "ccss": "K.CC.B.5, K.OA.A.3",
    "critical": true,
    "connection": false,
@@ -1677,7 +1677,7 @@
   },
   {
    "step": "pk-conceptual-subitising-to-10",
-   "title": "Conceptual subitising to 10",
+   "title": "Conceptual subitizing to 10",
    "ccss": "K.CC.B.5, K.OA.A.3",
    "critical": true,
    "connection": false,

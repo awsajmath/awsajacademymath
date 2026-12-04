@@ -90,7 +90,7 @@ L["guide"] = guide(
     avoid="Counting symbols as 1s; mixing up the 2 keys when comparing 2 pictograms.",
     strands=["multiply by 5 (fluency)", "time (last week)", "add tens (last month)", "money (last term)"],
     checks=["10 × 4 = 40.", "Half of 10 = 5.", "40 − 15 = 25."],
-    gate="if students cannot skip count by 2, 5 and 10 or halve the key, practise that first (TA pre-teach: one row, full symbols, key 2).",
+    gate="if students cannot skip count by 2, 5 and 10 or halve the key, practice that first (instructional assistant pre-teach: one row, full symbols, key 2).",
     vocab=[("pictogram", "a chart that uses symbols to show data"), ("key", "tells what 1 symbol is worth"), ("difference", "how many more or fewer")],
     words=["“What does the key show?”", "“How many symbols? So how many altogether?”", "“Half a symbol: what is half of the key?”",
            "“Does the question want a total or a difference?”"],
@@ -124,7 +124,7 @@ attach(L, {
           "10 cubes, 2 plates.", "Writing 20. Response: “Half: share into 2.”", tools=[CT(10)]),
         N("In this problem we subtract 15 from 40.", "15 is 10 and 5, so we take away the 10, then the 5: 40 − 10 = 30, 30 − 5 = 25.", ["Take 10: 30.", "Take 5: 25."], "Frame: “40 take away 15 is 25.”",
           "Number line jumps.", "Writing 35. Response: “Take the 10 and the 5.”", tools=[CMP(40, 15, "40", "15")],
-          stuck="Gate: if skip counting by the key is not secure, practise on a number track first."),
+          stuck="Gate: if skip counting by the key is not secure, practice on a number track first."),
     ],
     "ido": [
         N("In this problem we read Wednesday.", "1 star = 10, so 4 stars represent 40.", ["Read the key: 10.", "Count the stars: 4.", "Count in 10s: 40."],

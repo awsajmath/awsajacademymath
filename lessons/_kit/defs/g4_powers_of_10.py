@@ -43,36 +43,36 @@ L = dict(
         stem="___ is 10 times the size of ___. ___ is one-tenth the size of ___.",
     ),
     ido=[
-        dict(prompt="Find 10 times the size of 513. Then 100 times the size.", svg=shift(513, C5, 1, lab="× 10"),
+        dict(prompt="What is 10 times the size of 513? What is 100 times the size?", svg=shift(513, C5, 1, lab="× 10"),
              work=frs("513 × 10 = {B}", "513 × 100 = {B}"), a="5,130; 51,300",
              notes="The same digits move 1 place left: 5,130. 2 places left is 100 times the size: 51,300. The 0 holds the ones place."),
-        dict(prompt="Find the number 1 row up. Then 3 rows up.", svg=gat(GT, hl=[(1, 6)], ds=range(4, 9), fs=28), work=frs("1 row up: {B}", "3 rows up: {B}"),
+        dict(prompt="What is the number 1 row up? What is the number 3 rows up?", svg=gat(GT, hl=[(1, 6)], ds=range(4, 9), fs=28), work=frs("1 row up: {B}", "3 rows up: {B}"),
              a="60; 6,000", notes="On the Gattegno chart, 1 row up is 10 times the size: 6 to 60. 3 rows up is 1,000 times: 6,000."),
     ],
     wedo=[
         dict(prompt="Complete.", work=frs("There are {B} tens in 200.", "There are {B} tens in 1,000."), a="20; 100"),
         dict(prompt="Complete.", svg=shift(43, C5, 1, lab="× 10", b_=430), work=fr("430 is {B} times the size of 43."), a="10"),
-        dict(prompt="Find one-tenth the size of 430.", svg=gat(GT, hl=[(100, 4), (10, 3)], ds=range(2, 6), fs=28), work=fr("one-tenth of 430 = {B}"), a="43"),
-        dict(prompt="Jack says: “× 10, then × 10 is × 20.” Circle True or False.", work=TF + fr("6 × 10 × 10 = {B}"),
+        dict(prompt="What is one-tenth the size of 430?", svg=gat(GT, hl=[(100, 4), (10, 3)], ds=range(2, 6), fs=28), work=fr("one-tenth of 430 = {B}"), a="43"),
+        dict(prompt="Hamad says: “× 10, then × 10 is × 20.” Circle True or False.", work=TF + fr("6 × 10 × 10 = {B}"),
              a="False. 6 × 10 × 10 = 600 = 6 × 100. × 10 twice is × 100."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 10 times the size of 274.", svg=shift(274, C5, 1, lab="× 10"), work="", a="2,740"),
+        dict(stars=1, prompt="What is 10 times the size of 274?", svg=shift(274, C5, 1, lab="× 10"), work="", a="2,740"),
         dict(stars=1, prompt="Complete.", work=frs("There are {B} hundreds in 2,000.", "There are {B} hundreds in 5,200."), a="20; 52"),
-        dict(stars=1, prompt="Find one-tenth the size of 7,200.", work=fr("one-tenth of 7,200 = {B}"), a="720"),
+        dict(stars=1, prompt="What is one-tenth the size of 7,200?", work=fr("one-tenth of 7,200 = {B}"), a="720"),
         dict(stars=2, prompt="Which number is 100 times the size of 35? Circle.", work=mc(["350", "3,500", "35,000", "135"]), a="b) 3,500"),
         dict(stars=2, prompt="Look at the 5 in 3,452. Which number has a 5 worth 10 times as much? Circle.",
              work=mc(["2,561", "4,325", "5,123", "1,205"]), a="a) 2,561 (the 5 is worth 500; in 3,452 it is worth 50)"),
         dict(stars=2, prompt="Circle all the numbers that are 10 times the size of a number in the box: 8, 15, 120.",
              work=choices(["80", "150", "1,200", "18"]), a="80, 150 and 1,200"),
-        dict(stars=3, prompt="A box holds 100 pencils. The school buys 30 boxes. How many pencils?", work=fr("{B} pencils"),
+        dict(stars=3, prompt="A box has 100 pencils. The school buys 30 boxes. How many pencils does the school buy?", work=fr("{B} pencils"),
              a="3,000 pencils"),
         dict(stars=3, prompt="Explain why 4 × 10 × 10 is not 4 × 20.", work=frs("4 × 10 × 10 = {B}", "4 × 20 = {B}") + lines(1),
              a="400 and 80. × 10 twice moves the digits 2 places: × 100."),
     ],
     exit=[
-        dict(wide=True, prompt="Find the number of tens in 2,000.", work=fr("{B} tens"), a="200"),
-        dict(wide=True, prompt="Find one-tenth the size of 830.", svg=gat(GT, hl=[(100, 8), (10, 3)]), work=fr("{B}"), a="83"),
+        dict(wide=True, prompt="How many tens are in 2,000?", work=fr("{B} tens"), a="200"),
+        dict(wide=True, prompt="What is one-tenth the size of 830?", svg=gat(GT, hl=[(100, 8), (10, 3)]), work=fr("{B}"), a="83"),
     ],
 )
 L["student_intro"] = "In this lesson we will make numbers 10 times the size and one-tenth the size. The digits move 1 place."
@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="“Add a zero” (say “the digits move 1 place left”); exponents (later); written × and ÷ methods.",
     strands=["divide (fluency)", "time (last term)", "perimeter (last term)", "angles (last term)"],
     checks=["10 ones make 1 ten.", "6 × 10 = 60.", "Th, H, T, O."],
-    gate="if “10 of these make 1 of those” is not secure, make 27 and 270 with counters first (TA pre-teach).",
+    gate="if “10 of these make 1 of those” is not secure, make 27 and 270 with counters first (instructional assistant pre-teach).",
     vocab=[("10 times the size", "× 10"), ("one-tenth the size", "÷ 10"), ("power of 10", "10, 100, 1,000 ...")],
     words=["“How many tens are in 100? In 1,000?”", "“Move the digits 1 place left. How many times the size?”", "“Which way do we move for one-tenth?”"],
     routine="Read it, move the digits (or the counter), say “10 times the size” or “one-tenth the size”, check.",
@@ -95,7 +95,7 @@ L["guide"] = guide(
            "Tens in 200 and 1,000.", "One-tenth of 430.", "× 10 then × 10 is × 100."],
     ido_watch=["<b>Says “add a zero”:</b> “Show the digits moving 1 place left.”", "<b>Moves down for × 10:</b> “10 times the size is bigger: up.”"],
     talk="Partner A points to a number on the Gattegno chart, partner B moves up or down and says “___ is 10 times the size of ___”.",
-    wedo_watch=["<b>Says 2 tens in 200:</b> “2 hundreds. Each hundred is 10 tens.”", "<b>Agrees with Jack:</b> “Show 6 × 10 × 10 on the chart.”"],
+    wedo_watch=["<b>Says 2 tens in 200:</b> “2 hundreds. Each hundred is 10 tens.”", "<b>Agrees with Hamad:</b> “Show 6 × 10 × 10 on the chart.”"],
     stuck="Use counters: make 10 of one place and exchange for 1 of the next place.",
     indep="Check every student's first ★ problem within 2 minutes. Place value charts and a Gattegno chart on the tables.",
     skip="Protect: × 10 and one-tenth on the charts, tens in a number. Leave the pencil story and the Explain until the charts are secure.",
@@ -136,7 +136,7 @@ attach(L, {
           "Frame: “___ is 10 times the size of ___.”", "Digit cards.", "Writing 387 (430 − 43). Response: “Times the size, not how many more.”", tools=[PVT(430, C5)]),
         N("In this problem we find one-tenth.", "One-tenth the size moves each digit 1 place right (1 row down): 430 to 43.", ["Find 400 and 30.", "Move down 1 row: 40 and 3.", "43."],
           "Frame: “___ is one-tenth the size of ___.”", "Gattegno chart.", "Moving up. Response: “One-tenth is smaller: down.”", tools=[PVT(43, C5)]),
-        N("In this problem we check Jack.", "× 10 moves 1 place, × 10 again moves 1 more: 2 places is × 100. 6 × 10 × 10 = 600, not 120.",
+        N("In this problem we check Hamad.", "× 10 moves 1 place, × 10 again moves 1 more: 2 places is × 100. 6 × 10 × 10 = 600, not 120.",
           ["6 × 10 = 60.", "60 × 10 = 600.", "6 × 20 = 120.", "Circle False."], "Frame: “× 10 twice is ×___.”", "Gattegno: up 2 rows.",
           "Circling True. Response: “Is 600 the same as 120?”", tools=[PVT(600, ["H", "T", "O"])]),
     ],
@@ -160,7 +160,7 @@ attach(L, {
           ["Multiply each box number by 10.", "Find it in the list.", "Circle all."], "Frame: “___ is 10 times the size of ___.”", "Multiplication chart.",
           "Circling 18. Response: “Is that 10 times or 10 more?”", tell="“There is more than 1.”"),
         N("In this problem we find 30 boxes of 100.", "30 × 100: 3 tens moved 2 places left: 3,000 pencils.", ["30 boxes of 100.", "30 × 100.", "Digits move 2 places: 3,000."],
-          "Pre-teach “box holds”. Frame: “There are ___ pencils.”", "Base 10: 1 flat = 100.", "Writing 130. Response: “30 groups of 100.”",
+          "Pre-teach “box”. Frame: “There are ___ pencils.”", "Base 10: 1 flat = 100.", "Writing 130. Response: “30 groups of 100.”",
           tell="“100 times: 2 places left.”", tools=[PVT(3000, C5)]),
         N("In this problem we explain.", "4 × 10 × 10 = 400: 2 places left is × 100. 4 × 20 = 80. Two × 10s multiply, they do not add.",
           ["Work out both.", "Compare.", "Write the reason."], "Frame: “× 10 twice is ×___, so ___.”", "Gattegno: up 2 rows.",
@@ -349,3 +349,44 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+_PB = lambda n, m: [{"k": "pvchart", "cols": C5, "digits": str(n)}, {"k": "pvchart", "cols": C5, "digits": str(m)}, {"k": "arrowcards", "n": n, "split": True}]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 361 × 10 = 3,610 is done in the chart; students write 100 times the size
+add_problem(L, "wedo", dict(prompt="What is 100 times the size of 361?", svg=shift(361, C5, 1, lab="× 10", b_=3610),
+                            work=fr("361 × 10 = 3,610. 361 × 100 = {B}"), a="36,100 (361 × 10 = 3,610 is done)",
+                            notes="Partly worked: 10 times the size (3,610) is done. Students write 100 times the size: the digits move 1 more place left."),
+            dict(intro="In this problem we finish the last step.", point="10 times the size is done: each digit moved 1 place left, 3,610. 100 times the size is 2 places left: 36,100.",
+                 steps=["Read the chart: 361 moved 1 place left, 3,610.", "Move the digits 1 more place left.", "0 holds the tens and the ones.", "Students write 36,100."],
+                 say="“10 times is done. 100 times: move the digits 1 more place left.”", student="“36,100 is 100 times the size of 361.”",
+                 ell="Frame: “___ is 100 times the size of ___.”", tier2="Digit cards 3, 6, 1 on a chart: slide them 1 place left, then 1 more.",
+                 watch="Writing 3,6100 or 361,00. Response: “Move every digit 2 places. Put 0 in the empty places.”",
+                 stuck="Reteach the prerequisite: 10 times the size. Slide digit cards 3, 6, 1 one place left on a chart and put 0 in the ones.", tools=[PVT(3610, C5), PVT(36100, C5)]),
+            dict(concrete=["Put digit cards 3, 6, 1 on a chart.", "Slide every card 1 place left: 3,610. Slide again: 36,100."], visual=["Draw the arrows: 1 place, then 1 more place."],
+                 say="“100 times: 2 places left.”", tools=[PVT(361, C5), PVT(3610, C5), PVT(36100, C5)]),
+            best=_PB(3610, 36100), tools=(PVT(361, C5), PVT(36100, C5)), at=0)
+# decision 7: 3 ★ problems of one type in a row (10 times the size on the digit chart, the I Do 1 type): 274, then 2 new
+for _i, (_n, _m) in enumerate([(58, 580), (1306, 13060)], 1):
+    _tn, _tm = f"{_n:,}", f"{_m:,}"
+    add_problem(L, "youdo", dict(stars=1, prompt=f"What is 10 times the size of {_tn}?", svg=shift(_n, C5, 1, lab="× 10"), work="", a=_tm),
+                dict(intro=f"In this problem we make {_tn} 10 times the size.", point=f"★ Each digit moves 1 place left: {_tm}.",
+                     steps=[f"Write {_tn}.", "Move each digit 1 place left.", "0 in the ones."], tell="“Every digit moves 1 place.”",
+                     ell=f"Frame: “___ is 10 times the size of {_tn}.”", tier2="Digit cards on a chart.", watch=f"Writing {_tn}0 in the wrong places. Response: “Follow each arrow.”",
+                     stuck="Reteach the prerequisite: 10 ones make 1 ten. Swap 10 cubes for 1 rod.", tools=[PVT(_m, C5)]),
+                dict(concrete=[f"Put digit cards for {_tn} on a chart.", "Slide each 1 place left. 0 in the ones."], visual=["Draw the arrows."],
+                     say=f"“{_tm} is 10 times the size of {_tn}.”", tools=[PVT(_n, C5), PVT(_m, C5)]),
+                best=_PB(_n, _m), tools=(PVT(_n, C5), PVT(_m, C5)), at=_i)
+_X = "Reteach the prerequisite: 10 of these make 1 of those. Swap 10 cubes for 1 rod and 10 rods for 1 flat."
+_M = "Reteach the prerequisite: 10 times the size. Slide digit cards 1 place left on a chart and put 0 in the ones."
+_D = "Reteach the prerequisite: one-tenth the size. Slide digit cards 1 place right on a chart."
+fill_teacher(L, {
+    "prereq": [("“How many ones make 1 ten?”", None), ("“6 tens. Count in 10s.”", "Reteach the prerequisite: count in 10s. Show 6 rods and count 10, 20 ... 60."),
+               ("“Say the places from the right: ones, tens ...”", "Reteach the prerequisite: the place names. Point to each column head and say it.")],
+    "ido": [(None, _M), (None, "Reteach the prerequisite: count in 10s, 100s and 1,000s. Point up the Gattegno chart: 6, 60, 600, 6,000.")],
+    "wedo": [(None, None), ("“How many hundreds? Each hundred is 10 tens.”", _X), ("“1 place left. How many times the size?”", _M),
+             ("“One-tenth: 1 place right, 1 row down.”", _D), ("“Work out 6 × 10. Then × 10 again.”", _M)],
+    "youdo": [(None, _M), (None, None), (None, None), (None, _X), (None, _D), (None, _M), (None, _M), (None, _M), (None, _M), (None, _M)],
+    "exit": [("“Read it yourself. Each hundred is 10 tens.”", _X), ("“Read it yourself. One-tenth: 1 row down.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "10 times the size" problems

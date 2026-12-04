@@ -2,7 +2,7 @@
 Sources: the teaching slides (a boat made from tin foil: how many marbles will the boat hold while staying afloat?
 The boat could hold 4 marbles before it sank. How could we change the boat so that it will hold more marbles? Your turn:
 make foil or clay boats; whose boat holds the most marbles?), the step page (notes and guidance, key questions, sentence
-stems "There are ___ altogether.", "I can see ___ here and ___ there.", "The ___ worked because ...", "I used ___
+stems "There are ___ in all.", "I can see ___ here and ___ there.", "The ___ worked because ...", "I used ___
 because ...", adult-led learning: number stories from a small-world scene, collect an animal and draw its legs on a ten
 frame, How Many Legs?) and its Guide D teaching guide. All pictures are redrawn."""
 import svg
@@ -68,10 +68,10 @@ L = dict(
              a="4 boxes colored", slide="Show 4 on the ten frame. Color 4 boxes."),
     ],
     intro=dict(
-        vocab=[("float", "stay on top of the water"), ("sink", "go down under the water"), ("altogether", "all of them counted")],
+        vocab=[("float", "stay on top of the water"), ("sink", "go down under the water"), ("in all", "all of them counted")],
         svg=side(caption(boat(4, W=260, H=150), "float"), caption(boat(5, W=260, H=150, sink=True), "sink"), gap=40),
         rule="We try. We count. We change it and try again.",
-        stem="There are ___ altogether.",
+        stem="There are ___ in all.",
     ),
     ido=[
         dict(prompt="Count the marbles in the boat.",
@@ -88,13 +88,13 @@ L = dict(
     wedo=[
         dict(prompt="Color a box for each leg. Count them.",
              svg=stack(side(animal("hen", 2, 130), animal("goat", 4, 130), gap=40), tenframe(0, s=58, write=True), gap=20),
-             a="6 legs (2 and 4). “There are 6 legs altogether.”",
+             a="6 legs (2 and 4). “There are 6 legs in all.”",
              notes="Children close their eyes and pick an animal from a bag (a hen, then a goat). ASK: 'How many legs?' Count the hen's legs: 2. Color 2 boxes. "
-                   "Count the goat's legs: 4. Color 4 more. Count all: 6. All say: 'There are 6 legs altogether.'"),
+                   "Count the goat's legs: 4. Color 4 more. Count all: 6. All say: 'There are 6 legs in all.'"),
         dict(prompt="Count all the ducks.", svg=_ducks(3, 2),
-             a="5. “I can see 3 here and 2 there. There are 5 altogether.”",
+             a="5. “I can see 3 here and 2 there. There are 5 in all.”",
              notes="Show a small-world pond. ASK: 'What can you see?' A child points: 3 ducks here, 2 ducks there. Count all: 5. "
-                   "All say: 'I can see 3 here and 2 there. There are 5 altogether.' Ask: 'What other number story can you make?'"),
+                   "All say: 'I can see 3 here and 2 there. There are 5 in all.' Ask: 'What other number story can you make?'"),
         dict(prompt="Find the boat with the most marbles.",
              svg=side(caption(boat(3, W=220, H=150), "Ali"), caption(boat(6, W=220, H=150), "Mona"), caption(boat(4, W=220, H=150), "Sara"), gap=20),
              a="Mona's boat (6 marbles). 6 is the most.",
@@ -102,9 +102,9 @@ L = dict(
                    "ASK: 'Why do you think it held more?'"),
         dict(prompt="Count all the legs. A fish has 0.",
              svg=stack(side(animal("fish", 0, 120), animal("hen", 2, 130), gap=40), tenframe(0, s=58, write=True), gap=20),
-             a="2. The fish has 0 legs, the hen has 2. “There are 2 legs altogether.”",
+             a="2. The fish has 0 legs, the hen has 2. “There are 2 legs in all.”",
              notes="Read How Many Legs? ASK: 'How many legs does a fish have?' (0, none) Color 0 boxes. 'The hen?' (2) Color 2 boxes. "
-                   "Count: 2 altogether. SAY: 'Zero means none.'"),
+                   "Count: 2 in all. SAY: 'Zero means none.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Count the marbles. Circle the number.", svg=stack(boat(5, W=320, H=180), numcards([4, 5, 6], w=64, h=76, fs=50, gap=22, write=False), gap=16, write=True),
@@ -118,7 +118,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count the marbles. Color 1 box for each marble.", svg=side(boat(6, W=340, H=190), tenframe(0, s=56, write=True), gap=40), work="", multistep=False,
-             a="6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”"),
+             a="6. “There are 6 in all.” Then: “I would make the boat bigger because ...”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -135,14 +135,14 @@ L["student_intro"] = "In this lesson we will solve problems. We will count and s
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Summer · Block 6 · Step 1 · Deepen understanding"
 L["guide_url"] = "https://drive.google.com/file/d/1R5kv0HvyQKB23odi7t9v4NW3pseKRZ43/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>We solve a real problem: predict, try, count, change it and try again, and say how: “There are ___ altogether.” “The ___ worked because ...”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>We solve a real problem: predict, try, count, change it and try again, and say how: “There are ___ in all.” “The ___ worked because ...”</p>
 <div class="dnm"><b>Do not miss:</b> the try again. Ask “Why did it sink? How can we change it?” before moving on.</div>
 <h4>Key model</h4><p>A foil boat in a water tray, marbles added one at a time, the count kept on a ten frame.</p>
 <h4>Avoid</h4><p>One right answer or one way to record. A spoken reason is enough.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each box aloud; children point first, then circle. Review: position (under), shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Which plate has more?</li><li>Show 4 on a ten frame.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting or comparing is not secure, use the simpler problem (How Many Legs? counting) instead of the open boat investigation.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>float</b> = stay on top of the water</li><li><b>sink</b> = go down under the water</li><li><b>altogether</b> = all of them counted</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>float</b> = stay on top of the water</li><li><b>sink</b> = go down under the water</li><li><b>in all</b> = all of them counted</li></ul>
 <h4>Teacher words</h4><ul><li>“What can you see? How do you see it?”</li><li>“Why do you think that happened?”</li><li>“How can we try again?”</li></ul>
 <h4>Routine</h4><p>Predict it, try it, count it, say why, change it, try again.</p>
 <h4>Resources</h4><p>Tin foil or modeling clay, marbles, a water tray, ten frames and counters, small-world animals in a bag, a small-world pond with ducks.</p>""",
@@ -151,11 +151,11 @@ L["guide"] = {
     "We Do": """<h4>Whole-class activities</h4><p>Count animal legs on a ten frame, make a number story from a pond, compare 3 boats (most), a fish with 0 legs.</p>
 <h4>Watch for</h4><ul><li><b>Miscounts:</b> “Touch and count each one.” Use the ten frame.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Real marbles, counters and ten frames on the tables. The real investigation (make and test a boat) runs in small groups with an adult.</p>
-<h4>Skip if overloaded</h4><p>Protect: count, say “There are ___ altogether.”, try again. Leave the ★★★ fish until counting 2 groups is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time, at the child's boat)</h4><ul><li>“How many marbles did your boat hold?” Child says: “There are ___ altogether.”</li><li>“What did you change?” Child says: “I used ___ because ...”</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: count, say “There are ___ in all.”, try again. Leave the ★★★ fish until counting 2 groups is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time, at the child's boat)</h4><ul><li>“How many marbles did your boat hold?” Child says: “There are ___ in all.”</li><li>“What did you change?” Child says: “I used ___ because ...”</li></ul>
 <h4>Show call</h4><p>Show two boats' results. “Whose held the most? Why do you think that happened? How could we try again?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___ altogether.” “I can see ___ here and ___ there.” “The ___ worked because ...” “I used ___ because ...”</p>
+<h4>Sentence stems</h4><p>“There are ___ in all.” “I can see ___ here and ___ there.” “The ___ worked because ...” “I used ___ because ...”</p>
 <h4>Support</h4><p>A ten frame and real counters to hold the count.</p>
 <h4>Resources</h4><p>WRM Reception Summer Block 6 Step 1 slides and adult-led ideas (foil boats and marbles, legs on a ten frame, number stories from a small-world scene). Books: Who Sank the Boat?, Mr Gumpy's Outing, Billy's Bucket, How Many Legs?</p>""",
 }
@@ -178,9 +178,9 @@ for p, g in zip(L["prereq"], [
         watch="Coloring 5 boxes. Response: “Count the boxes you colored. Is it 4? 1 box for each.”",
         stuck="Gate: if a child cannot show 4 on a ten frame, practice filling a ten frame one by one first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: float, sink, altogether.", point="We try, count, change it and try again.",
-                       ell="Pre-teach 3 words: float (flat hand on top), sink (hand goes down), altogether (sweep both arms in).",
-                       student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: float, sink, in all.", point="We try, count, change it and try again.",
+                       ell="Pre-teach 3 words: float (flat hand on top), sink (hand goes down), in all (sweep both arms in).",
+                       student="“There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Float and sink real things in a water tray: a cork, a stone.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find how many marbles the boat can hold.",
@@ -200,15 +200,15 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count the legs of a hen and a goat.",
         steps=["Count the hen's legs: 2. Color 2 boxes.", "Count the goat's legs: 4. Color 4 more.", "Count all the colored boxes: 6."],
         tools=[{"k": "tenframe", "count": 6}],
-        point="A box for each leg: 2 and 4 make 6 legs. The ten frame keeps the count for us.", say="“How many legs altogether? How do you know?”", student="“There are 6 legs altogether.”",
-        ell="Frame: “There are ___ legs altogether.”", tier2="Touch each leg on a toy animal while counting.",
+        point="A box for each leg: 2 and 4 make 6 legs. The ten frame keeps the count for us.", say="“How many legs in all? How do you know?”", student="“There are 6 legs in all.”",
+        ell="Frame: “There are ___ legs in all.”", tier2="Touch each leg on a toy animal while counting.",
         watch="Counting the goat's legs as 2. Response: “Touch each leg. 1, 2, 3, 4. One box for each leg.”"),
     _gd(intro="In this problem we make a number story with ducks.",
         steps=["Count the ducks here: 3.", "Count the ducks there: 2.", "Count them all: 5.", "Say the number story."],
         tools=[{"k": "tenframe", "count": 5}, {"k": "counters", "n": 5, "color": "yellow"}],
-        point="See 2 groups, then put them together: 3 and 2 make 5 ducks altogether.", say="“What can you see? How do you see it?”", student="“I can see 3 here and 2 there. There are 5 altogether.”",
+        point="See 2 groups, then put them together: 3 and 2 make 5 ducks in all.", say="“What can you see? How do you see it?”", student="“I can see 3 here and 2 there. There are 5 in all.”",
         ell="Frame: “I can see ___ here and ___ there.”", tier2="Put yellow counters on the ducks and count them.",
-        watch="Saying 3 and 2 only. Response: “Those are the groups. How many altogether? Count them all.”"),
+        watch="Saying 3 and 2 only. Response: “Those are the groups. How many in all? Count them all.”"),
     _gd(intro="In this problem we find whose boat held the most.",
         steps=["Count each boat: 3, 6, 4.", "Line the marbles up to compare.", "Find the most: 6.", "Say whose boat."],
         tools=[{"k": "numbertrack", "from": 1, "to": 6}, {"k": "counters", "n": 6, "color": "red"}],
@@ -218,7 +218,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we count legs. A fish has no legs.",
         steps=["Count the fish's legs: 0. Color no boxes.", "Count the hen's legs: 2. Color 2 boxes.", "Count all: 2."],
         tools=[{"k": "tenframe", "count": 2}],
-        point="Zero means none. A fish has 0 legs, so only the hen's 2 legs count.", say="“How many legs does a fish have? So how many legs altogether?”", student="“The fish has 0 legs. There are 2 legs altogether.”",
+        point="Zero means none. A fish has 0 legs, so only the hen's 2 legs count.", say="“How many legs does a fish have? So how many legs in all?”", student="“The fish has 0 legs. There are 2 legs in all.”",
         ell="Show an empty hand for 0: “none”.", tier2="Hold a toy fish: “Find a leg. None.”",
         watch="Counting the fins as legs. Response: “Fins help it swim. Legs help it walk. The fish has 0 legs.”"),
 ]): p["guide"] = g
@@ -226,7 +226,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the marbles in the boat.",
         steps=["Touch each marble.", "Count: 1, 2, 3, 4, 5.", "Circle 5."],
         tools=[{"k": "tenframe", "count": 5}, {"k": "counters", "n": 5, "color": "red"}],
-        point="Count the marbles: one number each. The last number is how many.", ell="Frame: “There are 5 altogether.”", tier2="Put a counter on each marble.",
+        point="Count the marbles: one number each. The last number is how many.", ell="Frame: “There are 5 in all.”", tier2="Put a counter on each marble.",
         tell="“Touch each one once.”",
         watch="Counting one marble twice. Response: “One number for each marble. Touch it as you count.”"),
     _gd(intro="In this problem we find the boat with the most marbles.",
@@ -238,22 +238,22 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we count the legs of 2 hens.",
         steps=["Count the legs of hen 1: 2.", "Count the legs of hen 2: 2.", "Color 1 box for each leg: 4."],
         tools=[{"k": "tenframe", "count": 4}],
-        point="★★ 1 box for each leg: 2 legs and 2 legs fill 4 boxes.", ell="Frame: “There are 4 legs altogether.”", tier2="Touch each leg and color a box straight away.",
+        point="★★ 1 box for each leg: 2 legs and 2 legs fill 4 boxes.", ell="Frame: “There are 4 legs in all.”", tier2="Touch each leg and color a box straight away.",
         tell="“1 box for each leg.”",
         watch="Coloring 2 boxes (one per hen). Response: “We count the legs, not the hens. Each hen has 2.”"),
     _gd(intro="In this problem we count the fish in 2 bowls.",
         steps=["Count the fish here: 4.", "Count the fish there: 3.", "Count them all: 7.", "Circle 7."],
         tools=[{"k": "tenframe", "count": 7}, {"k": "counters", "n": 7, "color": "red"}],
-        point="★★★ 4 fish and 3 fish make 7 altogether.", ell="Frame: “I can see 4 here and 3 there. There are 7 altogether.”", tier2="Put a counter on each fish, then count the counters.",
+        point="★★★ 4 fish and 3 fish make 7 in all.", ell="Frame: “I can see 4 here and 3 there. There are 7 in all.”", tier2="Put a counter on each fish, then count the counters.",
         tell="“Count both bowls.”",
-        watch="Circling 4 (one bowl). Response: “That is one bowl. Altogether is both bowls. Count all the fish.”", reveals="Joins 2 groups and counts all to 7."),
+        watch="Circling 4 (one bowl). Response: “That is one bowl. In all is both bowls. Count all the fish.”", reveals="Joins 2 groups and counts all to 7."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we count the marbles in the boat.",
-        steps=["Count the marbles: 6.", "Color 6 boxes.", "Say: “There are 6 altogether.”", "Say what you would change."],
+        steps=["Count the marbles: 6.", "Color 6 boxes.", "Say: “There are 6 in all.”", "Say what you would change."],
         tools=[{"k": "tenframe", "count": 6}],
         point="Count a result and explain a change: say why it will hold more.", reveals="Counts 6 and gives a reason (“I would make it bigger because ...”). Note who cannot say why.",
-        ell="Frames: “There are ___ altogether.” “I used ___ because ...”", tier2="Allow pointing and counting with the teacher.",
+        ell="Frames: “There are ___ in all.” “I used ___ because ...”", tier2="Allow pointing and counting with the teacher.",
         watch="Saying 5. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
@@ -301,13 +301,13 @@ _add26(L, {
     ],
     "wedo": [
         (None, None, _S(["Put a counter on each leg: hen 2, goat 4.", "Move the counters onto a ten frame.", "Count them all: 6."], ["Color 2 boxes for the hen, 4 for the goat.", "Count all the colored boxes: 6."],
-                        "“2 legs and 4 legs make 6 legs altogether.”", [_TF(6), {"k": "partwhole", "whole": 6, "parts": [2, 4]}])),
+                        "“2 legs and 4 legs make 6 legs in all.”", [_TF(6), {"k": "partwhole", "whole": 6, "parts": [2, 4]}])),
         (None, None, _S(["Put 3 toy ducks here and 2 there.", "Count them all, touching each one: 5."], ["Draw 3 dots and 2 dots.", "Count all the dots: 5."],
-                        "“3 here and 2 there: 5 altogether.”", [_TF(5), {"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}])),
+                        "“3 here and 2 there: 5 in all.”", [_TF(5), {"k": "dotcards", "n": 5, "layout": "frame", "parts": [3, 2]}])),
         (None, None, _S(["Make 3 towers of cubes: Ali 3, Mona 6, Sara 4.", "Stand them side by side. The tallest has the most."], ["Point to each boat and count: 3, 6, 4.", "Find 6 on the number track: the furthest along."],
                         "“6 is the most: it comes last when we count.”", [{"k": "numbertrack", "from": 1, "to": 6, "marker": 6}, {"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "Ali", "len": 3, "color": "red"}, {"name": "Mona", "len": 6, "color": "blue"}, {"name": "Sara", "len": 4, "color": "yellow"}]}])),
         (None, None, _S(["Put a counter on each leg: the fish has none, the hen has 2.", "Count the counters: 2."], ["Color 0 boxes for the fish, 2 for the hen.", "Count: 2."],
-                        "“0 and 2 make 2 legs altogether.”", [_TF(2), {"k": "partwhole", "whole": 2, "parts": [0, 2]}])),
+                        "“0 and 2 make 2 legs in all.”", [_TF(2), {"k": "partwhole", "whole": 2, "parts": [0, 2]}])),
     ],
     "youdo": [
         (None, None, _S(["Put a counter on each marble.", "Count the counters: 5."], ["Touch each marble and count.", "Circle 5."],
@@ -317,11 +317,11 @@ _add26(L, {
         (None, None, _S(["Put a counter on each hen leg: 2 and 2.", "Move them onto a ten frame. Count: 4."], ["Color 1 box for each leg.", "Count the colored boxes: 4."],
                         "“2 legs and 2 legs make 4 legs.”", [_TF(4), {"k": "partwhole", "whole": 4, "parts": [2, 2]}])),
         (None, None, _S(["Put 4 counters in one bowl and 3 in the other.", "Count them all: 7."], ["Draw 4 dots and 3 dots.", "Count all the dots: 7. Circle 7."],
-                        "“4 here and 3 there: 7 altogether.”", [_TF(7), {"k": "dotcards", "n": 7, "layout": "frame", "parts": [4, 3]}])),
+                        "“4 here and 3 there: 7 in all.”", [_TF(7), {"k": "dotcards", "n": 7, "layout": "frame", "parts": [4, 3]}])),
     ],
     "exit": [
         (None, None, _S(["Put a counter on each marble.", "Move each one onto a ten frame. Count: 6."], ["Color 1 box for each marble.", "Count the colored boxes: 6."],
-                        "“One box for each marble: 6 altogether.”", [_TF(6), _OB("ball", 6)])),
+                        "“One box for each marble: 6 in all.”", [_TF(6), _OB("ball", 6)])),
     ],
 })
 
@@ -417,10 +417,10 @@ set_nopencil(L, {
         dict(mode='build', prompt='Show a boat that holds more.', correct_when='Builds it: make the boat bigger or wider, with higher sides; then count again', tool={'k': 'tenframe', 'count': 8}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 legs (2 and 4). “There are 6 legs altogether.”', tool={'k': 'partmat', 'whole': 6, 'parts': [2, 4], 'start': 'parts', 'kind': 'leg'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many ducks on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. “I can see 3 here and 2 there. There are 5 altogether.”', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'parts', 'kind': 'duck'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 legs (2 and 4). “There are 6 legs in all.”', tool={'k': 'partmat', 'whole': 6, 'parts': [2, 4], 'start': 'parts', 'kind': 'leg'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many ducks on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. “I can see 3 here and 2 there. There are 5 in all.”', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'parts', 'kind': 'duck'}),
         dict(mode='point', prompt='Point to the boat with the most marbles.', correct_when="Points to Mona's boat (6 marbles). 6 is the most.", tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'Ali', 'len': 3, 'color': 'red'}, {'name': 'Mona', 'len': 6, 'color': 'blue'}, {'name': 'Sara', 'len': 4, 'color': 'green'}], 'unit': 'cubes', 'units': True}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many legs on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2. The fish has 0 legs, the hen has 2. “There are 2 legs altogether.”', tool={'k': 'partwhole', 'whole': 2, 'parts': [0, 2]}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many legs on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2. The fish has 0 legs, the hen has 2. “There are 2 legs in all.”', tool={'k': 'partwhole', 'whole': 2, 'parts': [0, 2]}),
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many marbles.', choices=[4, 5, 6], answer=5, correct_when='Points to or taps 5: 5', tool={'k': 'countmat', 'n': 5, 'kind': 'marble', 'layout': 'scatter'}),
@@ -429,6 +429,6 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7 (4 here and 3 there)', tool={'k': 'partmat', 'whole': 7, 'parts': [4, 3], 'start': 'parts', 'kind': 'fish'}),
     ],
     "exit": [
-        dict(mode='build', prompt='Put a counter on 1 box for each marble.', correct_when='Builds it: 6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”', tool={'k': 'countmat', 'n': 6, 'kind': 'marble', 'layout': 'scatter'}),
+        dict(mode='build', prompt='Put a counter on 1 box for each marble.', correct_when='Builds it: 6. “There are 6 in all.” Then: “I would make the boat bigger because ...”', tool={'k': 'countmat', 'n': 6, 'kind': 'marble', 'layout': 'scatter'}),
     ],
 })

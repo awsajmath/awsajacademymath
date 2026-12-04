@@ -1,0 +1,953 @@
+/* Awsaj Academy: Regenerate engine, Counting and Place Value pilot.
+ *
+ * Standalone. The core has no DOM dependency: it returns plain objects and
+ * SVG strings, so it runs the same in node and in the browser.
+ *
+ *   Regen.generate(type, params, level, seed) -> problem
+ *     type   : one of Regen.TYPES (see Regen.list())
+ *     params : { grade: 'PK'|'K'|'G1'..'G5', tier?, delta?, dir?, op?, power?, step?, place?, ... }
+ *     level  : 'same' | 'easier' | 'harder'
+ *     seed   : a version code ('v7') or a number
+ *   Regen.build(type, params, values)   -> the lesson's own problem (Original)
+ *   Regen.example(type, params, seed)   -> a worked twin with its steps
+ *   Regen.practicePage(items, opts, seed) -> { problems, key, code }
+ *
+ * A problem is
+ *   { type, grade, level, tier, code, prompt, story, frame, picture,
+ *     answer, answerParts, answerDigits, boxes, steps[], key, meta }
+ *   boxes[i] = { n: digit spaces, commas: [space index a comma follows],
+ *                point: true for decimal circles, symbol: true for < > = }
+ *   answerParts[i] = the digits (or symbol) that fill boxes[i].
+ *   steps[i] = { text, change, say }; the last step fills the answer box.
+ *
+ * The same type, params, level and code always give the same problem and key.
+ */
+(function (root) {
+  'use strict';
+
+  // ------------------------------------------------------------ seeded RNG
+  function fnv(str) {
+    var h = 0x811c9dc5;
+    for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+    return h >>> 0;
+  }
+  function mulberry(a) {
+    return function () {
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function stable(o) {
+    if (o === null || typeof o !== 'object') return JSON.stringify(o);
+    if (Array.isArray(o)) return '[' + o.map(stable).join(',') + ']';
+    return '{' + Object.keys(o).sort().map(function (k) { return JSON.stringify(k) + ':' + stable(o[k]); }).join(',') + '}';
+  }
+  function parseCode(code) {
+    if (typeof code === 'number') return code >>> 0;
+    var m = /^\s*v?(\d+)\s*$/i.exec(String(code));
+    if (!m) throw new Error('Version code must look like v7');
+    return parseInt(m[1], 10) >>> 0;
+  }
+  function codeOf(seed) { return 'v' + parseCode(seed); }
+  function makeRng(parts) { return mulberry(fnv(parts.join('|'))); }
+  function ri(r, a, b) { return a + Math.floor(r() * (b - a + 1)); }
+  function pick(r, arr) { return arr[Math.floor(r() * arr.length)]; }
+  function shuffle(r, arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+
+  // ------------------------------------------------------------ numbers
+  var GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+  var GRADE_LABEL = { PK: 'PK4', K: 'KG', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
+  function gi(g) { var i = GRADES.indexOf(g); if (i < 0) throw new Error('Unknown grade ' + g); return i; }
+  function fmt(n) {
+    var s = String(n), neg = s[0] === '-'; if (neg) s = s.slice(1);
+    var parts = s.split('.'), w = parts[0], out = '';
+    if (w.length > 3) { while (w.length > 3) { out = ',' + w.slice(-3) + out; w = w.slice(0, -3); } out = w + out; } else out = w;
+    return (neg ? '-' : '') + out + (parts.length > 1 ? '.' + parts[1] : '');
+  }
+  function nd(n) { return String(Math.floor(Math.abs(n))).length; }
+  function digitAt(n, k) { return Math.floor(n / Math.pow(10, k)) % 10; }
+  var PLACE = ['ones', 'tens', 'hundreds', 'thousands', 'ten thousands', 'hundred thousands', 'millions'];
+  var PLACE1 = ['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'];
+  var PLACE_SHORT = ['O', 'T', 'H', 'Th', 'TTh', 'HTh', 'M'];
+  var PV_COLOR = ['#e04a3a', '#f2b705', '#3f9b3a', '#2f6fbd', '#8e44ad', '#d35400', '#16a085'];
+  var BLOCK = { one: '#d62828', ten: '#f2c300', hundred: '#8cc63f' };
+  function unitWord(k, count) { return count === 1 ? PLACE1[k] : PLACE[k]; }
+  function randD(r, D) { return D === 1 ? ri(r, 1, 9) : ri(r, Math.pow(10, D - 1), Math.pow(10, D) - 1); }
+
+  var ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+    'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  var TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+  function words3(n) {
+    var h = Math.floor(n / 100), rest = n % 100, out = [];
+    if (h) out.push(ONES[h] + ' hundred');
+    if (rest) out.push(rest < 20 ? ONES[rest] : TENS[Math.floor(rest / 10)] + (rest % 10 ? '-' + ONES[rest % 10] : ''));
+    return out.join(' ');
+  }
+  function words(n) {
+    if (n === 0) return 'zero';
+    var groups = [[1000000, 'million'], [1000, 'thousand'], [1, '']], out = [];
+    groups.forEach(function (g) {
+      var q = Math.floor(n / g[0]) % 1000;
+      if (q) out.push(words3(q) + (g[1] ? ' ' + g[1] : ''));
+    });
+    return out.join(', ');
+  }
+
+  // ------------------------------------------------------------ boxes
+  // A number answer -> one joined box: digit spaces, commas and decimal circles.
+  function numBox(str) {
+    str = String(str);
+    var commas = [], point = false, pointAt = -1, digits = '';
+    for (var i = 0; i < str.length; i++) {
+      var c = str[i];
+      if (c === ',') commas.push(digits.length - 1);
+      else if (c === '.') { point = true; pointAt = digits.length - 1; }
+      else digits += c;
+    }
+    var b = { n: digits.length, commas: commas };
+    if (point) { b.point = true; b.pointAt = pointAt; }
+    return { box: b, fill: digits };
+  }
+  function answerFrom(list, join) {
+    var boxes = [], parts = [];
+    list.forEach(function (s) {
+      if (s === '<' || s === '>' || s === '=') { boxes.push({ n: 1, commas: [], symbol: true }); parts.push(s); return; }
+      var nb = numBox(s); boxes.push(nb.box); parts.push(nb.fill);
+    });
+    return { boxes: boxes, answerParts: parts, answerDigits: boxes.map(function (b) { return b.n; }), answer: list.join(join || ', ') };
+  }
+
+  // ------------------------------------------------------------ pictures (SVG strings)
+  function svgWrap(w, h, body, label) {
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' ' + h + '" width="' + w + '" height="' + h +
+      '" role="img" aria-label="' + (label || '') + '">' + body + '</svg>';
+  }
+  function flat(x, y, c) {
+    var s = '<rect x="' + x + '" y="' + y + '" width="' + 10 * c + '" height="' + 10 * c + '" fill="' + BLOCK.hundred + '" stroke="#3d6b12" stroke-width="1.5"/>';
+    for (var i = 1; i < 10; i++) {
+      s += '<line x1="' + (x + i * c) + '" y1="' + y + '" x2="' + (x + i * c) + '" y2="' + (y + 10 * c) + '" stroke="#5c8f22" stroke-width=".7"/>';
+      s += '<line x1="' + x + '" y1="' + (y + i * c) + '" x2="' + (x + 10 * c) + '" y2="' + (y + i * c) + '" stroke="#5c8f22" stroke-width=".7"/>';
+    }
+    return s;
+  }
+  function rod(x, y, c) {
+    var s = '<rect x="' + x + '" y="' + y + '" width="' + c + '" height="' + 10 * c + '" fill="' + BLOCK.ten + '" stroke="#9a7a00" stroke-width="1.5"/>';
+    for (var i = 1; i < 10; i++) s += '<line x1="' + x + '" y1="' + (y + i * c) + '" x2="' + (x + c) + '" y2="' + (y + i * c) + '" stroke="#b89200" stroke-width=".7"/>';
+    return s;
+  }
+  function cube(x, y, c) {
+    return '<rect x="' + x + '" y="' + y + '" width="' + c + '" height="' + c + '" fill="' + BLOCK.one + '" stroke="#7a1010" stroke-width="1.5"/>';
+  }
+  // Base-ten blocks for 0..999: flats, then rods, then cubes (2 rows of up to 5).
+  function blocks(n, opts) {
+    opts = opts || {};
+    var c = opts.c || 11, h = Math.floor(n / 100), t = Math.floor(n / 10) % 10, o = n % 10;
+    var x = 0, body = '', H = 10 * c, gap = c * 0.9;
+    for (var i = 0; i < h; i++) { body += flat(x, 0, c); x += 10 * c + gap; }
+    for (i = 0; i < t; i++) { body += rod(x, 0, c); x += c + c * 0.55; }
+    if (t) x += gap * 0.6;
+    for (i = 0; i < o; i++) {
+      var col = i % 5, row = Math.floor(i / 5);
+      body += cube(x + col * (c + 3), H - c - row * (c + 3), c);
+    }
+    if (o) x += Math.min(o, 5) * (c + 3);
+    var w = Math.max(x, c) + 2;
+    return svgWrap(w, H + 2, '<g transform="translate(1,1)">' + body + '</g>', 'base ten blocks');
+  }
+  // Place value counters in a chart, for numbers with 4 or more digits.
+  function counters(n, D) {
+    var cw = 74, ch = 132, r = 10, body = '';
+    for (var k = D - 1; k >= 0; k--) {
+      var x = (D - 1 - k) * cw, d = digitAt(n, k);
+      body += '<rect x="' + x + '" y="0" width="' + cw + '" height="' + ch + '" fill="#fff" stroke="#555" stroke-width="1.5"/>';
+      body += '<rect x="' + x + '" y="0" width="' + cw + '" height="26" fill="' + PV_COLOR[k] + '" stroke="#555" stroke-width="1.5"/>';
+      body += '<text x="' + (x + cw / 2) + '" y="18" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">' + PLACE_SHORT[k] + '</text>';
+      for (var i = 0; i < d; i++) {
+        var cx = x + 14 + (i % 3) * 23, cy = 44 + Math.floor(i / 3) * 30;
+        body += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + PV_COLOR[k] + '" stroke="#222" stroke-width="1.3"/>';
+      }
+    }
+    return svgWrap(D * cw + 2, ch + 2, '<g transform="translate(1,1)">' + body + '</g>', 'place value counters');
+  }
+  function numPicture(n) { return n <= 999 ? blocks(n) : counters(n, nd(n)); }
+
+  var OBJECTS = {
+    counters: function (x, y, s) { return '<circle cx="' + x + '" cy="' + y + '" r="' + s * 0.42 + '" fill="#e04a3a" stroke="#222" stroke-width="1.5"/>'; },
+    cubes: function (x, y, s) { var a = s * 0.78; return '<rect x="' + (x - a / 2) + '" y="' + (y - a / 2) + '" width="' + a + '" height="' + a + '" fill="#2f6fbd" stroke="#222" stroke-width="1.5"/>'; },
+    stars: function (x, y, s) {
+      var p = [], R = s * 0.48, rr = R * 0.45;
+      for (var i = 0; i < 10; i++) { var a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? rr : R; p.push((x + q * Math.cos(a)).toFixed(1) + ',' + (y + q * Math.sin(a)).toFixed(1)); }
+      return '<polygon points="' + p.join(' ') + '" fill="#f2b705" stroke="#222" stroke-width="1.3"/>';
+    },
+    balls: function (x, y, s) {
+      var R = s * 0.42;
+      return '<circle cx="' + x + '" cy="' + y + '" r="' + R + '" fill="#3f9b3a" stroke="#222" stroke-width="1.5"/>' +
+        '<path d="M' + (x - R) + ' ' + y + ' Q' + x + ' ' + (y - R * 0.6) + ' ' + (x + R) + ' ' + y + '" fill="none" stroke="#fff" stroke-width="1.6"/>';
+    }
+  };
+  function tenFrames(n, obj, s) {
+    s = s || 40; var frames = Math.max(1, Math.ceil(n / 10)), body = '', fw = 5 * s, gap = 16;
+    for (var f = 0; f < frames; f++) {
+      var y0 = f * (2 * s + gap);
+      for (var i = 0; i < 10; i++) {
+        var cx = (i % 5) * s, cy = y0 + Math.floor(i / 5) * s;
+        body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
+        if (f * 10 + i < n) body += OBJECTS[obj](cx + s / 2, cy + s / 2, s);
+      }
+    }
+    return svgWrap(fw + 4, frames * 2 * s + (frames - 1) * gap + 4, '<g transform="translate(2,2)">' + body + '</g>', 'ten frame');
+  }
+  function rowsOf(n, obj, per, s) {
+    s = s || 34; var body = '', rows = Math.ceil(n / per);
+    for (var i = 0; i < n; i++) body += OBJECTS[obj]((i % per) * s + s / 2 + Math.floor((i % per) / 5) * 10, Math.floor(i / per) * (s + 6) + s / 2, s);
+    return svgWrap(per * s + (per > 5 ? 10 * Math.floor((per - 1) / 5) : 0) + 2, rows * (s + 6), body, 'objects in rows');
+  }
+  function scatter(r, n, obj, s) {
+    s = s || 40; var cols = n > 12 ? 6 : 5, rows = Math.ceil((n + 3) / cols), cells = [];
+    for (var i = 0; i < cols * rows; i++) cells.push(i);
+    cells = shuffle(r, cells).slice(0, n);
+    var body = '', pad = s * 0.2;
+    cells.forEach(function (c) {
+      var x = (c % cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
+      var y = Math.floor(c / cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
+      body += OBJECTS[obj](x, y, s);
+    });
+    return svgWrap(cols * (s + pad * 2), rows * (s + pad * 2), body, 'objects');
+  }
+  // Number line: ticks, labels only where given, a down arrow on one tick.
+  function numberLine(start, step, count, labels, arrowAt) {
+    var W = 620, L = 56, R = W - 56, y = 74, body = '', u = (R - L) / count;
+    body += '<line x1="' + (L - 14) + '" y1="' + y + '" x2="' + (R + 14) + '" y2="' + y + '" stroke="#222" stroke-width="2.5"/>';
+    for (var i = 0; i <= count; i++) {
+      var x = L + i * u, big = labels.indexOf(i) >= 0;
+      body += '<line x1="' + x + '" y1="' + (y - (big ? 12 : 8)) + '" x2="' + x + '" y2="' + (y + (big ? 12 : 8)) + '" stroke="#222" stroke-width="' + (big ? 2.5 : 1.8) + '"/>';
+      if (big) body += '<text x="' + x + '" y="' + (y + 44) + '" text-anchor="middle" font-size="30" font-weight="700" font-family="Andika,sans-serif">' + fmt(start + i * step) + '</text>';
+    }
+    if (arrowAt != null) {
+      var ax = L + arrowAt * u;
+      // the shaft ends exactly where the arrowhead's base starts
+      body += '<line x1="' + ax + '" y1="8" x2="' + ax + '" y2="' + (y - 30) + '" stroke="#1F4E8C" stroke-width="5"/>' +
+        '<polygon points="' + (ax - 12) + ',' + (y - 30) + ' ' + (ax + 12) + ',' + (y - 30) + ' ' + ax + ',' + (y - 14) + '" fill="#1F4E8C"/>';
+    }
+    return svgWrap(W, 128, body, 'number line');
+  }
+  // Place value chart with hops (variant 1b): the leading digit hops p places.
+  function hopsChart(numStr, p, dir, cols) {
+    // cols: array of place indexes, high to low; place -1 = tenths, -2 = hundredths, -3 = thousandths
+    var cw = 64, top = 64, body = '', W = cols.length * cw, names = { '-1': 't', '-2': 'h', '-3': 'th' };
+    var digs = placeDigits(numStr);
+    cols.forEach(function (k, i) {
+      var x = i * cw, col = k >= 0 ? PV_COLOR[k] : ['#e86fa6', '#7d5ba6', '#2e9fb0'][-k - 1];
+      body += '<rect x="' + x + '" y="' + top + '" width="' + cw + '" height="30" fill="' + col + '" stroke="#555" stroke-width="1.5"/>';
+      body += '<text x="' + (x + cw / 2) + '" y="' + (top + 21) + '" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">' + (k >= 0 ? PLACE_SHORT[k] : names[k]) + '</text>';
+      body += '<rect x="' + x + '" y="' + (top + 30) + '" width="' + cw + '" height="48" fill="#fff" stroke="#555" stroke-width="1.5"/>';
+      if (digs[k] != null) body += '<text x="' + (x + cw / 2) + '" y="' + (top + 64) + '" text-anchor="middle" font-size="28" font-weight="700" font-family="Andika,sans-serif">' + digs[k] + '</text>';
+      if (k === 0 && cols.indexOf(-1) >= 0) body += '<circle cx="' + (x + cw) + '" cy="' + (top + 66) + '" r="4.5" fill="#111"/>';
+    });
+    var lead = Math.max.apply(null, Object.keys(digs).map(Number));
+    var i0 = cols.indexOf(lead), sgn = dir === 'left' ? -1 : 1, gap = 6;
+    for (var h = 0; h < p; h++) {
+      var x1 = (i0 + sgn * h) * cw + cw / 2 + sgn * gap, x2 = (i0 + sgn * (h + 1)) * cw + cw / 2 - sgn * (gap + 9);
+      var mx = (x1 + x2) / 2, yb = top - 4;
+      body += '<path d="M' + x1 + ' ' + yb + ' Q' + mx + ' ' + (yb - 46) + ' ' + x2 + ' ' + (yb - 4) + '" fill="none" stroke="#C45500" stroke-width="2.6"/>';
+      // head: its base sits on the arc end; the tip points down toward the column, short of the next arc
+      body += '<polygon points="' + (x2 - 6) + ',' + (yb - 9) + ' ' + (x2 + 6) + ',' + (yb - 3) + ' ' + (x2 + sgn * 9) + ',' + (yb + 4) + '" fill="#C45500"/>';
+      body += '<text x="' + mx + '" y="' + (yb - 30) + '" text-anchor="middle" font-size="14" font-weight="700" fill="#C45500">' + (dir === 'left' ? '×10' : '÷10') + '</text>';
+    }
+    return svgWrap(W + 2, top + 80, '<g transform="translate(1,0)">' + body + '</g>', 'place value chart with hops');
+  }
+  function placeDigits(numStr) {
+    var s = String(numStr).replace(/,/g, ''), parts = s.split('.'), out = {};
+    var w = parts[0];
+    for (var i = 0; i < w.length; i++) out[w.length - 1 - i] = w[i];
+    if (parts[1]) for (i = 0; i < parts[1].length; i++) out[-(i + 1)] = parts[1][i];
+    return out;
+  }
+  function pvChart(n) {
+    var D = nd(n), cw = 66, body = '';
+    for (var k = D - 1; k >= 0; k--) {
+      var x = (D - 1 - k) * cw;
+      body += '<rect x="' + x + '" y="0" width="' + cw + '" height="30" fill="' + PV_COLOR[k] + '" stroke="#555" stroke-width="1.5"/>' +
+        '<text x="' + (x + cw / 2) + '" y="21" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">' + PLACE_SHORT[k] + '</text>' +
+        '<rect x="' + x + '" y="30" width="' + cw + '" height="50" fill="#fff" stroke="#555" stroke-width="1.5"/>' +
+        '<text x="' + (x + cw / 2) + '" y="66" text-anchor="middle" font-size="30" font-weight="700" font-family="Andika,sans-serif">' + digitAt(n, k) + '</text>';
+    }
+    return svgWrap(D * cw + 2, 82, '<g transform="translate(1,1)">' + body + '</g>', 'place value chart');
+  }
+  function track(cells) {
+    var cw = 74, body = '';
+    cells.forEach(function (c, i) {
+      var x = i * (cw + 8);
+      body += '<rect x="' + x + '" y="2" width="' + cw + '" height="60" rx="4" fill="#fff" stroke="#222" stroke-width="' + (c == null ? 2 : 2.5) + '"' + (c == null ? ' stroke-dasharray="6 5"' : '') + '/>';
+      body += '<text x="' + (x + cw / 2) + '" y="42" text-anchor="middle" font-size="' + (c == null ? 26 : 24) + '" font-weight="700" fill="' + (c == null ? '#1F4E8C' : '#111') + '" font-family="Andika,sans-serif">' + (c == null ? '?' : fmt(c)) + '</text>';
+    });
+    return svgWrap(cells.length * (cw + 8), 66, body, 'number track');
+  }
+
+  // ------------------------------------------------------------ context lines (checked lists)
+  var NAMES = ['Omar', 'Noor', 'Mariam', 'Ali', 'Fatima', 'Hamad', 'Aisha', 'Yousef', 'Sara', 'Khalid', 'Maha', 'Saad'];
+  function storyName(r) { return pick(r, NAMES); }
+
+  // ------------------------------------------------------------ problem types
+  var T = {};
+
+  // ---- 1. count objects
+  T.count = {
+    label: 'Count objects', grades: ['PK', 'K', 'G1'],
+    defaults: { PK: 1, K: 3, G1: 6 },
+    tiers: function () {
+      return [
+        { lo: 1, hi: 3, show: 'frame', simple: 1 }, { lo: 4, hi: 5, show: 'frame', simple: 1 }, { lo: 6, hi: 10, show: 'frame', simple: 1 },
+        { lo: 6, hi: 10, show: 'scatter' }, { lo: 11, hi: 20, show: 'frame', simple: 1 }, { lo: 11, hi: 20, show: 'scatter' },
+        { lo: 21, hi: 50, show: 'rows', simple: 1 }, { lo: 51, hi: 99, show: 'rows' }];
+    },
+    pick: function (r, t) { return { n: ri(r, t.lo, t.hi), obj: pick(r, Object.keys(OBJECTS)), show: t.show, layout: Math.floor(r() * 1e9) }; },
+    build: function (v, P) {
+      var r = mulberry(v.layout || 1), pic;
+      if (v.show === 'frame') pic = tenFrames(v.n, v.obj);
+      else if (v.show === 'scatter') pic = scatter(r, v.n, v.obj);
+      else pic = rowsOf(v.n, v.obj, 10, 30);
+      var steps = [];
+      if (v.n > 20) {
+        var tens = Math.floor(v.n / 10), ones = v.n % 10, seq = [];
+        for (var i = 1; i <= tens; i++) seq.push(i * 10);
+        steps.push({ text: 'Count the rows of 10.', change: tens + ' rows', say: 'Each row has 10. Point to each row.' });
+        steps.push({ text: 'Count in tens.', change: seq.join(', '), say: 'Count in tens with me: ' + seq.join(', ') + '.' });
+        steps.push({ text: 'Count on the ones.', change: ones ? ones + ' more' : 'no more', say: ones ? 'Now count on the ones from ' + tens * 10 + '.' : 'There are no more.' });
+      } else {
+        steps.push({ text: 'Touch each one. Say one number.', change: '1, 2, 3, ...', say: 'Touch and count. One number for each ' + v.obj.replace(/s$/, '') + '.' });
+        if (v.show === 'frame') steps.push({ text: v.n > 5 ? 'A full row is 5.' : 'Look at the ten frame.', change: v.n > 5 ? '5 and ' + (v.n - 5 > 5 ? '5 and ' + (v.n - 10) : v.n - 5) : v.n + ' in the row', say: v.n > 5 ? 'A full row is 5. Count on.' : 'Count the row.' });
+        else steps.push({ text: 'Count each one once.', change: 'no skips', say: 'Move each one as you count it.' });
+      }
+      steps.push({ text: 'The last number tells how many.', change: String(v.n), say: 'There are ' + v.n + ' ' + v.obj + '.' });
+      return {
+        prompt: 'How many ' + v.obj + '?', picture: pic, ans: [String(v.n)],
+        story: P.story ? storyName(r) + ' has some ' + v.obj + '.' : '',
+        steps: steps, mistake: 'Counting one twice gives ' + (v.n + 1) + '.', meta: { n: v.n, show: v.show, max: v.n }
+      };
+    }
+  };
+
+  // ---- 2. one more / less, ten more / less, ... (params.delta, params.dir)
+  function crossOK(n, k, dir) { return dir === 'more' ? digitAt(n, k) === 9 : digitAt(n, k) === 0; }
+  T.moreless = {
+    label: '1, 10, 100 ... more or less', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: 1, G1: 2, G2: 2, G3: 2, G4: 3, G5: 4 },
+    tiers: function (P) {
+      var k = Math.round(Math.log10(P.delta || 1)), dir = P.dir || 'more', list = [];
+      for (var D = k + 1; D <= 7; D++) {
+        var lo = Math.pow(10, D - 1), hi = Math.pow(10, D) - 1;
+        if (dir === 'less' && D === k + 1) lo = Math.max(lo, 2 * Math.pow(10, k));
+        if (D === 1) { list.push({ D: 1, lo: dir === 'less' ? 2 : 1, hi: 4, cross: false, simple: 1 }); list.push({ D: 1, lo: dir === 'less' ? 6 : 5, hi: dir === 'less' ? 9 : 8, cross: false, simple: 1 }); }
+        else if (D === k + 1) { list.push({ D: D, lo: lo, hi: Math.floor((lo + hi) / 2), cross: false, simple: 1 }); list.push({ D: D, lo: Math.floor((lo + hi) / 2) + 1, hi: hi, cross: false, simple: 1 }); }
+        else list.push({ D: D, lo: lo, hi: hi, cross: false, simple: 1 });
+        if (dir === 'more' || D >= k + 2) list.push({ D: D, lo: lo, hi: hi, cross: true });
+      }
+      return list;
+    },
+    defaultTier: function (P, list) {
+      var g = gi(P.grade), k = Math.round(Math.log10(P.delta || 1));
+      var Dg = Math.max(k + 1, [1, 1, 2, 3, 3, 5, 6][g]);
+      if (k === 0 && P.grade === 'K') return 1;
+      var found = 1;
+      for (var i = 0; i < list.length; i++) if (list[i].D === Dg && !list[i].cross) found = i;
+      return found;
+    },
+    pick: function (r, t, P) {
+      var k = Math.round(Math.log10(P.delta || 1)), dir = P.dir || 'more';
+      for (var tries = 0; tries < 400; tries++) {
+        var n = ri(r, t.lo, t.hi);
+        if (t.cross) { n = n - digitAt(n, k) * Math.pow(10, k) + (dir === 'more' ? 9 : 0) * Math.pow(10, k); }
+        else if (crossOK(n, k, dir)) continue;
+        if (dir === 'less' && n - P.delta < 0) continue;
+        if (n % Math.pow(10, k + 1) === 0 && !t.cross && t.D > 1) continue;
+        if (nd(n) !== t.D) continue;
+        var m = dir === 'more' ? n + P.delta : n - P.delta;
+        return { n: n, m: m, pic: !t.cross && n <= 9999, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('moreless: no number');
+    },
+    build: function (v, P) {
+      var k = Math.round(Math.log10(P.delta || 1)), dir = P.dir || 'more', d = digitAt(v.n, k), cross = (dir === 'more' ? d === 9 : d === 0);
+      var steps = [{ text: 'Find the ' + PLACE[k] + ' digit.', change: PLACE[k] + ': ' + d, say: fmt(P.delta) + ' ' + dir + ': look at the ' + PLACE[k] + '.' }];
+      if (!cross) {
+        steps.push({ text: fmt(P.delta) + ' ' + dir + ': ' + (dir === 'more' ? 'add' : 'take away') + ' 1 ' + PLACE1[k] + '.', change: d + ' ' + unitWord(k, d) + ' → ' + (dir === 'more' ? d + 1 : d - 1) + ' ' + unitWord(k, dir === 'more' ? d + 1 : d - 1), say: 'Only the ' + PLACE[k] + ' digit changes.' });
+      } else if (dir === 'more') {
+        steps.push({ text: 'Add 1 ' + PLACE1[k] + ': 10 ' + PLACE[k] + '.', change: '9 ' + PLACE[k] + ' → 10 ' + PLACE[k], say: '10 ' + PLACE[k] + ' make 1 ' + PLACE1[k + 1] + '. Exchange.' });
+        steps.push({ text: 'Exchange 10 ' + PLACE[k] + ' for 1 ' + PLACE1[k + 1] + '.', change: '0 ' + PLACE[k], say: 'A place holds only one digit.' });
+      } else {
+        steps.push({ text: 'No ' + PLACE[k] + '. Exchange 1 ' + PLACE1[k + 1] + '.', change: '0 → 10 ' + PLACE[k], say: 'There are 0 ' + PLACE[k] + ', so we exchange first.' });
+        steps.push({ text: 'Take away 1 ' + PLACE1[k] + '.', change: '10 → 9 ' + PLACE[k], say: 'Now take 1 ' + PLACE1[k] + ' away.' });
+      }
+      steps.push({ text: 'Read the new number.', change: fmt(v.m), say: fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.' });
+      var r = mulberry(v.ctx || 1);
+      return {
+        prompt: 'Find ' + fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + '.', picture: v.pic ? numPicture(v.n) : '', ans: [fmt(v.m)], focus: v.pic ? '' : fmt(v.n),
+        story: P.story ? storyName(r) + ' makes ' + fmt(v.n) + ' with ' + (v.n <= 999 ? 'blocks' : 'counters') + '.' : '',
+        steps: steps,
+        mistake: (dir === 'more' ? fmt(v.n + (k ? P.delta / 10 : 10)) : fmt(Math.max(0, v.n - (k ? P.delta / 10 : 10)))) + ' = the wrong place changed.',
+        meta: { n: v.n, m: v.m, cross: cross, pic: !!v.pic, max: Math.max(v.n, v.m) }
+      };
+    }
+  };
+
+  // ---- 3. tens and ones (represent: write the number shown)
+  T.tensones = {
+    label: 'Tens and ones: write the number shown', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: 1, G1: 2, G2: { D: 3, zero: false }, G3: { D: 3, zero: true }, G4: { D: 5, zero: false }, G5: { D: 6, zero: false } },
+    tiers: function () {
+      var list = [{ D: 2, lo: 11, hi: 15, zero: false, simple: 1 }, { D: 2, lo: 16, hi: 19, zero: false, simple: 1 }];
+      list.push({ D: 2, lo: 21, hi: 99, zero: false, simple: 1 });
+      for (var D = 3; D <= 7; D++) { list.push({ D: D, zero: false, simple: 1 }); list.push({ D: D, zero: true }); }
+      return list;
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var n = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D);
+        var s = String(n), z = s.slice(1).indexOf('0') >= 0;
+        if (z !== t.zero) continue;
+        return { n: n };
+      }
+      throw new Error('tensones');
+    },
+    build: function (v) {
+      var D = nd(v.n), steps = [];
+      for (var k = D - 1; k >= 0; k--) {
+        var d = digitAt(v.n, k);
+        steps.push({ text: 'Count the ' + PLACE[k] + '.', change: d + ' ' + unitWord(k, d), say: (v.n <= 999 ? ['Count the cubes.', 'Count the rods. Each rod is 10.', 'Count the flats. Each flat is 100.'][k] : 'Count the ' + PLACE[k] + ' counters.') });
+      }
+      if (steps.length > 3) steps = [{ text: 'Count the counters in each column.', change: String(v.n).split('').join(' | '), say: 'Start with the biggest place. Say each digit.' }];
+      if (/0/.test(String(v.n).slice(1))) steps.push({ text: 'No counters? Write 0 there.', change: '0 holds the place', say: 'Zero holds the place.' });
+      steps.push({ text: 'Write the number.', change: fmt(v.n), say: 'The number is ' + fmt(v.n) + '.' });
+      return {
+        prompt: 'Write the number shown.', picture: numPicture(v.n), ans: [fmt(v.n)], steps: steps,
+        mistake: (D > 1 ? fmt(Number(String(v.n).split('').reverse().join('')) || v.n + 1) + ' = places swapped.' : ''),
+        meta: { n: v.n, zero: /0/.test(String(v.n).slice(1)), max: v.n }
+      };
+    }
+  };
+
+  // ---- 4. partition into place value parts
+  T.partition = {
+    label: 'Partition (expanded form)', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: 1, G1: 2, G2: { D: 3, zero: false }, G3: { D: 3, zero: true }, G4: { D: 6, zero: false }, G5: { D: 7, zero: false } },
+    tiers: function () {
+      var list = [{ D: 2, lo: 11, hi: 15, simple: 1 }, { D: 2, lo: 16, hi: 19, simple: 1 }, { D: 2, lo: 21, hi: 99, simple: 1 }, { D: 3, zero: false, pic: true, simple: 1 }, { D: 3, zero: true }];
+      for (var D = 4; D <= 7; D++) { list.push({ D: D, zero: false, simple: 1 }); list.push({ D: D, zero: true }); }
+      return list;
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var n = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D), z = String(n).slice(1).indexOf('0') >= 0;
+        if (t.lo && n % 10 === 0) continue;
+        if (!t.lo && z !== t.zero) continue;
+        if (t.zero && /^.0*$/.test(String(n))) continue;
+        return { n: n, pic: t.D <= 2 || !!t.pic, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('partition');
+    },
+    build: function (v, P) {
+      var D = nd(v.n), parts = [], steps = [];
+      for (var k = D - 1; k >= 0; k--) {
+        var d = digitAt(v.n, k);
+        if (d) { parts.push(fmt(d * Math.pow(10, k))); }
+      }
+      if (D <= 3) {
+        for (k = D - 1; k >= 0; k--) {
+          d = digitAt(v.n, k);
+          steps.push({ text: d ? d + ' ' + unitWord(k, d) + ' is ' + fmt(d * Math.pow(10, k)) + '.' : '0 ' + PLACE[k] + ': no part.', change: d ? fmt(d * Math.pow(10, k)) : 'skip', say: d ? 'The ' + PLACE[k] + ' digit is ' + d + '. It is worth ' + fmt(d * Math.pow(10, k)) + '.' : 'Zero: we do not write a part.' });
+        }
+      } else {
+        steps.push({ text: 'Say the value of each digit.', change: parts.join(', '), say: 'Go from the biggest place to the ones.' });
+        if (/0/.test(String(v.n).slice(1))) steps.push({ text: 'A 0 has no part.', change: 'skip the 0s', say: 'Zero: we do not write a part.' });
+      }
+      steps.push({ text: 'Write the parts with +.', change: parts.join(' + '), say: fmt(v.n) + ' = ' + parts.join(' + ') + '.' });
+      var r = mulberry(v.ctx || 1);
+      return {
+        prompt: 'Partition ' + fmt(v.n) + '.', frame: fmt(v.n) + ' = ' + parts.map(function () { return '[]'; }).join(' + '),
+        story: P.story ? storyName(r) + ' makes ' + fmt(v.n) + ' with ' + (v.n <= 999 ? 'blocks' : 'counters') + '.' : '',
+        picture: v.pic ? numPicture(v.n) : '', ans: parts, join: ' + ', steps: steps,
+        mistake: 'Writing the digits (' + String(v.n).split('').filter(function (c) { return c !== '0'; }).join(' + ') + ') = place values missed.',
+        meta: { n: v.n, parts: parts.length, max: v.n, pic: !!v.pic }
+      };
+    }
+  };
+
+  // ---- 5. compare with < > =
+  T.compare = {
+    label: 'Compare with < > =', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { PK: { D: 1, kind: 'far' }, K: { D: 2, kind: 'digits' }, G1: { D: 2, kind: 'lead' }, G2: { D: 3, kind: 'lead' }, G3: { D: 3, kind: 'inner' }, G4: { D: 5, kind: 'lead' }, G5: { D: 6, kind: 'inner' } },
+    tiers: function () {
+      var list = [{ D: 1, kind: 'far', simple: 1 }, { D: 1, kind: 'near' }, { D: 2, kind: 'digits', simple: 1 }];
+      for (var D = 2; D <= 7; D++) { list.push({ D: D, kind: 'lead', simple: 1 }); list.push({ D: D, kind: 'inner' }); }
+      return list;
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var a, b;
+        if (t.D === 1) {
+          a = ri(r, 1, 9); b = ri(r, 1, 9);
+          if (t.kind === 'far' && Math.abs(a - b) < 4) continue;
+          if (t.kind === 'near' && Math.abs(a - b) !== 1) continue;
+        } else if (t.kind === 'digits') { a = randD(r, t.D); b = randD(r, t.D - 1); if (t.D === 2 && b < 3) continue; }
+        else {
+          a = randD(r, t.D); b = randD(r, t.D);
+          var sa = String(a), sb = String(b);
+          if (t.kind === 'lead') { if (sa[0] === sb[0]) continue; }
+          else {
+            var j = ri(r, 1, t.D - 1); sb = sa.slice(0, j) + sb.slice(j);
+            if (sb[j] === sa[j]) continue; b = Number(sb);
+          }
+        }
+        if (a === b) continue;
+        if (r() < 0.5) { var x = a; a = b; b = x; }
+        return { a: a, b: b, pic: t.D <= 2 && t.kind !== 'inner' };
+      }
+      throw new Error('compare');
+    },
+    build: function (v, P) {
+      var sym = v.a > v.b ? '>' : '<', steps = [], Da = nd(v.a), Db = nd(v.b);
+      if (Da !== Db) {
+        steps.push({ text: 'Count the digits.', change: Da + ' digits and ' + Db + ' digits', say: 'More digits means a greater number.' });
+      } else if (Da === 1) {
+        steps.push({ text: 'Find both numbers on a number line.', change: v.a + ' and ' + v.b, say: 'The number further along is greater.' });
+      } else {
+        var sa = String(v.a), sb = String(v.b), j = 0;
+        while (sa[j] === sb[j]) j++;
+        var k = Da - 1 - j;
+        steps.push({ text: 'Same number of digits.', change: Da + ' and ' + Db, say: 'Start with the biggest place.' });
+        if (j > 0) steps.push({ text: 'The same ' + PLACE.slice(k + 1, Da).reverse().join(', ') + '.', change: 'look further', say: 'These are the same, so we look at the next place.' });
+        steps.push({ text: 'Compare the ' + PLACE[k] + '.', change: sa[j] + ' and ' + sb[j], say: (sa[j] > sb[j] ? sa[j] + ' is greater than ' + sb[j] : sa[j] + ' is less than ' + sb[j]) + '.' });
+      }
+      steps.push({ text: 'Write the sign.', change: fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), say: fmt(v.a) + (sym === '>' ? ' is greater than ' : ' is less than ') + fmt(v.b) + '.' });
+      return {
+        prompt: 'Write <, > or =.', frame: fmt(v.a) + ' [] ' + fmt(v.b),
+        picture: v.pic ? (v.a <= 10 && v.b <= 10 && gi(P.grade) <= 1 ? sideBySide(tenFrames(v.a, 'counters', 30), tenFrames(v.b, 'counters', 30)) : sideBySide(blocks(v.a, { c: 9 }), blocks(v.b, { c: 9 }))) : '',
+        ans: [sym], steps: steps, mistake: (sym === '>' ? '<' : '>') + ' = the sign turned around.',
+        meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), pic: !!v.pic }
+      };
+    }
+  };
+  function sideBySide(s1, s2) {
+    var w1 = +/width="([\d.]+)"/.exec(s1)[1], w2 = +/width="([\d.]+)"/.exec(s2)[1];
+    var h1 = +/height="([\d.]+)"/.exec(s1)[1], h2 = +/height="([\d.]+)"/.exec(s2)[1], g = 70, H = Math.max(h1, h2);
+    var inner = function (s) { return s.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, ''); };
+    return svgWrap(w1 + w2 + g, H, '<g transform="translate(0,' + (H - h1) + ')">' + inner(s1) + '</g><g transform="translate(' + (w1 + g) + ',' + (H - h2) + ')">' + inner(s2) + '</g>' +
+      '<line x1="' + (w1 + g / 2) + '" y1="4" x2="' + (w1 + g / 2) + '" y2="' + (H - 4) + '" stroke="#bbb" stroke-width="2" stroke-dasharray="5 5"/>', 'two pictures');
+  }
+
+  // ---- 6. order numbers
+  T.order = {
+    label: 'Order numbers', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: { kind: 'teens' }, G1: { D: 2, kind: 'lead', n: 3 }, G2: { D: 3, kind: 'lead', n: 3 }, G3: { D: 3, kind: 'lead', n: 4 }, G4: { D: 5, kind: 'lead', n: 3 }, G5: { D: 6, kind: 'lead', n: 4 } },
+    tiers: function () {
+      var list = [{ D: 1, n: 3, kind: 'far', simple: 1 }, { D: 2, n: 3, kind: 'teens', lo: 11, hi: 19, simple: 1 }, { D: 2, n: 3, kind: 'lead' }, { D: 2, n: 4, kind: 'lead' }];
+      for (var D = 3; D <= 7; D++) { list.push({ D: D, n: 3, kind: 'far', simple: 1 }); list.push({ D: D, n: 3, kind: 'lead' }); list.push({ D: D, n: 4, kind: 'lead' }); }
+      return list;
+    },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 400; tries++) {
+        var nums = [], lead = ri(r, t.D === 2 ? 2 : 1, 9);
+        for (var i = 0; i < t.n; i++) {
+          var x = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D);
+          if (t.kind === 'lead' && t.D > 1) x = Number(String(lead) + String(x).slice(1));
+          nums.push(x);
+        }
+        var u = nums.filter(function (x, i) { return nums.indexOf(x) === i; });
+        if (u.length !== t.n) continue;
+        var s = u.slice().sort(function (a, b) { return a - b; });
+        if (t.kind === 'far' || t.kind === 'teens') { var ok = true; for (i = 1; i < s.length; i++) if (s[i] - s[i - 1] < (t.lo || t.D === 1 ? 2 : Math.pow(10, t.D - 1))) ok = false; if (!ok) continue; }
+        var dir = P.dir || 'up', sorted = dir === 'up' ? s : s.slice().reverse();
+        var shown = shuffle(r, u);
+        if (shown.join() === sorted.join() || shown.join() === sorted.slice().reverse().join()) continue;
+        return { shown: shown, sorted: sorted, dir: dir, ctx: Math.floor(r() * 1e9) };
+      }
+      throw new Error('order');
+    },
+    build: function (v, P) {
+      var up = v.dir === 'up', steps = [];
+      steps.push({ text: 'Compare the biggest place first.', change: v.shown.map(fmt).join(', '), say: 'Look at the first digit of each number.' });
+      steps.push({ text: up ? 'Find the smallest.' : 'Find the greatest.', change: fmt(v.sorted[0]), say: (up ? 'The smallest is ' : 'The greatest is ') + fmt(v.sorted[0]) + '.' });
+      steps.push({ text: 'Find the next one.', change: fmt(v.sorted[1]), say: 'Then ' + fmt(v.sorted[1]) + '.' });
+      steps.push({ text: 'Write them in order.', change: v.sorted.map(fmt).join(', '), say: 'In order: ' + v.sorted.map(fmt).join(', ') + '.' });
+      var r = mulberry(v.ctx || 1);
+      return {
+        prompt: 'Write the numbers from ' + (up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.map(fmt).join('     '),
+        story: P.story ? storyName(r) + ' has ' + v.shown.length + ' number cards.' : '',
+        picture: '', ans: v.sorted.map(fmt), join: ', ', leak: 'joined', steps: steps,
+        mistake: 'The order turned around (' + v.sorted.slice().reverse().map(fmt).join(', ') + ').',
+        meta: { nums: v.sorted, max: v.sorted.reduce(function (a, b) { return Math.max(a, b); }), n: v.sorted.length }
+      };
+    }
+  };
+
+  // ---- 7. number line position
+  T.numberline = {
+    label: 'Number line: the number at the arrow', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { PK: { id: 'n10' }, K: { id: 'n20' }, G1: { id: 'n100' }, G2: { id: 'n1000' }, G3: { id: 'h10' }, G4: { id: 'n100k' }, G5: { id: 'n10M' } },
+    tiers: function () {
+      return [
+        { id: 'n10e', a: 0, step: 1, count: 10, labels: 'evens', simple: 1 },
+        { id: 'n10', a: 0, step: 1, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n20', a: 0, step: 1, count: 20, labels: 'tens', simple: 1 },
+        { id: 't1', a: 'tens', step: 1, count: 10, labels: 'ends' },
+        { id: 'n100m', a: 0, step: 10, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n100', a: 0, step: 10, count: 10, labels: 'ends' },
+        { id: 'h10', a: 'hundreds', step: 10, count: 10, labels: 'ends' },
+        { id: 'n1000m', a: 0, step: 100, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n1000', a: 0, step: 100, count: 10, labels: 'ends' },
+        { id: 'q1000', a: 0, step: 250, count: 4, labels: 'ends' },
+        { id: 'n10k', a: 0, step: 1000, count: 10, labels: 'ends', simple: 1 },
+        { id: 'tt1000', a: 'tenthousands', step: 1000, count: 10, labels: 'ends' },
+        { id: 'n100km', a: 0, step: 10000, count: 10, labels: 'mid', simple: 1 },
+        { id: 'n100k', a: 0, step: 10000, count: 10, labels: 'ends' },
+        { id: 'n1M', a: 0, step: 100000, count: 10, labels: 'ends', simple: 1 },
+        { id: 'm100k', a: 'millions', step: 100000, count: 10, labels: 'ends' },
+        { id: 'n10M', a: 0, step: 1000000, count: 10, labels: 'ends' },
+        { id: 'q10M', a: 0, step: 2500000, count: 4, labels: 'ends' }];
+    },
+    pick: function (r, t) {
+      var a = t.a;
+      if (a === 'tens') a = ri(r, 1, 8) * 10;
+      if (a === 'hundreds') a = ri(r, 1, 8) * 100;
+      if (a === 'tenthousands') a = ri(r, 1, 8) * 10000;
+      if (a === 'millions') a = ri(r, 1, 8) * 1000000;
+      var labels = t.labels === 'ends' ? [0, t.count] : t.labels === 'mid' ? [0, t.count / 2, t.count] : t.labels === 'evens' ? [0, 2, 4, 6, 8, 10] : [0, 10, 20];
+      var free = []; for (var i = 1; i < t.count; i++) if (labels.indexOf(i) < 0) free.push(i);
+      return { a: a, step: t.step, count: t.count, labels: labels, at: pick(r, free) };
+    },
+    build: function (v) {
+      var val = v.a + v.at * v.step, end = v.a + v.count * v.step, steps = [];
+      steps.push({ text: 'Read the start and the end.', change: fmt(v.a) + ' to ' + fmt(end), say: 'The line goes from ' + fmt(v.a) + ' to ' + fmt(end) + '.' });
+      steps.push({ text: 'Find what each jump is worth.', change: v.count + ' jumps of ' + fmt(v.step), say: fmt(end - v.a) + ' split into ' + v.count + ' equal jumps: each jump is ' + fmt(v.step) + '.' });
+      steps.push({ text: 'Count the jumps to the arrow.', change: v.at + ' jumps', say: 'Count the jumps with me: 1, 2, 3 ...' });
+      steps.push({ text: 'Count on from the start.', change: fmt(v.a) + ' + ' + v.at + ' × ' + fmt(v.step) + ' = ' + fmt(val), say: 'The arrow points to ' + fmt(val) + '.' });
+      return {
+        prompt: 'What number is the arrow pointing to?', picture: numberLine(v.a, v.step, v.count, v.labels, v.at), ans: [fmt(val)], steps: steps,
+        mistake: fmt(v.a + v.at) + ' = counted jumps as 1s.', meta: { val: val, step: v.step, count: v.count, max: end, labels: v.labels.length }
+      };
+    }
+  };
+
+  // ---- 8. round to the nearest 10, 100, 1,000 ...
+  function roundTo(n, p) { return Math.floor((n + p / 2) / p) * p; }
+  T.round = {
+    label: 'Round', grades: ['G2', 'G3', 'G4', 'G5'],
+    defaults: { G2: 1, G3: 1, G4: 4, G5: 7 },
+    tiers: function (P) {
+      var p = P.place || 10, k = Math.round(Math.log10(p)), list = [];
+      for (var D = k + 1; D <= 7; D++) { list.push({ D: D, kind: 'clear', simple: 1 }); list.push({ D: D, kind: 'half' }); list.push({ D: D, kind: 'bridge' }); }
+      return list;
+    },
+    defaultTier: function (P, list) {
+      var g = gi(P.grade), p = P.place || 10, k = Math.round(Math.log10(p));
+      var D = Math.max(k + 2, [2, 2, 2, 3, 3, 5, 6][g]);
+      for (var i = 0; i < list.length; i++) if (list[i].D === D && list[i].kind === 'clear') return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var p = P.place || 10, k = Math.round(Math.log10(p));
+      for (var tries = 0; tries < 600; tries++) {
+        var n = randD(r, t.D), dd = digitAt(n, k - 1), below = n % p;
+        if (below === 0) continue;
+        if (t.kind === 'clear') { if (dd === 5 || digitAt(n, k) === 9) continue; }
+        if (t.kind === 'half') { if (dd !== 5 || digitAt(n, k) === 9) continue; }
+        if (t.kind === 'bridge') { if (dd < 5 || digitAt(n, k) !== 9) continue; }
+        var ans = roundTo(n, p);
+        if (ans === 0) continue;
+        return { n: n, ans: ans };
+      }
+      throw new Error('round');
+    },
+    build: function (v, P) {
+      var p = P.place || 10, k = Math.round(Math.log10(p)), lo = Math.floor(v.n / p) * p, hi = lo + p, half = lo + p / 2, dd = digitAt(v.n, k - 1);
+      var steps = [
+        { text: 'Find the two multiples of ' + fmt(p) + '.', change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between?' },
+        { text: 'Find the halfway number.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
+        { text: 'Look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
+        { text: 'Write the rounded number.', change: fmt(v.ans), say: fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.ans) + '.' }];
+      return {
+        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: '', ans: [fmt(v.ans)], focus: fmt(v.n), steps: steps,
+        mistake: fmt(v.ans === lo ? hi : lo) + ' = rounded the wrong way.', meta: { n: v.n, ans: v.ans, max: v.n }
+      };
+    }
+  };
+
+  // ---- 9. place value of a digit
+  T.digitvalue = {
+    label: 'Value of a digit', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { G1: 1, G2: 3, G3: 3, G4: 7, G5: 9 },
+    tiers: function () {
+      var list = [];
+      for (var D = 2; D <= 7; D++) { list.push({ D: D, chart: true, simple: 1 }); list.push({ D: D, chart: false }); }
+      return list;
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var n = randD(r, t.D), k = ri(r, 1, t.D - 1), d = digitAt(n, k);
+        if (!d) continue;
+        if (String(n).split('').filter(function (c) { return c === String(d); }).length !== 1) continue;
+        return { n: n, k: k, chart: t.chart };
+      }
+      throw new Error('digitvalue');
+    },
+    build: function (v) {
+      var d = digitAt(v.n, v.k), val = d * Math.pow(10, v.k);
+      var steps = [
+        { text: 'Find the ' + d + '.', change: fmt(v.n), say: 'Point to the ' + d + '.' },
+        { text: 'Name its place.', change: PLACE[v.k], say: 'The ' + d + ' is in the ' + PLACE[v.k] + ' place.' },
+        { text: d + ' ' + unitWord(v.k, d) + ' is worth ' + fmt(val) + '.', change: fmt(val), say: 'The value of the ' + d + ' is ' + fmt(val) + '.' }];
+      return {
+        prompt: 'What is the value of the ' + d + ' in ' + fmt(v.n) + '?', picture: v.chart ? pvChart(v.n) : '', ans: [fmt(val)], focus: v.chart ? '' : fmt(v.n), steps: steps,
+        mistake: d + ' = the digit, not its value.', meta: { n: v.n, k: v.k, max: v.n, pic: !!v.chart }
+      };
+    }
+  };
+
+  // ---- 10. multiply and divide by 10, 100, 1,000 (hops)
+  function decStr(x, dp) { var s = x.toFixed(dp); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; }
+  T.times10 = {
+    label: '× and ÷ by 10, 100, 1,000 (hops)', grades: ['G3', 'G4', 'G5'],
+    defaults: { G3: 1, G4: 1, G5: 2 },
+    tiers: function (P) {
+      var div = (P.op || '×') !== '×';
+      return [div ? { D: 2, lo: 11, hi: 49, kind: 'whole', simple: 1 } : { D: 1, kind: 'whole', simple: 1 }, div ? { D: 2, lo: 51, hi: 99, kind: 'whole', simple: 1 } : { D: 2, kind: 'whole', simple: 1 }, { D: 3, kind: 'whole' }, { D: 3, kind: 'zero' },
+        { D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }];
+    },
+    pick: function (r, t, P) {
+      var op = P.op || '×', p = P.power || 1, f = Math.pow(10, p);
+      for (var tries = 0; tries < 400; tries++) {
+        var a, ans, dp = 0;
+        if (t.kind === 'dec') {
+          if (op === '×') { dp = ri(r, 1, Math.min(2, t.D - 1)); var digits = randD(r, t.D); if (digits % 10 === 0) continue; a = digits / Math.pow(10, dp); ans = Math.round(a * f * 1e6) / 1e6; }
+          else { a = randD(r, t.D); if (a % 10 === 0) continue; dp = p; ans = a / f; }
+        } else {
+          var base = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D);
+          if (t.kind === 'zero') { var s = String(base); if (s.indexOf('0') < 0) continue; if (s[s.length - 1] === '0') continue; }
+          else if (String(base).indexOf('0') >= 0 && t.D > 1) continue;
+          if (op === '×') { a = base; ans = base * f; } else { a = base * f; ans = base; }
+        }
+        var aStr = decStr(a, 6), ansStr = decStr(ans, 6);
+        if (Number(ansStr) === 0) continue;
+        return { a: aStr, ans: ansStr };
+      }
+      throw new Error('times10');
+    },
+    build: function (v, P) {
+      var op = P.op || '×', p = P.power || 1, f = Math.pow(10, p), left = op === '×';
+      var dA = placeDigits(v.a), dR = placeDigits(v.ans), ks = Object.keys(dA).map(Number).concat(Object.keys(dR).map(Number));
+      var hiK = Math.max.apply(null, ks), loK = Math.min.apply(null, ks.concat([0])), cols = [];
+      for (var k = hiK; k >= loK; k--) cols.push(k);
+      var steps = [
+        { text: 'Put ' + fmtDec(v.a) + ' in the chart.', change: fmtDec(v.a), say: 'Say each digit and its place.' },
+        { text: (left ? '× ' : '÷ ') + fmt(f) + ': each digit moves ' + p + ' place' + (p > 1 ? 's' : '') + (left ? ' left.' : ' right.'), change: p + ' hop' + (p > 1 ? 's' : ''), say: (left ? '10 times greater: one place left, ' : '10 times smaller: one place right, ') + p + (p > 1 ? ' times.' : ' time.') }];
+      if (left && Number(v.ans) % 1 === 0 && Number(v.a) % 1 === 0) steps.push({ text: 'Fill the empty places with 0.', change: p + ' zero' + (p > 1 ? 's' : ''), say: 'Zero holds the place.' });
+      steps.push({ text: 'Read the new number.', change: fmtDec(v.ans), say: fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + ' = ' + fmtDec(v.ans) + '.' });
+      return {
+        prompt: 'Find ' + fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + '.', frame: fmtDec(v.a) + ' ' + op + ' ' + fmt(f) + ' = []',
+        picture: hopsChart(v.a, p, left ? 'left' : 'right', cols), ans: [fmtDec(v.ans)], steps: steps,
+        mistake: (left ? fmtDec(v.a) + '0' : fmtDec(v.a)) + ' = the digits did not move ' + p + (p > 1 ? ' places.' : ' place.'),
+        meta: { a: Number(v.a), ans: Number(v.ans), dec: /\./.test(v.a + v.ans), max: Math.max(Number(v.a), Number(v.ans)), sig: String(v.a).replace(/[.,0]/g, '').length }
+      };
+    }
+  };
+  function fmtDec(s) { s = String(s); var p = s.split('.'); return fmt(Number(p[0])) + (p[1] ? '.' + p[1] : ''); }
+
+  // ---- 11. count on / back in steps (number track)
+  T.sequence = {
+    label: 'Count in steps: complete the number track', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
+    tiers: function () {
+      return [{ from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
+        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }];
+    },
+    pick: function (r, t, P) {
+      var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = 6;
+      var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
+      for (var tries = 0; tries < 600; tries++) {
+        var first = t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
+        if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
+        var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
+        if (seq[len - 1] > cap) continue;
+        var crosses = Math.floor(seq[0] / unit) !== Math.floor(seq[len - 1] / unit);
+        if (t.cross && !crosses) continue;
+        if (!t.cross && !t.from0 && crosses && unit < cap) continue;
+        if (t.back) seq.reverse();
+        var blanks = shuffle(r, [2, 3, 4, 5]).slice(0, 2).sort();
+        if (P.grade === 'PK' || P.grade === 'K') blanks = [ri(r, 3, 5)];
+        return { seq: seq, blanks: blanks, back: t.back };
+      }
+      throw new Error('sequence');
+    },
+    build: function (v, P) {
+      var s = P.step || 1, cells = v.seq.map(function (x, i) { return v.blanks.indexOf(i) >= 0 ? null : x; });
+      var ans = v.blanks.map(function (i) { return fmt(v.seq[i]); });
+      var steps = [
+        { text: 'Find the rule.', change: (v.back ? '− ' : '+ ') + fmt(s) + ' each time', say: 'Look at two numbers next to each other. What changes?' },
+        { text: 'Count ' + (v.back ? 'back' : 'on') + ' in ' + fmt(s) + 's.', change: v.seq.slice(0, v.blanks[0] + 1).map(fmt).join(', '), say: 'Count ' + (v.back ? 'back' : 'on') + ' with me.' },
+        { text: 'Fill the empty boxes.', change: ans.join(', '), say: 'The missing numbers are ' + ans.join(' and ') + '.' }];
+      return {
+        prompt: 'Count ' + (v.back ? 'back' : 'on') + ' in ' + fmt(s) + 's. Write the missing number' + (ans.length > 1 ? 's.' : '.'),
+        picture: track(cells), ans: ans, join: ', ', steps: steps, mistake: 'Counting in 1s instead of ' + fmt(s) + 's.',
+        meta: { seq: v.seq, back: v.back, max: Math.max.apply(null, v.seq) }
+      };
+    }
+  };
+
+  // ---- 12. write the numeral for number words
+  T.numwords = {
+    label: 'Numerals from words', grades: ['K', 'G1', 'G2', 'G3', 'G4', 'G5'],
+    defaults: { K: 0, G1: 1, G2: 3, G3: 3, G4: 7, G5: 9 },
+    tiers: function () {
+      var list = [{ D: 2, lo: 11, hi: 19, simple: 1 }, { D: 2, lo: 21, hi: 99, simple: 1 }];
+      for (var D = 3; D <= 7; D++) { list.push({ D: D, zero: false, simple: 1 }); list.push({ D: D, zero: true }); }
+      return list;
+    },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 400; tries++) {
+        var n = t.lo ? ri(r, t.lo, t.hi) : randD(r, t.D), z = String(n).slice(1).indexOf('0') >= 0;
+        if (!t.lo && z !== t.zero) continue;
+        return { n: n };
+      }
+      throw new Error('numwords');
+    },
+    build: function (v) {
+      var w = words(v.n), steps = [];
+      if (v.n >= 1000) steps.push({ text: 'Read up to the word before the comma.', change: w.split(', ')[0], say: 'Read the biggest group first.' });
+      steps.push({ text: 'Write the digit for each place.', change: PLACE.slice(0, nd(v.n)).reverse().map(function (p, i) { return String(v.n)[i]; }).join(' '), say: 'Say the place for each digit.' });
+      if (/0/.test(String(v.n).slice(1))) steps.push({ text: 'A place with no word gets a 0.', change: 'zero holds the place', say: 'No tens? Write 0 tens.' });
+      steps.push({ text: 'Write the number.', change: fmt(v.n), say: w + ' is ' + fmt(v.n) + '.' });
+      return {
+        prompt: 'Write the number.', frame: w, picture: '', ans: [fmt(v.n)], steps: steps,
+        mistake: 'Leaving out the 0 placeholder.', meta: { n: v.n, max: v.n }
+      };
+    }
+  };
+
+  // ------------------------------------------------------------ engine
+  function tiersFor(type, P) { return T[type].tiers(P); }
+  function sameTier(type, P, list) {
+    if (P.tier != null) return Math.max(0, Math.min(list.length - 1, P.tier));
+    var d = T[type].defaultTier ? T[type].defaultTier(P, list) : (T[type].defaults[P.grade] != null ? T[type].defaults[P.grade] : 1);
+    if (d && typeof d === 'object') {
+      var want = d; d = 1;
+      for (var i = 0; i < list.length; i++) if (Object.keys(want).every(function (k) { return list[i][k] === want[k]; })) { d = i; break; }
+    }
+    // a default Same tier is never the lowest, so Easier is always a real step down
+    return Math.max(list.length > 2 ? 1 : 0, Math.min(list.length - 2, d));
+  }
+  function levelTier(type, P, level) {
+    var list = tiersFor(type, P), s = sameTier(type, P, list), t = s;
+    if (level === 'easier') {
+      t = -1;
+      for (var i = s - 1; i >= 0; i--) if (list[i].simple) { t = i; break; }
+      if (t < 0) t = Math.max(0, s - 1);
+      if (t === s) t = Math.max(0, s - 1);
+    } else if (level === 'harder') {
+      t = Math.min(list.length - 1, s + 1);
+      if (!list[s].simple) for (var j = s + 1; j < list.length; j++) if (!list[j].simple) { t = j; break; }
+    }
+    return { list: list, index: t, same: s };
+  }
+  function studentText(p) {
+    var pic = (p.picture || '').replace(/<[^>]+>/g, ' ');
+    return [p.story, p.prompt, (p.frame || '').replace(/\[\]/g, ' '), pic].join(' ');
+  }
+  function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
+  function leaks(p) {
+    var text = studentText(p), tk = tokens(text);
+    if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;
+    if (p.leak === 'joined') return text.replace(/\s+/g, ' ').indexOf(p.answer) >= 0 || text.replace(/\s+/g, ' ').indexOf(p.answer.replace(/, /g, ' ')) >= 0;
+    return p.answerParts.some(function (part, i) {
+      var b = p.boxes[i], v = b.point ? part.slice(0, b.pointAt + 1) + '.' + part.slice(b.pointAt + 1) : part;
+      return tk.indexOf(String(Number(v))) >= 0 || tk.indexOf(v) >= 0;
+    });
+  }
+  function finish(type, P, level, tierIdx, code, core) {
+    var a = answerFrom(core.ans, core.join);
+    var p = {
+      type: type, grade: P.grade, gradeLabel: GRADE_LABEL[P.grade], level: level, tier: tierIdx, code: code,
+      title: T[type].label, prompt: core.prompt, story: core.story || '', frame: core.frame || '', picture: core.picture || '', focus: core.focus || '',
+      answer: a.answer, answerParts: a.answerParts, answerDigits: a.answerDigits, boxes: a.boxes,
+      boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,
+      steps: core.steps, meta: core.meta, leak: core.leak || '', readAloud: [core.story, core.prompt, (core.frame || '').replace(/\[\]/g, 'blank')].filter(Boolean).join(' ')
+    };
+    p.key = { answer: a.answer, parts: a.answerParts, mistake: core.mistake || '' };
+    return p;
+  }
+  function norm(P) { P = Object.assign({}, P || {}); if (!P.grade) throw new Error('params.grade is required'); gi(P.grade); return P; }
+
+  function generate(type, params, level, seed) {
+    if (!T[type]) throw new Error('Unknown type ' + type);
+    level = level || 'same';
+    if (['same', 'easier', 'harder'].indexOf(level) < 0) throw new Error('level must be same, easier or harder');
+    var P = norm(params), code = codeOf(seed == null ? 1 : seed);
+    if (P.story == null) P.story = true;
+    var lt = levelTier(type, P, level), t = lt.list[lt.index];
+    var r = makeRng([type, stable(P), level, code]);
+    for (var tries = 0; tries < 60; tries++) {
+      var v = T[type].pick(r, t, P), core = T[type].build(v, P);
+      var p = finish(type, P, level, lt.index, code, core);
+      if (P.avoid && P.avoid.indexOf(sig(p)) >= 0) continue;
+      if (!leaks(p)) { p.values = v; return p; }
+    }
+    throw new Error('Could not make a safe ' + type + ' problem');
+  }
+  // The lesson's own problem, drawn by the same engine (Original).
+  function build(type, params, values) {
+    var P = norm(params); P.story = false;
+    var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core);
+    p.values = values;
+    return p;
+  }
+  function example(type, params, seed) {
+    var p = generate(type, Object.assign({}, params, { story: false }), 'same', 'v' + (parseCode(seed == null ? 1 : seed) + 7919));
+    p.example = true; p.title = 'Example: watch first';
+    return p;
+  }
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer; }
+
+  // items: [{type, params}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
+  function practicePage(items, opts, seed) {
+    opts = opts || {};
+    var count = opts.count || 8, code = codeOf(seed == null ? 1 : seed), lay = opts.layout || 'mixed';
+    if (count < 4 || count > 12) throw new Error('count must be 4 to 12');
+    var levels = opts.level === 'mixed' || !opts.level ? null : opts.level, problems = [], seen = [];
+    var mixedLevels = function (i) { var f = i / count; return f < 1 / 3 ? 'easier' : f < 2 / 3 ? 'same' : 'harder'; };
+    var order = [];
+    if (lay === 'sections') {
+      var per = Math.floor(count / items.length), extra = count % items.length;
+      items.forEach(function (it, j) { for (var i = 0; i < per + (j < extra ? 1 : 0); i++) order.push({ it: it, sec: j, i: i, n: per + (j < extra ? 1 : 0) }); });
+    } else for (var i = 0; i < count; i++) order.push({ it: items[i % items.length], sec: 0, i: i, n: count });
+    order.forEach(function (o, idx) {
+      var lv = levels || (lay === 'sections' ? (function (k, n) { var f = k / n; return f < 1 / 3 ? 'easier' : f < 2 / 3 ? 'same' : 'harder'; })(o.i, o.n) : mixedLevels(idx));
+      var P = Object.assign({}, o.it.params, { avoid: seen.slice() });
+      var p = generate(o.it.type, P, lv, 'v' + (fnv(code + '|' + idx) % 1000000));
+      p.number = idx + 1; p.section = o.sec; p.stars = lv === 'easier' ? 1 : lv === 'same' ? 2 : 3; p.code = code;
+      seen.push(sig(p)); problems.push(p);
+    });
+    if (lay !== 'sections' && !levels) problems.forEach(function (p, i) { p.number = i + 1; });
+    return {
+      code: code, count: count, layout: lay, level: opts.level || 'mixed', problems: problems,
+      key: problems.map(function (p) { return { number: p.number, answer: p.answer, parts: p.answerParts, boxes: p.boxes, mistake: p.key.mistake }; })
+    };
+  }
+
+  var Regen = {
+    version: '0.1', TYPES: T, GRADES: GRADES, GRADE_LABEL: GRADE_LABEL,
+    list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
+    tiers: function (type, params) { return tiersFor(type, norm(params)); },
+    levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
+    generate: generate, build: build, example: example, practicePage: practicePage,
+    parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
+    util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = Regen;
+  else root.Regen = Regen;
+})(typeof window !== 'undefined' ? window : this);

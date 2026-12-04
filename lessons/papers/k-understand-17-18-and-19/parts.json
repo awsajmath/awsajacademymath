@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-understand-17-18-and-19",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-understand-17-18-and-19/warmup-core.json",
+    "support": "lessons/papers/k-understand-17-18-and-19/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-understand-17-18-and-19/homework-core.json",
+    "support": "lessons/papers/k-understand-17-18-and-19/homework-support.json"
+   }
+  }
+ ]
+}

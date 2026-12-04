@@ -142,7 +142,7 @@ attach(L, {
           "Writing 4. Response: “4 tens.”", tell="“Share the tens.”", tools=[BU(8)]),
         N("In this problem we multiply 3 tens.", "★★ 6 × 3 = 18, so 6 × 30 = 180.", ["1. 6 × 3 = 18.", "2. 18 tens = 180."], "Frame: “6 × 30 = 180.”", "Ten rods.",
           "Writing 18. Response: “18 tens.”", tell="“Say it in tens.”", tools=[BU(18)]),
-        N("In this problem we choose the related fact.", "★★ 4 × 8 tens = 32 tens = 320 (a test format: circle 1 answer).", ["1. 4 × 8 = 32.", "2. 32 tens = 320.", "3. Circle c."],
+        N("In this problem we choose the related fact.", "★★ 4 × 8 tens = 32 tens = 320 (an assessment format: circle 1 answer).", ["1. 4 × 8 = 32.", "2. 32 tens = 320.", "3. Circle c."],
           "Read the 3 choices aloud.", "Ten rods.", "Circling 84. Response: “Is it 4 groups of 80?”", tell="“32 tens.”", tools=[BU(32)]),
         N("In this problem numbers are missing.", "★★ 3 × 70 = 210 (21 tens); 240 ÷ 6 = 40 (24 tens ÷ 6 = 4 tens).", ["1. 21 tens: 3 × 7 tens.", "2. 24 tens ÷ 6 = 4 tens."],
           "Frame: “I know ___, so ___.”", "Multiplication chart.", "Writing 7 for the first. Response: “3 × 7 = 21, but 210 is 21 tens.”",

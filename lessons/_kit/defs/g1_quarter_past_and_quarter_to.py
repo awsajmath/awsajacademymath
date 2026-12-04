@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="5-minute times and “15 minutes past” (next step).",
     strands=["addition (fluency)", "time (last week)", "fractions (last month)", "subtracting tens (last term)"],
     checks=["Half past 7.", "A circle in 4 equal parts, 1 shaded: a quarter.", "3 is on the right side of the clock."],
-    gate="if o’clock and half past are not secure, stay on the last step. Run the TA pre-teach (4 quarters; quarter past only) first.",
+    gate="if o’clock and half past are not secure, stay on the last step. Run the instructional assistant pre-teach (4 quarters; quarter past only) first.",
     vocab=[("quarter past", "the minute hand points to 3"), ("quarter to", "the minute hand points to 9"), ("past / to", "the right side / the left side")],
     words=["“The minute hand has moved a quarter of the way round: quarter past.”", "“When the minute hand points to 9, it is quarter to.”",
            "“Is the minute hand on the past side or the to side?”", "“Which hour is the hour hand nearly at?”"],
