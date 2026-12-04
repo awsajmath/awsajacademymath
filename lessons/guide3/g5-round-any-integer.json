@@ -132,7 +132,7 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 46,372 to the nearest 1,000?",
    "look_for": {
-    "right": "1: 46,000",
+    "right": "46,000",
     "mistake": "Writing 47,000 for 46,372."
    }
   },

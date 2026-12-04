@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "ask": "How many cubes are in the shape?",
    "look_for": {
-    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 13, 14, 15, 16 or 17 cm³",
-    "mistake": "Counts only the cubes it can see."
+    "right": "6 cm³",
+    "mistake": "Writes 5: counts only the cubes it can see."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Count 1 layer, then the layers.",
-   "ask": "What is your answer?",
+   "ask": "How many cubes are in 1 layer?",
    "look_for": {
-    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 13, 14, 15, 16 or 17 cm³",
-    "mistake": "Answers without counting or checking."
+    "right": "8 cubes a layer; 16 cm³",
+    "mistake": "Writes 8 cm³: counts only 1 layer."
    }
   },
   {
