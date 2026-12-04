@@ -13,7 +13,7 @@
 //     put in LESSON.best for the problem on screen): every number the problem gives (in its text and its config) is in the
 //     loaded model, and the answer is not, until Show answer. The ½ = 5/10 fraction bar problem loads both bars.
 //  5. Start again after moves brings back the problem as loaded.
-//  6. Show steps: one step a tap, with words; after the answer the steps play by themselves (Pause / Play) and Start
+//  6. Show steps: one step a tap, with words and the part it is about lit; after the answer the steps play by themselves (Pause / Play) and Start
 //     again stops them; with reduced motion nothing plays by itself.
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
@@ -287,6 +287,7 @@ async function steps(b) {
         if (!out.stepsVis) return out;
         st().click(); await sleep(80);
         out.words = c.v.say.hidden ? '' : c.v.say.textContent.trim();
+        out.hi = c.v.box.querySelectorAll('.wy-shi').length;     // the part this step is about, lit (Tim, 4 Dec)
         out.n = c.stp ? c.stp.list.length : 0;
         for (let i = 1; i < out.n; i++) { st().click(); await sleep(50); }
         out.all = !!c.s.all;
@@ -300,6 +301,7 @@ async function steps(b) {
       ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
       if (!r.stepsVis) { await ctx.close(); return; }
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
+      if (!rm) ok(r.hi > 0, `${tag}: the first step lights the part it is about (${r.hi} lit)`);
       ok(r.all, `${tag}: the last step is the answer (${r.n} steps)`);
       if (!rm) { ok(r.play && r.playing && r.moved, `${tag}: after the answer the steps play by themselves with Pause / Play (button ${r.play}, playing ${r.playing}, moved ${r.moved})`); }
       else ok(!r.play && !r.playing && !r.moved, `${tag}: nothing plays by itself (button ${r.play}, playing ${r.playing}, moved ${r.moved})`);
