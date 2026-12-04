@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {
+      "type": "story_moreless",
+      "grades": "K",
+      "match": "^(?:[A-Z][a-z]+ has \\d+|There are \\d+|\\d+ children sit)[^|]*How many \\w+ (?:now|are left)\\? \\| (?:\\d+ and 1 more\\. )?1 (?:more|less) than \\d+ is \\."
+    },
+    {
+      "type": "story_tensones",
+      "grades": "G1",
+      "match": "^Each bag has 10 \\w+\\. There are \\d bags\\. There are \\d more \\w+\\. How many \\w+ are there in all\\?|^[A-Z][a-z]+ has 1 full ten frame\\. [A-Z][a-z]+ has \\d more counters\\. What is [A-Z][a-z]+'s number\\?"
+    },
+    {
+      "type": "story_tensones",
+      "grades": "G2",
+      "match": "^[A-Z][a-z]+ has \\d (?:hundreds|tens|ones), \\d (?:hundreds|tens|ones) and \\d (?:hundreds|tens|ones)\\. What is [A-Z][a-z]+(?:'|’)s number\\?"
+    },
+    {
+      "type": "story_round",
+      "grades": "G3 G4",
+      "match": "^[^|]*\\b\\d[\\d,]* (?:people|books|riyals|cars|visitors)\\b[^|]*\\. Round the number of \\w+ to the nearest (?:10|100|1,000|10,000)\\."
+    }
+  ]
+}
