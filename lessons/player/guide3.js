@@ -7,8 +7,9 @@
                   slide: "What is 6,058 + 30?", "<the task> How do you know?", "What do we do first?")
         LOOK FOR  ✓ the answer (.aval, .answer, the answers slide) and / or what students say, else No writing access
                   "Correct when"; ✗ the Watch for mistake
-        A hand-made file lessons/guide3/<slug>.json ({slug, slides: [{n, say, ask, look_for: {right, mistake}}]}, n = the
-        1-based slide number) wins over the made lines for its slides (read only; a missing file is fine).
+        lessons/guide3/<slug>.json ({slug, slides: [{n, say, ask, look_for: {right, mistake}}]}, n = the 1-based slide
+        number; one for every lesson) comes first: its entry for the slide wins, line by line; the lines are made from the
+        lesson's own data only when the file, the slide's entry or one of its fields is missing (and on the sheet).
      3. Supports (supports(), its own component so it can be swapped): the "No writing access" one-tap switch (always on
         view PK4 to Grade 2, else when the problem has a No writing access way), "Your groups: ELL · Tier 2-3 (change)"
         and one line per chosen group. Groups: localStorage awsaj_class.groups ("ell", "tier23"; missing or empty = both);
@@ -29,9 +30,12 @@
   // [key, menu name, small line]
   const PINS = [
     ['point', 'Point', 'The key idea'],
-    ['say', 'Teacher words', 'Say and Students say lines'],
+    ['say', 'Teacher words', 'The Say lines'],
     ['steps', 'Steps', 'How to do it (Do)'],
     ['watch', 'Watch for', 'The common mistake and what to say'],
+    ['students', 'Students say', 'What students say'],
+    ['ell', 'ELL access', 'The ELL frames, as in Guide D'],
+    ['tier2', 'Tier 2-3 access', 'As in Guide D'],
     ['stu', 'For the class', 'The line to read to the class'],
     ['tools', 'Tools', 'The Tools row'],
     ['sups', 'Concrete/visual, If stuck', 'The other supports for this problem'],
@@ -55,15 +59,14 @@
   const LS = { get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } },
     set: (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } } };
 
-  /* ---------- hand-made lines: lessons/guide3/<slug>.json (written by hand elsewhere; only read here) ---------- */
+  /* ---------- the written lines: lessons/guide3/<slug>.json (written elsewhere; only read here) ---------- */
   const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || (window.LESSON || {}).id || '';
-  let HAND = {};
-  // automated test browsers skip it (a missing file is a 404 in their console) unless a test asks: window.AWSAJ_GUIDE3_FETCH
-  if (SLUG && window.fetch && (!navigator.webdriver || window.AWSAJ_GUIDE3_FETCH)) fetch('../guide3/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
+  let HAND = {}, handDone = !window.fetch;
+  if (SLUG && window.fetch) fetch('../guide3/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : null).then(j => {
       if (!j || !Array.isArray(j.slides)) return;
       j.slides.forEach(e => { if (e && +e.n > 0) HAND[+e.n] = e; }); sched();
-    }).catch(() => { });
+    }).catch(() => { }).then(() => { handDone = true; });
 
   /* ---------- the picked problem's note, read from the guide (nav.js teacher script, or plain .gblk blocks) ---------- */
   function hostOf(gb) {
@@ -136,7 +139,7 @@
   }
 
   /* ---------- the three lines ---------- */
-  function lines(h) {
+  function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
     const D = noteParts(h.host), S = slideBits(h.multi ? h.k : -1);
     const L = { say: '', ask: '', askFrom: '', ok: '', ok2: '', okFrom: '', no: '' };
     // SAY: the teacher words (a sentence that is not a question), else the Point, first sentence
@@ -162,7 +165,7 @@
     else if (full) { L.ok = '“' + full + '”'; L.okFrom = 'students'; }
     else { const cw = correctWhen(h.host); if (cw) { L.ok = cw; L.okFrom = 'np'; } else if (stu.length) { L.ok = '“' + stu[0] + '”'; L.okFrom = 'frame'; } }
     L.no = sentences((D.watch.find(w => w.mis) || {}).mis || '')[0] || '';
-    const H = slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // a hand-made entry for this slide
+    const H = !made && slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // the guide3 entry for this slide
     if (H) { const lf = H.look_for || {};
       if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
       if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
@@ -182,7 +185,12 @@
     const inHost = sel => host ? own(host, sel) : [];
     add(document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top'));      // the best tool buttons: always at the top
     if (on.includes('point')) add(inHost('.tws-pt, .gblk.k-pt'));
-    if (on.includes('say')) add(inHost('.tws-line, .gblk.k-say').filter(x => x.matches('.gblk') || x.querySelector('.tws-say, .tws-st')));
+    if (on.includes('say')) add(inHost('.tws-line, .gblk.k-say').filter(x => x.matches('.gblk') || x.querySelector('.tws-say')));
+    if (on.includes('students')) add(inHost('.tws-line, .gblk.k-say').filter(x => x.matches('.gblk') || x.querySelector('.tws-st')));
+    // ELL / Tier 2-3 access: the original items in the supports section (nav.js .gsi), or the plain ELL / Tier 2 block
+    const acc = k => host ? [...host.querySelectorAll('.gsi-' + k)].filter(x => !host.matches('.gq') || x.closest('.gq') === host) : [];
+    if (on.includes('ell')) { const l = acc('ell'); add(l.length ? l : inHost('.gblk.k-acc')); }
+    if (on.includes('tier2')) { const l = acc('tier2'); add(l.length ? l : inHost('.gblk.k-acc')); }
     if (on.includes('steps')) add(inHost('.tws-line, .tws-more, .tws-moreb, .gblk.k-do').filter(x => !x.matches('.tws-line') || (x.querySelector('.tws-do') && !x.closest('.tws-more'))));
     if (on.includes('watch')) add(inHost('.tws-wl, .gblk.k-watch'));
     if (on.includes('stu')) { add(inHost('.tws-stu, .gblk.k-stu')); add(gb.querySelectorAll(':scope > .glesson')); }
@@ -193,8 +201,13 @@
   }
   function fold(gb, h, on) {
     document.querySelectorAll('#guide .g3x').forEach(x => x.classList.remove('g3x'));
-    if (moreOpen || !h) return;
+    // a supports section (nav.js details.gsplit) opens when More help is open (all of the original wording shows) or it
+    // holds a pinned part; the teacher's own open / closed choice is not saved for these (dataset.auto)
+    const openSplit = d => { if (!d.open) { d.dataset.auto = '1'; d.open = true; } };
+    if (moreOpen && h) { h.host.querySelectorAll('details.gsplit').forEach(openSplit); return; }
+    if (!h) return;
     const keep = pinnedEls(gb, h, on);
+    keep.forEach(k => { const d = k.closest('details.gsplit'); if (d && d !== k) openSplit(d); });
     const walk = el => [...el.children].forEach(c => {
       if (c.matches('.g3, .g3sup, .g3more') || keep.includes(c)) return;
       if (keep.some(k => c.contains(k))) return walk(c);
@@ -358,7 +371,7 @@
   document.addEventListener('click', e => {
     if (menuOpen && !e.target.closest('.g3menu, .g3opt')) { menuOpen = false; sched(); }
     if (groupPick && !e.target.closest('.g3gpick, .g3chg')) { groupPick = false; sched(); } });
-  window.AwsajGuide3 = { sched, render, lines: () => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h) : null; }, pins, setPins, KEY, groups, setGroups, npOn, setNp, hand: () => HAND,
+  window.AwsajGuide3 = { sched, render, lines: made => { const gb = $('guideBody'), h = gb && target(gb); return h ? lines(h, made) : null; }, handReady: () => handDone, pins, setPins, KEY, groups, setGroups, npOn, setNp, hand: () => HAND,
     more: v => { moreOpen = v === undefined ? !moreOpen : !!v; render(); } };
   sched();
 })();

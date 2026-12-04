@@ -62,7 +62,7 @@ async function run(b, base, ap) {
   const L = ap ? 'A+' : 'classic';
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
   const HAND = { slug: 'pk-compare-mass', slides: [{ n: 5, say: 'Hand say line.', ask: 'Hand ask line?', look_for: { right: 'Hand right.', mistake: 'Hand mistake.' } }] };
-  await ctx.addInitScript(() => { window.AWSAJ_GUIDE3_FETCH = true; });     // the player reads lessons/guide3/<slug>.json in a test browser too
+  // pk-compare-mass: a test file with slide 5 only (the made lines are checked on slides 9 and 2); G3: the real lessons/guide3 file
   await ctx.route(/\/lessons\/guide3\/pk-compare-mass\.json/, r => r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(HAND) }));
   const pg = await ctx.newPage(); pg.errs = [];
   pg.on('pageerror', e => pg.errs.push(String(e))); pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
@@ -77,6 +77,7 @@ async function run(b, base, ap) {
       ok(s.ask && s.askVis && /\?/.test(s.ask), `${tag}: ASK shows a question (${s.ask})`);
       ok(s.ok && s.no && s.lookVis, `${tag}: LOOK FOR shows the right answer and the mistake (${s.ok} | ${s.no})`);
       ok(!WORDS.test(s.say + s.ask + s.ok + s.no), `${tag}: wording (no em dash, "test", "TA")`);
+      if (/^g3-/.test(slug)) ok(/add tens to 6,058/.test(s.say) && /5 tens \+ 5 tens/.test(s.ask), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`);
       ok(s.bestVis && s.order, `${tag}: the best tool buttons at the very top, then the three lines`);
       ok(s.supAfterCard && /ELL/.test(s.groups) && /Tier 2-3/.test(s.groups) && s.ell && s.tier, `${tag}: supports under LOOK FOR: Your groups ELL and Tier 2-3, one line each (${s.groups})`);
       ok(!s.pills && !s.supTab, `${tag}: no support pills and no Additional supports tab`);
@@ -86,7 +87,12 @@ async function run(b, base, ap) {
       await pg.click('#guide .g3more'); await pg.waitForTimeout(250);
       const o = await pg.evaluate(STATE);
       ok(o.moreOpen === 'true' && o.pointVis && o.wholeVis && o.stepVis, `${tag}: More help opens the whole note (Point, steps, Whole guide)`);
-      ok(await pg.evaluate(() => [...document.querySelectorAll('#guideBody details.gsplit')].some(d => d.getBoundingClientRect().height > 0)), `${tag}: the other supports (Concrete/visual ...) are in More help`);
+      // More help holds all of the original Guide D wording of the slide, as the guide showed it (nothing changed)
+      const all = await pg.evaluate(() => { const vis = e => e.getBoundingClientRect().height > 0, al = x => (x || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        const th = document.querySelector('#guideBody .gthis'), host = th.querySelector('.gq.gpick') || th;
+        const want = [...host.querySelectorAll('.tws-pt, .tws-say, .tws-st, .tws-step, .tws-wt, .tws-stu, .gsi-ell .gsit, .gsi-tier2 .gsit, .gtools')].filter(e => !e.closest('.gsupport'));
+        return { n: want.length, hidden: want.filter(e => !vis(e)).map(e => e.className + ': ' + al(e.textContent).slice(0, 30)), split: [...host.querySelectorAll('details.gsplit')].every(d => d.open && vis(d)) }; });
+      ok(all.n >= 5 && !all.hidden.length && all.split, `${tag}: More help shows all the original wording (Point, Say, Students say, Steps, Watch for, For the class, Tools, ELL, Tier 2-3) (${all.n} parts, hidden: ${all.hidden})`);
       await pg.click('#guide .g3more'); await pg.waitForTimeout(200);
       ok(!(await pg.evaluate(STATE)).pointVis, `${tag}: More help closes again`);
     }
@@ -106,6 +112,12 @@ async function run(b, base, ap) {
     ok(p.pointVis && p.watchVis && !p.stepVis, `${L}: pins kept after a reload (${JSON.stringify(p)})`);
     ok(await pg.evaluate(() => { const c = document.querySelector('#guide .g3'), pt = [...document.querySelectorAll('#guideBody .tws-pt')].find(x => x.getBoundingClientRect().height > 0);
       return !!(c && pt && (c.compareDocumentPosition(pt) & Node.DOCUMENT_POSITION_FOLLOWING)); }), `${L}: pinned sections sit under the lines`);
+    // pin ELL and Tier 2-3 access: the original items show under the lines, folded
+    await pg.evaluate(() => { localStorage.setItem('awsajPlayer:guidePins', JSON.stringify(['ell', 'tier2', 'students'])); window.AwsajGuide3.render(); }); await pg.waitForTimeout(200);
+    const acc = await pg.evaluate(() => { const vis = e => !!e && e.getBoundingClientRect().height > 0;
+      return { ell: [...document.querySelectorAll('#guideBody .gsi-ell')].some(vis), tier: [...document.querySelectorAll('#guideBody .gsi-tier2')].some(vis),
+        st: [...document.querySelectorAll('#guideBody .tws-st')].some(vis), step: [...document.querySelectorAll('#guideBody .tws-step')].some(vis) }; });
+    ok(acc.ell && acc.tier && acc.st && !acc.step, `${L}: pinned ELL access, Tier 2-3 access and Students say show (original wording), steps stay folded (${JSON.stringify(acc)})`);
     await pg.evaluate(() => localStorage.removeItem('awsajPlayer:guidePins'));
     // groups: (change) -> only ELL; awsaj_class keeps its other fields; only the ELL line shows
     await load(pg, base, slug, slide, ap);
