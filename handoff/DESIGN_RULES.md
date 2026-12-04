@@ -4,6 +4,12 @@
 
 **Students:** SPED and ELL; almost all at the very beginning level of English.
 
+## Example pictures (look at them, on the hands branch `claude/keen-feynman-ve68yu`)
+- Choices: `handoff/mockups/stacking/option-5.png`
+- Answer boxes per grade: `handoff/mockups/answer-boxes/boxes-<grade>.png` (Option B is the chosen size)
+- Hops: `handoff/mockups/hops/variant-1b.png`
+- View one with `git show old-github/claude/keen-feynman-ve68yu:<path> > file.png`
+
 ## 1. Answer boxes
 - **One box per digit**, like the slides. Commas and decimal points are printed between the boxes.
 - **Sizes:** PK4 and K 2.0 cm; G1 and G2 1.5 cm; G3 to G5 1.2 cm. Shrink only as needed to stay on one line; **never wrap**.
@@ -12,7 +18,8 @@
 - The answer box sits in the **same place** on every problem.
 
 ## 2. Choices
-- Blue letter circles **A, B, C**, with **no box around the numbers**, in a **row** at the **bottom** of the card. Never stacked.
+- **Option 5** (picture: `handoff/mockups/stacking/option-5.png` on the hands branch): blue letter circles **A, B, C (D)**, then the bare number with **no box around it**, **one choice per line as a list at the bottom of the card**. Not boxed choice cards.
+- **PK Warm-up picture choices:** a letter circle beside each picture box (option 4, also shown in option-5.png).
 - **Always leave work room** in the middle of the card.
 - **Questions are numbered; choices are lettered.** Check problems continue the Warm-up numbers (for example 5, 6, 7).
 - **Warm-up picture problems:** option 4 (`mockups/stacking/option-5.png` combines both).
@@ -61,7 +68,7 @@
 Run these on every page you changed, where they apply:
 1. Render the page and **look at it** (screenshot each problem).
 2. **Answer boxes:** one per digit, the right size for the grade, the same count as the slide, red digits on keys.
-3. **Choices:** lettered A, B, C, in a row at the bottom, with work room above.
+3. **Choices:** lettered A, B, C as a list at the bottom (option 5), with work room above.
 4. **No dead space, nothing clipped or overlapping;** arrow ends meet their heads.
 5. **Picture counts** match the numbers; every described picture is present; no decoration.
 6. **Wording scan:** no "test", "TA", em dashes or UK spellings in teacher- or student-facing text.
@@ -75,4 +82,4 @@ Automatic checks to build (`PICTURE_AUDIT_PLAN.md`, phase 2) and run on every pa
 - something is clipped or overlapping;
 - an arrow end misses its head;
 - a drawn count differs from the data;
-- choices are stacked or unlettered.
+- choices are boxed cards or unlettered.
