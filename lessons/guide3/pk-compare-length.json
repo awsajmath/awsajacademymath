@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find longer and shorter.", "ask": "How do we find the longer one?", "look_for": {"right": "Line up the ends; the one that goes further is longer.", "mistake": "Says bigger, not longer."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 6 · 2: the middle cup · 3: 7 · 4: the second picture", "mistake": "Counts a dot twice and says 7."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many apples?", "look_for": {"right": "1: 6 · 2: the middle cup · 3: 7 · 4: the second picture", "mistake": "Skips an apple and says 6."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which ribbon is long?", "look_for": {"right": "A: the blue ribbon (bottom) · B: both ends of the worm circled", "mistake": "Circles the short ribbon."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Where are the ends of the worm?", "look_for": {"right": "A: the blue ribbon (bottom) · B: both ends of the worm circled", "mistake": "Circles the middle of the worm."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which ribbon is long?", "look_for": {"right": "5: the blue ribbon (bottom) · 6: both ends of the worm circled", "mistake": "Circles the short ribbon."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Where are the ends of the worm?", "look_for": {"right": "5: the blue ribbon (bottom) · 6: both ends of the worm circled", "mistake": "Circles the middle of the worm."}},
   {"n": 6, "say": "Line up the ends first.", "ask": "What does same length mean?", "look_for": {"right": "The ends match.", "mistake": "Compares without lining up the ends."}},
   {"n": 7, "say": "Two ribbons start at the same line.", "ask": "Which ribbon is longer?", "look_for": {"right": "The blue ribbon is longer than the green ribbon.", "mistake": "Says bigger, not longer."}},
   {"n": 8, "say": "The pencils start in different places.", "ask": "Which pencil is longer?", "look_for": {"right": "Line up the ends: the blue pencil is longer.", "mistake": "Picks the red pencil: it reaches further right."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "Look at the 2 pencils.", "ask": "Which pencil is longer?", "look_for": {"right": "The red pencil is longer than the blue pencil.", "mistake": "Circles the blue pencil: picks the one on top."}},
   {"n": 11, "say": "Compare the 2 ribbons.", "ask": "Which one is longer?", "look_for": {"right": "They are the same length: both ends match.", "mistake": "Says one is longer because of its color."}},
   {"n": 12, "say": "Put the ribbons in order, longest first.", "ask": "Which ribbon is the longest?", "look_for": {"right": "Pink (longest), green, blue (shortest).", "mistake": "Orders by color or by where they lie."}},
-  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which worm is longer?", "look_for": {"right": "1: the pink worm (top) · 2: the red ribbon and the green ribbon", "mistake": "Circles the shorter worm."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "Which 2 ribbons are the same length?", "look_for": {"right": "1: the pink worm (top) · 2: the red ribbon and the green ribbon", "mistake": "Circles the 2 ribbons next to each other."}},
-  {"n": 15, "say": "Compare the ends.", "ask": "Which one is longer?", "look_for": {"right": "The purple ribbon is longer than the pencil.", "mistake": "Circles the pencil: picks the one on top."}},
-  {"n": 16, "say": "Look at the 2 pencils.", "ask": "Which pencil is shorter?", "look_for": {"right": "The purple pencil (bottom).", "mistake": "Circles the longer pencil."}},
-  {"n": 17, "say": "Draw a worm longer than the yellow worm.", "ask": "Where does your worm start?", "look_for": {"right": "At the start line, and it goes further than the yellow worm.", "mistake": "Starts the worm somewhere else."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the pink worm (top)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the red ribbon and the green ribbon", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which 2 ribbons are the same length?", "look_for": {"right": "1: the pink worm (top) · 2: the red ribbon and the green ribbon", "mistake": "Circles the 2 ribbons next to each other."}},
+  {"n": 16, "say": "Compare the ends.", "ask": "Which one is longer?", "look_for": {"right": "The purple ribbon is longer than the pencil.", "mistake": "Circles the pencil: picks the one on top."}},
+  {"n": 17, "say": "Look at the 2 pencils.", "ask": "Which pencil is shorter?", "look_for": {"right": "The purple pencil (bottom).", "mistake": "Circles the longer pencil."}},
+  {"n": 18, "say": "Draw a worm longer than the yellow worm.", "ask": "Where does your worm start?", "look_for": {"right": "At the start line, and it goes further than the yellow worm.", "mistake": "Starts the worm somewhere else."}}
  ]}

@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find taller and shorter.", "ask": "How do we find the taller one?", "look_for": {"right": "Stand them on the same ground and look at the tops.", "mistake": "Says bigger, not taller."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 5, 6, 7?", "look_for": {"right": "1: 8 · 2: the square · 3: the brick · 4: 5", "mistake": "Says 9: skips 8 when counting on."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many fruits in all?", "look_for": {"right": "1: 8 · 2: the square · 3: the brick · 4: 5", "mistake": "Counts only the apples and says 3."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Which tower is tall?", "look_for": {"right": "A: the blue tower · B: the pink flower", "mistake": "Circles the short tower."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which flower is short?", "look_for": {"right": "A: the blue tower · B: the pink flower", "mistake": "Circles the tall flower."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which tower is tall?", "look_for": {"right": "5: the blue tower · 6: the pink flower", "mistake": "Circles the short tower."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which flower is short?", "look_for": {"right": "5: the blue tower · 6: the pink flower", "mistake": "Circles the tall flower."}},
   {"n": 6, "say": "Stand them on the same ground.", "ask": "Where do we look?", "look_for": {"right": "At the tops: the higher top is taller.", "mistake": "Compares when one stands on a box."}},
   {"n": 7, "say": "A giraffe and a cat stand here.", "ask": "Which one is taller?", "look_for": {"right": "The giraffe is taller than the cat.", "mistake": "Says bigger, not taller."}},
   {"n": 8, "say": "Look at the 3 towers.", "ask": "Which tower is the tallest?", "look_for": {"right": "The green tower is the tallest.", "mistake": "Picks the orange tower: looks at the last one."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "Look at the palm tree and the building.", "ask": "Which one is shorter?", "look_for": {"right": "The building is shorter than the palm tree.", "mistake": "Thinks the wider one is taller."}},
   {"n": 11, "say": "Look at the 3 children.", "ask": "Who is the tallest?", "look_for": {"right": "Tallest: the child in green; shortest: the child in pink.", "mistake": "Says the child in blue: looks at size, not the tops."}},
   {"n": 12, "say": "Count the cubes in the tower.", "ask": "How many cubes tall?", "look_for": {"right": "4 cubes tall.", "mistake": "Counts a cube twice and says 5."}},
-  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which one is taller?", "look_for": {"right": "1: the tree · 2: the yellow flower (middle)", "mistake": "Circles the child, the first picture."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "Which flower is the tallest?", "look_for": {"right": "1: the tree · 2: the yellow flower (middle)", "mistake": "Circles the purple flower: it is close in height."}},
-  {"n": 15, "say": "Two children stand side by side.", "ask": "Who is taller?", "look_for": {"right": "The child in green: the girl is taller than the boy.", "mistake": "Says only taller, not who."}},
-  {"n": 16, "say": "Look at the 2 towers.", "ask": "Which tower is shorter?", "look_for": {"right": "The blue tower.", "mistake": "Circles the taller tower."}},
-  {"n": 17, "say": "Draw a tower shorter than the orange tower.", "ask": "How high will your tower go?", "look_for": {"right": "A tower that does not reach as high as the orange tower.", "mistake": "Draws a taller tower."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the tree", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the yellow flower (middle)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "Which flower is the tallest?", "look_for": {"right": "1: the tree · 2: the yellow flower (middle)", "mistake": "Circles the purple flower: it is close in height."}},
+  {"n": 16, "say": "Two children stand side by side.", "ask": "Who is taller?", "look_for": {"right": "The child in green: the girl is taller than the boy.", "mistake": "Says only taller, not who."}},
+  {"n": 17, "say": "Look at the 2 towers.", "ask": "Which tower is shorter?", "look_for": {"right": "The blue tower.", "mistake": "Circles the taller tower."}},
+  {"n": 18, "say": "Draw a tower shorter than the orange tower.", "ask": "How high will your tower go?", "look_for": {"right": "A tower that does not reach as high as the orange tower.", "mistake": "Draws a taller tower."}}
  ]}

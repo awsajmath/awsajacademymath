@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find the part that repeats.", "ask": "What is the part that repeats?", "look_for": {"right": "The bit we say again and again.", "mistake": "Thinks the part is only the first thing."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: 6 · 2: the cube · 3: 9 · 4: the second picture", "mistake": "Circles the ball shape: it rolls, it does not stack."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many apples?", "look_for": {"right": "1: 6 · 2: the cube · 3: 9 · 4: the second picture", "mistake": "Misses an apple and circles 8."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "What comes after blue?", "look_for": {"right": "A: red · B: apple, banana", "mistake": "Says blue again."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "What part repeats?", "look_for": {"right": "A: red · B: apple, banana", "mistake": "Circles one apple only."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What comes after blue?", "look_for": {"right": "5: red · 6: apple, banana", "mistake": "Says blue again."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What part repeats?", "look_for": {"right": "5: red · 6: apple, banana", "mistake": "Circles one apple only."}},
   {"n": 6, "say": "A pattern has a part that repeats.", "ask": "What do we say again and again?", "look_for": {"right": "The part that repeats.", "mistake": "Says only the first thing in the pattern."}},
   {"n": 7, "say": "Watch me: clap, clap, stamp.", "ask": "How many claps before the stamp?", "look_for": {"right": "Clap, clap, stamp. The part that repeats is clap, clap, stamp.", "mistake": "Does clap, stamp: misses the second clap."}},
   {"n": 8, "say": "Watch me: clap, stamp, stamp.", "ask": "How many stamps?", "look_for": {"right": "Clap, stamp, stamp. That part repeats.", "mistake": "Mixes it up with clap, clap, stamp."}},
@@ -12,9 +12,10 @@
   {"n": 10, "say": "Let's do clap, clap, jump, jump.", "ask": "How many claps and how many jumps?", "look_for": {"right": "Clap, clap, jump, jump.", "mistake": "Says clap, jump: one of each."}},
   {"n": 11, "say": "Listen to the sound pattern.", "ask": "What part repeats?", "look_for": {"right": "Stamp, clap, clap, stamp: it starts and ends the same.", "mistake": "Circles stamp, clap, clap: misses the last stamp."}},
   {"n": 12, "say": "Look for when the fish comes again.", "ask": "What part repeats?", "look_for": {"right": "Fish, star, flower, duck.", "mistake": "Loops only fish, star."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many ducks in the part?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles duck, fish: misses a duck."}},
-  {"n": 14, "say": "Let's check our answers.", "ask": "What comes after banana?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles apple: skips the pear."}},
-  {"n": 15, "say": "Show the same pattern and the part that repeats.", "ask": "What part repeats?", "look_for": {"right": "Clap, clap, stamp; the part that repeats is clap, clap, stamp.", "mistake": "Repeats only clap, stamp."}},
-  {"n": 16, "say": "Say the pattern first.", "ask": "What comes next?", "look_for": {"right": "Car.", "mistake": "Circles ball: does not see car, car."}},
-  {"n": 17, "say": "Check each part: star, star, flower.", "ask": "Which one does not fit?", "look_for": {"right": "The flower in place 8: it should be a star.", "mistake": "Circles the last flower, which is right."}}
+  {"n": 13, "say": "Now try this one on your own.", "ask": "What part repeats?", "look_for": {"right": "duck, duck, fish (the first 3)", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Say the pattern first.", "ask": "What comes next?", "look_for": {"right": "pear", "mistake": "Circles ball: does not see car, car."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "What comes after banana?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles apple: skips the pear."}},
+  {"n": 16, "say": "Show the same pattern and the part that repeats.", "ask": "What part repeats?", "look_for": {"right": "Clap, clap, stamp; the part that repeats is clap, clap, stamp.", "mistake": "Repeats only clap, stamp."}},
+  {"n": 17, "say": "Now try this one on your own.", "ask": "What comes next?", "look_for": {"right": "car", "mistake": "Guesses without looking at the picture."}},
+  {"n": 18, "say": "Check each part: star, star, flower.", "ask": "Which one does not fit?", "look_for": {"right": "The flower in place 8: it should be a star.", "mistake": "Circles the last flower, which is right."}}
  ]}

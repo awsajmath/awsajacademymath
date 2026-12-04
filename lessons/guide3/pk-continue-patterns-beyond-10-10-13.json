@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we count after 10.", "ask": "What comes after 10?", "look_for": {"right": "11 comes after 10.", "mistake": "Says 12: skips 11."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which shape is the cube?", "look_for": {"right": "1: the cube · 2: the full glass · 3: the top strip · 4: the ladybug with 3 and 3", "mistake": "Circles the cylinder: does not check for square faces."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which ladybug shows a double?", "look_for": {"right": "1: the cube · 2: the full glass · 3: the top strip · 4: the ladybug with 3 and 3", "mistake": "Circles 3 and 2: not the same."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "What comes after 6, 7, 8, 9?", "look_for": {"right": "A: 10 · B: 12", "mistake": "Circles 8: goes back."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many counters?", "look_for": {"right": "A: 10 · B: 12", "mistake": "Circles 2: misses the full ten."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What comes after 6, 7, 8, 9?", "look_for": {"right": "5: 10 · 6: 12", "mistake": "Circles 8: goes back."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many counters?", "look_for": {"right": "5: 10 · 6: 12", "mistake": "Circles 2: misses the full ten."}},
   {"n": 6, "say": "After 10 we say 11, 12, 13.", "ask": "What comes after 11?", "look_for": {"right": "12 comes after 11.", "mistake": "Says 21: mixes up 12 and 21."}},
   {"n": 7, "say": "The children count around the circle.", "ask": "What comes after 10?", "look_for": {"right": "11. 11 comes after 10.", "mistake": "Says 12: skips 11."}},
   {"n": 8, "say": "Let's count on from 10.", "ask": "What comes after 12?", "look_for": {"right": "13. 13 comes after 12.", "mistake": "Says thirty, not thirteen."}},
@@ -13,10 +13,11 @@
   {"n": 11, "say": "10 and 1, 10 and 2, 10 and 3.", "ask": "What do you notice?", "look_for": {"right": "11, 12, 13: 10 and 1 more each time.", "mistake": "Counts the full frame each time."}},
   {"n": 12, "say": "Roll the dot cube and count on to 13.", "ask": "Where do you land?", "look_for": {"right": "From 10, roll 2: 11, 12. Land on 12.", "mistake": "Lands on 11: counts 10, the square it is on."}},
   {"n": 13, "say": "Tiny counts: 10, 11, 13.", "ask": "What did Tiny miss?", "look_for": {"right": "12 is missing: 10, 11, 12, 13.", "mistake": "Says 14 is missing: looks after 13, not between."}},
-  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "What comes after 11?", "look_for": {"right": "1: 12 · 2: 13", "mistake": "Circles 10: goes back."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "What comes after 12?", "look_for": {"right": "1: 12 · 2: 13", "mistake": "Circles 10: goes back."}},
-  {"n": 16, "say": "Count on with me: 10, 11, 12.", "ask": "What comes after 12?", "look_for": {"right": "13: 10, 11, 12, 13.", "mistake": "Says 30: mixes up thirteen and thirty."}},
-  {"n": 17, "say": "Look at the numbers.", "ask": "What comes after 10?", "look_for": {"right": "11 (on the right).", "mistake": "Circles 9: the number before."}},
-  {"n": 18, "say": "Find the missing number.", "ask": "Which number is missing?", "look_for": {"right": "11.", "mistake": "Circles 10: it is already there."}},
-  {"n": 19, "say": "Draw the counters for 13.", "ask": "How many go in the empty frame?", "look_for": {"right": "3 counters in the empty frame: 10 and 3 is 13.", "mistake": "Draws 13 counters in the empty frame."}}
+  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "12", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "13", "mistake": "Guesses without looking at the picture."}},
+  {"n": 16, "say": "Let's check our answers.", "ask": "What comes after 12?", "look_for": {"right": "1: 12 · 2: 13", "mistake": "Circles 10: goes back."}},
+  {"n": 17, "say": "Count on with me: 10, 11, 12.", "ask": "What comes after 12?", "look_for": {"right": "13: 10, 11, 12, 13.", "mistake": "Says 30: mixes up thirteen and thirty."}},
+  {"n": 18, "say": "Look at the numbers.", "ask": "What comes after 10?", "look_for": {"right": "11 (on the right).", "mistake": "Circles 9: the number before."}},
+  {"n": 19, "say": "Find the missing number.", "ask": "Which number is missing?", "look_for": {"right": "11.", "mistake": "Circles 10: it is already there."}},
+  {"n": 20, "say": "Draw the counters for 13.", "ask": "How many go in the empty frame?", "look_for": {"right": "3 counters in the empty frame: 10 and 3 is 13.", "mistake": "Draws 13 counters in the empty frame."}}
  ]}
