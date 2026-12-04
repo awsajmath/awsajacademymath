@@ -91,7 +91,7 @@ L = dict(
         dict(wide=True, prompt="Write two multiplications for the array: 4 rows of 10.",
              work=vis(arr(4, 10, r=10, gap=27, color=BLUE)) + mult() + mult(), a="4 × 10 = 40 and 10 × 4 = 40"),
         dict(wide=True, prompt="Can you make 5 equal rows with 12 counters? Circle why.",
-             work=vis(scatter(12, w=300, h=100)) + yes_no() + picks("The rows are not equal.", "The rows are equal."), a="No: the rows would not be equal (2 rows of 5 is 10, 3 rows of 5 is 15)"),
+             work=vis(scatter(12, w=300, h=100)) + yes_no() + picks("The rows are not equal.", "The rows are equal."), a="No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)"),
     ],
 )
 
@@ -504,6 +504,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='say', prompt='Tell me your answer.', frame='4 × 10 = 40 and 10 × 4 = ___.', correct_when='Says it (or points while the adult says it): 4 × 10 = 40 and 10 × 4 = 40', tool={'k': 'array', 'rows': 4, 'cols': 10, 'showTotal': True}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: can you make 5 equal rows with 12 counters?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: the rows would not be equal (2 rows of 5 is 10, 3 rows of 5 is 15)', tool={'k': 'counters', 'n': 12, 'rows': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: can you make 5 equal rows with 12 counters?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: the rows would not be equal (5 rows of 2 is 10, 5 rows of 3 is 15)', tool={'k': 'counters', 'n': 12, 'rows': 5}),
     ],
 })

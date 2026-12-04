@@ -1,0 +1,14 @@
+{"rules": [
+  {"type": "est_which", "match": "Which arrow shows [\\d,]+\\?|Where does [\\d,]+ go\\? Circle the arrow",
+   "exclude": "Tiny|True or False|Yes or No|Who is right",
+   "grades": "K G1 G2 G3 G4 G5", "number": "(?:shows|does) ([\\d,]+)"},
+  {"type": "est_arrow", "match": "Estimate the number (at|the arrow (points|is pointing)) |arrow is close to [\\d,]+\\. What number could it be|draws an arrow\\. What could \\w+'s number be",
+   "exclude": "numbers|each arrow|Tiny|True or False|Yes or No|Who is right|\\bDraw\\b|Draw arrows",
+   "grades": "K G1 G2 G3 G4 G5", "number": "(?:a\\) |close to |between )([\\d,]+)"},
+  {"type": "est_closer", "match": "^\\|? ?Is [\\d,]+ closer to [\\d,]+ or (?:to )?[\\d,]+\\?",
+   "exclude": "Tiny|True or False|Yes or No",
+   "grades": "K G1 G2 G3 G4 G5", "number": "or (?:to )?([\\d,]+)\\?"},
+  {"type": "est_half", "match": "What number is halfway|Write the number (at )?halfway|Find halfway (between|on the)|What is halfway",
+   "exclude": "Tiny|True or False|Yes or No|\\bDraw\\b|Draw arrows",
+   "grades": "K G1 G2 G3 G4 G5", "number": "(?:and |to |, , )([\\d,]+)"}
+]}

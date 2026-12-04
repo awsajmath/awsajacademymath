@@ -1,0 +1,116 @@
+{
+ "rules": [
+  {
+   "type": "match_words",
+   "match": "Match the numerals to the words|^Circle the word for \\d+\\.",
+   "grades": "K",
+   "number": "word for (\\d+)"
+  },
+  {
+   "type": "match_blocks",
+   "match": "^Count the (?:counters|cubes)\\. Circle the word\\.",
+   "grades": "K",
+   "params": {
+    "as": "words"
+   }
+  },
+  {
+   "type": "match_blocks",
+   "match": "^Circle the number\\. \\| a\\)",
+   "grades": "K",
+   "number": "\\b(1\\d|20)\\b"
+  },
+  {
+   "type": "match_blocks",
+   "match": "^\\w+ says \\d+\\. \\w+ says \\d+\\. \\w+ says \\d+\\. Who is right\\?",
+   "grades": "G3"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Circle the number for (?:eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen)\\.",
+   "grades": "K",
+   "number": "\\b(1\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is twenty(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(2\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is thirty(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(3\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is forty(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(4\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is fifty(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(5\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is sixty(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(6\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is seventy(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(7\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is eighty(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(8\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is ninety(?:-(?:one|two|three|four|five|six|seven|eight|nine))? ?\\?",
+   "grades": "K G1 G2",
+   "number": "\\b(9\\d)\\b"
+  },
+  {
+   "type": "match_numeral",
+   "match": "^Which (?:number )?is [a-z]+ (?:million|thousand|hundred)\\b[a-z ,-]*\\?",
+   "grades": "G2 G3 G4 G5"
+  },
+  {
+   "type": "match_parts",
+   "match": "^Which number has \\d tens? and \\d ones?\\?",
+   "grades": "G1 G2"
+  },
+  {
+   "type": "match_parts",
+   "match": "^Circle the number for \\d groups of ten and \\d more\\.",
+   "grades": "K",
+   "number": "\\b([1-9]\\d)\\b"
+  },
+  {
+   "type": "match_parts",
+   "match": "^\\| Circle the number\\. \\d hundreds?, \\d tens?, \\d ones? ",
+   "grades": "G2"
+  },
+  {
+   "type": "match_expanded",
+   "match": "^(?:Which is equal to [\\d,]+\\?|Circle the one that makes \\d+\\.|Circle the one that is the same as \\d+\\.|Circle all that are equal to \\d+\\.)",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "(?:equal to|makes|same as) ([\\d,]+)"
+  },
+  {
+   "type": "match_ways",
+   "match": "^(?:Circle all the ways to show [\\d,]+\\.|Circle the 2 that are the same as [\\d,]+\\.)",
+   "grades": "G1 G2 G3 G4",
+   "number": "(?:show|same as) ([\\d,]+)"
+  }
+ ]
+}

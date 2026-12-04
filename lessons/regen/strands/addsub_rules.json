@@ -1,0 +1,96 @@
+{
+ "strand": "addition-subtraction",
+ "not_yet": "True or False|Tiny|Is .* (right|correct)|Explain|why|Draw (?!\\d+ jumps)|Build|Make a|Use the cards|fingers|Circle (all|the (answer|number|bonds|take|start|difference))|Sort|Color|pattern|machine|Estimate(?! [\\d,]+ (\\+|−) [\\d,]+\\.|:)|exchanges?\\?|exchanges|missing digits?|\\?0|\\d\\?\\d|Write \\d (facts|different|bonds)|Write the fact(?! family)|write a|Write 2|Find the wholes|Swap|Yes No|Yes / No|Do you|Who |closer|enough|reasonable|has|have|gets|buys|costs|eats|gives|drives|runs|scores|sells|spends|farm|library|school|bus|children|stickers|dirhams|dh\\b|QR|\\bkm\\b|\\bcm\\b|\\bm\\b|Throw|Frogs|apples|marbles|candies|cookies|cars|bears|ducks|fish|balloons|cups|shells|fruit|crayons|pens|dates|stars|ways|table|bar models|pyramid|both|Start with|Count the (yellow|green)|Complete the sentences?\\.|Round(?! to the nearest [\\d,]+\\.)|Circle the addition|inverse|Circle \\d+\\.(?! Draw)|Then find the difference|Circle the right|Say how|Count them|How many counters|How many\\?|^(?!.*[\\d,]+ (\\+|−) [\\d,]+ = ([\\d,]+ (\\+|−) □|□ (\\+|−) [\\d,]+)).*□",
+ "rules": [
+  {
+   "type": "addsub_balance",
+   "pattern": "[\\d,]+ (\\+|−) [\\d,]+ = ([\\d,]+ (\\+|−) □|□ (\\+|−) [\\d,]+)",
+   "grades": "G3 G4"
+  },
+  {
+   "type": "addsub_estimate",
+   "pattern": "Estimate [\\d,]+ (\\+|−) [\\d,]+\\.",
+   "grades": "G2 G3 G4"
+  },
+  {
+   "type": "addsub_factfamily",
+   "pattern": "fact family[^|]*\\|.*\\d",
+   "grades": "K G1 G2 G3 G4"
+  },
+  {
+   "type": "addsub_moreless",
+   "pattern": "\\b(1|10|100) (more|less) than [\\d,]+",
+   "grades": "K G1 G2"
+  },
+  {
+   "type": "addsub_change",
+   "pattern": "First (there (is|are|was|were) )?\\d+\\b[^.]*\\. Now (there (is|are) )?\\d+",
+   "grades": "PK K"
+  },
+  {
+   "type": "addsub_objects",
+   "pattern": "First (there (was|were) )?\\d+\\b[^.]*\\. Then (\\d+ (more|(was|were) taken away)|take away \\d+)|First \\d+ \\w+\\. Take away \\d+",
+   "grades": "PK K G1"
+  },
+  {
+   "type": "addsub_double",
+   "pattern": "\\bDouble \\d",
+   "grades": "K G1 G2"
+  },
+  {
+   "type": "addsub_compare",
+   "pattern": "(Compare|or =).*[\\d,]+ (\\+|−) [\\d,]+ +[\\d,]+ (\\+|−) [\\d,]+",
+   "grades": "G1 G2 G4"
+  },
+  {
+   "type": "addsub_three",
+   "pattern": "(Find |\\| )\\d+ \\+ \\d+ \\+ \\d+",
+   "grades": "G1 G2"
+  },
+  {
+   "type": "addsub_tens",
+   "pattern": "\\b\\d{2,3} (\\+|−) [1-9]0{0,2} =",
+   "grades": "G1 G2"
+  },
+  {
+   "type": "addsub_column",
+   "pattern": "column|Line up|Work out [\\d,]{3,} (\\+|−) (?![1-9]0*\\b)\\d{2,}|Subtract [\\d,]{3,} − \\d|Use the columns",
+   "grades": "G2 G3 G4"
+  },
+  {
+   "type": "addsub_numberline",
+   "pattern": "(number line|jumps|hops|Count (on|back)).*\\d+ (\\+|−) \\d+",
+   "grades": "K G1 G2"
+  },
+  {
+   "type": "addsub_bond",
+   "pattern": "bond|part-whole|missing part|other part|make 10|makes? 100|complement|= 10$|= 100$|whole is \\d",
+   "grades": "K G1 G2"
+  },
+  {
+   "type": "addsub_missing",
+   "pattern": "missing number|(\\+|−) = [\\d,]+|^\\s*\\|?\\s*(\\+|−) [\\d,]+ =|Find the missing",
+   "grades": "G1 G2 G3 G4"
+  },
+  {
+   "type": "addsub_column",
+   "pattern": "[\\d,]{3,} (\\+|−) [\\d,]{2,} =",
+   "grades": "G2 G3 G4"
+  },
+  {
+   "type": "addsub_objects",
+   "pattern": "How many (in all|now|are left|left|in total)|take away|Cross out|\\| \\d (\\+|−) \\d =",
+   "grades": "PK K G1"
+  },
+  {
+   "type": "addsub_objects",
+   "pattern": "(Count|Write the (subtraction|addition))\\..*\\d (\\+|−) \\d =$",
+   "grades": "PK K"
+  },
+  {
+   "type": "addsub_numberline",
+   "pattern": "\\| \\d{1,2} (\\+|−) \\d =",
+   "grades": "K G1 G2"
+  }
+ ]
+}

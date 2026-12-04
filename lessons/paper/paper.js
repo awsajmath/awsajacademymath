@@ -137,13 +137,32 @@
     return parts;
   }
 
+  /* the shared clock (Tim, 4 Dec: one clock drawing everywhere; hour hand blue and short, minute hand red, numbers
+     never hidden): an older clock drawing in a paper (a face with 12, 3, 6 and 9, and two hands from the centre) is
+     read for its time and drawn again with window.AwsajClock.clockSVG (lessons/paper/clock.js) */
+  const isClockSvg = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.indexOf('>' + n + '<') >= 0);
+  function newClock(sv) {
+    if (!window.AwsajClock || !isClockSvg(sv) || /class="aclock"/.test(sv)) return sv;
+    const c = sv.match(/<circle[^>]*\bcx="([\d.]+)"[^>]*\bcy="([\d.]+)"/); if (!c) return sv;
+    const cx = +c[1], cy = +c[2], hands = [];
+    sv.replace(/<line\b[^>]*>/g, ln => { const g = k => { const m = ln.match(new RegExp('\\b' + k + '="([-\\d.]+)"')); return m ? +m[1] : NaN; };
+      let [x1, y1, x2, y2] = ['x1', 'y1', 'x2', 'y2'].map(g); if (Math.hypot(x2 - cx, y2 - cy) < Math.hypot(x1 - cx, y1 - cy)) [x1, y1, x2, y2] = [x2, y2, x1, y1];
+      if (Math.hypot(x1 - cx, y1 - cy) < 1.5) hands.push({ len: Math.hypot(x2 - cx, y2 - cy), w: g('stroke-width') || 1, ang: (Math.atan2(x2 - cx, cy - y2) * 180 / Math.PI + 360) % 360 });
+      return ln; });
+    if (hands.length !== 2) return sv;
+    hands.sort((a, b) => a.len - b.len);                     // the hour hand is the shorter one
+    const m = Math.round(hands[1].ang / 6) % 60; let h = Math.round((hands[0].ang - m * 0.5) / 30) % 12; if (h <= 0) h += 12;
+    return window.AwsajClock.clockSVG(h, m, { size: 200 });
+  }
+  const clocksIn = x => String(x == null ? '' : x).replace(/<svg\b[\s\S]*?<\/svg>/g, newClock);
+
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
   // accept, picture_alt); key view adds them
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
-    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: it.svg || '', kind: it.kind || '',
-      choices: Array.isArray(it.choices) ? it.choices.slice() : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
+    const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
+      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
       work: typeof it.work === 'string' ? it.work : null };
@@ -404,25 +423,28 @@
 html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ptools{font:16px Lexend,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;padding:10px}
 .ptools button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #0F7C7A;background:#0F7C7A;color:#fff;cursor:pointer}
-.page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 11mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
+.page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 9mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
 @media print{html,body{background:#fff}.ptools{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}}
-.hdr{display:flex;gap:6mm;font:400 11pt Lexend,sans-serif;margin-bottom:2.5mm}.hdr span{display:inline-block;border-bottom:0.4mm solid #111;margin-left:1.5mm}
-.ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.5mm}
+.hdr{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:flex-end;gap:4mm;font:400 11pt Lexend,sans-serif;margin-bottom:2mm}.hsc{margin-left:auto;display:flex;align-items:center;gap:1.5mm}.hsc .sbox{margin:0}.hdr span{display:inline-block;border-bottom:0.4mm solid #111;margin-left:1.5mm}
+.ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.2mm;margin-bottom:2mm}
 .chip{font:700 9pt Lexend,sans-serif;color:#fff;border-radius:3mm;padding:.4mm 2.5mm}.ttl small{flex-basis:100%;font:400 9pt Lexend,sans-serif;color:#555}
 .keyc{color:#C62828}
 .score{display:flex;justify-content:space-between;align-items:center;font:400 10pt Lexend,sans-serif;margin:2mm 0 1mm}.score b{margin-right:2mm}
 .sbox{display:inline-block;width:12mm;height:8mm;border:0.5mm solid #111;border-radius:1mm;vertical-align:middle;margin-right:1.5mm}
-.pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly}
-.sbar{font:700 11pt Lexend,sans-serif;color:#fff;background:var(--sc);border-radius:1.5mm;padding:1mm 3mm;margin:1.5mm 0}.sbar span{font-weight:400;margin-left:3mm}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm}.grid.g3{grid-template-columns:repeat(3,1fr)}
+.pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:2mm}
+.sbar{font:700 11pt Lexend,sans-serif;color:#fff;background:var(--sc);border-radius:1.5mm;padding:1mm 3mm;margin:0}.sbar span{font-weight:400;margin-left:3mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
+.pbody > .grid.gstretch{flex:1 1 auto;align-content:stretch}.gstretch .pp-card{justify-content:flex-start}.gstretch .pp-card > .pp-ch + *{margin-top:auto}.gstretch .pp-card > :last-child{margin-bottom:auto}
+.pp-card[data-fact="1"]{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:3mm}.pp-card[data-fact="1"] .pp-aline{flex:1;justify-content:flex-start}
+.gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-card .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
-.pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2.5mm 3.5mm;display:flex;flex-direction:column;gap:1.5mm;break-inside:avoid;min-width:0}
+.pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
 .pp-n{flex:none;width:8mm;height:8mm;border-radius:50%;background:#1F4E8C;color:#fff;font:700 12pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-pr{font:700 var(--pf) Andika,sans-serif;line-height:1.2;padding-top:.5mm}
 .knote{font:700 10pt Lexend,sans-serif;color:#C62828}
-.pp-fig{flex:1 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pp-fig{flex:0 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .pp-fig svg{width:100%;height:100%;display:block}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
@@ -435,8 +457,10 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices li{display:flex;align-items:center;gap:3mm;margin:.8mm 0}
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
-.pp-circle span{padding:0 4mm}
-.pp-chsvg{display:inline-flex}.pp-chsvg svg{width:30mm;height:auto;max-height:30mm}
+.pp-circle{flex-wrap:wrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
+.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}
+.pp-circle.pcx.p2{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:2mm 3mm}.pp-circle.p2 .pp-chsvg svg{height:calc((var(--fh) - (var(--r) - 1) * 2mm) / var(--r))}.pp-circle.p2 span{flex:none!important}
+.pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
@@ -444,6 +468,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
+.pans{margin-top:auto;border-top:0.4mm dashed #999;padding-top:1.2mm;font:400 9pt Lexend,sans-serif;color:#444}
+.pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
 .pkey .pp-choices li.pp-right b{background:#C62828;border-color:#C62828;color:#fff}`;
 
   function printPage(d, F, isKey) {
@@ -458,81 +484,191 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     };
     const secs = [];
     items.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); });
-    const head = `<div class="hdr"><div>Name:<span style="width:70mm">&nbsp;</span></div><div>Class:<span style="width:22mm">&nbsp;</span></div><div>Date:<span style="width:30mm">&nbsp;</span></div></div>` +
+    // one line: Name, Class, Date and the score box; then the title (the read-aloud note sits on the title line)
+    const head = `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
+      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${items.length}</div></div>` +
       `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(A.title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
-      `<small>${esc([A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '))}</small></div>` +
-      `<div class="score"><span><b>Score</b><span class="sbox"></span>/ ${items.length}</span><span>${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</span></div>`;
+      `<small>${esc([A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '))} · ${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</small></div>`;
     const HINT = { 'This week': 'Show what you learned.', Review: 'Do you remember?' };
     const body = secs.map((S, i) => (S.t ? `<div class="sbar" style="--sc:${esc(S.col || pc)}">${esc(S.t)}${HINT[S.t] ? `<span>${HINT[S.t]}</span>` : ''}</div>` : '') +
       `<div class="grid">${S.items.map(cellOf).join('')}</div>`).join('');
+    // homework (Tim, 4 Dec, decision 7): the answers printed upside down in a small strip at the bottom, to check at home
+    // ("1: 34 · 2: 83 ..."), on the student paper only (the key has them in red already)
+    // a choice: the words or number to circle (a picture: "1st", "2nd"...), a lettered list: its letter
+    const ansText = it => { const ch = Array.isArray(it.choices) ? it.choices : [], i = typeof it.answer === 'number' ? it.answer : -1;
+      if (ch[i] != null) return it.kind === 'circle' ? (isSvg(ch[i]) ? plain(it.paper_answer || String(i + 1)) : plain(ch[i])) : String.fromCharCode(65 + i);
+      const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
+    const strip = A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${F.items.map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pn"></span>`;
     document.title = A.title + (isKey ? ' (key)' : '');
     document.querySelectorAll('link[rel="stylesheet"]').forEach(x => x.remove());      // the slide styles (paper.css) are not for paper
     const st = document.createElement('style');
-    st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
+    st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
-    document.body.className = 'pprint' + (isKey ? ' pkey' : '');
+    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span></div>` +
-      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}</div><div class="pfoot">${foot}</div></div></div>`;
+      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
     fitPrint();
     window.addEventListener('load', fitPrint);
     (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { fitPrint(); window.__report = { pages: document.querySelectorAll('.page').length }; window.__done = true; });
   }
-  // the drawings share the room left on the page; too little room (or overflow): the questions go onto two pages
+  /* the print fit (Tim, 4 Dec: homework and warm-ups are ONE page; "Clock size"): fit by layout, not by more pages.
+     Quick facts 4 to a row (3 in PK4 and K) with 1.2 cm boxes (2 cm in PK4 and K), on one line with their fact. The other
+     cards 2 or 3 to a row, whichever gives the drawings more room. The drawings share the room left on the page, each
+     between its minimum (a clock 3.5 cm, any other drawing 15 mm, or its own size if smaller) and its full size; no
+     space is spread between the blocks (nothing empty at the top). Only when the minimums cannot fit does the paper go
+     onto 2 pages (then 3, 4), split by height so no page is nearly empty. */
   let printOrig = null;
   function fitPrint() {
     const PX = 96 / 25.4, pagesEl = document.getElementById('pages'); if (!pagesEl) return;
-    if (printOrig == null) printOrig = pagesEl.innerHTML; else pagesEl.innerHTML = printOrig;     // start again from one page
-    const first = pagesEl.querySelector('.page'), cards = [...first.querySelectorAll('.pp-card')];
-    // a wide drawing, a long answer line or a long choice list takes the full width
-    cards.forEach(c => { const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
-      const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
-      c.classList.toggle('full', ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3); c.dataset.line = line; });
-    // a run of quick facts (no drawing, a short line): three to a row, like the paper's Quick facts row
-    first.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children];
-      const quick = cs.length >= 3 && cs.every(c => !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline') && +c.dataset.line <= 18);
-      g.classList.toggle('g3', quick); if (quick) cs.forEach(c => c.classList.remove('full')); });
-    const want = c => [...c.querySelectorAll('.pp-fig svg, .pp-pic img')].reduce((h, f) => {
-      const ar = f.tagName === 'IMG' ? (f.naturalWidth / (f.naturalHeight || 1)) || 0.8 : (+f.getAttribute('width')) / (+f.getAttribute('height') || 1);
-      return h + Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX); }, 0);
-    const fill = pg => {
+    if (printOrig == null) {
+      const pg = pagesEl.querySelector('.page');
+      pg.querySelectorAll('.pp-card').forEach(c => {
+        const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
+        const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
+        c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
+        c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs') && line <= 18 ? 1 : '';
+        // a clock: a circle with 12, 3, 6 and 9 on it
+        c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
+          // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
+          const sv = fg.querySelector('svg'), vb = (sv && sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+          const fs = Math.max(0, ...[...fg.querySelectorAll('text')].map(t => parseFloat(t.getAttribute('font-size') || (t.getAttribute('style') || '').replace(/.*font-size:\s*([\d.]+).*/, '$1')) || 0));
+          fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0; });
+      });
+      const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
+      pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg svg');
+        if (sv.length && !isClock(x.innerHTML)) { x.classList.add('pcx'); x.dataset.n = sv.length; x.dataset.min = 15;
+          x.dataset.ar = Math.max(...[...sv].map(v => (+v.getAttribute('width') || 1) / (+v.getAttribute('height') || 1)));
+          // long thin things to compare (pencils, ribbons): one under the other from the same left edge (DESIGN_RULES 2)
+          if (+x.dataset.ar > 4) { x.classList.add('pstack'); x.style.setProperty('--n', sv.length); }
+          // four or more roundish pictures: two to a row (a 2 x 2 block fits a half-width card)
+          else if (sv.length >= 4 && +x.dataset.ar <= 1.6) { x.classList.add('p2'); x.style.setProperty('--r', Math.ceil(sv.length / 2)); } } });
+      pg.querySelectorAll('.pp-chsvg').forEach(x => { if (isClock(x.innerHTML)) { x.classList.add('clk'); } });
+      // each card's narrowest width (mm) that keeps its drawings at their minimum size (and labels at 3.5 mm)
+      pg.querySelectorAll('.pp-card').forEach(c => { let w = 0;
+        c.querySelectorAll('.pp-fig').forEach(fg => { const sv = fg.querySelector('svg'); if (!sv) return;
+          const ar = (+sv.getAttribute('width') || 1) / (+sv.getAttribute('height') || 1), hmin = Math.max(+fg.dataset.min, (+fg.dataset.lab || 0) * 3.5);
+          w = Math.max(w, Math.min(hmin * ar, 186)); });
+        c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
+          w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        c.dataset.minw = w ? Math.ceil(w + 6) : 0; });
+      pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
+      printOrig = pagesEl.innerHTML;
+    }
+    pagesEl.innerHTML = printOrig;
+    const young = document.body.classList.contains('pyoung');
+    const want = c => [...c.querySelectorAll('.pp-fig, .pp-circle.pcx')].map(fg => {
+      if (fg.matches('.pstack')) {     // stacked: each as wide as 4 cm to the card's width (at most 15 cm)
+        const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, cw = c.clientWidth - 8 * PX;
+        return { fg, w: n * Math.min(cw, 150 * PX) / ar + (n - 1) * 2 * PX, m: n * Math.min(cw, 40 * PX) / ar + (n - 1) * 2 * PX, tooNarrow: false }; }
+      if (fg.matches('.p2')) {         // two to a row
+        const r = Math.ceil(+fg.dataset.n / 2), ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - 3 * PX) / 2;
+        return { fg, w: r * Math.min(per, 45 * PX) / ar + (r - 1) * 2 * PX, m: r * 20 * PX / ar + (r - 1) * 2 * PX, tooNarrow: false }; }   // roundish: 2 cm each at least
+      if (fg.matches('.pcx')) {        // picture choices side by side: each at least 2.5 cm wide, at most 4.5 cm
+        const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - (n - 1) * 3 * PX) / n;
+        const wmax = Math.min(per, 45 * PX) / ar, wmin = 25 * PX / ar;
+        return { fg, w: Math.max(wmax, wmin), m: wmin, tooNarrow: false }; }
+      const f = fg.querySelector('svg');
+      const ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 1;
+      const w = Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
+      // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
+      const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
+      return { fg, w: Math.max(w, +fg.dataset.min === 45 ? 45 * PX : 0, lab), m: Math.max(+fg.dataset.min === 45 ? 45 * PX : m, lab),
+        // too narrow: its labels would print under 3.5 mm, or the card's width leaves it under 10 mm tall
+        tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 || (c.clientWidth - 8 * PX) / (ar || 1) < 10 * PX }; });
+    // lay one page out with `cols` cards to a row (not facts); returns {ok, t}: t = how far the drawings grow (0 min, 1 full)
+    const lay = (pg, cols) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
-      cs.forEach(c => c.style.setProperty('--fh', '0px'));
-      // a half-width card left alone on its row takes the full width (no empty half row)
-      pg.querySelectorAll('.grid:not(.g3)').forEach(g => { let run = 0; [...g.children].forEach((c, i, a) => { if (c.classList.contains('full') && !c.dataset.alone) { if (run % 2) a[i - 1].classList.add('full'), a[i - 1].dataset.alone = 1; run = 0; } else run++; });
-        const a = [...g.children]; if (run % 2) { a[a.length - 1].classList.add('full'); a[a.length - 1].dataset.alone = 1; } });
-      const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 3 * PX * pb.children.length;
-      const rows = {};                                  // the cards that share a top edge make a row
-      cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
-      const tot = Object.values(rows).reduce((a, r) => a + Math.max(...r.map(want)), 0);
-      const k = tot ? Math.min(1, Math.max(0, pb.clientHeight - used) / tot) : 1;
-      cs.forEach(c => { const n = c.querySelectorAll('.pp-fig, .pp-pic').length || 1; c.style.setProperty('--fh', (want(c) * k / n) + 'px'); });
-      const over = pb.scrollHeight > pb.clientHeight + 2;
-      return over ? 2 : cs.some(c => want(c) > 0 && want(c) * k < 15 * PX) ? 1 : 0;   // 2: cut off, 1: drawings too small
+      pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
+      let gi = 0;
+      pg.querySelectorAll('.pbody > .grid').forEach(g => {
+        // cols: one number for every review block, or a list (one per review block)
+        const gf = g.classList.contains('gf'), n = gf ? (young ? 3 : 4) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
+        // a card takes the full row only when its drawings cannot keep their minimum size in one column
+        const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && +c.dataset.minw > colMM;
+        let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
+          c.classList.toggle('full', full); if (full) run = 0; else run++;
+          // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)
+          const end = i === a.length - 1 || isFull(a[i + 1]);
+          c.style.gridColumn = !gf && !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
+      });
+      cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
+      const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 2 * PX * Math.max(0, pb.children.length - 1);   // the flex gap
+      const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
+      let narrow = false;
+      // each card: its height without drawings (rest) and its drawings (minimum m, full size w)
+      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F }; });
+      const R = Object.values(rows).map(r => r.map(c => C[cs.indexOf(c)]));
+      /* the drawings share the room by need (Tim's review, 4 Dec): one common drawing height h for the page, each drawing
+         held between its minimum and its full size, and at most about half of its card (its drawings no taller than the
+         rest of the card); so small drawings grow first and drawings in a row look alike. Spare room after that goes to
+         the drawings up to their full size: never blank space while a drawing could still grow. */
+      const figH = (f, h, cap) => Math.max(f.m, Math.min(h, f.w, cap));
+      const capOf = (x, f, capped) => Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left)
+      const total = (h, capped) => used + R.reduce((a, r) => { const h0 = Math.max(...r.map(x => x.rest));
+        const h1 = Math.max(...r.map(x => x.rest + x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0))); return a + h1 - h0; }, 0);
+      const room = pb.clientHeight, fits = total(0, true) <= room + 1;
+      const search = capped => { let lo = 0, hi = 400 * PX; for (let k = 0; k < 28; k++) { const mid = (lo + hi) / 2; if (total(mid, capped) <= room) lo = mid; else hi = mid; } return lo; };
+      let h = search(true), capped = true;
+      if (fits && total(400 * PX, true) <= room - 4 * PX) { h = search(false); capped = false; }       // still room: up to two thirds of the card
+      let grown = 0, n = 0;
+      C.forEach(x => x.F.forEach(f => { const v = figH(f, h, capOf(x, f, capped)); f.fg.style.setProperty('--fh', v + 'px'); grown += f.w > f.m ? (v - f.m) / (f.w - f.m) : 1; n++; }));
+      const gs = [...pb.querySelectorAll(':scope > .grid:not(.gf)')];
+      const res = { ok: !narrow && fits && pb.scrollHeight <= pb.clientHeight + 2, t: n ? grown / n : 1, need: total(0, true) / PX, room: room / PX };
+      // the spare height goes into the last review block (cards taller, content spread), unless it is most of the page
+      if (gs.length && room - total(h, capped) < 0.3 * room) gs[gs.length - 1].classList.add('gstretch');
+      return res;
     };
-    // too little room: the questions go onto 2 pages, then 3 (in order; each later page has the title line and the
-    // footer; a section that goes on repeats its bar)
-    if (fill(first) && cards.length > 2) for (let np = 2; np <= 4 && np <= cards.length; np++) {
-      pagesEl.innerHTML = printOrig; const pg1 = pagesEl.querySelector('.page'), cs = [...pg1.querySelectorAll('.pp-card')];
-      cs.forEach((c, i) => c.classList.toggle('full', cards[i].classList.contains('full')));
-      const per = Math.ceil(cs.length / np), made = [];
-      for (let k = 1; k < np; k++) {
-        const pg = pg1.cloneNode(false);
-        pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
-        const pb = pg.querySelector('.pbody');
-        [...pg1.querySelectorAll('.pbody > .grid')].forEach(g => {
-          const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
-          const move = [...g.children].filter(c => { const i = cs.indexOf(c); return i >= k * per && i < (k + 1) * per; }); if (!move.length) return;
-          if (bar) pb.appendChild(move.length === g.children.length ? bar : bar.cloneNode(true));
-          const g2 = document.createElement('div'); g2.className = 'grid'; move.forEach(c => g2.appendChild(c)); pb.appendChild(g2);
-          if (!g.children.length) g.remove();
-        });
-        made.push(pg);
+    const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
+      const nG = pg.querySelectorAll('.pbody > .grid:not(.gf)').length;
+      const combos = nG && nG <= 4 ? [...Array(1 << nG).keys()].map(k => [...Array(nG).keys()].map(i => (k >> i) & 1 ? 3 : 2)) : [2, 3];
+      let r = null, c0 = combos[0];
+      for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
+      return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
+    const first = pagesEl.querySelector('.page');
+    if (!best(first).ok) {
+      // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
+      // repeats its bar; every later page has the title line and the footer
+      const cards = [...first.querySelectorAll('.pp-card')];
+      const hts = cards.map(c => c.getBoundingClientRect().height), total = hts.reduce((a, b) => a + b, 0);
+      // pages with the cards cut at `bounds` (card indexes where a new page starts)
+      const build = bounds => {
+        pagesEl.innerHTML = printOrig;
+        const pg1 = pagesEl.querySelector('.page'), cs = [...pg1.querySelectorAll('.pp-card')], B = [0, ...bounds, cs.length], made = [];
+        for (let p = 1; p < B.length - 1; p++) {
+          const pg = pg1.cloneNode(false);
+          pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
+          const pb = pg.querySelector('.pbody');
+          [...pg1.querySelectorAll('.pbody > .grid')].forEach(g => {
+            const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
+            const move = [...g.children].filter(c => { const i = cs.indexOf(c); return i >= B[p] && i < B[p + 1]; }); if (!move.length) return;
+            if (bar) pb.appendChild(move.length === g.children.length ? bar : bar.cloneNode(true));
+            const g2 = document.createElement('div'); g2.className = g.className; move.forEach(c => g2.appendChild(c)); pb.appendChild(g2);
+            if (!g.children.length) g.remove();
+          });
+          made.push(pg);
+        }
+        made.forEach(pg => pagesEl.appendChild(pg));
+        const sa = pg1.querySelector('.pans'); if (sa && made.length) made[made.length - 1].querySelector('.pbody').appendChild(sa);
+        const R = [pg1, ...made].map(best);
+        return { ok: R.every(r => r.ok), pages: R, fill: Math.min(...R.map(r => r.need / r.room)) };
+      };
+      const cut = np => { const at = []; let acc = 0, k = 1;
+        hts.forEach((h, i) => { acc += h; if (k < np && acc >= total * k / np && i < cards.length - 1) { at.push(i + 1); k++; } });
+        while (at.length < np - 1) at.push(cards.length); return at; };
+      // pages filled in order: each page takes as many questions as fit at their minimum sizes (so no page but the last
+      // is left part-empty); the drawings then grow into what is left on each page
+      const bounds = []; let start = 0, done = false;
+      while (!done && bounds.length < 3) {
+        let end = cards.length;
+        for (; end > start + 1; end--) { const r = build(bounds.concat(end < cards.length ? [end] : [])); if (r.pages[bounds.length].ok) break; }
+        if (end >= cards.length) { done = true; break; }
+        bounds.push(end); start = end;
       }
-      made.forEach(pg => pagesEl.appendChild(pg));
-      if (Math.max(...[pg1, ...made].map(fill)) < 2) break;     // nothing cut off (small drawings only move a paper onto 2 pages)
+      build(bounds); done = true;
     }
     const all = pagesEl.querySelectorAll('.page');
+    window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room) }; });
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
   }
 

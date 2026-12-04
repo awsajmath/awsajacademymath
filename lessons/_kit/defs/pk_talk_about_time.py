@@ -14,7 +14,7 @@ L = dict(
     tools=["timer", "counters", "numbertrack"],
     grade="PK4",
     title="Talk about time",
-    ican="I can talk about time: yesterday, tomorrow and how many in one minute.",
+    ican="I can talk about time: yesterday, tomorrow and how many in 30 seconds.",
     ccss="",
     wrm="WRM Reception · Spring Block 4 · Step 5",
     student_intro="In this lesson we will talk about time.",
@@ -35,7 +35,7 @@ L = dict(
         vocab=[("timer", "shows how long"), ("yesterday", "the day before today"), ("tomorrow", "the day after today")],
         svg=side(sandtimer(150, sand=0), sandtimer(150, sand=0.5), sandtimer(150, sand=1), gap=40),
         rule="Start the timer. Stop when the sand runs out.",
-        stem="In one minute I can ___. Tomorrow we will ___.",
+        stem="In 30 seconds I can ___. Tomorrow we will ___.",
     ),
     ido=[
         dict(prompt="Count my jumps. Stop when the sand stops.", svg=sandtimer(240, sand=0),
@@ -98,7 +98,7 @@ L["guide"] = {
     "Check": """<h4>Prerequisite check</h4><ul><li>Circle the night picture (day and night).</li><li>Count 5 balls.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 5 objects, count actions one by one together (jumps, claps) before the timer games.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>timer</b> = shows how long</li><li><b>yesterday</b> = the day before today</li><li><b>tomorrow</b> = the day after today</li></ul>
-<h4>Teacher words</h4><ul><li>“What can you do in one minute?”</li><li>“What did we do yesterday?”</li><li>“What will we do tomorrow?”</li></ul>
+<h4>Teacher words</h4><ul><li>“What can you do in 30 seconds?”</li><li>“What did we do yesterday?”</li><li>“What will we do tomorrow?”</li></ul>
 <h4>Routine</h4><p>Turn the timer, do the action and count, stop when the sand runs out, say the stem.</p>
 <h4>Resources</h4><p>Sand timers (30 seconds and one minute), pom poms and an egg box, beanbags and a hoop, a class week strip (Sunday to Saturday), bread and a toaster (adult only).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Jumps until the sand runs out: count them.</li><li>The week strip: yesterday, today, tomorrow.</li></ol>
@@ -110,7 +110,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On paper: today (Wednesday) is yellow. The child circles yesterday: Tuesday.</li><li>Then: the child claps until the sand runs out: “In 30 seconds I can do ___ claps.” “What did you do yesterday?”</li></ul>
 <h4>Show call</h4><p>Run the sand timer once more. “Do your action until the sand runs out, then tell me how many.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“In one minute I can ___.” “It takes me ___.” “Yesterday we ___.” “Tomorrow we will ___.”</p>
+<h4>Sentence stems</h4><p>“In 30 seconds I can ___.” “It takes me ___.” “Yesterday we ___.” “Tomorrow we will ___.”</p>
 <h4>Resources</h4><p>WRM Reception Spring Block 4 Step 5 slides and adult-led ideas (tasks in one minute, photos from when we were younger, toast, timers), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="We look back at patterns and at longer and shorter.", point="Warm-up is review, not new learning.",
@@ -131,7 +131,7 @@ for p, g in zip(L["prereq"], [
 L["learn_guide"] = _gd(intro="In this lesson we will talk about time.",
                        point="A timer shows how long; yesterday is the day before today, tomorrow is the day after.",
                        ell="Pre-teach 3 words: timer (turn it over), yesterday (point back over the shoulder), tomorrow (point forward).",
-                       student="“In one minute I can ___.” “Tomorrow we will ___.” Rehearse: choral, partner, on your own.",
+                       student="“In 30 seconds I can ___.” “Tomorrow we will ___.” Rehearse: choral, partner, on your own.",
                        tier2="A real sand timer in the child's hands; the class week strip with today marked.")
 for p, g in zip(L["ido"], [
     _gd(intro="I will jump until the sand runs out.",
