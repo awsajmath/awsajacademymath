@@ -259,3 +259,5 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Slide language help switches (Tim, 4 Dec)
 - Two switches: "I can" and "Say it", each on or off, in More and pinnable. "Say it" starts on when My class has an ELL group, off otherwise, then follows the teacher's choice (remembered on the device). No stems on grid slides.
+
+- Approved (Tim, 4 Dec, after the report): a new last block "Operations and Algebra" before Enrichment (21 lessons: PK 2, G2 2, G3 4, G4 4, G5 9; earlier versions never had them at the end, Tim chose the end anyway). Lesson in/out list as recommended; G1 equal-sign lessons stay in Addition and Subtraction (no K or G1 level); G5 "Add or multiply?" joins, Projects stays last in the new strand; the OA domain assessment stays after Multiplication and Division; strand 3 renamed "Multiplication and Division" (slug kept); new units go in the record template Sheet first; 30 new strand placement items reviewed by Tim before Forms.
