@@ -141,15 +141,26 @@
       if (k) cfg.hide = String(cfg.hide || '') + k[1];
       return cfg;
     },
-    // Show steps: count the hundreds, then on in tens, then on in ones; the last step is the number
+    // Show steps: count the hundreds, then on in tens, then on in ones, one part (or a few) a step, each lit, with the
+    // count so far; the last step is the number
     steps(ctx) {
-      const s = ctx.s, out = [], list = (a, b, d) => { const l = []; for (let v = a + d; v <= b && l.length < 10; v += d) l.push(fmt(v)); return l.join(', ') + (b - a > 10 * d ? ' …' : ''); };
+      const s = ctx.s, out = [], V = { h: 100, t: 10, o: 1 }, n = s.h + s.t + s.o, per = Math.max(1, Math.ceil(n / 10));
       let at = 0;
-      if (s.h) { out.push({ say: `Count the hundreds: ${list(0, s.h * 100, 100)}`, run: S => { S.rev.qh = true; } }); at = s.h * 100; }
-      if (s.t) { out.push({ say: `${at ? 'Count on the tens' : 'Count the tens'}: ${list(at, at + s.t * 10, 10)}`, run: S => { S.rev.qt = true; } }); at += s.t * 10; }
-      if (s.o) { out.push({ say: `${at ? 'Count on the ones' : 'Count the ones'}: ${list(at, at + s.o, 1)}`, run: S => { S.rev.qo = true; } }); at += s.o; }
+      ['h', 't', 'o'].forEach(c => {
+        for (let k = 0; k < s[c]; k += per) {
+          const e = Math.min(s[c], k + per), m = e - k, add = m * V[c], hi = [], last = e === s[c];
+          for (let i = k; i < e; i++) hi.push(`.it[data-it="${c}"][data-k="${i}"]`);
+          const what = `${m} ${PLN[c]}${m === 1 ? '' : 's'}`;
+          const say = at ? `${what}: ${fmt(at)} + ${fmt(add)} = ${fmt(at + add)}` : `${what}: ${fmt(add)}`;
+          at += add;
+          out.push({ say, hi, run: last ? S => { S.rev['q' + c] = true; } : null });
+        }
+      });
       const parts = ['h', 't', 'o'].filter(c => s[c]).map(c => `${s[c]} ${PLN[c]}${s[c] === 1 ? '' : 's'}`);
-      out.push({ say: parts.length ? `${parts.join(' and ')} make ${fmt(value(s))}` : 'There is nothing here: the number is 0', run: S => { S.rev.qh = S.rev.qt = S.rev.qo = true; S.rev.n = true; } });
+      if (!out.length) return [{ say: 'There is nothing here: the number is 0', run: S => { S.rev.n = true; } }];
+      const L = out[out.length - 1], r0 = L.run;
+      L.say += `. ${parts.join(' and ')} make ${fmt(value(s))}`;
+      L.run = S => { if (r0) r0(S); S.rev.qh = S.rev.qt = S.rev.qo = true; S.rev.n = true; };
       return out;
     },
     summary: ctx => ({ hundreds: ctx.s.h, tens: ctx.s.t, ones: ctx.s.o, number: value(ctx.s), coloured: ['h', 't', 'o'].reduce((a, c) => a + ctx.s.col[c].filter(Boolean).length, 0), ink: ctx.s.ink.length }),

@@ -80,14 +80,19 @@
       this.read(ctx).forEach(r => { if (ctx.shown(r.k)) out.push(r.val); });
       return out;
     },
-    // Show steps: the X marks above each number, then how many in all and the most
+    // Show steps: the X marks above each number (a number a step, lit) with how many so far, then the most (lit)
     steps(ctx) {
       const s = ctx.s, ks = Object.keys(s.cnt).map(Number).filter(k => s.cnt[k]).sort((a, b) => a - b); if (!ks.length) return [];
-      const out = [], m = modes(s).map(k => valTxt(s, k));
-      if (ks.length <= 7) ks.forEach(k => out.push({ say: `At ${valTxt(s, k)}: ${W2.plural(s.cnt[k], 'X mark')}`, run: S => { S.cn[k] = 1; } }));
-      else out.push({ say: 'Count the X marks above each number', run: S => { ks.forEach(k => { S.cn[k] = 1; }); } });
-      out.push({ say: `${ks.map(k => s.cnt[k]).join(' + ')} = ${total(s)} X marks in all`, run: S => { S.rev.tot = true; } });
-      out.push({ say: `The most X marks: ${m.join(' and ')}`, run: S => { S.rev.mode = true; } });
+      const out = [], md = modes(s), m = md.map(k => valTxt(s, k)), per = Math.max(1, Math.ceil(ks.length / 8)), X = k => `.w4-x[data-x="${k}"]`;
+      let at = 0;
+      for (let i = 0; i < ks.length; i += per) {
+        const g = ks.slice(i, i + per), c = g.reduce((a, k) => a + s.cnt[k], 0), t0 = at; at += c;
+        const what = g.length === 1 ? `At ${valTxt(s, g[0])}: ${W2.plural(c, 'X mark')}` : `At ${valTxt(s, g[0])} to ${valTxt(s, g[g.length - 1])}: ${W2.plural(c, 'X mark')}`;
+        out.push({ say: what + (t0 ? `. ${t0} + ${c} = ${at}` : ''), hi: g.map(X), run: S => { g.forEach(k => { S.cn[k] = 1; }); } });
+      }
+      if (out.length > 1) out[out.length - 1].say += ' X marks in all';
+      const r0 = out[out.length - 1].run; out[out.length - 1].run = S => { r0(S); S.rev.tot = true; };
+      out.push({ say: `The most X marks: ${m.join(' and ')}. ${at} X marks in all`, hi: md.map(X), run: S => { S.rev.mode = true; } });
       return out;
     },
     summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, den: s.D, cnt: Object.assign({}, s.cnt), total: total(s), mode: modes(s).map(k => valTxt(s, k)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

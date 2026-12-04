@@ -47,13 +47,25 @@
     },
     // what the model shows (tools_touch_test): the counts on show (the pictures are counted, never written)
     shows(ctx) { return def.read(ctx).filter(r => ctx.shown(r.k)).map(r => r.val); },
-    // Show steps: count each kind, then all of them
+    // Show steps: count the pictures one at a time (a few at a time when there are many), kind by kind, each lit, with the
+    // count so far; the last step is how many in all
     steps(ctx) {
       const s = ctx.s, n = s.it.length; if (!n) return [];
       const kinds = [...new Set(s.it.map(x => x.k))], each = !s.hoops && kinds.length > 1 && kinds.length <= 3 ? kinds : [];
-      const out = each.map(k => { const m = s.it.filter(x => x.k === k).length; return { say: `Count the ${m === 1 ? k : nameP(k).toLowerCase()}: ${m}`, run: S => { S.rev['k_' + k] = true; } }; });
-      const sum = each.map(k => s.it.filter(x => x.k === k).length).join(' + ');
-      out.push({ say: each.length ? `${sum} = ${n} in all` : n <= 12 ? `Count them: ${Array.from({ length: n }, (_, i) => i + 1).join(', ')}` : `Count them: ${n} in all`, run: S => { S.rev.n = true; } });
+      const one = k => k === 'teddy' ? 'teddy' : k, per = Math.max(1, Math.ceil(n / 10)), out = [];
+      let at = 0;
+      kinds.forEach(k => {
+        const its = s.it.filter(x => x.k === k);
+        for (let i = 0; i < its.length; i += per) {
+          const e = Math.min(its.length, i + per), m = e - i, last = e === its.length, t0 = at; at += m;
+          let say = `${m} ${m === 1 ? one(k) : nameP(k).toLowerCase()}: ${t0 ? `${t0} + ${m} = ${at}` : m}`;
+          if (last && each.length) say += `. ${its.length} ${its.length === 1 ? one(k) : nameP(k).toLowerCase()}`;
+          out.push({ say, hi: its.slice(i, e).map(x => `[data-it="${x.id}"]`), run: last && each.includes(k) ? S => { S.rev['k_' + k] = true; } : null });
+        }
+      });
+      const L = out[out.length - 1], r0 = L.run;
+      L.say += each.length ? `. ${each.map(k => s.it.filter(x => x.k === k).length).join(' + ')} = ${n} in all` : `. ${n} in all`;
+      L.run = S => { if (r0) r0(S); S.rev.n = true; };
       return out;
     },
     // the picked picture's kind (the last one added when nothing is picked)

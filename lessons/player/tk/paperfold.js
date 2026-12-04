@@ -121,28 +121,37 @@
       if (f) { cfg.folds = f.map(m => m === 2 ? 'half' : m === 3 ? 'third' : 'fifth'); delete cfg.parts; }
       return cfg;
     },
-    // Show steps: the folds (a set-up with folds), open it, then how much is shaded
+    // Show steps: the folds (a set-up with folds), open it, then the shaded parts one at a time (a strip), each lit, with
+    // the fraction so far; a square: its parts, then each way's shading
     steps(ctx) {
-      const s = ctx.s, out = [];
+      const s = ctx.s, out = [], all = '[data-part]', on = bit => [...s.on].map((x, i) => (+x & bit) === bit ? `[data-part="${i}"]` : null).filter(Boolean);
       const plan = s.plan && s.plan.length && (s.sq ? s.c * s.r === 1 : s.p === 1) ? s.plan : null;
       if (plan) {
-        plan.forEach((m, i) => out.push({ say: s.sq ? `Fold it in ${FW(m)}${i % 2 ? ' the other way' : ''}` : `Fold it in ${FW(m)}${i ? ' again' : ''}`, run: S => {
+        plan.forEach((m, i) => out.push({ say: s.sq ? `Fold it in ${FW(m)}${i % 2 ? ' the other way' : ''}` : `Fold it in ${FW(m)}${i ? ' again' : ''}`, hi: '[data-folded]', run: S => {
           if (S.sq) { if (i % 2) { S.r = Math.min(MAXC, S.r * m); S.fr *= m; } else { S.c = Math.min(MAXC, S.c * m); S.fc *= m; } S.on = '0'.repeat(S.c * S.r); }
           else { S.p = Math.min(MAXP, S.p * m); S.f *= m; S.on = '0'.repeat(S.p); } } }));
         const n = plan.reduce((a, m) => a * m, 1);
-        out.push({ say: `Open it: ${n} equal parts${s.sq ? '' : `, ${n - 1} creases`}`, run: S => { S.f = 1; S.fc = S.fr = 1; } });
+        out.push({ say: `Open it: ${n} equal parts${s.sq ? '' : `, ${n - 1} creases`}`, hi: all, run: S => { S.f = 1; S.fc = S.fr = 1; } });
         return out;
       }
       if (s.sq) {
         const n = s.c * s.r, a = [...s.on].map(Number), A = a.filter(x => x & 1).length, B = a.filter(x => x & 2).length, Bo = a.filter(x => x === 3).length;
-        out.push({ say: `${this.folded(s) ? 'Open it' : 'Count the parts'}: ${s.c} × ${s.r} = ${n} equal parts`, run: S => { S.fc = S.fr = 1; } });
-        out.push({ say: `${A} of the ${n} parts are shaded${B ? ' one way' : ''}`, run: S => { S.rev.a = true; } });
-        if (B) out.push({ say: `${B} of the ${n} parts are shaded the other way`, run: S => { S.rev.b = true; } }, { say: `${Bo} of the ${n} parts are shaded both ways`, run: S => { S.rev.both = true; } });
+        out.push({ say: `${this.folded(s) ? 'Open it' : 'Count the parts'}: ${s.c} × ${s.r} = ${n} equal parts`, hi: all, run: S => { S.fc = S.fr = 1; } });
+        out.push({ say: `${A} of the ${n} parts are shaded${B ? ' one way' : ''}: ${A}/${n}`, hi: on(1), run: S => { S.rev.a = true; } });
+        if (B) out.push({ say: `${B} of the ${n} parts are shaded the other way: ${B}/${n}`, hi: on(2), run: S => { S.rev.b = true; } }, { say: `${Bo} of the ${n} parts are shaded both ways: ${Bo}/${n}`, hi: on(3), run: S => { S.rev.both = true; } });
         return out;
       }
-      const c = cnt(s);
-      out.push({ say: `${this.folded(s) ? 'Open it' : 'Count the parts'}: ${s.p} equal parts, ${s.p - 1} crease${s.p === 2 ? '' : 's'}`, run: S => { S.f = 1; } });
-      out.push({ say: `${c} of the ${s.p} parts are shaded: ${PC.fracWords(c, s.p)}`, run: S => { S.rev.f = true; } });
+      const c = cnt(s), p = s.p, ids = [...s.on].map((x, i) => x !== '0' ? i : -1).filter(i => i >= 0);
+      if (this.folded(s) || !c) out.push({ say: `${this.folded(s) ? 'Open it' : 'Count the parts'}: ${p} equal parts, ${p - 1} crease${p === 2 ? '' : 's'}`, hi: all, run: S => { S.f = 1; } });
+      const per = Math.max(1, Math.ceil(c / 10));
+      for (let k = 0; k < c; k += per) {
+        const e = Math.min(c, k + per), m = e - k, last = e === c;
+        const nm = m === 1 ? `Part ${ids[k] + 1}` : `Parts ${ids[k] + 1} to ${ids[e - 1] + 1}`;
+        let say = k ? `${nm}: ${m}/${p}. ${k}/${p} + ${m}/${p} = ${e}/${p}` : `${nm}: ${m}/${p}`;
+        if (last) say += `. ${c} of the ${p} parts are shaded: ${PC.fracWords(c, p)}`;
+        out.push({ say, hi: ids.slice(k, e).map(i => `[data-part="${i}"]`), run: last ? S => { S.f = 1; S.rev.f = true; } : S => { S.f = 1; } });
+      }
+      if (!c) out.push({ say: `0 of the ${p} parts are shaded`, run: S => { S.rev.f = true; } });
       return out;
     },
     note(ctx) {

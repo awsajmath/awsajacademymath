@@ -134,12 +134,22 @@
     },
     // the number of parts, when it is the problem's answer (not a number it gives), is a "?" until shown
     hideAnswer(cfg, A) { if (cfg.parts != null && A.hit(Number(cfg.parts))) cfg.hideParts = true; return cfg; },
-    // Show steps: count the parts, check each shape (equal or not), then the shaded fraction
+    // Show steps: count the parts (lit), check each shape (its Equal? lit), then the shaded parts one a step (lit) with the
+    // fraction so far
     steps(ctx) {
-      const s = ctx.s, out = [{ say: `Count the parts: ${s.n}`, run: S => { S.rev.n = true; } }];
-      s.P.forEach((p, i) => { const I = this.info(s, i); out.push({ say: `${s.P.length > 1 ? `Shape ${i + 1}: ` : ''}${I.eq ? `the parts are the same size. Each part is 1/${I.polys.length}` : 'the parts are not the same size'}`, run: S => { S.cur = i; S.rev['q' + i] = true; } }); });
-      const i = clamp(s.cur, 0, s.P.length - 1), I = this.info(s, i), k = [...I.p.on].filter(x => x === '1').length;
-      if (k && I.eq) out.push({ say: `${k} of ${I.polys.length} equal parts are shaded: ${k}/${I.polys.length}`, run: S => { S.cur = i; S.rev.f = true; } });
+      const s = ctx.s, i = clamp(s.cur, 0, s.P.length - 1), I0 = this.info(s, i);
+      const out = [{ say: `Count the parts: ${s.n}`, hi: I0.polys.map((_, j) => `[data-part="p${i}_${j}"]`), run: S => { S.rev.n = true; } }];
+      s.P.forEach((p, k) => { const I = this.info(s, k); out.push({ say: `${s.P.length > 1 ? `Shape ${k + 1}: ` : ''}${I.eq ? `the parts are the same size. Each part is 1/${I.polys.length}` : 'the parts are not the same size'}`, hi: `[data-q="q${k}"] > rect`, run: S => { S.cur = k; S.rev['q' + k] = true; } }); });
+      const d = I0.polys.length, on = [...I0.p.on].map((x, j) => x === '1' ? j : -1).filter(j => j >= 0), c = on.length;
+      if (c && I0.eq) {
+        const per = Math.max(1, Math.ceil(c / Math.max(1, 10 - out.length)));
+        for (let a = 0; a < c; a += per) {
+          const b = Math.min(c, a + per), m = b - a, last = b === c;
+          let say = a ? `${m}/${d}. ${a}/${d} + ${m}/${d} = ${b}/${d}` : `${m}/${d}`;
+          if (last) say += `. ${c} of ${d} equal parts are shaded: ${c}/${d}`;
+          out.push({ say, hi: on.slice(a, b).map(j => `[data-part="p${i}_${j}"]`), run: last ? S => { S.cur = i; S.rev.f = true; } : S => { S.cur = i; } });
+        }
+      }
       return out;
     },
     summary(ctx) { const s = ctx.s; return { shape: s.sh, n: s.n, free: s.free, pieces: s.P.map((p, i) => { const I = this.info(s, i); return { way: I.way.t + (I.way.d ? 'd' : ''), parts: I.polys.length, equal: I.eq, unequal: !!p.uq, on: p.on, areas: I.A.map(a => Math.round(a)) }; }), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

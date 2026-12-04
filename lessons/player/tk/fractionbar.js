@@ -117,11 +117,18 @@
       if (st.shade != null) { this.setN({ s }, b, +st.shade); s.col = Object.assign({}, s.col); arr(m).forEach((x, i) => { if (x) s.col[b + ':' + i] = '#FB8C00'; }); s.rev['f' + b] = true; }
       if (st.show) s.rev['f' + b] = true;
     },
-    // its own steps: shade the answer bar one part at a time (up to 10 steps)
+    // its own steps: shade the answer bar one part at a time (up to 10 steps), each part lit, with the running total
     steps(ctx) {
       const s = ctx.s, b = s.m.findIndex(m => m.tgt != null); if (b < 0) return [];
-      const m = s.m[b], n = m.tgt, per = Math.max(1, Math.ceil(n / 10)), out = [];
-      for (let k = per; k < n + per; k += per) { const v = Math.min(n, k); out.push({ say: `${v} ${nameOf(m.d, v)}`, run: S => { this.setN({ s: S }, b, v); } }); }
+      const m = s.m[b], n = m.tgt, d = m.d, per = Math.max(1, Math.ceil(n / 10)), out = [];
+      for (let p = 0; p < n; p += per) {
+        const v = Math.min(n, p + per), add = v - p, ids = [];
+        for (let i = p; i < v; i++) ids.push(`[data-i="${b}:${i}"]`);
+        const part = add === 1 ? `Part ${v}` : `Parts ${p + 1} to ${v}`;
+        let say = p ? `${part}: ${add}/${d}. ${p}/${d} + ${add}/${d} = ${v}/${d}` : `${part}: ${v}/${d}`;
+        if (v === n) say += `. ${v}/${d} is shaded.`;
+        out.push({ say, run: S => { this.setN({ s: S }, b, v); }, hi: ids });
+      }
       return out;
     },
     summary: ctx => { const s = ctx.s; return { bars: s.m.map(m => ({ den: m.d, wholes: m.nb, shaded: cnt(m) })), den: s.m[0].d, shaded: cnt(s.m[0]), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

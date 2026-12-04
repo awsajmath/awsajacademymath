@@ -127,8 +127,8 @@
     const E = exps(s).slice().reverse();
     if (s.op === '+') {
       for (const e of E) {
-        if (N(s, 1, e)) { const a = N(s, 0, e), b = N(s, 1, e); return { txt: `${plural(s, e, a)} + ${plural(s, e, b)} = ${plural(s, e, a + b)}`, run: () => { s.r[0][e] = cell(s, 0, e).concat(cell(s, 1, e)); s.r[1][e] = []; s.fresh = []; } }; }
-        if (N(s, 0, e) >= 10 && e < 3 - s.off) return { txt: `${plural(s, e, N(s, 0, e))}: exchange 10 ${PL[e][2]} for 1 ${PL[e + 1][1]}`, run: () => { make(s, 0, e); s.carry[e + 1] = (s.carry[e + 1] || 0) + 1; } };
+        if (N(s, 1, e)) { const a = N(s, 0, e), b = N(s, 1, e); return { e, txt: `${plural(s, e, a)} + ${plural(s, e, b)} = ${plural(s, e, a + b)}`, run: () => { s.r[0][e] = cell(s, 0, e).concat(cell(s, 1, e)); s.r[1][e] = []; s.fresh = []; } }; }
+        if (N(s, 0, e) >= 10 && e < 3 - s.off) return { e, x: 1, txt: `${plural(s, e, N(s, 0, e))}: exchange 10 ${PL[e][2]} for 1 ${PL[e + 1][1]}`, run: () => { make(s, 0, e); s.carry[e + 1] = (s.carry[e + 1] || 0) + 1; } };
       }
       return null;
     }
@@ -136,11 +136,11 @@
       for (const e of E) {
         const b = N(s, 1, e); if (!b) continue;
         const a = N(s, 0, e);
-        if (a >= b) return { txt: `${plural(s, e, a)} − ${plural(s, e, b)} = ${plural(s, e, a - b)}`, run: () => { s.r[0][e] = cell(s, 0, e).slice(0, a - b); s.r[1][e] = []; Object.keys(s.col).forEach(i => { if (!where(s, +i)) delete s.col[i]; }); s.fresh = []; } };
+        if (a >= b) return { e, txt: `${plural(s, e, a)} − ${plural(s, e, b)} = ${plural(s, e, a - b)}`, run: () => { s.r[0][e] = cell(s, 0, e).slice(0, a - b); s.r[1][e] = []; Object.keys(s.col).forEach(i => { if (!where(s, +i)) delete s.col[i]; }); s.fresh = []; } };
         const f = exps(s).slice().reverse().find(x => x > e && N(s, 0, x) > 0);
         if (f == null) return { txt: `Not enough ${PL[e][2]} to take away ${plural(s, e, b)}`, stuck: true };
         const g = f - 1;
-        return { txt: `Not enough ${PL[e][2]}: break 1 ${PL[f][1]} into 10 ${PL[g][2]}. Now ${plural(s, g, N(s, 0, g) + 10)}`, run: () => { brk(s, 0, f); s.wk[f] = N(s, 0, f); s.wk[g] = N(s, 0, g); } };
+        return { e: g, x: 1, txt: `Not enough ${PL[e][2]}: break 1 ${PL[f][1]} into 10 ${PL[g][2]}. Now ${plural(s, g, N(s, 0, g) + 10)}`, run: () => { brk(s, 0, f); s.wk[f] = N(s, 0, f); s.wk[g] = N(s, 0, g); } };
       }
     }
     return null;
@@ -320,18 +320,24 @@
         { t: 'btn', k: 'empty', label: 'Clear the mat', ic: 'trash', opt: true, run: () => { s.r = [{}, {}]; s.log = []; s.carry = {}; s.wk = {}; s.col = {}; } },
       ];
     },
-    // Show steps: the written steps, ones first (+ put together, exchange; − take away, break when there are not enough);
-    // showing one number: each column's blocks
+    // Show steps: the written steps, ones first (+ put together, exchange; − take away, break when there are not enough),
+    // each lighting the column it works on (an exchange or a break lights the new blocks too); showing one number: each
+    // column's blocks with the running total
     steps(ctx) {
       const s = ctx.s, S = JSON.parse(JSON.stringify(s)), out = [];
       if (s.op === 'show') {
         if (two(s)) return [];
-        return exps(s).filter(e => N(s, 0, e)).map(e => ({ say: `${plural(s, e, N(s, 0, e))} = ${fmtU(s, N(s, 0, e) * Math.pow(10, e - s.lo))}`, run: X => { X.rev['d0_' + e] = true; } }));
+        let tot = 0;
+        return exps(s).filter(e => N(s, 0, e)).map(e => { const v = N(s, 0, e) * Math.pow(10, e - s.lo), t0 = tot; tot += v;
+          return { say: `${plural(s, e, N(s, 0, e))} = ${fmtU(s, v)}.` + (t0 ? ` ${fmtU(s, t0)} + ${fmtU(s, v)} = ${fmtU(s, tot)}` : ''), run: X => { X.rev['d0_' + e] = true; }, hi: `[data-cell="0:${e}"]` }; });
       }
       for (let i = 0; i < 40; i++) {
         const st = nextStep(S); if (!st || st.stuck) break; st.run(); S.log.push(st.txt);
-        out.push({ say: st.txt, run: X => { const t = nextStep(X); if (t && !t.stuck) { t.run(); X.log.push(t.txt); } } });
+        const e = st.e, hi = st.x ? ['.b10-p.new', `[data-cell="0:${e}"]`] : [`[data-cell="0:${e}"]`, `[data-dig="${e}"]`];
+        out.push({ say: st.txt, hi, run: X => { const t = nextStep(X); if (t && !t.stuck) { t.run(); X.log.push(t.txt); } } });
       }
+      const A = ansU(s);
+      if (out.length && A != null && s.bU != null) out[out.length - 1].say += `. ${fmtU(s, s.aU)} ${s.op === '+' ? '+' : '−'} ${fmtU(s, s.bU)} = ${fmtU(s, A)}`;
       return out;
     },
     note(ctx) {

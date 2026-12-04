@@ -56,17 +56,25 @@
       for (let x = a; x <= z; x++) if (A.hit(x) && !hide.map(Number).includes(x)) hide.push(x);
       cfg.hide = hide; return cfg;
     },
-    // Show steps: mixed-up cards go in order, then each face-down card is found by counting on
+    // Show steps: mixed-up cards go in order (all lit), then count on along the row, a card a step (a few when there are
+    // many), each lit, up to the last face-down card, which each turns over as it is reached
     steps(ctx) {
-      const s = ctx.s, out = [], all = s.c.map(c => c.v).sort((x, y) => x - y);
-      if (!inOrder(s)) out.push({ say: `Put them in order, smallest first: ${all.map(v => s.c.find(c => c.v === v).down ? '?' : v).join(', ')}`, run: X => { X.c.sort((x, y) => x.v - y.v); } });
-      s.c.filter(c => c.down).map(c => c.v).sort((x, y) => x - y).slice(0, 9).forEach(v => {
-        const i = all.indexOf(v), prev = i > 0 ? all[i - 1] : null, next = i < all.length - 1 ? all[i + 1] : null;
-        out.push({ say: prev != null ? `After ${prev} comes ${v}` : next != null ? `${v} comes just before ${next}` : `The card is ${v}`, run: X => { X.rev['v' + v] = true; } });
-      });
-      if (!out.length) out.push({ say: 'The cards are in order', run: X => { X.rev.ok = true; } });
-      else out[out.length - 1] = Object.assign({}, out[out.length - 1], { run: ((f) => X => { f(X); X.rev.ok = true; })(out[out.length - 1].run) });
-      return out.slice(0, 10);
+      const s = ctx.s, out = [], all = s.c.map(c => c.v).sort((x, y) => x - y), down = new Set(s.c.filter(c => c.down).map(c => c.v));
+      if (!inOrder(s)) out.push({ say: `Put them in order, smallest first: ${all.map(v => down.has(v) ? '?' : v).join(', ')}`, hi: '[data-card]', run: X => { X.c.sort((x, y) => x.v - y.v); } });
+      const lastDown = Math.max(-1, ...all.map((v, i) => down.has(v) ? i : -1)), end = lastDown >= 0 ? lastDown + 1 : all.length;
+      const per = Math.max(1, Math.ceil(end / (10 - out.length)));
+      for (let k = 0; k < end; k += per) {
+        const e = Math.min(end, k + per), vs = all.slice(k, e), dn = vs.filter(v => down.has(v)), prev = k > 0 ? all[k - 1] : null;
+        let say = dn.length ? (vs.length === 1 && prev != null ? `After ${prev} comes ${vs[0]}` : vs.length === 1 && all[1] != null ? `${vs[0]} comes just before ${all[1]}` : `Count on: ${vs.join(', ')}`)
+          : k ? `${vs.join(', ')}. Count on: ${all.slice(Math.max(0, e - 5), e).join(', ')}` : `Start at ${vs[0]}` + (vs.length > 1 ? `: ${vs.join(', ')}` : '');
+        if (dn.length) say += `. The card is ${dn.join(' and ')}`;
+        const hi = []; for (let i = k; i < e; i++) hi.push(`[data-card="${i}"]`);
+        out.push({ say, hi, run: dn.length ? X => { dn.forEach(v => { X.rev['v' + v] = true; }); } : null });
+      }
+      if (!out.length) return [{ say: 'The cards are in order', hi: '[data-card]', run: X => { X.rev.ok = true; } }];
+      const L = out[out.length - 1], r0 = L.run; L.run = X => { if (r0) r0(X); X.rev.ok = true; };
+      if (!down.size) L.say += '. The cards are in order';
+      return out;
     },
     redeal(s, a, z, seed) { const down = new Set(s.c.filter(c => c.down).map(c => c.v)); s.a = a; s.z = z; s.c = deal(a, z, s.mix, seed || a * 31 + z).map(v => ({ v, down: down.has(v) })); s.rev.ok = false; },
     summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, mix: s.mix, order: s.c.map(c => c.v), down: s.c.filter(c => c.down).map(c => c.v), inOrder: inOrder(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },

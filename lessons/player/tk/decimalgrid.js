@@ -152,13 +152,20 @@
       if (t && ns.some(n => A.hit(t / n) || A.hit(t))) cfg.show = 'hidden';
       return cfg;
     },
-    // Show steps: count the shaded parts, then the decimal
+    // Show steps: the shaded parts a column at a time (a tenths grid: a strip at a time; many wholes: a whole at a time),
+    // each lit, with the decimal so far; the last step is the decimal
     steps(ctx) {
-      const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), u = UNIT[n]; if (!t) return [];
-      const out = [];
-      if (a && b) out.push({ say: `Blue: ${words(a, n)} = ${dec(a, n)}. Orange: ${words(b, n)} = ${dec(b, n)}`, run: () => { } });
-      out.push({ say: `Count the shaded ${u}s: ${t}`, run: () => { } });
-      out.push({ say: `${words(t, n)} = ${t}/${n} = ${dec(t, n)}`, run: S => { S.rev.d = true; } });
+      const s = ctx.s, n = s.n, t = count(s); if (!t) return [];
+      const a = cells(s), on = a.map((x, i) => x ? i : -1).filter(i => i >= 0);
+      let c = n / 10; if (new Set(on.map(i => Math.floor(i / c))).size > 10) c = n;
+      const grp = []; on.forEach(i => { const k = Math.floor(i / c), L = grp[grp.length - 1]; if (L && L.k === k) L.ids.push(i); else grp.push({ k, ids: [i] }); });
+      let at = 0;
+      const out = grp.map((g, j) => {
+        const m = g.ids.length, t0 = at; at += m;
+        let say = `${words(m, n)} = ${dec(m, n)}` + (t0 ? `. ${dec(t0, n)} + ${dec(m, n)} = ${dec(at, n)}` : '');
+        if (j === grp.length - 1) say += `. ${t}/${n} = ${dec(t, n)}`;
+        return { say, hi: g.ids.map(i => `[data-u="${i}"]`), run: j === grp.length - 1 ? S => { S.rev.d = true; } : null };
+      });
       return out;
     },
     note(ctx) {

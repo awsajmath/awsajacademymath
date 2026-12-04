@@ -80,11 +80,19 @@
     },
     // what the model shows (tools_touch_test): the fact's row and column, and its product once shown
     shows(ctx) { const s = ctx.s, r = curRow(s), c = curCol(s), out = []; if (r) out.push(String(r)); if (c) out.push(String(c)); if (r && c && ctx.shown('p')) out.push(String(r * c)); return out; },
-    // Show steps: read down the column to the fact
+    // Show steps: read down the column to the fact, one number at a time (lit), with the count so far
     steps(ctx) {
       const s = ctx.s; if (!s.hit) return [];
-      const [r, c] = s.hit, seq = Array.from({ length: r }, (_, i) => c * (i + 1));
-      return [{ say: `Read down the ${c} column, ${r} times: ${seq.join(', ')}`, run: X => { X.rev.p = true; } }];
+      const [r, c] = s.hit, per = Math.max(1, Math.ceil(r / 10)), out = [];
+      for (let p = 0; p < r; p += per) {
+        const v = Math.min(r, p + per), hi = [];
+        for (let k = p + 1; k <= v; k++) hi.push(`.mc-c[data-r="${k}"][data-c="${c}"]`);
+        let say = p ? `${p * c} + ${(v - p) * c} = ${v * c}` : v === 1 ? `1 × ${c} = ${c}` : `${v} × ${c} = ${v * c}`;
+        if (v === r) say += `. ${r} × ${c} = ${r * c}`;
+        if (!p && v === r) say = `${r} × ${c} = ${r * c}`;
+        out.push({ say, hi, run: v === r ? X => { X.rev.p = true; } : null });
+      }
+      return out;
     },
     note(ctx) {
       const s = ctx.s, c = curCol(s); if (!c) return s.hr ? `Row ${s.hr}: ${Array.from({ length: Math.min(5, s.N) }, (_, i) => s.hr * (i + 1)).join(', ')} …` : 'Tap a top number to read down its column.';
