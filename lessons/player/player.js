@@ -159,7 +159,9 @@
     bestTop();                          // the picked problem's best tools, on top of the guide
     toolOffers();
     try { if (window.AwsajTK && window.AwsajTK.problemChanged) window.AwsajTK.problemChanged(); } catch (e) { }
+    g3();                               // SAY, ASK, LOOK FOR follow the picked problem (guide3.js)
   }
+  const g3 = () => { try { if (window.AwsajGuide3) window.AwsajGuide3.sched(); } catch (e) { } };
   // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
   // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)
   function toolOffers() {
@@ -1757,6 +1759,7 @@
     applyGuidePick(false);
     try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+    g3();                                 // SAY, ASK, LOOK FOR + folded More help (guide3.js)
   }
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;
@@ -2142,6 +2145,9 @@
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  // Guide: SAY, ASK, LOOK FOR first, the rest folded under More help, pins remembered (guide3.js, guide3.css)
+  if (PLAYER_DIR && !window.AwsajGuide3) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'guide3.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'guide3.js'; document.body.appendChild(sc); }
   // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
   if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }

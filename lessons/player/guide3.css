@@ -1,0 +1,53 @@
+/* Guide: SAY, ASK, LOOK FOR first, the rest under "More help" (guide3.js; handoff/simplify/02-guide.png) */
+#guide .g3x{display:none!important}
+#guide .g3{margin:0 0 8px;font-family:Andika,sans-serif}
+#guide .g3h{display:flex;align-items:center;gap:8px;margin:0 0 6px}
+#guide .g3lab{flex:1 1 auto;font:700 13px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1F5FA8;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#guide .g3opt{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 10px;border:1.5px solid #9fb5d3;border-radius:9px;background:#fff;color:#1F5FA8;font:600 13px Lexend,sans-serif;cursor:pointer}
+#guide .g3opt .lu{width:18px;height:18px}
+#guide .g3opt[aria-expanded="true"]{background:#e6effb;border-color:#1F5FA8}
+#guide .g3l{border:2px solid;border-radius:12px;padding:6px 12px 8px;margin:0 0 8px;background:#fff}
+#guide .g3k{display:inline-block;font:700 12px Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;border-radius:5px;padding:2px 8px;margin:0 0 3px}
+#guide .g3l p{margin:0;line-height:1.3}
+#guide .g3-say{border-color:#1F5FA8}#guide .g3-say .g3k{background:#1F5FA8}
+#guide .g3-ask{border-color:#2E7D32}#guide .g3-ask .g3k{background:#2E7D32}
+#guide .g3-say p,#guide .g3-ask p{font-size:21px;font-weight:700;color:#14243a}
+#guide .g3-ask p{color:#1b4d1e}
+#guide .g3-look{border-color:#B7791F}#guide .g3-look .g3k{background:#8A5A00}
+#guide .g3-look p{font-size:17px;color:#1d2a3a;display:flex;gap:7px;align-items:baseline;margin:2px 0}
+#guide .g3i{flex:none;font-weight:700;font-size:19px;width:18px;text-align:center}
+#guide .g3ok .g3i{color:#1e7d32}#guide .g3no .g3i{color:#c62828}
+#guide .g3pin{border:2px solid #c9b6e4;border-radius:12px;padding:6px 12px 8px;margin:0 0 8px;background:#faf6ff;font-size:16px}
+#guide .g3pin .g3k{background:#5B3F86}
+#guide .g3pin.g3pin-tier2{border-color:#b9cbe0;background:#f4f8fd}#guide .g3pin.g3pin-tier2 .g3k{background:#38506B}
+#guide .g3pt{margin:2px 0}
+#guide .g3more{display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:52px;margin:4px 0 10px;padding:7px 12px;border:2px dashed #8fa9cc;border-radius:12px;background:#f5f8fd;color:#1F5FA8;cursor:pointer;text-align:left;font:inherit}
+#guide .g3more .g3mt{font:700 17px Lexend,sans-serif;display:flex;align-items:center;gap:8px}
+#guide .g3more small{font-size:13px;color:#4a5a70;margin-top:2px}
+#guide .g3more[aria-expanded="true"]{border-style:solid;background:#eef3fb}
+#guide .g3menu{border:2px solid #1F5FA8;border-radius:12px;background:#fff;padding:8px 10px;margin:0 0 8px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+#guide .g3mh{font:700 14px Lexend,sans-serif;color:#1F5FA8;margin:0 0 4px}
+#guide .g3mi{display:flex;align-items:center;gap:10px;min-height:44px;padding:2px 4px;border-radius:8px;cursor:pointer}
+#guide .g3mi:hover{background:#f0f5fc}
+#guide .g3mi input{width:24px;height:24px;flex:none;accent-color:#1F5FA8}
+#guide .g3mi b{display:block;font:600 16px Andika,sans-serif;color:#14243a}
+#guide .g3mi small{display:block;font-size:12.5px;color:#5a6a80}
+#guide .g3mdone{margin-top:6px;min-height:40px;padding:4px 18px;border:0;border-radius:9px;background:#1F5FA8;color:#fff;font:700 15px Lexend,sans-serif;cursor:pointer}
+/* the guide at the top or bottom (a band): folded, the three lines sit side by side and the band scrolls down to any
+   pinned section; with More help open, the band of columns comes back (each line keeps to one column) */
+body.gpos-top #guide .gb.g3fold,body.gpos-bottom #guide .gb.g3fold{columns:auto;column-width:auto;overflow-x:hidden;overflow-y:auto}
+body.gpos-top #guide .gb.g3fold .g3,body.gpos-bottom #guide .gb.g3fold .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:0 10px;align-items:start}
+body.gpos-top #guide .gb.g3fold .g3 :is(.g3menu,.g3pin),body.gpos-bottom #guide .gb.g3fold .g3 :is(.g3menu,.g3pin){grid-column:1/4}
+body.gpos-top #guide .gb.g3fold .g3h,body.gpos-bottom #guide .gb.g3fold .g3h{grid-column:4;grid-row:1/span 3;flex-direction:column;align-items:stretch;max-width:120px;margin:0}
+body.gpos-top #guide .gb.g3fold .g3lab,body.gpos-bottom #guide .gb.g3fold .g3lab{white-space:normal;flex:none}
+body.gpos-top #guide .gb :is(.g3l,.g3pin,.g3menu,.g3more,.g3h),body.gpos-bottom #guide .gb :is(.g3l,.g3pin,.g3menu,.g3more,.g3h){break-inside:avoid-column}
+body.gpos-top #guide .gb .g3-say p,body.gpos-bottom #guide .gb .g3-say p,body.gpos-top #guide .gb .g3-ask p,body.gpos-bottom #guide .gb .g3-ask p{font-size:19px}
+/* A+ (the guide tab of the deck): a little bigger, and its dark theme */
+html.aplus #guide .g3-say p,html.aplus #guide .g3-ask p{font-size:23px}
+html.aplus #guide .g3-look p{font-size:18px}
+html.aplus[data-theme=dark] #guide :is(.g3l,.g3menu,.g3opt){background:#1b2433}
+html.aplus[data-theme=dark] #guide .g3-say p,html.aplus[data-theme=dark] #guide .g3-look p,html.aplus[data-theme=dark] #guide .g3mi b{color:#E6EDF7}
+html.aplus[data-theme=dark] #guide .g3-ask p{color:#B9E4BC}
+html.aplus[data-theme=dark] #guide .g3more{background:#1b2433;color:#9CC3F5}html.aplus[data-theme=dark] #guide .g3more small{color:#AFC0D6}
+html.aplus[data-theme=dark] #guide .g3lab,html.aplus[data-theme=dark] #guide .g3opt{color:#9CC3F5}
+html.aplus[data-theme=dark] #guide .g3pin{background:#241d33;color:#E6DDF3}
