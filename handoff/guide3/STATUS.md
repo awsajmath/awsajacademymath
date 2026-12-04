@@ -75,7 +75,7 @@ G3 part A: 46 of 69 done (6s times-table to correspondence problems, then count 
 
 ## G2
 
-Lessons done: 147 / 149. Slides written: 3113. Checker (`--grade g2`): 0 failures.
+Lessons done: 149 / 149. Slides written: 3153. Checker (`--grade g2`): 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
@@ -99,6 +99,11 @@ Notes:
 - "Compare. Write or =." with the "<, >" missing from the prompt: g2-units-of-time slides 8, 11, 14 (problem 2), 15, 18; the same text is in g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange and g2-metres-centimetres-and-millimetres.
 - g2-use-arrays slide 21: the answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2 is 10, 5 rows of 3 is 15".
 - Left (2): g2-what-is-perimeter, g2-years-months-and-days.
+- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
+- g2-understand-the-numerators-of-non-unit-fractions slides 12 and 21 ("Complete the sentence." / "Complete."): the slide shows only the bar; the sentence ("3/4 is ___ lots of 1/4", "5/6 is ___ lots of 1/6") is missing. Slide 19 shows it.
+- "Compare. Write or =." with the "<, >" missing from the prompt: g2-units-of-time slides 8, 11, 14 (problem 2), 15, 18; the same text is in g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange and g2-metres-centimetres-and-millimetres.
+- g2-use-arrays slide 21: the answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2 is 10, 5 rows of 3 is 15".
+- All 149 G2 lessons done.
 
 ## G4
 133 / 150 lessons done, 2701 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
