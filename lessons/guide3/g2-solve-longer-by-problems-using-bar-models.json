@@ -16,7 +16,7 @@
    "ask": "Is 17 odd or even?",
    "look_for": {
     "right": "1: 13 · 2: 3 · 3: odd · 4: <",
-    "mistake": "Circling even."
+    "mistake": "Says even for box 3: looks at the 1 ten, not the 7 ones."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 45 − 20?",
    "look_for": {
     "right": "A: 25 · B: 12 cm · C: 8",
-    "mistake": "Writing 43."
+    "mistake": "Writes 43 for A: takes away 2 ones, not 2 tens."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How long is the blue rope?",
    "look_for": {
     "right": "30 + 15 = ? · ? = 45 inches",
-    "mistake": "Writing 15."
+    "mistake": "Writes 15: gives how much longer, not the whole blue rope."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How much longer is the straw?",
    "look_for": {
     "right": "7 − 2 = ? · ? = 5 inches",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: gives the straw's length, not the difference."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "What comes next: 90, 80, 70?",
    "look_for": {
     "right": "1: 7 · 2: 88 · 3: 90 dirhams · 4: 60",
-    "mistake": "Writing 69."
+    "mistake": "Writes 69 for box 4: counts back in 1s, not 10s."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 100 − 40?",
    "look_for": {
     "right": "A: 300, 290 · B: 60 · C: 50",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6 for B: counts 6 tens but writes 6."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the missing number?",
    "look_for": {
     "right": "60",
-    "mistake": "Writing 470 or 6."
+    "mistake": "Writes 6: counts 6 jumps but forgets each is 10."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 340 − 60?",
    "look_for": {
     "right": "1: 490 · 2: −40 to 300 · −20 to 280 · 280 · 3: −10 to 605 · −40 to 565 · 565 · 4: 520 has only 2 tens. We take away 7 tens, so we go past 500.",
-    "mistake": "Writing 320."
+    "mistake": "Writes 300 for 2: stops at the hundred and forgets the last 20."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "462 + 60 is 522.",
+   "say": "Work back: add 60 to 462.",
    "ask": "What is the missing digit?",
    "look_for": {
     "right": "2 (522 − 60 = 462)",
-    "mistake": "Circling 0."
+    "mistake": "Circles 0: thinks a hundred crossing leaves 0 tens."
    }
   },
   {
