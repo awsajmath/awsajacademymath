@@ -6,7 +6,7 @@ Mockup Tim picked: `handoff/mockups/step-by-step/C.png` (hops on a number line).
 Decisions: `handoff/SPED_ELL_DECISIONS.md` "Step by step".
 Multi-part look (Tim picked, 5 Dec; `handoff/mockups/multistep/` on main): B's double number line (one line per part,
 the result carried down to the next line) plus A's part tabs across the top showing where you are ("✓ Part 1: get
-more", the current part filled in its part color, then "Check").
+more", the current part filled in its part color, then "Check"). Build to match `handoff/mockups/multistep/B-with-A-tabs.png`.
 
 ## Scope
 - A Steps button on every problem card, on slides and on the PDF (sheet) view. "Every problem": lessons, warm-ups,
