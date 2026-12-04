@@ -48,7 +48,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
 G3 part B: 60 of 70 done (next: g3-translate-on-a-grid)
-G3 part A: 62 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-fractions-on-a-number-line)
+G3 part A: 65 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-hundredths-as-decimals)
 
 ## K
 
