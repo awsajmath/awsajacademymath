@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option 1: slim tool strip</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+/* (1) a slim icon strip fixed at the top right; it collapses to a single "Tools" button */
+#tb{position:fixed;right:12px;top:72px;height:64px;display:flex;align-items:center;gap:4px;padding:4px 6px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);z-index:15}
+#tb .ti{position:relative;width:62px;height:54px;border:none;border-radius:12px;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:700 10.5px Lexend}
+#tb .ti:hover{background:var(--c-acc-soft)}
+#tb .ti.best{background:var(--c-star-soft)}
+#tb .ti .lu{width:24px;height:24px}
+#tb .sep{width:1px;height:40px;background:var(--c-line);margin:0 4px}
+#tb .lbl{font:700 11px Lexend;color:var(--c-star);writing-mode:vertical-rl;transform:rotate(180deg);margin-right:2px}
+#tbClosed{position:fixed;right:12px;top:72px;height:56px;z-index:15;box-shadow:var(--shadow)}
+/* teacher wording: a card under the strip; it collapses to a tab on the right edge */
+#tw{position:fixed;right:12px;top:148px;bottom:calc(var(--bar) + 12px);width:364px;background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;z-index:14}
+#tw .th{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;border-bottom:1px solid var(--c-line);font-weight:700;font-size:15px;color:var(--c-acc)}
+#tw .th .sp{flex:1}
+#tw .tbody{padding:10px 12px;overflow:auto}
+#twClosed{position:fixed;right:12px;top:148px;width:56px;height:250px;writing-mode:vertical-rl;padding:12px 0;z-index:14;box-shadow:var(--shadow)}
+#twClosed .lu{transform:none}
+#tw .th{white-space:nowrap;gap:6px;padding-left:10px}
+#tw .th .ctl{padding:0 10px}
+body:not(.tools-closed) #tbClosed,body.tools-closed #tb{display:none}
+body:not(.words-closed) #twClosed,body.words-closed #tw{display:none}
+</style></head>
+<body>
+<div id="tb" class="obst" role="toolbar" aria-label="Math tools">
+  <span class="lbl">&#9733; Best</span>
+  <span id="best" style="display:contents"></span>
+  <span class="sep"></span>
+  <button class="ti" title="All tools"><svg></svg>All tools</button>
+  <span class="sep"></span>
+  <button class="ctl" data-toggle="tools" title="Hide the tool bar" aria-expanded="true" style="height:52px">HIDE_ICON Hide</button>
+</div>
+<button id="tbClosed" class="ctl solid obst" data-toggle="tools" aria-expanded="false" title="Show the tool bar">TOOLS_ICON Tools SHOW_ICON</button>
+
+<aside id="tw" class="obst" aria-label="Teacher wording">
+  <div class="th">NB_ICON Teacher wording <span class="tag">CHECK A</span><span class="sp"></span>
+    <button class="ctl" data-toggle="words" title="Hide the teacher wording" aria-expanded="true">HIDE_R Hide</button></div>
+  <div class="tbody" id="twBody"></div>
+</aside>
+<button id="twClosed" class="ctl solid obst" data-toggle="words" aria-expanded="false" title="Show the teacher wording">NB_ICON Teacher wording SHOW_L</button>
+<div id="mlabel">Option 1 · slim icon strip at the top right</div>
+
+<script src="../../../lessons/player/vendor/lucide.js"></script>
+<script src="mock.js"></script>
+<script>
+const I = M.I;
+document.getElementById('best').innerHTML = M.tools.map((t, i) => `<button class="ti best" title="${t[1]}"><span class="kbd">${i + 1}</span>${I(t[0])}${t[2]}</button>`).join('');
+document.querySelector('#tb .ti:not(.best)').innerHTML = I('toolbox') + 'All tools';
+for (const el of document.querySelectorAll('button, .th')) el.innerHTML = el.innerHTML
+  .replace('HIDE_ICON', I('chevron-up')).replace('TOOLS_ICON', I('toolbox')).replace('SHOW_ICON', I('chevron-down'))
+  .replace('NB_ICON', I('notebook-text')).replace('HIDE_R', I('chevron-right')).replace('SHOW_L', I('chevron-left'));
+document.getElementById('twBody').innerHTML = M.say + M.point + M.steps + M.watch + M.ell + M.tier + M.stuck;
+M.start();
+</script>
+</body></html>
