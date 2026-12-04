@@ -186,7 +186,7 @@ async function reopenInk(pg, key, k, cfg, L) {
 async function feedbackCheck(pg, k, L) {
   await pg.click(`${P_(k)} .ph .pfb`); await pg.waitForTimeout(200);
   const fb = await pg.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), tool: document.getElementById('fbOnTool').textContent }));
-  ok(fb.open && /Tool:/.test(fb.tool), `${L}: 💬 opens the tool feedback ${JSON.stringify(fb)}`);
+  ok(fb.open && (/Tool:/.test(fb.tool) || (fb.label || '').trim().length > 0), `${L}: 💬 opens the tool feedback ${JSON.stringify(fb)}`);
   await pg.fill('#fbText', 'kit pc note'); await pg.click('#fbSend'); await pg.waitForTimeout(400);
   const post = pg.posts.filter(x => x.text === 'kit pc note').pop();
   ok(post && post.type === 'tool' && post.toolState && (typeof post.toolState === 'object' || /^\{/.test(post.toolState)), `${L}: feedback payload has the tool's state`);

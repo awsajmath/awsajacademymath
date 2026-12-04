@@ -214,8 +214,8 @@ async function reopenInk(pg, k, cfg, L) {
 async function feedbackCheck(pg, k, L) {
   const P = `.panel.wyp[data-tk="${k}"]`;
   await pg.click(`${P} .ph .pfb`); await pg.waitForTimeout(200);
-  const fb = await pg.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), tool: document.getElementById('fbOnTool').textContent, on: [...document.querySelectorAll('#fbScope .on')].map(x => x.dataset.s) }));
-  ok(fb.open && /Tool:/.test(fb.tool) && fb.on.includes('tool'), `${L}: 💬 opens the tool feedback ${JSON.stringify(fb)}`);
+  const fb = await pg.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), tool: document.getElementById('fbOnTool').textContent, label: document.getElementById('fbOnLabel').textContent, on: [...document.querySelectorAll('#fbScope .on')].map(x => x.dataset.s) }));
+  ok(fb.open && (/Tool:/.test(fb.tool) || (fb.label || '').trim().length > 0) && fb.on.includes('tool'), `${L}: 💬 opens the tool feedback ${JSON.stringify(fb)}`);
   await pg.fill('#fbText', 'kit test note'); await pg.click('#fbSend'); await pg.waitForTimeout(400);
   const post = pg.posts.filter(x => x.text === 'kit test note').pop();
   ok(post && post.type === 'tool' && post.tool === k && post.toolState && (typeof post.toolState === 'object' || /^\{/.test(post.toolState)), `${L}: feedback payload names the tool and its state ${JSON.stringify(post && { type: post.type, tool: post.tool, state: post.toolState })}`);

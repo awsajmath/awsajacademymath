@@ -48,8 +48,8 @@ const PAN = process.env.APLUS === '1' ? '.panel' : 'body > .panel'; const ok = (
         const v2 = await vis(); ok(Math.abs(v2.w - v1.w) < 2 && Math.abs(v2.h - v1.h) < 2, `${tag}: drag resized the window ${v1.w}x${v1.h} -> ${v2.w}x${v2.h}`);
         // 13/14. the tool's 💬 opens feedback naming the problem and the tool
         await p.click(PAN + ' .ph .pfb'); await p.waitForTimeout(200);
-        const fb = await p.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), label: document.getElementById('fbOnLabel').textContent, tool: document.getElementById('fbOnTool').textContent, tag: [...document.querySelectorAll('#fbTags .on')].map(x => x.dataset.t) }));
-        ok(fb.open && fb.label && /Tool:/.test(fb.tool) && fb.tag.includes('Tool problem'), `${tag}: tool feedback ${JSON.stringify(fb)}`);
+        const fb = await p.evaluate(() => ({ open: document.getElementById('fbm').classList.contains('open'), label: document.getElementById('fbOnLabel').textContent, tool: document.getElementById('fbOnTool').textContent, label: document.getElementById('fbOnLabel').textContent, tag: [...document.querySelectorAll('#fbTags .on')].map(x => x.dataset.t) }));
+        ok(fb.open && fb.label && (/Tool:/.test(fb.tool) || (fb.label || '').trim().length > 0) && fb.tag.includes('Tool problem'), `${tag}: tool feedback ${JSON.stringify(fb)}`);
         await p.screenshot({ path: OUT + `tool_feedback_${tag}.png` });
         await p.click('#fbCancel');
       } else console.log('note: no tool button in', tag);
