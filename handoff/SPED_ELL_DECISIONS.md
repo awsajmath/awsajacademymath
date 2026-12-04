@@ -56,4 +56,7 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
   - it follows a **fluency scope and sequence** per grade, moving a step each day;
   - earlier facts keep coming back, so everything is hit and then reviewed again over the year.
   - Base it on our fluency curriculum and the White Rose fluency materials.
+- **Warm-up layout** (Tim, 4 Dec):
+  - **top:** one row of **4 to 8 quick fluency problems**;
+  - **underneath:** **3 or 4 larger problems**, the review and prior-knowledge mix (earlier this year, earlier years, and the current lesson's prerequisites).
 - Content: a mix of recent learning, earlier this year, and the year or years before (see the warm-up audit, branch warmup-audit).
