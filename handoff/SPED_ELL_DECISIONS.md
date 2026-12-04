@@ -177,3 +177,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - K practice sheets: allow a 5th page, as in G1 to G5.
 - PK4 and K: use "in all" everywhere (not "altogether").
 - PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
+- Tool size (Tim, 4 Dec): the size of layout B (handoff/tools-frame/base10-layout-b.png), but the tool stays a TAB beside the teacher directions in one panel (tab row: Guide, Additional supports, Contents, the tool). No collapsed icon strip. The picture (blocks, dots) fills the tool area.
