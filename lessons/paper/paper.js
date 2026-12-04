@@ -436,7 +436,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.2mm;margin-bottom:2mm}
 .chip{font:700 9pt Lexend,sans-serif;color:#fff;border-radius:3mm;padding:.4mm 2.5mm}.ttl small{flex-basis:100%;font:400 9pt Lexend,sans-serif;color:#555}
 .keyc{color:#C62828}
-.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:.5mm solid currentColor}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .15em}.frac i,.frac u{font-style:normal;text-decoration:none;padding:0 .15em}.frac u{border-top:.5mm solid currentColor}.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.5mm solid currentColor}.sfrac .box{display:inline-block}
 .score{display:flex;justify-content:space-between;align-items:center;font:400 10pt Lexend,sans-serif;margin:2mm 0 1mm}.score b{margin-right:2mm}
 .sbox{display:inline-block;width:12mm;height:8mm;border:0.5mm solid #111;border-radius:1mm;vertical-align:middle;margin-right:1.5mm}
 .pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:2mm}
