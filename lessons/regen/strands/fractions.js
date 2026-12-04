@@ -182,7 +182,7 @@
         steps: [{ text: 'Count all the equal parts.', change: v.d + ' parts', say: 'The whole has ' + v.d + ' equal parts. That is the denominator.' },
           { text: 'Count the shaded parts.', change: v.k + ' shaded', say: v.k + (v.k === 1 ? ' part is' : ' parts are') + ' shaded. That is the numerator.' },
           { text: 'Write shaded parts over all the parts.', change: F(v.k, v.d), say: F(v.k, v.d).replace('/', ' out of ') + ' is shaded.' }],
-        mistake: F(v.k, v.d - v.k) + ' = shaded over not shaded.'
+        mistake: v.d - v.k > 1 ? F(v.k, v.d - v.k) + ' = shaded over not shaded.' : F(v.d, v.k) + ' = wrote it upside down.'
       }, ansFrac(v.k, v.d), { d: v.d, k: v.k, shape: v.shape });
     }
   });
@@ -459,7 +459,7 @@
         change: sameD ? 'look at the tops' : sameN ? 'bigger bottom, smaller parts' : 'all in ' + denWord(v.sorted.reduce(function (L, f) { return lcm(L, f[1]); }, 1)),
         say: sameD ? 'The parts are the same size. Compare how many.' : sameN ? 'Fewer parts in the whole means bigger parts.' : 'Change them to the same denominator first.' };
       return {
-        prompt: 'Write the fractions from ' + (v.up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.map(function (f) { return F(f[0], f[1]); }).join('     '),
+        prompt: 'Write the fractions from ' + (v.up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.map(function (f) { return F(f[0], f[1]); }).join(',  '),
         ans: ans, join: ', ', leak: 'joined',
         steps: [first, { text: v.up ? 'Find the smallest.' : 'Find the greatest.', change: list[0], say: (v.up ? 'The smallest is ' : 'The greatest is ') + list[0] + '.' },
           { text: 'Write them in order.', change: list.join(', '), say: 'In order: ' + list.join(', ') + '.' }],
@@ -526,7 +526,7 @@
       for (var tries = 0; tries < 2000; tries++) {
         var ds = dens(r, t.rel), d1 = ds[0], d2 = ds[1], L = lcm(d1, d2);
         var n1 = ri(r, 1, d1 - 1), n2 = ri(r, 1, d2 - 1), w1 = 0, w2 = 0;
-        if (t.rel !== 'same' && (gcd(n1, d1) !== 1 || gcd(n2, d2) !== 1)) continue;
+        if ((t.rel !== 'same' || t.mix) && (gcd(n1, d1) !== 1 || gcd(n2, d2) !== 1)) continue;
         if (!t.mix && !add && t.big) { n1 = ri(r, d1 + 1, 2 * d1 - 1); if (n1 % d1 === 0 || gcd(n1, d1) !== 1 && t.rel !== 'same') continue; }
         if (t.mix) { w1 = ri(r, add ? 1 : 2, 5); w2 = ri(r, 1, add ? 4 : w1 - 1); }
         var A = (w1 * d1 + n1) * (L / d1), B = (w2 * d2 + n2) * (L / d2), R = add ? A + B : A - B;
@@ -874,7 +874,7 @@
     },
     build: function (v) {
       return {
-        prompt: 'Write the numbers from ' + (v.up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.join('     '),
+        prompt: 'Write the numbers from ' + (v.up ? 'smallest to greatest.' : 'greatest to smallest.'), frame: v.shown.join(',  '),
         ans: v.sorted.slice(), join: ', ', leak: 'joined',
         steps: [{ text: 'Line up the decimal points.', change: v.shown.join(', '), say: 'Compare the ones, then the tenths, then the hundredths.' },
           { text: v.up ? 'Find the smallest.' : 'Find the greatest.', change: v.sorted[0], say: (v.up ? 'The smallest is ' : 'The greatest is ') + v.sorted[0] + '.' },

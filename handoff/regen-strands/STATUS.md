@@ -42,9 +42,13 @@ Decided (Tim): story names and contexts are **Qatar names and Qatar settings**, 
   - `coverage_strands.py` stops on this strand: `coverage.py` `rows()` does `prompt + " | " + work`, and lesson `G2_Multiples_of_10` has a work field that is `True`. Done in `coverage_strands.py`'s own reader.
   - `demo_strands.html`: problems with no picture draw the frame at 1.6 times size, so long equations run out of the card (`multdiv-tens.png`, `multdiv-orderops.png`, `multdiv-compare.png` Harder). Many answer boxes outside a frame also run past the card edge (`multdiv-factors.png`). Fix: scale `--fs` down with the frame length, and let `.ans` wrap.
 
-#
+### Answers from Tim (Tim, 4 Dec)
+1. Factors: G3 and G4 keep one box per factor (done, no change). G5 asks for factor pairs: one pair of joined boxes per pair, and the number of boxes may not hint how many factors there are (a fixed set of pair rows with a "some rows may be empty" note, or another fair layout that can be tested). **To do.** Note: the shared runner needs every answer part to be digits with one box per digit, so empty rows cannot be blank answers. This needs either a runner change or a layout such as "write 0 in a row you do not need".
+2. Remainders: only "6 r 3". Done (this is how `multdiv_remainder` already works).
+3. Column multiplication key: show both partial-product rows and the total in red. **To do.** The engine and demo have no key picture yet; plan: `meta.keyPicture` from `multdiv.js`, and the demo shows it in the key view (shared-pieces owner).
+- Also to do: checks for 1 and 3 in `multdiv_test.js`, a new `multdiv-factors.png` and a key shot of a 2-digit column problem.
 
-### Questions for Tim (multdiv)
+### Questions for Tim (multdiv, answered above)
 1. Factors: the number of boxes shows how many factors there are. Keep it, or ask for factor pairs instead? Recommendation: keep it for G3-G4 (it is a helpful check), and use factor pairs for G5.
 2. Division with remainders in G5: write the answer as `6 r 3` only, or also as a fraction or decimal? Recommendation: `6 r 3` only for now; fractions and decimals belong to the Fractions strand.
 3. Column multiplication by a 2-digit number: should the key show the partial products? Recommendation: yes; the steps already list them, so the key can show them too.
@@ -61,4 +65,8 @@ Files: `lessons/regen/strands/fractions.js` (28 types), `fractions_test.js` (sol
 - Not word problems. No percentages: the strand's lessons have no percentage problems.
 - Tests: `node lessons/regen/strands/fractions_test.js 60`: 20,865 problems, 360,639 checks, **0 failed**. The shared runner (`node lessons/regen/strands_test.js 60`) with all three strands: 0 failed.
 - Coverage (`coverage_strands.py`): **985 of 2,274 lesson problems (43%)**: G1 60 of 177, G2 2 of 39, G3 180 of 486, G4 452 of 922, G5 291 of 650. Not yet: True or False, Tiny's mistakes, circle/shade/draw, word problems with measures or money, fraction families and walls, decompose in two ways, sequences, missing-value × and ÷, value of a digit in a decimal.
-- Left: screenshots of each type from `demo_strands.html` (`handoff/regen-strands/fractions-*.png`).
+- Done: screenshots at 1366 x 768, `handoff/regen-strands/fractions-<type>.png` (28 types, key on), plus `fractions-example-addsub.png` and `fractions-practice-improper-to-mixed.png`. Checked: equal parts, stacked boxes, decimal circles. Ordering frames now use commas between items.
+- For the shared demo owner (both DONE: stacked lists and fitted lines, see Shared pieces): (1) format `fractions` answers show in one row and run off the card (needs a stacked list); (2) a frame with no picture uses `--fs:1.6`, so long decimal frames (`fractions-dec-addsub.png`, `fractions-dec-partition.png`) run off the card or shrink the boxes too much.
+- Half-done: nothing. Next steps: the two demo fixes above (shared owner); more coverage (value of a digit, decompose two ways, missing-value × ÷).
+- Questions for Tim (fractions): 1. Key text: use `meta.answerText` (`2 3/4`) for the key? Recommendation: yes. 2. Percentages: none in the strand's lessons; add later? Recommendation: wait until lessons have them.
+
