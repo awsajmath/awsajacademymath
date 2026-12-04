@@ -1,11 +1,15 @@
 /* Kit tool: gridmap (Grid map moves; key coordgrid = the same tool as a coordinate grid). Set-up keys as before:
    { k: 'gridmap', size | cols, rows, start: [x, y], face: 'up' | 'right' ..., mode: 'arrows' | 'turns', coords: true (points on
    the lines, x and y axes), char: 'bot' | 'arrow' | 'teddy' | 'car' | ... | 'none', items: [[x, y, 'star']], goal: [x, y],
-   route: '5 left, 2 down', hide: true (moves ? until shown), toPlot: [[x, y]], plot: true, obstacles }
-   and { k: 'coordgrid', xmax, ymax, points: [[2, 1, 'X']], plot: true (the points are hidden: plot them) }.
-   Gestures: drag the character square by square (its path is drawn); tap a square -> bubble (go here, put a star, colour);
-   tap the character -> bubble (the 4 moves, or forward / turn left / turn right); coordinates with no character: tap a point
-   -> bubble (plot it, colour). Header: the moves (the answer), where it is, the route; Moves | Turns. */
+   route: '5 left, 2 down', hide: true (the moves and where it ends up are ? until shown), hidePos: true (where it ends up
+   is ?), toPlot: [[x, y]], plot: true, obstacles } and { k: 'coordgrid', xmax, ymax, points: [[2, 1, 'X']], plot: true (the
+   points are hidden: plot them) }.
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a square (or point) = the character goes there, one square
+   at a time (its path is drawn; with Turns it turns to face each way first); drag the character square by square; with no
+   character (coordinates), tap a point = plot it (tap it again = take it away). Under the picture: the moves, where it is
+   and the route (each a "?" to show when hidden); Moves: Back 1 move; Turns: Forward 1, Turn left, Turn right. Behind the
+   gear: Moves | Turns, Follow the route, Back to the start (Back 1 move with Turns); with no character: Show the points,
+   Take every point away. Show steps: the route one part at a time (or the points to plot, one at a time). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -29,27 +33,67 @@
       const char = cfg.char === false || cfg.char === 'none' ? 'none' : String(cfg.char || 'bot');
       return { coords, C, R, char, mode: cfg.mode === 'arrows' || cfg.mode === 'turns' ? cfg.mode : (coords ? 'arrows' : 'turns'), st, x: st[0], y: st[1], h: fd, h0: fd, log: [], trail: [st.slice()],
         items: cfg.plot ? [] : items.map(p => [p[0], p[1], p[2] == null ? '' : String(p[2])]), hidden: (cfg.plot ? items.concat(tp) : tp).map(p => [p[0], p[1], p[2] == null ? '' : String(p[2])]),
-        goal: pairs(cfg.goal)[0] || null, obst: pairs(cfg.obstacles), route: cfg.route ? (Array.isArray(cfg.route) ? cfg.route.join(', ') : String(cfg.route)) : '', plotted: [], stars: [],
-        rev: Object.assign({ s: true, r: !cfg.hideRoute }, cfg.hide ? {} : { m: true, p: true }) };
+        goal: pairs(cfg.goal)[0] || null, obst: pairs(cfg.obstacles), route: cfg.route ? (Array.isArray(cfg.route) ? cfg.route.join(', ') : String(cfg.route)) : '', plotted: [],
+        rev: Object.assign({ s: true, r: !cfg.hideRoute }, cfg.hide ? {} : cfg.hidePos ? { m: true } : { m: true, p: true }) };
     },
     noChar: s => s.char === 'none',
+    posText: s => s.coords ? `(${s.x}, ${s.y})` : `${s.x + 1} across, ${s.y + 1} up`,
     read(ctx) {
       const s = ctx.s, out = [];
-      if (this.noChar(s)) return s.coords ? [{ k: 'pl', label: 'Plotted', val: s.plotted.length ? s.plotted.map(p => `(${p[0]}, ${p[1]})`).join(' ') : 'none yet' }] : [];
+      if (this.noChar(s)) return [];      // the plotted points are labeled on the picture
       out.push({ k: 'm', label: 'Moves', val: moveText(s.log) || 'none yet', big: true });
-      if (s.coords) out.push({ k: 'p', label: 'Position', val: `(${s.x}, ${s.y})` });
+      out.push({ k: 'p', label: s.coords ? 'Position' : 'Square', val: this.posText(s) });
       if (s.route) out.push({ k: 'r', label: 'Route', val: s.route, small: true });
       return out;
     },
-    extras: ctx => ctx.s.char === 'none' ? '' : W3.seg('Moves or turns', [['arrows', 'Moves'], ['turns', 'Turns']], ctx.s.mode) + (ctx.s.route ? `<button type="button" class="wy-tb" data-route="1" title="Follow the route" aria-label="Follow the route">${TK.util.icon('route')}<span>Route</span></button>` : ''),
-    headClick(ctx, b) {
+    // what the model shows (tools_touch_test): the axis numbers, the readings on show, the plotted points
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      if (s.coords) { for (let i = 0; i <= s.C; i++) out.push(String(i)); for (let j = 1; j <= s.R; j++) out.push(String(j)); }
+      if (!this.noChar(s)) { if (ctx.shown('m')) out.push(moveText(s.log) || 'none yet'); if (ctx.shown('p')) out.push(this.posText(s)); if (s.route && ctx.shown('r')) out.push(s.route); }
+      s.plotted.forEach(p => out.push(`(${p[0]}, ${p[1]})`));
+      return out;
+    },
+    // where the character ends up is the problem's answer (not a number it gives): its position is a "?" until shown
+    hideAnswer(cfg, A) { if (cfg.char !== 'none' && cfg.char !== false && A.vals.some(v => A.hit(v))) cfg.hidePos = true; return cfg; },
+    controls(ctx) {
       const s = ctx.s;
-      if (b.dataset.m && b.dataset.m !== s.mode) ctx.act(() => { s.mode = b.dataset.m; s.log = []; s.trail = [[s.x, s.y]]; });
-      if (b.dataset.route) ctx.act(() => { this.home(s); (T2().parseRoute ? T2().parseRoute(s.route) : []).forEach(m => this.step(ctx, m, true)); });
+      if (this.noChar(s)) return [
+        s.hidden.length ? { t: 'btn', k: 'pts', label: ctx.shown('pts') ? 'Hide the points' : 'Show the points', ic: ctx.shown('pts') ? 'eyeoff' : 'eye', opt: true, run: () => { const on = ctx.shown('pts'); s.rev.pts = !on; if (on) s.all = false; } } : null,
+        { t: 'btn', k: 'clear', label: 'Take every point away', ic: 'trash', opt: true, dis: !s.plotted.length, why: 'No points are plotted', run: () => { s.plotted = []; } },
+      ];
+      const turns = s.mode === 'turns', none = !s.log.length;
+      return [
+        turns ? { t: 'btn', k: 'f', label: 'Forward 1', ic: 'next', pri: true, run: () => this.step(ctx, 'f') } : null,
+        turns ? { t: 'btn', k: 'L', label: 'Turn left', ic: 'undo', run: () => this.step(ctx, 'L') } : null,
+        turns ? { t: 'btn', k: 'R', label: 'Turn right', ic: 'fwd', run: () => this.step(ctx, 'R') } : null,
+        { t: 'btn', k: 'back', label: 'Back 1 move', ic: 'back', opt: turns, dis: none, why: 'No moves yet', run: () => this.back(s) },
+        { t: 'seg', k: 'mode', label: 'Moves or turns', val: s.mode, opt: true, opts: [['arrows', 'Moves'], ['turns', 'Turns']], pick: v => { s.mode = v; s.log = []; s.trail = [[s.x, s.y]]; } },
+        s.route ? { t: 'btn', k: 'route', label: 'Follow the route', ic: 'route', opt: true, run: () => { this.home(s); (T2().parseRoute ? T2().parseRoute(s.route) : []).forEach(m => this.move(s, m)); } } : null,
+        { t: 'btn', k: 'home', label: 'Back to the start', ic: 'undo', opt: true, dis: none && s.x === s.st[0] && s.y === s.st[1] && s.h === s.h0, why: 'It is at the start', run: () => this.home(s) },
+      ];
+    },
+    // take the last move back: walk the moves again from the start, all but the last
+    back(s) { const log = s.log.slice(0, -1); this.home(s); log.forEach(m => this.move(s, m === 'back' ? 'b' : m)); },
+    // Show steps: the route a part at a time ("3 down"), the last shows the moves and where it ends up; with no character,
+    // each point to plot
+    steps(ctx) {
+      const s = ctx.s;
+      if (this.noChar(s)) return s.hidden.slice(0, 10).map(p => ({ say: `Plot (${p[0]}, ${p[1]}): ${p[0]} across, then ${p[1]} up`, run: S => { if (!S.plotted.some(q => q[0] === p[0] && q[1] === p[1])) S.plotted.push([p[0], p[1]]); } }));
+      let list = s.route && T2().parseRoute ? T2().parseRoute(s.route) : [];
+      if (!list.length && s.goal) { const S = JSON.parse(JSON.stringify(s)); this.home(S); this.goTo(S, s.goal[0], s.goal[1]); list = S.log.map(m => m === 'back' ? 'b' : m); }
+      if (!list.length) return [];
+      const grp = []; list.forEach(m => { const l = grp[grp.length - 1]; if (l && l[0] === m) l[1]++; else grp.push([m, 1]); });
+      const say = (m, n) => m === 'L' ? (n > 1 ? `Turn left ${n} times` : 'Turn left') : m === 'R' ? (n > 1 ? `Turn right ${n} times` : 'Turn right') : m === 'f' ? `${n} forward` : m === 'b' ? `${n} back` : `${n} ${m}`;
+      const G = grp.length > 10 ? [grp.slice(0, 9), grp.slice(9)] : null, groups = G ? G[0].concat([['*', G[1]]]) : grp;
+      return groups.map(([m, n], i) => ({
+        say: m === '*' ? n.map(([a, b]) => say(a, b)).join(', ') : say(m, n),
+        run: S => { if (!i) this.home(S); (m === '*' ? n : [[m, n]]).forEach(([a, b]) => { for (let k = 0; k < b; k++) this.move(S, a); }); if (i === groups.length - 1) { S.rev.m = true; S.rev.p = true; } },
+      }));
     },
     home(s) { s.x = s.st[0]; s.y = s.st[1]; s.h = s.h0; s.log = []; s.trail = [s.st.slice()]; },
-    summary: ctx => { const s = ctx.s; return { mode: s.mode, coords: s.coords, cols: s.C, rows: s.R, start: s.st, at: [s.x, s.y], face: WORD[s.h], moves: moveText(s.log), log: s.log.slice(), items: s.items.length, hidden: s.hidden.length, plotted: s.plotted.slice(), stars: s.stars.slice(), goal: s.goal, atGoal: !!(s.goal && s.goal[0] === s.x && s.goal[1] === s.y), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    geo(s) { const q = Math.floor(Math.min(100, 680 / s.C, 520 / s.R)), pad = s.coords ? 70 : 20, gw = q * s.C, gh = q * s.R, W = Math.max(860, gw + pad * 2 + 20), bx = (W - gw) / 2 + (s.coords ? 10 : 0), by = s.coords ? 56 : 20; return { q, W, H: gh + (s.coords ? 110 : 40), bx, by, gw, gh }; },
+    summary: ctx => { const s = ctx.s; return { mode: s.mode, coords: s.coords, cols: s.C, rows: s.R, start: s.st, at: [s.x, s.y], face: WORD[s.h], moves: moveText(s.log), log: s.log.slice(), items: s.items.length, hidden: s.hidden.length, plotted: s.plotted.slice(), goal: s.goal, atGoal: !!(s.goal && s.goal[0] === s.x && s.goal[1] === s.y), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    geo(s) { const q = Math.floor(Math.min(110, 700 / s.C, 560 / s.R)), gw = q * s.C, gh = q * s.R, bx = s.coords ? 52 : 6, by = s.coords ? 50 : 6; return { q, W: gw + bx + (s.coords ? 56 : 6), H: gh + by + (s.coords ? 44 : 6), bx, by, gw, gh }; },
     at(s, G, x, y) { return s.coords ? [G.bx + x * G.q, G.by + (s.R - y) * G.q] : [G.bx + (x + 0.5) * G.q, G.by + (s.R - 1 - y + 0.5) * G.q]; },
     cellAt(s, G, p) { return s.coords ? [Math.round((p[0] - G.bx) / G.q), s.R - Math.round((p[1] - G.by) / G.q)] : [Math.floor((p[0] - G.bx) / G.q), s.R - 1 - Math.floor((p[1] - G.by) / G.q)]; },
     inside: (s, x, y) => s.coords ? x >= 0 && y >= 0 && x <= s.C && y <= s.R : x >= 0 && y >= 0 && x < s.C && y < s.R,
@@ -83,7 +127,6 @@
       s.items.forEach(it => { g += this.item(s, G, it); });
       s.hidden.forEach(it => { if (ctx.shown('pts') || s.plotted.some(p => p[0] === it[0] && p[1] === it[1])) g += this.item(s, G, it, 'gm-found'); });
       s.plotted.forEach(p => { const [cx, cy] = this.at(s, G, p[0], p[1]); g += `<circle class="gm-plot" cx="${cx}" cy="${cy}" r="10"/><text class="gm-lab" x="${cx + 12}" y="${cy + 26}" font-size="18">(${p[0]}, ${p[1]})</text>`; });
-      s.stars.forEach(p => { const [cx, cy] = this.at(s, G, p[0], p[1]), z = G.q * 0.6; g += `<svg class="w2-pic" x="${cx - z / 2}" y="${cy - z / 2}" width="${z}" height="${z}" viewBox="0 0 100 100">${(T2().ICON || {}).star ? T2().ICON.star('#f5c518') : ''}</svg>`; });
       if (s.goal) { const [gx, gy] = this.at(s, G, s.goal[0], s.goal[1]); g += `<circle class="gm-goal" cx="${gx}" cy="${gy}" r="${G.q * 0.4}"/>` + this.item(s, G, [s.goal[0], s.goal[1], s.goal[2] || 'star']); }
       if (s.trail.length > 1) {
         const pts = s.trail.map(p => this.at(s, G, p[0], p[1]));
@@ -97,24 +140,29 @@
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.coords ? 'Coordinate grid' : 'Grid map'}">${g}</svg>`;
       size(ctx, G.W, G.H);
     },
-    // one move: a direction ('up' ...), 'f' / 'b' (forward / back), 'L' / 'R' (a quarter turn)
-    step(ctx, m, quiet) {
-      const s = ctx.s;
-      if (m === 'L' || m === 'R') { s.h = (s.h + (m === 'R' ? 1 : 3)) % 4; s.log.push(m); return; }
+    // one move on a state: a direction ('up' ...), 'f' / 'b' (forward / back), 'L' / 'R' (a quarter turn); false = blocked
+    move(s, m) {
+      if (m === 'L' || m === 'R') { s.h = (s.h + (m === 'R' ? 1 : 3)) % 4; s.log.push(m); return true; }
       const d = m === 'f' ? s.h : m === 'b' ? (s.h + 2) % 4 : WORD.indexOf(m); if (d < 0) return false;
       const nx = s.x + VEC[d][0], ny = s.y + VEC[d][1];
-      if (this.blocked(s, nx, ny)) { if (!quiet) ctx.toast('That way is off the map or blocked'); return false; }
+      if (this.blocked(s, nx, ny)) return false;
       if (s.mode === 'arrows' && m !== 'f' && m !== 'b') s.h = d;
       s.x = nx; s.y = ny; s.log.push(s.mode === 'turns' ? (m === 'b' ? 'back' : 'f') : WORD[d]); s.trail.push([nx, ny]);
-      if (s.goal && s.goal[0] === nx && s.goal[1] === ny) ctx.toast('You reached the goal!');
+      return true;
+    },
+    // one move from a button or a tap (says why when it cannot go; says when it reaches the goal)
+    step(ctx, m) {
+      const s = ctx.s;
+      if (!this.move(s, m)) { ctx.toast('That way is off the map or blocked'); return false; }
+      if (s.goal && s.goal[0] === s.x && s.goal[1] === s.y && m !== 'L' && m !== 'R') ctx.toast('You reached the goal!');
     },
     // walk towards (x, y): arrows: across then up / down; turns: turn to face each way, then forward
-    goTo(ctx, x, y) {
-      const s = ctx.s; let guard = 60;
+    goTo(s, x, y) {
+      let guard = 60;
       while ((s.x !== x || s.y !== y) && guard-- > 0) {
         const d = s.x !== x ? (x > s.x ? 1 : 3) : (y > s.y ? 0 : 2);
-        if (s.mode === 'turns') { while (s.h !== d && guard-- > 0) this.step(ctx, ((d - s.h + 4) % 4) === 3 ? 'L' : 'R'); if (this.step(ctx, 'f', true) === false) break; }
-        else if (this.step(ctx, WORD[d], true) === false) break;
+        if (s.mode === 'turns') { while (s.h !== d && guard-- > 0) this.move(s, ((d - s.h + 4) % 4) === 3 ? 'L' : 'R'); if (!this.move(s, 'f')) break; }
+        else if (!this.move(s, WORD[d])) break;
       }
     },
     parts: '[data-cell], [data-char]',
@@ -122,55 +170,48 @@
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-cell], .wyt [data-char]'); return !g ? null : g.dataset.char ? 'char' : 'c' + g.dataset.cell; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^(c\d+_\d+|char)$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    cellActs(ctx, x, y) {
-      const s = ctx.s, id = 'c' + x + '_' + y, here = s.x === x && s.y === y; ctx.sel = { cell: x + '_' + y };
+    // a tap acts at once (no pop-up): with a character, a square (or point) = go there; with none, a point = plot it (or
+    // take it away)
+    tap(ctx, el) {
+      TK.closePops();
+      const s = ctx.s, ch = el.closest && el.closest('[data-char]'), c = el.closest && el.closest('[data-cell]');
+      if (ch) { ctx.sel = ctx.sel && ctx.sel.char ? null : { char: true }; return ctx.draw(); }
+      if (!c) return;
+      const [x, y] = c.dataset.cell.split('_').map(Number);
       if (this.noChar(s)) {
         const pi = s.plotted.findIndex(p => p[0] === x && p[1] === y);
-        return { title: s.coords ? `(${x}, ${y})` : 'This square', acts: [
-          pi < 0 ? { id: 'plot', ic: 'plus', label: 'Plot this point', hint: `x is ${x}, y is ${y}`, pri: true, run: () => { s.plotted.push([x, y]); const h = s.hidden.find(p => p[0] === x && p[1] === y); if (h) ctx.toast(h[2] ? 'You found ' + h[2] : 'You found a point'); } }
-            : { id: 'plot', ic: 'minus', label: 'Take the point away', hint: 'Plot it again later', run: () => { s.plotted.splice(pi, 1); } },
-          { id: 'show', ic: 'eye', label: ctx.shown('pts') ? 'Hide the points' : 'Show the points', hint: 'The points to plot', dis: !s.hidden.length, why: 'No points to find', run: () => { s.rev.pts = !ctx.shown('pts'); if (!s.rev.pts) s.all = false; } },
-          W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), 'Color this point')] };
+        return ctx.act(() => {
+          if (pi >= 0) { s.plotted.splice(pi, 1); return; }
+          s.plotted.push([x, y]); const h = s.hidden.find(p => p[0] === x && p[1] === y); if (h) ctx.toast(h[2] ? 'You found ' + h[2] : 'You found a point');
+        });
       }
-      const st = s.stars.findIndex(p => p[0] === x && p[1] === y);
-      return { title: s.coords ? `(${x}, ${y})` : 'This square', acts: [
-        { id: 'go', ic: 'next', label: 'Go here', hint: 'Or drag the character here', pri: !here, dis: here || this.blocked(s, x, y), why: here ? 'It is here' : 'That square is blocked', run: () => this.goTo(ctx, x, y) },
-        st < 0 ? { id: 'star', ic: 'plus', label: 'Put a star here', hint: 'A place to go', run: () => { s.stars.push([x, y]); } } : { id: 'star', ic: 'minus', label: 'Take the star away', hint: 'The star goes', run: () => { s.stars.splice(st, 1); } },
-        W3.colAct(() => s.col[id] || null, c => this.setCol(ctx, id, c), s.coords ? 'Color this point' : 'Color this square')] };
-    },
-    charActs(ctx) {
-      const s = ctx.s; ctx.sel = { char: true };
-      if (s.mode === 'turns') return { title: 'Facing ' + WORD[s.h], acts: [
-        { id: 'f', ic: 'next', label: 'Forward 1', hint: 'Or drag it one square', pri: true, run: () => this.step(ctx, 'f') },
-        { id: 'L', ic: 'undo', label: 'Turn left', hint: 'A quarter turn, counterclockwise', run: () => this.step(ctx, 'L') },
-        { id: 'R', ic: 'fwd', label: 'Turn right', hint: 'A quarter turn, clockwise', run: () => this.step(ctx, 'R') },
-        W3.colAct(() => s.col.char || null, c => this.setCol(ctx, 'char', c), 'Color the character')] };
-      return { title: s.coords ? `At (${s.x}, ${s.y})` : 'Move 1 square', acts: [['up', 'up'], ['right', 'next'], ['down', 'down'], ['left', 'back']].map(([w, ic], i) => ({ id: w, ic: ['plus', 'fwd', 'minus', 'back'][i], label: '1 ' + w, hint: 'Or drag it ' + w, pri: !i, dis: this.blocked(s, s.x + VEC[i][0], s.y + VEC[i][1]), why: 'That way is off the map or blocked', run: () => this.step(ctx, w) })) };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
-      const ch = el.closest && el.closest('[data-char]'), c = el.closest && el.closest('[data-cell]');
-      if (ch) { ctx.sel = { char: true }; ctx.draw(); return ctx.bubble(at, () => this.charActs(ctx)); }
-      if (c) { const [x, y] = c.dataset.cell.split('_').map(Number); ctx.sel = { cell: c.dataset.cell }; ctx.draw(); return ctx.bubble(at, () => this.cellActs(ctx, x, y)); }
+      if (s.x === x && s.y === y) return;
+      if (this.blocked(s, x, y)) return ctx.toast('That square is blocked');
+      ctx.act(() => {
+        const n = s.log.length; this.goTo(s, x, y);
+        if (s.log.length === n) { ctx.toast('That way is off the map or blocked'); return false; }
+        if (s.x !== x || s.y !== y) ctx.toast('It cannot go all the way there');
+        else if (s.goal && s.goal[0] === x && s.goal[1] === y) ctx.toast('You reached the goal!');
+      });
     },
     mount(ctx) {
       W3.live(ctx, {
         grab: el => !this.noChar(ctx.s) && el.closest && el.closest('[data-char]') ? { c: 1 } : null,
-        move: (ref, p) => { const s = ctx.s, G = this.geo(s), [x, y] = this.cellAt(s, G, p); if ((x !== s.x || y !== s.y) && this.inside(s, x, y) && Math.abs(x - s.x) + Math.abs(y - s.y) === 1) this.goTo(ctx, x, y); ctx.sel = { char: true }; },
-        end: () => { ctx.sel = null; },
+        move: (ref, p) => { const s = ctx.s, G = this.geo(s), [x, y] = this.cellAt(s, G, p); if ((x !== s.x || y !== s.y) && this.inside(s, x, y) && Math.abs(x - s.x) + Math.abs(y - s.y) === 1) this.goTo(s, x, y); ctx.sel = { char: true }; },
+        end: () => { ctx.sel = null; const s = ctx.s; if (s.goal && s.goal[0] === s.x && s.goal[1] === s.y) ctx.toast('You reached the goal!'); },
       });
     },
     cellC(ctx, x, y) { const s = ctx.s; return P2S(ctx, ...this.at(s, this.geo(s), x, y)); },
     help: [
-      { demo: 'drag', say: 'Drag the character one square at a time. Its path is drawn.', show: ctx => { const s = ctx.s, nx = s.x + 1 <= (s.coords ? s.C : s.C - 1) ? s.x + 1 : s.x - 1; return { pts: [def.cellC(ctx, s.x, s.y), def.cellC(ctx, nx, s.y)] }; } },
-      { demo: 'tap', say: 'Tap a square to go there, put a star or color it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(ctx.s.C - 1, 2), Math.min(ctx.s.R - 1, 1))] }) },
-      { demo: 'tap', say: 'Tap the character for one move, or to turn.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, ctx.s.x, ctx.s.y)] }) },
-      { demo: 'field', say: 'Tap the moves at the top to show or hide them.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || def.cellC(ctx, 0, 0)] }) },
+      { demo: 'tap', say: 'Tap a square. The character goes there, one square at a time, and its path is drawn.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(ctx.s.C - 1, 2), Math.min(ctx.s.R - 1, 1))] }) },
+      { demo: 'drag', say: 'Or drag the character one square at a time.', show: ctx => { const s = ctx.s, nx = s.x + 1 <= (s.coords ? s.C : s.C - 1) ? s.x + 1 : s.x - 1; return { pts: [def.cellC(ctx, s.x, s.y), def.cellC(ctx, nx, s.y)] }; } },
+      { demo: 'field', say: 'Tap a ? under the map to see the moves or where it is.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || def.cellC(ctx, 0, 0)] }) },
+      { demo: 'tap', say: 'The gear has Moves or Turns, Follow the route and Back to the start.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
-    tips: ['Ask students to say the moves before they drag: "3 right, 2 up". The moves at the top check them.',
-      'Turns: the character turns on its square (left or right) and moves forward the way it faces.',
+    tips: ['Ask students to say the moves before they tap: "3 right, 2 up". The moves under the map check them.',
+      'Turns (in the gear): the character turns on its square (left or right) and moves forward the way it faces.',
       'Coordinates: across (x) first, then up (y). With no character, tap a point to plot it.'],
-    coach: [{ at: ctx => { const p = def.cellC(ctx, ctx.s.x, ctx.s.y); return p && { left: p[0] - 34, top: p[1] - 34, right: p[0] + 34, bottom: p[1] + 34, width: 68, height: 68 }; }, say: 'Drag the character, or tap a square.', side: 'right' }, HELPBTN],
+    coach: [{ at: ctx => { const p = def.cellC(ctx, ctx.s.x, ctx.s.y); return p && { left: p[0] - 34, top: p[1] - 34, right: p[0] + 34, bottom: p[1] + 34, width: 68, height: 68 }; }, say: 'Tap a square to go there, or drag the character.', side: 'right' }, HELPBTN],
     moveText,
   };
   TK.define(def);
