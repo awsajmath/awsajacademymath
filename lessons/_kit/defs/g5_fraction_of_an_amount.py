@@ -80,7 +80,7 @@ L["guide"] = guide(
     avoid="A rule with no bar. Dividing by the numerator. Stopping at one part. Using the original whole in step 2.",
     rotate="division facts (fluency), measurement (last month), mixed numbers (last month), time (last term)",
     checks=["2,100 ÷ 7 = 300.", "1/3 of 12 = 4.", "The denominator of 5/6 is 6."],
-    gate="if dividing by the denominator is shaky, students cannot find one part: secure the division facts first (TA pre-teach: 1/3 of 12, 1/5 of 10 with an array).",
+    gate="if dividing by the denominator is shaky, students cannot find one part: secure the division facts first (instructional assistant pre-teach: 1/3 of 12, 1/5 of 10 with an array).",
     vocab=[("denominator", "the parts in the whole"), ("numerator", "the parts we need"), ("equal parts", "parts the same size")],
     words=["“How many equal parts is the whole divided into?”", "“What is one part worth? How do we find it?”",
            "“Now how many of those parts do we need?”", "“Divide by the denominator, multiply by the numerator.”"],

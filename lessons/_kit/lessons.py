@@ -164,7 +164,7 @@ G1 = dict(
         dict(stars=1, prompt="How many bricks?", img="g1_q5_bricks.png", work=tens_sentence(True), a="7 tens 2 ones = 72"),
         dict(stars=1, prompt="How many?", svg=svg.base10(3, 4), work=tens_sentence(True), a="3 tens 4 ones = 34"),
         dict(stars=2, prompt="How many balloons?", img="g1_q6_balloons.png", work=tens_sentence(True), a="8 tens 3 ones = 83"),
-        dict(stars=2, prompt="How many sweets?", img="g1_q7_sweets.png", work=tens_sentence(True), a="9 tens 4 ones = 94"),
+        dict(stars=2, prompt="How many candies?", img="g1_q7_sweets.png", work=tens_sentence(True), a="9 tens 4 ones = 94"),
         dict(stars=2, wide=True, prompt="Draw tens and ones to show 42.", work='<div class="drawbox"></div>', a="4 rods and 2 cubes"),
         dict(stars=3, wide=True, prompt="Tiny says they have 70 balloons. Is Tiny right?", img="g1_q8_tiny.png", h=34,
              work=yes_no() + f'<p class="frame">There are {BOX} tens and {BOX} ones. Tiny has {BOX} balloons.</p>',
@@ -312,7 +312,7 @@ FRESH = {
 
 # ---------- Guide D notes for the lesson player (📘 Guide D panel), one entry per slide section ----------
 # Written from each step's Guide D teaching guide (Curriculum Hub). Plain HTML: <h4>, <ul>, <p>, <div class="dnm">.
-G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
+G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognize tens and ones"
 G1["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labeled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> a box, pack or rod labeled “10” is worth 10. Do not count it as one.</div>
@@ -345,7 +345,7 @@ G4["guide"] = {
 <h4>Avoid</h4><p>Factors, common multiples and LCM. They are later steps. Rosie and Jack (★★★) is reasoning only: do not teach the term.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: rounding, subtract, divide, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recall a times table: “Count in 5s. What is 5 × 6?”</li><li>Skip count from 0: “0, 5, 10… keep going.”</li><li>Meaning of times table: “Is 30 in the 5 times table?”</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the TA pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say one times table reliably, “multiple” has nothing to attach to. Run the instructional assistant pre-teach first: recall the 5 times table with a counting stick, then shade the multiples of 5 on a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the times table</li><li><b>times table</b> = counting up in equal steps</li><li><b>skip count</b> = count on by the same number</li></ul>
 <h4>Teacher words</h4><ul><li>“A multiple is any number in the times table.”</li><li>“What is the first multiple? The next? The next?”</li><li>“Can we ever list the last multiple? Why not?”</li></ul>
 <h4>Routine</h4><p>Read it, model it (skip count), say the structure, solve it, justify it.</p>""",
@@ -773,7 +773,7 @@ for p, g in zip(G4["prereq"], [
         ell="Read “×” as “times” and “groups of”. Frame: “5 times 6 is ___.”",
         tier2="Provide a times table square.",
         watch="Adding (11). Response: “Times means groups of. 6 groups of 5: count in 5s six times.”",
-        stuck="Gate: if a student cannot say one times table reliably, run the TA pre-teach (counting stick, shade the 5s on a hundred square) before the main lesson."),
+        stuck="Gate: if a student cannot say one times table reliably, run the instructional assistant pre-teach (counting stick, shade the 5s on a hundred square) before the main lesson."),
     _gd(intro="In this problem we check if 30 is in the 5 times table.",
         support=dict(concrete=["Count out 30 cubes.", "Make towers of 5 cubes.", "You make 6 towers. No cubes are left over.", "So 30 is in the 5 times table."],
             visual=["Look at the 5s shaded on a hundred square.", "Find 30. It is shaded.", "Write 5 × 6 = 30."],

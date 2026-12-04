@@ -27,7 +27,8 @@
   const isXpSlide = i => XP0 >= 0 && i >= XP0 && /Extra Practice/i.test(barOf(slides[i]));
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
-  const PARTS = [['Warm-up', 'Warm-up', 'warm'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
+  // a page that is not a lesson (the paper player, lessons/paper/) names its own parts; ONE: parts with one problem per slide
+  const PARTS = L.parts || [['Warm-up', 'Warm-up', 'warm'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
     ['We Do', 'We Do', 'wedo'], ['You Do', 'You Do', 'youdo'], ['Exit', 'Exit ticket', 'exit']];
   const COLORS = { 'Warm-up': '#D9731A', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E' };
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
@@ -46,7 +47,7 @@
       const probSlide = idx.find(i => slides[i].querySelectorAll(PROB_SEL).length);
       const keys = Object.keys(GP).filter(k => k.startsWith(pfx + '-') && !isXpLabel(GP[k].label)).sort((a, b) => num(a) - num(b));
       const items = [];
-      if (pfx === 'ido' || pfx === 'wedo') {
+      if (pfx === 'ido' || pfx === 'wedo' || (L.onePerSlide || []).includes(pfx)) {
         const n = Math.max(keys.length, idx.length);
         for (let k = 0; k < n; k++) { const key = keys[k];
           items.push({ label: key ? GP[key].label : `${sec} ${k + 1}`, key, slide: idx[k] != null ? idx[k] : idx[0], sheet: key ? smapOf(key) : null,

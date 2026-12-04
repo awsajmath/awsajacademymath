@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Drilling the whole 3 times-table for recall (that is a later step). Treating 6 × 3 and 3 × 6 as different amounts.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, place value, money, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s: 3, 6, 9, 12.</li><li>Equal groups: how many groups of 3?</li><li>Repeated addition: 3 + 3 + 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child counts the starting number (says 3, 4, 5…) they are counting in 1s, not 3s. Fix this on the number line before the worksheet (TA pre-teach: count on and back in 3s).</div>""",
+<div class="dnm"><b>Gate:</b> if a child counts the starting number (says 3, 4, 5…) they are counting in 1s, not 3s. Fix this on the number line before the worksheet (instructional assistant pre-teach: count on and back in 3s).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = the same number in each group</li><li><b>multiply</b> = equal groups (×)</li><li><b>altogether</b> = the total</li></ul>
 <h4>Teacher words</h4><ul><li>“Count in 3s with me: 3, 6, 9…”</li><li>“How many groups of 3? How many altogether?”</li><li>“Write it as an addition. Now write it as ___ × 3.”</li><li>“You know 5 × 3. How does that help you find 6 × 3?”</li></ul>
 <h4>Routine</h4><p>Count it, build the array, jump on the line, say “___ × 3”, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to each number as the class says it together. Frame: “After 9 comes ___.”",
         tier2="Jump along a number line in 3s with a finger.",
         watch="Counting the start number: 3, 4, 5. Response: “Start at 3. Jump 3 more: 6.”",
-        stuck="Gate: if counting in 3s is not secure, run the TA pre-teach (count on and back in 3s on the number line)."),
+        stuck="Gate: if counting in 3s is not secure, run the instructional assistant pre-teach (count on and back in 3s on the number line)."),
     _gd(point="Count the groups, not the counters.", say="“How many groups? How many in each?”",
         ell="Point to each plate: “one group, two groups…” Frame: “There are ___ groups of 3.”",
         tier2="Students put a finger on each plate and tally one mark per plate.",

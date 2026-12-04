@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The column method with carrying, and any example where the ones make 10 or more. That is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Spaced review: addition facts, tens and ones (last week), compare numbers (last month), subtraction facts (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 42 is 4 tens and 2 ones.</li><li>Add tens: 3 tens + 4 tens = 7 tens.</li><li>Add a multiple of 10: 42 + 30 = 72.</li></ul>
-<div class="dnm"><b>Gate:</b> if adding tens to tens (3 tens + 4 tens, 30 + 40) is shaky, stop and run the TA pre-teach first: make 42, then add 3 tens to get 72.</div>""",
+<div class="dnm"><b>Gate:</b> if adding tens to tens (3 tens + 4 tens, 30 + 40) is shaky, stop and run the instructional assistant pre-teach first: make 42, then add 3 tens to get 72.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = a rod worth ten</li><li><b>ones</b> = single cubes</li><li><b>altogether</b> = the total</li></ul>
 <h4>Teacher words</h4><ul><li>“Add the ones to the ones. How many ones altogether?”</li><li>“Now add the tens to the tens. How many tens?”</li><li>“So how many tens and how many ones? What is the whole?”</li><li>“Does the order matter? Which number will you start with?”</li></ul>
 <h4>Routine</h4><p>Build it, combine the ones, combine the tens, say it, write it. Rehearse: choral, partner, on your own.</p>""",
@@ -139,7 +139,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “3 tens and 4 tens make ___ tens.” Choral, then partners.",
         tier2="Count in tens on the rods.",
         watch="Writing 70 tens or 7 ones. Response: “We count rods. How many rods?”",
-        stuck="Gate: if adding tens is shaky, run the TA pre-teach (make 42, add 3 tens) before the main lesson."),
+        stuck="Gate: if adding tens is shaky, run the instructional assistant pre-teach (make 42, add 3 tens) before the main lesson."),
     _gd(point="Add a multiple of 10: only the tens change.", say="“30 more than 42?”",
         ell="“Add 30 means add 3 tens.”",
         tier2="Build 42 and add 3 rods, counting on in tens: 52, 62, 72.",

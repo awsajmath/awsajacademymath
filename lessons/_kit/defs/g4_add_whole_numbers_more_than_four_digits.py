@@ -177,7 +177,7 @@ L["guide"] = guide(
     avoid="Lining up numbers of different lengths by eye; forgetting the exchanged 1; writing the exchange in the wrong column. Say “exchange”, not “carry over”.",
     strands=["multiplication facts (fluency)", "place value (last week)", "rounding (last month)", "perimeter (last term)"],
     checks=["413 + 203 = 616.", "12 ones = 1 ten and 2 ones.", "4,714 + 4,561 = 9,275."],
-    gate="if 4-digit column addition (4,714 + 4,561) is not secure, stop. Run the TA pre-teach with place value counters first.",
+    gate="if 4-digit column addition (4,714 + 4,561) is not secure, stop. Run the instructional assistant pre-teach with place value counters first.",
     vocab=[("sum", "the total when you add"), ("exchange", "swap 10 of one place for 1 of the next place"),
            ("column", "one place value line you add down")],
     words=["“Which digits do we line up? Which column do we start with?”", "“Do we need to make an exchange?”",

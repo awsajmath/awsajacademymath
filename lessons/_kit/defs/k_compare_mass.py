@@ -106,7 +106,7 @@ L["guide"] = guide(
     avoid="Grams and kilograms; comparing cubes with a different unit (bricks); guessing by size.",
     strands=["add within 5 (fluency)", "shape (last term)", "teen numbers (last month)", "difference (last term)"],
     checks=["Read a mass in cubes (apple = 6 cubes).", "Which is more, 5 or 8?", "Which side went down?"],
-    gate="if a student cannot read a mass in cubes, stop: run the TA pre-teach (put cubes in the bucket one at a time until level, then count).",
+    gate="if a student cannot read a mass in cubes, stop: run the instructional assistant pre-teach (put cubes in the bucket one at a time until level, then count).",
     vocab=[("mass", "how heavy something is"), ("heavier", "more cubes"), ("lighter", "fewer cubes")],
     words=["“How many cubes for each object?”", "“Which number is more? So which is heavier?”",
            "“Heavier or lighter? How do you know?”", "“How much heavier? Take away to find out.”"],
@@ -137,7 +137,7 @@ attach(L, {
     "prereq": [
         N("In this problem we count the cubes.", "The scale is level, so the apple has the same mass as 6 cubes.", ["Count the cubes.", "Write 6."],
           "Frame: “The apple is 6 cubes.”", "Touch and count real cubes.", "Writing 5 (missed a cube). Response: “Touch each cube.”",
-          tools=[SC(["apple"], ["cube"] * 6)], stuck="Gate: if reading cubes is not secure, run the TA pre-teach first."),
+          tools=[SC(["apple"], ["cube"] * 6)], stuck="Gate: if reading cubes is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we find the bigger number.", "8 comes after 5 when we count, so 8 is bigger.", ["Count to 8.", "Which comes later?", "Circle 8."],
           "Frame: “8 is bigger than 5.”", "Build towers of 5 and 8 cubes.", "Circling 5. Response: “Which tower is taller?”", tools=[TW("5", 5, "8", 8)]),
         N("In this problem we find the heavier thing.", "The book side went down, so the book is heavier.", ["Find the lower side.", "Circle the book."],

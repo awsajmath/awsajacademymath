@@ -405,7 +405,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Bars (one bar for each whole) and a number line that starts on the mixed number (best for crossing a whole).</p>
 <h4>Avoid</h4><p>Subtracting fractions and different denominators. They come later.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition a mixed number: 3 and 2 fifths = 3 + 2 fifths.</li><li>Add fractions with the same denominator: 2 fifths + 2 fifths = 4 fifths.</li><li>Improper fraction to mixed number: 7 fifths = 1 and 2 fifths.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot partition a mixed number into a whole number and a fraction, stop and run the WR TA pre-teach first. Every method here depends on it.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot partition a mixed number into a whole number and a fraction, stop and run the WR instructional assistant pre-teach first. Every method here depends on it.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>partition</b> = split into parts</li><li><b>improper fraction</b> = the numerator is equal to or greater than the denominator</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the denominators the same? Why does that matter?”</li><li>“Keep the whole number. Now add only the fractions.”</li><li>“Start on the mixed number, then jump forward.”</li><li>“Do you have an improper fraction? Write it as a mixed number.”</li></ul>
 <h4>Routine</h4><p>Read, model, say the structure, solve, explain. Say “one and three sevenths”, not “one three sevenths”.</p>""",
@@ -415,7 +415,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Leaving an improper fraction:</b> “6 fifths is more than 1 whole: 1 and 1 fifth.”</li><li><b>Adding the denominators:</b> “The parts are still fifths.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Does the whole change: yes or no?” Then smaller numbers.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a number line on the tables.</p>
-<h4>Test formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4), multiple choice (★★ 5 and We Do 2), a 2-step word problem with a working grid (★★★ 7).</p>
+<h4>Assessment formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4), multiple choice (★★ 5 and We Do 2), a 2-step word problem with a working grid (★★★ 7).</p>
 <h4>Skip if overloaded</h4><p>Protect: fraction + whole number, then fraction + mixed number without crossing a whole. Leave the number line crossing and ★★★ until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 and 4 fifths + 3 fifths = 2 and 2 fifths. Shows: crossing a whole and regrouping.</li><li>2 and 3 tenths + 6 tenths = 2 and 9 tenths. Shows: adding to a mixed number, no crossing.</li></ul>
 <h4>Show call</h4><p>Whitney: 1 and 2 fifths + 1 fifth = 4 fifths. “What mistake has Whitney made?” (Whitney added the whole number to the numerator; the total is 1 and 3 fifths.)</p>""",
@@ -435,7 +435,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to the 3 and say “whole number”; point to the fraction and say “fraction”. Frame: “3 and 2 fifths is 3 and ___.”",
         tier2="Give 3 whole strips and 2 fifth pieces; students push the wholes to one side and the fifths to the other.",
         watch="Writing 3 and 5. Response: “The whole number is 3. The fraction keeps its numerator and its denominator: 2 fifths.”",
-        stuck="Gate: run the TA pre-teach part-whole model before the lesson."),
+        stuck="Gate: run the instructional assistant pre-teach part-whole model before the lesson."),
     _gd(point="Same-size parts: add how many parts. 2 fifths + 2 fifths = 4 fifths, because the parts are still fifths.", say="“Which number stays the same? Why?”",
         ell="Pre-teach numerator (how many parts) and denominator (parts in 1 whole) with a point. Frame: “2 fifths + 2 fifths = ___ fifths.”",
         tier2="Shade 2, then 2 more, on one fifths strip and count the shaded parts.",

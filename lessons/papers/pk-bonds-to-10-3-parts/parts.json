@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-bonds-to-10-3-parts",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-bonds-to-10-3-parts/warmup-core.json",
+    "support": "lessons/papers/pk-bonds-to-10-3-parts/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-bonds-to-10-3-parts/homework-core.json",
+    "support": "lessons/papers/pk-bonds-to-10-3-parts/homework-support.json"
+   }
+  }
+ ]
+}

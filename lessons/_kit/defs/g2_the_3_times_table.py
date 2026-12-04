@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Chanting the table with no picture behind it. Dividing the wrong way round (3 ÷ 18).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: time, money, length, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 3s from 12.</li><li>Recall 5 × 3.</li><li>Count groups of 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 3s is not secure, the table has no anchor. Run the TA pre-teach first: count in 3s on a track and build towers of 3.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 3s is not secure, the table has no anchor. Run the instructional assistant pre-teach first: count in 3s on a track and build towers of 3.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of 3</b> = equal groups with 3 in each</li><li><b>multiple of 3</b> = a number in the 3 times table, like 3, 6, 9</li><li><b>divide</b> = share into equal groups</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups of 3? Write that as ___ × 3.”</li><li>“If 6 × 3 = 18, what is 18 ÷ 3? How do you know?”</li><li>“You know 10 × 3. How can it help with 12 × 3?”</li></ul>
 <h4>Routine</h4><p>Count it in 3s, read the array, say the × fact, then the ÷ fact. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to each number as the class says it. Frame: “After 18 comes ___.”",
         tier2="Count along a 3s track with a finger.",
         watch="19 (adding 1). Response: “18 and 3 more. Count on 3 fingers: 19, 20, 21.”",
-        stuck="Gate: if counting in 3s is not secure, run the TA pre-teach (3s track, towers of 3) first."),
+        stuck="Gate: if counting in 3s is not secure, run the instructional assistant pre-teach (3s track, towers of 3) first."),
     _gd(intro="In this problem we find 5 × 3. It is 5 groups of 3.",
         steps=["Read 5 × 3 as 5 groups of 3.", "Count in 3s: 3, 6, 9, 12, 15.", "Write 15."],
         tools=[{"k": "equalgroups", "groups": 5, "each": 3, "total": "?", "answer": 15}, {"k": "multchart", "col": 3, "hit": [5, 3]}],

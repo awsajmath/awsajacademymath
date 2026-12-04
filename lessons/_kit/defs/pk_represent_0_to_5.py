@@ -80,7 +80,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> ask “How do you know?” every time. A full five frame is 5; an empty one is 0.</div>
 <h4>Key model</h4><p>A five frame with counters beside fingers and the numeral card.</p>
 <h4>Avoid</h4><p>Accepting a numeral with no reason.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: the square, subitising 5.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: the square, subitizing 5.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 3 ducks.</li><li>Point to the 0.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot match a numeral to an amount, match numeral cards to dot plates first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>show</b> = make a number with things</li><li><b>five frame</b> = 5 boxes in a row</li><li><b>numeral</b> = the number we write</li></ul>

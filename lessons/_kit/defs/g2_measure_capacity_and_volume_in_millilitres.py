@@ -89,7 +89,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will read scales in milliliters. We find what 1 interval is worth, then count up."
 finish_warm(L, WARM4, "Give 10 rods for box 1, 20 counters and 2 plates for box 2, place value cards for box 3 and base ten for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 7 · Measure capacity and volume in millilitres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 4 · Step 7 · Measure capacity and volume in milliliters"
 L["guide_url"] = "https://drive.google.com/file/d/1oliriOSS51IuKvyptTtRTAlGdbPNHq6c/view"
 L["guide"] = guide(
     one="To read a scale, first find how much 1 interval is worth, then count up in that amount: “The scale is split into ___ equal parts, so each interval is ___ mL.”",

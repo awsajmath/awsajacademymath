@@ -84,7 +84,7 @@ L["guide"] = guide(
     avoid="Finding a percentage of an amount (a later step). Copying the numerator as the percent. Multiplying only the top.",
     strands=["multiply facts (fluency)", "measurement (last week)", "algebra (last month)", "addition (last term)"],
     checks=["5 × 20 = 100.", "17 hundredths = 17%.", "3 fourths = 6 eighths (× 2 top and bottom)."],
-    gate="if students say “the numerator is the percent” (3 tenths → 3%), shade 3 tenths on a hundred square first: 30 squares = 30% (TA pre-teach).",
+    gate="if students say “the numerator is the percent” (3 tenths → 3%), shade 3 tenths on a hundred square first: 30 squares = 30% (instructional assistant pre-teach).",
     vocab=[("equivalent fractions", "same value, different numbers"), ("denominator", "the bottom number"), ("percent", "parts out of 100")],
     words=["“A percentage is a fraction out of how many?”", "“What do we multiply the denominator by to make 100?”",
            "“Do the same to the top. What is the new numerator?”", "“Is the numerator the percent? Only when it is out of 100.”"],

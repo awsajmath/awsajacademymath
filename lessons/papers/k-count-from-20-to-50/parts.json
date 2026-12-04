@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-count-from-20-to-50",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-count-from-20-to-50/warmup-core.json",
+    "support": "lessons/papers/k-count-from-20-to-50/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-count-from-20-to-50/homework-core.json",
+    "support": "lessons/papers/k-count-from-20-to-50/homework-support.json"
+   }
+  }
+ ]
+}

@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Any + or = sentence (Step 3). Do not always draw the whole on top.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10.</li><li>Count one part of a group.</li><li>Parts and whole (Step 1): 4 and 3, the whole is 7.</li></ul>
-<div class="dnm"><b>Gate:</b> if “part” and “whole” are not secure, stay on Step 1. Run the TA pre-teach: place 2 number pieces on top of the whole to make 9.</div>""",
+<div class="dnm"><b>Gate:</b> if “part” and “whole” are not secure, stay on Step 1. Run the instructional assistant pre-teach: place 2 number pieces on top of the whole to make 9.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>part-whole model</b> = a picture of the parts and the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“Which circle is the whole? Which are the parts?”</li><li>“Have you still got 7?”</li><li>“Where is the whole now?”</li><li>“How many different ways can you split it?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -138,7 +138,7 @@ for p, g in zip(L["prereq"], [
         tier2="Cover the red with a card.", watch="Counting all 7. Response: “Only the yellow. Touch the yellow.”"),
     _gd(point="Two parts join to make the whole (Step 1).", say="“4 is a part. 3 is a part. What is the whole?”", ell="Frame: “The whole is ___.” Sweep both hands round all the counters.",
         tier2="Count the red, then keep counting the yellow: 5, 6, 7.", watch="Writing 4 or 3. Response: “The whole is all of them. Count them all.”",
-        stuck="Gate: if part and whole are not secure, stay on Step 1 and run the TA pre-teach."),
+        stuck="Gate: if part and whole are not secure, stay on Step 1 and run the instructional assistant pre-teach."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="The part-whole model shows a whole and its 2 parts.",
                        ell="Pre-teach 3 words: whole, part, part-whole model. Point to each circle and name it; students echo.",

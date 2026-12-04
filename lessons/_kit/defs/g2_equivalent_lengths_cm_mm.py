@@ -88,7 +88,7 @@ L = dict(
 )
 
 nobreak(L)
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 6 · Equivalent lengths (centimetres and millimetres)"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 6 · Equivalent lengths (centimeters and millimeters)"
 L["guide_url"] = "https://drive.google.com/file/d/1dr7JIVT6XQUfcMq9qizndH--M8tucL3y/view"
 L["guide"] = guide(
     one="1 cm is the same length as 10 mm, so a length can be written in cm or in mm: cm to mm × 10, mm to cm ÷ 10: “There are ___ mm in ___ cm.”",
@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="Meters and decimals (7.2 cm). A written × or ÷ method.",
     strands=["multiply by 10", "meters and cm", "subtraction", "count in 10s"],
     checks=["1 cm = 10 mm.", "60 ÷ 10 = 6.", "Partition 52 = 50 + 2."],
-    gate="if 1 cm = 10 mm is not automatic, stay here: count the 10 small marks between 0 and 1 cm on a ruler (TA pre-teach).",
+    gate="if 1 cm = 10 mm is not automatic, stay here: count the 10 small marks between 0 and 1 cm on a ruler (instructional assistant pre-teach).",
     vocab=[("millimeter", "a very small unit: 10 mm = 1 cm"), ("centimeter", "a small unit (cm)"), ("equivalent", "the same length, another way")],
     words=["“How many mm in 1 cm?”", "“The line is 8 cm. It is also ___ mm.”", "“How many tens of mm?”", "“50 mm is 5 cm.”"],
     routine="Say 1 cm = 10 mm, show the ruler or the line, count in 10s, say the stem, write it. Choral, partner, alone.",

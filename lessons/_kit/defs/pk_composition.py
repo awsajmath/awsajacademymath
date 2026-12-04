@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Number sentences and the + sign. Counting from 1 every time.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes, 3 minutes. Read each question aloud; children point first, then circle. Review: 0, the rectangle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Flash 3 dots: “How many? Do not count.”</li><li>Count 5 apples.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot subitise small amounts, go back to Step 3 dot plates, 1 to 3 first.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot subitize small amounts, go back to Step 3 dot plates, 1 to 3 first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of them together</li><li><b>part</b> = some of the whole</li><li><b>in all</b> = count all of them</li></ul>
 <h4>Teacher words</h4><ul><li>“What do you see? How do you see it?”</li><li>“What is the whole?”</li><li>“What are the parts?”</li></ul>
 <h4>Resources</h4><p>Real fruit or toys, hoops or string loops, 5 bean bags and a bucket (cauldron), two-color beans or counters in a cup, dabbers and paper, Room on the Broom (book).</p>""",
@@ -122,7 +122,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "dots", "n": 3}],
         point="We can see 3 without counting: 3 dots make a triangle shape.", say="“How many? Do not count. How did you see it?”", ell="Frame: “I can see 3.”",
         tier2="Flash a real dot plate.", watch="Counting each dot. Response: “Just look. What shape do the dots make? A triangle is 3.”",
-        stuck="Gate: if subitising to 3 is not secure, flash dot plates 1 to 3 first."),
+        stuck="Gate: if subitizing to 3 is not secure, flash dot plates 1 to 3 first."),
     _gd(intro="We count the apples.", steps=["Touch each apple.", "Say one number for each.", "Say the last number: 5."],
         tools=[{"k": "counters", "n": 5, "color": "red"}],
         point="Count 5 objects: one number for each apple. The last number is how many.", say="“How many apples? How do you know?”", ell="Frame: “There are 5 apples.”",

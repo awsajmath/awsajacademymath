@@ -21,7 +21,8 @@ L = dict(
     id="PK_Subitise_1_2_and_3", warm_h=30, check_h=46,
     tools=["dotcards", "fingers", "counters", "dice"],
     grade="PK4",
-    title="Subitise 1, 2 and 3",
+    title="Subitize 1, 2 and 3",
+    slug="pk-subitise-1-2-and-3",  # old title "Subitise 1, 2 and 3" (UK spelling): the slug keeps the live URL
     ican="I can see 1, 2 and 3 without counting.",
     ccss="K.CC.B.5",
     wrm="WRM Reception · Autumn Block 3 · Step 2",
@@ -88,7 +89,7 @@ L = dict(
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 3 · Step 2 · Subitise 1, 2 and 3"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 3 · Step 2 · Subitize 1, 2 and 3"
 L["guide_url"] = "https://drive.google.com/file/d/1_0CLjoNKA307qucVvuXIVZHQL9umQ9aK/view"
 L["guide"] = guide(
     one_line="Children see 1, 2 or 3 in one look, without counting, and say: “There are ___ dots. I can see ___ without counting.”",
