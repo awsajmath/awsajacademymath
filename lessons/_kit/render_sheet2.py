@@ -1301,12 +1301,14 @@ def an_mm(an, grade, k=1):
     return len(an) * CH_MM.get(grade, 9) + 4
 
 
-def digit_strip(an, grade, style='', k=1, key=None):
+def digit_strip(an, grade, style='', k=1, key=None, dec=False):
     """one square box per digit; ',' '.' ':' printed between the boxes. k: the line's scale (0.8 to 1). key: the digits
     in red (an answer key; default the module's KEY)."""
     key = KEY if key is None else key
     S = strip_sq(grade, k)
-    if '.' in an:
+    if '.' in an or dec and ',' not in an:
+        # dec: a whole-number answer in a problem with decimals gets the circles too (none filled), so the circles never
+        # tell a student whether the answer has a point
         # a decimal answer (Tim, 4 Dec): a blank circle on EVERY divider, no printed point, so the place of the point is
         # not given away; the student fills one in. A key fills the right one red.
         ds, at = [c for c in an if c.isdigit()], len(an.split('.')[0].replace(',', ''))
@@ -1490,6 +1492,9 @@ def _box_em(nd):
 UNIT_WORDS = re.compile(r'\b(?:ones?|tens?|hundreds?|thousands?|minutes?|hours?|seconds?|days?|weeks?|cm|mm|km|kg|ml|dirhams?|riyals?|wholes?|halves|thirds?|quarters?|fifths?|sixths?|eighths?|tenths?|groups?|rows?|degrees?)\b', re.I)
 
 
+DECCTX = [False]
+
+
 def _answers(cell, grade, avail, wr=.72, floor=False):
     """Size every answer line in a cell for avail mm of width. Returns (html, fits). fits is False when a line, kept
     whole, needs more room than 3/4 of its size allows (the caller then gives the problem the whole width)."""
@@ -1500,6 +1505,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
     cell_nd = max((len(r.replace(',', '')) for r in runs), default=2)
     cell = re.sub(r',\s*</p>\s*<p class="frame">', ', ', cell)
     fits = [True]
+    DECCTX[0] = bool(re.search(r'\d\.\d', _text(re.sub(r'<svg\b.*?</svg>', ' ', cell, flags=re.S))))   # decimals in the problem
     def one(m):
         kind, extra, inner = m.group(1), m.group(2), m.group(3)
         inner = re.sub(r'<span class="box( sm| dgt)?" style="[^"]*"></span>', lambda b: f'<span class="box{b.group(1) or ""}"></span>', inner)   # sized here, not by hand
@@ -1627,7 +1633,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         def anbox(b):                                                  # boxes sized from their answer; long answers: a digit strip
             an, st = b.group(2), b.group(3)
             # dgt (audit 05 split items) and every other number answer: the joined digit box at the grade size
-            if is_strip(an): return digit_strip(an, grade, k=max(DMIN, min(1, f / f0)))
+            if is_strip(an): return digit_strip(an, grade, k=max(DMIN, min(1, f / f0)), dec=DECCTX[0])
             return f'<span class="{b.group(1)}" data-an="{an}" style="width:max({an_mm(an, grade):.1f}mm, {st[len("width:max("):]}"></span>' if st.startswith('width:max(') else b.group(0)
         html = re.sub(r'<span class="(box[^"]*)" data-an="([^"]*)" style="([^"]*)"></span>', anbox, html)
         if 'class="u nu"' in html and f < FD:                         # number units keep the digit size (FD) whatever the line's type

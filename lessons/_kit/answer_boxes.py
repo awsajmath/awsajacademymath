@@ -51,8 +51,8 @@ POINT_CSS = (" /* joined box v2: big commas, decimal circles */"
     " .box.dstrip .dsep::after { content: attr(data-c); position: absolute; left: 50%; transform: translateX(-50%);"
     " bottom: calc(var(--dsq) * .02); font: 900 calc(var(--dsq) * 1.05)/1 Andika, sans-serif; color: #111; }"
     " .box.dstrip .dpt { display: inline-block; position: relative; width: 0; height: calc(var(--dsq) - 5px); vertical-align: top; z-index: 2; }"
-    " .box.dstrip .dpt::after { content: ''; position: absolute; width: calc(var(--dsq) * .33); height: calc(var(--dsq) * .33);"
-    " left: calc(var(--dsq) * -.165); bottom: calc(var(--dsq) * .05); border-radius: 50%; border: max(1.5px, calc(var(--dsq) * .03)) solid #333;"
+    " .box.dstrip .dpt::after { content: ''; position: absolute; width: calc(var(--dsq) * .42); height: calc(var(--dsq) * .42);"
+    " left: calc(var(--dsq) * -.21); bottom: calc(var(--dsq) * .05); border-radius: 50%; border: max(1.5px, calc(var(--dsq) * .03)) solid #333;"
     " background: #fff; box-sizing: border-box; }"
     " .box.dstrip .dpt.on::after { background: #c62828; border-color: #c62828; }"
     " .box.dstrip .dpt + .dc { border-left: 2px dashed #888; }"
@@ -91,11 +91,19 @@ def points(html):
     i = html.find('<body'); head, body = html[:i], html[i:]
     m = re.search(r'<body class="[^"]*\b(pk|k|g[1-5])\b', html)
     grade = GRADE_OF.get(m.group(1)) if m else None
-    def strip(m):
+    def strip(m, dec=False):
         an = m.group(1)
-        if '.' not in an or 'class="dpt' in m.group(0): return m.group(0)
+        if 'class="dpt' in m.group(0) or not ('.' in an or dec and ',' not in an): return m.group(0)
         dsq = float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
-        return R2.digit_strip(an, grade, key='class="kd"' in m.group(0), k=dsq / R2.strip_sq(grade))
+        return R2.digit_strip(an, grade, key='class="kd"' in m.group(0), k=dsq / R2.strip_sq(grade), dec=dec)
+    SR = r'<span class="box dstrip" data-an="([^"]*)"[^>]*>(?:<span class="d(?:c|sep|pt)[^"]*"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>'
+    # a problem with decimals in it: its whole-number answers get the (blank) circles too
+    out, pos = [], 0
+    for q, a, b in _cells(body):
+        c = body[a:b]
+        if re.search(r'\d\.\d', re.sub(r'<[^>]+>', '', re.sub(r'<svg\b.*?</svg>', ' ', c, flags=re.S))):
+            out.append(body[pos:a]); out.append(re.sub(SR, lambda m: strip(m, True), c)); pos = b
+    out.append(body[pos:]); body = ''.join(out)
     body = re.sub(r'<span class="box dstrip" data-an="([^"]*)"[^>]*>(?:<span class="d(?:c|sep|pt)[^"]*"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>', strip, body)
     body = re.sub(r'<span class="dsep">([^<]*)</span>', lambda m: f'<span class="dsep" data-c="{m.group(1)}">{m.group(1)}</span>', body)
     body = given_points(body)

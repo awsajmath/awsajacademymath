@@ -62,11 +62,14 @@ JBOX_CSS = (".jbox{display:inline-flex;vertical-align:middle;border:4px solid #1
             "position:relative}.jbox>.jd+.jd,.jbox>.js+.jd,.jbox>.jp+.jd{border-left:3px dashed #888}.jbox>.js,.jbox>.jp{display:inline-block;"
             "width:0;position:relative;z-index:1}.jbox>.js::after{content:attr(data-c);position:absolute;left:calc(var(--js) * -.13);"
             "bottom:calc(var(--js) * .12);font:900 calc(var(--js) * .8)/1 Andika,sans-serif;color:#111}"
-            ".jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .33);height:calc(var(--js) * .33);"
-            "left:calc(var(--js) * -.165);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;"
+            ".jbox>.jp::after{content:'';position:absolute;width:calc(var(--js) * .42);height:calc(var(--js) * .42);"
+            "left:calc(var(--js) * -.21);bottom:calc(var(--js) * .05);border-radius:50%;border:3px solid #333;background:#fff;"
             "box-sizing:border-box}.jbox>.jp.on::after,section:has(.answer:not([hidden])) .jbox>.jp.ans::after{background:#c62828;"
             "border-color:#c62828}.jbox .kd{position:absolute;inset:0;display:flex;align-items:center;"
-            "justify-content:center;color:#c62828;font-weight:700}")
+            "justify-content:center;color:#c62828;font-weight:700}"
+            # the Answer step fills the digits in red; the answer card goes when the boxes show the whole answer
+            ".jbox .kd.ans{visibility:hidden}section:has(.answer:not([hidden])) .jbox .kd.ans{visibility:visible}"
+            ".answer.inbox{position:absolute!important;left:-9999px!important}")
 MARK_RE = re.compile(r"\u27e6(!?)([\d,.:]+)\u27e7")          # "!": an answer slide, the digits in red
 
 
@@ -81,19 +84,19 @@ def _box_mark(m):
     return f" \u27e6{an.group(1)}\u27e7 " if an and is_num_answer(an.group(1)) else " ___ "
 
 
-def jbox(an, key=False):
+def jbox(an, key=False, dec=False):
     """the slide's joined answer box for the number an (key: the digits in red). A decimal answer: a circle on every
     divider (not a printed point), the right one red on an answer slide and when the answer is shown."""
-    if "." in an:
+    if "." in an or dec and "," not in an:                     # dec: decimals in the problem (blank circles)
         ds = [c for c in an if c.isdigit()]
-        at = len(an.split(".")[0].replace(",", ""))                # the point comes after this many digits
+        at = len(an.split(".")[0].replace(",", "")) if "." in an else -1   # the point comes after this many digits
         cells = ""
         for i, c in enumerate(ds):
             if i: cells += f'<span class="jp{" on" if key and i == at else ""}{" ans" if i == at else ""}"></span>'
-            cells += f'<span class="jd"><span class="kd">{c}</span></span>' if key else '<span class="jd"></span>'
+            cells += f'<span class="jd"><span class="kd{"" if key else " ans"}">{c}</span></span>'
     else:
         cells = "".join(f'<span class="js" data-c="{c}"></span>' if not c.isdigit() else
-                        (f'<span class="jd"><span class="kd">{c}</span></span>' if key else '<span class="jd"></span>') for c in an)
+                        f'<span class="jd"><span class="kd{"" if key else " ans"}">{c}</span></span>' for c in an)
     return f'<span class="jbox" data-an="{an}" style="--js:clamp({SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px, {SLIDE_BOX.get(GRADE, (1.5, 70))[0]}em, {2 * SLIDE_BOX.get(GRADE, (1.5, 70))[1]}px)">{cells}</span>'
 
 
@@ -456,7 +459,8 @@ def slide(sec, inner, notes="", answer=""):
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
-    inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1))), inner)
+    dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", "", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
+    inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
     try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
         import answer_boxes as _AB
@@ -464,7 +468,10 @@ def slide(sec, inner, notes="", answer=""):
         if 'class="gdp"' in inner: inner = "<style>b.gdp{font-weight:inherit;position:relative;-webkit-text-fill-color:transparent}b.gdp::after{content:'';position:absolute;left:50%;bottom:.3em;width:.24em;height:.24em;margin-left:-.12em;border-radius:50%;background:currentColor}</style>" + inner
     except (ImportError, AttributeError):
         pass
-    a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
+    # the card goes when every number of the answer is in a joined box of the slide (the boxes then show it)
+    nums = re.findall(r"\d[\d,]*(?:\.\d+)?", str(answer or ""))
+    inbox = bool(nums) and all(f'data-an="{x}"' in inner for x in nums) and not re.search(r"[A-Za-z]{3,}", str(answer or ""))
+    a = f'<div class="answer{" inbox" if inbox else ""}" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
     if 'class="sch"' in inner or 'class="spick"' in inner: inner = f"<style>{CHOICE_CSS}</style>" + inner
