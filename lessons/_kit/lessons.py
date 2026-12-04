@@ -512,10 +512,11 @@ def _np_pics(e):
         if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
-    pics = {}
+    pics = dict(e.get('pics') or {})                  # a def may give its own picture for a name (picture fixes, 4 Dec): it wins
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
+            if w in pics: continue
             svg = _npp.pic(w)
             if svg: pics[w] = svg
         names = [w for w in names if w not in pics]
