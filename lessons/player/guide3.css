@@ -97,3 +97,6 @@ html.aplus #guide .g3-say p,html.aplus #guide .g3-ask p{font-size:22px}
 #guide .g3np{padding:5px 8px 5px 10px}
 body.gpos-top #guide .gb.g3on .g3>.g3l:last-of-type,body.gpos-bottom #guide .gb.g3on .g3>.g3l:last-of-type{padding-right:52px}
 #guide .g3setup{display:inline-block;margin-left:12px;padding:8px 4px;color:#1F5FA8;font:600 15px Andika,sans-serif}html.aplus[data-theme=dark] #guide .g3setup{color:#9CC3F5}
+/* touch targets: 44 x 44 px at least (the player's rule, aplus_test "small targets") */
+#guide .g3opt, #guide .g3>.g3opt{min-height:44px;min-width:44px}
+#guide .g3chg{min-height:44px;min-width:44px;padding:6px 6px}
