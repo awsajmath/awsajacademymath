@@ -1,3 +1,6 @@
+# K picture audit
+
+Section 1: assessments and keys. Section 2: lesson findings by reviewer. Section 3: one checked list for all 119 lessons, and totals by severity and fault type. Example crops: `handoff/picture-audit/examples/k/`.
 
 ## 1. Assessments and keys
 
@@ -37,7 +40,7 @@ Item ids are the cut-out names in `lessons/tests/<unit>/paper/<id>.png`. A `*` m
 
 Hands in the assessments: K_OA_3-standard-post-3 ("Make the same again", Double 2: four finger hands). No other K cut-out shows hands.
 
-## 2. Lessons (in progress, partial raw findings; You Do and Exit slides being reviewed in a second pass)
+## 2. Lessons (all 119 lessons checked by Reviewers A to H)
 
 ### Reviewer A
 
@@ -120,7 +123,7 @@ Hands in the assessments: K_OA_3-standard-post-3 ("Make the same again", Double 
 | lessons/k-count-on-from-any-number/extra.html | page 1 problem 2 | 4 wrapping | "The number after / 4 is [ ]." splits the sentence | Keep "after 4" together | cosmetic |
 | lessons/k-count-on-from-any-number/sheet.html | page 1 Check | 4 layout | Check problems ordered B, then A, C | Order A, B, C | cosmetic |
 | lessons/k-count-within-20/index.html | slides 02-06 Warm-up problems 1, 2 | 4 overlapping / wrapping | Tag "Count" collides with "ten" in "How many counters on the ten frame?"; problem 2 leaves "7." orphaned after "3 or" | Move tag; keep "3 or 7." together | cosmetic |
-| lessons/k-count-within-20/index.html | slides 17+ (I Do, We Do, You Do, Exit, Extra) | audit note | Render captured only slides 01-16; I Do / We Do / You Do slides were not screenshotted (server down, could not re-render). From source: We Do 2 choices are plain text "12 17 20" (no boxes), same pattern as other lessons | Re-render and check these slides; render choices as boxes | cosmetic |
+| lessons/k-count-within-20/index.html | slides 07-16 | audit note | First pass captured slides 01-16 and thought slides 17+ were missing. The lesson has only 16 slides (16 / 16), so nothing was missed. Reviewer H re-checked slides 07-16 by eye; see the Reviewer H row for this lesson | none | note |
 | lessons/k-count-within-20/sheet.html | page 1 Check C | 4 stacked choice boxes | Choices 1, 10 / 0 wrap onto 2 lines | One row | cosmetic |
 | lessons/k-days-of-the-week/index.html | slides 02-06 Warm-up problem 2 | 4 overlapping | Tag "Before and after" is printed over "school or" in the prompt | Move tag clear of the prompt | cosmetic |
 | lessons/k-days-of-the-week/index.html | slides 18-22 I Do 1, 2, We Do 1, 2, 3 | 4 choices as plain text | Choices shown as plain run-on text ("Monday Tuesday Friday", "Sunday Friday Monday Saturday", "True False"), no boxes, unlike the worksheet | Render choices as boxes | cosmetic |
@@ -157,7 +160,7 @@ Hands in the assessments: K_OA_3-standard-post-3 ("Make the same again", Double 
 | k-count-objects | 4 |
 | k-count-objects-from-a-larger-group | 4 |
 | k-count-on-from-any-number | 5 |
-| k-count-within-20 | 3 (slides 17+ not rendered, see note) |
+| k-count-within-20 | 2 (+1 by Reviewer H; the lesson has only 16 slides, all checked) |
 | k-days-of-the-week | 4 |
 | k-describe-position-above-and-below | 4 |
 
@@ -664,11 +667,70 @@ Lessons not covered by Reviewers A to G. Every slide except the title, every she
 | lessons/k-hours-minutes-and-seconds/index.html | slides 07-11, 15, 17, 18, 20, 21 | 4 choices as plain text | "seconds minutes hours", "1 minute 1 hour", "True False", "Ali Sara Omar" are plain run-on text, no boxes; "1 minute 1 hour" reads as one phrase | Boxed choices | misleading |
 | lessons/k-hours-minutes-and-seconds/index.html | slides 12 and 16 | 4 overlapping | The choices line "Ali Sara" is covered by the answer pill (only "Ali" shows) | Boxed choices above the pill | cosmetic |
 | lessons/k-hours-minutes-and-seconds/sheet.html, extra.html | sheet pages 1-4 (Check A, C; I Do 1, 2; We Do 1, 2; You Do 1, 2); extra problems 2, 3 | 4 stacked choices | Choices "seconds / minutes / hours", "1 minute / 1 hour", "lunch / breakfast" stack in a column with the boxes touching | One row of separate boxes | cosmetic |
+| lessons/k-introduce-parts-and-wholes/index.html, extra.html | slide 21 Extra Practice 6; extra page 2 problem 6 | 6 picture not matching words | "All 6 balls went in the hoop" (answer 6 and 0) shows only 1 hoop, with no "out of the hoop" place, so there is no picture of the 0 part. The slide's guide note talks about "7 red and 2 yellow is 9", which belongs to Extra Practice 5 | Draw an empty "out" area next to the hoop (as in the 7 apples / 0 pears problem); fix the guide note | misleading |
+| lessons/k-introduce-parts-and-wholes/index.html | slide 15 Exit 1 | 4 overlapping / too small | The answer pill covers "Then tick: I can do this ..."; the birds are about 15 px | Move the pill; enlarge the birds | cosmetic |
+| lessons/k-introduce-parts-and-wholes/index.html | slides 02-03 Warm-up 3; slide 20 | 4 wrapping / choices as plain text | "Circle the greater number: 6, / 9." wraps; "Yes No" plain text | Keep "6 or 9" together; boxed choices | cosmetic |
+| lessons/k-introduce-parts-and-wholes/index.html, sheet.html | slides 09-12, 16, 17; sheet page 3 We Do 1, 2 | 1 too small | Bean bags, fruit, children, dogs and cat inside the hoops are about 12-20 px on the slides (frogs and birds the same), hard to count from the board | Enlarge the objects inside the hoops | cosmetic |
+| lessons/k-less-than-greater-than-equal-to/index.html | answer pills on slides 09, 10, 11, 12, 14, 15, 16, 19, 23 | 3 answer not matching (broken sign) | The answer shows the raw code instead of the sign: "Answer: 7 &lt; 9", "4 &gt; 3", "0 &lt; 3 · 9 &lt; 10", "5 &gt; 2"; You Do answers "5 &gt; 3", "8 &gt; 2". In a lesson about the signs, the key never shows < or > | Decode the HTML entities in the answer text | wrong |
+| lessons/k-less-than-greater-than-equal-to/index.html | slide 05 Check A answer | 4 overlapping | "the 1st tower (5 cubes)" is printed on top of the green and yellow towers | Put the answer below the picture | cosmetic |
+| lessons/k-less-than-greater-than-equal-to/index.html | slides 07, 18, 20 | 4 overlapping / choices as plain text | "2 is less than greater tha[n equal to]" and "True F[alse]" are plain text cut off by the answer pill | Boxed choices above the pill | cosmetic |
+| lessons/k-less-than-greater-than-equal-to/sheet.html, extra.html | sheet page 2 I Do 1; extra problem 3 | 4 wrapping / stacked choices | "2 is [less than] / [greater than] 3." splits the choices over 2 lines; on extra problem 3 the "equal to" box is followed by "4." alone on a third line | One row of choices; keep the sentence together | cosmetic |
+| lessons/k-less-than-greater-than-equal-to/sheet.html | page 3 We Do 1 | 1 too small | Ten frames for 7 and 9 are about 130 px wide (counters about 12 px), much smaller than on the slide, in a tall empty cell | Enlarge to the cell width | cosmetic |
+| lessons/k-less-than-greater-than-equal-to/index.html, extra.html | slide 21 Extra Practice 6; extra problem 6 | 4 choices as plain text | "3 7 9 6" as plain text on the slide (boxed on extra) | Boxed choices | cosmetic |
+| lessons/k-make-arrays/index.html | slides 07, 08, 16, 17 | 4 overlapping | The answer pill covers the sentences "There are [ ] rows of [ ]. There are [ ] altogether." (only "There are [" shows) | Keep the sentence frames above the pill | cosmetic |
+| lessons/k-make-arrays/index.html | slides 09, 16, 17, 18, 19 | 5 answer box missing | Slides use short blank lines ("____ columns", "____ rows") where the sheet has answer boxes; slide 19 shows a lone line with no label | Use the same answer boxes as the sheet | cosmetic |
+| lessons/k-make-arrays/sheet.html, extra.html | sheet page 3 I Do 2; extra problems 2, 3, 4 | 4 wrapping | "There are [ ] columns / of [ ]." and "[ ] rows / of 10" split over 2 or 3 lines in very large type | Smaller font so each sentence stays on one line | cosmetic |
+| lessons/k-make-arrays/extra.html | page 1 problem 1, page 2 problem 5 | 2 too little room | The drawing box for "Draw the array" (10 birds; 3 rows of 2) is about 290 x 145 px inside a much taller empty cell | Make the drawing box fill the cell | cosmetic |
+| lessons/k-make-doubles/index.html, sheet.html | slides 04-05 Check C "Count the fingers" (answer 7); slide 07 I Do 1; sheet page 1 Check C, page 2 I Do 1, page 4 You Do 1 | 3 details don't match (hands) | Hands have no thumb: 5 identical finger rods, with the folded fingers drawn as short round stubs standing above the palm, so a child counting bumps can count 5 per hand. "3" is shown with the 3 fingers on the left side of one hand and the right side of the other (not Tim's index, middle, ring order). All one light tone | Redraw with Tim's hand set (palm out, folded fingers under the thumb, finger order 1 to 5, mixed tones) | misleading |
+| lessons/k-make-doubles/index.html | slide 18 Extra Practice 4 | 5 answer box not matching words | "Write the same number in both boxes" but the slide has a blank line "____" and only 1 box ("____ + [ ] = 8"); the extra sheet has 2 boxes | Use 2 equal answer boxes | misleading |
+| lessons/k-make-doubles/sheet.html, index.html | sheet page 4 You Do 1 and Exit 1; slide 14 Exit | 6 picture gives the answer | "Make the same again. Complete." but the doubled group is already drawn (2 hands showing 2 and 2; 2 rings of 2 stars), so the child only counts | Leave the second group empty (dashed outline) for the child to draw | misleading |
+| lessons/k-make-doubles/index.html | slides 10, 16, 22 | 4 overlapping / answer box | The answer pill covers "____ and [ ]" (slides 10, 22, which also have no Yes/No choice boxes) and "Double 3 is [ ]" (slide 16) | Boxed choices and sentence above the pill | cosmetic |
+| lessons/k-make-doubles/sheet.html, extra.html | sheet page 3 We Do 1; page 4 You Do 1; extra problems 1, 2 | 1 too small / 4 wrapping | We Do ten frames are about 160 px wide (counters about 20 px); You Do hands about 45 px; "Double 4 / is [ ]." splits over 2 lines | Enlarge the pictures; keep the sentence on one line | cosmetic |
+| lessons/k-make-doubles/index.html | slides 02-03 Warm-up 3, 4; slide 11, 21 | 4 wrapping / overlapping / plain choices | "14, / 19." wraps; "Count to 100" tag overlaps "48,"; "True False" plain text | Keep together; move tag; boxed choices | cosmetic |
+| lessons/k-order-objects-and-numbers/index.html | slides 08, 10, 14, 17 | 5 answer boxes not matching | The 3 answer places read "____ , [ ] , [ ]": the first is a blank line, the other two are boxes (the sheet has 3 boxes) | Use 3 equal answer boxes | misleading |
+| lessons/k-order-objects-and-numbers/index.html | slide 05 Check B answer | 4 overlapping | "the 2nd tower (3 cubes)" is printed on top of the towers | Put the answer below the picture | cosmetic |
+| lessons/k-order-objects-and-numbers/index.html | slides 18, 20 | 4 choices as plain text | Choices "1 5 7 9" and "7 4 9" are plain text with no boxes (boxed on the sheet) | Boxed choices | cosmetic |
+| lessons/k-order-objects-and-numbers/sheet.html, extra.html | sheet page 3 We Do 1, You Do 1; extra problem 2 | 1 too small | Groups (apples, stars about 15 px) and cube trains (cubes about 22 px) are much smaller than on the slides; extra problem 2 sits in a large empty cell | Enlarge the groups and trains | cosmetic |
+| lessons/k-order-objects-and-numbers/index.html | slides 02-03 Warm-up 4 | 4 overlapping | "Ten frame" tag overlaps "ten" in the question | Reserve room for the tag | cosmetic |
+| lessons/k-recognise-numbers-as-words/index.html | slides 15, 19, 20 (also 08) | 4 choices run together | Word choices are plain text with single spaces: "four five nine", "six eight three", "six seven ten", so a child cannot tell where to circle; slide 08 "four five six" too | Put each word in its own box (as on the sheet) | misleading |
+| lessons/k-recognise-numbers-as-words/index.html | slides 12, 17 | 4 overlapping | "True Fal[se]" is covered by the answer pill | Boxed choices above the pill | cosmetic |
+| lessons/k-recognise-numbers-as-words/index.html | slide 22 Extra Practice 7 | 5 answer boxes not matching | "____ , [ ] , [ ]": a blank line then 2 boxes for 3 numbers (extra has 3 boxes) | 3 equal answer boxes | cosmetic |
+| lessons/k-recognise-numbers-as-words/sheet.html, extra.html | sheet page 1 Check B, page 2 I Do 2; extra problems 4, 5 | 4 stacked choices | 3 choices stack 2 + 1 ("6, 9 / 3", "four, five / six", "six, eight / three", "six, seven / ten") | One row of 3 boxes | cosmetic |
+| lessons/k-recognise-numbers-as-words/index.html | slides 02-03 Warm-up 4 | 4 wrapping | "Circle the bigger number: 10 / or 6." wraps | Keep "10 or 6" together | cosmetic |
+| lessons/k-related-facts/index.html | slides 09 We Do 2 and 17 Extra Practice 3 | 4 choices run together / overlapping | The 4 fact choices print as one line of plain text ("15 + 3 = 18 15 - 3 = 18 ...", "10 + 7 = 17 17 - 7 = 10 ..."), so "18 15" and "17 17" run together, and the answer pill covers most of the line | Put each fact in its own box (as on the sheet), above the pill | misleading |
+| lessons/k-related-facts/index.html | slides 11, 15 | 4 overlapping | The answer pill covers the answer boxes of "8 + 10 = [ ]" and "18 - 10 = [ ]" | Keep the sentence frames above the pill | cosmetic |
+| lessons/k-related-facts/index.html | slides 14, 16, 18 | 4 choices as plain text | "True False" (3 times), "4 6 14", "Yes No" are plain text, no boxes | Boxed choices | cosmetic |
+| lessons/k-related-facts/index.html | slides 04-05 Check A, C | 4 wrapping | "4 + 5 = 9. 5 + 4 / = [ ]" and "5 + 3 = 8. 15 + / 3 = [ ]" break inside the number sentence | Put the second sentence on its own line | cosmetic |
+| lessons/k-related-facts/sheet.html, extra.html | sheet page 1 Check (C printed first, above A and B); page 3 We Do 2; page 4 You Do 1, 2; extra problems 1, 2 | 4 layout / 1 too small / stacked choices | Check order C, A, B; We Do 2 ten frames about 110 px wide; 3 choices stack 2 + 1; extra problem 1 splits "8 + 10 / = [ ]" | Order A, B, C; enlarge frames; one row of choices; one line per fact | cosmetic |
+| lessons/k-understand-20/index.html | slides 07 I Do 1, 09 We Do 1 | 5 answer box missing | "Write the number" has only a short blank line "____" under the picture, no answer box (the sheet has a box) | Use a 2 cm answer box | cosmetic |
+| lessons/k-understand-20/index.html | slides 10, 12, 16, 17, 19, 20, 21 | 4 choices as plain text | "A B", "A B C", "a) 2 b) 02 c) 20", "a) Sam b) Ron c) both", "True False" are plain text with no boxes; "True False / It shows [ ]" stack under each other | Boxed choices (as on the sheet) | cosmetic |
+| lessons/k-understand-20/sheet.html, extra.html | sheet page 2 I Do 2; extra problem 2 | 4 wrapping | "20 is [ ] / tens." and "It / shows [ ]." break into 3-4 lines in very large type | Smaller font so the sentence stays on one line | cosmetic |
+| lessons/k-understand-20/sheet.html, extra.html | sheet page 1 Check C, page 3 We Do 1, 2, You Do 1, 2; extra problems 2, 4 | 1 too small | Ten frames about 90-130 px wide (counters about 14 px); You Do 2 bead string has beads about 12 px (20 beads to count); extra problem 4 frames about 85 px | Enlarge the frames and the bead string | misleading |
+| lessons/k-understand-20/sheet.html, extra.html | sheet page 1 Check B; extra problems 1, 4, 5 | 4 wrapping / stacked choices | "What comes / next? 16, 17, 18," wraps oddly; 3 choices stack 2 + 1 | One row of choices | cosmetic |
+| lessons/k-unitising/index.html | slides 09 We Do 1, 19 Extra Practice 4, 22 Extra Practice 7 | 2 picture unfinished | "Circle the coin with the same value as the counter" shows only the counter: the 1 dh, 5 dh and 10 dh coins are missing from the slide (they are on the sheet), so there is nothing to circle | Draw the 3 coin choices on the slide | misleading |
+| lessons/k-unitising/sheet.html, extra.html | sheet page 3 We Do 1; extra problems 4, 7 | 3 details don't match | The coin choices are listed 1 dh, 5 dh, 10 dh on the sheet but 10 dh, 1 dh, 5 dh on extra problem 4 and 5 dh, 10 dh, 1 dh on problem 7; all coins are the same grey circle (as in k-count-in-coins) | Keep one order; use distinct coin pictures | cosmetic |
+| lessons/k-unitising/index.html | slides 12, 23 | 4 overlapping | The answer pill covers "True False" and "The total is [ ]" (only "True" and "The tot" show) | Boxed choices and sentence above the pill | cosmetic |
+| lessons/k-unitising/index.html | slides 20, 21 | 5 answer box missing / choices as plain text | "____ dirhams" uses a blank line (the sheet has a box); "A B" plain text | Answer box; boxed choices | cosmetic |
+| lessons/k-unitising/sheet.html, extra.html | sheet page 2 I Do 1, 2; page 3 We Do 2; page 4 You Do 1, 2; extra problems 1, 2, 3 | 4 wrapping | "The value / is [ ]." and "The total / is [ ]." split in very large type | Smaller font so the sentence stays on one line | cosmetic |
+| lessons/k-unitising/sheet.html, extra.html | sheet page 1 Check A; extra problems 5, 6 | 1 too small | Counters about 45-55 px with dots about 5 px (extra 6), coins about 55 px in a mostly empty cell | Enlarge the counters and coins | cosmetic |
+| lessons/k-use-a-number-line-to-20/index.html | slide 19 Extra Practice 3 guide | 3 details don't match | The crayons are drawn in rows of 5, 5 and 4 (14), but the guide says "Count the first row: 10. Then 11, 12, 13, 14" | Draw a first row of 10, or change the guide to "5, 10, then 11 to 14" | misleading |
+| lessons/k-use-a-number-line-to-20/index.html, sheet.html | slides 06, 08, 10; sheet page 2 I Do 2, page 3 We Do 1 | 3 arrowheads | The 1-jump arc's arrowhead is tiny and sits on top of the tick, so forward (slide 08) and back (slide 10) jumps look the same | Larger arrowhead ending just above the tick | cosmetic |
+| lessons/k-use-a-number-line-to-20/sheet.html | page 3 I Do 3, We Do 3; page 4 You Do 1 | 4 overlapping | The hidden-number boxes sit on the line and cover the tick marks (the tick runs into the top of each box) | Put the boxes below the ticks, in the label row | cosmetic |
+| lessons/k-use-a-number-line-to-20/index.html | slides 16, 18, 19; slides 13, 21, 22, 24 | 5 answer box missing / choices as plain text | "____ crayons" uses a blank line (the sheet has a box); "True False" and "10 20" are plain text | Answer box; boxed choices | cosmetic |
+| lessons/k-use-a-number-line-to-20/extra.html, sheet.html | extra problem 3; sheet page 4 You Do 2 | 1 too small | The 14 crayons on extra problem 3 are about 10 px wide; the You Do 2 number line is about 440 px with no labels between 10 and 20 | Enlarge the crayons; use the full cell width | cosmetic |
+| lessons/k-write-number-sentences/index.html | slides 07, 08, 09, 11, 14, 15, 16, 17 | 5 answer boxes not matching | Number sentence frames start with a blank line, then boxes ("____ + [ ] = [ ]", "____ = [ ] + [ ]"); on slides 09 and 16 the "= [ ]" part is missing and only "____ + [ ]" shows next to the answer pill. The sheet uses 3 equal boxes | Use the same 3 equal boxes as the sheet; keep the frame clear of the pill | misleading |
+| lessons/k-write-number-sentences/index.html | slide 19 Extra Practice 5 | 4 overlapping | The answer pill covers "9 = [ ] + 2" (only "9 = [" shows) | Keep the sentence above the pill | cosmetic |
+| lessons/k-write-number-sentences/index.html, extra.html | slides 11, 15 We Do 3 / Extra Practice 1; extra problem 1 | 6 picture not matching words | "Find 2 ways to make 4" shows 4 empty rings with no counters and no hint (color them? 2 groups?), so it is unclear how the rings help | Draw 4 counters to split with a line, or 2 part-whole models | cosmetic |
+| lessons/k-write-number-sentences/sheet.html | page 1 Check C | 4 layout | "4 counters. 4 = [ ]" prints as a big "4" on one line and "= [ ]" below it, so it reads as a separate answer | Keep "4 = [ ]" on one line | cosmetic |
+| lessons/k-write-number-sentences/index.html | slides 10, 18 | 4 choices as plain text | "Yes No" and "True False" plain text, no boxes | Boxed choices | cosmetic |
+| lessons/k-count-within-20/index.html | slides 09, 13, 14 (and 16) | 4 choices as plain text | Number choices are plain text with single spaces: "12 17 20", "14 16 51" / "19 21 2", "15 19 13 17 12"; slide 16 uses "____ counters" with no answer box | Boxed choices (as on the sheet); answer box | cosmetic |
 
 #### Hands (Reviewer H)
 
 - lessons/k-count-in-5s: drawn "5 fingers" hands on slides 04-05 (Check A, 1 hand), 06 (Let's learn, 4 hands), 07 (I Do 1, 3 hands), 20 (Extra Practice 6, 5 hands); sheet page 1 Check A, page 2 I Do 1 (3 hands), page 3 You Do 1 (4 small hands); extra page 2 problem 6 (5 hands). Every hand has 4 raised fingers plus a short thumb stub folded low across the palm edge, so each open hand looks like 4 (logged as misleading). All hands are the same light tone and the same hand.
-- All cards.html pages: hand emoji in the "No writing access cards" header only (not a drawn picture).
+- lessons/k-make-doubles: drawn hands on slides 04-05 (Check C, 2 hands showing 4 and 3, answer 7), slide 07 (I Do 1, 2 hands showing 3 and 3), slide 14 (Exit, 2 and 2); sheet page 1 Check C, page 2 I Do 1, page 4 You Do 1 (small) and Exit. No thumbs; folded fingers are drawn as short stubs above the palm (countable); the 3-finger hands raise the left 3 fingers on one hand and the right 3 on the other, not index, middle, ring. Counts of raised fingers do match the answers. All one light tone (logged as misleading).
+- All cards.html pages (23 lessons): hand emoji in the "No writing access cards" header only (not a drawn picture).
+- No other drawn hands in the Reviewer H lessons.
 
 #### Lessons checked (Reviewer H)
 
@@ -685,4 +747,173 @@ Lessons not covered by Reviewers A to G. Every slide except the title, every she
 | k-count-in-coins | 17 slides, 7 pages | 4 | 0 | 1 | 3 |
 | k-heavier-and-lighter | 22 slides, 7 pages | 5 | 0 | 0 | 5 |
 | k-hours-minutes-and-seconds | 20 slides, 7 pages | 4 | 0 | 1 | 3 |
+| k-introduce-parts-and-wholes | 21 slides, 7 pages | 4 | 0 | 1 | 3 |
+| k-less-than-greater-than-equal-to | 22 slides, 7 pages | 6 | 1 | 0 | 5 |
+| k-make-arrays | 18 slides, 7 pages | 4 | 0 | 0 | 4 |
+| k-make-doubles | 22 slides, 7 pages | 6 | 0 | 3 | 3 |
+| k-order-objects-and-numbers | 19 slides, 7 pages | 5 | 0 | 1 | 4 |
+| k-recognise-numbers-as-words | 21 slides, 7 pages | 5 | 0 | 1 | 4 |
+| k-related-facts | 17 slides, 7 pages | 5 | 0 | 1 | 4 |
+| k-understand-20 | 20 slides, 7 pages | 5 | 0 | 1 | 4 |
+| k-unitising | 22 slides, 7 pages | 6 | 0 | 1 | 5 |
+| k-use-a-number-line-to-20 | 23 slides, 7 pages | 5 | 0 | 1 | 4 |
+| k-write-number-sentences | 18 slides, 7 pages | 5 | 0 | 1 | 4 |
+| k-count-within-20 | 15 slides, 7 pages | 1 | 0 | 0 | 1 |
 <!-- H-END -->
+
+<!-- ALL-START -->
+## 3. All lessons: checked list and totals
+
+One table for every K lesson, from all reviewers (A to H). Counts are table rows; one row can cover several slides or pages with the same fault.
+
+### Lessons checked (all reviewers)
+
+| Lesson | Reviewer | Faults | wrong | misleading | cosmetic |
+|---|---|---|---|---|---|
+| k-1-less | C | 5 | 0 | 0 | 5 |
+| k-1-more | A | 6 | 0 | 2 | 4 |
+| k-1-more-1-less | A | 5 | 0 | 2 | 3 |
+| k-1-more-and-1-less | A | 5 | 0 | 1 | 4 |
+| k-20-30-40-and-50 | A | 8 | 0 | 3 | 5 |
+| k-add-and-subtract-within-5-written-vertically-column-form | A | 7 | 0 | 0 | 7 |
+| k-add-by-counting-on-within-20 | A | 6 | 0 | 1 | 5 |
+| k-add-equal-groups | A | 6 | 1 | 0 | 5 |
+| k-add-ones-using-number-bonds | A | 6 | 0 | 1 | 5 |
+| k-add-or-subtract-1-or-2 | A | 6 | 0 | 1 | 5 |
+| k-addition-add-more | A | 4 | 0 | 0 | 4 |
+| k-addition-add-together | A | 4 | 0 | 1 | 3 |
+| k-addition-problems | D | 1 | 0 | 0 | 1 |
+| k-before-and-after | D | 8 | 0 | 2 | 6 |
+| k-build-and-draw-shapes | D | 5 | 0 | 1 | 4 |
+| k-compare-any-two-numbers | D | 4 | 0 | 1 | 3 |
+| k-compare-capacity | D | 6 | 0 | 2 | 4 |
+| k-compare-groups-by-matching | D | 4 | 0 | 0 | 4 |
+| k-compare-lengths-and-heights | D | 6 | 0 | 1 | 5 |
+| k-compare-mass | D | 6 | 0 | 0 | 6 |
+| k-compare-numbers | D | 5 | 1 | 1 | 3 |
+| k-compare-numbers-to-20 | D | 6 | 0 | 2 | 4 |
+| k-compare-numbers-with-the-same-number-of-tens | D | 4 | 1 | 0 | 3 |
+| k-compare-volume | D | 4 | 0 | 1 | 3 |
+| k-compose-shapes-from-smaller-shapes | H | 6 | 0 | 3 | 3 |
+| k-count-backwards-within-10 | H | 4 | 0 | 1 | 3 |
+| k-count-by-making-groups-of-tens | H | 6 | 0 | 1 | 5 |
+| k-count-from-20-to-50 | H | 3 | 0 | 1 | 2 |
+| k-count-from-50-to-100 | H | 4 | 0 | 1 | 3 |
+| k-count-in-10s | H | 4 | 0 | 1 | 3 |
+| k-count-in-2s | H | 4 | 0 | 0 | 4 |
+| k-count-in-5s | H | 4 | 0 | 1 | 3 |
+| k-count-in-coins | H | 4 | 0 | 1 | 3 |
+| k-count-objects | A | 4 | 0 | 0 | 4 |
+| k-count-objects-from-a-larger-group | A | 4 | 1 | 1 | 2 |
+| k-count-on-from-any-number | A | 5 | 0 | 1 | 4 |
+| k-count-within-20 | A, H | 3 | 0 | 0 | 3 |
+| k-days-of-the-week | A | 4 | 0 | 0 | 4 |
+| k-describe-position-above-and-below | A | 4 | 0 | 0 | 4 |
+| k-describe-position-forwards-and-backwards | B | 1 | 0 | 0 | 1 |
+| k-describe-position-left-and-right | B | 1 | 0 | 0 | 1 |
+| k-describe-turns | B | 5 | 0 | 1 | 4 |
+| k-doubles | B | 5 | 0 | 0 | 5 |
+| k-estimate-on-a-number-line-to-20 | B | 5 | 0 | 2 | 3 |
+| k-estimate-on-a-number-line-to-50 | B | 3 | 0 | 1 | 2 |
+| k-fact-families-addition-facts | B | 4 | 0 | 0 | 4 |
+| k-fact-families-the-eight-facts | E | 6 | 0 | 0 | 6 |
+| k-fewer-more-same | E | 12 | 0 | 2 | 10 |
+| k-find-a-half-of-a-quantity | E | 6 | 0 | 0 | 6 |
+| k-find-a-half-of-an-object-or-a-shape | E | 4 | 0 | 2 | 2 |
+| k-find-a-part | E | 4 | 0 | 0 | 4 |
+| k-find-a-quarter-of-a-quantity | E | 7 | 0 | 1 | 6 |
+| k-find-a-quarter-of-an-object-or-a-shape | E | 6 | 0 | 1 | 5 |
+| k-find-and-make-number-bonds-to-20 | E | 8 | 0 | 2 | 6 |
+| k-full-and-empty | E | 8 | 0 | 2 | 6 |
+| k-groups-of-tens-and-ones | E | 4 | 0 | 1 | 3 |
+| k-heavier-and-lighter | H | 5 | 0 | 0 | 5 |
+| k-hours-minutes-and-seconds | H | 4 | 0 | 1 | 3 |
+| k-introduce-parts-and-wholes | H | 4 | 0 | 1 | 3 |
+| k-less-than-greater-than-equal-to | H | 6 | 1 | 0 | 5 |
+| k-make-arrays | H | 4 | 0 | 0 | 4 |
+| k-make-doubles | H | 6 | 0 | 3 | 3 |
+| k-make-equal-groups-grouping | B | 4 | 0 | 1 | 3 |
+| k-make-equal-groups-sharing | B | 5 | 0 | 1 | 4 |
+| k-measure-capacity | B | 4 | 0 | 0 | 4 |
+| k-measure-length-in-centimetres | B | 5 | 0 | 1 | 4 |
+| k-measure-length-using-objects | B | 2 | 0 | 1 | 1 |
+| k-measure-mass | B | 5 | 0 | 1 | 4 |
+| k-missing-number-problems | B | 5 | 0 | 0 | 5 |
+| k-months-of-the-year | B | 5 | 0 | 3 | 2 |
+| k-near-doubles | B | 4 | 0 | 1 | 3 |
+| k-number-bonds-to-10 | C | 2 | 0 | 0 | 2 |
+| k-number-bonds-within-10 | C | 3 | 0 | 1 | 2 |
+| k-order-numbers-to-20 | C | 6 | 0 | 0 | 6 |
+| k-order-objects-and-numbers | H | 5 | 0 | 1 | 4 |
+| k-ordinal-numbers | F | 1 | 0 | 0 | 1 |
+| k-part-whole-model | F | 2 | 0 | 0 | 2 |
+| k-partition-into-tens-and-ones | F | 5 | 0 | 0 | 5 |
+| k-patterns-with-2d-and-3d-shapes | F | 7 | 1 | 1 | 5 |
+| k-recognise-a-half-of-a-quantity | F | 3 | 0 | 0 | 3 |
+| k-recognise-a-half-of-an-object-or-a-shape | F | 2 | 0 | 0 | 2 |
+| k-recognise-a-quarter-of-a-quantity | F | 5 | 0 | 0 | 5 |
+| k-recognise-a-quarter-of-an-object-or-a-shape | F | 3 | 0 | 0 | 3 |
+| k-recognise-and-name-2d-shapes | F | 3 | 0 | 0 | 3 |
+| k-recognise-and-name-3d-shapes | F | 3 | 1 | 0 | 2 |
+| k-recognise-coins | F | 1 | 0 | 0 | 1 |
+| k-recognise-equal-groups | F | 4 | 0 | 0 | 4 |
+| k-recognise-notes-us-dollars-cents | F | 7 | 0 | 1 | 6 |
+| k-recognise-numbers-as-words | H | 5 | 0 | 1 | 4 |
+| k-related-facts | H | 5 | 0 | 1 | 4 |
+| k-represent-objects | C | 2 | 0 | 1 | 1 |
+| k-sort-2d-shapes | C | 8 | 0 | 2 | 6 |
+| k-sort-3-d-shapes | C | 6 | 0 | 1 | 5 |
+| k-sort-3d-shapes | C | 6 | 0 | 1 | 5 |
+| k-sort-into-categories-count-each-group-and-find-the-total | C | 6 | 0 | 1 | 5 |
+| k-sort-objects | C | 4 | 0 | 1 | 3 |
+| k-subtract-ones-using-number-bonds | C | 4 | 0 | 0 | 4 |
+| k-subtraction-counting-back | C | 4 | 0 | 1 | 3 |
+| k-subtraction-find-a-part | C | 3 | 0 | 1 | 2 |
+| k-subtraction-finding-the-difference | C | 7 | 0 | 1 | 6 |
+| k-subtraction-on-a-number-line | C | 5 | 0 | 0 | 5 |
+| k-subtraction-take-away-cross-out-how-many-left | C | 4 | 0 | 1 | 3 |
+| k-subtraction-take-away-how-many-left | G | 4 | 0 | 0 | 4 |
+| k-systematic-number-bonds-within-10 | G | 4 | 0 | 2 | 2 |
+| k-tell-the-time-to-the-half-hour | G | 6 | 0 | 2 | 4 |
+| k-tell-the-time-to-the-hour | G | 8 | 0 | 2 | 6 |
+| k-tens-to-100 | G | 4 | 0 | 0 | 4 |
+| k-the-number-line | G | 1 | 0 | 0 | 1 |
+| k-the-number-line-to-100 | G | 3 | 0 | 2 | 1 |
+| k-the-number-line-to-20 | G | 3 | 0 | 1 | 2 |
+| k-the-number-line-to-50 | G | 3 | 0 | 1 | 2 |
+| k-understand-10 | G | 3 | 0 | 0 | 3 |
+| k-understand-11-12-and-13 | G | 4 | 0 | 2 | 2 |
+| k-understand-14-15-and-16 | G | 5 | 0 | 1 | 4 |
+| k-understand-17-18-and-19 | G | 4 | 0 | 1 | 3 |
+| k-understand-20 | H | 5 | 0 | 1 | 4 |
+| k-unitising | H | 6 | 0 | 1 | 5 |
+| k-use-a-number-line-to-20 | H | 5 | 0 | 1 | 4 |
+| k-write-number-sentences | H | 5 | 0 | 1 | 4 |
+
+119 of 119 lessons checked.
+
+### Totals by severity
+
+| | Assessments and keys | Lessons | Whole grade |
+|---|---|---|---|
+| wrong | 1 | 7 | 8 |
+| misleading | 10 | 99 | 109 |
+| cosmetic | 16 | 445 | 461 |
+| **Total** | 27 | 551 | 578 |
+
+### Counts by fault type
+
+| | Assessments and keys | Lessons | Whole grade |
+|---|---|---|---|
+| 1 count / too small | 3 | 69 | 72 |
+| 2 unfinished / too little room | 2 | 23 | 25 |
+| 3 details don't match | 9 | 21 | 30 |
+| 4 cut off / overlapping / layout | 5 | 340 | 345 |
+| 5 answer box | 3 | 61 | 64 |
+| 6 picture not matching words | 5 | 30 | 35 |
+| 7 answer or key wrong or unclear | 0 | 7 | 7 |
+| **Total** | 27 | 551 | 578 |
+
+Fault type is the number at the start of the "Fault" column (section 1 rows are sorted by their words). Rows that name two types are counted under the first one.
+
+<!-- ALL-END -->
