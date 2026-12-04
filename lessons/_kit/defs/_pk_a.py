@@ -753,6 +753,23 @@ def hand(n, s=150, col="#f2c9a0"):
     return svg._svg(W + 8, H + 4, body)
 
 
+_AH = {"n": 0}
+
+
+def ahand(n, s=150, tone="light", side="R"):
+    """the APPROVED counting hand (Tim, 4 Dec: handoff/mockups/hands/hands.js, written out as static SVGs in
+    assets/hands/ by the picture-fixes session): n = 0 (fist) to 5 (open hand); finger order 1 index, 2 adds middle,
+    3 adds ring, 4 adds little, 5 open. tone light / brown / dark, side R (thumb on the viewer's right) or L.
+    s is the height; every pose has the same 120 x 160 box. Clip ids are renamed per call so hands never clash on a page."""
+    import os
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "hands", f"hand_{tone}_{side}_{n}.svg")
+    src = open(p, encoding="utf-8").read().strip()
+    _AH["n"] += 1
+    src = re.sub(r"\bhd\d+", f"ah{_AH['n']}x", src)
+    w, h = s * 0.75, s
+    return src.replace('viewBox="0 0 120 160"', f'viewBox="0 0 120 160" width="{w:.0f}" height="{h:.0f}"', 1)
+
+
 def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):
     """a five frame with n pictures in the first boxes; ghost = extra dashed circles (a place to draw 1 more)."""
     body = ""
