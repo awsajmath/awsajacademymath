@@ -7,10 +7,13 @@
    bigger opens with 347 and a note. One card per place: each card's length matches its place, whole cards line up by their
    arrow at the ones, decimal cards (plain, no arrow) at the decimal point, so stacked they read as the number. Pulled apart, a zero digit
    shows as an empty dashed slot ("0 tens").
-   Gestures: drag a card out of the stack (pull it out) or onto the stack (push it in); tap a card -> bubble (pull out /
-   push in, one more, one less, colour); tap an empty slot -> put a card in; tap the stack -> pull apart, push together,
-   words, blocks. The number is in the header (tap to change it on the keypad); the expanded form and the words are "?"
-   until tapped. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a card = pull it out of the stack (or push it back in);
+   it is picked, so its place's − / + is under the picture; tap a "?" card = it shows (tap again: the ? comes back); tap
+   an empty slot = put in 1 of that place; tap the expanded form or the words "?" = it shows (again: hides). Drag a card out
+   of the stack or onto it. Under the picture: the picked place's digit − / + (Ones, Tens ...) and Pull apart / Push
+   together; the Number "?" when the number is the problem's answer. Behind the gear: Places − / +, Decimal places − / +,
+   Write it in words, Base-ten blocks, Clear. Build mode puts "Make 4,062" in the note. Show steps: pull apart, each
+   card's value, then the expanded form and the number. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
@@ -106,6 +109,10 @@
     const bad = places(s).find(p => D(s, p) !== (want.di[p] || 0));
     if (bad != null) ctx.toast(`You made ${now}. Look at the ${ONE[bad]}s.`);
   }
+  const CAP = p => { const w = ONE[p] + 's'; return w[0].toUpperCase() + w.slice(1); };
+  // the place the − / + is for: the picked card or slot, else the "?" card, else the ones (or the lowest place)
+  const curP = (ctx) => { const s = ctx.s, sp = ctx.sel && ctx.sel.p; if (sp != null && sp <= s.hi && sp >= -s.dp) return sp; return s.ask != null ? s.ask : 0; };
+  const askHid = (ctx, p) => ctx.s.ask === p && !ctx.shown('a');
   const def = {
     key: 'arrowcards', title: 'Place value arrow cards', icon: '🃏', place: 'tab', kit: 'Place value', headH: 0, winId: 'p-arrowcards',
     winW: (ctx, AW) => Math.min(AW * 0.6, 1000),
@@ -114,30 +121,80 @@
       if (String(v).trim() === '?') { v = cfg.answer != null ? cfg.answer : 347; q = true; }
       let P = parse(v);
       if (!P || P.big) { if (P && P.big) note = 'Too big for this tool: ' + String(v); P = parse(347); }
-      const s = { di: P.di, hi: P.hi, dp: P.dp, out: {}, words: !!cfg.words, blocks: !!cfg.blocks, note, ask: null, target: null };
+      const s = { di: P.di, hi: P.hi, dp: P.dp, out: {}, words: !!cfg.words, blocks: !!cfg.blocks, note, ask: null, target: null, q };
       const want = cfg.target != null ? parse(cfg.target) : null;
       if (want && !want.big) { s.target = numStr(Object.assign({}, want, { col: {} })); s.di = {}; s.hi = Math.max(s.hi, want.hi); s.dp = Math.max(s.dp, want.dp); }
       (Array.isArray(cfg.cols) ? cfg.cols : []).forEach(c => { const p = placeOf(c); if (p == null) return; if (p >= 0) s.hi = Math.max(s.hi, Math.min(6, p)); else s.dp = Math.max(s.dp, Math.min(3, -p)); });
       if (cfg.ask != null) { const p = placeOf(cfg.ask); if (p != null && p <= s.hi && p >= -s.dp) s.ask = p; }
-      if (cfg.split || s.target != null) places(s).forEach(p => { s.out[p] = true; });
-      s.rev = { n: !q };
+      // the number is the "?" and it is one card (40): that card is a "?" too
+      const nz = places(s).filter(p => D(s, p)); if (q && s.ask == null && nz.length === 1) s.ask = nz[0];
+      // the number is the "?": the cards start pulled apart (stacked, they would read as the number)
+      if (cfg.split || q || s.target != null) places(s).forEach(p => { s.out[p] = true; });
+      s.rev = {};
       return s;
     },
     fix(ctx) { const s = ctx.s; s.di = s.di || {}; s.out = s.out || {}; },
-    read(ctx) {
-      const s = ctx.s, out = [];
-      if (s.target != null) out.push({ k: 't', label: 'Make', val: s.target });
-      out.push({ k: 'n', label: s.target != null ? 'You made' : 'Number', val: numStr(s), big: s.target == null });
-      out.push({ k: 'x', label: 'Expanded form', val: expanded(s), small: true });
+    // the cards and the steppers show the digits: the only reading is the Number when it is the problem's "?"
+    read(ctx) { const s = ctx.s; return s.q && s.target == null ? [{ k: 'n', label: 'Number', val: numStr(s), big: true }] : []; },
+    controls(ctx) {
+      const s = ctx.s, p = curP(ctx), d = D(s, p), ps = places(s).filter(q => D(s, q)), apart = ps.length && ps.every(q => s.out[q]);
+      return [
+        { t: 'step', k: 'd', label: CAP(p), val: d, html: askHid(ctx, p) ? '?' : String(d), min: 0, max: 9,
+          inc: () => { if (d >= 9) { ctx.toast('A place holds 9 at most'); return false; } this.setD(ctx, p, D(ctx.s, p) + 1); if (D(ctx.s, p) === 1) ctx.s.out[p] = true; made(ctx); },
+          dec: () => { if (!D(ctx.s, p)) return false; this.setD(ctx, p, D(ctx.s, p) - 1); made(ctx); } },
+        { t: 'btn', k: 'apart', label: apart ? 'Push together' : 'Pull apart', ic: apart ? 'join' : 'split', pri: true, dis: !ps.length, why: 'There are no cards: use + to put one in',
+          run: () => { ps.forEach(q => { s.out[q] = !apart; }); if (apart) made(ctx); } },
+        { t: 'step', k: 'pl', label: 'Places', val: s.hi + 1, min: 1, max: 7, opt: true,
+          inc: () => { s.hi++; }, dec: () => { if (D(s, s.hi)) { ctx.toast(`Take the ${ONE[s.hi]}s out first`); return false; } if (s.ask === s.hi) s.ask = null; delete s.out[s.hi]; s.hi--; } },
+        { t: 'step', k: 'dp', label: 'Decimal places', val: s.dp, min: 0, max: 3, opt: true,
+          inc: () => { s.dp++; s.out[-s.dp] = true; }, dec: () => { if (D(s, -s.dp)) { ctx.toast(`Take the ${ONE[-s.dp]}s out first`); return false; } if (s.ask === -s.dp) s.ask = null; delete s.out[-s.dp]; s.dp--; } },
+        { t: 'btn', k: 'words', label: 'Write it in words', ic: 'pencil', opt: true, on: !!s.words, run: () => { s.words = !s.words; } },
+        { t: 'btn', k: 'blocks', label: 'Base-ten blocks', ic: 'make', opt: true, on: !!s.blocks, dis: !s.blocks && (s.hi > 2 || s.dp > 0), why: 'Blocks show numbers up to 999', run: () => { s.blocks = !s.blocks; } },
+        { t: 'btn', k: 'clear', label: 'Clear', ic: 'trash', opt: true, dis: !ps.length, why: 'There are no cards', run: () => { s.di = {}; s.col = {}; places(s).forEach(q => { s.out[q] = true; }); } },
+      ];
+    },
+    // what the model shows (tools_touch_test): the stacked number, each pulled-out card's value and digit, the picked
+    // place's digit, the expanded form and the Number once shown, the number to make
+    shows(ctx) {
+      const s = ctx.s, out = [], inS = places(s).filter(p => D(s, p) && !s.out[p]);
+      if (inS.length && !inS.some(p => askHid(ctx, p))) out.push(numStr(Object.assign({}, s, { di: Object.fromEntries(inS.map(p => [p, D(s, p)])) })));
+      places(s).filter(p => D(s, p) && s.out[p] && !askHid(ctx, p)).forEach(p => out.push(valStr(p, D(s, p)), String(D(s, p))));
+      const p = curP(ctx); if (!askHid(ctx, p)) out.push(String(D(s, p)));
+      if (ctx.shown('x')) out.push(expanded(s));
+      if (s.q && ctx.shown('n')) out.push(numStr(s));
+      if (s.target != null) out.push(s.target);
       return out;
     },
-    edit: {
-      n: ctx => ({ title: 'Make a new number (up to 9,999,999)', value: numStr(ctx.s).replace(/,/g, ''), dot: W2.gradeNum(TK.util.grade()) >= 4 || ctx.s.dp > 0,
-        ok: v => { const P = parse(String(v)); if (!P || P.big || v < 0) return false; const s = ctx.s, apart = places(s).every(p => !D(s, p) || s.out[p]);
-          s.di = P.di; s.hi = Math.max(P.hi, 0); s.dp = P.dp; s.out = {}; if (apart) places(s).forEach(p => { s.out[p] = true; }); if (s.ask != null && (s.ask > s.hi || s.ask < -s.dp)) s.ask = null; },
-        bad: 'Up to 7 digits, and 3 after the point' }),
+    // the number that is the problem's answer becomes the Number "?"; else a card whose value (or digit) is the answer
+    // shows "?"
+    hideAnswer(cfg, A) {
+      if (cfg.n == null || String(cfg.n).trim() === '?' || cfg.target != null) return cfg;
+      const P = parse(cfg.n); if (!P || P.big) return cfg;
+      if (A.hit(String(cfg.n).replace(/,/g, ''))) { cfg.answer = cfg.n; cfg.n = '?'; return cfg; }
+      if (cfg.ask != null) return cfg;
+      const ps = Object.keys(P.di).map(Number).filter(p => P.di[p]);
+      const p = ps.find(p => A.hit(valStr(p, P.di[p]))) ?? ps.find(p => A.hit(P.di[p]) && ps.filter(q => P.di[q] === P.di[p]).length === 1);
+      if (p != null) cfg.ask = String(p >= 0 ? 10 ** p : valStr(p, 1));
+      return cfg;
     },
-    note: ctx => ctx.s.note ? `<span>${esc(ctx.s.note)}</span>` : '',
+    // Show steps: pull the cards apart, each card's value, then the expanded form and the number
+    steps(ctx) {
+      const s = ctx.s, out = [];
+      if (s.target != null) {
+        const w = parse(s.target); if (!w || w.big) return [];
+        const ps = Object.keys(w.di).map(Number).filter(p => w.di[p]).sort((a, b) => b - a);
+        (ps.length > 8 ? [ps] : ps.map(p => [p])).forEach(g => out.push({ say: g.map(p => `${w.di[p]} ${name(p, w.di[p])}: ${valStr(p, w.di[p])}`).join(', '), run: S => { g.forEach(p => { S.di[p] = w.di[p]; S.out[p] = true; }); } }));
+        out.push({ say: `Push them together: ${s.target}`, run: S => { places(S).forEach(p => { S.out[p] = false; }); S.rev.x = true; } });
+        return out;
+      }
+      const ps = places(s).filter(p => D(s, p));
+      if (!ps.length) return [];
+      out.push({ say: 'Pull the cards apart', run: S => { ps.forEach(p => { S.out[p] = true; }); } });
+      (ps.length > 8 ? [ps] : ps.map(p => [p])).forEach(g => out.push({ say: g.map(p => `The ${D(s, p)} is worth ${valStr(p, D(s, p))}: ${D(s, p)} ${name(p, D(s, p))}`).join('. '), run: S => { if (g.includes(S.ask)) S.rev.a = true; } }));
+      out.push({ say: `${expanded(s)} = ${numStr(s)}`, run: S => { S.rev.x = true; S.rev.n = true; S.rev.a = true; } });
+      return out.slice(0, 10);
+    },
+    note: ctx => { const s = ctx.s; return s.note ? `<span>${esc(s.note)}</span>` : s.target != null ? `<span class="w2-big">Make ${esc(s.target)}</span>` : ''; },
     answer(ctx, on) {
       const s = ctx.s;
       if (on) { s.ansB = JSON.stringify({ di: s.di, out: s.out }); if (s.target != null) { const w = parse(s.target); s.di = w.di; s.out = {}; } else places(s).forEach(p => { s.out[p] = true; }); }
@@ -148,7 +205,7 @@
     draw(ctx) {
       const { s, G, W, sx, A } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
       let y = A.bottom + 20;
-      let g = `<rect class="pb-stackz${ctx.sel && ctx.sel.stack ? ' hi' : ''}" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
+      let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
       const inS = places(s).filter(p => D(s, p) && !s.out[p]);
       if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Drag cards here to stack them</text>`;
       inS.filter(p => p >= 0).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
@@ -159,7 +216,7 @@
         if (d && s.out[c.p]) {
           if (blocksOn(s)) g += `<g pointer-events="none">${blocksSVG(c.p, d, c.x + 6, c.y - 8)}</g>`;
           g += cardSVG(s, G, c.p, c.dx, c.y, { sel: sel === c.p, shown: ctx.shown('a') });
-          g += `<text class="w2-lab" x="${c.x + c.w / 2}" y="${c.y + CH + 24}" font-size="22" text-anchor="middle">${s.ask === c.p && !ctx.shown('a') ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d)}</text>`;
+          g += `<text class="w2-lab" x="${c.x + c.w / 2}" y="${c.y + CH + 24}" font-size="22" text-anchor="middle">${askHid(ctx, c.p) ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d)}</text>`;
         } else if (!d) {
           g += `<g class="pb-slot${sel === c.p ? ' sel' : ''}" data-slot="${c.p}"><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${CH}" rx="12"/>` +
             `<text x="${c.x + c.w / 2}" y="${c.y + CH / 2}" font-size="24" text-anchor="middle" dominant-baseline="middle" font-weight="700">0 ${ONE[c.p]}s</text></g>`;
@@ -172,48 +229,29 @@
       y += 110;
       if (s.words) { const w = wordsOf(s), wS = W1.fitSize(w, W - 120, 36); g += W2.qbox(W / 2, y + 40, Math.min(W - 60, Math.max(140, w.length * wS * 0.6 + 40)), 64, 'w', ctx.shown('w'), w, wS); y += 90; }
       const H = y + 10;
-      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Arrow cards for ${esc(numStr(s))}">${g}</svg>`;
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Arrow cards">${g}</svg>`;
       size(ctx, W, H);
     },
-    parts: '[data-card], [data-slot], [data-stack], .w2-q',
-    partLabel: (ctx, el) => { if (el.dataset.stack) return 'The stack of cards'; if (el.dataset.q) return el.dataset.q === 'x' ? 'Expanded form' : 'Words'; const p = +(el.dataset.card || el.dataset.slot); const d = D(ctx.s, p); return d ? `Card ${valStr(p, d)}` : `Empty ${ONE[p]}s place`; },
+    parts: '[data-card], [data-slot], .w2-q',
+    partLabel: (ctx, el) => { if (el.dataset.q) return el.dataset.q === 'x' ? 'Expanded form' : 'Words'; const p = +(el.dataset.card || el.dataset.slot); const d = D(ctx.s, p); return d ? (askHid(ctx, p) ? `The ${ONE[p]}s card` : `Card ${valStr(p, d)}`) : `Empty ${ONE[p]}s place`; },
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-card]'); return c ? 'c' + c.dataset.card : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    pull(ctx, p, out) { const s = ctx.s; s.out[p] = out; const d = D(s, p); if (out && d && s.ask !== p) ctx.toast(`The ${d} is worth ${valStr(p, d)}: ${d} ${name(p, d)}`); },
+    pull(ctx, p, out) { const s = ctx.s; s.out[p] = out; const d = D(s, p); if (out && d && !askHid(ctx, p)) ctx.toast(`The ${d} is worth ${valStr(p, d)}: ${d} ${name(p, d)}`); },
     setD(ctx, p, d) { const s = ctx.s; if (d) s.di[p] = d; else delete s.di[p]; },
-    cardActs(ctx, p) {
-      const s = ctx.s, d = D(s, p); if (!d) return this.slotActs(ctx, p);
-      ctx.sel = { p };
-      const out = !!s.out[p], v = valStr(p, d);
-      return { title: `The card ${s.ask === p && !ctx.shown('a') ? '?' : v}`, acts: [
-        out ? { id: 'push', ic: 'join', label: 'Push it in', hint: 'Or drag it onto the stack', pri: true, run: () => { this.pull(ctx, p, false); } }
-          : { id: 'pull', ic: 'split', label: 'Pull it out', hint: 'Or drag it out of the stack', pri: true, run: () => { this.pull(ctx, p, true); } },
-        { id: 'more', ic: 'plus', label: 'One more ' + ONE[p], hint: d < 9 ? 'Makes it ' + valStr(p, d + 1) : '9 is the most', dis: d >= 9, why: 'A place holds 9 at most', run: () => { this.setD(ctx, p, d + 1); } },
-        { id: 'less', ic: 'minus', label: 'One less ' + ONE[p], hint: d > 1 ? 'Makes it ' + valStr(p, d - 1) : 'Leaves 0 ' + ONE[p] + 's', close: d === 1, run: () => { this.setD(ctx, p, d - 1); } },
-        W2.colAct(() => s.col['c' + p] || null, c => this.setCol(ctx, 'c' + p, c), 'Color this card')] };
-    },
-    slotActs(ctx, p) {
-      const s = ctx.s; ctx.sel = { p };
-      return { title: `0 ${ONE[p]}s`, acts: [
-        { id: 'put', ic: 'plus', label: 'Put in 1 ' + ONE[p], hint: 'The place is empty: 0 ' + ONE[p] + 's', pri: true, close: true, run: () => { this.setD(ctx, p, 1); s.out[p] = true; } },
-        { id: 'together', ic: 'join', label: 'Push them together', hint: 'Stack the cards into one number', run: () => { places(s).forEach(q => { s.out[q] = false; }); made(ctx); } }] };
-    },
-    stackActs(ctx) {
-      const s = ctx.s, ps = places(s).filter(p => D(s, p)); ctx.sel = { stack: true };
-      return { title: numStr(s), acts: [
-        { id: 'apart', ic: 'split', label: 'Pull apart', hint: 'See the value of each digit', pri: true, dis: ps.every(p => s.out[p]), why: 'The cards are apart', run: () => { ps.forEach(p => { s.out[p] = true; }); } },
-        { id: 'together', ic: 'join', label: 'Push together', hint: 'The zeros hide under the digits', dis: ps.every(p => !s.out[p]), why: 'The cards are stacked', run: () => { ps.forEach(p => { s.out[p] = false; }); made(ctx); } },
-        { id: 'words', ic: 'pencil', label: s.words ? 'Hide the words' : 'Write it in words', hint: 'The number in words, under the cards', run: () => { s.words = !s.words; } },
-        { id: 'blocks', ic: 'make', label: s.blocks ? 'Hide the blocks' : 'Show base-ten blocks', hint: 'Blocks over the cards, up to 999', dis: s.hi > 2 || s.dp > 0, why: 'Blocks show numbers up to 999', run: () => { s.blocks = !s.blocks; } }] };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
+    // a tap acts at once (no pop-up): a "?" shows (again: hides), a card is pulled out or pushed in (and picked: its
+    // − / + is under the picture), an empty slot gets 1
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s;
       const q = el.closest && el.closest('.w2-q'), c = el.closest && el.closest('[data-card]'), sl = el.closest && el.closest('[data-slot]');
-      if (q) { const k = q.dataset.q; if (!ctx.shown(k)) return ctx.act(() => { ctx.s.rev[k] = true; }); return ctx.act(() => { ctx.s.rev[k] = false; ctx.s.all = false; }); }
-      if (c) { const p = +c.dataset.card; if (ctx.s.ask === p && !ctx.shown('a')) return ctx.act(() => { ctx.s.rev.a = true; }); ctx.sel = { p }; ctx.draw(); return ctx.bubble(at, () => this.cardActs(ctx, p)); }
-      if (sl) { const p = +sl.dataset.slot; ctx.sel = { p }; ctx.draw(); return ctx.bubble(at, () => this.slotActs(ctx, p)); }
-      if (el.closest && el.closest('[data-stack], svg')) { ctx.sel = { stack: true }; ctx.draw(); return ctx.bubble(at, () => this.stackActs(ctx)); }
+      if (q) { const k = q.dataset.q, on = ctx.shown(k); return ctx.act(() => { s.rev[k] = !on; if (on) s.all = false; }); }
+      if (c) {
+        const p = +c.dataset.card; ctx.sel = { p };
+        if (s.ask === p && (!ctx.shown('a') || s.rev.a)) { const on = ctx.shown('a'); return ctx.act(() => { s.rev.a = !on; if (on) s.all = false; }); }
+        return ctx.act(() => { this.pull(ctx, p, !s.out[p]); if (!s.out[p]) made(ctx); });
+      }
+      if (sl) { const p = +sl.dataset.slot; ctx.sel = { p }; return ctx.act(() => { this.setD(ctx, p, 1); s.out[p] = true; made(ctx); }); }
+      if (ctx.sel) { ctx.sel = null; ctx.draw(); }
     },
     mount(ctx) {
       const zone = p => p[1] < CH + 46 ? 'stack' : 'apart';
@@ -222,10 +260,11 @@
         lift: (ref, on) => { ctx.v.box.querySelectorAll(`[data-card="${ref.p}"]`).forEach(e => e.classList.toggle('sel', on)); },
         over: (ref, p) => { const z = zone(p), out = !!ctx.s.out[ref.p]; ctx.v.box.querySelector('.pb-stackz').classList.toggle('hi', z === 'stack' && out);
           return z === 'stack' ? (out ? { text: 'Push it in', go: true } : null) : (!out ? { text: 'Pull it out', go: true } : null); },
-        drop: (ref, p) => { const z = zone(p), out = !!ctx.s.out[ref.p];
+        drop: (ref, p) => { const z = zone(p), out = !!ctx.s.out[ref.p]; ctx.sel = { p: ref.p };
           if (z === 'stack' && out) return ctx.act(() => { this.pull(ctx, ref.p, false); made(ctx); });
           if (z === 'apart' && !out) return ctx.act(() => { this.pull(ctx, ref.p, true); });
           ctx.draw(); },
+        noRing: () => true,
       });
     },
     // screen points for help, coach and tests
@@ -235,20 +274,20 @@
     stackC(ctx) { const { W } = this.geo(ctx); return P2S(ctx, W - 50, STY + 14); },
     apartC(ctx) { const { W, A } = this.geo(ctx); return P2S(ctx, W - 80, Math.max(STY + CH + 110, A.bottom - 40)); },
     help: [
-      { demo: 'tap', say: 'Tap a card. A bubble shows what you can do.', show: ctx => ({ tap: true, pts: [def.cardC(ctx)] }) },
+      { demo: 'tap', say: 'Tap a card to pull it out of the stack. Tap it again to push it in.', show: ctx => ({ tap: true, pts: [def.cardC(ctx)] }) },
       { demo: 'drag', say: 'Drag a card out of the stack. See its zeros.', show: ctx => ({ pts: [def.cardC(ctx), def.apartC(ctx)] }) },
       { demo: 'drag', say: 'Drag the cards back onto the stack. The zeros hide.', show: ctx => ({ pts: [def.apartC(ctx), def.stackC(ctx)] }) },
-      { demo: 'tap', say: 'Tap the stack to pull apart or push together.', show: ctx => ({ tap: true, pts: [def.stackC(ctx)] }) },
+      { demo: 'step', say: 'Use − and + under the picture to change the digit of the card you tapped.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="d"][data-cd="1"]')] }) },
+      { demo: 'tap', say: 'Pull apart and Push together move every card at once.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="apart"]')] }) },
       { demo: 'field', say: 'Tap the ? to see the expanded form.', show: ctx => ({ tap: true, pts: [elC(ctx, '.w2-q[data-q="x"]')] }) },
-      { demo: 'field', say: 'Tap the number to make a new number.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
     ],
-    tips: ['Ask "What is the 4 worth?" A student taps the 4 and pulls its card out: 40, 4 tens.',
+    tips: ['Ask "What is the 4 worth?" A student taps the 4 card to pull it out: 40, 4 tens.',
       'Push the cards together and ask "Where did the zeros go?" They hide under the digits.',
       'With a zero digit (307) the empty slot shows "0 tens": the zero holds the place.',
-      'Tap the stack for the words or base-ten blocks (up to 999).'],
+      'The gear has more places, decimal places, the words and base-ten blocks (up to 999).'],
     coach: [
-      { at: ctx => { const p = def.cardC(ctx); return p ? { left: p[0] - 40, top: p[1] - 40, right: p[0] + 40, bottom: p[1] + 40, width: 80, height: 80 } : null; }, say: 'Tap a card to see what you can do.', side: 'below' },
-      { at: ctx => { const p = def.stackC(ctx); return p ? R2S(ctx, 10, 10, 200, CH + 32) : null; }, say: 'Drag cards in and out of the stack.', side: 'below' },
+      { at: ctx => { const p = def.cardC(ctx); return p ? { left: p[0] - 40, top: p[1] - 40, right: p[0] + 40, bottom: p[1] + 40, width: 80, height: 80 } : null; }, say: 'Tap a card to pull it out or push it in.', side: 'below' },
+      { at: ctx => R2S(ctx, 10, 10, 200, CH + 32), say: 'Drag cards in and out of the stack.', side: 'below' },
       HELPBTN],
     parse, numStr,
   };

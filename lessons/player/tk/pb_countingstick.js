@@ -4,14 +4,16 @@
    The lessons use { step }, { step, ask: [i] }, { step, from } and { step, from, ask: i } (step 0 to 100,000, from up to
    500,000, ask 1 to 12). The stick has 10 equal sections (marks 0 to 10), more when an asked mark is past 10 (up to 12).
    Decimal steps are written as decimals, fraction steps as stacked fractions (mixed numbers past 1).
-   Gestures: tap a number -> bubble (count to here, hide / show it, put a ? on it); tap a ? -> it shows; drag along the stick
-   from a mark -> the jumps are drawn to where you stop; tap a section -> bubble (count to its end, colour); tap the stick's
-   space -> count on / back one jump, hide / show all, the middle and the end ("5 × 7 = 35"). The header holds the jumps, the
-   step and the number reached ("?" until tapped). */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a number = hide it (a blank); tap a blank = show its
+   number; tap a ? = show it (tap again: the ? comes back); tap a section = count to its end (tap the last jump's section
+   again = take that jump away); drag along the stick from a mark = the jumps are drawn to where you stop. Under the
+   picture: Jumps − / + and Count in − / + (the step, by 1, 0.1 or 1/4 as it is written). Behind the gear: Start − / +,
+   Hide all the numbers / Show all the numbers, The middle and the end ("5 × 7 = 35"). Show steps: count on to each ?
+   (or count in the step to the middle, then to the end). A mark that is the problem's answer loads as a "?". */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
-  const { esc, clamp, fmt, NS, P2S, R2S, elC, HELPBTN, size, parseNum } = TK.util;
+  const { esc, clamp, fmt, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   // W / X1: the stick is laid out for its room so the numbers show at the kit's readable size (tool_read; draw sets them)
   let W = 1100, X1 = 1010; const X0 = 90, SY = 190, SH = 58, FS = 36;
   // a number as a / b (b a power of 10 for decimals); null when it cannot be read
@@ -31,7 +33,6 @@
   }
   const stepText = s => s.frac ? PB.fracStr(s.sa, s.sb) : fmt(s.sa / s.sb, s.sdec > 0 ? s.sdec : undefined);
   const xOf = (s, i) => X0 + (X1 - X0) * i / s.N;
-  const shownM = (ctx, i) => ctx.s.all || ctx.s.m[i] === 'on';
   function layoutLabels(s) {      // one row, or two alternating rows when a label would be too small
     const sp = (X1 - X0) / s.N; let two = false;
     for (let i = 0; i <= s.N; i++) if (W1.fitSize(valText(s, i), sp - 6, FS) < FS - 2) two = true;
@@ -41,6 +42,9 @@
   }
   const H = s => SY + SH + (layoutLabels(s).two ? 190 : 140) + (s.mid ? 70 : 0);
   const labY = (s, i, L) => SY + SH + 46 + (L.two && i % 2 ? 56 : 0);
+  // a mark's number shows: every mark (Show answer), a plain mark, or a ? that was tapped
+  const shownM = (ctx, i) => { const s = ctx.s; return !!(s.all || s.m[i] === 'on' || (s.m[i] === 'q' && s.rev['m' + i])); };
+  const num = (a, b) => a / b;
   const def = {
     key: 'countingstick', title: 'Counting stick', icon: '📏', place: 'tab', kit: 'Number', headH: 0, winId: 'p-countingstick', fluid: 'both', short: 'Stick',
     winW: (ctx, AW) => Math.min(AW * 0.7, 1150),
@@ -50,20 +54,51 @@
       const N = clamp(Math.max(10, ...ask), 10, 12);
       const marks = Array.isArray(cfg.marks) ? cfg.marks.map(x => Math.round(+x)) : null;
       const m = []; for (let i = 0; i <= N; i++) m.push(ask.includes(i) ? 'q' : marks ? (marks.includes(i) ? 'on' : 'off') : cfg.hide === true && i ? 'off' : 'on');
-      return { sa: st.a, sb: st.b, sdec: Math.max(0, st.dec), fa: fr.a, fb: fr.b, fdec: Math.max(0, fr.dec), frac: st.dec < 0 || fr.dec < 0, N, m, cnt: 0, mid: false, rev: { j: true, st: true, fr: true } };
+      return { sa: st.a, sb: st.b, sdec: Math.max(0, st.dec), fa: fr.a, fb: fr.b, fdec: Math.max(0, fr.dec), frac: st.dec < 0 || fr.dec < 0, N, m, cnt: 0, mid: false, rev: {} };
     },
     fix(ctx) { const s = ctx.s; s.m = s.m || []; while (s.m.length <= s.N) s.m.push('on'); },
-    read(ctx) {
-      const s = ctx.s, sv = stepText(s), vv = valText(s, s.cnt);
-      return [{ k: 'j', label: 'Jumps', val: String(s.cnt) }, { k: 'st', label: 'Count in', val: sv, html: PB.htmlNum(sv) },
-        { k: 'fr', label: 'Start', val: valText(s, 0), html: PB.htmlNum(valText(s, 0)), small: true }, { k: 'v', label: 'Number', val: vv, html: PB.htmlNum(vv), big: true }];
+    controls(ctx) {
+      const s = ctx.s, allOn = s.m.every((x, i) => !i || x !== 'off'), sv = stepText(s);
+      return [
+        { t: 'step', k: 'j', label: 'Jumps', val: s.cnt, min: 0, max: s.N, inc: () => { def.count(ctx, s.cnt + 1); }, dec: () => { s.cnt = Math.max(0, s.cnt - 1); } },
+        { t: 'step', k: 'st', label: 'Count in', val: num(s.sa, s.sb), html: PB.htmlNum(sv), min: 0, max: 100000,
+          inc: () => { if (num(s.sa + 1, s.sb) > 100000) { ctx.toast('Count in 100,000 at most'); return false; } s.sa++; },
+          dec: () => { if (s.sa <= 0) return false; s.sa--; } },
+        { t: 'step', k: 'fr', label: 'Start', val: num(s.fa, s.fb), html: shownM(ctx, 0) ? PB.htmlNum(valText(s, 0)) : '?', min: 0, max: 1e6, opt: true,
+          inc: () => { s.fa++; }, dec: () => { if (s.fa <= 0) return false; s.fa--; } },
+        { t: 'btn', k: 'all', label: allOn ? 'Hide all the numbers' : 'Show all the numbers', ic: allOn ? 'eyeoff' : 'eye', opt: true,
+          run: () => { s.m = s.m.map((x, i) => (x === 'q' ? 'q' : allOn ? (i ? 'off' : 'on') : 'on')); if (allOn) s.all = false; } },
+        { t: 'btn', k: 'mid', label: 'The middle and the end', ic: 'hi', opt: true, on: !!s.mid, dis: s.N < 10, why: 'The stick is too short',
+          run: () => { s.mid = !s.mid; if (s.mid) [5, 10].forEach(i => { if (s.m[i] === 'off') s.m[i] = 'on'; }); } },
+      ];
     },
-    edit: {
-      j: ctx => ({ title: `How many jumps? (0 to ${ctx.s.N})`, value: ctx.s.cnt, ok: v => Number.isInteger(v) && v >= 0 && v <= ctx.s.N ? def.count(ctx, v) : false }),
-      st: ctx => ({ title: 'Count in (0 to 100,000)', value: ctx.s.frac ? '' : stepText(ctx.s).replace(/,/g, ''), dot: true,
-        ok: v => { if (!(v >= 0 && v <= 100000)) return false; const r = rat(v), s = ctx.s; s.sa = r.a; s.sb = r.b; s.sdec = Math.max(0, r.dec); s.frac = s.fdec < 0; } }),
-      fr: ctx => ({ title: 'Start at (0 to 1,000,000)', value: ctx.s.frac ? '' : valText(ctx.s, 0).replace(/,/g, ''), dot: true,
-        ok: v => { if (!(v >= 0 && v <= 1e6)) return false; const r = rat(v), s = ctx.s; s.fa = r.a; s.fb = r.b; s.fdec = Math.max(0, r.dec); } }),
+    // what the model shows (tools_touch_test): the step and the jumps (steppers), every number on show on the stick
+    shows(ctx) {
+      const s = ctx.s, out = [stepText(s), String(s.cnt)];
+      for (let i = 0; i <= s.N; i++) if (shownM(ctx, i)) out.push(valText(s, i));
+      if (s.mid) [5, 10].filter(i => i <= s.N).forEach(i => out.push(String(i)));
+      return out;
+    },
+    // a mark whose number is the problem's answer (and not a number it gives) becomes a "?"
+    hideAnswer(cfg, A) {
+      const st = rat(cfg.step != null ? cfg.step : 1), fr = rat(cfg.from != null ? cfg.from : 0); if (!st || !fr) return cfg;
+      const ask = (Array.isArray(cfg.ask) ? cfg.ask : cfg.ask != null ? [cfg.ask] : []).map(x => Math.round(+x));
+      for (let i = 0; i <= 12; i++) { const v = fr.a / fr.b + i * st.a / st.b; if (A.hit(+v.toFixed(9)) && !ask.includes(i) && (i <= 10 || !cfg.marks)) ask.push(i); }
+      if (ask.length) cfg.ask = ask;
+      return cfg;
+    },
+    // Show steps: count on to each ? (or, with no ?, count in the step to the middle and then to the end)
+    steps(ctx) {
+      const s = ctx.s, sv = stepText(s), f0 = valText(s, 0), asks = s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i > 0).slice(0, 9);
+      const out = [{ say: `Start at ${f0}. Count in ${sv}.`, run: S => { S.cnt = 0; if (S.m[0] === 'q') S.rev.m0 = true; } }];
+      const list = (a, b) => { const l = []; for (let i = a; i <= b; i++) l.push(valText(s, i)); return l.join(', '); };
+      if (asks.length) asks.forEach(i => out.push({ say: s.fa === 0 ? `${i} jump${i === 1 ? '' : 's'} of ${sv}: ${i} × ${sv} = ${valText(s, i)}` : `${i} jump${i === 1 ? '' : 's'} of ${sv} from ${f0}: ${valText(s, i)}`,
+        run: S => { S.cnt = i; S.rev['m' + i] = true; } }));
+      else {
+        out.push({ say: `Count in ${sv}: ${list(1, 5)}`, run: S => { S.cnt = 5; for (let i = 1; i <= 5; i++) if (S.m[i] === 'off') S.m[i] = 'on'; } });
+        out.push({ say: `Then ${list(6, s.N)}`, run: S => { S.cnt = S.N; S.m = S.m.map(x => x === 'off' ? 'on' : x); } });
+      }
+      return out;
     },
     count(ctx, n) { const s = ctx.s; s.cnt = clamp(n, 0, s.N); for (let i = 1; i <= s.cnt; i++) if (s.m[i] === 'off') s.m[i] = 'on'; },
     summary: ctx => { const s = ctx.s; return { step: stepText(s), from: valText(s, 0), N: s.N, cnt: s.cnt, shown: s.m.map((x, i) => x === 'on' ? i : -1).filter(i => i >= 0), ask: s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i >= 0), vals: s.m.map((x, i) => valText(s, i)), mid: s.mid, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -71,7 +106,7 @@
       // the numbers at the readable size (txtPx), bigger (up to 1.5 x) when the panel has the height for it
       const rm = ctx.room(), T0 = ctx.txtPx(), lay = t => { W = rm.w > 60 ? clamp(Math.round(rm.w * FS / t), 640, 2600) : 1100; X1 = W - X0; };
       lay(T0); if (rm.w > 60 && rm.h > 60) lay(clamp(rm.h * FS / H(ctx.s), T0, T0 * 1.5));
-      const s = ctx.s, sel = ctx.sel || {}, L = layoutLabels(s), sp = (X1 - X0) / s.N, hh = H(s);
+      const s = ctx.s, L = layoutLabels(s), sp = (X1 - X0) / s.N, hh = H(s);
       let mf = FS;
       let g = `<rect class="w2-hit" data-bg="1" x="0" y="0" width="${W}" height="${hh}"/>`;
       // jumps above the stick: the arrow head's tip is the mark it lands on
@@ -81,62 +116,45 @@
         const jf = W1.fitSize('+' + stepText(s), L.jw, FS); mf = Math.min(mf, jf);
         g += PB.textSVG(mid[0], mid[1] - (s.frac ? 34 : 24) - (L.jtwo && i % 2 ? FS + 6 : 0), '+' + stepText(s), jf, 'cs-jl');
       }
-      for (let i = 0; i < s.N; i++) g += `<rect class="cs-sec ${i % 2 ? 'b' : 'a'}${sel.sec === i ? ' sel' : ''}" data-sec="${i}" x="${xOf(s, i)}" y="${SY}" width="${sp}" height="${SH}" rx="${i === 0 || i === s.N - 1 ? 8 : 0}"${s.col['s' + i] ? ` style="fill:${esc(s.col['s' + i])}"` : ''}/>`;
+      for (let i = 0; i < s.N; i++) g += `<rect class="cs-sec ${i % 2 ? 'b' : 'a'}" data-sec="${i}" x="${xOf(s, i)}" y="${SY}" width="${sp}" height="${SH}" rx="${i === 0 || i === s.N - 1 ? 8 : 0}"${s.col['s' + i] ? ` style="fill:${esc(s.col['s' + i])}"` : ''}/>`;
       for (let i = 0; i <= s.N; i++) {
-        const x = xOf(s, i), y = labY(s, i, L), t = valText(s, i), fs = W1.fitSize(t, L.w, FS), q = s.m[i] === 'q' && !s.all;
+        const x = xOf(s, i), y = labY(s, i, L), t = valText(s, i), fs = W1.fitSize(t, L.w, FS), on = shownM(ctx, i);
         g += `<line class="cs-tick" x1="${x}" x2="${x}" y1="${SY - 4}" y2="${SY + SH + 12}"/>`;
-        g += `<g class="cs-mk${sel.mk === i ? ' sel' : ''}" data-mk="${i}"><rect class="w2-hit" x="${x - Math.min(L.w, sp) / 2}" y="${SY + SH + 14}" width="${Math.min(L.w, sp)}" height="${y - SY - SH + 30}" rx="10"/>`;
-        if (q) g += W2.qbox(x, y, Math.min(L.w, sp) - 8, 50, 'm' + i, false, '?', 30);
-        else if (shownM(ctx, i)) { g += PB.textSVG(x, y, t, fs, 't-ink'); mf = Math.min(mf, fs); }
+        g += `<g class="cs-mk" data-mk="${i}"><rect class="w2-hit" x="${x - Math.min(L.w, sp) / 2}" y="${SY + SH + 14}" width="${Math.min(L.w, sp)}" height="${y - SY - SH + 30}" rx="10"/>`;
+        if (s.m[i] === 'q' && !on) g += W2.qbox(x, y, Math.min(L.w, sp) - 8, 50, 'm' + i, false, '?', 30);
+        else if (on) { g += PB.textSVG(x, y, t, fs, 't-ink'); mf = Math.min(mf, fs); }
         else g += `<rect class="cs-blank" x="${x - Math.min(L.w, sp) / 2 + 8}" y="${y - 22}" width="${Math.min(L.w, sp) - 16}" height="44" rx="10"/>`;
         g += '</g>';
       }
       if (s.mid) {
         const y = hh - 40;
         [5, 10].filter(i => i <= s.N).forEach((i, k) => {
-          const x = xOf(s, i), yy = labY(s, i, L);
+          const x = xOf(s, i), yy = labY(s, i, L), v = shownM(ctx, i) ? valText(s, i) : '?';
           g += `<ellipse class="cs-ring" cx="${x}" cy="${yy}" rx="${Math.min(L.w, sp) / 2 + 4}" ry="34"/>`;
-          const t = s.fa === 0 ? `${i} × ${stepText(s)} = ${valText(s, i)}` : `${i} jumps: ${valText(s, i)}`;
+          const t = s.fa === 0 ? `${i} × ${stepText(s)} = ${v}` : `${i} jumps: ${v}`;
           g += PB.textSVG(k ? W * 0.72 : W * 0.28, y, t, W1.fitSize(t, W * 0.42, 34), 't-ink');
         });
       }
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${hh}" xmlns="${NS}" role="img" aria-label="Counting stick, count in ${esc(stepText(s))}">${g}</svg>`;
       ctx.minFs = mf; size(ctx, W, hh);
     },
-    answer() { /* 👁: every mark shows (draw reads s.all) */ },
+    answer() { /* Show answer: every mark shows (draw reads s.all) */ },
     parts: '[data-mk], [data-sec]',
     partLabel: (ctx, el) => el.dataset.sec != null ? 'Section ' + (+el.dataset.sec + 1) : 'Mark ' + el.dataset.mk,
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-sec]'); return c ? 's' + c.dataset.sec : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    mkActs(ctx, i) {
-      const s = ctx.s; ctx.sel = { mk: i }; const on = shownM(ctx, i);
-      return { title: on ? valText(s, i) : 'Mark ' + i, acts: [
-        { id: 'to', ic: 'jump', label: 'Count to here', hint: 'Or drag along the stick', pri: true, run: () => { this.count(ctx, i); } },
-        on ? { id: 'hide', ic: 'eyeoff', label: 'Hide this number', hint: 'A blank: what is here?', dis: s.all, why: 'Hide the answer first', run: () => { s.m[i] = 'off'; } }
-          : { id: 'show', ic: 'eye', label: 'Show this number', hint: 'Count on to check', run: () => { s.m[i] = 'on'; } },
-        { id: 'ask', ic: 'mark', label: 'Put a ? here', hint: 'Ask: what is here?', dis: s.m[i] === 'q', why: 'It is a ? already', run: () => { s.m[i] = 'q'; s.all = false; } }] };
-    },
-    secActs(ctx, i) {
-      const s = ctx.s; ctx.sel = { sec: i };
-      return { title: `Section ${i + 1}`, acts: [
-        { id: 'to', ic: 'jump', label: 'Count to its end', hint: `${i + 1} jumps of ${stepText(s)}`, pri: true, run: () => { this.count(ctx, i + 1); } },
-        W2.colAct(() => s.col['s' + i] || null, c => this.setCol(ctx, 's' + i, c), 'Color this section')] };
-    },
-    stickActs(ctx) {
-      const s = ctx.s, allOn = s.m.every((x, i) => !i || x !== 'off'); ctx.sel = null;
-      return { title: 'Count in ' + stepText(s), acts: [
-        { id: 'on', ic: 'plus', label: 'Count on one jump', hint: 'Or drag along the stick', pri: true, dis: s.cnt >= s.N, why: 'This is the end of the stick', run: () => { this.count(ctx, s.cnt + 1); } },
-        { id: 'back', ic: 'minus', label: 'Count back one jump', hint: 'Takes away the last jump', dis: !s.cnt, why: 'No jumps yet', run: () => { s.cnt--; } },
-        { id: 'hideall', ic: allOn ? 'eyeoff' : 'eye', label: allOn ? 'Hide all the numbers' : 'Show all the numbers', hint: allOn ? 'Count to find each one' : 'Every mark shows its number', run: () => { s.m = s.m.map((x, i) => (allOn ? (i ? 'off' : 'on') : 'on')); if (allOn) s.all = false; } },
-        { id: 'mid', ic: 'hi', label: s.mid ? 'Hide the middle and end' : 'The middle and the end', hint: 'Use 5 jumps and 10 jumps', dis: s.N < 10, why: 'The stick is too short', run: () => { s.mid = !s.mid; if (s.mid) [5, 10].forEach(i => { if (s.m[i] === 'off') s.m[i] = 'on'; }); } }] };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
-      const mk = el.closest && el.closest('[data-mk]'), sec = el.closest && el.closest('[data-sec]');
-      if (mk) { const i = +mk.dataset.mk; if (ctx.s.m[i] === 'q' && !ctx.s.all) return ctx.act(() => { ctx.s.m[i] = 'on'; }); ctx.sel = { mk: i }; ctx.draw(); return ctx.bubble(at, () => this.mkActs(ctx, i)); }
-      if (sec) { const i = +sec.dataset.sec; ctx.sel = { sec: i }; ctx.draw(); return ctx.bubble(at, () => this.secActs(ctx, i)); }
-      return ctx.bubble(at, () => this.stickActs(ctx));
+    // a tap acts at once (no pop-up): a ? shows (again: hides), a number hides, a blank shows, a section counts to its end
+    tap(ctx, el) {
+      TK.closePops(); ctx.sel = null;
+      const s = ctx.s, mk = el.closest && el.closest('[data-mk]'), sec = el.closest && el.closest('[data-sec]');
+      if (mk) {
+        const i = +mk.dataset.mk;
+        if (s.m[i] === 'q') { const on = shownM(ctx, i); return ctx.act(() => { s.rev['m' + i] = !on; if (on) s.all = false; }); }
+        if (s.all) return ctx.toast('Hide the answer first');
+        return ctx.act(() => { s.m[i] = s.m[i] === 'on' ? 'off' : 'on'; });
+      }
+      if (sec) { const i = +sec.dataset.sec; return ctx.act(() => { this.count(ctx, s.cnt === i + 1 ? i : i + 1); }); }
     },
     mount(ctx) {
       const near = p => clamp(Math.round((p[0] - X0) / ((X1 - X0) / ctx.s.N)), 0, ctx.s.N);
@@ -144,28 +162,27 @@
         grab: el => (el.closest && el.closest('[data-mk], [data-sec]')) ? { on: true } : null,
         over: (ref, p) => ({ text: `Count to ${shownM(ctx, near(p)) ? valText(ctx.s, near(p)) : near(p) + ' jumps'}`, go: true }),
         drop: (ref, p) => ctx.act(() => { this.count(ctx, near(p)); }),
+        noRing: () => true,
       });
     },
     mkC(ctx, i) { const s = ctx.s; return P2S(ctx, xOf(s, i), labY(s, i, layoutLabels(s))); },
     secC(ctx, i) { const s = ctx.s; return P2S(ctx, xOf(s, i) + (X1 - X0) / s.N / 2, SY + SH / 2); },
-    bgC(ctx) { return P2S(ctx, W - 40, 30); },
     help: [
-      { demo: 'tap', say: 'Tap a number. Count to it, hide it or put a ? on it.', show: ctx => ({ tap: true, pts: [def.mkC(ctx, 3)] }) },
+      { demo: 'tap', say: 'Tap a section of the stick to count to its end.', show: ctx => ({ tap: true, pts: [def.secC(ctx, 2)] }) },
       { demo: 'drag', say: 'Drag along the stick. The jumps show how you count.', show: ctx => ({ pts: [def.mkC(ctx, 0), def.mkC(ctx, 4)] }) },
-      { demo: 'tap', say: 'Tap above the stick to count on one jump.', show: ctx => ({ tap: true, pts: [def.bgC(ctx)] }) },
+      { demo: 'tap', say: 'Tap a number to hide it. Tap the blank to show it again.', show: ctx => ({ tap: true, pts: [def.mkC(ctx, 3)] }) },
       { demo: 'tap', say: 'Tap a ? to see the number. Was your count right?', show: ctx => ({ tap: true, pts: [def.mkC(ctx, ctx.s.m.indexOf('q') > 0 ? ctx.s.m.indexOf('q') : 5)] }) },
-      { demo: 'field', say: 'Tap the ? at the top to see the number you reach.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="v"]')] }) },
+      { demo: 'step', say: 'Use Jumps − and + to count on or back one jump.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="j"][data-cd="1"]')] }) },
     ],
-    tips: ['Count in the step together, pointing to each mark; then hide the numbers and count again.',
+    tips: ['Count in the step together, pointing to each mark; then hide the numbers (in the gear) and count again.',
       'Point to a blank mark: "What is here?" Use the middle (5 jumps) and the end (10 jumps) to work it out.',
-      'Tap the space above the stick for "The middle and the end": 5 × 7 = 35, 10 × 7 = 70, so 6 × 7 = 42.',
+      'The gear has The middle and the end: 5 × 7 = 35, 10 × 7 = 70, so 6 × 7 = 42.',
       'Start the count at 0, not at the step.'],
     coach: [
-      { at: ctx => { const p = def.mkC(ctx, 3); return p ? { left: p[0] - 40, top: p[1] - 30, right: p[0] + 40, bottom: p[1] + 30, width: 80, height: 60 } : null; }, say: 'Tap a number to see what you can do.', side: 'below' },
-      { at: ctx => R2S(ctx, X0, SY, X1 - X0, SH), say: 'Drag along the stick to count in jumps.', side: 'below' },
+      { at: ctx => R2S(ctx, X0, SY, X1 - X0, SH), say: 'Tap a section, or drag along the stick, to count in jumps.', side: 'below' },
+      { at: ctx => { const p = def.mkC(ctx, 3); return p ? { left: p[0] - 40, top: p[1] - 30, right: p[0] + 40, bottom: p[1] + 30, width: 80, height: 60 } : null; }, say: 'Tap a number to hide it, or a ? to see it.', side: 'below' },
       HELPBTN],
     rat, valText,
   };
-  void parseNum;
   TK.define(def);
 })();
