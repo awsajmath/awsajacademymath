@@ -88,7 +88,7 @@
    "ask": "What is the order from smallest?",
    "look_for": {
     "right": "0.358, 0.385, 0.538, 0.853",
-    "mistake": "Puts the numbers greatest first."
+    "mistake": "Puts 0.385 before 0.358: looks at the thousandths first."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the order from greatest?",
    "look_for": {
     "right": "3.639, 3.631, 3.628, 3.624",
-    "mistake": "Puts the numbers smallest first."
+    "mistake": "Puts 3.628 before 3.631: looks at the 8 in the thousandths first."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Starts with the last digit, not the greatest column."
+    "mistake": "3: Writes 0.63 > 0.7: thinks 63 is more than 7."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: >, > · 2: 0.458 · 3: <, =, > · 4: <, >, < · 5: 1.237, 1.238, 1.239 or 1.240",
-    "mistake": "Starts with the last digit, not the greatest column."
+    "mistake": "3: Writes 0.63 > 0.7: thinks 63 is more than 7."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the order from smallest?",
    "look_for": {
     "right": "1: >. =. · 2: 0.172, 0.209, 0.379, 0.693",
-    "mistake": "Starts with the last digit: puts 0.209 first."
+    "mistake": "1: Writes < for 0.4 and 0.40: thinks more digits make a bigger number."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the order from greatest?",
    "look_for": {
     "right": "3.639, 3.631, 3.628, 3.624",
-    "mistake": "Puts the numbers smallest first."
+    "mistake": "Puts 3.628 before 3.631: looks at the 8 in the thousandths first."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which number is the greatest?",
    "look_for": {
     "right": "c) 0.917",
-    "mistake": "Picks b) 0.791: looks at the last digit."
+    "mistake": "Picks a) 0.719: looks at the last digit, 9."
    }
   },
   {

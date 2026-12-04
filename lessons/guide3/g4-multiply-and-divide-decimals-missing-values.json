@@ -3,10 +3,10 @@
  "slides": [
   {
    "n": 1,
-   "say": "Let us read our I can sentence together.",
+   "say": "Let's read our I can sentence together.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learn to find a missing number or operation when I multiply or divide by 10, 100 or 1,000.",
+    "right": "We learn to find a missing number or operation when we multiply or divide by 10, 100 or 1,000.",
     "mistake": "Uses the same operation to undo a step: multiplies again to go back."
    }
   },
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "The digits moved to the right, so it is divide.",
+   "say": "Look at which way the digits moved on the chart.",
    "ask": "Which way did the digits move, and how far?",
    "look_for": {
     "right": "divided. 1 place to the right.",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "4 ones to 4 thousands is 3 places.",
+   "say": "Count how many places the digits move.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "1,000. 100.",
@@ -106,7 +106,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 1 place to the left, × 10 · 2: 100 · 3: 10 · 4: b) 3.8 · 5: 0.65 and 24 · 6: True, False, True",
-    "mistake": "Moves the digits the wrong number of places."
+    "mistake": "5: Writes 65 for ___ × 10 = 6.5: multiplies again instead of dividing."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 1 place to the left, × 10 · 2: 100 · 3: 10 · 4: b) 3.8 · 5: 0.65 and 24 · 6: True, False, True",
-    "mistake": "Moves the digits the wrong number of places."
+    "mistake": "5: Writes 65 for ___ × 10 = 6.5: multiplies again instead of dividing."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is my number?",
    "look_for": {
     "right": "3.72 (37.2 × 100 = 3,720; 3,720 ÷ 1,000 = 3.72)",
-    "mistake": "Undoes the steps in the wrong order."
+    "mistake": "Writes 3,720: undoes the ÷ 100 but forgets to undo the × 1,000."
    }
   }
  ]
