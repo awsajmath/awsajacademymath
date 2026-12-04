@@ -360,7 +360,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Show the giraffe, then show the tree.', correct_when='Builds it: points to the giraffe, then to the tree', tool={'k': 'objects', 'label': 'Picture counters: a tree and an animal', 'items': [{'kind': 'leaf', 'n': 1, 'color': 'green'}, {'kind': 'teddy', 'n': 1, 'color': 'yellow'}]}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to the giraffe.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to Ali: “The giraffe is in front of the log.” Sara: “The giraffe is behind the log.” Both are right.', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
+        dict(mode='point', prompt='Point to the giraffe.', correct_when='Points to Ali: “The giraffe is in front of the log.” Sara: “The giraffe is behind the log.” Both are right.', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
         dict(mode='say', prompt='Point to the bird and tell me: can Sara see it?', frame='The bird is ___ the tree.', correct_when="Says it (or points while the adult says it): Ali: “The bird is next to the tree.” Sara: “I can't see the bird.” (The tree is in the ...", tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
     ],
     "wedo": [

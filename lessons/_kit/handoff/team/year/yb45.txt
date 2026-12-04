@@ -1,0 +1,10 @@
+G4 | W20 | none | - | Percentages as decimals | wrm B7 S14 | ccss 4.NF.C.6,6.RP.A.3 | kind standard
+G4 | W20 | none | - | Percentages as fractions | wrm B7 S13 | ccss 4.NF.C.6,6.RP.A.3 | kind standard
+G4 | W20 | none | - | Understand percentages | wrm B7 S12 | ccss 4.NF.C.6,6.RP.A.3 | kind standard
+G5 | W20 | none | - | Metric measures | wrm B5 S1 | ccss 5.MD.A.1 | kind standard
+G5 | W20 | none | - | Calculate with metric measures | wrm B5 S3 | ccss 5.MD.A.1 | kind standard
+G5 | W20 | none | - | Convert metric measures | wrm B5 S2 | ccss 5.MD.A.1,4.MD.A.1 | kind standard
+K | W21 | none | - | Measure mass | wrm B8 S2 | ccss  | kind support_block
+K | W21 | none | - | Measure capacity | wrm B8 S6 | ccss  | kind support_block
+K | W21 | none | - | Before and after | wrm B14 S1 | ccss  | kind support_block
+K | W21 | none | - | Days of the week | wrm B14 S2 | ccss  | kind support_block

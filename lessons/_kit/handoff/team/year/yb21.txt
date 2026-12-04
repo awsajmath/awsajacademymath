@@ -1,0 +1,10 @@
+G3 | W07 | none | - | Compare numbers to 10,000 | wrm B1 S11 | ccss  | kind support_block
+G3 | W07 | none | - | Order numbers to 10,000 | wrm B1 S12 | ccss  | kind support_block
+G3 | W07 | none | - | Divide a 2-digit number by 10 | wrm B8 S6 | ccss  | kind support_block
+G4 | W07 | none | - | Multiply by 10, 100 and 1,000 | wrm B12 S10 | ccss  | kind support_block
+G4 | W07 | none | - | Divide by 10, 100 and 1,000 | wrm B12 S11 | ccss  | kind support_block
+G4 | W07 | old | G4_Divide_4digit_by_1digit | Divide a 4-digit number by a 1-digit number | wrm B5 S8 | ccss 4.NBT.B.6 | kind standard
+G4 | W07 | old | G4_Divide_with_remainders | Divide with remainders | wrm B5 S9 | ccss 4.NBT.B.6 | kind standard
+G4 | W07 | old | G4_Efficient_division | Efficient division | wrm B5 S10 | ccss 4.NBT.B.6 | kind standard
+G4 | W07 | old | G4_Multiply_2digit_by_2digit | Multiply a 2-digit number by a 2-digit number | wrm B5 S3 | ccss 4.NBT.B.5 | kind standard
+G4 | W07 | old | G4_Short_division | Short division | wrm B5 S7 | ccss 4.NBT.B.6 | kind standard

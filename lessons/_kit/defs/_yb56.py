@@ -372,8 +372,10 @@ def protractor(deg, rot=0, R=200, fs=18, arms=True, label=None, ghost=None):
         b += f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{INK}" stroke-width="{1.6 if d % 10 == 0 else .9}"/>'
         if d % 10 == 0:
             ro, ri = R - 32, R - 62
-            b += T(cx + ro * math.cos(a), cy - ro * math.sin(a) + fs * .36, 180 - d, fs, w="700")          # outer: 0 at left
-            b += T(cx + ri * math.cos(a), cy - ri * math.sin(a) + fs * .36, d, fs - 3, w="400", fill=BLU)    # inner: 0 at right
+            fo = min(fs, round(0.86 * ro * math.pi / 18 / 1.68, 1))           # assessment fix 7: 3-digit numbers fit a 10 degree step
+            fi = min(fs - 3, round(0.86 * ri * math.pi / 18 / 1.68, 1))
+            b += T(cx + ro * math.cos(a), cy - ro * math.sin(a) + fo * .36, 180 - d, fo, w="700")          # outer: 0 at left
+            b += T(cx + ri * math.cos(a), cy - ri * math.sin(a) + fi * .36, d, fi, w="400", fill=BLU)    # inner: 0 at right
     if arms:
         a1 = math.radians(deg)
         L_ = R + 24

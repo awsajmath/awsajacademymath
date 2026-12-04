@@ -1,0 +1,10 @@
+K | W06 | none | - | Use a number line to 20 | wrm B4 S9 | ccss K.CC.A.3 | kind standard
+G1 | W06 | none | - | Write numbers to 100 in expanded form | wrm B1 S8 | ccss 1.NBT.B.2,2.NBT.A.3 | kind standard
+G1 | W06 | none | - | Write numbers to 100 in words | wrm B1 S6 | ccss 1.NBT.A.1,2.NBT.A.3 | kind standard
+G3 | W06 | none | - | Two-step word problems with the four operations | wrm None | ccss 3.OA.D.8 | kind ccss_build
+G3 | W06 | none | - | Use factor pairs | wrm B5 S2 | ccss 3.OA.B.5,4.OA.B.4 | kind standard
+G4 | W06 | none | - | Round to the nearest 10, 100 or 1,000 | wrm B1 S12 | ccss  | kind support_block
+G4 | W06 | none | - | Multiply a 2-digit number by a 2-digit number (area model) | wrm B5 S2 | ccss 4.NBT.B.5 | kind standard
+G4 | W06 | none | - | Multiply up to a 4-digit number by a 1-digit number | wrm B5 S1 | ccss 4.NBT.B.5 | kind standard
+G5 | W06 | none | - | Round decimals | wrm B8 S3 | ccss 5.NBT.A.4 | kind standard
+G1 | W05 | none | - | Subtract across 10 | wrm B2 S10 | ccss  | kind support_block

@@ -1,0 +1,10 @@
+G5 | W34 | none | - | Solve 2-step equations | wrm B7 S8 | ccss 3.OA.D.8 | kind standard
+G5 | W34 | none | - | Solve problems with two unknowns | wrm B7 S10 | ccss 3.OA.D.8 | kind standard
+K | W35 | none | - | Compare any two numbers | wrm B12 S7 | ccss 1.NBT.B.3 | kind priority
+K | W35 | none | - | Compare numbers with the same number of tens | wrm B12 S6 | ccss 1.NBT.B.2,1.NBT.B.3 | kind standard
+G1 | W35 | none | - | Four operations with volume and capacity | wrm B7 S8 | ccss 3.MD.A.2 | kind standard
+G2 | W35 | none | - | Measure mass in grams | wrm B7 S2 | ccss 3.MD.A.2 | kind standard
+G3 | W35 | none | - | Round to the nearest whole number | wrm B9 S7 | ccss  | kind support_block
+G4 | W35 | none | - | Add decimals with different numbers of decimal places | wrm B12 S6 | ccss 4.NBT.B.4,5.NBT.B.7 | kind standard
+G4 | W35 | none | - | Add decimals with the same number of decimal places | wrm B12 S4 | ccss 4.NBT.B.4,5.NBT.B.7 | kind standard
+G4 | W35 | none | - | Complements to 1 | wrm B12 S2 | ccss 5.NBT.B.7 | kind standard

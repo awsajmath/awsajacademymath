@@ -1,0 +1,237 @@
+"""G5 · Rules of divisibility.
+Sources: WRM Y6 Autumn Block 2 (Four operations) Step 4 teaching slides, worksheet, TA pre-teach, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: a hundred square with multiples of 5 and 10,
+a divisibility rules card (ones digit rules blue, digit sum rules green, combined rules orange), digit sums with
+write-in boxes, and tick tables. The rule for 7 is not taught (as in WRM)."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S
+from defs._g4_fractions import row
+from defs._w10_g4g5 import grid100, rules_card, digit_sum, tick_table
+
+
+def ticks(nums, divs):
+    """a tick table: one row per number, one empty column per divisor."""
+    td = 'style="border:1.5px solid #555;padding:1.5mm 3mm;text-align:center;min-width:13mm;height:8mm"'
+    th = 'style="border:1.5px solid #555;padding:1.5mm 3mm;background:#eef5fb"'
+    head = f'<tr><th {th}>Number</th>' + "".join(f'<th {th}>÷ {d}?</th>' for d in divs) + '</tr>'
+    body = "".join(f'<tr><td {td}><b>{n}</b></td>' + "".join(f'<td {td}></td>' for _ in divs) + '</tr>' for n in nums)
+    return f'<table style="border-collapse:collapse;font-size:13pt;margin:1mm 0">{head}{body}</table>'
+
+
+L = dict(
+    id="G5_Rules_of_divisibility", warm_h=30, check_h=44,
+    tools=["hundred", "multchart", "pvchart", "counters"],
+    grade="Grade 5",
+    title="Rules of divisibility",
+    ican="I can use rules to tell if a number is divisible by 2, 3, 4, 5, 6, 9 or 10 without dividing.",
+    ccss="4.OA.B.4",
+    wrm="WRM Year 6 · Autumn Block 2 · Step 4",
+    warm_domains=["Decimals", "Fractions", "Measurement", "Geometry"],
+    warm=[
+        dict(low=dict(q=f'<p class="frame">4.68 rounded to the nearest tenth is {SBOX}</p>', a="4.7", slide="Round 4.68 to the nearest tenth."),
+             high=dict(q=f'<p class="frame">12.349 rounded to the nearest hundredth is {SBOX}</p>', a="12.35", slide="Round 12.349 to the nearest hundredth.")),
+        dict(low=dict(q=f'<p class="big">1 − ⅖ = {BOX}</p>', a="⅗", slide="1 − ⅖ = ___"),
+             high=dict(q=f'<p class="big">4 − 2⅜ = {BOX}</p>', a="1⅝", slide="4 − 2⅜ = ___")),
+        dict(low=dict(q=f'A rectangle is 8 cm long and 3 cm wide.<p class="big">Perimeter = {BOX} cm</p>', a="22", slide="A rectangle is 8 cm long and 3 cm wide. Perimeter = ___ cm"),
+             high=dict(q=f'A rectangle has a perimeter of 30 cm. It is 9 cm long.<p class="big">Width = {BOX} cm</p>', a="6", slide="A rectangle has a perimeter of 30 cm. It is 9 cm long. Width = ___ cm")),
+        dict(low=dict(q=f'Is a 150° angle acute, right or obtuse?{choices(["acute", "right", "obtuse"])}', a="obtuse (more than 90°)", slide="Is a 150° angle acute, right or obtuse?"),
+             high=dict(q=f'Angles on a straight line add to 180°.<p class="big">48° + {BOX}° = 180°</p>', a="132°", slide="Angles on a straight line add to 180°. 48° + ___° = 180°")),
+    ],
+    prereq=[
+        dict(q=f'Is 96 a multiple of 4?{choices(["Yes", "No"])}', a="Yes: 4 × 24 = 96", slide="Is 96 a multiple of 4?"),
+        dict(q=f'<p class="frame">The ones digit of 5,462 is {SBOX}</p>', a="2", slide="The ones digit of 5,462 is ___"),
+        dict(q=f'Add the digits of 801.<p class="frame">8 + 0 + 1 = {SBOX}</p>', a="9", slide="Add the digits of 801: 8 + 0 + 1 = ___"),
+    ],
+    intro=dict(
+        vocab=[("divisible by", "divides with no remainder"), ("ones digit", "the last digit"),
+               ("digit sum", "add all the digits")],
+        svg=rules_card(w=520, rh=36, fs=20),
+        rule="Do not divide. Use a rule: the ones digit for 2, 5 and 10; the digit sum for 3 and 9; two rules for 6.",
+        stem="A number is divisible by ___ if ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Look at the multiples of 10 (shaded) and of 5 (ringed).",
+             svg=grid100(30, shade={10, 20, 30}, ring={5, 10, 15, 20, 25, 30}, cell=44, fs=19),
+             work=S("÷ 10: the ones digit is □ &nbsp;&nbsp; ÷ 5: the ones digit is □ or □"), a="0 · 0 or 5",
+             notes="DO: Point down the shaded column: 'Every multiple of 10 ends in 0.' Point to the rings: 'Every multiple of 5 ends in 0 or 5.' SAY: 'A number is divisible by 10 if its ones digit is 0.' Test 2,300 (yes, yes) and 2,375 (5 only)."),
+        dict(prompt="Is 513 divisible by 3? Is it divisible by 9?",
+             svg=digit_sum(513, fs=34),
+             work=S("÷ 3? □   ÷ 9? □"), a="5 + 1 + 3 = 9. 9 is divisible by 3 and by 9, so 513 is divisible by 3 and by 9.",
+             notes="THINK ALOUD: 'I do not divide 513. I add the digits: 5 + 1 + 3 = 9.' Point to the card: '9 is divisible by 3, so 513 is too. 9 is divisible by 9, so 513 is too.' Check: 513 ÷ 9 = 57."),
+        dict(prompt="Is 84 divisible by 6? Use two rules.",
+             svg=rules_card(["2", "3", "6"], hi="6", w=520, rh=38, fs=20),
+             work=S("Even? □", "8 + 4 = □   ÷ 3? □", "÷ 6? □"), a="84 is even. 8 + 4 = 12, divisible by 3. So 84 is divisible by 6 (84 = 6 × 14).",
+             notes="SAY: '6 = 2 × 3. So I need both rules.' Test 2: 'Ones digit 4: even.' Test 3: 'Digit sum 12: yes.' 'Both are true, so 84 is divisible by 6.' Contrast 94: even, but 9 + 4 = 13, so no."),
+    ],
+    wedo=[
+        dict(prompt="Use the digit sum. Divisible by 9?",
+             svg=row(digit_sum(63, fs=30), digit_sum(57, fs=30), gap=40),
+             work=S("63: ÷ 9? □    57: ÷ 9? □"), a="6 + 3 = 9: 63 is divisible by 9. 5 + 7 = 12: 57 is not (57 ÷ 9 = 6 r 3).",
+             notes="Partners add the digits. ASK: 'Is the digit sum divisible by 9?' 63 yes. 57: 12, no. 'But 12 is divisible by 3, so 57 is divisible by 3.'"),
+        dict(prompt="÷ 4: halve it. Is the answer even? Test 96 and 74.",
+             work=S("96 → half is □   even? □", "74 → half is □   even? □"), a="96 → 48, even: divisible by 4. 74 → 37, odd: not divisible by 4.",
+             notes="SAY: '4 = 2 × 2, so halve twice. Halve once and check the answer is even.' 96 → 48 even: yes. 74 → 37 odd: no."),
+        dict(prompt="Tiny says: “4 is divisible by 2, so any number divisible by 2 is divisible by 4.” Do you agree?",
+             work=yes_no() + lines(1), a="No. 6 is divisible by 2 but not by 4.",
+             notes="ASK: 'Find an even number that is not divisible by 4.' 6, 10, 14. 'Divisible by 4 means divisible by 2. Not the other way.'"),
+        dict(prompt="Tick the boxes.",
+             svg=tick_table([36, 93], [3, 4, 12]), work="", a="36: ÷3 ✓, ÷4 ✓, ÷12 ✓. 93: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
+             notes="Cold call one box at a time. 'For 12, which two rules?' ÷3 and ÷4. 36: both, so ✓. 93: odd, so not ÷4, so not ÷12."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the numbers divisible by 5.",
+             work=choices([35, 52, 70, 91, 125]), a="35, 70, 125"),
+        dict(stars=1, prompt="Circle the numbers divisible by 2.",
+             work=choices([46, 73, 108, 251, 990]), a="46, 108, 990"),
+        dict(stars=1, prompt="Is 261 divisible by 9?",
+             svg=digit_sum(261), work=yes_no(), a="2 + 6 + 1 = 9. Yes (261 = 9 × 29)."),
+        dict(stars=2, prompt="Is 7,425 divisible by 3? By 9? By 5?",
+             svg=digit_sum(7425, fs=28), work=S("÷ 3? □   ÷ 9? □   ÷ 5? □"), a="Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes."),
+        dict(stars=2, prompt="Tick the boxes.",
+             svg=tick_table([84, 156, 448], [3, 4, 12]), work="", a="84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗."),
+        dict(stars=2, prompt="Circle the numbers divisible by 6.",
+             work=choices([78, 94, 111, 126]), a="78 and 126 (even, and the digit sum is divisible by 3)."),
+        dict(stars=3, prompt="Dora says: “Every number divisible by 5 is divisible by 10.” Do you agree?",
+             work=yes_no() + lines(2), a="No. 15 is divisible by 5 but not by 10."),
+        dict(stars=3, prompt="315 books are packed in boxes of 2, 3, 5, 9 or 10. Which box sizes leave no books over?",
+             work=choices([2, 3, 5, 9, 10]) + lines(1), a="3, 5 and 9. Digit sum 9 (÷3, ÷9); ends in 5 (÷5); odd (not ÷2); not 0 (not ÷10)."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Is 702 divisible by 3, 6 and 9? Explain.",
+             work=S("÷ 3? □   ÷ 6? □   ÷ 9? □") + lines(1), a="Yes to all. Digit sum 9 (÷3, ÷9); even and ÷3, so ÷6."),
+        dict(wide=True, prompt="True or false: every number ending in 4 is divisible by 4.",
+             work=choices(["True", "False"]) + lines(1), a="False. 14 ends in 4 but 14 ÷ 4 = 3 r 2."),
+    ],
+)
+
+# ---------- Guide D (Y6 Aut B2 Step 4), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 4 · Rules of divisibility"
+L["guide_url"] = "https://drive.google.com/file/d/1wAeJT7nnYp3sm6oEo0CcktVX818GauYV/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Test if a number is divisible without dividing: the ones digit for 2, 5 and 10, the digit sum for 3 and 9, two rules together for 4 (halve), 6 and 12. “A number is divisible by ___ if ___.”</p>
+<div class="dnm"><b>Do not miss:</b> rules go one way only. ÷4 means ÷2, but ÷2 does not mean ÷4. ÷10 means ÷5, but not the other way.</div>
+<h4>Key model</h4><p>The divisibility rules card: one row per divisor. Keep it visible on every task.</p>
+<h4>Avoid</h4><p>Digit sum for any divisor (it works only for 3 and 9). Teaching a rule for 7.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: decimals, fractions, measurement, geometry.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Multiples: is 96 a multiple of 4?</li><li>The ones digit of 5,462 is 2.</li><li>Add the digits of 801: 9.</li></ul>
+<div class="dnm"><b>Gate:</b> students must recall multiples and add digits fluently. If digit adding is slow, run the TA Pre-teach first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>divisible by</b> = divides with no remainder</li><li><b>ones digit</b> = the last digit</li><li><b>digit sum</b> = add all the digits</li></ul>
+<h4>Routine</h4><p>Read the number, find the row for the divisor, do that test, say yes or no, give the rule.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Ones digit: ÷10 ends in 0, ÷5 ends in 0 or 5 (hundred square).</li><li>Digit sum: 513 → 9, so ÷3 and ÷9.</li><li>Two rules: ÷6 = even and ÷3.</li></ol>
+<h4>Watch for</h4><ul><li><b>Divides instead:</b> “Don't divide. Use the rule.”</li><li><b>Digit sum for 5:</b> “Digit sum works only for 3 and 9.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A names the rule from the card. Partner B tests it. Swap.</p>
+<h4>Watch for</h4><ul><li><b>÷2 so ÷4 (Tiny):</b> “6 is ÷2 but not ÷4. Halve and check.”</li><li><b>÷12 from ÷2 and ÷6:</b> use ÷3 and ÷4.</li></ul>
+<h4>If stuck</h4><p>Forced choice: “The ones digit is 4. Divisible by 5: yes or no?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rules card on every desk.</p>
+<h4>Skip if overloaded</h4><p>Protect: ones digit rules (2, 5, 10) and digit sum rules (3, 9). Leave the combined rules and ★★★ until those are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>702: ÷3 ✓, ÷9 ✓ (digit sum 9), ÷6 ✓ (even and ÷3). Shows: digit sum and combining rules.</li><li>Every number ending in 4 is ÷4: false (14). Shows: no over-generalising.</li></ul>
+<h4>Show call</h4><p>Dora: “÷5 means ÷10.” “Find a number that shows she is wrong.” (15)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“A number is divisible by ___ if ___.” “If a number is divisible by ___ and ___, it is divisible by ___.”</p><h4>Support</h4><p>Rules card, hundred square, times table square.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a place value chart and fraction strips.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Recall multiples.", say="“Is 96 in the 4 times table?”",
+        ell="Frame: “96 is a multiple of 4 because 4 × 24 = 96.”", tier2="Count in 4s from 80: 84, 88, 92, 96.",
+        watch="Saying no because 96 is not in the 4 × table to 12. “Count on in 4s from 80.”",
+        stuck="Gate: if multiples are weak, run the TA Pre-teach first."),
+    _gd(point="Find the ones digit.", say="“Which digit is in the ones column?”",
+        ell="Point to the last digit: “ones digit”.", tier2="Write 5,462 in a place value chart.",
+        watch="Writing 5 (the first digit). “Ones is the last digit, on the right.”"),
+    _gd(point="Add the digits.", say="“Add each digit, not the number.”",
+        ell="Teach “digit sum”. Frame: “The digit sum of 801 is 9.”", tier2="Write each digit in its own box first.",
+        watch="Writing 81 or 801. “Add 8, then 0, then 1.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Each divisor has a quick test. Ones digit: 2, 5, 10. Digit sum: 3, 9. Two rules: 4 (halve), 6, 12.",
+                       ell="Pre-teach 3 words: divisible by, ones digit, digit sum. Point to the card row as you say each rule.",
+                       student="“A number is divisible by ___ if ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Rules card on the desk. Test one divisor at a time; cover the other rows.")
+for p, g in zip(L["ido"], [
+    _gd(point="÷10: ones digit 0. ÷5: ones digit 0 or 5.", say="“What do all the shaded numbers end in?”",
+        student="“A number is divisible by 10 if its ones digit is 0.”",
+        steps="1. Look at the shaded column. 2. Say the ones digit. 3. Do the same for the rings.",
+        ell="Point to the ones digit of each shaded number; students chorus “zero”.",
+        tier2="Hundred square: colour the 10s, ring the 5s.",
+        watch="Saying ÷5 numbers end only in 5. “Is 10 a multiple of 5?”"),
+    _gd(point="Digit sum: 5 + 1 + 3 = 9, so ÷3 and ÷9.", say="“Don't divide. Add the digits.”",
+        student="“If the sum of the digits is divisible by 9, the number is divisible by 9.”",
+        steps="1. Add the digits: 9. 2. Is 9 ÷ 3? Yes. 3. Is 9 ÷ 9? Yes.",
+        ell="Teach “digit sum”. Point to the green rows on the card.",
+        tier2="Write each digit on a card, then add.",
+        watch="Testing 513 itself (dividing). “Test the digit sum, 9, not 513.”"),
+    _gd(point="÷6: even AND ÷3. 84: yes.", say="“For 6, which two rules must both be true?”",
+        student="“If a number is divisible by 2 and 3, it is divisible by 6.”",
+        steps="1. Even? 4: yes. 2. Digit sum 12: ÷3? yes. 3. Both, so ÷6.",
+        ell="Teach “both” and “AND”. Gesture two thumbs up.",
+        tier2="Two-box checklist: ☐ even ☐ ÷3.",
+        watch="Stopping after one rule. “Is one rule enough for 6?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Digit sum for 9: 63 yes, 57 no.", say="“Is the digit sum divisible by 9?”",
+        ell="Partners say: “The digit sum is ___, so ___.”", tier2="Times table square: is 12 in the 9 row?",
+        watch="Saying 57 is ÷9 because it is ÷3. “Is 12 in the 9 times table?”"),
+    _gd(point="÷4: halve; even means yes. 96 yes, 74 no.", say="“Halve it. Is the answer even?”",
+        ell="Teach “halve” = divide by 2. Frame: “Half of 96 is 48. 48 is even.”",
+        tier2="Base 10: split 96 into two equal groups.",
+        watch="Saying 74 is ÷4 because it is even. “Halve it: 37. Even?”"),
+    _gd(point="Rules go one way: ÷2 does not mean ÷4.", say="“Find an even number not divisible by 4.”",
+        student="“I disagree. 6 is divisible by 2 but not by 4.”",
+        ell="Frame: “I disagree because ___.” Partners rehearse.",
+        tier2="Give choices: 6, 8, 12. Which is not ÷4?",
+        watch="Agreeing because 4 ÷ 2 works. “Test 6.”", reveals="Understands one-way rules."),
+    _gd(point="÷12 = ÷3 AND ÷4.", say="“For 12, which two rules?”",
+        ell="Teach “tick” ✓ and “cross” ✗. Say each box: “36 is divisible by 3: tick.”",
+        tier2="Cover the ÷12 column until ÷3 and ÷4 are done.",
+        watch="Using ÷2 and ÷6 for 12. “Use 3 and 4: they share no factor.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="÷5: ones digit 0 or 5.",
+        steps="1. Look at the ones digit. 2. 0 or 5? Circle it.",
+        tell="“Look only at the last digit.”",
+        ell="Frame: “35 is divisible by 5 because it ends in 5.”", tier2="Cover all but the ones digit.",
+        watch="Missing 70. “Does 0 count? Yes: 0 or 5.”"),
+    _gd(point="÷2: even ones digit.",
+        steps="1. Look at the ones digit. 2. 0, 2, 4, 6 or 8? Circle it.",
+        tell="“Even ones digit means divisible by 2. Look out for 990.”",
+        ell="Chorus the even digits: 0, 2, 4, 6, 8.", tier2="Even/odd card on the desk.",
+        watch="Circling 251 because 2 is even. “Look at the ones digit, not the first digit.”"),
+    _gd(point="Digit sum 9, so ÷9.",
+        steps="1. Add: 2 + 6 + 1 = 9. 2. 9 ÷ 9? Yes. 3. Circle Yes.",
+        tell="“Add the digits. Then test the sum.”",
+        ell="Frame: “The digit sum is 9, so 261 is divisible by 9.”", tier2="Fill the boxes in the picture first.",
+        watch="Adding wrong (2 + 6 + 1 = 8). “Count again on fingers.”"),
+    _gd(point="★★ Three tests on one number: ÷3, ÷9 (digit sum 18), ÷5 (ends in 5).",
+        steps="1. Digit sum: 7 + 4 + 2 + 5 = 18. 2. 18 ÷ 3 and ÷ 9: yes. 3. Ones digit 5: ÷5 yes.",
+        tell="“Use a different rule for each divisor. Check the card.”",
+        ell="Point to the card row for each divisor before answering.", tier2="Do one divisor at a time; cover the others.",
+        watch="Using the digit sum for 5. “For 5, look at the ones digit.”"),
+    _gd(point="★★ ÷12 needs ÷3 and ÷4.",
+        steps="1. ÷3: digit sum. 2. ÷4: halve, even? 3. ÷12: tick only if both are ticked.",
+        tell="“Fill ÷3 and ÷4 first. ÷12 needs both ticks.”",
+        ell="Say each box aloud: “84, divisible by 3: tick.”", tier2="Do one row at a time; cover the rest.",
+        watch="Ticking ÷12 for 448 because it is ÷4. “Is 448 ÷3? 4 + 4 + 8 = 16.”"),
+    _gd(point="★★ ÷6: even AND digit sum ÷3.",
+        steps="1. Even? 2. Digit sum ÷3? 3. Both yes: circle it.",
+        tell="“Two rules for 6. Look out: 111 has digit sum 3 but is odd.”",
+        ell="Frame: “78 is divisible by 6 because it is even and ÷3.”", tier2="Two-box checklist for each number.",
+        watch="Circling 111 (÷3 only). “Is 111 even?”"),
+    _gd(point="★★★ One-way rule: ÷5 does not mean ÷10.", student="“I disagree. 15 is divisible by 5 but not by 10.”",
+        steps="1. Find a number ending in 5. 2. Is it ÷10? No. 3. Circle No and give the example.",
+        tell="“One example that breaks the rule is enough.”",
+        ell="Frame: “I disagree because ___.”", tier2="Hundred square: point to 15, 25, 35.",
+        watch="Agreeing because 10 is ÷5. “Test 15.”", reveals="Understands one-way rules. Skip if overloaded."),
+    _gd(point="★★★ Apply rules in context: 315 → 3, 5, 9.",
+        steps="1. Digit sum 9: ÷3 and ÷9. 2. Ends in 5: ÷5. 3. Odd: not ÷2. 4. Not 0: not ÷10.",
+        tell="“Test each box size with its rule. No books over means divisible.”",
+        ell="Teach “no books over” = no remainder.", tier2="Test 2, 5 and 10 only (ones digit).",
+        watch="Including 10 because it ends in 5. “÷10 needs a 0.”", reveals="Uses many rules. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="702: ÷3, ÷9 (digit sum 9), ÷6 (even and ÷3).", reveals="Applies the digit sum and combines rules.",
+        ell="Read it aloud. Point to the rules card.", tier2="Rules card allowed. No other help: this is the check.",
+        watch="Saying no to ÷6. Note it: re-teach the two-rule check."),
+    _gd(point="False: 14 ends in 4 but is not ÷4.", reveals="Does not over-generalise the ones digit.",
+        ell="Read it aloud. Teach “every” = all of them.", tier2="Allow a times table square.",
+        watch="Answering true. Note it: ask them to test 14 tomorrow."),
+]): p["guide"] = g

@@ -275,7 +275,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the next number with your number cards.', choices=[14, 16, 18], answer=16, correct_when='Shows 16 (the number cards): 16', tool={'k': 'numberline', 'from': 10, 'to': 20}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 + 2 + 1 = ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': '___ g.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}], correct_when='Says 13 and 13 (or holds up the cards): 13; 13 g', tool={'k': 'scale', 'mode': 'balance', 'left': ['teddy'], 'right': ['cube', 'cube']}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '10 + 2 + 1 = ___.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}, {'prompt': '___ g.', 'choices': [12, 13, 14], 'answer': 13, 'card': 'number'}], correct_when='Says 13 and 13 (or holds up the cards): 13; 13 g', tool={'k': 'scale', 'mode': 'balance', 'left': ['teddy'], 'right': ['cube', 'cube']}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[21, 22, 23], answer=22, correct_when='Shows 22 (the number cards): 22 g', tool={'k': 'scale', 'mode': 'dial', 'value': 22, 'max': 100, 'step': 10, 'minor': 4, 'unit': 'g'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[54, 55, 56], answer=55, correct_when='Shows 55 (the number cards): 55 g', tool={'k': 'scale', 'mode': 'dial', 'value': 55, 'max': 100, 'step': 10, 'minor': 4, 'unit': 'g'}),
     ],

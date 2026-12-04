@@ -274,7 +274,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 stickers after the steps: 20 + 12 = 32; 32 ÷ 4 = 8 stickers', tool={'k': 'barmodel', 'mode': 'share', 'total': 32, 'groups': 4, 'each': '?'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}, {'prompt': '11 and ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 11. 11.'),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}, {'prompt': '11 and ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 11. 11.'),
         dict(mode='hold_up', card='number', prompt='Show the answer to 32 ÷ 2 with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 (the number cards): 16. 16 ÷ 2 = 8. 8.'),
     ],
 })

@@ -1,3 +1,5 @@
+> **Latest (4 Dec): read `handoff/LATEST-4DEC.md` first.**
+
 # Handoff, 4 Dec 2026: Awsaj Math site
 
 > **GitHub only (Tim, 4 Dec).** This session works and pushes on GitHub only. **Do not deploy to Cloudflare.** Tim will have the other session update Cloudflare from GitHub later. Skip every deploy step below; finish each piece with tests and a push.
@@ -13,6 +15,9 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
   3. Run `npx -y wrangler@4.160.0 deploy --name awsaj-math --assets <staging> --compatibility-date 2026-11-01`. Cloudflare's token must be saved as a network secret for `api.cloudflare.com` in the new environment.
   4. Then check the tracker Worker is untouched: `npx -y wrangler@4.160.0 deployments list --name awsaj-math-tracker-api` must still show version 60932605.
   5. After each deploy, push the same commit to GitHub `main`, so GitHub always matches the live site.
+
+## Design rules
+**Every page follows `handoff/DESIGN_RULES.md`** (universal design rules and checks, 4 Dec).
 
 ## Rules (from Tim; keep them)
 - Never deploy to `awsaj-math-tracker-api`. That Worker is sign-in, My Teaching and feedback.

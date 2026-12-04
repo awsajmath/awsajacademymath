@@ -346,7 +346,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many dots.', choices=[5, 6, 7], answer=6, correct_when='Points to or taps 6: 6 (3 and 3)', tool={'k': 'dotcards', 'n': 6, 'layout': 'frame', 'parts': [3, 3], 'flash': 3}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many counters.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: 7 (5 and 2)', tool={'k': 'tenframe', 'count': 5, 'count2': 2}),
-        dict(mode='point', prompt='Point to the 2 plates that show 8.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to 4 and 4 (top left) and 5 and 3 (bottom); 6 and 1 is 7', tool={'k': 'dotcards', 'n': 8, 'layout': 'frame', 'parts': [4, 4]}),
+        dict(mode='point', prompt='Point to the 2 plates that show 8.', choices=[1, 2, 3], answer=1, answers=[1, 3], at=[1, 3], correct_when='Points to 4 and 4 (top left) and 5 and 3 (bottom); 6 and 1 is 7', tool={'k': 'dotcards', 'n': 8, 'layout': 'frame', 'parts': [4, 4]}),
         dict(mode='say', prompt='Tell me your 2 parts.', frame='It is ___.', correct_when='Says it (or points while the adult says it): 10 dots in two groups, for example 5 and 5, 6 and 4, or 9 and 1', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
     ],
     "exit": [

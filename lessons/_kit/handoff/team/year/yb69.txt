@@ -1,0 +1,10 @@
+G4 | W35 | none | - | Subtract decimals with the same number of decimal places | wrm B12 S5 | ccss 4.NBT.B.4,5.NBT.B.7 | kind standard
+G5 | W35 | none | - | Equivalent fractions, decimals and percentages | wrm B9 S5 | ccss 4.NF.C.6,6.RP.A.3 | kind standard
+G5 | W35 | none | - | Fractions to percentages | wrm B9 S4 | ccss 6.RP.A.3 | kind standard
+G5 | W35 | none | - | Order fractions, decimals and percentages | wrm B9 S6 | ccss 4.NF.A.2,6.RP.A.3 | kind standard
+G5 | W35 | none | - | Understand percentages | wrm B9 S3 | ccss 6.RP.A.3 | kind standard
+K | W36 | none | - | Order objects and numbers | wrm B1 S14 | ccss  | kind support_block
+G1 | W36 | none | - | Find three-quarters | wrm B8 S14 | ccss 3.NF.A.1 | kind standard
+G3 | W36 | none | - | Draw line graphs | wrm B13 S4 | ccss  | kind support_block
+G3 | W36 | none | - | Interpret line graphs | wrm B13 S3 | ccss  | kind support_block
+G4 | W36 | none | - | Efficient strategies for adding and subtracting decimals | wrm B12 S8 | ccss 4.NBT.B.4,5.NBT.B.7 | kind standard

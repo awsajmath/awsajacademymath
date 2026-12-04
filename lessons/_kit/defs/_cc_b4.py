@@ -432,6 +432,7 @@ def angle_split(parts, unknown=None, whole=None, R=200, fs=40, show_whole=True, 
         a0 += p
         rays.append(a0)
     cols = [C1, C2, C3, C4]
+    outside = []                                   # labels moved outside a thin part (assessment fix 7)
     # colored sectors for the parts
     acc = start
     for i, p in enumerate(parts):
@@ -444,6 +445,9 @@ def angle_split(parts, unknown=None, whole=None, R=200, fs=40, show_whole=True, 
         m = math.radians(acc + p / 2)
         lr = R * 0.62
         lab = "?" if unknown == i else f"{p}°"
+        if 2 * lr * math.sin(math.radians(min(p, 179)) / 2) < fs * 1.15 and p < 90:
+            lr = R + 14 + 0.32 * fs * len(lab)         # past the ray ends: the label no longer sits on the rays
+            outside.append((vx + lr * math.cos(m), vy - lr * math.sin(m), 0.32 * fs * len(lab)))
         b += T(vx + lr * math.cos(m), vy - lr * math.sin(m) + fs * 0.36, lab, fs, fill=RED if unknown == i else INK)
         acc += p
     for a in rays:
@@ -470,6 +474,9 @@ def angle_split(parts, unknown=None, whole=None, R=200, fs=40, show_whole=True, 
         t = math.radians(a)
         xs.append(vx + (R + 60) * math.cos(t))
         ys.append(vy - (R + 60) * math.sin(t))
+    for x, y, hw in outside:
+        xs += [x - hw, x + hw]
+        ys += [y - fs * 0.6, y + fs * 0.6]
     x_min, x_max = min(xs) - 20, max(xs) + 10
     y_min, y_max = min(ys) - 4, max(ys) + 8
     w, h = x_max - x_min, y_max - y_min

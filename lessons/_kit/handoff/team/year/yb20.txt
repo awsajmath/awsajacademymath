@@ -1,0 +1,10 @@
+G2 | W07 | none | - | Understand the numerators of non-unit fractions | wrm B6 S3 | ccss 2.G.A.3,3.NF.A.1 | kind standard
+G2 | W07 | none | - | Understand the whole | wrm B6 S4 | ccss  | kind support_block
+G2 | W07 | none | - | Fractions on a number line | wrm B6 S7 | ccss 3.NF.A.2 | kind support_block
+G2 | W07 | none | - | Count in fractions on a number line | wrm B6 S8 | ccss  | kind support_block
+G3 | W07 | old | G3_Partition_shapes_into_equal_areas | Partition shapes into equal areas | wrm None | ccss 3.G.A.2 | kind ccss_build
+G3 | W07 | old | G3_Count_beyond_1 | Count beyond 1 | wrm B7 S2 | ccss 3.NF.A.1 | kind priority
+G3 | W07 | old | G3_Efficient_multiplication | Efficient multiplication | wrm B5 S15 | ccss 3.OA.B.5 | kind standard
+G3 | W07 | old | G3_Understand_the_whole | Understand the whole | wrm B7 S1 | ccss 3.NF.A.1 | kind standard
+G3 | W07 | none | - | Multiply by 10 | wrm B5 S3 | ccss  | kind support_block
+G3 | W07 | none | - | Multiply by 100 | wrm B5 S4 | ccss  | kind support_block

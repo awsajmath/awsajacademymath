@@ -1,0 +1,225 @@
+"""G5 · Common multiples.
+Sources: WRM Y6 Autumn Block 2 Step 3 teaching slides, worksheet, TA pre-teach, true or false and its Guide D
+teaching guide (Curriculum Hub). Pictures are redrawn: a hundred square (multiples of 5 shaded, of 6 ringed),
+rows of multiples with the common multiples ringed green, and Venn diagrams."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S
+from defs._w10_g4g5 import grid100
+from defs._g5_w09 import venn, mult_rows, LIST
+
+L = dict(
+    id="G5_Common_multiples", warm_h=30, check_h=44,
+    tools=["hundred", "multchart", "cube", "counters"],
+    grade="Grade 5",
+    title="Common multiples",
+    ican="I can find common multiples of two numbers: the numbers that are in both times tables.",
+    ccss="4.OA.B.4, 6.NS.B.4",
+    wrm="WRM Year 6 · Autumn Block 2 · Step 3",
+    warm_domains=["Place value", "Add", "Fractions", "Time"],
+    warm=[
+        dict(low=dict(q=f'<p class="frame">4,683 rounded to the nearest 10 is {SBOX}</p>', a="4,680", slide="Round 4,683 to the nearest 10."),
+             high=dict(q=f'<p class="frame">6,941 rounded to the nearest 1,000 is {SBOX}</p>', a="7,000", slide="Round 6,941 to the nearest 1,000.")),
+        dict(low=dict(q=f'<p class="big">6,850 − 2,400 = {BOX}</p>', a="4,450", slide="6,850 − 2,400 = ___"),
+             high=dict(q=f'<p class="big">24,350 + 18,775 = {BOX}</p>', a="43,125", slide="24,350 + 18,775 = ___")),
+        dict(low=dict(q=f'<p class="big">⅗ − ⅖ = {BOX}</p>', a="⅕", slide="⅗ − ⅖ = ___"),
+             high=dict(q=f'<p class="big">1⅗ + ⅘ = {BOX}</p>', a="2⅖", slide="1⅗ + ⅘ = ___")),
+        dict(low=dict(q=f'<p class="frame">90 minutes = {SBOX} hour {SBOX} minutes</p>', a="1 hour 30 minutes", slide="90 minutes = ___ hour ___ minutes"),
+             high=dict(q=f'Lunch is at 11:45. It is now 10:58. How many minutes until lunch?<p class="big">{BOX} minutes</p>', a="47", slide="Lunch is at 11:45. It is now 10:58. How many minutes until lunch?")),
+    ],
+    prereq=[
+        dict(q=f'<p class="frame">7, 14, {SBOX}, 28, 35</p>', a="21", slide="7, 14, ___, 28, 35"),
+        dict(q=f'Is 24 a multiple of 6?{choices(["Yes", "No"])}', a="Yes: 6 × 4 = 24", slide="Is 24 a multiple of 6?"),
+        dict(q=f'12 is a ___ of 3.{choices(["factor", "multiple"])}', a="multiple", slide="12 is a factor / multiple of 3?"),
+    ],
+    intro=dict(
+        vocab=[("multiple", "a number in the times table"), ("common multiple", "a multiple of both numbers"),
+               ("least common multiple", "the first (smallest) one")],
+        svg=mult_rows([4, 6], count=8, ring={12, 24}),
+        rule="List the multiples of each number. Numbers in both lists are common multiples. The first one is the least common multiple.",
+        stem="___ is a common multiple of ___ and ___ because it is in both times tables.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Multiples of 5 are shaded. Multiples of 6 are ringed. Which numbers are both?",
+             svg=grid100(60, shade=set(range(5, 61, 5)), ring=set(range(6, 61, 6)), cell=46, fs=20, write=True),
+             work=S("Common multiples of 5 and 6: □ and □"), a="30 and 60",
+             notes="DO: Point to a shaded square: “a multiple of 5.” Point to a ring: “a multiple of 6.” SAY: “Find a square that is shaded AND ringed.” 30 and 60. “These are common multiples. 30 is the least common multiple.”"),
+        dict(prompt="Find the common multiples of 4 and 6.",
+             svg=mult_rows([4, 6], count=7, ring={12, 24}),
+             work=S("Common multiples: □ □", "Least common multiple: □"), a="12 and 24. Least: 12.",
+             notes="THINK ALOUD: “I list 4s, then 6s, lined up.” Ring 12 and 24. “4 × 6 = 24, but 12 comes first. The product is a common multiple, but not always the first.”"),
+        dict(prompt="Dora builds two towers the same height: one of 5 cm bricks, one of 8 cm bricks. How tall could they be?",
+             svg=mult_rows([5, 8], count=8, ring={40}),
+             work=S("The towers could be □ cm tall."), a="40 cm (or 80 cm, 120 cm: any common multiple of 5 and 8).",
+             notes="SAY: “The 5 cm tower grows in 5s. The 8 cm tower grows in 8s.” “Same height means a number in both lists.” 40 cm: 8 bricks and 5 bricks. Next: 80 cm."),
+    ],
+    wedo=[
+        dict(prompt="Sort into the Venn: <b>12, 35, 28, 70, 56, 20</b>",
+             svg=venn("multiples of 4", "multiples of 7", write=True),
+             work=S("Common multiples: □ and □"), a="4 only: 12, 20. Both: 28, 56. 7 only: 35, 70.",
+             notes="Partners test each number: “In the 4 times table? In the 7 times table?” Both yes: middle. 28 = 4 × 7 and 56 = 8 × 7."),
+        dict(prompt="Continue the lists. Ring the common multiples of 5 and 7.",
+             svg=mult_rows([5, 7], count=7, blank_from=3),
+             work=S("Common multiple: □"), a="35 (the next is 70)",
+             notes="ASK: “Count on in 5s. Now in 7s.” Ring 35. “What comes next? 70. Would we ever run out? No: keep adding 35.”"),
+        dict(prompt="Jack says: “4 × 6 = 24. I add on 24 each time: 24, 48, 72.” Rosie says: “You might miss some.” Who is right?",
+             work=choices(["Jack", "Rosie"]) + lines(1), a="Rosie. 12 and 36 are common multiples too.",
+             notes="ASK: “Look at our 4 and 6 lists. Is 12 a common multiple?” Yes. “Jack's way misses 12 and 36.”"),
+        dict(prompt="Find the least common multiple of 6 and 8.",
+             svg=mult_rows([6, 8], count=6),
+             work=S("Least common multiple: □"), a="24 (not 48)",
+             notes="Partners ring numbers in both rows. ASK: “Is it 6 × 8 = 48?” No: 24 is first."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Ring the common multiples of 2 and 3.",
+             svg=mult_rows([2, 3], count=8),
+             work=S("Common multiples: □ and □"), a="6 and 12"),
+        dict(stars=1, prompt="Is 20 a common multiple of 4 and 5?",
+             work=yes_no() + S("4 × □ = 20 &nbsp; 5 × □ = 20"), a="Yes. 4 × 5 = 20 and 5 × 4 = 20."),
+        dict(stars=1, prompt="Continue the lists. What is the first common multiple of 3 and 4?",
+             svg=mult_rows([3, 4], count=7, blank_from=2),
+             work=S("First common multiple: □"), a="12"),
+        dict(stars=2, prompt="Write the first five common multiples of 3 and 12.",
+             work=LIST("3:") + LIST("12:") + LIST("Common:"), a="12, 24, 36, 48, 60"),
+        dict(stars=2, prompt="Sort into the Venn: <b>25, 30, 16, 20, 24, 60, 75, 40</b>",
+             svg=venn("multiples of 5", "multiples of 4", write=True),
+             work="", a="5 only: 25, 30, 75. Both: 20, 40, 60. 4 only: 16, 24."),
+        dict(stars=2, prompt="Write the first three common multiples of 15 and 10.",
+             work=LIST("15:") + LIST("10:") + S("Common: □ □ □"), a="30, 60, 90"),
+        dict(stars=3, prompt="Scott uses 3 cm blocks. Dora uses 8 cm blocks. Their towers are the same height, taller than 50 cm and shorter than 100 cm. How tall?",
+             work=LIST("3:", 24) + LIST("8:", 24) + S("□ cm or □ cm"), a="72 cm or 96 cm (common multiples of 3 and 8 are 24, 48, 72, 96)."),
+        dict(stars=3, prompt="Hot dogs come in packs of 10. Buns come in packs of 8. What is the least number of each you can buy to have the same number?",
+             work=S("Same number: □", "Packs of hot dogs: □ &nbsp; Packs of buns: □"), a="40: 4 packs of hot dogs and 5 packs of buns."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Find the first three common multiples of 4 and 8.",
+             work=LIST("4:") + LIST("8:") + S("Common: □ □ □"), a="8, 16, 24"),
+        dict(wide=True, prompt="Nia plays every 4 days. Kim plays every 6 days. They both play today. In how many days will they next play on the same day?",
+             work=S("□ days"), a="12 days"),
+    ],
+)
+
+# ---------- Guide D (Y6 Aut B2 Step 3), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 2 · Step 3 · Common multiples"
+L["guide_url"] = "https://drive.google.com/file/d/16F3-9ltd-4NVMbiMDMYmz3EthFpT0Tbm/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A common multiple is in both times tables: list the multiples of each number, lined up, and ring the numbers in both lists. The first one is the least common multiple. “___ is a common multiple of ___ and ___.”</p>
+<div class="dnm"><b>Do not miss:</b> the product is a common multiple but not always the first (4 and 6: 12 comes before 24). Common multiples never run out.</div>
+<h4>Key model</h4><p>Hundred square (shade one, ring the other) → two rows of multiples → Venn overlap.</p>
+<h4>Avoid</h4><p>Just multiplying the two numbers. Mixing up factor and multiple.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, fractions, time.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>7, 14, 21, 28, 35.</li><li>24 is a multiple of 6.</li><li>12 is a multiple of 3 (not a factor).</li></ul>
+<div class="dnm"><b>Gate:</b> students must count on in steps fluently. If not, use the times table square for every list.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = in the times table</li><li><b>common multiple</b> = in both times tables</li><li><b>least common multiple</b> = the first one</li></ul>
+<h4>Routine</h4><p>List the first number's multiples → list the second underneath → ring what is in both → say the stem.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Hundred square: 5s shaded, 6s ringed: 30, 60, 90.</li><li>Rows of 4s and 6s: 12 first, not 24.</li><li>Towers of 5 cm and 8 cm: 40 cm.</li></ol>
+<h4>Watch for</h4><ul><li><b>Product only:</b> “Is there a smaller one? Check the lists.”</li><li><b>Factor for multiple:</b> “Multiples come out of the times table: they get bigger.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A counts in the first number, Partner B in the second. Stop when you say the same number.</p>
+<h4>Watch for</h4><ul><li><b>Jack's method:</b> adding on the product misses 12 and 36.</li><li><b>Times-table slips:</b> check on the times table square.</li></ul>
+<h4>If stuck</h4><p>Forced choice: “Is 28 in the 4 times table? In the 7 times table?”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square on every desk.</p>
+<h4>Skip if overloaded</h4><p>Protect: listing multiples and ringing the common ones. Leave ★★★ (towers, hot dogs) until lists are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 and 8: 8, 16, 24. Shows: the first common multiple is not the product (32).</li><li>Every 4 and every 6 days: 12 days. Shows: uses the least common multiple in context.</li></ul>
+<h4>Show call</h4><p>Jack's list (24, 48, 72): “What did he miss?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The multiples of ___ are ___.” “___ is a common multiple of ___ and ___ because ___.”</p><h4>Support</h4><p>Times table square, hundred square, cubes.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a number line and a clock.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on in 7s.", say="“What comes after 14 in the 7s?”",
+        ell="Choral count in 7s with fingers.", tier2="Times table square: the 7 row.",
+        watch="Writing 20 (adding 6). “Add 7 each time.”",
+        stuck="Gate: if counting on is slow, give the times table square for the whole lesson."),
+    _gd(point="Recognise a multiple.", say="“Is 24 in the 6 times table?”",
+        ell="Frame: “24 is a multiple of 6 because 6 × 4 = 24.”", tier2="Count in 6s on fingers.",
+        watch="Saying no because 24 is not 6 × 6. “Count 6, 12, 18, 24.”"),
+    _gd(point="Factor goes into; multiple comes out of.", say="“Is 12 bigger or smaller than 3?”",
+        ell="Gesture: factor = hands in, multiple = hands out.", tier2="Forced choice with a picture: 3 groups of 4 = 12.",
+        watch="Choosing factor. “3 goes into 12, so 12 is a multiple of 3.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="A common multiple is in both lists. The first one is the least common multiple.",
+                       ell="Pre-teach 3 words: multiple, common multiple, least. Interlock fingers for “common: in both”.",
+                       student="“___ is a common multiple of ___ and ___ because it is in both times tables.” Choral, partner, alone.",
+                       tier2="Times table square on the desk. Line up the two rows.")
+for p, g in zip(L["ido"], [
+    _gd(point="Shaded AND ringed = a common multiple.", say="“Which squares are shaded and ringed?”",
+        student="“30 is a common multiple of 5 and 6.”",
+        steps="1. Shade the 5s. 2. Ring the 6s. 3. Find both: 30, 60, 90.",
+        ell="Point and say “shaded”, “ringed”, “both”.", tier2="Give a printed hundred square to colour.",
+        watch="Reading only rings. “Is 36 shaded too?”"),
+    _gd(point="Line up two lists; the first match is the least.", say="“4 × 6 = 24, but which comes first?”",
+        student="“The least common multiple of 4 and 6 is 12.”",
+        steps="1. Count in 4s. 2. Count in 6s underneath. 3. Ring the matches. 4. The first is the least.",
+        ell="Teach “least” = smallest, “first”.", tier2="Cubes: towers of 4 and of 6 side by side.",
+        watch="Saying 24 because 4 × 6 = 24. “Look: 12 is in both rows.”"),
+    _gd(point="Same height = a common multiple.", say="“Which heights can each tower be?”",
+        student="“The towers could be 40 cm tall.”",
+        steps="1. 5 cm tower: count in 5s. 2. 8 cm tower: count in 8s. 3. Ring the matches.",
+        ell="Gesture growing towers with stacked fists.", tier2="Snap cubes: 5-sticks and 8-sticks.",
+        watch="Adding 5 + 8 = 13. “Each tower grows by its own brick.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Sort into a multiples Venn.", say="“In the 4 times table? In the 7 times table?”",
+        ell="Frame: “28 is a multiple of 4 and 7.”", tier2="Number cards; times table square.",
+        watch="Putting 70 in the middle. “Is 70 in the 4 times table?”"),
+    _gd(point="Continue both lists; ring 35 and 70.", say="“Count on in 5s. Now in 7s.”",
+        ell="Partners count aloud together.", tier2="Times table square rows 5 and 7.",
+        watch="Stopping at 35. “Is there another? Keep going.”"),
+    _gd(point="Adding on the product misses common multiples.", say="“Is 12 a common multiple of 4 and 6?”",
+        student="“I agree with Rosie because Jack missed 12.”",
+        ell="Frame: “I agree with ___ because ___.”", tier2="Use the 4 and 6 rows from I Do.",
+        watch="Agreeing with Jack. “Check 12 in both lists.”", reveals="The product is not always the least."),
+    _gd(point="Least common multiple of 6 and 8: 24.", say="“Is it 48? Check the lists.”",
+        ell="Teach “least”: point to the first ring.", tier2="Snap cubes in 6s and 8s.",
+        watch="Answering 48. “24 is in both rows. It comes first.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Ring numbers in both rows.",
+        steps="1. Read the 2 row. 2. Is it in the 3 row? 3. Ring it in both.",
+        tell="“Common means in both rows.”",
+        ell="Frame: “6 is a common multiple of 2 and 3.”", tier2="Point to each box with a finger.",
+        watch="Ringing every even number. “Is 4 in the 3 row?”"),
+    _gd(point="Check a number is in both times tables.",
+        steps="1. 4 × ? = 20. 2. 5 × ? = 20. 3. Both work: Yes.",
+        tell="“It must be in BOTH times tables.”",
+        ell="Frame: “20 is a common multiple because ___.”", tier2="Count in 4s and in 5s on fingers.",
+        watch="Checking only 4. “Test 5 too.”"),
+    _gd(point="Continue the lists; the first match is 12.",
+        steps="1. Count in 3s. 2. Count in 4s. 3. Ring the first number in both.",
+        tell="“Line up the rows. Look for the first match.”",
+        ell="Teach “first” = earliest.", tier2="Times table square rows 3 and 4.",
+        watch="Writing 7 (3 + 4). “Count in 3s and 4s.”"),
+    _gd(point="★★ Multiples of 12 are all multiples of 3.",
+        steps="1. Count in 12s. 2. Check each is in the 3s. 3. Write five.",
+        tell="“12 is in the 3 times table, so every 12s number is too.”",
+        ell="Frame: “The common multiples are ___.”", tier2="Give the 3s list to check against.",
+        watch="Writing 3, 6, 9. “Common means in both lists.”"),
+    _gd(point="★★ Sort into a Venn of multiples of 5 and 4.",
+        steps="1. In the 5s? 2. In the 4s? 3. Both: middle. 4. Cross it off.",
+        tell="“Ask two questions for every number. Look out: 30 is not in the 4s.”",
+        ell="Point to “5 only”, “both”, “4 only” first.", tier2="Number cards to place.",
+        watch="Putting 30 in the middle. “4 × 7 = 28, 4 × 8 = 32.”"),
+    _gd(point="★★ Common multiples of 15 and 10: 30, 60, 90.",
+        steps="1. Count in 15s. 2. Count in 10s. 3. Ring three matches.",
+        tell="“The first one is not 150.”",
+        ell="Partners count aloud in 15s.", tier2="Hundred square: shade 10s, ring 15s.",
+        watch="Answering 150 first. “Is 30 in both lists?”"),
+    _gd(point="★★★ Common multiples of 3 and 8 between 50 and 100.",
+        steps="1. Common multiples: 24, 48, 72, 96. 2. Keep the ones from 50 to 100.",
+        tell="“Find all common multiples first, then check the size.”",
+        ell="Teach “taller than” and “shorter than”.", tier2="Give the 24s list.",
+        watch="Answering 48. “Is 48 taller than 50?”", reveals="Applies common multiples with limits. Skip if overloaded."),
+    _gd(point="★★★ Least common multiple in context: 40.",
+        steps="1. Count in 10s. 2. Count in 8s. 3. First match: 40. 4. Packs: 40 ÷ 10, 40 ÷ 8.",
+        tell="“Same number of hot dogs and buns. Find the first match.”",
+        ell="Teach “packs of” with a picture.", tier2="Draw packs of 10 and 8 until they match.",
+        watch="Answering 80 (10 × 8). “Is there a smaller match?”", reveals="Uses LCM in context. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Common multiples of 4 and 8: 8, 16, 24.", reveals="Sees the first common multiple is not 32.",
+        ell="Read it aloud. Point to “common”.", tier2="Times table square allowed. No other help.",
+        watch="Writing 32, 64, 96. Note it: re-teach lining up lists."),
+    _gd(point="Every 4 and every 6 days: 12 days.", reveals="Uses the least common multiple in context.",
+        ell="Read it aloud. Teach “every 4 days”.", tier2="Allow a calendar strip to mark.",
+        watch="Answering 24 or 10. Note it: re-teach with lists of 4s and 6s."),
+]): p["guide"] = g

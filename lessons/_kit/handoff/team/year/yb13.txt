@@ -1,0 +1,10 @@
+G3 | W13 | none | - | Flexibly partition decimals | wrm B9 S4 | ccss  | kind support_block
+G3 | W13 | none | - | Partition decimals | wrm B9 S3 | ccss  | kind support_block
+G3 | W13 | none | - | Describe position using coordinates | wrm B14 S1 | ccss  | kind support_block
+G3 | W13 | none | - | Plot coordinates | wrm B14 S2 | ccss  | kind support_block
+G4 | W13 | old | G4_Decompose_a_fraction | Decompose a fraction into a sum of fractions (equations and drawings) | wrm None | ccss 4.NF.B.3 | kind ccss_build
+G4 | W13 | old | G4_Add_subtract_fractions_same_denominator | Add and subtract fractions with the same denominator | wrm B4 S9 | ccss 4.NF.B.3 | kind standard
+G4 | W13 | old | G4_Compare_and_order_fractions_greater_than_1 | Compare and order fractions greater than 1 | wrm B4 S8 | ccss 4.NF.A.2 | kind standard
+G4 | W13 | old | G4_Order_fractions_less_than_1 | Order fractions less than 1 | wrm B4 S7 | ccss 4.NF.A.2 | kind standard
+G4 | W13 | none | - | Problem solving with coordinates | wrm B11 S2 | ccss  | kind support_block
+G4 | W13 | none | - | Read and plot coordinates | wrm B11 S1 | ccss  | kind support_block

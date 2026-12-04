@@ -1,0 +1,394 @@
+"""G2 · Odd and even numbers (custom CCSS lesson #27, 2.OA.C.3).
+No White Rose step: written from CCSS 2.OA.C.3 and its Essential Element EE.2.OA.3 (equally distribute even numbers
+of objects between two groups). MW4K sheets the site lists for it used as problem ideas, reworded and redrawn:
+Number Sense 02 Group in Pairs (circle pairs, write odd or even), 13 Count and Identify, 01 Odd and Even
+(circle the odd / even numbers), 08 Writing Double Facts (8 = ___ + ___, 14 marbles, 10 children in 2 rows).
+Pictures for SPED/ELL: counters in pairs (green rings, the one left over in red), cubes in pairs, 2 rows
+(flat end = even, one sticking out = odd), and 2 equal groups for the doubles fact."""
+import svg
+from lessons import BOX, SBOX, lines, choices, _gd
+from defs.g2_the_4_times_table import track4
+
+_F = 'font-family="Andika, sans-serif"'
+BLUE, RED, GREEN, YEL = "#2f86d6", "#e04a3a", "#2e9b4f", "#f2c300"
+
+
+def _write(s):
+    return s.replace('<svg ', '<svg data-write="1" ', 1)
+
+
+def _obj(cx, cy, r, kind, color):
+    """one object: a counter, a star or an apple."""
+    if kind == "star":
+        import math
+        pts = " ".join(f'{cx + (r if i % 2 == 0 else r * 0.45) * math.sin(i * math.pi / 5):.1f},'
+                       f'{cy - (r if i % 2 == 0 else r * 0.45) * math.cos(i * math.pi / 5):.1f}' for i in range(10))
+        return f'<polygon points="{pts}" fill="{YEL}" stroke="#222" stroke-width="1.6" stroke-linejoin="round"/>'
+    if kind == "apple":
+        return (f'<circle cx="{cx}" cy="{cy+2}" r="{r*0.9}" fill="{RED}" stroke="#222" stroke-width="1.6"/>'
+                f'<line x1="{cx}" y1="{cy-r*0.7}" x2="{cx+2}" y2="{cy-r*1.15}" stroke="#5a3a1a" stroke-width="3" stroke-linecap="round"/>'
+                f'<ellipse cx="{cx+r*0.42}" cy="{cy-r*0.92}" rx="{r*0.32}" ry="{r*0.16}" fill="{GREEN}" stroke="#222" stroke-width="1"/>')
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}" stroke="#222" stroke-width="1.6"/>'
+
+
+def pairs(n, per_row=8, r=17, gap=50, kind="counter", color=BLUE, rings=False):
+    """n objects in rows, spaced so pairs can be circled. rings=True draws a green ring round each pair and a red
+    dashed ring with 'left over' round an odd one out. rings=False leaves them for students to circle (data-write)."""
+    rows = (n + per_row - 1) // per_row
+    rowh = 2 * r + 34
+    pad = 14
+    body = ""
+    for i in range(n):
+        c, rw = i % per_row, i // per_row
+        # a little extra space between pairs, so pairs read as pairs
+        cx = pad + r + c * gap + (c // 2) * 8
+        cy = pad + r + 6 + rw * rowh
+        if rings and i % 2 == 0 and i + 1 < n:
+            body += (f'<rect x="{cx-r-7}" y="{cy-r-8}" width="{gap+2*r+14}" height="{2*r+16}" rx="{r+8}" '
+                     f'fill="#eaf6ee" stroke="{GREEN}" stroke-width="3"/>')
+        if rings and i == n - 1 and n % 2 == 1:
+            body += (f'<circle cx="{cx}" cy="{cy}" r="{r+9}" fill="#fdecea" stroke="{RED}" stroke-width="3" stroke-dasharray="6 4"/>'
+                     f'<text x="{cx}" y="{cy+r+29}" {_F} font-size="16" font-weight="700" fill="{RED}" text-anchor="middle">left over</text>')
+    for i in range(n):
+        c, rw = i % per_row, i // per_row
+        cx = pad + r + c * gap + (c // 2) * 8
+        cy = pad + r + 6 + rw * rowh
+        body += _obj(cx, cy, r, kind, color)
+    cols = min(n, per_row)
+    W = 2 * pad + 2 * r + (cols - 1) * gap + ((cols - 1) // 2) * 8
+    H = 2 * pad + rows * rowh - 22 + (14 if rings and n % 2 else 0)
+    out = svg._svg(W, H, body)
+    return out if rings else _write(out)
+
+
+def tower(n, s=34, label=True):
+    """n cubes put in pairs, partners one above the other: 2 rows of cubes.
+    Even: the end is flat. Odd: one red cube sticks out with no partner."""
+    k = (n + 1) // 2
+    pad = 6
+    lab = 130 if label and n % 2 else 0
+    W = pad * 2 + k * s + lab
+    H = pad * 2 + 2 * s
+    body = ""
+    for i in range(n):
+        col, row = i // 2, i % 2
+        x = pad + col * s
+        y = pad + row * s
+        odd_end = (n % 2 == 1 and i == n - 1)
+        body += f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{RED if odd_end else BLUE}" stroke="#222" stroke-width="1.8"/>'
+        if odd_end and label:
+            ym = y + s / 2
+            body += (f'<line x1="{x+s+8}" y1="{ym}" x2="{x+s+26}" y2="{ym}" stroke="{RED}" stroke-width="3"/>'
+                     f'<polygon points="{x+s+3},{ym} {x+s+13},{ym-6} {x+s+13},{ym+6}" fill="{RED}"/>'
+                     f'<text x="{x+s+32}" y="{ym+6}" {_F} font-size="18" font-weight="700" fill="{RED}">no partner</text>')
+    return svg._svg(W, H, body)
+
+
+def two_boxes(a=0, b=0, w=None, r=14, gap=38, label=("Group 1", "Group 2"), hold=4):
+    """2 groups side by side (rounded boxes). a, b counters in each; 0 leaves the box empty to draw in."""
+    per = max(a, b, hold)
+    cols = min(per, 4)
+    rows = (per + cols - 1) // cols
+    bw = w or (18 + cols * gap)
+    bh = 34 + rows * gap
+    body = ""
+    for t, n in enumerate((a, b)):
+        x0 = 4 + t * (bw + 26)
+        body += (f'<rect x="{x0}" y="4" width="{bw}" height="{bh}" rx="14" fill="#fff8e1" stroke="#222" stroke-width="2"/>'
+                 f'<text x="{x0+bw/2}" y="24" {_F} font-size="15" font-weight="700" text-anchor="middle">{label[t]}</text>')
+        for i in range(n):
+            cx = x0 + 9 + gap / 2 + (i % cols) * gap
+            cy = 34 + gap / 2 + (i // cols) * gap - 4
+            body += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{BLUE}" stroke="#222" stroke-width="1.6"/>'
+    out = svg._svg(8 + 2 * bw + 26, bh + 8, body)
+    return out if (a or b) else _write(out)
+
+
+def side(*items, gap=60):
+    """pictures side by side with a big label under each: (svg, label)."""
+    import re
+    parts = []
+    H = max(float(re.search(r'height="([\d.]+)"', s).group(1)) for s, _ in items)
+    for s, lab in items:
+        w = float(re.search(r'width="([\d.]+)"', s).group(1)); h = float(re.search(r'height="([\d.]+)"', s).group(1))
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s)
+        vb = re.search(r'viewBox="([^"]+)"', s).group(1)
+        pic = svg._svg(w, H, f'<svg x="0" y="0" width="{w}" height="{h}" viewBox="{vb}">{inner}</svg>')
+        cap = svg._svg(w, 34, f'<text x="{w/2}" y="26" {_F} font-size="22" font-weight="700" text-anchor="middle">{lab}</text>')
+        parts.append(svg.stack(pic, cap, gap=6))
+    return svg.side_by_side(*parts, gap=gap)
+
+
+def speech_big(name, lines_, w=260):
+    """a speech bubble with large text."""
+    h = 44 + 36 * len(lines_)
+    body = (f'<rect x="3" y="3" width="{w}" height="{h}" rx="16" fill="white" stroke="#222" stroke-width="2.5"/>'
+            f'<polygon points="30,{h+2} 30,{h+22} 54,{h+2}" fill="white" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>'
+            f'<rect x="28" y="{h-2}" width="28" height="5" fill="white"/>'
+            f'<text x="18" y="32" {_F} font-weight="700" font-size="26">{name}:</text>')
+    for k, t in enumerate(lines_):
+        body += f'<text x="18" y="{70+k*36}" {_F} font-size="28">{t}</text>'
+    return svg._svg(w + 6, h + 26, body)
+
+
+def left_label(t, pic):
+    """a big number to the left of a picture."""
+    import re
+    h = float(re.search(r'height="([\d.]+)"', pic).group(1))
+    lab = svg._svg(44, h, f'<text x="2" y="{h/2+9}" {_F} font-size="26" font-weight="700">{t}</text>')
+    return svg.side_by_side(lab, pic, gap=6)
+
+
+def oe():
+    """circle one: odd / even."""
+    return '<span class="pick">odd</span> <span class="pick">even</span>'
+
+
+def pairs_work(n):
+    return (f'<p class="frame">{BOX} pairs. {BOX} left over.</p>'
+            f'<p class="frame">{n} is {oe()}</p>')
+
+
+def dbl(n=None):
+    return f'<p class="frame">{n if n is not None else BOX} = {BOX} + {BOX}</p>'
+
+
+L = dict(
+    id="G2_Odd_and_even_numbers", warm_h=30, check_h=48,
+    tools=["counters", "cube", "tenframe", "hundred"],
+    grade="Grade 2",
+    title="Odd and even numbers",
+    ican="I can tell if a number is odd or even. I can write an even number as a double.",
+    ccss="2.OA.C.3",
+    wrm="Custom CCSS lesson · #27",
+    warm_domains=["Number", "Add", "Shapes", "Length"],
+    warm=[
+        dict(low=dict(q=f'What is <b>1 more</b>?<p class="big">39 → {SBOX}</p>', a="40", slide="1 more than 39 is ___"),
+             high=dict(q=f'What is <b>10 more</b>?<p class="big">57 → {SBOX}</p>', a="67", slide="10 more than 57 is ___")),
+        dict(low=dict(q=f'<p class="big">34 + 25 = {SBOX}</p>', a="59", slide="34 + 25 = ___"),
+             high=dict(q=f'<p class="big">47 + 38 = {SBOX}</p>', a="85", slide="47 + 38 = ___")),
+        dict(low=dict(q=f'An octagon has {SBOX} sides.', a="8", slide="An octagon has ___ sides."),
+             high=dict(q=f'A square-based pyramid has {SBOX} vertices.', a="5", slide="A square-based pyramid has ___ vertices.")),
+        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+             high=dict(q=f'A door is about…{choices(["2 cm", "2 m"])}', a="2 m", slide="A door is about 2 cm or 2 m tall?")),
+    ],
+    prereq=[
+        dict(q=f'Count in 2s.<p class="big">2, 4, 6, {SBOX}</p>', a="8", slide="Count in 2s: 2, 4, 6, ___"),
+        dict(q=f'<p class="big">5 + 5 = {SBOX}</p>', a="10", slide="5 + 5 = ___"),
+        dict(q=f'Are the 2 groups <b>equal</b>?<div class="vis">{two_boxes(3, 3, r=11, gap=30, label=("", ""))}</div>'
+               '<p class="frame"><span class="pick">Yes</span> <span class="pick">No</span></p>',
+             a="Yes (3 and 3)", slide="Are the 2 groups equal? 3 counters and 3 counters."),
+    ],
+    intro=dict(
+        vocab=[("pair", "2 together"), ("even", "every one has a partner"), ("odd", "1 is left over")],
+        svg=side((svg.stack(pairs(6, per_row=6, rings=True), tower(6), gap=18), "6 is even"),
+                 (svg.stack(pairs(7, per_row=8, rings=True), tower(7), gap=18), "7 is odd"), gap=50),
+        rule="Make pairs. No one left over: even. 1 left over: odd. Even numbers end in 0, 2, 4, 6 or 8.",
+        stem="___ is even. Every one has a partner.  ___ is odd. 1 is left over.",
+    ),
+    ido=[
+        dict(prompt="Make pairs. Is 9 odd or even?", svg=pairs(9, per_row=6, rings=True), work=pairs_work(9),
+             a="4 pairs. 1 left over. 9 is odd.",
+             notes="DO: Ring 2 counters at a time with your finger. SAY: 'A pair is 2 together.' Count the pairs: 1, 2, 3, 4. Point to the last one. SAY: 'This one has no partner. 1 is left over, so 9 is odd.' Students say: '9 is odd. 1 is left over.'"),
+        dict(prompt="Put 12 cubes in pairs. Is 12 odd or even? Write a doubles fact.",
+             svg=svg.stack(left_label("12", tower(12)), left_label("11", tower(11)), gap=22)
+             .replace('<svg ', '<svg style="max-height:330px" ', 1),
+             work=f'<p class="frame">12 is {oe()}</p>' + dbl(12),
+             a="12 is even (flat end). 12 = 6 + 6. (11 is odd: 1 cube has no partner.)",
+             notes="DO: Build 12 with real cubes, in 2 rows, each cube with a partner. SAY: 'Look at the end. It is flat: every cube has a partner. 12 is even.' Run a finger along each row: 'This row is 6, this row is 6. 2 equal groups. 12 = 6 + 6. That is a doubles fact.' Then show 11: 'One cube sticks out. It has no partner. 11 is odd.'"),
+    ],
+    wedo=[
+        dict(prompt="Circle the pairs. Is 11 odd or even?", svg=pairs(11, per_row=6, kind="star"), work=pairs_work(11),
+             a="5 pairs. 1 left over. 11 is odd.",
+             notes="Students circle 2 stars at a time on the sheet. ASK: 'How many pairs? Is any star left over?' Chorus: '11 is odd. 1 is left over.'"),
+        dict(prompt="Count in 2s. Fill in the even numbers.",
+             svg=track4(["0", "2", "4", "", "8", "", "12", "", "", "18", ""], w=60, h=52, per_row=6),
+             work=f'<p class="frame">Even numbers end in {SBOX} {SBOX} {SBOX} {SBOX} {SBOX}</p>',
+             a="6, 10, 14, 16, 20. They end in 0, 2, 4, 6, 8.",
+             notes="Count in 2s together, finger on each box, whisper the odd numbers in between. ASK: 'Look at the last digit. What do you notice?' (0, 2, 4, 6, 8 again and again)."),
+        dict(prompt="Share 14 counters into 2 equal groups. Draw them. Write the doubles fact.", svg=two_boxes(0, 0, hold=8),
+             work=dbl(14), a="7 in each group. 14 = 7 + 7",
+             notes="Partners deal 14 real counters: one for you, one for me. Then draw them. ASK: 'Are the groups equal? Is anything left over?' (no, so 14 is even). Say: '14 = 7 + 7.'"),
+        dict(prompt="Is 16 odd or even? How do you know?", svg=tower(16),
+             work=f'<p class="frame">16 is {oe()}</p>' + dbl(16),
+             a="Even: flat end, every cube has a partner. 16 = 8 + 8",
+             notes="Cold call: 'Look at the end. Is it flat?' Count the cubes in one row: 8. SAY: '8 and 8. 16 = 8 + 8. 16 is even.' Students say the stem to a partner."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Circle the pairs. Is 7 odd or even?", svg=pairs(7, per_row=8, kind="apple"), work=pairs_work(7),
+             a="3 pairs. 1 left over. 7 is odd."),
+        dict(stars=1, prompt="Is 10 odd or even? Write the doubles fact.", svg=tower(10),
+             work=f'<p class="frame">10 is {oe()}</p>' + dbl(10), a="Even. 10 = 5 + 5"),
+        dict(stars=1, prompt="Circle odd or even.",
+             work=f'<p class="frame">4 is {oe()}</p><p class="frame">9 is {oe()}</p><p class="frame">6 is {oe()}</p>',
+             a="4 even · 9 odd · 6 even"),
+        dict(stars=2, prompt="Complete the doubles facts.", work=dbl(6) + dbl(14) + dbl(18),
+             a="6 = 3 + 3 · 14 = 7 + 7 · 18 = 9 + 9"),
+        dict(stars=2, prompt="Circle the even numbers.", work=choices([3, 12, 15, 20]) + choices([17, 8, 19, 14]),
+             a="12, 20, 8, 14"),
+        dict(stars=2, prompt="10 children stand in 2 equal lines. How many in each line?", svg=two_boxes(0, 0, label=("Line 1", "Line 2"), hold=6),
+             work=dbl(10), a="5 in each line. 10 = 5 + 5"),
+        dict(stars=3, prompt="Sam says 13 is even. Is Sam correct?", svg=speech_big("Sam", ["13 is even.", "13 = 6 + 7"]),
+             work='<p class="frame"><span class="pick">Yes</span> <span class="pick">No</span></p>'
+                  f'<p class="frame">13 is {oe()}</p>',
+             a="No. 6 and 7 are not equal. 13 is odd: 6 pairs and 1 left over."),
+        dict(stars=3, prompt="I am even. I am between 11 and 15. I am not 12. What number am I?",
+             work=f'<p class="frame">I am {BOX}</p>' + dbl(), a="14. 14 = 7 + 7"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Circle the pairs. Is 15 odd or even?", svg=pairs(15, per_row=8), work=pairs_work(15),
+             a="7 pairs. 1 left over. 15 is odd."),
+        dict(wide=True, prompt="18 is even. Write it as a doubles fact.", work=dbl(18), a="18 = 9 + 9"),
+    ],
+)
+
+# ---------- Custom guide (Guide D format), keyed to problem types ----------
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.OA.C.3"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Make pairs: if every object has a partner the number is even, and if 1 is left over it is odd. An even number shares into 2 equal groups, so it is a double: “___ is even. ___ = ___ + ___.”</p>
+<div class="dnm"><b>Do not miss:</b> even means 2 equal groups with nothing left over (8 = 4 + 4). 13 = 6 + 7 is not a double, so it does not make 13 even.</div>
+<h4>Key model</h4><p>Counters ringed in pairs, then cubes in 2 rows (flat end = even), then 2 equal groups and the doubles fact.</p>
+<h4>Avoid</h4><p>Teaching the last-digit rule before students have paired real objects. Numbers past 20 (CCSS 2.OA.C.3 is up to 20). Odd + even rules are a later lesson.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, shapes, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count in 2s: 2, 4, 6, 8.</li><li>A double: 5 + 5 = 10.</li><li>Equal groups: are 3 and 3 the same?</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot count in 2s or see that two groups are equal, start with sharing: deal 6 or 8 cubes into 2 cups, “one for you, one for me”, and check the cups match (EE.2.OA.3).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pair</b> = 2 together</li><li><b>even</b> = every one has a partner</li><li><b>odd</b> = 1 is left over</li></ul>
+<h4>Teacher words</h4><ul><li>“Make pairs. Is any one left over?”</li><li>“Is the end flat?”</li><li>“Can you share it into 2 equal groups? Write the doubles fact.”</li></ul>
+<h4>Routine</h4><p>Build it, pair it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Ring counters in pairs: 9 is 4 pairs and 1 left over, so odd.</li><li>Build 12 cubes in 2 rows: the end is flat, so 12 is even. Each row is 6: 12 = 6 + 6, a doubles fact.</li><li>Build 11 the same way: one cube sticks out with no partner, so 11 is odd.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts the pairs as the answer</b> (“9 is 4”): “4 pairs. Now, is any one left over?”</li><li><b>Thinks odd means strange or wrong:</b> say “odd means 1 has no partner”.</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A makes pairs or shares, partner B says the stem; swap.</p>
+<h4>Watch for</h4><ul><li><b>Circles groups of 3 or loops one object twice:</b> touch 2, ring, move on.</li><li><b>Unequal groups when sharing</b> (6 and 8): deal one at a time, one for you, one for me.</li></ul>
+<h4>If stuck</h4><p>Use real cubes and a smaller number (6 or 7), then come back.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and counters on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: make pairs to decide odd or even, and the doubles fact. Leave the ★★★ Sam and riddle problems until pairing is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>15 objects: 7 pairs, 1 left over, odd. Shows: pairing to decide odd or even.</li><li>18 = 9 + 9. Shows: an even number as a sum of two equal addends.</li></ul>
+<h4>Show call</h4><p>Show 13 = 6 + 7: “Is this a doubles fact? Is 13 even?” (no: 6 and 7 are not equal, 1 is left over).</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ is even. Every one has a partner.” “___ is odd. 1 is left over.” “___ = ___ + ___.”</p><h4>Support</h4><p>Keep cubes, counters and 2 paper cups (for sharing) on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a 100 square for 1 more and 10 more. Have base ten and a pyramid shape on the table.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Count on in 2s from 2.", say="“2, 4, 6… what comes next?”",
+        ell="Point to each number as the class says it. Frame: “After 6 comes ___.”",
+        tier2="Say the numbers quietly and the 2s loudly: 1, <b>2</b>, 3, <b>4</b>. Or tap a number track.",
+        watch="Counting in 1s (writing 7). Response: “Each step is 2. 6 and 2 more is…?”",
+        stuck="Gate: if counting in 2s is not secure, pair cubes and count the pairs in 2s before the lesson."),
+    _gd(point="Know a double: 5 + 5.", say="“5 and 5 more. How many?”",
+        ell="Show two open hands: “5 and 5.” Frame: “5 and 5 is ___.”",
+        tier2="Show 5 fingers on each hand.",
+        watch="Writing 9 or 11 (counting on wrong). Response: “Count all my fingers with me.”",
+        stuck="Doubles are the doubles facts of today's lesson. If not secure, model with cubes."),
+    _gd(point="See if 2 groups are equal.", say="“Count each group. Are they the same?”",
+        ell="Teach “equal” = the same. Students point to each group and say the number.",
+        tier2="EE.2.OA.3: match the counters one to one with a finger across the two boxes.",
+        watch="Answering from the box size, not the counters. Response: “Count the counters in each box.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Make pairs. No one left over: even. 1 left over: odd.",
+                       ell="Pre-teach 3 words only: pair, even, odd. Say each word, students repeat, point to the picture. Gesture: two fingers together for “pair”.",
+                       student="“6 is even. Every one has a partner. 7 is odd. 1 is left over.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: students pair real counters before they look at a picture. EE.2.OA.3: deal even numbers of objects into 2 equal groups, one for you, one for me.")
+for p, g in zip(L["ido"], [
+    _gd(point="Ring objects 2 at a time. Is any one left over?", say="“A pair is 2 together. How many pairs? Is any one left over?”",
+        student="“There are 4 pairs and 1 left over. 9 is odd.”",
+        ell="Point and say “partner” as you ring each pair; students echo.",
+        tier2="EE.2.OA.3: students pair 9 real counters on the table, sliding each pair to one side.",
+        watch="Giving 4 (the number of pairs) as the answer. Response: “4 pairs. Now look: is 9 odd or even?”"),
+    _gd(point="Cubes in 2 rows: a flat end is even, one cube sticking out is odd. The 2 rows are 2 equal groups: a doubles fact.",
+        say="“Look at the end. Is it flat? How many in this row? And this one? 12 = 6 + 6.”",
+        student="“12 is even. The end is flat. 12 = 6 + 6. 11 is odd. 1 cube has no partner.”",
+        ell="Gesture “flat” with a flat hand at the end of the rows. Frame: “The end is flat, so ___ is even.”",
+        tier2="EE.2.OA.3: students deal real cubes into 2 rows, one for you, one for me, then run a finger along the end.",
+        watch="Writing 12 = 5 + 7 (parts not equal): “Are the rows the same length?” Counting all the cubes again instead of looking at the end."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Circle 2 at a time, then check for one left over.", say="“Touch 2, circle, move on. How many pairs? Any left over?”",
+        student="“There are 5 pairs and 1 left over. 11 is odd.”",
+        ell="Partners say the stem together, then one alone.",
+        tier2="Put a cube on each star, then pair the cubes before circling.",
+        watch="Circling 3 together or looping one star twice. Response: “Touch 2, circle, move on.”"),
+    _gd(point="Counting in 2s from 0 gives the even numbers. They end in 0, 2, 4, 6 or 8.", say="“Look at the last digit. What do you notice?”",
+        ell="Pre-teach “last digit” by pointing to the ones digit. Frame: “Even numbers end in ___.”",
+        tier2="Whisper the odd numbers, say the even numbers loudly, tapping each box.",
+        watch="Writing 11 after 10 (counting in 1s). Response: “Each step is 2. 10 and 2 more is 12.”",
+        reveals="Whether the student sees the 0, 2, 4, 6, 8 pattern."),
+    _gd(point="Share an even number into 2 equal groups and write the double.", say="“One for you, one for me. Is anything left over?”",
+        student="“There are 7 in each group. 14 = 7 + 7. 14 is even.”",
+        ell="Chant “one for you, one for me” while dealing. Frame: “___ in each group.”",
+        tier2="EE.2.OA.3: deal 14 real counters first, then draw them.",
+        watch="Unequal groups (6 and 8). Response: “Count each group. Are they the same?”",
+        stuck="Drop to 8 counters, then come back to 14."),
+    _gd(point="Use the 2 rows: flat end means even. One row is half.", say="“Is the end flat? How many in one row?”",
+        student="“16 is even. 16 = 8 + 8.”",
+        ell="Students answer “How do you know?” with the stem: “The end is flat. Every cube has a partner.”",
+        tier2="Build 16 with real cubes in 2 rows; cover one row and count the other.",
+        watch="Writing 16 = 10 + 6. Response: “Are 10 and 6 equal? Find two numbers that are the same.”",
+        stuck="Forced choice: “Is 16 = 8 + 8 or 9 + 7 a doubles fact?”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Pair objects, then decide odd or even.",
+        steps="1. Circle 2 apples. 2. Keep circling 2 at a time. 3. Is one left over? 4. Write odd or even.",
+        tell="“Touch 2, circle, move on. Look for one with no partner.”",
+        ell="Frame: “There are ___ pairs and ___ left over. 7 is ___.”",
+        tier2="Put a cube on each apple, then pair the cubes.",
+        watch="Writing 3 (the pairs) as the answer. Response: “3 pairs. Is 7 odd or even?”"),
+    _gd(point="Flat end: even. One row gives the doubles fact.",
+        steps="1. Look at the end of the rows. 2. Flat? It is even. 3. Count one row. 4. Write 10 = ___ + ___.",
+        tell="“Both numbers in the doubles fact are the same.”",
+        ell="Gesture “flat” with a flat hand. Frame: “10 is even. 10 = ___ + ___.”",
+        tier2="Build it with real cubes.",
+        watch="10 = 6 + 4 (parts not equal). Response: “Are 6 and 4 the same? Count one row.”"),
+    _gd(point="Odd or even for numbers to 10.",
+        steps="1. Make the number with cubes or dots. 2. Make pairs. 3. One left over? Circle odd. None? Circle even.",
+        tell="“Make pairs for each number. Check for one left over.”",
+        ell="Students say each answer aloud: “4 is even.” “9 is odd.”",
+        tier2="Build each number with cubes in pairs.",
+        watch="Calling 9 even because it is “big”. Response: “Big or small does not matter. Make pairs.”"),
+    _gd(point="★★ Even number as a sum of two equal addends.",
+        steps="1. Share the number into 2 equal groups. 2. Count one group. 3. Write it twice: “___ + ___”.",
+        tell="“The two numbers must be the same. Check: add them back.”",
+        ell="Frame: “6 is 3 and 3.” Say each fact before writing.",
+        tier2="Halve with cubes in 2 cups, one for you, one for me.",
+        watch="Writing 14 = 10 + 4 (not equal parts). Response: “Are 10 and 4 the same? Share it into 2 cups.”",
+        reveals="Whether the student links even and doubles. Tier 2: halve with cubes in 2 cups."),
+    _gd(point="★★ Spot even numbers by the last digit or by pairing.",
+        steps="1. Look at the last digit. 2. Is it 0, 2, 4, 6 or 8? 3. Circle it.",
+        tell="“Look at the last digit. Even numbers end in 0, 2, 4, 6 or 8.”",
+        ell="Students say “even” or “odd” for each number before circling.",
+        tier2="Check each with cubes, or on the 2s track from the We Do.",
+        watch="Choosing 15 or 17 because they are near 14 or 16. Response: “What is the last digit? Is it on the even list?”",
+        reveals="Whether the last-digit pattern is secure."),
+    _gd(point="★★ Word problem: 2 equal lines is sharing into 2 equal groups.", say="“Draw the children one at a time, one in each line.”",
+        steps="1. Draw one dot in Line 1, one in Line 2. 2. Keep going to 10 dots. 3. Count one line. 4. Write 10 = ___ + ___.",
+        tell="“The 2 lines must be equal. Draw one in each line at a time.”",
+        ell="Pre-teach “line” (children standing one behind another). Frame: “There are ___ in each line.”",
+        tier2="EE.2.OA.3: draw dots in the 2 lines one at a time.",
+        watch="Writing 10 = 2 + 8. Response: “Is each line the same? Count them.”"),
+    _gd(point="★★★ Two parts are not enough: they must be equal.", student="“Sam is wrong. 6 and 7 are not equal. 13 is odd.”",
+        steps="1. Look at Sam's fact: 6 + 7. 2. Are the parts equal? 3. Make pairs with 13. 4. One left over? Then odd.",
+        tell="“Even means 2 equal groups. Check if 6 and 7 are the same.”",
+        ell="Pre-teach “correct” = right. Frame: “Sam is not correct because ___.”",
+        tier2="Build 13 cubes in 2 rows. Point to the one that sticks out.",
+        watch="Agreeing with Sam because 13 = 6 + 7 is true. Response: “It adds up, but are the groups equal?”",
+        reveals="Whether the student knows even means 2 EQUAL groups. Skip if overloaded."),
+    _gd(point="★★★ Reason with clues: even, between 11 and 15, not 12.",
+        steps="1. Write 12, 13, 14. 2. Cross out the odd ones. 3. Cross out 12. 4. Write the doubles fact.",
+        tell="“Use one clue at a time. Cross out as you go.”",
+        ell="Pre-teach “between” with two hands and a gap. Read each clue aloud together.",
+        tier2="List 11 to 15 and cross out the odd ones, then 12.",
+        watch="Answering 13 (between, but odd). Response: “Check clue 1. Is 13 even?”",
+        reveals="Applying odd and even to a riddle. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Circle pairs in 15 objects: 7 pairs, 1 left over, odd.",
+        ell="Students use the stem: “There are ___ pairs and ___ left over.”",
+        tier2="Allow cubes to place on the objects.",
+        watch="Writing 7 as the answer. Response: “7 pairs. Is 15 odd or even?”",
+        reveals="Pairing to decide odd or even. Students who answer 7 counted pairs only."),
+    _gd(point="Write 18 as a doubles fact: 18 = 9 + 9.",
+        ell="Read the prompt aloud. Point to the two boxes: “the same number”.",
+        tier2="Allow 18 cubes and 2 cups to share.",
+        watch="Writing 10 + 8. Response: “Are the two numbers the same?”",
+        reveals="An even number as a sum of two equal addends. Students who write 10 + 8 need more sharing with cubes."),
+]): p["guide"] = g
