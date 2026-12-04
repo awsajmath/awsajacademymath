@@ -70,7 +70,7 @@ L = dict(
              a="An arrow at the first mark after 0."),
         dict(stars=3, prompt="Both jugs hold 1 liter. Tiny says: “Jug A has more water.” Circle True or False. Explain why.",
              svg=row([jug1(2, 1, wd=110, ht=300, label="1 liter"), jug1(2, 1, wd=230, ht=150, label="1 liter")], gap=60),
-             work=TF + fr(f"Both jugs have {SF(1, 2)} {pick('liter', 'meter')}."), a="False. Both have 1/2 liter. Choose liter."),
+             work=TF + fr(f"Both jugs have {SF(1, 2)} {pick('liter', 'meter')}."), a="False. Both have 1/2 liter."),
         dict(stars=3, prompt="Which bag is the heaviest? Circle.", svg=row([dial1(4, 1, r=100), dial1(4, 3, r=100), dial1(4, 2, r=100)], gap=30),
              work=mc(["A", "B", "C"]), a="b) B (3/4 kg)"),
     ],
@@ -311,7 +311,7 @@ set_nopencil(L, {
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['2 quarters', '3 quarters', '4 quarters'], answer='3 quarters', correct_when='Points to or taps 3 quarters: 3 quarters', tool={'k': 'scale', 'mode': 'dial', 'max': 1, 'unit': 'kg', 'step': 0.25, 'minor': 1, 'value': 0.75}),
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['1 3', '2 3', '3 3'], answer='2 3', correct_when='Points to or taps 2 3: b) 2 thirds', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 3, 'labels': 'all', 'marks': ['2/3']}),
         dict(mode='build', prompt='Use the number line to show an arrow at 1 quarter.', correct_when='Builds it: An arrow at the first mark after 0.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4, 'labels': 'all', 'marks': ['1/4']}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Both have 1 half liter. Choose liter.', tool={'k': 'jug', 'max': 1, 'unit': 'liter', 'step': 0.5, 'minor': 1, 'value': 0.5}),
+        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Both have 1 half liter.', tool={'k': 'jug', 'max': 1, 'unit': 'liter', 'step': 0.5, 'minor': 1, 'value': 0.5}),
         dict(mode='point', prompt='Point to the one: which bag is the heaviest?', correct_when='Points to b) B (3 quarters kg)', tool={'k': 'scale', 'mode': 'dial', 'max': 1, 'unit': 'kg', 'step': 0.25, 'minor': 1, 'value': 0.75}),
     ],
     "exit": [

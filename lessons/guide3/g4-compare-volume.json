@@ -1,0 +1,185 @@
+{
+ "slug": "g4-compare-volume",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find and compare the volumes of shapes made of cubes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find and compare the volumes of shapes made of cubes.",
+    "mistake": "Thinks the taller shape always has the greater volume."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is greater: −3 or −7?",
+   "look_for": {
+    "right": "1: 24 · 2: −3 · 3: 713 · 4: 24 cm²",
+    "mistake": "Says −7: thinks −7 is greater because 7 is greater than 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is greater: −3 or −7?",
+   "look_for": {
+    "right": "1: 24 · 2: −3 · 3: 713 · 4: 24 cm²",
+    "mistake": "Says −7: thinks −7 is greater because 7 is greater than 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many cubes in the tower?",
+   "look_for": {
+    "right": "A: < · B: 4 · C: 12",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many cubes in the tower?",
+   "look_for": {
+    "right": "A: < · B: 4 · C: 12",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is volume?",
+   "look_for": {
+    "right": "The space a shape takes up.",
+    "mistake": "Thinks volume is how tall a shape is."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each cube is 1 cm³, so count the cubes.",
+   "ask": "What are the volumes of A and B?",
+   "look_for": {
+    "right": "A = 5 cm³; B = 7 cm³. B has the greater volume.",
+    "mistake": "Says A is bigger because it looks taller."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count the cubes, not the height.",
+   "ask": "Is Amir right?",
+   "look_for": {
+    "right": "False. A is 6 cm³ and B is 8 cm³. B has the greater volume.",
+    "mistake": "Agrees with Amir: thinks taller means more volume."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count 1 layer, then count the layers.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "6; 12 cm³",
+    "mistake": "Counts only the top layer: writes 6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the cubes in each shape.",
+   "ask": "Which sign goes between A and B?",
+   "look_for": {
+    "right": "=",
+    "mistake": "Writes >: picks the taller shape."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find both volumes, then compare.",
+   "ask": "Which sign goes between A and B?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count the cubes in each shape.",
+   "ask": "Which shape has the greatest volume?",
+   "look_for": {
+    "right": "b) B (7 cm³; A is 4 cm³, C is 6 cm³)",
+    "mistake": "Picks the tallest shape without counting."
+   }
+  },
+  {
+   "n": 13,
+   "say": "We can compare by counting only when the cubes are the same size.",
+   "ask": "Is Jo right?",
+   "look_for": {
+    "right": "False. The cubes are not the same size, so we cannot compare by counting. Jo's cubes are bigger.",
+    "mistake": "Agrees with Jo: thinks 12 cubes is always more than 8."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 13, 14, 15, 16 or 17 cm³",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 13, 14, 15, 16 or 17 cm³",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many cubes are in 3 layers of 4?",
+   "look_for": {
+    "right": "1: < (5 cm³ and 6 cm³) · 2: 12 cm³",
+    "mistake": "Writes 7: adds 4 + 3."
+   }
+  },
+  {
+   "n": 17,
+   "say": "We can compare by counting only when the cubes are the same size.",
+   "ask": "Is Jo right?",
+   "look_for": {
+    "right": "False. The cubes are not the same size, so we cannot compare by counting. Jo's cubes are bigger.",
+    "mistake": "Agrees with Jo: thinks 12 cubes is always more than 8."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Some cubes are hidden, so count by layers.",
+   "ask": "What is the volume?",
+   "look_for": {
+    "right": "24 cubic inches (12 in a layer, 2 layers)",
+    "mistake": "Counts only the cubes it can see."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find both volumes first.",
+   "ask": "Which sign goes between A and B?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Picks the taller shape without counting."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Multiply the 3 lengths and check that you get 24.",
+   "ask": "What 3 lengths make a volume of 24 cm³?",
+   "look_for": {
+    "right": "for example 4 × 3 × 2, 6 × 2 × 2, 2 × 3 × 4 or 24 × 1 × 1",
+    "mistake": "Writes 3 numbers that add to 24."
+   }
+  }
+ ]
+}

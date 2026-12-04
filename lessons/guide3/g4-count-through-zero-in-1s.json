@@ -1,0 +1,176 @@
+{
+ "slug": "g4-count-through-zero-in-1s",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to count forwards and backwards through zero in 1s.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to count forwards and backwards through zero in 1s.",
+    "mistake": "Skips 0 when counting back: says 2, 1, −1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 615 − 238?",
+   "look_for": {
+    "right": "1: 56 · 2: 60 · 3: 20 · 4: 377",
+    "mistake": "Writes 423: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 615 − 238?",
+   "look_for": {
+    "right": "1: 56 · 2: 60 · 3: 20 · 4: 377",
+    "mistake": "Writes 423: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 1 less than 1 is ___?",
+   "look_for": {
+    "right": "A: 1 · B: 2 · C: 0",
+    "mistake": "Writes −1: counts one step too far."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 1 less than 1 is ___?",
+   "look_for": {
+    "right": "A: 1 · B: 2 · C: 0",
+    "mistake": "Writes −1: counts one step too far."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What comes after 0 when we count down?",
+   "look_for": {
+    "right": "−1, negative 1.",
+    "mistake": "Says 1: counts up again after 0."
+   }
+  },
+  {
+   "n": 7,
+   "say": "After 0 we keep counting down: negative 1, negative 2.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "−1, −2",
+    "mistake": "Writes 1, 2: counts up again after 0."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Colder means count down 4 from 2.",
+   "ask": "What is the temperature now?",
+   "look_for": {
+    "right": "−2 °C",
+    "mistake": "Writes 6 °C: counts up instead of down."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count down 1 at a time and never skip 0.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "0, −1",
+    "mistake": "Skips 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Counting on, the numbers go up: −4, −3, −2.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "−3, −1, 1",
+    "mistake": "Writes −5 after −4: counts the wrong way."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count back and say every number.",
+   "ask": "Is Jack right?",
+   "look_for": {
+    "right": "False. Jack skipped 0: 3, 2, 1, 0, −1, −2.",
+    "mistake": "Agrees with Jack: does not see that he skipped 0."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count on the line one step at a time.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "1 and −2",
+    "mistake": "Writes 2 for −2: forgets the minus sign."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 0, −1 · 2: −1 and −4 · 3: −10, −11 · 4: True · False (−4) · True",
+    "mistake": "Skips 0 when counting back."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 0, −1 · 2: −1 and −4 · 3: −10, −11 · 4: True · False (−4) · True",
+    "mistake": "Skips 0 when counting back."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the missing numbers in problem 1?",
+   "look_for": {
+    "right": "1: −1, −2 · 2: −2, 1",
+    "mistake": "Skips 0, or writes 1 and 2 with no minus sign."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Counting on, −3 comes after −4.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "−3, −1",
+    "mistake": "Writes −5: counts the wrong way."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Colder means count down.",
+   "ask": "What is the temperature now?",
+   "look_for": {
+    "right": "−4 °C",
+    "mistake": "Writes 4 °C: forgets the minus sign."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Count every jump, and 0 is a jump too.",
+   "ask": "Where do you land?",
+   "look_for": {
+    "right": "a) −2 (4, 3, 2, 1, 0, −1, −2)",
+    "mistake": "Picks b) 2: forgets the minus sign."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Show the jumps on the number line.",
+   "ask": "Where does Amira land?",
+   "look_for": {
+    "right": "3, 2, 1, 0, −1, −2: she ends at −2. She owes QR 2.",
+    "mistake": "Says 2: does not cross 0."
+   }
+  }
+ ]
+}

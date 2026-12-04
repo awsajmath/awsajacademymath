@@ -1,0 +1,203 @@
+{
+ "slug": "g2-make-3d-shapes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we make 3D shapes and count edges, faces and vertices.",
+   "ask": "How many edges does a cube have?",
+   "look_for": {
+    "right": "12 edges",
+    "mistake": "Counting only the edges you can see."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6 + 9?",
+   "look_for": {
+    "right": "1: 15 · 2: 5 · 3: 30 dh · 4: 59",
+    "mistake": "Writing 14 for 6 + 9."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 50 dh − 20 dh?",
+   "look_for": {
+    "right": "1: 15 · 2: 5 · 3: 30 dh · 4: 59",
+    "mistake": "Writing 3 for 50 dh − 20 dh."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is the name of the shape?",
+   "look_for": {
+    "right": "A: cube · B: 6 · C: rectangular prism",
+    "mistake": "Circling sphere for the cube."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many faces does a cube have?",
+   "look_for": {
+    "right": "A: cube · B: 6 · C: rectangular prism",
+    "mistake": "Writing 3: only the faces you see."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Straws make the edges and clay balls make the vertices.",
+   "ask": "What makes the vertices?",
+   "look_for": {
+    "right": "The clay balls.",
+    "mistake": "Calling a face a side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I count every straw, at the front and the back.",
+   "ask": "How many straws make a cube?",
+   "look_for": {
+    "right": "12 straws; 8 clay balls",
+    "mistake": "Counting 9 straws: only the front."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I count the cubes I see and the ones hidden behind.",
+   "ask": "How many cubes make this shape?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Writing 7 and missing a hidden cube."
+   }
+  },
+  {
+   "n": 9,
+   "say": "A square-based pyramid has 4 edges at the bottom and 4 going up.",
+   "ask": "How many straws are there?",
+   "look_for": {
+    "right": "8 straws; 5 clay balls",
+    "mistake": "Writing 4 straws."
+   }
+  },
+  {
+   "n": 10,
+   "say": "I count every straw, at the front and the back.",
+   "ask": "How many straws make a cube?",
+   "look_for": {
+    "right": "12 straws; 8 clay balls",
+    "mistake": "Counting 9 straws: only the front."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count the cubes, including the hidden ones.",
+   "ask": "How many cubes make this shape?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writing 5."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each edge is one straw.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Count the edges: straws = edges.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Cubes have flat faces, and a cone has a curved surface.",
+   "ask": "Can you make a cone from cubes?",
+   "look_for": {
+    "right": "False. Cubes make flat faces and straight edges. A cone has a curved surface.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many straws and clay balls are in problem 1?",
+   "look_for": {
+    "right": "1: 6 straws; 4 clay balls · 2: 9 straws; 6 clay balls · 3: Yes. It needs 8 straws and 5 clay balls.",
+    "mistake": "Counting a straw twice."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Can Ali make a square-based pyramid?",
+   "look_for": {
+    "right": "1: 6 straws; 4 clay balls · 2: 9 straws; 6 clay balls · 3: Yes. It needs 8 straws and 5 clay balls.",
+    "mistake": "Circling No because the numbers are not exact."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many straws make a square-based pyramid?",
+   "look_for": {
+    "right": "8 straws; 5 clay balls",
+    "mistake": "Writing 4 straws."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count the cubes, including the hidden ones.",
+   "ask": "How many cubes make this shape?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writing 2."
+   }
+  },
+  {
+   "n": 18,
+   "say": "A cube has 12 edges and 8 vertices.",
+   "ask": "Which kit makes a cube?",
+   "look_for": {
+    "right": "b) 12 straws, 8 balls",
+    "mistake": "Circling a."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the cubes, including the hidden ones.",
+   "ask": "How many cubes make this shape?",
+   "look_for": {
+    "right": "5",
+    "mistake": "Writing 4."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Turning a shape does not change it.",
+   "ask": "Is it a new shape?",
+   "look_for": {
+    "right": "No. It is the same shape, turned: the edges are the same lengths.",
+    "mistake": "Circling Yes."
+   }
+  },
+  {
+   "n": 21,
+   "say": "A rectangular prism has 12 edges.",
+   "ask": "Does a rectangular prism need 12 straws?",
+   "look_for": {
+    "right": "True. It has 12 edges.",
+    "mistake": "Circling False."
+   }
+  },
+  {
+   "n": 22,
+   "say": "One prism needs 12 straws, so two need 24.",
+   "ask": "How many straws make 2 rectangular prisms?",
+   "look_for": {
+    "right": "12; 24",
+    "mistake": "Writing 12."
+   }
+  }
+ ]
+}

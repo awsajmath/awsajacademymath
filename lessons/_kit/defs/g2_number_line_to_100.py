@@ -82,7 +82,7 @@ L = dict(
         dict(stars=3, prompt="Estimate the numbers the arrows are pointing to.", svg=nl(0, 100, 10, labels=[0, 50, 100], arrows=[(15, None), (45, None), (85, None)], W=400, fs=26, abw=62),
              work="", a="about 15 · about 45 · about 85 (each is halfway between two marks)"),
         dict(stars=3, prompt="Estimate where 27, 48 and 79 belong. Draw arrows.", svg=nl(0, 100, 10, labels=[0, 20, 40, 60, 80, 100], draw=True, W=400, fs=26, room=40),
-             work=frame(f'27 is between 20 and 30. It is closer to {BOX}'), a="27: a little before halfway between 20 and 30 (closer to 30) · 48: just before 50 · 79: just before 80"),
+             work=frame(f'27 is between 20 and 30. It is closer to {BOX}'), a="27: a little past halfway between 20 and 30 (closer to 30) · 48: just before 50 · 79: just before 80"),
     ],
     exit=[
         dict(wide=True, prompt="This line goes from 0 to 50 with 5 intervals. What is each interval worth?", svg=nl(0, 50, 5, labels=[0, 50], boxes=[10, 20, 30, 40], W=420, fs=24),
@@ -444,7 +444,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the number line to show where 10, 35 and 45 belong.', correct_when='Builds it: Each interval is worth 5. 10 is the 2nd mark · 35 is the 7th mark · 45 is the 9th mark ...', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 5, 'labels': [0, 25, 50], 'marks': [10, 35, 45]}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[60, 80, 100], answer=80, correct_when='Points to or taps 80: Each interval is worth 20: 20 · 40 · 60 · 80', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 20, 'labels': [0, 100]}),
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[14, 15, 16], answer=15, correct_when='Points to or taps 15: 15 · about 45 · about 85 (each is halfway between two marks)', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 50, 100], 'marks': [15, 45, 85]}),
-        dict(mode='build', prompt='Use the number line to show arrows.', correct_when='Builds it: 27: a little before halfway between 20 and 30 (closer to 30) · 48: just before 50 · 79 ...', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 20, 40, 60, 80, 100], 'marks': [27, 48, 79]}),
+        dict(mode='build', prompt='Use the number line to show arrows.', correct_when='Builds it: 27: a little past halfway between 20 and 30 (closer to 30) · 48: just before 50 · 79 ...', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': [0, 20, 40, 60, 80, 100], 'marks': [27, 48, 79]}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10. The line counts up in 10s: 10, 20, 30, 40', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'labels': [0, 50]}),

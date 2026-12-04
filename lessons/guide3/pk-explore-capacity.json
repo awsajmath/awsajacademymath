@@ -1,0 +1,19 @@
+{"slug": "pk-explore-capacity",
+ "slides": [
+  {"n": 1, "say": "Today we fill a container and count.", "ask": "When is a jug full?", "look_for": {"right": "It is full right to the top.", "mistake": "Says it is full when it is only half full."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: the plate on the right · 3: the brick · 4: the square", "mistake": "Counts the middle dot twice and says 6."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which plate has 0 cookies?", "look_for": {"right": "1: 5 · 2: the plate on the right · 3: the brick · 4: the square", "mistake": "Circles the plate with cookies for 0."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which glass is full?", "look_for": {"right": "A: the glass on the right · B: 4", "mistake": "Circles the glass with only a little water."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many stones?", "look_for": {"right": "A: the glass on the right · B: 4", "mistake": "Touches a stone twice and says 5."}},
+  {"n": 6, "say": "Fill it to the top, then count.", "ask": "What does capacity mean?", "look_for": {"right": "How much a container holds.", "mistake": "Counts before the jug is full."}},
+  {"n": 7, "say": "I fill the jug with stones.", "ask": "How many stones fill the jug?", "look_for": {"right": "3. The jug holds 3 stones.", "mistake": "Stops counting before the jug is full."}},
+  {"n": 8, "say": "I fill the same jug with pine cones.", "ask": "How many pine cones fill it?", "look_for": {"right": "5. The jug holds 5 pine cones.", "mistake": "Says 3 again: thinks the jug always holds 3."}},
+  {"n": 9, "say": "Fill the same jug with bricks.", "ask": "How many bricks fill the jug?", "look_for": {"right": "3. The jug holds 3 bricks.", "mistake": "Thinks more bricks fit because they are big."}},
+  {"n": 10, "say": "Look at the top of the jug.", "ask": "Is the jug full?", "look_for": {"right": "No. There is room at the top.", "mistake": "Says yes: does not see the gap at the top."}},
+  {"n": 11, "say": "Pour the cup into the bucket.", "ask": "Which holds more?", "look_for": {"right": "The bucket holds more.", "mistake": "Picks the cup because it is full."}},
+  {"n": 12, "say": "Do the problems on page 2.", "ask": "Where is the top of the glass?", "look_for": {"right": "1: the glass colored right to the top · 2: stones drawn to the top", "mistake": "Colors only half of the glass."}},
+  {"n": 13, "say": "Let's check our answers.", "ask": "Is the jug full now?", "look_for": {"right": "1: the glass colored right to the top · 2: stones drawn to the top", "mistake": "Draws stones above the top of the jug."}},
+  {"n": 14, "say": "Fill the cup with stones and count.", "ask": "How many stones fill the cup?", "look_for": {"right": "The cup holds 3 or 4 stones; the bowl holds more.", "mistake": "Circles the cup as holding more because it is full."}},
+  {"n": 15, "say": "Touch each shell once.", "ask": "How many shells are in the jug?", "look_for": {"right": "4 shells.", "mistake": "Touches a shell twice and circles 5."}},
+  {"n": 16, "say": "Count the stones in each jug.", "ask": "Which jug holds more?", "look_for": {"right": "The big jug (6 stones; the small jug holds 2).", "mistake": "Circles the small jug because it is full."}}
+ ]}

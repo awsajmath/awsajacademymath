@@ -1,0 +1,185 @@
+{
+ "slug": "g4-find-emergent-features-e-g-units-digit-cycle",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to spot features of a pattern that the rule does not say.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to spot features of a pattern that the rule does not say.",
+    "mistake": "Looks only at the rule and does not see what repeats in the units digits."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 3,749 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 56 · 2: 35 · 3: 3,750 · 4: 24 cm",
+    "mistake": "Writes 3,740: rounds down when the ones digit is 9."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 3,749 rounded to the nearest 10?",
+   "look_for": {
+    "right": "1: 56 · 2: 35 · 3: 3,750 · 4: 24 cm",
+    "mistake": "Writes 3,740: rounds down when the ones digit is 9."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What comes after 1, 4, 7?",
+   "look_for": {
+    "right": "A: Even (ends in 6) · B: 4 · C: 10",
+    "mistake": "Writes 8: adds 1, not 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What comes after 1, 4, 7?",
+   "look_for": {
+    "right": "A: Even (ends in 6) · B: 4 · C: 10",
+    "mistake": "Writes 8: adds 1, not 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we look at after we extend the pattern?",
+   "look_for": {
+    "right": "The units digits, and odd or even: say what repeats.",
+    "mistake": "Looks only at the rule, add 3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Adding 3 changes odd to even each time.",
+   "ask": "Odd or even: what do you notice?",
+   "look_for": {
+    "right": "O, E, O, E, O, E: odd and even alternate",
+    "mistake": "Says all odd: looks only at the first number."
+   }
+  },
+  {
+   "n": 8,
+   "say": "After 8 comes 12, so the units digit is 2 again.",
+   "ask": "What do the units digits do?",
+   "look_for": {
+    "right": "2, 6, 0, 4, 8, 2, 6: the units digits repeat every 5 numbers",
+    "mistake": "Writes 10 after 8: does not add 4."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Two jumps of 5 make 10.",
+   "ask": "What units digits do we get?",
+   "look_for": {
+    "right": "5, 0, 5, 0, 5, 0: the units digit is always 5 or 0",
+    "mistake": "Thinks other units digits will come."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Adding 2 to an odd number gives an odd number.",
+   "ask": "Are the numbers odd or even?",
+   "look_for": {
+    "right": "9, 11, 13. All odd.",
+    "mistake": "Says they alternate: thinks every jump changes odd and even."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look only at the last digit.",
+   "ask": "What are the units digits?",
+   "look_for": {
+    "right": "22, 28, 34. Units: 4, 0, 6, 2, 8, 4. All even; the units digits repeat.",
+    "mistake": "Writes 10 for 4 + 6: adds the tens wrong."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Adding 5 changes odd to even each time.",
+   "ask": "What units digits repeat?",
+   "look_for": {
+    "right": "22, 27, 32. Units 7, 2, 7, 2: odd and even alternate.",
+    "mistake": "Writes 7, 2, 7, 3: adds the tens wrong."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Odd and even take turns, so the 8th number is even.",
+   "ask": "Is Ann right?",
+   "look_for": {
+    "right": "Yes. 22 is even: the 2nd, 4th, 6th, 8th numbers are even.",
+    "mistake": "Says no: does not count to the 8th number."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6, 8, 10: all even · 2: 13, 18, 23 · 3: 13, 17, 21: all odd · 4: No. Every number is even, and 47 is odd.",
+    "mistake": "Looks only at the rule and does not see what repeats."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6, 8, 10: all even · 2: 13, 18, 23 · 3: 13, 17, 21: all odd · 4: No. Every number is even, and 47 is odd.",
+    "mistake": "Looks only at the rule and does not see what repeats."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What do you notice about odd and even?",
+   "look_for": {
+    "right": "1: 11, 14. E, O, E, O, E: odd and even alternate · 2: 12, 16, 20. Units 4, 8, 2, 6, 0, then they repeat",
+    "mistake": "Says all even: looks only at the first number."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Adding 10 does not change the units digit.",
+   "ask": "What is the units digit of every number?",
+   "look_for": {
+    "right": "b) 4 (4, 14, 24, 34, 44)",
+    "mistake": "Picks a) 0: thinks adding 10 makes it 0."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Adding an odd number changes odd to even.",
+   "ask": "Are the numbers odd or even?",
+   "look_for": {
+    "right": "12, 15, 18. Odd, even, odd, even.",
+    "mistake": "Says all odd: thinks adding 3 keeps it odd."
+   }
+  },
+  {
+   "n": 19,
+   "say": "After 26 comes 30.",
+   "ask": "What units digit comes next?",
+   "look_for": {
+    "right": "18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30).",
+    "mistake": "Writes 8: thinks the cycle starts again too early."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Adding 10 never changes the ones.",
+   "ask": "Will you ever get an even number?",
+   "look_for": {
+    "right": "No. The units digit is always 5, so every number is odd.",
+    "mistake": "Says yes: thinks it will change one day."
+   }
+  }
+ ]
+}

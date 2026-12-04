@@ -1,0 +1,194 @@
+{
+ "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to multiply a fraction by a whole number.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to multiply a fraction by a whole number.",
+    "mistake": "Multiplies the denominator too: says 3/7 × 3 = 9/21."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4,628 rounded to the nearest hundred?",
+   "look_for": {
+    "right": "1: 56 · 2: 4,600 · 3: 35 minutes · 4: yes (only 1 × 29)",
+    "mistake": "Writes 4,700: rounds up when the tens digit is 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 4,628 rounded to the nearest hundred?",
+   "look_for": {
+    "right": "1: 56 · 2: 4,600 · 3: 35 minutes · 4: yes (only 1 × 29)",
+    "mistake": "Writes 4,700: rounds up when the tens digit is 2."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 8/7 as a mixed number?",
+   "look_for": {
+    "right": "A: 3/5 · B: 3 · C: 1 1/7",
+    "mistake": "Writes 8 1/7: keeps the 8."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 8/7 as a mixed number?",
+   "look_for": {
+    "right": "A: 3/5 · B: 3 · C: 1 1/7",
+    "mistake": "Writes 8 1/7: keeps the 8."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What happens to the denominator?",
+   "look_for": {
+    "right": "It stays the same: multiply only the numerator.",
+    "mistake": "Multiplies the denominator too."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The denominator stays the same.",
+   "ask": "How much does Ron drink?",
+   "look_for": {
+    "right": "6/9. 6/9.",
+    "mistake": "Writes 6/27: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each jump is 2/7, and we jump 4 times.",
+   "ask": "What is 2/7 × 4?",
+   "look_for": {
+    "right": "8/7 = 1 1/7",
+    "mistake": "Writes 8/28: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 9,
+   "say": "30 sixths make 5 wholes.",
+   "ask": "What is 5/6 × 6?",
+   "look_for": {
+    "right": "30/6 = 5",
+    "mistake": "Writes 30/36: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count the eighths on the bar.",
+   "ask": "What is 3/8 × 2?",
+   "look_for": {
+    "right": "6/8",
+    "mistake": "Writes 6/16: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 11,
+   "say": "7 halves make 3 wholes and 1 half.",
+   "ask": "What is 1/2 × 7?",
+   "look_for": {
+    "right": "7/2 = 3 1/2",
+    "mistake": "Writes 7/14: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Keep the denominator in each one.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "False (6/5). True.",
+    "mistake": "Says True for 3/5 × 2 = 6/10."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Multiply only the numerator.",
+   "ask": "Which is equal to 3/4 × 3?",
+   "look_for": {
+    "right": "b) 9/4",
+    "mistake": "Picks a) 9/12: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
+    "mistake": "Multiplies the denominator too."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 6/7 · 2: 15/8 = 1 7/8 · 3: No. Tiny multiplied the denominator too. The parts are still sevenths: 9/7 = 1 2/7.",
+    "mistake": "Multiplies the denominator too."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4/5 × 3 as a mixed number?",
+   "look_for": {
+    "right": "1: 8/9 · 2: 12/5 = 2 2/5",
+    "mistake": "Writes 12/15: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The number of lots is the integer.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "2. 8/11.",
+    "mistake": "Writes 8/22: adds the denominators."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Keep the denominator.",
+   "ask": "What is 3/10 × 3?",
+   "look_for": {
+    "right": "9/10",
+    "mistake": "Writes 9/30: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Count the fifths, then make a mixed number.",
+   "ask": "What is 3/5 × 3?",
+   "look_for": {
+    "right": "9/5 = 1 4/5",
+    "mistake": "Writes 9/15: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Multiply first, then make a mixed number.",
+   "ask": "How many cups of rice does Amna use?",
+   "look_for": {
+    "right": "3/4 × 5 = 15/4 = 3 3/4 cups",
+    "mistake": "Writes 15/20: multiplies the denominator too."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use a times table fact.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "4. 5.",
+    "mistake": "Writes 9 and 8: subtracts instead of dividing."
+   }
+  }
+ ]
+}
