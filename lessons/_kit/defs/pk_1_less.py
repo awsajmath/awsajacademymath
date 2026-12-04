@@ -410,7 +410,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the 0 card): 0. No buns left.', tool={'k': 'tenframe', 'count': 1, 'five': True}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the one you would cross out 1 balloon.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 1 balloon crossed out; 2 balloons left', tool={'k': 'objects', 'kind': 'ball', 'n': 3, 'color': 'red'}),
+        dict(mode='point', prompt='Point to the one you would cross out 1 balloon.', correct_when='Points to 1 balloon crossed out; 2 balloons left', tool={'k': 'objects', 'kind': 'ball', 'n': 3, 'color': 'red'}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many cars.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 colored on the track', tool={'k': 'countmat', 'n': 3, 'kind': 'car', 'layout': 'line'}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['5 frogs', '4 frogs'], ['3 frogs', '2 frogs']], correct_when='Moves or points each one to its match: 5 frogs to 4 frogs; 3 frogs to 2 frogs', tool={'k': 'tenframe', 'count': 5, 'five': True}),
         dict(mode='build', prompt='Put 1 less counter than this.', correct_when='Builds it: 2 dots drawn', tool={'k': 'dotcards', 'n': 3, 'layout': 'line'}),

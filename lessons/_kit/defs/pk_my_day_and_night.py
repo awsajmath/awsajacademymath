@@ -335,6 +335,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use counters to show what you do at night.', correct_when='Builds it: a night picture (sleeping, pajamas, a story)', tool={'k': 'clock', 'time': '8:00', 'label': 'Clock: bedtime 8:00 (night)'}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to what we do at night.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the pajamas and the bed; then: “First I wake up, then I go to school.”', tool={'k': 'clock', 'time': '8:00', 'label': 'Clock: bedtime 8:00 (night)'}),
+        dict(mode='point', prompt='Point to what we do at night.', choices=[1, 2, 3, 4], answer=1, answers=[1, 3], at=[1, 3], correct_when='Points to the pajamas and the bed; then: “First I wake up, then I go to school.”', tool={'k': 'clock', 'time': '8:00', 'label': 'Clock: bedtime 8:00 (night)'}),
     ],
 })

@@ -1,0 +1,839 @@
+[
+ {
+  "id": "PK_1_more",
+  "grade": "PK4",
+  "pages": 3,
+  "level": 0,
+  "extraPages": 0,
+  "cap": 2,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "3 pages, cap for PK4 is 2 (move the rest to Extra Practice)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "renderer could not keep the sheet within its page cap",
+    "n": 1
+   }
+  ],
+  "secs": 4.7
+ },
+ {
+  "id": "K_Count_from_50_to_100",
+  "grade": "Kindergarten",
+  "pages": 6,
+  "level": 2,
+  "extraPages": 0,
+  "cap": 4,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "6 pages, cap for Kindergarten is 4 (move the rest to Extra Practice)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "renderer could not keep the sheet within its page cap",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 6,
+    "label": "You Do 8",
+    "rule": "box-size",
+    "msg": "answer box 12.8 mm tall, needs at least 15.0 (0.75 x 20 mm); 5 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 6,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket is 175 mm tall, more than half a page (148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 6,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket starts 109 mm from the top, not in the bottom half (from 148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check B",
+    "rule": "box-size",
+    "msg": "answer box 16.9 mm tall, under 18.0 (0.9 x 20 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-size",
+    "msg": "answer box 16.1 mm tall, under 18.0 (0.9 x 20 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check B",
+    "rule": "num-size",
+    "msg": "digits 6.5 mm tall beside 16.9 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "num-size",
+    "msg": "digits 5.4 mm tall beside 16.1 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "I Do 1",
+    "rule": "num-size",
+    "msg": "digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "I Do 2",
+    "rule": "num-size",
+    "msg": "digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 3,
+    "label": "I Do 3",
+    "rule": "num-size",
+    "msg": "digits 7.7 mm tall beside 20.1 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   }
+  ],
+  "secs": 15.9
+ },
+ {
+  "id": "G1_Count_on_to_120",
+  "grade": "Grade 1",
+  "pages": 5,
+  "level": 2,
+  "extraPages": 2,
+  "cap": 5,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check C",
+    "rule": "box-size",
+    "msg": "answer box 11.9 mm tall, needs at least 13.5 (0.75 x 18 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "box-size",
+    "msg": "answer box 13.1 mm tall, needs at least 13.5 (0.75 x 18 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 5,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket is 174 mm tall, more than half a page (148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 5,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket starts 110 mm from the top, not in the bottom half (from 148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check B",
+    "rule": "box-size",
+    "msg": "answer box 13.7 mm tall, under 16.2 (0.9 x 18 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-size",
+    "msg": "answer box 13.7 mm tall, under 16.2 (0.9 x 18 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check B",
+    "rule": "num-size",
+    "msg": "digits 5.3 mm tall beside 13.7 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "Extra You Do 8",
+    "rule": "space",
+    "msg": "problem box 104 mm tall is 74% empty (no grid or work space)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 5,
+    "label": "Exit 1",
+    "rule": "num-size",
+    "msg": "digits 7.5 mm tall beside 18.8 mm boxes (ratio 0.40, want 0.5 or more)",
+    "n": 1
+   }
+  ],
+  "secs": 17.0
+ },
+ {
+  "id": "G2_The_3_times_table",
+  "grade": "Grade 2",
+  "pages": 6,
+  "level": 0,
+  "extraPages": 2,
+  "cap": 5,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "6 pages, cap for Grade 2 is 5 (move the rest to Extra Practice)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "renderer could not keep the sheet within its page cap",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check B",
+    "rule": "box-size",
+    "msg": "answer box 7.8 mm tall, needs at least 12.8 (0.75 x 17 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check C",
+    "rule": "box-size",
+    "msg": "answer box 11.8 mm tall, needs at least 12.8 (0.75 x 17 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-size",
+    "msg": "answer box 7.5 mm tall, needs at least 12.8 (0.75 x 17 mm); 3 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-size",
+    "msg": "answer box 12.5 mm tall, needs at least 12.8 (0.75 x 17 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 6,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket is 245 mm tall, more than half a page (148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 6,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket starts 39 mm from the top, not in the bottom half (from 148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check A",
+    "rule": "box-size",
+    "msg": "answer box 14.3 mm tall, under 15.3 (0.9 x 17 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 3",
+    "rule": "box-size",
+    "msg": "answer box 14.3 mm tall, under 15.3 (0.9 x 17 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "box-size",
+    "msg": "answer box 13.7 mm tall, under 15.3 (0.9 x 17 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check A",
+    "rule": "num-size",
+    "msg": "digits 5.5 mm tall beside 14.3 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Extra You Do 3",
+    "rule": "num-size",
+    "msg": "digits 8.2 mm tall beside 16.9 mm boxes (ratio 0.48, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Extra You Do 5",
+    "rule": "num-size",
+    "msg": "digits 8.2 mm tall beside 16.9 mm boxes (ratio 0.48, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check B",
+    "rule": "space",
+    "msg": "problem box 60 mm tall is 72% empty (no grid or work space)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "Extra You Do 8",
+    "rule": "num-size",
+    "msg": "digits 8.2 mm tall beside 16.9 mm boxes (ratio 0.48, want 0.5 or more)",
+    "n": 3
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "Extra You Do 8",
+    "rule": "space",
+    "msg": "problem box 249 mm tall is 73% empty (no grid or work space)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "I Do 1",
+    "rule": "split",
+    "msg": "answer line HTML has a unit inside a unit (2 lines in one unit): _answers split it inside a span",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 4,
+    "label": "We Do 2",
+    "rule": "num-size",
+    "msg": "digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 4,
+    "label": "We Do 2",
+    "rule": "num-size",
+    "msg": "digits 8.2 mm tall beside 16.9 mm boxes (ratio 0.49, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 4,
+    "label": "We Do 3",
+    "rule": "num-size",
+    "msg": "digits 8.2 mm tall beside 16.9 mm boxes (ratio 0.48, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 5,
+    "label": "You Do 1",
+    "rule": "num-size",
+    "msg": "digits 6.6 mm tall beside 17.1 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 5,
+    "label": "You Do 1",
+    "rule": "num-size",
+    "msg": "digits 8.2 mm tall beside 16.9 mm boxes (ratio 0.49, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 5,
+    "label": "You Do 7",
+    "rule": "num-size",
+    "msg": "digits 7.5 mm tall beside 16.9 mm boxes (ratio 0.44, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 5,
+    "label": "You Do 7",
+    "rule": "num-size",
+    "msg": "digits 7.0 mm tall beside 16.9 mm boxes (ratio 0.41, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 5,
+    "label": "You Do 4",
+    "rule": "split",
+    "msg": "answer line HTML has a unit inside a unit (2 lines in one unit): _answers split it inside a span",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 6,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "no practice problems above the exit ticket on its page",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 6,
+    "label": "Exit 1",
+    "rule": "split",
+    "msg": "answer line HTML has a unit inside a unit (2 lines in one unit): _answers split it inside a span",
+    "n": 2
+   }
+  ],
+  "secs": 27.0
+ },
+ {
+  "id": "G3_Understand_improper_fractions",
+  "grade": "Grade 3",
+  "pages": 6,
+  "level": 0,
+  "extraPages": 2,
+  "cap": 5,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "6 pages, cap for Grade 3 is 5 (move the rest to Extra Practice)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 0,
+    "label": "",
+    "rule": "pages",
+    "msg": "renderer could not keep the sheet within its page cap",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check A",
+    "rule": "box-size",
+    "msg": "answer box 10.4 mm tall, needs at least 12.0 (0.75 x 16 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-size",
+    "msg": "answer box 11.7 mm tall, needs at least 12.0 (0.75 x 16 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-size",
+    "msg": "answer box 8.9 mm tall, needs at least 12.0 (0.75 x 16 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "box-size",
+    "msg": "answer box 11.7 mm tall, needs at least 12.0 (0.75 x 16 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 6,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket starts 147 mm from the top, not in the bottom half (from 148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 3",
+    "rule": "box-size",
+    "msg": "answer box 12.2 mm tall, under 14.4 (0.9 x 16 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "grid",
+    "msg": "grid paper stops short of the cell sides: 59.3 mm left, 1.6 mm right (want 2 mm or less) (page 1, beside the sum)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "grid",
+    "msg": "grid paper stops short of the cell sides: 27.4 mm left, 27.4 mm right (want 2 mm or less) (page 1, beside the sum)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "num-size",
+    "msg": "digits 3.9 mm tall beside 11.7 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "num-size",
+    "msg": "digits 3.9 mm tall beside 11.7 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 3,
+    "label": "We Do 1",
+    "rule": "num-size",
+    "msg": "digits 6.2 mm tall beside 16.0 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   }
+  ],
+  "secs": 15.8
+ },
+ {
+  "id": "G4_Multiples",
+  "grade": "Grade 4",
+  "pages": 5,
+  "level": 2,
+  "extraPages": 0,
+  "cap": 5,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check A",
+    "rule": "box-size",
+    "msg": "answer box 9.7 mm tall, needs at least 11.2 (0.75 x 15 mm); 3 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check B",
+    "rule": "box-size",
+    "msg": "answer box 7.0 mm tall, needs at least 11.2 (0.75 x 15 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-size",
+    "msg": "answer box 6.2 mm tall, needs at least 11.2 (0.75 x 15 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-size",
+    "msg": "answer box 10.9 mm tall, needs at least 11.2 (0.75 x 15 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "box-size",
+    "msg": "answer box 10.9 mm tall, needs at least 11.2 (0.75 x 15 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "grid",
+    "msg": "grid squares 6.1 mm, G4 and G5 squares are 8 mm",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-shape",
+    "msg": "answer box 18 x 6 mm is 2.9 x wider than tall (limit 2.2)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-shape",
+    "msg": "answer box 31 x 11 mm is 2.9 x wider than tall (limit 2.2)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "grid",
+    "msg": "grid paper stops short of the cell sides: 27.9 mm left, 27.9 mm right (want 2 mm or less) (page 1, beside the sum)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "grid",
+    "msg": "grid paper stops short of the cell sides: 24.9 mm left, 24.9 mm right (want 2 mm or less) (page 1, beside the sum)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check A",
+    "rule": "num-size",
+    "msg": "digits 3.3 mm tall beside 9.7 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "num-size",
+    "msg": "digits 3.7 mm tall beside 10.9 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "num-size",
+    "msg": "digits 3.7 mm tall beside 10.9 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 2,
+    "label": "I Do 1",
+    "rule": "num-size",
+    "msg": "digits 5.8 mm tall beside 15.0 mm boxes (ratio 0.39, want 0.5 or more)",
+    "n": 1
+   }
+  ],
+  "secs": 27.7
+ },
+ {
+  "id": "G5_Solve_multi_step_problems",
+  "grade": "Grade 5",
+  "pages": 5,
+  "level": 0,
+  "extraPages": 0,
+  "cap": 5,
+  "findings": [
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check C",
+    "rule": "box-size",
+    "msg": "answer box 7.3 mm tall, needs at least 11.2 (0.75 x 15 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-size",
+    "msg": "answer box 10.9 mm tall, needs at least 11.2 (0.75 x 15 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-size",
+    "msg": "answer box 6.2 mm tall, needs at least 11.2 (0.75 x 15 mm); 2 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 3",
+    "rule": "box-size",
+    "msg": "answer box 10.9 mm tall, needs at least 11.2 (0.75 x 15 mm); 1 box(es)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Check A",
+    "rule": "grid",
+    "msg": "grid squares 6.1 mm, G4 and G5 squares are 8 mm",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "grid",
+    "msg": "grid squares 6.1 mm, G4 and G5 squares are 8 mm",
+    "n": 2
+   },
+   {
+    "level": "FAIL",
+    "page": 5,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket is 166 mm tall, more than half a page (148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "FAIL",
+    "page": 5,
+    "label": "Exit ticket",
+    "rule": "exit",
+    "msg": "exit ticket starts 118 mm from the top, not in the bottom half (from 148.5 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "box-shape",
+    "msg": "answer box 36 x 11 mm is 3.3 x wider than tall (limit 2.2)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "box-shape",
+    "msg": "answer box 18 x 6 mm is 2.9 x wider than tall (limit 2.2)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check A",
+    "rule": "box-size",
+    "msg": "answer box 11.4 mm tall, under 13.5 (0.9 x 15 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 4",
+    "rule": "box-size",
+    "msg": "answer box 11.4 mm tall, under 13.5 (0.9 x 15 mm)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check A",
+    "rule": "grid",
+    "msg": "grid paper stops short of the cell sides: 28.1 mm left, 28.1 mm right (want 2 mm or less) (page 1, beside the sum)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 2",
+    "rule": "grid",
+    "msg": "grid paper stops short of the cell sides: 24.4 mm left, 24.4 mm right (want 2 mm or less) (page 1, beside the sum)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 1",
+    "rule": "num-size",
+    "msg": "digits 3.7 mm tall beside 10.9 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 2
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Warm-up 3",
+    "rule": "num-size",
+    "msg": "digits 3.7 mm tall beside 10.9 mm boxes (ratio 0.34, want 0.5 or more)",
+    "n": 1
+   },
+   {
+    "level": "WARN",
+    "page": 1,
+    "label": "Check C",
+    "rule": "space",
+    "msg": "problem box 55 mm tall is 70% empty (no grid or work space)",
+    "n": 1
+   }
+  ],
+  "secs": 11.3
+ }
+]

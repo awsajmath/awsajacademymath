@@ -73,7 +73,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the prime numbers.", work=choices([1, 2, 3, 4, 5, 6, 7]), a="2, 3, 5, 7"),
         dict(stars=1, prompt="Circle the prime numbers.", work=choices([17, 22, 9, 36, 21, 35, 23]), a="17, 23"),
-        dict(stars=1, prompt="List the factors of 13. Is 13 prime? Circle.",
+        dict(stars=1, prompt="List the factors of 13. Is 13 prime? Circle Yes or No.",
              svg=arrays(13, [(1, 13)], r=8, gap=22, label=False), work=S("Factors: □ □") + yes_no(), a="1, 13. Yes, 13 is prime."),
         dict(stars=2, prompt="Prove that 18 is not prime.",
              work=S("18 = □ × □") + lines(1), a="18 = 2 × 9 (or 3 × 6). 18 has more than 2 factors."),

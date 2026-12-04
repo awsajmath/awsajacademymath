@@ -59,8 +59,8 @@ L = dict(
              notes="Point and name each shape: “square, circle, square, circle, square.” Loop the first square and circle: “This part repeats.” SAY: “After a square comes a circle. The next shape is a circle.”"),
         dict(prompt="What is the next shape? Circle its name.", wide=True,
              svg=strip([("cone", "green"), ("cuboid", "pink"), ("pyramid", "yellow"), ("cone", "green"), ("cuboid", "pink"), ("pyramid", "yellow"), ("cone", "green"), "?"], size=72),
-             work=choices(["cone", "cuboid", "pyramid"]), a="cuboid",
-             notes="Name each solid aloud. Loop cone, cuboid, pyramid: 3 shapes repeat. SAY: “The next shape is a cuboid because the pattern goes cone, cuboid, pyramid.”"),
+             work=choices(["cone", "rectangular prism", "pyramid"]), a="rectangular prism",
+             notes="Name each solid aloud. Loop cone, rectangular prism, pyramid: 3 shapes repeat. SAY: “The next shape is a rectangular prism because the pattern goes cone, rectangular prism, pyramid.”"),
     ],
     wedo=[
         dict(prompt="Count to the 4th shape. Circle its name.", wide=True,
@@ -109,7 +109,7 @@ L = dict(
              a="circle"),
         dict(wide=True, prompt="What is the 10th shape? Circle its name.",
              svg=strip([("cone", "green"), ("cuboid", "pink"), ("pyramid", "yellow"), ("cone", "green"), ("cuboid", "pink"), ("pyramid", "yellow")], size=58),
-             work=choices(["cone", "cuboid", "pyramid"]), a="cone (positions 1, 4, 7, 10 are cones)"),
+             work=choices(["cone", "rectangular prism", "pyramid"]), a="cone (positions 1, 4, 7, 10 are cones)"),
     ],
 )
 L["student_intro"] = "In this lesson we will find the repeating part of a pattern and say what comes next."
@@ -127,13 +127,13 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>pattern</b> = shapes that repeat in the same order</li><li><b>repeat</b> = happen again and again</li><li><b>repeating part</b> = the part that repeats</li></ul>
 <h4>Teacher words</h4><ul><li>“What shapes can you see?”</li><li>“What is the repeating part? Show me.”</li><li>“What is the next shape? How do you know?”</li><li>“What is the 10th shape? How do you know?”</li></ul>
 <h4>Routine</h4><p>See it, touch each shape, say the repeating part, build the next part. Chant the repeating part: choral, partner, alone.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Name each shape in a 2-shape pattern; loop the repeating part; say the next shape.</li><li>A 3-shape pattern of solids: the repeating part is cone, cuboid, pyramid.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Name each shape in a 2-shape pattern; loop the repeating part; say the next shape.</li><li>A 3-shape pattern of solids: the repeating part is cone, rectangular prism, pyramid.</li></ol>
 <h4>Watch for</h4><ul><li><b>Starts the pattern again from the wrong shape:</b> “Say the pattern from the start. What comes after a square?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A makes a pattern with 4 tiles or solids. B says the repeating part and adds the next shape. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Copies by color, not shape:</b> “Name the shape, not the color.”</li><li><b>Only makes ABAB:</b> “Make a pattern of 3 that repeats.”</li><li><b>Names a pyramid as a cone:</b> “A cone has a round face and a point.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Shape tiles and solids on every table. Check every student's first ★ problem within 2 minutes. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw the next shape, circle the repeating part, the missing shape. Leave the 10th shape and the row choice until the repeating part is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>circle, triangle, square, ...: the next shape is a circle. Shows: finds the repeating part and continues.</li><li>cone, cuboid, pyramid, ...: the 10th shape is a cone. Shows: finds a shape by position.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>circle, triangle, square, ...: the next shape is a circle. Shows: finds the repeating part and continues.</li><li>cone, rectangular prism, pyramid, ...: the 10th shape is a cone. Shows: finds a shape by position.</li></ul>
 <h4>Show call</h4><p>Show square, circle, circle, square, circle, ___ with a student's answer “square”. “Is it right? Say the repeating part.” (No: square, circle, circle, so the next shape is a circle.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The repeating part is ___, ___.” “The next shape is a ___ because the pattern goes ___, ___.” “The 10th shape is a ___ because ...”</p><h4>Support</h4><p>Shape tiles, solids, pattern strips; a finger to point to each shape.</p>""",
@@ -164,9 +164,9 @@ for p, g in zip(L["ido"], [
         tools=[PM("AB")], point="The repeating part is square, circle; after a square comes a circle.", say="“What is the repeating part? Show me.”",
         student="“The next shape is a circle because the pattern goes square, circle.”", ell="Point and name each shape together.",
         tier2="Lay real square and circle tiles in a row.", watch="Drawing a square. Response: “What comes after a square?”"),
-    _gd(intro="In this problem 3 solids repeat.", steps=["Name each solid.", "Loop cone, cuboid, pyramid.", "The last shape is a cone.", "After a cone comes a cuboid."],
+    _gd(intro="In this problem 3 solids repeat.", steps=["Name each solid.", "Loop cone, rectangular prism, pyramid.", "The last shape is a cone.", "After a cone comes a rectangular prism."],
         tools=[S3("cone", "cuboid", "square pyramid"), PM("ABC")], point="A repeating part can have 3 shapes.", say="“How many shapes repeat?”",
-        student="“The next shape is a cuboid because the pattern goes cone, cuboid, pyramid.”", ell="Chant: “cone, cuboid, pyramid”.",
+        student="“The next shape is a rectangular prism because the pattern goes cone, rectangular prism, pyramid.”", ell="Chant: “cone, rectangular prism, pyramid”.",
         tier2="Build it with real solids.", watch="Choosing pyramid (thinks AB). Response: “How many shapes in the repeating part?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -219,7 +219,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="In this problem circle, triangle, square repeat.", steps=["Say the repeating part: circle, triangle, square.", "The last shape is a square.", "Draw a circle."],
         tools=[PM("ABC")], point="Find the repeating part and continue.", reveals="Continues an ABC pattern.", ell="Read the prompt aloud.", tier2="Allow tiles.",
         watch="Drawing a triangle. Note it; chant the repeating part tomorrow."),
-    _gd(intro="In this problem we find the 10th shape.", steps=["The repeating part is cone, cuboid, pyramid.", "Cones are 1st, 4th, 7th, 10th.", "Circle cone."],
+    _gd(intro="In this problem we find the 10th shape.", steps=["The repeating part is cone, rectangular prism, pyramid.", "Cones are 1st, 4th, 7th, 10th.", "Circle cone."],
         tools=[PM("ABC", repeats=3, blanks=1), {"k": "numbertrack", "from": 1, "to": 10}], point="Find a shape by position.", reveals="Uses the repeating part to find the 10th shape.",
         ell="Read the prompt aloud.", tier2="Allow solids to lay out to 10.", watch="Answering pyramid. Note it; lay out shapes to the 10th tomorrow."),
 ]): p["guide"] = g
@@ -248,7 +248,7 @@ add_support(L, {
     ],
     "ido": [
         _pat("square, circle", "circle", [_PM("AB")]),
-        _pat("cone, cuboid, pyramid", "cuboid", [SH3(["cone", "cuboid", "square pyramid"]), _PM("ABC")], real="solid shapes"),
+        _pat("cone, rectangular prism, pyramid", "rectangular prism", [SH3(["cone", "cuboid", "square pyramid"]), _PM("ABC")], real="solid shapes"),
     ],
     "wedo": [
         S(["Lay out the solids: cube, sphere, cylinder, cube ...", "Touch and count: 1st, 2nd, 3rd, 4th.", "The 4th is a cube."], ["Number each shape in the picture.", "Point to number 4."],
@@ -273,7 +273,7 @@ add_support(L, {
     ],
     "exit": [
         _pat("circle, triangle, square", "circle", [_PM("ABC")]),
-        S(["Lay out cone, cuboid, pyramid ... to 10 shapes.", "Count along: the 10th is a cone.", "Cones are on 1, 4, 7, 10."], ["Write 1 to 10 under the shapes.", "Loop each group of 3."],
+        S(["Lay out cone, rectangular prism, pyramid ... to 10 shapes.", "Count along: the 10th is a cone.", "Cones are on 1, 4, 7, 10."], ["Write 1 to 10 under the shapes.", "Loop each group of 3."],
           "“Keep the pattern going to the 10th.”", [_PM("ABC", repeats=3, blanks=1), {"k": "numbertrack", "from": 1, "to": 10}]),
     ],
 })
@@ -390,7 +390,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='build', prompt='Use shape blocks to show the next shape.', correct_when='Builds it: repeating part: square, circle · next: circle', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes'}),
-        dict(mode='tap', card='word', prompt='Point to the right one.', choices=['cone', 'cuboid', 'pyramid'], answer='cuboid', correct_when='Points to or taps cuboid: cuboid', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes'}),
+        dict(mode='tap', card='word', prompt='Point to the right one.', choices=['cone', 'rectangular prism', 'pyramid'], answer='rectangular prism', correct_when='Points to or taps rectangular prism: rectangular prism', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes'}),
     ],
     "wedo": [
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['cube', 'sphere', 'cylinder'], answer='cube', correct_when='Points to or taps cube: cube', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes'}),
@@ -410,6 +410,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='build', prompt='Use shape blocks to show the next shape.', correct_when='Builds it: circle', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes'}),
-        dict(mode='tap', card='word', prompt='Point to the right one.', choices=['cone', 'cuboid', 'pyramid'], answer='cone', correct_when='Points to or taps cone: cone (positions 1, 4, 7, 10 are cones)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes', 'repeats': 3, 'blanks': 1}),
+        dict(mode='tap', card='word', prompt='Point to the right one.', choices=['cone', 'rectangular prism', 'pyramid'], answer='cone', correct_when='Points to or taps cone: cone (positions 1, 4, 7, 10 are cones)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'shapes', 'repeats': 3, 'blanks': 1}),
     ],
 })

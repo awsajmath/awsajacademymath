@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "G5_Divide_by_a_decimal",
+  "grade": "Grade 5",
+  "title": "Divide by a decimal",
+  "ccss": "5.NBT.B.7",
+  "wrm": "Custom CCSS lesson · #14",
+  "ican": "I can divide by a decimal by asking “how many groups?” and by making the divisor a whole number.",
+  "prereq": "[{'q': ' How many 2s in 10? ', 'a': '5', 'slide': 'How many 2s are in 10?', 'guide': ' Teaching point Division as “how many groups”. Teacher words “How many 2s fit in 10?” ELL access Frame: “There are 5 twos in 10.” Tier 2 access 10 counters: make groups of 2. Watch for Writing 20 (multiplying). “How many groups of 2?” If stuck Gate: if this is weak, practise grouping with counters first. '}, {'q': ' 0.6 × 10 = ', 'a': '6', 'slide': '0.6 × 10 = ___', 'guide': ' Teaching point × 10 moves digits one place. Teacher words “6 tenths × 10?” ELL access Frame: “0.6 times 10 is 6.” Tier 2 access Place value chart: slide 6 one place left. Watch for Writing 0.60. “× 10 makes it 10 times bigger.” '}, {'q': ' 2.4 = tenths ', 'a': '24', 'slide': '2.4 = ___ tenths', 'guide': ' Teaching point A decimal as tenths. Teacher words “2 ones is 20 tenths, plus 4.” ELL access Frame: “2.4 is 24 tenths.” Tier 2 access Tenths strip: count 24. Watch for Writing 2.4 or 240. “How many tenths in 2 wholes?” '}]",
+  "files": [
+   "defs/g5_divide_by_a_decimal.py"
+  ],
+  "warm_domains": [
+   "Divide",
+   "× 10",
+   "Decimals",
+   "÷ decimals"
+  ],
+  "warm": [
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "36 ÷ 4 =",
+     "a": "9",
+     "slide": "36 ÷ 4 = ___"
+    },
+    "high": {
+     "q": "56 ÷ 7 =",
+     "a": "8",
+     "slide": "56 ÷ 7 = ___"
+    }
+   },
+   {
+    "domain": "× 10",
+    "low": {
+     "q": "0.4 × 10 =",
+     "a": "4",
+     "slide": "0.4 × 10 = ___"
+    },
+    "high": {
+     "q": "3.6 × 10 =",
+     "a": "36",
+     "slide": "3.6 × 10 = ___"
+    }
+   },
+   {
+    "domain": "Decimals",
+    "low": {
+     "q": "1 whole = tenths",
+     "a": "10",
+     "slide": "1 whole = ___ tenths"
+    },
+    "high": {
+     "q": "1.2 = tenths",
+     "a": "12",
+     "slide": "1.2 = ___ tenths"
+    }
+   },
+   {
+    "domain": "÷ decimals",
+    "low": {
+     "q": "0.8 ÷ 2 =",
+     "a": "0.4",
+     "slide": "0.8 ÷ 2 = ___"
+    },
+    "high": {
+     "q": "4.2 ÷ 6 =",
+     "a": "0.7",
+     "slide": "4.2 ÷ 6 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G5_Divide_decimals_by_integers",
+  "grade": "Grade 5",
+  "title": "Divide decimals by integers",
+  "ccss": "5.NBT.B.7",
+  "wrm": "WRM Year 6 · Spring Block 3 · Step 8",
+  "ican": "I can divide a decimal by a whole number by sharing each place value column, exchanging when I need to.",
+  "prereq": "[{'q': ' 24 ÷ 2 = ', 'a': '12', 'slide': '24 ÷ 2 = ___', 'guide': ' Teaching point Divide a 2-digit number. Teacher words “Share 2 tens and 4 ones into 2 groups.” ELL access Frame: “24 shared into 2 groups is 12.” Tier 2 access Base 10 blocks into 2 rows. Watch for Writing 14. “Share the tens: 1 each. The ones: 2 each.” If stuck Gate: if sharing is weak, run the TA Pre-teach with counters first. '}, {'q': ' 1 one = tenths ', 'a': '10', 'slide': '1 one = ___ tenths', 'guide': ' Teaching point 1 one = 10 tenths. Teacher words “How many tenths make 1 whole?” ELL access Teach “tenth”: 1 whole cut into 10. Tier 2 access Show a 1 counter swapped for ten 0.1 counters. Watch for Writing 100. “Tenths: 10. Hundredths: 100.” '}, {'q': 'Use short division. [picture] ', 'a': '32', 'slide': '96 ÷ 3 = ___ (short division)', 'guide': ' Teaching point Short division with whole numbers. Teacher words “9 tens ÷ 3? 6 ones ÷ 3?” ELL access Frame: “9 divided by 3 is 3.” Tier 2 access Place value counters for 96. Watch for Writing the answer under the line. “The answer goes on top.” '}]",
+  "files": [
+   "defs/g5_divide_decimals_by_integers.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Decimals",
+   "× 10, × 100"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "9 × 6 =",
+     "a": "54",
+     "slide": "9 × 6 = ___"
+    },
+    "high": {
+     "q": "8 × 12 =",
+     "a": "96",
+     "slide": "8 × 12 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "84 ÷ 4 =",
+     "a": "21",
+     "slide": "84 ÷ 4 = ___"
+    },
+    "high": {
+     "q": "645 ÷ 5 =",
+     "a": "129",
+     "slide": "645 ÷ 5 = ___"
+    }
+   },
+   {
+    "domain": "Decimals",
+    "low": {
+     "q": "The value of the 3 in 4.37 is",
+     "a": "0.3 (3 tenths)",
+     "slide": "The value of the 3 in 4.37 is ___"
+    },
+    "high": {
+     "q": "The value of the 7 in 12.07 is",
+     "a": "0.07 (7 hundredths)",
+     "slide": "The value of the 7 in 12.07 is ___"
+    }
+   },
+   {
+    "domain": "× 10, × 100",
+    "low": {
+     "q": "3.6 × 10 =",
+     "a": "36",
+     "slide": "3.6 × 10 = ___"
+    },
+    "high": {
+     "q": "0.45 × 100 =",
+     "a": "45",
+     "slide": "0.45 × 100 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G5_Multiply_decimals_by_decimals",
+  "grade": "Grade 5",
+  "title": "Multiply decimals by decimals",
+  "ccss": "5.NBT.B.7",
+  "wrm": "Custom CCSS lesson · #15",
+  "ican": "I can multiply decimals using a hundredths grid and a whole-number fact: tenths × tenths = hundredths.",
+  "prereq": "[{'q': ' 3 × 4 = ', 'a': '12', 'slide': '3 × 4 = ___', 'guide': ' Teaching point Recall the whole-number fact. Teacher words “3 × 4?” ELL access Frame: “3 times 4 is 12.” Tier 2 access Draw a 3 by 4 array. Watch for Writing 7 (adding). “Times, not plus.” If stuck Gate: if facts are slow, give a times table square. '}, {'q': ' 12 hundredths = ', 'a': '0.12', 'slide': '12 hundredths = ___', 'guide': ' Teaching point Hundredths as a decimal. Teacher words “12 hundredths: 0 ones, 1 tenth, 2 hundredths.” ELL access Frame: “12 hundredths is zero point one two.” Tier 2 access Shade 12 squares on a grid. Watch for Writing 0.012 or 1.2. “Hundredths: two places after the point.” '}, {'q': ' 0.3 × 4 = ', 'a': '1.2', 'slide': '0.3 × 4 = ___', 'guide': ' Teaching point Tenths × a whole number. Teacher words “3 tenths, 4 times.” ELL access Frame: “4 lots of 0.3 is 1.2.” Tier 2 access Tenths counters: 4 groups of 3. Watch for Writing 0.12. “12 tenths = 1.2.” '}]",
+  "files": [
+   "defs/g5_multiply_decimals_by_decimals.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "× decimals",
+   "÷ 10, ÷ 100",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    },
+    "high": {
+     "q": "12 × 4 =",
+     "a": "48",
+     "slide": "12 × 4 = ___"
+    }
+   },
+   {
+    "domain": "× decimals",
+    "low": {
+     "q": "0.3 × 4 =",
+     "a": "1.2",
+     "slide": "0.3 × 4 = ___"
+    },
+    "high": {
+     "q": "0.06 × 7 =",
+     "a": "0.42",
+     "slide": "0.06 × 7 = ___"
+    }
+   },
+   {
+    "domain": "÷ 10, ÷ 100",
+    "low": {
+     "q": "36 ÷ 10 =",
+     "a": "3.6",
+     "slide": "36 ÷ 10 = ___"
+    },
+    "high": {
+     "q": "12 ÷ 100 =",
+     "a": "0.12",
+     "slide": "12 ÷ 100 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "3 tenths =",
+     "a": "0.3",
+     "slide": "3 tenths = ___ (as a decimal)"
+    },
+    "high": {
+     "q": "12 hundredths =",
+     "a": "0.12",
+     "slide": "12 hundredths = ___ (as a decimal)"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G5_Common_factors",
+  "grade": "Grade 5",
+  "title": "Common factors",
+  "ccss": "4.OA.B.4, 6.NS.B.4",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 2",
+  "ican": "I can find the common factors of two numbers: the factors that are in both lists.",
+  "prereq": "[{'q': 'List all the factors of 24. __________________ ', 'a': '1, 2, 3, 4, 6, 8, 12, 24', 'slide': 'List all the factors of 24.', 'guide': ' Teaching point List all factors in order. Teacher words “Start with 1 × 24. What comes next?” ELL access Frame: “The factors of 24 are ___.” Tier 2 access Give the rainbow with 1 and 24 written. Watch for Missing 3 × 8. “Test 1, 2, 3, 4 in order.” If stuck Gate: if lists are incomplete, re-teach the factor rainbow first. '}, {'q': 'Is 7 a factor of 21? Yes No ', 'a': 'Yes: 7 × 3 = 21', 'slide': 'Is 7 a factor of 21?', 'guide': ' Teaching point Test one factor. Teacher words “Is 21 in the 7 times table?” ELL access Frame: “7 is a factor of 21 because 7 × 3 = 21.” Tier 2 access Count in 7s on fingers. Watch for Saying no because 21 is odd. “Count in 7s: 7, 14, 21.” '}, {'q': 'List all the factors of 11. ', 'a': '1, 11', 'slide': 'List all the factors of 11.', 'guide': ' Teaching point Some numbers have only 1 and themselves. Teacher words “What are the factor pairs of 11?” ELL access Frame: “The factors of 11 are 1 and 11.” Tier 2 access 11 counters: can you make 2 equal rows? Watch for Writing “none”. “What is 1 × 11?” '}]",
+  "files": [
+   "defs/g5_common_factors.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Factors",
+   "Place value"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "× 7 = 56",
+     "a": "8",
+     "slide": "___ × 7 = 56"
+    },
+    "high": {
+     "q": "9 × = 108",
+     "a": "12",
+     "slide": "9 × ___ = 108"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "48 ÷ 6 =",
+     "a": "8",
+     "slide": "48 ÷ 6 = ___"
+    },
+    "high": {
+     "q": "96 ÷ 8 =",
+     "a": "12",
+     "slide": "96 ÷ 8 = ___"
+    }
+   },
+   {
+    "domain": "Factors",
+    "low": {
+     "q": "Is 3 a factor of 15? Yes No",
+     "a": "Yes: 3 × 5 = 15",
+     "slide": "Is 3 a factor of 15?"
+    },
+    "high": {
+     "q": "Is 6 a factor of 40? Yes No",
+     "a": "No: 40 ÷ 6 = 6 r 4",
+     "slide": "Is 6 a factor of 40?"
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "The value of the 7 in 4,725 is",
+     "a": "700",
+     "slide": "The value of the 7 in 4,725 is ___"
+    },
+    "high": {
+     "q": "The value of the 7 in 37,081 is",
+     "a": "7,000",
+     "slide": "The value of the 7 in 37,081 is ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G5_Factors",
+  "grade": "Grade 5",
+  "title": "Factors",
+  "ccss": "4.OA.B.4",
+  "wrm": "WRM Year 5 · Autumn Block 3 · Step 3",
+  "ican": "I can find all the factors of a number by working through the factor pairs in order.",
+  "prereq": "[{'q': ' 3 × 8 = ', 'a': '24', 'slide': '3 × 8 = ___', 'guide': ' Teaching point Recall a times table fact. Teacher words “What is 3 × 8?” ELL access Frame: “3 times 8 is 24.” Choral, then partner. Tier 2 access Build 3 rows of 8 on squared paper and count. Watch for Saying 21 or 32. “Build 3 rows of 8. How many?” If stuck Gate: if facts are slow, run the TA Pre-teach first. '}, {'q': 'Give a factor pair of 12. × = 12 ', 'a': '1 × 12, 2 × 6 or 3 × 4', 'slide': 'Give a factor pair of 12: ___ × ___ = 12', 'guide': ' Teaching point Name one factor pair. Teacher words “Which two numbers multiply to make 12?” ELL access Teach “factor pair”. Frame: “___ times ___ is 12.” Tier 2 access 12 counters: make equal rows. Watch for Giving an add pair (6 + 6). “Times, not plus: 2 × 6.” '}, {'q': 'Does 5 go into 20 with none left over? Yes No ', 'a': 'Yes: 20 ÷ 5 = 4', 'slide': 'Does 5 go into 20 with none left over?', 'guide': ' Teaching point “Divides exactly” = none left over. Teacher words “Share 20 into 5 equal rows. Any left?” ELL access Gesture “none left” with empty hands. Tier 2 access Share 20 counters into 5 rows. Watch for Thinking any answer counts. “Is anything left over? Then it divides exactly.” '}]",
+  "files": [
+   "defs/g5_factors.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Multiples",
+   "Place value"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 6 =",
+     "a": "24",
+     "slide": "4 × 6 = ___"
+    },
+    "high": {
+     "q": "7 × 8 =",
+     "a": "56",
+     "slide": "7 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "35 ÷ 5 =",
+     "a": "7",
+     "slide": "35 ÷ 5 = ___"
+    },
+    "high": {
+     "q": "72 ÷ 9 =",
+     "a": "8",
+     "slide": "72 ÷ 9 = ___"
+    }
+   },
+   {
+    "domain": "Multiples",
+    "low": {
+     "q": "3, 6, 9, ,",
+     "a": "12, 15",
+     "slide": "3, 6, 9, ___, ___"
+    },
+    "high": {
+     "q": "Is 54 a multiple of 6? Yes No",
+     "a": "Yes: 6 × 9 = 54",
+     "slide": "Is 54 a multiple of 6?"
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "4,000 + 300 + 6 =",
+     "a": "4,306",
+     "slide": "4,000 + 300 + 6 = ___"
+    },
+    "high": {
+     "q": "3,482 rounded to the nearest 100 is",
+     "a": "3,500",
+     "slide": "Round 3,482 to the nearest 100."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G5_Multiply_and_divide_decimals_in_context",
+  "grade": "Grade 5",
+  "title": "Multiply and divide decimals in context",
+  "ccss": "5.NBT.B.7",
+  "wrm": "WRM Year 6 · Spring Block 3 · Step 9",
+  "ican": "I can draw a bar model to decide whether to multiply or divide, then solve a decimal word problem.",
+  "prereq": "[{'q': ' 0.3 × 6 = ', 'a': '1.8', 'slide': '0.3 × 6 = ___', 'guide': ' Teaching point Multiply tenths by a whole number. Teacher words “3 tenths × 6 = 18 tenths.” ELL access Frame: “6 lots of 0.3 is 1.8.” Tier 2 access Six 0.1 counters, three times. Watch for Writing 0.18. “18 tenths is 1 whole and 8 tenths.” If stuck Gate: if this fails, revisit decimal × whole number first. '}, {'q': ' 8.4 ÷ 4 = ', 'a': '2.1', 'slide': '8.4 ÷ 4 = ___', 'guide': ' Teaching point Divide a decimal by a whole number. Teacher words “Share 8 ones, then 4 tenths.” ELL access Frame: “8.4 shared into 4 groups is 2.1.” Tier 2 access Counters on a place value chart. Watch for Writing 21. “Keep the point in line.” '}, {'q': '5 bags. Each is 0.3 kg. Find the total. × ÷ ', 'a': '× (the whole is unknown)', 'slide': '5 bags of 0.3 kg. Find the total: × or ÷?', 'guide': ' Teaching point Whole unknown means multiply. Teacher words “Do we know each bag or the total?” ELL access Teach “each” and “total” with a picture. Tier 2 access Draw 5 boxes, write 0.3 in each. Watch for Choosing ÷. “The total is missing: put the parts together with ×.” '}]",
+  "files": [
+   "defs/g5_multiply_and_divide_decimals_in_context.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "× decimals",
+   "÷ decimals"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "12 × 7 =",
+     "a": "84",
+     "slide": "12 × 7 = ___"
+    },
+    "high": {
+     "q": "1.2 × 7 =",
+     "a": "8.4",
+     "slide": "1.2 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "45 ÷ 9 =",
+     "a": "5",
+     "slide": "45 ÷ 9 = ___"
+    },
+    "high": {
+     "q": "4.5 ÷ 9 =",
+     "a": "0.5",
+     "slide": "4.5 ÷ 9 = ___"
+    }
+   },
+   {
+    "domain": "× decimals",
+    "low": {
+     "q": "8 × 6 =",
+     "a": "48",
+     "slide": "8 × 6 = ___"
+    },
+    "high": {
+     "q": "8 × 0.6 =",
+     "a": "4.8",
+     "slide": "8 × 0.6 = ___"
+    }
+   },
+   {
+    "domain": "÷ decimals",
+    "low": {
+     "q": "72 ÷ 8 =",
+     "a": "9",
+     "slide": "72 ÷ 8 = ___"
+    },
+    "high": {
+     "q": "0.72 ÷ 8 =",
+     "a": "0.09",
+     "slide": "0.72 ÷ 8 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G5_Common_multiples",
+  "grade": "Grade 5",
+  "title": "Common multiples",
+  "ccss": "4.OA.B.4, 6.NS.B.4",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 3",
+  "ican": "I can find common multiples of two numbers: the numbers that are in both times tables.",
+  "prereq": "[{'q': ' 7, 14, , 28, 35 ', 'a': '21', 'slide': '7, 14, ___, 28, 35', 'guide': ' Teaching point Count on in 7s. Teacher words “What comes after 14 in the 7s?” ELL access Choral count in 7s with fingers. Tier 2 access Times table square: the 7 row. Watch for Writing 20 (adding 6). “Add 7 each time.” If stuck Gate: if counting on is slow, give the times table square for the whole lesson. '}, {'q': 'Is 24 a multiple of 6? Yes No ', 'a': 'Yes: 6 × 4 = 24', 'slide': 'Is 24 a multiple of 6?', 'guide': ' Teaching point Recognise a multiple. Teacher words “Is 24 in the 6 times table?” ELL access Frame: “24 is a multiple of 6 because 6 × 4 = 24.” Tier 2 access Count in 6s on fingers. Watch for Saying no because 24 is not 6 × 6. “Count 6, 12, 18, 24.” '}, {'q': '12 is a ___ of 3. factor multiple ', 'a': 'multiple', 'slide': '12 is a factor / multiple of 3?', 'guide': ' Teaching point Factor goes into; multiple comes out of. Teacher words “Is 12 bigger or smaller than 3?” ELL access Gesture: factor = hands in, multiple = hands out. Tier 2 access Forced choice with a picture: 3 groups of 4 = 12. Watch for Choosing factor. “3 goes into 12, so 12 is a multiple of 3.” '}]",
+  "files": [
+   "defs/g5_common_multiples.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Factors",
+   "Place value"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    },
+    "high": {
+     "q": "12 × 6 =",
+     "a": "72",
+     "slide": "12 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "63 ÷ 7 =",
+     "a": "9",
+     "slide": "63 ÷ 7 = ___"
+    },
+    "high": {
+     "q": "144 ÷ 12 =",
+     "a": "12",
+     "slide": "144 ÷ 12 = ___"
+    }
+   },
+   {
+    "domain": "Factors",
+    "low": {
+     "q": "Is 5 a factor of 35? Yes No",
+     "a": "Yes: 5 × 7 = 35",
+     "slide": "Is 5 a factor of 35?"
+    },
+    "high": {
+     "q": "A common factor of 12 and 18 is",
+     "a": "1, 2, 3 or 6",
+     "slide": "Name a common factor of 12 and 18."
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "4,690 rounded to the nearest 10 is",
+     "a": "4,690",
+     "slide": "Round 4,690 to the nearest 10."
+    },
+    "high": {
+     "q": "6,941 rounded to the nearest 1,000 is",
+     "a": "7,000",
+     "slide": "Round 6,941 to the nearest 1,000."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G5_Mental_calculations_and_estimation",
+  "grade": "Grade 5",
+  "title": "Mental calculations and estimation",
+  "ccss": "5.OA.A.2, 4.NBT.A.3",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 16",
+  "ican": "I can choose a quick mental strategy for a calculation, and round to estimate and check.",
+  "prereq": "[{'q': ' 39 rounded to the nearest 10 is ', 'a': '40', 'slide': 'Round 39 to the nearest 10.', 'guide': ' Teaching point Round to the nearest 10. Teacher words “Is 39 closer to 30 or 40?” ELL access Frame: “39 rounds to 40.” Tier 2 access Number line 30 to 40: point to 39. Watch for Writing 30. “Which ten is closer?” If stuck Gate: if rounding is weak, run the TA Pre-teach first. '}, {'q': ' Double 18 = ', 'a': '36', 'slide': 'Double 18 = ___', 'guide': ' Teaching point Double mentally. Teacher words “Double 18: double 10, double 8.” ELL access Teach “double” = two lots of. Tier 2 access Partition 18 into 10 and 8. Watch for Writing 28. “Double 8 is 16, not 8.” '}, {'q': ' 40 + 13 = ', 'a': '53', 'slide': '40 + 13 = ___', 'guide': \" Teaching point Add a multiple of 10. Teacher words “40 and 10 is 50, add 3.” ELL access Frame: “40 plus 13 is 53.” Tier 2 access Hundred square: jump down 1 row from 40. Watch for Writing 413. “Add, don't join the digits.” \"}]",
+  "files": [
+   "defs/g5_mental_calculations_and_estimation.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Add",
+   "Rounding"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "8 × 9 =",
+     "a": "72",
+     "slide": "8 × 9 = ___"
+    },
+    "high": {
+     "q": "7 × 12 =",
+     "a": "84",
+     "slide": "7 × 12 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "54 ÷ 6 =",
+     "a": "9",
+     "slide": "54 ÷ 6 = ___"
+    },
+    "high": {
+     "q": "121 ÷ 11 =",
+     "a": "11",
+     "slide": "121 ÷ 11 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "36 + 40 =",
+     "a": "76",
+     "slide": "36 + 40 = ___"
+    },
+    "high": {
+     "q": "470 + 300 =",
+     "a": "770",
+     "slide": "470 + 300 = ___"
+    }
+   },
+   {
+    "domain": "Rounding",
+    "low": {
+     "q": "47 rounded to the nearest 10 is",
+     "a": "50",
+     "slide": "Round 47 to the nearest 10."
+    },
+    "high": {
+     "q": "3,481 rounded to the nearest 1,000 is",
+     "a": "3,000",
+     "slide": "Round 3,481 to the nearest 1,000."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G5_Primes_to_100",
+  "grade": "Grade 5",
+  "title": "Primes to 100",
+  "ccss": "4.OA.B.4",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 5",
+  "ican": "I can tell if a number is prime: it has exactly two factors, 1 and itself.",
+  "prereq": "[{'q': 'List all the factors of 8. ', 'a': '1, 2, 4, 8', 'slide': 'List all the factors of 8.', 'guide': ' Teaching point List all the factors. Teacher words “Start at 1. Work up in pairs.” ELL access Frame: “The factors of 8 are 1, 2, 4 and 8.” Tier 2 access Build 8 counters in rectangles: 1 × 8, 2 × 4. Watch for Missing 1 or 8. “Is 1 a factor? Is the number itself?” If stuck Gate: if this fails, run the TA Pre-teach. '}, {'q': 'Is 3 a factor of 12? Yes No ', 'a': 'Yes: 12 ÷ 3 = 4', 'slide': 'Is 3 a factor of 12?', 'guide': ' Teaching point A factor divides with no remainder. Teacher words “Does 12 share into 3 equal groups?” ELL access Frame: “3 is a factor of 12 because 12 ÷ 3 = 4.” Tier 2 access 12 counters into 3 cups. Watch for Confusing factor and multiple. “Factors divide INTO 12.” '}, {'q': 'Is 51 divisible by 3? 5 + 1 = Yes No ', 'a': 'Yes: 5 + 1 = 6', 'slide': 'Is 51 divisible by 3?', 'guide': ' Teaching point Use the digit sum to test ÷3. Teacher words “Add the digits. Is it ÷3?” ELL access Point to the digit sum box. Frame: “5 + 1 = 6, so yes.” Tier 2 access Rules card from the last lesson. Watch for Saying no because 51 is not in the 3 × table. “Test with the digit sum.” '}]",
+  "files": [
+   "defs/g5_primes_to_100.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Divisibility",
+   "Add"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 8 =",
+     "a": "48",
+     "slide": "6 × 8 = ___"
+    },
+    "high": {
+     "q": "11 × 7 =",
+     "a": "77",
+     "slide": "11 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "42 ÷ 6 =",
+     "a": "7",
+     "slide": "42 ÷ 6 = ___"
+    },
+    "high": {
+     "q": "96 ÷ 8 =",
+     "a": "12",
+     "slide": "96 ÷ 8 = ___"
+    }
+   },
+   {
+    "domain": "Divisibility",
+    "low": {
+     "q": "Is 135 divisible by 5? Yes No",
+     "a": "Yes: it ends in 5",
+     "slide": "Is 135 divisible by 5?"
+    },
+    "high": {
+     "q": "Is 471 divisible by 3? Yes No",
+     "a": "Yes: 4 + 7 + 1 = 12",
+     "slide": "Is 471 divisible by 3?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "48 + 37 =",
+     "a": "85",
+     "slide": "48 + 37 = ___"
+    },
+    "high": {
+     "q": "2,675 + 4,836 =",
+     "a": "7,511",
+     "slide": "2,675 + 4,836 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G5_Rules_of_divisibility",
+  "grade": "Grade 5",
+  "title": "Rules of divisibility",
+  "ccss": "4.OA.B.4",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 4",
+  "ican": "I can use rules to tell if a number is divisible by 2, 3, 4, 5, 6, 9 or 10 without dividing.",
+  "prereq": "[{'q': 'Is 96 a multiple of 4? Yes No ', 'a': 'Yes: 4 × 24 = 96', 'slide': 'Is 96 a multiple of 4?', 'guide': ' Teaching point Recall multiples. Teacher words “Is 96 in the 4 times table?” ELL access Frame: “96 is a multiple of 4 because 4 × 24 = 96.” Tier 2 access Count in 4s from 80: 84, 88, 92, 96. Watch for Saying no because 96 is not in the 4 × table to 12. “Count on in 4s from 80.” If stuck Gate: if multiples are weak, run the TA Pre-teach first. '}, {'q': ' The ones digit of 5,462 is ', 'a': '2', 'slide': 'The ones digit of 5,462 is ___', 'guide': ' Teaching point Find the ones digit. Teacher words “Which digit is in the ones column?” ELL access Point to the last digit: “ones digit”. Tier 2 access Write 5,462 in a place value chart. Watch for Writing 5 (the first digit). “Ones is the last digit, on the right.” '}, {'q': 'Add the digits of 801. 8 + 0 + 1 = ', 'a': '9', 'slide': 'Add the digits of 801: 8 + 0 + 1 = ___', 'guide': ' Teaching point Add the digits. Teacher words “Add each digit, not the number.” ELL access Teach “digit sum”. Frame: “The digit sum of 801 is 9.” Tier 2 access Write each digit in its own box first. Watch for Writing 81 or 801. “Add 8, then 0, then 1.” '}]",
+  "files": [
+   "defs/g5_rules_of_divisibility.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Add",
+   "Place value"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 4 =",
+     "a": "28",
+     "slide": "7 × 4 = ___"
+    },
+    "high": {
+     "q": "12 × 8 =",
+     "a": "96",
+     "slide": "12 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "36 ÷ 4 =",
+     "a": "9",
+     "slide": "36 ÷ 4 = ___"
+    },
+    "high": {
+     "q": "132 ÷ 12 =",
+     "a": "11",
+     "slide": "132 ÷ 12 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "4 + 7 + 5 =",
+     "a": "16",
+     "slide": "4 + 7 + 5 = ___"
+    },
+    "high": {
+     "q": "2 + 9 + 8 + 6 =",
+     "a": "25",
+     "slide": "2 + 9 + 8 + 6 = ___"
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "The ones digit of 362 is",
+     "a": "2",
+     "slide": "The ones digit of 362 is ___"
+    },
+    "high": {
+     "q": "The tens digit of 45,817 is",
+     "a": "1",
+     "slide": "The tens digit of 45,817 is ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G5_Evaluate_expressions_with_brackets",
+  "grade": "Grade 5",
+  "title": "Evaluate expressions with parentheses, brackets and braces",
+  "ccss": "5.OA.A.1",
+  "wrm": "Custom CCSS lesson · #25",
+  "ican": "I can work out expressions with ( ), [ ] and { }, from the inside out.",
+  "prereq": "[{'q': ' 3 + 4 × 2 = ', 'a': '11', 'slide': '3 + 4 × 2 = ___', 'guide': \" Teaching point × before + (yesterday's order of operations). Teacher words “× or + first?” ELL access Point to × and say “times first”. Frame: “First I do ___, then ___.” Tier 2 access Draw a ring round 4 × 2 before working. Counters: 4 × 2 as 2 rows of 4, then add 3. Watch for 3 + 4 = 7, × 2 = 14. Say: “Which goes first, × or +?” \"}, {'q': ' (3 + 4) × 2 = ', 'a': '14', 'slide': '(3 + 4) × 2 = ___', 'guide': ' Teaching point Parentheses first. Teacher words “What is inside the parentheses?” ELL access Pre-teach “parentheses” with a gesture: cup two hands round the 3 + 4. Tier 2 access Counters: (3 + 4) × 2 as 2 rows of 7. Watch for Writing 11 (doing × first). Say: “Parentheses beat ×. What is inside?” If stuck Gate: if this is not secure, stay with one layer today. '}, {'q': ' 12 − 6 ÷ 2 = ', 'a': '9', 'slide': '12 − 6 ÷ 2 = ___', 'guide': ' Teaching point ÷ before −. Teacher words “÷ or − first?” ELL access Point to ÷ and say “divide first”. Choral: “Divide before subtract.” Tier 2 access Ring 6 ÷ 2 first and write 3 under it, then do 12 − 3. Watch for 12 − 6 = 6, ÷ 2 = 3. Say: “Ring the ÷ first. What is 6 ÷ 2?” '}]",
+  "files": [
+   "defs/g5_evaluate_expressions_brackets.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What is the value of the 6? 36,250 →",
+     "a": "6,000",
+     "slide": "What is the value of the 6 in 36,250?"
+    },
+    "high": {
+     "q": "Round to 1 decimal place. 5.73 →",
+     "a": "5.7",
+     "slide": "Round 5.73 to 1 decimal place."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "640 + 260 =",
+     "a": "900",
+     "slide": "640 + 260 = ___"
+    },
+    "high": {
+     "q": "9,100 − 4,350 =",
+     "a": "4,750",
+     "slide": "9,100 − 4,350 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "8 × 7 =",
+     "a": "56",
+     "slide": "8 × 7 = ___"
+    },
+    "high": {
+     "q": "96 ÷ 8 =",
+     "a": "12",
+     "slide": "96 ÷ 8 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "½ of 50 =",
+     "a": "25",
+     "slide": "½ of 50 = ___"
+    },
+    "high": {
+     "q": "⅗ of 35 =",
+     "a": "21",
+     "slide": "⅗ of 35 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G5_Order_of_operations",
+  "grade": "Grade 5",
+  "title": "Order of operations",
+  "ccss": "5.OA.A.1",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 15",
+  "ican": "I can use the order of operations: brackets first, then × and ÷, then + and −.",
+  "prereq": "[{'q': 'Write the multiplication. [picture] × = ', 'a': '2 × 4 = 8', 'slide': '2 rows of 4 counters: ___ × ___ = ___', 'guide': ' Teaching point An array is a multiplication: rows × columns. Teacher words “How many rows? How many in each row?” ELL access Pre-teach “row” with a gesture: hand sweeps left to right. Frame: “2 rows of 4 is 2 × 4.” Tier 2 access Build it with counters. Watch for Writing 2 + 4 = 6. Say: “Rows of the same amount. That is ×.” '}, {'q': 'Build 5 × 4. Then add 4 more. ', 'a': '24', 'slide': '5 × 4, then add 4 more. How many?', 'guide': ' Teaching point Build a multiplication, then add: 5 × 4 = 20, + 4 = 24. Teacher words “Build 5 rows of 4. Now add 4 more.” ELL access Pre-teach “build” and “more”. Frame: “5 × 4 is 20, and 4 more is 24.” Tier 2 access Use real counters. Watch for Writing 5 × 8 = 40 (adding the 4 to the 4 first). Say: “Build first. Then add.” If stuck Gate: if building arrays is not secure, run the TA pre-teach. '}, {'q': ' 8 − 3 + 2 = ', 'a': '7', 'slide': '8 − 3 + 2 = ___', 'guide': ' Teaching point + and − on the same level: left to right. Teacher words “Start on the left: 8 − 3.” ELL access Gesture: finger moves left to right along the line. Choral: “Same level, left to right.” Tier 2 access Number line: start at 8, back 3, on 2. Watch for 3 + 2 first, giving 3. Say: “Same level. Start on the left.” '}]",
+  "files": [
+   "defs/g5_order_of_operations.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What is 10 more? 4,995 →",
+     "a": "5,005",
+     "slide": "What is 10 more than 4,995?"
+    },
+    "high": {
+     "q": "Round to the nearest whole number. 7.48 →",
+     "a": "7",
+     "slide": "Round 7.48 to the nearest whole number."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "528 + 300 =",
+     "a": "828",
+     "slide": "528 + 300 = ___"
+    },
+    "high": {
+     "q": "3,000 − 1,275 =",
+     "a": "1,725",
+     "slide": "3,000 − 1,275 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 9 =",
+     "a": "54",
+     "slide": "6 × 9 = ___"
+    },
+    "high": {
+     "q": "84 ÷ 4 =",
+     "a": "21",
+     "slide": "84 ÷ 4 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "⅕ of 20 =",
+     "a": "4",
+     "slide": "⅕ of 20 = ___"
+    },
+    "high": {
+     "q": "⅔ of 18 =",
+     "a": "12",
+     "slide": "⅔ of 18 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G5_Solve_multi_step_problems",
+  "grade": "Grade 5",
+  "title": "Solve multi-step problems",
+  "ccss": "4.OA.A.3",
+  "wrm": "WRM Year 6 · Autumn Block 2 · Step 14",
+  "ican": "I can plan the steps to solve a word problem, and check that I answered the question.",
+  "prereq": "[{'q': ' 55 × 6 = ', 'a': '330', 'slide': '55 × 6 = ___', 'guide': ' Teaching point Multiply a 2-digit number by a 1-digit number. Teacher words “55 × 6: 50 × 6 and 5 × 6.” ELL access Frame: “50 times 6 is ___. 5 times 6 is ___.” Choral, then partners. Tier 2 access Partition: 300 + 30. Watch for Writing 300 + 3 = 303 or forgetting to add the parts. Say: “Two parts. Add them both.” If stuck If slow, give a calculator today so the focus is on planning. '}, {'q': 'Each box holds 6 eggs. How many eggs in 4 boxes? Which operation? + − × ÷ ', 'a': '× (4 × 6 = 24)', 'slide': 'Each box holds 6 eggs. How many eggs in 4 boxes? + − × or ÷?', 'guide': ' Teaching point Match the words to the operation: “each box holds” → ×. Teacher words “4 boxes, 6 in each. Add, take away, times or share?” ELL access Act it out with 4 cups and counters. Tier 2 access Forced choice: “+ or ×?” Then build 4 cups of 6. Watch for Choosing + (6 + 4). Say: “Is it 6 and 4 more, or 4 groups of 6?” '}, {'q': ' 4 m = cm ', 'a': '400', 'slide': '4 m = ___ cm', 'guide': ' Teaching point Convert units before combining: 1 m = 100 cm. Teacher words “4 m is how many cm?” ELL access Pre-teach “m” = metre and “cm” = centimetre. Frame: “1 metre is 100 centimetres.” Tier 2 access Count in 100s on fingers: 100, 200, 300, 400. Watch for Writing 40. Say: “How many cm in 1 metre? So in 4?” If stuck Show a metre stick: 100 cm. 4 of them. '}]",
+  "files": [
+   "defs/g5_solve_multi_step_problems.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round to the nearest 100. 3,482 →",
+     "a": "3,500",
+     "slide": "Round 3,482 to the nearest 100."
+    },
+    "high": {
+     "q": "Round to the nearest 10,000. 248,615 →",
+     "a": "250,000",
+     "slide": "Round 248,615 to the nearest 10,000."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "356 + 245 =",
+     "a": "601",
+     "slide": "356 + 245 = ___"
+    },
+    "high": {
+     "q": "7,003 − 2,648 =",
+     "a": "4,355",
+     "slide": "7,003 − 2,648 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 8 =",
+     "a": "56",
+     "slide": "7 × 8 = ___"
+    },
+    "high": {
+     "q": "36 × 4 =",
+     "a": "144",
+     "slide": "36 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "½ of 30 =",
+     "a": "15",
+     "slide": "½ of 30 = ___"
+    },
+    "high": {
+     "q": "¾ of 40 =",
+     "a": "30",
+     "slide": "¾ of 40 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G5_Write_and_interpret_numerical_expressions",
+  "grade": "Grade 5",
+  "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+  "ccss": "5.OA.A.2",
+  "wrm": "Custom CCSS lesson · #26",
+  "ican": "I can write words as an expression with ( ), and say what an expression means without working it out.",
+  "prereq": "[{'q': ' (8 + 7) × 2 = ', 'a': '30', 'slide': '(8 + 7) × 2 = ___', 'guide': ' Teaching point Parentheses first. Teacher words “What is inside the parentheses? Do that first.” ELL access Cup two hands round 8 + 7 and say “parentheses first”. Tier 2 access Two towers of 15 cubes (8 + 7 each). Watch for 8 + 14 = 22 (× first). Say: “Parentheses beat ×. What is 8 + 7?” '}, {'q': ' double 9 = ', 'a': '18', 'slide': 'double 9 = ___', 'guide': ' Teaching point double = × 2. ELL access Gesture: two hands, the same amount in each. Tier 2 access Counters: 9 in each hand, then count all. Watch for Writing 11 (9 + 2). Say: “Double means two of them: 9 and 9.” '}, {'q': 'Which is “the sum of 4 and 5”? 4 × 5 4 + 5 5 − 4 ', 'a': '4 + 5', 'slide': 'Which is “the sum of 4 and 5”?', 'guide': ' Teaching point Word to sign: sum = add. ELL access Word-to-sign card. Tier 2 access Forced choice from the card: “sum: + or ×?” Watch for Choosing 4 × 5 (mixing sum and product). Say: “Sum is add. Product is times.” If stuck Gate: pre-teach the word-to-sign card. '}]",
+  "files": [
+   "defs/g5_write_interpret_expressions.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What is the value of the 4? 54,321 →",
+     "a": "4,000",
+     "slide": "What is the value of the 4 in 54,321?"
+    },
+    "high": {
+     "q": "Round to the nearest 1,000. 63,749 →",
+     "a": "64,000",
+     "slide": "Round 63,749 to the nearest 1,000."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "725 + 175 =",
+     "a": "900",
+     "slide": "725 + 175 = ___"
+    },
+    "high": {
+     "q": "12,000 − 4,560 =",
+     "a": "7,440",
+     "slide": "12,000 − 4,560 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "9 × 6 =",
+     "a": "54",
+     "slide": "9 × 6 = ___"
+    },
+    "high": {
+     "q": "125 × 8 =",
+     "a": "1,000",
+     "slide": "125 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "¼ of 28 =",
+     "a": "7",
+     "slide": "¼ of 28 = ___"
+    },
+    "high": {
+     "q": "⅜ of 40 =",
+     "a": "15",
+     "slide": "⅜ of 40 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G5_1_step_function_machines",
+  "grade": "Grade 5",
+  "title": "1-step function machines",
+  "ccss": "5.OA.A.2",
+  "wrm": "WRM Year 6 · Spring Block 2 · Step 1",
+  "ican": "I can use a function machine to find the output, and work backwards to find the input.",
+  "prereq": "[{'q': ' 5 × 6 = 45 − 9 = ', 'a': '30 · 36', 'slide': '5 × 6 = ___ · 45 − 9 = ___', 'guide': ' Teaching point Quick number facts with × and −. Teacher words “5 × 6? 45 − 9?” ELL access Point to each sign and say it: “times”, “minus”. Frame: “5 times 6 is ___.” Tier 2 access Times table square for 5 × 6. Count back from 45 for − 9. Watch for 45 − 9 = 34 or 46 from miscounting back. Say: “Take 10, then give 1 back: 35, 36.” If stuck If facts are slow, use small numbers in the machines today. '}, {'q': 'What undoes + 9? + 9 − 9 × 9 ', 'a': '− 9', 'slide': 'What undoes + 9?', 'guide': ' Teaching point Each operation has an inverse that undoes it. Teacher words “+ 9 is undone by …?” ELL access Teach “undo”: do it, then undo it (step forward, step back). Frame: “− 9 undoes + 9.” Tier 2 access Forced choice with counters: add 9 counters, then ask “Do I add or take away to get back?” Watch for Choosing + 9 (the same operation). Say: “Adding again makes it bigger. How do we get back?” If stuck Gate: if inverses are not secure, run the TA pre-teach before finding inputs. '}, {'q': 'Find the missing number. 12 × = 84 ', 'a': '7', 'slide': '12 × ___ = 84', 'guide': ' Teaching point Find a missing number with the inverse: 84 ÷ 12. Teacher words “12 times what is 84? Use the times table, or 84 ÷ 12.” ELL access Read it as “12 times what is 84?” Choral, then partners. Frame: “12 times ___ is 84.” Tier 2 access Count in 12s: 12, 24, 36 … on fingers. Watch for Writing 72 (84 − 12). Say: “Check it: is 12 × 72 equal to 84?” '}]",
+  "files": [
+   "defs/g5_1_step_function_machines.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What is the value of the 7? 4,723 →",
+     "a": "700",
+     "slide": "What is the value of the 7 in 4,723?"
+    },
+    "high": {
+     "q": "Round to 1 decimal place. 3.46 →",
+     "a": "3.5",
+     "slide": "Round 3.46 to 1 decimal place."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "250 + 130 =",
+     "a": "380",
+     "slide": "250 + 130 = ___"
+    },
+    "high": {
+     "q": "6,000 − 2,450 =",
+     "a": "3,550",
+     "slide": "6,000 − 2,450 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "8 × 6 =",
+     "a": "48",
+     "slide": "8 × 6 = ___"
+    },
+    "high": {
+     "q": "125 × 4 =",
+     "a": "500",
+     "slide": "125 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "¼ of 12 =",
+     "a": "3",
+     "slide": "¼ of 12 = ___"
+    },
+    "high": {
+     "q": "⅔ of 30 =",
+     "a": "20",
+     "slide": "⅔ of 30 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G5_2_step_function_machines",
+  "grade": "Grade 5",
+  "title": "2-step function machines",
+  "ccss": "5.OA.A.2",
+  "wrm": "WRM Year 6 · Spring Block 2 · Step 2",
+  "ican": "I can use a 2-step function machine, and work backwards to find the input.",
+  "prereq": "[{'q': 'What comes out? [picture] ', 'a': '15', 'slide': '5 → × 3 → ?', 'guide': ' Teaching point A 1-step machine: do the rule to the input. Teacher words “5 goes in. The rule is × 3. What comes out?” Students say “If the input is 5, then the output is 15.” ELL access Point: input, function, output. Frame: “If the input is ___, then the output is ___.” Tier 2 access Times table square, or count in 3s on fingers: 3, 6, 9, 12, 15. Watch for Writing 8 (5 + 3). Say: “Read the sign. Times or plus?” If stuck If insecure, run single machines on whiteboards before the lesson. '}, {'q': 'What undoes × 5? × 5 ÷ 5 − 5 ', 'a': '÷ 5', 'slide': 'What undoes × 5?', 'guide': ' Teaching point × is undone by ÷. Teacher words “What undoes × 5?” ELL access “Undo”: do it, then undo it (step forward, step back). Tier 2 access Forced choice with counters: make 5 groups of 1, then ask “Do I × or ÷ to get back to 1?” Watch for Choosing × 5 (the same operation). Say: “Times again makes it bigger. What brings it back?” If stuck Gate: pair each operation with its inverse before backward work. '}, {'q': 'What went in? [picture] ', 'a': '10 (2 + 8)', 'slide': '? → − 8 → 2', 'guide': ' Teaching point Run a 1-step machine backwards with the inverse. Teacher words “− 8 got us to 2. What undoes − 8?” ELL access Trace the arrow and say “backwards”. Frame: “To find the input, I do + 8.” Tier 2 access Trace the arrow back from the output to the input with a finger. Watch for 2 − 8 (the same operation). Say: “Is the input bigger or smaller than 2?” '}]",
+  "files": [
+   "defs/g5_2_step_function_machines.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round to the nearest 10. 6,482 →",
+     "a": "6,480",
+     "slide": "Round 6,482 to the nearest 10."
+    },
+    "high": {
+     "q": "Round to the nearest whole number. 2.68 →",
+     "a": "3",
+     "slide": "Round 2.68 to the nearest whole number."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "470 + 230 =",
+     "a": "700",
+     "slide": "470 + 230 = ___"
+    },
+    "high": {
+     "q": "10,000 − 3,725 =",
+     "a": "6,275",
+     "slide": "10,000 − 3,725 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "9 × 7 =",
+     "a": "63",
+     "slide": "9 × 7 = ___"
+    },
+    "high": {
+     "q": "15 × 6 =",
+     "a": "90",
+     "slide": "15 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "⅓ of 15 =",
+     "a": "5",
+     "slide": "⅓ of 15 = ___"
+    },
+    "high": {
+     "q": "⅖ of 25 =",
+     "a": "10",
+     "slide": "⅖ of 25 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G5_Form_expressions",
+  "grade": "Grade 5",
+  "title": "Form expressions",
+  "ccss": "6.EE.A.2.A",
+  "wrm": "WRM Year 6 · Spring Block 2 · Step 3",
+  "ican": "I can use a letter for a number I do not know, and write an expression.",
+  "prereq": "[{'q': 'What comes out? [picture] ', 'a': '17', 'slide': '5 → × 3 → + 2 → ?', 'guide': \" Teaching point A function machine does the steps in order. Teacher words “5 goes in. Times 3 first: 15. Then add 2.” ELL access Point box 1, then box 2. Frame: “First I ___, then I ___.” Tier 2 access Write each step's answer under the arrow. Watch for Adding first (5 + 2 = 7, then × 3). Say: “Left to right. Which box is first?” If stuck If insecure, recap 2-step machines (last lesson) before the main lesson. \"}, {'q': 'What is 3 more than 10? ', 'a': '13', 'slide': '3 more than 10 is ___', 'guide': ' Teaching point “More than” means add. Teacher words “3 more than 10? Do we add or multiply?” ELL access Gesture: hands apart for “more”. Students say: “3 more than 10 is 13.” Tier 2 access Number line: start at 10 and jump 3. Watch for Writing 30 (multiplying). Say: “More than means add. 10 and 3 more.” '}, {'q': 'Complete. 4 + 4 + 4 = 3 × ', 'a': '4', 'slide': '4 + 4 + 4 = 3 × ___', 'guide': ' Teaching point Repeated addition is multiplication: 3 groups of 4. Teacher words “How many 4s? So 3 × 4.” ELL access Pre-teach “groups of”. Frame: “3 groups of 4 is 3 × 4.” Tier 2 access Three cups of 4 counters. Watch for Writing 12 in the box (the total, not the group size). Say: “3 times what? How many in each group?” If stuck Gate: if this is not secure, x + x + x = 3x will not land. Build it with cubes first (TA pre-teach). '}]",
+  "files": [
+   "defs/g5_form_expressions.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round to the nearest 100. 4,678 →",
+     "a": "4,700",
+     "slide": "Round 4,678 to the nearest 100."
+    },
+    "high": {
+     "q": "Round to the nearest 1,000. 345,621 →",
+     "a": "346,000",
+     "slide": "Round 345,621 to the nearest 1,000."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "345 + 120 =",
+     "a": "465",
+     "slide": "345 + 120 = ___"
+    },
+    "high": {
+     "q": "4,005 − 1,998 =",
+     "a": "2,007",
+     "slide": "4,005 − 1,998 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    },
+    "high": {
+     "q": "24 × 5 =",
+     "a": "120",
+     "slide": "24 × 5 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "½ of 18 =",
+     "a": "9",
+     "slide": "½ of 18 = ___"
+    },
+    "high": {
+     "q": "¾ of 20 =",
+     "a": "15",
+     "slide": "¾ of 20 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G5_Form_ordered_pairs",
+  "grade": "Grade 5",
+  "title": "Form ordered pairs from corresponding terms",
+  "ccss": "5.OA.B.3",
+  "wrm": "Custom CCSS lesson · #30",
+  "ican": "I can make ordered pairs from two patterns and plot them on a coordinate grid.",
+  "prereq": "[{'q': 'Write the point. across 2, up 6 ( , ) ', 'a': '(2, 6)', 'slide': 'Write the point: across 2, up 6.', 'guide': ' Teaching point Across, then up, gives (x, y). Teacher words “Across 2 is x. Up 6 is y.” ELL access Gesture across, then up; students say “across 2, up 6”. Tier 2 access Trace it on a small grid with a finger. Watch for Writing (6, 2). Response: “Across comes first.” If stuck Gate: if this is not secure, re-teach the first quadrant routine before forming pairs. '}, {'q': 'Add 3 from 0. 0, 3, 6, ', 'a': '9', 'slide': 'Add 3 from 0: 0, 3, 6, ___', 'guide': ' Teaching point Extend a pattern from a rule. Teacher words “Add 3 to the last term.” ELL access Frame: “6 add 3 is ___.” Tier 2 access Jump in 3s on the number line tool. Watch for Writing 7 (adding 1). Response: “The rule is add 3.” '}, {'q': 'In (4, 8), which number is y? ', 'a': '8', 'slide': 'In (4, 8), which number is the y-coordinate?', 'guide': ' Teaching point In (x, y) the second number is y. Teacher words “Which number is second?” ELL access Point and say “x first, y second”; students echo. Tier 2 access Colour the 4 blue and the 8 red. Watch for Saying 4. Response: “4 is first: that is x. y is second.” '}]",
+  "files": [
+   "defs/g5_form_ordered_pairs.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Patterns"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round to the nearest 1,000. 6,498 →",
+     "a": "6,000",
+     "slide": "Round 6,498 to the nearest 1,000."
+    },
+    "high": {
+     "q": "Round to the nearest tenth. 3.96 →",
+     "a": "4.0",
+     "slide": "Round 3.96 to the nearest tenth."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "560 + 380 =",
+     "a": "940",
+     "slide": "560 + 380 = ___"
+    },
+    "high": {
+     "q": "6,000 − 3,548 =",
+     "a": "2,452",
+     "slide": "6,000 − 3,548 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "9 × 3 =",
+     "a": "27",
+     "slide": "9 × 3 = ___"
+    },
+    "high": {
+     "q": "84 ÷ 7 =",
+     "a": "12",
+     "slide": "84 ÷ 7 = ___"
+    }
+   },
+   {
+    "domain": "Patterns",
+    "low": {
+     "q": "Add 4 from 0. 0, 4, 8,",
+     "a": "12",
+     "slide": "Add 4 from 0: 0, 4, 8, ___"
+    },
+    "high": {
+     "q": "Add 3 and Add 9 from 0. Each B term is times the A term.",
+     "a": "3",
+     "slide": "Add 3 and Add 9 from 0. Each B term is ___ times the A term."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G5_Generate_two_sequences",
+  "grade": "Grade 5",
+  "title": "Generate two sequences using two different rules",
+  "ccss": "5.OA.B.3",
+  "wrm": "Custom CCSS lesson · #31",
+  "ican": "I can make two number patterns from two rules and compare the terms in the same place.",
+  "prereq": "[{'q': 'Continue the pattern. 4, 8, 12, ', 'a': '16', 'slide': 'Continue the pattern: 4, 8, 12, ___', 'guide': ' Teaching point Continue a pattern by finding the jump. Teacher words “What do we add each time?” ELL access Say the numbers aloud together and clap on each jump. Tier 2 access Jump along the number line tool in 4s. Watch for Writing 13 (adding 1). Response: “How far is 8 to 12? Do that again.” '}, {'q': 'What is the rule? 5, 10, 15, 20 Add ', 'a': 'Add 5', 'slide': '5, 10, 15, 20. What is the rule?', 'guide': ' Teaching point Name the rule of a pattern. Teacher words “What is the rule? Add how many?” ELL access Frame: “The rule is add ___.” Tier 2 access Circle 5 and 10 and count the gap on a number line. Watch for Writing 25 (the next term) instead of the rule. Response: “The rule is what we do, not the next number.” If stuck Gate (EE M.EE.5.OA.3): if students cannot extend a counting pattern, practise counting by 2s and 10s on the hundred square first. '}, {'q': 'Complete. 4 × = 12 ', 'a': '3', 'slide': '4 × ___ = 12', 'guide': ' Teaching point Missing factor: how many times 4 is 12? Teacher words “4 times what is 12?” ELL access Read it as “4 times something is 12”. Tier 2 access Make 3 groups of 4 counters. Watch for Writing 8 (12 − 4). Response: “It says times, not take away. Count in 4s to 12.” '}]",
+  "files": [
+   "defs/g5_generate_two_sequences.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Coordinates"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round to the nearest 100. 2,851 →",
+     "a": "2,900",
+     "slide": "Round 2,851 to the nearest 100."
+    },
+    "high": {
+     "q": "Round to the nearest whole number. 14.5 →",
+     "a": "15",
+     "slide": "Round 14.5 to the nearest whole number."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "475 + 300 =",
+     "a": "775",
+     "slide": "475 + 300 = ___"
+    },
+    "high": {
+     "q": "5,002 − 1,996 =",
+     "a": "3,006",
+     "slide": "5,002 − 1,996 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 4 =",
+     "a": "28",
+     "slide": "7 × 4 = ___"
+    },
+    "high": {
+     "q": "96 ÷ 8 =",
+     "a": "12",
+     "slide": "96 ÷ 8 = ___"
+    }
+   },
+   {
+    "domain": "Coordinates",
+    "low": {
+     "q": "Write the point: across 4, up 1. ( , )",
+     "a": "(4, 1)",
+     "slide": "Write the point: across 4, up 1."
+    },
+    "high": {
+     "q": "A point is on the x-axis at 7. Write it. ( , )",
+     "a": "(7, 0)",
+     "slide": "A point is on the x-axis at 7. Write its coordinates."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G5_The_first_quadrant",
+  "grade": "Grade 5",
+  "title": "The first quadrant",
+  "ccss": "5.G.A.1, 5.G.A.2",
+  "wrm": "WRM Year 6 · Summer Block 2 · Step 1",
+  "ican": "I can read and plot points (x, y) on a coordinate grid: across first, then up.",
+  "prereq": "[{'q': 'How far across is the dot? [picture] ', 'a': '4', 'slide': 'How far across from 0 is the dot?', 'guide': ' Teaching point Count across from 0 on the x-axis. Teacher words “Start at 0. Count the lines across.” ELL access Teach “across” with a sweeping arm gesture; students copy and say “across 4”. Tier 2 access Put a finger on 0 and hop one line at a time. Watch for Starting the count at 1 and saying 3. Response: “Start at 0. 0 is where we begin, not the first jump.” '}, {'q': 'Which axis goes up? Circle it. x-axis y-axis ', 'a': 'the y-axis', 'slide': 'Which axis goes up: the x-axis or the y-axis?', 'guide': ' Teaching point Name the axes: x goes across, y goes up. Teacher words “Which axis goes up? Which goes across?” ELL access Cue: “x is a cross, so it goes across.” Arm across for x, arm up for y; students copy. Tier 2 access Label the axes on a big grid with sticky notes x and y. Watch for Choosing x for up. Response: “x is a cross: across. So up is y.” '}, {'q': 'In (5, 7), which number comes first? ( 5 , 7 ) ', 'a': '5', 'slide': 'In (5, 7), which number comes first?', 'guide': ' Teaching point An ordered pair has a first number and a second number. Teacher words “Which number comes first in (5, 7)?” ELL access Point to each number and say “first, second”. Students echo. Tier 2 access Cover the 7 with a finger: “What can you see first?” Watch for Saying 7 (the bigger number). Response: “First means the one on the left, after the bracket.” If stuck Gate: if order of the pair is not secure, run the TA pre-teach: plot (5, 1) and (1, 5) and compare. '}]",
+  "files": [
+   "defs/g5_the_first_quadrant.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Times",
+   "Fractions"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Round to the nearest 10. 3,462 →",
+     "a": "3,460",
+     "slide": "Round 3,462 to the nearest 10."
+    },
+    "high": {
+     "q": "Round to the nearest tenth. 6.73 →",
+     "a": "6.7",
+     "slide": "Round 6.73 to the nearest tenth."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "640 + 250 =",
+     "a": "890",
+     "slide": "640 + 250 = ___"
+    },
+    "high": {
+     "q": "7,000 − 2,465 =",
+     "a": "4,535",
+     "slide": "7,000 − 2,465 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "8 × 6 =",
+     "a": "48",
+     "slide": "8 × 6 = ___"
+    },
+    "high": {
+     "q": "72 ÷ 6 =",
+     "a": "12",
+     "slide": "72 ÷ 6 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "¼ of 24 =",
+     "a": "6",
+     "slide": "¼ of 24 = ___"
+    },
+    "high": {
+     "q": "⅗ of 35 =",
+     "a": "21",
+     "slide": "⅗ of 35 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ }
+]

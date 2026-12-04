@@ -1,0 +1,1630 @@
+[
+ {
+  "id": "G4_Multiples",
+  "grade": "Grade 4",
+  "title": "Multiples",
+  "ccss": "4.OA.B.4",
+  "wrm": "WRM Year 5 · Autumn Block 3 · Step 1",
+  "ican": "I can find multiples of a number.",
+  "prereq": "[{'q': 'Count in 5s. 0, 5, 10, , , ', 'a': '15, 20, 25', 'slide': '0, 5, 10, ___, ___, ___', 'guide': ' Teaching point Skip count from 0 in equal steps. Teacher words “0, 5, 10… keep going.” ELL access Choral count in 5s with a clap on each step. Frame: “After 10 comes ___.” Tier 2 access Count on fingers or along a number line. Watch for Uneven steps. Response: “Each jump is 5. Jump 5 from 10.” '}, {'q': ' 5 × 6 = ', 'a': '30', 'slide': '5 × 6 = ___', 'guide': ' Teaching point Recall a times table fact. Teacher words “Count in 5s. What is 5 × 6?” ELL access Read “×” as “times” and “lots of”. Frame: “5 times 6 is ___.” Tier 2 access Provide a times table square. Watch for Adding (11). Response: “Times means lots of. 6 lots of 5: count in 5s six times.” If stuck Gate: if a student cannot say one times table reliably, run the TA pre-teach (counting stick, shade the 5s on a hundred square) before the main lesson. '}, {'q': 'Is 30 in the 5 times table? Yes No ', 'a': 'Yes', 'slide': 'Is 30 in the 5 times table?', 'guide': ' Teaching point Meaning of “times table”. Teacher words “Is 30 in the 5 times table? How do you know?” ELL access Forced choice first: “Yes or no?” then the reason. Tier 2 access Count in 5s on a number line and stop when you reach 30. Watch for Saying yes without a fact. Response: “Prove it: 5 × ___ = 30.” '}]",
+  "files": [
+   "lessons.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Operations",
+   "Fractions",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "40 + 10 =",
+     "a": "50",
+     "slide": "40 + 10 = ___"
+    },
+    "high": {
+     "q": "Round 67 to the nearest ten.",
+     "a": "70",
+     "slide": "Round 67 to the nearest ten."
+    }
+   },
+   {
+    "domain": "Operations",
+    "low": {
+     "q": "5 + 5 + 5 =",
+     "a": "15",
+     "slide": "5 + 5 + 5 = ___"
+    },
+    "high": {
+     "q": "4 × 6 =",
+     "a": "24",
+     "slide": "4 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "Shade half . [picture]",
+     "a": "one part shaded",
+     "slide": "Shade half of the rectangle."
+    },
+    "high": {
+     "q": "Circle the bigger fraction. ½ ¼",
+     "a": "½",
+     "slide": "Which is bigger: ½ or ¼?"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "1 dime and 3 pennies = ¢",
+     "a": "13¢",
+     "slide": "1 dime + 3 pennies = ___¢"
+    },
+    "high": {
+     "q": "1 hour = minutes",
+     "a": "60",
+     "slide": "1 hour = ___ minutes"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W08"
+ },
+ {
+  "id": "G4_Find_emergent_features",
+  "grade": "Grade 4",
+  "title": "Find emergent features (e.g., units digit cycle)",
+  "ccss": "4.OA.C.5",
+  "wrm": "Custom CCSS lesson · #20",
+  "ican": "I can spot features of a pattern that the rule does not say.",
+  "prereq": "[{'q': 'Is 36 odd or even? Odd Even ', 'a': 'Even (ends in 6)', 'slide': 'Is 36 odd or even?', 'guide': ' Teaching point Odd or even from the units digit. Teacher words “Look at the last digit: 6.” ELL access Frame: “36 is even because it ends in 6.” Tier 2 access Pair 6 counters: no one left over. Watch for Saying odd because 3 is odd. Response: “Only the ones digit tells you.” If stuck Gate: if odd and even are not secure, sort 0 to 9 with counters first. '}, {'q': 'The units digit of 274. ', 'a': '4', 'slide': 'What is the units digit of 274?', 'guide': ' Teaching point Name the units digit. Teacher words “The ones digit is the last one.” ELL access Point to the place value chart: ones. Tier 2 access Cover the hundreds and tens. Watch for Writing 2. Response: “The units digit is on the right.” '}, {'q': 'Start at 1. Add 3. [picture] ', 'a': '10', 'slide': 'Start at 1. Add 3: 1, 4, 7, ___', 'guide': ' Teaching point Extend an add rule. Teacher words “7 + 3.” ELL access Frame: “7 plus 3 is ___.” Tier 2 access Hop on a number line. Watch for Writing 9. Response: “The rule is add 3.” '}]",
+  "files": [
+   "defs/g4_find_emergent_features.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Add and subtract",
+   "Odd and even",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "9 × 4 =",
+     "a": "36",
+     "slide": "9 × 4 = ___"
+    },
+    "high": {
+     "q": "12 × 6 =",
+     "a": "72",
+     "slide": "12 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "38 + 45 =",
+     "a": "83",
+     "slide": "38 + 45 = ___"
+    },
+    "high": {
+     "q": "703 − 258 =",
+     "a": "445",
+     "slide": "703 − 258 = ___"
+    }
+   },
+   {
+    "domain": "Odd and even",
+    "low": {
+     "q": "Is 47 odd or even? Odd Even",
+     "a": "Odd (ends in 7)",
+     "slide": "Is 47 odd or even?"
+    },
+    "high": {
+     "q": "odd + odd = ? Odd Even",
+     "a": "Even (for example 3 + 5 = 8)",
+     "slide": "Odd + odd = odd or even?"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "$3.40 + $2.35 =",
+     "a": "$5.75",
+     "slide": "$3.40 + $2.35 = ___"
+    },
+    "high": {
+     "q": "$5.00 − $1.85 =",
+     "a": "$3.15",
+     "slide": "$5.00 − $1.85 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+  "grade": "Grade 4",
+  "title": "Follow a given rule to extend a number pattern",
+  "ccss": "4.OA.C.5",
+  "wrm": "Custom CCSS lesson · #21",
+  "ican": "I can follow a rule to find the next numbers in a pattern.",
+  "prereq": "[{'q': 'Count in 5s. [picture] ', 'a': '25, 30', 'slide': 'Count in 5s: 15, 20, ___, ___', 'guide': ' Teaching point Skip count in 5s. Teacher words “15, 20…” ELL access Choral count in 5s with claps. Tier 2 access Use a hundred square: every 5th square. Watch for Writing 21, 22. Response: “Count in 5s, not 1s.” If stuck Gate: if skip counting is not secure, count in 2s and 5s on a hundred square first. '}, {'q': ' 47 + 6 = ', 'a': '53', 'slide': '47 + 6 = ___', 'guide': ' Teaching point Add across 10. Teacher words “47 + 3 = 50, then 3 more.” ELL access Frame: “47 plus 6 is ___.” Tier 2 access Hop on a number line. Watch for Writing 413. Response: “Add the ones: 7 + 6 = 13. 1 ten more.” '}, {'q': ' 60 − 8 = ', 'a': '52', 'slide': '60 − 8 = ___', 'guide': ' Teaching point Subtract across 10. Teacher words “60 − 8: back to 52.” ELL access Frame: “60 minus 8 is ___.” Tier 2 access Count back on a number line. Watch for Writing 48. Response: “Count back 8 from 60.” '}]",
+  "files": [
+   "defs/g4_follow_rule_extend_number_pattern.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Add and subtract",
+   "Multiples",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "8 × 6 =",
+     "a": "48",
+     "slide": "8 × 6 = ___"
+    },
+    "high": {
+     "q": "7 × 9 =",
+     "a": "63",
+     "slide": "7 × 9 = ___"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "56 + 27 =",
+     "a": "83",
+     "slide": "56 + 27 = ___"
+    },
+    "high": {
+     "q": "1,000 − 365 =",
+     "a": "635",
+     "slide": "1,000 − 365 = ___"
+    }
+   },
+   {
+    "domain": "Multiples",
+    "low": {
+     "q": "The next multiple of 4 after 24.",
+     "a": "28",
+     "slide": "The next multiple of 4 after 24 is ___"
+    },
+    "high": {
+     "q": "Is 72 a multiple of 8? Yes No",
+     "a": "Yes: 8 × 9 = 72",
+     "slide": "Is 72 a multiple of 8?"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "$1.75 + 25¢ =",
+     "a": "$2.00",
+     "slide": "$1.75 + 25¢ = ___"
+    },
+    "high": {
+     "q": "5 quarters. $",
+     "a": "$1.25",
+     "slide": "5 quarters = $___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G4_Multiples_of_10_100_and_1000",
+  "grade": "Grade 4",
+  "title": "Multiples of 10, 100 and 1,000",
+  "ccss": "4.OA.B.4",
+  "wrm": "WRM Year 5 · Autumn Block 3 · Step 10",
+  "ican": "I can multiply and divide by multiples of 10, 100 and 1,000 in two steps.",
+  "prereq": "[{'q': ' 24 × 10 = ', 'a': '240', 'slide': '24 × 10 = ___', 'guide': ' Teaching point × 10 moves digits one place left. Teacher words “Each digit is 10 times bigger.” ELL access Frame: “24 times 10 is ___.” Tier 2 access Use a place value chart. Watch for Writing 2,400. Response: “× 10 is one place, not two.” If stuck Gate: if × and ÷ 10 are not secure, practise on a place value chart first. '}, {'q': ' 3,600 ÷ 10 = ', 'a': '360', 'slide': '3,600 ÷ 10 = ___', 'guide': ' Teaching point ÷ 10 moves digits one place right. Teacher words “Each digit is 10 times smaller.” ELL access Frame: “3,600 divided by 10 is ___.” Tier 2 access Use a place value chart. Watch for Writing 36. Response: “÷ 10 is one place.” '}, {'q': ' 6 × 4 = ', 'a': '24', 'slide': '6 × 4 = ___', 'guide': ' Teaching point Recall a times-table fact. Teacher words “6 fours.” ELL access Choral count in 4s. Tier 2 access Multiplication chart. Watch for Writing 10 (adding). Response: “Times means groups of.” '}]",
+  "files": [
+   "defs/g4_multiples_of_10_100_1000.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Factors",
+   "Place value",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 100 =",
+     "a": "600",
+     "slide": "6 × 100 = ___"
+    },
+    "high": {
+     "q": "51 × 100 =",
+     "a": "5,100",
+     "slide": "51 × 100 = ___"
+    }
+   },
+   {
+    "domain": "Factors",
+    "low": {
+     "q": "Is 100 a factor of 500? Yes No",
+     "a": "Yes: 100 × 5 = 500",
+     "slide": "Is 100 a factor of 500?"
+    },
+    "high": {
+     "q": "List the factors of 20.",
+     "a": "1, 2, 4, 5, 10, 20",
+     "slide": "List the factors of 20."
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "45 × 10 =",
+     "a": "450",
+     "slide": "45 × 10 = ___"
+    },
+    "high": {
+     "q": "7,000 is times the size of 70.",
+     "a": "100",
+     "slide": "7,000 is ___ times the size of 70"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "3 ten-dollar bills. $",
+     "a": "$30",
+     "slide": "3 ten-dollar bills = $___"
+    },
+    "high": {
+     "q": "4 twenty-dollar bills. $",
+     "a": "$80",
+     "slide": "4 twenty-dollar bills = $___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G4_Prime_numbers",
+  "grade": "Grade 4",
+  "title": "Prime numbers",
+  "ccss": "4.OA.B.4",
+  "wrm": "WRM Year 5 · Autumn Block 3 · Step 5",
+  "ican": "I can tell if a number is prime by finding its factors.",
+  "prereq": "[{'q': 'How many factors does 1 have? 0 1 2 ', 'a': '1 (just 1)', 'slide': 'How many factors does 1 have?', 'guide': ' Teaching point 1 has exactly one factor. Teacher words “1 × 1 = 1. Any other?” ELL access Frame: “1 has ___ factor.” Tier 2 access Forced choice from 0, 1, 2. Watch for Saying 2 (1 and 1). Response: “1 and 1 is the same factor. Write it once.” If stuck Gate: if factor pairs are not secure, build arrays for 6, 9, 12 first. '}, {'q': 'List the factors of 9. ', 'a': '1, 3, 9', 'slide': 'List the factors of 9.', 'guide': ' Teaching point List factors in pairs. Teacher words “1 × 9, 3 × 3.” ELL access Frame: “___ times ___ is 9.” Tier 2 access Use 9 counters to make arrays. Watch for Writing 3 twice. Response: “3 × 3 uses the same factor. Write it once.” '}, {'q': 'List the factors of 17. ', 'a': '1, 17', 'slide': 'List the factors of 17.', 'guide': ' Teaching point Some numbers have only 1 and itself. Teacher words “Try 2, 3, 4… Do any divide 17?” ELL access Frame: “The factors of 17 are ___ and ___.” Tier 2 access Try 17 counters in rows of 2, 3, 4. Watch for Writing 1, 7, 17. Response: “Does 7 go into 17 exactly? Check 7 × 2.” '}]",
+  "files": [
+   "defs/g4_prime_numbers.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Factors",
+   "Add",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 6 =",
+     "a": "42",
+     "slide": "7 × 6 = ___"
+    },
+    "high": {
+     "q": "12 × 4 =",
+     "a": "48",
+     "slide": "12 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Factors",
+    "low": {
+     "q": "Is 3 a factor of 12? Yes No",
+     "a": "Yes (3 × 4 = 12)",
+     "slide": "Is 3 a factor of 12?"
+    },
+    "high": {
+     "q": "List the factors of 18.",
+     "a": "1, 2, 3, 6, 9, 18",
+     "slide": "List the factors of 18."
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "345 + 128 =",
+     "a": "473",
+     "slide": "345 + 128 = ___"
+    },
+    "high": {
+     "q": "4,672 + 2,859 =",
+     "a": "7,531",
+     "slide": "4,672 + 2,859 = ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "$2.50 + $1.25 =",
+     "a": "$3.75",
+     "slide": "$2.50 + $1.25 = ___"
+    },
+    "high": {
+     "q": "$10.00 − $3.65 =",
+     "a": "$6.35",
+     "slide": "$10.00 − $3.65 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G4_Extend_growing_shape_patterns",
+  "grade": "Grade 4",
+  "title": "Extend growing shape patterns",
+  "ccss": "4.OA.C.5",
+  "wrm": "Custom CCSS lesson · #19",
+  "ican": "I can find what is added each step and extend a growing shape pattern.",
+  "prereq": "[{'q': 'How many squares? [picture] ', 'a': '5', 'slide': 'How many squares?', 'guide': ' Teaching point Count squares in a figure. Teacher words “Touch and count each square once.” ELL access Frame: “There are ___ squares.” Tier 2 access Tick each square as you count. Watch for Counting the corner twice (6). Response: “Touch each square once.” If stuck Gate: if counting is not accurate, build the figure with tiles first. '}, {'q': 'What comes next? [picture] ', 'a': '11', 'slide': '5, 7, 9, ___', 'guide': ' Teaching point Extend an add rule. Teacher words “5, 7, 9: what is added?” ELL access Frame: “It adds ___.” Tier 2 access Hop on a number line. Watch for Writing 10. Response: “It adds 2 each time.” '}, {'q': 'Circle, triangle, circle, triangle, … circle triangle ', 'a': 'circle', 'slide': 'Circle, triangle, circle, triangle, ___?', 'guide': ' Teaching point Continue a repeating pattern. Teacher words “Say it: circle, triangle…” ELL access Chorus the pattern with a clap. Tier 2 access Use real shapes to continue. Watch for Choosing triangle. Response: “Say it again: circle, triangle, circle, triangle, ___.” '}]",
+  "files": [
+   "defs/g4_extend_growing_shape_patterns.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Add and subtract",
+   "Patterns",
+   "Money"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    },
+    "high": {
+     "q": "11 × 8 =",
+     "a": "88",
+     "slide": "11 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Add and subtract",
+    "low": {
+     "q": "64 + 29 =",
+     "a": "93",
+     "slide": "64 + 29 = ___"
+    },
+    "high": {
+     "q": "2,005 − 1,998 =",
+     "a": "7",
+     "slide": "2,005 − 1,998 = ___"
+    }
+   },
+   {
+    "domain": "Patterns",
+    "low": {
+     "q": "Start at 4. Add 3. [picture]",
+     "a": "13",
+     "slide": "Start at 4. Add 3: 4, 7, 10, ___"
+    },
+    "high": {
+     "q": "Start at 3. Multiply by 2. [picture]",
+     "a": "24",
+     "slide": "Start at 3. × 2: 3, 6, 12, ___"
+    }
+   },
+   {
+    "domain": "Money",
+    "low": {
+     "q": "75¢ + 75¢ = $",
+     "a": "$1.50",
+     "slide": "75¢ + 75¢ = $___"
+    },
+    "high": {
+     "q": "3 × $1.25 =",
+     "a": "$3.75",
+     "slide": "3 × $1.25 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G4_Find_missing_numbers",
+  "grade": "Grade 4",
+  "title": "Find missing numbers",
+  "ccss": "4.OA.A.3",
+  "wrm": "WRM Year 5 · Autumn Block 2 · Step 8",
+  "ican": "I can find a missing number by seeing how two calculations are related.",
+  "prereq": "[{'q': ' 80 + 40 = 120 120 − 80 = ', 'a': '40', 'slide': '80 + 40 = 120, so 120 − 80 = ___', 'guide': ' Teaching point Inverse: subtraction undoes addition. Teacher words “80 + 40 = 120. What subtraction checks it?” ELL access Teach “inverse” = opposite. Frame: “120 − 80 = 40.” Tier 2 access Bar: 120 on top, 80 and 40 below. Watch for Writing 200 (adding). “Subtract: take 80 away from 120.” If stuck Gate: run the TA Pre-teach if this fails. '}, {'q': ' [picture] 50 − 30 = ', 'a': '20', 'slide': 'Whole 50, part 30. The other part is ___', 'guide': ' Teaching point Whole − part = part. Teacher words “Which is the whole? Which are the parts?” ELL access Point and say: “whole”, “part”. Frame: “The whole is 50. The parts are 30 and 20.” Tier 2 access Cover the ? part; count on from 30 to 50. Watch for Writing 80 (50 + 30). “The whole is the long bar.” '}, {'q': ' 1,000 − 473 = ', 'a': '527', 'slide': '1,000 − 473 = ___', 'guide': ' Teaching point Subtract across zeros. Teacher words “Exchange from the thousands.” ELL access Teach “exchange”. Say each column aloud. Tier 2 access Place value chart; or count on from 473 to 1,000. Watch for Writing 673 (0 − 3 = 3). “Can we take 3 from 0? Exchange.” '}]",
+  "files": [
+   "defs/g4_find_missing_numbers.py"
+  ],
+  "warm_domains": [
+   "Add",
+   "Subtract",
+   "Times",
+   "Place value"
+  ],
+  "warm": [
+   {
+    "domain": "Add",
+    "low": {
+     "q": "46 + 37 =",
+     "a": "83",
+     "slide": "46 + 37 = ___"
+    },
+    "high": {
+     "q": "3,465 + 2,748 =",
+     "a": "6,213",
+     "slide": "3,465 + 2,748 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "92 − 45 =",
+     "a": "47",
+     "slide": "92 − 45 = ___"
+    },
+    "high": {
+     "q": "5,204 − 1,638 =",
+     "a": "3,566",
+     "slide": "5,204 − 1,638 = ___"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    },
+    "high": {
+     "q": "12 × 9 =",
+     "a": "108",
+     "slide": "12 × 9 = ___"
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "10 more than 1,995 =",
+     "a": "2,005",
+     "slide": "10 more than 1,995 = ___"
+    },
+    "high": {
+     "q": "1,000 less than 12,640 =",
+     "a": "11,640",
+     "slide": "1,000 less than 12,640 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G4_Multiplicative_comparison_times_as_many",
+  "grade": "Grade 4",
+  "title": "Multiplicative comparison: times as many",
+  "ccss": "4.OA.A.1",
+  "wrm": "Custom CCSS lesson · #23",
+  "ican": "I can say a multiplication equation as a comparison: 35 is 5 times as many as 7.",
+  "prereq": "[{'q': 'Look at the groups. [picture] 5 + 5 + 5 = × 5 = ', 'a': '3 × 5 = 15', 'slide': '5 + 5 + 5 = ___ × 5 = ___', 'guide': ' Teaching point Repeated addition is multiplication: 3 groups of 5 = 3 × 5. Teacher words “How many groups? How many in each?” ELL access Point to “groups”. Frame: “There are 3 groups of 5.” Tier 2 access Build 3 cube towers of 5. Watch for Writing 5 × 5. “Count the groups, not the dots in one group.” If stuck Gate: if this fails, build towers with cubes before using bars. '}, {'q': ' 6 × 4 = ', 'a': '24', 'slide': '6 × 4 = ___', 'guide': ' Teaching point Recall a times fact. Teacher words “6 fours. Skip count in 4s.” ELL access Read it aloud: “6 times 4 is 24.” Students echo. Tier 2 access Skip count in 4s on fingers, or use a times table square. Watch for Adding: 6 + 4 = 10. “Is it plus or times? 6 groups of 4.” '}, {'q': ' Double 8 = 2 × 8 = ', 'a': '16', 'slide': 'Double 8 = 2 × 8 = ___', 'guide': ' Teaching point Double means 2 times. Teacher words “Double 8 is 2 eights.” ELL access Gesture two hands for “double”. Frame: “Double 8 is 16.” Tier 2 access Two towers of 8 cubes side by side. Watch for Writing 10 (8 + 2). “Double means 2 times, not 2 more.” '}]",
+  "files": [
+   "defs/g4_multiplicative_comparison_times_as_many.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Add",
+   "Place value",
+   "Divide"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 5 =",
+     "a": "20",
+     "slide": "4 × 5 = ___"
+    },
+    "high": {
+     "q": "7 × 8 =",
+     "a": "56",
+     "slide": "7 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "36 + 25 =",
+     "a": "61",
+     "slide": "36 + 25 = ___"
+    },
+    "high": {
+     "q": "2,458 + 1,375 =",
+     "a": "3,833",
+     "slide": "2,458 + 1,375 = ___"
+    }
+   },
+   {
+    "domain": "Place value",
+    "low": {
+     "q": "470 = hundreds tens",
+     "a": "4 hundreds 7 tens",
+     "slide": "470 = ___ hundreds ___ tens"
+    },
+    "high": {
+     "q": "6,305 = 6,000 + + 5",
+     "a": "300",
+     "slide": "6,305 = 6,000 + ___ + 5"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "18 ÷ 3 =",
+     "a": "6",
+     "slide": "18 ÷ 3 = ___"
+    },
+    "high": {
+     "q": "63 ÷ 9 =",
+     "a": "7",
+     "slide": "63 ÷ 9 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G4_Multiplicative_comparison_word_problems",
+  "grade": "Grade 4",
+  "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+  "ccss": "4.OA.A.2",
+  "wrm": "Custom CCSS lesson · #22",
+  "ican": "I can divide to find how many times as many, and tell it apart from how many more.",
+  "prereq": "[{'q': ' 24 ÷ 6 = ', 'a': '4', 'slide': '24 ÷ 6 = ___', 'guide': ' Teaching point Divide: how many 6s in 24? Teacher words “How many 6s make 24?” ELL access Read aloud: “24 divided by 6 is 4.” Students echo. Tier 2 access Skip count 6s on fingers: 6, 12, 18, 24. Watch for Answering 18 (subtracting). “Divide: how many 6s?” '}, {'q': ' × 5 = 30 ', 'a': '6', 'slide': '___ × 5 = 30', 'guide': ' Teaching point Missing factor: the times is unknown. Teacher words “What times 5 makes 30?” ELL access Point to the box: “the unknown”. Frame: “6 times 5 is 30.” Tier 2 access Times table square: find 30 in the 5 column. Watch for Writing 25 (30 − 5) or 150. “What times 5?” If stuck Gate: practise missing factors on the times table square before the lesson. '}, {'q': ' [picture] 15 is times as many as 5. ', 'a': '3', 'slide': '15 is ___ times as many as 5.', 'guide': ' Teaching point Read a comparison from bars: 3 copies of 5. Teacher words “How many copies of 5?” ELL access Frame: “15 is 3 times as many as 5.” Tier 2 access Count the cells with a finger. Watch for Writing 10 (15 − 5). “Count the copies, not the extra.” '}]",
+  "files": [
+   "defs/g4_multiplicative_comparison_word_problems.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Compare",
+   "Subtract"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 7 =",
+     "a": "21",
+     "slide": "3 × 7 = ___"
+    },
+    "high": {
+     "q": "8 × 6 =",
+     "a": "48",
+     "slide": "8 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "20 ÷ 4 =",
+     "a": "5",
+     "slide": "20 ÷ 4 = ___"
+    },
+    "high": {
+     "q": "54 ÷ 9 =",
+     "a": "6",
+     "slide": "54 ÷ 9 = ___"
+    }
+   },
+   {
+    "domain": "Compare",
+    "low": {
+     "q": "10 is times as many as 5.",
+     "a": "2",
+     "slide": "10 is ___ times as many as 5."
+    },
+    "high": {
+     "q": "is 6 times as many as 7.",
+     "a": "42",
+     "slide": "___ is 6 times as many as 7."
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "50 − 18 =",
+     "a": "32",
+     "slide": "50 − 18 = ___"
+    },
+    "high": {
+     "q": "700 − 245 =",
+     "a": "455",
+     "slide": "700 − 245 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G4_Solve_problems_with_multiplication",
+  "grade": "Grade 4",
+  "title": "Solve problems with multiplication",
+  "ccss": "4.OA.A.3",
+  "wrm": "WRM Year 5 · Spring Block 1 · Step 6",
+  "ican": "I can choose a quick way to multiply and solve a word problem.",
+  "prereq": "[{'q': ' 100 × 35 = ', 'a': '3,500', 'slide': '100 × 35 = ___', 'guide': ' Teaching point × 100 moves each digit 2 places. Teacher words “What is 35 × 100?” ELL access Read it aloud: “100 times 35”. Frame: “100 × 35 = 3,500.” Students echo. Tier 2 access Place value chart: slide the digits 2 places left. Watch for Writing 350 (only × 10) or 35,00. “× 100 moves 2 places. Fill the empty places with 0.” If stuck Gate: practise × 10 and × 100 on the chart first. '}, {'q': 'List all the factors of 12. ', 'a': '1, 2, 3, 4, 6, 12', 'slide': 'List all the factors of 12.', 'guide': ' Teaching point List factors in pairs. Teacher words “1 × 12, 2 × ?, 3 × ?” ELL access Teach “factor” = a number that times to make 12. Frame: “1 and 12 are a factor pair.” Tier 2 access Arrays of 12 counters. Watch for Missing 1 and 12. “Start with 1 times what?” '}, {'q': 'A plane flies 1,497 miles. It makes 12 flights. Which operation? + − × ÷ ', 'a': '×', 'slide': '1,497 miles each flight, 12 flights. Which operation?', 'guide': ' Teaching point Equal groups, find the total: ×. Teacher words “What is the problem asking?” ELL access Point to the × card, then say why. Frame: “It is × because there are 12 equal flights.” Tier 2 access Forced choice: “Is it + or ×? Are the flights the same length?” Watch for Choosing + because of “altogether” thinking. “Same amount each time, many times: ×.” '}]",
+  "files": [
+   "defs/g4_solve_problems_multiplication.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Factors",
+   "× 10 and 100",
+   "Add"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    },
+    "high": {
+     "q": "12 × 4 =",
+     "a": "48",
+     "slide": "12 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Factors",
+    "low": {
+     "q": "Is 3 a factor of 12? Yes No",
+     "a": "Yes (3 × 4 = 12)",
+     "slide": "Is 3 a factor of 12?"
+    },
+    "high": {
+     "q": "Write the factor pairs of 18.",
+     "a": "1 × 18, 2 × 9, 3 × 6",
+     "slide": "Write the factor pairs of 18."
+    }
+   },
+   {
+    "domain": "× 10 and 100",
+    "low": {
+     "q": "35 × 10 =",
+     "a": "350",
+     "slide": "35 × 10 = ___"
+    },
+    "high": {
+     "q": "51 × 100 =",
+     "a": "5,100",
+     "slide": "51 × 100 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "456 + 237 =",
+     "a": "693",
+     "slide": "456 + 237 = ___"
+    },
+    "high": {
+     "q": "1,470 + 299 =",
+     "a": "1,769",
+     "slide": "1,470 + 299 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G4_Divide_and_interpret_the_remainder",
+  "grade": "Grade 4",
+  "title": "Multi-step word problems: divide and interpret the remainder",
+  "ccss": "4.OA.A.3",
+  "wrm": "Custom CCSS lesson · #24",
+  "ican": "I can divide and decide what the remainder means in a word problem.",
+  "prereq": "[{'q': 'Look at the groups. [picture] 14 ÷ 4 = r ', 'a': '3 r 2', 'slide': '14 ÷ 4 = ___ r ___', 'guide': ' Teaching point Read a remainder from equal groups. Teacher words “How many full groups? How many left?” ELL access Point to “groups” and “left”. Frame: “There are 3 groups of 4 and 2 left.” Tier 2 access Counters into cups of 4. Watch for Writing 4 r 2 (the group size as the answer). “How many rings did you count?” If stuck Gate: if this fails, stay concrete with counters and cups before any story. '}, {'q': ' 29 ÷ 6 = r ', 'a': '4 r 5', 'slide': '29 ÷ 6 = ___ r ___', 'guide': ' Teaching point Divide with a remainder. Teacher words “How many 6s in 29? What is left?” ELL access Read it aloud: “29 divided by 6 is 4 remainder 5.” Students echo. Tier 2 access Skip count in 6s on fingers: 6, 12, 18, 24, then 5 more. Watch for A remainder bigger than 6. “Could you make another group of 6?” '}, {'q': '1 pizza is shared equally by 4 people. Each person gets / ', 'a': '1/4', 'slide': '1 pizza shared equally by 4 people. Each person gets ___', 'guide': ' Teaching point A shared whole is a fraction. Teacher words “1 pizza, 4 people. What does each get?” ELL access Teach “share equally” with a paper circle folded in 4. Frame: “Each person gets 1 quarter.” Tier 2 access Cut a paper circle into 4 and hand one piece to each of 4 students. Watch for Writing 4 or 1/1. “Each person gets 1 of the 4 equal pieces.” '}]",
+  "files": [
+   "defs/g4_divide_interpret_remainder.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Remainders",
+   "Subtract"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 6 =",
+     "a": "42",
+     "slide": "7 × 6 = ___"
+    },
+    "high": {
+     "q": "9 × 8 =",
+     "a": "72",
+     "slide": "9 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "45 ÷ 5 =",
+     "a": "9",
+     "slide": "45 ÷ 5 = ___"
+    },
+    "high": {
+     "q": "84 ÷ 7 =",
+     "a": "12",
+     "slide": "84 ÷ 7 = ___"
+    }
+   },
+   {
+    "domain": "Remainders",
+    "low": {
+     "q": "17 ÷ 5 = r",
+     "a": "3 r 2",
+     "slide": "17 ÷ 5 = ___ r ___"
+    },
+    "high": {
+     "q": "50 ÷ 6 = r",
+     "a": "8 r 2",
+     "slide": "50 ÷ 6 = ___ r ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "100 − 36 =",
+     "a": "64",
+     "slide": "100 − 36 = ___"
+    },
+    "high": {
+     "q": "403 − 158 =",
+     "a": "245",
+     "slide": "403 − 158 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G4_Equivalent_to_a_non_unit_fraction",
+  "grade": "Grade 4",
+  "title": "Find fractions equivalent to a non-unit fraction",
+  "ccss": "4.NF.A.1",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 2",
+  "ican": "I can find fractions that are equivalent to a non-unit fraction.",
+  "prereq": "[{'q': 'A non-unit fraction has more than 1 on top. Circle them. 3/5 1/8 5/6 1/3 ', 'a': '3/5 and 5/6', 'slide': 'Circle the non-unit fractions: 3/5, 1/8, 5/6, 1/3', 'guide': ' Teaching point Non-unit = more than 1 on top. Teacher words “Is 3/5 unit or non-unit? Why?” ELL access Sort cards into two piles: unit, non-unit. Frame: “3/5 is non-unit because the top is more than 1.” Tier 2 access Cover the bottom numbers with a strip so students look only at the top: “Is it 1 or more than 1?” Watch for Circling 1/8 because 8 is big. “Look at the top number only.” '}, {'q': 'Complete. [picture] ', 'a': '2', 'slide': '1/2 = ___/4', 'guide': ' Teaching point Equivalent to a unit fraction: 1/2 = 2/4. Teacher words “Show me on a bar.” ELL access Point to “equivalent” = the same amount. Frame: “1/2 is the same as 2/4.” Tier 2 access Fold a paper strip in half, then in half again, and count the quarters in one half. Watch for Writing 1 (keeping the top) or 3. “How many quarters fit in one half?” If stuck Gate: if this fails, fold a strip in half, then again, before the lesson. '}, {'q': ' 3 × 3 = 25 ÷ 5 = ', 'a': '9 and 5', 'slide': '3 × 3 = ___ 25 ÷ 5 = ___', 'guide': ' Teaching point × and ÷ facts for the arrows. ELL access Read both aloud: “3 times 3”, “25 divided by 5”. Students echo before writing. Tier 2 access Give a times table grid. Watch for Mixing up 3 × 3 and 3 + 3. “Times means groups of. 3 groups of 3.” '}]",
+  "files": [
+   "defs/g4_equivalent_non_unit_fraction.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Times",
+   "Divide",
+   "Add"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "3/4",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "Complete. [picture]",
+     "a": "4",
+     "slide": "1/3 = ___/12"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 4 =",
+     "a": "28",
+     "slide": "7 × 4 = ___"
+    },
+    "high": {
+     "q": "9 × 7 =",
+     "a": "63",
+     "slide": "9 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "40 ÷ 5 =",
+     "a": "8",
+     "slide": "40 ÷ 5 = ___"
+    },
+    "high": {
+     "q": "63 ÷ 9 =",
+     "a": "7",
+     "slide": "63 ÷ 9 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "58 + 27 =",
+     "a": "85",
+     "slide": "58 + 27 = ___"
+    },
+    "high": {
+     "q": "486 + 237 =",
+     "a": "723",
+     "slide": "486 + 237 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G4_Equivalent_to_a_unit_fraction",
+  "grade": "Grade 4",
+  "title": "Find fractions equivalent to a unit fraction",
+  "ccss": "4.NF.A.1",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 1",
+  "ican": "I can find fractions that are equivalent to a unit fraction.",
+  "prereq": "[{'q': 'A unit fraction has 1 on top. Circle the unit fractions. 1/4 3/4 1/7 2/5 ', 'a': '1/4 and 1/7', 'slide': 'Circle the unit fractions: 1/4, 3/4, 1/7, 2/5', 'guide': ' Teaching point A unit fraction has 1 as its numerator. Teacher words “A unit fraction has 1 as its ___.” ELL access Point to the top number of each card and say “one” or “not one”. Frame: “1/4 is a unit fraction. It has 1 on top.” Tier 2 access Cover the bottom numbers so students look only at the top. Watch for Circling 3/4 because 4 is the same as in 1/4. “Look at the top. Is it 1?” '}, {'q': 'What fraction is shaded? [picture] ', 'a': '1/6', 'slide': 'What fraction is shaded?', 'guide': ' Teaching point Read a fraction: shaded parts over all equal parts. Teacher words “How many equal parts? How many shaded?” ELL access Point to “shaded” (coloured). Frame: “1 out of 6 parts is shaded. It is 1/6.” Tier 2 access Touch and count every part once, then the shaded part. Watch for Writing 1/5 (counting unshaded parts). “Count all the parts.” If stuck Gate: if this fails, run the TA pre-teach (shade 1/2, fold again) first. '}, {'q': 'Is 1/2 the same amount as 2/4? [picture] Yes No ', 'a': 'Yes', 'slide': 'Is 1/2 the same amount as 2/4?', 'guide': ' Teaching point 1/2 and 2/4 cover the same length. Teacher words “Line them up. Same amount?” ELL access Gesture: two flat hands level for “the same”. Frame: “Yes, 1/2 is the same as 2/4.” Tier 2 access Fold a paper strip in half, then in half again. Watch for Saying No because the numbers are different. “Look at the length, not the numbers.” '}]",
+  "files": [
+   "defs/g4_equivalent_unit_fraction.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Times",
+   "Divide",
+   "Add"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "1/3",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "3/8",
+     "slide": "What fraction is shaded?"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 3 =",
+     "a": "12",
+     "slide": "4 × 3 = ___"
+    },
+    "high": {
+     "q": "6 × 8 =",
+     "a": "48",
+     "slide": "6 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "12 ÷ 3 =",
+     "a": "4",
+     "slide": "12 ÷ 3 = ___"
+    },
+    "high": {
+     "q": "56 ÷ 7 =",
+     "a": "8",
+     "slide": "56 ÷ 7 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "47 + 36 =",
+     "a": "83",
+     "slide": "47 + 36 = ___"
+    },
+    "high": {
+     "q": "365 + 478 =",
+     "a": "843",
+     "slide": "365 + 478 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G4_Solve_problems_mult_and_div",
+  "grade": "Grade 4",
+  "title": "Solve problems with multiplication and division",
+  "ccss": "4.OA.A.2, 4.OA.A.3",
+  "wrm": "WRM Year 5 · Spring Block 1 · Step 11",
+  "ican": "I can choose × or ÷ to solve a word problem and explain my answer.",
+  "prereq": "[{'q': '4 bags. 6 sweets in each bag. How many sweets? Circle × or ÷. × ÷ ', 'a': '× (4 × 6 = 24 sweets)', 'slide': '4 bags, 6 sweets in each bag. How many sweets? × or ÷?', 'guide': ' Teaching point Equal groups, find the total: multiply. Teacher words “Are we finding a total or sharing?” ELL access Point to the × card or the ÷ card before speaking. Frame: “I will multiply because there are 4 equal bags.” Tier 2 access 4 cups with 6 counters each; count the total. Watch for Circling ÷ because there are bags. “Do we know the total, or must we find it?” If stuck Gate: if students cannot choose, run the TA pre-teach before the main lesson. '}, {'q': ' 84 ÷ 4 = ', 'a': '21', 'slide': '84 ÷ 4 = ___', 'guide': ' Teaching point Short division is secure. Teacher words “How many 4s in 8 tens? In 4 ones?” ELL access Read it aloud: “84 divided by 4”. Frame: “84 ÷ 4 = 21.” Tier 2 access Place value counters in a chart: share 84 into 4 rows. Watch for Writing 12 (digits reversed) or 20. “Share the tens first, then the ones.” '}, {'q': ' 26 ÷ 4 = r ', 'a': '6 r 2', 'slide': '26 ÷ 4 = ___ r ___', 'guide': ' Teaching point Division with a remainder. Teacher words “How many 4s in 26? How many are left?” ELL access Point to “r” = remainder, left over. Frame: “26 ÷ 4 = 6 remainder 2.” Tier 2 access Draw 26 dots and ring groups of 4. Watch for Writing 6 r 3 or 7 r 2. “Count in 4s: 24. How many more to 26?” '}]",
+  "files": [
+   "defs/g4_solve_problems_mult_div.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Divide",
+   "Multiply",
+   "Subtract"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 4 =",
+     "a": "24",
+     "slide": "6 × 4 = ___"
+    },
+    "high": {
+     "q": "8 × 7 =",
+     "a": "56",
+     "slide": "8 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "35 ÷ 5 =",
+     "a": "7",
+     "slide": "35 ÷ 5 = ___"
+    },
+    "high": {
+     "q": "72 ÷ 8 =",
+     "a": "9",
+     "slide": "72 ÷ 8 = ___"
+    }
+   },
+   {
+    "domain": "Multiply",
+    "low": {
+     "q": "23 × 3 =",
+     "a": "69",
+     "slide": "23 × 3 = ___"
+    },
+    "high": {
+     "q": "214 × 4 =",
+     "a": "856",
+     "slide": "214 × 4 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "90 − 37 =",
+     "a": "53",
+     "slide": "90 − 37 = ___"
+    },
+    "high": {
+     "q": "500 − 263 =",
+     "a": "237",
+     "slide": "500 − 263 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+  "grade": "Grade 4",
+  "title": "Convert improper fractions to mixed numbers",
+  "ccss": "4.NF.B.3",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 4",
+  "ican": "I can change an improper fraction into a mixed number.",
+  "prereq": "[{'q': 'How many quarters make one whole? [picture] quarters ', 'a': '4', 'slide': 'How many quarters make one whole?', 'guide': ' Teaching point One whole = denominator parts: 4 quarters make 1 whole. Teacher words “How many quarters make one whole?” ELL access Point to “quarters” and “whole”. Frame: “4 quarters make 1 whole.” Chorus it, then partners. Tier 2 access Build 1 whole from 4 quarter strips. Touch and count each quarter: 1, 2, 3, 4. Watch for Writing 1 (one circle) instead of 4. “Count the parts in one whole.” If stuck Gate: if this fails, run the TA pre-teach (9 halves, circle groups of 2) before the main lesson. '}, {'q': 'Circle the mixed number. 7/3 2 1/3 ', 'a': '2 1/3', 'slide': 'Which is the mixed number: 7/3 or 2 1/3?', 'guide': ' Teaching point Improper fraction vs mixed number. Teacher words “Which one has a whole number?” ELL access Match each card to a picture: 7/3 and 2 1/3 show the same amount. Chorus each word. Frame: “2 1/3 is the mixed number. It has a whole number.” Tier 2 access Forced choice with your finger on the whole number: “Is there a whole number here? Yes or no?” Watch for Circling 7/3 because it has bigger numbers. “A mixed number has a whole number and a fraction.” '}, {'q': 'Divide. Write the remainder. [picture] ', 'a': '3 r 2', 'slide': '17 ÷ 5 = ___ r ___', 'guide': ' Teaching point Divide with a remainder. Teacher words “Count in 5s. How many 5s fit in 17? How many are left?” ELL access Pre-teach “remainder” = left over. Frame: “17 ÷ 5 = 3 remainder 2.” Tier 2 access Skip count on fingers: 5, 10, 15, then 2 more. Or make 17 counters into groups of 5. Watch for Writing 3 r 17 or 4 r 3 (going past 17). “Stop before you go past 17. What is left?” If stuck Gate: if remainders are shaky, skip count in the denominator to the numerator before the ÷ problems. '}]",
+  "files": [
+   "defs/g4_convert_improper_to_mixed.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Times",
+   "Divide",
+   "Add"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture] /",
+     "a": "3/5",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "Complete. [picture]",
+     "a": "8",
+     "slide": "2/3 = ___/12"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 6 =",
+     "a": "24",
+     "slide": "4 × 6 = ___"
+    },
+    "high": {
+     "q": "7 × 8 =",
+     "a": "56",
+     "slide": "7 × 8 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "30 ÷ 5 =",
+     "a": "6",
+     "slide": "30 ÷ 5 = ___"
+    },
+    "high": {
+     "q": "63 ÷ 9 =",
+     "a": "7",
+     "slide": "63 ÷ 9 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "36 + 25 =",
+     "a": "61",
+     "slide": "36 + 25 = ___"
+    },
+    "high": {
+     "q": "148 + 76 =",
+     "a": "224",
+     "slide": "148 + 76 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G4_Convert_mixed_numbers_to_improper_fractions",
+  "grade": "Grade 4",
+  "title": "Convert mixed numbers to improper fractions",
+  "ccss": "4.NF.B.3",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 5",
+  "ican": "I can change a mixed number into an improper fraction.",
+  "prereq": "[{'q': 'How many sixths make one whole? [picture] sixths ', 'a': '6', 'slide': 'How many sixths make one whole?', 'guide': ' Teaching point One whole = denominator parts: 6 sixths make 1 whole. Teacher words “How many sixths make one whole?” ELL access Point to “sixths” and “whole”. Frame: “6 sixths make 1 whole.” Chorus, then partners. Tier 2 access Build 1 whole from 6 sixth strips. Watch for Writing 1 (one circle). “How many parts are in one whole?” If stuck Gate: if this fails, run the TA pre-teach (build 3 3/4 from cubes) before the main lesson. '}, {'q': '5 wholes. Each whole is 6 parts. How many parts? 5 × 6 = ', 'a': '30', 'slide': '5 wholes of 6 parts: 5 × 6 = ___', 'guide': ' Teaching point Multiply the wholes by the denominator. Teacher words “5 wholes. Each whole is 6 parts. How many parts?” ELL access Point to “each”. Frame: “5 wholes of 6 parts is 30 parts.” Chorus it. Tier 2 access Skip count in 6s five times on fingers. Watch for Adding (5 + 6 = 11) instead of multiplying. “5 groups of 6. Count in 6s.” If stuck Gate: if 5 × 6 fails, skip count the denominator before the × + problems. '}, {'q': 'Circle the improper fraction. 9/4 2 1/4 ', 'a': '9/4', 'slide': 'Which is the improper fraction: 9/4 or 2 1/4?', 'guide': ' Teaching point Improper fraction vs mixed number. Teacher words “Which one has no whole number?” ELL access Match each card to a picture: 9/4 and 2 1/4 show the same amount. Chorus each word. Frame: “9/4 is the improper fraction. The top is bigger.” Tier 2 access Forced choice: “Is the top number bigger than the bottom number?” Point to each. Watch for Circling 2 1/4 because it looks harder. “An improper fraction has no whole number. The top is bigger.” '}]",
+  "files": [
+   "defs/g4_convert_mixed_to_improper.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Times",
+   "Divide",
+   "Add"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture] /",
+     "a": "3/8",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "Write as a mixed number. [picture]",
+     "a": "2 3/4",
+     "slide": "11/4 = ___ ___/4"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 8 =",
+     "a": "24",
+     "slide": "3 × 8 = ___"
+    },
+    "high": {
+     "q": "9 × 6 =",
+     "a": "54",
+     "slide": "9 × 6 = ___"
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "42 ÷ 6 =",
+     "a": "7",
+     "slide": "42 ÷ 6 = ___"
+    },
+    "high": {
+     "q": "45 ÷ 4 = r",
+     "a": "11 r 1",
+     "slide": "45 ÷ 4 = ___ r ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "57 + 28 =",
+     "a": "85",
+     "slide": "57 + 28 = ___"
+    },
+    "high": {
+     "q": "236 + 185 =",
+     "a": "421",
+     "slide": "236 + 185 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G4_Recognise_equivalent_fractions",
+  "grade": "Grade 4",
+  "title": "Recognise equivalent fractions",
+  "ccss": "4.NF.A.1",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 3",
+  "ican": "I can tell if two fractions are equivalent.",
+  "prereq": "[{'q': 'Complete. [picture] ', 'a': '3', 'slide': '1/2 = ___/6', 'guide': ' Teaching point Find an equivalent fraction by multiplying both parts. Teacher words “2 × 3 = 6. So 1 × 3 = ?” ELL access Point up for numerator, down for denominator. Frame: “1/2 is equivalent to 3/6.” Tier 2 access Draw a bar in halves and a bar in sixths of the same length. Watch for Writing 5 (adding 4, like 2 + 4 = 6). “What did we times 2 by?” If stuck Gate: if this fails, run the TA pre-teach (1/3 and 2/6 bars) before the main lesson. '}, {'q': 'List the common factors of 20 and 24. ', 'a': '1, 2, 4', 'slide': 'List the common factors of 20 and 24.', 'guide': ' Teaching point A common factor divides both numbers. Teacher words “Factors of 20? Factors of 24? Which are in both lists?” ELL access Ring the shared factors in both lists; say “common means in both”. Frame: “The common factors are 1, 2 and 4.” Tier 2 access Give the two factor lists written out; students only ring the numbers in both. Watch for Listing 1, 2, 3, 4, 5, 6 (all factors of either). “It must divide both numbers.” If stuck Gate: if common factors are shaky, recap factors of 12 together before the We Do division problems. '}, {'q': 'Are the shaded parts the same size? [picture] Yes No ', 'a': 'Yes. 1/2 = 2/4', 'slide': '1/2 and 2/4: are the shaded parts the same size?', 'guide': ' Teaching point Equal shaded length means equal value. Teacher words “Line them up. Do they take up the same amount?” ELL access Point along each shaded part: “same size”. Frame: “Yes, 1/2 and 2/4 are the same size.” Tier 2 access Lay two paper strips on top of each other. Watch for Saying 2/4 is bigger because it has more pieces. “Look at the length, not the number of pieces.” '}]",
+  "files": [
+   "defs/g4_recognise_equivalent_fractions.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Times",
+   "Factors",
+   "Divide"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "1/4",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "3/5",
+     "slide": "What fraction is shaded?"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "3 × 4 =",
+     "a": "12",
+     "slide": "3 × 4 = ___"
+    },
+    "high": {
+     "q": "6 × 7 =",
+     "a": "42",
+     "slide": "6 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Factors",
+    "low": {
+     "q": "Is 3 a factor of 12? Yes No",
+     "a": "Yes (3 × 4 = 12)",
+     "slide": "Is 3 a factor of 12?"
+    },
+    "high": {
+     "q": "List all the factors of 12.",
+     "a": "1, 2, 3, 4, 6, 12",
+     "slide": "List all the factors of 12."
+    }
+   },
+   {
+    "domain": "Divide",
+    "low": {
+     "q": "20 ÷ 5 =",
+     "a": "4",
+     "slide": "20 ÷ 5 = ___"
+    },
+    "high": {
+     "q": "36 ÷ 9 =",
+     "a": "4",
+     "slide": "36 ÷ 9 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G4_Add_subtract_fractions_same_denominator",
+  "grade": "Grade 4",
+  "title": "Add and subtract fractions with the same denominator",
+  "ccss": "4.NF.B.3",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 9",
+  "ican": "I can add and subtract fractions with the same denominator.",
+  "prereq": "[{'q': 'How many fifths are shaded? [picture] ', 'a': '3 fifths (3/5)', 'slide': 'How many fifths are shaded?', 'guide': ' Teaching point A fraction as counted equal parts: 3 fifths. Teacher words “How many fifths are shaded?” ELL access Count aloud: “1 fifth, 2 fifths, 3 fifths.” Tier 2 access Touch each shaded part. Watch for Writing 3/2 (shaded over unshaded). “The bottom counts ALL the parts.” If stuck Gate: if this fails, run the TA pre-teach (6/10 on a bar) first. '}, {'q': ' [picture] ', 'a': '1 1/5', 'slide': 'Write 6/5 as a mixed number.', 'guide': ' Teaching point Improper to mixed: 6/5 = 5/5 + 1/5 = 1 1/5. Teacher words “How many fifths make 1 whole?” ELL access Frame: “6/5 is ___ whole and ___ fifth.” Tier 2 access Draw two bars in fifths and shade 6 parts. Watch for Writing 1 6/5. “Take the whole out first: 6 − 5 = 1 left.” '}, {'q': ' [picture] ', 'a': '7/7', 'slide': '1 whole = ___/7', 'guide': ' Teaching point 1 whole = 7/7. Teacher words “1 = how many sevenths?” ELL access Choral: “1 whole is 7 sevenths.” Tier 2 access Shade a whole bar in sevenths. Watch for Writing 1/7. “1 seventh is one part. 1 whole is all 7 parts.” '}]",
+  "files": [
+   "defs/g4_add_subtract_fractions_same_denominator.py"
+  ],
+  "warm_domains": [
+   "Units",
+   "Mixed numbers",
+   "Compare",
+   "Subtract"
+  ],
+  "warm": [
+   {
+    "domain": "Units",
+    "low": {
+     "q": "5 apples + 2 apples = apples",
+     "a": "7 apples",
+     "slide": "5 apples + 2 apples = ___ apples"
+    },
+    "high": {
+     "q": "5 thirds + 2 thirds = thirds",
+     "a": "7 thirds",
+     "slide": "5 thirds + 2 thirds = ___ thirds"
+    }
+   },
+   {
+    "domain": "Mixed numbers",
+    "low": {
+     "q": "[picture]",
+     "a": "1 2/5",
+     "slide": "7/5 as a mixed number"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "1 5/8",
+     "slide": "13/8 as a mixed number"
+    }
+   },
+   {
+    "domain": "Compare",
+    "low": {
+     "q": "[picture]",
+     "a": "7/4 > 5/4",
+     "slide": "Write <, > or =: 7/4 ○ 5/4"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "2 1/3 > 2 2/9 (3/9 > 2/9)",
+     "slide": "Write <, > or =: 2 1/3 ○ 2 2/9"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "10 − 4 =",
+     "a": "6",
+     "slide": "10 − 4 = ___"
+    },
+    "high": {
+     "q": "1,000 − 365 =",
+     "a": "635",
+     "slide": "1,000 − 365 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G4_Compare_fractions_less_than_1",
+  "grade": "Grade 4",
+  "title": "Compare fractions less than 1",
+  "ccss": "4.NF.A.2",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 6",
+  "ican": "I can compare two fractions and use or =.",
+  "prereq": "[{'q': 'Complete. [picture] ', 'a': '8/20', 'slide': '2/5 = ___/20', 'guide': ' Teaching point Make an equivalent fraction: multiply top and bottom by the same number. Teacher words “5 × what = 20? So 2 × 4 = ?” ELL access Point to the top, then the bottom: “times 4, times 4”. Tier 2 access Times table square; give the × 4 arrow. Watch for Adding 15 to both. “We multiply, we never add.” If stuck Gate: recap Steps 1 to 3 (equivalent fractions) before the lesson. '}, {'q': 'Circle the numerator of 3/8. 3 8 ', 'a': '3', 'slide': 'Which number is the numerator in 3/8?', 'guide': ' Teaching point The numerator is the top number: how many parts. Teacher words “Which number tells how many parts we have?” ELL access Gesture: hand up high for numerator (top), low for denominator (bottom). Tier 2 access Forced choice: point to 3 or 8. Watch for Circling 8. “The bottom tells the size of the parts. The top counts them.” '}, {'q': 'Is 3/8 less than 1/2? Yes No ', 'a': 'Yes (half of 8 is 4, and 3 is less than 4)', 'slide': 'Is 3/8 less than 1/2?', 'guide': ' Teaching point Compare to one half: half of 8 is 4. Teacher words “How many eighths make one half?” ELL access Frame: “3/8 is less than 1/2 because ___.” Tier 2 access Fold a paper strip into 8, then in half. Watch for Saying no because 8 is bigger than 2. “Look at the bar: is it less than half shaded?” '}]",
+  "files": [
+   "defs/g4_compare_fractions_less_than_1.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Times",
+   "Mixed numbers",
+   "Compare"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "2/5",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "Complete. [picture]",
+     "a": "4/12",
+     "slide": "1/3 = ___/12"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "7 × 3 =",
+     "a": "21",
+     "slide": "7 × 3 = ___"
+    },
+    "high": {
+     "q": "8 × 7 =",
+     "a": "56",
+     "slide": "8 × 7 = ___"
+    }
+   },
+   {
+    "domain": "Mixed numbers",
+    "low": {
+     "q": "Write as a mixed number. [picture]",
+     "a": "1 1/4",
+     "slide": "5/4 as a mixed number"
+    },
+    "high": {
+     "q": "Write as a mixed number. [picture]",
+     "a": "3 2/5",
+     "slide": "17/5 as a mixed number"
+    }
+   },
+   {
+    "domain": "Compare",
+    "low": {
+     "q": "47 ◯ 74",
+     "a": "47 < 74",
+     "slide": "Write <, > or =: 47 ○ 74"
+    },
+    "high": {
+     "q": "3,082 ◯ 3,208",
+     "a": "3,082 < 3,208",
+     "slide": "Write <, > or =: 3,082 ○ 3,208"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G4_Compare_and_order_fractions_greater_than_1",
+  "grade": "Grade 4",
+  "title": "Compare and order fractions greater than 1",
+  "ccss": "4.NF.A.2",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 8",
+  "ican": "I can compare and order fractions greater than 1.",
+  "prereq": "[{'q': 'Complete. [picture] ', 'a': '14/10', 'slide': '7/5 = ___/10', 'guide': ' Teaching point Scale to an equivalent fraction: 7/5 = 14/10. Teacher words “Multiply top and bottom by the same number.” ELL access Say “times 2, times 2” pointing top and bottom. Tier 2 access Give the × 2 arrows. Watch for Writing 12/10 (adding 5). “We multiply, we never add.” If stuck Gate: if this fails, rehearse the get-ready (3/8 = 9/24) before the lesson. '}, {'q': 'Wholes in 9/4? 2 4 9 ', 'a': '2 (9/4 = 2 1/4)', 'slide': 'How many wholes in 9/4?', 'guide': ' Teaching point Wholes inside an improper fraction: 4 quarters make 1 whole. Teacher words “How many wholes of 4 quarters fit in 9 quarters?” ELL access Frame: “9/4 is ___ wholes and ___ quarter.” Tier 2 access Draw 3 bars in quarters and shade 9 parts. Watch for Choosing 4 or 9 (reading a digit). “How many FULL bars?” '}, {'q': ' [picture] ', 'a': '9/7 or =: 9/7 ○ 11/7', 'guide': ' Teaching point Same denominator: compare numerators. Teacher words “Same bottom: which is bigger?” ELL access Frame: “9/7 is less than 11/7.” Tier 2 access Cover the denominators, compare 9 and 11. Watch for Mixing up < and >. “The open side faces the greater fraction.” '}]",
+  "files": [
+   "defs/g4_compare_order_fractions_greater_than_1.py"
+  ],
+  "warm_domains": [
+   "Times",
+   "Add",
+   "Mixed numbers",
+   "Compare"
+  ],
+  "warm": [
+   {
+    "domain": "Times",
+    "low": {
+     "q": "6 × 3 =",
+     "a": "18",
+     "slide": "6 × 3 = ___"
+    },
+    "high": {
+     "q": "16 × 2 =",
+     "a": "32",
+     "slide": "16 × 2 = ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "36 + 47 =",
+     "a": "83",
+     "slide": "36 + 47 = ___"
+    },
+    "high": {
+     "q": "458 + 276 =",
+     "a": "734",
+     "slide": "458 + 276 = ___"
+    }
+   },
+   {
+    "domain": "Mixed numbers",
+    "low": {
+     "q": "[picture]",
+     "a": "7/5",
+     "slide": "1 2/5 = ___/5"
+    },
+    "high": {
+     "q": "[picture]",
+     "a": "13/4",
+     "slide": "3 1/4 = ___/4"
+    }
+   },
+   {
+    "domain": "Compare",
+    "low": {
+     "q": "Write <, > or =. [picture]",
+     "a": "2/7 < 5/7",
+     "slide": "Write <, > or =: 2/7 ○ 5/7"
+    },
+    "high": {
+     "q": "Write <, > or =. [picture]",
+     "a": "2/3 > 3/5 (10/15 > 9/15)",
+     "slide": "Write <, > or =: 2/3 ○ 3/5"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G4_Decompose_a_fraction",
+  "grade": "Grade 4",
+  "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+  "ccss": "4.NF.B.3.b",
+  "wrm": "Custom CCSS lesson · #29",
+  "ican": "I can break a fraction into parts and write it as an addition.",
+  "prereq": "[{'q': 'How many eighths are shaded? [picture] ', 'a': '3 eighths (3/8)', 'slide': 'How many eighths are shaded?', 'guide': ' Teaching point Count unit fractions: 1 eighth, 2 eighths, 3 eighths. Teacher words “Count the shaded parts with me.” ELL access Say “eighths” together; point to each part. Tier 2 access Fold a paper strip into 8 and shade 3. Watch for Saying 3/5 (counting the unshaded parts as the bottom). “Count ALL the parts for the bottom.” If stuck Gate: if this fails, count parts on paper strips before the lesson. '}, {'q': 'Complete. [picture] ', 'a': '5/5', 'slide': '1 whole = ___/5', 'guide': ' Teaching point 1 whole = 5/5. Teacher words “How many fifths make the whole bar?” ELL access Frame: “1 whole is ___ fifths.” Tier 2 access Draw a bar in 5 parts and shade all of them. Watch for Writing 1/5. “1 fifth is one part. The whole is all 5 parts.” '}, {'q': ' 5 = 2 + 5 = 1 + ', 'a': '3 and 4', 'slide': '5 = 2 + ___ and 5 = 1 + ___', 'guide': ' Teaching point Number bonds: 5 splits in more than one way. Teacher words “5 is 2 and what? 5 is 1 and what?” ELL access Frame: “5 is ___ and ___.” Tier 2 access Use 5 counters in two colours. Watch for Adding instead: 5 + 2 = 7. “5 is the whole. Break it into 2 parts.” '}]",
+  "files": [
+   "defs/g4_decompose_a_fraction.py"
+  ],
+  "warm_domains": [
+   "Fractions",
+   "Add",
+   "Wholes",
+   "Bonds"
+  ],
+  "warm": [
+   {
+    "domain": "Fractions",
+    "low": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "3/8",
+     "slide": "What fraction is shaded?"
+    },
+    "high": {
+     "q": "What fraction is shaded? [picture]",
+     "a": "5/6",
+     "slide": "What fraction is shaded?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "3 + 2 + 1 =",
+     "a": "6",
+     "slide": "3 + 2 + 1 = ___"
+    },
+    "high": {
+     "q": "245 + 128 =",
+     "a": "373",
+     "slide": "245 + 128 = ___"
+    }
+   },
+   {
+    "domain": "Wholes",
+    "low": {
+     "q": "1 whole = how many eighths? [picture]",
+     "a": "8/8",
+     "slide": "1 whole = ___/8"
+    },
+    "high": {
+     "q": "Write as a mixed number. [picture]",
+     "a": "2 3/4",
+     "slide": "11/4 as a mixed number"
+    }
+   },
+   {
+    "domain": "Bonds",
+    "low": {
+     "q": "7 = 3 +",
+     "a": "4",
+     "slide": "7 = 3 + ___"
+    },
+    "high": {
+     "q": "12 = 5 + + 4",
+     "a": "3",
+     "slide": "12 = 5 + ___ + 4"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G4_Order_fractions_less_than_1",
+  "grade": "Grade 4",
+  "title": "Order fractions less than 1",
+  "ccss": "4.NF.A.2",
+  "wrm": "WRM Year 5 · Autumn Block 4 · Step 7",
+  "ican": "I can put fractions in order from smallest to greatest.",
+  "prereq": "[{'q': 'Which is greater? 3/12 9/12 ', 'a': '9/12', 'slide': 'Which is greater: 3/12 or 9/12?', 'guide': ' Teaching point Same denominator: compare the numerators. Teacher words “Same size parts. Which has more?” ELL access Frame: “9/12 is greater than 3/12.” Tier 2 access Draw two twelfths bars. Watch for Choosing 3/12. “Count the parts: 9 is more than 3.” If stuck Gate: if this fails, run the TA pre-teach (same-denominator ordering) first. '}, {'q': 'Complete. [picture] ', 'a': '4/20', 'slide': '1/5 = ___/20', 'guide': ' Teaching point Equivalent fractions by multiplying: 1/5 = 4/20. Teacher words “5 × what = 20? So 1 × 4 = ?” ELL access Say “times 4, times 4” while pointing top and bottom. Tier 2 access Times table square: find 20 in the 5 row. Watch for Writing 16/20 (adding 15). “Multiply, never add.” '}, {'q': 'Ascending order starts with the … smallest greatest ', 'a': 'smallest', 'slide': 'Ascending order starts with the smallest or the greatest?', 'guide': ' Teaching point Ascending = smallest first. Teacher words “Ascending: like climbing stairs, start low.” ELL access Gesture: hand climbing up for ascending, down for descending. Tier 2 access Arrow card on the desk: smallest → greatest. Watch for Mixing the two words. “Ascending: going up, smallest first.” '}]",
+  "files": [
+   "defs/g4_order_fractions_less_than_1.py"
+  ],
+  "warm_domains": [
+   "Compare",
+   "Times",
+   "Equivalent",
+   "Subtract"
+  ],
+  "warm": [
+   {
+    "domain": "Compare",
+    "low": {
+     "q": "Write <, > or =. [picture]",
+     "a": "3/8 < 5/8",
+     "slide": "Write <, > or =: 3/8 ○ 5/8"
+    },
+    "high": {
+     "q": "Write <, > or =. [picture]",
+     "a": "3/5 < 7/10 (6/10 < 7/10)",
+     "slide": "Write <, > or =: 3/5 ○ 7/10"
+    }
+   },
+   {
+    "domain": "Times",
+    "low": {
+     "q": "4 × 5 =",
+     "a": "20",
+     "slide": "4 × 5 = ___"
+    },
+    "high": {
+     "q": "12 × 5 =",
+     "a": "60",
+     "slide": "12 × 5 = ___"
+    }
+   },
+   {
+    "domain": "Equivalent",
+    "low": {
+     "q": "Complete. [picture]",
+     "a": "4/8",
+     "slide": "1/2 = ___/8"
+    },
+    "high": {
+     "q": "Complete. [picture]",
+     "a": "15/20",
+     "slide": "3/4 = ___/20"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "63 − 28 =",
+     "a": "35",
+     "slide": "63 − 28 = ___"
+    },
+    "high": {
+     "q": "504 − 267 =",
+     "a": "237",
+     "slide": "504 − 267 = ___"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ }
+]

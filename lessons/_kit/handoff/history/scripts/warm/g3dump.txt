@@ -1,0 +1,345 @@
+##### g3_compare_order_non_unit_fractions.py
+24:     warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+25:     warm=[
+26:         dict(low=dict(q=f'Write &lt; or &gt;. {cmp((1, 2), (1, 3), fs=28)}', a="1/2 > 1/3", slide="Write < or >: 1/2 ○ 1/3"),
+27:              high=dict(q=f'Write &lt; or &gt;. {cmp((1, 8), (1, 5), fs=28)}', a="1/8 < 1/5", slide="Write < or >: 1/8 ○ 1/5")),
+28:         dict(low=dict(q=f'<p class="big">45 + 30 = {SBOX}</p>', a="75", slide="45 + 30 = ___"),
+29:              high=dict(q=f'<p class="big">83 − 47 = {SBOX}</p>', a="36", slide="83 − 47 = ___")),
+30:         dict(low=dict(q=f'<p class="big">5 × 4 = {SBOX}</p>', a="20", slide="5 × 4 = ___"),
+31:              high=dict(q=f'<p class="big">8 × 4 = {SBOX}</p>', a="32", slide="8 × 4 = ___")),
+32:         dict(low=dict(q=f'5 nickels.<p class="big">{SBOX} ¢</p>', a="25¢", slide="5 nickels = ___ cents"),
+33:              high=dict(q=f'2 quarters and 3 nickels.<p class="big">{SBOX} ¢</p>', a="65¢", slide="2 quarters and 3 nickels = ___ cents")),
+34:     ],
+17:    id="G3_Compare_and_order_non_unit_fractions", warm_h=30, check_h=48,
+91:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+109:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real nickels and quarters.")
+##### g3_compare_order_mixed_numbers.py
+19:     warm_domains=["Fractions", "Add", "Times", "Money"],
+20:     warm=[
+21:         dict(low=dict(q=f'What fraction is shaded? {barsm(5, 3, w=200, h=36)}<p class="frame">{SBOX} out of {SBOX}</p>', a="3/5", slide="What fraction is shaded?"),
+22:              high=dict(q=f'How many fifths make 1 whole?<p class="big">{SBOX} fifths</p>', a="5", slide="How many fifths make 1 whole?")),
+23:         dict(low=dict(q=f'<p class="big">46 + 38 = {SBOX}</p>', a="84", slide="46 + 38 = ___"),
+24:              high=dict(q=f'<p class="big">345 + 278 = {SBOX}</p>', a="623", slide="345 + 278 = ___")),
+25:         dict(low=dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
+26:              high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
+27:         dict(low=dict(q=f'2 quarters.<p class="big">{SBOX} ¢</p>', a="50¢", slide="2 quarters = ___ cents"),
+28:              high=dict(q=f'3 quarters and 2 dimes.<p class="big">{SBOX} ¢</p>', a="95¢", slide="3 quarters and 2 dimes = ___ cents")),
+29:     ],
+12:    id="G3_Compare_and_order_mixed_numbers", warm_h=30, check_h=48,
+102:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, money.</p>""",
+120:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real coins for the money row.")
+##### g3_convert_mixed_to_improper.py
+36:     warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+37:     warm=[
+38:         dict(low=dict(q=f'{xeq([(6, 6), "=", "box", "whole"], fs=28, write=True)}', a="1", slide="6/6 = ___ whole"),
+39:              high=dict(q=f'{xeq([(10, 5), "=", "box", "wholes"], fs=28, write=True)}', a="2", slide="10/5 = ___ wholes")),
+40:         dict(low=dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___"),
+41:              high=dict(q=f'<p class="big">412 − 175 = {SBOX}</p>', a="237", slide="412 − 175 = ___")),
+42:         dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
+43:              high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
+44:         dict(low=dict(q=f'3 quarters (25¢ each).<p class="big">{SBOX} ¢</p>', a="75¢", slide="3 quarters = ___ cents"),
+45:              high=dict(q=f'How many quarters make $2?<p class="big">{SBOX} quarters</p>', a="8 quarters", slide="$2 = ___ quarters")),
+46:     ],
+29:    id="G3_Convert_mixed_numbers_to_improper_fractions", warm_h=30, check_h=48,
+136:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+154:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+##### g3_equivalent_fractions_on_a_number_line.py
+20:     warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+21:     warm=[
+22:         dict(low=dict(q=f'{xeq([(1, 2), "=", (None, 4)], fs=28)}', a="2/4", slide="1/2 = ___/4"),
+23:              high=dict(q=f'{xeq([(5, 4), "=", "1", (None, 4)], fs=28)}', a="1 1/4", slide="5/4 = 1 ___/4")),
+24:         dict(low=dict(q=f'<p class="big">68 + 25 = {SBOX}</p>', a="93", slide="68 + 25 = ___"),
+25:              high=dict(q=f'<p class="big">632 − 457 = {SBOX}</p>', a="175", slide="632 − 457 = ___")),
+26:         dict(low=dict(q=f'<p class="big">7 × 3 = {SBOX}</p>', a="21", slide="7 × 3 = ___"),
+27:              high=dict(q=f'<p class="big">6 × 8 = {SBOX}</p>', a="48", slide="6 × 8 = ___")),
+28:         dict(low=dict(q=f'3 dimes.<p class="big">{SBOX} ¢</p>', a="30¢", slide="3 dimes = ___ cents"),
+29:              high=dict(q=f'4 quarters.<p class="big">$ {SBOX}</p>', a="$1", slide="4 quarters = $___")),
+30:     ],
+13:    id="G3_Equivalent_fractions_on_a_number_line", warm_h=30, check_h=48,
+101:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+119:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have real dimes and quarters.")
+##### g3_understand_improper_fractions.py
+21:     warm_domains=["Fractions", "Add and subtract", "Times", "Money"],
+22:     warm=[
+23:         dict(low=dict(q=f'{xeq([(3, 3), "=", "box", "whole"], fs=28, write=True)}', a="1", slide="3/3 = ___ whole"),
+24:              high=dict(q=f'Write &lt; or &gt;. {xeq([M(2, 3, 5), "o", M(2, 1, 5)], fs=28, write=True)}', a="2 3/5 > 2 1/5", slide="Write < or >: 2 3/5 ○ 2 1/5")),
+25:         dict(low=dict(q=f'<p class="big">57 + 26 = {SBOX}</p>', a="83", slide="57 + 26 = ___"),
+26:              high=dict(q=f'<p class="big">506 − 248 = {SBOX}</p>', a="258", slide="506 − 248 = ___")),
+27:         dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
+28:              high=dict(q=f'<p class="big">9 × 6 = {SBOX}</p>', a="54", slide="9 × 6 = ___")),
+29:         dict(low=dict(q=f'1 dollar.<p class="big">{SBOX} ¢</p>', a="100¢", slide="1 dollar = ___ cents"),
+30:              high=dict(q=f'$1 take away 35¢.<p class="big">{SBOX} ¢</p>', a="65¢", slide="$1 − 35¢ = ___ cents")),
+31:     ],
+14:    id="G3_Understand_improper_fractions", warm_h=30, check_h=48,
+100:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add and subtract, times, money.</p>""",
+118:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have coins and a dollar bill for the money row.")
+##### g3_add_fractions_and_mixed_numbers.py
+28:     warm_domains=["Fractions", "Add", "Times", "Measure"],
+29:     warm=[
+30:         dict(low=dict(q=f'{E((2, 6), "+", (3, 6), "=", (None, 6), fs=26)}', a="5/6", slide="2/6 + 3/6 = ___"),
+31:              high=dict(q=f'{E((4, 10), "+", (5, 10), "=", (None, 10), fs=26)}', a="9/10", slide="4/10 + 5/10 = ___")),
+32:         dict(low=dict(q=f'<p class="big">25 + 10 = {SBOX}</p>', a="35", slide="25 + 10 = ___"),
+33:              high=dict(q=f'<p class="big">345 + 30 = {SBOX}</p>', a="375", slide="345 + 30 = ___")),
+34:         dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
+35:              high=dict(q=f'<p class="big">8 × 3 = {SBOX}</p>', a="24", slide="8 × 3 = ___")),
+36:         dict(low=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g"),
+37:              high=dict(q=f'Half of 1 kg.<p class="big">{SBOX} g</p>', a="500", slide="Half of 1 kg = ___ g")),
+38:     ],
+21:    id="G3_Add_fractions_and_mixed_numbers", warm_h=30, check_h=48,
+100:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, measure.</p>""",
+118:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade a strip for the fraction questions.")
+##### g3_add_two_or_more_fractions.py
+21:     warm_domains=["Fractions", "Add", "Times", "Measure"],
+22:     warm=[
+23:         dict(low=dict(q=f'What fraction is shaded? {barsm(4, 1, w=200, h=36)}<p class="frame">{SBOX} out of {SBOX}</p>', a="1/4 (1 out of 4)", slide="What fraction is shaded?"),
+24:              high=dict(q=f'Circle the <b>bigger</b> fraction.{choices(["1/2", "1/4"])}', a="1/2", slide="Which is bigger: 1/2 or 1/4?")),
+25:         dict(low=dict(q=f'<p class="big">3 + 4 = {SBOX}</p>', a="7", slide="3 + 4 = ___"),
+26:              high=dict(q=f'<p class="big">230 + 40 = {SBOX}</p>', a="270", slide="230 + 40 = ___")),
+27:         dict(low=dict(q=f'<p class="big">3 × 4 = {SBOX}</p>', a="12", slide="3 × 4 = ___"),
+28:              high=dict(q=f'<p class="big">6 × 5 = {SBOX}</p>', a="30", slide="6 × 5 = ___")),
+29:         dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
+30:              high=dict(q=f'Half of 1 m.<p class="big">{SBOX} cm</p>', a="50", slide="Half of 1 m = ___ cm")),
+31:     ],
+14:    id="G3_Add_two_or_more_fractions", warm_h=30, check_h=48,
+93:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, measure.</p>""",
+111:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Fold a strip to show 1/2 and 1/4.")
+##### g3_equivalent_fraction_families.py
+24:     warm_domains=["Fractions", "Add", "Times", "Measure"],
+25:     warm=[
+26:         dict(low=dict(q=f'What fraction is shaded? {barsm(5, 2, w=200, h=36)}<p class="frame">{SBOX} out of {SBOX}</p>', a="2/5 (2 out of 5)", slide="What fraction is shaded?"),
+27:              high=dict(q=f'How many sevenths make 1 whole?<p class="big">{SBOX} sevenths</p>', a="7", slide="How many sevenths make 1 whole?")),
+28:         dict(low=dict(q=f'<p class="big">6 + 6 = {SBOX}</p>', a="12", slide="6 + 6 = ___"),
+29:              high=dict(q=f'<p class="big">460 + 300 = {SBOX}</p>', a="760", slide="460 + 300 = ___")),
+30:         dict(low=dict(q=f'<p class="big">4 × 2 = {SBOX}</p>', a="8", slide="4 × 2 = ___"),
+31:              high=dict(q=f'<p class="big">4 × 3 = {SBOX}</p>', a="12", slide="4 × 3 = ___")),
+32:         dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+33:              high=dict(q=f'Half an hour.<p class="big">{SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
+34:     ],
+17:    id="G3_Equivalent_fraction_families", warm_h=30, check_h=48,
+97:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, add, times, measure.</p>""",
+115:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Fold a strip to show fifths.")
+##### g3_subtract_two_fractions.py
+22:     warm_domains=["Fractions", "Subtract", "Times", "Measure"],
+23:     warm=[
+24:         dict(low=dict(q=f'{E((1, 5), "+", (2, 5), "=", (None, 5), fs=26)}', a="3/5", slide="1/5 + 2/5 = ___"),
+25:              high=dict(q=f'{E((5, 8), "+", (2, 8), "=", (None, 8), fs=26)}', a="7/8", slide="5/8 + 2/8 = ___")),
+26:         dict(low=dict(q=f'<p class="big">9 − 3 = {SBOX}</p>', a="6", slide="9 − 3 = ___"),
+27:              high=dict(q=f'<p class="big">75 − 20 = {SBOX}</p>', a="55", slide="75 − 20 = ___")),
+28:         dict(low=dict(q=f'<p class="big">5 × 3 = {SBOX}</p>', a="15", slide="5 × 3 = ___"),
+29:              high=dict(q=f'<p class="big">7 × 4 = {SBOX}</p>', a="28", slide="7 × 4 = ___")),
+30:         dict(low=dict(q=f'<p class="big">1 l = {SBOX} ml</p>', a="1,000", slide="1 litre = ___ ml"),
+31:              high=dict(q=f'Half of 1 litre.<p class="big">{SBOX} ml</p>', a="500", slide="Half of 1 litre = ___ ml")),
+32:     ],
+15:    id="G3_Subtract_two_fractions", warm_h=30, check_h=48,
+90:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, subtract, times, measure.</p>""",
+108:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade a strip for the fraction questions.")
+##### g3_represent_numbers_to_1000.py
+20:     warm_domains=["Number", "Add", "Times", "Time"],
+21:     warm=[
+22:         dict(low=dict(q=f'Count in 10s.<p class="big">10, 20, 30, {SBOX}</p>', a="40", slide="Count in 10s: 10, 20, 30, ___"),
+23:              high=dict(q=f'Count in 100s.<p class="big">100, 200, 300, {SBOX}</p>', a="400", slide="Count in 100s: 100, 200, 300, ___")),
+24:         dict(low=dict(q=f'<p class="big">7 + 3 = {SBOX}</p>', a="10", slide="7 + 3 = ___"),
+25:              high=dict(q=f'<p class="big">40 + 40 = {SBOX}</p>', a="80", slide="40 + 40 = ___")),
+26:         dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
+27:              high=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___")),
+28:         dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+29:              high=dict(q=f'Half past 3<p class="big">3:{SBOX}</p>', a="30", slide="Half past 3 = 3:___")),
+30:     ],
+13:    id="G3_Represent_numbers_to_1000", warm_h=30, check_h=48,
+87:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, time.</p>""",
+105:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s on fingers.")
+##### g3_subtract_from_mixed_numbers.py
+22:     warm_domains=["Fractions", "Subtract", "Times", "Measure"],
+23:     warm=[
+24:         dict(low=dict(q=f'{E("1", MINUS, (1, 4), "=", (None, None), fs=26)}', a="3/4", slide="1 − 1/4 = ___"),
+25:              high=dict(q=f'{E("2", MINUS, (3, 5), "=", M(None, None, 5), fs=26)}', a="1 2/5", slide="2 − 3/5 = ___")),
+26:         dict(low=dict(q=f'<p class="big">15 − 5 = {SBOX}</p>', a="10", slide="15 − 5 = ___"),
+27:              high=dict(q=f'<p class="big">64 − 30 = {SBOX}</p>', a="34", slide="64 − 30 = ___")),
+28:         dict(low=dict(q=f'<p class="big">10 × 4 = {SBOX}</p>', a="40", slide="10 × 4 = ___"),
+29:              high=dict(q=f'<p class="big">6 × 6 = {SBOX}</p>', a="36", slide="6 × 6 = ___")),
+30:         dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
+31:              high=dict(q=f'<p class="big">1 km = {SBOX} m</p>', a="1,000", slide="1 km = ___ m")),
+32:     ],
+15:    id="G3_Subtract_from_mixed_numbers", warm_h=30, check_h=48,
+92:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, subtract, times, measure.</p>""",
+110:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Draw a bar for the fraction questions.")
+##### g3_subtract_from_whole_amounts.py
+33:     warm_domains=["Fractions", "Subtract", "Times", "Time"],
+34:     warm=[
+35:         dict(low=dict(q=f'{E((4, 6), MINUS, (1, 6), "=", (None, 6), fs=26)}', a="3/6", slide="4/6 − 1/6 = ___"),
+36:              high=dict(q=f'{E((9, 10), MINUS, (4, 10), "=", (None, 10), fs=26)}', a="5/10", slide="9/10 − 4/10 = ___")),
+37:         dict(low=dict(q=f'<p class="big">10 − 4 = {SBOX}</p>', a="6", slide="10 − 4 = ___"),
+38:              high=dict(q=f'<p class="big">100 − 35 = {SBOX}</p>', a="65", slide="100 − 35 = ___")),
+39:         dict(low=dict(q=f'<p class="big">2 × 6 = {SBOX}</p>', a="12", slide="2 × 6 = ___"),
+40:              high=dict(q=f'<p class="big">9 × 3 = {SBOX}</p>', a="27", slide="9 × 3 = ___")),
+41:         dict(low=dict(q=f'<p class="big">1 hour = {SBOX} minutes</p>', a="60", slide="1 hour = ___ minutes"),
+42:              high=dict(q=f'Half an hour.<p class="big">{SBOX} minutes</p>', a="30", slide="Half an hour = ___ minutes")),
+43:     ],
+26:    id="G3_Subtract_from_whole_amounts", warm_h=30, check_h=48,
+101:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, subtract, times, time.</p>""",
+119:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Shade and cross out on a strip for the fraction questions.")
+##### g3_number_line_to_1000.py
+22:     warm_domains=["Number", "Add", "Times", "Measure"],
+23:     warm=[
+24:         dict(low=dict(q=f'<p class="big">352 = 300 + {SBOX} + 2</p>', a="50", slide="352 = 300 + ___ + 2"),
+25:              high=dict(q=f'6 hundreds, 0 tens, 8 ones.<p class="big">{SBOX}</p>', a="608", slide="6 hundreds, 0 tens, 8 ones = ___")),
+26:         dict(low=dict(q=f'<p class="big">40 + 30 = {SBOX}</p>', a="70", slide="40 + 30 = ___"),
+27:              high=dict(q=f'<p class="big">250 + 100 = {SBOX}</p>', a="350", slide="250 + 100 = ___")),
+28:         dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
+29:              high=dict(q=f'<p class="big">60 ÷ 10 = {SBOX}</p>', a="6", slide="60 ÷ 10 = ___")),
+30:         dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
+31:              high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
+32:     ],
+15:    id="G3_Number_line_to_1000", warm_h=30, check_h=48,
+104:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+122:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for 352 and 250 + 100.")
+##### g3_partition_numbers_to_1000.py
+24:     warm_domains=["Number", "Add", "Times", "Measure"],
+25:     warm=[
+26:         dict(low=dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
+27:              high=dict(q=f'Count in 100s.<p class="big">200, 300, 400, {SBOX}</p>', a="500", slide="Count in 100s: 200, 300, 400, ___")),
+28:         dict(low=dict(q=f'<p class="big">6 + 4 = {SBOX}</p>', a="10", slide="6 + 4 = ___"),
+29:              high=dict(q=f'<p class="big">35 + 10 = {SBOX}</p>', a="45", slide="35 + 10 = ___")),
+30:         dict(low=dict(q=f'<p class="big">2 × 5 = {SBOX}</p>', a="10", slide="2 × 5 = ___"),
+31:              high=dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___")),
+32:         dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+33:              high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+34:     ],
+17:    id="G3_Partition_numbers_to_1000", warm_h=30, check_h=48,
+96:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+114:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 10s and 100s together on fingers.")
+##### g3_represent_numbers_to_10000.py
+19:     warm_domains=["Number", "Add", "Times", "Measure"],
+20:     warm=[
+21:         dict(low=dict(q=f'What is the <b>5</b> worth in 352?{choices([5, 50])}', a="50", slide="What is the 5 worth in 352?  5 or 50?"),
+22:              high=dict(q=f'Count back in 1,000s.<p class="big">6,000, 5,000, {SBOX}</p>', a="4,000", slide="Count back in 1,000s: 6,000, 5,000, ___")),
+23:         dict(low=dict(q=f'<p class="big">600 + 300 = {SBOX}</p>', a="900", slide="600 + 300 = ___"),
+24:              high=dict(q=f'<p class="big">2,000 + 3,000 = {SBOX}</p>', a="5,000", slide="2,000 + 3,000 = ___")),
+25:         dict(low=dict(q=f'<p class="big">6 × 10 = {SBOX}</p>', a="60", slide="6 × 10 = ___"),
+26:              high=dict(q=f'<p class="big">8 × 100 = {SBOX}</p>', a="800", slide="8 × 100 = ___")),
+27:         dict(low=dict(q=f'Circle the <b>heavier</b> one.{choices(["1 g", "1 kg"])}', a="1 kg", slide="Which is heavier: 1 g or 1 kg?"),
+28:              high=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g")),
+29:     ],
+12:    id="G3_Represent_numbers_to_10000", warm_h=30, check_h=48,
+89:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+107:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Build 352 with counters for the first question.")
+##### g3_thousands.py
+19:     warm_domains=["Number", "Add", "Times", "Measure"],
+20:     warm=[
+21:         dict(low=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___"),
+22:              high=dict(q=f'What is 100 more than 800?<p class="big">{SBOX}</p>', a="900", slide="What is 100 more than 800?")),
+23:         dict(low=dict(q=f'<p class="big">50 + 50 = {SBOX}</p>', a="100", slide="50 + 50 = ___"),
+24:              high=dict(q=f'<p class="big">300 + 400 = {SBOX}</p>', a="700", slide="300 + 400 = ___")),
+25:         dict(low=dict(q=f'<p class="big">4 × 10 = {SBOX}</p>', a="40", slide="4 × 10 = ___"),
+26:              high=dict(q=f'<p class="big">10 × 10 = {SBOX}</p>', a="100", slide="10 × 10 = ___")),
+27:         dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+28:              high=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm")),
+29:     ],
+12:    id="G3_Thousands", warm_h=30, check_h=48,
+97:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+115:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Count in 100s on fingers.")
+##### g3_estimate_number_line_to_10000.py
+23:     warm_domains=["Number", "Add", "Times", "Measure"],
+24:     warm=[
+25:         dict(low=dict(q=f'Count in 100s.<p class="big">7,700, 7,800, {SBOX}</p>', a="7,900", slide="Count in 100s: 7,700, 7,800, ___"),
+26:              high=dict(q=f'<p class="big">10 less than 4,302 = {SBOX}</p>', a="4,292", slide="10 less than 4,302 = ___")),
+27:         dict(low=dict(q=f'<p class="big">250 + 250 = {SBOX}</p>', a="500", slide="250 + 250 = ___"),
+28:              high=dict(q=f'<p class="big">2,500 + 2,500 = {SBOX}</p>', a="5,000", slide="2,500 + 2,500 = ___")),
+29:         dict(low=dict(q=f'<p class="big">6 × 100 = {SBOX}</p>', a="600", slide="6 × 100 = ___"),
+30:              high=dict(q=f'<p class="big">30 × 10 = {SBOX}</p>', a="300", slide="30 × 10 = ___")),
+31:         dict(low=dict(q=f'1 m = 100 cm.<p class="big">Half of 1 m = {SBOX} cm</p>', a="50", slide="Half of 1 m = ___ cm"),
+32:              high=dict(q=f'1 kg = 1,000 g.<p class="big">Half of 1 kg = {SBOX} g</p>', a="500", slide="Half of 1 kg = ___ g")),
+33:     ],
+16:    id="G3_Estimate_on_a_number_line_to_10000", warm_h=30, check_h=48,
+103:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+121:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a metre stick for half of 1 m.")
+##### g3_find_more_or_less.py
+23:     warm_domains=["Number", "Add", "Times", "Measure"],
+24:     warm=[
+25:         dict(low=dict(q=f'Count in 1,000s.<p class="big">2,000, 3,000, {SBOX}</p>', a="4,000", slide="Count in 1,000s: 2,000, 3,000, ___"),
+26:              high=dict(q=f'What is the <b>7</b> worth in 3,724?{choices([7, 70, 700])}', a="700", slide="What is the 7 worth in 3,724?  7, 70 or 700?")),
+27:         dict(low=dict(q=f'<p class="big">70 + 20 = {SBOX}</p>', a="90", slide="70 + 20 = ___"),
+28:              high=dict(q=f'<p class="big">340 + 200 = {SBOX}</p>', a="540", slide="340 + 200 = ___")),
+29:         dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
+30:              high=dict(q=f'<p class="big">4 × 100 = {SBOX}</p>', a="400", slide="4 × 100 = ___")),
+31:         dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 m", "1 km"])}', a="1 km", slide="Which is longer: 1 m or 1 km?"),
+32:              high=dict(q=f'<p class="big">1 km = {SBOX} m</p>', a="1,000", slide="1 km = ___ m")),
+33:     ],
+16:    id="G3_Find_1_10_100_1000_more_or_less", warm_h=30, check_h=48,
+101:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+119:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use place value counters for 3,724 and 340 + 200.")
+##### g3_number_line_to_10000.py
+22:     warm_domains=["Number", "Add", "Times", "Measure"],
+23:     warm=[
+24:         dict(low=dict(q=f'Count in 1,000s.<p class="big">3,000, 4,000, {SBOX}</p>', a="5,000", slide="Count in 1,000s: 3,000, 4,000, ___"),
+25:              high=dict(q=f'<p class="big">1,000 more than 2,450 = {SBOX}</p>', a="3,450", slide="1,000 more than 2,450 = ___")),
+26:         dict(low=dict(q=f'<p class="big">500 + 500 = {SBOX}</p>', a="1,000", slide="500 + 500 = ___"),
+27:              high=dict(q=f'<p class="big">2,000 + 3,000 = {SBOX}</p>', a="5,000", slide="2,000 + 3,000 = ___")),
+28:         dict(low=dict(q=f'<p class="big">10 × 10 = {SBOX}</p>', a="100", slide="10 × 10 = ___"),
+29:              high=dict(q=f'<p class="big">1,000 ÷ 10 = {SBOX}</p>', a="100", slide="1,000 ÷ 10 = ___")),
+30:         dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
+31:              high=dict(q=f'<p class="big">3 m = {SBOX} cm</p>', a="300", slide="3 m = ___ cm")),
+32:     ],
+15:    id="G3_Number_line_to_10000", warm_h=30, check_h=48,
+103:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+121:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use thousand cubes or 1,000 counters for counting in 1,000s.")
+##### g3_roman_numerals.py
+20:     warm_domains=["Number", "Add", "Times", "Measure"],
+21:     warm=[
+22:         dict(low=dict(q=f'<p class="big">72 = 70 + {SBOX}</p>', a="2", slide="72 = 70 + ___"),
+23:              high=dict(q=f'<p class="big">100 − 10 = {SBOX}</p>', a="90", slide="100 − 10 = ___")),
+24:         dict(low=dict(q=f'<p class="big">50 + 10 + 10 = {SBOX}</p>', a="70", slide="50 + 10 + 10 = ___"),
+25:              high=dict(q=f'<p class="big">50 + 10 + 10 + 5 + 1 = {SBOX}</p>', a="76", slide="50 + 10 + 10 + 5 + 1 = ___")),
+26:         dict(low=dict(q=f'<p class="big">5 × 2 = {SBOX}</p>', a="10", slide="5 × 2 = ___"),
+27:              high=dict(q=f'<p class="big">5 × 10 = {SBOX}</p>', a="50", slide="5 × 10 = ___")),
+28:         dict(low=dict(q=f'<p class="big">1 hour = {SBOX} min</p>', a="60", slide="1 hour = ___ minutes"),
+29:              high=dict(q=f'<p class="big">½ hour = {SBOX} min</p>', a="30", slide="Half an hour = ___ minutes")),
+30:     ],
+13:    id="G3_Roman_numerals", warm_h=30, check_h=48,
+95:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+113:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use tens and ones for 50 + 10 + 10.")
+##### g3_round_to_nearest_10.py
+30:     warm_domains=["Number", "Add", "Times", "Measure"],
+31:     warm=[
+32:         dict(low=dict(q=f'Count in 10s.<p class="big">40, 50, 60, {SBOX}</p>', a="70", slide="Count in 10s: 40, 50, 60, ___"),
+33:              high=dict(q=f'The next multiple of 10 after 370:<p class="big">{SBOX}</p>', a="380", slide="What is the next multiple of 10 after 370?")),
+34:         dict(low=dict(q=f'<p class="big">4 + {SBOX} = 10</p>', a="6", slide="4 + ___ = 10"),
+35:              high=dict(q=f'<p class="big">204 + {SBOX} = 210</p>', a="6", slide="204 + ___ = 210")),
+36:         dict(low=dict(q=f'<p class="big">3 × 10 = {SBOX}</p>', a="30", slide="3 × 10 = ___"),
+37:              high=dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___")),
+38:         dict(low=dict(q=f'<p class="big">1 cm = {SBOX} mm</p>', a="10", slide="1 cm = ___ mm"),
+39:              high=dict(q=f'<p class="big">5 cm = {SBOX} mm</p>', a="50", slide="5 cm = ___ mm")),
+40:     ],
+23:    id="G3_Round_to_the_nearest_10", warm_h=30, check_h=48,
+103:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+121:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use a ruler for cm and mm.")
+##### g3_round_to_nearest_100.py
+31:     warm_domains=["Number", "Add", "Times", "Measure"],
+32:     warm=[
+33:         dict(low=dict(q=f'Count in 100s.<p class="big">100, 200, {SBOX}, 400</p>', a="300", slide="Count in 100s: 100, 200, ___, 400"),
+34:              high=dict(q=f'Round 47 to the nearest 10.<p class="big">{SBOX}</p>', a="50", slide="Round 47 to the nearest 10.")),
+35:         dict(low=dict(q=f'<p class="big">30 + 70 = {SBOX}</p>', a="100", slide="30 + 70 = ___"),
+36:              high=dict(q=f'<p class="big">45 + {SBOX} = 100</p>', a="55", slide="45 + ___ = 100")),
+37:         dict(low=dict(q=f'<p class="big">4 × 100 = {SBOX}</p>', a="400", slide="4 × 100 = ___"),
+38:              high=dict(q=f'<p class="big">800 ÷ 100 = {SBOX}</p>', a="8", slide="800 ÷ 100 = ___")),
+39:         dict(low=dict(q=f'<p class="big">1 m = {SBOX} cm</p>', a="100", slide="1 m = ___ cm"),
+40:              high=dict(q=f'<p class="big">250 cm = 2 m {SBOX} cm</p>', a="50", slide="250 cm = 2 m ___ cm")),
+41:     ],
+24:    id="G3_Round_to_the_nearest_100", warm_h=30, check_h=48,
+104:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+122:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Use hundred flats for 4 × 100.")
+##### g3_round_to_nearest_10_100_1000.py
+31:     warm_domains=["Number", "Add", "Times", "Measure"],
+32:     warm=[
+33:         dict(low=dict(q=f'Round 46 to the nearest 10.<p class="big">{SBOX}</p>', a="50", slide="Round 46 to the nearest 10."),
+34:              high=dict(q=f'Round 380 to the nearest 100.<p class="big">{SBOX}</p>', a="400", slide="Round 380 to the nearest 100.")),
+35:         dict(low=dict(q=f'<p class="big">600 + 400 = {SBOX}</p>', a="1,000", slide="600 + 400 = ___"),
+36:              high=dict(q=f'<p class="big">2,500 + 500 = {SBOX}</p>', a="3,000", slide="2,500 + 500 = ___")),
+37:         dict(low=dict(q=f'<p class="big">9 × 10 = {SBOX}</p>', a="90", slide="9 × 10 = ___"),
+38:              high=dict(q=f'<p class="big">3 × 1,000 = {SBOX}</p>', a="3,000", slide="3 × 1,000 = ___")),
+39:         dict(low=dict(q=f'<p class="big">1 kg = {SBOX} g</p>', a="1,000", slide="1 kg = ___ g"),
+40:              high=dict(q=f'<p class="big">2,500 g = 2 kg {SBOX} g</p>', a="500", slide="2,500 g = 2 kg ___ g")),
+41:     ],
+24:    id="G3_Round_to_nearest_10_100_or_1000", warm_h=30, check_h=48,
+102:    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, times, measure.</p>""",
+120:L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Draw a quick line for rounding 46.")

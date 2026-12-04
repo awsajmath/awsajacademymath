@@ -1,0 +1,60 @@
+/* Option W "Direct touch": a soft, open window. The picture is the control; the only buttons are steppers
+   inside the column headers and two round icons next to the readout. */
+.opt-w .win { background: var(--win); border-radius: 26px; box-shadow: var(--shadow); overflow: hidden; }
+.opt-w .win-bar { height: 64px; padding: 0 8px 0 22px; border-bottom: 1px solid var(--line); }
+.opt-w .win-ico { font-size: 22px; }
+.opt-w .win-ctl button { border-radius: 50%; color: var(--muted); }
+.opt-w .win-ctl button:hover { background: var(--win2); color: var(--ink); }
+.opt-w .win-ctl [data-w="x"]:hover { background: var(--bad); color: #fff; }
+
+.w-main { height: 100%; display: grid; grid-template-rows: minmax(0, 1fr) auto auto; padding: 10px 20px 14px; gap: 8px; }
+.w-main .pic-host { height: 100%; }
+
+/* column headers with steppers (HTML laid over the drawing's columns) */
+.w-colh { position: absolute; top: 6px; height: 68px; display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 calc(24px * var(--z)) var(--ui); }
+.w-colh.in { position: static; }
+.w-step { width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--line); background: var(--win); display: grid; place-items: center; color: var(--ink); flex: none; }
+.w-step:hover { border-color: var(--accent); color: var(--accent); }
+.w-step:active { transform: scale(.94); }
+.w-step svg { width: 26px; height: 26px; }
+.w-gh { display: flex; justify-content: space-between; align-items: center; height: 76px; padding: 0 4px; }
+.w-seg { display: flex; background: var(--win2); border: 1px solid var(--line); border-radius: 16px; padding: 4px; }
+.w-seg button { min-height: 56px; padding: 0 20px; border: 0; border-radius: 12px; background: none; font-size: calc(18px * var(--z)); color: var(--muted); }
+.w-seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.w-range { height: 72px; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: calc(20px * var(--z)); color: var(--muted); }
+.w-range button { min-height: 56px; min-width: 76px; padding: 0 14px; border-radius: 14px; border: 0; border-bottom: 3px solid var(--accent); background: var(--win2); font: 700 calc(26px * var(--z)) var(--num); color: var(--ink); }
+
+/* how-to legend: one quiet line, always visible */
+.w-how { display: flex; justify-content: center; gap: 28px; color: var(--muted); font-size: calc(15px * var(--z)); flex-wrap: wrap; }
+.w-how span { display: inline-flex; align-items: center; gap: 8px; }
+.w-how svg { width: 22px; height: 22px; color: var(--accent); }
+
+/* readout: big quiet cards; the number itself is the button */
+.w-read { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; padding-top: 4px; }
+.w-card { display: flex; align-items: center; gap: 10px; padding: 6px 8px 6px 16px; background: var(--win2); border-radius: 18px; }
+.w-card.big { background: var(--accent-soft); }
+.w-lab { font-size: calc(18px * var(--z)); color: var(--muted); }
+.w-val { position: relative; min-width: 72px; min-height: 60px; padding: 0 16px; border-radius: 14px; border: 0; background: var(--win); font: 700 calc(32px * var(--z))/1 var(--num); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; }
+.w-card.big .w-val { min-width: 110px; font-size: calc(38px * var(--z)); }
+.w-val .fr { font-size: .72em; }
+.w-val.q { border: 3px dashed var(--q); color: var(--q); background: var(--q-soft); }
+.w-pen { position: absolute; right: -4px; top: -6px; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; }
+.w-pen svg { width: 14px; height: 14px; }
+.w-eq { font: 700 34px var(--num); color: var(--muted); }
+.w-tools { display: flex; gap: 8px; margin-left: 8px; }
+.w-round { width: 60px; height: 60px; border-radius: 50%; border: 2px solid var(--line); background: var(--win); display: grid; place-items: center; color: var(--ink); }
+.w-round[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.w-round svg { width: 28px; height: 28px; }
+
+/* gestures */
+.w-lasso { fill: var(--accent); fill-opacity: .08; stroke: var(--accent); stroke-width: 4; stroke-dasharray: 14 10; pointer-events: none; }
+.w-lasso.ten { fill: var(--good); fill-opacity: .14; stroke: var(--good); }
+.w-ghost { position: fixed; z-index: 60; transform: translate(-50%, -120%); padding: 10px 16px; border-radius: 14px; background: var(--ink); color: var(--win); font-weight: 700; pointer-events: none; white-space: nowrap; }
+.w-ghost.go { background: var(--good); color: #fff; }
+.opt-w .nl-next { cursor: pointer; }
+
+.opt-w .is-docked .w-how, .opt-w .is-docked .w-colh span { display: none; }
+@media (max-height: 800px) {
+  .w-val { min-height: 56px; }
+  .w-main { padding: 6px 14px 10px; gap: 4px; }
+}

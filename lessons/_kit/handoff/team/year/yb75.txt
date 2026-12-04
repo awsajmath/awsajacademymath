@@ -1,0 +1,10 @@
+K | W03 | none | - | 1 less | wrm B1 S9 | ccss K.CC.B.4 | kind standard
+G1 | W03 | none | - | Add and subtract 1s | wrm B2 S5 | ccss  | kind support_block
+G2 | W03 | none | - | Partition numbers to 100 | wrm B1 S2 | ccss  | kind support_block
+G3 | W03 | none | - | 11 times-table and division facts | wrm B4 S9 | ccss 3.OA.B.6,3.OA.C.7 | kind standard
+G3 | W03 | none | - | 7 times-table and division facts | wrm B4 S8 | ccss 3.OA.B.6,3.OA.C.7 | kind standard
+G3 | W03 | none | - | 9 times-table and division facts | wrm B4 S5 | ccss 3.OA.B.6,3.OA.C.7 | kind standard
+G3 | W03 | none | - | Multiply and divide by 7 | wrm B4 S7 | ccss 3.OA.B.5,3.OA.C.7 | kind standard
+G3 | W03 | none | - | The 3, 6 and 9 times-tables | wrm B4 S6 | ccss 3.OA.C.7,3.OA.D.9 | kind standard
+G4 | W03 | none | - | Compare and order numbers to 1,000,000 | wrm B1 S11 | ccss 4.NBT.A.2 | kind standard
+G4 | W03 | none | - | Round within 1,000,000 | wrm B1 S14 | ccss 4.NBT.A.3 | kind standard

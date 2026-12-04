@@ -1,0 +1,8 @@
+G4 "Customary length and weight - inches, feet, yards, ounces and pounds" (W31)
+G4 "Measurement word problems: distance, time, mass, money and capacity" (W31)
+G5 "Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left" (W06)
+G5 "Read and write decimals to thousandths in word form and expanded form" (W06)
+G5 "Multiplication as scaling" (W16)
+G5 "Find the area of a rectangle with fractional side lengths" (W17)
+G5 "Divide a whole number by a unit fraction" (W18)
+G5 "Convert customary units of length (inches, feet, yards, miles)" (W21)

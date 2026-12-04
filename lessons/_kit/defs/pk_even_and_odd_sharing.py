@@ -379,6 +379,6 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the even card or the odd card.', choices=['even', 'odd'], answer='odd', correct_when='Shows odd: 4 and 4, 1 left over: odd', tool={'k': 'sharemat', 'n': 9, 'groups': 2, 'kind': 'counter'}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'counter'}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'counter'}),
     ],
 })

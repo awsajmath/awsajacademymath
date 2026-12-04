@@ -1,0 +1,10 @@
+K | W12 | old | K_Addition_add_more | Addition - add more | wrm B2 S9 | ccss K.OA.A.2 | kind standard
+K | W12 | old | K_Addition_add_together | Addition - add together | wrm B2 S8 | ccss K.OA.A.1 | kind standard
+K | W12 | old | K_Number_bonds_to_10 | Number bonds to 10 | wrm B2 S7 | ccss K.OA.A.4 | kind standard
+K | W12 | none | - | Subtraction - take away (How many left ) | wrm B2 S15 | ccss  | kind support_block
+G1 | W12 | old | G1_Count_sides_on_2D_shapes | Count sides on 2D shapes | wrm B3 S2 | ccss 1.G.A.1 | kind standard
+G1 | W12 | old | G1_Count_vertices_on_2D_shapes | Count vertices on 2D shapes | wrm B3 S3 | ccss 1.G.A.1 | kind priority
+G1 | W12 | none | - | Fact families - addition and subtraction bonds within 20 | wrm B2 S2 | ccss  | kind support_block
+G1 | W12 | none | - | Partition numbers to 100 | wrm B1 S5 | ccss  | kind support_block
+G1 | W12 | old | G1_10_more_10_less | 10 more, 10 less | wrm B2 S13 | ccss  | kind support_block
+G1 | W12 | old | G1_Mixed_addition_and_subtraction | Mixed addition and subtraction | wrm B2 S19 | ccss 1.NBT.C.4,1.OA.A.1 | kind standard

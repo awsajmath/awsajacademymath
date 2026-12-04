@@ -1,0 +1,10 @@
+K | W21 | none | - | Months of the year | wrm B14 S3 | ccss  | kind support_block
+G1 | W21 | none | - | Compare lengths and heights | wrm B6 S3 | ccss 1.MD.A.1,2.MD.A.4 | kind standard
+G1 | W21 | none | - | Hours in a day | wrm B9 S7 | ccss  | kind support_block
+G1 | W21 | none | - | Minutes in an hour | wrm B9 S6 | ccss  | kind support_block
+G1 | W21 | none | - | Measure in grams | wrm B7 S2 | ccss  | kind support_block
+G1 | W21 | none | - | Measure in kilograms | wrm B7 S3 | ccss  | kind support_block
+G1 | W21 | none | - | Measure in millilitres | wrm B7 S6 | ccss  | kind support_block
+G1 | W21 | none | - | Tell time to the hour | wrm B9 S4 | ccss  | kind support_block
+G2 | W21 | none | - | Read time on a digital clock | wrm B10 S4 | ccss 2.MD.C.7 | kind standard
+G2 | W21 | none | - | Tell the time to the minute | wrm B10 S3 | ccss 2.MD.C.7,3.MD.A.1 | kind standard

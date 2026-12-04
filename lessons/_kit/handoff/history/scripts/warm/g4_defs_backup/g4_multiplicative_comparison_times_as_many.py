@@ -1,0 +1,245 @@
+"""G4 · Multiplicative comparison: times as many (custom CCSS lesson #23, 4.OA.A.1).
+No White Rose step exists. Written for SPED/ELL from the standard and its Essential Element.
+Key model: comparison bar models (one bar of 1 cell, the other n cells of the same size). Money is in dollars."""
+import svg
+from lessons import SBOX, lines, choices, yes_no, _gd
+from defs._g4_fractions import row, col
+from defs._g4_problems import S, groups, BLUE, LORANGE
+from defs._w10_g4g5 import cmp_bars, times_bars, LGREEN
+
+TA = lambda big, small: f'<p class="frame" style="line-height:10mm">{big} is {SBOX} times as many as {small}.</p>'
+SENT = f'<p class="frame" style="line-height:10mm">{SBOX} is {SBOX} times as many as {SBOX}.</p>'
+
+L = dict(
+    id="G4_Multiplicative_comparison_times_as_many", warm_h=30, check_h=46,
+    tools=["counters", "multchart", "grid", "rod"],
+    grade="Grade 4",
+    title="Multiplicative comparison: times as many",
+    ican="I can say a multiplication equation as a comparison: 35 is 5 times as many as 7.",
+    ccss="4.OA.A.1",
+    wrm="Custom CCSS lesson · #23",
+    warm_domains=["Times", "Add", "Place value", "Divide"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">4 × 5 = {SBOX}</p>', a="20", slide="4 × 5 = ___"),
+             high=dict(q=f'<p class="big">7 × 8 = {SBOX}</p>', a="56", slide="7 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">36 + 25 = {SBOX}</p>', a="61", slide="36 + 25 = ___"),
+             high=dict(q=f'<p class="big">2,458 + 1,375 = {SBOX}</p>', a="3,833", slide="2,458 + 1,375 = ___")),
+        dict(low=dict(q=f'<p class="frame">470 = {SBOX} hundreds {SBOX} tens</p>', a="4 hundreds 7 tens", slide="470 = ___ hundreds ___ tens"),
+             high=dict(q=f'<p class="frame">6,305 = 6,000 + {SBOX} + 5</p>', a="300", slide="6,305 = 6,000 + ___ + 5")),
+        dict(low=dict(q=f'<p class="big">18 ÷ 3 = {SBOX}</p>', a="6", slide="18 ÷ 3 = ___"),
+             high=dict(q=f'<p class="big">63 ÷ 9 = {SBOX}</p>', a="7", slide="63 ÷ 9 = ___")),
+    ],
+    prereq=[
+        dict(q=f'Look at the groups.{groups(15, 5, r=10)}<p class="frame">5 + 5 + 5 = {SBOX} × 5 = {SBOX}</p>', a="3 × 5 = 15",
+             slide="5 + 5 + 5 = ___ × 5 = ___"),
+        dict(q=f'<p class="big">6 × 4 = {SBOX}</p>', a="24", slide="6 × 4 = ___"),
+        dict(q=f'<p class="frame">Double 8 = 2 × 8 = {SBOX}</p>', a="16", slide="Double 8 = 2 × 8 = ___"),
+    ],
+    intro=dict(
+        vocab=[("compare", "look at two amounts"), ("times as many", "copies of the small amount"),
+               ("equation", "a number sentence with =")],
+        svg=times_bars(3, 4, "Ali", "Ben", right_s="3", right_b="12"),
+        rule="12 = 4 × 3 means 12 is 4 times as many as 3: 4 copies of 3.",
+        stem="___ is ___ times as many as ___.",
+    ),
+    ido=[
+        dict(prompt="Ali has 3 cards. Ben has 4 times as many cards as Ali.",
+             svg=times_bars(3, 4, "Ali", "Ben", right_s="3", right_b="12"),
+             work=S("12 = □ × □") + TA("12", "3"), a="12 = 4 × 3. 12 is 4 times as many as 3.",
+             notes="DO: Point to Ali's bar: 'Ali has 3.' Count Ben's cells: 'One 3, two 3s, three 3s, four 3s. Ben has 4 times as many.' SAY: '12 is 4 times as many as 3.' Write 12 = 4 × 3 under the bars."),
+        dict(prompt="35 = 5 × 7. Say it two ways.",
+             svg=times_bars(7, 5, "7", "35", right_b="35"),
+             work=TA("35", "7") + TA("35", "5"), a="35 is 5 times as many as 7. 35 is 7 times as many as 5.",
+             notes="SAY: 'The bars: 5 sevens make 35. 35 is 5 times as many as 7.' Turn it around: '7 fives also make 35. 35 is 7 times as many as 5.' Point to both: 'One equation, two comparisons.'"),
+        dict(wide=True, prompt="24 is 6 times as many as 4. Write the equation.",
+             svg=times_bars(4, 6, "4", "24", right_b="24", unit=54),
+             work=S("□ = □ × □"), a="24 = 6 × 4",
+             notes="THINK ALOUD: 'Is means equals. 6 times as many as 4 means 6 × 4.' Write 24 = 6 × 4 word by word under the sentence: 24 | is | 6 times | 4."),
+    ],
+    wedo=[
+        dict(prompt="Write a sentence and an equation.",
+             svg=times_bars(2, 5, "Red", "Blue", right_s="2", right_b="?"),
+             work=TA("10", "2") + S("10 = □ × □"), a="10 is 5 times as many as 2. 10 = 5 × 2.",
+             notes="ASK: 'How many cells in the blue bar?' 5. 'Each cell is 2.' Partners skip count 2, 4, 6, 8, 10, then say the stem."),
+        dict(prompt="18 = 3 × 6. Write two sentences.",
+             svg=times_bars(6, 3, "6", "18", right_b="18"),
+             work=TA("18", "6") + TA("18", "3"), a="18 is 3 times as many as 6. 18 is 6 times as many as 3.",
+             notes="Partner A says the bars: 3 sixes. Partner B turns it around: 6 threes. 'One equation, two sentences.'"),
+        dict(prompt="A pen costs $4. A book costs 5 times as much as the pen. How much is the book?",
+             svg=cmp_bars([dict(name="Pen", n=1, cell="$4", right="$4", fill=LORANGE),
+                           dict(name="Book", n=5, cell="$4", right="?")]),
+             work=S("b = □ × □", "The book costs $□"), a="b = 5 × 4 = 20. The book costs $20.",
+             notes="SAY: 'Times as much is for money. b stands for the book.' ASK: 'How many $4 cells?' 5. b = 5 × 4 = 20. The book costs $20."),
+        dict(prompt="Which bars show “12 is 3 times as many as 4”?",
+             svg=row(col(svg._svg(60, 30, '<text x="30" y="24" font-size="24" font-weight="700" text-anchor="middle" font-family="Andika, sans-serif">A</text>'),
+                         times_bars(4, 3, "", "", right_s="4", right_b="12", unit=50, lw=20)),
+                     col(svg._svg(60, 30, '<text x="30" y="24" font-size="24" font-weight="700" text-anchor="middle" font-family="Andika, sans-serif">B</text>'),
+                         cmp_bars([dict(name="", n=1, cell="4", right="4", fill=LORANGE),
+                                   dict(name="", n=2, cell=["4", "3"], right="7", fill=[BLUE, LGREEN])], unit=50, lw=20)), gap=40),
+             work=choices(["A", "B"]) + S("□ = □ × □"), a="A. 12 = 3 × 4. B shows 3 more, not 3 times as many.",
+             notes="ASK: 'Which big bar is made of copies of the small bar?' A: three 4s. 'B adds 3 more. That is 3 more, not 3 times.' Forced choice first, then the equation."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the equation.",
+             svg=times_bars(6, 3, "6", "18", right_b="18", unit=56), work=S("□ = □ × □"), a="18 = 3 × 6"),
+        dict(stars=1, prompt="20 = 4 × 5. Finish the sentence.",
+             svg=times_bars(5, 4, "5", "20", right_b="20", unit=56), work=TA("20", "5"), a="20 is 4 times as many as 5."),
+        dict(stars=1, prompt="15 is 3 times as many as 5. Write the equation.",
+             svg=times_bars(5, 3, "5", "15", right_b="15", unit=56), work=S("□ = □ × □"), a="15 = 3 × 5"),
+        dict(stars=2, prompt="42 = 6 × 7. Write two sentences.",
+             work=TA("42", "7") + TA("42", "6"), a="42 is 6 times as many as 7. 42 is 7 times as many as 6."),
+        dict(stars=2, prompt="Kim has $9. Joe has 4 times as much money. How much does Joe have?",
+             svg=cmp_bars([dict(name="Kim", n=1, cell="$9", right="$9", fill=LORANGE),
+                           dict(name="Joe", n=4, cell="$9", right="?")], unit=56, lw=80),
+             work=S("j = □ × □", "Joe has $□"), a="j = 4 × 9 = 36. Joe has $36."),
+        dict(stars=2, prompt="Mia has 7 stickers. Leo has 3 times as many. Shade the bars. Write the equation.",
+             svg=cmp_bars([dict(name="Mia", n=5, cell="", fill="white"), dict(name="Leo", n=5, cell="", fill="white")],
+                          unit=50, lw=80, write=True),
+             work=S("l = □ × □ = □"), a="Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers."),
+        dict(stars=3, prompt="Tiny says: “12 = 3 × 4 means 12 is 3 more than 4.” Is Tiny right?",
+             work=yes_no() + lines(2), a="No. 3 more than 4 is 7. 12 is 3 times as many as 4."),
+        dict(stars=3, prompt="Fill in both numbers.",
+             work=f'<p class="frame" style="line-height:11mm">56 is {SBOX} times as many as 8.</p><p class="frame" style="line-height:11mm">56 is {SBOX} times as many as 7.</p>',
+             a="7 and 8, because 56 = 7 × 8."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write two sentences for 30 = 6 × 5.",
+             work=TA("30", "5") + TA("30", "6"), a="30 is 6 times as many as 5. 30 is 5 times as many as 6."),
+        dict(wide=True, prompt="A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?",
+             work=S("d = □ × □", "d = □ pounds"), a="d = 4 × 9 = 36 pounds."),
+    ],
+)
+
+# ---------- Awsaj custom guide (Guide D format), 4.OA.A.1 ----------
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.A.1"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A multiplication equation is also a comparison: 35 = 5 × 7 means 35 is 5 times as many as 7, and 7 times as many as 5. “___ is ___ times as many as ___.”</p>
+<div class="dnm"><b>Do not miss:</b> times as many is not the same as more. 12 is 3 times as many as 4, but 7 is 3 more than 4.</div>
+<h4>Key model</h4><p>Comparison bars: a small bar of 1 cell, and a big bar made of copies of that cell. Count the copies: that is the “times”.</p>
+<h4>Avoid</h4><p>Do not teach “times as many” as a key word alone. Always show the copies on the bar.</p>
+<h4>EE access (M.EE.4.OA.1-2)</h4><p>Demonstrate the connection between repeated addition and multiplication. Tier 2: build the small amount with cubes, then make 2, 3 or 4 copies; numbers within 30.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, add, place value, divide.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Repeated addition as multiplication: 5 + 5 + 5 = 3 × 5.</li><li>A times fact: 6 × 4 = 24.</li><li>Double as 2 times: 2 × 8 = 16.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot link 5 + 5 + 5 to 3 × 5, build it with cube towers first: one tower of 5, then 3 towers of 5.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = look at two amounts</li><li><b>times as many</b> = the small amount again and again</li><li><b>equation</b> = a number sentence with =</li></ul>
+<h4>Read an equation as a comparison</h4><p>24 = 6 × 4: “24 is 6 times as many as 4.” Point: 24 | is (=) | 6 times | as many as 4.</p>
+<h4>Routine</h4><p>Draw the small bar, copy it, count the copies, say the stem, write the equation.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Cards: Ali 3, Ben 4 times as many: 12 = 4 × 3.</li><li>35 = 5 × 7 said two ways.</li><li>Words to an equation: 24 = 6 × 4.</li></ol>
+<h4>Watch for</h4><ul><li><b>Writes 3 + 4 = 7:</b> “Count the copies of 3 in Ben's bar.”</li><li><b>Mixes the order:</b> “Which is the big amount? It goes before ‘is’.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A points to the bars, partner B says the stem. Swap.</p>
+<h4>Watch for</h4><ul><li><b>Says “3 more” for “3 times”:</b> show bars A and B side by side.</li><li><b>Money:</b> “times as much” means the same as “times as many”.</li></ul>
+<h4>If stuck</h4><p>Build the small bar with cubes and make copies.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and a times table square on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: say and write one comparison from a bar. Leave the two-sentence and ★★★ problems until that is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>30 = 6 × 5 two ways. Shows: reads an equation as a comparison both ways.</li><li>Puppy 9 pounds, dog 4 times as much: d = 4 × 9 = 36. Shows: writes a comparison as an equation with a letter.</li></ul>
+<h4>Show call</h4><p>Show Tiny's “12 is 3 more than 4.” “Is 12 three more than 4? What is it?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, comparison bar strips.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square and base 10 blocks.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Repeated addition is multiplication: 3 groups of 5 = 3 × 5.", say="“How many groups? How many in each?”",
+        ell="Point to “groups”. Frame: “There are 3 groups of 5.”", tier2="Build 3 cube towers of 5.",
+        watch="Writing 5 × 5. “Count the groups, not the dots in one group.”",
+        stuck="Gate: if this fails, build towers with cubes before using bars."),
+    _gd(point="Recall a times fact.", say="“6 fours. Skip count in 4s.”",
+        ell="Read it aloud: “6 times 4 is 24.” Students echo.", tier2="Skip count in 4s on fingers, or use a times table square.",
+        watch="Adding: 6 + 4 = 10. “Is it plus or times? 6 groups of 4.”"),
+    _gd(point="Double means 2 times.", say="“Double 8 is 2 eights.”",
+        ell="Gesture two hands for “double”. Frame: “Double 8 is 16.”", tier2="Two towers of 8 cubes side by side.",
+        watch="Writing 10 (8 + 2). “Double means 2 times, not 2 more.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="A times equation is a comparison: 12 = 4 × 3 means 12 is 4 times as many as 3.",
+                       ell="Pre-teach 3 words: compare, times as many, equation. Point to each part of 12 = 4 × 3 as you say “12 is 4 times as many as 3.”",
+                       student="“___ is ___ times as many as ___.” Rehearse: choral, partner, on your own.",
+                       tier2="EE M.EE.4.OA.1-2: repeated addition and multiplication. Make the small bar with cubes, then copy it.")
+for p, g in zip(L["ido"], [
+    _gd(point="The big bar is 4 copies of the small bar: 12 = 4 × 3.", say="“How many 3s are in Ben's bar?”",
+        student="“12 is 4 times as many as 3.”",
+        steps="1. Look at the small bar: 3. 2. Count the copies in the big bar: 4. 3. Say “12 is 4 times as many as 3.” 4. Write 12 = 4 × 3.",
+        ell="Teach “times as many” with cubes: one tower, then 4 towers. Students echo the stem.",
+        tier2="Build Ali's 3 cubes, then 4 copies for Ben.",
+        watch="Saying “Ben has 4 more.” “Count: are there 4 more cubes, or 4 copies of 3?”"),
+    _gd(point="One equation gives two comparisons: 5 times as many as 7, and 7 times as many as 5.", say="“Which bar has 5 copies? Which has 7?”",
+        ell="Sentence frames on the board for both. Choral read each one.",
+        tier2="Build 5 towers of 7 cubes; then regroup as 7 towers of 5.",
+        watch="Thinking 35 = 5 × 7 has only one meaning. “Look at the bottom bars: 7 fives.”"),
+    _gd(point="Words to an equation: “is” means =, “6 times as many as 4” means 6 × 4.", say="“What does ‘is’ mean in maths?”",
+        ell="Write the sentence and the equation one under the other; draw arrows from each word to its symbol.",
+        tier2="Give the frame □ = □ × □ and point to each box as you read.",
+        watch="Writing 24 × 6 = 4. “The big amount goes first, then =.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Read the bars: 5 copies of 2 is 10. 10 = 5 × 2.", say="“How many cells? What is in each one?”",
+        ell="Frame: “10 is 5 times as many as 2.” Partners say it before writing.",
+        tier2="Skip count 2s on the cells with a finger.", watch="Writing 2 × 2 = 4. “Count all the cells in the blue bar.”"),
+    _gd(point="Two sentences from 18 = 3 × 6.", say="“18 is 3 times as many as what? 6 times as many as what?”",
+        ell="Partner A says “18 is 3 times as many as 6.” Partner B turns it around.",
+        tier2="Forced choice: “18 is 3 times as many as 6, or 3 times as many as 3?”",
+        watch="Writing 18 is 3 times as many as 3. “Look at the bar: 3 copies of which number?”"),
+    _gd(point="Times as much is for money: b = 5 × 4 = $20.", say="“What does b stand for?”", student="“The book costs 5 times as much as the pen.”",
+        ell="Teach “costs” and “times as much” (money). Point to the $ sign.",
+        tier2="Use play $1 bills: 5 piles of $4.", watch="Answering $9 (4 + 5). “Is it 5 more, or 5 times as much?”"),
+    _gd(point="Times as many is copies, not more. A is 3 copies of 4; B is 3 more.", say="“Which big bar is made of copies of the small bar?”",
+        ell="Teach “more” vs “times”. Gesture: add one block (more) vs make copies (times).",
+        tier2="Build both with cubes: 4 then 4, 4, 4 (A); 4 then 4 and 3 (B).",
+        watch="Choosing B because it has a 3. “Is 7 three copies of 4?”", reveals="Separates additive from multiplicative comparison."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Bars to equation: 18 = 3 × 6.",
+        steps="1. Small bar: 6. 2. Count the copies: 3. 3. Write big = copies × small: 18 = 3 × 6.",
+        tell="“Count the cells in the long bar. That is the times number.”",
+        ell="Frame: “18 is 3 times as many as 6.” Say it, then write it.",
+        tier2="Point and count the cells with a pencil.", watch="Writing 18 = 6 × 6. “How many cells did you count?”"),
+    _gd(point="Equation to sentence: 20 is 4 times as many as 5.",
+        steps="1. Find the big number: 20. 2. Find 5 in the equation. 3. The other number is the times: 4. 4. Write it.",
+        tell="“The number after ‘is’ is how many copies.”",
+        ell="Read the sentence aloud with a finger under each word.",
+        tier2="Count the 5 cells on the bar.", watch="Writing 5. “How many copies of 5 make 20?”"),
+    _gd(point="Sentence to equation: 15 = 3 × 5.",
+        steps="1. Big number first: 15. 2. “is” → =. 3. “3 times as many as 5” → 3 × 5.",
+        tell="“Look for ‘is’: it means equals.”",
+        ell="Underline “is” and write = above it.",
+        tier2="Give the frame 15 = □ × □.", watch="Writing 15 + 3 = 5 or 3 + 5. “Times, not plus.”"),
+    _gd(point="★★ One equation, two sentences.",
+        steps="1. 42 is 6 times as many as 7. 2. Swap: 42 is 7 times as many as 6.",
+        tell="“Use both numbers. Each one gets a turn as the small amount.”",
+        ell="Frame both sentences; partners say them before writing.",
+        tier2="Draw a quick bar for 7 with 6 copies.", watch="Writing the same sentence twice. “Swap the 6 and the 7.”"),
+    _gd(point="★★ Money: j = 4 × 9 = $36.",
+        steps="1. Kim has $9. 2. Joe has 4 copies of $9. 3. j = 4 × 9 = 36. 4. Answer: Joe has $36.",
+        tell="“Times as much money means copies of $9. Look out: do not add 4.”",
+        ell="Point to “times as much”. Frame: “Joe has 4 times as much as Kim.”",
+        tier2="Times table square: find 4 × 9. Or skip count 9s on the cells.",
+        watch="Answering $13 (9 + 4). “Is it 4 more dollars or 4 copies of $9?”"),
+    _gd(point="★★ Draw it: shade 1 cell for Mia, 3 cells for Leo; l = 3 × 7 = 21.",
+        steps="1. Shade 1 cell for Mia and write 7. 2. Shade 3 cells for Leo, 7 in each. 3. l = 3 × 7 = 21.",
+        tell="“Every cell is 7. Leo's bar is 3 copies.”",
+        ell="Teach “shade” = colour in. Frame: “Leo has 3 times as many as Mia.”",
+        tier2="Build with cubes first: 1 tower of 7, then 3 towers.",
+        watch="Shading 7 cells. “Each cell stands for 7 stickers.”"),
+    _gd(point="★★★ Tiny mixes up more and times: 12 is 3 times as many as 4.", student="“Tiny is wrong. 3 more than 4 is 7. 12 is 3 times as many as 4.”",
+        steps="1. Find 3 more than 4: 7. 2. Is that 12? No. 3. Circle No. 4. Write: “12 is 3 times as many as 4.”",
+        tell="“Check Tiny: what is 3 more than 4?”",
+        ell="Frame: “Tiny is wrong because ___.” Partners say it first.",
+        tier2="Show bars A and B from We Do.", watch="Agreeing because 12 is bigger than 4. “What is 4 + 3?”",
+        reveals="Separates times as many from more. Skip if overloaded."),
+    _gd(point="★★★ 56 = 7 × 8: 7 times as many as 8, 8 times as many as 7.",
+        steps="1. 56 = 7 × 8. 2. 56 is 7 times as many as 8. 3. 56 is 8 times as many as 7.",
+        tell="“Find the fact for 56 first.”",
+        ell="Read both frames aloud; students echo.",
+        tier2="Times table square: find 56.", watch="Writing 8 and 8. “Which number times 7 makes 56?”",
+        reveals="Uses both comparisons in one fact. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="30 = 6 × 5 both ways.", reveals="Reads one equation as two comparisons.",
+        ell="Read the question aloud. Point to the frames.",
+        tier2="Times table square allowed. No other help: this is the check.",
+        watch="Writing only one sentence, or the same one twice. Note it for tomorrow."),
+    _gd(point="d = 4 × 9 = 36 pounds.", reveals="Writes a verbal comparison as an equation with a letter. Students who write 13 need the bars again.",
+        ell="Read the question aloud. Point to “times as much”.",
+        tier2="Read aloud and allow cubes or a times table square.",
+        watch="Writing 9 + 4 = 13. Note it: re-teach with bars."),
+]): p["guide"] = g
