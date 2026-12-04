@@ -2,6 +2,14 @@
 
 Branch `assessment-player`, merged with origin/main (b76b0cf04) and origin/weekly-quiz-pilot. Not deployed. Nothing merged to main.
 
+## Part bar decks (coordinator, 4 Dec, after the merge to main 16f28128d)
+- **Warm-up and homework papers landed:** `lessons/_kit/land_papers.py` copies the warmup-audit pilot's papers (awsaj-paper/1, Core and Support) into `lessons/papers/<lesson-slug>/{warmup,homework}-{core,support}.json`: 147 lessons, 588 papers, 13 MB, JSON only (no HTML or PDF; the player prints on demand). Not inside the lesson folders, so no lesson or generator file changes.
+- **Manifest for the part bar:** `lessons/papers/<slug>/parts.json`, format `awsaj-parts/1`: `{lesson, parts: [{key, name, slides, levels: {core, support}}]}`. `slides` = questions + the title slide. Open a deck: `lessons/paper/?src=<level path>&back=lessons/<slug>/` (+ `&view=key`, `&print=sheet.html`). Proposed to simplify-player (it draws the bar); Practice stays with regen-engine; Assessment entries can be added to parts.json later.
+- **paper.js sets `LESSON.partsNav`** in a paper deck: `[{key, name, url, slides, level, levels, current}]`, the lesson first (`key: "lesson"`), this deck marked `current`.
+- **Print:** 1 to 4 pages as needed (more pages only when something would be cut off; small drawings alone move a paper onto 2 pages); a run of quick facts prints three to a row.
+- Tests: `papers_land_test.js` (new; every parts.json, 30 papers opened in both views, partsNav, print, no "test", no console errors): **1216 passed, 0 failed**. `paper_player_test.js` 107/0.
+- **Not built yet:** the Exit ticket paper (Tim: its own short paper from the lesson's exit items). It needs the lesson's exit problems from the lesson defs; suggest the warm-up builder (warmup-audit) or render_html's owner writes `lessons/papers/<slug>/exit.json` in the same format, and land_papers.py adds it to parts.json.
+
 ## Papers built in the player (brief `handoff/subsessions/papers-in-player.md`): done
 1. **Tim's paper player answers:** the read-aloud play button is gone (code and CSS). Cut-outs load from `RAW_BASE` (`https://raw.githubusercontent.com/timjmills/awsajacademymath/main/`, as in publish.py), with the site's own copy as a fallback while a cut-out is not on main yet. The two pills "Slides" and "Key slides" stay.
 2. **Print on demand:** `lessons/paper/?src=<file.json>[&view=key]&print=sheet.html` builds the printable paper or key from the JSON: 210 x 279 mm pages (fit A4 and Letter, `@page` margin 0), joined digit boxes at the grade size (DESIGN_RULES 1), choices and words circled in place, key answers in red plus an "Answer:" note per question. A paper with no PDF uses it as its Sheet view and Print (player and Print menu), so nothing is committed.
