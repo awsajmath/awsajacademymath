@@ -24,7 +24,8 @@ const [PORT, OUT] = process.argv.slice(2); fs.mkdirSync(OUT, { recursive: true }
       if (PROB[k]) await p.evaluate(k => { const x = window.AwsajTK.live().find(t => t.def.key === k || (t.def.aliases || []).includes(k)); if (x) { x._canLoad = null; x.load(); } }, k);
       await p.waitForTimeout(2400);
       const r = await p.evaluate(() => { const e = document.querySelector('.appane-tool.ap-host') || document.querySelector('.appane-tool'); const q = (e && e.closest('[class*="appane"]:not(.appane-tool)')) || e; const b = (e || document.body).getBoundingClientRect(); return { x: b.left, y: Math.max(0, b.top - 60), width: b.width, height: b.height + 60 }; });
-      await p.screenshot({ path: `${OUT}/${k}.png`, clip: r });
+      const over = await p.evaluate(k => (window.AWSAJ_TOOL_PLACES || {})[k] === 'overlay', k);   // ruler, angle: over the slide
+      await p.screenshot(over ? { path: `${OUT}/${k}.png` } : { path: `${OUT}/${k}.png`, clip: r });
       console.log(k, errs.length ? 'ERR ' + errs.join(' | ').slice(0, 900) : 'ok');
     } catch (e) { console.log(k, 'FAILED', String(e).slice(0, 120)); }
     await c.close();
