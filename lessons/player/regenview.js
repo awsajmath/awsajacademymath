@@ -1,0 +1,257 @@
+/* Drawing a Regenerate engine problem in the lesson player (regenbtns.js uses it): the problem card and the printable
+   practice page. PORTED from the engine's demo pages, which are the only place the engine's problems are drawn:
+     lessons/regen/demo.html          (Counting and Place Value types and the problem families): boxHTML, choicesHTML,
+                                      LOOP, circleHTML, answerHTML, kindOf, frameHTML, inFrame, problemHTML, pageHTML,
+                                      fitPictures, and its CSS (regenview.css)
+     lessons/regen/demo_strands.html  (the strand plug-ins: fractions, mixed numbers, factor pairs, fact families):
+                                      its own boxHTML, answerHTML, fracHTML, textHTML, frameHTML, inFrame, problemHTML,
+                                      fitLines, fitCells
+   The look is kept (lettered choices option 5, circle in place, joined digit boxes, stacked fractions); only the class
+   names have an rg- prefix (so the lesson slide's own .prompt, .frame ... styles never reach the card) and the code
+   is plain ES5-style functions. A type registered by a strand file is drawn the demo_strands way, every other type the
+   demo.html way (AwsajRegenView.strand(type)).
+     AwsajRegenView.problemHTML(p, {key, scale, avail, paper})   -> the card body (HTML)
+     AwsajRegenView.pageHTML(pg, {title, sub, grade}, key)        -> one A4 practice page (HTML)
+     AwsajRegenView.fit(root)                                     -> after it is in the page: pictures, lines, cells fit
+   Needs window.Regen only for problemHTML (kindOf, the strand types); fit() works without it (the practice page tab). */
+(function () {
+  'use strict';
+  if (window.AwsajRegenView) return;
+  var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  var STRAND = {};                         // types registered by lessons/regen/strands/*.js (regenbtns.js fills it)
+
+  /* ================================================================ demo.html (CPV and the problem families) */
+  // joined digit boxes (one per number), sized for the grade, shrunk only to fit one line
+  function boxHTML(b, fill, cm, key) {
+    if (b.symbol) return '<span class="rg-jb rg-sym" style="font-size:' + cm * 0.62 + 'cm"><span class="rg-dc" style="width:' + cm + 'cm;height:' + cm * 1.15 + 'cm">' + (key ? esc(fill) : '') + '</span></span>';
+    var h = '<span class="rg-jb" style="font-size:' + cm * 0.62 + 'cm">';
+    for (var i = 0; i < b.n; i++) {
+      var mark = '';
+      if (i > 0 && b.commas.indexOf(i - 1) >= 0) mark += '<span class="rg-cm">,</span>';
+      if (i > 0 && b.point) mark += '<span class="rg-pc' + (key && b.pointAt === i - 1 ? ' on' : '') + '"></span>';
+      h += '<span class="rg-dc" style="width:' + cm + 'cm;height:' + cm * 1.15 + 'cm">' + mark + (key ? esc(fill[i]) : '') + '</span>';
+    }
+    return h + '</span>';
+  }
+  // lettered choices (DESIGN_RULES 2, option 5): blue letter circles, the bare choice, one per line at the bottom
+  function choicesHTML(p, key, cm) {
+    return '<div class="rg-choices" style="font-size:' + (cm * 22).toFixed(1) + 'px">' + p.choices.items.map(function (it, i) {
+      return '<div class="rg-ch' + (key && i === p.choices.right ? ' right' : '') + '"><span class="rg-lt">' + p.choices.letters[i] + '</span><span>' + esc(it) + '</span></div>'; }).join('') + '</div>';
+  }
+  // a loose pencil loop, not a perfect ellipse: it starts top left, goes round, and overlaps where it began
+  var LOOP = '<svg class="rg-loop" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M30 9 C58 1 95 10 97 46 C99 80 70 97 45 95 C16 93 2 74 4 49 C6 25 22 10 52 7 C60 6 66 8 70 10" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>';
+  // circle items: one line, the same font size, even gaps between them; shrunk only so the row still fits the width
+  function circleHTML(p, key, cm, avail, tap, paper) {
+    var it = p.choices.items, n = it.length;
+    var top = cm * 37.8 * 0.62 * (p.picture ? (paper ? 0.95 : 1.25) : 2.0), w = (avail || 300) * 0.96;
+    var ems = function (pad, gap) { return it.reduce(function (a, x) { return a + Math.max(1.7, x.length * 0.56 + pad); }, 0) + (n - 1) * gap; };
+    var pad = 1.0, gap = 1.1, fs = Math.min(top, w / ems(pad, gap));
+    var tight = Math.min(top, w / ems(0.6, 0.5));
+    if (tight > fs * 1.15) { pad = 0.6; gap = 0.5; fs = tight; }
+    fs = Math.max(13, fs);
+    return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + fs.toFixed(1) + 'px;--cg:' + gap + 'em">' +
+      it.map(function (x, i) {
+        return '<span class="rg-ci' + (key && i === p.choices.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
+          ' style="width:' + Math.max(1.7, x.length * 0.56 + pad).toFixed(2) + 'em">' + esc(x) + LOOP + '</span>'; }).join('') + '</div>';
+  }
+  function answerHTML(p, key, scale, avail) {
+    if (p.choices && p.choices.style === 'circle') return circleHTML(p, key, p.boxSize * (scale || 1), avail, true);
+    if (p.choices) return choicesHTML(p, key, p.boxSize * (scale || 1) / 1.2);
+    var total = p.boxes.reduce(function (a, b) { return a + b.n; }, 0) + (p.boxes.length - 1) * 0.8;
+    var cm = p.boxSize * (scale || 1);
+    if (avail) cm = Math.min(cm, avail / total / 37.8);
+    var join = kindOf(p) === 'partition' ? '+' : ',';
+    return p.boxes.map(function (b, i) { return boxHTML(b, p.answerParts[i], cm, key); }).join('<span class="rg-plus">' + join + '</span>');
+  }
+  // a story type draws like its base type (story_compare is a compare)
+  function kindOf(p) { var T = window.Regen && window.Regen.TYPES[p.type]; return (T && T.base) || p.type; }
+  function frameHTML(p, key, cm, avail) {
+    if (!p.frame) return '';
+    p = Object.assign({}, p, { type: kindOf(p) });
+    if (p.type === 'numwords') return '<div class="rg-frame rg-words">' + esc(p.frame) + '</div>';
+    if (p.type === 'partition' || p.type === 'compare' || p.type === 'times10') {
+      // the answer boxes sit inside the frame line
+      var left = p.frame.split('[]')[0].replace(/=\s*$/, '= ');
+      var textW = (p.type === 'compare' ? p.frame.replace('[]', '').length : left.length + (p.boxes.length - 1) * 2) * 15 * cm;
+      var room = avail ? avail - textW : null;
+      if (p.type === 'compare') return '<div class="rg-frame">' + esc(p.frame.split('[]')[0]) + answerHTML(p, key, cm, room) + esc(p.frame.split('[]')[1]) + '</div>';
+      return '<div class="rg-frame">' + esc(left) + answerHTML(p, key, cm, room) + '</div>';
+    }
+    var spread = function (fs) { return '<div class="rg-frame" style="gap:.9em;font-size:calc(' + fs + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>'; };
+    if (p.type === 'order') return spread(p.frame.length > 22 ? 18 : 26);
+    // a group answer (sort): the numbers big and centered, wrapping onto 2 or 3 rows
+    if (p.leak === 'joined') return '<div class="rg-frame" style="gap:.5em 1.1em;flex-wrap:wrap;white-space:normal;font-size:calc(' + (p.frame.length > 40 ? 18 : 24) + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>';
+    // a statement to judge (true or false) is the focus: big and centered, wrapping onto a second line if long
+    if (p.choices) return '<div class="rg-frame" style="white-space:normal;flex-wrap:wrap;max-width:100%">' + esc(p.frame) + '</div>';
+    return '<div class="rg-frame">' + esc(p.frame) + '</div>';
+  }
+  function inFrame(p) { return ['partition', 'compare', 'times10'].indexOf(kindOf(p)) >= 0; }
+  function problemHTML(p, opts) {
+    if (STRAND[p.type]) return S.problemHTML(p, opts);
+    opts = opts || {};
+    var cm = opts.scale || 1;
+    // with no picture, the numbers are the focus: big and centered (DESIGN_RULES 3)
+    var big = !p.picture;
+    var fr = frameHTML(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
+    // circle in place: with no picture the items are the focus, in the middle of the card; under a picture they sit centered below it
+    var circ = p.choices && p.choices.style === 'circle', ci = circ ? circleHTML(p, opts.key, p.boxSize * cm * (big ? 1.6 : 1), opts.avail, !opts.paper, opts.paper) : '';
+    return (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') +
+      '<div class="rg-prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
+      (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + esc(p.focus) + '</div>' : '') + (circ ? ci : '') + '</div>') +
+      (circ ? (p.picture ? '<div class="rg-ans rg-circrow">' + ci + '</div>' : '') :
+        inFrame(p) && !p.choices ? '' : '<div class="rg-ans' + (p.choices ? ' rg-list' : '') + '">' + answerHTML(p, opts.key, cm, opts.avail) + '</div>') +
+      (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
+  }
+
+  /* ================================================================ demo_strands.html (the strand plug-ins) */
+  var S = (function () {
+    function boxS(b, fill, cm, key) { return boxHTML(b, fill, cm, key); }   // the same joined box (its comma sits a little lower: regenview.css .rgs)
+    function fmtOf(p) { return (p.meta && p.meta.format) || 'number'; }
+    function fracHTML(p, i, cm, key) {
+      return '<span class="rg-fr">' + boxS(p.boxes[i], p.answerParts[i], cm, key) + '<span class="rg-bar2"></span>' + boxS(p.boxes[i + 1], p.answerParts[i + 1], cm, key) + '</span>';
+    }
+    function answerS(p, key, scale, avail) {
+      var f = fmtOf(p), cm = p.boxSize * (scale || 1), i;
+      if (f === 'fraction' || f === 'mixed') {
+        var wide = Math.max(p.boxes[p.boxes.length - 1].n, p.boxes[p.boxes.length - 2].n) + (f === 'mixed' ? p.boxes[0].n + 0.4 : 0);
+        if (avail) cm = Math.min(cm, avail / wide / 37.8);
+        return f === 'fraction' ? fracHTML(p, 0, cm, key) : '<span class="rg-mixed">' + boxS(p.boxes[0], p.answerParts[0], cm, key) + fracHTML(p, 1, cm, key) + '</span>';
+      }
+      if (f === 'pairs') { // multdiv G5 factor pairs: one "[] × []" row per pair, top to bottom (2 columns past 3 rows)
+        var rows = p.boxes.length / 2, cols = rows > 3 ? 2 : 1, h = '';
+        for (i = 0; i < p.boxes.length; i += 2) h += '<span style="display:flex;align-items:center;gap:.25em">' + boxS(p.boxes[i], p.answerParts[i], cm, key) + '<span class="rg-plus">×</span>' + boxS(p.boxes[i + 1], p.answerParts[i + 1], cm, key) + '</span>';
+        return '<span style="display:inline-grid;grid-auto-flow:column;grid-template-rows:repeat(' + Math.ceil(rows / cols) + ',auto);gap:.3em 1.2em">' + h + '</span>';
+      }
+      if (f === 'fractions') { // a list of fractions: meta.groups = [[numerator index, denominator index], ...]
+        var groups = p.meta.groups || p.boxes.map(function (b, k) { return [2 * k, 2 * k + 1]; }).slice(0, p.boxes.length / 2);
+        return groups.map(function (g) { return fracHTML(p, g[0], cm, key); }).join('<span class="rg-plus">,</span>');
+      }
+      var total = p.boxes.reduce(function (a, b) { return a + b.n; }, 0) + (p.boxes.length - 1) * 0.8;
+      if (avail) cm = Math.min(cm, avail / total / 37.8);
+      var join = (p.meta && p.meta.join) || (p.answer.indexOf(' + ') >= 0 ? '+' : ',');
+      return p.boxes.map(function (b, k) { return boxS(b, p.answerParts[k], cm, key); }).join('<span class="rg-plus">' + esc(join) + '</span>');
+    }
+    // a fraction written a/b in the frame text is drawn stacked (a comma right after it sits low, by the denominator)
+    function textHTML(s) {
+      return s ? '<span class="rg-tx">' + esc(s).replace(/(\d+)\/(\d+)(,?)/g, function (m, a, b, c) {
+        return '<span class="rg-ftext"><span>' + a + '</span><i>' + b + '</i></span>' + (c ? '<span class="rg-fcm">,</span>' : ''); }) + '</span>' : '';
+    }
+    function frameS(p, key, cm, avail) {
+      if (!p.frame) return '';
+      // several lines (a fact family): each line is its own equation; its [] take the next boxes in order
+      if (p.frame.indexOf('\n') >= 0) {
+        var k = 0;
+        return '<div class="rg-flines">' + p.frame.split('\n').map(function (line) {
+          var h = line.split('[]').length - 1;
+          var sub = Object.assign({}, p, { frame: line, boxes: p.boxes.slice(k, k + h), answerParts: p.answerParts.slice(k, k + h), answer: '', meta: Object.assign({}, p.meta, { format: 'number' }) });
+          k += h;
+          return '<div class="rg-fl">' + frameS(sub, key, cm, avail) + '</div>';
+        }).join('') + '</div>';
+      }
+      var holes = p.frame.split('[]').length - 1, bits;
+      // a box written as part of a fraction in the frame ("[]/6", "3/[]") is drawn stacked
+      var stackHole = function (bits, i, box) {
+        var after = /^\/(\d+)/.exec(bits[i + 1]), before = /(\d+)\/$/.exec(bits[i]);
+        if (after) { bits[i + 1] = bits[i + 1].slice(after[0].length); return '<span class="rg-fr">' + box + '<span class="rg-bar2"></span><span class="rg-fnum">' + after[1] + '</span></span>'; }
+        if (before) { bits[i] = bits[i].slice(0, -before[0].length); return '<span class="rg-fr"><span class="rg-fnum">' + before[1] + '</span><span class="rg-bar2"></span>' + box + '</span>'; }
+        return box;
+      };
+      if (holes === 1) {
+        bits = p.frame.split('[]');
+        var box = stackHole(bits, 0, answerS(p, key, cm, null));
+        return '<div class="rg-frame">' + textHTML(bits[0]) + box + textHTML(bits[1]) + '</div>';
+      }
+      if (holes > 1 && holes === p.boxes.length) {
+        bits = p.frame.split('[]');
+        var boxes = bits.slice(0, holes).map(function (t, i) { return stackHole(bits, i, answerS(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, null)); });
+        return '<div class="rg-frame">' + bits.map(function (t, i) { return i < holes ? '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + textHTML(t) + boxes[i] + '</span>' : textHTML(t); }).join('') + '</div>';
+      }
+      return '<div class="rg-frame' + (p.frame.length > 28 ? ' rg-words' : '') + '">' + textHTML(p.frame) + '</div>';
+    }
+    function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
+    function problemS(p, opts) {
+      opts = opts || {};
+      if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });
+      var cm = opts.scale || 1, big = !p.picture;
+      // answer boxes that sit in the picture (meta.slots): <foreignObject data-slot="i"> gets answer box i, sized to the slot
+      var slotted = !!(p.meta && p.meta.slots);
+      if (slotted) p = Object.assign({}, p, { picture: p.picture.replace(/<foreignObject data-slot="(\d+)"([^>]*?)width="([\d.]+)" height="([\d.]+)"([^>]*)><\/foreignObject>/g, function (m0, i, a, w, h, b) {
+        return '<foreignObject data-slot="' + i + '"' + a + 'width="' + w + '" height="' + h + '"' + b + '><div xmlns="http://www.w3.org/1999/xhtml" class="rg-slot">' +
+          boxS(p.boxes[+i], p.answerParts[+i], Math.min((+h - 8) / 1.15, (+w - 8) / p.boxes[+i].n) / 37.8, opts.key) + '</div></foreignObject>'; }) });
+      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail);
+      return '<div class="rgs-in">' + (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') +
+        '<div class="rg-prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
+        (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
+        (inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
+        (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
+    }
+    return { problemHTML: problemS };
+  })();
+
+  /* ================================================================ the practice page (demo.html pageHTML) */
+  var LEVEL_NAME = { same: 'Same', easier: 'Easier', harder: 'Harder' };
+  function pageHTML(pg, meta, key) {
+    return '<div class="rg-pagewrap"><div class="rg-page' + (STRAND[pg.problems[0] && pg.problems[0].type] ? ' rgs' : '') + '">' +
+      '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
+      (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + (pg.level === 'mixed' ? 'Mixed' : LEVEL_NAME[pg.level]) + '</span>' +
+      '<h2>Practice page</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + ' problems, easy to hard</div><div class="rg-rule"></div>' +
+      '<div class="rg-grid" style="grid-template-rows:repeat(' + Math.ceil(pg.count / 2) + ',minmax(0,1fr))">' +
+      pg.problems.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: 0.7, avail: 300, paper: true }) + '</div>'; }).join('') +
+      '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · Practice page' + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+  }
+
+  /* ================================================================ fitting (after the HTML is in the page) */
+  // the focus picture fills its space (DESIGN_RULES 3), up to 2.2 times its drawn size (demo.html fitPictures)
+  function fitPictures(root) {
+    root.querySelectorAll('.rg-pic > svg').forEach(function (svg) {
+      var w = +svg.getAttribute('width'), h = +svg.getAttribute('height');
+      if (w && h) { svg.style.maxWidth = (w * 2.2) + 'px'; svg.style.maxHeight = (h * 2.2) + 'px'; }
+    });
+  }
+  // every equation line and answer row stays on one line inside its card (demo_strands.html fitLines)
+  function fitLines(root) {
+    root.querySelectorAll('.rg-frame:not(.rg-words), .rg-ans').forEach(function (el) {
+      el.style.zoom = ''; el.style.flexWrap = 'nowrap';
+      var par = el.parentElement, cs = getComputedStyle(par);
+      var avail = par.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
+      var kids = [].slice.call(el.children);
+      if (!kids.length || avail <= 0) return;
+      var L = Math.min.apply(null, kids.map(function (k) { return k.offsetLeft; })), R = Math.max.apply(null, kids.map(function (k) { return k.offsetLeft + k.offsetWidth; }));
+      var need = R - L;
+      if (need <= avail) return;
+      var z = avail / need, minZ = el.classList.contains('rg-ans') ? 0.7 : 0.55;
+      if (z < minZ && (el.classList.contains('rg-ans') || el.querySelector('.rg-jb'))) {
+        el.style.flexWrap = 'wrap'; el.style.rowGap = el.querySelector('.rg-cm') ? '26px' : '10px';
+        z = Math.min(1, avail / Math.max.apply(null, kids.map(function (k) { return k.offsetWidth; })), Math.max(minZ, z));
+      }
+      el.style.zoom = z.toFixed(3);
+    });
+  }
+  // a practice-page cell is a fixed share of the page: a problem too tall for it shrinks its answer row (demo_strands.html fitCells)
+  function fitCells(root) {
+    var pages = [].slice.call(root.querySelectorAll('.rg-page')).map(function (pg) { return [].slice.call(pg.querySelectorAll('.rg-pc2')); });
+    var rowOf = function (c) { return c.querySelector('.rg-ans') || (c.querySelector('.rg-frame .rg-jb') && c.querySelector('.rg-frame .rg-jb').closest('.rg-frame')); };
+    var fit = function (c) {
+      var a = rowOf(c); if (!a) return 1;
+      var z = +a.style.zoom || 1;
+      for (var i = 0; c.scrollHeight > c.clientHeight + 1 && i < 8; i++) { z *= 0.9; a.style.zoom = z.toFixed(3); }
+      return z;
+    };
+    (pages[0] || []).forEach(function (c, i) {
+      var twins = pages.map(function (cells) { return cells[i]; }).filter(Boolean), z = Math.min.apply(null, twins.map(fit));
+      twins.forEach(function (t) { var a = rowOf(t); if (a) a.style.zoom = z.toFixed(3); });
+    });
+  }
+  // tap (or Enter / Space) to circle an item; tap it again to clear. One circle at a time, like a pencil answer (demo.html)
+  function tapCircle(el) {
+    var on = !el.classList.contains('on');
+    el.parentNode.querySelectorAll('.rg-ci').forEach(function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
+    if (on) { el.classList.add('on'); el.setAttribute('aria-pressed', 'true'); }
+  }
+  document.addEventListener('click', function (e) { var el = e.target.closest && e.target.closest('.rg-circ.tap .rg-ci'); if (el) tapCircle(el); });
+  window.AwsajRegenView = {
+    problemHTML: problemHTML, pageHTML: pageHTML,
+    strand: function (t, on) { if (on !== undefined) STRAND[t] = !!on; return !!STRAND[t]; },
+    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); }
+  };
+})();

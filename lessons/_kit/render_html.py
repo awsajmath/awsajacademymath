@@ -323,7 +323,7 @@ def bar(label, title, sec):
 # ---------- stacked fractions (teacher rule: never "4/6"; numerator over a bar over denominator, same size as the text)
 VULGAR = {"½": (1, 2), "⅓": (1, 3), "⅔": (2, 3), "¼": (1, 4), "¾": (3, 4), "⅕": (1, 5), "⅖": (2, 5), "⅗": (3, 5), "⅘": (4, 5),
           "⅙": (1, 6), "⅚": (5, 6), "⅐": (1, 7), "⅛": (1, 8), "⅜": (3, 8), "⅝": (5, 8), "⅞": (7, 8), "⅑": (1, 9), "⅒": (1, 10)}
-FRAC_RE = re.compile(r"(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)(?![\w/])|([" + "".join(VULGAR) + r"])")
+FRAC_RE = re.compile(r"(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d{1,3}(?:,\d{3})+|\d+)(?![\w/])|([" + "".join(VULGAR) + r"])")  # 1/1,000: the comma stays in the denominator
 FRAC_CSS = (".sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}"
             ".sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}"
             ".sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}")
@@ -596,7 +596,7 @@ def slide(sec, inner, notes="", answer=""):
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
-    dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", "", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
+    dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", " ", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
     if 'class="jbox"' in inner or 'class="sbox"' in inner:     # a line with answer boxes never wraps (fill shrinks it to fit)

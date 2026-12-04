@@ -123,12 +123,57 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 2 pints · 2: 8 cups · 3: 2 quarts = 4 pints; 4 quarts = 8 pints · 4: 5 × 4 = 20; 20 quarts · 5: 4 cups · 6: 8 pints",
+    "right": "2 pints",
     "mistake": "Writes 2 cups for 4 pints: divides by 2 instead of multiplying."
    }
   },
   {
    "n": 15,
+   "say": "Big to small: multiply.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "8 cups",
+    "mistake": "Writing 2 (dividing)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Multiply each number of quarts by 2.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "2 quarts = 4 pints; 4 quarts = 8 pints",
+    "mistake": "Writing 3 for 2 quarts."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Write the fact first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "5 × 4 = 20; 20 quarts",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Two steps: quarts to pints, then pints to cups.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "4 cups",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use two facts.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "8 pints",
+    "mistake": "Writing 6 (4 + 2)."
+   }
+  },
+  {
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -137,7 +182,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many pints are in 6 quarts?",
    "look_for": {
@@ -146,7 +191,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
    "say": "Change to the same unit first, then compare.",
    "ask": "Which is greater, 3 quarts or 10 pints?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Make the units the same first.",
    "ask": "How many pints are left?",
    "look_for": {

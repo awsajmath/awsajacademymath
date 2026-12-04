@@ -318,7 +318,7 @@ def notes(vals, w=120, h=62):
 _DEN = {2: ("half", "halves"), 3: ("third", "thirds"), 4: ("quarter", "quarters"), 5: ("fifth", "fifths"), 6: ("sixth", "sixths"),
         7: ("seventh", "sevenths"), 8: ("eighth", "eighths"), 9: ("ninth", "ninths"), 10: ("tenth", "tenths"),
         11: ("eleventh", "elevenths"), 12: ("twelfth", "twelfths"), 1: ("whole", "wholes")}
-_FRW = re.compile(r'(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)(?![\w/])')
+_FRW = re.compile(r'(?<![\w/.:\-])(?:(\d+)\s+)?(\d+)\s*/\s*(\d{1,3}(?:,\d{3})+|\d+)(?![\w/])')
 
 
 _ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen",
@@ -352,7 +352,7 @@ def fwords(t, four="quarter"):
     stack written fractions)."""
     den = {**_DEN, **({4: ("fourth", "fourths")} if four == "fourth" else {})}
     def one(m):
-        w, n, d = m.group(1), int(m.group(2)), int(m.group(3))
+        w, n, d = m.group(1), int(m.group(2)), int(m.group(3).replace(",", ""))
         nm = den.get(d, (den_word(d, False), den_word(d)))[0 if n == 1 else 1]
         return f"{w} and {n} {nm}" if w else f"{n} {nm}"
     out, i = [], 0

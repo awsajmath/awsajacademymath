@@ -34,7 +34,7 @@
    "ask": "What is 100 − 40?",
    "look_for": {
     "right": "5: 60 · 6: 100 dh · 7: QR 4",
-    "mistake": "Writes 140 for problem 5: adds 40, not takes it away."
+    "mistake": "Writes 140 for A: adds 40, not takes it away."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many dirhams make 1 riyal?",
    "look_for": {
     "right": "5: 60 · 6: 100 dh · 7: QR 4",
-    "mistake": "Writes 10 for problem 6: thinks 10 dirhams make 1 riyal."
+    "mistake": "Writes 10 for B: thinks 10 dirhams make 1 riyal."
    }
   },
   {
@@ -114,12 +114,30 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What is the answer in problem 1?",
    "look_for": {
-    "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 3 and 25 dh",
+    "right": "QR 3 and 50 dh",
     "mistake": "1: writes QR 11 and 130 dh: adds, not subtracts."
    }
   },
   {
    "n": 14,
+   "say": "The top is the whole.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "90 dh",
+    "mistake": "Writing QR 1 and 10 dh (bigger minus smaller)."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Step 1: add.",
+   "ask": "How much money is left?",
+   "look_for": {
+    "right": "QR 3 and 25 dh",
+    "mistake": "Subtracting only one price."
+   }
+  },
+  {
+   "n": 16,
    "say": "Let's check your You Do answers.",
    "ask": "How much money does Huda have left?",
    "look_for": {
@@ -128,7 +146,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 17,
    "say": "Work alone, then tick how you feel.",
    "ask": "How much is left?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Take away QR 2 and 50 dh.",
    "ask": "How much is left?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "5 − 7 is not enough, so exchange a ten.",
    "ask": "What is 85 dh − 37 dh?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "50 dh − 60 dh is not enough, so exchange QR 1.",
    "ask": "What is the answer?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Work it out, then compare with QR 4 and 40 dh.",
    "ask": "Is it true?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Look at how close the two amounts are.",
    "ask": "What is the difference?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "80 dh − 90 dh is not enough, so exchange QR 1.",
    "ask": "How much is left?",
    "look_for": {

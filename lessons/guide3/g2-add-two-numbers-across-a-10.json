@@ -114,21 +114,39 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What is 46 + 37?",
    "look_for": {
-    "right": "1: 83 · 751 · 2: 427 + 268 and 308 + 154. Not 238 + 141 or 562 + 135 · 3: 3 · 6 · 436 + 236 = 672",
+    "right": "83 · 751",
     "mistake": "Writing 713: putting 13 in the ones."
    }
   },
   {
    "n": 14,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which additions need an exchange?",
+   "say": "Do not work out the whole addition.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 83 · 751 · 2: 427 + 268 and 308 + 154. Not 238 + 141 or 562 + 135 · 3: 3 · 6 · 436 + 236 = 672",
-    "mistake": "Looking at the tens or hundreds, not the ones."
+    "right": "427 + 268 and 308 + 154 (ones make 15 and 12).",
+    "mistake": "Looking at the hundreds or tens."
    }
   },
   {
    "n": 15,
+   "say": "Start with the ones.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "3 · 6 · 436 + 236 = 672",
+    "mistake": "Writing 4 in the tens (forgot the new ten)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which additions need an exchange?",
+   "look_for": {
+    "right": "1: 83 · 751 · 2: 427 + 268 and 308 + 154 (ones make 15 and 12). · 3: 3 · 6 · 436 + 236 = 672",
+    "mistake": "Looking at the tens or hundreds, not the ones."
+   }
+  },
+  {
+   "n": 17,
    "say": "Work alone, then tick how you feel.",
    "ask": "What is 136 + 457?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "6 + 9 = 15 ones, so exchange.",
    "ask": "What is the total mass?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Add the ones first and exchange if you need to.",
    "ask": "What is the total?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Tiny says 348 + 127 = 465, so add the ones first to check.",
    "ask": "Is Tiny correct?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Add the ones first and exchange if you need to.",
    "ask": "What is the total?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "A total ends in 0 when the ones make exactly 10.",
    "ask": "Which totals end in 0?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Add the ones first, then decide if you need to exchange.",
    "ask": "What is 28 + 43?",
    "look_for": {

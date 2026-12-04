@@ -34,7 +34,7 @@
    "ask": "What does 5 × 4 mean?",
    "look_for": {
     "right": "5: 5 groups of 4 · 6: 2 × 5 · 7: 20",
-    "mistake": "Chooses 5 + 4 for problem 5: thinks × means add."
+    "mistake": "Chooses 5 + 4 for A: thinks × means add."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 4 × 5?",
    "look_for": {
     "right": "5: 5 groups of 4 · 6: 2 × 5 · 7: 20",
-    "mistake": "Writes 9 for problem 7: adds 4 + 5 instead of multiplying."
+    "mistake": "Writes 9 for C: adds 4 + 5 instead of multiplying."
    }
   },
   {
@@ -123,12 +123,30 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "Which sign goes in problem 1?",
    "look_for": {
-    "right": "1: = · 2: = · = · > · 3: No. The factors are swapped, so they are equal: 32 = 32",
+    "right": "=",
     "mistake": "Writes > for 1: thinks the longer array has more."
    }
   },
   {
    "n": 15,
+   "say": "Different numbers can still make the same total.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "= · = · >",
+    "mistake": "Assuming not equal because the numbers are different."
+   }
+  },
+  {
+   "n": 16,
+   "say": "The first number does not decide.",
+   "ask": "Is Tiny correct?",
+   "look_for": {
+    "right": "No. The factors are swapped, so they are equal: 32 = 32",
+    "mistake": "Agreeing with Tiny."
+   }
+  },
+  {
+   "n": 17,
    "say": "Let's check your You Do answers.",
    "ask": "Is Tiny right that 8 × 4 is more?",
    "look_for": {
@@ -137,7 +155,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 18,
    "say": "Work alone, then tick how you feel.",
    "ask": "Which sign goes between 4 × 5 and 5 × 4?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Both have a 2, so compare 5 and 4.",
    "ask": "Which sign goes between 5 × 2 and 4 × 2?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Look for the same factor, then compare the other one.",
    "ask": "Which sign goes between 3 × 4 and 3 × 5?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Sharing into fewer groups makes bigger groups.",
    "ask": "Which sign goes between 30 ÷ 10 and 30 ÷ 6?",
    "look_for": {
@@ -173,16 +191,7 @@
    }
   },
   {
-   "n": 20,
-   "say": "Share the 12 slices both ways, then compare.",
-   "ask": "Which has more, a bowl or a plate?",
-   "look_for": {
-    "right": "3 · 4 · a plate (4 > 3)",
-    "mistake": "Choosing bowl because 4 is more."
-   }
-  },
-  {
-   "n": 21,
+   "n": 22,
    "say": "Compare the groups of 3 on each side.",
    "ask": "Which number fits: 7 × 3 > ___ × 3?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The whole is the same, so look at the number of parts.",
    "ask": "Which sign goes between 20 ÷ 4 and 20 ÷ 5?",
    "look_for": {
@@ -200,12 +209,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Compare the groups of 8 on each side.",
    "ask": "What number can go in the box?",
    "look_for": {
     "right": "0, 1 or 2 (any number less than 3)",
     "mistake": "Writes 3: makes both sides equal, not greater."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Share the 12 slices both ways, then compare.",
+   "ask": "Which has more, a bowl or a plate?",
+   "look_for": {
+    "right": "3 · 4 · a plate (4 > 3)",
+    "mistake": "Choosing bowl because 4 is more."
    }
   }
  ]

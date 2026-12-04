@@ -13,7 +13,7 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 ## Branches waiting to merge (test first)
 | Branch | Session | State |
 |---|---|---|
-| lesson-errors-4 | session_013pHDnLrgmr4XPgYEuqJJep | G5/G2 fixes, double-escape fix + escape_scan_test, decimal-circle bug, brackets kept. Conflicts with G1 picture fixes in 3 G1 lessons; sent back to merge main. |
+| lesson-errors-4 | session_013pHDnLrgmr4XPgYEuqJJep | Ready: main merged (G1 picture fixes), all merge-rule tests pass (check_guide3 0, escape_scan 0, calc_grid 0, menus, lessonlist, paper_player, papers_land, home, guide_tabs, publish --check). G5/G2 fixes, double-escape fix, decimal-circle fix, calc grid fix (1,027 pages re-printed), brackets kept. Details: `handoff/lesson-errors/STATUS.md`. |
 | tools-frame | session_013pHDnPdFhyC1iDqyqTzWJi | All 67 tools: Clear, icons, tool follows problem + Next tool, Show steps rewrite. Full six-suite run in progress. Its aplus_test update fixes main's tool-placement failures. |
 | player-requests | session_013pHDnMoPbyPu11Bj1SGELn | Next: per-problem corner buttons (Easier/Same/Harder = regenerate, Practice, Feedback), then probsteps. Spec: `handoff/player-requests/PROBSTEPS_SPEC.md`. |
 | picture-fixes | session_013pHDnMiwiQbcm1jsfV6TfC | G1 merged; G2 next. Left: ~60 hold-up boards need nopencil.js fix; 31 small paper clocks. |
@@ -26,7 +26,7 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 ## Still to do
 1. Step by step on every problem (probsteps): visuals and colors every step, fit in place / full screen pop-up / auto-scroll, sheet opens its slide, pen on steps, guide panel SAY/ASK/LOOK follows steps with its own arrows and bubbles (linked by default), multi-part = B with A's tabs.
 2. Corner buttons (regenerate Easier/Same/Harder, Practice, Feedback) on slides and PDF.
-3. Calc grid fix on lesson sheets (render_sheet2.py `.cgrid`: whole cells, centered, no line on divider, scan test, re-render ~800 PDFs). Sent to lesson-errors.
+3. Calc grid fix on lesson sheets: done on lesson-errors-4 (whole equal squares, no line on the divider, calc_grid_test, 1,027 pages re-printed).
 4. Restore the OLD domain page look (Tim prefers it; simplify-home).
 5. Stations / group rotation view for every lesson (pick a mockup first).
 5. Help pages for each tool and page (later, when things are final).

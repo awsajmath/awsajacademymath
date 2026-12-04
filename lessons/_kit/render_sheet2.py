@@ -324,9 +324,9 @@ div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4)
 /* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
 .cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
 .cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
-.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.5mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
-  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
-  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.2mm); margin: -2.5mm -0.3mm -0.3mm 3mm; align-self: stretch; border-left: 0.4mm solid #9fb6cf; background-color: #fff;
+  background-image: linear-gradient(to top, #b9cde2 0.3mm, transparent 0.3mm), linear-gradient(to left, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-repeat: round; background-position: 0 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
 .cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
 body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
@@ -347,9 +347,12 @@ body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top
 /* a stacked fraction in a calculation band: digits have no descenders, so its two lines sit closer (same type size) */
 .cell.calcA .cq .sfrac { line-height: .9; } .cell.calcA .cband:has(.sfrac) { padding-top: 0.8mm; padding-bottom: 0.3mm; } .cell.calcA .cband:has(.sfrac) .cq { margin-top: 0; }
 .cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
-.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
-  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
-  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+/* calc grids (Tim, 4 Dec): whole, equal squares. background-repeat: round fits a whole number of squares across and down
+   (no thin part column at an edge or at a .cmulti divider); each square draws its line on its right and bottom edge, and
+   the grid reaches 0.3 mm under the cell border so the last line never doubles it. */
+.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff; margin: 0 -0.3mm -0.3mm 0;
+  background-image: linear-gradient(to top, #b9cde2 0.3mm, transparent 0.3mm), linear-gradient(to left, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-repeat: round; background-position: 0 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .checkrow .cell.calcA { min-height: 0; }
 /* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
 .box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
@@ -1449,6 +1452,9 @@ def annotate_answers(p):
     # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
     # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
     if re.search(r'\bany (?:number|answer)\b|more than one answer', a + ' ' + str(p.get('prompt') or ''), re.I): return p
+    # a negative answer ("−2", "= −3 °C"): digit spaces cannot hold the sign, and the key would show "2" for −2 (G5 read,
+    # g5-negative-numbers): keep the plain box
+    if re.search(r'(?:^|[\s(=,:])[−-]\d', a): return p
     out = dict(p)
     for key in ('work', 'q'):
         w = p.get(key)

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare numbers to 10,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Compare_numbers_to_10000-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "3,867 ___ 3,876",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare numbers to 10,000",
+    "url": "lessons/g3-compare-numbers-to-10000/",
+    "problem": "Exit 1"
+   },
+   "answer": "<: 6 tens < 7 tens",
+   "answer_full": "<: 6 tens < 7 tens",
+   "work": "<p class=\"big\">3,867 <span class=\"box sm\"></span> 3,876</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 3,867 and 3,876.",
+    "ell": "Read the prompt aloud once.",
+    "tier2": "Place value chart allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G3_Compare_numbers_to_10000-exit-2",
+   "n": 2,
+   "prompt": "Which is greater: 7,050 or 7,005? Explain how you know.",
+   "kind": "number",
+   "answer_line": "___ is greater because",
+   "read_aloud": "Say: \"Which is greater: 7,050 or 7,005? Explain how you know.\"",
+   "ccss": "4.NBT.A.2",
+   "source_lesson": {
+    "title": "Compare numbers to 10,000",
+    "url": "lessons/g3-compare-numbers-to-10000/",
+    "problem": "Exit 2"
+   },
+   "answer": "7,050: the thousands and hundreds are the same; 5 tens is greater than 0 tens",
+   "answer_full": "7,050: the thousands and hundreds are the same; 5 tens is greater than 0 tens",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> is greater because</p><div class=\"wline\"></div>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we explain which is greater: 7,050 or 7,005.",
+    "ell": "Frame: “___ is greater because ___.”",
+    "tier2": "Accept the frame and one short reason."
+   }
+  }
+ ]
+}

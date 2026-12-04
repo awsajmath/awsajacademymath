@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Years, months and days",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Years_months_and_days-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "A year has ___ days.\nA leap year has ___ days.",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Years, months and days",
+    "url": "lessons/g2-years-months-and-days/",
+    "problem": "Exit 1"
+   },
+   "answer": "365; 366",
+   "answer_full": "365; 366",
+   "work": "<p class=\"frame\">A year has <span class=\"box\"></span> days.</p><p class=\"frame\">A leap year has <span class=\"box\"></span> days.</p>",
+   "teacher": {
+    "introduce": "In this problem we write the year facts.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G2_Years_months_and_days-exit-2",
+   "n": 2,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "5 weeks ___ 1 month",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "2.MD.C.7",
+   "source_lesson": {
+    "title": "Years, months and days",
+    "url": "lessons/g2-years-months-and-days/",
+    "problem": "Exit 2"
+   },
+   "answer": "> (5 weeks = 35 days, more than any month)",
+   "answer_full": "> (5 weeks = 35 days, more than any month)",
+   "work": "<p class=\"frame\">5 weeks <span class=\"box\"></span> 1 month</p>",
+   "teacher": {
+    "introduce": "In this problem we compare weeks and a month.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "What is area?",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_What_is_area-exit-1",
+   "n": 1,
+   "prompt": "Each square is 1 square unit. Find the area.",
+   "kind": "number",
+   "answer_line": "The area is ___ square units.",
+   "read_aloud": "Say: \"Each square is 1 square unit. Find the area.\" Point to the picture.",
+   "ccss": "3.MD.C.5",
+   "source_lesson": {
+    "title": "What is area?",
+    "url": "lessons/g3-what-is-area/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 square units",
+   "answer_full": "8 square units",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 178\" width=\"178\" height=\"178\"><g transform=\"translate(0,0)\"><rect x=\"4\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"72\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"106\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"38\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"72\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"106\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect x=\"140\" y=\"140\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#b8b8b8\" stroke-width=\"1.4\"/><rect data-cell=\"0\" x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"106\" y=\"38\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"38\" y=\"72\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"72\" y=\"72\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"106\" y=\"72\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"140\" y=\"72\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"38\" y=\"106\" width=\"34\" height=\"34\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></svg>",
+   "work": "<p class=\"frame\">The area is <span class=\"box\"></span> square units.</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find an area.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow dots."
+   }
+  },
+  {
+   "id": "G3_What_is_area-exit-2",
+   "n": 2,
+   "prompt": "Circle the shape with the greater area.",
+   "kind": "text",
+   "answer_line": "A B",
+   "read_aloud": "Say: \"Circle the shape with the greater area.\" Point to the picture.",
+   "ccss": "3.MD.C.5",
+   "source_lesson": {
+    "title": "What is area?",
+    "url": "lessons/g3-what-is-area/",
+    "problem": "Exit 2"
+   },
+   "answer": "A (10 squares; B has 9)",
+   "answer_full": "A (10 squares; B has 9)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 296.0 142.0\" width=\"296.0\" height=\"142.0\"><g transform=\"translate(0.0,0)\"><g transform=\"translate(0,0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"94\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"124\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"94\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"124\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></g><text x=\"79.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><g transform=\"translate(198.0,0)\"><g transform=\"translate(0,0)\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"4\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"34\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"4\" y=\"64\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"34\" y=\"64\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/><rect data-cell=\"0\" x=\"64\" y=\"64\" width=\"30\" height=\"30\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.2\"/></g></g><text x=\"247.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">A</span> <span class=\"pick\">B</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 areas.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow counts under shapes."
+   }
+  }
+ ]
+}
