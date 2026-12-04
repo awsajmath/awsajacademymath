@@ -129,6 +129,33 @@
   },
   {
    "n": 15,
+   "say": "Same jump on both lines.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "15 liters",
+    "mistake": "Writing 11 (3 + 8)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "In this problem we find 1 first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "mistake": "Writing QR 47 (45 + 2)."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Grams, not kilograms.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much sugar for 3 cakes?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What do 5 juices cost?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "2 stickers is a quarter of 8 stickers.",
    "ask": "What do 2 stickers cost?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "2 tickets is half of 4 tickets.",
    "ask": "What do 2 tickets cost?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Multiply QR 6 by the kilograms.",
    "ask": "Which sentences are true?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Find the cost of 3 eggs first.",
    "ask": "What do 9 eggs cost?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find the cost of 1 pen at each shop.",
    "ask": "Which shop is cheaper for 1 pen?",
    "look_for": {
