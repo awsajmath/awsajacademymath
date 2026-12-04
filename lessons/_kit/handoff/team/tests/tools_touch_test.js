@@ -26,7 +26,8 @@ const LESSON = 'lessons/g3-6-times-table-and-division-facts/index.html';
 // in usage order; each batch adds the tools it converts (handoff/tools-frame/STATUS.md)
 const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', 'base10',
   'array', 'column', 'partwhole', 'equalgroups', 'multchart',
-  'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters'];
+  'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
+  'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -35,6 +36,9 @@ const PROB = {
   partwhole: { k: 'partwhole', whole: '?', parts: [6, 4], answer: 10 }, equalgroups: { k: 'equalgroups', groups: 3, each: 4 }, multchart: { k: 'multchart', row: 6, col: 7 },
   numbertrack: { k: 'numbertrack', from: 10, to: 20, marker: 13, hide: [16], answer: 16 }, areatiles: { k: 'areatiles', cols: 6, rows: 4, answer: 24 },
   bundles: { k: 'bundles', tens: 3, ones: 6, answer: 36 }, counters: { k: 'counters', red: 5, yellow: 3, answer: 8 },
+  fractionstrips: { k: 'fractionstrips', dens: [1, 4, 8], shade: { 4: 3 }, line: '3/4', answer: 6 }, dotcards: { k: 'dotcards', n: 5, layout: 'dice', parts: [3, 2], answer: 5 },
+  hundred: { k: 'hundred', window: [1, 40], hide: [20], answer: 20 }, decimalgrid: { k: 'decimalgrid', grid: 100, shaded: 75, show: 'hidden', answer: 0.75 },
+  countingstick: { k: 'countingstick', step: 11, ask: [2, 4], answer: 44 }, arrowcards: { k: 'arrowcards', n: '?', answer: 67, split: true },
   cube: { k: 'cube', towers: [6, 4], answer: 2 }, shapes2d: { k: 'shapes2d', shapes: ['equilateral', 'pentagon', 'hexagon'], show: ['symmetry'], answer: 6 },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
