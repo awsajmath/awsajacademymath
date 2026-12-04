@@ -507,17 +507,19 @@ def _np_pics(e):
     """the PK picture (defs/_pk_a.pkpic, assets/pictures) for each picture choice, match item and sort item that has one:
     e["pics"] = {name: svg}. The board's tap cards and cards.pdf draw them; names with no picture show as words."""
     names = []
+    given = dict(e.get('pics') or {})                 # pictures the def gives (picture fixes, Dec: "3 balls" shows 3 balls)
     if e.get('card') in ('picture', 'word'): names += [str(x) for x in e.get('choices') or []]
     for t in e.get('steps') or []:
         if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
-    pics = {}
+    pics = dict(given)
+    names = [w for w in names if w not in pics]
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
             svg = _npp.pic(w)
-            if svg: pics[w] = svg
+            if svg and w not in given: pics[w] = svg
         names = [w for w in names if w not in pics]
     try:
         from defs._pk_a import pkpic
