@@ -152,6 +152,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many ice creams were sold on Friday.",
        "form_prompt": "Find how many ice creams were sold on Friday.",
        "form": "as on paper",
@@ -170,7 +172,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-1.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -188,6 +190,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 50?",
        "form_prompt": "1 circle = 10. How many circles show 50? ___ circles",
        "form": "as on paper",
@@ -206,7 +210,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-2.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -227,6 +231,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -245,7 +251,7 @@
        "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-3.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -263,6 +269,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more chose Red than Blue?",
        "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
@@ -281,7 +289,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-4.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -299,6 +307,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Count the tally marks. Write the totals.",
        "form_prompt": "Count the tally marks. Write the totals.",
        "form": "as on paper",
@@ -318,7 +328,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-5.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
@@ -339,6 +349,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more children chose Football than Rugby?",
        "form_prompt": "How many more children chose Football than Rugby? ___ more",
        "form": "as on paper",
@@ -357,7 +369,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-6.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
@@ -384,14 +396,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -402,7 +416,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-1.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -420,6 +434,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 60?",
        "form_prompt": "1 circle = 10. How many circles show 60? ___ circles",
        "form": "as on paper",
@@ -438,7 +454,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-2.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -459,6 +475,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -478,7 +496,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-3.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -496,6 +514,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -514,7 +534,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-4.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -532,6 +552,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Count the tally marks. Write the totals.",
        "form_prompt": "Count the tally marks. Write the totals.",
        "form": "as on paper",
@@ -551,7 +573,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-5.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Collect_and_represent_data",
         "title": "Collect and represent data",
@@ -572,6 +594,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many girls chose Blue?",
        "form_prompt": "How many girls chose Blue? ___ girls",
        "form": "as on paper",
@@ -590,7 +614,7 @@
        "answer_line": "___ girls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-6.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Two_way_tables",
         "title": "Two-way tables",
@@ -752,6 +776,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many ice creams were sold on Friday.",
        "form_prompt": "Find how many ice creams were sold on Friday.",
        "form": "as on paper",
@@ -770,7 +796,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-1.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -788,14 +814,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -806,7 +834,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-2.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -824,6 +852,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 50?",
        "form_prompt": "1 circle = 10. How many circles show 50? ___ circles",
        "form": "as on paper",
@@ -842,7 +872,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-3.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -863,6 +893,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Complete the pictogram. 1 circle = 2 pets.",
        "form_prompt": "Complete the pictogram. 1 circle = 2 pets. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -881,7 +913,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-4.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -899,6 +931,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -917,7 +951,7 @@
        "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-5.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -935,6 +969,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -954,7 +990,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-6.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -972,6 +1008,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more chose Red than Blue?",
        "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
@@ -990,7 +1028,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-7.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1008,6 +1046,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1026,7 +1066,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-8.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1079,7 +1119,7 @@
        "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-1.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1109,9 +1149,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1122,7 +1162,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-2.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1160,7 +1200,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-3.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -1201,7 +1241,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-4.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw pictograms",
@@ -1239,7 +1279,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-5.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1283,7 +1323,7 @@
        "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-6.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-6.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1321,7 +1361,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-7.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1359,7 +1399,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-8.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1500,6 +1540,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many ice creams were sold on Friday.",
        "form_prompt": "Find how many ice creams were sold on Friday.",
        "form": "as on paper",
@@ -1518,7 +1560,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-1.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1536,14 +1578,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1554,7 +1598,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-2.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1572,6 +1616,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many points Ali got.",
        "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
@@ -1590,7 +1636,7 @@
        "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-3.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1608,6 +1654,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more points Sam got than Teddy.",
        "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1627,7 +1675,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-4.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1645,6 +1693,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many more chose Red than Blue?",
        "form_prompt": "How many more chose Red than Blue? ___ more",
        "form": "as on paper",
@@ -1663,7 +1713,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-5.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1681,6 +1731,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Fish. 4 children chose fish.",
        "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1699,7 +1751,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-6.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1752,7 +1804,7 @@
        "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-1.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1782,9 +1834,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2",
+       "answer": "12 − 10 = 2",
        "accept": [
-        "2"
+        "12 − 10 = 2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1795,7 +1847,7 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-2.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Interpret_pictograms",
         "title": "Interpret pictograms",
@@ -1833,7 +1885,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-3.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1877,7 +1929,7 @@
        "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-4.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Interpret_bar_charts",
         "title": "Interpret bar charts",
@@ -1915,7 +1967,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-5.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",
@@ -1953,7 +2005,7 @@
        "answer_line": "___ children",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-6.png",
+       "image": "/lessons/tests/g2-statistics/img/G2_MD_5-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Draw_bar_charts",
         "title": "Draw bar charts",

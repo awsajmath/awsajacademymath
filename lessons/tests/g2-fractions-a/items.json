@@ -117,6 +117,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -136,7 +138,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -154,6 +156,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -172,7 +176,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -190,6 +194,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All 3 parts are shaded. Complete.",
        "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -208,7 +214,7 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -226,6 +232,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "1 half is shaded. How much more makes 1 whole?",
        "form_prompt": "1 half is shaded. How much more makes 1 whole?",
        "form": "as on paper",
@@ -248,7 +256,7 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -275,6 +283,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -294,7 +304,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -312,6 +322,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -330,7 +342,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -348,6 +360,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All the parts are shaded. Complete.",
        "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
        "form": "as on paper",
@@ -366,7 +380,7 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -384,6 +398,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -402,7 +418,7 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -511,6 +527,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -530,7 +548,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -548,6 +566,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -566,7 +586,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -584,6 +604,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All 3 parts are shaded. Complete.",
        "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -602,7 +624,7 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -620,6 +642,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "1 half is shaded. How much more makes 1 whole?",
        "form_prompt": "1 half is shaded. How much more makes 1 whole?",
        "form": "as on paper",
@@ -642,7 +666,7 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -669,6 +693,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -688,7 +714,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -706,6 +732,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -724,7 +752,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -742,6 +770,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All the parts are shaded. Complete.",
        "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
        "form": "as on paper",
@@ -760,7 +790,7 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -778,6 +808,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -796,7 +828,7 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -905,6 +937,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -924,7 +958,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -942,6 +976,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -960,7 +996,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -978,6 +1014,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All 3 parts are shaded. Complete.",
        "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -996,7 +1034,7 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1014,6 +1052,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "1 half is shaded. How much more makes 1 whole?",
        "form_prompt": "1 half is shaded. How much more makes 1 whole?",
        "form": "as on paper",
@@ -1036,7 +1076,7 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1063,6 +1103,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
        "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1082,7 +1124,7 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -1100,6 +1142,8 @@
        "ccss": [
         "2.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.2",
        "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
        "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
        "form": "as on paper",
@@ -1118,7 +1162,7 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
@@ -1136,6 +1180,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "All the parts are shaded. Complete.",
        "form_prompt": "All the parts are shaded. Complete. ___ halves = 1 whole",
        "form": "as on paper",
@@ -1154,7 +1200,7 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
@@ -1172,6 +1218,8 @@
        "ccss": [
         "2.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
        "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1190,7 +1238,7 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",

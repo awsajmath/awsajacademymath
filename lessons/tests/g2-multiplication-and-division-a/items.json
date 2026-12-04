@@ -58,15 +58,6 @@
      "tested": false
     },
     {
-     "id": "G2_Use_arrays",
-     "title": "Use arrays",
-     "week": "W10",
-     "codes": [
-      "2.OA.C.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Multiples_of_2",
      "title": "Multiples of 2",
      "week": "W10",
@@ -95,7 +86,7 @@
       "3.OA.A.1",
       "3.OA.C.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_The_3_times_table",
@@ -140,7 +131,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -150,15 +141,21 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Standard pre 4",
+      "where": "G2.OA.1 Standard pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Multiples_of_2 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Standard pre 5",
+      "where": "G2.OA.1 Standard pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Multiply_by_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -186,15 +183,21 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Standard post 4",
+      "where": "G2.OA.1 Standard post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Multiples_of_2 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Standard post 5",
+      "where": "G2.OA.1 Standard post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Multiply_by_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -224,12 +227,6 @@
       "level": "WARN",
       "where": "G2.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Multiply by 3\" (G2_Multiply_by_3, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.OA.1 Standard",
-      "rule": "sampled",
       "msg": "\"The 4 times-table\" (G2_The_4_times_table, W12) has no item: the 8-minute test samples the lessons"
      }
     ]
@@ -248,6 +245,8 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
        "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
        "form": "as on paper",
@@ -266,7 +265,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -288,15 +287,16 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
        "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 35; 25",
+       "answer": "25",
        "accept": [
-        "35; 35; 25",
-        "35, 35, 25"
+        "25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -307,7 +307,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -323,51 +323,11 @@
        "id": "G2_OA_1-standard-pre-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 2; 10",
-       "accept": [
-        "5; 2; 10",
-        "5, 2, 10",
-        "2; 5; 10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "5 columns of 2. 5 × 2 = 10",
-       "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Use_arrays",
-        "title": "Use arrays",
-        "url": "/lessons/g2-use-arrays/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "arr"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "5",
-        "12": "10"
-       }
-      },
-      {
-       "id": "G2_OA_1-standard-pre-4",
-       "n": 4,
-       "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
        "prompt": "Count in 2s. Fill in the missing numbers.",
        "form_prompt": "Count in 2s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -375,8 +335,7 @@
        "choices": [],
        "answer": "8, 10, 14, 16",
        "accept": [
-        "8, 10, 14, 16",
-        "8; 10; 14; 16"
+        "8, 10, 14, 16"
        ],
        "paper_answer": "8, 10, 14, 16",
        "answer_full": "8, 10, 14, 16",
@@ -387,7 +346,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -400,12 +359,14 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_OA_1-standard-pre-5",
-       "n": 5,
+       "id": "G2_OA_1-standard-pre-4",
+       "n": 4,
        "ccss": [
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -413,8 +374,7 @@
        "choices": [],
        "answer": "20, 25, 35, 40",
        "accept": [
-        "20, 25, 35, 40",
-        "20; 25; 35; 40"
+        "20, 25, 35, 40"
        ],
        "paper_answer": "20, 25, 35, 40",
        "answer_full": "20, 25, 35, 40",
@@ -425,7 +385,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -438,26 +398,61 @@
        "numbers_changed": {}
       },
       {
+       "id": "G2_OA_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "There are 4 equal groups of 3. Write the addition and the multiplication.",
+       "form_prompt": "There are 4 equal groups of 3. Write the addition and the multiplication. 3 + 3 + 3 + 3 = (a) ___ (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2 · 4; 12",
+       "accept": [
+        "1; 2 · 4; 12",
+        "1, 2 · 4, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12",
+       "points": 1,
+       "help": "Say: \"There are 4 equal groups of 3. Write the addition and the multiplication.\" Point to the picture. Read the answer line: \"3 + 3 + 3 + 3 = blank blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 4 equal groups of 3. Write the addition and the multiplication.\" Point to the picture. Read the answer line: \"3 + 3 + 3 + 3 = blank blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 3 + 3 + 3 = ___ ___ × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G2_OA_1-standard-pre-6",
        "n": 6,
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
        "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 18; 18; 3; 6",
+       "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
        "accept": [
-        "6; 3; 18; 18; 3; 6",
-        "6, 3, 18, 18, 3, 6",
-        "6; 3; 18; 18; 6; 3",
-        "6, 3, 18, 18, 6, 3",
-        "3; 6; 18; 18; 3; 6",
-        "3, 6, 18, 18, 3, 6",
-        "3; 6; 18; 18; 6; 3",
-        "3, 6, 18, 18, 6, 3"
+        "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+        "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -468,7 +463,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -486,17 +481,17 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "An array has 4 rows of 5. Write two × facts.",
        "form_prompt": "An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 20; 5; 4; 20",
+       "answer": "4; 5; 2; 0, 5; 4; 20",
        "accept": [
-        "4; 5; 20; 5; 4; 20",
-        "4, 5, 20, 5, 4, 20",
-        "5; 4; 20; 4; 5; 20",
-        "5, 4, 20, 4, 5, 20"
+        "4; 5; 2; 0, 5; 4; 20",
+        "4, 5, 2, 0, 5, 4, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -507,7 +502,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -525,15 +520,17 @@
        "ccss": [
         "2.OA.C.3"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1; odd",
+       "answer": "7; 1",
        "accept": [
-        "7; 1; odd",
-        "7, 1, odd"
+        "7; 1",
+        "7, 1"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -544,7 +541,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-pre-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -571,6 +568,8 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
        "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
        "form": "as on paper",
@@ -589,7 +588,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -610,21 +609,16 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
        "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; +; 9; 27; 18; +; 27; 45",
+       "answer": "45",
        "accept": [
-        "18; +; 9; 27; 18; +; 27; 45",
-        "18, +, 9, 27, 18, +, 27, 45",
-        "18; +; 9; 27; 27; +; 18; 45",
-        "18, +, 9, 27, 27, +, 18, 45",
-        "9; +; 18; 27; 18; +; 27; 45",
-        "9, +, 18, 27, 18, +, 27, 45",
-        "9; +; 18; 27; 27; +; 18; 45",
-        "9, +, 18, 27, 27, +, 18, 45"
+        "45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -635,7 +629,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -651,51 +645,11 @@
        "id": "G2_OA_1-standard-post-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 5; 30",
-       "accept": [
-        "6; 5; 30",
-        "6, 5, 30",
-        "5; 6; 30"
-       ],
-       "paper_answer": "30",
-       "answer_full": "6 columns of 5. 6 × 5 = 30",
-       "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-3.png",
-       "source_lesson": {
-        "id": "G2_Use_arrays",
-        "title": "Use arrays",
-        "url": "/lessons/g2-use-arrays/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "arr"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "12": "30"
-       }
-      },
-      {
-       "id": "G2_OA_1-standard-post-4",
-       "n": 4,
-       "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
        "prompt": "Count back in 2s. Fill in the missing numbers.",
        "form_prompt": "Count back in 2s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -703,8 +657,7 @@
        "choices": [],
        "answer": "14, 10, 8, 4",
        "accept": [
-        "14, 10, 8, 4",
-        "14; 10; 8; 4"
+        "14, 10, 8, 4"
        ],
        "paper_answer": "14, 10, 8, 4",
        "answer_full": "14, 10, 8, 4",
@@ -715,7 +668,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -728,12 +681,14 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_OA_1-standard-post-5",
-       "n": 5,
+       "id": "G2_OA_1-standard-post-4",
+       "n": 4,
        "ccss": [
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Count in 10s. Fill in the missing numbers.",
        "form_prompt": "Count in 10s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -741,8 +696,7 @@
        "choices": [],
        "answer": "30, 50, 60, 80",
        "accept": [
-        "30, 50, 60, 80",
-        "30; 50; 60; 80"
+        "30, 50, 60, 80"
        ],
        "paper_answer": "30, 50, 60, 80",
        "answer_full": "30, 50, 60, 80",
@@ -753,7 +707,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -766,11 +720,51 @@
        "numbers_changed": {}
       },
       {
+       "id": "G2_OA_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
+       "form_prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3. 6 × 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "9, 12, 15, 18",
+       "answer_full": "9, 12, 15, 18 · 6 × 3 = 18",
+       "points": 1,
+       "help": "Say: \"Count in 3s. Write the missing numbers. Then complete 6 × 3.\" Point to the picture. Read the answer line: \"6 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 3s. Write the missing numbers. Then complete 6 × 3.\" Point to the picture. Read the answer line: \"6 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "jumps"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G2_OA_1-standard-post-6",
        "n": 6,
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Use 12 × 3 = 36 to find 14 × 3.",
        "form_prompt": "Use 12 × 3 = 36 to find 14 × 3. 14 × 3 = 36 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -790,7 +784,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -808,6 +802,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Double it twice to find 6 × 4.",
        "form_prompt": "Double it twice to find 6 × 4. 6 × 4 = ___",
        "form": "as on paper",
@@ -826,7 +822,7 @@
        "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -844,15 +840,17 @@
        "ccss": [
         "2.OA.C.3"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1; odd",
+       "answer": "3; 1",
        "accept": [
-        "3; 1; odd",
-        "3, 1, odd"
+        "3; 1",
+        "3, 1"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -863,7 +861,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-standard-post-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-standard-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -913,15 +911,6 @@
      "tested": false
     },
     {
-     "id": "G2_Use_arrays",
-     "title": "Use arrays",
-     "week": "W10",
-     "codes": [
-      "2.OA.C.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Multiples_of_2",
      "title": "Multiples of 2",
      "week": "W10",
@@ -950,7 +939,7 @@
       "3.OA.A.1",
       "3.OA.C.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_The_3_times_table",
@@ -995,7 +984,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -1005,15 +994,21 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Priority pre 4",
+      "where": "G2.OA.1 Priority pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Multiples_of_2 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Priority pre 5",
+      "where": "G2.OA.1 Priority pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Multiply_by_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1041,15 +1036,21 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Priority post 4",
+      "where": "G2.OA.1 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Multiples_of_2 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Priority post 5",
+      "where": "G2.OA.1 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Multiply_by_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1079,12 +1080,6 @@
       "level": "WARN",
       "where": "G2.OA.1 Priority",
       "rule": "sampled",
-      "msg": "\"Multiply by 3\" (G2_Multiply_by_3, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.OA.1 Priority",
-      "rule": "sampled",
       "msg": "\"The 4 times-table\" (G2_The_4_times_table, W12) has no item: the 8-minute test samples the lessons"
      }
     ]
@@ -1103,6 +1098,8 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
        "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
        "form": "as on paper",
@@ -1121,7 +1118,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1143,15 +1140,16 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
        "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 35; 25",
+       "answer": "25",
        "accept": [
-        "35; 35; 25",
-        "35, 35, 25"
+        "25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -1162,7 +1160,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1178,51 +1176,11 @@
        "id": "G2_OA_1-priority-pre-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 2; 10",
-       "accept": [
-        "5; 2; 10",
-        "5, 2, 10",
-        "2; 5; 10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "5 columns of 2. 5 × 2 = 10",
-       "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Use_arrays",
-        "title": "Use arrays",
-        "url": "/lessons/g2-use-arrays/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "arr"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "5",
-        "12": "10"
-       }
-      },
-      {
-       "id": "G2_OA_1-priority-pre-4",
-       "n": 4,
-       "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
        "prompt": "Count in 2s. Fill in the missing numbers.",
        "form_prompt": "Count in 2s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -1230,8 +1188,7 @@
        "choices": [],
        "answer": "8, 10, 14, 16",
        "accept": [
-        "8, 10, 14, 16",
-        "8; 10; 14; 16"
+        "8, 10, 14, 16"
        ],
        "paper_answer": "8, 10, 14, 16",
        "answer_full": "8, 10, 14, 16",
@@ -1242,7 +1199,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -1255,12 +1212,14 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_OA_1-priority-pre-5",
-       "n": 5,
+       "id": "G2_OA_1-priority-pre-4",
+       "n": 4,
        "ccss": [
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -1268,8 +1227,7 @@
        "choices": [],
        "answer": "20, 25, 35, 40",
        "accept": [
-        "20, 25, 35, 40",
-        "20; 25; 35; 40"
+        "20, 25, 35, 40"
        ],
        "paper_answer": "20, 25, 35, 40",
        "answer_full": "20, 25, 35, 40",
@@ -1280,7 +1238,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -1293,26 +1251,61 @@
        "numbers_changed": {}
       },
       {
+       "id": "G2_OA_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "There are 4 equal groups of 3. Write the addition and the multiplication.",
+       "form_prompt": "There are 4 equal groups of 3. Write the addition and the multiplication. 3 + 3 + 3 + 3 = (a) ___ (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2 · 4; 12",
+       "accept": [
+        "1; 2 · 4; 12",
+        "1, 2 · 4, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12",
+       "points": 1,
+       "help": "Say: \"There are 4 equal groups of 3. Write the addition and the multiplication.\" Point to the picture. Read the answer line: \"3 + 3 + 3 + 3 = blank blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 4 equal groups of 3. Write the addition and the multiplication.\" Point to the picture. Read the answer line: \"3 + 3 + 3 + 3 = blank blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 3 + 3 + 3 = ___ ___ × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G2_OA_1-priority-pre-6",
        "n": 6,
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
        "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 18; 18; 3; 6",
+       "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
        "accept": [
-        "6; 3; 18; 18; 3; 6",
-        "6, 3, 18, 18, 3, 6",
-        "6; 3; 18; 18; 6; 3",
-        "6, 3, 18, 18, 6, 3",
-        "3; 6; 18; 18; 3; 6",
-        "3, 6, 18, 18, 3, 6",
-        "3; 6; 18; 18; 6; 3",
-        "3, 6, 18, 18, 6, 3"
+        "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+        "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -1323,7 +1316,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -1341,17 +1334,17 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "An array has 4 rows of 5. Write two × facts.",
        "form_prompt": "An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 20; 5; 4; 20",
+       "answer": "4; 5; 2; 0, 5; 4; 20",
        "accept": [
-        "4; 5; 20; 5; 4; 20",
-        "4, 5, 20, 5, 4, 20",
-        "5; 4; 20; 4; 5; 20",
-        "5, 4, 20, 4, 5, 20"
+        "4; 5; 2; 0, 5; 4; 20",
+        "4, 5, 2, 0, 5, 4, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -1362,7 +1355,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -1380,15 +1373,17 @@
        "ccss": [
         "2.OA.C.3"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1; odd",
+       "answer": "7; 1",
        "accept": [
-        "7; 1; odd",
-        "7, 1, odd"
+        "7; 1",
+        "7, 1"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -1399,7 +1394,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -1426,6 +1421,8 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
        "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
        "form": "as on paper",
@@ -1444,7 +1441,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1465,21 +1462,16 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
        "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; +; 9; 27; 18; +; 27; 45",
+       "answer": "45",
        "accept": [
-        "18; +; 9; 27; 18; +; 27; 45",
-        "18, +, 9, 27, 18, +, 27, 45",
-        "18; +; 9; 27; 27; +; 18; 45",
-        "18, +, 9, 27, 27, +, 18, 45",
-        "9; +; 18; 27; 18; +; 27; 45",
-        "9, +, 18, 27, 18, +, 27, 45",
-        "9; +; 18; 27; 27; +; 18; 45",
-        "9, +, 18, 27, 27, +, 18, 45"
+        "45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -1490,7 +1482,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -1506,51 +1498,11 @@
        "id": "G2_OA_1-priority-post-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 5; 30",
-       "accept": [
-        "6; 5; 30",
-        "6, 5, 30",
-        "5; 6; 30"
-       ],
-       "paper_answer": "30",
-       "answer_full": "6 columns of 5. 6 × 5 = 30",
-       "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-3.png",
-       "source_lesson": {
-        "id": "G2_Use_arrays",
-        "title": "Use arrays",
-        "url": "/lessons/g2-use-arrays/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "arr"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "12": "30"
-       }
-      },
-      {
-       "id": "G2_OA_1-priority-post-4",
-       "n": 4,
-       "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
        "prompt": "Count back in 2s. Fill in the missing numbers.",
        "form_prompt": "Count back in 2s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -1558,8 +1510,7 @@
        "choices": [],
        "answer": "14, 10, 8, 4",
        "accept": [
-        "14, 10, 8, 4",
-        "14; 10; 8; 4"
+        "14, 10, 8, 4"
        ],
        "paper_answer": "14, 10, 8, 4",
        "answer_full": "14, 10, 8, 4",
@@ -1570,7 +1521,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -1583,12 +1534,14 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_OA_1-priority-post-5",
-       "n": 5,
+       "id": "G2_OA_1-priority-post-4",
+       "n": 4,
        "ccss": [
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Count in 10s. Fill in the missing numbers.",
        "form_prompt": "Count in 10s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -1596,8 +1549,7 @@
        "choices": [],
        "answer": "30, 50, 60, 80",
        "accept": [
-        "30, 50, 60, 80",
-        "30; 50; 60; 80"
+        "30, 50, 60, 80"
        ],
        "paper_answer": "30, 50, 60, 80",
        "answer_full": "30, 50, 60, 80",
@@ -1608,7 +1560,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -1621,11 +1573,51 @@
        "numbers_changed": {}
       },
       {
+       "id": "G2_OA_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
+       "form_prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3. 6 × 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "9, 12, 15, 18",
+       "answer_full": "9, 12, 15, 18 · 6 × 3 = 18",
+       "points": 1,
+       "help": "Say: \"Count in 3s. Write the missing numbers. Then complete 6 × 3.\" Point to the picture. Read the answer line: \"6 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 3s. Write the missing numbers. Then complete 6 × 3.\" Point to the picture. Read the answer line: \"6 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "jumps"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G2_OA_1-priority-post-6",
        "n": 6,
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Use 12 × 3 = 36 to find 14 × 3.",
        "form_prompt": "Use 12 × 3 = 36 to find 14 × 3. 14 × 3 = 36 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1645,7 +1637,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -1663,6 +1655,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Double it twice to find 6 × 4.",
        "form_prompt": "Double it twice to find 6 × 4. 6 × 4 = ___",
        "form": "as on paper",
@@ -1681,7 +1675,7 @@
        "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -1699,15 +1693,17 @@
        "ccss": [
         "2.OA.C.3"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1; odd",
+       "answer": "3; 1",
        "accept": [
-        "3; 1; odd",
-        "3, 1, odd"
+        "3; 1",
+        "3, 1"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -1718,7 +1714,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-priority-post-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-priority-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -1768,15 +1764,6 @@
      "tested": false
     },
     {
-     "id": "G2_Use_arrays",
-     "title": "Use arrays",
-     "week": "W10",
-     "codes": [
-      "2.OA.C.4"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Multiples_of_2",
      "title": "Multiples of 2",
      "week": "W11",
@@ -1805,7 +1792,7 @@
       "3.OA.A.1",
       "3.OA.C.7"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_The_3_times_table",
@@ -1850,7 +1837,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -1860,15 +1847,21 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Essential pre 4",
+      "where": "G2.OA.1 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Multiples_of_2 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Essential pre 5",
+      "where": "G2.OA.1 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Multiply_by_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1896,15 +1889,21 @@
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Essential post 4",
+      "where": "G2.OA.1 Essential post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Multiples_of_2 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.OA.1 Essential post 5",
+      "where": "G2.OA.1 Essential post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Multiples_of_5_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.OA.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Multiply_by_3 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1934,12 +1933,6 @@
       "level": "WARN",
       "where": "G2.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Multiply by 3\" (G2_Multiply_by_3, W11) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.OA.1 Essential",
-      "rule": "sampled",
       "msg": "\"The 4 times-table\" (G2_The_4_times_table, W13) has no item: the 8-minute test samples the lessons"
      }
     ]
@@ -1958,6 +1951,8 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
        "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
        "form": "as on paper",
@@ -1976,7 +1971,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1998,15 +1993,16 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
        "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 35; 25",
+       "answer": "25",
        "accept": [
-        "35; 35; 25",
-        "35, 35, 25"
+        "25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -2017,7 +2013,7 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -2033,51 +2029,11 @@
        "id": "G2_OA_1-essential-pre-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 2; 10",
-       "accept": [
-        "5; 2; 10",
-        "5, 2, 10",
-        "2; 5; 10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "5 columns of 2. 5 × 2 = 10",
-       "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G2_Use_arrays",
-        "title": "Use arrays",
-        "url": "/lessons/g2-use-arrays/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "arr"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "5",
-        "12": "10"
-       }
-      },
-      {
-       "id": "G2_OA_1-essential-pre-4",
-       "n": 4,
-       "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
        "prompt": "Count in 2s. Fill in the missing numbers.",
        "form_prompt": "Count in 2s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -2085,8 +2041,7 @@
        "choices": [],
        "answer": "8, 10, 14, 16",
        "accept": [
-        "8, 10, 14, 16",
-        "8; 10; 14; 16"
+        "8, 10, 14, 16"
        ],
        "paper_answer": "8, 10, 14, 16",
        "answer_full": "8, 10, 14, 16",
@@ -2097,7 +2052,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -2110,12 +2065,14 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_OA_1-essential-pre-5",
-       "n": 5,
+       "id": "G2_OA_1-essential-pre-4",
+       "n": 4,
        "ccss": [
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Count in 5s. Fill in the missing numbers.",
        "form_prompt": "Count in 5s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -2123,8 +2080,7 @@
        "choices": [],
        "answer": "20, 25, 35, 40",
        "accept": [
-        "20, 25, 35, 40",
-        "20; 25; 35; 40"
+        "20, 25, 35, 40"
        ],
        "paper_answer": "20, 25, 35, 40",
        "answer_full": "20, 25, 35, 40",
@@ -2135,7 +2091,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -2148,26 +2104,61 @@
        "numbers_changed": {}
       },
       {
+       "id": "G2_OA_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "There are 4 equal groups of 3. Write the addition and the multiplication.",
+       "form_prompt": "There are 4 equal groups of 3. Write the addition and the multiplication. 3 + 3 + 3 + 3 = (a) ___ (b) ___ × 3 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2 · 4; 12",
+       "accept": [
+        "1; 2 · 4; 12",
+        "1, 2 · 4, 12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "3 + 3 + 3 + 3 = 12 · 4 × 3 = 12",
+       "points": 1,
+       "help": "Say: \"There are 4 equal groups of 3. Write the addition and the multiplication.\" Point to the picture. Read the answer line: \"3 + 3 + 3 + 3 = blank blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 4 equal groups of 3. Write the addition and the multiplication.\" Point to the picture. Read the answer line: \"3 + 3 + 3 + 3 = blank blank × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 3 + 3 + 3 = ___ ___ × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G2_OA_1-essential-pre-6",
        "n": 6,
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact.",
        "form_prompt": "An array has 6 groups of 3. Write one × fact and one ÷ fact. (a) ___ × (b) ___ = (c) ___ (d) ___ ÷ (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 18; 18; 3; 6",
+       "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
        "accept": [
-        "6; 3; 18; 18; 3; 6",
-        "6, 3, 18, 18, 3, 6",
-        "6; 3; 18; 18; 6; 3",
-        "6, 3, 18, 18, 6, 3",
-        "3; 6; 18; 18; 3; 6",
-        "3, 6, 18, 18, 3, 6",
-        "3; 6; 18; 18; 6; 3",
-        "3, 6, 18, 18, 6, 3"
+        "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+        "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -2178,7 +2169,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -2196,17 +2187,17 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "An array has 4 rows of 5. Write two × facts.",
        "form_prompt": "An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 20; 5; 4; 20",
+       "answer": "4; 5; 2; 0, 5; 4; 20",
        "accept": [
-        "4; 5; 20; 5; 4; 20",
-        "4, 5, 20, 5, 4, 20",
-        "5; 4; 20; 4; 5; 20",
-        "5, 4, 20, 4, 5, 20"
+        "4; 5; 2; 0, 5; 4; 20",
+        "4, 5, 2, 0, 5, 4, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -2217,7 +2208,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -2235,15 +2226,17 @@
        "ccss": [
         "2.OA.C.3"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1; odd",
+       "answer": "7; 1",
        "accept": [
-        "7; 1; odd",
-        "7, 1, odd"
+        "7; 1",
+        "7, 1"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -2254,7 +2247,7 @@
        "answer_line": "___ pairs. ___ left over. 15 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-pre-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
@@ -2281,6 +2274,8 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
        "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
        "form": "as on paper",
@@ -2299,7 +2294,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -2320,21 +2315,16 @@
        "ccss": [
         "2.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
        "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "18; +; 9; 27; 18; +; 27; 45",
+       "answer": "45",
        "accept": [
-        "18; +; 9; 27; 18; +; 27; 45",
-        "18, +, 9, 27, 18, +, 27, 45",
-        "18; +; 9; 27; 27; +; 18; 45",
-        "18, +, 9, 27, 27, +, 18, 45",
-        "9; +; 18; 27; 18; +; 27; 45",
-        "9, +, 18, 27, 18, +, 27, 45",
-        "9; +; 18; 27; 27; +; 18; 45",
-        "9, +, 18, 27, 27, +, 18, 45"
+        "45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -2345,7 +2335,7 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
@@ -2361,51 +2351,11 @@
        "id": "G2_OA_1-essential-post-3",
        "n": 3,
        "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Write the multiplication for the columns.",
-       "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 5; 30",
-       "accept": [
-        "6; 5; 30",
-        "6, 5, 30",
-        "5; 6; 30"
-       ],
-       "paper_answer": "30",
-       "answer_full": "6 columns of 5. 6 × 5 = 30",
-       "points": 1,
-       "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-3.png",
-       "source_lesson": {
-        "id": "G2_Use_arrays",
-        "title": "Use arrays",
-        "url": "/lessons/g2-use-arrays/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "arr"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "12": "30"
-       }
-      },
-      {
-       "id": "G2_OA_1-essential-post-4",
-       "n": 4,
-       "ccss": [
         "2.OA.C.3",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3 · 2.OA.C.4",
        "prompt": "Count back in 2s. Fill in the missing numbers.",
        "form_prompt": "Count back in 2s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -2413,8 +2363,7 @@
        "choices": [],
        "answer": "14, 10, 8, 4",
        "accept": [
-        "14, 10, 8, 4",
-        "14; 10; 8; 4"
+        "14, 10, 8, 4"
        ],
        "paper_answer": "14, 10, 8, 4",
        "answer_full": "14, 10, 8, 4",
@@ -2425,7 +2374,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Multiples_of_2",
         "title": "Multiples of 2",
@@ -2438,12 +2387,14 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_OA_1-essential-post-5",
-       "n": 5,
+       "id": "G2_OA_1-essential-post-4",
+       "n": 4,
        "ccss": [
         "2.NBT.A.2",
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2 · 2.OA.C.4",
        "prompt": "Count in 10s. Fill in the missing numbers.",
        "form_prompt": "Count in 10s. Fill in the missing numbers.",
        "form": "as on paper",
@@ -2451,8 +2402,7 @@
        "choices": [],
        "answer": "30, 50, 60, 80",
        "accept": [
-        "30, 50, 60, 80",
-        "30; 50; 60; 80"
+        "30, 50, 60, 80"
        ],
        "paper_answer": "30, 50, 60, 80",
        "answer_full": "30, 50, 60, 80",
@@ -2463,7 +2413,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Multiples_of_5_and_10",
         "title": "Multiples of 5 and 10",
@@ -2476,11 +2426,51 @@
        "numbers_changed": {}
       },
       {
+       "id": "G2_OA_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
+       "form_prompt": "Count in 3s. Write the missing numbers. Then complete 6 × 3. 6 × 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "9, 12, 15, 18",
+       "answer_full": "9, 12, 15, 18 · 6 × 3 = 18",
+       "points": 1,
+       "help": "Say: \"Count in 3s. Write the missing numbers. Then complete 6 × 3.\" Point to the picture. Read the answer line: \"6 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 3s. Write the missing numbers. Then complete 6 × 3.\" Point to the picture. Read the answer line: \"6 × 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 × 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G2_Multiply_by_3",
+        "title": "Multiply by 3",
+        "url": "/lessons/g2-multiply-by-3/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "jumps"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
        "id": "G2_OA_1-essential-post-6",
        "n": 6,
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Use 12 × 3 = 36 to find 14 × 3.",
        "form_prompt": "Use 12 × 3 = 36 to find 14 × 3. 14 × 3 = 36 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2500,7 +2490,7 @@
        "answer_line": "14 × 3 = 36 + ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-6.png",
        "source_lesson": {
         "id": "G2_The_3_times_table",
         "title": "The 3 times table",
@@ -2518,6 +2508,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Double it twice to find 6 × 4.",
        "form_prompt": "Double it twice to find 6 × 4. 6 × 4 = ___",
        "form": "as on paper",
@@ -2536,7 +2528,7 @@
        "answer_line": "6 × 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-7.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-7.png",
        "source_lesson": {
         "id": "G2_Multiply_by_4",
         "title": "Multiply by 4",
@@ -2554,15 +2546,17 @@
        "ccss": [
         "2.OA.C.3"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1; odd",
+       "answer": "3; 1",
        "accept": [
-        "3; 1; odd",
-        "3, 1, odd"
+        "3; 1",
+        "3, 1"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -2573,7 +2567,7 @@
        "answer_line": "___ pairs. ___ left over. 7 is odd even",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-multiplication-and-division-a/paper/G2_OA_1-essential-post-8.png",
+       "image": "/lessons/tests/g2-multiplication-and-division-a/img/G2_OA_1-essential-post-8.png",
        "source_lesson": {
         "id": "G2_Odd_and_even_numbers",
         "title": "Odd and even numbers",
