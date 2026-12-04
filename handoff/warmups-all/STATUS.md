@@ -15,6 +15,7 @@ screenshots were NOT run. Tim runs them in his own Claude Code before anything g
 | G4 | verify 0 failures (2,248 bank items, 3,600 facts, 2,850 items, 600 papers, 0 fallback); choice 0 on G4 papers; land 0 problems (665 lessons, 2,660 papers); publish OK | One page measured in a real browser at e1ecadaf1: 77 of 600 papers over one page (53 homework Core, 7 homework Support, 6 warm-up Core, 11 warm-up Support), by up to 64 mm; list in over-one-page-g4.txt, every paper in pagecount-g4-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G4/ (area of rectangles, calculate with timetables) | e1ecadaf1 (papers), this commit (lists) |
 | G5 | verify 0 failures (2,027 bank items, 3,240 facts, 2,565 items, 540 papers, 0 fallback); choice 0 on G5 papers; land 0 problems (793 lessons, 3,172 papers); publish OK (0.912 of 1 GB) | One page measured in a real browser at 4bfbbb3e4: 62 of 540 papers over one page (29 homework Core, 21 homework Support, 8 warm-up Core, 4 warm-up Support), by up to 55 mm; list in over-one-page-g5.txt, every paper in pagecount-g5-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/G5/ (angles in a triangle, percentage of an amount one step) | 4bfbbb3e4 (papers), 5c95a7a7a (lists), this commit |
 | K | verify 0 failures (1,786 bank items, 2,380 facts, 2,261 items, 476 papers, 0 fallback); choice 0 on all papers; land 0 problems (119 K lessons, 476 papers, re-landed at 7c536cfe4 with the fact pictures); publish OK (0.934 of 1 GB) | One page measured in a real browser at dbdc8568e (before the fact pictures came back, so the real count is a little higher): 279 of 476 papers over one page (118 homework Core, 52 homework Support, 90 warm-up Core, 19 warm-up Support), by up to 110 mm; the page-fit model badly underestimates K cards, handed to fit round 2. List in over-one-page-k.txt, every paper in pagecount-k-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/K/ (tell the time to the hour, count objects), taken at 7c536cfe4 | 6b148aa30 (papers), dbdc8568e (lists), 7c536cfe4 (re-land), this commit |
+| PK4 | verify 0 failures (1,648 bank items, 2,200 facts, 2,090 items, 440 papers, 0 fallback); choice 0 on all papers; land 0 problems (110 PK4 lessons, 440 papers, re-landed at 7c536cfe4 with the fact pictures); publish OK (0.934 of 1 GB) | One page measured in a real browser at 7c536cfe4: 300 of 440 papers over one page (110 homework Core, 88 homework Support, 59 warm-up Core, 43 warm-up Support), by up to 154 mm; fit round 3 (compact fact pictures) is working on it. List in over-one-page-pk.txt, every paper in pagecount-pk-all.txt. paper_player_test, menus_test, lessonlist_test, check_pages.js, drawing audit NOT RUN. Screenshots: screens/PK/ (subitize 4 and 5, compare capacity), taken at 5e0186f91 | 7c536cfe4 (re-land), 329ce6620 (lists), 5e0186f91 (fit round 2), this commit |
 
 G2: paper_player_test fixture moved from g2-compare-numbers-to-1000 (the re-landed paper has no clock, and its answers
 changed) to g2-tell-the-time-to-the-minute homework Core (two "What time is it?" clocks; strip answers 1: 81, 9: 9:36).
@@ -57,8 +58,16 @@ K: all banks written (no fallback). Found in the K screenshots and fixed: (1) qu
 paper JSON, so "How many?" showed no dots and Support facts had no ten frames (render.py, c13f810aa; K and PK4 re-landed
 at 7c536cfe4, G1 to G5 Support get them at the next re-land). (2) A picture choice built from nested SVGs (the capacity
 cups) was counted as several pictures and drawn tiny (paper.js sizes only the outer SVG, 7f699cee1). Still open: K papers
-often spill one or two cards onto page 2; picture choices like the cups and straws print small; Support clocks show the key.
+often spill one or two cards onto page 2; picture choices like the cups and straws print small. (Support clocks showing the key is correct: the
+key belongs on PK4 to G2 Support papers.)
 Lesson data noted, not changed: the slug k-measure-length-in-centimetres uses UK spelling.
+
+PK4: all banks written (no fallback). The screenshots at 5e0186f91 show the fact pictures back (dot cards, ten
+frames, Support part-whole frames). The papers are still the 7c536cfe4 landing; facts in number order arrive with
+the next re-land. Still open: almost every PK4 paper spills one card onto
+page 2, because each Support fact with a picture takes a whole card and some take a full row; fit round 3 makes those
+pictures compact. Content to look at: "Is it full or empty?" shows a full and an empty cup side by side, so the question
+has no single answer; a one-dot "How many?" sometimes draws one large loose counter instead of a dot card.
 
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
