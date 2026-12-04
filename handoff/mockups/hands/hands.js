@@ -1,7 +1,7 @@
 /* Original counting-hand set, 0 to 5 (0 = fist). Palm toward the viewer, wrist at the bottom.
    1 index; 2 index + middle in a V; 3 adds ring; 4 all four fingers, thumb folded across the palm; 5 open hand,
    thumb out. Folded fingers curl down into the palm (nails show at the bottom), the thumb rests across them.
-   hand(n, {tone: 'light' | 'brown' | 'dark', side: 'R' | 'L'}) returns an SVG string (viewBox 108 x 140).
+   hand(n, {tone: 'light' | 'brown' | 'dark', side: 'R' | 'L'}) returns an SVG string (viewBox 118 x 140).
    side 'R' = right hand: thumb on the viewer's right. 'L' = left hand (mirror image). */
 (function (root) {
   const TONES = {
@@ -52,13 +52,14 @@
     });
     // thumb out (5): from the base of the palm, out to the side
     if (n >= 5) {
-      sil.push(`<path transform="rotate(38 80 98)" d="${capsule(80, 56, 104, 14)}"/>`);
-      det.push(`<path ${C} transform="rotate(38 80 98)" d="M75.5,78 Q80,79.6 84.5,78"/>`);
+      sil.push(`<path d="M76,76 Q86,82 90,90 L87,103 Q81,116 68,124 L60,100 Z"/>`);   // the thumb's root: a wide join, no waist
+      sil.push(`<path transform="rotate(34 79 100)" d="${capsule(79, 56, 113, 15.5)}"/>`);
+      det.push(`<path ${C} transform="rotate(34 79 100)" d="M75.5,78 Q80,79.6 84.5,78"/>`);
     }
     // folded fingers: curled down into the palm, nails at the bottom
     F.forEach(f => {
       if (f.k in pose) return;
-      const w = f.w + 0.4, x = f.x, top = 52, bot = 84;
+      const w = f.w + 0.6, x = f.x, top = 54, bot = 85;
       over.push(`<rect x="${f1(x - w / 2)}" y="${top}" width="${f1(w)}" height="${bot - top}" rx="${f1(w / 2)}" fill="${T.skin}" stroke="${T.line}" stroke-width="${sw}"/>` +
                 `<path ${C} d="M${f1(x - w * 0.32)},${top + 12} Q${x},${top + 13.6} ${f1(x + w * 0.32)},${top + 12}"/>` +
                 `<rect x="${f1(x - w * 0.28)}" y="${bot - 9.5}" width="${f1(w * 0.56)}" height="7" rx="3" fill="${T.nail}" stroke="${T.crease}" stroke-width="1"/>`);
@@ -69,25 +70,23 @@
     // thumb folded: across the folded fingers (1 to 3, fist) or across the palm under the raised fingers (4)
     let thumb = '';
     if (n < 5) {
-      const across = n === 4 ? { x1: 80, y1: 104, x2: 30, y2: 86 } : { x1: 80, y1: 104, x2: 33, y2: 79 };
-      const ang = Math.atan2(across.y2 - across.y1, across.x2 - across.x1) * 180 / Math.PI;
-      const L = Math.hypot(across.x2 - across.x1, across.y2 - across.y1), w = 14.5;
-      // drawn lying along +x, then turned into place: base at (0,0), tip at (L,0)
-      thumb = `<g transform="translate(${across.x1} ${across.y1}) rotate(${f1(ang)})">` +
-        `<path d="M-4,${-w / 2} L${f1(L - w / 2)},${-w / 2} A${w / 2},${w / 2} 0 0 1 ${f1(L - w / 2)},${w / 2} L-4,${w / 2} Z" fill="${T.skin}" stroke="${T.line}" stroke-width="${sw}"/>` +
+      // the thumb comes out of the soft pad at the base of the palm; its root end is left open (no outline), so it
+      // grows out of the palm instead of ending in a seam
+      const A = n === 4 ? { x1: 71, y1: 109, x2: 31, y2: 88 } : { x1: 71, y1: 108, x2: 33, y2: 80 };
+      const ang = Math.atan2(A.y2 - A.y1, A.x2 - A.x1) * 180 / Math.PI;
+      const L = Math.hypot(A.x2 - A.x1, A.y2 - A.y1), w = 15, r = w / 2;
+      thumb = `<g transform="translate(${A.x1} ${A.y1}) rotate(${f1(ang)})">` +
+        `<path d="M0,${-r} L${f1(L - r)},${-r} A${r},${r} 0 0 1 ${f1(L - r)},${r} L0,${r}" fill="${T.skin}" stroke="${T.line}" stroke-width="${sw}" stroke-linecap="round"/>` +
         `<rect x="${f1(L - 10.5)}" y="-3.6" width="8" height="7.2" rx="3.2" fill="${T.nail}" stroke="${T.crease}" stroke-width="1"/>` +
-        `<path ${C} d="M${f1(L * 0.5)},${-w * 0.32} Q${f1(L * 0.5 + 1.5)},0 ${f1(L * 0.5)},${w * 0.32}"/></g>` +
-        // the thumb's root, the soft pad at the base of the palm, covers the end of the folded thumb
-        `<path d="M68,121 Q80,112 80,94 L80,92" fill="none" stroke="${T.line}" stroke-width="${sw}" stroke-linecap="round"/>` +
-        `<path d="M66.6,119.6 Q78.6,111 78.6,94 L66.6,94 Z" fill="${T.skin}"/>`;
+        `<path ${C} d="M${f1(L * 0.52)},${f1(-w * 0.3)} Q${f1(L * 0.52 + 1.6)},0 ${f1(L * 0.52)},${f1(w * 0.3)}"/></g>`;
     }
     const silD = sil.join('');
     let body = `<g stroke="${T.line}" stroke-width="${sw * 2}" stroke-linejoin="round" fill="${T.line}">${silD}</g>` +
                `<g fill="${T.skin}">${silD}</g>` + det.join('') + over.join('') + thumb;
-    if (side === 'L') body = `<g transform="translate(104 0) scale(-1 1)">${body}</g>`;
+    if (side === 'L') body = `<g transform="translate(110 0) scale(-1 1)">${body}</g>`;
     const label = `${n === 0 ? 'a fist, 0 fingers' : n + (n === 1 ? ' finger' : ' fingers')} up`;
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 108 140" role="img" aria-label="${label}"${opt.attrs ? ' ' + opt.attrs : ''}>` +
-           `<clipPath id="cp${uid}"><rect x="-2" y="0" width="108" height="140"/></clipPath><g clip-path="url(#cp${uid++})">${body}</g></svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 118 140" role="img" aria-label="${label}"${opt.attrs ? ' ' + opt.attrs : ''}>` +
+           `<clipPath id="cp${uid}"><rect x="-4" y="0" width="118" height="140"/></clipPath><g clip-path="url(#cp${uid++})">${body}</g></svg>`;
   }
   let uid = 0;
   root.HANDS = { hand, TONES };
