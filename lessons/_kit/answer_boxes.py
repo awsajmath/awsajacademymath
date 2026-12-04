@@ -84,7 +84,15 @@ def digits(html, grade=None, key=False):
         return R2.digit_strip(an, grade, key=bool(kan) or key, k=k)
     body = re.sub(r'<span (?:data-an="([^"]*)" )?class="box(?! dstrip)[^"]*"(?: data-an="([^"]*)")?[^>]*>(?:<span class="kan">([^<]*)</span>)?</span>',
                   lambda m: one(m) if (m.group(1) or m.group(2)) else m.group(0), body)
-    # a digit strip printed before keys had red digits: none here (render_test already fills span.kd)
+    if key:                                   # a key's digit strip printed without its digits: the digits in red
+        def red(m):
+            an, dsq = m.group(1), float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
+            return R2.digit_strip(an, grade, key=True, k=dsq / R2.strip_sq(grade)) if R2.is_strip(an) else m.group(0)
+        body = re.sub(r'<span class="box dstrip" data-an="([^"]*)"[^>]*>(?:<span class="dc"></span>|<span class="dsep">[^<]*</span>)+</span>', red, body)
+    # Check problems are numbered on from the warm-up (5, 6, 7), as on the slides (Tim, 4 Dec)
+    nw = len(set(re.findall(r'data-q="warm-(\d+)"', body)))
+    if nw: body = re.sub(r'(data-q="pre-(\d+)"[^>]*>(?:<div class="cband[^"]*">)?<span class="num">)([A-F])(?=</span>)',
+                         lambda m: m.group(1) + str(nw + 1 + int(m.group(2))), body)
     return wording(restyle(head + body))
 
 

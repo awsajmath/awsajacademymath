@@ -1,4 +1,22 @@
-# paper-pilot: status (4 Dec, third account, session_013pHDnLusWSzzEaBohieenV)
+# paper-pilot: status
+
+## Grade 4 rollout (Tim approved 4 Dec): DONE, waiting for the coordinator's go before Grade 5
+- **Assessments:** 13 unit + 7 rung folders (180 papers). Answers the boxes lacked are read from each key's "Answer:"
+  note; key digits red (also on strips main printed without them); PDFs re-printed (page counts unchanged); 701 Form
+  cut-outs re-cut (0 problems).
+- **Lessons:** all 150 G4 lessons (`lessons/_kit/rollout_boxes.py`). Sheets re-printed where the problems and words are
+  unchanged (78), otherwise converted in place with the answers from the defs (72); about 2,400 slide sections rebuilt
+  where only the boxes change; Tier 2 notes, tool data and main's content fixes kept; Check problems numbered 5, 6, 7 on
+  sheets, slides and guide. Slide sizing is main's slide fill (my fit script was dropped).
+- **Scan** (`lessons/_kit/scan_boxes.py g4-`): 0 plain boxes left where the answer is a known number. Left on purpose:
+  word answers, boxes for <, > or =, fraction numerators/denominators, open answers, remainders ("5 r 2").
+- **Checks:** no new layout faults on any G4 sheet, Extra Practice or assessment page; 16-deck slide sample at
+  1366 x 768: nothing clipped. Tests: menus 110/0, paper_pilot 898/0, checker 2082/0, cards 26303/0.
+- **Existing issue found (also on main):** on assessment keys the red "Answer: ..." note sits over the answer box in
+  about 130 cells (e.g. converting units Q3). Not caused by the boxes; needs a key layout fix.
+- Screenshots: `rollout-g4-sheet-partition-p1.png`, `rollout-g4-slide-number-line-7.png`,
+  `rollout-g4-key-converting-units-p1.png`.
+ (4 Dec, third account, session_013pHDnLusWSzzEaBohieenV)
 
 **Pilot only. Do NOT roll out to all lessons until Tim approves these pilot pages.**
 
