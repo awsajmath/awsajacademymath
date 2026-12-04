@@ -273,7 +273,8 @@ async function steps(b) {
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
-  for (const k of KEYS) for (const z of [0, 2]) {
+  // one tool's shots; a crashed page (a long run) is tried once more
+  const one = async (k, z) => {
     // a slide with a problem (slide 4: Check A, 6 × 3), problem A picked, so the slide and the tool show together. The tool
     // loads that problem when the problem fits it (its ★ tools), else it opens empty (coordinator, 4 Dec)
     const { ctx, p } = await open(b, { hash: '#slide=4' });
@@ -285,7 +286,8 @@ async function shots(b) {
     await p.screenshot({ path: path.join(SHOTS, `${k}_${z ? 'aplus' : 'normal'}.png`) });
     if (!z) { await p.evaluate(([k, C]) => eval(C)(k).v.bar.querySelector('[data-t="gear"]').click(), [k, C]); await p.waitForTimeout(250); await p.screenshot({ path: path.join(SHOTS, `${k}_gear.png`) }); }
     await ctx.close();
-  }
+  };
+  for (const k of KEYS) for (const z of [0, 2]) { try { await one(k, z); } catch (e) { try { await one(k, z); } catch (e2) { console.log(`  (no screenshot of ${k}: ${String(e2).slice(0, 80)})`); } } }
 }
 
 (async () => {

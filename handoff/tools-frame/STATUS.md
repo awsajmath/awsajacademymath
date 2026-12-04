@@ -47,6 +47,26 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
+## Batches (latest first)
+**29 of 67 tools converted** (inventory order). Last full run, after batch 4: tools_touch_test 0 failed (sections 1-6;
+the screenshot step crashed once in the long run and now retries), tools_aplus_test 256 / 0, toolfb_test 247 / 0,
+menus_test 110 / 0. Helper agents convert two tools each from `handoff/tools-frame/CONVERT.md`; I review, test and push.
+- Batch 4: geoboard, clock, paper fold, coins, bar builder, convert.
+- Batch 3: fraction wall (fractionstrips), dot cards, hundred square, decimal grid, counting stick, arrow cards.
+- Batch 2: number track, grid paper / area tiles, cubes, 2D shapes, bundles, counters.
+- Batch 1: array, column method, part-whole, equal groups, times chart. Before: fraction bar + top 5.
+- Each tool's report (taps, controls, gear, dropped features) is in the commit messages' batch notes and in the tool
+  file's top comment. Common drops: coloring one part from a bubble (the pen's Color parts still does it) and typing
+  numbers on a keypad (− / + steppers instead).
+- **Older per-tool suites now out of date** for converted tools: they still click the removed bubbles / keypads
+  (`tools_planned_a_test.js` part B for the bar builder, and the `tools_w1a/w1b/w2/w3/w4` and `tools_planned*` suites
+  for the converted tools). Not in the brief's required list; `tools_touch_test.js` covers the new behavior. Recommend
+  retiring their bubble checks.
+- **Layout C (Tim, 4 Dec)** is built: a tool that needs room opens the Guide panel to half the screen; in a tab the frame
+  moves the controls and the bar into a column beside the picture when that draws it bigger. Array dots are x2.65 (20 ->
+  53 px, `array-big-before/after.png`). Base-ten fills its area with no margins but rods stand upright, so x2.5 cannot fit
+  (`base10-big-before/after.png`); lying-flat rods need Tim's yes (asked).
+
 ## Base-ten layout: 3 mockups for Tim (asked 4 Dec, not decided)
 Real lesson (slide 4, Check A picked, slide fill on), base-ten blocks with 27 + 15, 1366 × 768; made by
 `handoff/tools-frame/mockups/base10-layout.js` (mockup only: the player is not changed).
