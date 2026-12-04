@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-compare-amounts",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-compare-amounts/warmup-core.json",
+    "support": "lessons/papers/pk-compare-amounts/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-compare-amounts/homework-core.json",
+    "support": "lessons/papers/pk-compare-amounts/homework-support.json"
+   }
+  }
+ ]
+}

@@ -213,3 +213,40 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - 9. "I can" under the title and a "Say it" stem strip on every slide, same place and style in every grade; a teacher can hide it from More.
 - 10. Class setup (grade, pacing per pathway, assessments included) is saved on the device, with a "Copy my setup link" to restore it on another device. No logins, no student data.
 - Supports in the Guide (Tim, 4 Dec; handoff/simplify/supports/supports-ABC.png): option C, set by group. No support pills or "Additional supports" tab. The teacher's groups (ELL, Tier 2-3) are set once (in Class setup); under LOOK FOR the Guide shows one line per group by itself, with "Your groups: ... (change)". "No writing access" stays a one-tap switch (always on view for PK4 to Grade 2). The top (best) tool buttons go at the VERY TOP of the Guide panel, above SAY.
+- No writing access switch (Tim, 4 Dec): when a teacher turns it OFF, the switch disappears from the Guide into Settings, with a short note where it went ("No writing access is off. Turn it back on in Settings."). The choice is remembered for future lessons (saved on the device).
+- Teach and Parts buttons (Tim, 4 Dec): on the Today card AND on every lesson (this week's or any other, chips and lesson rows), two buttons: Teach (opens the slides at once) and Parts beside it. Parts opens a pop-up listing Warm-up, Lesson, Exit ticket, Homework, Practice and Assessment (when there is one that day); each row has Slides, PDF and Print. The Today card also shows the day's assessments.
+- Stems: off on grid slides (warm-up, check, exit) (Tim, 4 Dec).
+- Teacher screen (Tim, 4 Dec; handoff/simplify/screen/A-pk4.png): layout A, the Coach panel: part bar on top, slide large on the left, Guide panel on the right (tool buttons, SAY, ASK, LOOK FOR, supports), 7-button toolbar at the bottom, top bar Back, title, Print. The panels are RESIZABLE (drag the edge between slide and Guide; the slide refits) and COLLAPSIBLE (the Guide panel and the bottom toolbar can each collapse to a small handle and come back with one tap). Sizes and collapsed states are remembered on the device.
+- Pacing timer (Tim, 4 Dec): the Coach panel gets the pacing timer from mockup C (handoff/simplify/screen/screen-ABC.png): a timer for the current part ("We Do 5:48 of 10 min") and the whole lesson ("24:10 of 45 min"), set from what the teacher plans to go through (which parts, and minutes per part; sensible defaults per grade). It shows ahead/behind gently. Remembered on the device.
+- Thin top (Tim, 4 Dec): in layout A the top bar can also collapse into a thin strip, like screen option B, if the teacher wants it. The thin strip keeps Back and the part bar track; one tap expands it. Remembered on the device.
+- Timer place (Tim, 4 Dec): the pacing timer is a small chip in the top bar, top right next to Print ("We Do 5:48 / 10" with a thin progress line); tap for the lesson total, Pause and Plan. It stays visible when the top is thin.
+
+## Regenerate round 2 (Tim, 4 Dec)
+- Rounding problems draw a number line, like the lessons.
+- Problems that ask students to circle or point get a "circle the answer" form (tap to circle on screen, pencil circle on paper).
+- Missing counting objects (pom-poms, beads and others) are drawn first in our own style; Tim sees a picture sheet before they are used.
+- Mixed numbers in answer keys read "2 3/4" (meta.answerText); treated as a bug fix.
+
+## Fluency: full 12 × 12 facts (Tim, 4 Dec)
+- Grade 4 and Grade 5 fluency sequences each cover ALL multiplication facts up to 12 × 12 during the year, after the addition and subtraction facts, with spaced review.
+- Grade 5 also covers ALL the matching division facts (from the 12 × 12 table), written three ways (÷ sign, fraction bar, long-division bracket).
+- The times-table facts start in Grade 3 (Tim): after addition and subtraction facts, G3 begins the multiplication facts and their matching division facts (within 100), working toward 12 × 12.
+- Grade 2 starts the 2, 5 and 10 times tables (equal groups and skip counting, then the facts), after its addition and subtraction facts (Tim).
+- A coverage check lists every fact per grade and fails if one is missing.
+
+## Clock size (Tim, 4 Dec)
+- Analog clocks are too small on the papers. Every clock (lessons, warm-ups, homework, practice) is at least 3.5 cm across on paper and fills at least 60% of its space; the numbers are large and never hidden by the hands; the hour hand is thick and clearly shorter. One shared clock drawing everywhere.
+
+## Mixed skills in Quick facts (Tim, 4 Dec)
+- The Quick facts row and homework Facts mix this week's fluency facts with rotating mental number skills (+10, +100, bonds, rounding, x10 and so on), like Mr Barton's Plenty in 20. Design: handoff/warmups-all/MIXED_SKILLS.md.
+
+## Fluency is interleaved, not blocked (Tim, 4 Dec)
+- Keep the content and times-table plan, but do NOT do addition and subtraction first in any grade. From week 1, every Quick facts row and homework Facts section mixes operations (add and subtract facts, the grade's times tables, rotating mental skills), with new facts in small sets and older ones spaced back (interleaving and spaced retrieval). G4 and G5 still assume nothing and grow every operation in parallel to the full 12 x 12 (G5 also every division fact).
+
+## Operations and algebra back to the end of each grade; 8th strand (Tim, 4 Dec)
+- Move the operations lessons and units, with any algebra, back to the end of each grade, as they were before the resequence (they had been moved next to Multiplication and Division).
+- They become an 8th and final strand in the Intervention pathway.
+- Report first (branch ops-algebra-strand, handoff/ops-algebra-strand/REPORT.md); Tim approves the list before data changes.
+
+## When a class falls behind (Tim, 4 Dec)
+- Catch-up per teacher only (no shared school calendar). Today follows the last lesson the teacher taught (a Taught mark), per pathway. If behind the calendar, a gentle "N lessons behind" opens suggestions: lessons safe to combine or skip (those Priority/Essential pacing leave out), a one-tap switch to Priority pacing, or jump to the calendar lesson. This week and assessments follow the teacher's position; the calendar's assessment shows as due.
