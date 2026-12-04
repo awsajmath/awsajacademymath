@@ -32,6 +32,7 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 - **Done:** `handoff-4dec` merged into `main` and pushed (6d5952202). Spot-checked 3 strand cut-outs (GEO-G1-A3, STA-G3-B2, ADD-G5-A1): all correct.
 - **menus_test** is back on GitHub (`lessons/_kit/handoff/team/tests/menus_test.js`), updated to the live site: **110 passed, 0 failed**. (The 182-check version only ever lived in the old container.)
 - **BLOCKER: assessment renderers are not on GitHub** (no branch has them): `lessons/_kit/render_strand_test.py`, `lessons/_kit/paper_cutouts.py`, `lessons/_kit/tests/strand_items.json`. Ask the old session to push all of `lessons/_kit/`. Until then nothing in `lessons/tests/` can be re-rendered (Measurement, PK4 Q1).
+- **Also missing from `main`** (the live tree dropped them), but present on the 28 Nov branches (e.g. `origin/drafts-w09`), possibly older than the old container's copies: `lessons/_kit/tools_catalog.py`, `model_colors.py`, `pictures.py`, `nopencil_cards.py`, `drawn.py`. Without them no lesson def imports. Best fix: the old session pushes its whole `lessons/_kit/` to a branch `kit-source`.
 - **Measurement strand assessment:** still waiting on Tim about the 29 Nov wording changes. Don't touch it.
 - **Working branch:** `claude/keen-feynman-ve68yu` holds the plans and `handoff/mockups/`.
 

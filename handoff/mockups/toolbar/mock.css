@@ -48,4 +48,4 @@ button{font-family:inherit;color:inherit;cursor:pointer}
 .tag{display:inline-block;font:700 11px Lexend;letter-spacing:.06em;background:var(--c-acc);color:#fff;border-radius:6px;padding:3px 8px}
 .collapsed-hide{}
 /* mockup label (bottom-left corner of the stage, outside the slide) */
-#mlabel{position:fixed;left:calc(var(--rail) + 10px);bottom:calc(var(--bar) + 6px);font:700 11px Lexend;color:#8a8478;z-index:1}
+#mlabel{display:block;font:700 11px Lexend;color:#8a6d1f;margin-top:1px}
