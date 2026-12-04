@@ -34,7 +34,7 @@
    "ask": "What is the value of the 4 in 3,456?",
    "look_for": {
     "right": "5: 400 · 6: 300 · 7: 50",
-    "mistake": "Says 4 for A: gives the digit, not its value, 400."
+    "mistake": "Says 4 for 5: gives the digit, not its value, 400."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 500 ÷ 10?",
    "look_for": {
     "right": "5: 400 · 6: 300 · 7: 50",
-    "mistake": "Writing 5,000."
+    "mistake": "Writes 5,000 for 7: multiplies by 10 instead of dividing."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "How many times as much is 200 as 20?",
    "look_for": {
     "right": "10 · 10",
-    "mistake": "Saying 2 times."
+    "mistake": "Writes 180: subtracts 20 from 200 instead of asking how many times."
    }
   },
   {
    "n": 11,
-   "say": "The 6 moves 1 place to the right.",
+   "say": "Find the value of each 6 first.",
    "ask": "Is 0.6 10 times 6 or 1/10 of 6?",
    "look_for": {
     "right": "1/10 of 6",
-    "mistake": "Saying 0.6 is 10 times 6."
+    "mistake": "Circles 10 times: thinks 0.6 is bigger because it has more digits."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is each 5 worth?",
    "look_for": {
     "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 4,613.82 (its 3 is worth 3; 3 is 10 times 0.3)",
-    "mistake": "Writing 5 for both 5s."
+    "mistake": "Writes 5 for both 5s in 1: gives the digit, not its value."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which 3 is worth 10 times 0.3?",
    "look_for": {
     "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 4,613.82 (its 3 is worth 3; 3 is 10 times 0.3)",
-    "mistake": "Choosing a 3 worth 30."
+    "mistake": "Circles 82.03 in 4: its 3 is worth 0.03, 1/10 of 0.3, not 10 times."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 1/10 of 0.8?",
    "look_for": {
     "right": "1: b) 3.08 (0.08 is 1/10 of 0.8) · 2: 10 (4 is 10 times 0.4)",
-    "mistake": "Choosing 618.5 because it has an 8."
+    "mistake": "Circles c) 618.5 in 1: its 8 is worth 8, 10 times 0.8, not 1/10."
    }
   },
   {
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "The 8s are worth 800 and 80.",
-   "ask": "Is 800 10 times 80?",
+   "ask": "Is 800 10 times 80 or 1/10 of 80?",
    "look_for": {
     "right": "10 times 80",
     "mistake": "Choosing \"800 is 1/10 of 80\"."
@@ -178,7 +178,7 @@
    "ask": "What is 1/10 of 600?",
    "look_for": {
     "right": "60",
-    "mistake": "Writing 6,000."
+    "mistake": "Writes 6,000: multiplies by 10 instead of finding 1/10."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "Is Sami right?",
    "look_for": {
     "right": "Sami is wrong. 7 is 10 times 0.7 (0.7 is 1/10 of 7).",
-    "mistake": "Agreeing with Sami."
+    "mistake": "Circles right: thinks the tenths place is to the left of the ones."
    }
   }
  ]

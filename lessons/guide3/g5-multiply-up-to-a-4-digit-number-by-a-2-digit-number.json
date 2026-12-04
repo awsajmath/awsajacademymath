@@ -16,7 +16,7 @@
    "ask": "What is the value of the 6 in 365,021?",
    "look_for": {
     "right": "1: 63 · 2: 60,000 · 3: 34 · 4: 8,381",
-    "mistake": "Saying 6,000."
+    "mistake": "Says 6,000 for 2: misses one place when counting the columns."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "What is 1,235 × 53?",
    "look_for": {
     "right": "3,705; 61,750; 65,455",
-    "mistake": "Missing the placeholder 0."
+    "mistake": "Writes 6,175 for 1,235 × 50: misses the placeholder 0."
    }
   },
   {
    "n": 11,
-   "say": "7 × 4 = 28.",
+   "say": "Let's check the ones digit, as Eva says.",
    "ask": "Is Eva correct?",
    "look_for": {
     "right": "True. 7 × 4 = 28, so the ones digit is 8 (3,257 × 4 = 13,028).",
-    "mistake": "Saying false without checking the ones."
+    "mistake": "Says False: 13,024 looks close, so does not check 7 × 4."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 4,036 × 24?",
    "look_for": {
     "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
-    "mistake": "Missing the placeholder 0."
+    "mistake": "Writes 8,072 for 4,036 × 20: misses the placeholder 0."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the best estimate for 2,031 × 29?",
    "look_for": {
     "right": "1: 16,144; 80,720; 96,864 · 2: 7,239; 48,260; 55,499 · 3: 128,908 (29,748 + 99,160) · 4: c) 60,000 (2,000 × 30) · 5: 625; QR 11,250",
-    "mistake": "Rounding 29 down to 20."
+    "mistake": "Circles b) 6,000 for 4: loses a zero in 2,000 × 30."
    }
   },
   {

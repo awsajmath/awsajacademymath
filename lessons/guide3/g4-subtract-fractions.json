@@ -34,7 +34,7 @@
    "ask": "What is 7/10 − 3/10?",
    "look_for": {
     "right": "5: 4/10 · 6: 6/8 · 7: 3",
-    "mistake": "Writes 4/0 in box A: subtracts the denominators."
+    "mistake": "Writes 4/0 in box 5: subtracts the denominators."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 7/10 − 3/10?",
    "look_for": {
     "right": "5: 4/10 · 6: 6/8 · 7: 3",
-    "mistake": "Writes 4/0 in box A: subtracts the denominators."
+    "mistake": "Writes 4/0 in box 5: subtracts the denominators."
    }
   },
   {

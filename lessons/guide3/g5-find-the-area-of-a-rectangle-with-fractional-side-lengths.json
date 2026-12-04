@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "The square is cut into 6 parts.",
-   "ask": "How many parts are shaded?",
+   "ask": "What is 1/2 × 1/3?",
    "look_for": {
     "right": "1/6 square units",
     "mistake": "Writes 2/5: adds the tops and adds the bottoms."
@@ -79,7 +79,7 @@
    "ask": "What is 3/2 × 2/3?",
    "look_for": {
     "right": "6/6 = 1 square unit",
-    "mistake": "Writing 1 2/6."
+    "mistake": "Writes 1 2/6: keeps the 1 whole and multiplies only 1/2 × 2/3."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 5/4 × 1/2?",
    "look_for": {
     "right": "5/8 square units",
-    "mistake": "Writing 1 1/8."
+    "mistake": "Writes 1 1/8: keeps the 1 whole and multiplies only 1/4 × 1/2."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many parts are shaded?",
    "look_for": {
     "right": "1: 1/8 square units · 2: 2/9 square units · 3: 2/10 m² (= 1/5 m²) · 4: 3/4 m² ( 3/2 × 1/2 = 3/4 )",
-    "mistake": "Adding the fractions."
+    "mistake": "Writes 2/6 for 1: adds the tops and the bottoms of 1/2 and 1/4."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is 3/5 × 1/2?",
    "look_for": {
     "right": "3/10 m²",
-    "mistake": "Writing 4/7 m²."
+    "mistake": "Writes 4/7 m²: adds the tops and the bottoms of 3/5 and 1/2."
    }
   }
  ]

@@ -16,7 +16,7 @@
    "ask": "How many centimeters are in 7 m?",
    "look_for": {
     "right": "1: 8 · 2: 700 · 3: 55° · 4: 7,118",
-    "mistake": "Writing 70 for box 2."
+    "mistake": "Writes 70 for 2: multiplies by 10, not 100."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many squares right does P move?",
    "look_for": {
     "right": "5 squares right and 2 squares up",
-    "mistake": "Counting the gap between the shapes."
+    "mistake": "Writes 6 right: counts the grid line P starts on as 1."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Use corresponding vertices, not the gap.",
+   "say": "Pick one corner of A and find the same corner on B.",
    "ask": "How far does one corner of A move to the same corner of B?",
    "look_for": {
     "right": "No. Tiny counted the gap. Corresponding vertices: 4 squares right and 4 squares up.",
@@ -115,7 +115,7 @@
    "ask": "Which shape is flipped?",
    "look_for": {
     "right": "B and D. C is flipped, so it is not a translation.",
-    "mistake": "Circling C: it is the same size."
+    "mistake": "Circles C: sees the same size and misses that it is flipped."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 1 − 6?",
    "look_for": {
     "right": "New vertices (−5, 1), (−4, 5), (−3, 4).",
-    "mistake": "Moves 6 right instead."
+    "mistake": "Moves 6 right: mixes up left and right."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How far right does one corner move?",
    "look_for": {
     "right": "5 squares right and 4 squares up",
-    "mistake": "Counting the gap between the shapes."
+    "mistake": "Writes 3 right: counts the gap between the shapes, not vertex to vertex."
    }
   },
   {

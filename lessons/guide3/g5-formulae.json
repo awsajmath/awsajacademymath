@@ -34,7 +34,7 @@
    "ask": "If a = 10 and b = 4, what is 3a + b?",
    "look_for": {
     "right": "5: 34 · 6: × 2 · 7: 24 cm²",
-    "mistake": "Writing 314 by putting the digits side by side."
+    "mistake": "Writes 314 for 5: reads 3a as 310, not 3 × 10."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the rule for squares and circles?",
    "look_for": {
     "right": "5: 34 · 6: × 2 · 7: 24 cm²",
-    "mistake": "Writing + 1."
+    "mistake": "Says + 1 for 6: looks only at 1 square and 2 circles."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the formula for c?",
    "look_for": {
     "right": "2s",
-    "mistake": "Writing s = 2c."
+    "mistake": "Writes s = 2c: puts the 2 with the wrong letter."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the cost for 4 hours?",
    "look_for": {
     "right": "36; QR 39",
-    "mistake": "Writing 9 × 7 = 63 by adding first."
+    "mistake": "Writes QR 63: adds 4 + 3 first, then multiplies by 9."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "A formula has an = sign.",
+   "say": "Let's remember what a formula must have.",
    "ask": "Which is a formula?",
    "look_for": {
     "right": "b) y = 2x + 5 (it has an = sign)",
-    "mistake": "Choosing 9h + 3."
+    "mistake": "Circles d) 9h + 3: it has letters but no = sign."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is Sam right?",
    "look_for": {
     "right": "False. 1 spider has 8 legs, so l = 8s.",
-    "mistake": "Agreeing with s = 8l."
+    "mistake": "Says True: does not check what s and l stand for."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the formula?",
    "look_for": {
     "right": "2d + 5",
-    "mistake": "Writing 5d + 2."
+    "mistake": "Writes 5d + 2: multiplies the start cost by the days."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is c when h = 2?",
    "look_for": {
     "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
-    "mistake": "Writing 9 × 5 by adding first."
+    "mistake": "Writes 45 for 5: adds 2 + 3 first, then multiplies by 9."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is c when h = 5?",
    "look_for": {
     "right": "1: 2k + 3 · 2: 45; 48",
-    "mistake": "Writing 9 × 8 = 72 by adding first."
+    "mistake": "Writes 72 for 2: adds 5 + 3 first, then multiplies by 9."
    }
   }
  ]

@@ -16,7 +16,7 @@
    "ask": "If 3 pens cost QR 6, what do 9 pens cost?",
    "look_for": {
     "right": "1: 7 · 2: 24 · 3: QR 18 · 4: 2,247",
-    "mistake": "Writing 10 cm² for the area: adds 6 + 4."
+    "mistake": "Writes 10 for 2: adds 6 + 4 instead of multiplying."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "An equation is balanced, so do the same to both sides.",
-   "ask": "What is the inverse of × 4?",
+   "ask": "What do we take from both sides to solve x + 3 = 8?",
    "look_for": {
-    "right": "÷ 4",
-    "mistake": "Thinks the inverse of × is −."
+    "right": "Take 3 from both sides, so x = 5.",
+    "mistake": "Adds 3 to both sides and gets x = 11."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Tiny added 3 instead of taking it away.",
+   "say": "Let's check Tiny's answer by putting 8 back in for x.",
    "ask": "What is the inverse of + 3?",
    "look_for": {
     "right": "False. The inverse of + 3 is − 3: x = 2.",
-    "mistake": "Saying True: x = 8."
+    "mistake": "Circles True: adds 3 to 5 instead of taking 3 away."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "What is 4,508 + 2,795?",
    "look_for": {
     "right": "1: 42 · 2: 7,303 · 3: 3,700,000 · 4: >",
-    "mistake": "Writing 3,800,000 for box 3."
+    "mistake": "Writes 3,800,000 for 3: rounds up, but the ten thousands digit is only 4."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 6 × 100?",
    "look_for": {
     "right": "5: 340 · 6: 600 · 7: 7",
-    "mistake": "Writing 60 for problem 6."
+    "mistake": "Writes 60 for 6: adds one zero, but × 100 needs two."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How can we find 342 × 12 quickly?",
    "look_for": {
     "right": "342 × 10 + 342 × 2 = 4,104",
-    "mistake": "Multiplies 342 × 1 and 342 × 2 and adds."
+    "mistake": "Writes 1,026: splits 12 into 1 and 2, not 10 and 2."
    }
   },
   {
@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "Check each one with a quick way.",
-   "ask": "Is 45 × 99 the same as 4,500 − 45?",
+   "ask": "Is 45 × 99 the same as 4,500 − 99?",
    "look_for": {
     "right": "True; True; False (45 × 99 = 4,500 − 45)",
     "mistake": "Saying True for 45 × 99 = 4,500 − 99."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Check each one with a quick way.",
-   "ask": "Is 45 × 99 the same as 4,500 − 45?",
+   "ask": "Is 45 × 99 the same as 4,500 − 99?",
    "look_for": {
     "right": "True; True; False (45 × 99 = 4,500 − 45)",
     "mistake": "Saying True for 45 × 99 = 4,500 − 99."
@@ -169,7 +169,7 @@
    "ask": "What do we take away from 3,700?",
    "look_for": {
     "right": "b) 3,700 − 37 (= 3,663)",
-    "mistake": "Choosing a) 3,700 − 99."
+    "mistake": "Circles a): takes away 99, not one group of 37."
    }
   },
   {

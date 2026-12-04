@@ -16,7 +16,7 @@
    "ask": "What is 3 × 2 fifths?",
    "look_for": {
     "right": "1: 48 · 2: 6 fifths · 3: (3, 2) · 4: 4.27",
-    "mistake": "Writing 6 fifteenths."
+    "mistake": "Writes 6 fifteenths: multiplies the denominator by 3 too."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 4 and 27 hundredths as a decimal?",
    "look_for": {
     "right": "1: 48 · 2: 6 fifths · 3: (3, 2) · 4: 4.27",
-    "mistake": "Writes 4.027 for 4: adds a 0 as if 27 were thousandths."
+    "mistake": "Item 4: writes 4.027: puts a 0 in as if 27 were thousandths."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 8/12 ÷ 4?",
    "look_for": {
     "right": "8/12 . 2/12 . 2/12 .",
-    "mistake": "Writing 2/3 ÷ 4 = 2/0.75."
+    "mistake": "Writes 8/3: divides the denominator 12 by 4 instead of the numerator."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Dividing makes the answer smaller.",
+   "say": "Compare the answer with 3/8 before you decide.",
    "ask": "Is 3/8 ÷ 2 = 3/4 true?",
    "look_for": {
     "right": "False. 3/4 is bigger than 3/8 . 3/8 ÷ 2 = 3/16 .",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "3/5 shared by 4 children.",
+   "say": "Dora shares 3/5 of a cake equally with 4 children.",
    "ask": "What is 3/5 ÷ 4?",
    "look_for": {
     "right": "3/20",
@@ -133,7 +133,7 @@
    "ask": "How much is in each glass?",
    "look_for": {
     "right": "1: 1/6 · 2: 2/9 and 4/18 (they are equivalent). · 3: 1/3 + 1/3 = 2/3 . 2/3 ÷ 4 = 2/12 = 1/6 of a liter in each glass.",
-    "mistake": "Dividing only 1/3 by 4."
+    "mistake": "Item 3: writes 1/12: divides only one 1/3 by 4."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 4/5 ÷ 3?",
    "look_for": {
     "right": "4/15",
-    "mistake": "Writing 4/5 ÷ 3 = 12/15."
+    "mistake": "Writes 12/15: multiplies the top and the bottom by 3."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Dividing by 2 makes the parts smaller.",
+   "say": "Let's check Eva's reason with the size of the parts.",
    "ask": "Is Eva right?",
    "look_for": {
     "right": "No. 3/7 ÷ 2 = 3/14 . The parts are smaller, so the answer is smaller.",

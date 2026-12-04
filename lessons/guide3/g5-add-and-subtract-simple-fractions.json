@@ -6,7 +6,7 @@
    "say": "Today we add and subtract fractions by making the denominators the same.",
    "ask": "What do we change first?",
    "look_for": {
-    "right": "One fraction, so both have the same denominator.",
+    "right": "We change one fraction so both denominators are the same.",
     "mistake": "Adding tops and bottoms."
    }
   },
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Tiny added the tops and the bottoms.",
+   "say": "Look at how Tiny got 4/20.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 9/15 + 1/15 = 10/15 = 2/3.",
-    "mistake": "Agreeing with 4/20."
+    "mistake": "Says yes: thinks adding the tops and adding the bottoms is fine."
    }
   },
   {

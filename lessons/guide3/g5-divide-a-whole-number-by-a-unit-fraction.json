@@ -34,7 +34,7 @@
    "ask": "How many quarters make 1 whole?",
    "look_for": {
     "right": "5: 4 · 6: 3 · 7: 15",
-    "mistake": "Says 1 for A: counts the whole as 1 part, not 4 quarters."
+    "mistake": "Says 1 for 5: counts the whole as 1 part, not 4 quarters."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many thirds make 1 whole?",
    "look_for": {
     "right": "5: 4 · 6: 3 · 7: 15",
-    "mistake": "Writes 1/3 for B: names one part, not how many thirds fit in 1."
+    "mistake": "Writes 1/3 for 6: names one part, not how many thirds fit in 1."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many cups of 1/6 L are in 4 L?",
    "look_for": {
     "right": "1: 5 · 2: 8 · 3: 12 · 4: 24 cups (4 ÷ 1/6 = 24)",
-    "mistake": "Writing 4/6 L."
+    "mistake": "Writes 4/6 for 4: multiplies 4 × 1/6 instead of counting sixths in 4."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "How many pieces are there?",
    "look_for": {
     "right": "15 pieces (3 ÷ 1/5 = 15)",
-    "mistake": "Writing 3/5 m."
+    "mistake": "Writes 3/5: multiplies 3 × 1/5 instead of counting fifths in 3."
    }
   },
   {
    "n": 20,
-   "say": "Thirds are smaller than halves, so more fit.",
+   "say": "Work out both answers, then compare them.",
    "ask": "Which answer is greater?",
    "look_for": {
     "right": "5 ÷ 1/3 (15 is greater than 10: thirds are smaller, so more fit)",

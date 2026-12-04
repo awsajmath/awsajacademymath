@@ -7,7 +7,7 @@
    "ask": "How many inches are in 1 foot?",
    "look_for": {
     "right": "12 inches",
-    "mistake": "Saying 10 inches."
+    "mistake": "Says 10 inches: thinks every unit works in 10s, like metric."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3,508 − 1,276?",
    "look_for": {
     "right": "1: 96 · 2: 15 · 3: 2,232 · 4: 30°",
-    "mistake": "Writing 2,372."
+    "mistake": "Writes 2,372 for 3: takes 0 from 7 in the tens instead of exchanging."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many feet are in 1 yard?",
    "look_for": {
     "right": "5: 12 · 6: 3 · 7: 48",
-    "mistake": "Says 12 for B: gives the inches in a foot, not the feet in a yard."
+    "mistake": "Says 12 for 6: gives the inches in a foot, not the feet in a yard."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 4 × 12?",
    "look_for": {
     "right": "5: 12 · 6: 3 · 7: 48",
-    "mistake": "Writes 16 for C: does 4 × 4 instead of 4 × 12."
+    "mistake": "Writes 16 for 7: does 4 × 4 instead of 4 × 12."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many feet are in 1 yard?",
    "look_for": {
     "right": "3 feet",
-    "mistake": "Saying 12 feet."
+    "mistake": "Says 12 feet: mixes up the inches in a foot with the feet in a yard."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 6 × 3?",
    "look_for": {
     "right": "18",
-    "mistake": "Writing 2 by dividing."
+    "mistake": "Writes 2: divides 6 by 3 instead of multiplying."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 2 × 5,280?",
    "look_for": {
     "right": "10,560",
-    "mistake": "Writing 5,282."
+    "mistake": "Writes 5,282: adds 2 instead of multiplying by 2."
    }
   },
   {

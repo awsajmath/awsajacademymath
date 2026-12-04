@@ -34,7 +34,7 @@
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
     "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",
-    "mistake": "Writes 1,100 in box A: counts on in 100s."
+    "mistake": "Writes 1,100 in box 5: counts on in 100s."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What comes next after 0, 500, 1,000?",
    "look_for": {
     "right": "5: 1,500, 2,000 · 6: 1,500 · 7: 60 cm",
-    "mistake": "Writes 1,100 in box A: counts on in 100s."
+    "mistake": "Writes 1,100 in box 5: counts on in 100s."
    }
   },
   {

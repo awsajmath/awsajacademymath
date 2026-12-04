@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 9 · 2: 5 · 3: 8 · 4: the square (on the right)", "mistake": "Counts a ball twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater: 8 or 5?", "look_for": {"right": "1: 9 · 2: 5 · 3: 8 · 4: the square (on the right)", "mistake": "Circles 5 for 3: picks the smaller number."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "Which tower is tall: A or B?", "look_for": {"right": "5: B (7 cubes) · 6: B · 7: tall", "mistake": "Circles A: mixes up tall and short."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which word is for height: tall or long?", "look_for": {"right": "5: B (7 cubes) · 6: B · 7: tall", "mistake": "Circles long for C: mixes up height and length."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which word is for height: tall or long?", "look_for": {"right": "5: B (7 cubes) · 6: B · 7: tall", "mistake": "Circles long for 7: mixes up height and length."}},
   {"n": 6, "say": "Let's learn 3 words: longer, shorter, taller.", "ask": "What does “longer” mean?", "look_for": {"right": "Longer means goes further.", "mistake": "Compares without lining up."}},
   {"n": 7, "say": "Let's compare a pen and a pencil.", "ask": "Is the pen longer or shorter?", "look_for": {"right": "The pen is longer than the pencil.", "mistake": "Looks at the start, not the end."}},
   {"n": 8, "say": "Sara and Mo compare heights.", "ask": "Who is taller?", "look_for": {"right": "Sara is taller. Mo is shorter.", "mistake": "Says Sara is longer."}},

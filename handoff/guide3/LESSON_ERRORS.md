@@ -89,6 +89,25 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g2-hundreds-tens-and-ones | 2, 4 | Answers show on the question slides. |
 | g2-understand-the-numerators-of-non-unit-fractions | 3 | Warm-up boxes 3 and 4 render very small. |
 
+### Added by the G5 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g5-numbers-to-10000000 | 23 | Asks why 5,020,000 "needs 2 zeros between the 5 and the 2" (it has one); the answer fits 5,002,000. |
+| g5-negative-numbers | 5 | Check answer box shows "2"; it should be −2. |
+| g5-multiply-fractions-by-integers | 7, 8 | I Do slides show only fraction bars; the problems (2/5 × 4, 2 1/5 × 3) are not written. |
+| g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form | 16, 18 | 1/1,000 renders as "1 over 1" with ",000" outside the bar (question and answer). |
+| g5-decimal-and-fraction-equivalents | 9 to 12, Exit | Working-line fractions lack a bar ("2 5 = [] 100"); answer text "125/1 ,000". |
+| g5-fractions-to-percentages | 10 | "[] 100" fraction has no bar. |
+| g5-proportion-problems | 6 | QR labels run together ("0.501.001.502.00"). |
+| g5-calculate-with-metric-measures | 6 | Bar label cut to "200 m"; should be "200 mL". |
+| g5-area-of-any-triangle | 21 | The "6 cm" height label sits on the slanted side, so it reads as a side length. |
+| g5-add-mixed-numbers | 22 | Bracketed working in the answer is garbled; the answer 3 1/10 is right. |
+| g5-add-and-subtract-decimals | 13 | You Do item 5 has no question text (23.42 − 1.06). |
+| g5-reason-from-known-facts | 6, Exit | The Learn picture (85 × 5 = 425, find 85 × 6) is the same problem as Exit card 2. |
+| g5-solve-1-step-equations | 5 | Stored answer is "3a", not "3a = 15". |
+| several G5 (multiplication-as-scaling 5, percentage-of-an-amount-one-step 5, the-first-quadrant 5, solve-1-step-equations 5, round-any-integer 3, numbers-to-1000000 15, area-of-a-parallelogram 13 and 14) | answers slides | Some answer boxes look blank in headless screenshots. Check in the player: may be a real gap or only revealed on click. |
+| g5-order-of-operations, g5-mixed-questions-with-fractions | | Slides say "brackets" (UK; US "parentheses"). Question for Tim, like "tick". |
+
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
 |---|---|---|
