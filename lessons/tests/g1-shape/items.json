@@ -129,7 +129,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 20,
+    "warn": 21,
     "findings": [
      {
       "level": "WARN",
@@ -176,12 +176,18 @@
      {
       "level": "WARN",
       "where": "G1.G.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 9",
       "rule": "ccss",
       "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
-      "where": "G1.G.1 Standard pre 8",
+      "where": "G1.G.1 Standard pre 9",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
      },
@@ -258,8 +264,8 @@
      "name": "Pre-test",
      "paper": "g1-shape/standard-pre.pdf",
      "key": "g1-shape/standard-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 9,
      "items": [
       {
        "id": "G1_G_1-standard-pre-1",
@@ -518,7 +524,7 @@
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C It is the only one with a .",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-7.png",
@@ -540,6 +546,52 @@
       {
        "id": "G1_G_1-standard-pre-8",
        "n": 8,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form_prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "curved surface",
+        "flat face",
+        "corner"
+       ],
+       "answer": "curved surface",
+       "accept": [
+        "curved surface"
+       ],
+       "paper_answer": "curved surface",
+       "answer_full": "curved surface (flat face = the cube and the rectangular prism have flat faces too; the sphere has none; corner = the sphere has no corners; the cube and the rectangular prism do)",
+       "points": 1,
+       "help": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A curved surface B flat face C corner",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "flat face": "the cube and the rectangular prism have flat faces too; the sphere has none",
+        "corner": "the sphere has no corners; the cube and the rectangular prism do"
+       }
+      },
+      {
+       "id": "G1_G_1-standard-pre-9",
+       "n": 9,
        "ccss": [
         "K.G.A.2"
        ],
@@ -567,7 +619,7 @@
        "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -996,7 +1048,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -1031,12 +1083,18 @@
      {
       "level": "WARN",
       "where": "G1.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 7",
       "rule": "ccss",
       "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
-      "where": "G1.G.1 Priority pre 6",
+      "where": "G1.G.1 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
      },
@@ -1096,7 +1154,7 @@
      "paper": "g1-shape/priority-pre.pdf",
      "key": "g1-shape/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_G_1-priority-pre-1",
@@ -1280,7 +1338,7 @@
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C It is the only one with a .",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-5.png",
@@ -1302,6 +1360,52 @@
       {
        "id": "G1_G_1-priority-pre-6",
        "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form_prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "curved surface",
+        "flat face",
+        "corner"
+       ],
+       "answer": "curved surface",
+       "accept": [
+        "curved surface"
+       ],
+       "paper_answer": "curved surface",
+       "answer_full": "curved surface (flat face = the cube and the rectangular prism have flat faces too; the sphere has none; corner = the sphere has no corners; the cube and the rectangular prism do)",
+       "points": 1,
+       "help": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A curved surface B flat face C corner",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "flat face": "the cube and the rectangular prism have flat faces too; the sphere has none",
+        "corner": "the sphere has no corners; the cube and the rectangular prism do"
+       }
+      },
+      {
+       "id": "G1_G_1-priority-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.A.2"
        ],
@@ -1329,7 +1433,7 @@
        "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",

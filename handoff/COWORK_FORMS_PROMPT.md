@@ -2,7 +2,7 @@ You are helping me, the curriculum lead, build the Google Forms for our 2026-27 
 
 ## What to build
 1. Read the list of Forms to make: https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/forms-manifest.json
-   - It lists 142 Forms: 14 strand assessments, 43 rung assessments and 85 unit assessments, with 3,992 questions in all.
+   - It lists 142 Forms: 14 strand assessments, 43 rung assessments and 85 unit assessments, with 3,994 questions in all.
    - Each entry has the Form title, its type, and an `items_json` link.
    - That link holds the questions: blank items and answer keys only, with no student data.
 2. Make one Google Form per manifest entry, using the entry's `form` value as the title:

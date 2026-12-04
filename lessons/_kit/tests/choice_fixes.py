@@ -113,7 +113,21 @@ def split_odd_even(d, mod):
     return [a, b]
 
 
+def split_odd_one_out(words):
+    """G1 (Tim, 4 Dec): "Circle the odd one out. It is the only one with a ___." -> circle the odd one out (the letters),
+    then "It is the only one with a ___." with a choice of words."""
+    def f(d, mod):
+        w = str(d.get('work') or '')
+        a = dict(d, prompt='Circle the odd one out.', work=_choices_html(w), a=_plain(d.get('a')).split(',')[0].strip())
+        ch = '<p class="choices">' + ''.join(f'<span class="ch">{x}</span>' for x in words) + '</p>'
+        b = dict(d, prompt='Look at the odd one out. It is the only one with a ___. Circle.', work=ch,
+                 a=re.search(r'only one with an? ([a-z ]+)', _plain(d.get('a'))).group(1).strip())
+        return [a, b]
+    return f
+
+
 SPLITS = {
+    ('G1_Sort_3D_shapes', 'Exit ticket 1'): split_odd_one_out(['curved surface', 'flat face', 'corner']),
     ('K_Recognise_and_name_2D_shapes', 'Exit ticket 1'): split_count_and_name('name'),
     ('K_Build_and_draw_shapes', 'Exit ticket 1'): split_count_and_name('shape'),
     ('G2_Reasoning_about_multiplication', 'You Do 6'): split_share,
@@ -181,9 +195,11 @@ def _nf3_mistakes(ch, it):
 
 
 FIXES = {
-    ('G1_Sort_3D_shapes', 'Exit ticket 1'): dict(
-        right=['C'], mistakes={'A': 'looked at color or size, not at the faces (a cube has only flat faces)',
-                               'B': 'looked at color or size, not at the faces (a rectangular prism has only flat faces)'}),
+    ('G1_Sort_3D_shapes', 'Exit ticket 1'): dict(parts={                 # split (Tim, 4 Dec): the odd one out, then why
+        0: dict(right=['C'], mistakes={'A': 'looked at color or size, not at the faces (a cube has only flat faces)',
+                                       'B': 'looked at color or size, not at the faces (a rectangular prism has only flat faces)'}),
+        1: dict(right=['curved surface'], mistakes={'flat face': 'the cube and the rectangular prism have flat faces too; the sphere has none',
+                                                    'corner': 'the sphere has no corners; the cube and the rectangular prism do'})}),
     ('G1_Sort_3D_shapes', 'Exit ticket 2'): dict(
         right=['B'], mistakes={'A': 'a rectangular prism has only flat faces: it slides, it does not roll',
                                'C': 'a pyramid has flat faces and a point: it does not roll'}),
@@ -261,6 +277,7 @@ def apply(lid, label, it):
         a = it['form_answer']                                # "11, 14": the Form also takes "11 14" and "11; 14"
         it['form_accept'] = it['accept'] = [a, a.replace(', ', ' '), a.replace(', ', '; ')]
     fx = FIXES.get((lid, label))
+    if fx and 'parts' in fx: fx = fx['parts'].get((it.get('split') or (0, 0, 0))[2])
     if not fx or not it.get('choices'): return it
     ch = it['choices']
     r = fx['right']

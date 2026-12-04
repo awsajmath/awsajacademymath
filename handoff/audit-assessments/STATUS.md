@@ -39,6 +39,11 @@ Code is protected: in JS, JSON and `<script>` only prose string literals change 
    - `g3-fractions-key-q2-before.png` / `-after.png`: "Circle all": option 5 letter circles, the key rings A and C, the answer box no longer overlaps the choices.
    - `g5-shape-key-q8-before.png` / `-after.png`: "every name for this rhombus": option 5 list, key rings quadrilateral, parallelogram, rhombus (a checkbox question on the Form).
 
+5. **Tim's answers to the fix-answer-choices questions** (coordinator, 4 Dec; `handoff/SPED_ELL_DECISIONS.md`):
+   - The mistake notes are listed, every one, in `handoff/answer-choice-fix/REPORT.md` (25 questions, made from items.json).
+   - G1 "Circle the odd one out" is split in two (`choice_fixes.split_odd_one_out`): circle the odd one out (A, B, C), then "Look at the odd one out. It is the only one with a ___. Circle." (curved surface / flat face / corner; mistakes noted). G1.G.1 re-rendered, audit item fixes re-applied, cut-outs re-made; Standard pre now 9 questions, Priority pre 7. `forms-manifest.json` and `COWORK_FORMS_PROMPT.md`: 3,994 questions.
+   - G2 bowls and plates stays 3 questions; lettered lists and joined boxes wait for the joined-box job (nothing applied).
+
 ## Tests (port 8984)
 - `menus_test.js`: 110 passed, 0 failed.
 - `lessonlist_test.js` 2879 / 0 failed; `toolfb_test.js` 247 / 0; `tools_aplus_test.js` 256 / 0; `guide_tabs_test.js` 828 / 0.
@@ -50,10 +55,11 @@ Code is protected: in JS, JSON and `<script>` only prose string literals change 
 - Inside lessons/tests the papers still say "Unit test", "Pre-test", "Post-test" (from `render_unit_test.py` / `render_rung_test.py`); step 3 was outside lessons/tests only. Changing it needs the generators and a re-render of every assessment.
 - Number answers on the assessments outside the 24 fixed items still use one wide box (DESIGN_RULES 1); a global job (fix-answer-choices question 4).
 - Not in this brief: F (No-writing card answers, lesson pages), G cosmetic cut-outs, D grade codes (196 items with only below-grade codes need a teacher's choice of on-grade code).
-- The fix-answer-choices questions for Tim (its STATUS.md, questions 1 to 4) are still open.
+- The screenshots in `handoff/answer-choice-fix/` are from the fix branch's first render; not retaken (the 3 before/after pairs above are current).
 - `handoff/fix-answer-choices/scripts/drift.py` and `tidy.py` now compare with `origin/main` (was `old-github/main`, which this repo does not have).
 
 ## Questions for Tim
+0. G1 split question 8: its word choices are lettered A, B, C, the same letters as the shapes above them (A cube, B prism, C sphere). Recommended: number the shapes 1, 2, 3 in part 2, or drop the shape letters there; or leave it for the joined-box/choices pass.
 1. Verb "test" ("Test each corner"): leave it (recommended), or change to "check"?
 2. Lesson titles with UK spelling ("Recognise", "subitise"): rename everywhere in one go later (recommended, needs the generator and lessons/index.json), or keep the White Rose names?
 3. Should the same wording pass run on the lesson generators (`lessons/_kit/defs`) so a re-render keeps it? Recommended: yes, as its own small job.
