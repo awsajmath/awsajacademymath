@@ -36,17 +36,27 @@ The routine is enforced by one renderer (`render_html.py`, `render_sheet2.py`), 
 | Check / exit | **Exit** (slide), "Exit ticket" (slide bar) | **Exit ticket** | Two names for one step |
 | (none) | Extra Practice is tagged `You Do` and comes **after** Exit | not on the sheet | A step after the last step |
 
-**Suggested fix (one change in the renderers, then re-render):**
-1. Fix one list of 7 step names and use it on slides, sheets, the group page, the player menu and the guides: **Warm-up, Ready check, Learn, I do, We do, You do, Exit ticket**. "Ready check" (or "What do I know?") frees the word "Check" so nothing clashes with decision 6's "Check / exit".
-2. Tag Extra Practice as its own optional step ("Extra practice", gray) so it is not a second You Do after the Exit ticket.
-3. Add a "Learn" bar on the sheet (it is the only step with no label there).
-4. Build the step strip: 7 small icons in the step colors already in `SEC` (orange, violet, teal, blue, green, red, gray), with the current step filled. One component in `render_html.py`, so every lesson gets it on re-render.
+**Suggested fix (one change in the renderers, then re-render).** `handoff/DESIGN_RULES.md` (section 7, on main) names the routine **Warm-up, Learn, Practice together, On your own, Check**. Map the 7 current sections onto those 5 names:
+
+| Now | Step name in DESIGN_RULES | Note |
+|---|---|---|
+| Warm-up | Warm-up | same |
+| Check (prerequisite check, step 2) | **for Tim:** part of Warm-up, or its own name | "Check" is the **last** step in DESIGN_RULES, so step 2 cannot keep the name "Check". Suggest "Ready?" inside the Warm-up step. |
+| Learn and I Do | Learn | I Do becomes the worked examples inside Learn |
+| We Do | Practice together | |
+| You Do | On your own | |
+| Exit / Exit ticket | Check | one name on slides and sheets |
+| Extra Practice (now tagged You Do after Exit) | optional, after Check, gray | not a second You Do |
+
+1. Use one list of these names on slides, sheets, the group page, the player menu and the guides.
+2. Add a "Learn" bar on the sheet (it is the only step with no label there).
+3. Build the step strip: 5 small icons in the step colors already in `SEC`, with the current step filled. One component in `render_html.py`, so every lesson gets it on re-render.
 
 ## Finding 2: PK4 uses a different routine (110 lessons)
 
 Every PK4 lesson has 2 Check problems, 3 or 4 We Do, 4 You Do, 1 exit ticket problem, and its sheet leaves out Learn, I Do and We Do (`sheet_skip`, "class-activity parts stay on the slides only"). This is deliberate and consistent inside PK4, so it is a second template, not 110 errors.
 
-**Suggested fix:** keep the shorter PK4 lesson but give it the same 7 step names and the same step strip, so PK4 and K look like one routine. Ask Tim whether the PK4 sheet should show a small "We did this together" picture for Learn, I Do and We Do so the strip on the sheet matches the slides.
+**Suggested fix:** keep the shorter PK4 lesson but give it the same 5 step names and the same step strip, so PK4 and K look like one routine. Ask Tim whether the PK4 sheet should show a small "We did this together" picture for Learn, I Do and We Do so the strip on the sheet matches the slides.
 
 ## Finding 3: Extra Practice missing (22 lessons)
 
@@ -67,7 +77,7 @@ Lessons: `pk-doubles-to-10-find-a-double`, `g5-read-and-write-numbers-to-1000000
 
 ## Finding 4: sheets with no I Do section (7 lessons)
 
-`g2-subtract-two-numbers-across-a-100` (`sheet_skip: ido`), and six K lessons whose I Do problems are all marked slides-only: `k-addition-add-more`, `k-addition-add-together`, `k-addition-problems`, `k-fact-families-the-eight-facts`, `k-represent-objects`, `k-sort-into-categories-count-each-group-and-find-the-total`.
+`g2-subtract-two-numbers-across-a-100` (`sheet_skip: ido`), and six K lessons whose I Do problems all have `sheet: False` (slides only): `k-addition-add-more`, `k-addition-add-together`, `k-addition-problems`, `k-fact-families-the-eight-facts`, `k-represent-objects`, `k-sort-into-categories-count-each-group-and-find-the-total`.
 
 **Suggested fix:** keep at least one I Do problem on the sheet (the worked example the student copies from), or show the I Do bar with "Watch the teacher" so the step strip stays complete.
 
