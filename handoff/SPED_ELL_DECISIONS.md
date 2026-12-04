@@ -178,3 +178,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - PK4 and K: use "in all" everywhere (not "altogether").
 - PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
 - Tool size (Tim, 4 Dec): the size of layout B (handoff/tools-frame/base10-layout-b.png), but the tool stays a TAB beside the teacher directions in one panel (tab row: Guide, Additional supports, Contents, the tool). No collapsed icon strip. The picture (blocks, dots) fills the tool area.
+- Base-ten blocks (Tim, 4 Dec): keep the tens upright but make the rods and cubes wider and chunkier so they fill the tool. They look too plain: 3 style mockups for Tim to choose from. Each tool's layout is fitted to its model type (tall, wide or grid) and to the problem type where it matters, for the best fit.
