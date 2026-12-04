@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="List the multiples of 3 and 7. Ring the common multiples.",
              svg=num_rows([("3s", [None] * 14), ("7s", [None] * 6)], cell=46, fs=22), a="3s: 3 to 42. 7s: 7 to 42. Common multiples: 21 and 42",
              notes="Partner A counts in 3s, partner B counts in 7s. Ring numbers in both lists: 21 and 42. ASK: 'What is 3 × 7?' (21.)"),
-        dict(prompt="Sort the numbers into the Venn diagram.", svg=venn("Multiples of 2", "Multiples of 9", outside=["4, 9, 14, 18, 27, 36, 40, 45"], write=True),
+        dict(wide=True, prompt="Sort the numbers into the Venn diagram.", svg=venn("Multiples of 2", "Multiples of 9", outside=["4, 9, 14, 18, 27, 36, 40, 45"], write=True, gap=0.105),
              a="Multiples of 2 only: 4, 14, 40. Both: 18, 36. Multiples of 9 only: 9, 27, 45",
              notes="ASK for each number: 'Is it even? Is it in the 9 times table?' Both: the middle. SAY: 'The middle holds the common multiples.'"),
         dict(prompt="Tiny says the first common multiple of 6 and 10 is 60, because 6 × 10 = 60. Is Tiny right?",
@@ -227,7 +227,7 @@ L["youdo"][5] = dict(stars=2, prompt="Find the first common multiple of 9 and 12
                                ell="Read the choices aloud. Frame: “36 is in the 9s and the 12s.”",
                                tier2="Two rows of multiples on squared paper. Ring the first match.",
                                watch="Circling 108 (9 × 12). Response: “108 works, but is there a smaller one?”"))
-L["wedo"][1]["svg"] = nc(venn("Multiples of 2", "Multiples of 9", w=600, h=210, fs=30))
+L["wedo"][1]["svg"] = nc(venn("Multiples of 2", "Multiples of 9", w=600, h=210, fs=30, gap=0.1))
 L["wedo"][1]["prompt"] = "Sort the numbers into the Venn diagram: 4, 9, 14, 18, 27, 36, 40, 45."
 L["wedo"][3]["multistep"] = True        # multi-step: grid paper beside them
 L["youdo"][6]["multistep"] = True
