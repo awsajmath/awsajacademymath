@@ -51,7 +51,8 @@ Brief: `handoff/subsessions/alt-account-2.md`, Jobs 1 and 2. Tim's answers: `han
 - Earlier: `pictures-sheet.png` and the first round's screenshots.
 
 ## Left
-- **New counting objects and the drawing audit:** in progress (see below). The new objects are not used in problems until the coordinator and Tim have checked the sheet.
+- **New counting objects and the drawing audit (pushed, not yet in main):** 11 new objects in `lessons/regen/pictures/objects_new.js` (pom-poms, beads, dots, straws, cups, bowls, spoons, candles, starfish, crabs, bears), sheet `pictures-new-sheet.png`, checker `lessons/regen/pictures/drawing_audit.js`, report `DRAWING_AUDIT.md` (problems listed first) and `drawing-contact-sheet.png`. Sent to the coordinator; not wired into problems until it and Tim check the sheet. Beads (bead strings) and straws (bundles of 10) need their own layouts first.
+- **Drawing audit fixes: not done (stopped for usage).** To fix, then re-run `node lessons/regen/pictures/drawing_audit.js` to 0: number line end labels of 100,000 and up cut off (54); number track first cell clipped (all) and 6-digit numbers overflowing (8); hops chart "undefined" column at 10,000,000 (6); fill under 75% for scattered counts and ones-only blocks; 1 times10 generate error (G4 tier 4, ÷ 1,000, seed 16).
 - **Ideas, not done:**
   - "Which arrow shows N?" and sorting ("Circle all the numbers greater than 50") could use the circle form. Sorting has several right answers, so it needs a "circle all" form.
   - Word problem banks hold 7 or 8 stories per grade, so a long practice page can repeat a level.

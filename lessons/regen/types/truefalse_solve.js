@@ -94,7 +94,7 @@ module.exports = {
     for (const t of ['tf_compare', 'tf_moreless', 'tf_place', 'tf_partition', 'tf_round']) {
       const def = R.TYPES[t];
       for (const g of def.grades) for (const pr of module.exports.PARAMS[t] || [{}]) {
-        const P = Object.assign({ grade: g }, pr), n = Math.max(40, RUNS);
+        const P = Object.assign({ grade: g }, pr), n = 100;
         R.tiers(t, P).forEach((tier, i) => {
           let trues = 0;
           for (let s = 1; s <= n; s++) if (R.generate(t, Object.assign({ tier: i }, P), 'same', s).choices.right === 0) trues++;
