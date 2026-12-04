@@ -158,3 +158,7 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Answer-box rollout approved (Tim, 4 Dec)
 - Approved. Rule: every number answer with a known answer uses ONE large outer box split into digit spaces by dashed lines (the joined box), on sheets, slides, assessments and keys. No plain single box where the digit count is known. Roll out one grade at a time, Grade 4 first, with screenshots after each grade.
+
+## Slide fill on everywhere; slide content bugs (Tim, 4 Dec)
+- Slide fill (round 2 pilot): turn ON for every lesson; ?fill=0 switches it off.
+- Fix all six slide content bugs in the lesson builder (handoff/slide-size-audit/REPORT.md, "Content problems"): You Do rows show the real problem, choices become separate boxes to circle, every "Which...?" gets a way to answer, no stray "A B", no "&lt;" shown as text, no broken "38 [ ] 83: write". Pilot on g2 Compare numbers to 1,000 first, screenshots to Tim, then roll out. Owner: cpv-lesson-fixes session (it already edits render_html.py).
