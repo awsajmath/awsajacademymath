@@ -2,6 +2,19 @@
 
 Stopped at the coordinator's request (usage limit) after Grade 2. Nothing merged to main.
 
+## Grade by grade (round 2, 4 Dec, cloud session)
+This round ran in a cloud session with no web browser (the browser download is blocked there), so the browser checks
+(paper_player_test, menus_test, lessonlist_test, papers_print_audit, check_pages.js, the drawing audit) and the
+screenshots were NOT run. Tim runs them in his own Claude Code before anything goes to main. Python checks were run.
+
+| Grade | Python checks (verify, choice, land_papers --landed, publish --check) | Browser checks and screenshots | Commit |
+|---|---|---|---|
+| G2 | verify 0 failures (2,233 bank items, 3,576 facts, 0 fallback); choice 0 on G2 papers; land 0 problems; publish OK | NOT RUN | this commit |
+
+G2: paper_player_test fixture moved from g2-compare-numbers-to-1000 (the re-landed paper has no clock, and its answers
+changed) to g2-tell-the-time-to-the-minute homework Core (two "What time is it?" clocks; strip answers 1: 81, 9: 9:36).
+The 3 failures were fixture mismatches: the new paper is right. Still to confirm in a browser: 112/0.
+
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
   - `catalog.py`: all 935 lessons. The 689 calendar lessons take their strand from prereq.json. The 246 enrichment lessons get a strand from their title and standards, and a week from their White Rose block. Each lesson is assigned to a bank, and the catalog gives its school day.
