@@ -33,7 +33,8 @@ L = dict(
     id="G3_Equivalent_lengths_kilometres_and_metres", warm_h=30, check_h=46,
     tools=["convert", "numberline", "barmodel", "pvchart"],
     grade="Grade 3",
-    title="Equivalent lengths (kilometres and metres)",
+    title="Equivalent lengths (kilometers and meters)",
+    slug="g3-equivalent-lengths-kilometres-and-metres",  # old title "Equivalent lengths (kilometres and metres)" (UK spelling): the slug keeps the live URL
     ican="I can convert between kilometers and meters: 1 km = 1,000 m.",
     ccss="4.MD.A.1",
     wrm="WRM Year 4 · Spring Block 2 · Step 2",
@@ -266,4 +267,4 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 3 CCSS: Converting kilometres and metres is Grade 4 (4.MD.A.1)."
+L["enrichment"] = "Beyond the Grade 3 CCSS: Converting kilometers and meters is Grade 4 (4.MD.A.1)."

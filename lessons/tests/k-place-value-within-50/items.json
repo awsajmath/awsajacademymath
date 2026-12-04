@@ -1,0 +1,2324 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "K.NBT.1",
+ "name": "Place Value within 50",
+ "grade": "K",
+ "strand": "Counting and Place Value",
+ "slug": "k-place-value-within-50",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W20",
+   "lessons": [
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Count_from_20_to_50",
+     "title": "Count from 20 to 50",
+     "week": "W07",
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_20_30_40_and_50",
+     "title": "20, 30, 40 and 50",
+     "week": "W07",
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_The_number_line_to_50",
+     "title": "The number line to 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.2",
+      "1.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Estimate_on_a_number_line_to_50",
+     "title": "Estimate on a number line to 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.2",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_1_less",
+     "title": "1 more, 1 less",
+     "week": "W08",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Count_by_making_groups_of_tens",
+     "title": "Count by making groups of tens",
+     "week": "W19",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Groups_of_tens_and_ones",
+     "title": "Groups of tens and ones",
+     "week": "W20",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Partition_into_tens_and_ones",
+     "title": "Partition into tens and ones",
+     "week": "W20",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 11,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_20_30_40_and_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_20_30_40_and_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Standard",
+      "rule": "sampled",
+      "msg": "\"The number line to 50\" (K_The_number_line_to_50, W08) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "k-place-value-within-50/standard-pre.pdf",
+     "key": "k-place-value-within-50/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "K_NBT_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Fill in the numbers.",
+       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 19",
+       "accept": [
+        "18; 19",
+        "18, 19"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "30, 31",
+       "accept": [
+        "30, 31"
+       ],
+       "paper_answer": "30, 31",
+       "answer_full": "30, 31",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "28",
+        "42": "32",
+        "39": "29",
+        "40": "30",
+        "41": "31"
+       }
+      },
+      {
+       "id": "K_NBT_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many tens? What number?",
+       "form_prompt": "How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 40",
+       "accept": [
+        "4; 40",
+        "4, 40"
+       ],
+       "paper_answer": "There are 4 tens in 40",
+       "answer_full": "There are 4 tens in 40.",
+       "points": 1,
+       "help": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"blank tens = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"blank tens = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Where does 38 go? Circle.",
+       "form_prompt": "Where does 38 go? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "left of 35",
+        "right of 35"
+       ],
+       "answer": "right of 35",
+       "accept": [
+        "right of 35"
+       ],
+       "paper_answer": "right of 35",
+       "answer_full": "right of 35",
+       "points": 1,
+       "help": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "left of 35 right of 35",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_50",
+        "title": "Estimate on a number line to 50",
+        "url": "/lessons/k-estimate-on-a-number-line-to-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 20? Use the track.",
+       "form_prompt": "What is 1 less than 20? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 20? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 20? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "20",
+        "36": "16",
+        "43": "23",
+        "39": "19"
+       }
+      },
+      {
+       "id": "K_NBT_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the groups of ten.",
+       "form_prompt": "Count the groups of ten. ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "loops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4"
+       }
+      },
+      {
+       "id": "K_NBT_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Draw tens and ones to show 32.",
+       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2",
+       "accept": [
+        "3; 2",
+        "3, 2"
+       ],
+       "paper_answer": "3 tens",
+       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "points": 1,
+       "help": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-7.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-pre-8.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "k-place-value-within-50/standard-post.pdf",
+     "key": "k-place-value-within-50/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "K_NBT_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 21",
+       "accept": [
+        "20, 21"
+       ],
+       "paper_answer": "20, 21",
+       "answer_full": "20, 21",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "18",
+        "42": "22",
+        "39": "19",
+        "40": "20",
+        "41": "21"
+       }
+      },
+      {
+       "id": "K_NBT_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many straws?",
+       "form_prompt": "How many straws? ___ straws",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30 straws",
+       "answer_full": "30 straws",
+       "points": 1,
+       "help": "Say: \"How many straws?\" Point to the picture. Read the answer line: \"blank straws\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many straws?\" Point to the picture. Read the answer line: \"blank straws\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ straws",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Write the number at halfway.",
+       "form_prompt": "Write the number at halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_50",
+        "title": "Estimate on a number line to 50",
+        "url": "/lessons/k-estimate-on-a-number-line-to-50/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 30? Use the track.",
+       "form_prompt": "What is 1 less than 30? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "29",
+       "accept": [
+        "29"
+       ],
+       "paper_answer": "29",
+       "answer_full": "29",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 30? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 30? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "30",
+        "36": "26",
+        "43": "33",
+        "39": "29"
+       }
+      },
+      {
+       "id": "K_NBT_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the groups of ten.",
+       "form_prompt": "Count the groups of ten. ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "loops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3"
+       }
+      },
+      {
+       "id": "K_NBT_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the tens and ones. Complete.",
+       "form_prompt": "Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5",
+       "accept": [
+        "2; 5",
+        "2, 5"
+       ],
+       "paper_answer": "2 tens and 5 ones",
+       "answer_full": "2 tens and 5 ones (25)",
+       "points": 1,
+       "help": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-7.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "tens_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle the parts of 36.",
+       "form_prompt": "Circle the parts of 36.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 3 and 6",
+        "b) 30 and 6",
+        "c) 60 and 3"
+       ],
+       "answer": "b) 30 and 6",
+       "accept": [
+        "b) 30 and 6",
+        "b",
+        "30 and 6"
+       ],
+       "paper_answer": "b) 30 and 6",
+       "answer_full": "b) 30 and 6",
+       "points": 1,
+       "help": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-standard-post-8.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W20",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W21",
+   "lessons": [
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Count_from_20_to_50",
+     "title": "Count from 20 to 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_20_30_40_and_50",
+     "title": "20, 30, 40 and 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_The_number_line_to_50",
+     "title": "The number line to 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.2",
+      "1.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "K_Estimate_on_a_number_line_to_50",
+     "title": "Estimate on a number line to 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.2",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_1_less",
+     "title": "1 more, 1 less",
+     "week": "W09",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Count_by_making_groups_of_tens",
+     "title": "Count by making groups of tens",
+     "week": "W20",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Groups_of_tens_and_ones",
+     "title": "Groups of tens and ones",
+     "week": "W20",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Partition_into_tens_and_ones",
+     "title": "Partition into tens and ones",
+     "week": "W21",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 11,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_20_30_40_and_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_20_30_40_and_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Estimate_on_a_number_line_to_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Priority",
+      "rule": "sampled",
+      "msg": "\"The number line to 50\" (K_The_number_line_to_50, W08) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "k-place-value-within-50/priority-pre.pdf",
+     "key": "k-place-value-within-50/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "K_NBT_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Fill in the numbers.",
+       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 19",
+       "accept": [
+        "18; 19",
+        "18, 19"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "30, 31",
+       "accept": [
+        "30, 31"
+       ],
+       "paper_answer": "30, 31",
+       "answer_full": "30, 31",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "28",
+        "42": "32",
+        "39": "29",
+        "40": "30",
+        "41": "31"
+       }
+      },
+      {
+       "id": "K_NBT_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many tens? What number?",
+       "form_prompt": "How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 40",
+       "accept": [
+        "4; 40",
+        "4, 40"
+       ],
+       "paper_answer": "There are 4 tens in 40",
+       "answer_full": "There are 4 tens in 40.",
+       "points": 1,
+       "help": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"blank tens = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"blank tens = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Where does 38 go? Circle.",
+       "form_prompt": "Where does 38 go? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "left of 35",
+        "right of 35"
+       ],
+       "answer": "right of 35",
+       "accept": [
+        "right of 35"
+       ],
+       "paper_answer": "right of 35",
+       "answer_full": "right of 35",
+       "points": 1,
+       "help": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Where does 38 go? Circle.\" Point to the picture. Read the choices: \"left of 35\", \"right of 35\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "left of 35 right of 35",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_50",
+        "title": "Estimate on a number line to 50",
+        "url": "/lessons/k-estimate-on-a-number-line-to-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 20? Use the track.",
+       "form_prompt": "What is 1 less than 20? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 20? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 20? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "20",
+        "36": "16",
+        "43": "23",
+        "39": "19"
+       }
+      },
+      {
+       "id": "K_NBT_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the groups of ten.",
+       "form_prompt": "Count the groups of ten. ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "loops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4"
+       }
+      },
+      {
+       "id": "K_NBT_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Draw tens and ones to show 32.",
+       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2",
+       "accept": [
+        "3; 2",
+        "3, 2"
+       ],
+       "paper_answer": "3 tens",
+       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "points": 1,
+       "help": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-7.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-pre-8.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "k-place-value-within-50/priority-post.pdf",
+     "key": "k-place-value-within-50/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "K_NBT_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 21",
+       "accept": [
+        "20, 21"
+       ],
+       "paper_answer": "20, 21",
+       "answer_full": "20, 21",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "18",
+        "42": "22",
+        "39": "19",
+        "40": "20",
+        "41": "21"
+       }
+      },
+      {
+       "id": "K_NBT_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many straws?",
+       "form_prompt": "How many straws? ___ straws",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30 straws",
+       "answer_full": "30 straws",
+       "points": 1,
+       "help": "Say: \"How many straws?\" Point to the picture. Read the answer line: \"blank straws\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many straws?\" Point to the picture. Read the answer line: \"blank straws\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ straws",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Write the number at halfway.",
+       "form_prompt": "Write the number at halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number at halfway.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_50",
+        "title": "Estimate on a number line to 50",
+        "url": "/lessons/k-estimate-on-a-number-line-to-50/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 30? Use the track.",
+       "form_prompt": "What is 1 less than 30? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "29",
+       "accept": [
+        "29"
+       ],
+       "paper_answer": "29",
+       "answer_full": "29",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 30? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 30? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "30",
+        "36": "26",
+        "43": "33",
+        "39": "29"
+       }
+      },
+      {
+       "id": "K_NBT_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the groups of ten.",
+       "form_prompt": "Count the groups of ten. ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "loops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3"
+       }
+      },
+      {
+       "id": "K_NBT_1-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the tens and ones. Complete.",
+       "form_prompt": "Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5",
+       "accept": [
+        "2; 5",
+        "2, 5"
+       ],
+       "paper_answer": "2 tens and 5 ones",
+       "answer_full": "2 tens and 5 ones (25)",
+       "points": 1,
+       "help": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-7.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "tens_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle the parts of 36.",
+       "form_prompt": "Circle the parts of 36.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 3 and 6",
+        "b) 30 and 6",
+        "c) 60 and 3"
+       ],
+       "answer": "b) 30 and 6",
+       "accept": [
+        "b) 30 and 6",
+        "b",
+        "30 and 6"
+       ],
+       "paper_answer": "b) 30 and 6",
+       "answer_full": "b) 30 and 6",
+       "points": 1,
+       "help": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-priority-post-8.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W21",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W21",
+   "lessons": [
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Count_from_20_to_50",
+     "title": "Count from 20 to 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_20_30_40_and_50",
+     "title": "20, 30, 40 and 50",
+     "week": "W08",
+     "codes": [
+      "K.CC.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_1_less",
+     "title": "1 more, 1 less",
+     "week": "W09",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Count_by_making_groups_of_tens",
+     "title": "Count by making groups of tens",
+     "week": "W20",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Groups_of_tens_and_ones",
+     "title": "Groups of tens and ones",
+     "week": "W20",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Partition_into_tens_and_ones",
+     "title": "Partition into tens and ones",
+     "week": "W21",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_20_30_40_and_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_20_30_40_and_50 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.NBT.1 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Partition_into_tens_and_ones as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "k-place-value-within-50/essential-pre.pdf",
+     "key": "k-place-value-within-50/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "K_NBT_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Fill in the numbers.",
+       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 19",
+       "accept": [
+        "18; 19",
+        "18, 19"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "30, 31",
+       "accept": [
+        "30, 31"
+       ],
+       "paper_answer": "30, 31",
+       "answer_full": "30, 31",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "28",
+        "42": "32",
+        "39": "29",
+        "40": "30",
+        "41": "31"
+       }
+      },
+      {
+       "id": "K_NBT_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many tens? What number?",
+       "form_prompt": "How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 40",
+       "accept": [
+        "4; 40",
+        "4, 40"
+       ],
+       "paper_answer": "There are 4 tens in 40",
+       "answer_full": "There are 4 tens in 40.",
+       "points": 1,
+       "help": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"blank tens = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? What number?\" Point to the picture. Read the answer line: \"blank tens = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 20? Use the track.",
+       "form_prompt": "What is 1 less than 20? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 20? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 20? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "20",
+        "36": "16",
+        "43": "23",
+        "39": "19"
+       }
+      },
+      {
+       "id": "K_NBT_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the groups of ten.",
+       "form_prompt": "Count the groups of ten. ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "loops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4"
+       }
+      },
+      {
+       "id": "K_NBT_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Draw tens and ones to show 32.",
+       "form_prompt": "Draw tens and ones to show 32. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2",
+       "accept": [
+        "3; 2",
+        "3, 2"
+       ],
+       "paper_answer": "3 tens",
+       "answer_full": "3 tens (rods) and 2 ones (cubes).",
+       "points": 1,
+       "help": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw tens and ones to show 32.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "k-place-value-within-50/essential-post.pdf",
+     "key": "k-place-value-within-50/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "K_NBT_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 21",
+       "accept": [
+        "20, 21"
+       ],
+       "paper_answer": "20, 21",
+       "answer_full": "20, 21",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "week": "W08",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "38": "18",
+        "42": "22",
+        "39": "19",
+        "40": "20",
+        "41": "21"
+       }
+      },
+      {
+       "id": "K_NBT_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many straws?",
+       "form_prompt": "How many straws? ___ straws",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30 straws",
+       "answer_full": "30 straws",
+       "points": 1,
+       "help": "Say: \"How many straws?\" Point to the picture. Read the answer line: \"blank straws\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many straws?\" Point to the picture. Read the answer line: \"blank straws\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ straws",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 30? Use the track.",
+       "form_prompt": "What is 1 less than 30? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "29",
+       "accept": [
+        "29"
+       ],
+       "paper_answer": "29",
+       "answer_full": "29",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 30? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 30? Use the track.\" Point to the picture. Read the answer line: \"1 less: blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "30",
+        "36": "26",
+        "43": "33",
+        "39": "29"
+       }
+      },
+      {
+       "id": "K_NBT_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the groups of ten.",
+       "form_prompt": "Count the groups of ten. ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten.\" Point to the picture. Read the answer line: \"blank tens\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "loops"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3"
+       }
+      },
+      {
+       "id": "K_NBT_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the tens and ones. Complete.",
+       "form_prompt": "Count the tens and ones. Complete. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5",
+       "accept": [
+        "2; 5",
+        "2, 5"
+       ],
+       "paper_answer": "2 tens and 5 ones",
+       "answer_full": "2 tens and 5 ones (25)",
+       "points": 1,
+       "help": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens and ones. Complete.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "tens_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_NBT_1-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle the parts of 36.",
+       "form_prompt": "Circle the parts of 36.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 3 and 6",
+        "b) 30 and 6",
+        "c) 60 and 3"
+       ],
+       "answer": "b) 30 and 6",
+       "accept": [
+        "b) 30 and 6",
+        "b",
+        "30 and 6"
+       ],
+       "paper_answer": "b) 30 and 6",
+       "answer_full": "b) 30 and 6",
+       "points": 1,
+       "help": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the parts of 36.\" Read the choices: \"a) 3 and 6\", \"b) 30 and 6\", \"c) 60 and 3\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "a) 3 and 6 b) 30 and 6 c) 60 and 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/k-place-value-within-50/paper/K_NBT_1-essential-post-7.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W21",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

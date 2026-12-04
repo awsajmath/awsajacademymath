@@ -1,0 +1,1531 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G3.NBT.2",
+ "name": "Addition and Subtraction",
+ "grade": "G3",
+ "strand": "Addition and Subtraction",
+ "slug": "g3-addition-and-subtraction",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W17",
+   "lessons": [
+    {
+     "id": "G3_Add_two_4digit_numbers_one_exchange",
+     "title": "Add two 3-digit numbers - one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+     "title": "Add two 3-digit numbers - more than one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+     "title": "Subtract two 3-digit numbers - one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+     "title": "Subtract two 3-digit numbers - more than one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+     "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+     "week": "W17",
+     "codes": [
+      "3.NBT.A.2",
+      "3.OA.D.8"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-addition-and-subtraction/standard-pre.pdf",
+     "key": "g3-addition-and-subtraction/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_2-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "782",
+       "accept": [
+        "782"
+       ],
+       "paper_answer": "782",
+       "answer_full": "782",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "822",
+       "accept": [
+        "822"
+       ],
+       "paper_answer": "822",
+       "answer_full": "822",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "318",
+       "accept": [
+        "318"
+       ],
+       "paper_answer": "318",
+       "answer_full": "318",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "625 + 138 = 763",
+       "accept": [
+        "625 + 138 = 763"
+       ],
+       "paper_answer": "625 + 138 = 763 books",
+       "answer_full": "625 + 138 = 763 books",
+       "points": 1,
+       "help": "Say: \"A school has 625 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 625 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "625",
+        "663": "763"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-addition-and-subtraction/standard-post.pdf",
+     "key": "g3-addition-and-subtraction/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_2-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "437",
+       "accept": [
+        "437"
+       ],
+       "paper_answer": "437",
+       "answer_full": "437",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "927",
+       "accept": [
+        "927"
+       ],
+       "paper_answer": "927",
+       "answer_full": "927",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "157",
+       "accept": [
+        "157"
+       ],
+       "paper_answer": "157",
+       "answer_full": "157",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "574",
+       "accept": [
+        "574"
+       ],
+       "paper_answer": "574",
+       "answer_full": "574",
+       "points": 1,
+       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "725 + 138 = 863",
+       "accept": [
+        "725 + 138 = 863"
+       ],
+       "paper_answer": "725 + 138 = 863 books",
+       "answer_full": "725 + 138 = 863 books",
+       "points": 1,
+       "help": "Say: \"A school has 725 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 725 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "725",
+        "663": "863"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W17",
+   "lessons": [
+    {
+     "id": "G3_Add_two_4digit_numbers_one_exchange",
+     "title": "Add two 3-digit numbers - one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+     "title": "Add two 3-digit numbers - more than one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+     "title": "Subtract two 3-digit numbers - one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+     "title": "Subtract two 3-digit numbers - more than one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+     "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+     "week": "W17",
+     "codes": [
+      "3.NBT.A.2",
+      "3.OA.D.8"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-addition-and-subtraction/priority-pre.pdf",
+     "key": "g3-addition-and-subtraction/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_2-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "782",
+       "accept": [
+        "782"
+       ],
+       "paper_answer": "782",
+       "answer_full": "782",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "822",
+       "accept": [
+        "822"
+       ],
+       "paper_answer": "822",
+       "answer_full": "822",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "318",
+       "accept": [
+        "318"
+       ],
+       "paper_answer": "318",
+       "answer_full": "318",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "625 + 138 = 763",
+       "accept": [
+        "625 + 138 = 763"
+       ],
+       "paper_answer": "625 + 138 = 763 books",
+       "answer_full": "625 + 138 = 763 books",
+       "points": 1,
+       "help": "Say: \"A school has 625 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 625 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "625",
+        "663": "763"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-addition-and-subtraction/priority-post.pdf",
+     "key": "g3-addition-and-subtraction/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_2-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "437",
+       "accept": [
+        "437"
+       ],
+       "paper_answer": "437",
+       "answer_full": "437",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "927",
+       "accept": [
+        "927"
+       ],
+       "paper_answer": "927",
+       "answer_full": "927",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "157",
+       "accept": [
+        "157"
+       ],
+       "paper_answer": "157",
+       "answer_full": "157",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "574",
+       "accept": [
+        "574"
+       ],
+       "paper_answer": "574",
+       "answer_full": "574",
+       "points": 1,
+       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "725 + 138 = 863",
+       "accept": [
+        "725 + 138 = 863"
+       ],
+       "paper_answer": "725 + 138 = 863 books",
+       "answer_full": "725 + 138 = 863 books",
+       "points": 1,
+       "help": "Say: \"A school has 725 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 725 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "725",
+        "663": "863"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W17",
+   "lessons": [
+    {
+     "id": "G3_Add_two_4digit_numbers_one_exchange",
+     "title": "Add two 3-digit numbers - one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+     "title": "Add two 3-digit numbers - more than one exchange",
+     "week": "W15",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+     "title": "Subtract two 3-digit numbers - one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+     "title": "Subtract two 3-digit numbers - more than one exchange",
+     "week": "W16",
+     "codes": [
+      "3.NBT.A.2",
+      "4.NBT.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+     "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+     "week": "W17",
+     "codes": [
+      "3.NBT.A.2",
+      "3.OA.D.8"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Add_two_4digit_numbers_more_than_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Subtract_two_4digit_numbers_one_exchange as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.NBT.2 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_4_digit_numbers_more_than_one_exchange as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-addition-and-subtraction/essential-pre.pdf",
+     "key": "g3-addition-and-subtraction/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "782",
+       "accept": [
+        "782"
+       ],
+       "paper_answer": "782",
+       "answer_full": "782",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "822",
+       "accept": [
+        "822"
+       ],
+       "paper_answer": "822",
+       "answer_full": "822",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "318",
+       "accept": [
+        "318"
+       ],
+       "paper_answer": "318",
+       "answer_full": "318",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 634 − 275.",
+       "form_prompt": "Subtract 634 − 275.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "359",
+       "accept": [
+        "359"
+       ],
+       "paper_answer": "359",
+       "answer_full": "359",
+       "points": 1,
+       "help": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 634 − 275.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 625 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 625 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "625 + 138 = 763",
+       "accept": [
+        "625 + 138 = 763"
+       ],
+       "paper_answer": "625 + 138 = 763 books",
+       "answer_full": "625 + 138 = 763 books",
+       "points": 1,
+       "help": "Say: \"A school has 625 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 625 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "625",
+        "663": "763"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-addition-and-subtraction/essential-post.pdf",
+     "key": "g3-addition-and-subtraction/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G3_NBT_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "437",
+       "accept": [
+        "437"
+       ],
+       "paper_answer": "437",
+       "answer_full": "437",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_one_exchange",
+        "title": "Add two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column addition.",
+       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "927",
+       "accept": [
+        "927"
+       ],
+       "paper_answer": "927",
+       "answer_full": "927",
+       "points": 1,
+       "help": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column addition.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+        "title": "Add two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-add-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Complete the column subtraction.",
+       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "157",
+       "accept": [
+        "157"
+       ],
+       "paper_answer": "157",
+       "answer_full": "157",
+       "points": 1,
+       "help": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column subtraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4digit_numbers_one_exchange",
+        "title": "Subtract two 3-digit numbers - one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-one-exchange/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.2"
+       ],
+       "prompt": "Subtract 702 − 128.",
+       "form_prompt": "Subtract 702 − 128.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "574",
+       "accept": [
+        "574"
+       ],
+       "paper_answer": "574",
+       "answer_full": "574",
+       "points": 1,
+       "help": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract 702 − 128.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-4.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_4_digit_numbers_more_than_one_exchange",
+        "title": "Subtract two 3-digit numbers - more than one exchange",
+        "url": "/lessons/g3-subtract-two-4-digit-numbers-more-than-one-exchange/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "colm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_NBT_2-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.2",
+        "3.OA.D.8"
+       ],
+       "prompt": "A school has 725 books. It buys 138 more. Find how many books it has now.",
+       "form_prompt": "A school has 725 books. It buys 138 more. Find how many books it has now. ___ books",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "725 + 138 = 863",
+       "accept": [
+        "725 + 138 = 863"
+       ],
+       "paper_answer": "725 + 138 = 863 books",
+       "answer_full": "725 + 138 = 863 books",
+       "points": 1,
+       "help": "Say: \"A school has 725 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school has 725 books. It buys 138 more. Find how many books it has now.\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-addition-and-subtraction/paper/G3_NBT_2-essential-post-5.png",
+       "source_lesson": {
+        "id": "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models",
+        "title": "Solve addition and subtraction word problems within 1,000 using bar models",
+        "url": "/lessons/g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "238": "138",
+        "425": "725",
+        "663": "863"
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}

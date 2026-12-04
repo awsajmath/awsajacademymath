@@ -98,7 +98,8 @@
   // the width the slide must leave free on the dock's side (column + its two gaps); 0 when nothing is docked
   function reserve() { hookCalls++; const P = plan(); return P.W ? P.W + 2 * GAP : 0; }
 
-  /* ---------- title-bar buttons ---------- */
+  /* ---------- title-bar buttons (Lucide icons, vendor/lucide.js) ---------- */
+  const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';
   const ro = window.ResizeObserver ? new ResizeObserver(() => schedule()) : null;   // A+ / A-, fold, a new set-up
   function addButtons(p) {
     if (p.querySelector('.ph .dk')) return;
@@ -107,16 +108,16 @@
     const mk = (cls, fn) => { const b = document.createElement('button'); b.className = cls; b.type = 'button'; b.onclick = e => { e.stopPropagation(); fn(); }; return b; };
     const z = mk('dz', () => { if (Z.box) zoomOut(); else { Z.manual = true; Z.wanted = true; layout(); } });
     const b = mk('dk', () => setLayout(docked() ? 'float' : 'side'));
-    const s = mk('dks', () => setSide(st.side === 'l' ? 'r' : 'l')); s.textContent = '⇆'; s.title = 'Move the tool column to the other side';
+    const s = mk('dks', () => setSide(st.side === 'l' ? 'r' : 'l')); s.innerHTML = LU('arrow-left-right'); s.title = 'Move the tool column to the other side';
     grp.insertBefore(s, grp.firstChild); grp.insertBefore(b, grp.firstChild); grp.insertBefore(z, grp.firstChild);
     label(p);
   }
   function label(p) {
     const b = p.querySelector('.ph .dk'), z = p.querySelector('.ph .dz'); if (!b) return;
     const d = docked();
-    b.textContent = d ? '⧉' : '◫'; b.classList.toggle('on', d);
+    b.innerHTML = LU(d ? 'picture-in-picture-2' : 'columns-2'); b.classList.toggle('on', d);
     b.title = d ? 'Popup: let the tools float again, back where they were' : 'Side by side: put the open tools in a column at the side, so the page stays clear for writing';
-    z.textContent = '🔍'; z.classList.toggle('on', !!Z.box);
+    z.innerHTML = LU(Z.box ? 'zoom-out' : 'zoom-in'); z.classList.toggle('on', !!Z.box);
     z.title = Z.box ? 'Zoom out to the whole page' : 'Zoom in on the problem';
   }
 
@@ -329,21 +330,21 @@
   let menu = null;
   function addMenu() {
     const bar = $('bar'); if (!bar || $('dockCfg')) return;
-    const b = document.createElement('button'); b.id = 'dockCfg'; b.type = 'button'; b.textContent = '⚙'; b.title = 'Settings: tools side by side or popup, zoom to the problem, where the teacher guide goes';
+    const b = document.createElement('button'); b.id = 'dockCfg'; b.type = 'button'; b.innerHTML = LU('settings'); b.title = 'Settings: tools side by side or popup, zoom to the problem, where the teacher guide goes';
     const fb = $('fbBtn'); if (fb && fb.parentNode === bar) bar.insertBefore(b, fb); else bar.appendChild(b);
     menu = document.createElement('div'); menu.id = 'dockMenu';
-    menu.innerHTML = `<h3>⚙ Tool settings</h3>
-<label class="dmz"><input type="checkbox" data-k="zoom"> 🔍 Zoom in on the problem when a tool opens</label>
+    menu.innerHTML = `<h3>${LU('settings')} Tool settings</h3>
+<label class="dmz"><input type="checkbox" data-k="zoom"> ${LU('zoom-in')} Zoom in on the problem when a tool opens</label>
 <div class="dmg">Where the tools go:</div>
-<label><input type="radio" name="dockLay" value="float"> ⧉ Popup (the tools float over the lesson, and you can move them)</label>
-<label><input type="radio" name="dockLay" value="side"> ◫ Side by side, in a column (the lesson gets narrower)</label>
+<label><input type="radio" name="dockLay" value="float"> ${LU('picture-in-picture-2')} Popup (the tools float over the lesson, and you can move them)</label>
+<label><input type="radio" name="dockLay" value="side"> ${LU('columns-2')} Side by side, in a column (the lesson gets narrower)</label>
 <label><input type="radio" name="dockLay" value="auto"> Auto (side by side on a wide screen, popup on a small one)</label>
 <div class="dmg">Column side:</div>
 <label class="dmi"><input type="radio" name="dockSide" value="r"> Right</label><label class="dmi"><input type="radio" name="dockSide" value="l"> Left</label>
 <div class="dmg">Teacher guide (one at a time):</div>
-<label class="dmi"><input type="radio" name="guidePos" value="side"> ◧ Side</label><label class="dmi"><input type="radio" name="guidePos" value="top"> ⬒ Top</label><label class="dmi"><input type="radio" name="guidePos" value="bottom"> ⬓ Bottom</label>
+<label class="dmi"><input type="radio" name="guidePos" value="side"> ${LU('panel-right')} Side</label><label class="dmi"><input type="radio" name="guidePos" value="top"> ${LU('panel-top')} Top</label><label class="dmi"><input type="radio" name="guidePos" value="bottom"> ${LU('panel-bottom')} Bottom</label>
 <div class="dmg">Layout:</div>
-<label class="dmz"><input type="checkbox" data-k="aplus"> ✨ New layout (A+): calm stage, one side deck with tabs (on this device)</label>`;
+<label class="dmz"><input type="checkbox" data-k="aplus"> ${LU('layout-dashboard')} New layout (A+): calm stage, one side deck with tabs (on this device)</label>`;
     body.appendChild(menu);
     b.onclick = e => { e.stopPropagation(); menu.classList.toggle('open'); syncMenu(); };
     menu.addEventListener('click', e => e.stopPropagation());

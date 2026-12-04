@@ -29,7 +29,7 @@ html.aplus[data-dim] #stage,html.aplus[data-dim] .spage{filter:brightness(.8)}
 html.aplus .ap-ui{font-family:Lexend,'Segoe UI',sans-serif;color:var(--c-ink);-webkit-tap-highlight-color:transparent}
 html.aplus .ap-ui button{font-family:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
 html.aplus .ap-ui button:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
-html.aplus .ap-ui button[disabled]{opacity:.38;cursor:default}
+html.aplus .ap-ui button[disabled]{opacity:.45;cursor:default}
 @media (prefers-reduced-motion:reduce){html.aplus *{transition-duration:0ms!important;animation-duration:0ms!important}}
 
 /* ---------- generic touch buttons */
@@ -72,27 +72,25 @@ html.aplus #apHole{position:absolute;z-index:3;pointer-events:none;border-radius
 html.aplus #apHole.on{opacity:1}
 html.aplus body.popopen #apHole{display:none}
 /* the student sheet and the PDF: one page column moved by the camera (no scroll bars) */
-html.aplus #sheet,html.aplus #appdf{position:fixed!important;left:0!important;right:0!important;top:var(--ap-hdr)!important;bottom:var(--ap-bar)!important;overflow:hidden!important;padding:0!important;background:var(--c-stage)!important;touch-action:none}
-html.aplus #appdf{display:none;z-index:1}
-html.aplus body.ap-v-pdf #appdf{display:block}
-html.aplus body.ap-v-pdf #sheet{visibility:hidden!important;pointer-events:none}
+html.aplus #sheet{position:fixed!important;left:0!important;right:0!important;top:var(--ap-hdr)!important;bottom:var(--ap-bar)!important;overflow:hidden!important;padding:0!important;background:var(--c-stage)!important;touch-action:none}
 html.aplus .apcam{position:absolute;left:0;top:0;width:794px;transform-origin:0 0;will-change:transform}
 html.aplus .apcam.ap-anim{transition:transform .22s var(--ease)}
 html.aplus .apcam .spage{width:794px!important;margin:0 0 28px!important}
 html.aplus .apcam .spage .plabel{color:var(--c-mute);right:0}
-html.aplus #sheet .sheetmsg,html.aplus #appdf .sheetmsg{color:var(--c-ink);padding:40px;font:18px Lexend,sans-serif}
-html.aplus .apfocus{position:absolute;border:3px solid #FFC400;border-radius:10px;pointer-events:none;box-sizing:border-box;z-index:2}
-html.aplus body.ap-free .sfocus,html.aplus body.ap-free .apfocus{opacity:.55}
-html.aplus body.ap-panning #sheet,html.aplus body.ap-panning #appdf{cursor:grabbing}
-html.aplus body:not(.inking):not(.mg-on) #sheet,html.aplus body:not(.inking):not(.mg-on) #appdf{cursor:grab}
-html.aplus body.ap-fade #wrap,html.aplus body.ap-fade #sheet,html.aplus body.ap-fade #appdf{opacity:0}
-html.aplus #wrap,html.aplus #sheet,html.aplus #appdf{transition:opacity .2s var(--ease)}
+html.aplus #sheet .sheetmsg{color:var(--c-ink);padding:40px;font:18px Lexend,sans-serif}
+html.aplus body.ap-free .sfocus{opacity:.55}
+html.aplus body.ap-panning #sheet{cursor:grabbing}
+html.aplus body:not(.inking):not(.mg-on) #sheet{cursor:grab}
+html.aplus body.ap-fade #wrap,html.aplus body.ap-fade #sheet{opacity:0}
+html.aplus #wrap,html.aplus #sheet{transition:opacity .2s var(--ease)}
 
 /* ---------- camera column (sheet, PDF, and a slide with several boxes) */
 html.aplus #apCam{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:80px;z-index:24;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
   background:var(--c-panel);border-right:1px solid var(--c-line);transform:translateX(-100%);opacity:0;pointer-events:none;transition:transform .22s var(--ease),opacity .2s var(--ease)}
 html.aplus #apCam.on{transform:none;opacity:1;pointer-events:auto}
-html.aplus #apCam .ap-ib{width:64px;height:58px;font-size:24px}
+html.aplus #apCam .ap-ib{width:70px;height:60px;font-size:24px;padding-bottom:13px}
+html.aplus #apCam .ap-ib .ap-ic{width:26px;height:26px}
+html.aplus #apCam .ap-ib small{font-size:11px;bottom:3px;color:var(--c-ink);white-space:nowrap;letter-spacing:0}
 html.aplus #apCam .ap-ib.on{border-color:var(--c-acc);background:var(--c-acc-soft)}
 html.aplus #apCam .cellb{font-size:20px;font-weight:700}
 html.aplus #apCam .pg{font-size:13px;color:var(--c-mute);font-weight:700;text-align:center;line-height:1.2}
@@ -122,11 +120,13 @@ html.aplus .ap-tab.on{background:var(--c-panel);color:var(--c-ink);border-color:
 html.aplus .ap-tab.on::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--c-panel)}
 html.aplus .ap-tab.on.pinned{padding-right:12px}
 html.aplus .ap-tab .ti{font-size:22px;line-height:1}
-html.aplus .ap-tab .tn{display:block;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:84px;font-size:12px}
-html.aplus .ap-tab.on .tn{font-size:15px;max-width:120px}
+html.aplus .ap-tab .tn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;min-width:0;white-space:normal;overflow:hidden;overflow-wrap:normal;word-break:normal;line-height:1.1;max-width:96px;font-size:14px}  /* 14 px, two lines (tool audit A6) */
+html.aplus .ap-tab.on .tn{font-size:15px;max-width:140px}
 html.aplus #apPins .ap-tab:not(.on){min-width:58px;padding:0 3px}
 html.aplus #apTabbar [data-tidy][disabled]{display:none}
 html.aplus .ap-tab:not(.on) .tx,html.aplus .ap-tab:not(.on) .tpl{display:none}
+html.aplus .ap-tab .tx .ap-ic,html.aplus .ap-tab .tpl .ap-ic{width:22px;height:22px}
+html.aplus .ap-tab .tst .ap-ic{width:16px;height:16px;stroke-width:2.5}
 html.aplus .ap-tab .tx,html.aplus .ap-tab .tpl{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;font-size:18px;font-weight:700;color:inherit;display:inline-flex;align-items:center;justify-content:center;padding:0}
 html.aplus .ap-tab .tx:hover{background:var(--c-x-hover);color:var(--c-x-ink)}
 html.aplus .ap-tab .tpl:hover{background:var(--c-acc-soft)}
@@ -313,7 +313,7 @@ html.aplus .panel .pnew button{min-height:44px}
 html.aplus #apZones{position:fixed;inset:var(--ap-hdr) 0 var(--ap-bar) 0;z-index:44;pointer-events:none;opacity:0;transition:opacity .15s}
 html.aplus #apZones.on{opacity:1}
 html.aplus #apZones .zn{position:absolute;border:3px dashed var(--c-acc);border-radius:16px;background:color-mix(in srgb,var(--c-acc) 10%,transparent);display:flex;align-items:center;justify-content:center;transition:background .12s}
-html.aplus #apZones .zn span{background:var(--c-panel);color:var(--c-ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow)}
+html.aplus #apZones .zn span{display:inline-flex;align-items:center;gap:8px;background:var(--c-panel);color:var(--c-ink);font-weight:700;font-size:16px;padding:8px 14px;border-radius:12px;box-shadow:var(--shadow)}
 html.aplus #apZones .zn.hot{background:color-mix(in srgb,var(--c-acc) 28%,transparent);border-style:solid}
 html.aplus #apZones .zghost{position:absolute;border-radius:14px;background:color-mix(in srgb,var(--c-acc) 22%,transparent);border:3px solid var(--c-acc);opacity:0;transition:opacity .12s}
 html.aplus #apZones .zghost.on{opacity:1}
@@ -391,10 +391,11 @@ html.aplus body .panel.wyp .ph button.x:hover{background:var(--bad);color:#fff}
 html.aplus .panel.wyp .ph .pbtns,html.aplus .panel.wyp .ph .wybtns{gap:0}
 html.aplus .panel.wyp .ph .wyico{margin-right:4px}
 html.aplus .panel.wyp .wyt{border-radius:0 0 13px 13px}
-@container (max-width:560px){html.aplus .panel.wyp .ph .pt{font-size:0!important}html.aplus .panel.wyp .ph{padding-left:6px}}
-@container (max-width:470px){html.aplus body .panel.wyp .ph button.zm,html.aplus body .panel.wyp .ph button.zp{display:none}}
+@container (max-width:560px){html.aplus .panel.wyp .ph .pt{font-size:14px!important}html.aplus .panel.wyp .ph{padding-left:6px}}  /* the tool name stays (tool audit A5) */
+/* A− / A+ stay in a tab too (tool audit A4) */
 /* an overlay tool (ruler, protractor, angle) turns: the round handle at its bottom-left corner (double-tap: straight again) */
 html.aplus .panel .ap-rot{display:none}
+html.aplus .panel.ap-ovl .ap-rot .ap-ic{width:24px;height:24px}
 html.aplus .panel.ap-ovl .ap-rot{display:grid;place-items:center;position:absolute;left:-14px;bottom:-14px;width:46px;height:46px;border-radius:50%;background:var(--c-acc);color:#fff;
   border:3px solid var(--c-panel);box-shadow:0 2px 8px rgba(0,0,0,.35);font:700 22px/1 Lexend,sans-serif;cursor:grab;touch-action:none;z-index:4;user-select:none}
 html.aplus .panel.ap-ovl.ap-turning,html.aplus .panel.ap-ovl.ap-turning>.pb2{transition:none!important}
@@ -407,12 +408,10 @@ html.aplus #apBody.two.stack::after{top:calc(50% - 1px);bottom:auto;left:12px;ri
 html.aplus .ap-tab.second{background:var(--c-panel2);color:var(--c-ink);box-shadow:inset 0 -4px 0 var(--c-acc)}
 html.aplus #apTwo.on{background:var(--c-acc-soft);box-shadow:inset 0 0 0 2px var(--c-acc)}
 html.aplus #apdeck.collapsed #apTwo,html.aplus #apTwo[hidden]{display:none}
-/* the PDF view: the magic pens' marks (mirrored from the sheet page) and 💬 by each problem */
-html.aplus .appage .apmg{position:absolute;inset:0;pointer-events:none;z-index:3}
-html.aplus .appage .apmg svg{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
-html.aplus .appage .sqfb{position:absolute;z-index:6;transform:translate(-100%,-100%);margin:-4px 0 0 -4px;font-size:12px;line-height:1;padding:2px 3px;border:1px solid #9aaabd;border-radius:6px;background:rgba(255,255,255,.92);cursor:pointer;opacity:.55}
-html.aplus .appage .sqfb:hover{opacity:1;border-color:#1F5FA8}
-html.aplus body.inking .appage .sqfb{pointer-events:none;opacity:.2}
+/* a lesson with only a sheet PDF: a small note on the Sheet view (the magic pens are off there); classic's own note hides */
+html.aplus #apPdfNote{display:none;position:fixed;left:96px;top:calc(var(--ap-hdr) + 8px);z-index:30;max-width:min(560px,calc(100vw - 112px));padding:6px 12px;border-radius:8px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);font:13px Lexend,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+html.aplus body.ap-v-sheet #apPdfNote.on{display:block}
+html.aplus #sheet .sheetnote{display:none}
 
 /* laptop widths */
 @media (max-width:1500px){
@@ -510,5 +509,34 @@ html.aplus .ap-btn.quiet:hover{background:var(--c-hover)}
   html.aplus .ap-vb{min-width:54px;padding:4px 3px 3px}
   html.aplus .ap-cl .ap-seg button{min-width:54px;padding:0 6px}
 }
-@media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #appdf{display:none!important}
+@media print{html.aplus #aphdr,html.aplus #apbar,html.aplus #apdeck,html.aplus #apStage,html.aplus #apCam,html.aplus .ap-pop,html.aplus #apPdfNote{display:none!important}
   html.aplus #sheet{position:static!important;overflow:visible!important}html.aplus .apcam{transform:none!important;position:static!important}}
+
+/* Teach | Additional supports (Tim, 28 Nov): the guide card is Teach; the deck's "Additional supports" tab shows the
+   focused problem's supports (nav.js .gsplit is the source, hidden here); the strip's chips open that tab */
+html.aplus #guide details.gsplit{display:none!important}
+html.aplus #guide .tws-pt{font-size:16px}
+html.aplus .ap-tab{position:relative}
+html.aplus .ap-tab .tbadge{margin-left:4px;flex:none}
+html.aplus .ap-tab:not(.on) .tbadge{position:absolute;top:4px;right:4px;min-width:20px;height:20px;font-size:11.5px}
+html.aplus #apSupport .ap-sups{margin:6px 0 10px}
+html.aplus #apSupport .gsi{background:var(--c-panel2);font-size:16px;padding:8px 12px}
+html.aplus #apSupport .gsi .ap-sup{margin:0}
+html.aplus[data-theme=dark] #guide .tws-pt{background:#2C2140;border-left-color:#B48BE0;color:#E6DDF3}
+html.aplus[data-theme=dark] #guide .tws-pt .tws-pl{color:#C9A8F0}
+html.aplus[data-theme=dark] #guide .tws-wh,html.aplus[data-theme=dark] #guide .tws-wt .rs{color:#FF8A80}
+html.aplus[data-theme=dark] #guide .tws-stu .tws-stuh{color:#8AB8F5}
+html.aplus[data-theme=dark] #guide .tws-moreb{background:var(--c-panel2);color:#8FD694;border-color:#4F9A55}
+html.aplus[data-theme=dark] #guide .gsupstrip{background:#3A2A16;border-color:#FFB060}
+html.aplus[data-theme=dark] #guide .gss-l{color:#FFC98A}
+html.aplus[data-theme=dark] #guide .gss-c{background:#1A2129;color:#FFC98A;border-color:#FFB060}
+html.aplus[data-theme=dark] #guide .gss-c:hover{background:#FFB060;color:#1A2129}
+html.aplus[data-theme=dark] .tbadge{background:#FFB060;color:#1A2129}
+html.aplus[data-theme=dark] #apSupport .gsi{background:var(--c-panel2);border-left-color:#FFB060;color:var(--c-ink)}
+html.aplus[data-theme=dark] #apSupport .gsi .gsih{color:#FFC98A}
+html.aplus[data-theme=dark] #apSupport .gsi-np,html.aplus[data-theme=dark] #apSupport .gsi-cv,html.aplus[data-theme=dark] #apSupport .gsi-stuck{border-left-color:#6FCF97}
+html.aplus[data-theme=dark] #apSupport .gsi-np .gsih,html.aplus[data-theme=dark] #apSupport .gsi-cv .gsih,html.aplus[data-theme=dark] #apSupport .gsi-stuck .gsih{color:#8FE3B0}
+html.aplus[data-theme=dark] .gbnp{background:#18301E;color:#8FE3B0;border-color:#6FCF97}
+/* the header on a narrower screen (29 Nov): Back, Print and Full screen keep their icons (and titles), the lesson title stays */
+@media (max-width:1240px){html.aplus #aphdr :is(#apBack,#apHdrPrint,#apHdrFs) .bl{display:none}html.aplus #aphdr :is(#apBack,#apHdrPrint,#apHdrFs){min-width:56px;padding-left:10px;padding-right:10px}}
+@media (max-width:1100px){html.aplus #aphdr #apNp .bl{font-size:0}html.aplus #aphdr #apNp .bl::after{content:'No writing';font-size:17px}}

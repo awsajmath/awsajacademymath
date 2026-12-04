@@ -86,7 +86,7 @@
       return { title: `Cube ${j + 1} of tower ${i + 1}`, acts: [
         { id: 'brk', ic: 'brk', label: 'Break the tower here', hint: 'Or drag this cube to the dashed place', pri: true, dis: j === 0, why: 'This is the bottom cube', run: () => this.moveUp(ctx, ref.id, s.tw.length) },
         { id: 'add', ic: 'plus', label: 'Add a cube on top', hint: 'The tower grows by 1', run: () => this.addTop(ctx, i) },
-        W2.colAct(() => s.col[ref.id] || null, c => this.setCol(ctx, 'c' + ref.id, c), 'Colour this cube'),
+        W2.colAct(() => s.col[ref.id] || null, c => this.setCol(ctx, 'c' + ref.id, c), 'Color this cube'),
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => this.take(ctx, [ref.id]) }] };
     },
     towerActs(ctx, i) {
@@ -94,7 +94,7 @@
       return { title: `Tower ${i + 1}: ${W2.plural(t.length, 'cube')}`, acts: [
         { id: 'add', ic: 'plus', label: 'Add a cube', hint: 'On top of this tower', pri: true, dis: t.length >= MAXH, why: `Up to ${MAXH} cubes in a tower`, run: () => this.addTop(ctx, i) },
         { id: 'sub', ic: 'minus', label: 'Take a cube', hint: 'From the top of this tower', dis: !t.length, why: 'This tower has no cubes', run: () => { delete s.col[t.pop().id]; } },
-        W2.colAct(() => t.length ? s.col[t[0].id] || null : null, c => t.forEach(x => this.setCol(ctx, 'c' + x.id, c)), 'Colour every cube in this tower', 'Colour the tower'),
+        W2.colAct(() => t.length ? s.col[t[0].id] || null : null, c => t.forEach(x => this.setCol(ctx, 'c' + x.id, c)), 'Color every cube in this tower', 'Color the tower'),
         { id: 'del', ic: 'trash', label: 'Take the tower away', hint: 'Takes away the tower and its cubes', dis: s.tw.length < 2, why: 'Keep at least 1 tower', close: true, run: () => { t.forEach(c => delete s.col[c.id]); s.tw.splice(i, 1); } }] };
     },
     groupActs(ctx, ref) {
@@ -104,7 +104,7 @@
           const ord = s.tw.flat().filter(c => ref.ids.includes(c.id)), to = this.find(s, ord[0].id)[0];
           if (s.tw[to].filter(c => !ref.ids.includes(c.id)).length + ord.length > MAXH) { ctx.toast(`Up to ${MAXH} cubes in a tower`); return false; }
           s.tw = s.tw.map(t => t.filter(c => !ref.ids.includes(c.id))); s.tw[to].push(...ord); } },
-        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'c' + i, c)), 'Show these cubes in one colour', 'Colour them'),
+        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'c' + i, c)), 'Show these cubes in one color', 'Color them'),
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled cubes', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
     },
     tap(ctx, el, at) {
@@ -138,13 +138,13 @@
     newC(ctx) { const G = geo(ctx.s); return P2S(ctx, G.tx(G.T) + Q / 2, G.base - Q * 1.5); },
     help: [
       { demo: 'drag', say: 'Drag a cube onto another tower. The cubes above it come too.', show: ctx => { const s = ctx.s, j = Math.max(0, s.tw[0].length - 1); return { pts: [def.cubeC(ctx, 0, j), s.tw.length > 1 ? def.cubeC(ctx, 1, s.tw[1].length) : def.newC(ctx)] }; } },
-      { demo: 'tap', say: 'Tap a cube to break the tower there, or colour it.', show: ctx => ({ tap: true, pts: [def.cubeC(ctx, 0, Math.max(0, ctx.s.tw[0].length - 1))] }) },
+      { demo: 'tap', say: 'Tap a cube to break the tower there, or color it.', show: ctx => ({ tap: true, pts: [def.cubeC(ctx, 0, Math.max(0, ctx.s.tw[0].length - 1))] }) },
       { demo: 'circle', say: 'Draw a ring around cubes to join them into 1 tower.', show: ctx => { const G = geo(ctx.s); return { pts: ellipse(ctx, G.tx(0) + Q * 1.2, G.base - Q * 1.5, Q * 2.2, Q * 1.8) }; } },
       { demo: 'field', say: 'Tap a ? to see how many cubes.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
     ],
     tips: ['Ask "Which tower is taller? How many more?" Line the towers up at the bottom, then look at the difference.',
       'Break a tower of 10 into 6 and 4 (tap a cube) to show a number bond; join them again with a ring.',
-      'Each tower starts in its own colour, so a moved cube shows where it came from.',
+      'Each tower starts in its own color, so a moved cube shows where it came from.',
       'The dashed place on the right makes a new tower: drag cubes there.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), j = Math.max(0, ctx.s.tw[0].length - 1), [x, y] = G.at(0, j); return R2S(ctx, x, y, Q, Q); }, say: 'Tap a cube to see what you can do.', side: 'right' },

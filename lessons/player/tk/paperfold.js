@@ -181,10 +181,10 @@
         { id: 'colsh', ic: 'fill', label: 'Shade this column', hint: 'Shades one way (orange)', pri: true, run: () => this.line(ctx, i, 'c') },
         { id: 'rowsh', ic: 'fill', label: 'Shade this row', hint: 'Shades the other way (blue)', run: () => this.line(ctx, i, 'r') },
         { id: 'shade', ic: 'tap', label: a[i] ? 'Rub out this part' : 'Shade just this part', hint: 'Or drag across parts to shade', run: () => { if (a[i]) { a[i] = 0; s.on = a.join(''); delete s.col['p' + i]; } else this.toggle(ctx, i, 1); } },
-        W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Colour this part')] };
+        W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Color this part')] };
       return { title: `1 ${PC.denWord(s.p)} of the strip`, acts: [
         { id: 'shade', ic: 'tap', label: a[i] ? 'Rub out this part' : 'Shade this part', hint: 'Or drag across parts to shade them', pri: true, run: () => this.toggle(ctx, i) },
-        W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Shade it in a colour'),
+        W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Shade it in a color'),
         { id: 'again', ic: 'split', label: 'Fold it in half again', hint: 'Twice as many parts, each half the size', dis: s.p * 2 > MAXP, why: `Up to ${MAXP} parts`, close: true, run: () => this.fold(ctx, 2) },
         { id: 'lab', ic: 'pencil', label: s.lab ? 'Hide the fractions' : 'Write the fractions', hint: 'Names each part', run: () => { s.lab = !s.lab; } }] };
     },
@@ -239,7 +239,7 @@
       { demo: 'drag', say: 'Drag the grip over to the other edge to fold the paper in half.', show: ctx => ({ pts: [def.gripC(ctx), P2S(ctx, ctx.s.sq ? QX + 20 : X0 + 20, ctx.s.sq ? QY + SQ / 2 : SY + SH / 2)] }) },
       { demo: 'tap', say: 'Tap the folded paper and open it. Count the equal parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, ctx.s.sq ? QX + 60 : X0 + 60, ctx.s.sq ? QY + 60 : SY + SH / 2)] }) },
       { demo: 'paint', say: 'Drag across parts to shade them.', show: ctx => ({ pts: [def.partC(ctx, 0), def.partC(ctx, 2)] }) },
-      { demo: 'tap', say: 'Tap a part to shade it, colour it or fold again.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0)] }) },
+      { demo: 'tap', say: 'Tap a part to shade it, color it or fold again.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0)] }) },
       { demo: 'field', say: 'Tap the ? to see how much is shaded.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f.big button')] }) },
     ],
     tips: ['Fold in half, then in half again, then open: "How many equal parts? Count the creases." 3 creases make 4 parts.',

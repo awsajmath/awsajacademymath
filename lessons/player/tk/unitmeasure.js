@@ -85,7 +85,7 @@
           : { id: 'units', ic: 'plus', label: s.unit === 'clips' ? 'Measure with paperclips' : 'Measure with cubes', hint: 'Count the units under it', pri: true, run: () => { s.units = true; } },
         { id: 'line', ic: 'tap', label: 'Line up the ends', hint: 'Or drag them to the start line', pri: !lined, dis: lined, why: 'The ends are lined up', run: () => { s.off = s.off.map(() => 0); } },
         { id: 'longer', ic: 'plus', label: s.h ? 'Add a cube on top' : 'Make it 1 longer', hint: 'Or drag the white circle', dis: o.len >= 15, why: 'Up to 15', run: () => { o.len = Math.min(15, Math.round(o.len) + 1); } },
-        W3.colAct(() => s.col['i' + i] || null, c => this.setCol(ctx, 'i' + i, c), 'Colour the ' + o.name)] };
+        W3.colAct(() => s.col['i' + i] || null, c => this.setCol(ctx, 'i' + i, c), 'Color the ' + o.name)] };
     },
     tap(ctx, el, at) {
       TK.closePops();

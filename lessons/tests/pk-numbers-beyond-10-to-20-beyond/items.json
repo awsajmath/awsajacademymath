@@ -1,0 +1,1858 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.CC.7",
+ "name": "Numbers Beyond 10 (to 20 & Beyond)",
+ "grade": "PK",
+ "strand": "Counting and Place Value",
+ "slug": "pk-numbers-beyond-10-to-20-beyond",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "PK_Build_numbers_beyond_10_10_13",
+     "title": "Build numbers beyond 10 (10 -13)",
+     "week": "W27",
+     "codes": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Continue_patterns_beyond_10_10_13",
+     "title": "Continue patterns beyond 10 (10-13)",
+     "week": "W27",
+     "codes": [
+      "K.CC.A.2",
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Build_numbers_beyond_10_14_20",
+     "title": "Build numbers beyond 10 (14-20)",
+     "week": "W27",
+     "codes": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Continue_patterns_beyond_10_14_20",
+     "title": "Continue patterns beyond 10 (14-20)",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.2",
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Verbal_counting_beyond_20",
+     "title": "Verbal counting beyond 20",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Verbal_counting_patterns",
+     "title": "Verbal counting patterns",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.1",
+      "K.CC.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Continue_patterns_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Verbal_counting_beyond_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Verbal_counting_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Verbal_counting_beyond_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Verbal_counting_patterns as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-beyond-10-to-20-beyond/standard-pre.pdf",
+     "key": "pk-numbers-beyond-10-to-20-beyond/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_7-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Build 13. Say: “13 has 10 and ___.”",
+       "form_prompt": "Build 13. Say: “13 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 and 3: “13 has 10 and 3.”",
+       "answer_full": "10 and 3: “13 has 10 and 3.”",
+       "points": 1,
+       "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Say what comes after 10. Count on: 11, 12, ___.",
+       "form_prompt": "Say what comes after 10. Count on: 11, 12, ___.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 comes after 10; 11, 12, 13",
+       "accept": [
+        "11 comes after 10; 11, 12, 13",
+        "11 comes after 10, 11, 12, 13"
+       ],
+       "paper_answer": "11 comes after 10; 11, 12, 13",
+       "answer_full": "11 comes after 10; 11, 12, 13",
+       "points": 1,
+       "help": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_10_13",
+        "title": "Continue patterns beyond 10 (10-13)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "points": 1,
+       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "accept": [
+        "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+        "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
+        "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+       ],
+       "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "points": 1,
+       "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stairs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Start at 18. Count on. Say what comes after 24.",
+       "form_prompt": "Start at 18. Count on. Say what comes after 24.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "accept": [
+        "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+        "18, 19, 20, 21, 22, 23, 24, 25, 25 comes after 24"
+       ],
+       "paper_answer": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "answer_full": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "points": 1,
+       "help": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Say what comes after 19. Say what comes after 29.",
+       "form_prompt": "Say what comes after 19. Say what comes after 29.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20 and 30",
+       "accept": [
+        "20 and 30"
+       ],
+       "paper_answer": "20 and 30",
+       "answer_full": "20 and 30",
+       "points": 1,
+       "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-beyond-10-to-20-beyond/standard-post.pdf",
+     "key": "pk-numbers-beyond-10-to-20-beyond/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_7-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the pom-poms. Circle the number.",
+       "form_prompt": "Count the pom-poms. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (10 and 1)",
+       "points": 1,
+       "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the number that comes after 11.",
+       "form_prompt": "Circle the number that comes after 11. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_10_13",
+        "title": "Continue patterns beyond 10 (10-13)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Circle its number.",
+       "form_prompt": "Find the missing tower. Circle its number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count the fish. Circle how many.",
+       "form_prompt": "Count the fish. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22",
+       "accept": [
+        "22"
+       ],
+       "paper_answer": "22",
+       "answer_full": "22 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Circle the number that comes after 39.",
+       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40"
+       ],
+       "paper_answer": "40",
+       "answer_full": "40",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "PK_Build_numbers_beyond_10_10_13",
+     "title": "Build numbers beyond 10 (10 -13)",
+     "week": "W27",
+     "codes": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Continue_patterns_beyond_10_10_13",
+     "title": "Continue patterns beyond 10 (10-13)",
+     "week": "W27",
+     "codes": [
+      "K.CC.A.2",
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Build_numbers_beyond_10_14_20",
+     "title": "Build numbers beyond 10 (14-20)",
+     "week": "W27",
+     "codes": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Continue_patterns_beyond_10_14_20",
+     "title": "Continue patterns beyond 10 (14-20)",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.2",
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Verbal_counting_beyond_20",
+     "title": "Verbal counting beyond 20",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Verbal_counting_patterns",
+     "title": "Verbal counting patterns",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.1",
+      "K.CC.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Continue_patterns_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Verbal_counting_beyond_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Verbal_counting_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Verbal_counting_beyond_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Verbal_counting_patterns as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-beyond-10-to-20-beyond/priority-pre.pdf",
+     "key": "pk-numbers-beyond-10-to-20-beyond/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_7-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Build 13. Say: “13 has 10 and ___.”",
+       "form_prompt": "Build 13. Say: “13 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 and 3: “13 has 10 and 3.”",
+       "answer_full": "10 and 3: “13 has 10 and 3.”",
+       "points": 1,
+       "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Say what comes after 10. Count on: 11, 12, ___.",
+       "form_prompt": "Say what comes after 10. Count on: 11, 12, ___.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 comes after 10; 11, 12, 13",
+       "accept": [
+        "11 comes after 10; 11, 12, 13",
+        "11 comes after 10, 11, 12, 13"
+       ],
+       "paper_answer": "11 comes after 10; 11, 12, 13",
+       "answer_full": "11 comes after 10; 11, 12, 13",
+       "points": 1,
+       "help": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_10_13",
+        "title": "Continue patterns beyond 10 (10-13)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "points": 1,
+       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "accept": [
+        "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+        "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
+        "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+       ],
+       "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "points": 1,
+       "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stairs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Start at 18. Count on. Say what comes after 24.",
+       "form_prompt": "Start at 18. Count on. Say what comes after 24.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "accept": [
+        "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+        "18, 19, 20, 21, 22, 23, 24, 25, 25 comes after 24"
+       ],
+       "paper_answer": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "answer_full": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "points": 1,
+       "help": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Say what comes after 19. Say what comes after 29.",
+       "form_prompt": "Say what comes after 19. Say what comes after 29.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20 and 30",
+       "accept": [
+        "20 and 30"
+       ],
+       "paper_answer": "20 and 30",
+       "answer_full": "20 and 30",
+       "points": 1,
+       "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-beyond-10-to-20-beyond/priority-post.pdf",
+     "key": "pk-numbers-beyond-10-to-20-beyond/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_7-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the pom-poms. Circle the number.",
+       "form_prompt": "Count the pom-poms. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (10 and 1)",
+       "points": 1,
+       "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the number that comes after 11.",
+       "form_prompt": "Circle the number that comes after 11. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_10_13",
+        "title": "Continue patterns beyond 10 (10-13)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Circle its number.",
+       "form_prompt": "Find the missing tower. Circle its number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count the fish. Circle how many.",
+       "form_prompt": "Count the fish. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22",
+       "accept": [
+        "22"
+       ],
+       "paper_answer": "22",
+       "answer_full": "22 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Circle the number that comes after 39.",
+       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40"
+       ],
+       "paper_answer": "40",
+       "answer_full": "40",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W28",
+   "lessons": [
+    {
+     "id": "PK_Build_numbers_beyond_10_10_13",
+     "title": "Build numbers beyond 10 (10 -13)",
+     "week": "W27",
+     "codes": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Continue_patterns_beyond_10_10_13",
+     "title": "Continue patterns beyond 10 (10-13)",
+     "week": "W27",
+     "codes": [
+      "K.CC.A.2",
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Build_numbers_beyond_10_14_20",
+     "title": "Build numbers beyond 10 (14-20)",
+     "week": "W27",
+     "codes": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Continue_patterns_beyond_10_14_20",
+     "title": "Continue patterns beyond 10 (14-20)",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.2",
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Verbal_counting_beyond_20",
+     "title": "Verbal counting beyond 20",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Verbal_counting_patterns",
+     "title": "Verbal counting patterns",
+     "week": "W28",
+     "codes": [
+      "K.CC.A.1",
+      "K.CC.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Continue_patterns_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Verbal_counting_beyond_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Verbal_counting_patterns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_10_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Verbal_counting_beyond_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.7 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Verbal_counting_patterns as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-beyond-10-to-20-beyond/essential-pre.pdf",
+     "key": "pk-numbers-beyond-10-to-20-beyond/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_7-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Build 13. Say: “13 has 10 and ___.”",
+       "form_prompt": "Build 13. Say: “13 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 and 3: “13 has 10 and 3.”",
+       "answer_full": "10 and 3: “13 has 10 and 3.”",
+       "points": 1,
+       "help": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Say what comes after 10. Count on: 11, 12, ___.",
+       "form_prompt": "Say what comes after 10. Count on: 11, 12, ___.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 comes after 10; 11, 12, 13",
+       "accept": [
+        "11 comes after 10; 11, 12, 13",
+        "11 comes after 10, 11, 12, 13"
+       ],
+       "paper_answer": "11 comes after 10; 11, 12, 13",
+       "answer_full": "11 comes after 10; 11, 12, 13",
+       "points": 1,
+       "help": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 10. Count on: 11, 12, ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_10_13",
+        "title": "Continue patterns beyond 10 (10-13)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Color 16 cubes. Say: “16 has 10 and ___.”",
+       "form_prompt": "Color 16 cubes. Say: “16 has 10 and ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "answer_full": "10 cubes and 6 more: “16 has 10 and 6.”",
+       "points": 1,
+       "help": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color 16 cubes. Say: “16 has 10 and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form_prompt": "Find the missing tower. Say: “___ comes after ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "accept": [
+        "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+        "13: “13 comes after 12 and before 14.” Then: after 18 is 19, before 16 is 15",
+        "13: “13 comes after 12 and before 14.” then: after 18 is 19; before 16 is 15"
+       ],
+       "paper_answer": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "answer_full": "13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15",
+       "points": 1,
+       "help": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing tower. Say: “___ comes after ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stairs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Start at 18. Count on. Say what comes after 24.",
+       "form_prompt": "Start at 18. Count on. Say what comes after 24.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "accept": [
+        "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+        "18, 19, 20, 21, 22, 23, 24, 25, 25 comes after 24"
+       ],
+       "paper_answer": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "answer_full": "18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24",
+       "points": 1,
+       "help": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start at 18. Count on. Say what comes after 24.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "ntrack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Say what comes after 19. Say what comes after 29.",
+       "form_prompt": "Say what comes after 19. Say what comes after 29.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20 and 30",
+       "accept": [
+        "20 and 30"
+       ],
+       "paper_answer": "20 and 30",
+       "answer_full": "20 and 30",
+       "points": 1,
+       "help": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Say what comes after 19. Say what comes after 29.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-beyond-10-to-20-beyond/essential-post.pdf",
+     "key": "pk-numbers-beyond-10-to-20-beyond/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_7-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the pom-poms. Circle the number.",
+       "form_prompt": "Count the pom-poms. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 (10 and 1)",
+       "points": 1,
+       "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_10_13",
+        "title": "Build numbers beyond 10 (10 -13)",
+        "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the number that comes after 11.",
+       "form_prompt": "Circle the number that comes after 11. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 11.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_10_13",
+        "title": "Continue patterns beyond 10 (10-13)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-10-13/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the cubes. Circle the number.",
+       "form_prompt": "Count the cubes. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Build_numbers_beyond_10_14_20",
+        "title": "Build numbers beyond 10 (14-20)",
+        "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Find the missing tower. Circle its number.",
+       "form_prompt": "Find the missing tower. Circle its number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count the fish. Circle how many.",
+       "form_prompt": "Count the fish. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "22",
+       "accept": [
+        "22"
+       ],
+       "paper_answer": "22",
+       "answer_full": "22 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the fish. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-5.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_7-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Circle the number that comes after 39.",
+       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40"
+       ],
+       "paper_answer": "40",
+       "answer_full": "40",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 39.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-beyond-10-to-20-beyond/paper/PK_CC_7-essential-post-6.png",
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

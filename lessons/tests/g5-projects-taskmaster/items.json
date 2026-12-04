@@ -1,0 +1,709 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G5.OA.3",
+ "name": "Projects & Taskmaster",
+ "grade": "G5",
+ "strand": "Multiplication, Division, Operations",
+ "slug": "g5-projects-taskmaster",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W38",
+   "lessons": [
+    {
+     "id": "G5_Consolidation_of_arithmetic",
+     "title": "Consolidation of arithmetic",
+     "week": "W38",
+     "codes": [
+      "5.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Problem_solving_across_strands",
+     "title": "Problem solving across strands",
+     "week": "W38",
+     "codes": [
+      "5.MD.A.1",
+      "5.NBT.B.7",
+      "5.NF.B.6",
+      "5.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Endofyear_investigation_projects",
+     "title": "End-of-year investigation projects",
+     "week": "W38",
+     "codes": [
+      "5.NBT.B.7",
+      "5.MD.B.2",
+      "5.MD.C.5",
+      "5.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Reasoning_tasks",
+     "title": "Reasoning tasks",
+     "week": "W38",
+     "codes": [
+      "5.NBT.A.3.B",
+      "5.NF.B.5",
+      "5.G.B.3",
+      "4.OA.B.4",
+      "5.OA.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Consolidation_of_arithmetic as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Endofyear_investigation_projects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Reasoning_tasks as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Consolidation_of_arithmetic as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Endofyear_investigation_projects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Reasoning_tasks as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g5-projects-taskmaster/standard-pre.pdf",
+     "key": "g5-projects-taskmaster/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G5_OA_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Circle all the expressions with a value of 24.",
+       "form_prompt": "Circle all the expressions with a value of 24.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "30 − 3 × 2",
+        "2 + 4 × 4",
+        "48 ÷ (4 − 2)",
+        "(2 + 4) × 4"
+       ],
+       "answer": "(2 + 4) × 4, 48 ÷",
+       "accept": [
+        "(2 + 4) × 4, 48 ÷"
+       ],
+       "paper_answer": "(2 + 4) × 4, 48 ÷",
+       "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+       "points": 1,
+       "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 − 3 × 2 2 + 4 × 4 48 ÷ (4 − 2) (2 + 4) × 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Consolidation_of_arithmetic",
+        "title": "Consolidation of arithmetic",
+        "url": "/lessons/g5-consolidation-of-arithmetic/",
+        "week": "W38",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_OA_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1",
+        "5.NBT.B.7"
+       ],
+       "prompt": "5 tickets cost QR 5.50 each. Find the total cost.",
+       "form_prompt": "5 tickets cost QR 5.50 each. Find the total cost. QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27",
+       "accept": [
+        "27"
+       ],
+       "paper_answer": "QR 27.50",
+       "answer_full": "QR 27.50",
+       "points": 1,
+       "help": "Say: \"5 tickets cost QR 5.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 tickets cost QR 5.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Problem_solving_across_strands",
+        "title": "Problem solving across strands",
+        "url": "/lessons/g5-problem-solving-across-strands/",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "7.5": "5.5",
+        "22.5": "27.5"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1",
+        "5.NBT.B.7"
+       ],
+       "prompt": "Ali has QR 40. He buys a pen for QR 4.45. How much is left?",
+       "form_prompt": "Ali has QR 40. He buys a pen for QR 4.45. How much is left? QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "35",
+       "accept": [
+        "35"
+       ],
+       "paper_answer": "QR 35.55",
+       "answer_full": "QR 35.55",
+       "points": 1,
+       "help": "Say: \"Ali has QR 40. He buys a pen for QR 4.45. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Ali has QR 40. He buys a pen for QR 4.45. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Problem_solving_across_strands",
+        "title": "Problem solving across strands",
+        "url": "/lessons/g5-problem-solving-across-strands/",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.75": "4.45",
+        "20": "40",
+        "15.25": "35.55"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "prompt": "30 students chose a color. 6 chose red. What fraction chose red?",
+       "form_prompt": "30 students chose a color. 6 chose red. What fraction chose red?",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/5",
+       "accept": [
+        "1/5"
+       ],
+       "paper_answer": "1/5",
+       "answer_full": "1/5",
+       "points": 1,
+       "help": "Say: \"30 students chose a color. 6 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"30 students chose a color. 6 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "4": "5",
+        "20": "30"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "prompt": "A garden bed is 6 m long and 4 m wide. Find the area.",
+       "form_prompt": "A garden bed is 6 m long and 4 m wide. Find the area. ___ m²",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24 m²",
+       "answer_full": "24 m²",
+       "points": 1,
+       "help": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A garden bed is 6 m long and 4 m wide. Find the area.\" Point to the picture. Read the answer line: \"blank m²\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ m²",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_OA_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.3.B",
+        "5.NF.B.5"
+       ],
+       "prompt": "0.4 is greater than 0.38. Circle True or False.",
+       "form_prompt": "0.4 is greater than 0.38. Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (0.40 > 0.38)",
+       "points": 1,
+       "help": "Say: \"0.4 is greater than 0.38. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"0.4 is greater than 0.38. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Reasoning_tasks",
+        "title": "Reasoning tasks",
+        "url": "/lessons/g5-reasoning-tasks/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.58": "0.38",
+        "0.6": "0.4"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "5.NBT.A.3.B",
+        "5.NF.B.5"
+       ],
+       "prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
+       "form_prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "always",
+        "sometimes",
+        "never"
+       ],
+       "answer": "always",
+       "accept": [
+        "always"
+       ],
+       "paper_answer": "always",
+       "answer_full": "always",
+       "points": 1,
+       "help": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "always sometimes never",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G5_Reasoning_tasks",
+        "title": "Reasoning tasks",
+        "url": "/lessons/g5-reasoning-tasks/",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g5-projects-taskmaster/standard-post.pdf",
+     "key": "g5-projects-taskmaster/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G5_OA_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Circle all the expressions with a value of 24.",
+       "form_prompt": "Circle all the expressions with a value of 24.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "2 + 4 × 4",
+        "30 − 3 × 2",
+        "48 ÷ (4 − 2)",
+        "(2 + 4) × 4"
+       ],
+       "answer": "(2 + 4) × 4, 48 ÷",
+       "accept": [
+        "(2 + 4) × 4, 48 ÷"
+       ],
+       "paper_answer": "(2 + 4) × 4, 48 ÷",
+       "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+       "points": 1,
+       "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 + 4 × 4 30 − 3 × 2 48 ÷ (4 − 2) (2 + 4) × 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G5_Consolidation_of_arithmetic",
+        "title": "Consolidation of arithmetic",
+        "url": "/lessons/g5-consolidation-of-arithmetic/",
+        "week": "W38",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_OA_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1",
+        "5.NBT.B.7"
+       ],
+       "prompt": "5 tickets cost QR 8.50 each. Find the total cost.",
+       "form_prompt": "5 tickets cost QR 8.50 each. Find the total cost. QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42"
+       ],
+       "paper_answer": "QR 42.50",
+       "answer_full": "QR 42.50",
+       "points": 1,
+       "help": "Say: \"5 tickets cost QR 8.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"5 tickets cost QR 8.50 each. Find the total cost.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "G5_Problem_solving_across_strands",
+        "title": "Problem solving across strands",
+        "url": "/lessons/g5-problem-solving-across-strands/",
+        "week": "W38",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "7.5": "8.5",
+        "22.5": "42.5"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1",
+        "5.NBT.B.7"
+       ],
+       "prompt": "Ali has QR 40. He buys a pen for QR 1.75. How much is left?",
+       "form_prompt": "Ali has QR 40. He buys a pen for QR 1.75. How much is left? QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "38",
+       "accept": [
+        "38"
+       ],
+       "paper_answer": "QR 38.25",
+       "answer_full": "QR 38.25",
+       "points": 1,
+       "help": "Say: \"Ali has QR 40. He buys a pen for QR 1.75. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Ali has QR 40. He buys a pen for QR 1.75. How much is left?\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "G5_Problem_solving_across_strands",
+        "title": "Problem solving across strands",
+        "url": "/lessons/g5-problem-solving-across-strands/",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4.75": "1.75",
+        "20": "40",
+        "15.25": "38.25"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "prompt": "12 students chose a color. 4 chose red. What fraction chose red?",
+       "form_prompt": "12 students chose a color. 4 chose red. What fraction chose red?",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/3",
+       "accept": [
+        "1/3"
+       ],
+       "paper_answer": "1/3",
+       "answer_full": "1/3",
+       "points": 1,
+       "help": "Say: \"12 students chose a color. 4 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"12 students chose a color. 4 chose red. What fraction chose red?\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3",
+        "20": "12"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "5.NBT.B.7",
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the perimeter of the garden bed.",
+       "form_prompt": "Find the perimeter of the garden bed. ___ m",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 m",
+       "answer_full": "20 m",
+       "points": 1,
+       "help": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter of the garden bed.\" Point to the picture. Read the answer line: \"blank m\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ m",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-5.png",
+       "source_lesson": {
+        "id": "G5_Endofyear_investigation_projects",
+        "title": "End-of-year investigation projects",
+        "url": "/lessons/g5-end-of-year-investigation-projects/",
+        "week": "W38",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_OA_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NBT.A.3.B",
+        "5.NF.B.5"
+       ],
+       "prompt": "0.7 is greater than 0.68. Circle True or False.",
+       "form_prompt": "0.7 is greater than 0.68. Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True (0.70 > 0.68)",
+       "points": 1,
+       "help": "Say: \"0.7 is greater than 0.68. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"0.7 is greater than 0.68. Circle True or False.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "G5_Reasoning_tasks",
+        "title": "Reasoning tasks",
+        "url": "/lessons/g5-reasoning-tasks/",
+        "week": "W38",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "0.58": "0.68",
+        "0.6": "0.7"
+       }
+      },
+      {
+       "id": "G5_OA_3-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "5.NBT.A.3.B",
+        "5.NF.B.5"
+       ],
+       "prompt": "An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.",
+       "form_prompt": "An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "always",
+        "sometimes",
+        "never"
+       ],
+       "answer": "always",
+       "accept": [
+        "always"
+       ],
+       "paper_answer": "always",
+       "answer_full": "always",
+       "points": 1,
+       "help": "Say: \"An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "always sometimes never",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-7.png",
+       "source_lesson": {
+        "id": "G5_Reasoning_tasks",
+        "title": "Reasoning tasks",
+        "url": "/lessons/g5-reasoning-tasks/",
+        "week": "W38",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -16,7 +16,7 @@ Every 💬 on the site sends a note to the My Teaching tracker (`awsaj-math-trac
 waits in the teacher's browser (the 💬 button shows how many). Nothing is lost: once the steps below are done, the waiting
 notes are sent automatically the next time that teacher opens a lesson or the home page (and every 3 minutes while one is open).
 
-Teachers read the notes at **`lessons/feedback.html`** (https://timjmills.github.io/awsajacademymath/lessons/feedback.html):
+Teachers read the notes at **`lessons/feedback.html`** (https://awsaj-math.tjm-my-worker.workers.dev/lessons/feedback.html):
 filters for type, grade, lesson, tool, tag and status, counts per tool and per problem, and Mark done. Until the route is
 installed it says so and shows the notes waiting in that browser (with a Download button).
 
@@ -105,7 +105,7 @@ async function handleFeedback(request, env) {
   if (!url.pathname.startsWith('/api/feedback')) return null;
   const WHO = null;                    // ← the Worker's own "who is signed in" function, e.g. getTeacher (Step 3.5)
   const db = env.DB;                   // ← the D1 binding name from Step 1
-  const cors = { 'access-control-allow-origin': 'https://timjmills.github.io',
+  const cors = { 'access-control-allow-origin': allowOriginFor(request.headers.get('Origin'), env), 'vary': 'Origin',   // allow-list: tracker/feedback.js
     'access-control-allow-headers': 'content-type,authorization', 'access-control-allow-methods': 'GET,POST,OPTIONS' };
   const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { ...cors, 'content-type': 'application/json' } });
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...cors, 'access-control-max-age': '86400' } });

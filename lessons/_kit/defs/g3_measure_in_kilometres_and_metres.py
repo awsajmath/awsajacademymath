@@ -25,7 +25,8 @@ L = dict(
     id="G3_Measure_in_kilometres_and_metres", warm_h=30, check_h=46,
     tools=["convert", "numberline", "barmodel", "partwhole"],
     grade="Grade 3",
-    title="Measure in kilometres and metres",
+    title="Measure in kilometers and meters",
+    slug="g3-measure-in-kilometres-and-metres",  # old title "Measure in kilometres and metres" (UK spelling): the slug keeps the live URL
     ican="I can measure long distances in kilometers and meters. 1 km = 1,000 m.",
     ccss="4.MD.A.1",
     wrm="WRM Year 4 · Spring Block 2 · Step 1",
@@ -246,4 +247,4 @@ L["warm4_guides"] = [
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")
-L["enrichment"] = "Beyond the Grade 3 CCSS: Kilometres and metres (1 km = 1,000 m) are Grade 4 (4.MD.A.1)."
+L["enrichment"] = "Beyond the Grade 3 CCSS: Kilometers and meters (1 km = 1,000 m) are Grade 4 (4.MD.A.1)."

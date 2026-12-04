@@ -1,0 +1,614 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.counting-place-value.G3",
+ "name": "Counting and Place Value, Grade 3",
+ "grade": "G3",
+ "strand": "Counting and Place Value",
+ "slug": "rung-counting-place-value-g3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G3_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "week": "W12",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W12",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_10",
+     "title": "Round to the nearest 10",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_the_nearest_100",
+     "title": "Round to the nearest 100",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W14",
+     "codes": [
+      "3.NBT.A.1",
+      "4.NBT.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung pre 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung pre 2",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung pre 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Number_line_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung post 1",
+      "rule": "ccss",
+      "msg": "2.NBT.A.3 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Partition_numbers_to_1000 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung post 2",
+      "rule": "ccss",
+      "msg": "2.MD.B.6 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung post 2",
+      "rule": "ccss",
+      "msg": "2.NBT.A.1 is below G3 (the lesson has no G3 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.counting-place-value.G3 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Number_line_to_1000 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-counting-place-value-g3/rung-pre.pdf",
+     "key": "rung-counting-place-value-g3/rung-pre-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_counting-place-value_G3-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "364 = 300 + 60 + 4",
+       "accept": [
+        "364 = 300 + 60 + 4"
+       ],
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
+       "points": 1,
+       "help": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 364.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number at the arrow.",
+       "form_prompt": "Write the number at the arrow.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800 (each interval is 100)",
+       "points": 1,
+       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 135 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "810; 140; 800",
+       "accept": [
+        "810; 140; 800",
+        "810, 140, 800"
+       ],
+       "paper_answer": "810",
+       "answer_full": "810 · 140 · 800",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 135 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"812 rounds to blank 135 rounds to blank 797 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "135",
+        "697": "797",
+        "712": "812",
+        "130": "140",
+        "700": "800",
+        "710": "810"
+       }
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 513 to the nearest 100.",
+       "form_prompt": "Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "500; 600; 500",
+       "accept": [
+        "500; 600; 500",
+        "500, 600, 500"
+       ],
+       "paper_answer": "513 is between 500 and 600",
+       "answer_full": "513 is between 500 and 600. It rounds to 500.",
+       "points": 1,
+       "help": "Say: \"Round 513 to the nearest 100.\" Read the answer line: \"513 is between blank and blank . 513 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 513 to the nearest 100.\" Read the answer line: \"513 is between blank and blank . 513 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "513",
+        "700": "500",
+        "800": "600"
+       }
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 1,452 to the nearest 10.",
+       "form_prompt": "Round 1,452 to the nearest 10. 1,452 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,450",
+       "accept": [
+        "1,450",
+        "1450"
+       ],
+       "paper_answer": "1,450",
+       "answer_full": "1,450",
+       "points": 1,
+       "help": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Read the answer line: \"1,452 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Read the answer line: \"1,452 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "1452",
+        "3450": "1450",
+        "3460": "1460"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-counting-place-value-g3/rung-post.pdf",
+     "key": "rung-counting-place-value-g3/rung-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "RUNG_counting-place-value_G3-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "491 = 400 + 90 + 1",
+       "answer_full": "491 = 400 + 90 + 1",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-1.png",
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "part_whole"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200 · 300",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-2.png",
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "610; 150; 600",
+       "accept": [
+        "610; 150; 600",
+        "610, 150, 600"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610 · 150 · 600",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 145 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Read the answer line: \"612 rounds to blank 145 rounds to blank 597 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "125": "145",
+        "697": "597",
+        "712": "612",
+        "130": "150",
+        "700": "600",
+        "710": "610"
+       }
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 743 to the nearest 100.",
+       "form_prompt": "Round 743 to the nearest 100. 743 is between (a) ___ and (b) ___ . 743 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "700; 800; 700",
+       "accept": [
+        "700; 800; 700",
+        "700, 800, 700"
+       ],
+       "paper_answer": "743 is between 700 and 800",
+       "answer_full": "743 is between 700 and 800. It rounds to 700.",
+       "points": 1,
+       "help": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 743 to the nearest 100.\" Read the answer line: \"743 is between blank and blank . 743 rounds to blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "713": "743"
+       }
+      },
+      {
+       "id": "RUNG_counting-place-value_G3-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,352 to the nearest 10.",
+       "form_prompt": "Round 3,352 to the nearest 10. 3,352 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,350",
+       "accept": [
+        "3,350",
+        "3350"
+       ],
+       "paper_answer": "3,350",
+       "answer_full": "3,350",
+       "points": 1,
+       "help": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Read the answer line: \"3,352 → blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Read the answer line: \"3,352 → blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-counting-place-value-g3/paper/RUNG_counting-place-value_G3-rung-post-5.png",
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3452": "3352",
+        "3450": "3350",
+        "3460": "3360"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "counting-place-value",
+ "rung": "G3",
+ "critical_steps": [
+  {
+   "step": "g3-partition-numbers-to-1000",
+   "title": "Partition numbers to 1,000",
+   "ccss": "2.NBT.A.1, 2.NBT.A.3",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Partition_numbers_to_1000"
+   ]
+  },
+  {
+   "step": "g3-number-line-to-1000",
+   "title": "Number line to 1,000",
+   "ccss": "2.MD.B.6, 2.NBT.A.1",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G3_Number_line_to_1000"
+   ]
+  },
+  {
+   "step": "g3-round-to-the-nearest-10",
+   "title": "Round to the nearest 10",
+   "ccss": "3.NBT.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Round_to_the_nearest_10"
+   ]
+  },
+  {
+   "step": "g3-round-to-the-nearest-100",
+   "title": "Round to the nearest 100",
+   "ccss": "3.NBT.A.1",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Round_to_the_nearest_100"
+   ]
+  },
+  {
+   "step": "g3-round-to-the-nearest-10-100-or-1000",
+   "title": "Round to the nearest 10, 100 or 1,000",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G3_Round_to_nearest_10_100_or_1000"
+   ]
+  }
+ ],
+ "left_out": []
+}

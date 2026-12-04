@@ -128,7 +128,7 @@
       const nm = p.v === 10 ? 'A ten' : s.kind === 'counter' || s.kind === 'ten' ? (p.v === 1 && s.kind === 'ten' ? 'A one' : 'A counter') : 'A ' + s.kind;
       const to = c => ({ id: 'to' + c, ic: c ? 'split' : 'join', label: c ? 'Move it to the ' + cname(s, c) : 'Move it back to the whole', hint: 'Or drag it there', run: () => { this.move(ctx, [i], c); } });
       const acts = p.loc === 0 ? [Object.assign(to(1), { pri: true }), to(2)] : [Object.assign(to(0), { pri: true }), to(3 - p.loc)];
-      acts.push(W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Colour this one'));
+      acts.push(W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Color this one'));
       return { title: nm, acts };
     },
     groupActs(ctx, ref) {
@@ -138,7 +138,7 @@
         { id: 'to1', ic: 'split', label: 'Move them to the ' + cname(s, 1), hint: 'All the circled ones', pri: true, run: () => { this.move(ctx, ref.ids, 1); } },
         { id: 'to2', ic: 'split', label: 'Move them to the ' + cname(s, 2), hint: 'All the circled ones', run: () => { this.move(ctx, ref.ids, 2); } },
         { id: 'to0', ic: 'join', label: 'Move them back to the whole', hint: 'The whole does not change', run: () => { this.move(ctx, ref.ids, 0); } },
-        W2.colAct(() => s.col['p' + ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'p' + i, c)), 'Show them in one colour', 'Colour them')] };
+        W2.colAct(() => s.col['p' + ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'p' + i, c)), 'Show them in one color', 'Color them')] };
     },
     partActs(ctx, c) {
       const s = ctx.s; ctx.sel = { c };
@@ -155,7 +155,7 @@
       return { title: 'The whole: ' + (ctx.shown('w') ? fmt(s.w) : '?'), acts: [
         { id: 'make', ic: 'split', label: `Make the parts ${s.a} and ${s.b}`, hint: 'Split it like the problem', pri: true, run: () => { s.pc.forEach(p => { p.loc = p.t; }); } },
         { id: 'slide', ic: 'join', label: 'Slide back', hint: 'Is the whole still the same?', dis: !sumAt(s, 1) && !sumAt(s, 2), why: 'They are all in the whole', run: () => { s.pc.forEach(p => { p.loc = 0; }); } },
-        W2.colAct(() => s.col.c0 || null, c => this.setCol(ctx, 'c0', c), 'Colour the whole circle')] };
+        W2.colAct(() => s.col.c0 || null, c => this.setCol(ctx, 'c0', c), 'Color the whole circle')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

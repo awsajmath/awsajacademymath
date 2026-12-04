@@ -1,0 +1,1788 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.OA.1",
+ "name": "Addition & Subtraction",
+ "grade": "PK",
+ "strand": "Addition and Subtraction",
+ "slug": "pk-addition-subtraction",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "PK_Add_more",
+     "title": "Add more",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_How_many_did_I_add",
+     "title": "How many did I add",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Take_away",
+     "title": "Take away",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_How_many_did_I_take_away",
+     "title": "How many did I take away",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_How_many_did_I_take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-addition-subtraction/standard-pre.pdf",
+     "key": "pk-addition-subtraction/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_OA_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7: “First there were 4",
+       "accept": [
+        "7: “First there were 4",
+        "7: “first there were 4"
+       ],
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "points": 1,
+       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count all the counters. Circle how many.",
+       "form_prompt": "Count all the counters. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 7 buns. Take away 3. Circle how many are left.",
+       "form_prompt": "First 7 buns. Take away 3. Circle how many are left.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 are left",
+       "accept": [
+        "4 are left"
+       ],
+       "paper_answer": "4 are left",
+       "answer_full": "4 are left",
+       "points": 1,
+       "help": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Take_away",
+        "title": "Take away",
+        "url": "/lessons/pk-take-away/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 were taken away",
+       "accept": [
+        "3 were taken away"
+       ],
+       "paper_answer": "3 were taken away",
+       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "points": 1,
+       "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-addition-subtraction/standard-post.pdf",
+     "key": "pk-addition-subtraction/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_OA_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "There are 4 apples. Draw 2 more.",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 apples drawn: now there are 6",
+       "accept": [
+        "2 apples drawn: now there are 6"
+       ],
+       "paper_answer": "2 apples drawn: now there are 6",
+       "answer_full": "2 apples drawn: now there are 6",
+       "points": 1,
+       "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "plate"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form_prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9 (in the middle)",
+       "points": 1,
+       "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Draw an X on 1 apple. Circle how many are left.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "X on 1 apple; 3 are left",
+       "answer_full": "X on 1 apple; 3 are left (on the left)",
+       "points": 1,
+       "help": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Take_away",
+        "title": "Take away",
+        "url": "/lessons/pk-take-away/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the empty circles. Circle how many were taken away.",
+       "form_prompt": "Count the empty circles. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "PK_Add_more",
+     "title": "Add more",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_How_many_did_I_add",
+     "title": "How many did I add",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Take_away",
+     "title": "Take away",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_How_many_did_I_take_away",
+     "title": "How many did I take away",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_How_many_did_I_take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-addition-subtraction/priority-pre.pdf",
+     "key": "pk-addition-subtraction/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_OA_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7: “First there were 4",
+       "accept": [
+        "7: “First there were 4",
+        "7: “first there were 4"
+       ],
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "points": 1,
+       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count all the counters. Circle how many.",
+       "form_prompt": "Count all the counters. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 7 buns. Take away 3. Circle how many are left.",
+       "form_prompt": "First 7 buns. Take away 3. Circle how many are left.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 are left",
+       "accept": [
+        "4 are left"
+       ],
+       "paper_answer": "4 are left",
+       "answer_full": "4 are left",
+       "points": 1,
+       "help": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 7 buns. Take away 3. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Take_away",
+        "title": "Take away",
+        "url": "/lessons/pk-take-away/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 were taken away",
+       "accept": [
+        "3 were taken away"
+       ],
+       "paper_answer": "3 were taken away",
+       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "points": 1,
+       "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-addition-subtraction/priority-post.pdf",
+     "key": "pk-addition-subtraction/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_OA_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "There are 4 apples. Draw 2 more.",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 apples drawn: now there are 6",
+       "accept": [
+        "2 apples drawn: now there are 6"
+       ],
+       "paper_answer": "2 apples drawn: now there are 6",
+       "answer_full": "2 apples drawn: now there are 6",
+       "points": 1,
+       "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "plate"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form_prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9 (in the middle)",
+       "points": 1,
+       "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Draw an X on 1 apple. Circle how many are left.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "X on 1 apple; 3 are left",
+       "answer_full": "X on 1 apple; 3 are left (on the left)",
+       "points": 1,
+       "help": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw an X on 1 apple. Circle how many are left.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_Take_away",
+        "title": "Take away",
+        "url": "/lessons/pk-take-away/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the empty circles. Circle how many were taken away.",
+       "form_prompt": "Count the empty circles. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "PK_Add_more",
+     "title": "Add more",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_How_many_did_I_add",
+     "title": "How many did I add",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_How_many_did_I_take_away",
+     "title": "How many did I take away",
+     "week": "W29",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_How_many_did_I_take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Add_more as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_add as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_How_many_did_I_take_away as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.OA.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_How_many_did_I_take_away as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-addition-subtraction/essential-pre.pdf",
+     "key": "pk-addition-subtraction/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_OA_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7: “First there were 4",
+       "accept": [
+        "7: “First there were 4",
+        "7: “first there were 4"
+       ],
+       "paper_answer": "7: “First there were 4",
+       "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
+       "points": 1,
+       "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count all the counters. Circle how many.",
+       "form_prompt": "Count all the counters. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 were taken away",
+       "accept": [
+        "3 were taken away"
+       ],
+       "paper_answer": "3 were taken away",
+       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "points": 1,
+       "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the empty circles. Circle how many were taken away.",
+       "form_prompt": "Count the empty circles. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-addition-subtraction/essential-post.pdf",
+     "key": "pk-addition-subtraction/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_OA_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "There are 4 apples. Draw 2 more.",
+       "form_prompt": "There are 4 apples. Draw 2 more.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 apples drawn: now there are 6",
+       "accept": [
+        "2 apples drawn: now there are 6"
+       ],
+       "paper_answer": "2 apples drawn: now there are 6",
+       "answer_full": "2 apples drawn: now there are 6",
+       "points": 1,
+       "help": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 4 apples. Draw 2 more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "plate"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form_prompt": "7 balls. Then 2 more. Circle how many now.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9 (in the middle)",
+       "points": 1,
+       "help": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 balls. Then 2 more. Circle how many now.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Add_more",
+        "title": "Add more",
+        "url": "/lessons/pk-add-more/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the yellow counters. Circle how many were added.",
+       "form_prompt": "Count the yellow counters. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the yellow counters. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form_prompt": "First 3 cubes. Now 5. Circle how many were added.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 3 cubes. Now 5. Circle how many were added.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_add",
+        "title": "How many did I add",
+        "url": "/lessons/pk-how-many-did-i-add/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "First 5 apples. Now 3. Circle how many were taken away.",
+       "form_prompt": "First 5 apples. Now 3. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (in the middle)",
+       "points": 1,
+       "help": "Say: \"First 5 apples. Now 3. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"First 5 apples. Now 3. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_OA_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.2"
+       ],
+       "prompt": "Count the empty circles. Circle how many were taken away.",
+       "form_prompt": "Count the empty circles. Circle how many were taken away.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2 (on the left)",
+       "points": 1,
+       "help": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the empty circles. Circle how many were taken away.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-addition-subtraction/paper/PK_OA_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "PK_How_many_did_I_take_away",
+        "title": "How many did I take away",
+        "url": "/lessons/pk-how-many-did-i-take-away/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

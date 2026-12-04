@@ -1,0 +1,2410 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G4.MD.3",
+ "name": "Converting Units",
+ "grade": "G4",
+ "strand": "Measurement",
+ "slug": "g4-converting-units",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W31",
+   "lessons": [
+    {
+     "id": "G4_Line_plots_with_fractions",
+     "title": "Line plots with fractions",
+     "week": "W28",
+     "codes": [
+      "4.MD.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Kilograms_and_kilometres",
+     "title": "Kilograms and kilometers",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_length",
+     "title": "Convert units of length",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1",
+      "5.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_time",
+     "title": "Convert units of time",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Customary_capacity",
+     "title": "Customary capacity: cups, pints, quarts and gallons",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Customary_length_and_weight",
+     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_between_metric_and_imperial_units",
+     "title": "Convert between metric and imperial units",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1",
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measurement_word_problems",
+     "title": "Measurement word problems: distance, time, mass, money and capacity",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Calculate_with_timetables",
+     "title": "Calculate with timetables",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 17,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Convert_between_metric_and_imperial_units as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Convert_between_metric_and_imperial_units as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Standard",
+      "rule": "sampled",
+      "msg": "\"Customary capacity: cups, pints, quarts and gallons\" (G4_Customary_capacity, W30) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-converting-units/standard-pre.pdf",
+     "key": "g4-converting-units/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/8: 1 X",
+       "answer_full": "1/8: 1 X · 4/8: 2 X · 6/8: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,000",
+       "accept": [
+        "5,000",
+        "5000"
+       ],
+       "paper_answer": "5,000 g",
+       "answer_full": "5,000 g",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Write the length of the pencil.",
+       "form_prompt": "Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60",
+       "accept": [
+        "6; 60",
+        "6, 60"
+       ],
+       "paper_answer": "6 cm = 60 mm",
+       "answer_full": "6 cm = 60 mm",
+       "points": 1,
+       "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": "ruler_mm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 7 minutes to seconds.",
+       "form_prompt": "Convert 7 minutes to seconds. 7 minutes = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "420",
+       "accept": [
+        "420"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420",
+       "points": 1,
+       "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1",
+        "4.MD.A.2"
+       ],
+       "prompt": "1 inch ≈ 2.5 cm. Convert.",
+       "form_prompt": "1 inch ≈ 2.5 cm. Convert. 2 inches is about ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm",
+       "answer_full": "5 cm",
+       "points": 1,
+       "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Convert_between_metric_and_imperial_units",
+        "title": "Convert between metric and imperial units",
+        "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "dnl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W31",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 h 17 min",
+       "accept": [
+        "1 h 17 min"
+       ],
+       "paper_answer": "1 h 17 min",
+       "answer_full": "1 h 17 min",
+       "points": 1,
+       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W31",
+        "problem": "Exit ticket 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-converting-units/standard-post.pdf",
+     "key": "g4-converting-units/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/8 − 2/8 = 4/8 inch",
+       "accept": [
+        "6/8 − 2/8 = 4/8 inch"
+       ],
+       "paper_answer": "6/8 − 2/8 = 4/8 inch",
+       "answer_full": "6/8 − 2/8 = 4/8 inch",
+       "points": 1,
+       "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "diff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 km",
+       "answer_full": "3 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 16.5 m = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,650",
+       "accept": [
+        "1,650",
+        "1650"
+       ],
+       "paper_answer": "1,650 cm",
+       "answer_full": "1,650 cm",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "16.5 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 45 days to weeks and days.",
+       "form_prompt": "Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 3",
+       "accept": [
+        "6; 3",
+        "6, 3"
+       ],
+       "paper_answer": "6 weeks and 3 days",
+       "answer_full": "6 weeks and 3 days",
+       "points": 1,
+       "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "45 days = ___ weeks and ___ days",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1",
+        "4.MD.A.2"
+       ],
+       "prompt": "Convert cm to inches.",
+       "form_prompt": "Convert cm to inches. 20 cm is about ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 inches",
+       "answer_full": "8 inches",
+       "points": 1,
+       "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "G4_Convert_between_metric_and_imperial_units",
+        "title": "Convert between metric and imperial units",
+        "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
+        "week": "W31",
+        "problem": "You Do 4",
+        "helper": "dnl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "6:55",
+       "accept": [
+        "6:55"
+       ],
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
+       "points": 1,
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-7.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W31",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find the duration from 10:45 to 11:10.",
+       "form_prompt": "Find the duration from 10:45 to 11:10. The duration is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "15 + 10 = 25 minutes",
+       "answer_full": "15 + 10 = 25 minutes",
+       "points": 1,
+       "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-standard-post-8.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W32",
+   "lessons": [
+    {
+     "id": "G4_Line_plots_with_fractions",
+     "title": "Line plots with fractions",
+     "week": "W28",
+     "codes": [
+      "4.MD.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Kilograms_and_kilometres",
+     "title": "Kilograms and kilometers",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_length",
+     "title": "Convert units of length",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1",
+      "5.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_time",
+     "title": "Convert units of time",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Customary_capacity",
+     "title": "Customary capacity: cups, pints, quarts and gallons",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G4_Customary_length_and_weight",
+     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_between_metric_and_imperial_units",
+     "title": "Convert between metric and imperial units",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1",
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measurement_word_problems",
+     "title": "Measurement word problems: distance, time, mass, money and capacity",
+     "week": "W32",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Calculate_with_timetables",
+     "title": "Calculate with timetables",
+     "week": "W32",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 17,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Convert_between_metric_and_imperial_units as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Convert_between_metric_and_imperial_units as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Priority",
+      "rule": "sampled",
+      "msg": "\"Customary capacity: cups, pints, quarts and gallons\" (G4_Customary_capacity, W31) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-converting-units/priority-pre.pdf",
+     "key": "g4-converting-units/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/8: 1 X",
+       "answer_full": "1/8: 1 X · 4/8: 2 X · 6/8: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,000",
+       "accept": [
+        "5,000",
+        "5000"
+       ],
+       "paper_answer": "5,000 g",
+       "answer_full": "5,000 g",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Write the length of the pencil.",
+       "form_prompt": "Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60",
+       "accept": [
+        "6; 60",
+        "6, 60"
+       ],
+       "paper_answer": "6 cm = 60 mm",
+       "answer_full": "6 cm = 60 mm",
+       "points": 1,
+       "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": "ruler_mm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 7 minutes to seconds.",
+       "form_prompt": "Convert 7 minutes to seconds. 7 minutes = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "420",
+       "accept": [
+        "420"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420",
+       "points": 1,
+       "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1",
+        "4.MD.A.2"
+       ],
+       "prompt": "1 inch ≈ 2.5 cm. Convert.",
+       "form_prompt": "1 inch ≈ 2.5 cm. Convert. 2 inches is about ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 cm",
+       "answer_full": "5 cm",
+       "points": 1,
+       "help": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture. Read the answer line: \"2 inches is about blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 inches is about ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Convert_between_metric_and_imperial_units",
+        "title": "Convert between metric and imperial units",
+        "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "dnl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 h 17 min",
+       "accept": [
+        "1 h 17 min"
+       ],
+       "paper_answer": "1 h 17 min",
+       "answer_full": "1 h 17 min",
+       "points": 1,
+       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W32",
+        "problem": "Exit ticket 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-converting-units/priority-post.pdf",
+     "key": "g4-converting-units/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/8 − 2/8 = 4/8 inch",
+       "accept": [
+        "6/8 − 2/8 = 4/8 inch"
+       ],
+       "paper_answer": "6/8 − 2/8 = 4/8 inch",
+       "answer_full": "6/8 − 2/8 = 4/8 inch",
+       "points": 1,
+       "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "diff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 km",
+       "answer_full": "3 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 16.5 m = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,650",
+       "accept": [
+        "1,650",
+        "1650"
+       ],
+       "paper_answer": "1,650 cm",
+       "answer_full": "1,650 cm",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "16.5 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-3.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 45 days to weeks and days.",
+       "form_prompt": "Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 3",
+       "accept": [
+        "6; 3",
+        "6, 3"
+       ],
+       "paper_answer": "6 weeks and 3 days",
+       "answer_full": "6 weeks and 3 days",
+       "points": 1,
+       "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "45 days = ___ weeks and ___ days",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1",
+        "4.MD.A.2"
+       ],
+       "prompt": "Convert cm to inches.",
+       "form_prompt": "Convert cm to inches. 20 cm is about ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8 inches",
+       "answer_full": "8 inches",
+       "points": 1,
+       "help": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert cm to inches.\" Point to the picture. Read the answer line: \"20 cm is about blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 cm is about ___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-6.png",
+       "source_lesson": {
+        "id": "G4_Convert_between_metric_and_imperial_units",
+        "title": "Convert between metric and imperial units",
+        "url": "/lessons/g4-convert-between-metric-and-imperial-units/",
+        "week": "W31",
+        "problem": "You Do 4",
+        "helper": "dnl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "6:55",
+       "accept": [
+        "6:55"
+       ],
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
+       "points": 1,
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-7.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W32",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find the duration from 10:45 to 11:10.",
+       "form_prompt": "Find the duration from 10:45 to 11:10. The duration is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "15 + 10 = 25 minutes",
+       "answer_full": "15 + 10 = 25 minutes",
+       "points": 1,
+       "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-priority-post-8.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W32",
+        "problem": "You Do 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W32",
+   "lessons": [
+    {
+     "id": "G4_Line_plots_with_fractions",
+     "title": "Line plots with fractions",
+     "week": "W28",
+     "codes": [
+      "4.MD.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Kilograms_and_kilometres",
+     "title": "Kilograms and kilometers",
+     "week": "W29",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_length",
+     "title": "Convert units of length",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1",
+      "5.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Convert_units_of_time",
+     "title": "Convert units of time",
+     "week": "W30",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Customary_capacity",
+     "title": "Customary capacity: cups, pints, quarts and gallons",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Customary_length_and_weight",
+     "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+     "week": "W31",
+     "codes": [
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Measurement_word_problems",
+     "title": "Measurement word problems: distance, time, mass, money and capacity",
+     "week": "W32",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Calculate_with_timetables",
+     "title": "Calculate with timetables",
+     "week": "W32",
+     "codes": [
+      "4.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Customary_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Convert_units_of_length as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Convert_units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Customary_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.MD.3 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g4-converting-units/essential-pre.pdf",
+     "key": "g4-converting-units/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Show the data on the line plot.",
+       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1/8: 1 X",
+       "answer_full": "1/8: 1 X · 4/8: 2 X · 6/8: 1 X",
+       "points": 1,
+       "help": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Show the data on the line plot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "show"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,000",
+       "accept": [
+        "5,000",
+        "5000"
+       ],
+       "paper_answer": "5,000 g",
+       "answer_full": "5,000 g",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 kg = ___ g",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Write the length of the pencil.",
+       "form_prompt": "Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60",
+       "accept": [
+        "6; 60",
+        "6, 60"
+       ],
+       "paper_answer": "6 cm = 60 mm",
+       "answer_full": "6 cm = 60 mm",
+       "points": 1,
+       "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm = ___ mm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": "ruler_mm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 7 minutes to seconds.",
+       "form_prompt": "Convert 7 minutes to seconds. 7 minutes = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "420",
+       "accept": [
+        "420"
+       ],
+       "paper_answer": "420",
+       "answer_full": "420",
+       "points": 1,
+       "help": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 7 minutes to seconds.\" Read the answer line: \"7 minutes = blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 minutes = ___ seconds",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 6 quarts to pints.",
+       "form_prompt": "Convert 6 quarts to pints.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 pints",
+       "accept": [
+        "12 pints"
+       ],
+       "paper_answer": "12 pints",
+       "answer_full": "12 pints",
+       "points": 1,
+       "help": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "week": "W31",
+        "problem": "Exit ticket 1",
+        "helper": "eqs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "bm"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
+       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 h 17 min",
+       "accept": [
+        "1 h 17 min"
+       ],
+       "paper_answer": "1 h 17 min",
+       "answer_full": "1 h 17 min",
+       "points": 1,
+       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The journey is ___ h ___ min.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W32",
+        "problem": "Exit ticket 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g4-converting-units/essential-post.pdf",
+     "key": "g4-converting-units/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G4_MD_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest and the shortest.",
+       "form_prompt": "Find the difference between the longest and the shortest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/8 − 2/8 = 4/8 inch",
+       "accept": [
+        "6/8 − 2/8 = 4/8 inch"
+       ],
+       "paper_answer": "6/8 − 2/8 = 4/8 inch",
+       "answer_full": "6/8 − 2/8 = 4/8 inch",
+       "points": 1,
+       "help": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the difference between the longest and the shortest.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "G4_Line_plots_with_fractions",
+        "title": "Line plots with fractions",
+        "url": "/lessons/g4-line-plots-with-fractions/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "diff"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 km",
+       "answer_full": "3 km",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 m = ___ km",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 16.5 m = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,650",
+       "accept": [
+        "1,650",
+        "1650"
+       ],
+       "paper_answer": "1,650 cm",
+       "answer_full": "1,650 cm",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"16.5 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "16.5 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-3.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_length",
+        "title": "Convert units of length",
+        "url": "/lessons/g4-convert-units-of-length/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert 45 days to weeks and days.",
+       "form_prompt": "Convert 45 days to weeks and days. 45 days = (a) ___ weeks and (b) ___ days Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 3",
+       "accept": [
+        "6; 3",
+        "6, 3"
+       ],
+       "paper_answer": "6 weeks and 3 days",
+       "answer_full": "6 weeks and 3 days",
+       "points": 1,
+       "help": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert 45 days to weeks and days.\" Read the answer line: \"45 days = blank weeks and blank days\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "45 days = ___ weeks and ___ days",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G4_Convert_units_of_time",
+        "title": "Convert units of time",
+        "url": "/lessons/g4-convert-units-of-time/",
+        "week": "W30",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+       "answer_full": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-5.png",
+       "source_lesson": {
+        "id": "G4_Customary_capacity",
+        "title": "Customary capacity: cups, pints, quarts and gallons",
+        "url": "/lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+        "week": "W31",
+        "problem": "Exit ticket 2",
+        "helper": "TAB"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-6.png",
+       "source_lesson": {
+        "id": "G4_Customary_length_and_weight",
+        "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+        "url": "/lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+        "week": "W31",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "6:55",
+       "accept": [
+        "6:55"
+       ],
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
+       "points": 1,
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-7.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W32",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_MD_3-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find the duration from 10:45 to 11:10.",
+       "form_prompt": "Find the duration from 10:45 to 11:10. The duration is ___ minutes.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "15 + 10 = 25 minutes",
+       "answer_full": "15 + 10 = 25 minutes",
+       "points": 1,
+       "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The duration is ___ minutes.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-converting-units/paper/G4_MD_3-essential-post-8.png",
+       "source_lesson": {
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with timetables",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "week": "W32",
+        "problem": "You Do 1",
+        "helper": "tline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -31,7 +31,7 @@
     },
     read(ctx) { const s = ctx.s; return [{ k: 's', label: 'Start', val: word(s, s.start), small: true }, { k: 'f', label: 'It faces', val: word(s, head(s)), small: true }, { k: 't', label: 'The turn', val: turnTxt(s), big: true }]; },
     edit: { s: ctx => ({ title: 'Start facing', value: String(ctx.s.start), choice: DIRS.map((d, i) => [String(i), d]), ok: v => { const s = ctx.s; s.start = +v; s.ang = s.start * 90; s.last = null; } }) },
-    extras(ctx) { return ctx.s.q ? `<button type="button" class="wy-tb w4-next" data-play="1" title="Show the turn" aria-label="Show the turn">▶ Show the turn</button>` : ''; },
+    extras(ctx) { return ctx.s.q ? `<button type="button" class="wy-tb w4-next" data-play="1" title="Show the turn" aria-label="Show the turn">${TK.util.icon('play')}<span>Show the turn</span></button>` : ''; },
     headClick(ctx, b) { if (b.dataset.play) ctx.act(() => { const s = ctx.s; s.ang = s.start * 90; def.turn(ctx, s.q, s.cw); }); },
     note(ctx) { const s = ctx.s; if (!s.last || !ctx.shown('f')) return ''; const n = ((Math.round((s.ang - s.start * 90) / 90) % 4) + 4) % 4; return `<span>From the start: <b>${n === 0 ? 'back where it started' : 'a ' + esc(tName(n)) + ' clockwise'}</b></span>`; },
     summary: ctx => { const s = ctx.s; return { start: s.start, ang: s.ang, faces: DIRS[head(s)], last: s.last ? { q: s.last.q, cw: s.last.cw } : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -94,7 +94,8 @@
     mount(ctx) {
       const A = p => Math.atan2(p[0] - CX, CY - p[1]) * 180 / Math.PI;
       W1.gestures(ctx, {
-        grab: el => el.closest && el.closest('[data-char]') ? { a0: ctx.s.ang, acc: 0 } : null,
+        // the picture, or anywhere on its ring (a big target on the board), turns it
+        grab: el => el.closest && (el.closest('[data-char]') || (el.classList && el.classList.contains('w4-ring'))) ? { a0: ctx.s.ang, acc: 0 } : null,
         over: (ref, p) => { const a = A(p); if (ref.prev == null) ref.prev = a; let da = a - ref.prev; if (da > 180) da -= 360; if (da < -180) da += 360; ref.prev = a; ref.acc += da;
           const c = ctx.v.box.querySelector('[data-char]'); if (c) c.setAttribute('transform', `translate(${CX} ${CY}) rotate(${ref.a0 + ref.acc})`);
           const q = Math.round(ref.acc / 90); return q ? { text: tName(Math.abs(q)) + ' ' + way(ctx.s, q > 0), go: true } : { text: 'Turn it round' }; },
@@ -111,7 +112,7 @@
       { demo: 'field', say: 'Say the turn. Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="t"]')] }) },
     ],
     tips: ['Ask "Which way will it face after a quarter turn clockwise?" before turning.',
-      'The grey picture shows where it started; the blue arrow shows the turn (purple the other way).',
+      'The gray picture shows where it started; the blue arrow shows the turn (purple the other way).',
       'Put things around the circle (around) to say "It faces the door".',
       'Hide the turn name so students name the turn from the start and end.'],
     coach: [

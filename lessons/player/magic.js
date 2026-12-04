@@ -41,17 +41,18 @@
   addCss(document);
 
   /* ---------- toolbar: 🪄 and ✨ after Clear, the same two on the big touch palette, colours above the 🪄 ---------- */
+  const LU = n => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' }) : '';     // Lucide (vendor/lucide.js)
   const bar = $('bar'), clr = $('clear');
-  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic colour: tap part of a picture to colour it (M)';
-  bc.innerHTML = '🪄<i class="mgdot"></i>';
+  const bc = document.createElement('button'); bc.id = 'mgColor'; bc.className = 'mgb'; bc.title = 'Magic color: tap part of a picture to color it (M)';
+  bc.innerHTML = LU('paintbrush') + '<i class="mgdot"></i>';
   const ba = document.createElement('button'); ba.id = 'mgAns'; ba.className = 'mgb'; ba.title = 'Magic answer: tap an empty answer box to show its answer';
-  ba.textContent = '✨';
+  ba.innerHTML = LU('scan-eye');
   if (clr && clr.parentNode) { clr.after(bc); bc.after(ba); } else if (bar) { bar.appendChild(bc); bar.appendChild(ba); }
   const palBox = document.createElement('div'); palBox.id = 'mgPal';
   palBox.innerHTML = COLORS.map(([c, n]) => `<button data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join('');
   document.body.appendChild(palBox);
   const pen = $('penpal');
-  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic colour (M)">🪄</button><button data-mg="answer" title="Magic answer">✨</button>` +
+  if (pen) pen.insertAdjacentHTML('beforeend', `<button data-mg="color" title="Magic color (M)">${LU('paintbrush')}</button><button data-mg="answer" title="Magic answer">${LU('scan-eye')}</button>` +
     COLORS.map(([c, n]) => `<button class="mgsw" data-mgc="${c}" title="${n}" style="--c:${c}"><i></i></button>`).join(''));
 
   function sync() {
@@ -70,11 +71,14 @@
     const r = bc.getBoundingClientRect();
     palBox.style.left = Math.max(4, Math.min(window.innerWidth - palBox.offsetWidth - 4, r.left + r.width / 2 - palBox.offsetWidth / 2)) + 'px';
   }
+  // a lesson with only a sheet PDF (no sheet.html): its pages are pictures, so the magic pens are off on the sheet
+  const pdfOnlySheet = () => !!L.sheet && !L.sheetHtml && !/\.html?$/i.test(L.sheet) && pmode() === 'sheet';
   function setMagic(m) {
     if (m === mode) m = null;
+    if (m && pdfOnlySheet()) { toast('Magic pens are off: this lesson\'s sheet is a PDF only.'); m = null; }
     if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
     mode = m; sync();
-    if (m === 'color') toast('Magic colour: tap part of a picture. Tap it again to clear it.');
+    if (m === 'color') toast('Magic color: tap part of a picture. Tap it again to clear it.');
     if (m === 'answer') toast('Magic answer: tap an empty box to show its answer. Tap again to hide it.');
   }
   function off() { if (mode) { mode = null; sync(); try { if (P.setTool && P.tool && P.tool() === 'point') P.setTool('point'); } catch (e) { } } }
@@ -101,19 +105,6 @@
   function locate(x, y) {
     const el = document.elementFromPoint(x, y); if (!el) return null;
     if (el.closest('#bar, #penpal, #mgPal, .ap-ui, #guide, .panel, #ydhead, #fbm, #more, #notes, #toast, #manip')) return null;
-    // the A+ PDF view (a picture of the sheet): the tap goes to the same place on the sheet page under it (kept hidden);
-    // A+ mirrors the marks onto the PDF page
-    const pp = el.closest('#appdf .appage');
-    if (pp) {
-      const sp = document.querySelectorAll('#sheet .spage')[[...document.querySelectorAll('#appdf .appage')].indexOf(pp)];
-      const fr = sp && sp.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;
-      const a = pp.getBoundingClientRect(), s = sp.getBoundingClientRect(), r = fr.getBoundingClientRect(); if (!a.width || !s.width || !r.width) return null;
-      const X = s.left + (x - a.left) / a.width * s.width, Y = s.top + (y - a.top) / a.height * s.height;
-      const lx = (X - r.left) * fr.offsetWidth / r.width, ly = (Y - r.top) * fr.offsetHeight / r.height;
-      const d = fr.contentDocument, t = d.elementFromPoint(lx, ly); if (!t) return null;
-      addCss(d);
-      return { doc: d, x: lx, y: ly, el: t, kind: 'sheet', page: [...document.querySelectorAll('#sheet .spage')].indexOf(sp), root: d.body };
-    }
     if (pmode() === 'sheet') {
       const pg = el.closest('#sheet .spage'); if (!pg) return null;
       const fr = pg.querySelector('iframe.hframe'); if (!fr || !fr.contentDocument) return null;

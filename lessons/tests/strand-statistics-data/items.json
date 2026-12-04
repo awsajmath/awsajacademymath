@@ -1,0 +1,1116 @@
+{
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "strand": "Statistics and Data",
+ "slug": "statistics-data",
+ "pass_mark": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-statistics-data/A.pdf",
+  "B": "strand-statistics-data/B.pdf"
+ },
+ "forms": {
+  "A": {
+   "name": "Form A",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "STA-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Choose the one that matches.",
+       "form_prompt": "Choose the one that matches.",
+       "help": "Look at the red apple on top. Choose the one that is the same. Red ball, red apple or green apple?",
+       "kind": "choice",
+       "choices": [
+        "red ball",
+        "red apple",
+        "green apple"
+       ],
+       "answer": "red apple",
+       "accept": [
+        "red apple",
+        "the red apple",
+        "Red apple"
+       ],
+       "read_aloud": "Look at the red apple on top. Choose the one that is the same. Red ball, red apple or green apple?",
+       "picture": "One red apple on top; below it a row of 3 boxed pictures: a red ball, a red apple and a green apple (the lesson's picture with the row in a new order)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-PK-A1.png",
+       "source_lesson": "pk-match-objects"
+      },
+      {
+       "id": "STA-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Choose the one that is not a fruit.",
+       "form_prompt": "Choose the one that is not a fruit.",
+       "help": "Look at the pictures. Which one is not a fruit? Pear, car, apple or orange?",
+       "kind": "choice",
+       "choices": [
+        "pear",
+        "car",
+        "apple",
+        "orange"
+       ],
+       "answer": "car",
+       "accept": [
+        "car",
+        "Car",
+        "the car"
+       ],
+       "read_aloud": "Look at the pictures. Which one is not a fruit? Pear, car, apple or orange?",
+       "picture": "4 boxed pictures side by side: a pear, a car, an apple and an orange (the lesson's pictures in a new order)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-PK-A2.png",
+       "source_lesson": "pk-create-sorting-rules"
+      },
+      {
+       "id": "STA-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Choose the set with more.",
+       "form_prompt": "Choose the set with more.",
+       "help": "Look at the balls and the beanbags. Which set has more? Balls or beanbags?",
+       "kind": "choice",
+       "choices": [
+        "balls",
+        "beanbags"
+       ],
+       "answer": "beanbags",
+       "accept": [
+        "beanbags",
+        "beanbag",
+        "the beanbags"
+       ],
+       "read_aloud": "Look at the balls and the beanbags. Which set has more? Balls or beanbags?",
+       "picture": "A row of 3 balls above a row of 5 beanbags, lined up one to one so the extra beanbags stand out",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-PK-A3.png",
+       "source_lesson": "pk-compare-amounts"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "STA-K-A1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Choose how the cubes are sorted.",
+       "form_prompt": "Choose how the cubes are sorted.",
+       "help": "Look at the cubes and the two hoops. How are the cubes sorted? By color or by shape?",
+       "kind": "choice",
+       "choices": [
+        "by color",
+        "by shape"
+       ],
+       "answer": "by color",
+       "accept": [
+        "by color",
+        "color",
+        "Color"
+       ],
+       "read_aloud": "Look at the cubes and the two hoops. How are the cubes sorted? By color or by shape?",
+       "picture": "A mat of 8 mixed cubes (4 red, 4 yellow), an arrow, then 2 hoops: 4 red cubes and 4 yellow cubes; rule cards below: color, shape",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-K-A1.png",
+       "source_lesson": "k-sort-objects"
+      },
+      {
+       "id": "STA-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count only the red cubes.",
+       "form_prompt": "Count only the red cubes.",
+       "help": "Look at the cubes. Count only the red cubes. How many red cubes are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "6 cubes",
+        "6 red cubes"
+       ],
+       "read_aloud": "Look at the cubes. Count only the red cubes. How many red cubes are there?",
+       "picture": "A row of 10 cubes, 6 red and 4 yellow, mixed: red, yellow, red, red, yellow, red, yellow, red, red, yellow",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-K-A2.png",
+       "source_lesson": "k-count-objects-from-a-larger-group"
+      },
+      {
+       "id": "STA-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Choose the box with more balls.",
+       "form_prompt": "Choose the box with more balls.",
+       "help": "Look at box A and box B. Count the balls. Which box has more balls? A or B?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a",
+        "box A"
+       ],
+       "read_aloud": "Look at box A and box B. Count the balls. Which box has more balls? A or B?",
+       "picture": "Two boxes side by side, box A with 7 balls and box B with 4 balls",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-K-A3.png",
+       "source_lesson": "k-fewer-more-same"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STA-G1-A1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the circles.",
+       "form_prompt": "Count the circles.",
+       "help": "Look at the shapes. Count only the circles. How many circles are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "6 circles"
+       ],
+       "read_aloud": "Look at the shapes. Count only the circles. How many circles are there?",
+       "picture": "A mixed set of 6 circles and 4 squares shuffled in a grid",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-A1.png",
+       "source_lesson": "g1-make-tally-charts"
+      },
+      {
+       "id": "STA-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Write the total for apple.",
+       "form_prompt": "Write the total for apple.",
+       "help": "Look at the tally chart. Count the tally marks for apple. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "Look at the tally chart. Count the tally marks for apple. What is the total?",
+       "picture": "A tally chart with 3 columns Fruit | Tally | Total: apple 8 tally marks (1 gate of 5 and 3), total box empty; banana tally box empty, total 5; pear 4 tally marks, total box empty",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-A2.png",
+       "source_lesson": "g1-make-tally-charts"
+      },
+      {
+       "id": "STA-G1-A3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Find how many more children chose cats than dogs.",
+       "form_prompt": "Find how many more children chose cats than dogs.",
+       "help": "Look at the block diagram. How many more children chose cats than dogs?",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three",
+        "3 more",
+        "3 children"
+       ],
+       "read_aloud": "Look at the block diagram. How many more children chose cats than dogs?",
+       "picture": "A block diagram, scale 0 to 10 up the side, 1 block = 1 child: cat 7, dog 4, fish 3, bird 6",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-A3.png",
+       "source_lesson": "g1-block-diagrams"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "STA-G2-A1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Write the number the tally marks show.",
+       "form_prompt": "Write the number the tally marks show.",
+       "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17",
+        "seventeen"
+       ],
+       "read_aloud": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+       "picture": "Tally marks: three groups of 5 (4 sticks with a line across) and 2 more sticks",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-A1.png",
+       "source_lesson": "g2-collect-and-represent-data"
+      },
+      {
+       "id": "STA-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many books Omar read.",
+       "form_prompt": "Find how many books Omar read.",
+       "help": "Look at the bar chart. The numbers go up in 2s. How many books did Omar read?",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11",
+        "eleven",
+        "11 books"
+       ],
+       "read_aloud": "Look at the bar chart. The numbers go up in 2s. How many books did Omar read?",
+       "picture": "A vertical bar chart, Books we read, scale 0 to 12 going up in 2s with thin halfway lines: Ali 8, Sara 4, Omar 11 (halfway between 10 and 12), Mona 6",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-A2.png",
+       "source_lesson": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "STA-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many children chose Swim.",
+       "form_prompt": "Find how many children chose Swim.",
+       "help": "Look at the table. How many children chose Swim? Add the boys and the girls.",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14",
+        "fourteen",
+        "14 children"
+       ],
+       "read_aloud": "Look at the table. How many children chose Swim? Add the boys and the girls.",
+       "picture": "A two-way table: rows Swim and Run, columns Boys and Girls; Swim 9 boys and 5 girls; Run 4 boys and 7 girls",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-A3.png",
+       "source_lesson": "g2-two-way-tables"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "STA-G3-A1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Read the bar.",
+       "form_prompt": "Read the bar.",
+       "help": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10",
+        "ten"
+       ],
+       "read_aloud": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
+       "picture": "One bar labeled A, scale 0 to 12 going up in 2s; the bar ends at 10",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G3-A1.png",
+       "source_lesson": "g3-comparison-sum-and-difference"
+      },
+      {
+       "id": "STA-G3-A2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many books Sara read.",
+       "form_prompt": "Find how many books Sara read.",
+       "help": "Look at the picture graph and the key. One circle means 2 books. Half a circle means 1 book. How many books did Sara read?",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11",
+        "eleven",
+        "11 books"
+       ],
+       "read_aloud": "Look at the picture graph and the key. One circle means 2 books. Half a circle means 1 book. How many books did Sara read?",
+       "picture": "A picture graph, one row per name, purple circles and half circles; Key: 1 circle = 2 books; Sara 5 and a half circles, Omar 3 circles, Huda 4 circles",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G3-A2.png",
+       "source_lesson": "g3-interpret-charts"
+      },
+      {
+       "id": "STA-G3-A3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many more children chose banana than orange.",
+       "form_prompt": "Find how many more children chose banana than orange.",
+       "help": "Look at the bar chart. Each line is 2. How many more children chose banana than orange?",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11",
+        "eleven",
+        "11 more",
+        "11 children"
+       ],
+       "read_aloud": "Look at the bar chart. Each line is 2. How many more children chose banana than orange?",
+       "picture": "A vertical bar chart, Children 0 to 20 with a gridline every 2 and numbers every 4: Apple 10, Banana 18, Grape 14, Orange 7 (halfway between 6 and 8)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G3-A3.png",
+       "source_lesson": "g3-comparison-sum-and-difference"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "STA-G4-A1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many blue pencils there are.",
+       "form_prompt": "Find how many blue pencils there are.",
+       "help": "Look at the table. Find the Pencils row and the Blue column. How many blue pencils are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "13",
+       "accept": [
+        "13",
+        "thirteen",
+        "13 pencils",
+        "13 blue pencils"
+       ],
+       "read_aloud": "Look at the table. Find the Pencils row and the Blue column. How many blue pencils are there?",
+       "picture": "A two-way table with shaded headings: columns Red and Blue, rows Pens and Pencils; pens 10 red and 7 blue; pencils 6 red and 13 blue",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-A1.png",
+       "source_lesson": "g4-two-way-tables"
+      },
+      {
+       "id": "STA-G4-A2",
+       "n": 2,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "Find the cost of 3 sandwiches and 2 juices.",
+       "form_prompt": "Find the cost of 3 sandwiches and 2 juices.",
+       "help": "Look at the price table. A sandwich costs 8 riyals. A juice costs 5 riyals. What is the cost of 3 sandwiches and 2 juices?",
+       "kind": "money",
+       "choices": [],
+       "answer": "QR 34",
+       "accept": [
+        "QR 34",
+        "34 QR",
+        "QR34",
+        "34QR",
+        "34",
+        "34 qr",
+        "34 riyals",
+        "3400 dh",
+        "3,400 dh"
+       ],
+       "read_aloud": "Look at the price table. A sandwich costs 8 riyals. A juice costs 5 riyals. What is the cost of 3 sandwiches and 2 juices?",
+       "picture": "A price table, Food | Price: sandwich QR 8, juice QR 5, fruit cup QR 4",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-A2.png",
+       "source_lesson": "g4-read-and-interpret-tables"
+      },
+      {
+       "id": "STA-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
+       "form_prompt": "Find how long the 07:45 train takes from Al Bahar to City Center.",
+       "help": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+       "kind": "time",
+       "choices": [],
+       "answer": "1 hour 35 minutes",
+       "accept": [
+        "1 hour 35 minutes",
+        "1 hour and 35 minutes",
+        "1 h 35 min",
+        "1h 35min",
+        "1 hr 35 min",
+        "95 minutes",
+        "95 min",
+        "95 mins",
+        "95"
+       ],
+       "read_aloud": "Look at the timetable. Read down the 07:45 column. The train leaves Al Bahar at 07:45 and gets to City Center at 09:20. How long does the trip take?",
+       "picture": "A train timetable grid, no heading row, stations down and trains across: Al Bahar 07:45, 08:05, 08:45, 09:05; Souq Road 08:14, -, 09:14, 09:36; Park 08:38, 08:57, 09:38, 09:59; Museum 08:55, -, -, 10:15; City Center 09:20, 09:31, 10:22, 10:34 (a dash means the train does not stop)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-A3.png",
+       "source_lesson": "g4-read-and-interpret-timetables"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "STA-G5-A1",
+       "n": 1,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Write the coordinates of P.",
+       "form_prompt": "Write the coordinates of P.",
+       "help": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
+       "kind": "text",
+       "choices": [],
+       "answer": "(4, 3)",
+       "accept": [
+        "(4, 3)",
+        "(4,3)",
+        "4, 3",
+        "4,3",
+        "4 3"
+       ],
+       "read_aloud": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
+       "picture": "A numbered first-quadrant grid 0 to 6 on both axes with one point P at (4, 3)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-A1.png",
+       "source_lesson": "g5-line-graphs"
+      },
+      {
+       "id": "STA-G5-A2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 2 to week 5.",
+       "form_prompt": "Find how much the plant grew from week 2 to week 5.",
+       "help": "Look at the line graph. Find the height at week 2 and at week 5. How much did the plant grow?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "9 cm",
+       "accept": [
+        "9 cm",
+        "9",
+        "9cm",
+        "nine",
+        "nine cm",
+        "9 centimeters"
+       ],
+       "read_aloud": "Look at the line graph. Find the height at week 2 and at week 5. How much did the plant grow?",
+       "picture": "A line graph on squared paper, A bean plant: Time (weeks) 0 to 5 across, Height (cm) 0 to 16 up the side with numbers every 4 and a line every 1; heights 3, 5, 6, 10, 13, 15 joined by a green line",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-A2.png",
+       "source_lesson": "g5-line-graphs"
+      },
+      {
+       "id": "STA-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 8, 3 and 7.",
+       "form_prompt": "Find the mean of 8, 3 and 7.",
+       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
+       "picture": "3 cube towers side by side, each its own color, 8, 3 and 7 cubes tall, with the number under each",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-A3.png",
+       "source_lesson": "g5-the-mean"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "STA-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Choose the one that matches.",
+       "form_prompt": "Choose the one that matches.",
+       "help": "Look at the duck on top. Choose the one that is the same. Flower, fish or duck?",
+       "kind": "choice",
+       "choices": [
+        "flower",
+        "fish",
+        "duck"
+       ],
+       "answer": "duck",
+       "accept": [
+        "duck",
+        "the duck",
+        "Duck"
+       ],
+       "read_aloud": "Look at the duck on top. Choose the one that is the same. Flower, fish or duck?",
+       "picture": "One duck on top; below it a row of 3 boxed pictures: a flower, a fish and a duck (the lesson's picture with the row in a new order)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-PK-B1.png",
+       "source_lesson": "pk-match-objects"
+      },
+      {
+       "id": "STA-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Choose the one that is not a duck.",
+       "form_prompt": "Choose the one that is not a duck.",
+       "help": "Look at the pictures. Which one is not a duck? Duck or ball?",
+       "kind": "choice",
+       "choices": [
+        "duck",
+        "ball"
+       ],
+       "answer": "ball",
+       "accept": [
+        "ball",
+        "Ball",
+        "the ball"
+       ],
+       "read_aloud": "Look at the pictures. Which one is not a duck? Duck or ball?",
+       "picture": "6 boxed pictures in a grid: 5 ducks and 1 ball",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-PK-B2.png",
+       "source_lesson": "pk-create-sorting-rules"
+      },
+      {
+       "id": "STA-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Choose the set with more.",
+       "form_prompt": "Choose the set with more.",
+       "help": "Look at the mugs and the spoons. Which set has more? Mugs or spoons?",
+       "kind": "choice",
+       "choices": [
+        "mugs",
+        "spoons"
+       ],
+       "answer": "mugs",
+       "accept": [
+        "mugs",
+        "mug",
+        "the mugs"
+       ],
+       "read_aloud": "Look at the mugs and the spoons. Which set has more? Mugs or spoons?",
+       "picture": "A row of 5 red mugs above a row of 3 spoons, lined up one to one so the extra mugs stand out",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-PK-B3.png",
+       "source_lesson": "pk-compare-amounts"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "STA-K-B1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "prompt": "Choose how the balls are sorted.",
+       "form_prompt": "Choose how the balls are sorted.",
+       "help": "Look at the two hoops. How are the balls sorted? By color or by size?",
+       "kind": "choice",
+       "choices": [
+        "by color",
+        "by size"
+       ],
+       "answer": "by size",
+       "accept": [
+        "by size",
+        "size",
+        "Size"
+       ],
+       "read_aloud": "Look at the two hoops. How are the balls sorted? By color or by size?",
+       "picture": "2 hoops: 4 big balls (red, blue, yellow, red) and 4 small balls (yellow, red, blue, blue); rule cards below: color, size",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-K-B1.png",
+       "source_lesson": "k-sort-objects"
+      },
+      {
+       "id": "STA-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count only the yellow cubes.",
+       "form_prompt": "Count only the yellow cubes.",
+       "help": "Look at the cubes. Count only the yellow cubes. How many yellow cubes are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven",
+        "7 cubes",
+        "7 yellow cubes"
+       ],
+       "read_aloud": "Look at the cubes. Count only the yellow cubes. How many yellow cubes are there?",
+       "picture": "A row of 10 cubes, 7 yellow and 3 red, mixed: yellow, red, yellow, yellow, yellow, red, yellow, yellow, red, yellow",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-K-B2.png",
+       "source_lesson": "k-count-objects-from-a-larger-group"
+      },
+      {
+       "id": "STA-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Choose the box with more stars.",
+       "form_prompt": "Choose the box with more stars.",
+       "help": "Look at box A and box B. Count the stars. Which box has more stars? A or B?",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b",
+        "box B"
+       ],
+       "read_aloud": "Look at box A and box B. Count the stars. Which box has more stars? A or B?",
+       "picture": "Two boxes side by side, box A with 3 stars and box B with 6 stars",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-K-B3.png",
+       "source_lesson": "k-fewer-more-same"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STA-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the circles.",
+       "form_prompt": "Count the circles.",
+       "help": "Look at the shapes. Count only the circles. How many circles are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight",
+        "8 circles"
+       ],
+       "read_aloud": "Look at the shapes. Count only the circles. How many circles are there?",
+       "picture": "A mixed set of 8 circles and 5 squares shuffled in a grid",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-B1.png",
+       "source_lesson": "g1-make-tally-charts"
+      },
+      {
+       "id": "STA-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Write the total for red.",
+       "form_prompt": "Write the total for red.",
+       "help": "Look at the tally chart. Count the tally marks for red. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12",
+        "twelve"
+       ],
+       "read_aloud": "Look at the tally chart. Count the tally marks for red. What is the total?",
+       "picture": "A tally chart with 3 columns Color | Tally | Total: red 12 (2 gates of 5 and 2), blue 7 (1 gate and 2), green 4; the Total boxes are empty",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-B2.png",
+       "source_lesson": "g1-tables"
+      },
+      {
+       "id": "STA-G1-B3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Find how many more children like yellow than red.",
+       "form_prompt": "Find how many more like yellow than red.",
+       "help": "Look at the block diagram. How many more children like yellow than red?",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5 more",
+        "5 children"
+       ],
+       "read_aloud": "Look at the block diagram. How many more children like yellow than red?",
+       "picture": "A block diagram, scale 0 to 12 up the side, a yellow column of 9 blocks and a red column of 4 blocks",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G1-B3.png",
+       "source_lesson": "g1-block-diagrams"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "STA-G2-B1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Write the number the tally marks show.",
+       "form_prompt": "Write the number the tally marks show.",
+       "help": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14",
+        "fourteen"
+       ],
+       "read_aloud": "Look at the tally marks. Each group is 5. What number do the tally marks show?",
+       "picture": "Tally marks: two groups of 5 (4 sticks with a line across) and 4 more sticks",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-B1.png",
+       "source_lesson": "g2-collect-and-represent-data"
+      },
+      {
+       "id": "STA-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many books Ali read.",
+       "form_prompt": "Find how many books Ali read.",
+       "help": "Look at the bar chart. The numbers go up in 2s. How many books did Ali read?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven",
+        "7 books"
+       ],
+       "read_aloud": "Look at the bar chart. The numbers go up in 2s. How many books did Ali read?",
+       "picture": "A vertical bar chart, Books we read, scale 0 to 12 going up in 2s with thin halfway lines: Ali 7 (halfway between 6 and 8), Sara 12, Omar 6, Mona 10",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-B2.png",
+       "source_lesson": "g2-interpret-bar-charts"
+      },
+      {
+       "id": "STA-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find the total for Apple.",
+       "form_prompt": "Find the total for Apple.",
+       "help": "Look at the table. Add Class 1 and Class 2 for Apple. What is the total?",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15",
+        "fifteen",
+        "15 children"
+       ],
+       "read_aloud": "Look at the table. Add Class 1 and Class 2 for Apple. What is the total?",
+       "picture": "A two-way table: columns Class 1, Class 2 and Total; Apple 6, 9 and an empty box; Banana 4, 5 and 9",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G2-B3.png",
+       "source_lesson": "g2-two-way-tables"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "STA-G3-B1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Read the bar.",
+       "form_prompt": "Read the bar.",
+       "help": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "Look at the bar. The numbers go up in 2s. What number does the bar reach?",
+       "picture": "One bar labeled A, scale 0 to 10 going up in 2s; the bar ends at 8",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G3-B1.png",
+       "source_lesson": "g3-comparison-sum-and-difference"
+      },
+      {
+       "id": "STA-G3-B2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many children chose apples.",
+       "form_prompt": "Find how many children chose apples.",
+       "help": "Look at the picture graph and the key. One circle means 2 children. Half a circle means 1 child. How many children chose apples?",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5 children"
+       ],
+       "read_aloud": "Look at the picture graph and the key. One circle means 2 children. Half a circle means 1 child. How many children chose apples?",
+       "picture": "A picture graph, one row per fruit, green circles and half circles; Key: 1 circle = 2 children; Apples 2 and a half circles, Pears 5 circles, Dates 4 circles",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G3-B2.png",
+       "source_lesson": "g3-interpret-charts"
+      },
+      {
+       "id": "STA-G3-B3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many more votes Green got than Yellow.",
+       "form_prompt": "Find how many more votes Green got than Yellow.",
+       "help": "Look at the bar chart. Each line is 2. How many more votes did Green get than Yellow?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven",
+        "7 more",
+        "7 votes"
+       ],
+       "read_aloud": "Look at the bar chart. Each line is 2. How many more votes did Green get than Yellow?",
+       "picture": "A vertical bar chart, Votes 0 to 20 with a gridline every 2 and numbers every 4: Blue 6, Yellow 9 (halfway between 8 and 10), Green 16, Red 11",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G3-B3.png",
+       "source_lesson": "g3-comparison-sum-and-difference"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "STA-G4-B1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many red pencils there are.",
+       "form_prompt": "Find how many red pencils there are.",
+       "help": "Look at the table. Find the Pencils row and the Red column. How many red pencils are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight",
+        "8 pencils",
+        "8 red pencils"
+       ],
+       "read_aloud": "Look at the table. Find the Pencils row and the Red column. How many red pencils are there?",
+       "picture": "A two-way table with shaded headings: columns Red and Blue, rows Pens and Pencils; pens 15 red and 4 blue; pencils 8 red and 11 blue",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-B1.png",
+       "source_lesson": "g4-two-way-tables"
+      },
+      {
+       "id": "STA-G4-B2",
+       "n": 2,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "Find the cost of 2 sandwiches and 3 fruit cups.",
+       "form_prompt": "Find the cost of 2 sandwiches and 3 fruit cups.",
+       "help": "Look at the price table. A sandwich costs 7 riyals. A fruit cup costs 6 riyals. What is the cost of 2 sandwiches and 3 fruit cups?",
+       "kind": "money",
+       "choices": [],
+       "answer": "QR 32",
+       "accept": [
+        "QR 32",
+        "32 QR",
+        "QR32",
+        "32QR",
+        "32",
+        "32 qr",
+        "32 riyals",
+        "3200 dh",
+        "3,200 dh"
+       ],
+       "read_aloud": "Look at the price table. A sandwich costs 7 riyals. A fruit cup costs 6 riyals. What is the cost of 2 sandwiches and 3 fruit cups?",
+       "picture": "A price table, Food | Price: sandwich QR 7, juice QR 4, fruit cup QR 6",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-B2.png",
+       "source_lesson": "g4-read-and-interpret-tables"
+      },
+      {
+       "id": "STA-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
+       "form_prompt": "Find how long the 09:50 train takes from Al Bahar to City Center.",
+       "help": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+       "kind": "time",
+       "choices": [],
+       "answer": "1 hour 25 minutes",
+       "accept": [
+        "1 hour 25 minutes",
+        "1 hour and 25 minutes",
+        "1 h 25 min",
+        "1h 25min",
+        "1 hr 25 min",
+        "85 minutes",
+        "85 min",
+        "85 mins",
+        "85"
+       ],
+       "read_aloud": "Look at the timetable. Read down the 09:50 column. The train leaves Al Bahar at 09:50 and gets to City Center at 11:15. How long does the trip take?",
+       "picture": "A train timetable grid, no heading row, stations down and trains across: Al Bahar 09:20, 09:50, 10:20, 10:40; Souq Road 09:49, -, 10:51, 11:12; Park 10:11, 10:34, 11:14, 11:35; Museum 10:27, -, -, 11:52; City Center 10:48, 11:15, 12:06, 12:10 (a dash means the train does not stop)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G4-B3.png",
+       "source_lesson": "g4-read-and-interpret-timetables"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "STA-G5-B1",
+       "n": 1,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Write the coordinates of P.",
+       "form_prompt": "Write the coordinates of P.",
+       "help": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
+       "kind": "text",
+       "choices": [],
+       "answer": "(5, 4)",
+       "accept": [
+        "(5, 4)",
+        "(5,4)",
+        "5, 4",
+        "5,4",
+        "5 4"
+       ],
+       "read_aloud": "Look at the grid. Find point P. Go across first, then up. What are the coordinates of P?",
+       "picture": "A numbered first-quadrant grid 0 to 6 on both axes with one point P at (5, 4)",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-B1.png",
+       "source_lesson": "g5-line-graphs"
+      },
+      {
+       "id": "STA-G5-B2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much the plant grew from week 1 to week 4.",
+       "form_prompt": "Find how much the plant grew from week 1 to week 4.",
+       "help": "Look at the line graph. Find the height at week 1 and at week 4. How much did the plant grow?",
+       "kind": "measure",
+       "choices": [],
+       "answer": "7 cm",
+       "accept": [
+        "7 cm",
+        "7",
+        "7cm",
+        "seven",
+        "seven cm",
+        "7 centimeters"
+       ],
+       "read_aloud": "Look at the line graph. Find the height at week 1 and at week 4. How much did the plant grow?",
+       "picture": "A line graph on squared paper, A bean plant: Time (weeks) 0 to 5 across, Height (cm) 0 to 16 up the side with numbers every 4 and a line every 1; heights 2, 3, 5, 8, 10, 13 joined by a green line",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-B2.png",
+       "source_lesson": "g5-line-graphs"
+      },
+      {
+       "id": "STA-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 5, 9 and 7.",
+       "form_prompt": "Find the mean of 5, 9 and 7.",
+       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
+       "picture": "3 cube towers side by side, each its own color, 5, 9 and 7 cubes tall, with the number under each",
+       "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-B3.png",
+       "source_lesson": "g5-the-mean"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

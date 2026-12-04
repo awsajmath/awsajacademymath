@@ -108,7 +108,7 @@ html[data-tk-theme="dark"] .wy {
 .wyt .pm-box.on { fill: var(--win2); stroke: var(--good); stroke-dasharray: none; } .wyt .pm-box.hi { stroke-width: 6; }
 .wyt .pm-q { fill: var(--q); font-weight: 700; pointer-events: none; }
 .wyt .pm-ti { fill: #f6f6f6; stroke: var(--line); stroke-width: 2; cursor: grab; } .wyt .pm-ti.hi { stroke: var(--accent); stroke-width: 5; }
-.wyt [data-it] polygon, .wyt [data-it] circle, .wyt [data-it] rect:not(.w3-hit):not(.w2-hit):not([class*="-hit"]), .wyt [data-it] path { pointer-events: none; }
+.wyt [data-it] polygon, .wyt [data-it] circle, .wyt [data-it] rect:not(.w3-hit):not(.w2-hit):not([class*="-hit"]):not(.hit), .wyt [data-it] path { pointer-events: none; }
 /* mixedfrac */
 .wyt .mf-p { fill: var(--w3-card); stroke: var(--w3-edge); stroke-width: 2.5; cursor: pointer; }
 .wyt .mf-p.on { fill: var(--w3-shade); } .wyt .mf-p.hi { stroke: var(--accent); stroke-width: 5; }
@@ -141,6 +141,8 @@ html[data-tk-theme="dark"] .wy {
 .wyt .gm-plot { fill: var(--w3-axis-y); pointer-events: none; } .wyt .gm-goal { fill: #f5c518; fill-opacity: .25; stroke: #b8900a; stroke-width: 3; pointer-events: none; }
 .wyt .gm-trail { fill: none; stroke: var(--jump); stroke-width: 4; stroke-dasharray: 2 8; stroke-linecap: round; pointer-events: none; }
 .wyt [data-char] { cursor: grab; } .wyt .w2-pic { pointer-events: none; }
+/* a picture's own hit area stays tappable (turns: drag and tap the picture; 29 Nov) */
+.wyt .w2-pic > .w2-hit { pointer-events: auto; }
 /* shapes3d */
 .wyt .s3-cell { fill: transparent; stroke: none; cursor: grab; } .wyt .s3-cell.act { stroke: var(--line); stroke-width: 2; } .wyt .s3-cell.hi { stroke: var(--accent); stroke-width: 3; }
 .wyt .s3-box { fill: var(--w3-soft); stroke: var(--line); stroke-width: 2; pointer-events: none; }

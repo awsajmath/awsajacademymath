@@ -59,7 +59,7 @@
         { id: 'flash', ic: 'eye', label: 'Flash', hint: `Shows the hands for ${s.flash} seconds`, pri: true, close: true, run: () => { setTimeout(() => this.flash(ctx), 0); return false; } },
         { id: 'five', ic: 'split', label: s.five ? 'Hide "5 and 2"' : 'Show "5 and 2"', hint: 'Under the header, when the first hand is full', run: () => { s.five = !s.five; } },
         { id: 'all', ic: allUp ? 'minus' : 'plus', label: allUp ? 'Put this hand down' : 'Put this hand up', hint: 'Or tap each finger', run: () => { ks.forEach(k => { s.up[k] = !allUp; }); } },
-        W2.colAct(() => s.col[ks[0]] || null, c => ks.forEach(k => this.setCol(ctx, 'f' + k, c)), 'Colour the fingers of this hand')] };
+        W2.colAct(() => s.col[ks[0]] || null, c => ks.forEach(k => this.setCol(ctx, 'f' + k, c)), 'Color the fingers of this hand')] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s;

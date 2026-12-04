@@ -1,0 +1,1765 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G1.MD.5",
+ "name": "Statistics",
+ "grade": "G1",
+ "strand": "Statistics and Data",
+ "slug": "g1-statistics",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G1_Make_tally_charts",
+     "title": "Make tally charts",
+     "week": "W23",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Tables",
+     "title": "Tables",
+     "week": "W23",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Block_diagrams",
+     "title": "Block diagrams",
+     "week": "W23",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Draw_pictograms_1_1",
+     "title": "Draw pictograms (1-1)",
+     "week": "W24",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Interpret_pictograms_1_1",
+     "title": "Interpret pictograms (1-1)",
+     "week": "W25",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 0,
+    "findings": []
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-statistics/standard-pre.pdf",
+     "key": "g1-statistics/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G1_MD_5-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "18": "16"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "star 2, circle 5",
+       "accept": [
+        "star 2, circle 5"
+       ],
+       "paper_answer": "star 2, circle 5",
+       "answer_full": "star 2, circle 5",
+       "points": 1,
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "mixed"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Shade 3 blocks for red.",
+       "form_prompt": "Shade 3 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 blocks shaded",
+       "answer_full": "3 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "blocks"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 6, red 5 circles",
+       "answer_full": "blue 6, red 5 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 4 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 4 − 1 = 3 more.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No 4 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "5": "3",
+        "4": "2"
+       }
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-statistics/standard-post.pdf",
+     "key": "g1-statistics/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G1_MD_5-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-1.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "18": "14"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "star 2, circle 8",
+       "accept": [
+        "star 2, circle 8"
+       ],
+       "paper_answer": "star 2, circle 8",
+       "answer_full": "star 2, circle 8",
+       "points": 1,
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-2.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "mixed"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Shade 5 blocks for red.",
+       "form_prompt": "Shade 5 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5 blocks shaded",
+       "answer_full": "5 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-3.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "blocks"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 3, red 2 circles",
+       "answer_full": "blue 3, red 2 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-4.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 7 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 7 − 1 = 6 more.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No 7 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-5.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "5": "6",
+        "4": "5"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G1_Make_tally_charts",
+     "title": "Make tally charts",
+     "week": "W23",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Tables",
+     "title": "Tables",
+     "week": "W23",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Draw_pictograms_1_1",
+     "title": "Draw pictograms (1-1)",
+     "week": "W25",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Interpret_pictograms_1_1",
+     "title": "Interpret pictograms (1-1)",
+     "week": "W25",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Make_tally_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Make_tally_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-statistics/priority-pre.pdf",
+     "key": "g1-statistics/priority-pre-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_MD_5-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "18": "16"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Draw tally marks for 14.",
+       "form_prompt": "Draw tally marks for 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 gates and 4 marks",
+       "answer_full": "2 gates and 4 marks",
+       "points": 1,
+       "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "pad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "star 2, circle 5",
+       "accept": [
+        "star 2, circle 5"
+       ],
+       "paper_answer": "star 2, circle 5",
+       "answer_full": "star 2, circle 5",
+       "points": 1,
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "mixed"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Find how many more chose chocolate than vanilla.",
+       "form_prompt": "Find how many more chose chocolate than vanilla. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13 − 7 = 6",
+       "accept": [
+        "13 − 7 = 6"
+       ],
+       "paper_answer": "13 − 7 = 6 more",
+       "answer_full": "13 − 7 = 6 more",
+       "points": 1,
+       "help": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "dtable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 6, red 5 circles",
+       "answer_full": "blue 6, red 5 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "2 children chose red. Draw the circles.",
+       "form_prompt": "2 children chose red. Draw the circles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 circles",
+       "accept": [
+        "2 circles"
+       ],
+       "paper_answer": "2 circles",
+       "answer_full": "2 circles",
+       "points": 1,
+       "help": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "pictogram"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 4 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 4 − 1 = 3 more.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No 4 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "5": "3",
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Which lunch did the most teachers have? Circle.",
+       "form_prompt": "Which lunch did the most teachers have? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rice",
+        "fish",
+        "salad"
+       ],
+       "answer": "rice",
+       "accept": [
+        "rice"
+       ],
+       "paper_answer": "rice",
+       "answer_full": "rice",
+       "points": 1,
+       "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "rice fish salad",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-statistics/priority-post.pdf",
+     "key": "g1-statistics/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_MD_5-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-1.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "18": "14"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-2.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "tally"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the pictures. Complete the table.",
+       "form_prompt": "Count the pictures. Complete the table.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "star 2, circle 8",
+       "accept": [
+        "star 2, circle 8"
+       ],
+       "paper_answer": "star 2, circle 8",
+       "answer_full": "star 2, circle 8",
+       "points": 1,
+       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "mixed"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Which pet is the most popular? Circle.",
+       "form_prompt": "Which pet is the most popular? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "fish",
+        "dog",
+        "cat"
+       ],
+       "answer": "dog",
+       "accept": [
+        "dog"
+       ],
+       "paper_answer": "dog",
+       "answer_full": "dog (12 is the biggest)",
+       "points": 1,
+       "help": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "fish dog cat",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-4.png",
+       "source_lesson": {
+        "id": "G1_Tables",
+        "title": "Tables",
+        "url": "/lessons/g1-tables/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 3, red 2 circles",
+       "answer_full": "blue 3, red 2 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-5.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "3 children chose red. Draw the circles.",
+       "form_prompt": "3 children chose red. Draw the circles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 circles",
+       "accept": [
+        "3 circles"
+       ],
+       "paper_answer": "3 circles",
+       "answer_full": "3 circles",
+       "points": 1,
+       "help": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-6.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "pictogram"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 7 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 7 − 1 = 6 more.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No 7 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-7.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "5": "6",
+        "4": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 − 3 = 3",
+       "accept": [
+        "6 − 3 = 3"
+       ],
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
+       "points": 1,
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-8.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G1_Make_tally_charts",
+     "title": "Make tally charts",
+     "week": "W23",
+     "codes": [
+      "1.MD.C.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Draw_pictograms_1_1",
+     "title": "Draw pictograms (1-1)",
+     "week": "W25",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Interpret_pictograms_1_1",
+     "title": "Interpret pictograms (1-1)",
+     "week": "W25",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 4,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Make_tally_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Make_tally_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-statistics/essential-pre.pdf",
+     "key": "g1-statistics/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_5-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "18": "16"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Draw tally marks for 14.",
+       "form_prompt": "Draw tally marks for 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 gates and 4 marks",
+       "answer_full": "2 gates and 4 marks",
+       "points": 1,
+       "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "pad"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 6, red 5 circles",
+       "answer_full": "blue 6, red 5 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "2 children chose red. Draw the circles.",
+       "form_prompt": "2 children chose red. Draw the circles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 circles",
+       "accept": [
+        "2 circles"
+       ],
+       "paper_answer": "2 circles",
+       "answer_full": "2 circles",
+       "points": 1,
+       "help": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "pictogram"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 4 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 4 − 1 = 3 more.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No 4 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "5": "3",
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Which lunch did the most teachers have? Circle.",
+       "form_prompt": "Which lunch did the most teachers have? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rice",
+        "fish",
+        "salad"
+       ],
+       "answer": "rice",
+       "accept": [
+        "rice"
+       ],
+       "paper_answer": "rice",
+       "answer_full": "rice",
+       "points": 1,
+       "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "rice fish salad",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-statistics/essential-post.pdf",
+     "key": "g1-statistics/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_MD_5-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-1.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "18": "14"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-2.png",
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "tally"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "blue 3, red 2 circles",
+       "answer_full": "blue 3, red 2 circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. Use the numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "3 children chose red. Draw the circles.",
+       "form_prompt": "3 children chose red. Draw the circles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 circles",
+       "accept": [
+        "3 circles"
+       ],
+       "paper_answer": "3 circles",
+       "answer_full": "3 circles",
+       "points": 1,
+       "help": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "pictogram"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 7 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 7 − 1 = 6 more.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No 7 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-5.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "5": "6",
+        "4": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 − 3 = 3",
+       "accept": [
+        "6 − 3 = 3"
+       ],
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
+       "points": 1,
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-6.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

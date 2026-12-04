@@ -1,0 +1,437 @@
+{
+ "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.statistics-data.G5",
+ "name": "Statistics and Data, Grade 5",
+ "grade": "G5",
+ "strand": "Statistics and Data",
+ "slug": "rung-statistics-data-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G5_The_mean",
+     "title": "The mean",
+     "week": "W25",
+     "codes": [
+      "5.MD.B.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Line_graphs",
+     "title": "Line graphs",
+     "week": "W28",
+     "codes": [
+      "5.G.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_The_mean as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Line_graphs as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.statistics-data.G5 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G5_Line_graphs as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "rung-statistics-data-g5/rung-pre.pdf",
+     "key": "rung-statistics-data-g5/rung-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_G5-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 6, 2 and 4.",
+       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "towers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 16",
+        "b) 4",
+        "c) 5"
+       ],
+       "answer": "b) 4",
+       "accept": [
+        "b) 4",
+        "b",
+        "4"
+       ],
+       "paper_answer": "b) 4",
+       "answer_full": "b) 4",
+       "points": 1,
+       "help": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 5 hours.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how much colder London is than Doha in March.",
+       "form_prompt": "Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22; 8; 14",
+       "accept": [
+        "22; 8; 14",
+        "22, 8, 14"
+       ],
+       "paper_answer": "22 − 8 = 14",
+       "answer_full": "22 − 8 = 14",
+       "points": 1,
+       "help": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how much colder London is than Doha in March.\" Point to the picture. Read the answer line: \"blank − blank = blank °C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "rung-statistics-data-g5/rung-post.pdf",
+     "key": "rung-statistics-data-g5/rung-post-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "RUNG_statistics-data_G5-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "Find the mean of 6, 2 and 4.",
+       "form_prompt": "Find the mean of 6, 2 and 4. Mean = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the mean of 6, 2 and 4.\" Point to the picture. Read the answer line: \"Mean = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-post-1.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "towers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.B.2"
+       ],
+       "prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form_prompt": "What is the mean of 1, 3, 5 and 7? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 16",
+        "b) 4",
+        "c) 5"
+       ],
+       "answer": "b) 4",
+       "accept": [
+        "b) 4",
+        "b",
+        "4"
+       ],
+       "paper_answer": "b) 4",
+       "answer_full": "b) 4",
+       "points": 1,
+       "help": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the mean of 1, 3, 5 and 7? Circle.\" Read the choices: \"a) 16\", \"b) 4\", \"c) 5\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-post-2.png",
+       "source_lesson": {
+        "id": "G5_The_mean",
+        "title": "The mean",
+        "url": "/lessons/g5-the-mean/",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 1 hour.",
+       "form_prompt": "Find how far the bike has gone after 1 hour. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how far the bike has gone after 1 hour.\" Point to the picture. Read the answer line: \"blank km\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-post-3.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_statistics-data_G5-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find the height of the plant after 5 weeks.",
+       "form_prompt": "Find the height of the plant after 5 weeks. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the height of the plant after 5 weeks.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-statistics-data-g5/paper/RUNG_statistics-data_G5-rung-post-4.png",
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": "PLANT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "statistics-data",
+ "rung": "G5",
+ "critical_steps": [
+  {
+   "step": "g5-the-mean",
+   "title": "The mean",
+   "ccss": "5.MD.B.2",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G5_The_mean"
+   ]
+  },
+  {
+   "step": "g5-line-graphs",
+   "title": "Line graphs",
+   "ccss": "5.G.A.2",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G5_Line_graphs"
+   ]
+  }
+ ],
+ "left_out": []
+}

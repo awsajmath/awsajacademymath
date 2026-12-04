@@ -56,29 +56,17 @@
   const COLORS = [['#E53935', 'Red'], ['#FB8C00', 'Orange'], ['#FDD835', 'Yellow'], ['#43A047', 'Green'], ['#1E88E5', 'Blue'], ['#D81B60', 'Pink']];
   const INKC = [['ink', 'Black']].concat(COLORS);
 
-  /* ---------- icons (inline SVG, currentColor) ---------- */
+  /* ---------- icons: Lucide (vendor/lucide.js, ISC), one set for the whole player; the keys tools use -> the Lucide name ---------- */
+  if (!window.AwsajIcons && DIR && document.readyState === 'loading') document.write('<script src="' + DIR + '../vendor/lucide.js"><\/script>');
   const P = {
-    chat: '<path d="M4 5h16v11H9l-5 4z"/>', close: '<path d="M6 6l12 12M18 6L6 18"/>',
-    eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
-    eyeoff: '<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 4M6.6 6.6C3.8 8.4 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1"/>',
-    plus: '<path d="M12 5v14M5 12h14"/>', minus: '<path d="M5 12h14"/>',
-    undo: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
-    reset: '<path d="M4 4v6h6"/><path d="M20 12a8 8 0 1 1-2.3-5.7L20 8"/>',
-    make: '<path d="M7 3v13M10 3v13M13 3v13M16 3v13"/><path d="M5 10h13"/><path d="M12 22v-3"/>',
-    brk: '<path d="M5 3v8M9 3v8M15 13v8M19 13v8"/><path d="M3 7h8M13 17h8"/>',
-    split: '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>',
-    join: '<rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18"/>',
-    jump: '<path d="M3 18c3-10 15-10 18 0"/><path d="M17 14l4 4-5 1"/>', next: '<path d="M5 12h12M13 6l6 6-6 6"/>',
-    tap: '<path d="M9 11V5a2 2 0 0 1 4 0v6"/><path d="M13 9a2 2 0 0 1 4 0v2a2 2 0 0 1 4 0v3a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l2 2"/>',
-    pencil: '<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>', mark: '<path d="M12 3l7 9h-14z"/><path d="M12 12v9"/>',
-    hi: '<path d="M9 15l-4 5h6l1-2"/><path d="M9 15l7-11 4 3-7 11z"/>',
-    eraser: '<path d="M8 20h12"/><path d="M4 15l9-9 6 6-8 8H8z"/><path d="M9 10l6 6"/>',
-    wand: '<path d="M4 20L15 9"/><path d="M15 3v3M19 5l-2 2M21 9h-3M13 5l1 2"/>', check: '<path d="M5 12l5 5 9-10"/>',
-    trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>', back: '<path d="M15 6l-6 6 6 6"/>', fwd: '<path d="M9 6l6 6-6 6"/>',
-    palette: '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>',
-    none: '<circle cx="12" cy="12" r="8"/><path d="M6.5 17.5l11-11"/>', fill: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 14l6-6 10 10"/>',
+    chat: 'message-square', close: 'x', eye: 'eye', eyeoff: 'eye-off', plus: 'plus', minus: 'minus', undo: 'undo-2', reset: 'rotate-ccw',
+    make: 'group', brk: 'ungroup', split: 'grid-2x2', join: 'columns-3', jump: 'redo', next: 'arrow-right', tap: 'pointer',
+    pencil: 'pen-line', mark: 'map-pin', hi: 'highlighter', eraser: 'eraser', wand: 'paintbrush', check: 'check', trash: 'trash-2',
+    back: 'chevron-left', fwd: 'chevron-right', palette: 'palette', none: 'ban', fill: 'paint-bucket',
+    help: 'circle-help', resize: 'move-diagonal-2', del: 'delete', speak: 'volume-2', mute: 'volume-x',
+    turn: 'rotate-cw', play: 'play', down: 'chevron-down', up: 'chevron-up',
   };
-  const icon = n => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
+  const icon = n => `<svg class="ic" data-lu="${P[n] || n}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${window.AwsajIcons ? window.AwsajIcons.inner(P[n] || n) : ''}</svg>`;
   const HAND = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" stroke="#1f4f9f" stroke-width="1.6" stroke-linejoin="round" d="M9 11V5a2 2 0 0 1 4 0v4a2 2 0 0 1 4 .5 2 2 0 0 1 4 .5v4a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-3-5a2 2 0 0 1 3-2l1 1z"/></svg>';
   const pt = e => ({ left: e.clientX - 4, top: e.clientY - 4, right: e.clientX + 4, bottom: e.clientY + 4, width: 8, height: 8 });
   const rectAt = el => el.getBoundingClientRect();
@@ -107,7 +95,12 @@
     if (pref !== 'above' && y + ph > innerHeight - m) y = r.top - ph - 12;
     if (pref === 'above' && y < m) y = r.bottom + 12;
     if (pref === 'right') { x = r.right + 12; y = r.top + r.height / 2 - ph / 2; if (x + pw > innerWidth - m) x = r.left - pw - 12; }
-    el.style.left = clamp(x, m, Math.max(m, innerWidth - pw - m)) + 'px'; el.style.top = clamp(y, m, Math.max(m, innerHeight - ph - m)) + 'px';
+    // never over the A+ header (Settings) or bottom bar: inside the area tools live in (flip below / above first)
+    const A = window.AwsajAplus && window.AwsajAplus.area ? window.AwsajAplus.area() : { t: m, b: innerHeight - m };
+    const T0 = Math.max(m, A.t), B0 = Math.min(innerHeight - m, A.b);
+    if (pref !== 'right' && y < T0 && r.bottom + 12 + ph <= B0) y = r.bottom + 12;
+    if (pref !== 'right' && y + ph > B0 && r.top - ph - 12 >= T0) y = r.top - ph - 12;
+    el.style.left = clamp(x, m, Math.max(m, innerWidth - pw - m)) + 'px'; el.style.top = clamp(y, T0, Math.max(T0, B0 - ph)) + 'px';
   }
   function popup(html, r, cls, pref, onClose) {
     closePops();
@@ -119,8 +112,8 @@
     const r = anchor.getBoundingClientRect ? anchor.getBoundingClientRect() : anchor;
     const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', dot ? '.' : neg ? '−' : 'C', '0', '⌫'];
     const el = popup(`<div class="kp-title">${esc(title)}</div><div class="kp-disp" aria-live="polite"></div><div class="kp-keys">` +
-      keys.map(k => `<button type="button" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === 'C' ? 'Clear' : k}">${k}</button>`).join('') +
-      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">OK ✓</button></div>`, r, 'wy-kp', pref);
+      keys.map(k => `<button type="button" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === 'C' ? 'Clear' : k}">${k === '⌫' ? icon('del') : k}</button>`).join('') +
+      `<button type="button" class="cx" data-k="x">Cancel</button><button type="button" class="ok" data-k="ok" style="grid-column:span 2">${icon('check')}OK</button></div>`, r, 'wy-kp', pref);
     el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title);
     const disp = el.querySelector('.kp-disp'), show = () => { disp.textContent = v || ' '; };
     let fresh = true; show();
@@ -180,9 +173,9 @@
     const cfg = norm(cfgRaw);
     const root = document.createElement('div');
     root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
-    root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
+    root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
-      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">💬</button>` +
+      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">${icon('chat')}</button>` +
       `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
@@ -209,17 +202,24 @@
     ctx.act = fn => { ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); fit(ctx); };
+    // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
+    // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
+    // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
+    ctx.room = () => ({ w: v.host.clientWidth || 0, h: Math.max(0, v.host.clientHeight - HH(ctx)) });
+    ctx.txtPx = () => txtPx(ctx);
+    ctx.wantH = () => wantH(ctx);
     ctx.bubble = (at, spec, onClose) => bubble(ctx, at, spec, onClose);
     ctx.ask = (anchor, ed) => askValue(ctx, anchor, ed);      // a keypad / choice list from a bubble action (wave 3)
     ctx.toScreen = (x, y) => P2S(ctx, x, y);
-    ctx.shown = k => !!(ctx.s.all || ctx.s.rev[k]);
+    // counts what is still hidden (the picture and the header ask), so Show answer only shows when it has something to show (tool audit D14)
+    ctx.shown = k => { const on = !!(ctx.s.all || ctx.s.rev[k]); if (!on) ctx._hid = (ctx._hid || 0) + 1; return on; };
     // the magic-pen bridge (TOOL_DESIGN 5.1): colours belong to the tool, by stable part id
     ctx.partAt = el => (el && def.part) ? def.part(ctx, el) : null;
     ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
     ctx.setColour = (id, c) => { if (!def.setCol || !id) return false; ctx.save(); def.setCol(ctx, id, c || null); ctx.draw(); return true; };
     ctx.summary = () => def.summary ? def.summary(ctx) : JSON.parse(snap(ctx.s));
-    ctx.setZoom = z => { ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); fit(ctx); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit(); };
+    ctx.setZoom = z => { ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); ctx.draw(); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit(); };
     ctx.inkMode = on => setInk(ctx, on);
     ctx.help = (i, tab) => help(ctx, i || 0, tab);
     ctx.coach = force => coach(ctx, force);
@@ -241,10 +241,31 @@
     if (opts.chrome) chromeRow(ctx);
     if (def.mount) def.mount(ctx);
     ctx.draw();
-    LIVE.add(ctx); syncPlayerPen();
+    ctx.pk = pkey; LIVE.add(ctx); syncPlayerPen();
     window.AwsajTK.last = ctx;
     coach(ctx, false);
     return ctx;
+  }
+  /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
+     "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
+  function problemChanged() {
+    const pk = probKey(); if (pk === 'none') return;
+    LIVE.forEach(ctx => {
+      if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
+      try {
+        clearTimeout(ctx._saveT); persist(ctx, true);
+        let cfg = { k: ctx.key };
+        if (loadProblem()) { const su = setupFor(ctx.key); if (su) cfg = norm(su); }
+        const def = ctx.def, store = K_STATE + lessonId() + ':' + pk + ':' + def.key + ':' + hash(cfg);
+        const s0 = def.init(cfg, ctx) || {}; s0.rev = s0.rev || {}; s0.all = !!s0.all; s0.col = s0.col || (def.col0 ? def.col0(s0) : {}); s0.ink = [];
+        ctx.cfg = cfg; ctx.store = store; ctx.pk = pk; ctx.hist = []; ctx.sel = null;
+        restore(ctx, JSON.parse(snap(s0))); ctx.s.ink = []; ctx.start = snap(ctx.s);
+        const saved = LS.get(store, null);
+        if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; }
+        else if (def.load) def.load(ctx);
+        closePops(); ctx.draw();
+      } catch (e) { }
+    });
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -254,13 +275,41 @@
     clearTimeout(ctx._saveT); ctx._saveT = setTimeout(go, 150); void saveT;
   }
   function savePref(ctx) { const p = LS.get(K_PREF + ctx.def.key, {}) || {}; Object.assign(p, { zoom: ctx.z, inktool: ctx.ink.tool, inkc: ctx.ink.c }); LS.set(K_PREF + ctx.def.key, p); }
+  // the smallest drawing text students read: 14 px on a small laptop, 16 px, 18 px from 1300 px wide; times A− / A+
+  // the HTML heading band over the picture (column − + steppers): a tool may drop it (ctx.headH = 0) when it has nothing there
+  const HH = ctx => ctx.headH != null ? ctx.headH : (ctx.def.headH || 0);
+  function txtPx(ctx) { const W0 = window.innerWidth || 1366; return (W0 >= 1300 ? 18 : W0 >= 1100 ? 16 : 14) * (ctx.z || 1); }
   function fit(ctx) {
-    const { v, def } = ctx, headH = (def.headH || 0) * (def.headZoom === false ? 1 : 1);
+    const { v, def } = ctx, headH = HH(ctx);
     const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
     const rw = ctx.root.clientWidth; ctx.root.classList.toggle('narrow', rw > 0 && rw < 600); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
+    ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
     if (aw <= 0) return;
-    const w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
+    // a tool laid out for its room (def.fluid): drawn again when the room's width changes (never for a height change)
+    if (def.fluid && ctx._rw != null && (Math.abs(aw - ctx._rw) > 1 || (def.fluid === 'both' && Math.abs(ah - ctx._rh) > 8)) && !ctx._rq) {
+      ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (LIVE.has(ctx) && ctx.root.isConnected) ctx.draw(); });
+    }
+    let w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
+    // A+ grows every picture (tool audit A8): a tool with no text size of its own is drawn z times bigger, up to the room's width
+    if (!ctx.minFs && (ctx.z || 1) > 1) w = Math.min(aw, w * ctx.z);
+    // readable: the picture is at least wide enough for its smallest text to show at txtPx (up to the room's width)
+    const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
+    // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture
+    if (w < wMin * 0.85) w = wMin;
+    const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
+    ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
+    ctx.wantPic = want;
+    // the A+ band hears it: it takes the height its tool needs to be read without scrolling
+    const p = ctx.win || ctx.root, wh = wantH(ctx);
+    if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
+  }
+  // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
+  function wantH(ctx) {
+    const { v } = ctx; if (!ctx.root.isConnected) return 0;
+    const pic = ctx.wantPic != null ? ctx.wantPic : v.pic.offsetHeight;
+    const ph = ctx.win ? ((ctx.win.querySelector('.ph') || {}).offsetHeight || 0) : 0;
+    return Math.ceil(ph + ctx.root.offsetHeight - v.host.clientHeight + pic + 4);
   }
   ctxSize.fit = fit;
   function ctxSize(ctx, W, H) { if (ctx.W !== W || ctx.H !== H) { ctx.W = W; ctx.H = H; } fit(ctx); }
@@ -279,8 +328,8 @@
         `<button type="button" data-k="${esc(it.k)}" class="${on ? 'on' : 'q'}" aria-label="${esc(it.label)}${on ? ': ' + esc(it.val) + (ed ? ', tap to change' : '') : ', hidden, tap to show'}">${on ? (it.html || esc(it.val)) : '?'}</button></label>`;
     }).join('') + '</div><div class="wy-right">' + (def.extras ? def.extras(ctx) : '') +
       `<button type="button" class="wy-tb" data-t="undo" title="Undo" aria-label="Undo"${ctx.hist.length ? '' : ' disabled'}>${icon('undo')}<span>Undo</span></button>` +
-      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to the problem's own numbers" aria-label="Start again">${icon('reset')}<span>Start again</span></button>` +
-      `<button type="button" class="wy-eye" data-t="eye" aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span>${all ? 'Hide answer' : 'Show answer'}</span></button></div>`;
+      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to how it opened" aria-label="Start again">${icon('reset')}<span class="wl">Start again</span><span class="ws">Again</span></button>` +
+      `<button type="button" class="wy-eye" data-t="eye"${all || ctx._hid || def.answer ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button></div>`;
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
   }
   function headClick(ctx, e) {
@@ -290,7 +339,7 @@
     if (t === 'reset') { ctx.reset(); return ctx.toast('Back to the start'); }
     if (t === 'eye') {
       const all = b.getAttribute('aria-pressed') === 'true';
-      ctx.save();
+      // showing or hiding the answer is not a move (tool audit, 29 Nov): Undo stays for the class's own moves
       if (all) { s.all = false; s.rev = s.revBefore || {}; delete s.revBefore; if (def.answer) def.answer(ctx, false); }
       else { s.revBefore = Object.assign({}, s.rev); s.all = true; if (def.answer) def.answer(ctx, true); }
       return ctx.draw();
@@ -313,6 +362,8 @@
   }
 
   /* ---------------- the context bubble: 2-4 actions, each with a hint; disabled actions say why */
+  const BUB_STAY = /^(more|less|add|add5|add10|sub|sub10|copy|next|prev|roll|again|plus|minus|inc|dec|up|down|step|one|take1)$/;
+  const bubbleStay = () => { try { return localStorage.getItem('awsajTK:bubbleStay') === '1'; } catch (e) { return false; } };   // test suites only
   function bubble(ctx, at, spec, onClose) {
     let view = 'acts', colId = null;
     const el = popup('', at, 'wy-bub', 'above', () => { ctx.sel = null; unmark(ctx); if (onClose) onClose(); });
@@ -321,9 +372,9 @@
       const sp = spec(); if (!sp) return closePops();
       if (view === 'col') {
         const a = sp.acts.find(x => x.id === colId), cur = a.colour.get(), sw = ctx.def.swatches || COLORS;
-        el.innerHTML = `<div class="wy-bt">${esc(a.colTitle || 'Pick a colour')}</div><div class="wy-sw">` +
+        el.innerHTML = `<div class="wy-bt">${esc(a.colTitle || 'Pick a color')}</div><div class="wy-sw">` +
           sw.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c}"${cur === c ? ' aria-pressed="true"' : ''}></button>`).join('') +
-          `<button type="button" data-c="" class="none" title="No colour" aria-label="No colour">${icon('none')}</button></div>` +
+          `<button type="button" data-c="" class="none" title="No color" aria-label="No color">${icon('none')}</button></div>` +
           `<button type="button" class="wy-back" data-v="acts">${icon('back')}<span>Back</span></button>`;
       } else {
         el.innerHTML = `<div class="wy-bt">${esc(sp.title)}</div>` + sp.acts.map(a => `<button type="button" class="wy-act${a.pri ? ' pri' : ''}" role="menuitem" data-a="${a.id}"${a.dis ? ' aria-disabled="true"' : ''}>` +
@@ -335,12 +386,13 @@
       const b = e.target.closest('button'); if (!b) return;
       const sp = spec(); if (!sp) return closePops();
       if (b.dataset.v) { view = 'acts'; return paint(); }
-      if (b.dataset.c != null) { const a = sp.acts.find(x => x.id === colId); ctx.save(); a.colour.set(b.dataset.c || null); view = 'acts'; ctx.draw(); return paint(); }
+      if (b.dataset.c != null) { const a = sp.acts.find(x => x.id === colId); ctx.save(); a.colour.set(b.dataset.c || null); view = 'acts'; ctx.draw(); return bubbleStay() ? paint() : closePops(); }
       const a = sp.acts.find(x => x.id === b.dataset.a); if (!a) return;
       if (a.dis) return ctx.toast(a.why || 'Not now');
       if (a.colour) { view = 'col'; colId = a.id; return paint(); }
       ctx.act(a.run);
-      if (a.close) return closePops();
+      // Tim, 29 Nov (tool audit A2): the bubble closes after an action; a repeat step (1 more, take 1, next, roll) keeps it open
+      if (a.close || !(a.stay || BUB_STAY.test(a.id) || bubbleStay())) return closePops();
       paint();
     });
     el.addEventListener('keydown', e => {
@@ -393,9 +445,9 @@
   function paintInkBar(ctx) {
     const t = ctx.ink.tool, c = ctx.ink.c, sw = c === 'ink' ? 'var(--ink)' : c;
     const B1 = (id, ico, lab) => `<button type="button" data-ink="${id}" aria-pressed="${t === id}" title="${lab}" aria-label="${lab}">${icon(ico)}<span>${lab}</span></button>`;
-    ctx.v.inkbar.innerHTML = `<div class="wy-ib">${B1('pen', 'pencil', 'Pen')}${B1('hi', 'hi', 'Highlighter')}${B1('eraser', 'eraser', 'Eraser')}${B1('magic', 'wand', 'Colour parts')}` +
-      `<button type="button" data-ink="c" title="Colour" aria-label="Pick the colour"><i class="wy-dot" style="--sw:${sw}"></i></button></div>` +
-      `<span class="wy-inkhint">${t === 'magic' ? 'Tap or drag over parts to colour them' : 'Draw on the tool. Done = use the tool again'}</span>` +
+    ctx.v.inkbar.innerHTML = `<div class="wy-ib">${B1('pen', 'pencil', 'Pen')}${B1('hi', 'hi', 'Highlighter')}${B1('eraser', 'eraser', 'Eraser')}${B1('magic', 'wand', 'Color parts')}` +
+      `<button type="button" data-ink="c" title="Color" aria-label="Pick the color"><i class="wy-dot" style="--sw:${sw}"></i></button></div>` +
+      `<span class="wy-inkhint">${t === 'magic' ? 'Tap or drag over parts to color them' : 'Draw on the tool. Done = use the tool again'}</span>` +
       `<div class="wy-ib"><button type="button" data-ink="clear" title="Clear the ink" aria-label="Clear the ink">${icon('trash')}<span>Clear</span></button><button type="button" class="done" data-ink="done" title="Done drawing" aria-label="Done drawing">${icon('check')}<span>Done</span></button></div>`;
   }
   function inkBar(ctx) {
@@ -405,7 +457,7 @@
       if (k === 'done') return setInk(ctx, false);
       if (k === 'clear') { ctx.s.ink = []; paintInk(ctx); persist(ctx); return ctx.toast('Ink cleared'); }
       if (k === 'c') {
-        const p = popup(`<div class="wy-bt">Colour</div><div class="wy-sw">` + INKC.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c === 'ink' ? 'var(--ink)' : c}"${ctx.ink.c === c ? ' aria-pressed="true"' : ''}></button>`).join('') + '</div>', rectAt(b), 'wy-bub', 'below');
+        const p = popup(`<div class="wy-bt">Color</div><div class="wy-sw">` + INKC.map(([c, n]) => `<button type="button" data-c="${c}" title="${n}" aria-label="${n}" style="--sw:${c === 'ink' ? 'var(--ink)' : c}"${ctx.ink.c === c ? ' aria-pressed="true"' : ''}></button>`).join('') + '</div>', rectAt(b), 'wy-bub', 'below');
         p.onclick = ev => { const sb = ev.target.closest('[data-c]'); if (!sb) return; ctx.ink.c = sb.dataset.c; savePref(ctx); closePops(); paintInkBar(ctx); };
         return;
       }
@@ -546,7 +598,7 @@
       Object.assign(ringEl.style, { left: r.left - 8 + 'px', top: r.top - 8 + 'px', width: r.width + 16 + 'px', height: r.height + 16 + 'px' });
       coachEl = document.createElement('div'); coachEl.className = 'wy wy-coach'; coachEl.setAttribute('role', 'dialog'); coachEl.setAttribute('aria-live', 'polite'); coachEl.setAttribute('aria-label', 'Tip ' + (i + 1) + ' of ' + n);
       coachEl.innerHTML = `<p><span class="wy-cn">Tip ${i + 1} of ${n}</span>${esc(m.say)}</p><div><button type="button" data-c="skip">Skip tips</button>` +
-        `<button type="button" class="pri" data-c="ok">${i < n - 1 ? 'Next tip' : 'Got it'} ✓</button></div>`;
+        `<button type="button" class="pri" data-c="ok">${i < n - 1 ? 'Next tip' : 'Got it'}${icon('check')}</button></div>`;
       document.body.append(ringEl, coachEl);
       place(coachEl, { left: r.left - 8, top: r.top - 8, right: r.right + 8, bottom: r.bottom + 8, width: r.width + 16, height: r.height + 16 }, m.side || 'below');
       coachEl.addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; if (b.dataset.c === 'skip') return done(); i++; if (i < n) show(); else done(); });
@@ -591,7 +643,7 @@
   function naturalH(p, ctx, w) {
     const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = ctx.v.vals.parentNode.offsetHeight || 80, note = ctx.v.note.offsetHeight || 0;
     const picW = Math.max(100, w - 34);
-    return Math.round(ph + top + note + 22 + (ctx.def.headH || 0) + picW * ctx.H / ctx.W);
+    return Math.round(ph + top + note + 22 + HH(ctx) + picW * ctx.H / ctx.W);
   }
   function placeWin(p, ctx, keep) {
     const A = area(), AW = A.r - A.l, AH = A.b - A.t, def = ctx.def;
@@ -627,20 +679,21 @@
     p.style.setProperty('--z', ctx.z);
     if (pt && ctx.def.icon && !pt.querySelector('.wyico')) pt.insertAdjacentHTML('afterbegin', `<span class="wyico" aria-hidden="true">${ctx.def.icon}</span>`);
     const extra = document.createElement('span'); extra.className = 'wybtns pbx';
-    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">?</button>` +
+    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>`;
     ph.insertBefore(extra, btns);
     extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
       if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
     lab('.ph .pfb', 'Tell us about this tool').onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
+    [['.ph .pfb', 'chat'], ['.ph .sm', 'down']].forEach(([s, n]) => { const b = p.querySelector(s); if (b) b.innerHTML = icon(n); });   // A− / A+ stay text (the curriculum lead)
     lab('.ph .zm', 'Smaller writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
     lab('.ph .zp', 'Bigger writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
     const x = lab('.ph .x', 'Close');
     x.innerHTML = icon('close');
     x.onclick = e => { e.stopPropagation(); closeWin(p, true); };
     // resize: the round ⇲ handle sets the window's size (the tool is redrawn to fit, never scaled)
-    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.textContent = '⇲'; p.appendChild(rz);
+    const rz = document.createElement('b'); rz.className = 'wyrz'; rz.title = 'Drag to make the tool bigger or smaller'; rz.innerHTML = icon('resize'); p.appendChild(rz);
     let r0 = null;
     rz.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); rz.setPointerCapture(e.pointerId); if (p.dataset.docked === '1' && window.AwsajDock) window.AwsajDock.undock(p); r0 = { x: e.clientX, y: e.clientY, w: p.offsetWidth, h: p.offsetHeight }; });
     rz.addEventListener('pointermove', e => { if (!r0) return; e.stopPropagation(); const A = area();
@@ -650,6 +703,7 @@
     p._fit = () => keepOn(p);
     p._wyFit = () => { if (p.dataset.docked === '1') return; const h = naturalH(p, ctx, p.offsetWidth), A = area(); if (Math.abs(h - p.offsetHeight) > 4) p.style.height = clamp(h, 240, A.b - A.t) + 'px'; keepOn(p); };
     p._tkH = w => naturalH(p, ctx, w);
+    p._tkWant = () => wantH(ctx);
   }
   function closeWin(p, byX) {
     const ctx = p._tk; if (ctx) { if (byX) ctx.close(); else { persist(ctx, true); ctx.destroy(); } }
@@ -657,11 +711,46 @@
     if (pop && pop._ctx === ctx) closePops();
     p.remove();
   }
+  /* a tool opened with no set-up (the Tools menu, All tools): the focused problem's own set-up for this tool, when it has
+     one (its best tools, its support card's tools, its old .gtools row); the 100 square in a lesson about multiples of N
+     shades the multiples of N. Otherwise nothing (the tool's own defaults). (tool_read, item 8) */
+  const PIECES = ['pv100', 'pv10', 'pv1'];
+  // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
+  // Automated test browsers keep the problem's numbers, as before.
+  const LOADP = 'awsajTK:loadProblem';
+  function loadProblem() { try { const v = localStorage.getItem(LOADP); return v == null ? !!navigator.webdriver : v === 'true'; } catch (e) { return !!navigator.webdriver; } }
+  function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
+  function setupFor(key) {
+    const def = DEFS[key]; if (!def) return null;
+    const keys = [key].concat(key === def.key ? (def.aliases || []).filter(a => !PIECES.includes(a)) : []);
+    const list = [], add = (el, a) => { let l = []; try { l = JSON.parse(el.dataset[a] || '[]'); } catch (e) { l = []; } if (Array.isArray(l)) list.push(...l.filter(c => c && typeof c === 'object')); };
+    try {
+      document.querySelectorAll('#guide > .gbest-top, #guideBody > .gbest-top').forEach(el => add(el, 'best'));
+      const th = document.querySelector('#guideBody .gthis'), qs = th ? th.querySelectorAll('.gq') : [];
+      const host = th && (qs.length > 1 ? th.querySelector('.gq.gpick') : th);
+      if (host) {
+        host.querySelectorAll('.gbest').forEach(el => add(el, 'best'));
+        host.querySelectorAll('.gstool').forEach(el => add(el, 'best'));
+        host.querySelectorAll('.gtools').forEach(el => add(el, 'tools'));
+      }
+    } catch (e) { /* no guide */ }
+    const real = c => Object.keys(c).some(x => x !== 'k' && x !== 'label');
+    const hit = list.find(c => keys.includes(c.k) && real(c));
+    if (hit) { const c = Object.assign({}, hit); if (c.k !== key) c.k = key; return c; }
+    if (def.key === 'hundred') {
+      const L = window.LESSON || {}, txt = (L.notes || []).join(' ').replace(/&quot;/g, '"');
+      const m = txt.match(/"k":\s*"hundred"[^}]*?"multiples":\s*(\d+)/) || String(L.title || '').match(/\bmultiples of (\d+)\b/i);
+      if (m && +m[1] > 1 && +m[1] <= 50) return { k: key, multiples: +m[1] };
+    }
+    return null;
+  }
   // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
   function openWin(key, cfgRaw) {
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
-    const cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, id = def.winId || ('p-' + def.key);
-    const old = document.getElementById(id);
+    let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0;
+    const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
+    if (!old && loadProblem() && !Object.keys(cfg).some(x => x !== 'k')) { const su = setupFor(key); if (su) { cfg = norm(su); has = true; } }
+    if (!loadProblem() && Object.keys(cfg).some(x => x !== 'k')) cfg = { k: cfg.k || key };   // blank: the tool's own start
     let keep = null;
     if (old) {
       if (!has) { closeWin(old, false); return null; }
@@ -710,7 +799,7 @@
     const box = document.createElement('div'); box.className = 'wyset';
     box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): the redesigned tools in the new touch design</label>` +
       `<label><input type="checkbox" data-wy="tips"> Tool tips: show 3 first-time tips when a new tool opens</label>` +
-      `<div class="dmg">Tool colours:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
+      `<div class="dmg">Tool colors:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
       `<div><button type="button" data-wy="again">Show the tool tips again</button></div>`;
     m.appendChild(box);
     const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelector('[data-wy="tips"]').checked = tipsOn(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };
@@ -728,6 +817,7 @@
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
     live: () => [...LIVE], closePops, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
+    setupFor, loadProblem, setLoadProblem, problemChanged,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();

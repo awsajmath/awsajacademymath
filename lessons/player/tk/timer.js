@@ -52,7 +52,7 @@
         { id: 'go', ic: s.run ? 'minus' : 'next', label: s.run ? 'Pause' : 'Start', hint: s.run ? 'Stop the clock for now' : 'Count down to 0', pri: true, close: true, run: () => this.start(ctx) },
         { id: 'again', ic: 'reset', label: 'Back to ' + mmss(s.total), hint: 'Start the time again', run: () => { s.run = false; s.left = s.total; } },
         { id: 'more', ic: 'plus', label: '1 more minute', hint: 'Or drag the handle round', dis: s.total + 60 > 3600, why: 'Up to 60 minutes', run: () => { const l = left(s); s.total += 60; if (s.run) s.endAt += 60000; else s.left = l + 60; } },
-        W2.colAct(() => s.col.d || null, c => this.setCol(ctx, 'd', c), 'Colour the time')] };
+        W2.colAct(() => s.col.d || null, c => this.setCol(ctx, 'd', c), 'Color the time')] };
     },
     tap(ctx, el, at) { TK.closePops(); if (el.closest && el.closest('[data-dial], [data-handle]')) { ctx.sel = { dial: true }; ctx.draw(); return ctx.bubble(at, () => this.dialActs(ctx)); } },
     mount(ctx) {

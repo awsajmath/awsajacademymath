@@ -55,7 +55,7 @@ def shifted(num, k):
     return ip + ("." + fp if fp else "")
 
 
-def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, rh=60, band=70):
+def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, rh=60, band=70, model=False):
     """Place value chart: num in the top row, num × 10^k (k < 0: ÷) in the bottom row, with an arrow from every
     digit to its new column. The decimal point is a fixed dot on the Ones | Tenths line in both rows.
     Zeros that only hold a place are gray on top and orange in the answer. show=False leaves the bottom row
@@ -109,7 +109,10 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
             body += f'<polygon points="{x2:.1f},{yb} {p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}" fill="{ORANGE}"/>'
     if op:
         body += _t(lw / 2 + 2, y1 + rh + band / 2 + 10, op, 28, fill=ORANGE)
-    # bottom row
+    # bottom row (model=True with show=False: the row is part of the model, its places in grey; strand tests write below)
+    if model and not show:
+        for e in cols:
+            body += _t(x(e) + cw / 2, y2 + rh / 2 + 8, PV[e][0], 20, fill="#9aa5b1")
     if show:
         for e, (d, ph) in ans.items():
             body += _t(x(e) + cw / 2, y2 + rh / 2 + fs * 0.36, d, fs, fill=ORANGE if ph else BLUE_T)

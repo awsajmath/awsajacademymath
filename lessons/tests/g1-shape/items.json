@@ -1,0 +1,2341 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G1.G.1",
+ "name": "Shape",
+ "grade": "G1",
+ "strand": "Geometry",
+ "slug": "g1-shape",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W15",
+   "lessons": [
+    {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Draw_2D_shapes",
+     "title": "Draw 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1",
+      "K.G.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Count_faces_on_3D_shapes",
+     "title": "Count faces on 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Count_edges_on_3D_shapes",
+     "title": "Count edges on 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Count_vertices_on_3D_shapes",
+     "title": "Count vertices on 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Sort_3D_shapes",
+     "title": "Sort 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+     "title": "Make patterns with 2D and 3D shapes",
+     "week": "W15",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Recognise_2D_and_3D_shapes",
+     "title": "Recognize 2D and 3D shapes",
+     "week": "W15",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 20,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Draw_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_edges_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 8",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Draw_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_faces_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_edges_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 8",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Sort 2D shapes\" (G1_Sort_2D_shapes, W13) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes a test item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-shape/standard-pre.pdf",
+     "key": "g1-shape/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_G_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Mark each side. Count the sides. Write the name.",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "It has 5 sides",
+       "answer_full": "It has 5 sides. It is a pentagon.",
+       "points": 1,
+       "help": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It has ___ sides. It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 6",
+       "accept": [
+        "5; 6",
+        "5, 6"
+       ],
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A hexagon has 6 vertices.",
+       "points": 1,
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Draw a shape with 5 straight sides. Name it.",
+       "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "pentagon",
+       "answer_full": "pentagon (5 sides and 5 vertices)",
+       "points": 1,
+       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Draw_2D_shapes",
+        "title": "Draw 2D shapes",
+        "url": "/lessons/g1-draw-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "paper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "How many faces on each?",
+       "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "cuboid 6 faces",
+       "accept": [
+        "cuboid 6 faces"
+       ],
+       "paper_answer": "cuboid 6 faces",
+       "answer_full": "cuboid 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "points": 1,
+       "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ___ faces B ___ faces",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "solids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "How many edges?",
+       "form_prompt": "How many edges? A triangular prism has ___ edges.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "A triangular prism has 9 edges",
+       "answer_full": "A triangular prism has 9 edges.",
+       "points": 1,
+       "help": "Say: \"How many edges?\" Point to the picture. Read the answer line: \"A triangular prism has blank edges.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many edges?\" Point to the picture. Read the answer line: \"A triangular prism has blank edges.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A triangular prism has ___ edges.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Count_edges_on_3D_shapes",
+        "title": "Count edges on 3D shapes",
+        "url": "/lessons/g1-count-edges-on-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "mh"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "How many vertices?",
+       "form_prompt": "How many vertices? ___ vertices",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A square-based pyramid has 5",
+       "accept": [
+        "A square-based pyramid has 5",
+        "a square-based pyramid has 5"
+       ],
+       "paper_answer": "A square-based pyramid has 5 vertices",
+       "answer_full": "A square-based pyramid has 5 vertices.",
+       "points": 1,
+       "help": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many vertices?\" Point to the picture. Read the answer line: \"blank vertices\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ vertices",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_3D_shapes",
+        "title": "Count vertices on 3D shapes",
+        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "mh"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the odd one out.",
+       "form_prompt": "Circle the odd one out.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C, the sphere",
+       "accept": [
+        "C, the sphere",
+        "c, the sphere"
+       ],
+       "paper_answer": "C, the sphere",
+       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "points": 1,
+       "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C It is the only one with a .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the 10th shape? Circle its name.",
+       "form_prompt": "What is the 10th shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cuboid",
+        "pyramid",
+        "cone"
+       ],
+       "answer": "cone",
+       "accept": [
+        "cone"
+       ],
+       "paper_answer": "cone",
+       "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
+       "points": 1,
+       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cuboid pyramid cone",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-shape/standard-post.pdf",
+     "key": "g1-shape/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_G_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Kim says it is a square. Circle Yes or No.",
+       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. It has 6 sides. It is a hexagon.",
+       "points": 1,
+       "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No It has ___ sides. It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle each vertex. Count.",
+       "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 vertices",
+       "answer_full": "7 vertices",
+       "points": 1,
+       "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "This shape has ___ vertices.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Can you draw 2 rectangles that are the same?",
+       "form_prompt": "Can you draw 2 rectangles that are the same?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes (true): draw the same rectangle twice.",
+       "points": 1,
+       "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "G1_Draw_2D_shapes",
+        "title": "Draw 2D shapes",
+        "url": "/lessons/g1-draw-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "paper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "True or false? A square-based pyramid has 4 faces.",
+       "form_prompt": "True or false? A square-based pyramid has 4 faces.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. It has 5 faces: 1 square and 4 triangles.",
+       "points": 1,
+       "help": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "True or false? All 3D shapes have an even number of edges.",
+       "form_prompt": "True or false? All 3D shapes have an even number of edges.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. A triangular prism has 9 edges. 9 is odd.",
+       "points": 1,
+       "help": "Say: \"True or false? All 3D shapes have an even number of edges.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? All 3D shapes have an even number of edges.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "G1_Count_edges_on_3D_shapes",
+        "title": "Count edges on 3D shapes",
+        "url": "/lessons/g1-count-edges-on-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "solids"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Choose a word. Complete the sentence.",
+       "form_prompt": "Choose a word. Complete the sentence.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "more",
+        "fewer"
+       ],
+       "answer": "A cylinder has fewer vertices than a cube",
+       "accept": [
+        "A cylinder has fewer vertices than a cube",
+        "a cylinder has fewer vertices than a cube"
+       ],
+       "paper_answer": "A cylinder has fewer vertices than a cube",
+       "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
+       "points": 1,
+       "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "more fewer A cylinder has vertices than a cube.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_3D_shapes",
+        "title": "Count vertices on 3D shapes",
+        "url": "/lessons/g1-count-vertices-on-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "mh"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the shape that rolls.",
+       "form_prompt": "Circle the shape that rolls.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B, the cylinder",
+       "accept": [
+        "B, the cylinder",
+        "b, the cylinder"
+       ],
+       "paper_answer": "B, the cylinder",
+       "answer_full": "B, the cylinder (it has a curved surface)",
+       "points": 1,
+       "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-7.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "answer_full": "cube",
+       "points": 1,
+       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "sphere cube",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-8.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W15",
+   "lessons": [
+    {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Count_faces_on_3D_shapes",
+     "title": "Count faces on 3D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "2.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Sort_3D_shapes",
+     "title": "Sort 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+     "title": "Make patterns with 2D and 3D shapes",
+     "week": "W14",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Recognise_2D_and_3D_shapes",
+     "title": "Recognize 2D and 3D shapes",
+     "week": "W15",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 15,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 6",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_faces_on_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 6",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes a test item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-shape/priority-pre.pdf",
+     "key": "g1-shape/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_G_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Mark each side. Count the sides. Write the name.",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "It has 5 sides",
+       "answer_full": "It has 5 sides. It is a pentagon.",
+       "points": 1,
+       "help": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It has ___ sides. It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 6",
+       "accept": [
+        "5; 6",
+        "5, 6"
+       ],
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A hexagon has 6 vertices.",
+       "points": 1,
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
+       "points": 1,
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "hp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "How many faces on each?",
+       "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "cuboid 6 faces",
+       "accept": [
+        "cuboid 6 faces"
+       ],
+       "paper_answer": "cuboid 6 faces",
+       "answer_full": "cuboid 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "points": 1,
+       "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ___ faces B ___ faces",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "solids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the odd one out.",
+       "form_prompt": "Circle the odd one out.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "C, the sphere",
+       "accept": [
+        "C, the sphere",
+        "c, the sphere"
+       ],
+       "paper_answer": "C, the sphere",
+       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "points": 1,
+       "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C It is the only one with a .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the 10th shape? Circle its name.",
+       "form_prompt": "What is the 10th shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cuboid",
+        "pyramid",
+        "cone"
+       ],
+       "answer": "cone",
+       "accept": [
+        "cone"
+       ],
+       "paper_answer": "cone",
+       "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
+       "points": 1,
+       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cuboid pyramid cone",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-shape/priority-post.pdf",
+     "key": "g1-shape/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G1_G_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Kim says it is a square. Circle Yes or No.",
+       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. It has 6 sides. It is a hexagon.",
+       "points": 1,
+       "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No It has ___ sides. It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle each vertex. Count.",
+       "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 vertices",
+       "answer_full": "7 vertices",
+       "points": 1,
+       "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "This shape has ___ vertices.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the word that names this shape.",
+       "form_prompt": "Circle the word that names this shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) triangle",
+        "b) trapezoid",
+        "c) square"
+       ],
+       "answer": "a) triangle",
+       "accept": [
+        "a) triangle",
+        "a",
+        "triangle"
+       ],
+       "paper_answer": "a) triangle",
+       "answer_full": "a) triangle (3 sides)",
+       "points": 1,
+       "help": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) triangle b) trapezoid c) square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "True or false? A square-based pyramid has 4 faces.",
+       "form_prompt": "True or false? A square-based pyramid has 4 faces.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
+       ],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. It has 5 faces: 1 square and 4 triangles.",
+       "points": 1,
+       "help": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A square-based pyramid has 4 faces.\" Point to the picture. Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "False True",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the shape that rolls.",
+       "form_prompt": "Circle the shape that rolls.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B, the cylinder",
+       "accept": [
+        "B, the cylinder",
+        "b, the cylinder"
+       ],
+       "paper_answer": "B, the cylinder",
+       "answer_full": "B, the cylinder (it has a curved surface)",
+       "points": 1,
+       "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "answer_full": "cube",
+       "points": 1,
+       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "sphere cube",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W14",
+        "problem": "You Do 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W15",
+   "lessons": [
+    {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "week": "W12",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Sort_2D_shapes",
+     "title": "Sort 2D shapes",
+     "week": "W13",
+     "codes": [
+      "1.G.A.1",
+      "K.G.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+     "title": "Make patterns with 2D and 3D shapes",
+     "week": "W14",
+     "codes": [
+      "K.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Recognise_2D_and_3D_shapes",
+     "title": "Recognize 2D and 3D shapes",
+     "week": "W14",
+     "codes": [
+      "1.G.A.1"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 21,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 7",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 8",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 7",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 8",
+      "rule": "ccss",
+      "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W14) has no problem that makes a test item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-shape/essential-pre.pdf",
+     "key": "g1-shape/essential-pre-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_G_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Mark each side. Count the sides. Write the name.",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "It has 5 sides",
+       "answer_full": "It has 5 sides. It is a pentagon.",
+       "points": 1,
+       "help": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It has ___ sides. It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Kim says it is a square. Circle Yes or No.",
+       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. It has 6 sides. It is a hexagon.",
+       "points": 1,
+       "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No It has ___ sides. It is a",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 6",
+       "accept": [
+        "5; 6",
+        "5, 6"
+       ],
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A hexagon has 6 vertices.",
+       "points": 1,
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A hexagon has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A pentagon has ___ vertices. A hexagon has ___ vertices.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle each vertex. Count.",
+       "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 vertices",
+       "answer_full": "7 vertices",
+       "points": 1,
+       "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "This shape has ___ vertices.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form_prompt": "Kay sorted these. Is Kay right? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The triangles have 3 sides. The hexagons have 6 sides.",
+       "points": 1,
+       "help": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kay sorted these. Is Kay right? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "hp"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Circle the word that names this shape.",
+       "form_prompt": "Circle the word that names this shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) triangle",
+        "b) trapezoid",
+        "c) square"
+       ],
+       "answer": "a) triangle",
+       "accept": [
+        "a) triangle",
+        "a",
+        "triangle"
+       ],
+       "paper_answer": "a) triangle",
+       "answer_full": "a) triangle (3 sides)",
+       "points": 1,
+       "help": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the word that names this shape.\" Point to the picture. Read the choices: \"a) triangle\", \"b) trapezoid\", \"c) square\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) triangle b) trapezoid c) square",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the 10th shape? Circle its name.",
+       "form_prompt": "What is the 10th shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cuboid",
+        "pyramid",
+        "cone"
+       ],
+       "answer": "cone",
+       "accept": [
+        "cone"
+       ],
+       "paper_answer": "cone",
+       "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
+       "points": 1,
+       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cuboid pyramid cone",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "answer_full": "cube",
+       "points": 1,
+       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "sphere cube",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W14",
+        "problem": "You Do 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-shape/essential-post.pdf",
+     "key": "g1-shape/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the sides of each shape.",
+       "form_prompt": "Count the sides of each shape. A pentagon has (a) ___ sides. A triangle has (b) ___ sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3",
+       "accept": [
+        "5; 3",
+        "5, 3"
+       ],
+       "paper_answer": "A pentagon has 5 sides",
+       "answer_full": "A pentagon has 5 sides. A triangle has 3 sides.",
+       "points": 1,
+       "help": "Say: \"Count the sides of each shape.\" Point to the picture. Read the answer line: \"A pentagon has blank sides. A triangle has blank sides.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides of each shape.\" Point to the picture. Read the answer line: \"A pentagon has blank sides. A triangle has blank sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A pentagon has ___ sides. A triangle has ___ sides.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. A has ___ sides.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "A square has 4 sides",
+       "answer_full": "A square has 4 sides.",
+       "points": 1,
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"A has blank sides.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"A has blank sides.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A has ___ sides.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "shape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices.",
+       "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 3",
+       "accept": [
+        "5; 3",
+        "5, 3"
+       ],
+       "paper_answer": "A pentagon has 5 vertices",
+       "answer_full": "A pentagon has 5 vertices. A triangle has 3 vertices.",
+       "points": 1,
+       "help": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A triangle has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices.\" Point to the picture. Read the answer line: \"A pentagon has blank vertices. A triangle has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A pentagon has ___ vertices. A triangle has ___ vertices.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "replace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Count the vertices. Write the name.",
+       "form_prompt": "Count the vertices. Write the name. A has ___ vertices.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "A square has 4 vertices",
+       "answer_full": "A square has 4 vertices.",
+       "points": 1,
+       "help": "Say: \"Count the vertices. Write the name.\" Point to the picture. Read the answer line: \"A has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the vertices. Write the name.\" Point to the picture. Read the answer line: \"A has blank vertices.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A has ___ vertices.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Count_vertices_on_2D_shapes",
+        "title": "Count vertices on 2D shapes",
+        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+        "week": "W12",
+        "problem": "You Do 2",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Sort: triangles and pentagons.",
+       "form_prompt": "Sort: triangles and pentagons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "triangles: A, D, F",
+       "answer_full": "triangles: A, D, F · pentagons: B, C, E",
+       "points": 1,
+       "help": "Say: \"Sort: triangles and pentagons.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sort: triangles and pentagons.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "sortpic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Sort: 4 sides or not 4 sides.",
+       "form_prompt": "Sort: 4 sides or not 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4 sides: A, C, E",
+       "answer_full": "4 sides: A, C, E · not 4 sides: B, D, F",
+       "points": 1,
+       "help": "Say: \"Sort: 4 sides or not 4 sides.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Sort: 4 sides or not 4 sides.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "sortpic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Find the missing shape. Circle its name.",
+       "form_prompt": "Find the missing shape. Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cylinder",
+        "cone",
+        "sphere"
+       ],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
+       "points": 1,
+       "help": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"cylinder\", \"cone\", \"sphere\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"cylinder\", \"cone\", \"sphere\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cylinder cone sphere",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-7.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_G_1-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "answer_full": "cube",
+       "points": 1,
+       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "sphere cube",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-post-8.png",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "week": "W14",
+        "problem": "You Do 2",
+        "helper": "strip"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

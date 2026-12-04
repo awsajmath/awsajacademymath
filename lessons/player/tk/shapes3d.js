@@ -12,6 +12,8 @@
   const T3 = () => window.AwsajTools3d || {};
   const MESH = {};
   const mesh = name => { if (!(name in MESH)) MESH[name] = T3().solid ? T3().solid(name) : null; return MESH[name]; };
+  // US name on screen (the solid's key stays 'cuboid'): a cuboid is a rectangular prism
+  const US = t => String(t).replace(/\bcuboids\b/gi, 'rectangular prisms').replace(/\bcuboid\b/gi, 'rectangular prism');
   const all = n => Array.from({ length: n }, (_, i) => i);
   const KIND = { f: ['fm', 'nF', 'faces'], e: ['em', 'nE', 'edges'], v: ['vm', 'nV', 'vertices'] };
   const def = {
@@ -26,8 +28,8 @@
     },
     fix(ctx) { ctx.s.sols = ctx.s.sols.filter(so => mesh(so.name)); if (!ctx.s.sols.length) ctx.s.sols = this.init({}).sols; ctx.s.act = clamp(ctx.s.act, 0, ctx.s.sols.length - 1); },
     read(ctx) {
-      const s = ctx.s, so = s.sols[s.act], m = mesh(so.name), c = m.counts, pre = s.sols.length > 1 ? (ctx.shown('n') ? m.key : 'Shape ' + (s.act + 1)) + ': ' : '';
-      return [{ k: 'n', label: 'Shape', val: so.name, small: !s.hideNames }, { k: 'f' + s.act, label: pre + 'Faces', val: c.f }, { k: 'e' + s.act, label: 'Edges', val: c.e }, { k: 'v' + s.act, label: 'Vertices', val: c.v }];
+      const s = ctx.s, so = s.sols[s.act], m = mesh(so.name), c = m.counts, pre = s.sols.length > 1 ? (ctx.shown('n') ? US(m.key) : 'Shape ' + (s.act + 1)) + ': ' : '';
+      return [{ k: 'n', label: 'Shape', val: US(so.name), small: !s.hideNames }, { k: 'f' + s.act, label: pre + 'Faces', val: c.f }, { k: 'e' + s.act, label: 'Edges', val: c.e }, { k: 'v' + s.act, label: 'Vertices', val: c.v }];
     },
     extras: ctx => W3.seg('Show', [['faces2d', '2D faces'], ['net', 'Net']].filter(x => x), ctx.s.ex, 'data-ex'),
     headClick(ctx, b) { const x = b.dataset.ex; if (x) ctx.act(() => { ctx.s.ex = ctx.s.ex === x ? '' : x; }); },
@@ -65,14 +67,14 @@
         m.color = s.col['s' + i] || c0;
         g += `<g data-sol="${i}"><rect class="s3-cell${i === s.act && s.sols.length > 1 ? ' act' : ''}${sel.sol === i ? ' hi' : ''}" x="${x + 4}" y="${y + 4}" width="${w - 8}" height="${h - 8}" rx="14"/>${T3().render3(m, so, cx, cy, sc)}</g>`;
         m.color = c0;
-        g += `<text class="${ctx.shown('n') ? 'w3-ink' : 'w3-mut'}" x="${cx}" y="${y + h - 24}" font-size="24" text-anchor="middle" dominant-baseline="middle" font-weight="700">${esc(ctx.shown('n') ? m.key : 'Shape ' + (i + 1))}</text>`;
+        g += `<text class="${ctx.shown('n') ? 'w3-ink' : 'w3-mut'}" x="${cx}" y="${y + h - 24}" font-size="24" text-anchor="middle" dominant-baseline="middle" font-weight="700">${esc(ctx.shown('n') ? US(m.key) : 'Shape ' + (i + 1))}</text>`;
       });
       if (L.exBox) g += this.extra(s, mesh(s.sols[s.act].name), ...L.exBox);
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${L.H}" xmlns="${NS}" role="img" aria-label="3D shapes" class="s3-svg">${g}</svg>`;
       size(ctx, W, L.H);
     },
     parts: '[data-sol]',
-    partLabel: (ctx, el) => { const i = +el.dataset.sol; return ctx.shown('n') ? 'The ' + mesh(ctx.s.sols[i].name).key : 'Shape ' + (i + 1); },
+    partLabel: (ctx, el) => { const i = +el.dataset.sol; return ctx.shown('n') ? 'The ' + US(mesh(ctx.s.sols[i].name).key) : 'Shape ' + (i + 1); },
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-sol]'); return g ? 's' + g.dataset.sol : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^s\d$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
@@ -82,7 +84,7 @@
         { id: 'count', ic: allOn ? 'minus' : 'check', label: allOn ? 'Take the numbers away' : 'Count the ' + word, hint: allOn ? 'Clear the marks' : 'Each one gets a number', pri: !allOn, dis: !n, why: 'It has no ' + word, run: () => { so[mk] = allOn ? [] : all(n); s.act = i; if (!allOn) s.rev[kind + i] = true; } }];
       if (id != null) acts.push({ id: 'one', ic: 'tap', label: so[mk].includes(id) ? 'Unmark this one' : 'Mark this one', hint: 'Count them one at a time', run: () => { const k = so[mk].indexOf(id); if (k >= 0) so[mk].splice(k, 1); else so[mk].push(id); s.act = i; } });
       acts.push({ id: 'ex', ic: 'eye', label: s.ex === 'faces2d' ? 'Show the net' : 'Show the 2D faces', hint: s.ex === 'faces2d' ? 'The shape opened out flat' : 'The flat faces as 2D shapes', run: () => { s.ex = s.ex === 'faces2d' ? 'net' : 'faces2d'; s.act = i; } });
-      acts.push(W3.colAct(() => s.col['s' + i] || null, c => this.setCol(ctx, 's' + i, c), 'Colour this shape'));
+      acts.push(W3.colAct(() => s.col['s' + i] || null, c => this.setCol(ctx, 's' + i, c), 'Color this shape'));
       return { title: (ctx.shown('n') ? 'The ' + m.key : 'Shape ' + (i + 1)) + ': ' + (kind === 'f' ? 'a face' : kind === 'e' ? 'an edge' : 'a corner'), acts };
     },
     tap(ctx, el, at) {

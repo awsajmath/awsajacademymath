@@ -27,3 +27,58 @@ h1{display:flex;align-items:center;gap:12px;font-size:32px;margin:14px 0 6px}
 .pw-step.optional .pw-sh>span:last-child{color:var(--ink2)}
 .pw-ls{display:flex;gap:8px;flex-wrap:wrap}
 .pw-nb{font-size:14px;color:var(--ink2)}
+.pw-unit{font-size:13px;color:var(--ink2);margin-left:auto}
+/* Critical path | Full chain (Tim, 28 Nov): the critical path is the power standards on the pacing guide */
+.pw-views{display:inline-flex;gap:0;border:2px solid var(--ink);border-radius:14px;overflow:hidden;margin:6px 0 14px}
+.pw-views button{font:inherit;border:0;background:var(--paper);color:var(--ink);padding:10px 18px;min-height:56px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.pw-views button+button{border-left:2px solid var(--ink)}
+.pw-views button span{font-size:.85em;opacity:.8}
+.pw-views button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.pw-crit{display:inline-block;background:#F6C96A;color:#1a1614;border-radius:999px;padding:1px 10px;font-size:.8em;font-weight:700;margin-right:6px}
+#pw[data-view="crit"] .pw-step:not(.crit){display:none}
+.pw-conn{display:inline-block;background:var(--note);color:var(--note-ink);border:1px dashed var(--note-ink);border-radius:999px;padding:1px 10px;font-size:.8em;font-weight:700;margin-right:6px}
+.pw-links{margin:4px 0;font-size:14px;color:var(--ink2)} .pw-links a{display:inline-block;margin:2px 6px 2px 0;padding:2px 8px;border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none}
+.pw-step:target{outline:3px solid #F6C96A;outline-offset:4px;border-radius:8px}
+.pw-banner a{color:inherit;font-weight:700;margin-left:6px}
+/* assessments (lessons/tests/assess.js): when to give them, and the links to the files that exist */
+.pw-when{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:12px 14px;margin:0 0 14px}
+.pw-when h2{display:flex;align-items:center;gap:8px;font-size:20px;margin:0 0 6px}.pw-when p{margin:4px 0;font-size:16px}
+.pw-tl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}.pw-tl>b{font-size:15px;margin-right:4px}
+.pw-tb{min-height:44px;font-size:15px}
+.pw-tests{background:var(--bg);border-radius:12px;padding:4px 10px;margin:0 0 8px}
+.pw-ut{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;margin-right:10px}.pw-ut>span{font-size:14px;color:var(--ink2)}
+/* rungs collapse (Tim, 29 Nov): closed by default; the rung test bar stays visible; the strand test is a big panel at the top */
+.pw-rh{width:100%;font:inherit;color:inherit;background:none;border:0;padding:4px 0;margin:0 0 6px;cursor:pointer;text-align:left;min-height:56px}
+.pw-rh .pw-cnt{color:var(--ink2);font-size:15px}
+.pw-chev{margin-left:auto;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);transition:transform .15s}
+.pw-rung[data-open="1"] .pw-chev{transform:rotate(180deg)}
+.pw-rung[data-open="0"] .pw-body{display:none}
+.pw-rtest{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#E8F1FD;border:2px solid #2F6FCB;border-radius:12px;padding:8px 12px;margin:0 0 8px}
+.pw-rtest .pw-rtl{display:inline-flex;align-items:center;gap:8px;font-size:18px;color:#1D4E9A;margin-right:4px}
+.pw-rtest .pw-tb{min-height:48px;background:#fff;border:2px solid #2F6FCB;color:#1D4E9A;font-weight:700}
+.pw-stest{background:#FFF1D6;border:3px solid #C98A12;border-radius:16px;padding:14px 16px;margin:12px 0 14px}
+.pw-stest h2{display:flex;align-items:center;gap:10px;font-size:24px;margin:0 0 4px;color:#6B4500}
+.pw-stest p{margin:0 0 6px;color:#5A3D00}
+.pw-stest .pw-tb{min-height:52px;font-size:17px;background:#fff;border:2px solid #C98A12;color:#6B4500;font-weight:700}
+.pw-oc{display:inline-flex;gap:8px;margin:6px 0 14px 10px;vertical-align:top}
+.pw-oc button{font:inherit;font-size:15px;display:inline-flex;align-items:center;gap:6px;min-height:56px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pw-rtest{background:#13243C;border-color:#6FA3F0}:root:not([data-theme="light"]) .pw-rtest .pw-rtl{color:#BCD6FF}
+:root:not([data-theme="light"]) .pw-rtest .pw-tb{background:#1C232B;color:#BCD6FF;border-color:#6FA3F0}
+:root:not([data-theme="light"]) .pw-stest{background:#3A2F14;border-color:#E0A93A}:root:not([data-theme="light"]) .pw-stest h2,:root:not([data-theme="light"]) .pw-stest p{color:#F5DFA8}
+:root:not([data-theme="light"]) .pw-stest .pw-tb{background:#1C232B;color:#F5DFA8;border-color:#E0A93A}}
+@media (max-width:600px){.pw-oc{margin-left:0}.pw-rh .pw-cnt{flex-basis:100%}}
+
+/* lesson buttons: the same four as the grade level pathway */
+.pw-lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pw-lr+.pw-lr{margin-top:6px}
+.pw-lt{flex:1 1 100%;font-weight:600;font-size:15px}
+.pw-lb{min-height:48px}
+.pw-lb.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pw-lb.pri:hover{opacity:.9}
+
+/* the pathway switch (Tim, 30 Nov): big, at the top, sticky */
+.pw-switch{position:sticky;top:0;z-index:20;display:flex;gap:6px;flex-wrap:wrap;padding:6px;border-radius:18px;background:var(--paper);border:2px solid var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.08);margin:0 0 12px}
+.pw-switch a{flex:1 1 240px;display:flex;flex-direction:column;justify-content:center;min-height:68px;padding:8px 18px;border-radius:14px;color:var(--ink);text-decoration:none}
+.pw-switch a b{font-size:20px}.pw-switch a small{font-size:14px;opacity:.9}
+.pw-switch a[aria-current]{background:#6B4FBB;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.pw-switch a:not([aria-current]):hover{background:var(--bg)}

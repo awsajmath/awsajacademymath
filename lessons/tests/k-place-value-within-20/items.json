@@ -1,0 +1,1919 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "K.CC.2",
+ "name": "Place Value within 20",
+ "grade": "K",
+ "strand": "Counting and Place Value",
+ "slug": "k-place-value-within-20",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W07",
+   "lessons": [
+    {
+     "id": "K_Count_within_20",
+     "title": "Count within 20",
+     "week": "W05",
+     "codes": [
+      "K.CC.A.1",
+      "K.CC.A.2",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_The_number_line_to_20",
+     "title": "The number line to 20",
+     "week": "W06",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Use_a_number_line_to_20",
+     "title": "Use a number line to 20",
+     "week": "W06",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Estimate_on_a_number_line_to_20",
+     "title": "Estimate on a number line to 20",
+     "week": "W06",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Compare_numbers_to_20",
+     "title": "Compare numbers to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.C.7",
+      "1.NBT.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Order_numbers_to_20",
+     "title": "Order numbers to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.C.7",
+      "1.NBT.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Count_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Compare_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Count_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_The_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Compare_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Order_numbers_to_20 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "k-place-value-within-20/standard-pre.pdf",
+     "key": "k-place-value-within-20/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "K_CC_2-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Fill in the track.",
+       "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-1.png",
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Fill in the numbers.",
+       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 19",
+       "accept": [
+        "18; 19",
+        "18, 19"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-2.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9, 10, 12",
+       "answer_full": "9, 10, 12",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-3.png",
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-4.png",
+       "source_lesson": {
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "K_CC_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Which arrow shows 14? Circle.",
+       "form_prompt": "Which arrow shows 14? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_20",
+        "title": "Estimate on a number line to 20",
+        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "kline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Who made the greater number? Circle the name.",
+       "form_prompt": "Who made the greater number? Circle the name.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Ali 11, Noor 18",
+       "accept": [
+        "Ali 11, Noor 18",
+        "ali 11, noor 18"
+       ],
+       "paper_answer": "Ali 11, Noor 18",
+       "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
+       "points": 1,
+       "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Ali Noor",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write in order, smallest first: 16, 18, 17.",
+       "form_prompt": "Write in order, smallest first: 16, 18, 17.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "16, 17, 18",
+       "accept": [
+        "16, 17, 18"
+       ],
+       "paper_answer": "16, 17, 18",
+       "answer_full": "16, 17, 18",
+       "points": 1,
+       "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-pre-7.png",
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "k-place-value-within-20/standard-post.pdf",
+     "key": "k-place-value-within-20/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "K_CC_2-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count the counters. Write the number.",
+       "form_prompt": "Count the counters. Write the number. ___ counters",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-1.png",
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "week": "W05",
+        "problem": "Exit ticket 2",
+        "helper": "frames20"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-2.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Write the 2 numbers before 20.",
+       "form_prompt": "Write the 2 numbers before 20.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "18, 19",
+       "accept": [
+        "18, 19"
+       ],
+       "paper_answer": "18, 19",
+       "answer_full": "18, 19",
+       "points": 1,
+       "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-3.png",
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-4.png",
+       "source_lesson": {
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "K_CC_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Draw an arrow to estimate 18.",
+       "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "after 15, close to 20",
+       "answer_full": "after 15, close to 20",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_20",
+        "title": "Estimate on a number line to 20",
+        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "kdraw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the smaller number.",
+       "form_prompt": "Circle the smaller number.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "16",
+        "8"
+       ],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write in order, greatest first: 9, 20, 19.",
+       "form_prompt": "Write in order, greatest first: 9, 20, 19.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 19, 9",
+       "accept": [
+        "20, 19, 9"
+       ],
+       "paper_answer": "20, 19, 9",
+       "answer_full": "20, 19, 9",
+       "points": 1,
+       "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-standard-post-7.png",
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W07",
+   "lessons": [
+    {
+     "id": "K_Count_within_20",
+     "title": "Count within 20",
+     "week": "W05",
+     "codes": [
+      "K.CC.A.1",
+      "K.CC.A.2",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_The_number_line_to_20",
+     "title": "The number line to 20",
+     "week": "W06",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Use_a_number_line_to_20",
+     "title": "Use a number line to 20",
+     "week": "W06",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Estimate_on_a_number_line_to_20",
+     "title": "Estimate on a number line to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Compare_numbers_to_20",
+     "title": "Compare numbers to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.C.7",
+      "1.NBT.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Order_numbers_to_20",
+     "title": "Order numbers to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.C.7",
+      "1.NBT.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Count_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Compare_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Count_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_The_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Estimate_on_a_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Compare_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Order_numbers_to_20 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "k-place-value-within-20/priority-pre.pdf",
+     "key": "k-place-value-within-20/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "K_CC_2-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Fill in the track.",
+       "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-1.png",
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Fill in the numbers.",
+       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 19",
+       "accept": [
+        "18; 19",
+        "18, 19"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-2.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9, 10, 12",
+       "answer_full": "9, 10, 12",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-3.png",
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "K_CC_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Which arrow shows 14? Circle.",
+       "form_prompt": "Which arrow shows 14? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which arrow shows 14? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_20",
+        "title": "Estimate on a number line to 20",
+        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "kline"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Who made the greater number? Circle the name.",
+       "form_prompt": "Who made the greater number? Circle the name.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Ali 11, Noor 18",
+       "accept": [
+        "Ali 11, Noor 18",
+        "ali 11, noor 18"
+       ],
+       "paper_answer": "Ali 11, Noor 18",
+       "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
+       "points": 1,
+       "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Ali Noor",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write in order, smallest first: 16, 18, 17.",
+       "form_prompt": "Write in order, smallest first: 16, 18, 17.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "16, 17, 18",
+       "accept": [
+        "16, 17, 18"
+       ],
+       "paper_answer": "16, 17, 18",
+       "answer_full": "16, 17, 18",
+       "points": 1,
+       "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-pre-7.png",
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "k-place-value-within-20/priority-post.pdf",
+     "key": "k-place-value-within-20/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "K_CC_2-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count the counters. Write the number.",
+       "form_prompt": "Count the counters. Write the number. ___ counters",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "week": "W05",
+        "problem": "Exit ticket 2",
+        "helper": "frames20"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-2.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Write the 2 numbers before 20.",
+       "form_prompt": "Write the 2 numbers before 20.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "18, 19",
+       "accept": [
+        "18, 19"
+       ],
+       "paper_answer": "18, 19",
+       "answer_full": "18, 19",
+       "points": 1,
+       "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-3.png",
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Read the answer line: \"blank crayons\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "K_CC_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Draw an arrow to estimate 18.",
+       "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "after 15, close to 20",
+       "answer_full": "after 15, close to 20",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw an arrow to estimate 18.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_20",
+        "title": "Estimate on a number line to 20",
+        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": "kdraw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the smaller number.",
+       "form_prompt": "Circle the smaller number.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "16",
+        "8"
+       ],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write in order, greatest first: 9, 20, 19.",
+       "form_prompt": "Write in order, greatest first: 9, 20, 19.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 19, 9",
+       "accept": [
+        "20, 19, 9"
+       ],
+       "paper_answer": "20, 19, 9",
+       "answer_full": "20, 19, 9",
+       "points": 1,
+       "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-priority-post-7.png",
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W07",
+   "lessons": [
+    {
+     "id": "K_Count_within_20",
+     "title": "Count within 20",
+     "week": "W06",
+     "codes": [
+      "K.CC.A.1",
+      "K.CC.A.2",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_1_more_and_1_less",
+     "title": "1 more and 1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_The_number_line_to_20",
+     "title": "The number line to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Compare_numbers_to_20",
+     "title": "Compare numbers to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.C.7",
+      "1.NBT.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Order_numbers_to_20",
+     "title": "Order numbers to 20",
+     "week": "W07",
+     "codes": [
+      "K.CC.C.7",
+      "1.NBT.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 10,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Count_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Compare_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Order_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Count_within_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_1_more_and_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_The_number_line_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Compare_numbers_to_20 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.CC.2 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Order_numbers_to_20 as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "k-place-value-within-20/essential-pre.pdf",
+     "key": "k-place-value-within-20/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "K_CC_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Fill in the track.",
+       "form_prompt": "Fill in the track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Fill in the numbers.",
+       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 19",
+       "accept": [
+        "18; 19",
+        "18, 19"
+       ],
+       "paper_answer": "18 and 19",
+       "answer_full": "18 and 19",
+       "points": 1,
+       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9, 10, 12",
+       "answer_full": "9, 10, 12",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Who made the greater number? Circle the name.",
+       "form_prompt": "Who made the greater number? Circle the name.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Ali 11, Noor 18",
+       "accept": [
+        "Ali 11, Noor 18",
+        "ali 11, noor 18"
+       ],
+       "paper_answer": "Ali 11, Noor 18",
+       "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
+       "points": 1,
+       "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Ali Noor",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-4.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write in order, smallest first: 16, 18, 17.",
+       "form_prompt": "Write in order, smallest first: 16, 18, 17.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "16, 17, 18",
+       "accept": [
+        "16, 17, 18"
+       ],
+       "paper_answer": "16, 17, 18",
+       "answer_full": "16, 17, 18",
+       "points": 1,
+       "help": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write in order, smallest first: 16, 18, 17.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-pre-5.png",
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "k-place-value-within-20/essential-post.pdf",
+     "key": "k-place-value-within-20/essential-post-key.pdf",
+     "pages": 3,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "K_CC_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count the counters. Write the number.",
+       "form_prompt": "Count the counters. Write the number. ___ counters",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Read the answer line: \"blank counters\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ counters",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "frames20"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Write the 2 numbers before 20.",
+       "form_prompt": "Write the 2 numbers before 20.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "18, 19",
+       "accept": [
+        "18, 19"
+       ],
+       "paper_answer": "18, 19",
+       "answer_full": "18, 19",
+       "points": 1,
+       "help": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the 2 numbers before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the smaller number.",
+       "form_prompt": "Circle the smaller number.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "16",
+        "8"
+       ],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the smaller number.\" Point to the picture. Read the choices: \"16\", \"8\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "16 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-4.png",
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_CC_2-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write in order, greatest first: 9, 20, 19.",
+       "form_prompt": "Write in order, greatest first: 9, 20, 19.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 19, 9",
+       "accept": [
+        "20, 19, 9"
+       ],
+       "paper_answer": "20, 19, 9",
+       "answer_full": "20, 19, 9",
+       "points": 1,
+       "help": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write in order, greatest first: 9, 20, 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-20/paper/K_CC_2-essential-post-5.png",
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

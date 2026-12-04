@@ -1188,6 +1188,11 @@
   });
   // for testing and for lessons that want to call a tool directly
   window.AwsajTools = { open, num, fmt, keys: Object.keys(X), frame, btn, fields, fld, svgXY, svgOpen, esc, fracH, T, R, fitSize, INK, GREEN, ORANGE, WHOLE, wholeRing, wholeTag, wholeCircle, fracT, norm };
+  // the one icon set (vendor/lucide.js, Lucide, ISC): first, so tk/tk.js, player.js, nav.js and aplus.js can draw their icons
+  if (!window.AwsajIcons && document.readyState === 'loading') {
+    const me = document.currentScript && document.currentScript.src;
+    if (me) document.write('<script src="' + me.replace(/tools\.js(\?.*)?$/, 'vendor/lucide.js') + '"><\/script>');
+  }
   // more tools (tools2.js: fingers, dice, dot cards, ruler, pattern blocks, ...): loaded right here, before player.js reads the tool list
   if (!window.AwsajTools2 && document.readyState === 'loading') {
     const me = document.currentScript && document.currentScript.src;

@@ -1,0 +1,1087 @@
+{
+ "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "strand": "Multiplication, Division, Operations",
+ "slug": "multiplication-division-operations",
+ "pass_mark": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-multiplication-division-operations/A.pdf",
+  "B": "strand-multiplication-division-operations/B.pdf"
+ },
+ "forms": {
+  "A": {
+   "name": "Form A",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "MDO-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four"
+       ],
+       "read_aloud": "Count the strawberries. How many strawberries are there?",
+       "picture": "line_of('strawberry', 4, s=64, gap=16): 4 strawberries in one straight row",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A1.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "MDO-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share 6 cookies between 2 plates.",
+       "form_prompt": "There are 6 cookies and 2 plates. How many cookies go on each plate?",
+       "help": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3",
+        "three"
+       ],
+       "read_aloud": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+       "picture": "to_share(6, 2, 'cookie', s=54, ws=96, w=200): 6 cookies in a pile on top, 2 teddies with empty plates below to draw on",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A2.png",
+       "source_lesson": "pk-sharing"
+      },
+      {
+       "id": "MDO-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Count all the spots on the ladybug.",
+       "form_prompt": "Count all the spots on the ladybug.",
+       "help": "Here is a double. Count all the spots. Double 2 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four"
+       ],
+       "read_aloud": "Here is a double. Count all the spots. Double 2 is what?",
+       "picture": "_lb(2, 2, s=240): a ladybug with 2 spots on each wing",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A3.png",
+       "source_lesson": "pk-play-with-and-build-doubles"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "MDO-K-A1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count in 10s: 20, 30, 40, what comes next?",
+       "form_prompt": "Count in 10s: 20, 30, 40, what comes next?",
+       "help": "Count in 10s with me. 20, 30, 40. What comes next?",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50",
+        "fifty"
+       ],
+       "read_aloud": "Count in 10s with me. 20, 30, 40. What comes next?",
+       "picture": "trk([20, 30, 40, None], cell=50, h=48, fs=24): a big number track, the last box empty",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-A1.png",
+       "source_lesson": "k-count-in-10s"
+      },
+      {
+       "id": "MDO-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many apples are on the trays?",
+       "form_prompt": "How many apples are on the trays?",
+       "help": "Each tray has 10 apples. Count in 10s. How many apples are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40",
+        "forty"
+       ],
+       "read_aloud": "Each tray has 10 apples. Count in 10s. How many apples are there?",
+       "picture": "trays(4, 'apple', s=30): 4 trays of 10 apples (2 rows of 5 on each)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-A2.png",
+       "source_lesson": "k-count-in-10s"
+      },
+      {
+       "id": "MDO-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Draw the same on the empty ten frame to make double 6.",
+       "form_prompt": "There are 6 counters. How many counters will there be after you draw 6 more?",
+       "help": "There are 6 counters. Draw 6 on the empty ten frame. Double 6 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12",
+        "twelve",
+        "6 + 6 = 12",
+        "6+6=12"
+       ],
+       "read_aloud": "There are 6 counters. Draw 6 on the empty ten frame. Double 6 is what?",
+       "picture": "TF2(6, cell=44): a ten frame with 6 counters beside an empty ten frame",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-A3.png",
+       "source_lesson": "k-make-doubles"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "MDO-G1-A1",
+       "n": 1,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Are the 2 parts equal?",
+       "form_prompt": "Are the 2 parts equal?",
+       "help": "Look at the 2 parts. Are they equal? Yes or no?",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no",
+        "n"
+       ],
+       "read_aloud": "Look at the 2 parts. Are they equal? Yes or no?",
+       "picture": "two_groups(5, 2) with Yes / No to circle: two boxes of counters, one above the other (5 and 2)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-A1.png",
+       "source_lesson": "g1-doubling-and-halving"
+      },
+      {
+       "id": "MDO-G1-A2",
+       "n": 2,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find double 8.",
+       "form_prompt": "Find double 8.",
+       "help": "Here are 8 counters. Double them. Double 8 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16",
+        "sixteen",
+        "8 + 8 = 16",
+        "8+8=16",
+        "8 × 2 = 16",
+        "8 x 2 = 16"
+       ],
+       "read_aloud": "Here are 8 counters. Double them. Double 8 is what?",
+       "picture": "pair(tframes(8), tframes(8, 8), 'double', v=True): 8 counters in a ten frame, arrow labeled double, then 8 and 8 more in 2 ten frames",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-A2.png",
+       "source_lesson": "g1-doubling-and-halving"
+      },
+      {
+       "id": "MDO-G1-A3",
+       "n": 3,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find half of 12.",
+       "form_prompt": "Find half of 12.",
+       "help": "Here are 12 counters. Share them into the 2 boxes. Half of 12 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "12 ÷ 2 = 6",
+        "12÷2=6"
+       ],
+       "read_aloud": "Here are 12 counters. Share them into the 2 boxes. Half of 12 is what?",
+       "picture": "pair(tframes(12), halves(12, show=False), 'halve', write=True, v=True): 12 counters in ten frames, arrow labeled halve, 2 empty equal boxes to draw in",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-A3.png",
+       "source_lesson": "g1-doubling-and-halving"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "MDO-G2-A1",
+       "n": 1,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Is 14 odd or even?",
+       "form_prompt": "Is 14 odd or even?",
+       "help": "Is 14 odd or even?",
+       "kind": "choice",
+       "choices": [
+        "Odd",
+        "Even"
+       ],
+       "answer": "Even",
+       "accept": [
+        "Even",
+        "even",
+        "e"
+       ],
+       "read_aloud": "Is 14 odd or even?",
+       "picture": "pairs(14, per_row=8, kind='apple'): 14 apples in rows, spaced so the child can circle pairs",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-A1.png",
+       "source_lesson": "g2-odd-and-even-numbers"
+      },
+      {
+       "id": "MDO-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
+       "form_prompt": "How many oranges are in 3 bags with 4 oranges in each bag?",
+       "help": "There are 3 bags. Each bag has 4 oranges. How many oranges are there altogether?",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12",
+        "twelve",
+        "3 × 4 = 12",
+        "4 × 3 = 12",
+        "3 x 4 = 12",
+        "4 x 3 = 12"
+       ],
+       "read_aloud": "There are 3 bags. Each bag has 4 oranges. How many oranges are there altogether?",
+       "picture": "bar(4, 3, None, w=330): a bar of 3 equal parts, each labeled 4, with a box for the whole",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-A2.png",
+       "source_lesson": "g2-multiply-by-4"
+      },
+      {
+       "id": "MDO-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Use the ten frames to find how many 13 tens are.",
+       "form_prompt": "Each counter is worth 10. There are 13 counters. What is 13 × 10?",
+       "help": "Each counter is 10. Use the ten frames. 13 times 10 equals what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "130",
+       "accept": [
+        "130",
+        "one hundred thirty",
+        "one hundred and thirty",
+        "13 × 10 = 130",
+        "13 x 10 = 130"
+       ],
+       "read_aloud": "Each counter is 10. There are 13 tens. How many is that?",
+       "picture": "tf10(13, cell=34): yellow tens counters (each labeled 10), 1 full ten frame and 3 more",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-A3.png",
+       "source_lesson": "g2-multiples-of-10"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "MDO-G3-A1",
+       "n": 1,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Choose the multiple of 3.",
+       "form_prompt": "Choose the multiple of 3.",
+       "help": "Which number is a multiple of 3? 10, 24 or 28?",
+       "kind": "choice",
+       "choices": [
+        "10",
+        "24",
+        "28"
+       ],
+       "answer": "24",
+       "accept": [
+        "24",
+        "twenty-four",
+        "twenty four"
+       ],
+       "read_aloud": "Which number is a multiple of 3? 10, 24 or 28?",
+       "picture": "No picture (the lesson problem has none). Numbers set out as cards to circle: all_of(['10', '24', '28'])",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-A1.png",
+       "source_lesson": "g3-multiples-of-3"
+      },
+      {
+       "id": "MDO-G3-A2",
+       "n": 2,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Divide 49 by 7.",
+       "form_prompt": "Divide 49 by 7.",
+       "help": "49 divided by 7 equals what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "49 divided by 7 equals what?",
+       "picture": "No picture (the lesson problem has none). The sentence with an answer box: frs('49 ÷ 7 = {B}')",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-A2.png",
+       "source_lesson": "g3-7-times-table-and-division-facts"
+      },
+      {
+       "id": "MDO-G3-A3",
+       "n": 3,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "Find how many eggs are left from 4 boxes of 7 after 5 are used.",
+       "form_prompt": "Find how many eggs are left after 5 are used.",
+       "help": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
+       "kind": "number",
+       "choices": [],
+       "answer": "23",
+       "accept": [
+        "23",
+        "twenty-three",
+        "twenty three"
+       ],
+       "read_aloud": "There are 4 boxes. Each box has 7 eggs. 5 eggs are used. How many eggs are left?",
+       "picture": "bar([(23, 'n'), (5, '5', G)], whole='4 × 7', w=230, h=60): one bar, the whole labeled 4 × 7, split into n (left) and 5 (used, shaded)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-A3.png",
+       "source_lesson": "g3-two-step-word-problems-with-the-four-operations"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "MDO-G4-A1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 4 × 30 in 2 steps.",
+       "form_prompt": "Find 4 × 30 in 2 steps.",
+       "help": "4 times 30. First times 3, then times 10. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "120",
+       "accept": [
+        "120",
+        "one hundred twenty",
+        "one hundred and twenty",
+        "4 × 30 = 120",
+        "4 x 30 = 120"
+       ],
+       "read_aloud": "4 times 30. First times 3, then times 10. What is the answer?",
+       "picture": "C(['4', None, None], ['× 3', '× 10']): a chain of 3 boxes with arrows × 3 then × 10",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-A1.png",
+       "source_lesson": "g4-multiples-of-10-100-and-1000"
+      },
+      {
+       "id": "MDO-G4-A2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Multiply 2,316 × 3.",
+       "form_prompt": "Multiply 2,316 × 3.",
+       "help": "2,316 times 3 equals what? Use the column method.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6948",
+       "accept": [
+        "6948",
+        "6,948",
+        "6 948"
+       ],
+       "read_aloud": "2,316 times 3 equals what? Use the column method.",
+       "picture": "shortmult(2316, 3, ans='blank'): 2,316 over × 3 in Th H T O columns, empty answer squares",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-A2.png",
+       "source_lesson": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+      },
+      {
+       "id": "MDO-G4-A3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Divide 437 by 3 and write the remainder.",
+       "form_prompt": "Divide 437 by 3 and write the remainder.",
+       "help": "437 divided by 3. Use short division. Write the answer and the remainder.",
+       "kind": "text",
+       "choices": [],
+       "answer": "145 r 2",
+       "accept": [
+        "145 r 2",
+        "145 r2",
+        "145r2",
+        "145 R 2",
+        "145 R2",
+        "145R2",
+        "145 remainder 2"
+       ],
+       "read_aloud": "437 divided by 3. Use short division. Write the answer and the remainder.",
+       "picture": "B('437', 3): short division bus stop, 437 inside, 3 outside, answer boxes and a remainder box",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-A3.png",
+       "source_lesson": "g4-divide-with-remainders"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "MDO-G5-A1",
+       "n": 1,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "prompt": "Multiply 24 × 15.",
+       "form_prompt": "Multiply 24 × 15.",
+       "help": "24 times 15 equals what? Use the column method.",
+       "kind": "number",
+       "choices": [],
+       "answer": "360",
+       "accept": [
+        "360",
+        "three hundred sixty",
+        "three hundred and sixty"
+       ],
+       "read_aloud": "24 times 15 equals what? Use the column method.",
+       "picture": "G(24, 15, n=5): long multiplication grid in place value columns; ones row, tens row with a 0 placeholder, total",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-A1.png",
+       "source_lesson": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+      },
+      {
+       "id": "MDO-G5-A2",
+       "n": 2,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "prompt": "Divide 864 by 12.",
+       "form_prompt": "Divide 864 by 12.",
+       "help": "864 divided by 12 equals what? Use long division.",
+       "kind": "number",
+       "choices": [],
+       "answer": "72",
+       "accept": [
+        "72",
+        "seventy-two",
+        "seventy two"
+       ],
+       "read_aloud": "864 divided by 12 equals what? Use long division.",
+       "picture": "ldiv(864, 12, show='none'): long division frame with empty rows (the lesson lists the divisor's multiples in the prompt)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-A2.png",
+       "source_lesson": "g5-introduction-to-long-division"
+      },
+      {
+       "id": "MDO-G5-A3",
+       "n": 3,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work out 3 + 4 × (6 − 2).",
+       "form_prompt": "Work out 3 + 4 × (6 − 2).",
+       "help": "3 plus 4 times, open parentheses, 6 minus 2, close parentheses. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "19",
+       "accept": [
+        "19",
+        "nineteen"
+       ],
+       "read_aloud": "3 plus 4 times, open parentheses, 6 minus 2, close parentheses. What is the answer?",
+       "picture": "No picture (the lesson problem has none). The calculation in a grid cell: cq('Find the value.', '3 + 4 × (6 − 2) =')",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-A3.png",
+       "source_lesson": "g5-consolidation-of-arithmetic"
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "MDO-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "Count the strawberries. How many strawberries are there?",
+       "picture": "line_of('strawberry', 6, s=64, gap=16): 6 strawberries in one straight row",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-B1.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "MDO-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share 4 strawberries between 2 children.",
+       "form_prompt": "There are 4 strawberries and 2 children. How many strawberries does each child get?",
+       "help": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two"
+       ],
+       "read_aloud": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
+       "picture": "to_share(4, 2, 'strawberry', who='child', s=50, ws=110, w=190): 4 strawberries in a pile on top, 2 children with empty plates below",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-B2.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "MDO-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Count all the spots on the ladybug.",
+       "form_prompt": "Count all the spots on the ladybug.",
+       "help": "Here is a double. Count all the spots. Double 4 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8",
+        "eight"
+       ],
+       "read_aloud": "Here is a double. Count all the spots. Double 4 is what?",
+       "picture": "_lb(4, 4, s=240): a ladybug with 4 spots on each wing",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-B3.png",
+       "source_lesson": "pk-play-with-and-build-doubles"
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "MDO-K-B1",
+       "n": 1,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count in 10s: 0, 10, 20, what comes next?",
+       "form_prompt": "Count in 10s: 0, 10, 20, what comes next?",
+       "help": "Count in 10s with me. 0, 10, 20. What comes next?",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30",
+        "thirty"
+       ],
+       "read_aloud": "Count in 10s with me. 0, 10, 20. What comes next?",
+       "picture": "trk([0, 10, 20, None], cell=50, h=48, fs=24): a big number track, the last box empty",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-B1.png",
+       "source_lesson": "k-count-in-10s"
+      },
+      {
+       "id": "MDO-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many muffins are on the trays?",
+       "form_prompt": "How many muffins are on the trays?",
+       "help": "Each tray has 10 muffins. Count in 10s. How many muffins are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50",
+        "fifty"
+       ],
+       "read_aloud": "Each tray has 10 muffins. Count in 10s. How many muffins are there?",
+       "picture": "trays(5, 'muffin', s=30, per=2): 5 trays of 10 muffins (2 rows of 5 on each)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-B2.png",
+       "source_lesson": "k-count-in-10s"
+      },
+      {
+       "id": "MDO-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Draw the same on the empty ten frame to make double 3.",
+       "form_prompt": "There are 3 counters. How many counters will there be after you draw 3 more?",
+       "help": "There are 3 counters. Draw 3 on the empty ten frame. Double 3 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "3 + 3 = 6",
+        "3+3=6"
+       ],
+       "read_aloud": "There are 3 counters. Draw 3 on the empty ten frame. Double 3 is what?",
+       "picture": "TF2(3, cell=52): a ten frame with 3 counters beside an empty ten frame",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-K-B3.png",
+       "source_lesson": "k-make-doubles"
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "MDO-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Are the 2 parts equal?",
+       "form_prompt": "Are the 2 parts equal?",
+       "help": "Look at the 2 parts. Are they equal? Yes or no?",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes",
+        "y"
+       ],
+       "read_aloud": "Look at the 2 parts. Are they equal? Yes or no?",
+       "picture": "two_groups(3, 3) with Yes / No to circle: two boxes of counters, one above the other (3 and 3)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-B1.png",
+       "source_lesson": "g1-doubling-and-halving"
+      },
+      {
+       "id": "MDO-G1-B2",
+       "n": 2,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find double 7.",
+       "form_prompt": "Find double 7.",
+       "help": "Here are 7 counters. Double them. Double 7 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14",
+        "fourteen",
+        "7 + 7 = 14",
+        "7+7=14",
+        "7 × 2 = 14",
+        "7 x 2 = 14"
+       ],
+       "read_aloud": "Here are 7 counters. Double them. Double 7 is what?",
+       "picture": "pair(tframes(7), tframes(7, 7), 'double'): 7 counters in a ten frame, arrow labeled double, then 7 and 7 more in 2 ten frames",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-B2.png",
+       "source_lesson": "g1-doubling-and-halving"
+      },
+      {
+       "id": "MDO-G1-B3",
+       "n": 3,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Find half of 18.",
+       "form_prompt": "Find half of 18.",
+       "help": "Here are 18 counters. Share them into the 2 boxes. Half of 18 is what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9",
+        "nine",
+        "18 ÷ 2 = 9",
+        "18÷2=9"
+       ],
+       "read_aloud": "Here are 18 counters. Share them into the 2 boxes. Half of 18 is what?",
+       "picture": "pair(tframes(18), halves(18, r=11, gap=28, show=False), 'halve', write=True): 18 counters in ten frames, arrow labeled halve, 2 empty equal boxes",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G1-B3.png",
+       "source_lesson": "g1-doubling-and-halving"
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "MDO-G2-B1",
+       "n": 1,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "prompt": "Is 13 odd or even?",
+       "form_prompt": "Is 13 odd or even?",
+       "help": "Is 13 odd or even?",
+       "kind": "choice",
+       "choices": [
+        "Odd",
+        "Even"
+       ],
+       "answer": "Odd",
+       "accept": [
+        "Odd",
+        "odd",
+        "o"
+       ],
+       "read_aloud": "Is 13 odd or even?",
+       "picture": "pairs(13, per_row=8): 13 counters in rows, spaced so the child can circle pairs",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-B1.png",
+       "source_lesson": "g2-odd-and-even-numbers"
+      },
+      {
+       "id": "MDO-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
+       "form_prompt": "How many lemons are in 5 bags with 4 lemons in each bag?",
+       "help": "There are 5 bags. Each bag has 4 lemons. How many lemons are there altogether?",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20",
+        "twenty",
+        "5 × 4 = 20",
+        "4 × 5 = 20",
+        "5 x 4 = 20",
+        "4 x 5 = 20"
+       ],
+       "read_aloud": "There are 5 bags. Each bag has 4 lemons. How many lemons are there altogether?",
+       "picture": "bar(4, 5, None, w=330): a bar of 5 equal parts, each labeled 4, with a box for the whole",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-B2.png",
+       "source_lesson": "g2-multiply-by-4"
+      },
+      {
+       "id": "MDO-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Use the ten frames to find how many 21 tens are.",
+       "form_prompt": "Each counter is worth 10. There are 21 counters. What is 21 × 10?",
+       "help": "Each counter is 10. Use the ten frames. 21 times 10 equals what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "210",
+       "accept": [
+        "210",
+        "two hundred ten",
+        "two hundred and ten",
+        "21 × 10 = 210",
+        "21 x 10 = 210"
+       ],
+       "read_aloud": "Each counter is 10. There are 21 tens. How many is that?",
+       "picture": "tf10(21, cell=30): yellow tens counters (each labeled 10), 2 full ten frames and 1 more",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G2-B3.png",
+       "source_lesson": "g2-multiples-of-10"
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "MDO-G3-B1",
+       "n": 1,
+       "ccss": [
+        "3.OA.C.7"
+       ],
+       "prompt": "Choose the multiple of 3.",
+       "form_prompt": "Choose the multiple of 3.",
+       "help": "Which number is a multiple of 3? 16, 21 or 25?",
+       "kind": "choice",
+       "choices": [
+        "16",
+        "21",
+        "25"
+       ],
+       "answer": "21",
+       "accept": [
+        "21",
+        "twenty-one",
+        "twenty one"
+       ],
+       "read_aloud": "Which number is a multiple of 3? 16, 21 or 25?",
+       "picture": "No picture (the lesson problem has none). Numbers set out as cards to circle: all_of(['16', '21', '25'])",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-B1.png",
+       "source_lesson": "g3-multiples-of-3"
+      },
+      {
+       "id": "MDO-G3-B2",
+       "n": 2,
+       "ccss": [
+        "3.OA.B.6",
+        "3.OA.C.7"
+       ],
+       "prompt": "Divide 54 by 9.",
+       "form_prompt": "Divide 54 by 9.",
+       "help": "54 divided by 9 equals what?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "54 divided by 9 equals what?",
+       "picture": "No picture (the lesson problem has none). The sentence with an answer box: frs('54 ÷ 9 = {B}')",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-B2.png",
+       "source_lesson": "g3-9-times-table-and-division-facts"
+      },
+      {
+       "id": "MDO-G3-B3",
+       "n": 3,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "Find how many apples are left from 3 bags of 8 after 6 are eaten.",
+       "form_prompt": "Find how many apples are left after 6 are eaten.",
+       "help": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18",
+        "eighteen"
+       ],
+       "read_aloud": "There are 3 bags. Each bag has 8 apples. 6 apples are eaten. How many apples are left?",
+       "picture": "bar([(18, 'n'), (6, '6', G)], whole='3 × 8', w=230, h=60): one bar, the whole labeled 3 × 8, split into n (left) and 6 (eaten, shaded)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G3-B3.png",
+       "source_lesson": "g3-two-step-word-problems-with-the-four-operations"
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "MDO-G4-B1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 6 × 50 in 2 steps.",
+       "form_prompt": "Find 6 × 50 in 2 steps.",
+       "help": "6 times 50. First times 5, then times 10. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300",
+        "three hundred",
+        "6 × 50 = 300",
+        "6 x 50 = 300"
+       ],
+       "read_aloud": "6 times 50. First times 5, then times 10. What is the answer?",
+       "picture": "C(['6', None, None], ['× 5', '× 10']): a chain of 3 boxes with arrows × 5 then × 10",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-B1.png",
+       "source_lesson": "g4-multiples-of-10-100-and-1000"
+      },
+      {
+       "id": "MDO-G4-B2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "prompt": "Multiply 1,427 × 4.",
+       "form_prompt": "Multiply 1,427 × 4.",
+       "help": "1,427 times 4 equals what? Use the column method.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5708",
+       "accept": [
+        "5708",
+        "5,708",
+        "5 708"
+       ],
+       "read_aloud": "1,427 times 4 equals what? Use the column method.",
+       "picture": "shortmult(1427, 4, ans='blank'): 1,427 over × 4 in Th H T O columns, empty answer squares",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-B2.png",
+       "source_lesson": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+      },
+      {
+       "id": "MDO-G4-B3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "prompt": "Divide 586 by 4 and write the remainder.",
+       "form_prompt": "Divide 586 by 4 and write the remainder.",
+       "help": "586 divided by 4. Use short division. Write the answer and the remainder.",
+       "kind": "text",
+       "choices": [],
+       "answer": "146 r 2",
+       "accept": [
+        "146 r 2",
+        "146 r2",
+        "146r2",
+        "146 R 2",
+        "146 R2",
+        "146R2",
+        "146 remainder 2"
+       ],
+       "read_aloud": "586 divided by 4. Use short division. Write the answer and the remainder.",
+       "picture": "B('586', 4): short division bus stop, 586 inside, 4 outside, answer boxes and a remainder box",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G4-B3.png",
+       "source_lesson": "g4-divide-with-remainders"
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "MDO-G5-B1",
+       "n": 1,
+       "ccss": [
+        "5.NBT.B.5"
+       ],
+       "prompt": "Multiply 32 × 14.",
+       "form_prompt": "Multiply 32 × 14.",
+       "help": "32 times 14 equals what? Use the column method.",
+       "kind": "number",
+       "choices": [],
+       "answer": "448",
+       "accept": [
+        "448",
+        "four hundred forty-eight",
+        "four hundred and forty-eight",
+        "four hundred forty eight"
+       ],
+       "read_aloud": "32 times 14 equals what? Use the column method.",
+       "picture": "G(32, 14, n=5): long multiplication grid in place value columns; ones row, tens row with a 0 placeholder, total",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-B1.png",
+       "source_lesson": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
+      },
+      {
+       "id": "MDO-G5-B2",
+       "n": 2,
+       "ccss": [
+        "5.NBT.B.6"
+       ],
+       "prompt": "Divide 756 by 18.",
+       "form_prompt": "Divide 756 by 18.",
+       "help": "756 divided by 18 equals what? Use long division.",
+       "kind": "number",
+       "choices": [],
+       "answer": "42",
+       "accept": [
+        "42",
+        "forty-two",
+        "forty two"
+       ],
+       "read_aloud": "756 divided by 18 equals what? Use long division.",
+       "picture": "ldiv(756, 18, show='none'): long division frame with empty rows (the lesson lists the divisor's multiples in the prompt)",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-B2.png",
+       "source_lesson": "g5-introduction-to-long-division"
+      },
+      {
+       "id": "MDO-G5-B3",
+       "n": 3,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work out (5 + 3) × 2 − 4.",
+       "form_prompt": "Work out (5 + 3) × 2 − 4.",
+       "help": "Open parentheses, 5 plus 3, close parentheses, times 2, minus 4. What is the answer?",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12",
+        "twelve"
+       ],
+       "read_aloud": "Open parentheses, 5 plus 3, close parentheses, times 2, minus 4. What is the answer?",
+       "picture": "No picture (the lesson problem has none). The calculation in a grid cell: cq('Find the value.', '(5 + 3) × 2 − 4 =')",
+       "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-G5-B3.png",
+       "source_lesson": "g5-consolidation-of-arithmetic"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

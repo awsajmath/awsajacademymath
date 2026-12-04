@@ -83,7 +83,7 @@
         { id: 'pick', ic: 'jump', label: one ? 'Count to here' : 'Count from here', hint: one ? `The days from ${s.pick[0]} to ${d}` : 'Then tap another date. Or drag to it', pri: true, run: () => { if (one) s.pick.push(d); else s.pick = [d]; } },
         { id: 'week', ic: 'next', label: '1 week later', hint: d + 7 <= s.len ? `${d} to ${d + 7}: 7 days` : 'Not in this month', dis: d + 7 > s.len, why: 'That date is not in this month', run: () => { s.pick = [d, d + 7]; } },
         { id: 'hl', ic: 'fill', label: s.hl[d] ? 'Take the highlight off' : 'Highlight it', hint: 'Mark a special day', run: () => { if (s.hl[d]) delete s.hl[d]; else s.hl[d] = 1; } },
-        W2.colAct(() => s.col[d] || null, c => this.setCol(ctx, 'd' + d, c), 'Colour this date')] };
+        W2.colAct(() => s.col[d] || null, c => this.setCol(ctx, 'd' + d, c), 'Color this date')] };
     },
     titleActs(ctx) {
       const s = ctx.s; ctx.sel = { title: true };

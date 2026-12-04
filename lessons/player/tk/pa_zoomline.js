@@ -178,7 +178,7 @@
         zd ? { id: 'out', ic: 'back', label: 'Zoom out', hint: 'Or tap ◀ on the line below', pri: true, close: true, run: () => { s.lines = s.lines.slice(0, k + 1); } }
           : { id: 'zoom', ic: 'plus', label: 'Zoom in', hint: 'Or tap this part of the line', pri: true, dis: !def.canZoom(s, k), why: def.whyNot(s), close: true, run: () => def.zoom(s, k, i) },
         { id: 'here', ic: 'fwd', label: 'Put the number in the middle', hint: 'Or drag the red marker', close: true, run: () => def.setN(s, round(a + L.st / 2, 6)) },
-        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Colour this part')] };
+        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Color this part')] };
     },
     tickBub(ctx, k, i) {
       const s = ctx.s, L = s.lines[k], t = round(L.a + i * L.st, 9), tk = 't' + nfmt(t), hid = s.hideT[tk];
@@ -187,7 +187,7 @@
         { id: 'zoom', ic: 'plus', label: 'Zoom in after it', hint: `Opens ${nfmt(t)} to ${nfmt(round(t + L.st, 9))}`, dis: i >= cnt(L) || !def.canZoom(s, k), why: i >= cnt(L) ? 'This is the end of the line' : def.whyNot(s), close: true, run: () => def.zoom(s, k, i) },
         hid ? { id: 'showt', ic: 'eye', label: 'Show this number', hint: 'It is hidden now', run: () => { delete s.hideT[tk]; } }
           : { id: 'hidet', ic: 'eyeoff', label: 'Hide this number', hint: 'Ask the class what it is', run: () => { s.hideT[tk] = true; } },
-        PA.colAct(() => s.col[tk] || null, c => def.setCol(ctx, tk, c), 'Colour this number')] };
+        PA.colAct(() => s.col[tk] || null, c => def.setCol(ctx, tk, c), 'Color this number')] };
     },
     pinBub(ctx) {
       const s = ctx.s, R = rounding(s), hid = s.hideN && !ctx.shown('nmark');
@@ -197,7 +197,7 @@
           : { id: 'hiden', ic: 'eyeoff', label: 'Hide the number (?)', hint: 'Ask: what number is it?', run: () => { s.hideN = true; s.rev.nmark = false; s.all = false; } }];
       if (R) acts.push(ctx.shown('half') ? { id: 'half', ic: 'eyeoff', label: 'Hide halfway', hint: 'The dashed orange mark', run: () => { s.rev.half = false; s.all = false; } }
         : { id: 'half', ic: 'eye', label: 'Show halfway', hint: 'Is the number before it or after it?', run: () => { s.rev.half = true; } });
-      acts.push(PA.colAct(() => s.col.n || null, c => def.setCol(ctx, 'n', c), 'Colour the marker'));
+      acts.push(PA.colAct(() => s.col.n || null, c => def.setCol(ctx, 'n', c), 'Color the marker'));
       return { title: hid ? 'The number (?)' : 'The number ' + nfmt(s.n), acts };
     },
     tap(ctx, el, at) {
@@ -235,7 +235,7 @@
       { demo: 'tap', say: 'Tap a part of the line. It zooms into a new line of 10 parts.', show: ctx => ({ tap: true, pts: [def.ivC(ctx, 0, 3)] }) },
       { demo: 'drag', say: 'Drag the red marker to move the number.', show: ctx => { const a = def.pinC(ctx); return { pts: [a, [a[0] + 70, a[1]], [a[0] + 120, a[1]]] }; } },
       { demo: 'tap', say: 'Tap ◀ on a line to zoom back out.', show: ctx => ({ tap: true, pts: [ctx.s.lines.length > 1 ? P2S(ctx, X0 - 64, ytop(1)) : def.ivC(ctx, 0, 0)] }) },
-      { demo: 'field', say: 'Tap Round to at the top. The two neighbours show in green.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="r"]') || elC(ctx, '.wy-f button')] }) },
+      { demo: 'field', say: 'Tap Round to at the top. The two neighbors show in green.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="r"]') || elC(ctx, '.wy-f button')] }) },
       { demo: 'field', say: 'Tap the ? under Rounds to. Is the number before or after halfway?', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="ans"]') || elC(ctx, '.wy-f button')] }) },
     ],
     tips: ['Rounding: show halfway first and ask "is it before or after halfway?" before revealing Rounds to.',

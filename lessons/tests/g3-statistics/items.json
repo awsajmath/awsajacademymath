@@ -1,0 +1,1105 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G3.MD.5",
+ "name": "Statistics",
+ "grade": "G3",
+ "strand": "Statistics and Data",
+ "slug": "g3-statistics",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G3_Interpret_charts",
+     "title": "Interpret charts",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Comparison_sum_and_difference",
+     "title": "Comparison, sum and difference",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-statistics/standard-pre.pdf",
+     "key": "g3-statistics/standard-pre-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G3_MD_5-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "1 circle = 2 children. How many children?",
+       "form_prompt": "1 circle = 2 children. How many children? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 1 circle = 2 children.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more hours of sun on Wednesday than on Friday?",
+       "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many hours of sun on Monday and Tuesday in all?",
+       "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-statistics/standard-post.pdf",
+     "key": "g3-statistics/standard-post-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G3_MD_5-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children chose apples?",
+       "form_prompt": "How many children chose apples? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children walk to school?",
+       "form_prompt": "How many children walk to school? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children chose banana?",
+       "form_prompt": "How many children chose banana? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-3.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more children chose banana than apple?",
+       "form_prompt": "How many more children chose banana than apple? ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-standard-post-4.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G3_Interpret_charts",
+     "title": "Interpret charts",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Comparison_sum_and_difference",
+     "title": "Comparison, sum and difference",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Comparison_sum_and_difference as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Comparison_sum_and_difference as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-statistics/priority-pre.pdf",
+     "key": "g3-statistics/priority-pre-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G3_MD_5-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "1 circle = 2 children. How many children?",
+       "form_prompt": "1 circle = 2 children. How many children? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 1 circle = 2 children.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more hours of sun on Wednesday than on Friday?",
+       "form_prompt": "How many more hours of sun on Wednesday than on Friday? ___ more hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more hours of sun on Wednesday than on Friday?\" Point to the picture. Read the answer line: \"blank more hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many hours of sun on Monday and Tuesday in all?",
+       "form_prompt": "How many hours of sun on Monday and Tuesday in all? ___ hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many hours of sun on Monday and Tuesday in all?\" Point to the picture. Read the answer line: \"blank hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ hours",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "SUN"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-statistics/priority-post.pdf",
+     "key": "g3-statistics/priority-post-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G3_MD_5-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children chose apples?",
+       "form_prompt": "How many children chose apples? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children walk to school?",
+       "form_prompt": "How many children walk to school? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children chose banana?",
+       "form_prompt": "How many children chose banana? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children chose banana?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-3.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more children chose banana than apple?",
+       "form_prompt": "How many more children chose banana than apple? ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more children chose banana than apple?\" Point to the picture. Read the answer line: \"blank more children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-priority-post-4.png",
+       "source_lesson": {
+        "id": "G3_Comparison_sum_and_difference",
+        "title": "Comparison, sum and difference",
+        "url": "/lessons/g3-comparison-sum-and-difference/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "FRUIT"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W27",
+   "lessons": [
+    {
+     "id": "G3_Interpret_charts",
+     "title": "Interpret charts",
+     "week": "W27",
+     "codes": [
+      "3.MD.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Interpret_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.5 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Interpret_charts as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-statistics/essential-pre.pdf",
+     "key": "g3-statistics/essential-pre-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G3_MD_5-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "1 circle = 2 children. How many children?",
+       "form_prompt": "1 circle = 2 children. How many children? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 2 children. How many children?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "Exit ticket 1",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "form_prompt": "Tiny says: “1 circle stands for 4 children.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 1 circle = 2 children.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “1 circle stands for 4 children.” Circle True or False.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children chose apples?",
+       "form_prompt": "How many children chose apples? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children chose apples?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 1",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-statistics/essential-post.pdf",
+     "key": "g3-statistics/essential-post-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G3_MD_5-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children walk to school?",
+       "form_prompt": "How many children walk to school? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many children walk to school?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-post-1.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "What does 1 circle stand for? Circle.",
+       "form_prompt": "What does 1 circle stand for? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1 car",
+        "b) 5 cars",
+        "c) 10 cars"
+       ],
+       "answer": "c) 10 cars",
+       "accept": [
+        "c) 10 cars",
+        "c",
+        "10 cars"
+       ],
+       "paper_answer": "c) 10 cars",
+       "answer_full": "c) 10 cars",
+       "points": 1,
+       "help": "Say: \"What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What does 1 circle stand for? Circle.\" Point to the picture. Read the choices: \"a) 1 car\", \"b) 5 cars\", \"c) 10 cars\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 1 car b) 5 cars c) 10 cars",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-post-2.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 3",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_MD_5-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many books did Sara read?",
+       "form_prompt": "How many books did Sara read? ___ books",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many books did Sara read?\" Point to the picture. Read the answer line: \"blank books\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ books",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-statistics/paper/G3_MD_5-essential-post-3.png",
+       "source_lesson": {
+        "id": "G3_Interpret_charts",
+        "title": "Interpret charts",
+        "url": "/lessons/g3-interpret-charts/",
+        "week": "W27",
+        "problem": "You Do 4",
+        "helper": "picgraph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

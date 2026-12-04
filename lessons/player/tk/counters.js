@@ -91,8 +91,8 @@
     ctrActs(ctx, ref) {
       const s = ctx.s, it = s.it.find(x => x.id === ref.id); if (!it) return null; ctx.sel = { ids: [it.id] };
       return { title: it.c === 2 ? 'Yellow counter' : 'Red counter', acts: [
-        { id: 'flip', ic: 'reset', label: `Flip to ${word(3 - it.c)}`, hint: 'Two colours show two numbers', pri: true, run: () => this.flip(ctx, [it.id]) },
-        W2.colAct(() => s.col[it.id] || null, x => this.setCol(ctx, 'c' + it.id, x), 'Pick any colour for this counter'),
+        { id: 'flip', ic: 'reset', label: `Flip to ${word(3 - it.c)}`, hint: 'Two colors show two numbers', pri: true, run: () => this.flip(ctx, [it.id]) },
+        W2.colAct(() => s.col[it.id] || null, x => this.setCol(ctx, 'c' + it.id, x), 'Pick any color for this counter'),
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => this.take(ctx, [it.id]) }] };
     },
     matActs(ctx) {
@@ -101,14 +101,14 @@
         { id: 'add', ic: 'plus', label: 'Add 1 counter', hint: 'Or tap + at the top', pri: true, dis: s.it.length >= 100, why: 'Up to 100 counters', run: () => this.add(ctx) },
         { id: 'flipall', ic: 'reset', label: 'Flip them all', hint: 'Red ones turn yellow, yellow ones red', dis: !s.it.length, why: 'There are no counters', run: () => this.flip(ctx, s.it.map(x => x.id)) },
         { id: 'line', ic: 'split', label: s.per === 5 ? 'Line up in rows of 10' : 'Line up in rows of 5', hint: 'Or change "In a row" at the top', run: () => { s.per = s.per === 5 ? 10 : 5; } },
-        { id: 'sort', ic: 'join', label: 'Put the colours together', hint: 'Red ones first, then yellow', dis: !s.it.length, why: 'There are no counters', run: () => { s.it.sort((a, b) => a.c - b.c); } }] };
+        { id: 'sort', ic: 'join', label: 'Put the colors together', hint: 'Red ones first, then yellow', dis: !s.it.length, why: 'There are no counters', run: () => { s.it.sort((a, b) => a.c - b.c); } }] };
     },
     groupActs(ctx, ref) {
       const s = ctx.s; if (ref.gone) return null; ref.ids = ref.ids.filter(i => s.it.some(x => x.id === i)); if (!ref.ids.length) return null;
       ctx.sel = { ids: ref.ids };
       return { title: `${W2.plural(ref.ids.length, 'counter')} circled`, acts: [
         { id: 'flip', ic: 'reset', label: 'Flip them', hint: 'Red ones turn yellow, yellow ones red', pri: true, run: () => this.flip(ctx, ref.ids) },
-        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'c' + i, x)), 'Show this group in one colour', 'Colour them'),
+        W2.colAct(() => s.col[ref.ids[0]] || null, x => ref.ids.forEach(i => this.setCol(ctx, 'c' + i, x)), 'Show this group in one color', 'Color them'),
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled counters', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
     },
     tap(ctx, el, at) {
@@ -133,7 +133,7 @@
     ctrC(ctx, i) { const G = geo(ctx.s), [x, y] = G.at(clamp(i, 0, Math.max(0, ctx.s.it.length - 1))); return P2S(ctx, x, y); },
     help: [
       { demo: 'tap', say: 'Tap a counter to flip it red or yellow.', show: ctx => ({ tap: true, pts: [def.ctrC(ctx, 0)] }) },
-      { demo: 'circle', say: 'Draw a ring around some counters to flip or colour them all.', show: ctx => { const G = geo(ctx.s); return { pts: ellipse(ctx, X0 + B * 1.5, Y0 + B / 2, B * 1.7, B * 0.7) }; } },
+      { demo: 'circle', say: 'Draw a ring around some counters to flip or color them all.', show: ctx => { const G = geo(ctx.s); return { pts: ellipse(ctx, X0 + B * 1.5, Y0 + B / 2, B * 1.7, B * 0.7) }; } },
       { demo: 'drag', say: 'Drag a counter to move it. Drag it off the mat to take it away.', show: ctx => ({ pts: [def.ctrC(ctx, 0), def.ctrC(ctx, 1), def.ctrC(ctx, 2)] }) },
       { demo: 'step', say: 'Tap + or − at the top to add or take away 1 counter.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-head .wy-step[data-d="1"]')] }) },
       { demo: 'field', say: 'Tap the ? to see how many counters there are.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
@@ -141,7 +141,7 @@
     tips: ['Ask "How many? How do you know?" before showing the total: let students count, then tap the ?.',
       'Flip some counters to show a number in two parts: 5 is 3 red and 2 yellow.',
       'Line them up in rows of 5 or 10 (tap the mat) so students see 5 and 10 without counting one by one.',
-      'Ring a group to flip or colour it in one move.'],
+      'Ring a group to flip or color it in one move.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), [x, y] = G.at(0); return R2S(ctx, x - B / 2, y - B / 2, B, B); }, say: 'Tap a counter to see what you can do.', side: 'right' },
       { at: ctx => { const G = geo(ctx.s); return R2S(ctx, X0, Y0, Math.min(G.per, 3) * B, B); }, say: 'Fast way: draw a ring around counters to flip them all.', side: 'below' },

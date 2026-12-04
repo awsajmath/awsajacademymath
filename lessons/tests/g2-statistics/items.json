@@ -1,0 +1,1933 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G2.MD.5",
+ "name": "Statistics",
+ "grade": "G2",
+ "strand": "Statistics and Data",
+ "slug": "g2-statistics",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G2_Interpret_pictograms",
+     "title": "Interpret pictograms",
+     "week": "W23",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Draw_pictograms",
+     "title": "Draw pictograms",
+     "week": "W23",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Interpret_bar_charts",
+     "title": "Interpret bar charts",
+     "week": "W24",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Collect_and_represent_data",
+     "title": "Collect and represent data",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Two_way_tables",
+     "title": "Two-way tables",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Two_way_tables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Two_way_tables as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-statistics/standard-pre.pdf",
+     "key": "g2-statistics/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_5-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many ice creams were sold on Friday.",
+       "form_prompt": "Find how many ice creams were sold on Friday.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25 ice creams",
+       "answer_full": "25 ice creams",
+       "points": 1,
+       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "1 circle = 10. How many circles show 50?",
+       "form_prompt": "1 circle = 10. How many circles show 50? ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 circles",
+       "answer_full": "5 circles",
+       "points": 1,
+       "help": "Say: \"1 circle = 10. How many circles show 50?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 10. How many circles show 50?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Draw_pictograms",
+        "title": "Draw pictograms",
+        "url": "/lessons/g2-draw-pictograms/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "50",
+        "3": "5"
+       }
+      },
+      {
+       "id": "G2_MD_5-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many points Ali got.",
+       "form_prompt": "Find how many points Ali got. ___ points",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (halfway between 40 and 50)",
+       "points": 1,
+       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ points",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 8",
+       "accept": [
+        "7; 8",
+        "7, 8"
+       ],
+       "paper_answer": "7; 8",
+       "answer_full": "7; 8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "tchart"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G2_MD_5-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many more children chose Football than Rugby?",
+       "form_prompt": "How many more children chose Football than Rugby? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"How many more children chose Football than Rugby?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more children chose Football than Rugby?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Two_way_tables",
+        "title": "Two-way tables",
+        "url": "/lessons/g2-two-way-tables/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "ttable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-statistics/standard-post.pdf",
+     "key": "g2-statistics/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_5-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more white cars than red cars.",
+       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 − 10 = 2",
+       "accept": [
+        "12 − 10 = 2"
+       ],
+       "paper_answer": "12 − 10 = 2 more",
+       "answer_full": "12 − 10 = 2 more",
+       "points": 1,
+       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "1 circle = 10. How many circles show 60?",
+       "form_prompt": "1 circle = 10. How many circles show 60? ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 circles",
+       "answer_full": "6 circles",
+       "points": 1,
+       "help": "Say: \"1 circle = 10. How many circles show 60?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 10. How many circles show 60?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-2.png",
+       "source_lesson": {
+        "id": "G2_Draw_pictograms",
+        "title": "Draw pictograms",
+        "url": "/lessons/g2-draw-pictograms/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "60",
+        "3": "6"
+       }
+      },
+      {
+       "id": "G2_MD_5-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more points Sam got than Teddy.",
+       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
+       "accept": [
+        "70; 40; 30",
+        "70, 40, 30"
+       ],
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
+       "points": 1,
+       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-3.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W24",
+        "problem": "Exit ticket 2",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Count the tally marks. Write the totals.",
+       "form_prompt": "Count the tally marks. Write the totals.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 8",
+       "accept": [
+        "4; 8",
+        "4, 8"
+       ],
+       "paper_answer": "4; 8",
+       "answer_full": "4; 8",
+       "points": 1,
+       "help": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tally marks. Write the totals.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-5.png",
+       "source_lesson": {
+        "id": "G2_Collect_and_represent_data",
+        "title": "Collect and represent data",
+        "url": "/lessons/g2-collect-and-represent-data/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "tchart"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "9": "8"
+       }
+      },
+      {
+       "id": "G2_MD_5-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many girls chose Blue?",
+       "form_prompt": "How many girls chose Blue? ___ girls",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"How many girls chose Blue?\" Point to the picture. Read the answer line: \"blank girls\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many girls chose Blue?\" Point to the picture. Read the answer line: \"blank girls\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ girls",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-standard-post-6.png",
+       "source_lesson": {
+        "id": "G2_Two_way_tables",
+        "title": "Two-way tables",
+        "url": "/lessons/g2-two-way-tables/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "ttable"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G2_Interpret_pictograms",
+     "title": "Interpret pictograms",
+     "week": "W23",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Draw_pictograms",
+     "title": "Draw pictograms",
+     "week": "W24",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Interpret_bar_charts",
+     "title": "Interpret bar charts",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 14,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Draw_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Draw_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-statistics/priority-pre.pdf",
+     "key": "g2-statistics/priority-pre-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G2_MD_5-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many ice creams were sold on Friday.",
+       "form_prompt": "Find how many ice creams were sold on Friday.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25 ice creams",
+       "answer_full": "25 ice creams",
+       "points": 1,
+       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more white cars than red cars.",
+       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 − 10 = 2",
+       "accept": [
+        "12 − 10 = 2"
+       ],
+       "paper_answer": "12 − 10 = 2 more",
+       "answer_full": "12 − 10 = 2 more",
+       "points": 1,
+       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "1 circle = 10. How many circles show 50?",
+       "form_prompt": "1 circle = 10. How many circles show 50? ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 circles",
+       "answer_full": "5 circles",
+       "points": 1,
+       "help": "Say: \"1 circle = 10. How many circles show 50?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 10. How many circles show 50?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Draw_pictograms",
+        "title": "Draw pictograms",
+        "url": "/lessons/g2-draw-pictograms/",
+        "week": "W24",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "50",
+        "3": "5"
+       }
+      },
+      {
+       "id": "G2_MD_5-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Complete the pictogram. 1 circle = 2 pets.",
+       "form_prompt": "Complete the pictogram. 1 circle = 2 pets. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "cats 2, dogs 5, fish 3 and a half circles",
+       "answer_full": "cats 2, dogs 5, fish 3 and a half circles",
+       "points": 1,
+       "help": "Say: \"Complete the pictogram. 1 circle = 2 pets.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the pictogram. 1 circle = 2 pets.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_pictograms",
+        "title": "Draw pictograms",
+        "url": "/lessons/g2-draw-pictograms/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many points Ali got.",
+       "form_prompt": "Find how many points Ali got. ___ points",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (halfway between 40 and 50)",
+       "points": 1,
+       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ points",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more points Sam got than Teddy.",
+       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
+       "accept": [
+        "70; 40; 30",
+        "70, 40, 30"
+       ],
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
+       "points": 1,
+       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-statistics/priority-post.pdf",
+     "key": "g2-statistics/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G2_MD_5-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Circle all the colors with more than 8 cars.",
+       "form_prompt": "Circle all the colors with more than 8 cars.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "blue",
+        "white",
+        "yellow",
+        "red"
+       ],
+       "answer": "red and white",
+       "accept": [
+        "red and white"
+       ],
+       "paper_answer": "red and white",
+       "answer_full": "red and white",
+       "points": 1,
+       "help": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "blue white yellow red",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more white cars than red cars.",
+       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 − 10 = 2",
+       "accept": [
+        "12 − 10 = 2"
+       ],
+       "paper_answer": "12 − 10 = 2 more",
+       "answer_full": "12 − 10 = 2 more",
+       "points": 1,
+       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "1 circle = 10. How many circles show 60?",
+       "form_prompt": "1 circle = 10. How many circles show 60? ___ circles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 circles",
+       "answer_full": "6 circles",
+       "points": 1,
+       "help": "Say: \"1 circle = 10. How many circles show 60?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 circle = 10. How many circles show 60?\" Read the answer line: \"blank circles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-3.png",
+       "source_lesson": {
+        "id": "G2_Draw_pictograms",
+        "title": "Draw pictograms",
+        "url": "/lessons/g2-draw-pictograms/",
+        "week": "W24",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "60",
+        "3": "6"
+       }
+      },
+      {
+       "id": "G2_MD_5-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Draw 12 cars. 1 circle = 2 cars.",
+       "form_prompt": "Draw 12 cars. 1 circle = 2 cars. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 circles",
+       "answer_full": "6 circles",
+       "points": 1,
+       "help": "Say: \"Draw 12 cars. 1 circle = 2 cars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 12 cars. 1 circle = 2 cars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-4.png",
+       "source_lesson": {
+        "id": "G2_Draw_pictograms",
+        "title": "Draw pictograms",
+        "url": "/lessons/g2-draw-pictograms/",
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": "pictogram"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many children have a dog.",
+       "form_prompt": "Find how many children have a dog. ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-5.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "C4"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
+       ],
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
+       "points": 1,
+       "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) cat b) fish c) bird",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-6.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "C4"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Draw the bar for Blue. 2 children chose blue.",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 2",
+       "answer_full": "a bar up to 2",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-7.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many chose Dog?",
+       "form_prompt": "How many chose Dog? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-8.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W25",
+   "lessons": [
+    {
+     "id": "G2_Interpret_pictograms",
+     "title": "Interpret pictograms",
+     "week": "W24",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Interpret_bar_charts",
+     "title": "Interpret bar charts",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W25",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_pictograms as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Draw_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.5 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Draw_bar_charts as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-statistics/essential-pre.pdf",
+     "key": "g2-statistics/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_5-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many ice creams were sold on Friday.",
+       "form_prompt": "Find how many ice creams were sold on Friday.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25 ice creams",
+       "answer_full": "25 ice creams",
+       "points": 1,
+       "help": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many ice creams were sold on Friday.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more white cars than red cars.",
+       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 − 10 = 2",
+       "accept": [
+        "12 − 10 = 2"
+       ],
+       "paper_answer": "12 − 10 = 2 more",
+       "answer_full": "12 − 10 = 2 more",
+       "points": 1,
+       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many points Ali got.",
+       "form_prompt": "Find how many points Ali got. ___ points",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (halfway between 40 and 50)",
+       "points": 1,
+       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ points",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more points Sam got than Teddy.",
+       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
+       "accept": [
+        "70; 40; 30",
+        "70, 40, 30"
+       ],
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
+       "points": 1,
+       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Draw the bar for Fish. 4 children chose fish.",
+       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 4",
+       "answer_full": "a bar up to 4",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-statistics/essential-post.pdf",
+     "key": "g2-statistics/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_5-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Circle all the colors with more than 8 cars.",
+       "form_prompt": "Circle all the colors with more than 8 cars.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "blue",
+        "white",
+        "yellow",
+        "red"
+       ],
+       "answer": "red and white",
+       "accept": [
+        "red and white"
+       ],
+       "paper_answer": "red and white",
+       "answer_full": "red and white",
+       "points": 1,
+       "help": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "blue white yellow red",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-1.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more white cars than red cars.",
+       "form_prompt": "Find how many more white cars than red cars. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "12 − 10 = 2",
+       "accept": [
+        "12 − 10 = 2"
+       ],
+       "paper_answer": "12 − 10 = 2 more",
+       "answer_full": "12 − 10 = 2 more",
+       "points": 1,
+       "help": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more white cars than red cars.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-2.png",
+       "source_lesson": {
+        "id": "G2_Interpret_pictograms",
+        "title": "Interpret pictograms",
+        "url": "/lessons/g2-interpret-pictograms/",
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many children have a dog.",
+       "form_prompt": "Find how many children have a dog. ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children have a dog.\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-3.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 1",
+        "helper": "C4"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) cat",
+        "b) fish",
+        "c) bird"
+       ],
+       "answer": "c) bird",
+       "accept": [
+        "c) bird",
+        "c",
+        "bird"
+       ],
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
+       "points": 1,
+       "help": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the pet with the fewest children.\" Point to the picture. Read the choices: \"a) cat\", \"b) fish\", \"c) bird\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) cat b) fish c) bird",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-4.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "C4"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Draw the bar for Blue. 2 children chose blue.",
+       "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a bar up to 2",
+       "answer_full": "a bar up to 2",
+       "points": 1,
+       "help": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the bar for Blue. 2 children chose blue.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-5.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_5-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many chose Dog?",
+       "form_prompt": "How many chose Dog? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many chose Dog?\" Point to the picture. Read the answer line: \"blank children\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-6.png",
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

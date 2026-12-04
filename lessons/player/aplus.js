@@ -4,10 +4,10 @@
    this device). It builds its own header, bottom bar, side deck and camera, and drives the player's own functions
    (window.AwsajPlayer, AwsajNav, AwsajMagic): every old button still exists (hidden) and is pressed by the new ones,
    so ink, pieces, magic pens, the You Do pop-up, feedback, print, Extra Practice and the keyboard keep working.
-   - Stage: the current problem (the slide, the focused box of a slide with several problems, or the sheet / PDF problem)
+   - Stage: the current problem (the slide, the focused box of a slide with several problems, or the sheet problem)
      is fitted into the free part of the screen: never under the deck, a stage tool, the pen palette or a floating
      tool window. Moves animate in 220 ms.
-   - Bottom bar: Navigate (◀ problem ▶, Slides · Sheet · PDF) · Teach (pointer, pen + colors, highlighter, eraser,
+   - Bottom bar: Navigate (◀ problem ▶, Slides · Sheet) · Teach (pointer, pen + colors, highlighter, eraser,
      🪄 magic colour, ✨ magic answer, undo, Tidy) · ★ Best tools (the problem's best tools) + 🧰 all tools · 💬.
    - Side deck: pinned 📘 Guide (the one Guide D), 🧩 Support (the visual / concrete card and its tools), ☰ Contents;
      then up to 5 tool tabs (the 6th closes the one used longest ago, with a toast). Fold to a rail (⟩), resize by
@@ -18,9 +18,12 @@
      tool. A tool that is out leaves a shadow tab: tap = bring it in, tap again = back out to the same place and size.
      ⇲ Tidy brings every tool in. ⇱ floats a tool (pop-out window).
    - Focus: a slide with several boxes focuses one box (tap it, or ◀ ▶): framed, the rest dimmed; a drag, a pinch or
-     ⤢ lets go smoothly. The sheet and the PDF move freely (drag, two fingers with the pen, wheel, + −): a tap on a
+     ⤢ lets go smoothly. The sheet moves freely (drag, two fingers with the pen, wheel, + −): a tap on a
      problem focuses it again; a drag past 8 px lets go exactly where the page is (no jump).
-   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides, sheet and PDF stay white.
+   - Dark mode: Auto / Light / Dark and Dim slides in ⚙ Settings (the one place). Slides and sheet stay white.
+   - Two views, Slides | Sheet (Tim, 28 Nov): the Sheet is the interactive student sheet (sheet.html); the PDF is not a
+     view any more: Print prints it and Lesson ▾ → Whole lesson → Open the PDF opens it. A lesson with only a sheet PDF
+     shows its pages in the Sheet view (the magic pens are off there, with a note).
    - Menus (option A "One tidy sheet", lessons/_kit/handoff/fable/mockups/menus/a.html): ONE line-icon set (ICP) and a word on
      every header and bar button; the header is title · Answer · Extra · Lesson ▾ · Settings. Lesson ▾ is the one grouped menu
      (This slide · Side deck · Tools · Whole lesson; Settings and Feedback at its foot): it replaces the old ≡ drawer, the
@@ -38,31 +41,22 @@
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
-  // ONE line-icon set for the header, the bar and the menus (24 px grid, stroke 2; the menus mockup, option A)
+  // ONE line-icon set for the header, the bar, the deck, the rails and the menus: Lucide (vendor/lucide.js, ISC), 24 px grid,
+  // stroke 2, currentColor, round caps. The keys callers use -> the Lucide icon (table: lessons/_kit/handoff/ICONS.md)
   const ICP = {
-    menu: 'M4 6h16M4 12h16M4 18h16', x: 'M6 6l12 12M18 6L6 18', check: 'M5 12l5 5 9-10', down: 'M6 9l6 6 6-6', prev: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7',
-    guide: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h7', support: 'M9 3h6v4a2 2 0 1 0 0 4v4h-4a2 2 0 1 0-4 0H3V9h4a2 2 0 1 0 0-4V3z',
-    list: 'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01', sun: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',
-    moon: 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z', auto: 'M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18', print: 'M6 9V3h12v6M6 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-2M7 14h10v7H7z',
-    gear: 'M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 14H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 3V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 10h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.6 1z',
-    slides: 'M3 4h18v12H3zM8 20h8M12 16v4', sheet: 'M6 2h9l5 5v15H6zM14 2v6h6M9 13h7M9 17h7', pdf: 'M6 2h9l5 5v15H6zM14 2v6h6M9 15l3 3 3-3M12 11v7',
-    point: 'M9 11V5a2 2 0 1 1 4 0v5l4.5 1a2 2 0 0 1 1.5 2.3L18 19a3 3 0 0 1-3 2.5h-3.5a3 3 0 0 1-2.4-1.2L5.5 15a1.6 1.6 0 0 1 2.4-2l1.1 1',
-    pen: 'M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16zM14 7l3 3', hl: 'M9 14l-4 4v2h5l3-3M9 14l7-9 4 3-7 9zM9 14l4 3', eraser: 'M20 20H9l-5-5a2 2 0 0 1 0-3L13 3a2 2 0 0 1 3 0l5 5a2 2 0 0 1 0 3l-9 9M7 10l7 7',
-    wand: 'M4 20L16 8M14 4l1 2 2 1-2 1-1 2-1-2-2-1 2-1zM19 11l.7 1.3L21 13l-1.3.7L19 15l-.7-1.3L17 13l1.3-.7z', spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z',
-    eye: 'M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z', hide: 'M3 3l18 18M10.6 6.1A10 10 0 0 1 12 6c6.5 0 10 6 10 6a17 17 0 0 1-3.3 3.9M6.6 6.6C3.7 8.4 2 12 2 12s3.5 6 10 6a9.6 9.6 0 0 0 4.4-1M9.9 9.9a3 3 0 0 0 4.2 4.2',
-    undo: 'M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3', tidy: 'M4 4l7 7M11 5v6H5M20 14v6h-6M14 14h6v6',
-    tools: 'M3 9h18v11H3zM8 9V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3M3 14h18', chat: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z', plus: 'M12 5v14M5 12h14',
-    notes: 'M5 3h14v18H5zM9 8h6M9 12h6M9 16h4', big: 'M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7', fs: 'M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5', book: 'M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z',
-    two: 'M3 4h18v16H3zM12 4v16', reset: 'M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5', layout: 'M3 4h18v16H3zM3 9h18M15 9v11', trash: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13',
-    float: 'M14 4h6v6M20 4l-8 8M18 14v6H4V6h6', path: 'M5 19h4v-4h4v-4h4V7h3M3 21h2',
-    bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', line: 'M2 12h20M6 9v6M12 9v6M18 9v6', grid: 'M4 4h16v16H4zM4 10h16M4 15h16M10 4v16M15 4v16', clock: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2',
-    coin: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM14.5 9.5A3 3 0 0 0 12 8.5c-1.7 0-2.5.9-2.5 1.8 0 2.4 5 1.2 5 3.6 0 .9-.9 1.8-2.5 1.8a3 3 0 0 1-2.5-1M12 6.5v2M12 15.5v2',
-    shape: 'M12 3l9 16H3z', dots: 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2'
+    menu: 'menu', x: 'x', check: 'check', down: 'chevron-down', up: 'chevron-up', prev: 'chevron-left', next: 'chevron-right',
+    guide: 'notebook-text', support: 'puzzle', list: 'list', sun: 'sun', moon: 'moon', auto: 'sun-moon', print: 'printer', gear: 'settings',
+    slides: 'presentation', sheet: 'file-text', pdf: 'file-down', point: 'pointer', pen: 'pen-line', hl: 'highlighter', eraser: 'eraser',
+    wand: 'paintbrush', spark: 'scan-eye', eye: 'eye', hide: 'eye-off', undo: 'undo-2', tidy: 'shrink', tools: 'toolbox', chat: 'message-square',
+    plus: 'plus', notes: 'notepad-text', big: 'maximize-2', small: 'minimize-2', fs: 'maximize', book: 'book-open', two: 'columns-2',
+    reset: 'rotate-ccw', layout: 'layout-dashboard', trash: 'trash-2', float: 'square-arrow-out-up-right', dockin: 'square-arrow-down-left',
+    out: 'arrow-up-right', path: 'house', ptop: 'panel-top', pbottom: 'panel-bottom', pleft: 'panel-left', pright: 'panel-right', rot: 'rotate-cw', zin: 'zoom-in', zout: 'zoom-out', focus: 'focus', page: 'file', slide: 'maximize',
+    base: 'boxes', bars: 'rows-3', line: 'move-horizontal', grid: 'grid-3x3', clock: 'clock', coin: 'coins', shape: 'shapes', dots: 'grip', ruler: 'ruler'
   };
-  const ic = n => `<svg class="ap-ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${ICP[n] || ICP.tools}"/></svg>`;
+  const ic = n => `<svg class="ap-ic" data-lu="${ICP[n] || 'toolbox'}" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${window.AwsajIcons ? window.AwsajIcons.inner(ICP[n] || 'toolbox') : ''}</svg>`;
   // a tool's line icon (the catalogue has emoji; the bar keeps to the one icon set): by its key and name
   const toolIc = (k, nm) => { const t = (k + ' ' + (nm || '')).toLowerCase();
-    return /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
+    return /times|mult/.test(t) ? 'grid' : /flat|rod|bundle|base.?ten|hundreds, tens/.test(t) ? 'base' : /frac|bar model|strip|wall/.test(t) ? 'bars' : /clock|time/.test(t) ? 'clock' : /coin|money|cash|riyal|dollar/.test(t) ? 'coin' : /ruler|measur|scale|jug|thermo/.test(t) ? 'ruler'
       : /line|jump/.test(t) ? 'line' : /shape|geo|angle|3d|cube|solid|tangram|pattern/.test(t) ? 'shape' : /count|bead|rack|dot|dice|domino|tally/.test(t) ? 'dots'
       : /grid|square|array|frame|place|base|dien|block|chart|table|area/.test(t) ? 'grid' : 'tools'; };
   A.ic = ic;
@@ -109,17 +103,31 @@
     const PLACES = window.AWSAJ_TOOL_PLACES || {};
     const body = document.body, stage = $('#stage'), wrap = $('#wrap'), sheetEl = $('#sheet');
     const toast = t => N.toast(t);
-    const hasPdf = !!(L.sheet && /\.pdf$/i.test(L.sheet) && (L.sheetHtml || /\.pdf$/i.test(L.sheet)));
+    // the sheet PDF (sheet.pdf): Lesson ▾ → Open the PDF; a lesson with no sheet.html shows it in the Sheet view
+    const pdfUrl = L.sheet && /\.pdf$/i.test(L.sheet) ? L.sheet : '';
     const hasHtmlSheet = !!(L.sheetHtml || (L.sheet && /\.html?$/i.test(L.sheet)));
+    const pdfOnly = !hasHtmlSheet && !!pdfUrl;      // no sheet.html: the Sheet view shows the PDF's pages
 
     /* ================================================================ chrome */
     const hdr = h('header', 'ap-ui'); hdr.id = 'aphdr';
-    hdr.innerHTML = `<div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
+    hdr.innerHTML = `<button class="ap-btn" id="apBack" title="Back to where you were on the website">${ic('prev')}<span class="bl">Back</span></button><div class="ttl"><b>${esc(L.title || document.title)}</b><span>${esc([L.gradeName || L.grade, L.ccss].filter(Boolean).join(' · '))}</span></div>
       <button class="ap-btn" id="apHdrAns" title="Show the answer on this slide (A)" hidden>${ic('eye')}<span class="bl">Answer</span></button>
       <button class="ap-btn" id="apHdrXp" title="Extra Practice (X)" hidden>${ic('plus')}<span class="bl">Extra</span></button>
+      <button class="ap-btn" id="apHdrPrint" title="Print: the student sheet, the guide, the checklist (Shift P)">${ic('print')}<span class="bl">Print</span></button>
+      <button class="ap-btn" id="apHdrFs" title="Full screen (F)">${ic('fs')}<span class="bl">Full screen</span></button>
       <button class="ap-btn" id="apLesson" aria-haspopup="menu" aria-expanded="false" title="Lesson menu: this slide, the side deck, tools, print, full screen">${ic('menu')}<span class="bl">Lesson</span>${ic('down')}</button>
       <button class="ap-btn" id="apSetB" title="Settings: screen, pen, tools, layout">${ic('gear')}<span class="bl">Settings</span></button>`;
     body.appendChild(hdr);
+    // Back (Tim, 29 Nov): to the exact place on the website the teacher opened this lesson from (index.html saves it in
+    // localStorage awsajReturn: the page, its grade / tab / unit are remembered by the site itself, plus the scroll)
+    function goBack() {
+      let href = new URL('../../index.html', location.href).href;
+      try { const r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); if (r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5) href = r.href; } catch (x) { }
+      try { sessionStorage.setItem('awsajBack', '1'); } catch (x) { }
+      location.href = href;
+    }
+    A.goBack = goBack;
+    $('#apBack').onclick = goBack;
 
     const bar = h('footer', 'ap-ui'); bar.id = 'apbar';
     // every bar button: a line icon and its word (the menus mockup, option A)
@@ -128,14 +136,14 @@
         <button class="ap-ib" id="apPrev" aria-label="Previous problem" title="Previous problem (←)">${ic('prev')}</button>
         <div class="ap-pos" id="apPos"></div>
         <button class="ap-ib" id="apNext" aria-label="Next problem" title="Next problem (→)">${ic('next')}</button>
-        <div class="ap-seg" id="apViews" role="group" aria-label="View"><button data-v="slides" title="Slides">${ic('slides')}<span class="vl">Slides</span></button><button data-v="sheet" title="Student sheet (S)">${ic('sheet')}<span class="vl">Sheet</span></button><button data-v="pdf" title="The sheet PDF">${ic('pdf')}<span class="vl">PDF</span></button></div>
+        <div class="ap-seg" id="apViews" role="group" aria-label="View"><button data-v="slides" title="Slides">${ic('slides')}<span class="vl">Slides</span></button><button data-v="sheet" title="Sheet: the student sheet, to write on (S)">${ic('sheet')}<span class="vl">Sheet</span></button></div>
       </div>
       <div class="ap-cl" id="apTeach"><i>Teach</i>
         ${vb('data-ink="point"', 'point', 'Pointer', 'Pointer: tap, and move the page (Esc)')}
         ${vb('data-ink="pen"', 'pen', 'Pen', 'Pen (P). Two fingers move the page')}
         ${vb('data-ink="hl"', 'hl', 'Highlight', 'Highlighter (H)')}
         ${vb('data-ink="eraser"', 'eraser', 'Eraser', 'Eraser (E)')}
-        ${vb('data-ink="color"', 'wand', 'Colour', 'Magic colour: tap part of a picture to colour it in (M)', ' ap-mgc')}
+        ${vb('data-ink="color"', 'wand', 'Color', 'Magic color: tap part of a picture to color it in (M)', ' ap-mgc')}
         ${vb('data-ink="answer"', 'spark', 'Reveal', 'Magic answer: tap an answer box to reveal its answer', ' ap-mga')}
         ${vb('id="apUndo"', 'undo', 'Undo', 'Undo (Ctrl+Z)')}
         ${vb('data-tidy hidden', 'tidy', 'Tidy', 'Tidy: bring every tool back into its tab')}
@@ -153,7 +161,7 @@
     deck.innerHTML = `<div id="apEdge" title="Drag to make the deck wider or narrower" aria-label="Resize the side deck"><i></i></div>
       <div id="apTabbar"><div id="apTabs" role="tablist" aria-label="Open tabs"><div id="apPins"></div><div id="apScroll"></div></div>
         <button class="ap-ib" id="apCollapse" title="Fold the deck to a thin rail" aria-label="Fold the deck">${ic('next')}</button></div>
-      <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>⇲ Bring it in</button></div></div>`;
+      <div id="apBody"><div id="apOut"><p class="on-t"></p><p>Tap the tab to bring it into the deck. Tap it again to send it back out.</p><button class="ap-btn" data-bring>${ic('dockin')}<span>Bring it in</span></button></div></div>`;
     body.appendChild(deck);
     const tabsEl = $('#apTabs'), pinsEl = $('#apPins'), scrollEl = $('#apScroll'), deckBody = $('#apBody');
 
@@ -162,8 +170,8 @@
     body.appendChild(stHost);
     const stIn = $('.st-in', stHost);
     const camEl = h('div', 'ap-ui'); camEl.id = 'apCam'; camEl.setAttribute('aria-label', 'Focus and move the page'); body.appendChild(camEl);
-    const zonesEl = h('div', 'ap-ui', `<div class="zn" data-z="top"><span>⬆ Band at the top</span></div><div class="zn" data-z="bottom"><span>⬇ Band at the bottom</span></div>
-      <div class="zn" data-z="left"><span>⬅ Split left</span></div><div class="zn" data-z="right"><span>➡ Split right</span></div><div class="zn" data-z="tab"><span>📑 Into its tab</span></div><div class="zghost"></div>`);
+    const zonesEl = h('div', 'ap-ui', `<div class="zn" data-z="top"><span>${ic('ptop')}Band at the top</span></div><div class="zn" data-z="bottom"><span>${ic('pbottom')}Band at the bottom</span></div>
+      <div class="zn" data-z="left"><span>${ic('pleft')}Split left</span></div><div class="zn" data-z="right"><span>${ic('pright')}Split right</span></div><div class="zn" data-z="tab"><span>${ic('dockin')}Into its tab</span></div><div class="zghost"></div>`);
     zonesEl.id = 'apZones'; body.appendChild(zonesEl);
     // the ONE Lesson ▾ menu (it replaces the old ≡ drawer and the deck's ▾): grouped, filled when it opens
     const lmenu = h('div', 'ap-ui'); lmenu.id = 'apLessonMenu'; lmenu.setAttribute('role', 'menu'); lmenu.setAttribute('aria-label', 'Lesson');
@@ -171,11 +179,9 @@
     const scrim = h('div', 'ap-ui'); scrim.id = 'apScrim'; body.appendChild(scrim);
     const setDlg = h('div', 'ap-ui'); setDlg.id = 'apSet'; body.appendChild(setDlg);
 
-    // the PDF view: the sheet PDF's pages (pdf.js), with their own ink
-    const pdfEl = h('div', ''); pdfEl.id = 'appdf'; body.insertBefore(pdfEl, sheetEl.nextSibling);
-    const pdfCam = h('div', 'apcam'); pdfEl.appendChild(pdfCam);
     // the student sheet: its pages go into one column that the camera moves
     const sheetCam = h('div', 'apcam'); sheetEl.appendChild(sheetCam);
+    const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
 
     /* ================================================================ state */
     const KEY = 'deck:' + LID;
@@ -222,7 +228,9 @@
     function stageBox(k, e) {
       if (!k || !e) return null;
       const m = mainR(), mh = m.h - penOff, dw = deckW(), cw = camW(), sw = m.w - dw - cw, f = sizeOf(W[k] ? W[k].k : k, e);
-      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.6, Math.max(200, mh * f))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
+      // a band is at least as tall as its kit tool needs to show its drawing readable, without scrolling (tool_read)
+      const el = W[k] && W[k].el, pad = el && stHost.contains(el) && el.offsetHeight ? Math.max(0, stHost.offsetHeight - el.offsetHeight) : 18, want = el && el._tkWant ? (el._tkWant() || 0) + pad : 0;
+      if (bandE(e)) { const hh = Math.round(Math.min(mh * 0.62, Math.max(200, mh * f, want))); return { e, x: cw, w: sw, y: m.y + (e === 'top' ? 0 : mh - hh), h: hh }; }
       const ww = Math.round(Math.min(sw - 360, Math.max(320, sw * f)));
       return { e, y: m.y, h: mh, w: ww, x: e === 'left' ? cw : cw + sw - ww };
     }
@@ -307,15 +315,16 @@
     let schedT = 0;
     const schedule = (anim = true) => { if (schedT) return; schedT = requestAnimationFrame(() => { schedT = 0; layout(anim); }); };
 
-    /* ================================================================ sheet + PDF camera */
+    /* ================================================================ the sheet camera */
     function makeCam(box, content, kind) {
-      const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind };
+      // overview: the sheet opens showing its whole page; a tap on a problem (or moving to the next one) zooms in to it
+      const C = { T: { s: 1, x: 0, y: 0 }, free: false, box, content, kind, overview: true };
       const liveT = () => { const m = getComputedStyle(content).transform, v = m && m !== 'none' ? m.match(/matrix\(([^)]+)\)/) : null; if (!v) return Object.assign({}, C.T); const a = v[1].split(',').map(Number); return { s: a[0], x: a[4], y: a[5] }; };
       const place = (T, anim) => { content.classList.toggle('ap-anim', !!anim && !!DUR); content.style.transform = `translate(${T.x.toFixed(1)}px,${T.y.toFixed(1)}px) scale(${T.s.toFixed(4)})`; C.T = T; };
       const origin = () => { const r = box.getBoundingClientRect(); return { x: r.left, y: r.top }; };
       // the focused problem in content coordinates
       C.target = () => {
-        const f = kind === 'pdf' ? $('.apfocus', content) : $('.sfocus', content);
+        const f = $('.sfocus', content);
         const cr = content.getBoundingClientRect(), s = cr.width / 794 || C.T.s || 1;
         if (f && f.getBoundingClientRect().width) { const b = f.getBoundingClientRect(); return { x: (b.left - cr.left) / s - 8, y: (b.top - cr.top) / s - 8, w: b.width / s + 16, h: b.height / s + 16 }; }
         const pg = $('.spage', content); if (pg) { const b = pg.getBoundingClientRect(); return { x: 0, y: (b.top - cr.top) / s, w: 794, h: b.height / s }; }
@@ -324,7 +333,7 @@
       C.fit = anim => {
         if (C.free) return;
         const r = C.target(); if (!r) return;
-        const o = origin(), wholePg = !!LS.get('wholePage', false);
+        const o = origin(), wholePg = C.overview || !!LS.get('wholePage', false);
         const rr = wholePg ? pageRect(C, r) : r;
         place(fitT(rr, 2.4, o.x, o.y), anim);
       };
@@ -395,14 +404,17 @@
     }
     function pageRect(C, r) { const ps = C.pages(); const p = ps.find(x => x.offsetTop <= r.y + r.h / 2 && x.offsetTop + x.offsetHeight >= r.y + r.h / 2) || ps[0]; return p ? { x: 0, y: p.offsetTop, w: 794, h: p.offsetHeight } : r; }
     function setFree(C, on) { if (C.free !== on) { C.free = on; body.classList.toggle('ap-free', on); camHTML(); } }
-    const sheetC = makeCam(sheetEl, sheetCam, 'sheet'), pdfC = makeCam(pdfEl, pdfCam, 'pdf');
-    const camFor = v => v === 'pdf' ? pdfC : sheetC;
+    // one camera: the Sheet view (Slides | Sheet; the old PDF view is part of it, Tim 28 Nov)
+    const sheetC = makeCam(sheetEl, sheetCam, 'sheet');
+    const camFor = () => sheetC;
     // the sheet's pages (made by player.js in #sheet) move into the camera column
     function adoptPages() {
       if (sheetCam.parentNode !== sheetEl) sheetEl.appendChild(sheetCam);
       const kids = [...sheetEl.children].filter(c => c !== sheetCam && (c.classList.contains('spage') || c.classList.contains('sheetmsg')));
       if (kids.some(c => c.classList.contains('spage'))) $$('.sheetmsg', sheetCam).forEach(x => x.remove());   // "Loading…" is done
       kids.forEach(c => sheetCam.appendChild(c));
+      // a page drawn before it moved into the camera keeps the zoom it had in the old sheet box: fit each page's frame to the page again
+      if (kids.length) requestAnimationFrame(() => $$('.hpage', sheetCam).forEach(el => { const f = el.querySelector('.hframe'); if (f && f.offsetWidth) f.style.transform = `scale(${el.clientWidth / f.offsetWidth})`; }));
     }
     new MutationObserver(recs => {
       let pages = false, focus = false;
@@ -411,145 +423,36 @@
       if (focus) onSheetFocus();
     }).observe(sheetEl, { childList: true, subtree: true });
     adoptPages();
+    let sheetAct = 0;
+    sheetEl.addEventListener('pointerdown', () => { sheetAct = Date.now(); }, true);
+    document.addEventListener('keydown', () => { sheetAct = Date.now(); }, true);
     function onSheetFocus() {
       if (view === 'slides') return;
-      mirrorPdfFocus();
       const C = camFor(view); setFree(C, false);
+      if (Date.now() - sheetAct < 1500) C.overview = false;   // the teacher picked a problem: zoom in to it
       requestAnimationFrame(() => C.fit(true));
       setTimeout(() => { camHTML(); renderBits(); }, 30);
     }
 
-    /* ---------------- the PDF: pages as pictures (pdf.js), each with its own ink */
-    let pdfLoaded = false, pdfPages = [], pdfInk = (() => { try { return JSON.parse(localStorage.getItem('lesson:' + LID + ':pdfink') || '{}'); } catch (e) { return {}; } })(), pdfLast = 0;
-    const pdfStore = () => { try { localStorage.setItem('lesson:' + LID + ':pdfink', JSON.stringify(pdfInk)); } catch (e) { } };
-    const pdfRedraw = i => { const pg = pdfPages[i]; if (!pg) return; P.inkApi.size(pg.cv); P.inkApi.paint(pg.cv, pdfInk[i]); };
-    async function loadPdf() {
-      if (pdfLoaded) return; pdfLoaded = true;
-      const src = /\.pdf$/i.test(L.sheet || '') ? L.sheet : null;
-      if (!src || !window.pdfjsLib) { pdfCam.innerHTML = `<div class="sheetmsg">This lesson has no sheet PDF.${L.sheet ? ` <a href="${esc(L.sheet)}" target="_blank">Open the sheet</a>` : ''}</div>`; return; }
-      pdfCam.innerHTML = '<div class="sheetmsg">Loading the PDF…</div>';
-      try {
-        pdfjsLib.GlobalWorkerOptions.workerSrc = DIR + 'vendor/pdf.worker.min.js';
-        const pdf = await pdfjsLib.getDocument(src).promise;
-        pdfCam.innerHTML = '';
-        const ro = window.ResizeObserver ? new ResizeObserver(es => es.forEach(en => { const i = pdfPages.findIndex(p => p && p.cv === en.target); if (i >= 0) pdfRedraw(i); })) : null;
-        // every page first (its real size, white), so the problem in focus has its place at once and nothing jumps;
-        // then the pictures are drawn into them one by one
-        const pages = [];
-        for (let n = 1; n <= pdf.numPages; n++) {
-          const page = await pdf.getPage(n);
-          const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
-          const el = h('div', 'spage appage', `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`);
-          const base = document.createElement('canvas'); base.width = vp.width; base.height = vp.height;
-          const cv = document.createElement('canvas'); cv.className = 'sink' + (P.tool() !== 'point' ? ' active' : ''); cv.width = vp.width; cv.height = vp.height; cv.dataset.pdf = n - 1;
-          el.appendChild(base); el.appendChild(cv); pdfCam.appendChild(el);
-          const i = n - 1; pdfPages[i] = { el, cv }; cv._lw = vp.width; cv._lh = vp.height;
-          P.inkApi.bind(cv, () => pdfInk[i] || [], l => { pdfInk[i] = l; }, () => pdfRedraw(i), 1240 / 1600 * 1.1, pdfStore);
-          cv.addEventListener('pointerdown', () => { pdfLast = i; });
-          if (ro) ro.observe(cv);
-          pages.push([page, base, vp, i]);
-        }
-        mirrorPdfFocus(); if (view === 'pdf' && !pdfC.free) { pdfC.fit(false); camHTML(); }
-        const qp = (N.sheetQ() || {}).p;
-        pages.sort((a, b) => (b[3] === qp) - (a[3] === qp));          // the page in focus is drawn first
-        for (const [page, base, vp, i] of pages) { await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise; pdfRedraw(i); }
-      } catch (e) { pdfCam.innerHTML = `<div class="sheetmsg">The PDF could not be shown here (${esc(e.message)}). <a href="${esc(src)}" target="_blank">Open it</a></div>`; }
-    }
-    /* the PDF's 🪄 magic colour and ✨ magic answer: magic.js acts on the sheet page under the PDF page (the same place,
-       kept hidden), and its marks are mirrored here onto the PDF page (one SVG over the picture, under the ink) */
-    const SVGNS = 'http://www.w3.org/2000/svg';
-    const sheetFrame = i => { const sp = P.sheetPages()[i]; const fr = sp && sp.el && sp.el.querySelector('iframe.hframe'); return fr && fr.contentDocument && fr.contentDocument.body ? { sp: sp.el, fr, d: fr.contentDocument } : null; };
-    let mgQ = 0;
-    const mgSoon = () => { cancelAnimationFrame(mgQ); mgQ = requestAnimationFrame(() => pdfPages.forEach((p, i) => mirrorMagic(i))); };
-    function mirrorMagic(i) {
-      const pg = pdfPages[i], S0 = sheetFrame(i); if (!pg) return;
-      let lay = pg.el.querySelector(':scope > .apmg');
-      if (!S0) { if (lay) lay.remove(); return; }
-      const { sp, fr, d } = S0;
-      if (!fr._apmg && window.MutationObserver) { fr._apmg = new MutationObserver(mgSoon); fr._apmg.observe(d.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['data-mg-c', 'data-mg-on', 'class'] }); }
-      const marks = [...d.querySelectorAll('[data-mg-c], [data-mg="cell"], [data-mg="txt"], .mg-a, .mg-circ')];
-      if (!marks.length) { if (lay) lay.remove(); return; }
-      const s = sp.getBoundingClientRect(), r = fr.getBoundingClientRect(); if (!s.width || !r.width) return;
-      const k = r.width / fr.offsetWidth, ox = r.left - s.left, oy = r.top - s.top;
-      if (!lay) { lay = h('div', 'apmg'); pg.el.insertBefore(lay, pg.cv); }
-      const svg = document.createElementNS(SVGNS, 'svg'); svg.setAttribute('viewBox', `0 0 ${s.width} ${s.height}`); svg.setAttribute('preserveAspectRatio', 'none');
-      const add = (tag, at) => { const e = document.createElementNS(SVGNS, tag); Object.keys(at).forEach(a => e.setAttribute(a, at[a])); svg.appendChild(e); return e; };
-      const box = el => { const b = el.getBoundingClientRect(); return { x: ox + b.left * k, y: oy + b.top * k, w: b.width * k, h: b.height * k }; };
-      marks.forEach(el => {
-        const cs = d.defaultView.getComputedStyle(el);
-        if (el.namespaceURI === SVGNS) {          // a coloured part, a coloured cell, an answer in a picture: the same shape, in the same place
-          const M = el.getScreenCTM(); if (!M) return;
-          const c = el.cloneNode(true); c.removeAttribute('transform'); c.removeAttribute('class'); c.removeAttribute('style');
-          c.setAttribute('transform', `translate(${ox} ${oy}) scale(${k}) matrix(${M.a} ${M.b} ${M.c} ${M.d} ${M.e} ${M.f})`);
-          if (el.dataset.mg === 'txt') { c.setAttribute('fill', cs.fill); }
-          else { c.setAttribute('fill', el.getAttribute('data-mg-c') || cs.fill); c.setAttribute('fill-opacity', '1'); c.setAttribute('stroke', cs.stroke || 'none'); c.setAttribute('stroke-width', cs.strokeWidth || '0'); }
-          svg.appendChild(c); return;
-        }
-        if (el.classList.contains('mg-a')) {      // an answer written in a box
-          const b = box(el); if (!b.w) return;
-          if (el.classList.contains('blank')) add('rect', { x: b.x, y: b.y, width: b.w, height: b.h, rx: 4 * k, fill: 'rgba(255,255,255,.85)' });
-          const t = add('text', { x: b.x + b.w / 2, y: b.y + b.h / 2, 'text-anchor': 'middle', 'dominant-baseline': 'central', 'font-family': 'Andika, sans-serif', 'font-weight': 700, 'font-size': parseFloat(cs.fontSize) * k, fill: cs.color });
-          t.textContent = el.textContent; return;
-        }
-        if (el.classList.contains('mg-circ')) {   // a ring round the right choice (its ::after: 12 / 10 px outside)
-          const b = box(el), x = b.x - 12 * k, y = b.y - 10 * k, w = b.w + 24 * k, hh = b.h + 20 * k;
-          add('rect', { x, y, width: w, height: hh, rx: w / 2, ry: hh / 2, fill: 'none', stroke: '#6A1B9A', 'stroke-width': 4 * k });
-        }
-      });
-      lay.replaceChildren(svg);
-    }
-    // 💬 by each problem on the PDF page (as on the sheet): the same note, about that problem
-    function pdfFbMarks() {
-      const seen = new Set();
-      (P.sheetMap || []).forEach(m => {
-        const pg = pdfPages[m.p], id = m.p + '|' + m.q; if (!pg || seen.has(id)) return; seen.add(id);
-        let b = [...pg.el.querySelectorAll(':scope > .sqfb')].find(x => x.dataset.id === id);
-        if (!b) {
-          b = h('button', 'sqfb', '💬'); b.type = 'button'; b.dataset.id = id; b.dataset.q = m.q;
-          const sb = $$('#sheet .sqfb').find(x => x.dataset.id === id); b.title = sb ? sb.title : 'Feedback on this problem';
-          ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
-          b.addEventListener('click', e => { e.stopPropagation(); const sb2 = $$('#sheet .sqfb').find(x => x.dataset.id === id); if (sb2) sb2.click(); else P.feedback({ type: 'problem' }); });
-          pg.el.appendChild(b);
-        }
-        b.style.top = (m.b * 100) + '%'; b.style.left = (m.r * 100) + '%';
-      });
-    }
-    // the sheet problem in focus, on the PDF page (the same map: L.sheetMap)
-    function mirrorPdfFocus() {
-      try { pdfFbMarks(); mgSoon(); } catch (e) { }
-      const q = N.sheetQ(); $$('.apfocus', pdfCam).forEach(x => x.remove());
-      if (!q || !pdfPages[q.p]) return;
-      const f = h('div', 'apfocus'), pad = 7;
-      Object.assign(f.style, { top: `calc(${(q.t * 100).toFixed(3)}% - ${pad}px)`, height: `calc(${((q.b - q.t) * 100).toFixed(3)}% + ${2 * pad}px)`, left: `calc(${(q.l * 100).toFixed(3)}% - ${pad}px)`, width: `calc(${((q.r - q.l) * 100).toFixed(3)}% + ${2 * pad}px)` });
-      pdfPages[q.p].el.appendChild(f);
-    }
-    // a tap on a PDF page (pointer on): focus the problem there
-    pdfEl.addEventListener('click', e => {
-      if (P.tool() !== 'point' || (MG && MG.mode())) return;
-      const pi = pdfPages.findIndex(p => { const r = p.el.getBoundingClientRect(); return e.clientY >= r.top && e.clientY <= r.bottom; }); if (pi < 0) return;
-      const r = pdfPages[pi].el.getBoundingClientRect(), y = (e.clientY - r.top) / r.height, x = (e.clientX - r.left) / r.width;
-      const on = (P.sheetMap || []).filter(m => m.p === pi); if (!on.length) return;
-      const m = on.find(m => y >= m.t && y <= m.b && x >= m.l && x <= m.r) || on.reduce((a, m) => Math.min(Math.abs(m.t - y), Math.abs(m.b - y)) < Math.min(Math.abs(a.t - y), Math.abs(a.b - y)) ? m : a);
-      sheetGo(m);
-    });
     function sheetGo(m) {
       if (!m) return;
       const q = N.sheetQ();
       if (q === m) { onSheetFocus(); return; }
       P.focusSheet(m);
-      if (view === 'pdf') onSheetFocus();
     }
 
-    /* ================================================================ views: Slides · Sheet · PDF */
+    /* ================================================================ views: Slides · Sheet */
+    // two views (Tim, 28 Nov: "we don't need sheet and pdf view"): an old "pdf" (saved, or asked for) is the Sheet
+    const viewOf = v => v === 'pdf' || v === 'sheet' ? 'sheet' : 'slides';
     function setView(v, o = {}) {
-      if (v === 'pdf' && !hasPdf) { toast('This lesson has no sheet PDF.'); return; }
+      v = viewOf(v);
       if (v === view && !o.force) return;
       const from = view;
       body.classList.add('ap-fade');
       setTimeout(() => {
         const cp = P.currentProblem();
         view = v;
-        body.classList.toggle('ap-v-pdf', v === 'pdf'); body.classList.toggle('ap-v-sheet', v === 'sheet'); body.classList.toggle('ap-v-slides', v === 'slides');
+        body.classList.toggle('ap-v-sheet', v === 'sheet'); body.classList.toggle('ap-v-slides', v === 'slides');
         released = false;
         if (v === 'slides') {
           if (N.mode() === 'sheet') {
@@ -558,11 +461,10 @@
           }
         } else {
           const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
-          if (v === 'pdf') loadPdf();
-          const C = camFor(v); setFree(C, false);
+          const C = camFor(v); setFree(C, false); C.overview = true;
           // the same problem in focus on the sheet (nav.sheet waits for the pages and draws its frame)
           if (m) N.sheet(m); else if (N.mode() !== 'sheet') P.setMode('sheet');
-          waitSheet(() => { mirrorPdfFocus(); C.fit(false); camHTML(); });
+          waitSheet(() => { C.fit(false); camHTML(); });
         }
         renderBits(); layout(false);
         setTimeout(() => { if (v !== 'slides') camFor(v).fit(false); body.classList.remove('ap-fade'); }, 60);
@@ -580,20 +482,22 @@
     // the player switched views itself (the S key)
     new MutationObserver(() => {
       const sm = body.classList.contains('sheetmode');
-      if (sm && view === 'slides') { view = 'sheet'; body.classList.add('ap-v-sheet'); body.classList.remove('ap-v-slides', 'ap-v-pdf'); renderBits(); layout(false); waitSheet(() => { sheetC.fit(false); }); }
-      else if (!sm && view !== 'slides') { view = 'slides'; body.classList.add('ap-v-slides'); body.classList.remove('ap-v-sheet', 'ap-v-pdf'); renderBits(); layout(false); }
+      if (sm && view === 'slides') { view = 'sheet'; body.classList.add('ap-v-sheet'); body.classList.remove('ap-v-slides'); renderBits(); layout(false); waitSheet(() => { sheetC.fit(false); }); }
+      else if (!sm && view !== 'slides') { view = 'slides'; body.classList.add('ap-v-slides'); body.classList.remove('ap-v-sheet'); renderBits(); layout(false); }
       syncInk();
     }).observe(body, { attributes: true, attributeFilter: ['class'] });
 
     /* ================================================================ the deck: tabs and panes */
     function meta(id) {
       if (id === 'guide') return { icon: '📘', name: 'Guide', full: 'Guide (teacher wording)' };
-      if (id === 'support') return { icon: '🧩', name: 'Support', full: 'Support (visual / concrete)' };
+      if (id === 'support') return { icon: '🧩', name: 'Additional supports', full: 'Additional supports (No writing access, ELL access, Tier 2-3 access, Concrete/visual access, if stuck)' };
       if (id === 'contents') return { icon: '☰', name: 'Contents', full: 'Contents (parts and problems)' };
       const w = W[kOf(id)], t = w && TOOLS[w.k];
       const full = w ? ((w.el.querySelector('.ph .pt') || {}).textContent || (t ? t[0] : w.k)).trim() : id;
       const lab = t ? t[0] : full, m = lab.match(/^([^\sA-Za-z0-9(]+)\s*(.*)$/);
-      return { icon: m ? m[1] : '🧰', name: (m ? m[2] : lab).replace(/\s*\(.*\)$/, '').trim() || full, full };
+      // a kit tool's short tab name (def.short: "Stick" for the counting stick), so two tools' tabs stay readable
+      const kd = w && window.AwsajTK && window.AwsajTK.defs[w.k], sh = kd && kd.short;
+      return { icon: m ? m[1] : '🧰', name: sh || (m ? m[2] : lab).replace(/\s*\(.*\)$/, '').trim() || full, full };
     }
     const iconOf = k => { const t = TOOLS[k], m = t && t[0].match(/^([^\sA-Za-z0-9(]+)/); return m ? m[1] : '🧰'; };
     const nameOf = k => { const t = TOOLS[k]; return t ? t[0].replace(/^[^\sA-Za-z0-9(]+\s*/, '').trim() : k; };
@@ -610,8 +514,8 @@
     const tabEl = id => $$('.ap-tab', tabsEl).find(e => e.dataset.id === id && !e.classList.contains('closing'));
     function makeTab(id) {
       const m = meta(id), pin = PINNED.includes(id);
-      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">↗</span>` +
-        (isTool(id) ? '<button class="tpl" data-pl="1" type="button">⤢</button>' : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">✕</button>`));
+      const el = h('div', 'ap-tab' + (pin ? ' pinned' : ''), `<span class="ti" aria-hidden="true">${ic(id === 'guide' ? 'guide' : id === 'support' ? 'support' : id === 'contents' ? 'list' : toolIc(W[kOf(id)] ? W[kOf(id)].k : id, m.name))}</span><span class="tn">${esc(m.name)}</span><span class="tst" title="Tap to send it back out">${ic('out')}</span>` +
+        (isTool(id) ? `<button class="tpl" data-pl="1" type="button">${ic('big')}</button>` : '') + (pin ? '' : `<button class="tx" type="button" aria-label="Close ${esc(m.name)}" title="Close">${ic('x')}</button>`));
       el.dataset.id = id; el.setAttribute('role', 'tab'); el.tabIndex = 0;
       return el;
     }
@@ -652,7 +556,7 @@
         el.title = out ? `${m.full}: ${whereName(w)}. Tap to bring it into the tab` : w && w.tucked ? `${m.full}: tap to send it back out` : m.full;
         const pl = $('.tpl', el);
         if (pl) { const st = !!w && w.where === 'stage'; pl.hidden = !on || (w && (w.where === 'float' || w.where === 'overlay'));
-          pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
+          pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title); }
       });
       const act = tab(S.active), actOut = act && tabOut(act.id);
       $$('.appane', deckBody).forEach(p => { const a = p.dataset.id === S.active && !actOut, b = !!S.two && p.dataset.id === S.two;
@@ -665,7 +569,7 @@
       $$('[data-tidy]').forEach(b => { b.hidden = !Object.values(W).some(isOut); });      // Tidy shows when a tool is out of its tab
       $('#apCollapse').title = folded() ? 'Open the deck' : 'Fold the deck to a thin rail'; $('#apCollapse').setAttribute('aria-label', $('#apCollapse').title);
       $$('[data-open]').forEach(b => b.classList.toggle('primary', S.active === b.dataset.open && !folded()));
-      Object.values(W).forEach(chromeBtns);
+      Object.values(W).forEach(chromeBtns); supName(); supBadge(hostNote());
       requestAnimationFrame(overflow);
     }
     function overflow() {
@@ -720,31 +624,72 @@
     }
     function swap(el) { el.classList.add('swap'); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('swap'))); }
     let supKey = '';
+    // Additional supports (Tim, 28 Nov): the Guide tab is Teach; this tab holds the SAME problem's supports, in order
+    // ✋ No-pencil way, ELL, SPED / Tier 2, Visual / concrete (the support card, its tools), If stuck. nav.js puts them in
+    // the problem's .gsplit section (hidden in the A+ guide); a chip of the guide's strip opens this tab at that item.
+    function supItems(host) {
+      if (!host) return [];
+      const body = $('.gsplit .gsup-body', host);
+      const items = body ? [...body.children].filter(x => x.matches('.gsi')) : [];
+      const late = [...host.querySelectorAll('.gnopencil')].filter(x => !x.closest('.gsplit'));   // a No-pencil way added after the guide was drawn
+      if (late.length && !items.some(x => x.dataset.si === 'np')) { const d = h('div', 'gsi gsi-np', '<div class="gsih">✋ No writing access</div>'); d.dataset.si = 'np';
+        late.forEach(n => d.appendChild(n.cloneNode(true))); items.unshift(d); }
+      if (!body) { const sup = [...host.querySelectorAll('details.gsupport')][0];
+        if (sup) { const d = h('div', 'gsi gsi-cv', '<div class="gsih">🧩 Concrete/visual access</div>'); d.dataset.si = 'cv'; d.appendChild(sup.cloneNode(true)); items.push(d); } }
+      return items;
+    }
+    function supCount(host) { const n = host && +host.dataset.sups; return n || (host ? $$('.gss-c', host).length : 0) || (supItems(host).length); }
+    function supBadge(host) {
+      const t = tabEl('support'); if (!t) return;
+      const n = host ? supCount(host) : 0;
+      let b = $('.tbadge', t); if (!b) { b = h('span', 'tbadge'); b.setAttribute('aria-hidden', 'true'); t.appendChild(b); }
+      b.textContent = n || ''; b.hidden = !n; t.classList.toggle('has-sup', !!n);
+      t.setAttribute('aria-label', 'Additional supports' + (n ? `: ${n} for this problem` : ''));
+    }
     function renderSupport(force) {
       const p = pane('support', false), doc = p && $('.doc', p); if (!doc) return;
-      const host = hostNote(), sup = host && [...host.querySelectorAll('details.gsupport')][0];
-      const lab = curLabel(), key = lab + '|' + (sup ? sup.innerHTML.length : 0) + '|' + view;
+      const host = hostNote(), items = supItems(host);
+      supBadge(host);
+      const lab = curLabel(), key = lab + '|' + items.map(x => x.dataset.si + x.innerHTML.length).join(',') + '|' + view;
       if (key === supKey && !force) return; supKey = key;
-      let html = `<div class="ap-gtop"><span class="ap-pp" style="background:${partColor()}">${esc(lab)}</span><span class="ap-stu">Concrete first, then the picture</span></div>`;
-      if (!sup) html += `<p class="ap-none">${host ? 'This problem has no visual / concrete support card yet.' : 'Focus a problem (tap it, or ◀ ▶) to see its support card.'}</p>`;
-      else html += '<div class="ap-sup"></div>';
+      let html = `<div class="ap-gtop"><span class="ap-pp" style="background:${partColor()}">${esc(lab)}</span><span class="ap-stu">Additional supports</span></div>`;
+      if (!items.length) html += `<p class="ap-none">${host ? 'This problem has no additional supports yet.' : 'Focus a problem (tap it, or ◀ ▶) to see its additional supports.'}</p>`;
+      else html += '<div class="ap-sups"></div>';
       html += '<p class="ap-key">Tools open where they work best: in a tab, as a band or a split of the stage, or on the problem. ⤢ makes a tool bigger, ⤡ puts it back in its tab. Drag a tool\'s title bar to an edge of the stage to dock it there. While a tool is out, tap its tab to bring it in, and again to send it back out.</p>';
       doc.innerHTML = html;
-      if (sup) {
-        const box = $('.ap-sup', doc), c = sup.cloneNode(true);
-        const sm = c.querySelector('summary'); if (sm) sm.remove();
-        box.innerHTML = c.innerHTML;
-        box.querySelectorAll('.gstool').forEach(el => { try { P.bestFill(el); } catch (e) { } });
-        box.querySelectorAll('.gtools').forEach(gt => { let list = []; try { list = JSON.parse(gt.dataset.tools || '[]'); } catch (e) { }
-          gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(cfg => { const t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
-            if (t) b.onclick = () => openTool(cfg); else { b.disabled = true; b.title = 'Coming soon'; } gt.appendChild(b); }); });
-      }
+      const box = $('.ap-sups', doc);
+      items.forEach(it => {
+        const c = it.cloneNode(true);
+        const card = $('details.gsupport', c);
+        if (card) {                                   // the support card: its parts, open, with live tool buttons (.ap-sup)
+          const s = h('div', 'ap-sup'), sm = card.querySelector('summary'); if (sm) sm.remove();
+          s.innerHTML = card.innerHTML; card.replaceWith(s);
+          s.querySelectorAll('.gstool').forEach(el => { try { P.bestFill(el); } catch (e) { } });
+          s.querySelectorAll('.gtools').forEach(gt => { let list = []; try { list = JSON.parse(gt.dataset.tools || '[]'); } catch (e) { }
+            gt.innerHTML = '<span class="gtl">Tools:</span>'; list.forEach(cfg => { const t = TOOLS[cfg.k], b = h('button', 'gtb'); b.type = 'button'; b.textContent = cfg.label || (t ? t[0] : cfg.k);
+              if (t) b.onclick = () => openTool(cfg); else { b.disabled = true; b.title = 'Coming soon'; } gt.appendChild(b); }); });
+        }
+        box.appendChild(c);
+      });
       swap(p.querySelector('.apdoc'));
     }
+    // a chip of the guide's "Additional supports" strip (or the ✋ chip on the best-tools row): this tab, at that support
+    A.supports = (k, host) => {
+      const qs = $$('#guideBody .gthis .gq');
+      if (host && host.matches('.gq') && !host.classList.contains('gpick') && view === 'slides' && qs.includes(host)) N.go(N.cur(), qs.indexOf(host));
+      activate('support'); renderSupport(true);
+      const doc = $('#apSupport .doc'), t = doc && k && NAV.supportTarget ? NAV.supportTarget(doc, k) : null;
+      if (t) { t.scrollIntoView({ block: 'start', behavior: 'smooth' }); t.classList.add('gsi-flash'); setTimeout(() => t.classList.remove('gsi-flash'), 1200); }
+    };
+    // the tab's name: "Additional supports", "Supports" when the deck is narrow
+    function supName() { const t = tabEl('support'), tn = t && $('.tn', t); if (!tn) return;
+      tn.textContent = 'Additional supports';
+      if (folded() || deck.getBoundingClientRect().width < 420 || tn.scrollWidth > tn.clientWidth + 1) tn.textContent = 'Supports'; }
+    if (window.ResizeObserver) new ResizeObserver(() => supName()).observe(deck);
     /* ---------------- Contents: every part and problem; a tap goes there in the current view */
     function renderContents() {
       const p = pane('contents', false), doc = p && $('.doc', p); if (!doc) return;
-      const v = { slides: 'the slides', sheet: 'the student sheet', pdf: 'the PDF' }[view];
+      const v = view === 'slides' ? 'the slides' : 'the sheet';
       const cp = P.currentProblem(), q = N.sheetQ(), cur = N.cur();
       let html = `<p class="ct-hint">Tap a problem to go to it on ${v}.</p>`;
       (NAV.toc || []).forEach((pt, pi) => {
@@ -787,9 +732,9 @@
         const x = grp.querySelector('.x'); grp.insertBefore(fl, x); grp.insertBefore(pl, fl);
       }
       const st = w.where === 'stage' || w.where === 'overlay';
-      pl.textContent = st ? '⤡' : '⤢'; pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
+      pl.innerHTML = ic(st ? 'small' : 'big'); pl.title = st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; pl.setAttribute('aria-label', pl.title);
       pl.hidden = w.where === 'float';
-      fl.textContent = w.where === 'float' ? '⇲' : '⇱'; fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
+      fl.innerHTML = ic(w.where === 'float' ? 'dockin' : 'float'); fl.title = w.where === 'float' ? 'Put it back in its tab' : 'Float this tool (or drag its title bar to an edge)'; fl.setAttribute('aria-label', fl.title);
     }
     function hostOf(w) {
       if (w.where === 'tab') return $('.appane-tool', pane('tool:' + w.id));
@@ -840,9 +785,9 @@
         const ps = P.probs(), k = P.pick(), el = P.popOpen() ? $('#ydpop') : !released && ps.length > 1 && k >= 0 ? ps[k] : stage;
         const r = el.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height };
       }
-      const f = view === 'pdf' ? $('.apfocus', pdfCam) : $('.sfocus', sheetCam);
+      const f = $('.sfocus', sheetCam);
       if (f && f.getBoundingClientRect().width) { const r = f.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; }
-      const C = camFor(view), t = C.target(), o = (view === 'pdf' ? pdfEl : sheetEl).getBoundingClientRect(), cr = C.content.getBoundingClientRect(), z = cr.width / 794 || 1;
+      const C = camFor(view), t = C.target(), o = sheetEl.getBoundingClientRect(), cr = C.content.getBoundingClientRect(), z = cr.width / 794 || 1;
       return t ? { x: cr.left + t.x * z, y: cr.top + t.y * z, w: t.w * z, h: t.h * z } : { x: o.left, y: o.top, w: o.width, h: o.height };
     }
     A.problemRect = problemScreenRect;
@@ -863,7 +808,10 @@
     }
     // fit each hosted tool to its box: the whole tool shows, the main controls at the top, no scroll if it can be helped
     function fitTool(w) {
-      const el = w.el; if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
+      const el = w.el;
+      // a band takes the height its kit tool asks for (tool_read): lay out again when the band is off by more than a little
+      if (el._tk && el.isConnected && w.where === 'stage' && stageW() === w.id && bandE(edgeOf(w.k))) { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); }
+      if (!el.isConnected || !el._setZ || (w.where !== 'tab' && w.where !== 'stage')) return;
       if (el._tk) return;                   // a kit tool is never scaled: it is redrawn to its box (tk.js, its ResizeObserver)
       const pb = el.querySelector('.pb2'); if (!pb || pb.style.display === 'none') return;
       if (w.where === 'tab' && !el.closest('.appane.on')) return;
@@ -1000,7 +948,7 @@
       if (!on) { tb.style.rotate = ''; return; }
       tb.style.rotate = (LS.get('rot:' + w.k, 0) || 0) + 'deg';
       if (hd) return;
-      hd = h('b', 'ap-rot', '⟳'); hd.title = 'Turn: drag round. Double tap: straight again'; hd.setAttribute('aria-label', 'Turn the tool'); hd.setAttribute('role', 'button');
+      hd = h('b', 'ap-rot', ic('rot')); hd.title = 'Turn: drag round. Double tap: straight again'; hd.setAttribute('aria-label', 'Turn the tool'); hd.setAttribute('role', 'button');
       el.appendChild(hd);
       let d = null;
       const ang = e => { const r = tb.getBoundingClientRect(); return Math.atan2(e.clientY - (r.top + r.height / 2), e.clientX - (r.left + r.width / 2)) * 180 / Math.PI; };
@@ -1188,12 +1136,12 @@
       const m = lmenu;
       if (show) {
         const row = (cmd, icon, label, key, extra = '') => `<button class="ap-mm" role="menuitem" data-cmd="${esc(cmd)}"${extra}>${ic(icon)}<span>${label}</span>${key ? `<kbd>${esc(key)}</kbd>` : ''}</button>`;
-        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'visual / concrete', contents: 'parts and problems' })[t.id] || '';
+        const tabRow = t => { const mm = meta(t.id), w = isTool(t.id) ? W[kOf(t.id)] : null, st = w ? (isOut(w) ? whereName(w) : w.tucked ? 'in its tab, back out with a tap' : '') : ({ guide: 'teacher wording', support: 'ELL access, Tier 2-3 access, Concrete/visual access', contents: 'parts and problems' })[t.id] || '';
           const icon = t.id === 'guide' ? 'guide' : t.id === 'support' ? 'support' : t.id === 'contents' ? 'list' : toolIc(w ? w.k : t.id, mm.full);
           const on = t.id === S.active && !folded();
           return `<button class="ap-mm${on ? ' sel' : ''}" role="menuitemradio" aria-checked="${on}" data-cmd="go:${esc(t.id)}">${ic(icon)}<span>${esc(PINNED.includes(t.id) ? mm.name : mm.full)}${st ? `<small>${esc(st)}</small>` : ''}</span>${on ? ic('check') : t.id === 'contents' ? '<kbd>C</kbd>' : t.id === 'guide' ? '<kbd>G</kbd>' : ''}</button>`; };
         const slides = view === 'slides', ans = $('#stage section.on .answer');
-        let back = 'Lesson list (all grades)';
+        let back = 'Back to where you were on the website';
         try { if (localStorage.getItem('awsaj_pathway') === 'intervention') back = 'Back to the Intervention pathway'; } catch (e) { }
         m.innerHTML = `<div class="lm-c"><h6>This slide</h6>` +
           row('answer', ans && !ans.hidden ? 'hide' : 'eye', ans && !ans.hidden ? 'Hide the answer' : 'Answer on this slide', 'A', slides && ans ? '' : ' disabled') +
@@ -1207,7 +1155,9 @@
           (isTool(S.active) && W[kOf(S.active)] && !isOut(W[kOf(S.active)]) ? row('pop', 'float', `Float “${esc(meta(S.active).name)}”`) : '') +
           (Object.keys(W).length ? row('closetools', 'x', 'Close all tools') : '') +
           `<h6>Whole lesson</h6>` + row('print', 'print', 'Print checklist', 'Shift P') + row('whole', 'book', 'Whole guide') +
-          (L.sheet ? row('pdf', 'pdf', 'The sheet PDF<small>opens a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
+          row('group', 'print', 'Group view<small>one group, one page: opens a new tab</small>') +
+          (pdfUrl ? row('pdf', 'pdf', 'Open the PDF<small>the student sheet PDF, in a new tab</small>') : '') + row('fs', 'fs', 'Full screen', 'F') +
+          row('pd', 'slides', (() => { try { return window.top !== window && !!window.top.AwsajPD; } catch (x) { return false; } })() ? 'Show the PD slides<small>this lesson keeps its place</small>' : 'PD mode<small>the PD slides and this lesson; each keeps its place</small>') +
           row('home', 'path', esc(back)) + `</div>` +
           `<div class="lm-f"><button class="ap-btn" data-cmd="settings">${ic('gear')}<span>Settings</span></button><button class="ap-btn" data-cmd="feedback">${ic('chat')}<span>Feedback</span></button></div>`;
       }
@@ -1217,6 +1167,10 @@
     }
     A.lessonMenu = lessonMenu;
     $('#apLesson').onclick = e => { e.stopPropagation(); lessonMenu(!lmenu.classList.contains('on')); };
+    // Print and Full screen in the header itself (Tim, 29 Nov: "it should be on all lesson viewer menus"), not only in the Lesson menu
+    $('#apHdrPrint').onclick = () => { const N2 = window.AwsajNav || {}; if (N2.openPrint) N2.openPrint(); else window.print(); };
+    $('#apHdrFs').onclick = () => (window.AwsajFullscreen ? window.AwsajFullscreen() : $('#fs').click());
+    document.addEventListener('fullscreenchange', () => { const b = $('#apHdrFs .bl'); if (b) b.textContent = document.fullscreenElement ? 'Exit full screen' : 'Full screen'; });
     lmenu.addEventListener('click', e => {
       const b = e.target.closest('[data-cmd]'); if (!b || b.disabled) return;
       const [c, ...rest] = b.dataset.cmd.split(':'), v = rest.join(':'); lessonMenu(false);
@@ -1232,9 +1186,11 @@
       if (c === 'answer') { if (view === 'slides') $('#ansBtn').click(); else toast('The answer button is for the slides.'); renderPos(); }
       if (c === 'extra') { P.extraPractice(); setTimeout(renderBits, 60); }
       if (c === 'big') { if (view !== 'slides') setView('slides'); setTimeout(() => $('#pkBig').click(), 150); }
-      if (c === 'pdf') { if (L.sheet) window.open(L.sheet, '_blank', 'noopener'); }
+      if (c === 'pd') { let T = null; try { T = window.top !== window && window.top.AwsajPD; } catch (x) { } if (T) T.show('deck'); else location.href = new URL('../../pd-mode.html?show=site&u=' + encodeURIComponent(location.pathname + location.search + location.hash), location.href).href; }
+      if (c === 'group') window.open(new URL('group.html', location.href).href, '_blank', 'noopener');
+      if (c === 'pdf') { if (pdfUrl) window.open(pdfUrl, '_blank', 'noopener'); }
       if (c === 'fs') $('#fs').click();
-      if (c === 'home') location.href = new URL('../../index.html', location.href).href;
+      if (c === 'home') goBack();
       if (c === 'settings') settings(true);
       if (c === 'feedback') $('#fbBtn').click();
     });
@@ -1243,7 +1199,8 @@
     /* ================================================================ opening tools */
     function openTool(cfg, o = {}) {
       const k = typeof cfg === 'string' ? cfg : cfg && cfg.k; const t = TOOLS[k]; if (!t) return;
-      const c = cfg && typeof cfg === 'object' ? cfg : null;
+      const TKx = window.AwsajTK, blank = TKx && TKx.loadProblem && !TKx.loadProblem();
+      const c = cfg && typeof cfg === 'object' && !blank ? cfg : null;
       // already open with no set-up: show it (the player would close it)
       const open = Object.values(W).find(w => w.k === k && w.el.isConnected);
       if (open && !c) {
@@ -1285,12 +1242,19 @@
         const best = bestList(), host = hostNote();
         const sup = host ? [...host.querySelectorAll('details.gsupport .gstool')].map(el => { try { return P.bestParse(el).list[0]; } catch (e) { return null; } }).filter(Boolean) : [];
         const mine = (L.tools || []).filter(k => TOOLS[k]);
-        const btn = c => toolBtn(c, 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
+        // a tool this problem has a set-up for opens with it (tk.js setupFor: best tools, support card, the old .gtools row)
+        const TK = window.AwsajTK, su = k => { try { return (TK && TK.setupFor && TK.wants(k) && (!TK.loadProblem || TK.loadProblem()) && TK.setupFor(k)) || { k }; } catch (e) { return { k }; } };
+        const btn = c => toolBtn(Object.keys(c).length > 1 ? c : su(c.k), 0, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`);
+        // a support tool already in Best is not listed twice (tool audit C12)
+        const bestK = new Set(best.slice(0, 3).map(c => c.k)); sup.splice(0, sup.length, ...sup.filter(c => !bestK.has(c.k)));
         const used = new Set(best.concat(sup).map(c => c.k));
+        // All tools lists each tool once (tool audit C11, B9, B10): second names of one tool, the place value pieces and the old
+        // whole-slide grid / dot paper / rod / flat stay out of the list; lessons' Best tools and support cards still open them
+        const NOT_ALL = new Set(['bar', 'money', 'bargraph', 'picturegraph', 'pv1', 'pv10', 'pv100', 'grid', 'dots', 'rod', 'flat']);
         toolsPop.innerHTML = `<h6>★ Best for ${esc(curLabel())}</h6>${best.length ? best.slice(0, 3).map((c, i) => toolBtn(c, i + 1, `<span class="pl">${PLACE_LBL[catPlace(c.k)] || ''}</span>`)).join('') : '<p class="ap-none">No best tools for this problem yet.</p>'}` +
           (sup.length ? `<h6>Support card</h6>${sup.map(btn).join('')}` : '') +
           (mine.filter(k => !used.has(k)).length ? `<h6>This lesson</h6>${mine.filter(k => !used.has(k)).map(k => btn({ k })).join('')}` : '') +
-          `<h6>All tools</h6>${Object.keys(TOOLS).filter(k => !used.has(k) && !mine.includes(k)).map(k => btn({ k })).join('')}`;
+          `<h6>All tools</h6>${Object.keys(TOOLS).filter(k => !used.has(k) && !mine.includes(k) && !NOT_ALL.has(k)).map(k => btn({ k })).join('')}`;
         toolsPop.scrollTop = 0;
       }
       toolsPop.classList.toggle('on', !!show);
@@ -1306,10 +1270,15 @@
       const cp = P.currentProblem(), lab = curLabel();
       let sub = '';
       if (view === 'slides') sub = `Slide ${N.cur() + 1} of ${P.slides.length}`;
-      else { const q = N.sheetQ(); const n = view === 'pdf' ? pdfPages.length : P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Student sheet'; }
+      else { const q = N.sheetQ(); const n = P.sheetPages().length; sub = q ? `Page ${q.p + 1}${n ? ' of ' + n : ''}` : 'Sheet'; }
       $('#apPos').innerHTML = `<span>${esc(lab)}</span><small>${esc(sub)}</small>`;
       $('#apPos').title = cp && cp.text ? cp.text : lab;
-      $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'pdf') b.disabled = !hasPdf; if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
+      $$('#apViews button').forEach(b => { b.classList.toggle('on', b.dataset.v === view); if (b.dataset.v === 'sheet') b.disabled = !hasHtmlSheet && !L.sheet; });
+      // a lesson with only a sheet PDF: its pages are pictures, so the magic pens are off on the Sheet (a note says so)
+      const noMagic = pdfOnly && view === 'sheet';
+      $$('#apTeach .ap-mgc, #apTeach .ap-mga').forEach(b => { b.disabled = noMagic; b.dataset.t0 = b.dataset.t0 || b.title; b.title = noMagic ? 'Magic pens are off: this lesson\'s sheet is a PDF only' : b.dataset.t0; });
+      if (noMagic && MG && MG.mode()) { MG.off(); syncInk(); }
+      pdfNote.classList.toggle('on', noMagic);
       const ans = $('#stage section.on .answer');
       $('#apHdrAns').hidden = view !== 'slides' || !ans;
       if (ans) $('#apHdrAns').innerHTML = ic(ans.hidden ? 'eye' : 'hide') + `<span class="bl">${ans.hidden ? 'Answer' : 'Hide'}</span>`;
@@ -1327,28 +1296,24 @@
     });
     const curInk = () => (MG && MG.mode()) || P.tool();
     $('#apUndo').onclick = () => {
-      if (view === 'pdf' && !(MG && MG.mode())) { (pdfInk[pdfLast] || []).pop(); pdfRedraw(pdfLast); pdfStore(); return; }
       $('#undo').click();
     };
     function clearHere() {
-      if (view === 'pdf') { const i = pdfC.pageAt().pg; if (!confirm('Clear all marks on PDF page ' + (i + 1) + '?')) return; pdfInk[i] = []; pdfRedraw(i); pdfStore();
-        const S0 = sheetFrame(i); if (S0 && MG && MG.clearRoot) MG.clearRoot(S0.d.body); mirrorMagic(i); return; }
       $('#clear').click();
     }
     function syncInk() {
       const m = curInk();
       $$('#apTeach [data-ink]').forEach(b => b.classList.toggle('on', b.dataset.ink === m));
-      $$('#appdf canvas.sink').forEach(c => c.classList.toggle('active', P.tool() !== 'point'));
       penPopRender();
     }
     function penPopRender() {
       const m = curInk(), cl = $('#apTeach').getBoundingClientRect();
       let html = '';
-      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen colour"></button>`).join('');
+      if (m === 'pen') html = [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw${b.dataset.col === P.color() ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" aria-label="Pen color"></button>`).join('');
       // pen size lives in ⚙ Settings (one place; [ and ] still change it)
       if (m === 'pen' || m === 'hl' || m === 'eraser') html += `<button class="ap-ib ap-vb" type="button" data-clear title="Clear the ink here" aria-label="Clear the ink">${ic('trash')}<span class="vw">Clear</span></button><span class="hint">${m === 'eraser' ? 'Rub out a line' : 'Two fingers move the page'} · size: ${['thin', 'medium', 'thick'][P.size()] || 'medium'} (Settings)</span>`;
       const fbm = `<button class="ap-ib ap-vb" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span class="vw">Feedback</span></button>`;
-      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic colour</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to colour it in</span>';
+      if (m === 'color') html = `<span class="hint mgk">${ic('wand')}<b>Magic color</b></span>` + [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw${b.dataset.mgc === MG.color() ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" aria-label="${esc(b.title)}"></button>`).join('') + fbm + '<span class="hint">Tap part of a picture to color it in</span>';
       if (m === 'answer') html = `<span class="hint mgk">${ic('spark')}<b>Magic answer</b></span><span class="hint" style="font-size:16px">Tap an answer box to reveal its answer. Tap again to hide it.</span>` + fbm;
       penPop.innerHTML = html;
       penPop.style.left = Math.max(8, cl.left) + 'px';
@@ -1385,11 +1350,12 @@
           <div class="cols"><div>
             <div class="sec"><h4>Screen</h4><div class="ap-seg full" role="group" aria-label="Theme"><button data-th="auto">${ic('auto')}<span>Auto</span></button><button data-th="light">${ic('sun')}<span>Light</span></button><button data-th="dark">${ic('moon')}<span>Dark</span></button></div>
               ${sw('dim', dimSlides, 'Dim the slides in dark mode', 'Off: slides, sheet and PDF stay white, easiest to read from the back.')}</div>
-            <div class="sec"><h4>Student sheet and PDF</h4>${sw('whole', !!LS.get('wholePage', false), 'Show the whole page', 'Off: zoom in on the problem in focus (drag to see the rest).')}</div>
+            <div class="sec"><h4>Sheet</h4>${sw('whole', !!LS.get('wholePage', false), 'Always show the whole page', 'Off: the sheet opens on the whole page; tap a problem to zoom in to it.')}</div>
           </div><div>
             <div class="sec"><h4>Pen on the board</h4><div class="ap-seg full" role="group" aria-label="Pen size">${['Thin', 'Medium', 'Thick'].map((n, i) => `<button data-psz="${i}" class="${P.size() === i ? 'on' : ''}"><i class="dot" style="width:${[6, 11, 17][i]}px;height:${[6, 11, 17][i]}px"></i><span>${n}</span></button>`).join('')}</div>
               <p class="hint">Palm and sleeve touches are ignored; a stylus beats a finger; two fingers move the page. <kbd>[</kbd> <kbd>]</kbd> change the size.</p></div>
             <div class="sec"><h4>Tools</h4>${tk ? sw('tk', tk.beta(), 'New tools', 'The redesigned Touch + Context tools. Open a tool again to see it.', ' <em class="ap-badge">beta</em>') : ''}
+              ${tk && tk.loadProblem ? sw('loadp', tk.loadProblem(), 'Open tools with this problem\'s numbers', 'Off: a tool opens blank, ready for the class to build.') : ''}
               <button type="button" class="ap-btn wide" data-act="resetplaces">${ic('reset')}<span>Put every tool back in its usual place</span></button></div>
           </div></div>
           <div class="sh-f">${ic('layout')}<span class="hint">Layout: <b>A+ (calm stage with tabs)</b></span><button type="button" class="ap-btn quiet" data-act="classic">Use the classic player</button><button type="button" class="ap-btn primary" data-x>Done</button></div></div>`;
@@ -1407,6 +1373,7 @@
         s.setAttribute('aria-checked', on ? 'true' : 'false'); s.classList.toggle('on', on);
         if (k === 'dim') { dimSlides = on; LS.set('dim', dimSlides); applyTheme(true); }
         if (k === 'tk' && window.AwsajTK) { window.AwsajTK.setBeta(on); toast(on ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); }
+        if (k === 'loadp' && window.AwsajTK) { window.AwsajTK.setLoadProblem(on); toast(on ? 'Tools open with this problem\'s numbers' : 'Tools open blank'); }
         if (k === 'whole') { LS.set('wholePage', on); if (view !== 'slides') camFor(view).focus(); }
       }
       const a = e.target.closest('[data-act]'), act = a && a.dataset.act;
@@ -1424,16 +1391,16 @@
       if (view === 'slides') {
         if (slideCells()) {
           const ps = P.probs(), k = released ? -1 : P.pick();
-          html = `<button class="ap-ib${k < 0 ? ' on' : ''}" data-cam="slide" title="Whole slide" aria-label="Whole slide">⤢<small>Slide</small></button><hr>` +
+          html = `<button class="ap-ib${k < 0 ? ' on' : ''}" data-cam="slide" title="Whole slide" aria-label="Whole slide">${ic('slide')}<small>Slide</small></button><hr>` +
             ps.map((el, i) => { const b = ((el.querySelector('.badge') || {}).textContent || String(i + 1)).trim().slice(0, 3); return `<button class="ap-ib cellb${k === i ? ' on' : ''}" data-cell="${i}" title="Focus box ${esc(b)}" aria-label="Focus box ${esc(b)}">${esc(b)}</button>`; }).join('');
         }
       } else {
         const C = camFor(view), pi = C.pageAt();
-        html = `<button class="ap-ib" data-cam="in" title="Zoom in" aria-label="Zoom in">＋</button><button class="ap-ib" data-cam="out" title="Zoom out" aria-label="Zoom out">−</button><hr>
-          <button class="ap-ib${C.free ? '' : ' on'}" data-cam="focus" title="Focus the problem" aria-label="Focus the problem">⊙<small>Focus</small></button>
-          <button class="ap-ib" data-cam="page" title="Whole page (then move it freely)" aria-label="Whole page">⤢<small>Page</small></button><hr>
-          <button class="ap-ib" data-cam="up" title="Page up" aria-label="Page up" ${pi.pg === 0 ? 'disabled' : ''}>⇞</button><div class="pg">p. ${pi.pg + 1}/${pi.n || 1}</div>
-          <button class="ap-ib" data-cam="down" title="Page down" aria-label="Page down" ${pi.pg >= pi.n - 1 ? 'disabled' : ''}>⇟</button>`;
+        html = `<button class="ap-ib" data-cam="in" title="Zoom in" aria-label="Zoom in">${ic('zin')}<small>Zoom in</small></button><button class="ap-ib" data-cam="out" title="Zoom out" aria-label="Zoom out">${ic('zout')}<small>Zoom out</small></button><hr>
+          <button class="ap-ib${C.free ? '' : ' on'}" data-cam="focus" title="Focus the problem" aria-label="Focus the problem">${ic('focus')}<small>Focus</small></button>
+          <button class="ap-ib" data-cam="page" title="Whole page (then move it freely)" aria-label="Whole page">${ic('page')}<small>Page</small></button><hr>
+          <button class="ap-ib" data-cam="up" title="Page up" aria-label="Page up" ${pi.pg === 0 ? 'disabled' : ''}>${ic('up')}<small>Page up</small></button><div class="pg">p. ${pi.pg + 1}/${pi.n || 1}</div>
+          <button class="ap-ib" data-cam="down" title="Page down" aria-label="Page down" ${pi.pg >= pi.n - 1 ? 'disabled' : ''}>${ic('down')}<small>Page down</small></button>`;
       }
       if (camEl.innerHTML !== html) camEl.innerHTML = html;
     }
@@ -1441,7 +1408,7 @@
       const c = e.target.closest('[data-cell]'); if (c) { released = false; P.setPick(+c.dataset.cell); return; }
       const b = e.target.closest('[data-cam]'); if (!b) return;
       const C = camFor(view);
-      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => C.focus(), page: () => C.wholePage(), up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
+      ({ in: () => C.zoomBy(1.25), out: () => C.zoomBy(0.8), focus: () => { C.overview = false; C.focus(); }, page: () => { C.overview = true; C.wholePage(); }, up: () => C.page(C.pageAt().pg - 1), down: () => C.page(C.pageAt().pg + 1),
         slide: () => releaseSlide() })[b.dataset.cam]();
       setTimeout(camHTML, DUR + 20);
     });
@@ -1494,6 +1461,12 @@
       else if (e.key.startsWith('Arrow')) released = false;
     }, true);
     window.addEventListener('resize', () => { render(); layout(false); setTimeout(fitHosted, 60); });
+    // a band's kit tool asks for the height it needs (tk.js fit): lay out again (once per frame)
+    let wantQ = 0;
+    document.addEventListener('wy-want', e => {
+      const k = stageW(); if (!k || !W[k] || W[k].el !== e.target || !bandE(edgeOf(W[k].k))) return;
+      cancelAnimationFrame(wantQ); wantQ = requestAnimationFrame(() => { const b = curBox(), r = stHost.getBoundingClientRect(); if (b && Math.abs(b.h - r.height) > 3) layout(false); });
+    });
     // the page itself never scrolls (scrollIntoView on a problem frame could move it): the camera moves the pages
     window.addEventListener('scroll', () => { if (scrollX || scrollY) scrollTo(0, 0); });
     [document.documentElement, body, wrap].forEach(el => el.addEventListener('scroll', () => { if (el.scrollTop || el.scrollLeft) { el.scrollTop = 0; el.scrollLeft = 0; } }));
@@ -1504,7 +1477,7 @@
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),
       free: view !== 'slides' ? camFor(view).free : false, sheetQ: N.sheetQ() ? N.sheetQ().q : null, penOff, slideT: Object.assign({}, slideT) });
     A.view = () => view; A.setView = setView; A.free = () => (view !== 'slides' ? camFor(view).free : false); A.cam = () => camFor(view); A.releaseSlide = releaseSlide;
-    A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools; A.pdfPages = () => pdfPages;
+    A.freeRect = () => freeRect(16 / 9); A.W = W; A.S = S; A.settings = settings; A.showTools = showTools;
     // panels already open (none, normally): adopt them
     $$('body > .panel').forEach(adopt);
     // restore this lesson's tools (with their numbers and places)
@@ -1522,8 +1495,8 @@
     }
     render();
     syncInk();
-    // start in the player's view (it remembers slides or sheet); the PDF view is remembered here
-    if (N.mode() === 'sheet') setView(saved && saved.view === 'pdf' && hasPdf ? 'pdf' : 'sheet', { force: true });
+    // start in the player's view (it remembers slides or sheet; an old saved "pdf" view is the Sheet)
+    if (N.mode() === 'sheet') setView('sheet', { force: true });
     else body.classList.add('ap-v-slides');
     layout(false);
     renderBits();

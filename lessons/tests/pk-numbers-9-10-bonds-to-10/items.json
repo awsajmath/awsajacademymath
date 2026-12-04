@@ -1,0 +1,2086 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "PK.CC.6",
+ "name": "Numbers 9 & 10; Bonds to 10",
+ "grade": "PK",
+ "strand": "Counting and Place Value",
+ "slug": "pk-numbers-9-10-bonds-to-10",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W24",
+   "lessons": [
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Find_9_and_10",
+     "title": "Find 9 and 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_numbers_to_10",
+     "title": "Compare numbers to 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.C.6",
+      "K.CC.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_9_and_10",
+     "title": "Represent 9 and 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Conceptual_subitising_to_10",
+     "title": "Conceptual subitising to 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Composition_to_10",
+     "title": "Composition to 10",
+     "week": "W22",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Bonds_to_10_2_parts",
+     "title": "Bonds to 10 (2 parts)",
+     "week": "W22",
+     "codes": [
+      "K.OA.A.3",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Make_arrangements_of_10",
+     "title": "Make arrangements of 10",
+     "week": "W22",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Bonds_to_10_3_parts",
+     "title": "Bonds to 10 (3 parts)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Doubles_to_10_find_a_double",
+     "title": "Doubles to 10 (find a double)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Doubles_to_10_make_a_double",
+     "title": "Doubles to 10 (make a double)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Explore_even_and_odd",
+     "title": "Explore even and odd",
+     "week": "W24",
+     "codes": [],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 17,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Bonds_to_10_2_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Make_arrangements_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Bonds_to_10_3_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Represent_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Bonds_to_10_2_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Make_arrangements_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Bonds_to_10_3_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"1 less\" (PK_1_less, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Doubles to 10 (find a double)\" (PK_Doubles_to_10_find_a_double, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Doubles to 10 (make a double)\" (PK_Doubles_to_10_make_a_double, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Standard",
+      "rule": "sampled",
+      "msg": "\"Explore even and odd\" (PK_Explore_even_and_odd, W24) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-9-10-bonds-to-10/standard-pre.pdf",
+     "key": "pk-numbers-9-10-bonds-to-10/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_6-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+       "form_prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 strawberries",
+       "accept": [
+        "9 strawberries"
+       ],
+       "paper_answer": "9 strawberries",
+       "answer_full": "9 strawberries (“nine”); the full ten frame shows 10",
+       "points": 1,
+       "help": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 8 is more than 4",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "9": "8"
+       }
+      },
+      {
+       "id": "PK_CC_6-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Draw 9 counters on the ten frame.",
+       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9 counters drawn, one box empty",
+       "answer_full": "9 counters drawn, one box empty",
+       "points": 1,
+       "help": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.3",
+        "K.OA.A.4"
+       ],
+       "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "any two parts that make 10",
+       "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
+       "points": 1,
+       "help": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_2_parts",
+        "title": "Bonds to 10 (2 parts)",
+        "url": "/lessons/pk-bonds-to-10-2-parts/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Count 5 and 5. Circle how many.",
+       "form_prompt": "Count 5 and 5. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count 5 and 5. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count 5 and 5. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Make_arrangements_of_10",
+        "title": "Make arrangements of 10",
+        "url": "/lessons/pk-make-arrangements-of-10/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.4"
+       ],
+       "prompt": "Count the ducks in each place. Circle how many altogether.",
+       "form_prompt": "Count the ducks in each place. Circle how many altogether.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count the ducks in each place. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the ducks in each place. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_3_parts",
+        "title": "Bonds to 10 (3 parts)",
+        "url": "/lessons/pk-bonds-to-10-3-parts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-9-10-bonds-to-10/standard-post.pdf",
+     "key": "pk-numbers-9-10-bonds-to-10/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_6-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the ten frame that shows 9.",
+       "form_prompt": "Circle the ten frame that shows 9. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
+       "accept": [
+        "middle"
+       ],
+       "paper_answer": "the middle ten frame",
+       "answer_full": "the middle ten frame",
+       "points": 1,
+       "help": "Say: \"Circle the ten frame that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frame that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-1.png",
+       "source_lesson": {
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 7 is more than 5",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "9": "7"
+       }
+      },
+      {
+       "id": "PK_CC_6-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the bead string that shows 9.",
+       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom bead string",
+       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
+       "points": 1,
+       "help": "Say: \"Circle the bead string that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the bead string that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.3",
+        "K.OA.A.4"
+       ],
+       "prompt": "Draw counters to make 10.",
+       "form_prompt": "Draw counters to make 10. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 counters drawn; the ten frame is full",
+       "answer_full": "4 counters drawn; the ten frame is full",
+       "points": 1,
+       "help": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-4.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_2_parts",
+        "title": "Bonds to 10 (2 parts)",
+        "url": "/lessons/pk-bonds-to-10-2-parts/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Count the pom-poms in the circle. Circle the number.",
+       "form_prompt": "Count the pom-poms in the circle. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10 (still 10)",
+       "points": 1,
+       "help": "Say: \"Count the pom-poms in the circle. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pom-poms in the circle. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-5.png",
+       "source_lesson": {
+        "id": "PK_Make_arrangements_of_10",
+        "title": "Make arrangements of 10",
+        "url": "/lessons/pk-make-arrangements-of-10/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.4"
+       ],
+       "prompt": "Count the red and the yellow. Draw blue counters to make 10.",
+       "form_prompt": "Count the red and the yellow. Draw blue counters to make 10.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 blue counters drawn",
+       "accept": [
+        "4 blue counters drawn"
+       ],
+       "paper_answer": "4 blue counters drawn",
+       "answer_full": "4 blue counters drawn",
+       "points": 1,
+       "help": "Say: \"Count the red and the yellow. Draw blue counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the red and the yellow. Draw blue counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-standard-post-6.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_3_parts",
+        "title": "Bonds to 10 (3 parts)",
+        "url": "/lessons/pk-bonds-to-10-3-parts/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W24",
+   "lessons": [
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Find_9_and_10",
+     "title": "Find 9 and 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_numbers_to_10",
+     "title": "Compare numbers to 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.C.6",
+      "K.CC.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_9_and_10",
+     "title": "Represent 9 and 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Conceptual_subitising_to_10",
+     "title": "Conceptual subitising to 10",
+     "week": "W21",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Composition_to_10",
+     "title": "Composition to 10",
+     "week": "W22",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Bonds_to_10_2_parts",
+     "title": "Bonds to 10 (2 parts)",
+     "week": "W22",
+     "codes": [
+      "K.OA.A.3",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Make_arrangements_of_10",
+     "title": "Make arrangements of 10",
+     "week": "W23",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Bonds_to_10_3_parts",
+     "title": "Bonds to 10 (3 parts)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.1",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Doubles_to_10_find_a_double",
+     "title": "Doubles to 10 (find a double)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Doubles_to_10_make_a_double",
+     "title": "Doubles to 10 (make a double)",
+     "week": "W24",
+     "codes": [
+      "K.OA.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Explore_even_and_odd",
+     "title": "Explore even and odd",
+     "week": "W24",
+     "codes": [],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 17,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Bonds_to_10_2_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Make_arrangements_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Bonds_to_10_3_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Represent_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Bonds_to_10_2_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Make_arrangements_of_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Bonds_to_10_3_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"1 less\" (PK_1_less, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"Composition to 10\" (PK_Composition_to_10, W22) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"Doubles to 10 (find a double)\" (PK_Doubles_to_10_find_a_double, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"Doubles to 10 (make a double)\" (PK_Doubles_to_10_make_a_double, W24) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Priority",
+      "rule": "sampled",
+      "msg": "\"Explore even and odd\" (PK_Explore_even_and_odd, W24) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-9-10-bonds-to-10/priority-pre.pdf",
+     "key": "pk-numbers-9-10-bonds-to-10/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_6-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+       "form_prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 strawberries",
+       "accept": [
+        "9 strawberries"
+       ],
+       "paper_answer": "9 strawberries",
+       "answer_full": "9 strawberries (“nine”); the full ten frame shows 10",
+       "points": 1,
+       "help": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 8 is more than 4",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "9": "8"
+       }
+      },
+      {
+       "id": "PK_CC_6-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Draw 9 counters on the ten frame.",
+       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9 counters drawn, one box empty",
+       "answer_full": "9 counters drawn, one box empty",
+       "points": 1,
+       "help": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.3",
+        "K.OA.A.4"
+       ],
+       "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "any two parts that make 10",
+       "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
+       "points": 1,
+       "help": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_2_parts",
+        "title": "Bonds to 10 (2 parts)",
+        "url": "/lessons/pk-bonds-to-10-2-parts/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Count 5 and 5. Circle how many.",
+       "form_prompt": "Count 5 and 5. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count 5 and 5. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count 5 and 5. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Make_arrangements_of_10",
+        "title": "Make arrangements of 10",
+        "url": "/lessons/pk-make-arrangements-of-10/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.4"
+       ],
+       "prompt": "Count the ducks in each place. Circle how many altogether.",
+       "form_prompt": "Count the ducks in each place. Circle how many altogether.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count the ducks in each place. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the ducks in each place. Circle how many altogether.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_3_parts",
+        "title": "Bonds to 10 (3 parts)",
+        "url": "/lessons/pk-bonds-to-10-3-parts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-9-10-bonds-to-10/priority-post.pdf",
+     "key": "pk-numbers-9-10-bonds-to-10/priority-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_6-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the ten frame that shows 9.",
+       "form_prompt": "Circle the ten frame that shows 9. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
+       "accept": [
+        "middle"
+       ],
+       "paper_answer": "the middle ten frame",
+       "answer_full": "the middle ten frame",
+       "points": 1,
+       "help": "Say: \"Circle the ten frame that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frame that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-1.png",
+       "source_lesson": {
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 7 is more than 5",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "9": "7"
+       }
+      },
+      {
+       "id": "PK_CC_6-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the bead string that shows 9.",
+       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom bead string",
+       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
+       "points": 1,
+       "help": "Say: \"Circle the bead string that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the bead string that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-3.png",
+       "source_lesson": {
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.3",
+        "K.OA.A.4"
+       ],
+       "prompt": "Draw counters to make 10.",
+       "form_prompt": "Draw counters to make 10. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 counters drawn; the ten frame is full",
+       "answer_full": "4 counters drawn; the ten frame is full",
+       "points": 1,
+       "help": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-4.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_2_parts",
+        "title": "Bonds to 10 (2 parts)",
+        "url": "/lessons/pk-bonds-to-10-2-parts/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "K.CC.B.5",
+        "K.OA.A.3"
+       ],
+       "prompt": "Count the pom-poms in the circle. Circle the number.",
+       "form_prompt": "Count the pom-poms in the circle. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10 (still 10)",
+       "points": 1,
+       "help": "Say: \"Count the pom-poms in the circle. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pom-poms in the circle. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-5.png",
+       "source_lesson": {
+        "id": "PK_Make_arrangements_of_10",
+        "title": "Make arrangements of 10",
+        "url": "/lessons/pk-make-arrangements-of-10/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1",
+        "K.OA.A.4"
+       ],
+       "prompt": "Count the red and the yellow. Draw blue counters to make 10.",
+       "form_prompt": "Count the red and the yellow. Draw blue counters to make 10.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 blue counters drawn",
+       "accept": [
+        "4 blue counters drawn"
+       ],
+       "paper_answer": "4 blue counters drawn",
+       "answer_full": "4 blue counters drawn",
+       "points": 1,
+       "help": "Say: \"Count the red and the yellow. Draw blue counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the red and the yellow. Draw blue counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-priority-post-6.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_3_parts",
+        "title": "Bonds to 10 (3 parts)",
+        "url": "/lessons/pk-bonds-to-10-3-parts/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W24",
+   "lessons": [
+    {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "week": "W05",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_1_less",
+     "title": "1 less",
+     "week": "W06",
+     "codes": [
+      "K.CC.B.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Find_9_and_10",
+     "title": "Find 9 and 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.B.4",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Compare_numbers_to_10",
+     "title": "Compare numbers to 10",
+     "week": "W20",
+     "codes": [
+      "K.CC.C.6",
+      "K.CC.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Represent_9_and_10",
+     "title": "Represent 9 and 10",
+     "week": "W21",
+     "codes": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Conceptual_subitising_to_10",
+     "title": "Conceptual subitising to 10",
+     "week": "W21",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "PK_Composition_to_10",
+     "title": "Composition to 10",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Bonds_to_10_2_parts",
+     "title": "Bonds to 10 (2 parts)",
+     "week": "W23",
+     "codes": [
+      "K.OA.A.3",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "PK_Make_arrangements_of_10",
+     "title": "Make arrangements of 10",
+     "week": "W24",
+     "codes": [
+      "K.CC.B.5",
+      "K.OA.A.3"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 13,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Find_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Represent_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Composition_to_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Bonds_to_10_2_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_1_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Find_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Represent_9_and_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Composition_to_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Bonds_to_10_2_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential",
+      "rule": "sampled",
+      "msg": "\"1 more\" (PK_1_more, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential",
+      "rule": "sampled",
+      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "PK.CC.6 Essential",
+      "rule": "sampled",
+      "msg": "\"Make arrangements of 10\" (PK_Make_arrangements_of_10, W24) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "pk-numbers-9-10-bonds-to-10/essential-pre.pdf",
+     "key": "pk-numbers-9-10-bonds-to-10/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_6-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "points": 1,
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+       "form_prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9 strawberries",
+       "accept": [
+        "9 strawberries"
+       ],
+       "paper_answer": "9 strawberries",
+       "answer_full": "9 strawberries (“nine”); the full ten frame shows 10",
+       "points": 1,
+       "help": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "week": "W20",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 8 is more than 4",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4",
+        "9": "8"
+       }
+      },
+      {
+       "id": "PK_CC_6-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Draw 9 counters on the ten frame.",
+       "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9 counters drawn, one box empty",
+       "answer_full": "9 counters drawn, one box empty",
+       "points": 1,
+       "help": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
+       "form_prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 and 5",
+       "accept": [
+        "3 and 5"
+       ],
+       "paper_answer": "3 and 5",
+       "answer_full": "3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)",
+       "points": 1,
+       "help": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Composition_to_10",
+        "title": "Composition to 10",
+        "url": "/lessons/pk-composition-to-10/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3",
+        "K.OA.A.4"
+       ],
+       "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "any two parts that make 10",
+       "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
+       "points": 1,
+       "help": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_2_parts",
+        "title": "Bonds to 10 (2 parts)",
+        "url": "/lessons/pk-bonds-to-10-2-parts/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "pk-numbers-9-10-bonds-to-10/essential-post.pdf",
+     "key": "pk-numbers-9-10-bonds-to-10/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "PK_CC_6-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Cross out 1 balloon.",
+       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left"
+       ],
+       "paper_answer": "1 balloon crossed out; 2 balloons left",
+       "answer_full": "1 balloon crossed out; 2 balloons left",
+       "points": 1,
+       "help": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 balloon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-1.png",
+       "source_lesson": {
+        "id": "PK_1_less",
+        "title": "1 less",
+        "url": "/lessons/pk-1-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the ten frame that shows 9.",
+       "form_prompt": "Circle the ten frame that shows 9. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
+       "accept": [
+        "middle"
+       ],
+       "paper_answer": "the middle ten frame",
+       "answer_full": "the middle ten frame",
+       "points": 1,
+       "help": "Say: \"Circle the ten frame that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frame that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-2.png",
+       "source_lesson": {
+        "id": "PK_Find_9_and_10",
+        "title": "Find 9 and 10",
+        "url": "/lessons/pk-find-9-and-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the group with more.",
+       "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the balls",
+       "answer_full": "the balls (top row): 7 is more than 5",
+       "points": 1,
+       "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_numbers_to_10",
+        "title": "Compare numbers to 10",
+        "url": "/lessons/pk-compare-numbers-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "9": "7"
+       }
+      },
+      {
+       "id": "PK_CC_6-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle the bead string that shows 9.",
+       "form_prompt": "Circle the bead string that shows 9. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom bead string",
+       "answer_full": "the bottom bead string (9 beads pushed across, 1 left)",
+       "points": 1,
+       "help": "Say: \"Circle the bead string that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the bead string that shows 9.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-4.png",
+       "source_lesson": {
+        "id": "PK_Represent_9_and_10",
+        "title": "Represent 9 and 10",
+        "url": "/lessons/pk-represent-9-and-10/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Circle 2 plates that make 5.",
+       "form_prompt": "Circle 2 plates that make 5. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 and 2",
+       "answer_full": "3 and 2",
+       "points": 1,
+       "help": "Say: \"Circle 2 plates that make 5.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 2 plates that make 5.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-5.png",
+       "source_lesson": {
+        "id": "PK_Composition_to_10",
+        "title": "Composition to 10",
+        "url": "/lessons/pk-composition-to-10/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "PK_CC_6-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.3",
+        "K.OA.A.4"
+       ],
+       "prompt": "Draw counters to make 10.",
+       "form_prompt": "Draw counters to make 10. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 counters drawn; the ten frame is full",
+       "answer_full": "4 counters drawn; the ten frame is full",
+       "points": 1,
+       "help": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw counters to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/pk-numbers-9-10-bonds-to-10/paper/PK_CC_6-essential-post-6.png",
+       "source_lesson": {
+        "id": "PK_Bonds_to_10_2_parts",
+        "title": "Bonds to 10 (2 parts)",
+        "url": "/lessons/pk-bonds-to-10-2-parts/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

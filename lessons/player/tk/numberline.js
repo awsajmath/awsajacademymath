@@ -11,7 +11,7 @@
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, clamp, num, int, parseNum, NS, P2S, R2S, elC, HELPBTN, svgPt, pt, size, grade } = TK.util;
-  const W = 1100;
+  const W0 = 1100;      // the default drawing width; a line in a box is laid out for that box (readable numbers, tool_read)
   // a quadratic arc that stops `cut` units before its end (de Casteljau), so the arrowhead (tip at the true end) covers the join
   const arcTo = (x0, y0, cx, cy, x2, y2, cut) => {
     const t = Math.max(0.5, 1 - cut / (2 * Math.hypot(x2 - cx, y2 - cy) || 1)), q = (a, b) => a + (b - a) * t;
@@ -35,7 +35,7 @@
   const diffTxt = (s, d) => (d >= 0 ? '+' : '−') + fmtV(s, Math.abs(d)).replace('−', '');
   const ansTxt = (s, j) => j.t === '?' ? (j.ans != null ? String(j.ans) : diffTxt(s, j.b - j.a)) : (j.t || diffTxt(s, j.b - j.a));
 
-  function geom(s) {
+  function geom(s, W = W0) {
     const a = s.a, z = s.z, st = stepOf(s), frac = !!s.D, open = !!s.open;
     const n = clamp(Math.round((z - a) / st), 1, 400);
     const N0 = frac ? Math.round(a * s.D) : 0, aligned = !frac && Math.abs(a / st - Math.round(a / st)) < 1e-6;
@@ -68,9 +68,9 @@
     }
     const arcs = s.jumps.map((j, idx) => ({ j, idx, xa: X(j.a), xb: X(j.b) })).filter(r => inR(r.j.a) && inR(r.j.b));
     arcs.forEach(r => { r.h = clamp(Math.abs(r.xb - r.xa) * 0.5, 36, 130); });
-    const jfs = 30, top = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40;
+    const jfs = Math.max(30, fs), top = arcs.length ? Math.max(...arcs.map(r => r.h)) + jfs + 34 : s.marks.some(m => m.t != null && m.t !== '') ? 52 : 40;
     const lineY = top + 24, y0 = lineY + 30, H = y0 + LH + 26;
-    return { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX };
+    return { n, pts, X, u, lineY, y0, H, LH, fs, f2, gIdx, thin, arcs, jfs, inR, frac, open, PX, W };
   }
   // a number's label: plain, or stacked fraction (whole number bigger), in a text class
   function label(s, G, v, x, y, cls = 't-ink') {
@@ -103,7 +103,7 @@
 
   const def = {
     key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', headH: 0, winId: 'p-nl',
-    winW: (ctx, AW) => Math.min(1500, AW),
+    winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;
       let C = has ? raw : {};
@@ -179,7 +179,11 @@
     answer(ctx, on) { const s = ctx.s; if (on) { s.eyeShown = s.shown; s.shown = s.jumps.length; } else if (s.eyeShown != null) { s.shown = Math.min(s.eyeShown, s.jumps.length); delete s.eyeShown; } },
     summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, step: s.D ? '1/' + s.D : s.step, jumps: s.jumps.map(j => [j.a, j.b]), shown: s.shown, marks: s.marks.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, G = geom(s), X = G.X, sel = ctx.sel || {};
+      // laid out for its room: the numbers show at the kit's readable size (ctx.txtPx: 14-18 px, times A− / A+)
+      const { s, v } = ctx, G0 = geom(s), rm = ctx.room(), ref = G0.frac ? G0.f2 : G0.fs;
+      const T0 = ctx.txtPx(), G1 = rm.w > 60 ? geom(s, clamp(rm.w * ref / T0, 420, 4000)) : G0;
+      // bigger numbers (up to 1.5 x) when its panel is taller than the line needs
+      const G = rm.w > 60 && rm.h > G1.H * T0 / ref * 1.1 ? geom(s, clamp(rm.w * ref / clamp(rm.h * ref / G1.H, T0, T0 * 1.5), 420, 4000)) : G1, X = G.X, W = G.W, sel = ctx.sel || {};
       ctx.G = G;
       let g = '';
       if (s.shown < s.jumps.length) g += `<rect data-nj="1" class="nl-next" x="0" y="0" width="${W}" height="${G.lineY - 24}" fill="transparent"/>`;
@@ -210,7 +214,7 @@
       s.marks.forEach((m, mi) => {
         if (!G.inR(m.v)) return; const x = X(m.v);
         g += `<g class="nl-mk" data-mark="${mi}"><circle class="nl-mark" cx="${x}" cy="${G.lineY}" r="11"/>`;
-        if (m.t != null && m.t !== '') g += `<text x="${x}" y="${G.lineY - 26}" font-size="26" text-anchor="middle" class="nl-mt" pointer-events="none">${esc(m.t)}</text>`;
+        if (m.t != null && m.t !== '') g += `<text x="${x}" y="${G.lineY - 26}" font-size="${G.fs}" text-anchor="middle" class="nl-mt" pointer-events="none">${esc(m.t)}</text>`;
         if (m.q) {
           const k = 'm' + mi, on = ctx.shown(k), ans = m.ans != null ? String(m.ans) : null, w = Math.max(68, (ans ? ans.length * 18 : fmtV(s, m.v).length * 18) + 26), h = G.LH + 10, y = G.y0 - 6;
           g += `<g data-q="${k}" class="nl-q"><rect class="${on ? 'abox' : 'qbox'}" x="${x - w / 2}" y="${y}" width="${w}" height="${h}" rx="10"/>` +
@@ -222,7 +226,7 @@
         const y1 = G.lineY - 4, xm = (r.xa + r.xb) / 2, cy = y1 - 2 * r.h, i = r.idx;
         if (i >= s.shown) {
           if (i === s.shown) g += `<g class="nl-next" data-nj="1"><path class="nl-arc ghost" d="M${r.xa} ${y1} Q${xm} ${cy} ${r.xb} ${y1}" opacity=".55"/>` +
-            `<text x="${xm}" y="${y1 - r.h - 14}" font-size="22" text-anchor="middle" class="t-muted" font-weight="400">tap: next jump</text>` +
+            `<text x="${xm}" y="${y1 - r.h - 14}" font-size="${Math.round(G.fs * 0.95)}" text-anchor="middle" class="t-muted" font-weight="400">tap: next jump</text>` +
             `<rect x="${Math.min(r.xa, r.xb)}" y="${y1 - r.h - 40}" width="${Math.max(40, Math.abs(r.xb - r.xa))}" height="${r.h + 40}" fill="transparent"/></g>`;
           return;
         }
@@ -239,7 +243,7 @@
       if (ctx.preview) { const xa = X(ctx.preview.a), xb = ctx.preview.x, hh = clamp(Math.abs(xb - xa) * 0.5, 36, 130); g += `<path class="nl-arc ghost" d="M${xa} ${G.lineY - 4} Q${(xa + xb) / 2} ${G.lineY - 4 - 2 * hh} ${xb} ${G.lineY - 4}" pointer-events="none"/>`; }
       if (s.marker != null && G.inR(s.marker) && !s.shown) { const x = X(s.marker); g += `<path class="nl-marker" d="M${x} ${G.lineY - 12} l-14 -24 h28 z" pointer-events="none"/>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Number line from ${esc(fmtV(s, s.a))} to ${esc(fmtV(s, s.z))}">${g}</svg>`;
-      size(ctx, W, G.H);
+      ctx.minFs = ref; size(ctx, W, G.H);
       // colours by stable part id: numbers v<key> (badge + tick), jumps j<i>, marks m<i>
       Object.entries(s.col).forEach(([id, c]) => {
         if (id[0] === 'j') {
@@ -272,7 +276,7 @@
         hid ? { id: 'show', ic: 'eye', label: 'Show this number', hint: 'Or tap its ?', run: () => { s.rev['v' + k] = true; } }
           : shownLab ? { id: 'hide', ic: 'eyeoff', label: 'Hide this number', hint: 'It shows a ? to work out', run: () => { s.hide[k] = true; s.rev['v' + k] = false; s.all = false; } }
             : { id: 'label', ic: 'eye', label: 'Show this number', hint: 'Writes it under the line', run: () => { s.flip[k] = !s.flip[k]; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour this number', colour: { get: () => s.col['v' + k] || null, set: x => this.setCol(ctx, 'v' + k, x) } }] };
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this number', colour: { get: () => s.col['v' + k] || null, set: x => this.setCol(ctx, 'v' + k, x) } }] };
     },
     baseVis(ctx, p) {
       const s = ctx.s, G = ctx.G;
@@ -286,7 +290,7 @@
       return { title: hid ? 'This jump' : `Jump ${ansTxt(s, j)}`, acts: [
         hid ? { id: 'show', ic: 'eye', label: 'Show the size', hint: 'Or tap its ?', pri: true, run: () => { s.rev['j' + i] = true; } }
           : { id: 'hide', ic: 'eyeoff', label: 'Hide the size', hint: 'It shows a ? to work out', pri: true, run: () => { s.jhide[i] = true; s.rev['j' + i] = false; s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour jumps to compare them', colour: { get: () => s.col['j' + i] || null, set: x => this.setCol(ctx, 'j' + i, x) } },
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color jumps to compare them', colour: { get: () => s.col['j' + i] || null, set: x => this.setCol(ctx, 'j' + i, x) } },
         { id: 'del', ic: 'close', label: 'Take this jump away', hint: 'And the jumps after it', close: true, run: () => { dropJ(s, i); s.jumps = s.jumps.slice(0, i); s.shown = Math.min(s.shown, i); s.marker = s.shown ? s.jumps[s.shown - 1].b : null; } }] };
     },
     markActs(ctx, i) {
@@ -295,7 +299,7 @@
       if (m.q) acts.push(ctx.shown('m' + i) ? { id: 'hide', ic: 'eyeoff', label: 'Hide the answer', hint: 'Shows the ? again', pri: true, run: () => { s.rev['m' + i] = false; s.all = false; } }
         : { id: 'show', ic: 'eye', label: 'Show the answer', hint: 'Or tap its ?', pri: true, run: () => { s.rev['m' + i] = true; } });
       acts.push({ id: 'jump', ic: 'jump', label: `Jump here from ${fmtV(s, land(s))}`, hint: 'Or drag from one number to another', dis: Math.abs(land(s) - m.v) < 1e-9, why: 'You are already there', run: () => { addJump(s, land(s), m.v); } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour this mark', colour: { get: () => s.col['m' + i] || null, set: x => this.setCol(ctx, 'm' + i, x) } });
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this mark', colour: { get: () => s.col['m' + i] || null, set: x => this.setCol(ctx, 'm' + i, x) } });
       return { title: m.q ? 'This mark' : 'Mark ' + fmtV(s, m.v), acts };
     },
     nearest(ctx, x, tol) {
@@ -353,12 +357,12 @@
       { demo: 'jump', say: 'Drag from one number to another to make a jump.', show: ctx => { const a = def.tx(ctx, 0.3), b = def.tx(ctx, 0.6), Y = ctx.G.lineY; return { pts: [P2S(ctx, a.x, Y), P2S(ctx, (a.x + b.x) / 2, Y - 70), P2S(ctx, b.x, Y)] }; } },
       { demo: 'tap', say: 'Tap the faint jump to show the next one.', show: ctx => { const s = ctx.s, G = ctx.G, r = G.arcs.find(q => q.idx === s.shown) || G.arcs[0]; return { tap: true, pts: [r ? P2S(ctx, (r.xa + r.xb) / 2, G.lineY - r.h) : P2S(ctx, def.tx(ctx, 0.5).x, G.lineY - 40)] }; } },
       { demo: 'tap', say: 'Tap a number to jump there, start there or hide it.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.tx(ctx, 0.8).x, ctx.G.lineY + 20)] }) },
-      { demo: 'colour', say: 'Tap a jump or a number to colour it or hide it.', show: ctx => { const G = ctx.G, r = G.arcs.find(q => q.idx < ctx.s.shown); return { tap: true, pts: [r ? P2S(ctx, (r.xa + r.xb) / 2, G.lineY - r.h) : P2S(ctx, def.tx(ctx, 0.5).x, G.lineY + 20)] }; } },
+      { demo: 'colour', say: 'Tap a jump or a number to color it or hide it.', show: ctx => { const G = ctx.G, r = G.arcs.find(q => q.idx < ctx.s.shown); return { tap: true, pts: [r ? P2S(ctx, (r.xa + r.xb) / 2, G.lineY - r.h) : P2S(ctx, def.tx(ctx, 0.5).x, G.lineY + 20)] }; } },
       { demo: 'field', say: 'Tap the numbers at the top to change the line.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-f="z"]')] }) },
     ],
     tips: ['Show one jump at a time: the faint jump is the next step of the model; students say it before you tap.',
       'Hide a number or a jump size (?) to make the missing number the question.',
-      'Colour the jumps of one strategy green and another strategy orange to compare them.',
+      'Color the jumps of one strategy green and another strategy orange to compare them.',
       'The line range (from, to, by) is in the header; it opens from the problem\'s own numbers.'],
     coach: [
       { at: ctx => { const p = def.tx(ctx, 0.3); return R2S(ctx, p.x - 40, ctx.G.lineY - 60, 80, ctx.G.H - ctx.G.lineY + 50); }, say: 'Drag from this number to another one to make a jump.', side: 'right' },

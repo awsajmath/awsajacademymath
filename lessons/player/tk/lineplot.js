@@ -70,6 +70,7 @@
       if (s.title) g += W4.txt(W / 2, 444, s.title, W4.fitSize(s.title, W - 40, 24), 'w4-t');
       const H = this.Hh(s);
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Line plot">${g}</svg>`;
+      ctx.minFs = G < 36 ? 18 : 24;  // the number labels stay readable: the band asks for the height they need (tool audit D15)
       size(ctx, W, H);
     },
     add(ctx, k, d) {
@@ -89,7 +90,7 @@
         { id: 'sub', ic: 'minus', label: 'Take 1 away', hint: 'Or drag an X off the plot', pri: c > 0, dis: !c, why: 'No X marks here', run: () => this.add(ctx, k, -1) },
         { id: 'add', ic: 'plus', label: 'Add an X', hint: 'Or tap above the number', pri: !c, dis: c >= per(s), why: `Up to ${per(s)} X marks here`, run: () => this.add(ctx, k, 1) },
         { id: 'cnt', ic: s.cn[k] ? 'eyeoff' : 'eye', label: s.cn[k] ? 'Hide the count' : 'Show the count', hint: 'The number of X marks above', dis: !c, why: 'No X marks here', run: () => { if (s.cn[k]) delete s.cn[k]; else s.cn[k] = 1; } },
-        W2.colAct(() => s.col['c' + k] || null, cc => this.setCol(ctx, 'c' + k, cc), 'Colour these X marks')] };
+        W2.colAct(() => s.col['c' + k] || null, cc => this.setCol(ctx, 'c' + k, cc), 'Color these X marks')] };
     },
     tap(ctx, el, at) {
       TK.closePops();
@@ -110,13 +111,13 @@
     help: [
       { demo: 'tap', say: 'Tap above a number to add an X.', show: ctx => ({ tap: true, pts: [def.colC(ctx, 1)] }) },
       { demo: 'drag', say: 'Drag an X down off the plot to take it away.', show: ctx => { const k = def.firstX(ctx.s); return { pts: [def.colC(ctx, k, BASE - 30), def.colC(ctx, k, BASE + 80)] }; } },
-      { demo: 'tap', say: 'Tap an X or a number to take 1, count or colour.', show: ctx => ({ tap: true, pts: [def.colC(ctx, def.firstX(ctx.s), BASE + 50)] }) },
+      { demo: 'tap', say: 'Tap an X or a number to take 1, count or color.', show: ctx => ({ tap: true, pts: [def.colC(ctx, def.firstX(ctx.s), BASE + 50)] }) },
       { demo: 'field', say: 'Which number has the most X marks? Tap the ? to check.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="mode"]')] }) },
     ],
     tips: ['Each X is one piece of data: read a value from the list, tap above it on the line.',
       'Ask "Which value is the most common? How many more X marks are at 1/2 than at 1/4?"',
       'Change From, To and Parts in 1 at the top for halves, quarters or eighths; the X marks stay where they fit.',
-      'Colour a column to compare it with another.'],
+      'Color a column to compare it with another.'],
     coach: [
       { at: ctx => { const x = xOf(ctx.s, 1), G = gap(ctx.s); return R2S(ctx, x - G / 2, 40, G, BASE - 50); }, say: 'Tap above a number to add an X.', side: 'right' },
       { at: ctx => R2S(ctx, X0 - 20, BASE + 20, 100, 64), say: 'Tap a number to see what you can do.', side: 'below' },

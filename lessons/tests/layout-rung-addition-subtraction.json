@@ -1,0 +1,62 @@
+{
+ "RUNG.addition-subtraction.PK rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.addition-subtraction.PK rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.addition-subtraction.K rung-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.addition-subtraction.K rung-post": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.addition-subtraction.G1 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.addition-subtraction.G1 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.addition-subtraction.G2 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.addition-subtraction.G2 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.addition-subtraction.G3 rung-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.addition-subtraction.G3 rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0
+ },
+ "RUNG.addition-subtraction.G4 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.addition-subtraction.G4 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 4
+ }
+}

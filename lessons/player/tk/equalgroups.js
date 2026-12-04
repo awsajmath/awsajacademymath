@@ -131,11 +131,13 @@
     draw(ctx) {
       const { s, v } = ctx, L = lay(s), P = posOf(s, L), sel = ctx.sel || {}, np = pileOf(s).length;
       let g = `<rect class="eg-pile${sel.pile ? ' hi' : ''}" data-pile="1" x="${PILE.x}" y="${PILE.y}" width="${PILE.w}" height="${L.pileH}" rx="22"/>`;
-      g += T(PILE.x + 24, PILE.y + 22, done(s) && s.mode !== 'show' || s.mode === 'show' ? (np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : `To share: ${np}`, 22, 't-muted', 'start', 700);
+      const egRm = ctx.room ? ctx.room() : { w: 0 }, egS = egRm.w > 0 ? Math.max(1, Math.min(1.5, 16 / (20 * egRm.w / W))) : 1;   // labels grow in a small room (tool audit D15)
+      g += T(PILE.x + 24, PILE.y + 22, done(s) && s.mode !== 'show' || s.mode === 'show' ? (np ? `Left over: ${ctx.shown('r') || !s.hasR ? np : '?'}` : 'Left over: none') : `To share: ${np}`, Math.round(22 * egS), 't-muted', 'start', 700);
+      const rmE = ctx.room ? ctx.room() : { w: 0 }, nfs = rmE.w > 0 ? Math.max(20, Math.min(38, 16 / (rmE.w / W))) : 20;
       for (let k = 0; k < s.G; k++) {
         const [cx, cy] = L.plate(k), c = s.col['g' + k];
         g += `<g data-g="${k}"><circle class="eg-plate${sel.g === k ? ' sel' : ''}" cx="${cx}" cy="${cy}" r="${L.R}"${c ? ` style="fill:${esc(c)};fill-opacity:.35"` : ''}/><circle class="eg-rim" cx="${cx}" cy="${cy}" r="${L.R - 14}"/></g>`;
-        g += T(cx, cy + L.R + 18, String(inG(s, k).length), 20, 'eg-n');
+        g += T(cx, cy + L.R + 8 + nfs * 0.5, String(inG(s, k).length), nfs, 'eg-n');   // the count grows with a small room (tool audit D15)
       }
       s.items.forEach(it => {
         const [x, y] = P[it.id], c = s.col['i' + it.id] || RED, r = it.g < 0 ? IR : Math.min(IR, L.isp * 0.4);
@@ -163,14 +165,14 @@
       const make = { id: 'make', ic: 'make', label: `Make a group of ${s.E}`, hint: `Or draw a ring round ${s.E} counters`, pri: s.mode === 'group', dis: !s.E || p.length < s.E || s.G >= 20, why: s.G >= 20 ? 'That is the most groups (20)' : `You need ${s.E} counters to make a group`, run: () => this.makeGroup(s, null) };
       return { title: p.length ? `${p.length} to share` : 'Nothing to share', acts: [s.mode === 'group' ? make : share, s.mode === 'group' ? share : make,
         { id: 'all', ic: 'fill', label: 'Do it all', hint: s.mode === 'group' ? 'Makes every group it can' : 'Shares until it cannot go on', dis: done(s), why: 'There are not enough left to go on', run: () => this.finish(s) },
-        { id: 'col', ic: 'palette', label: 'Colour them', hint: 'Every counter left to share', colour: { get: () => { const cs = p.map(it => s.col['i' + it.id] || null); return cs.length && cs.every(x => x && x === cs[0]) ? cs[0] : null; }, set: x => pileOf(s).forEach(it => { if (x) s.col['i' + it.id] = x; else delete s.col['i' + it.id]; }) } }] };
+        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Every counter left to share', colour: { get: () => { const cs = p.map(it => s.col['i' + it.id] || null); return cs.length && cs.every(x => x && x === cs[0]) ? cs[0] : null; }, set: x => pileOf(s).forEach(it => { if (x) s.col['i' + it.id] = x; else delete s.col['i' + it.id]; }) } }] };
     },
     groupActs(ctx, ref) {
       const s = ctx.s, k = ref.k; if (k >= s.G) return null; ctx.sel = { g: k };
       return { title: `Group ${k + 1}: ${inG(s, k).length}`, acts: [
         { id: 'add', ic: 'plus', label: 'Add 1 to every group', hint: 'Or tap + by In each', pri: true, dis: Math.max(...counts(s)) >= 40, why: 'That is the most in a group (40)', run: () => this.step(ctx, 'e', 1) },
         { id: 'sub', ic: 'minus', label: 'Take 1 from every group', hint: 'Or tap − by In each', dis: Math.min(...counts(s)) < 1, why: 'A group is empty: there is nothing to take', run: () => this.step(ctx, 'e', -1) },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour this plate', colour: { get: () => s.col['g' + ref.k] || null, set: x => { if (x) s.col['g' + ref.k] = x; else delete s.col['g' + ref.k]; } } },
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this plate', colour: { get: () => s.col['g' + ref.k] || null, set: x => { if (x) s.col['g' + ref.k] = x; else delete s.col['g' + ref.k]; } } },
         { id: 'take', ic: 'trash', label: 'Take this group away', hint: 'Its counters go too (or tap − by Groups)', dis: s.G <= 1, why: 'There must be at least 1 group', close: true, run: () => this.takeGroup(s, ref.k) }] };
     },
     itemActs(ctx, ref) {
@@ -179,7 +181,7 @@
       return { title: `A counter in group ${it.g + 1}`, acts: [
         { id: 'move', ic: 'next', label: `Move to group ${nx + 1}`, hint: 'Or drag it to another plate', pri: true, dis: s.G < 2, why: 'There is only 1 group', run: () => { it.g = nx; s.items.splice(s.items.indexOf(it), 1); s.items.push(it); } },
         { id: 'back', ic: 'back', label: 'Put it back to share', hint: 'Or drag it up to the counters', close: true, run: () => { it.g = -1; } },
-        { id: 'col', ic: 'palette', label: 'Colour', hint: 'Colour this counter', colour: { get: () => s.col['i' + ref.id] || null, set: x => { if (x) s.col['i' + ref.id] = x; else delete s.col['i' + ref.id]; } } }] };
+        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this counter', colour: { get: () => s.col['i' + ref.id] || null, set: x => { if (x) s.col['i' + ref.id] = x; else delete s.col['i' + ref.id]; } } }] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s;
@@ -258,10 +260,10 @@
     tips: ['Share one at a time ("one for you, one for you") before using Share 1 to each group or Do it all.',
       'For "how many groups?" problems make groups of the given size with a ring; the plates fill one by one.',
       'A remainder is what stays in "Left over" when there are not enough for every group to get one more.',
-      'Colour one plate and its counters to show one group; 👁 plays the sharing to the end.'],
+      'Color one plate and its counters to show one group; 👁 plays the sharing to the end.'],
     coach: [
       { at: ctx => { const L = lay(ctx.s); return R2S(ctx, PILE.x, PILE.y, PILE.w, L.pileH); }, say: 'Drag a counter from here onto a plate.', side: 'below' },
-      { at: ctx => { const L = lay(ctx.s), [x, y] = L.plate(0); return R2S(ctx, x - L.R, y - L.R, 2 * L.R, 2 * L.R); }, say: 'Tap a plate to add 1 to every group or colour it.', side: 'right' },
+      { at: ctx => { const L = lay(ctx.s), [x, y] = L.plate(0); return R2S(ctx, x - L.R, y - L.R, 2 * L.R, 2 * L.R); }, say: 'Tap a plate to add 1 to every group or color it.', side: 'right' },
       HELPBTN],
     lay, posOf, pileOf, counts,
   };

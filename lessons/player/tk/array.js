@@ -65,7 +65,7 @@
     },
     extras(ctx) {
       return `<button type="button" class="wy-tb" data-f="split" title="Split the array after a column" aria-label="Split after column ${ctx.s.split || 'none'}">${icon('split')}<span>Split ${ctx.s.split || '–'}</span></button>` +
-        `<button type="button" class="wy-tb" data-turn="1" title="Turn around: swap rows and columns" aria-label="Turn around"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg><span>Turn around</span></button>`;
+        `<button type="button" class="wy-tb" data-turn="1" title="Turn around: swap rows and columns" aria-label="Turn around">${icon('turn')}<span>Turn around</span></button>`;
     },
     headClick(ctx, b) {
       if (!b.dataset.turn) return;
@@ -130,9 +130,9 @@
       const here = s.split === j + 1, right = s.split && j >= s.split, acts = [];
       acts.push(here ? { id: 'split', ic: 'join', label: 'Join the parts', hint: 'Or drag the split handle to the end', pri: true, run: () => { s.split = 0; } }
         : { id: 'split', ic: 'split', label: `Split after column ${j + 1}`, hint: 'Or drag the split handle along the top', pri: true, dis: j + 1 >= s.c, why: 'A split needs a column on each side: pick a dot further left', run: () => { s.split = j + 1; } });
-      acts.push({ id: 'row', ic: 'palette', label: 'Colour this row', hint: 'Or drag down across the rows', colour: { get: () => this.same(s, this.rowIds(s, i)), set: x => this.colourSet(s, this.rowIds(s, i), x) } });
-      if (s.split) acts.push({ id: 'part', ic: 'palette', label: 'Colour this part', hint: `The ${s.r} × ${right ? s.c - s.split : s.split} part`, colour: { get: () => this.same(s, this.partIds(s, right)), set: x => this.colourSet(s, this.partIds(s, right), x) } });
-      else acts.push({ id: 'colm', ic: 'palette', label: 'Colour this column', hint: `${s.r} dots in each column`, colour: { get: () => this.same(s, this.colIds(s, j)), set: x => this.colourSet(s, this.colIds(s, j), x) } });
+      acts.push({ id: 'row', ic: 'palette', label: 'Color this row', hint: 'Or drag down across the rows', colour: { get: () => this.same(s, this.rowIds(s, i)), set: x => this.colourSet(s, this.rowIds(s, i), x) } });
+      if (s.split) acts.push({ id: 'part', ic: 'palette', label: 'Color this part', hint: `The ${s.r} × ${right ? s.c - s.split : s.split} part`, colour: { get: () => this.same(s, this.partIds(s, right)), set: x => this.colourSet(s, this.partIds(s, right), x) } });
+      else acts.push({ id: 'colm', ic: 'palette', label: 'Color this column', hint: `${s.r} dots in each column`, colour: { get: () => this.same(s, this.colIds(s, j)), set: x => this.colourSet(s, this.colIds(s, j), x) } });
       if (s.split) { const k = right ? 's2' : 's1', on = ctx.shown(k); acts.push({ id: 'fact', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide its fact' : 'Show its fact', hint: `${s.r} × ${right ? s.c - s.split : s.split} under the array`, run: () => { s.rev[k] = !on; if (on) s.all = false; } }); }
       else if (s.tot) { const on = ctx.shown('t'); acts.push({ id: 'fact', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide the total' : 'Show the total', hint: 'The total shows in the header', run: () => { s.rev.t = !on; if (on) s.all = false; } }); }
       return { title: `Row ${i + 1}, column ${j + 1}`, acts };
@@ -190,13 +190,13 @@
     help: [
       { demo: 'step', say: 'Tap + or − by Rows or Columns to change the array.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-step[data-a="r"][data-d="1"]')] }) },
       { demo: 'drag', say: 'Drag the handle along the top to split the array: 5 × 7 = 5 × 5 + 5 × 2.', show: ctx => { const a = def.gripC(ctx), s = ctx.s; return { pts: [a, P2S(ctx, OX + Math.max(1, Math.ceil(s.c / 2)) * SP + SP * 0.4, OY - 88), P2S(ctx, OX + Math.max(1, Math.ceil(s.c / 2)) * SP, OY - 88)] }; } },
-      { demo: 'paint', say: 'Drag down across the rows to colour them. Count the rows.', show: ctx => ({ pts: [def.dotC(ctx, 0, 0), def.dotC(ctx, 1, 0), def.dotC(ctx, ctx.s.r - 1, 0)] }) },
-      { demo: 'tap', say: 'Tap a dot to split here, colour a row or a part, or show a fact.', show: ctx => ({ tap: true, pts: [def.dotC(ctx, 1, 1)] }) },
+      { demo: 'paint', say: 'Drag down across the rows to color them. Count the rows.', show: ctx => ({ pts: [def.dotC(ctx, 0, 0), def.dotC(ctx, 1, 0), def.dotC(ctx, ctx.s.r - 1, 0)] }) },
+      { demo: 'tap', say: 'Tap a dot to split here, color a row or a part, or show a fact.', show: ctx => ({ tap: true, pts: [def.dotC(ctx, 1, 1)] }) },
       { demo: 'field', say: 'Tap a ? in the header to see it. Tap a number to change it.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="t"]') || elC(ctx, '.wy-f [data-k="r"]')] }) },
     ],
     tips: ['Split after 5 (or 10): 6 × 7 = 6 × 5 + 6 × 2 is the distributive law, seen.',
       'Turn around swaps rows and columns: 3 × 4 and 4 × 3 have the same total.',
-      'Colour every other row to count in steps of the row length (4, 8, 12 …).',
+      'Color every other row to count in steps of the row length (4, 8, 12 …).',
       'Keep the total "?" hidden and ask for the fact first; 👁 shows every value at once.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.x(0) - SP / 2, G.y(0) - SP / 2, SP, SP); }, say: 'Tap a dot to see what you can do.', side: 'right' },

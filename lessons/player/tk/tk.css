@@ -22,7 +22,7 @@
   color: var(--ink);
 }
 html[data-tk-theme="dark"] .wy {
-  --bg: #0f1318; --win: #1a2029; --win2: #212833; --ink: #e9eef4; --muted: #9eabba; --line: #313b48;
+  --bg: #0f1318; --win: #1a2029; --win2: #212833; --ink: #e9eef4; --muted: #9eabba; --line: #4a5a6c;
   --accent: #5b9be6; --accent-ink: #0d1520; --accent-soft: #1f3550; --good: #4cc38a; --bad: #ef6f5e;
   --q: #f29a45; --q-soft: #3a2a1a;
   /* AA fix: white on the dark green was 2.2:1, so the green buttons carry dark ink */
@@ -56,7 +56,8 @@ body.dock-on .panel.wyp[data-docked="1"] .ph button.dks { display: inline-grid; 
 body .panel.wyp .ph button:hover { background: var(--win2); color: var(--ink); }
 body .panel.wyp .ph button.x:hover { background: var(--bad); color: #fff; }
 body .panel.wyp .ph button.dk.on, body .panel.wyp .ph button.dz.on { background: var(--accent-soft); color: var(--ink); }
-body .panel.wyp .ph button.wyhelp { color: var(--accent); border: 3px solid var(--accent); font: 700 26px/1 var(--ui); width: 56px; }
+body .panel.wyp .ph button.wyhelp { color: var(--accent); background: var(--accent-soft); width: 56px; }
+body .panel.wyp .ph button .ic, body .panel.wyp .ph button .lu, .wy-mbar button .ic { width: 26px; height: 26px; }
 body .panel.wyp .ph button.wyhelp:hover { background: var(--accent); color: var(--accent-ink); }
 body .panel.wyp .ph button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .panel.wyp .ph .sm { display: none !important; }
@@ -65,23 +66,33 @@ body .panel.wyp .ph button.wyink[aria-pressed="true"] { background: var(--accent
 .panel.wyp > .rz { display: none; }
 .panel.wyp .wyrz { position: absolute; right: -12px; bottom: -12px; width: 40px; height: 40px; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
   border: 3px solid var(--win); box-shadow: 0 2px 8px rgba(0, 0, 0, .35); display: grid; place-items: center; cursor: nwse-resize; touch-action: none; z-index: 3; font: 700 18px/1 var(--ui); }
+.panel.wyp .wyrz .ic { width: 20px; height: 20px; }
+.wy-kp .kp-keys button .ic { width: 26px; height: 26px; vertical-align: -5px; }
+.wy-kp .kp-keys button.ok { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
 body.dock-on .panel.wyp[data-docked="1"] .wyrz { display: none; }
 body.dock-on .panel.wyp[data-docked="1"] .ph .pbtns { flex: 0 1 auto; gap: 0; justify-content: flex-end; }
 body.dock-on .panel.wyp[data-docked="1"] .ph .wybtns { margin-left: auto; gap: 0; }
 body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 /* narrow window (docked tab, < 600 px): heading words and button labels hide */
-.wyt.compact .wy-tb span, .wyt.narrow .wy-tb span, .wyt.narrow .wy-colh span, .wyt.narrow .wy-inkbar button span, .wyt.narrow .wy-inkhint, .wyt.narrow .wy-eye span { display: none; }
+.wyt.narrow .wy-colh span, .wyt.narrow .wy-inkbar button span, .wyt.narrow .wy-inkhint { display: none; }
+/* Undo, Start again and Show answer always show words (tool audit A3): the long words, or short ones in a smaller window */
+.wy-tb .ws, .wy-eye .ws { display: none; }
+.wyt.compact .wy-tb .wl, .wyt.compact .wy-eye .wl { display: none; }
+.wyt.compact .wy-tb .ws, .wyt.compact .wy-eye .ws { display: inline; }
 
 /* ---------- the tool body ---------- */
 .wyt { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; background: var(--win); font: 16px/1.35 var(--ui); --z: 1; border-radius: 0 0 21px 21px; }
 .wyt.mounted { border-radius: 0; height: 100%; }
 .wy-mbar { flex: none; display: flex; align-items: center; justify-content: flex-end; gap: 4px; padding: 4px 6px; border-bottom: 1px solid var(--line); }
 .wy-mbar button { min-width: 56px; height: 56px; border: 0; border-radius: 28px; background: none; color: var(--muted); font: 700 18px/1 var(--ui); display: inline-grid; place-items: center; }
-.wy-mbar button.wyhelp { color: var(--accent); border: 3px solid var(--accent); font-size: 26px; }
+.wy-mbar button.wyhelp { color: var(--accent); background: var(--accent-soft); }
+.wy-mbar button.wyhelp:hover { background: var(--accent); color: var(--accent-ink); }
 .wy-mbar button.wyink[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .wy-top { flex: none; padding: 8px 14px 6px 18px; border-bottom: 1px solid var(--line); }
 .wy-vals, .wy-inkbar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
 .wy-vals[hidden], .wy-inkbar[hidden] { display: none; }
+/* nothing to show: Show answer is invisible but keeps its place, so the picture never jumps when it comes back (tool audit D14) */
+.wy-eye[hidden] { display: inline-flex; visibility: hidden; }
 .wy-fields { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
 .wy-f { display: inline-flex; align-items: center; gap: 8px; font-size: calc(17px * var(--z)); color: var(--muted); }
 .wy-f button { min-width: 72px; min-height: 60px; padding: 0 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--win2); font: 700 calc(32px * var(--z))/1 var(--num); color: var(--ink); }
@@ -123,6 +134,12 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 /* picture */
 .wy-main { flex: 1; min-height: 0; padding: 8px 16px 12px; display: flex; }
 .wy-host { flex: 1; min-width: 0; min-height: 0; position: relative; display: flex; align-items: flex-start; justify-content: center; }
+/* readable drawings (tool_read): a picture kept at its readable size scrolls in its panel rather than shrinking */
+.wyt.wy-tall .wy-main { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
+/* A+: a slim tool (< 760 px, a band beside the deck): the Show answer button keeps its eye only, so the header fits one row */
+html.aplus .wyt.slim .wy-eye .wl { display: none; }
+html.aplus .wyt.slim .wy-eye .ws { display: inline; }
+html.aplus .wyt.slim .wy-eye { padding: 0 16px; }
 .wy-pic { position: relative; flex: none; display: flex; flex-direction: column; }
 .wy-head { flex: none; position: relative; }
 .wy-psvg { flex: 1; min-height: 0; position: relative; }
@@ -300,3 +317,26 @@ html[data-tk-theme="dark"] .wy-coach button { border-color: rgba(0, 0, 0, .35); 
 
 /* the feedback dialog (sitefb.js #fbm) is above everything: a first-time tip must never cover its buttons */
 body:has(#fbm.open) .wy-coach { display: none !important; }
+
+/* narrow in A+ (a tab of its deck; A+ touch targets are 44 px): a compact header so the picture keeps its room (tool_read):
+   each reading's label sits above its value, the buttons are 48 px, less padding. Classic windows keep their 56 px controls */
+html.aplus .wyt.narrow .wy-fields { gap: 6px 12px; }
+html.aplus .wyt.narrow .wy-f { flex-direction: column; align-items: flex-start; gap: 2px; font-size: calc(14px * var(--z, 1)); line-height: 1.15; }
+html.aplus .wyt.narrow .wy-f button { min-height: 56px; min-width: 60px; padding: 0 10px; font-size: calc(26px * var(--z, 1)); }
+html.aplus .wyt.narrow .wy-f.big button { min-width: 84px; font-size: calc(30px * var(--z, 1)); }
+html.aplus .wyt.narrow .wy-vals { gap: 6px 10px; }
+html.aplus .wyt.narrow .wy-right { gap: 6px; }
+html.aplus .wyt.narrow .wy-seg { padding: 2px; border-radius: 14px; }
+html.aplus .wyt.narrow .wy-seg button, html.aplus .wyt.narrow .wy-tb, html.aplus .wyt.narrow .wy-set button { min-height: 56px; min-width: 56px; padding: 0 8px; }
+html.aplus .wyt.narrow .wy-eye { min-height: 56px; min-width: 56px; padding: 0 12px; }
+html.aplus .wyt.narrow .wy-top { padding: 4px 8px 4px 10px; }
+/* column headings over narrow columns (bundles in a deck tab): the name above, 44 px − + below, inside the column */
+.wyt .wy-head.tight .wy-colh { flex-wrap: wrap; align-content: center; gap: 2px 4px; height: calc(100% - 4px); top: 2px; padding: 0 2px; }
+.wyt .wy-head.tight .wy-colh span { display: block; order: -1; flex: 0 0 100%; text-align: center; font-size: calc(15px * var(--z, 1)); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html.aplus .wyt .wy-head.tight .wy-step { width: 44px; height: 44px; }
+/* a first-time tip never blocks the tool: taps go through it to the parts below, except on its own buttons */
+.wy-coach { pointer-events: none; } .wy-coach button, .wy-coach a { pointer-events: auto; }
+
+/* A+ sets button color to inherit for its own chrome; the kit's accent buttons keep their readable ink (tool audit A7) */
+html.aplus .wyt .wy-eye, html.aplus .wyt .wy-seg button[aria-pressed="true"], html.aplus body .panel.wyp .ph button.wyink[aria-pressed="true"],
+html.aplus body .panel.wyp .ph button.wyhelp:hover, html.aplus .wy-mbar button.wyink[aria-pressed="true"], html.aplus .wy-mbar button.wyhelp:hover { color: var(--accent-ink); }

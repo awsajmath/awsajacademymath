@@ -232,7 +232,7 @@
     },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    colAct(s, id, hint, label) { return { id: 'col', ic: 'palette', label: label || 'Colour', hint, colour: { get: () => s.col[id] || null, set: x => { if (x) s.col[id] = x; else delete s.col[id]; } } }; },
+    colAct(s, id, hint, label) { return { id: 'col', ic: 'palette', label: label || 'Color', hint, colour: { get: () => s.col[id] || null, set: x => { if (x) s.col[id] = x; else delete s.col[id]; } } }; },
     countAll(sh) { const G = geom(sh.n, sh.reg), on = sh.sm.length === G.sides.length && sh.vm.length === G.verts.length; sh.sm = on ? [] : G.sides.map((_, j) => j); sh.vm = on ? [] : G.verts.map((_, j) => j); return !on; },
     turn(sh, d) { sh.rot = ((sh.rot + d) % 360 + 360) % 360; },
     shapeActs(ctx, i) {
@@ -242,7 +242,7 @@
         { id: 'count', ic: 'tap', label: counted ? 'Hide the counting' : 'Count sides and corners', hint: 'Or tap each side and corner', pri: true, run: () => { this.countAll(sh); } },
         { id: 'sym', ic: 'split', label: sh.sym ? 'Hide the lines of symmetry' : 'Show lines of symmetry', hint: 'Fold on a line: both halves match', run: () => { sh.sym = !sh.sym; } },
         { id: 'turn', ic: 'reset', label: 'Turn 45°', hint: 'Or drag the round handle', run: () => this.turn(sh, 45) },
-        this.colAct(s, 'f' + i, 'Colour the shape')] };
+        this.colAct(s, 'f' + i, 'Color the shape')] };
     },
     sideActs(ctx, i, j) {
       const s = ctx.s, sh = s.shapes[i]; if (!sh) return null; ctx.sel = { s: i };
@@ -250,7 +250,7 @@
       return { title: `Side ${j + 1}`, acts: [
         { id: 'count', ic: 'tap', label: on ? 'Uncount this side' : 'Count this side', hint: 'Tap each side to count them', pri: true, run: () => toggle(sh.sm, j) },
         { id: 'eq', ic: 'mark', label: grp >= 0 ? 'Take the marks off' : 'Mark equal sides', hint: G.curve ? 'Only straight sides have a length' : same > 1 ? `${same} sides are this long` : 'No other side is this long', dis: !!G.curve && L0 < 0, why: 'A curved side cannot be matched', run: () => { if (grp >= 0) sh.eq.splice(grp, 1); else sh.eq.push(j); if (grp < 0) ctx.toast(same > 1 ? `${same} sides are the same length` : 'No other side is this long'); } },
-        this.colAct(s, 's' + i + '_' + j, 'Colour this side')] };
+        this.colAct(s, 's' + i + '_' + j, 'Color this side')] };
     },
     vertActs(ctx, i, j) {
       const s = ctx.s, sh = s.shapes[i]; if (!sh) return null; ctx.sel = { s: i };
@@ -259,13 +259,13 @@
       return { title: `Corner ${j + 1}`, acts: [
         { id: 'count', ic: 'tap', label: on ? 'Uncount this corner' : 'Count this corner', hint: 'Tap each corner to count them', pri: true, run: () => toggle(sh.vm, j) },
         { id: 'ang', ic: 'mark', label: shownA ? 'Hide the angle' : 'Show the angle', hint: 'Is it a right angle?', dis: a == null, why: 'A curve meets a line here: there is no angle to show', run: () => { toggle(sh.ang, j); if (!shownA) ctx.toast(what); } },
-        this.colAct(s, 'v' + i + '_' + j, 'Colour this corner')] };
+        this.colAct(s, 'v' + i + '_' + j, 'Color this corner')] };
     },
     groupActs(ctx, ref) {
       const s = ctx.s, sel = ref.ids.filter(i => i < s.shapes.length); if (!sel.length) return null; ctx.sel = { many: sel };
       const cs = sel.map(i => s.col['f' + i] || null), same = cs.every(x => x && x === cs[0]) ? cs[0] : null;
       return { title: `${sel.length} shape${sel.length === 1 ? '' : 's'} circled`, acts: [
-        { id: 'col', ic: 'palette', label: 'Colour them', hint: 'Show a group in one colour', pri: true, colour: { get: () => same, set: x => sel.forEach(i => { if (x) s.col['f' + i] = x; else delete s.col['f' + i]; }) } },
+        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show a group in one color', pri: true, colour: { get: () => same, set: x => sel.forEach(i => { if (x) s.col['f' + i] = x; else delete s.col['f' + i]; }) } },
         { id: 'count', ic: 'tap', label: 'Count sides and corners', hint: 'For every circled shape', run: () => { const on = !sel.every(i => { const sh = s.shapes[i], G = geom(sh.n, sh.reg); return sh.sm.length === G.sides.length && sh.vm.length === G.verts.length; }); sel.forEach(i => { const sh = s.shapes[i], G = geom(sh.n, sh.reg); sh.sm = on ? G.sides.map((_, j) => j) : []; sh.vm = on ? G.verts.map((_, j) => j) : []; }); } },
         { id: 'turn', ic: 'reset', label: 'Turn them 45°', hint: 'Each turns round its middle', run: () => sel.forEach(i => this.turn(s.shapes[i], 45)) }] };
     },

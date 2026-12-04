@@ -127,6 +127,7 @@ body.sheetmode #sheet{display:block}body.sheetmode #wrap{display:none}
 .hpage{aspect-ratio:210/296.5;overflow:hidden}
 .hpage .hframe{position:absolute;left:0;top:0;width:210mm;height:296.5mm;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
 .sheetmsg{color:#eee;font:18px Lexend,sans-serif;text-align:center;margin-top:80px;line-height:1.6}
+.sheetnote{color:#eee;font:14px Lexend,sans-serif;text-align:center;margin:4px auto 10px;max-width:900px}
 .sheetmsg a{color:#ffd84d}
 #guide{position:fixed;right:6px;top:6px;bottom:70px;width:min(330px,28vw);background:#f2f7ff;border:2px solid #1F5FA8;border-radius:12px;z-index:44;display:none;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.35)}
 #guide.open{display:flex}
@@ -190,7 +191,7 @@ body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(
    multiplied onto the page so it can tint the margin but never cover or fade a picture or a word */
 .sfocus{position:absolute;border:3px solid #FFC400;border-radius:10px;background:none;pointer-events:none;box-sizing:border-box;margin:0;padding:0;z-index:1;mix-blend-mode:multiply;animation:sglow 1.4s ease-in-out infinite alternate}
 @keyframes sglow{from{box-shadow:0 0 0 2px rgba(255,196,0,.30),0 0 10px 3px rgba(255,196,0,.40)}to{box-shadow:0 0 0 3px rgba(255,196,0,.45),0 0 16px 5px rgba(255,196,0,.55)}}
-@media print{.sfocus{display:none!important}}
+@media print{.sfocus,.sheetnote{display:none!important}}
 @keyframes glow{from{box-shadow:0 0 0 4px rgba(255,196,0,.30),0 0 14px 4px rgba(255,196,0,.40)}to{box-shadow:0 0 0 6px rgba(255,196,0,.45),0 0 28px 10px rgba(255,196,0,.65)}}
 /* the picked problem on a slide: an outline OUTSIDE the problem, no fill, and a small glow, so it never covers a neighbor */
 #stage .picked{outline:5px solid #FFC400;outline-offset:3px;border-radius:12px;animation:sglow 1.4s ease-in-out infinite alternate;position:relative;z-index:1}
@@ -431,3 +432,25 @@ body.inking .spage .sqfb{pointer-events:none;opacity:.2}
 /* an open tool set up for an earlier problem: which problem it shows, and the new problem's numbers in one tap */
 .panel .pnew{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;background:#fff6d6;border-bottom:2px solid #e0b400;padding:5px 10px;font:600 15px Andika,sans-serif;color:#5a4500}
 .panel .pnew button{font:700 15px Andika,sans-serif;border:2px solid #1F5FA8;background:#1F5FA8;color:#fff;border-radius:16px;padding:4px 12px;cursor:pointer;min-height:36px}
+
+/* ---------- icons: Lucide line icons (vendor/lucide.js), one optical size per bar (lessons/_kit/handoff/ICONS.md) ---------- */
+.lu{width:1.25em;height:1.25em;flex:none;vertical-align:-.25em;display:inline-block}
+#bar button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+#bar button[hidden]{display:none}
+#bar button .lu{width:22px;height:22px;vertical-align:middle}
+#bar button .lu.lu-s{width:16px;height:16px;margin-left:-3px}
+#bar #pdfLink button{display:inline-flex}
+#penpal button .lu{width:30px;height:30px}
+.panel .ph button{display:inline-flex;align-items:center;justify-content:center}
+.panel .ph button .lu{width:22px;height:22px}
+.panel>.rz .lu{width:18px;height:18px}
+#guide .gh button .lu{width:22px;height:22px;vertical-align:middle}
+#guide .gpos button{display:inline-flex;align-items:center;justify-content:center}
+#guide .gpos button .lu{width:18px;height:18px}
+#guide .gqfb .lu,.spage .sqfb .lu{width:15px;height:15px;vertical-align:middle}
+.piece>.pcchip button{display:inline-flex;align-items:center;justify-content:center}
+.piece>.pcchip button .lu{width:15px;height:15px}
+#ydhead .ypn button{display:inline-flex;align-items:center;gap:6px}
+#ydhead .ypn button .lu{width:20px;height:20px}
+.gbfb .lu,.gw .lu,#mgFb .lu{width:18px;height:18px;margin-right:4px}
+#guide .gqfb,.spage .sqfb{color:#1F4E8C}

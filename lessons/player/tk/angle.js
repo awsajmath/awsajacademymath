@@ -82,7 +82,7 @@
           : { id: 'deg', ic: 'eye', label: 'Show the degrees', hint: 'Or tap the ? at the top', pri: true, run: () => { ['d', 'a', 'b'].forEach(k => { s.rev[k] = true; }); } },
         { id: 'chk', ic: 'check', label: s.chk ? 'Take the corner away' : 'Right angle check', hint: 'A square corner: is the angle bigger or smaller?', run: () => { s.chk = !s.chk; if (s.chk) ctx.toast(s.deg === 90 ? 'It fits the corner: a right angle' : s.deg < 90 ? 'Smaller than the corner: acute' : 'Bigger than the corner'); } },
         { id: 'split', ic: s.split == null ? 'plus' : 'minus', label: s.split == null ? 'Split into 2 angles' : 'Make one angle', hint: s.split == null ? 'Then drag the middle arm' : 'Back to one angle', dis: s.deg < 2, why: 'The angle is too small to split', run: () => { s.split = s.split == null ? Math.max(1, Math.round(s.deg / 2)) : null; } },
-        W3.colAct(() => s.col[s.split == null ? 'arc' : 'a'] || null, c => this.setCol(ctx, s.split == null ? 'arc' : 'a', c), 'Colour the angle')] };
+        W3.colAct(() => s.col[s.split == null ? 'arc' : 'a'] || null, c => this.setCol(ctx, s.split == null ? 'arc' : 'a', c), 'Color the angle')] };
     },
     gripActs(ctx, k) {
       const s = ctx.s, st = s.pro ? 1 : 5; ctx.sel = { grip: k };
@@ -90,7 +90,7 @@
       return { title: ({ arm: 'The turning arm', base: 'The base arm', split: 'The split arm' })[k], acts: [
         { id: 'more', ic: 'plus', label: `Turn ${st}° more`, hint: 'Or drag the white circle', pri: true, dis: k === 'arm' && s.deg >= 360, why: 'It is a full turn', run: turn(st) },
         { id: 'less', ic: 'minus', label: `Turn ${st}° less`, hint: 'Or drag it back', dis: k === 'arm' && s.deg <= st, why: 'The angle cannot be smaller', run: turn(-st) },
-        W3.colAct(() => s.col['r' + k] || null, c => this.setCol(ctx, 'r' + k, c), 'Colour this arm')] };
+        W3.colAct(() => s.col['r' + k] || null, c => this.setCol(ctx, 'r' + k, c), 'Color this arm')] };
     },
     tap(ctx, el, at) {
       TK.closePops();

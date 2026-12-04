@@ -81,14 +81,14 @@
         has < 0 ? { id: 'pin', ic: 'plus', label: 'Put a pin here', hint: 'It shows the number on this mark', pri: true, dis: s.pins.length >= 6, why: 'Up to 6 pins', run: () => { s.pins.push(u); } }
           : { id: 'pin', ic: 'minus', label: 'Take the pin away', hint: 'The pin on this mark goes', run: () => { s.pins.splice(has, 1); } },
         { id: 'zero', ic: 'tap', label: 'Line up 0 with the ' + s.object, hint: 'Or drag the ruler', run: () => { s.rx = s.ox; } },
-        W3.colAct(() => s.col.ruler || null, c => this.setCol(ctx, 'ruler', c), 'Colour the ruler')] };
+        W3.colAct(() => s.col.ruler || null, c => this.setCol(ctx, 'ruler', c), 'Color the ruler')] };
     },
     objActs(ctx) {
       const s = ctx.s, a = val(s, s.ox), lined = Math.abs(a) < 1e-6; ctx.sel = { obj: true };
       return { title: 'The ' + s.object, acts: [
         { id: 'zero', ic: 'tap', label: 'Line up at 0', hint: 'Or drag the ' + s.object + ' to 0', pri: !lined, dis: lined, why: 'It starts at 0 already', run: () => { s.ox = s.rx; } },
         { id: 'away', ic: 'next', label: 'Start it at 2', hint: 'Count on from 2 to find the length', run: () => { s.ox = s.rx + Math.min(2, s.len - s.olen) * P(s); } },
-        W3.colAct(() => s.col.obj || null, c => this.setCol(ctx, 'obj', c), 'Colour the ' + s.object)] };
+        W3.colAct(() => s.col.obj || null, c => this.setCol(ctx, 'obj', c), 'Color the ' + s.object)] };
     },
     tap(ctx, el, at) {
       TK.closePops();

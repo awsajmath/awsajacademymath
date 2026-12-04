@@ -186,7 +186,7 @@
         { id: 'one', ic: 'plus', label: 'Put one here', hint: 'From the ' + (s.mode === 'build' ? 'bag' : 'pile') + '. Or drag one', pri: true, dis: !more, why: 'The pile is empty', run: () => { if (s.mode === 'build') s.it.push({ id: s.nid++, loc: c }); else this.moveTo(ctx, [at(s, -1).pop().id], c); } },
         { id: 'back', ic: 'minus', label: 'Take one back', hint: s.mode === 'build' ? 'Back into the bag' : 'Back to the pile', dis: !here.length, why: 'It is empty', run: () => { this.moveTo(ctx, [here[here.length - 1].id], -1); } },
         { id: 'give', ic: 'split', label: 'Give one away', hint: 'To the smallest share', dis: !here.length || nC(s) < 2, why: here.length ? 'Only one ' + P[0] : 'It is empty', run: () => { const cs = counts(s); let m = -1; cs.forEach((n, i) => { if (i !== c && (m < 0 || n < cs[m])) m = i; }); this.moveTo(ctx, [here[here.length - 1].id], m); } },
-        W2.colAct(() => s.col['g' + c] || null, col => this.setCol(ctx, 'g' + c, col), 'Colour this ' + (s.mode === 'group' ? 'hoop' : P[0]))] };
+        W2.colAct(() => s.col['g' + c] || null, col => this.setCol(ctx, 'g' + c, col), 'Color this ' + (s.mode === 'group' ? 'hoop' : P[0]))] };
     },
     itActs(ctx, i) {
       const s = ctx.s, x = s.it.find(o => o.id === i); if (!x) return null; ctx.sel = { ids: [i] };
@@ -194,7 +194,7 @@
       const acts = x.loc < 0 ? [{ id: 'deal', ic: 'fwd', label: 'Deal it', hint: 'To the next ' + (s.mode === 'group' ? 'group' : PLN[s.plate][0]) + '. Or drag it', pri: true, close: true, run: () => { this.moveTo(ctx, [i], s.mode === 'group' ? Math.max(0, s.hoops - 1) : s.turn); if (s.mode !== 'group') s.turn = (s.turn + 1) % s.G; } }]
         : [{ id: 'back', ic: 'minus', label: s.mode === 'build' ? 'Put it back in the bag' : 'Put it back in the pile', hint: 'Or drag it to the pile', pri: true, close: true, run: () => { this.moveTo(ctx, [i], -1); } },
           { id: 'next', ic: 'fwd', label: 'Move it to the next one', hint: 'Or drag it to another ' + (s.mode === 'group' ? 'hoop' : PLN[s.plate][0]), close: true, dis: nC(s) < 2, why: 'There is only one', run: () => { this.moveTo(ctx, [i], (x.loc + 1) % nC(s)); } }];
-      acts.push(W2.colAct(() => s.col['o' + i] || null, c => this.setCol(ctx, 'o' + i, c), 'Colour this one'));
+      acts.push(W2.colAct(() => s.col['o' + i] || null, c => this.setCol(ctx, 'o' + i, c), 'Color this one'));
       return { title: nm, acts };
     },
     ringActs(ctx, ref) {
@@ -202,7 +202,7 @@
       const acts = [];
       if (s.mode === 'group') acts.push({ id: 'group', ic: 'join', label: 'Make them a group', hint: `A new hoop. Groups of ${s.E}?`, pri: true, close: true, run: () => { this.moveTo(ctx, ref.ids, s.hoops); } });
       acts.push({ id: 'back', ic: 'minus', label: s.mode === 'build' ? 'Put them back in the bag' : 'Put them back in the pile', hint: 'All the circled ones', pri: s.mode !== 'group', close: true, run: () => { this.moveTo(ctx, ref.ids, -1); } });
-      acts.push(W2.colAct(() => s.col['o' + ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, c)), 'Show them in one colour', 'Colour them'));
+      acts.push(W2.colAct(() => s.col['o' + ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'o' + i, c)), 'Show them in one color', 'Color them'));
       return { title: `${ref.ids.length} circled`, acts };
     },
     tap(ctx, el, at2) {
@@ -232,7 +232,7 @@
       { demo: 'tap', say: 'Tap the pile. Deal one at a time, one for each.', show: ctx => ({ tap: true, pts: [def.pileC(ctx)] }) },
       { demo: 'drag', say: 'Drag one onto a plate, or back to the pile.', show: ctx => ({ pts: [def.itC(ctx, -1) || def.pileC(ctx), def.plateC(ctx, 0)] }) },
       { demo: 'tap', say: 'Tap a plate to put one here, take one back or give one away.', show: ctx => ({ tap: true, pts: [def.plateC(ctx, 0)] }) },
-      { demo: 'circle', say: 'Draw a ring around some to group or colour them.', show: ctx => ({ pts: ellipse(ctx, 200, 80, 180, 50) }) },
+      { demo: 'circle', say: 'Draw a ring around some to group or color them.', show: ctx => ({ pts: ellipse(ctx, 200, 80, 180, 50) }) },
       { demo: 'field', say: 'Tap a ? at the top to see the number.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button.q') || elC(ctx, '.wy-f button')] }) },
     ],
     tips: ['Deal one by one: "one for you, one for you". The shares are always equal; a remainder too small for one each is left over.',

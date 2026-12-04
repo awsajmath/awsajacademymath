@@ -1,0 +1,72 @@
+{
+ "RUNG.counting-place-value.PK rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.counting-place-value.PK rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.counting-place-value.K rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3
+ },
+ "RUNG.counting-place-value.K rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.counting-place-value.G1 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.counting-place-value.G1 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.counting-place-value.G2 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.counting-place-value.G2 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 4
+ },
+ "RUNG.counting-place-value.G3 rung-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1
+ },
+ "RUNG.counting-place-value.G3 rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.counting-place-value.G4 rung-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 4
+ },
+ "RUNG.counting-place-value.G4 rung-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 4
+ },
+ "RUNG.counting-place-value.G5 rung-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2
+ },
+ "RUNG.counting-place-value.G5 rung-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2
+ }
+}

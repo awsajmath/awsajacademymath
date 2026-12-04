@@ -1,0 +1,68 @@
+/* One look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist). Loaded by assess.js.
+   Strand assessment violet, unit and rung assessments teal, the last day (STOP) and the CCSS assessment red.
+   Plain cards; the color is a stripe on the left and the filled buttons. */
+:root { --as-v: #6B4FBB; --as-v-bg: #F1EDFB; --as-t: #0F7C7A; --as-t-bg: #E6F4F3; --as-r: #B3261E; --as-r-bg: #FCEAE8;
+  --as-card: #fff; --as-ink: #1A1614; --as-ink2: #4F473F; --as-line: #E0D8CC; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --as-v-bg: #2A2244; --as-t-bg: #123433; --as-r-bg: #3A1714;
+  --as-card: #1C232B; --as-ink: #E8ECF0; --as-ink2: #AEB8C2; --as-line: #35404C; } }
+
+.as-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); border: 1px solid var(--as-line); border-radius: 14px;
+  overflow: hidden; background: var(--as-card); margin: 8px 0 10px; position: relative; }
+.as-step { padding: 10px 12px 12px; border-left: 6px solid var(--as-t); background: var(--as-card); min-width: 0; }
+.as-step.as-strand { border-left-color: var(--as-v); background: var(--as-v-bg); }
+.as-step.as-stop { border-left-color: var(--as-r); background: var(--as-r-bg); }
+.as-when { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--as-t); margin-bottom: 4px; }
+.as-strand .as-when { color: var(--as-v); } .as-stop .as-when { color: var(--as-r); }
+.as-num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--as-t); color: #fff; font-size: 14px; flex: none; }
+.as-strand .as-num { background: var(--as-v); } .as-stop .as-num { background: var(--as-r); }
+.as-what { font-weight: 700; font-size: 16px; margin-bottom: 8px; color: var(--as-ink); }
+.as-btns { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.as-b { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 12px; background: var(--as-t); color: #fff !important;
+  font-weight: 700; font-size: 15px; text-decoration: none; line-height: 1.15; }
+.as-b:hover { filter: brightness(1.12); }
+.as-b.as-v { background: var(--as-v); } .as-b.as-r { background: var(--as-r); }
+.as-b.as-key { background: var(--as-card); color: var(--as-t) !important; border: 2px solid currentColor; padding: 0 12px; }
+.as-strand .as-b.as-key, .as-spanel .as-b.as-key { color: var(--as-v) !important; }
+.as-stop .as-b.as-key { color: var(--as-r) !important; }
+.as-none { font-size: 14px; color: var(--as-ink2); }
+/* Keys: one small menu instead of key chips */
+.as-keys { position: relative; display: inline-block; }
+.as-keys > summary { list-style: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border-radius: 12px; cursor: pointer;
+  border: 2px solid currentColor; color: var(--as-t); font-weight: 700; font-size: 15px; background: var(--as-card); }
+.as-strand .as-keys > summary, .as-spanel .as-keys > summary { color: var(--as-v); }
+.as-keys > summary::-webkit-details-marker { display: none; }
+.as-keys > summary::after { content: '▾'; font-size: 12px; }
+.as-keys .as-menu { position: absolute; z-index: 30; top: calc(100% + 4px); left: 0; display: flex; flex-direction: column; gap: 6px; padding: 8px;
+  background: var(--as-card); border: 1px solid var(--as-line); border-radius: 12px; box-shadow: 0 8px 22px rgba(0,0,0,.16); min-width: 150px; }
+/* the strand assessment panel (once at the top of a strand) */
+.as-spanel { background: var(--as-v-bg); border-left: 8px solid var(--as-v); border-radius: 14px; padding: 12px 14px; margin: 10px 0 12px; }
+.as-spanel h3 { margin: 0 0 4px; font-size: 21px; color: var(--as-v); }
+.as-spanel p { margin: 0 0 10px; font-size: 15.5px; color: var(--as-ink); }
+/* the checklist button and its pop-up */
+.as-ckwrap { position: absolute; top: 8px; right: 10px; }
+.as-strip { padding-top: 0; }
+.as-ck { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--as-line);
+  background: var(--as-card); color: var(--as-ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.as-ck b { background: var(--as-t-bg); color: var(--as-t); border-radius: 6px; padding: 0 6px; }
+.as-pop { position: absolute; z-index: 1000; width: min(340px, calc(100vw - 16px)); background: var(--as-card); color: var(--as-ink); border: 1px solid var(--as-line);
+  border-top: 6px solid var(--as-t); border-radius: 14px; box-shadow: 0 12px 30px rgba(0,0,0,.2); padding: 10px 12px; font: 15px/1.35 Lexend, 'Segoe UI', system-ui, sans-serif; }
+.as-ph { display: block; font-size: 16px; margin: 0 0 6px; }
+.as-pi { display: flex; align-items: center; gap: 10px; padding: 8px; border-radius: 10px; border-left: 5px solid var(--as-t); margin: 6px 0; background: var(--as-t-bg); cursor: pointer; }
+.as-pi.as-strand { border-left-color: var(--as-v); background: var(--as-v-bg); } .as-pi.as-stop, .as-pi.as-ccss { border-left-color: var(--as-r); background: var(--as-r-bg); }
+.as-pi input { width: 22px; height: 22px; accent-color: var(--as-t); flex: none; }
+.as-pi span { flex: 1; font-weight: 600; } .as-pi small { display: block; font-weight: 400; color: var(--as-ink2); font-size: 13px; }
+.as-pi a { color: var(--as-t); font-weight: 700; text-decoration: none; padding: 4px 8px; border-radius: 8px; border: 1px solid currentColor; }
+.as-pn { margin: 6px 0 0; font-size: 13px; color: var(--as-ink2); }
+/* "More assessments" (grade level rung assessments), closed by default */
+.as-more { margin: 4px 0 8px; }
+.as-more > summary { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border: 1px dashed var(--as-t);
+  border-radius: 10px; color: var(--as-t); font-weight: 600; font-size: 14.5px; list-style: none; }
+.as-more > summary::-webkit-details-marker { display: none; }
+.as-more > summary::before { content: '▸'; } .as-more[open] > summary::before { content: '▾'; }
+.as-more .as-mrow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 8px 0 0; font-size: 14px; color: var(--as-ink2); }
+/* the STOP line after a unit's last lesson */
+.as-stopline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border-left: 8px solid var(--as-r); background: var(--as-r-bg); color: var(--as-r);
+  border-radius: 12px; padding: 8px 12px; margin: 8px 0; font-weight: 700; }
+.as-stopline .as-btns { margin-left: auto; }
+@media (max-width: 560px) { .as-ckwrap { position: static; padding: 8px 12px 0; } .as-strip { grid-template-columns: 1fr; } }
+@media print { .as-ck, .as-ckwrap, .as-keys { display: none; } }

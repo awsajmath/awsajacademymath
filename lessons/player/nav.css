@@ -96,7 +96,77 @@ body.navprint #printBtn{display:none}
 .pp-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
 .pp-row .ic{font-size:24px;width:30px;text-align:center;flex:none}
 .pp-row b{display:block;font:700 16px Lexend,sans-serif}.pp-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
+.st-opts{display:flex;flex-direction:column;gap:6px;margin:10px 0 4px;padding:8px;border:2px dashed #9fb3d1;border-radius:12px;background:#fbfcfe;color:#1b1b1b}
+.st-opts .st-h{font:700 14px Lexend,sans-serif;color:#1F4E8C;padding:0 2px}
+.st-opts .pp-row{min-height:56px;box-sizing:border-box;background:#fff;color:#1b1b1b}
+.st-opts .pp-row:has(input:checked){background:#e6f4ea;border-color:#2E7D32}
+/* teacher wording switches (what the teacher wording includes; data-tw / data-twpre) */
+.tw-opts{margin:8px 0 2px;padding:8px 10px 10px;background:#f7f9fc;border:2px solid #c9d6ea;border-radius:12px;color:#1b1b1b}
+.tw-h{font:700 15px Lexend,sans-serif;color:#1F4E8C;display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.tw-h .lu,.tw-gh .lu,.tw-pre .lu{width:20px;height:20px;flex:none}
+.tw-pre{display:flex;gap:6px;margin-bottom:6px}
+.tw-pre button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;gap:6px;font:700 15px Lexend,sans-serif;background:#fff;border:2px solid #1F4E8C;color:#1F4E8C;border-radius:10px;padding:6px;cursor:pointer}
+.tw-pre button:hover{background:#e7f0fb}
+.tw-g{margin-top:6px}.tw-gh{font:700 13px Lexend,sans-serif;color:#333;text-transform:uppercase;letter-spacing:.04em;display:flex;align-items:center;gap:6px;margin:4px 2px}
+.tw-sw{display:flex;align-items:center;gap:10px;min-height:56px;background:#fff;border:2px solid #d5deeb;border-radius:10px;padding:6px 10px;margin:4px 0;cursor:pointer;position:relative}
+.tw-sw input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.tw-tr{flex:none;width:46px;height:26px;border-radius:13px;background:#9aa7b8;position:relative;transition:background .15s}
+.tw-tr::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.35);transition:left .15s}
+.tw-sw input:checked + .tw-tr{background:#1F4E8C}.tw-sw input:checked + .tw-tr::after{left:23px}
+.tw-sw input:focus-visible + .tw-tr{outline:3px solid #ffc400;outline-offset:2px}
+.tw-sw b{display:block;font:700 15px Lexend,sans-serif;color:#1b1b1b}.tw-sw small{display:block;font:12px Lexend,sans-serif;color:#555}
 .pp-go{display:block;width:100%;margin:10px 0 6px;background:#1F4E8C;color:#fff;border:0;border-radius:12px;padding:12px;font:700 19px Lexend,sans-serif;cursor:pointer}
 .pp-go small{display:block;font:400 12.5px Lexend,sans-serif;color:#dbe7f7;margin-top:2px}
 .pp-go:disabled{background:#9aa7b8;cursor:default}
 .pp-more{font:13px Lexend,sans-serif;color:#555;margin:2px 2px 4px}.pp-more .npo{display:inline;border:0;padding:0}
+
+/* Teach | Additional supports (Tim, 28 Nov): Point first (one line), Say biggest, Do, Watch for, For the class; then the
+   coloured "Additional supports:" strip (a chip per support) and the folded supports section (classic) */
+#guide .tws-pt{background:#f4ecfa;border-left:5px solid #6a1b9a;border-radius:6px;padding:6px 10px;margin:4px 0 8px;font-size:14.5px;color:#2b1840}
+#guide .tws-pt .tws-pl{color:#6a1b9a}#guide .tws-pt p{display:inline;margin:0}
+#guide .tws-wic{background:#c62828;font-size:14px}#guide .tws-wt{padding-top:3px}#guide .tws-wh{color:#c62828}#guide .tws-wt .rs{color:#c62828}
+#guide .tws-stu .tws-stuh{display:block;font:700 11.5px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1f4e8c;margin-bottom:2px}
+#guide .tws-stu{margin:10px 0 4px}
+#guide .tws-more[hidden]{display:none}
+#guide .tws-moreb{font:600 13.5px Lexend,sans-serif;border:1px solid #2e7d32;background:#fff;color:#1e6b28;border-radius:8px;padding:6px 12px;min-height:44px;cursor:pointer;margin:0 0 6px 38px}
+#guide .gsupstrip{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 4px;padding:7px 10px;border-radius:10px;background:#fff1e1;border:2px solid #b35300}
+#guide .gss-l{font:700 14px Lexend,sans-serif;color:#7a3500;margin-right:2px}
+#guide .gss-c{font:600 14px Lexend,sans-serif;min-height:44px;padding:4px 14px;border-radius:22px;border:2px solid #b35300;background:#fff;color:#7a3500;cursor:pointer}
+#guide .gss-c:hover{background:#b35300;color:#fff}#guide .gss-c:focus-visible,#guide .tws-moreb:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+#guide details.gsplit{margin:6px 0 4px;border:2px solid #b35300;border-radius:10px;background:#fffaf3}
+#guide details.gsplit>summary{list-style:none;cursor:pointer;min-height:44px;padding:8px 12px;font:700 15px Lexend,sans-serif;color:#7a3500;display:flex;align-items:center;gap:8px;border-radius:8px}
+#guide details.gsplit>summary::-webkit-details-marker{display:none}
+#guide details.gsplit>summary::after{content:"Open ▸";margin-left:auto;font:400 12.5px Lexend,sans-serif;white-space:nowrap}#guide details.gsplit .gsp-t{flex:1 1 auto}
+#guide details.gsplit[open]>summary{background:#b35300;color:#fff;border-radius:8px 8px 0 0}#guide details.gsplit[open]>summary::after{content:"Close ▾"}
+#guide details.gsplit>summary:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+.gsp-n,.tbadge{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#b35300;color:#fff;font:700 12.5px Lexend,sans-serif}
+.tbadge[hidden]{display:none}
+#guide details.gsplit[open]>summary .gsp-n{background:#fff;color:#b35300}
+#guide .gsup-body{padding:4px 10px 8px}
+.gsi{border-radius:8px;padding:6px 10px;margin:6px 0;background:#fff;border-left:5px solid #b35300}
+.gsi .gsih{font:700 12.5px Lexend,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#7a3500;margin:0 0 3px}
+.gsi .gsit{margin:2px 0}.gsi .gsit p{margin:0}
+.gsi-np{border-left-color:#1f6b4a}.gsi-np .gsih{color:#1f6b4a}
+.gsi-cv{border-left-color:#2e7d5b}.gsi-cv .gsih{color:#1f6b4a}
+.gsi-stuck{border-left-color:#2E7D32}.gsi-stuck .gsih{color:#1e6b28}
+#guide .gsi-cv details.gsupport{margin:4px 0;border:0;background:transparent}#guide .gsi-cv details.gsupport>summary{display:none}#guide .gsi-cv details.gsupport h5,#guide .gsi-cv details.gsupport p,#guide .gsi-cv details.gsupport ol,#guide .gsi-cv details.gsupport ul,#guide .gsi-cv details.gsupport .gtools{margin-left:0;margin-right:0}
+.gsi-flash{animation:gsiflash 1.2s ease}
+@keyframes gsiflash{0%,40%{box-shadow:0 0 0 4px #F2B705}100%{box-shadow:0 0 0 0 transparent}}
+.gbnp{font:600 14px Lexend,sans-serif;min-height:52px;padding:4px 14px;border-radius:10px;border:2px solid #1f6b4a;background:#eef8f2;color:#1f6b4a;cursor:pointer;white-space:nowrap}
+.gbnp:hover{background:#1f6b4a;color:#fff}
+
+/* Lucide icons (vendor/lucide.js): one size per bar, centered */
+.lu{width:1.25em;height:1.25em;flex:none;vertical-align:-.25em;display:inline-block}
+#navbar .nb .ni{display:inline-flex}
+#navbar .nb .ni .lu{width:22px;height:22px}
+.navpop .nph b{display:inline-flex;align-items:center;gap:8px}
+.navpop .npx{display:inline-flex;align-items:center;justify-content:center}
+.navpop .npx .lu{width:22px;height:22px}
+.navpop .seg button .lu{width:18px;height:18px}
+.npi .ic .lu,.pp-row .ic .lu{width:24px;height:24px;vertical-align:middle}
+.twlay button b .lu{width:18px;height:18px}
+.pp-go .lu{width:20px;height:20px}
+.npo .lu.lu-s{width:14px;height:14px}
+#guide .tws-chip .car .lu{width:14px;height:14px;vertical-align:-2px}
+#guide .tws-moreb .lu,#guide .tws-all .lu{width:16px;height:16px;vertical-align:-3px}
+#guide .gsp-t .lu{width:20px;height:20px;vertical-align:-4px}

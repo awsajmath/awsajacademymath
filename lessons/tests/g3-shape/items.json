@@ -1,0 +1,1490 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G3.G.1",
+ "name": "Shape",
+ "grade": "G3",
+ "strand": "Geometry",
+ "slug": "g3-shape",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "G3_Polygons",
+     "title": "Polygons",
+     "week": "W28",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Triangles",
+     "title": "Triangles",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Quadrilaterals",
+     "title": "Quadrilaterals",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1",
+      "5.G.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Quadrilaterals as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-shape/standard-pre.pdf",
+     "key": "g3-shape/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_G_1-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "This polygon has 8 straight sides. Write the name.",
+       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "octagon; equal",
+       "accept": [
+        "octagon; equal",
+        "octagon, equal"
+       ],
+       "paper_answer": "octagon; equal",
+       "answer_full": "octagon; equal",
+       "points": 1,
+       "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is an ___ . Its sides are equal different",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the triangles.",
+       "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; E",
+       "accept": [
+        "A; C; E",
+        "A, C, E",
+        "a; c; e"
+       ],
+       "paper_answer": "A, C, E",
+       "answer_full": "A, C, E",
+       "points": 1,
+       "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Name the triangle.",
+       "form_prompt": "Name the triangle. It is ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "equilateral",
+       "accept": [
+        "equilateral"
+       ],
+       "paper_answer": "equilateral",
+       "answer_full": "equilateral",
+       "points": 1,
+       "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the rectangles, rhombuses and squares.",
+       "form_prompt": "Circle all the rectangles, rhombuses and squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "qgrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle the name of the shape.",
+       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square",
+       "points": 1,
+       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "square rectangle rhombus",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-shape/standard-post.pdf",
+     "key": "g3-shape/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_G_1-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pentagon",
+       "accept": [
+        "pentagon"
+       ],
+       "paper_answer": "pentagon",
+       "answer_full": "pentagon",
+       "points": 1,
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Is this shape a polygon? Circle.",
+       "form_prompt": "Is this shape a polygon? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. It has a curved side.",
+       "points": 1,
+       "help": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-2.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the isosceles triangles.",
+       "form_prompt": "Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A and C",
+       "accept": [
+        "A and C",
+        "a and c"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C (D has 3 equal sides: equilateral)",
+       "points": 1,
+       "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 5",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "form_prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) equilateral",
+        "b) isosceles",
+        "c) scalene"
+       ],
+       "answer": "c) scalene",
+       "accept": [
+        "c) scalene",
+        "c",
+        "scalene"
+       ],
+       "paper_answer": "c) scalene",
+       "answer_full": "c) scalene",
+       "points": 1,
+       "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle the name of the shape.",
+       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "parallelogram",
+       "answer_full": "parallelogram",
+       "points": 1,
+       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "rhombus parallelogram trapezoid",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-5.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Count the right angles.",
+       "form_prompt": "Count the right angles. ___ right angles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ right angles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W30",
+   "lessons": [
+    {
+     "id": "G3_Polygons",
+     "title": "Polygons",
+     "week": "W28",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Triangles",
+     "title": "Triangles",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Quadrilaterals",
+     "title": "Quadrilaterals",
+     "week": "W30",
+     "codes": [
+      "3.G.A.1",
+      "5.G.B.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 12,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Quadrilaterals as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-shape/priority-pre.pdf",
+     "key": "g3-shape/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_G_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "This polygon has 8 straight sides. Write the name.",
+       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "octagon; equal",
+       "accept": [
+        "octagon; equal",
+        "octagon, equal"
+       ],
+       "paper_answer": "octagon; equal",
+       "answer_full": "octagon; equal",
+       "points": 1,
+       "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is an ___ . Its sides are equal different",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the triangles.",
+       "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; E",
+       "accept": [
+        "A; C; E",
+        "A, C, E",
+        "a; c; e"
+       ],
+       "paper_answer": "A, C, E",
+       "answer_full": "A, C, E",
+       "points": 1,
+       "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Name the triangle.",
+       "form_prompt": "Name the triangle. It is ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "equilateral",
+       "accept": [
+        "equilateral"
+       ],
+       "paper_answer": "equilateral",
+       "answer_full": "equilateral",
+       "points": 1,
+       "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the rectangles, rhombuses and squares.",
+       "form_prompt": "Circle all the rectangles, rhombuses and squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W30",
+        "problem": "Exit ticket 1",
+        "helper": "qgrid"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle the name of the shape.",
+       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square",
+       "points": 1,
+       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "square rectangle rhombus",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W30",
+        "problem": "You Do 1",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-shape/priority-post.pdf",
+     "key": "g3-shape/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G3_G_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pentagon",
+       "accept": [
+        "pentagon"
+       ],
+       "paper_answer": "pentagon",
+       "answer_full": "pentagon",
+       "points": 1,
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Is this shape a polygon? Circle.",
+       "form_prompt": "Is this shape a polygon? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. It has a curved side.",
+       "points": 1,
+       "help": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the isosceles triangles.",
+       "form_prompt": "Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A and C",
+       "accept": [
+        "A and C",
+        "a and c"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C (D has 3 equal sides: equilateral)",
+       "points": 1,
+       "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 5",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "form_prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) equilateral",
+        "b) isosceles",
+        "c) scalene"
+       ],
+       "answer": "c) scalene",
+       "accept": [
+        "c) scalene",
+        "c",
+        "scalene"
+       ],
+       "paper_answer": "c) scalene",
+       "answer_full": "c) scalene",
+       "points": 1,
+       "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle the name of the shape.",
+       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "parallelogram",
+       "answer_full": "parallelogram",
+       "points": 1,
+       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "rhombus parallelogram trapezoid",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W30",
+        "problem": "You Do 2",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Count the right angles.",
+       "form_prompt": "Count the right angles. ___ right angles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ right angles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W29",
+   "lessons": [
+    {
+     "id": "G3_Triangles",
+     "title": "Triangles",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.G.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Triangles as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g3-shape/essential-pre.pdf",
+     "key": "g3-shape/essential-pre-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G3_G_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the triangles.",
+       "form_prompt": "Circle all the triangles. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C; E",
+       "accept": [
+        "A; C; E",
+        "A, C, E",
+        "a; c; e"
+       ],
+       "paper_answer": "A, C, E",
+       "answer_full": "A, C, E",
+       "points": 1,
+       "help": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the triangles.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Name the triangle.",
+       "form_prompt": "Name the triangle. It is ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "equilateral",
+       "accept": [
+        "equilateral"
+       ],
+       "paper_answer": "equilateral",
+       "answer_full": "equilateral",
+       "points": 1,
+       "help": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the triangle.\" Point to the picture. Read the answer line: \"It is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "form_prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) equilateral",
+        "b) isosceles",
+        "c) scalene"
+       ],
+       "answer": "c) scalene",
+       "accept": [
+        "c) scalene",
+        "c",
+        "scalene"
+       ],
+       "paper_answer": "c) scalene",
+       "answer_full": "c) scalene",
+       "points": 1,
+       "help": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g3-shape/essential-post.pdf",
+     "key": "g3-shape/essential-post-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G3_G_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Circle all the isosceles triangles.",
+       "form_prompt": "Circle all the isosceles triangles. (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A and C",
+       "accept": [
+        "A and C",
+        "a and c"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C (D has 3 equal sides: equilateral)",
+       "points": 1,
+       "help": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the isosceles triangles.\" Point to the picture. Read the answer line: \"blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 5",
+        "helper": "row"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. Sides must be straight.",
+       "points": 1,
+       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G3_G_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?",
+       "form_prompt": "A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) equilateral",
+        "b) isosceles",
+        "c) scalene"
+       ],
+       "answer": "b) isosceles",
+       "accept": [
+        "b) isosceles",
+        "b",
+        "isosceles"
+       ],
+       "paper_answer": "b) isosceles",
+       "answer_full": "b) isosceles",
+       "points": 1,
+       "help": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\" Read the choices: \"a) equilateral\", \"b) isosceles\", \"c) scalene\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) equilateral b) isosceles c) scalene",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g3-shape/paper/G3_G_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

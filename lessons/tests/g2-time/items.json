@@ -1,0 +1,1773 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G2.MD.4",
+ "name": "Time",
+ "grade": "G2",
+ "strand": "Measurement",
+ "slug": "g2-time",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W22",
+   "lessons": [
+    {
+     "id": "G2_Tell_the_time_to_5_minutes",
+     "title": "Tell the time to 5 minutes",
+     "week": "W20",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Read_time_on_a_digital_clock",
+     "title": "Read time on a digital clock",
+     "week": "W21",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Use_am_and_pm",
+     "title": "Use am and pm",
+     "week": "W21",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Years_months_and_days",
+     "title": "Years, months and days",
+     "week": "W21",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Days_and_hours",
+     "title": "Days and hours",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Minutes_and_seconds",
+     "title": "Minutes and seconds",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Units_of_time",
+     "title": "Units of time",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Years_months_and_days as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Days_and_hours as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Minutes_and_seconds as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Units_of_time as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Years_months_and_days as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Days_and_hours as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Minutes_and_seconds as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Units_of_time as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-time/standard-pre.pdf",
+     "key": "g2-time/standard-pre-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G2_MD_4-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 5",
+       "accept": [
+        "10; 5",
+        "10, 5"
+       ],
+       "paper_answer": "10 minutes past 5",
+       "answer_full": "10 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "10"
+       }
+      },
+      {
+       "id": "G2_MD_4-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 45",
+       "accept": [
+        "8; 45",
+        "8, 45"
+       ],
+       "paper_answer": "8:45",
+       "answer_full": "8:45",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "G2_MD_4-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:55",
+       "accept": [
+        "7:55"
+       ],
+       "paper_answer": "7:55 a.m",
+       "answer_full": "7:55 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "55"
+       }
+      },
+      {
+       "id": "G2_MD_4-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Find the days in 4 weeks.",
+       "form_prompt": "Find the days in 4 weeks. 4 × 7 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "28",
+       "accept": [
+        "28"
+       ],
+       "paper_answer": "28 days",
+       "answer_full": "28 days",
+       "points": 1,
+       "help": "Say: \"Find the days in 4 weeks.\" Point to the picture. Read the answer line: \"4 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the days in 4 weeks.\" Point to the picture. Read the answer line: \"4 × 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 × 7 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": "weeks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_4-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 1 day = (a) ___ hours 1 week = (b) ___ days Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 7",
+       "accept": [
+        "24; 7",
+        "24, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "24; 7",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"1 day = blank hours 1 week = blank days\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 day = blank hours 1 week = blank days\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 day = ___ hours 1 week = ___ days",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Days_and_hours",
+        "title": "Days and hours",
+        "url": "/lessons/g2-days-and-hours/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_4-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Read the stopwatch. Write the time.",
+       "form_prompt": "Read the stopwatch. Write the time. (a) ___ minutes and (b) ___ seconds Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 25",
+       "accept": [
+        "3; 25",
+        "3, 25"
+       ],
+       "paper_answer": "3 minutes and 25 seconds",
+       "answer_full": "3 minutes and 25 seconds",
+       "points": 1,
+       "help": "Say: \"Read the stopwatch. Write the time.\" Point to the picture. Read the answer line: \"blank minutes and blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Read the stopwatch. Write the time.\" Point to the picture. Read the answer line: \"blank minutes and blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes and ___ seconds",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Minutes_and_seconds",
+        "title": "Minutes and seconds",
+        "url": "/lessons/g2-minutes-and-seconds/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "stopwatch"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_4-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Order the times. Start with the shortest. Write the letters.",
+       "form_prompt": "Order the times. Start with the shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "B; C; A",
+       "accept": [
+        "B; C; A",
+        "B, C, A",
+        "b; c; a"
+       ],
+       "paper_answer": "B, C, A",
+       "answer_full": "B, C, A",
+       "points": 1,
+       "help": "Say: \"Order the times. Start with the shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order the times. Start with the shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Units_of_time",
+        "title": "Units of time",
+        "url": "/lessons/g2-units-of-time/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "tcards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-time/standard-post.pdf",
+     "key": "g2-time/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "G2_MD_4-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40; 5",
+       "accept": [
+        "40; 5",
+        "40, 5"
+       ],
+       "paper_answer": "40 minutes past 5",
+       "answer_full": "40 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-1.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W20",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "40"
+       }
+      },
+      {
+       "id": "G2_MD_4-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 45",
+       "accept": [
+        "7; 45",
+        "7, 45"
+       ],
+       "paper_answer": "7:45",
+       "answer_full": "7:45",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-2.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "G2_MD_4-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:15",
+       "accept": [
+        "7:15"
+       ],
+       "paper_answer": "7:15 a.m",
+       "answer_full": "7:15 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-3.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W21",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "15"
+       }
+      },
+      {
+       "id": "G2_MD_4-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. A year has (a) ___ days. A leap year has (b) ___ days. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "365; 366",
+       "accept": [
+        "365; 366",
+        "365, 366"
+       ],
+       "paper_answer": "366",
+       "answer_full": "365; 366",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"A year has blank days. A leap year has blank days.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"A year has blank days. A leap year has blank days.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A year has ___ days. A leap year has ___ days.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-4.png",
+       "source_lesson": {
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_4-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Find the hours in 4 days. Add 24 for each day.",
+       "form_prompt": "Find the hours in 4 days. Add 24 for each day. 4 days = ___ hours",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "96",
+       "accept": [
+        "96"
+       ],
+       "paper_answer": "96",
+       "answer_full": "96",
+       "points": 1,
+       "help": "Say: \"Find the hours in 4 days. Add 24 for each day.\" Read the answer line: \"4 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the hours in 4 days. Add 24 for each day.\" Read the answer line: \"4 days = blank hours\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 days = ___ hours",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-5.png",
+       "source_lesson": {
+        "id": "G2_Days_and_hours",
+        "title": "Days and hours",
+        "url": "/lessons/g2-days-and-hours/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_4-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Change 2 minutes to seconds.",
+       "form_prompt": "Change 2 minutes to seconds. 60 + 60 = ___ seconds",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "120",
+       "accept": [
+        "120"
+       ],
+       "paper_answer": "120",
+       "answer_full": "120",
+       "points": 1,
+       "help": "Say: \"Change 2 minutes to seconds.\" Point to the picture. Read the answer line: \"60 + 60 = blank seconds\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Change 2 minutes to seconds.\" Point to the picture. Read the answer line: \"60 + 60 = blank seconds\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "60 + 60 = ___ seconds",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-6.png",
+       "source_lesson": {
+        "id": "G2_Minutes_and_seconds",
+        "title": "Minutes and seconds",
+        "url": "/lessons/g2-minutes-and-seconds/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": "bar60"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_MD_4-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Compare. Write <, > or =.",
+       "form_prompt": "Compare. Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Compare. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-standard-post-7.png",
+       "source_lesson": {
+        "id": "G2_Units_of_time",
+        "title": "Units of time",
+        "url": "/lessons/g2-units-of-time/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "cmpcards"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W22",
+   "lessons": [
+    {
+     "id": "G2_Tell_the_time_to_5_minutes",
+     "title": "Tell the time to 5 minutes",
+     "week": "W21",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Read_time_on_a_digital_clock",
+     "title": "Read time on a digital clock",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Use_am_and_pm",
+     "title": "Use am and pm",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 2,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Use_am_and_pm as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Use_am_and_pm as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-time/priority-pre.pdf",
+     "key": "g2-time/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_4-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 5",
+       "accept": [
+        "10; 5",
+        "10, 5"
+       ],
+       "paper_answer": "10 minutes past 5",
+       "answer_full": "10 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "10"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 5",
+       "accept": [
+        "50; 5",
+        "50, 5"
+       ],
+       "paper_answer": "50 minutes past 5",
+       "answer_full": "50 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "50"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 45",
+       "accept": [
+        "8; 45",
+        "8, 45"
+       ],
+       "paper_answer": "8:45",
+       "answer_full": "8:45",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 30",
+       "accept": [
+        "4; 30",
+        "4, 30"
+       ],
+       "paper_answer": "4:30",
+       "answer_full": "4:30",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:55",
+       "accept": [
+        "7:55"
+       ],
+       "paper_answer": "7:55 a.m",
+       "answer_full": "7:55 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W22",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "55"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "8:15 p.m.",
+        "8:15 a.m."
+       ],
+       "answer": "8:15 p.m",
+       "accept": [
+        "8:15 p.m"
+       ],
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
+       "points": 1,
+       "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "sky"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-time/priority-post.pdf",
+     "key": "g2-time/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_4-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40; 5",
+       "accept": [
+        "40; 5",
+        "40, 5"
+       ],
+       "paper_answer": "40 minutes past 5",
+       "answer_full": "40 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-1.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "40"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "30; 5",
+       "accept": [
+        "30; 5",
+        "30, 5"
+       ],
+       "paper_answer": "30 minutes past 5",
+       "answer_full": "30 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-2.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W21",
+        "problem": "You Do 1",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "30"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 45",
+       "accept": [
+        "7; 45",
+        "7, 45"
+       ],
+       "paper_answer": "7:45",
+       "answer_full": "7:45",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-3.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 30",
+       "accept": [
+        "3; 30",
+        "3, 30"
+       ],
+       "paper_answer": "3:30",
+       "answer_full": "3:30",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-4.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:15",
+       "accept": [
+        "7:15"
+       ],
+       "paper_answer": "7:15 a.m",
+       "answer_full": "7:15 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-5.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W22",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "15"
+       }
+      },
+      {
+       "id": "G2_MD_4-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "School starts in the morning. Write a.m. or p.m.",
+       "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a.m",
+       "accept": [
+        "a.m"
+       ],
+       "paper_answer": "a.m",
+       "answer_full": "a.m.",
+       "points": 1,
+       "help": "Say: \"School starts in the morning. Write a.m. or p.m.\" Point to the picture. Read the answer line: \"7:30 blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts in the morning. Write a.m. or p.m.\" Point to the picture. Read the answer line: \"7:30 blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7:30 ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-priority-post-6.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": "dclock"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G2_Tell_the_time_to_5_minutes",
+     "title": "Tell the time to 5 minutes",
+     "week": "W22",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Read_time_on_a_digital_clock",
+     "title": "Read time on a digital clock",
+     "week": "W23",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Use_am_and_pm",
+     "title": "Use am and pm",
+     "week": "W23",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 2,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Use_am_and_pm as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.MD.4 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Use_am_and_pm as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g2-time/essential-pre.pdf",
+     "key": "g2-time/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_4-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 5",
+       "accept": [
+        "10; 5",
+        "10, 5"
+       ],
+       "paper_answer": "10 minutes past 5",
+       "answer_full": "10 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "10"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 5",
+       "accept": [
+        "50; 5",
+        "50, 5"
+       ],
+       "paper_answer": "50 minutes past 5",
+       "answer_full": "50 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "50"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 45",
+       "accept": [
+        "8; 45",
+        "8, 45"
+       ],
+       "paper_answer": "8:45",
+       "answer_full": "8:45",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 30",
+       "accept": [
+        "4; 30",
+        "4, 30"
+       ],
+       "paper_answer": "4:30",
+       "answer_full": "4:30",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:55",
+       "accept": [
+        "7:55"
+       ],
+       "paper_answer": "7:55 a.m",
+       "answer_full": "7:55 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "55"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "8:15 p.m.",
+        "8:15 a.m."
+       ],
+       "answer": "8:15 p.m",
+       "accept": [
+        "8:15 p.m"
+       ],
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
+       "points": 1,
+       "help": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Noor goes to bed. Circle the time.\" Point to the picture. Read the choices: \"8:15 p.m.\", \"8:15 a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "sky"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g2-time/essential-post.pdf",
+     "key": "g2-time/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 6,
+     "items": [
+      {
+       "id": "G2_MD_4-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "40; 5",
+       "accept": [
+        "40; 5",
+        "40, 5"
+       ],
+       "paper_answer": "40 minutes past 5",
+       "answer_full": "40 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-1.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "40"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "30; 5",
+       "accept": [
+        "30; 5",
+        "30, 5"
+       ],
+       "paper_answer": "30 minutes past 5",
+       "answer_full": "30 minutes past 5",
+       "points": 1,
+       "help": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What time is it?\" Point to the picture. Read the answer line: \"blank minutes past blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ minutes past ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-2.png",
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "clk"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20": "30"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 45",
+       "accept": [
+        "7; 45",
+        "7, 45"
+       ],
+       "paper_answer": "7:45",
+       "answer_full": "7:45",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-3.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 30",
+       "accept": [
+        "3; 30",
+        "3, 30"
+       ],
+       "paper_answer": "3:30",
+       "answer_full": "3:30",
+       "points": 1,
+       "help": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the time on the digital clock.\" Point to the picture. Read the answer line: \"blank : blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-4.png",
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:15",
+       "accept": [
+        "7:15"
+       ],
+       "paper_answer": "7:15 a.m",
+       "answer_full": "7:15 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-5.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "15"
+       }
+      },
+      {
+       "id": "G2_MD_4-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "School starts in the morning. Write a.m. or p.m.",
+       "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a.m",
+       "accept": [
+        "a.m"
+       ],
+       "paper_answer": "a.m",
+       "answer_full": "a.m.",
+       "points": 1,
+       "help": "Say: \"School starts in the morning. Write a.m. or p.m.\" Point to the picture. Read the answer line: \"7:30 blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts in the morning. Write a.m. or p.m.\" Point to the picture. Read the answer line: \"7:30 blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7:30 ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-time/paper/G2_MD_4-essential-post-6.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "dclock"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

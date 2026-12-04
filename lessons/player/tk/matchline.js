@@ -114,7 +114,7 @@
       return { title: 'A ' + kind, acts: [
         { id: 'match', ic: 'join', label: 'Match it', hint: 'Or drag a line to one in the other row', pri: true, dis: !free.length, why: 'Everyone in the other row has a partner', run: () => { const P = this.pos(s), i = s[r].indexOf(id), x = P[r][i][0]; const best = free.reduce((m, o) => { const d = Math.abs(P[other][s[other].indexOf(o)][0] - x); return !m || d < m.d ? { o, d } : m; }, null); if (r === 'A') this.link(ctx, id, best.o); else this.link(ctx, best.o, id); } },
         { id: 'unlink', ic: 'minus', label: 'Take the line off', hint: 'It has no partner then', dis: !linked, why: 'It has no line yet', run: () => { s.links = s.links.filter(l => l[r === 'A' ? 0 : 1] !== id); } },
-        W2.colAct(() => s.col[k] || null, c => this.setCol(ctx, k, c), 'Colour this one'),
+        W2.colAct(() => s.col[k] || null, c => this.setCol(ctx, k, c), 'Color this one'),
         { id: 'take', ic: 'trash', label: 'Take it away', hint: 'One fewer in this row', close: true, run: () => this.take(ctx, r, id) }] };
     },
     rowActs(ctx, r) {
@@ -125,7 +125,7 @@
         { id: 'add', ic: 'plus', label: T ? 'Add a cube' : 'Add one', hint: 'One more in this row', pri: true, dis: n >= MAX, why: `Up to ${MAX}`, run: () => { s[r].push(s.nid++); } },
         { id: 'sub', ic: 'minus', label: T ? 'Take a cube' : 'Take one away', hint: 'One fewer in this row', dis: !n, why: 'This row is empty', run: () => this.take(ctx, r, s[r][n - 1]) },
         line,
-        W2.colAct(() => s.col[(r === 'A' ? 'a' : 'b') + s[r][0]] || null, c => s[r].forEach(id => this.setCol(ctx, (r === 'A' ? 'a' : 'b') + id, c)), 'Colour the whole row', 'Colour them')] };
+        W2.colAct(() => s.col[(r === 'A' ? 'a' : 'b') + s[r][0]] || null, c => s[r].forEach(id => this.setCol(ctx, (r === 'A' ? 'a' : 'b') + id, c)), 'Color the whole row', 'Color them')] };
     },
     matActs(ctx) {
       const s = ctx.s, T = s.mode === 'towers', O = s.mode === 'objects'; ctx.sel = { mat: true };
@@ -163,7 +163,7 @@
     itC(ctx, r, i) { const s = ctx.s, P = this.pos(s); if (!s[r].length) return P2S(ctx, W / 2, r === 'A' ? YA : YB); return P2S(ctx, ...P[r][clamp(i || 0, 0, s[r].length - 1)]); },
     help: [
       { demo: 'drag', say: 'Drag a line from one picture to a partner in the other row.', show: ctx => ctx.s.mode === 'objects' ? { pts: [def.itC(ctx, 'A', 0), def.itC(ctx, 'B', 0)] } : { pts: [def.itC(ctx, 'B', 0), def.itC(ctx, 'A', 0)] } },
-      { demo: 'tap', say: 'Tap a picture to match it, colour it or take it away.', show: ctx => ({ tap: true, pts: [def.itC(ctx, 'A', 1)] }) },
+      { demo: 'tap', say: 'Tap a picture to match it, color it or take it away.', show: ctx => ({ tap: true, pts: [def.itC(ctx, 'A', 1)] }) },
       { demo: 'tap', say: 'Tap the space between the rows to match them all.', show: ctx => ({ tap: true, pts: [P2S(ctx, W - 60, ctx.s.mode === 'towers' ? 60 : (YA + YB) / 2)] }) },
       { demo: 'tap', say: 'Look at the ones left over. Which row has more?', show: ctx => ({ tap: true, pts: [def.itC(ctx, ctx.s.A.length >= ctx.s.B.length ? 'A' : 'B', 99)] }) },
       { demo: 'field', say: 'Tap the ? to check which has more.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="m"]')] }) },

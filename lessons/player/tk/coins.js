@@ -124,7 +124,7 @@
       return { title: word(it.v, ctx), acts: [
         { id: 'brk', ic: 'brk', label: 'Swap for smaller ones', hint: BREAK[it.v] ? `${BREAK[it.v].length} ${isNote(BREAK[it.v][0]) ? 'notes' : 'coins'} that make the same` : '', pri: true, dis: !BREAK[it.v], why: '1 dirham is the smallest coin', close: true, run: () => this.brk(ctx, it.id) },
         { id: 'copy', ic: 'plus', label: 'Add one more', hint: 'Or drag one from the bank', run: () => this.add(ctx, it.v) },
-        W2.colAct(() => s.col[it.id] || null, c => this.setCol(ctx, 'm' + it.id, c), 'Mark this one with a colour'),
+        W2.colAct(() => s.col[it.id] || null, c => this.setCol(ctx, 'm' + it.id, c), 'Mark this one with a color'),
         { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it back to the bank', close: true, run: () => this.take(ctx, [it.id]) }] };
     },
     bankActs(ctx, val) {
@@ -144,7 +144,7 @@
       ctx.sel = { ids: ref.ids }; const sum = s.it.filter(x => ref.ids.includes(x.id)).reduce((a, x) => a + x.v, 0), ok = this.canMake(s, ref.ids);
       return { title: `${W2.plural(ref.ids.length, 'piece')} circled: ${W2.money(sum, G(ctx))}`, acts: [
         { id: 'make', ic: 'make', label: ok ? `Swap for 1 ${word(sum, ctx)}` : 'Swap for 1 coin or note', hint: 'Same money, fewer pieces', pri: true, dis: !ok, why: ref.ids.length < 2 ? 'Circle 2 or more coins' : 'No one coin or note is worth that', close: true, run: () => { this.make(ctx, ref.ids); ref.gone = true; } },
-        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'm' + i, c)), 'Show this group in one colour', 'Colour them'),
+        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'm' + i, c)), 'Show this group in one color', 'Color them'),
         { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes the circled money off the mat', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
     },
     tap(ctx, el, at) {

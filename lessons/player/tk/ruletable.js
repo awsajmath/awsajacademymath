@@ -36,7 +36,7 @@
     read(ctx) { const s = ctx.s, C = cells(s), hid = C.filter((c, i) => (c.iq && !ctx.shown('i' + i)) || (c.oq && !ctx.shown('o' + i))).length;
       return [{ k: 'rule', label: 'Rule', val: ruleTxt(s), big: true }, { k: 'left', label: 'Still ?', val: String(hid), small: true }]; },
     edit: { rule: ctx => ({ title: 'Choose the rule', value: ctx.s.rule, choice: W4.RULES.concat(W4.RULES.includes(ctx.s.rule) ? [] : [ctx.s.rule]).map(r => [r, r]), ok: v => { ctx.s.rule = v; ctx.s.answer = null; ctx.s.answers = null; ctx.s.rev = { rule: true, left: true }; } }) },
-    extras: () => `<button type="button" class="wy-tb w4-next" data-next="1" title="Show the next Out" aria-label="Next: show the next Out">Next ▶</button>`,
+    extras: () => `<button type="button" class="wy-tb w4-next" data-next="1" title="Show the next Out" aria-label="Next: show the next Out"><span>Next</span>${TK.util.icon('next')}</button>`,
     headClick(ctx, b) { if (b.dataset.next) def.next(ctx); },
     next(ctx) {
       const s = ctx.s, C = cells(s), i = C.findIndex((c, j) => (c.oq && !ctx.shown('o' + j)) || (c.iq && !ctx.shown('i' + j)));
@@ -73,16 +73,16 @@
       const s = ctx.s, i = +key.slice(1), C = cells(s), c = C[i], q = key[0] === 'i' ? c.iq : c.oq; ctx.sel = { cell: key };
       return { title: (key[0] === 'i' ? 'In: ' + c.iv : 'Out: ' + c.ov), acts: [
         { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? again', pri: q, dis: !q, why: 'This number is given', run: () => { s.rev[key] = false; s.all = false; } },
-        { id: 'next', ic: 'next', label: 'Next ▶', hint: 'Show the next ? box', pri: !q, run: () => { const j = C.findIndex((cc, k) => (cc.oq && !ctx.shown('o' + k)) || (cc.iq && !ctx.shown('i' + k))); if (j < 0) { ctx.toast('Every box is shown'); return false; } if (C[j].iq && !ctx.shown('i' + j)) s.rev['i' + j] = true; else s.rev['o' + j] = true; } },
+        { id: 'next', ic: 'next', label: 'Next', hint: 'Show the next ? box', pri: !q, run: () => { const j = C.findIndex((cc, k) => (cc.oq && !ctx.shown('o' + k)) || (cc.iq && !ctx.shown('i' + k))); if (j < 0) { ctx.toast('Every box is shown'); return false; } if (C[j].iq && !ctx.shown('i' + j)) s.rev['i' + j] = true; else s.rev['o' + j] = true; } },
         { id: 'add', ic: 'plus', label: 'Add a column', hint: 'The next In number', dis: s.ins.length >= 10, why: 'Up to 10 columns', run: () => this.addCol(ctx) },
-        W2.colAct(() => s.col['c' + i] || null, cc => this.setCol(ctx, 'c' + i, cc), 'Colour this column')] };
+        W2.colAct(() => s.col['c' + i] || null, cc => this.setCol(ctx, 'c' + i, cc), 'Color this column')] };
     },
     ruleActs(ctx) {
       const s = ctx.s, on = ctx.shown('rule'); ctx.sel = { rule: true };
       return { title: on ? 'Rule: ' + ruleTxt(s) : 'The rule', acts: [
         { id: 'show', ic: on ? 'eyeoff' : 'eye', label: on ? 'Hide the rule' : 'Show the rule', hint: on ? 'Find the rule from the numbers' : 'Check your rule', pri: !on, run: () => { s.rev.rule = !on; if (on) s.all = false; } },
-        { id: 'next', ic: 'next', label: 'Next ▶', hint: 'Or drag an In number into the rule', pri: on, run: () => { def.next(ctx); return false; } },
-        W2.colAct(() => s.col.rule || null, c => this.setCol(ctx, 'rule', c), 'Colour the rule')] };
+        { id: 'next', ic: 'next', label: 'Next', hint: 'Or drag an In number into the rule', pri: on, run: () => { def.next(ctx); return false; } },
+        W2.colAct(() => s.col.rule || null, c => this.setCol(ctx, 'rule', c), 'Color the rule')] };
     },
     tap(ctx, el, at) {
       TK.closePops(); const s = ctx.s;

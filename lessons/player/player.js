@@ -3,7 +3,8 @@
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
        guide: { "Title": html, "Warm-up": html, ..., "Sheet": html }, guideSrc, sheet: "sheet.pdf" }
    Slides: arrow keys, pen / highlighter / eraser, maths tools, Answer button, teacher notes (N), Guide D (G).
-   Student sheet (S): the lesson's sheet PDF, page by page, to write on with the same pens; Print saves a marked copy.
+   Two views, Slides | Sheet (Tim, 28 Nov). Sheet (S): the student sheet (sheet.html, or the sheet PDF page by page when
+   a lesson has no sheet.html), to write on with the same pens; Print saves a marked copy; ↗ PDF opens sheet.pdf.
    Feedback (K): a note on the exact slide or sheet page, sent to the site tracker (kept on this device until it can be sent).
    Ink, pieces and sheet marks are saved in this browser only (localStorage). */
 (function () {
@@ -34,52 +35,56 @@
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'aplus.css'; document.head.appendChild(l);
   }
 
+  /* ---------- icons: Lucide (vendor/lucide.js, loaded by tools.js; ISC), the one set for every button (lessons/_kit/handoff/ICONS.md) ---------- */
+  const LU = (n, cls) => window.AwsajIcons ? window.AwsajIcons.svg(n, { cls: 'lu' + (cls ? ' ' + cls : '') }) : '';
+  const LUW = (n, word) => LU(n) + (word ? `<span class="luw">${word}</span>` : '');      // an icon and its word
+
   /* ---------- page furniture (toolbar, panels) ---------- */
   document.body.insertAdjacentHTML('beforeend', `
 <div id="sheet"></div>
 <div id="notes"></div>
 <div id="more"></div>
-<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><span class="gpos" title="Where the guide goes"><button data-p="side" title="Guide at the side">◧</button><button data-p="top" title="Guide at the top">⬒</button><button data-p="bottom" title="Guide at the bottom">⬓</button></span><button id="guideX" title="Hide Guide D (G)">✕</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
+<div id="guide"><div class="gh"><span id="guideTitle">Guide D</span><span class="gpos" title="Where the guide goes"><button data-p="side" title="Guide at the side">${LU('panel-right')}</button><button data-p="top" title="Guide at the top">${LU('panel-top')}</button><button data-p="bottom" title="Guide at the bottom">${LU('panel-bottom')}</button></span><button id="guideX" title="Hide Guide D (G)">${LU('x')}</button></div><div class="gb" id="guideBody"></div><div class="gsrc" id="guideSrc"></div></div>
 <div id="fbm"><div class="box">
-  <h3>💬 Feedback</h3>
+  <h3>${LU('message-square')} Feedback</h3>
   <div class="fbscope" id="fbScope" role="tablist" aria-label="What is this feedback about?"><button type="button" data-s="problem">This problem</button><button type="button" data-s="tool">This tool</button><button type="button" data-s="slide">This slide</button><button type="button" data-s="general">General</button></div>
   <div class="where" id="fbWhere"></div>
   <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div></div>
   <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"></div>
   <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
-  <label id="fbNameRow">Your name<input id="fbName" placeholder="So we can ask you about it"></label>
+  <label id="fbNameRow">Teacher name (optional)<input id="fbName" placeholder="So we can ask you about it"></label>
   <div class="fbwait" id="fbWait"></div>
   <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
 </div></div>
 <div id="toast"></div>
 <div id="bar">
-  <button id="fs" title="Full screen (F)">⛶</button>
+  <button id="fs" title="Full screen (F)">${LUW('maximize', 'Full screen')}</button>
   <span class="sep"></span>
-  <button id="prev" title="Previous (←)">◀</button><span id="count"></span><button id="next" title="Next (→)">▶</button>
-  <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">▲</button><button id="pkDn" title="Next problem (↓)">▼</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">⤢</button></span>
+  <button id="prev" title="Previous (←)">${LU('chevron-left')}</button><span id="count"></span><button id="next" title="Next (→)">${LU('chevron-right')}</button>
+  <span class="pick" title="Pick a problem, even with the pen on (arrow keys)"><button id="pkUp" title="Previous problem (↑)">${LU('chevron-up')}</button><button id="pkDn" title="Next problem (↓)">${LU('chevron-down')}</button><button id="pkBig" title="Show the picked You Do problem big (Enter)">${LU('maximize-2')}</button></span>
   <span class="sep"></span>
-  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">🖥 Slides</button><button id="modeSheet">📄 Student sheet</button></span><button id="modeBtn" hidden></button>
+  <span class="modeseg" title="Switch between the slides and the student sheet (S)"><button id="modeSlides" class="on">${LUW('presentation', 'Slides')}</button><button id="modeSheet" title="Sheet: the student sheet, to write on (S)">${LUW('file-text', 'Sheet')}</button></span><button id="modeBtn" hidden></button>
   <span class="sep"></span>
-  <button data-tool="point" class="on" title="Pointer (Esc)">👆</button>
-  <button data-tool="pen" title="Pen (P)">✏️</button>
+  <button data-tool="point" class="on" title="Pointer (Esc)">${LU('pointer')}</button>
+  <button data-tool="pen" title="Pen (P)">${LU('pen-line')}</button>
   <button class="sw on" data-col="#111111" style="background:#111"></button>
   <button class="sw" data-col="#1F5FA8" style="background:#1F5FA8"></button>
   <button class="sw" data-col="#C0392B" style="background:#C0392B"></button>
   <button class="sw" data-col="#2E7D32" style="background:#2E7D32"></button>
   <span class="sizes" title="Pencil size ([ and ] keys)"><button class="sz" data-sz="0" title="Thin pencil"><i style="width:4px;height:4px"></i></button><button class="sz" data-sz="1" title="Medium pencil"><i style="width:9px;height:9px"></i></button><button class="sz" data-sz="2" title="Thick pencil"><i style="width:16px;height:16px"></i></button></span>
-  <button data-tool="hl" title="Highlighter (H)">🖍</button>
-  <button data-tool="eraser" title="Eraser (E)">🧽</button>
-  <button id="undo" title="Undo (Ctrl+Z)">↶</button>
-  <button id="clear" title="Clear ink on this slide or page">🗑</button>
+  <button data-tool="hl" title="Highlighter (H)">${LU('highlighter')}</button>
+  <button data-tool="eraser" title="Eraser (E)">${LU('eraser')}</button>
+  <button id="undo" title="Undo (Ctrl+Z)">${LU('undo-2')}</button>
+  <button id="clear" title="Clear ink on this slide or page">${LU('trash-2')}</button>
   <span class="sep"></span>
   <span id="lessonTools" hidden></span>
-  <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">🧰 Tools ▾</button>
+  <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">${LUW('toolbox', 'Tools')}${LU('chevron-down', 'lu-s')}</button>
   <span class="sep"></span>
-  <span class="grp" id="slideBtns"><button id="ansBtn">👁 Answer</button><button id="notesBtn" title="Teacher notes (N)">📝</button></span>
-  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">🖨 Print</button><a id="pdfLink" download title="Download the blank sheet (PDF)"><button>⬇ PDF</button></a></span>
-  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">➕<span class="xl"> Extra</span></button>
-  <button id="guideBtn" title="Guide D teaching notes (G)">📘 Guide</button>
-  <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">💬<span id="fbCt"></span></button>
+  <span class="grp" id="slideBtns"><button id="prtBtn" title="Print: the student sheet, the guide, the checklist">${LUW('printer', 'Print')}</button><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" title="Teacher notes (N)">${LU('notepad-text')}</button></span>
+  <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">${LUW('printer', 'Print')}</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>${LUW('file-down', 'Open the PDF')}</button></a></span>
+  <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">${LU('plus')}<span class="xl"> Extra</span></button>
+  <button id="guideBtn" title="Guide D teaching notes (G)">${LUW('notebook-text', 'Guide')}</button>
+  <button id="fbBtn" class="fb" title="Feedback on this slide or page (K)">${LU('message-square')}<span id="fbCt"></span></button>
 </div>`);
 
   const slides = [...document.querySelectorAll('#stage section')];
@@ -152,6 +157,7 @@
     if (scroll && g && g.classList.contains('gpick')) g.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     bestTop();                          // the picked problem's best tools, on top of the guide
     toolOffers();
+    try { if (window.AwsajTK && window.AwsajTK.problemChanged) window.AwsajTK.problemChanged(); } catch (e) { }
   }
   // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
   // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)
@@ -169,7 +175,7 @@
       bar.innerHTML = '';
       const msg = document.createElement('span'); msg.textContent = `This shows ${t.q.label || 'the last problem'}.` + (nc ? '' : ` ${P.label || 'This problem'} has no set-up for this tool.`);
       bar.appendChild(msg);
-      if (nc) { const go = document.createElement('button'); go.type = 'button'; go.textContent = `↻ Use ${P.label || 'this problem'}`; go.onclick = e => { e.stopPropagation(); TOOLS[k][1](nc); }; bar.appendChild(go); }
+      if (nc) { const go = document.createElement('button'); go.type = 'button'; go.innerHTML = LU('rotate-ccw'); go.append(` Use ${P.label || 'this problem'}`); go.onclick = e => { e.stopPropagation(); TOOLS[k][1](nc); }; bar.appendChild(go); }
       if (!old) { const ph = pn.querySelector('.ph'); ph.parentNode.insertBefore(bar, ph.nextSibling); }
     });
   }
@@ -199,7 +205,7 @@
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
     $('count').textContent = (cur + 1) + ' / ' + slides.length;
     const a = slides[cur].querySelector('.answer');
-    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.textContent = '👁 Answer';
+    const ab = $('ansBtn'); ab.style.display = a ? '' : 'none'; ab.innerHTML = LUW('eye', 'Answer');
     if (a) a.hidden = true;
     $('notes').innerHTML = NOTES[cur] || '';   // notes are HTML (stacked fractions)
     pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked')));
@@ -252,7 +258,7 @@
   popEl.innerHTML = '<div class="ypb"><div class="ypi"></div></div>';
   // the title bar sits above the ink, so ✕ Close works with the pen on
   const popHead = document.createElement('div'); popHead.id = 'ydhead'; popHead.hidden = true;
-  popHead.innerHTML = '<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">◀ Back</button><button class="ypf" title="Next problem (↓ or →)">Next ▶</button><button class="ypx" title="Close (Esc)">✕ Close</button></span>';
+  popHead.innerHTML = `<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">${LUW('chevron-left', 'Back')}</button><button class="ypf" title="Next problem (↓ or →)"><span class="luw">Next</span>${LU('chevron-right')}</button><button class="ypx" title="Close (Esc)">${LUW('x', 'Close')}</button></span>`;
   ink.before(popEl); ink.after(popHead);
   const popTpl = () => [...slides[cur].querySelectorAll('template.ypop')];
   function openPop(n) {
@@ -421,11 +427,11 @@
      the pointer is on); with a mouse it shows while a pen tool is on. ⇆ moves it to the other side (remembered). */
   var pal = document.createElement('div'); pal.id = 'penpal';
   const PCOL = ['#111111', '#1F5FA8', '#C0392B', '#2E7D32'];
-  pal.innerHTML = `<button data-p="point" title="Pointer: stop drawing (Esc)">👆</button><button data-p="pen" title="Pen (P)">✏️</button>
-<button data-p="hl" title="Highlighter (H)">🖍</button><button data-p="eraser" title="Eraser (E)">🧽</button>` +
+  pal.innerHTML = `<button data-p="point" title="Pointer: stop drawing (Esc)">${LU('pointer')}</button><button data-p="pen" title="Pen (P)">${LU('pen-line')}</button>
+<button data-p="hl" title="Highlighter (H)">${LU('highlighter')}</button><button data-p="eraser" title="Eraser (E)">${LU('eraser')}</button>` +
     PCOL.map(c => `<button class="pc" data-c="${c}" title="Pen color" style="--c:${c}"><i></i></button>`).join('') +
-    `<button data-p="size" title="Pen size: thin, medium, thick ([ and ])"><i class="psz"></i></button><button data-p="undo" title="Undo (Ctrl+Z)">↶</button>
-<button data-p="clear" title="Clear the ink here">🗑</button><button data-p="flip" title="Move this palette to the other side">⇆</button>`;
+    `<button data-p="size" title="Pen size: thin, medium, thick ([ and ])"><i class="psz"></i></button><button data-p="undo" title="Undo (Ctrl+Z)">${LU('undo-2')}</button>
+<button data-p="clear" title="Clear the ink here">${LU('trash-2')}</button><button data-p="flip" title="Move this palette to the other side">${LU('arrow-left-right')}</button>`;
   document.body.appendChild(pal);
   const touchy = () => { try { return matchMedia('(any-pointer: coarse)').matches || navigator.maxTouchPoints > 0; } catch (e) { return false; } };
   var palSide = (() => { try { return localStorage.getItem('awsajPlayer:palSide') === 'r' ? 'r' : 'l'; } catch (e) { return 'l'; } })();
@@ -475,11 +481,28 @@
   $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for the You Do problems. Go to the You Do slide first.'); };
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
-    a.hidden = !a.hidden; $('ansBtn').textContent = a.hidden ? '👁 Answer' : '🙈 Hide';
+    a.hidden = !a.hidden; $('ansBtn').innerHTML = a.hidden ? LUW('eye', 'Answer') : LUW('eye-off', 'Hide');
   };
   const notesEl = $('notes');
   $('notesBtn').onclick = () => notesEl.style.display = notesEl.style.display === 'block' ? 'none' : 'block';
-  $('fs').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  // full screen; inside an embed (Google Sites) the browser can refuse it, so the lesson then opens in its own tab
+  const ownTab = () => { const w = window.open(location.href, '_blank', 'noopener'); if (!w) toast('Open the lesson in its own tab, then press F.'); };
+  window.AwsajFullscreen = () => {
+    if (document.fullscreenElement) return document.exitFullscreen();
+    const el = document.documentElement;
+    if (!document.fullscreenEnabled || !el.requestFullscreen) return ownTab();
+    el.requestFullscreen().catch(ownTab);
+  };
+  $('fs').onclick = () => window.AwsajFullscreen();
+  $('prtBtn').onclick = () => { const N = window.AwsajNav; if (N && N.openPrint) N.openPrint(); else window.print(); };
+  // the classic bar is full at 1366 px: the words "Full screen" and "Print" show when they fit, else the buttons are icon only
+  const fitBar = () => {
+    const bar = $('bar'); if (!bar) return;
+    const ws = ['fs', 'prtBtn'].map(id => $(id) && $(id).querySelector('.luw')).filter(Boolean);
+    ws.forEach(w => w.style.display = '');
+    for (const w of ws) if (bar.scrollWidth > bar.clientWidth + 1) w.style.display = 'none';
+  };
+  addEventListener('resize', fitBar); setTimeout(fitBar, 0); setTimeout(fitBar, 1500);
 
   /* ---------- draggable pieces (per slide) ---------- */
   // in the student sheet view a piece opens in a tool window over the sheet (each click adds one more), so the sheet stays
@@ -493,7 +516,8 @@
       l.push({ k: kind });
       return piecePanel('m' + grp, PIECE_NAME[kind] || 'Pieces', l);
     }
-    (pieces[cur] = pieces[cur] || []).push({ k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 });
+    const np = { k: kind, x: 700 + Math.random() * 200, y: 250 + Math.random() * 150 }; np.o = JSON.stringify(np);
+    (pieces[cur] = pieces[cur] || []).push(np);
     store('pieces', pieces); renderPieces(); setTool('point');
   }
   const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[ch]);
@@ -633,7 +657,7 @@
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
     p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 45 + (++pz);
-    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">💬</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">▾</button><button class="x" title="Close">✕</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">⇲</b>`;
+    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">${LU('message-square')}</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">${LU('chevron-down')}</button><button class="x" title="Close">${LU('x')}</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">${LU('move-diagonal-2')}</b>`;
     if (toolCtx) { p.dataset.tool = toolCtx.k; p._tool = toolCtx; }
     document.body.appendChild(p);
     const body = p.querySelector('.pb2');
@@ -759,7 +783,7 @@
   // set-up pieces: on the slides they sit under the pen (and replace this tool's last set-up pieces on the slide);
   // in the student sheet view they open in a panel, so the sheet stays in view
   function showPieces(k, list, title, per) {
-    list.forEach(pc => { pc.src = k; });
+    list.forEach(pc => { pc.src = k; pc.o = JSON.stringify(pc); });          // pc.o: how it first appeared (Start again)
     if (mode === 'sheet') return piecePanel(k, title, list, per);
     const rest = (pieces[cur] || []).filter(pc => pc.src !== k);
     pieces[cur] = k === 'pvchart' ? list.concat(rest) : rest.concat(list);
@@ -1186,12 +1210,13 @@
       try { await loadHtmlSheet(box, hsrc); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
       return;
     }
+    // no sheet.html: the sheet PDF's pages are shown here instead (the pens write on them; the magic pens are off)
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     try {
       pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
       const pdf = await pdfjsLib.getDocument(L.sheet).promise;
-      box.innerHTML = '';
+      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.</div>';
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -1289,8 +1314,9 @@
   window.addEventListener('resize', fitHtmlPages);
   window.addEventListener('beforeprint', () => document.querySelectorAll('.hframe').forEach(f => f.style.transform = 'none'));
   window.addEventListener('afterprint', fitHtmlPages);
-  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').textContent = '↗ Open sheet'; }
+  if (L.sheet && /\.html?$/i.test(L.sheet)) { loadSheet(); const a = $('pdfLink'); a.removeAttribute('download'); a.target = '_blank'; a.title = 'Open the student sheet in a new tab (print it from there)'; a.querySelector('button').innerHTML = LUW('external-link', 'Open the sheet'); }
   function setMode(m) {
+    if (m === 'pdf') m = 'sheet';          // the PDF is part of the Sheet view now
     closePop(true); mode = m; document.body.classList.toggle('sheetmode', m === 'sheet');
     $('modeSlides').classList.toggle('on', m !== 'sheet'); $('modeSheet').classList.toggle('on', m === 'sheet');
     $('slideBtns').style.display = m === 'sheet' ? 'none' : '';
@@ -1396,9 +1422,9 @@
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
-    ['acc', /^(ell|tier 2|sped)/i, 'ELL / Tier 2']];
+    ['acc', /^(ell|tier 2|sped)/i, 'ELL access / Tier 2-3 access']];
   const GMAIN = /^(introduce|teaching point|how to do it|teacher words|watch for)$/i;   // these need no small label
-  const GSUB = { 'ell access': 'ELL', 'tier 2 access': 'Tier 2', 'sped access': 'SPED' };
+  const GSUB = { 'ell access': 'ELL access', 'tier 2 access': 'Tier 2-3 access', 'tier 2-3 access': 'Tier 2-3 access', 'sped access': 'SPED' };
   const STU_RE = /^\s*(“|")?\s*in this (lesson|problem|part)\b/i;
   function noteKind(t) { const k = GKIND.find(g => g[1].test(t.trim())); return k ? k : ['oth', null, t.trim()]; }
   function shapeHost(el) {
@@ -1407,9 +1433,9 @@
       if (!b) { b = { kind, label, parts: [] }; blocks.push(b); } return b; };
     [...el.childNodes].forEach(n => {
       if (n.nodeType === 3 && !n.textContent.trim()) return;
-      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest')) return top.push(n);     // best tools: first, under the heading
+      if (n.nodeType === 1 && n.matches('.gph, .gqh, .gbest, .gnopencil')) return top.push(n);     // best tools: first, under the heading (✋ nopencil.js places its strip)
       if (n.nodeType === 1 && n.matches('.gtools')) return tools.push(n);
-      if (n.nodeType === 1 && n.matches('.gsupport')) return sup.push(n);       // Visual / concrete support card: last
+      if (n.nodeType === 1 && n.matches('.gsupport, .gnopencil')) return sup.push(n);       // Visual / concrete support card, No-pencil way: last (nav.js moves them to Additional supports)
       if (n.nodeType === 1 && n.tagName === 'H4') {
         const t = n.textContent.trim(), k = noteKind(t);
         const sub = k[0] === 'oth' || GMAIN.test(t) || k[2].toLowerCase() === t.toLowerCase() ? '' : (GSUB[t.toLowerCase()] || t);
@@ -1484,7 +1510,7 @@
     const h = document.createElement('b'); h.textContent = (m.name || cfg.k) + ': coming soon'; p.appendChild(h);
     const t = document.createElement('p'); t.textContent = m.why || 'This tool is planned and not built yet.'; p.appendChild(t);
     const fb = window.AwsajPlayer && window.AwsajPlayer.feedback;
-    if (fb) { const f = document.createElement('button'); f.type = 'button'; f.className = 'gbfb'; f.textContent = '💬 We need this tool (feedback)';
+    if (fb) { const f = document.createElement('button'); f.type = 'button'; f.className = 'gbfb'; f.innerHTML = LUW('message-square', 'We need this tool (feedback)');
       f.onclick = () => fb({ type: 'tool', planned: true, tool: { k: cfg.k, cfg: Object.assign({}, cfg), q: currentProblem() }, title: (m.name || cfg.k) + ' (planned, not built yet)' }); p.appendChild(f); }
     const x = document.createElement('button'); x.type = 'button'; x.className = 'gbx'; x.textContent = 'Close'; x.onclick = () => p.remove(); p.appendChild(x);
     el.appendChild(p);
@@ -1542,12 +1568,23 @@
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
+    npChip(el, host);
+  }
+  // the problem has a ✋ No-pencil way: a small chip on its best-tools top row opens it in Additional supports (Tim, 28 Nov)
+  function npChip(el, host) {
+    const old = el.querySelector('.gbnp'); if (old) old.remove();
+    const np = host && (host.querySelector('.gnopencil, .gsi-np') || [...host.querySelectorAll('.gbh, .gsub, h4')].some(x => /no.?pencil|no writing/i.test(x.textContent)));
+    if (!np) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'gbnp'; b.dataset.si = 'np';
+    b.textContent = '✋ No writing access'; b.title = 'Open No writing access in Additional supports';
+    b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
+    (el.querySelector('.gbrow') || el).appendChild(b);
   }
   Object.assign(window.AwsajPlayer, { bestFill, bestParse });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
-    const btn = `<button id="gWhole" class="gw">${guideWhole ? '◀ Back to this slide' : '📖 Whole guide'}</button>`;
+    const btn = `<button id="gWhole" class="gw">${guideWhole ? LUW('chevron-left', 'Back to this slide') : LUW('book-open', 'Whole guide')}</button>`;
     let html = '';
     if (guideWhole) {
       $('guideTitle').textContent = 'Guide D · whole lesson';
@@ -1653,10 +1690,14 @@
     const device = touch && big >= 1800 ? 'board' : touch && big < 1100 ? 'tablet/phone' : touch ? 'touch laptop' : big >= 1800 ? 'desktop' : 'laptop';
     return { ua: `${name} ${b[2] || ''} · ${os} · ${device} · screen ${sw}x${sh} · window ${innerWidth}x${innerHeight}`.replace(/\s+/g, ' '), device };
   }
+// the tracker refuses any field named student, name, id or score (HANDOFF_STREAMS 4.5): the typed name travels as
+  // 'teacher', and tool values as JSON text
+  const wire = it => { const o = Object.assign({}, it); if (o.name && !o.teacher) o.teacher = o.name; delete o.name;
+    ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
   async function sendOne(item) {
     const a = trkAuth(); const h = { 'content-type': 'application/json' };
     if (a.token) h.authorization = 'Bearer ' + a.token;
-    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(item) });
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(wire(item)) });
     if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
   }
   // send what is waiting, oldest first; stop at the first "not set up / not reachable" (404, 5xx, offline), so the tracker
@@ -1726,9 +1767,12 @@
   // the small 💬 ✕ chip on a piece: feedback on its tool, or take the whole set off the slide
   function pieceChip(pc) {
     const c = document.createElement('span'); c.className = 'pcchip';
-    c.innerHTML = '<button type="button" class="pcfb" title="Feedback on this tool">💬</button><button type="button" class="pcx" title="Take this tool off the slide">✕</button>';
+    c.innerHTML = `<button type="button" class="pcfb" title="Feedback on this tool">${LU('message-square')}</button><button type="button" class="pcr" title="Start again: put these back as they first appeared">${LU('rotate-ccw')}</button><button type="button" class="pcx" title="Take this tool off the slide">${LU('x')}</button>`;
     ['pointerdown', 'pointerup', 'dblclick'].forEach(t => c.addEventListener(t, e => e.stopPropagation()));
     c.querySelector('.pcfb').onclick = e => { e.stopPropagation(); const t = pieceTool(pc); openFb({ type: 'tool', tool: t, title: toolName(t.k) }); };
+    c.querySelector('.pcr').onclick = e => { e.stopPropagation();
+      pieces[cur] = (pieces[cur] || []).map(x => ((pc.src ? x.src === pc.src : x === pc) && x.o) ? Object.assign(JSON.parse(x.o), { o: x.o }) : x);
+      store('pieces', pieces); renderPieces(); };
     c.querySelector('.pcx').onclick = e => { e.stopPropagation();
       pieces[cur] = (pieces[cur] || []).filter(x => pc.src ? x.src !== pc.src : x !== pc); store('pieces', pieces); renderPieces(); };
     return c;
@@ -1736,7 +1780,7 @@
   // the tool open now (for the bottom bar's 💬): a magic pen, the top tool window, or the last pieces on the slide
   function openTool() {
     const M = window.AwsajMagic, mm = M && M.mode && M.mode();
-    if (mm) return { tool: { k: 'magic-' + mm, cfg: mm === 'color' ? { color: M.color() } : null, q: currentProblem() }, title: mm === 'color' ? 'Magic colour pen' : 'Magic answer pen' };
+    if (mm) return { tool: { k: 'magic-' + mm, cfg: mm === 'color' ? { color: M.color() } : null, q: currentProblem() }, title: mm === 'color' ? 'Magic color pen' : 'Magic answer pen' };
     const ps = [...document.querySelectorAll('.panel')].filter(p => p.isConnected && p.offsetParent !== null);
     ps.sort((a, b) => (+b.style.zIndex || 0) - (+a.style.zIndex || 0));
     const p = ps[0];
@@ -1824,7 +1868,7 @@
   // 💬 on each problem's heading in the guide (slides: "This problem", or each problem's own card; sheet: "This problem: ...")
   function fbMark(host, getP, label) {
     if (!host || host.querySelector(':scope > .gqfb')) return;
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'gqfb'; b.textContent = '💬';
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'gqfb'; b.innerHTML = LU('message-square'); b.setAttribute('aria-label', 'Feedback');
     b.title = 'Feedback on ' + (label || 'this problem');
     b.onclick = e => { e.stopPropagation(); const P = getP(); openFb(P ? { type: 'problem', problem: P } : { type: 'slide' }); };
     host.appendChild(b);
@@ -1845,7 +1889,7 @@
       const pg = sheetPages[m.p], id = m.p + '|' + m.q; if (!pg || !pg.el || seen.has(id)) return; seen.add(id);
       const was = [...pg.el.querySelectorAll('.sqfb')].find(x => x.dataset.id === id);
       if (was) { was.style.top = (m.b * 100) + '%'; was.style.left = (m.r * 100) + '%'; return; }   // follow the re-measured cell (remapHtmlPage)
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'sqfb'; b.dataset.id = id; b.dataset.q = m.q; b.textContent = '💬';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'sqfb'; b.dataset.id = id; b.dataset.q = m.q; b.innerHTML = LU('message-square'); b.setAttribute('aria-label', 'Feedback');
       b.title = 'Feedback on ' + probOf(m.q).label;
       b.style.top = (m.b * 100) + '%'; b.style.left = (m.r * 100) + '%';   // inside the cell's bottom-right corner (css)
       ['pointerdown', 'pointerup'].forEach(t => b.addEventListener(t, e => e.stopPropagation()));
@@ -1855,7 +1899,7 @@
   }
   // while a magic pen (🪄 colour, ✨ answer) is on: a 💬 for it, above the toolbar
   const mgFb = document.createElement('button'); mgFb.type = 'button'; mgFb.id = 'mgFb'; mgFb.hidden = true;
-  mgFb.textContent = '💬 Magic pen'; mgFb.title = 'Feedback on the magic pen';
+  mgFb.innerHTML = LUW('message-square', 'Magic pen'); mgFb.title = 'Feedback on the magic pen';
   ['pointerdown', 'pointerup'].forEach(t => mgFb.addEventListener(t, e => e.stopPropagation()));
   mgFb.onclick = e => { e.stopPropagation(); const t = openTool(); openFb(t && /^magic-/.test(t.tool.k) ? { type: 'tool', tool: t.tool, title: t.title } : {}); };
   $('bar').appendChild(mgFb);                // in the toolbar (fixed above it), so the magic pens leave it alone
@@ -1934,7 +1978,8 @@
   fitSvgs(document.querySelector('#stage'));
   show(/slide=/.test(location.hash) ? start - 1 : start);
   if (load('guideOpen', true) && $('guideBtn').style.display !== 'none') toggleGuide(true);   // open by default
-  if (/sheet/.test(location.hash) || (!/slides/.test(location.hash) && load('mode', 'slides') === 'sheet')) setMode('sheet');
+  // two views, Slides | Sheet: an old "pdf" (a saved view or #view=pdf, #pdf) opens the Sheet
+  if (/sheet|pdf/.test(location.hash) || (!/slides/.test(location.hash) && /^(sheet|pdf)$/.test(load('mode', 'slides')))) setMode('sheet');
   // two tools side by side and zoom to the problem (dock.js): loaded here when the page does not load it itself
   if (PLAYER_DIR && !window.AwsajDock && !document.querySelector('script[src*="dock.js"]')) {
     if (!document.querySelector('link[href*="dock.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'dock.css'; document.head.appendChild(l); }
@@ -1956,5 +2001,7 @@
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
+  if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
 })();

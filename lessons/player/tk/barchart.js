@@ -154,7 +154,7 @@
         { id: 'cmp', ic: 'split', label: on ? 'Stop comparing' : s.sel.length === 1 ? 'Compare with this' : 'Compare', hint: s.sel.length === 1 && !on ? 'The difference shows at the top' : 'Then tap another ' + (s.mode === 'pic' ? 'row' : 'bar'), pri: true, close: true, run: () => this.pick(ctx, k, i) },
         q ? { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? again', run: () => { s.rev[`v${id}`] = false; s.all = false; } }
           : { id: 'num', ic: s.lab[id] ? 'eyeoff' : 'eye', label: s.lab[id] ? 'Hide its number' : 'Show its number', hint: 'Or drag its top to read the scale', run: () => { if (s.lab[id]) delete s.lab[id]; else s.lab[id] = 1; } },
-        W2.colAct(() => s.col['b' + id] || null, c => this.setCol(ctx, 'b' + id, c), 'Colour this ' + (s.mode === 'pic' ? 'row' : 'bar'))] };
+        W2.colAct(() => s.col['b' + id] || null, c => this.setCol(ctx, 'b' + id, c), 'Color this ' + (s.mode === 'pic' ? 'row' : 'bar'))] };
     },
     graphActs(ctx) {
       const s = ctx.s; ctx.sel = { bg: true };

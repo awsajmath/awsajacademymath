@@ -1,0 +1,1402 @@
+{
+ "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "unit": "G1.MD.3",
+ "name": "Mass, Capacity and Temperature",
+ "grade": "G1",
+ "strand": "Measurement",
+ "slug": "g1-mass-capacity-and-temperature",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "test_week": "W22",
+   "lessons": [
+    {
+     "id": "G1_Compare_mass",
+     "title": "Compare mass",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_volume_and_capacity",
+     "title": "Compare volume and capacity",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.2",
+      "1.MD.A.1 (readiness)",
+      "3.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 15,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 1",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 4",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 1",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 3",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 4",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_volume_and_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-mass-capacity-and-temperature/standard-pre.pdf",
+     "key": "g1-mass-capacity-and-temperature/standard-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G1_MD_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.",
+       "form_prompt": "The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "apple",
+        "melon"
+       ],
+       "answer": "melon",
+       "accept": [
+        "melon"
+       ],
+       "paper_answer": "melon",
+       "answer_full": "melon (3 cubes is more than 2)",
+       "points": 1,
+       "help": "Say: \"The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "apple melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       }
+      },
+      {
+       "id": "G1_MD_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form_prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cup",
+        "bag"
+       ],
+       "answer": "cup",
+       "accept": [
+        "cup"
+       ],
+       "paper_answer": "cup",
+       "answer_full": "cup",
+       "points": 1,
+       "help": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cup bag",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. A ___ B",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "A < B",
+       "answer_full": "A < B",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ___ B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the empty glass.",
+       "form_prompt": "Circle the empty glass.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the empty glass.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the empty glass.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-mass-capacity-and-temperature/standard-post.pdf",
+     "key": "g1-mass-capacity-and-temperature/standard-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G1_MD_3-standard-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "form_prompt": "The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "apple",
+        "melon"
+       ],
+       "answer": "melon",
+       "accept": [
+        "melon"
+       ],
+       "paper_answer": "melon",
+       "answer_full": "melon (6 cubes is more than 4)",
+       "points": 1,
+       "help": "Say: \"The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "apple melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-1.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_MD_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form_prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cup",
+        "bag"
+       ],
+       "answer": "cup",
+       "accept": [
+        "cup"
+       ],
+       "paper_answer": "cup",
+       "answer_full": "cup",
+       "points": 1,
+       "help": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cup bag",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.",
+       "form_prompt": "Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pour one into the other",
+       "accept": [
+        "pour one into the other"
+       ],
+       "paper_answer": "pour one into the other",
+       "answer_full": "pour one into the other",
+       "points": 1,
+       "help": "Say: \"Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "pour one into the other look at which is taller",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the glass with more juice.",
+       "form_prompt": "Circle the glass with more juice.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the glass with more juice.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the glass with more juice.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W22",
+   "lessons": [
+    {
+     "id": "G1_Compare_mass",
+     "title": "Compare mass",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_volume_and_capacity",
+     "title": "Compare volume and capacity",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.2",
+      "1.MD.A.1 (readiness)",
+      "3.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 15,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 1",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 4",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 1",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 3",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 4",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_volume_and_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-mass-capacity-and-temperature/priority-pre.pdf",
+     "key": "g1-mass-capacity-and-temperature/priority-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G1_MD_3-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.",
+       "form_prompt": "The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "apple",
+        "melon"
+       ],
+       "answer": "melon",
+       "accept": [
+        "melon"
+       ],
+       "paper_answer": "melon",
+       "answer_full": "melon (3 cubes is more than 2)",
+       "points": 1,
+       "help": "Say: \"The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "apple melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       }
+      },
+      {
+       "id": "G1_MD_3-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form_prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cup",
+        "bag"
+       ],
+       "answer": "cup",
+       "accept": [
+        "cup"
+       ],
+       "paper_answer": "cup",
+       "answer_full": "cup",
+       "points": 1,
+       "help": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cup bag",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. A ___ B",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "A < B",
+       "answer_full": "A < B",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ___ B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the empty glass.",
+       "form_prompt": "Circle the empty glass.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the empty glass.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the empty glass.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-mass-capacity-and-temperature/priority-post.pdf",
+     "key": "g1-mass-capacity-and-temperature/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G1_MD_3-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "form_prompt": "The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "apple",
+        "melon"
+       ],
+       "answer": "melon",
+       "accept": [
+        "melon"
+       ],
+       "paper_answer": "melon",
+       "answer_full": "melon (6 cubes is more than 4)",
+       "points": 1,
+       "help": "Say: \"The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "apple melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-1.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_MD_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form_prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cup",
+        "bag"
+       ],
+       "answer": "cup",
+       "accept": [
+        "cup"
+       ],
+       "paper_answer": "cup",
+       "answer_full": "cup",
+       "points": 1,
+       "help": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cup bag",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-2.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.",
+       "form_prompt": "Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pour one into the other",
+       "accept": [
+        "pour one into the other"
+       ],
+       "paper_answer": "pour one into the other",
+       "answer_full": "pour one into the other",
+       "points": 1,
+       "help": "Say: \"Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "pour one into the other look at which is taller",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the glass with more juice.",
+       "form_prompt": "Circle the glass with more juice.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the glass with more juice.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the glass with more juice.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-priority-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G1_Compare_mass",
+     "title": "Compare mass",
+     "week": "W22",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Compare_volume_and_capacity",
+     "title": "Compare volume and capacity",
+     "week": "W23",
+     "codes": [
+      "K.MD.A.2",
+      "1.MD.A.1 (readiness)",
+      "3.MD.A.2"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 15,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 1",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 4",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 1",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 2",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G1_Compare_mass as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 3",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 3",
+      "rule": "language",
+      "msg": "prompt has 17 words (the lesson's own wording)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Compare_volume_and_capacity as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 4",
+      "rule": "ccss",
+      "msg": "K.MD.A.2 is below G1 (the lesson has no G1 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.3 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Compare_volume_and_capacity as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-test",
+     "paper": "g1-mass-capacity-and-temperature/essential-pre.pdf",
+     "key": "g1-mass-capacity-and-temperature/essential-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G1_MD_3-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.",
+       "form_prompt": "The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "apple",
+        "melon"
+       ],
+       "answer": "melon",
+       "accept": [
+        "melon"
+       ],
+       "paper_answer": "melon",
+       "answer_full": "melon (3 cubes is more than 2)",
+       "points": 1,
+       "help": "Say: \"The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The apple balances 2 cubes. The melon balances 3 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "apple melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       }
+      },
+      {
+       "id": "G1_MD_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form_prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cup",
+        "bag"
+       ],
+       "answer": "cup",
+       "accept": [
+        "cup"
+       ],
+       "paper_answer": "cup",
+       "answer_full": "cup",
+       "points": 1,
+       "help": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cup bag",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. A ___ B",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "A < B",
+       "answer_full": "A < B",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"A blank B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ___ B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the empty glass.",
+       "form_prompt": "Circle the empty glass.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the empty glass.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the empty glass.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-test",
+     "paper": "g1-mass-capacity-and-temperature/essential-post.pdf",
+     "key": "g1-mass-capacity-and-temperature/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "G1_MD_3-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "form_prompt": "The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "apple",
+        "melon"
+       ],
+       "answer": "melon",
+       "accept": [
+        "melon"
+       ],
+       "paper_answer": "melon",
+       "answer_full": "melon (6 cubes is more than 4)",
+       "points": 1,
+       "help": "Say: \"The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The apple balances 4 cubes. The melon balances 6 cubes. Circle the heavier.\" Read the choices: \"apple\", \"melon\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "apple melon",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "5": "6"
+       }
+      },
+      {
+       "id": "G1_MD_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form_prompt": "The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "cup",
+        "bag"
+       ],
+       "answer": "cup",
+       "accept": [
+        "cup"
+       ],
+       "paper_answer": "cup",
+       "answer_full": "cup",
+       "points": 1,
+       "help": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The bag balances 6 cubes. The cup balances 2 cubes. Circle the lighter.\" Read the choices: \"cup\", \"bag\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "cup bag",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "G1_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/g1-compare-mass/",
+        "week": "W22",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.",
+       "form_prompt": "Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pour one into the other",
+       "accept": [
+        "pour one into the other"
+       ],
+       "paper_answer": "pour one into the other",
+       "answer_full": "pour one into the other",
+       "points": 1,
+       "help": "Say: \"Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says the tall glass holds more than the wide glass. How can Tiny check? Circle it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "pour one into the other look at which is taller",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_3-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the glass with more juice.",
+       "form_prompt": "Circle the glass with more juice.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the glass with more juice.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the glass with more juice.\" Point to the picture. Read the choices: \"A\", \"B\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-mass-capacity-and-temperature/paper/G1_MD_3-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_volume_and_capacity",
+        "title": "Compare volume and capacity",
+        "url": "/lessons/g1-compare-volume-and-capacity/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "glasses"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}
