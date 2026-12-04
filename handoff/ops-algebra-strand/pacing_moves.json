@@ -1,0 +1,786 @@
+{
+ "site": [
+  {
+   "G2": {
+    "shift_weeks": 1,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Solve one-step word problems using bar models",
+        "from": "W10",
+        "to": "W29"
+       },
+       {
+        "n": "Solve two-step word problems identifying both operations",
+        "from": "W10",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Solve one-step word problems using bar models",
+        "from": "W09",
+        "to": "W29"
+       },
+       {
+        "n": "Solve two-step word problems identifying both operations",
+        "from": "W09",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Solve one-step word problems using bar models",
+        "from": "W09",
+        "to": "W29"
+       },
+       {
+        "n": "Solve two-step word problems identifying both operations",
+        "from": "W09",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     }
+    },
+    "units": {
+     "1": "Number & Operations in Base Ten: W01-W09",
+     "2": "Operations & Algebraic Thinking: W09-W12",
+     "3": "Measurement & Data: W12-W24",
+     "4": "Geometry: W25-W29",
+     "5": "Operations and Algebra: W29-W30",
+     "E": "Enrichment lessons: W30-W38"
+    }
+   }
+  },
+  {
+   "G3": {
+    "shift_weeks": 1,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W05",
+        "to": "W29"
+       },
+       {
+        "n": "Patterns on the multiplication table",
+        "from": "W05",
+        "to": "W29"
+       },
+       {
+        "n": "Find the rule in an input-output table",
+        "from": "W05",
+        "to": "W30"
+       },
+       {
+        "n": "Two-step word problems with the four operations",
+        "from": "W06",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Patterns on the multiplication table",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Find the rule in an input-output table",
+        "from": "W06",
+        "to": "W30"
+       },
+       {
+        "n": "Two-step word problems with the four operations",
+        "from": "W06",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Patterns on the multiplication table",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Find the rule in an input-output table",
+        "from": "W07",
+        "to": "W30"
+       },
+       {
+        "n": "Two-step word problems with the four operations",
+        "from": "W07",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     }
+    },
+    "units": {
+     "1": "Operations & Algebraic Thinking: W01-W06",
+     "2": "Number & Operations: Fractions: W06-W10",
+     "3": "Number & Operations in Base Ten: W10-W18",
+     "4": "Measurement & Data: W18-W27",
+     "5": "Geometry: W27-W29",
+     "6": "Operations and Algebra: W29-W30",
+     "E": "Enrichment lessons: W30-W38"
+    }
+   }
+  },
+  {
+   "G4": {
+    "shift_weeks": 1,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Find emergent features (e.g., units digit cycle)",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Follow a given rule to extend a number pattern",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W32"
+       },
+       {
+        "n": "Multi-step word problems: divide and interpret the remainder",
+        "from": "W11",
+        "to": "W32"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Find emergent features (e.g., units digit cycle)",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Follow a given rule to extend a number pattern",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W32"
+       },
+       {
+        "n": "Multi-step word problems: divide and interpret the remainder",
+        "from": "W11",
+        "to": "W32"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Find emergent features (e.g., units digit cycle)",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Follow a given rule to extend a number pattern",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Extend growing shape patterns",
+        "from": "W09",
+        "to": "W32"
+       },
+       {
+        "n": "Multi-step word problems: divide and interpret the remainder",
+        "from": "W11",
+        "to": "W32"
+       }
+      ],
+      "not_on_this_pacing": []
+     }
+    },
+    "units": {
+     "1": "Number & Operations in Base Ten: W01-W08",
+     "2": "Operations & Algebraic Thinking: W08-W10",
+     "3": "Number & Operations: Fractions: W10-W20",
+     "4": "Geometry: W20-W24",
+     "5": "Measurement & Data: W25-W31",
+     "6": "Operations and Algebra: W31-W32",
+     "E": "Enrichment lessons: W32-W38"
+    }
+   }
+  },
+  {
+   "G5": {
+    "shift_weeks": 2,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Solve multi-step problems",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Order of operations",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Evaluate expressions with parentheses, brackets and braces",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "from": "W11",
+        "to": "W29"
+       },
+       {
+        "n": "Add or multiply?",
+        "from": "W18",
+        "to": "W29"
+       },
+       {
+        "n": "1-step function machines",
+        "from": "W12",
+        "to": "W29"
+       },
+       {
+        "n": "2-step function machines",
+        "from": "W12",
+        "to": "W30"
+       },
+       {
+        "n": "Form ordered pairs from corresponding terms",
+        "from": "W13",
+        "to": "W30"
+       },
+       {
+        "n": "Generate two sequences using two different rules",
+        "from": "W13",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Solve multi-step problems",
+        "from": "W10",
+        "to": "W28"
+       },
+       {
+        "n": "Order of operations",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Evaluate expressions with parentheses, brackets and braces",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "from": "W11",
+        "to": "W29"
+       },
+       {
+        "n": "1-step function machines",
+        "from": "W12",
+        "to": "W29"
+       },
+       {
+        "n": "Form ordered pairs from corresponding terms",
+        "from": "W13",
+        "to": "W29"
+       },
+       {
+        "n": "Generate two sequences using two different rules",
+        "from": "W13",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": [
+       "Add or multiply?",
+       "2-step function machines"
+      ]
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Order of operations",
+        "from": "W10",
+        "to": "W28"
+       },
+       {
+        "n": "Evaluate expressions with parentheses, brackets and braces",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "from": "W11",
+        "to": "W29"
+       },
+       {
+        "n": "1-step function machines",
+        "from": "W12",
+        "to": "W29"
+       },
+       {
+        "n": "Form ordered pairs from corresponding terms",
+        "from": "W13",
+        "to": "W30"
+       },
+       {
+        "n": "Generate two sequences using two different rules",
+        "from": "W13",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": [
+       "Solve multi-step problems",
+       "Add or multiply?",
+       "2-step function machines"
+      ]
+     }
+    },
+    "units": {
+     "1": "Number & Operations in Base Ten: W01-W09",
+     "2": "Operations & Algebraic Thinking: W09-W11",
+     "3": "Number & Operations: Fractions: W12-W17",
+     "4": "Measurement & Data: W18-W26",
+     "5": "Geometry: W26-W28",
+     "6": "Operations and Algebra: W28-W30",
+     "E": "Enrichment lessons: W31-W38"
+    }
+   }
+  }
+ ],
+ "pacing_json": [
+  {
+   "G2": {
+    "shift_weeks": 1,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Solve one-step word problems using bar models",
+        "from": "W10",
+        "to": "W29"
+       },
+       {
+        "n": "Solve two-step word problems identifying both operations",
+        "from": "W10",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Solve one-step word problems using bar models",
+        "from": "W09",
+        "to": "W29"
+       },
+       {
+        "n": "Solve two-step word problems identifying both operations",
+        "from": "W09",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Solve one-step word problems using bar models",
+        "from": "W09",
+        "to": "W29"
+       },
+       {
+        "n": "Solve two-step word problems identifying both operations",
+        "from": "W09",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     }
+    },
+    "units": {
+     "1": "Number & Operations in Base Ten: W01-W09",
+     "2": "Operations & Algebraic Thinking: W09-W12",
+     "3": "Measurement & Data: W12-W24",
+     "4": "Geometry: W25-W29",
+     "5": "Operations and Algebra: W29-W30",
+     "E": "Enrichment lessons: W30-W38"
+    }
+   }
+  },
+  {
+   "G3": {
+    "shift_weeks": 1,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W05",
+        "to": "W29"
+       },
+       {
+        "n": "Patterns on the multiplication table",
+        "from": "W05",
+        "to": "W29"
+       },
+       {
+        "n": "Find the rule in an input-output table",
+        "from": "W05",
+        "to": "W30"
+       },
+       {
+        "n": "Two-step word problems with the four operations",
+        "from": "W06",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Patterns on the multiplication table",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Find the rule in an input-output table",
+        "from": "W06",
+        "to": "W30"
+       },
+       {
+        "n": "Two-step word problems with the four operations",
+        "from": "W06",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Patterns on the multiplication table",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Find the rule in an input-output table",
+        "from": "W07",
+        "to": "W30"
+       },
+       {
+        "n": "Two-step word problems with the four operations",
+        "from": "W07",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     }
+    },
+    "units": {
+     "1": "Operations & Algebraic Thinking: W01-W06",
+     "2": "Number & Operations: Fractions: W06-W10",
+     "3": "Number & Operations in Base Ten: W10-W18",
+     "4": "Measurement & Data: W18-W27",
+     "5": "Geometry: W27-W29",
+     "6": "Operations and Algebra: W29-W30",
+     "E": "Enrichment lessons: W30-W38"
+    }
+   }
+  },
+  {
+   "G4": {
+    "shift_weeks": 1,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Find emergent features (e.g., units digit cycle)",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Follow a given rule to extend a number pattern",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W32"
+       },
+       {
+        "n": "Multi-step word problems: divide and interpret the remainder",
+        "from": "W11",
+        "to": "W32"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Find emergent features (e.g., units digit cycle)",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Follow a given rule to extend a number pattern",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W32"
+       },
+       {
+        "n": "Multi-step word problems: divide and interpret the remainder",
+        "from": "W11",
+        "to": "W32"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Find emergent features (e.g., units digit cycle)",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Follow a given rule to extend a number pattern",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
+        "n": "Extend growing shape patterns",
+        "from": "W09",
+        "to": "W32"
+       },
+       {
+        "n": "Multi-step word problems: divide and interpret the remainder",
+        "from": "W11",
+        "to": "W32"
+       }
+      ],
+      "not_on_this_pacing": []
+     }
+    },
+    "units": {
+     "1": "Number & Operations in Base Ten: W01-W08",
+     "2": "Operations & Algebraic Thinking: W08-W10",
+     "3": "Number & Operations: Fractions: W10-W20",
+     "4": "Geometry: W20-W24",
+     "5": "Measurement & Data: W25-W31",
+     "6": "Operations and Algebra: W31-W32",
+     "E": "Enrichment lessons: W32-W38"
+    }
+   }
+  },
+  {
+   "G5": {
+    "shift_weeks": 2,
+    "tracks": {
+     "standard": {
+      "moved": [
+       {
+        "n": "Solve multi-step problems",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Order of operations",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Evaluate expressions with parentheses, brackets and braces",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "from": "W11",
+        "to": "W29"
+       },
+       {
+        "n": "Add or multiply?",
+        "from": "W18",
+        "to": "W29"
+       },
+       {
+        "n": "1-step function machines",
+        "from": "W12",
+        "to": "W29"
+       },
+       {
+        "n": "2-step function machines",
+        "from": "W12",
+        "to": "W30"
+       },
+       {
+        "n": "Form ordered pairs from corresponding terms",
+        "from": "W13",
+        "to": "W30"
+       },
+       {
+        "n": "Generate two sequences using two different rules",
+        "from": "W13",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": []
+     },
+     "priority": {
+      "moved": [
+       {
+        "n": "Solve multi-step problems",
+        "from": "W10",
+        "to": "W28"
+       },
+       {
+        "n": "Order of operations",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Evaluate expressions with parentheses, brackets and braces",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "from": "W11",
+        "to": "W29"
+       },
+       {
+        "n": "1-step function machines",
+        "from": "W12",
+        "to": "W29"
+       },
+       {
+        "n": "Form ordered pairs from corresponding terms",
+        "from": "W13",
+        "to": "W29"
+       },
+       {
+        "n": "Generate two sequences using two different rules",
+        "from": "W13",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": [
+       "Add or multiply?",
+       "2-step function machines"
+      ]
+     },
+     "essential": {
+      "moved": [
+       {
+        "n": "Order of operations",
+        "from": "W10",
+        "to": "W28"
+       },
+       {
+        "n": "Evaluate expressions with parentheses, brackets and braces",
+        "from": "W11",
+        "to": "W28"
+       },
+       {
+        "n": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "from": "W11",
+        "to": "W29"
+       },
+       {
+        "n": "1-step function machines",
+        "from": "W12",
+        "to": "W29"
+       },
+       {
+        "n": "Form ordered pairs from corresponding terms",
+        "from": "W13",
+        "to": "W30"
+       },
+       {
+        "n": "Generate two sequences using two different rules",
+        "from": "W13",
+        "to": "W30"
+       }
+      ],
+      "not_on_this_pacing": [
+       "Solve multi-step problems",
+       "Add or multiply?",
+       "2-step function machines"
+      ]
+     }
+    },
+    "units": {
+     "1": "Number & Operations in Base Ten: W01-W09",
+     "2": "Operations & Algebraic Thinking: W09-W11",
+     "3": "Number & Operations: Fractions: W12-W17",
+     "4": "Measurement & Data: W18-W26",
+     "5": "Geometry: W26-W28",
+     "6": "Operations and Algebra: W28-W30",
+     "E": "Enrichment lessons: W31-W38"
+    }
+   }
+  }
+ ]
+}
