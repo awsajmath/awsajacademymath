@@ -172,7 +172,7 @@ def write_page():
             f'<h1>Intervention pathway: rung assessments</h1><p class="sub">One pre-assessment and one post-assessment per strand rung, built only from the '
             f'rung\'s critical path (power standard steps and the steps they need). Every question is a problem from one of those lessons, '
             f'with the lesson\'s own picture and new numbers; CCSS on every question; about 8 minutes. {len(B_)} rungs. '
-            f'Built {time.strftime("%Y-%m-%d")}.</p><div class="wrap"><table><tr><th>Strand</th><th>Rung</th><th>Tests</th></tr>{"".join(rows)}</table></div>'
+            f'Built {time.strftime("%Y-%m-%d")}.</p><div class="wrap"><table><tr><th>Strand</th><th>Rung</th><th>Assessments</th></tr>{"".join(rows)}</table></div>'
             f'<h2>Rungs with no test</h2><p>{H.escape(", ".join(missing)) or "None."}</p></main></body></html>')
     open(os.path.join(OUT, 'rung-tests.html'), 'w', encoding='utf-8').write(page)
     p = os.path.join(OUT, 'index.json')

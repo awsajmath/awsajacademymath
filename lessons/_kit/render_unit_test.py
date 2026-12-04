@@ -54,7 +54,7 @@ VNAME = {'standard': 'Standard pacing', 'priority': 'Priority pacing', 'essentia
 VSHORT = {'standard': 'Standard', 'priority': 'Priority', 'essential': 'Essential', 'rung': 'Rung'}
 VPACE = {'standard': 4, 'priority': 3, 'essential': 2, 'rung': 2}
 VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 'rung': '#6a3d9a'}
-FORMS = (('pre', 'Pre-test', 'Before the unit'), ('post', 'Post-test', 'After the unit'))
+FORMS = (('pre', 'Pre-assessment', 'Before the unit'), ('post', 'Post-assessment', 'After the unit'))
 CAP = {'PK': 6, 'K': 8, 'G1': 8, 'G2': 8, 'G3': 8, 'G4': 8, 'G5': 8}       # about 8 minutes
 MIN_PER_ITEM = {'PK': 1.2, 'K': 1.0, 'G1': 1.0, 'G2': 1.0, 'G3': 1.0, 'G4': 1.0, 'G5': 1.0}
 PAGE_CAP = {'PK': 5, 'K': 5, 'G1': 5, 'G2': 5, 'G3': 4, 'G4': 4, 'G5': 4}
@@ -936,7 +936,7 @@ def write_page():
             f'covers only the lessons that pacing teaches in the unit (Standard pacing 4 new lessons a week, Priority 3, Essential 2). Every '
             f'question is a problem from one of those lessons, drawn with the lesson\'s own picture, with new numbers; the CCSS code is printed '
             f'on every question. About 8 minutes each. Keys: answers, accepted forms, source lesson, read-aloud script, class record. '
-            f'{tot["units"]} units, {tot["tests"]} tests, {tot["items"]} questions ({tot["numbers"]} with new numbers). '
+            f'{tot["units"]} units, {tot["tests"]} assessments, {tot["items"]} questions ({tot["numbers"]} with new numbers). '
             f'Built {time.strftime("%Y-%m-%d")}.</p>'
             f'<div class="wrap"><table><tr><th>Grade</th><th>Unit</th><th>Standard pacing</th><th>Priority pacing</th><th>Essential pacing</th></tr>'
             f'{"".join(rows)}</table></div><h2>Units with no test</h2><ul>{nt}</ul>'
