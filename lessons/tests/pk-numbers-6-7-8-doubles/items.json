@@ -250,7 +250,7 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
        "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
@@ -262,8 +262,8 @@
        "paper_answer": "4",
        "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -929,7 +929,7 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
        "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
@@ -941,8 +941,8 @@
        "paper_answer": "4",
        "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1577,7 +1577,7 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
        "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
@@ -1589,8 +1589,8 @@
        "paper_answer": "4",
        "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
