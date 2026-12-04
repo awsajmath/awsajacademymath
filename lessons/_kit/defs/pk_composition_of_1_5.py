@@ -70,7 +70,7 @@ L = dict(
              a="3 beanbags drawn outside (2 and 3 make 5)"),
     ],
     exit=[
-        dict(wide=True, prompt="5 beanbags. 1 is inside. How many are outside?", svg=hoop(1, 0, s=70, w=340, h=180), work="",
+        dict(wide=True, prompt="5 beanbags. 1 is inside. How many are outside? Circle the number.", svg=side(hoop(1, 0, s=70, w=340, h=180), NC((3, 4, 5)), gap=40), work="",
              a="4. “1 is a part and 4 is a part. The whole is 5.”"),
     ],
 )
@@ -325,11 +325,11 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 inside, 2 outside. “3 is a part and 2 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'beanbag'}),
-        dict(mode='say', prompt='How many are outside?', frame='4 is a part and 1 is a part. The whole is ___.', correct_when='Points to it and says it (or points while the adult says it): “4 is a part and 1 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [4, 1], 'start': 'whole', 'kind': 'beanbag'}),
+        dict(mode='say', prompt='How many are inside and outside?', frame='___ is a part and ___ is a part. The whole is 5.', correct_when='Points to it and says it (or points while the adult says it): “4 is a part and 1 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [4, 1], 'start': 'whole', 'kind': 'beanbag'}),
     ],
     "wedo": [
-        dict(mode='say', prompt='How many are outside?', frame='2 is a part and 2 is a part. The whole is ___.', correct_when='Points to it and says it (or points while the adult says it): “2 is a part and 2 is a part. The whole is 4.”', tool={'k': 'partmat', 'whole': 4, 'parts': [2, 2], 'start': 'whole', 'kind': 'beanbag'}),
-        dict(mode='say', prompt='How many are outside?', frame='1 is a part and 2 is a part. The whole is ___.', correct_when='Points to it and says it (or points while the adult says it): “1 is a part and 2 is a part. The whole is 3.”', tool={'k': 'partmat', 'whole': 3, 'parts': [1, 2], 'start': 'whole', 'kind': 'beanbag'}),
+        dict(mode='say', prompt='How many are inside and outside?', frame='___ is a part and ___ is a part. The whole is 4.', correct_when='Points to it and says it (or points while the adult says it): “2 is a part and 2 is a part. The whole is 4.”', tool={'k': 'partmat', 'whole': 4, 'parts': [2, 2], 'start': 'whole', 'kind': 'beanbag'}),
+        dict(mode='say', prompt='How many are inside and outside?', frame='___ is a part and ___ is a part. The whole is 3.', correct_when='Points to it and says it (or points while the adult says it): “1 is a part and 2 is a part. The whole is 3.”', tool={'k': 'partmat', 'whole': 3, 'parts': [1, 2], 'start': 'whole', 'kind': 'beanbag'}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the 0 card): none: “5 is a part and 0 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [5, 0], 'start': 'whole', 'kind': 'beanbag'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 are hiding. “3 is a part and 2 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'teddy', 'hide': 'part'}),
     ],

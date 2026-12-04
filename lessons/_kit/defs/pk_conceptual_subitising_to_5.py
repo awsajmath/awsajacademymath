@@ -77,7 +77,7 @@ L = dict(
         dict(stars=3, prompt="Draw 2 red dots and 2 blue dots.", svg=_w(frame(dplate(0, s=210), pad=6)), a="2 red and 2 blue dots; 4 altogether"),
     ],
     exit=[
-        dict(wide=True, prompt="Show what you see.", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (0, 0), (-0.6, 0.6), (0.6, 0.6)], cols=[Y, Y, R, Y, Y], s=200), work="", multistep=False,
+        dict(wide=True, prompt="Look at the plate. Say: “I see ___ and ___. There are ___.”", svg=dplate(pts=[(-0.6, -0.6), (0.6, -0.6), (0, 0), (-0.6, 0.6), (0.6, 0.6)], cols=[Y, Y, R, Y, Y], s=200), work="", multistep=False,
              a="“I see 1 and 4. There are 5 altogether.” Moved: still 5."),
     ],
 )
