@@ -12,6 +12,7 @@
 
 ## 1. Answer boxes
 - **One box per digit for every number answer, everywhere** (lessons, sheets, assessments, quizzes, preskills, keys), like the slides. **Never one wide box for a number** (Tim, 4 Dec: "way too small"). The only exception is a number so long that digit boxes can't fit on one line even at the smallest allowed shrink; then say why in a code comment. Commas and decimal points are printed between the boxes.
+- **Joined box with dashed dividers (Option 2, Tim, 4 Dec):** the digit spaces of one number touch, with no gaps, inside **one box with a thick solid outer border (about 2.5 px, slightly rounded corners)**. **Light gray dashed lines** (about 2 px, #888) divide the digit spaces, so it reads as one number and each digit still has its own space. Each digit space keeps the grade size below. Separate numbers in one answer (for example 518 = 500 + 10 + 8) each get their own joined box. A comma or decimal point sits on a divider line, between the digit spaces. Picture: `handoff/mockups/answer-boxes-joined/answer-box-options.png` (Option 2 row).
 - **Sizes:** PK4 and K 2.0 cm; G1 and G2 1.5 cm; G3 to G5 1.2 cm. Shrink only as needed to stay on one line; **never wrap**.
 - **Slides and paper match:** the same boxes (count and order) on the slide and the paper, drawn in paper style.
 - **Keys** use the same boxes as the student paper, with the answer digits in **red**.
@@ -69,7 +70,7 @@
 ## Checks before you push
 Run these on every page you changed, where they apply:
 1. Render the page and **look at it** (screenshot each problem).
-2. **Answer boxes:** one per digit (no wide box for a number answer), the right size for the grade, the same count as the slide, red digits on keys.
+2. **Answer boxes:** one digit space per digit in a joined box with dashed dividers (Option 2), no wide undivided box for a number answer, the right size for the grade, the same count as the slide, red digits on keys.
 3. **Choices:** lettered A, B, C as a list at the bottom (option 5), with work room above. When the choices are the things being compared, they are big, centered and on one line, to circle (no letters).
 3b. **Focus picture:** the clock, ruler, numbers or other picture the question is about is centered and is the largest thing on the card.
 4. **No dead space, nothing clipped or overlapping;** arrow ends meet their heads.
