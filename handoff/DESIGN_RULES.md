@@ -48,6 +48,7 @@
 - **Buttons:** Next step, Back a step, Start over. The step counter reads "Step 2 of 4".
 - **Teacher wording follows the steps:** the Guide panel shows the Say line for the current step.
 - **The answer comes last:** the final step fills the joined answer box (red on keys). Never show the full list of steps at once.
+- **Orderly, so students see the logic** (Tim, 4 Dec): steps build top to bottom in one fixed column, numbered 1, 2, 3, each on its own line, lined up on the left, with the same spacing. Each step says what we do and why in a few plain words ("10 more: add 1 ten."), and the matching number change is shown right beside it (5 tens, then 6 tens), so cause and effect are next to each other. The picture change and the written step use the same color. Nothing jumps around or reflows when a step appears; the space for all steps is reserved from the start. One idea per step.
 - **Show answer** is separate: it shows only the final answer in the answer box, for checking.
 - This applies everywhere there is a Show steps or Show answer: lessons, tools, warm-ups, homework, quizzes, assessments (key view), review lessons and Example mode in Regenerate.
 
