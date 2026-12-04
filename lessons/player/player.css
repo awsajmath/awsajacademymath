@@ -493,8 +493,8 @@ body.fill .fillin .frame{margin-top:18px}body.fill .fillin .frame.huge{margin-to
 body.fill .fillin .lead{text-align:left}body.fill .fillin .ylist{text-align:left}
 body.fill .fillin .tick{text-align:left}
 body.fill section.fillprompt .fillarea{justify-content:flex-start}
-body.fill .fillwork{flex:1;align-self:stretch;margin-top:22px;border:4px dashed #8A9BB0;border-radius:16px;position:relative;min-height:200px}
-body.fill .fillwork span{position:absolute;left:18px;top:10px;font:600 26px Lexend,sans-serif;color:#5A6B80}
+body.fill .fillwork{flex:1;align-self:stretch;margin-top:22px;min-height:200px}
+body.fill .fillwork.fillgrid{border:2px solid #9FB6CF;background-color:#fff;background-image:linear-gradient(#C5D5E6 2px,transparent 2px),linear-gradient(90deg,#C5D5E6 2px,transparent 2px);background-size:56px 56px;background-position:-2px -2px}
 body.fill .fillcell{position:relative}
 body.fill .fillcell > .fillarea{left:16px;right:16px;top:64px;bottom:16px}
 body.fill .fillcell .fillin .ctxt,body.fill .fillcell .fillin .ctxt.huge{margin:0;text-align:center}

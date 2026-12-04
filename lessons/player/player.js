@@ -239,7 +239,7 @@
   /* ---------- fill PILOT (Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"): OFF unless the page is opened with ?fill=1
      (or #fill=1, or body.fill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x) and is
      centered, the mirror of the shrink-to-fit below; on grid slides (warm-up, check, exit) each problem grows and is centered
-     in its own box; a prompt-only problem ("Draw ...", "Explain ...") shows its prompt large over a dashed, labeled work box.
+     in its own box; a prompt-only problem ("Draw ...", "Explain ...") shows its prompt large over its work space (grid paper for numbers, blank for drawing; no label).
      It shrinks too (never below 0.35x), so nothing is cut off. Off: nothing here runs and the slides are as before. */
   const FILL = /[?&#]fill=1\b/.test(location.search + location.hash) || document.body.classList.contains('fill');
   if (FILL) document.body.classList.add('fill');
@@ -288,9 +288,9 @@
       k = Math.max(FILL_MIN, k * Math.min(0.97, 1 / over)); set();
     }
   }
-  function workLabel(t) {
-    return /\bdraw\b/i.test(t) ? 'Draw here' : /\b(explain|why)\b/i.test(t) ? 'Explain here' : /\bin words\b/i.test(t) ? 'Write here' : 'Work it out here';
-  }
+  // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
+  // where students work out numbers; blank for drawing (and for a prompt with no numbers).
+  const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
     if (sec.dataset.sec === 'Title') return;
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
@@ -308,10 +308,10 @@
     Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
     const inn = area.querySelector(':scope > .fillin');
     const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
-    if (onlyPrompt) {               // prompt large, a labeled work box under it for the working out
+    if (onlyPrompt) {               // prompt large, the work space under it (grid paper or blank)
       sec.classList.add('fillprompt');
-      if (!area.querySelector('.fillwork')) { const w = document.createElement('div'); w.className = 'fillwork';
-        w.innerHTML = '<span>' + workLabel(inn.textContent) + '</span>'; area.appendChild(w); }
+      if (!area.querySelector('.fillwork')) { const w = document.createElement('div');
+        w.className = 'fillwork' + (workGrid(inn.textContent) ? ' fillgrid' : ''); area.appendChild(w); }
       fillScale(area, FILL_MAX, 0.26);
     } else fillScale(area, FILL_MAX);
   }

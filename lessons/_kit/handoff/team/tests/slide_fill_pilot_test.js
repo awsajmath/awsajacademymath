@@ -87,11 +87,11 @@ async function run() {
       const n = await p.evaluate(() => document.querySelectorAll('#stage section').length);
       const kinds = await p.evaluate(() => [...document.querySelectorAll('#stage section')].map(s => {
         const bt = (s.querySelector('.bar span') || {}).textContent || '';
-        return /extra/i.test(bt) ? 'Extra' : s.dataset.sec + (/answers/i.test(bt) ? ' answers' : '') + (s.querySelector('.prompt') && !s.querySelector('.pvis, .frame, .bignum') ? ' prompt-only' : '');
+        return (/extra/i.test(bt) ? 'Extra' : s.dataset.sec + (/answers/i.test(bt) ? ' answers' : '')) + (s.querySelector('.prompt') && !s.querySelector('.pvis, .frame, .bignum') ? ' prompt-only' : '');
       }));
       // all slides of G2 Compare numbers to 1,000; for the others: warm-up, check, the first I Do, every prompt-only, You Do, exit, the first Extra
       const pick = L === 'g2-compare-numbers-to-1000' ? kinds.map((_, i) => i + 1).slice(1) :
-        [...new Set(['Warm-up', 'Check', 'I Do', 'You Do', 'Exit', 'Extra'].map(x => kinds.indexOf(x) + 1).concat(kinds.map((x, i) => /prompt-only/.test(x) ? i + 1 : 0)).filter(x => x > 1))].sort((a, c) => a - c).slice(0, 9);
+        [...new Set(['Warm-up', 'Check', 'I Do', 'You Do', 'Exit', 'Extra'].map(x => kinds.findIndex(k => k === x || k === x + ' prompt-only') + 1).concat(kinds.map((x, i) => /prompt-only/.test(x) ? i + 1 : 0)).filter(x => x > 1))].sort((a, c) => a - c).slice(0, 9);
       for (const s of pick) for (const f of [false, true]) {
         await open(p, L, s, f); await guideShut(p);
         await p.screenshot({ path: path.join(SHOTS, `${L}-s${String(s).padStart(2, '0')}-${f ? 'after' : 'before'}.png`) });
