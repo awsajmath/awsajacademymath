@@ -589,13 +589,13 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         // too narrow: its labels would print under 3.5 mm, or the card's width leaves it under 10 mm tall
         tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 || (c.clientWidth - 8 * PX) / (ar || 1) < 10 * PX }; });
     // lay one page out with `cols` cards to a row (not facts); returns {ok, t}: t = how far the drawings grow (0 min, 1 full)
-    const lay = (pg, cols) => {
+    const lay = (pg, cols, fcols) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
       let gi = 0;
       pg.querySelectorAll('.pbody > .grid').forEach(g => {
         // cols: one number for every review block, or a list (one per review block)
-        const gf = g.classList.contains('gf'), n = gf ? (young ? 3 : 4) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
+        const gf = g.classList.contains('gf'), n = gf ? (fcols || (young ? 3 : 4)) : Array.isArray(cols) ? cols[gi++] || 2 : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
         // a card takes the full row only when its drawings cannot keep their minimum size in one column
         const colMM = (pb.clientWidth / PX - (n - 1) * 2) / n, isFull = c => !gf && +c.dataset.minw > colMM;
         let run = 0; [...g.children].forEach((c, i, a) => { const full = isFull(c);
@@ -634,9 +634,11 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
       const nG = pg.querySelectorAll('.pbody > .grid:not(.gf)').length;
       const combos = nG && nG <= 4 ? [...Array(1 << nG).keys()].map(k => [...Array(nG).keys()].map(i => (k >> i) & 1 ? 3 : 2)) : [2, 3];
-      let r = null, c0 = combos[0];
-      for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
-      return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
+      // the quick facts 4 to a row, or 3 when their boxes would not fit beside the fact (G1 and G2: 1.5 cm boxes)
+      let r = null, c0 = combos[0], f0 = young ? 3 : 4;
+      for (const fc of young ? [3] : [4, 3]) for (const c of combos) { const x = lay(pg, c, fc);
+        if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02)) || (!x.ok && !r.ok && x.need < r.need - 1)) { r = x; c0 = c; f0 = fc; } }
+      return Object.assign(lay(pg, c0, f0), { cols: (Array.isArray(c0) ? c0.join('') : c0) + (f0 === 3 && !young ? 'f3' : '') }); };
     const first = pagesEl.querySelector('.page');
     const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
     // what the one-page layout measured, block by block and card by card (handoff/warmups-all/cardinfo.html reads it)
