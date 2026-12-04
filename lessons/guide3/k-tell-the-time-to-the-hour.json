@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cars are there?", "look_for": {"right": "1: 7 · 2: 4 · 3: 17 · 4: 10", "mistake": "Counts a car twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is the number?", "look_for": {"right": "1: 7 · 2: 4 · 3: 17 · 4: 10", "mistake": "Writes 71: puts the ones first."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 12 · B: red hand · C: breakfast", "mistake": "Writes 21: turns the 12 around."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which comes first: breakfast or lunch?", "look_for": {"right": "A: 12 · B: red hand · C: breakfast", "mistake": "Circles lunch."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which comes first: breakfast or lunch?", "look_for": {"right": "A: 12 · B: red hand · C: breakfast", "mistake": "Circles lunch: mixes up first and next."}},
   {"n": 6, "say": "Let's learn 3 words: hour hand, minute hand, o’clock.", "ask": "What does “hour hand” mean?", "look_for": {"right": "Hour hand means the short hand.", "mistake": "Thinks the hour hand is the long hand."}},
   {"n": 7, "say": "Let's read 3 o’clock.", "ask": "What time is it?", "look_for": {"right": "3; 3", "mistake": "Says 12 o’clock: reads the long hand."}},
   {"n": 8, "say": "Let's draw 10 o’clock.", "ask": "Can you draw the hands?", "look_for": {"right": "minute hand to 12, hour hand to 10", "mistake": "Swaps the hands: long hand to 10."}},

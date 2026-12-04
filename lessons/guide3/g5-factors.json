@@ -43,7 +43,7 @@
    "ask": "Is any left over when 20 is shared into 5 groups?",
    "look_for": {
     "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
-    "mistake": "Saying yes."
+    "mistake": "Says yes for C: thinks sharing leaves some over, but 5 × 4 = 20."
    }
   },
   {

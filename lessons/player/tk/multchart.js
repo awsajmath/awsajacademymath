@@ -2,9 +2,10 @@
    As the old chart (player.js): upTo 1-20 (default 12); hit [r, c] lights the column c down to row r, the row r up to column c
    and rings the fact; col and row together are a hit; col alone (or row alone) lights that column (row).
    Read DOWN the columns (Tim's rule): a lit column gets an arrow down its side and the note reads its multiples.
-   Gestures: tap a number or a heading -> bubble; drag down a column / along a row = light it; drag from the × corner to a
-   number = show that fact (row × column). A hidden number shows "?" until it is tapped. Recolour any number, a whole
-   column or row (the multiples pattern). */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. Tap a number = show its fact (row × column; the
+   product is a "?" until tapped again); tap a top number = light its column, a side number = its row; tap × = clear; drag
+   down a column / along a row = light it; drag from × to a number = that fact. The chart keeps the room: behind the gear,
+   Row − / +, Column − / +, Up to 10 | 12, Hide this column, Clear. Show steps: read down the column to the fact. */
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
@@ -48,7 +49,7 @@
     winW: (ctx, AW) => Math.min(780, AW * 0.5),
     init(cfg) {
       const c = cfg && typeof cfg.k === 'string' ? cfg : (Object.keys(cfg || {}).length ? cfg : null);
-      const s = { N: c ? clamp(int(c.upTo, 12), 1, 20) : 12, hc: 0, hr: 0, hit: null, hid: {}, rev: { r: true, c: true } };
+      const s = { N: c ? clamp(int(c.upTo, 12), 1, 20) : 12, hc: 0, hr: 0, hit: null, hid: {}, rev: { r: true, c: true } };   // p (the fact's product) is a "?" until tapped
       if (c) {
         const hit = [].concat(c.hit == null ? [] : c.hit).map(x => int(x, NaN)).filter(Number.isFinite);
         const col = int(c.col, 0), row = int(c.row, 0);
@@ -60,29 +61,28 @@
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; s.hid = s.hid || {}; },
-    read(ctx) {
-      const s = ctx.s, r = curRow(s), c = curCol(s);
-      return [{ k: 'r', label: 'Row', val: r ? String(r) : '–' }, { k: 'c', label: 'Column', val: c ? String(c) : '–' },
-        { k: 'p', label: r && c ? `${r} × ${c}` : 'Product', val: r && c ? String(r * c) : '–', big: true }];
+    // no readings row (the chart keeps its height): the fact's product is the ringed "?" on the chart, and the note reads it
+    read: () => [],
+    upTo(s, N) { s.N = N; if (s.hit && (s.hit[0] > N || s.hit[1] > N)) s.hit = null; if (s.hc > N) s.hc = 0; if (s.hr > N) s.hr = 0;
+      Object.keys(s.col).concat(Object.keys(s.hid)).forEach(id => { const [r, c] = id.split('_').map(Number); if (r > N || c > N) { delete s.col[id]; delete s.hid[id]; } }); },
+    controls(ctx) {
+      const s = ctx.s, r = curRow(s), c = curCol(s), opts = [10, 12].concat([10, 12].includes(s.N) ? [] : [s.N]).sort((a, b) => a - b);
+      const mv = (rr, cc) => { setFact(s, clamp(rr, 0, s.N), clamp(cc, 0, s.N)); };
+      return [
+        { t: 'step', k: 'r', label: 'Row', val: r, html: r ? String(r) : '–', min: 0, max: s.N, opt: true, inc: () => mv(r + 1, c), dec: () => { if (r <= 1) { s.hit = null; s.hr = 0; if (c) s.hc = c; return; } mv(r - 1, c); } },
+        { t: 'step', k: 'c', label: 'Column', val: c, html: c ? String(c) : '–', min: 0, max: s.N, opt: true, inc: () => mv(r, c + 1), dec: () => { if (c <= 1) { s.hit = null; s.hc = 0; if (r) s.hr = r; return; } mv(r, c - 1); } },
+        { t: 'seg', k: 'up', label: 'Chart up to', val: s.N, opt: true, opts: opts.map(n => [n, 'Up to ' + n]), pick: v => this.upTo(s, +v) },
+        { t: 'btn', k: 'hide', label: c && this.lineHidden(s, 'c', c) ? `Show the ${c} column` : c ? `Hide the ${c} column` : 'Hide a column', ic: 'eyeoff', opt: true, dis: !c, why: 'Light a column first (tap its top number)', run: () => this.hideLine(s, 'c', c, !this.lineHidden(s, 'c', c)) },
+        { t: 'btn', k: 'clr', label: 'Clear the highlights', ic: 'reset', opt: true, dis: !s.hit && !s.hc && !s.hr, why: 'Nothing is lit up yet', run: () => { s.hit = null; s.hc = s.hr = 0; } },
+      ];
     },
-    edit: {
-      r: ctx => ({ title: `Which row? (1 to ${ctx.s.N})`, value: curRow(ctx.s) || '', ok: v => { const s = ctx.s; if (!(v >= 1 && v <= s.N) || !Number.isInteger(v)) return false; setFact(s, v, curCol(s)); } }),
-      c: ctx => ({ title: `Which column? (1 to ${ctx.s.N})`, value: curCol(ctx.s) || '', ok: v => { const s = ctx.s; if (!(v >= 1 && v <= s.N) || !Number.isInteger(v)) return false; setFact(s, curRow(s), v); } }),
-      p: ctx => ({ title: curCol(ctx.s) ? `Find a number in the ${curCol(ctx.s)} column` : 'Find a number on the chart', value: '', bad: 'That number is not in this column',
-        ok: v => {
-          const s = ctx.s, c = curCol(s), cs = c ? [c] : Array.from({ length: s.N }, (_, i) => i + 1);
-          for (const k of cs) if (v > 0 && v % k === 0 && v / k <= s.N) { setFact(s, v / k, k); return; }
-          return false;
-        } }),
-    },
-    extras(ctx) {
-      const s = ctx.s, opts = [10, 12].concat([10, 12].includes(s.N) ? [] : [s.N]).sort((a, b) => a - b);
-      return `<div class="wy-seg" role="group" aria-label="Chart up to">` + opts.map(n => `<button type="button" data-up="${n}" aria-pressed="${s.N === n}" title="Up to ${n} × ${n}" aria-label="Up to ${n}"><span class="lg">Up to ${n}</span><span class="sh">${n}</span></button>`).join('') + '</div>';
-    },
-    headClick(ctx, b) {
-      if (!b.dataset.up || +b.dataset.up === ctx.s.N) return;
-      ctx.act(() => { const s = ctx.s, N = +b.dataset.up; s.N = N; if (s.hit && (s.hit[0] > N || s.hit[1] > N)) s.hit = null; if (s.hc > N) s.hc = 0; if (s.hr > N) s.hr = 0;
-        Object.keys(s.col).concat(Object.keys(s.hid)).forEach(id => { const [r, c] = id.split('_').map(Number); if (r > N || c > N) { delete s.col[id]; delete s.hid[id]; } }); });
+    // what the model shows (tools_touch_test): the fact's row and column, and its product once shown
+    shows(ctx) { const s = ctx.s, r = curRow(s), c = curCol(s), out = []; if (r) out.push(String(r)); if (c) out.push(String(c)); if (r && c && ctx.shown('p')) out.push(String(r * c)); return out; },
+    // Show steps: read down the column to the fact
+    steps(ctx) {
+      const s = ctx.s; if (!s.hit) return [];
+      const [r, c] = s.hit, seq = Array.from({ length: r }, (_, i) => c * (i + 1));
+      return [{ say: `Read down the ${c} column, ${r} times: ${seq.join(', ')}`, run: X => { X.rev.p = true; } }];
     },
     note(ctx) {
       const s = ctx.s, c = curCol(s); if (!c) return s.hr ? `Row ${s.hr}: ${Array.from({ length: Math.min(5, s.N) }, (_, i) => s.hr * (i + 1)).join(', ')} …` : 'Tap a top number to read down its column.';
@@ -94,7 +94,7 @@
       const { s, v } = ctx, G = geo(s), z = G.z, sel = ctx.sel, f = fact(s);
       // the numbers fill more of each cell (half of it, 3 digits as wide as fits) and grow with A+: the chart always fits its
       // room (no scroll at A+ x2, item 18), so the cells stay the same and the writing in them grows (tool audit, small text)
-      const fs = Math.round(Math.min(z * 0.56, z * 0.5 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (z - 10) / 1.8));
+      const fs = Math.round(Math.min(z * 0.56, z * 0.5 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (z - 6) / 1.65));
       const lit = (r, c) => f ? ((c === f[1] && r <= f[0]) || (r === f[0] && c <= f[1])) : (s.hc && c === s.hc) || (s.hr && r === s.hr);
       let g = `<rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${z}" height="${z}"/>` + `<text class="mc-t h" x="${z / 2}" y="${z / 2 + 1}" font-size="${fs + 4}" text-anchor="middle" dominant-baseline="central">×</text>`;
       for (let k = 1; k <= s.N; k++) {
@@ -129,30 +129,16 @@
     setCol(ctx, id, x) { const s = ctx.s, [r, c] = id.slice(1).split('_').map(Number); if (!r) colourLine(s, 'c', c, x); else if (!c) colourLine(s, 'r', r, x); else if (x) s.col[cid(r, c)] = x; else delete s.col[cid(r, c)]; },
     hideLine(s, a, k, on) { for (let j = 1; j <= s.N; j++) { const id = a === 'c' ? cid(j, k) : cid(k, j); if (on) s.hid[id] = 1; else delete s.hid[id]; } },
     lineHidden(s, a, k) { for (let j = 1; j <= s.N; j++) if (!s.hid[a === 'c' ? cid(j, k) : cid(k, j)]) return false; return true; },
-    acts(ctx, r, c) {
-      const s = ctx.s, id = cid(r, c); ctx.sel = id;
-      if (!r && !c) return { title: 'The chart', acts: [
-        { id: 'clr', ic: 'reset', label: 'Clear the highlights', hint: 'The colors stay', pri: true, dis: !s.hit && !s.hc && !s.hr, why: 'Nothing is lit up yet', run: () => { s.hit = null; s.hc = s.hr = 0; } },
-        { id: 'fact', ic: 'tap', label: 'Show a fact', hint: 'Drag from × to a number', dis: true, why: 'Drag from × to a number to show its fact' }] };
-      if (!r || !c) {
-        const a = r ? 'r' : 'c', k = r || c, w = a === 'c' ? 'column' : 'row', hidden = this.lineHidden(s, a, k);
-        return { title: `${w[0].toUpperCase() + w.slice(1)} ${k}`, acts: [
-          { id: 'hl', ic: 'fill', label: `Highlight this ${w}`, hint: a === 'c' ? 'Or drag down the column' : 'Or drag along the row', pri: true, run: () => { s.hit = null; if (a === 'c') { s.hc = k; s.hr = 0; } else { s.hr = k; s.hc = 0; } } },
-          { id: 'hide', ic: hidden ? 'eye' : 'eyeoff', label: hidden ? `Show the ${w}` : `Hide the ${w}`, hint: hidden ? 'Every ? shows its number' : 'Its numbers show ? until tapped', run: () => this.hideLine(s, a, k, !hidden) },
-          { id: 'col', ic: 'palette', label: `Color the ${w}`, hint: 'Shows the pattern of multiples', colour: { get: () => lineCol(s, a, k), set: x => colourLine(s, a, k, x) } }] };
-      }
-      const on = s.hit && s.hit[0] === r && s.hit[1] === c;
-      return { title: `${r} × ${c}`, acts: [
-        { id: 'fact', ic: 'tap', label: `Show the fact ${r} × ${c}`, hint: 'Or drag from × to this number', pri: true, dis: on, why: 'This fact is already shown', run: () => setFact(s, r, c) },
-        { id: 'colm', ic: 'next', label: 'Show its column', hint: 'Or drag down the column', run: () => { s.hit = null; s.hc = c; s.hr = 0; } },
-        { id: 'hide', ic: 'eyeoff', label: 'Hide this number', hint: 'It shows ? until someone taps it', run: () => { s.hid[id] = 1; } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color the multiples to see a pattern', colour: { get: () => s.col[id] || null, set: x => { if (x) s.col[id] = x; else delete s.col[id]; } } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up)
+    tap(ctx, el) {
       TK.closePops(); const u = el.closest && el.closest('[data-r]'); if (!u) return;
       const r = +u.dataset.r, c = +u.dataset.c, s = ctx.s;
       if (r && c && s.hid[cid(r, c)] && !s.all) { ctx.act(() => { delete s.hid[cid(r, c)]; }); return ctx.toast(`${r} × ${c} = ${r * c}`); }
-      ctx.sel = cid(r, c); ctx.draw(); ctx.bubble(at, () => this.acts(ctx, r, c));
+      if (!r && !c) return ctx.act(() => { if (!s.hit && !s.hc && !s.hr) return false; s.hit = null; s.hc = s.hr = 0; });
+      if (!r) return ctx.act(() => { s.hit = null; s.hc = c; s.hr = 0; });
+      if (!c) return ctx.act(() => { s.hit = null; s.hr = r; s.hc = 0; });
+      if (s.hit && s.hit[0] === r && s.hit[1] === c) return ctx.act(() => { const on = ctx.shown('p'); s.rev.p = !on; if (on) s.all = false; });
+      ctx.act(() => { setFact(s, r, c); s.rev.p = false; });
     },
     cellAt(ctx, e) { const s = ctx.s, G = geo(s), p = svgPt(ctx.svg(), e), r = Math.floor(p[1] / G.z), c = Math.floor(p[0] / G.z); return r >= 0 && c >= 0 && r <= s.N && c <= s.N ? [r, c] : null; },
     mount(ctx) {
@@ -176,16 +162,16 @@
     },
     cellC(ctx, r, c) { const G = geo(ctx.s); return P2S(ctx, G.X(c) + G.z / 2, G.Y(r) + G.z / 2); },
     help: [
-      { demo: 'tap', say: 'Tap a number. A bubble shows its fact and what you can do.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(3, ctx.s.N), Math.min(4, ctx.s.N))] }) },
+      { demo: 'tap', say: 'Tap a number to see its fact: row × column. Tap it again to see the product.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(3, ctx.s.N), Math.min(4, ctx.s.N))] }) },
       { demo: 'drag', say: 'Drag down a column to light it. Read down: 6, 12, 18 …', show: ctx => { const c = Math.min(6, ctx.s.N); return { pts: [def.cellC(ctx, 0, c), def.cellC(ctx, Math.ceil(ctx.s.N / 2), c), def.cellC(ctx, ctx.s.N, c)] }; } },
       { demo: 'drag', say: 'Drag from the × corner to a number to see row × column.', show: ctx => ({ pts: [def.cellC(ctx, 0, 0), def.cellC(ctx, 2, 3), def.cellC(ctx, Math.min(4, ctx.s.N), Math.min(6, ctx.s.N))] }) },
-      { demo: 'colour', say: 'Tap a top number, then Color the column to see the multiples.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, Math.min(5, ctx.s.N))] }) },
-      { demo: 'field', say: 'Tap the ? to see the answer. Tap a value to type a new one.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="p"]')] }) },
+      { demo: 'colour', say: 'Tap a top number to light its column, then color it with the pen\'s Color parts.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, Math.min(5, ctx.s.N))] }) },
+      { demo: 'field', say: 'The gear has Row and Column − and +, and Up to 10 or 12.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
     tips: ['Read down the columns: the top number is the table, the row number is how many times.',
-      'Hide a column (tap its top number) and ask students to say the multiples before tapping each ?.',
+      'Hide a column (tap its top number, then Hide in the gear) and ask for the multiples before tapping each ?.',
       'Color the multiples of 2 and of 4 in two colors: every multiple of 4 is also a multiple of 2.',
-      'Drag from × to a number to show a fact as row × column; the header gives the product (? until shown).'],
+      'Drag from × to a number to show a fact as row × column; the ringed ? is the product until tapped.'],
     coach: [
       { at: ctx => { const G = geo(ctx.s), c = Math.min(4, ctx.s.N); return R2S(ctx, G.X(c), G.Y(Math.min(3, ctx.s.N)), G.z, G.z); }, say: 'Tap a number to see its fact.', side: 'right' },
       { at: ctx => { const G = geo(ctx.s), c = Math.min(6, ctx.s.N); return R2S(ctx, G.X(c), 0, G.z, G.H); }, say: 'Drag down a column to read its multiples.', side: 'right' },

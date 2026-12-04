@@ -106,7 +106,7 @@
    "ask": "How many numbers are there?",
    "look_for": {
     "right": "False. Divide by the number of items (3), not the biggest number: 18 ÷ 3 = 6.",
-    "mistake": "Saying True."
+    "mistake": "Says True: thinks we divide by the biggest number, not by how many numbers."
    }
   },
   {

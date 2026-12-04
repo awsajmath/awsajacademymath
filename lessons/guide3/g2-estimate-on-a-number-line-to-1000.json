@@ -7,7 +7,7 @@
    "ask": "What is halfway between 0 and 1,000?",
    "look_for": {
     "right": "500",
-    "mistake": "Saying 50."
+    "mistake": "Says 50: halves 100, not 1,000."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is half of 10?",
    "look_for": {
     "right": "A: 5 · B: 50 · C: 500",
-    "mistake": "Writing 2 or 20."
+    "mistake": "Writes 2 for A: thinks half means 2, not 2 equal parts."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is halfway between 800 and 900?",
    "look_for": {
     "right": "450 · 850 (halfway between 400 and 500, and between 800 and 900)",
-    "mistake": "Writing 500 or 405."
+    "mistake": "Writes 405: adds 5, not half of the 100 step."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What number is halfway between 600 and 700?",
    "look_for": {
     "right": "650",
-    "mistake": "Writing 600 or 700."
+    "mistake": "Writes 600: reads the mark before the arrow, not halfway."
    }
   },
   {

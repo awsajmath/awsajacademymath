@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we check if a shape is cut in half.", "ask": "What will we learn today?", "look_for": {"right": "Tell if an object or a shape is cut in half.", "mistake": "Says any 2 parts make a half."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 5 + 3?", "look_for": {"right": "1: 8 · 2: 9 · 3: the triangle (3rd shape) · 4: 40", "mistake": "Writes 2: takes away, not adds."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the triangle?", "look_for": {"right": "1: 8 · 2: 9 · 3: the triangle (3rd shape) · 4: 40", "mistake": "Circles the square."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the triangle?", "look_for": {"right": "1: 8 · 2: 9 · 3: the triangle (3rd shape) · 4: 40", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many parts are there?", "look_for": {"right": "A: 2 · B: No · C: the cookie on the right", "mistake": "Counts the line as a part."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which one is the whole cookie?", "look_for": {"right": "A: 2 · B: No · C: the cookie on the right", "mistake": "Circles the cookie piece, not the whole cookie."}},
   {"n": 6, "say": "Let's learn 3 words: whole, equal parts, half.", "ask": "What does “whole” mean?", "look_for": {"right": "Whole means all of it.", "mistake": "Thinks whole means a big part."}},

@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The digits moved 2 places to the left.",
+   "say": "Find the 2 in each number and count the places it moves.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "100: the digits moved 2 places",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The digits moved 2 places to the left.",
+   "say": "Find the 2 in each number and count the places it moves.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "100: the digits moved 2 places",

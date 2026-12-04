@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "1 thousand is 10 hundreds, so 300 becomes 1,300.",
+   "say": "I exchange 1 thousand for 10 hundreds and keep the total the same.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "1,300",

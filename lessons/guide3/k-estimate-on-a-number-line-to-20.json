@@ -1,7 +1,7 @@
 {"slug": "k-estimate-on-a-number-line-to-20",
  "slides": [
   {"n": 1, "say": "Today we will estimate on a number line.", "ask": "What will we learn today?", "look_for": {"right": "Estimate where a number goes on a number line to 20.", "mistake": "Says halfway is 5: forgets the line starts at 10."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (on the right) · 2: 7 · 3: 7 · 4: 8", "mistake": "Circles the square."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (on the right) · 2: 7 · 3: 7 · 4: 8", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What is 1 more than 6?", "look_for": {"right": "1: the triangle (on the right) · 2: 7 · 3: 7 · 4: 8", "mistake": "Says 5 for 1 more than 6: counts back."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 7 · B: 5 · C: 0", "mistake": "Writes 8: skips over 7."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Is 2 closer to 0 or to 10?", "look_for": {"right": "A: 7 · B: 5 · C: 0", "mistake": "Says 10 for C: picks the bigger end."}},

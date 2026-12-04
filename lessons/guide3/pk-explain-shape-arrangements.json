@@ -14,7 +14,7 @@
   {"n": 12, "say": "Build what I say: circle above square.", "ask": "Is the circle higher up?", "look_for": {"right": "The circle goes above the square.", "mistake": "Puts the circle next to or below the square."}},
   {"n": 13, "say": "Do the problems on page 2.", "ask": "Which shape is next to the circle?", "look_for": {"right": "1: the orange square · 2: the orange square", "mistake": "Circles a circle, not the shape next to it."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "What is between the 2 circles?", "look_for": {"right": "1: the orange square · 2: the orange square", "mistake": "Circles a shape at the end, not in the middle."}},
-  {"n": 15, "say": "Find the square and tell me where.", "ask": "Where is the square?", "look_for": {"right": "The square is below the triangle; next to the green rectangle.", "mistake": "Says \"there\" and points."}},
+  {"n": 15, "say": "Find the square and tell me where.", "ask": "Where is the square?", "look_for": {"right": "The square is below the triangle; next to the green rectangle.", "mistake": "Says \"there\": does not use a position word."}},
   {"n": 16, "say": "Above is higher up.", "ask": "Which shape is above the square?", "look_for": {"right": "The red triangle (at the top).", "mistake": "Circles the circle below the square."}},
   {"n": 17, "say": "Draw a triangle above the square.", "ask": "Where will you draw it?", "look_for": {"right": "A triangle drawn higher up than the square.", "mistake": "Draws the triangle next to or below the square."}}
  ]}

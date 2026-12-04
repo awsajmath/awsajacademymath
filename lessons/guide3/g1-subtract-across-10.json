@@ -10,7 +10,7 @@
   {"n": 8, "say": "Get to 10 first.", "ask": "What is 14 − 4?", "look_for": {"right": "14 − 4 = 10, 10 − 2 = 8", "mistake": "Writes 12, taking 4 from 6."}},
   {"n": 9, "say": "Jump to 10, then jump 4 more.", "ask": "What is 13 − 3?", "look_for": {"right": "13 − 3 = 10, 10 − 4 = 6", "mistake": "Writes 14, taking 3 from 7."}},
   {"n": 10, "say": "Get to 10 first.", "ask": "What is 12 − 2?", "look_for": {"right": "12 − 2 = 10, 10 − 2 = 8", "mistake": "Writes 10, forgetting the last jump."}},
-  {"n": 11, "say": "Split 8 into 2 and 6.", "ask": "What is 10 − 6?", "look_for": {"right": "6; 10 − 6 = 4. 12 − 8 = 4", "mistake": "Writes 16, adding."}},
+  {"n": 11, "say": "First take 2 to make 10, then take the rest of 8.", "ask": "What is 10 − 6?", "look_for": {"right": "6; 10 − 6 = 4. 12 − 8 = 4", "mistake": "Writes 16, adding."}},
   {"n": 12, "say": "Draw the jumps.", "ask": "What is 16 − 6?", "look_for": {"right": "16 − 6 = 10, 10 − 1 = 9", "mistake": "Writes 11, taking 6 from 7."}},
   {"n": 13, "say": "Jo added, so check each step.", "ask": "What is 10 − 6?", "look_for": {"right": "False. Jo added. 13 − 3 = 10, 10 − 6 = 4.", "mistake": "Agrees with Jo that it is 16."}},
   {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "What is 15 − 5?", "look_for": {"right": "1: 10; 8 · 2: 10; 10 − 3 = 7 · 3: 7 · 7 · 7. The answers are all 7. · 4: True. 17 − 7 = 10, 10 − 1 = 9.", "mistake": "For 3 stars, says False because 8 is not 7 and 1."}},

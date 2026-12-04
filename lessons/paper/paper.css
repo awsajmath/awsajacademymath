@@ -81,3 +81,14 @@
 .pp-side .pp-ch{align-items:flex-start;margin-top:20px}.pp-side .pp-aline{justify-content:flex-start;flex-wrap:wrap;margin-top:40px}.pp-side .pp-aline.pp-xyline{flex-wrap:nowrap;gap:10px}.pp-haskey .pp-side .pp-pr,.pp-haskey .pp-side .pp-aline{font-size:44px}.pp-haskey .pp-side .pp-box i{width:74px;height:88px;font-size:60px}
 .pp-xy{display:inline-flex;flex-direction:column;align-items:center;gap:4px}.pp-xy small{font:700 26px Lexend,sans-serif}
 .pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}
+/* a column addition or subtraction (Tim, 4 Dec): place value headings (the tools' colours), the numbers in their
+   columns, a line, the answer row as one joined box whose spaces line up with the columns */
+.pp-column{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 76px Andika,sans-serif}
+.pp-crow{display:flex;align-items:center}.pp-crow > b{width:70px;text-align:center;font-weight:700}
+.pp-crow > i{font-style:normal;width:92px;text-align:center;line-height:1.12}
+.pp-chead > i{font:700 28px Lexend,sans-serif;color:#fff;background:var(--pv);border-radius:8px;margin:0 3px;width:86px;line-height:1.6}
+.pp-crule{align-self:stretch;border-top:6px solid #111;margin:6px 0 12px}.pp-cans .pp-box{border-width:4px}
+/* the fluency level switch on the title slide (Tim, 4 Dec): Easier, Same, Harder for the fluency row */
+.pp-flu{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:30px;font:400 28px Lexend,sans-serif;color:#333}
+.pp-flu button{min-height:64px;min-width:150px;font:700 26px Lexend,sans-serif;border-radius:14px;border:3px solid #0F7C7A;background:#fff;color:#0F7C7A;cursor:pointer}
+.pp-flu button:disabled{opacity:.35;cursor:default}

@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many balls are there?", "look_for": {"right": "1: 7 · 2: the circle (in the middle) · 3: 5 · 4: 13", "mistake": "Counts a ball twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "How many frogs now?", "look_for": {"right": "1: 7 · 2: the circle (in the middle) · 3: 5 · 4: 13", "mistake": "Writes 4: forgets the frog that comes."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many cubes are in the tower?", "look_for": {"right": "A: 6 · B: the 2nd tower (7 cubes) · C: <", "mistake": "Counts a cube twice."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which is the sign for less than: <, > or =?", "look_for": {"right": "A: 6 · B: the 2nd tower (7 cubes) · C: <", "mistake": "Circles >."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which is the sign for less than: <, > or =?", "look_for": {"right": "A: 6 · B: the 2nd tower (7 cubes) · C: <", "mistake": "Circles >: mixes up the less than and greater than signs."}},
   {"n": 6, "say": "Let's learn 3 words: greater than, less than, equal to.", "ask": "What does “greater than” mean?", "look_for": {"right": "Greater than means more.", "mistake": "Mixes up greater than and less than."}},
   {"n": 7, "say": "Let's compare 4 cubes and 7 cubes.", "ask": "Which sign: <, > or =?", "look_for": {"right": "4 is less than 7. 4 < 7", "mistake": "Draws >: points the open side at 4."}},
   {"n": 8, "say": "Let's compare five and two.", "ask": "Which sign: <, > or =?", "look_for": {"right": "Five is greater than two. 5 > 2", "mistake": "Draws <: points the open side at 2."}},

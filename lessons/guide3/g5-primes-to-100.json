@@ -61,7 +61,7 @@
    "ask": "Is 7 prime or composite?",
    "look_for": {
     "right": "7: 1, 7 (prime). 8: 1, 2, 4, 8 (composite).",
-    "mistake": "Saying composite."
+    "mistake": "Says composite: thinks 7 has more factors, but only 1 × 7 makes a rectangle."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Are all prime numbers odd?",
    "look_for": {
     "right": "False. 2 is prime and even: its factors are 1 and 2.",
-    "mistake": "Saying true."
+    "mistake": "Says true: forgets 2 is even and has only the factors 1 and 2."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which numbers are prime?",
    "look_for": {
     "right": "1: 2, 3, 5, 7 · 2: 17, 23 · 3: Prime: any 5 of 2, 3, 5, 7, 11, 13 ... Composite: any 5 of 4, 6, 8, 9, 10, 12 ... · 4: No. 8 + 7 = 15, so 87 ÷ 3. 87 = 3 × 29.",
-    "mistake": "Circling 1 or 9."
+    "mistake": "Circles 1: thinks 1 is prime, but 1 has only 1 factor."
    }
   },
   {

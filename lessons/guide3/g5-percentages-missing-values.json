@@ -25,7 +25,7 @@
    "ask": "What is 4.67 to 1 decimal place?",
    "look_for": {
     "right": "1: 120 · 2: 20 · 3: 9 · 4: 4.7",
-    "mistake": "Writing 4.6."
+    "mistake": "Writes 4.6: drops the 7 instead of rounding the tenths up."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 10% of 350?",
    "look_for": {
     "right": "5: 35 · 6: 4 · 7: 700",
-    "mistake": "Writing 3.5."
+    "mistake": "Writes 3.5: divides 350 by 100, not 10, so finds 1%."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many lots of 25% make 100%?",
    "look_for": {
     "right": "5: 35 · 6: 4 · 7: 700",
-    "mistake": "Saying 25."
+    "mistake": "Says 25: gives the percent, not how many lots of 25% make 100%."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What number has 50% equal to 250?",
    "look_for": {
     "right": "500",
-    "mistake": "Writing 125."
+    "mistake": "Writes 125: halves 250, but 250 is half of the number."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What number has 10% equal to 342?",
    "look_for": {
     "right": "3,420",
-    "mistake": "Writing 34.2."
+    "mistake": "Writes 34.2: divides 342 by 10, but 342 is only 10% of the number."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What number has 50% equal to 342?",
    "look_for": {
     "right": "684",
-    "mistake": "Writing 171."
+    "mistake": "Writes 171: halves 342, but 342 is half of the number."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What percent of 400 is 100?",
    "look_for": {
     "right": "25; 10",
-    "mistake": "Writing 4%."
+    "mistake": "Writes 4%: sees 100 fits into 400 four times, but 100 is 1/4, so 25%."
    }
   },
   {

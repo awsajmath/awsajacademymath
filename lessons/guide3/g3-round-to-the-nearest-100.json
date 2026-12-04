@@ -22,7 +22,7 @@
   {"n": 20, "say": "Tiny says 523 rounds to 520.", "ask": "Is Tiny correct?", "look_for": {"right": "No: 520 is the nearest 10; to the nearest 100 it is 500.", "mistake": "Says yes: rounds to the nearest 10."}},
   {"n": 21, "say": "Check the tens digit of each number.", "ask": "Is 167 before or after 150?", "look_for": {"right": "400 · 200 · 800", "mistake": "Writes 100 for 167: keeps the hundreds digit."}},
   {"n": 22, "say": "Check the tens digit of each number.", "ask": "What is 95 to the nearest 100?", "look_for": {"right": "100 · 500 · 900", "mistake": "Writes 0 for 95 or 400 for 450."}},
-  {"n": 23, "say": "6 tens and 3 ones make 63.", "ask": "Is 63 before or after 50?", "look_for": {"right": "63 rounds to 100.", "mistake": "Writes 60: rounds to the nearest 10."}},
+  {"n": 23, "say": "Let's build the number from 6 tens and 3 ones first.", "ask": "Is 63 before or after 50?", "look_for": {"right": "63 rounds to 100.", "mistake": "Writes 60: rounds to the nearest 10."}},
   {"n": 24, "say": "Find the numbers that round to 400.", "ask": "What is the first number that rounds to 400?", "look_for": {"right": "350 and 449", "mistake": "Writes 351 or 450: misses that 350 goes up and 450 goes up."}},
   {"n": 25, "say": "Omar says 40 cannot be rounded to the nearest 100.", "ask": "Is Omar right?", "look_for": {"right": "No: 40 is closer to 0, so it rounds to 0.", "mistake": "Says yes: thinks a number must be 100 or more."}},
   {"n": 26, "say": "Round 44 and 250 to the nearest 100.", "ask": "Which way does 250 go?", "look_for": {"right": "0 · 300", "mistake": "Writes 200 for 250: rounds halfway down."}}

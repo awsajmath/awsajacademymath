@@ -1,11 +1,16 @@
 /* Kit tool: decimalgrid (Decimal grid). Key and setup keys as before: { k: 'decimalgrid', grid: 10 | 100 | 1000, shaded, shaded2, show: 'hidden' }.
-   Keeps the hlfix behaviour of the old tool (tools2.js): the Tenths / Hundredths (/ Thousandths in G4-G5) switch at the top;
-   with no grid in the set-up it reads the problem (0.7 or "tenths" -> tenths, 0.07 or "hundredths" -> hundredths,
-   G4-G5 0.007 or "thousandths" -> thousandths) and converts the hundredths counts; switching keeps the shading
-   (3 tenths -> 30 hundredths; a coarser grid rounds and says so); more than one whole draws up to 3 grids; a full whole is
-   ringed "1 whole"; shaded is the lessons' blue (#9ecbe8), shaded2 their orange (#f6c17a); the last grid and shading are
-   remembered for this lesson and problem (the kit's saved state, and the old awsajDecGrid: key so the old tool agrees).
-   Gestures: paint (drag across cells), tap a cell -> bubble. Recolour any cell (6 colours); colours follow a cut / join. */
+   Keeps the hlfix behaviour of the old tool (tools2.js): with no grid in the set-up it reads the problem (0.7 or "tenths" ->
+   tenths, 0.07 or "hundredths" -> hundredths, G4-G5 0.007 or "thousandths" -> thousandths) and converts the hundredths
+   counts; switching keeps the shading (3 tenths -> 30 hundredths; a coarser grid rounds and says so); more than one whole
+   draws up to 3 grids; a full whole is ringed "1 whole"; shaded is the lessons' blue (#9ecbe8), shaded2 their orange
+   (#f6c17a); the last grid and shading are remembered for this lesson and problem (the kit's saved state, and the old
+   awsajDecGrid: key so the old tool agrees). Colors (the pen's Color parts) follow a cut / join.
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. Tap a part = shade / unshade it (or, as the gear
+   says, shade up to it); drag across the grid = paint (from a shaded part it unshades). Under the picture: the Decimal
+   (a "?" to tap when the set-up hides it), the count of parts − / + (Tenths, Hundredths or Thousandths; a "?" too while
+   the decimal is hidden) and Tenths | Hundredths (| Thousandths) to cut or join the parts. Two colors: the note reads
+   0.3 + 0.4 = 0.7. Behind the gear: Shade with Blue | Orange, A tap shades One part | Up to it, Clear the shading.
+   Show steps: count the shaded parts, then the decimal. */
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
@@ -80,6 +85,7 @@
     s.G = G; setCells(s, a);
   }
 
+
   const def = {
     key: 'decimalgrid', title: 'Decimal grid', icon: '▦', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-decimalgrid',
     winW: (ctx, AW) => Math.min(ctx.s.G > 1 ? 1000 : 760, AW * 0.55),
@@ -96,9 +102,9 @@
       const a0 = Math.max(0, int(st.shaded, 0)), c0 = Math.max(0, int(st.shaded2, 0)), G = clamp(Math.ceil((a0 + c0) / n) || 1, 1, 3);
       const a = new Array(n * G).fill(0), sa = clamp(a0, 0, n * G), sc = clamp(c0, 0, n * G - sa);
       for (let i = 0; i < sa; i++) a[i] = 1; for (let i = sa; i < sa + sc; i++) a[i] = 2;
-      const s = { n, G, c: a.join(''), paint: 1, rounded: false, thou: big() || n === 1000 };
-      // the reading shows unless the set-up hides it (show: "hidden")
-      if (st.show !== 'hidden') s.rev = { f: true, d: true, w: true, s: true };
+      const s = { n, G, c: a.join(''), paint: 1, tap: 'one', rounded: false, thou: big() || n === 1000 };
+      // the decimal shows unless the set-up hides it (show: "hidden"): then it is a "?" to tap
+      s.rev = st.show !== 'hidden' ? { d: true } : {};
       void ctx; return s;
     },
     load(ctx) {      // first time on this problem with the new tool: the old tool's memory of the grid and shading
@@ -109,42 +115,57 @@
       }
     },
     col0: () => ({}),
-    fix(ctx) { const s = ctx.s; if (typeof s.c !== 'string') s.c = '0'.repeat(s.n || 100); s.G = Math.max(1, Math.ceil(s.c.length / s.n)); },
+    fix(ctx) { const s = ctx.s; if (typeof s.c !== 'string') s.c = '0'.repeat(s.n || 100); s.G = Math.max(1, Math.ceil(s.c.length / s.n)); s.tap = s.tap || 'one'; },
     remember(ctx) { LS.set(memKey(ctx.cfg), { grid: ctx.s.n, cells: ctx.s.c, cfg: JSON.stringify(ctx.cfg) }); },
-    read(ctx) {
-      const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), out = [
-        { k: 'f', label: 'Fraction', val: `${t}/${n}`, html: fracHTML(t, n) },
-        { k: 'd', label: 'Decimal', val: dec(t, n), big: true },
-        { k: 'w', label: 'In words', val: words(t, n), small: true }];
-      if (a && b) out.push({ k: 's', label: 'Blue + orange', val: `${dec(a, n)} + ${dec(b, n)}`, small: true });
+    // one reading: the decimal (a "?" when the set-up hides it); the count of parts is the stepper under the picture
+    read(ctx) { const s = ctx.s; return [{ k: 'd', label: 'Decimal', val: dec(count(s), s.n), big: true }]; },
+    controls(ctx) {
+      const s = ctx.s, n = s.n, t = count(s), opts = [10, 100].concat(s.thou ? [1000] : []);
+      const set = k => { if (k < 0) { ctx.toast('Nothing is shaded'); return false; } if (k > 3 * n) { ctx.toast(`That is the most: 3 wholes`); return false; } s.rounded = false; setTotal(s, k); };
+      return [
+        { t: 'step', k: 'n', label: MODE[n], val: t, html: ctx.shown('d') ? String(t) : '?', min: 0, max: 3 * n, inc: () => set(t + 1), dec: () => set(t - 1) },
+        { t: 'seg', k: 'g', label: '', val: n, opts: opts.map(m => [m, MODE[m]]), pick: v => { regrid(s, +v); ctx.sel = null; if (s.rounded) ctx.toast('Rounded: this grid cannot show that amount exactly'); } },
+        { t: 'seg', k: 'paint', label: 'Shade with', val: s.paint, opt: true, opts: [[1, `<i class="wy-sh" style="--sw:${A}"></i> Blue`], [2, `<i class="wy-sh" style="--sw:${B}"></i> Orange`]], pick: v => { s.paint = +v; } },
+        { t: 'seg', k: 'tap', label: 'A tap shades', val: s.tap, opt: true, opts: [['one', 'One part'], ['to', 'Up to it']], pick: v => { s.tap = v; } },
+        { t: 'btn', k: 'clr', label: 'Clear the shading', ic: 'trash', opt: true, dis: !t, why: 'Nothing is shaded', run: () => { s.rounded = false; setTotal(s, 0); s.col = {}; } },
+      ];
+    },
+    // what the model shows (tools_touch_test): the two colors' decimals, and the decimal and its count once shown
+    shows(ctx) {
+      const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), out = [];
+      if (a && b) out.push(dec(a, n), dec(b, n));
+      if (ctx.shown('d')) out.push(dec(t, n), String(t), `${t}/${n}`);
+      return out;
+    },
+    // the decimal (or the count of parts) that is the problem's answer becomes a "?"
+    hideAnswer(cfg, A) {
+      const t = Math.max(0, int(cfg.shaded, 0)) + Math.max(0, int(cfg.shaded2, 0)), ns = has(cfg, 'grid') ? [int(cfg.grid, 100)] : [10, 100, 1000];
+      if (t && ns.some(n => A.hit(t / n) || A.hit(t))) cfg.show = 'hidden';
+      return cfg;
+    },
+    // Show steps: count the shaded parts, then the decimal
+    steps(ctx) {
+      const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), u = UNIT[n]; if (!t) return [];
+      const out = [];
+      if (a && b) out.push({ say: `Blue: ${words(a, n)} = ${dec(a, n)}. Orange: ${words(b, n)} = ${dec(b, n)}`, run: () => { } });
+      out.push({ say: `Count the shaded ${u}s: ${t}`, run: () => { } });
+      out.push({ say: `${words(t, n)} = ${t}/${n} = ${dec(t, n)}`, run: S => { S.rev.d = true; } });
       return out;
     },
     note(ctx) {
-      const s = ctx.s, n = s.n, t = count(s), bits = [];
-      if (n >= 100 && t && t % (n / 10) === 0 && ctx.shown('f')) bits.push(`${fracHTML(t / (n / 10), 10)} = ${fracHTML(t, n)}`);
+      const s = ctx.s, n = s.n, t = count(s), a = count(s, 1), b = count(s, 2), on = ctx.shown('d'), bits = [];
+      if (a && b) bits.push(`${dec(a, n)} + ${dec(b, n)} = ${on ? dec(t, n) : '?'}`);
+      else if (on && n >= 100 && t && t % (n / 10) === 0) bits.push(`${fracHTML(t / (n / 10), 10)} = ${fracHTML(t, n)}`);
       if (s.rounded) bits.push('<span class="warn">Rounded: this grid cannot show that amount exactly</span>');
       return bits.join(' &nbsp; ');
     },
-    edit: {
-      d: ctx => ({ title: 'Type a decimal (0 to 3)', value: dec(count(ctx.s), ctx.s.n), dot: true, ok: v => { const s = ctx.s, k = v * s.n; if (!(v >= 0 && v <= 3) || Math.abs(k - Math.round(k)) > 1e-6) return false; s.rounded = false; setTotal(s, k); } , bad: 'That decimal does not fit this grid' }),
-      f: ctx => ({ title: `How many ${UNIT[ctx.s.n]}s? (0 to ${3 * ctx.s.n})`, value: count(ctx.s), ok: k => { const s = ctx.s; if (!(k >= 0 && k <= 3 * s.n) || !Number.isInteger(k)) return false; s.rounded = false; setTotal(s, k); } }),
-    },
-    extras(ctx) {
-      const s = ctx.s, opts = [10, 100].concat(s.thou ? [1000] : []);
-      return `<div class="wy-seg" role="group" aria-label="Cut the whole into">` + opts.map(m => `<button type="button" data-mode="${m}" aria-pressed="${s.n === m}" title="${MODE[m]}" aria-label="${MODE[m]}"><span class="lg">${MODE[m]}</span><span class="sh">${m}ths</span></button>`).join('') + '</div>' +
-        `<div class="wy-seg" role="group" aria-label="Shade with">` + [[1, A, 'Blue'], [2, B, 'Orange']].map(([p, c, l]) => `<button type="button" data-paint="${p}" aria-pressed="${s.paint === p}" title="Shade with ${l.toLowerCase()}" aria-label="Shade with ${l.toLowerCase()}"><i class="wy-sh" style="--sw:${c}"></i></button>`).join('') + '</div>';
-    },
-    headClick(ctx, b) {
-      if (b.dataset.mode && +b.dataset.mode !== ctx.s.n) { ctx.act(() => { regrid(ctx.s, +b.dataset.mode); ctx.sel = null; }); if (ctx.s.rounded) ctx.toast('Rounded: this grid cannot show that amount exactly'); }
-      if (b.dataset.paint) { ctx.s.paint = +b.dataset.paint; ctx.draw(); }
-    },
     summary: ctx => { const s = ctx.s; return { grid: s.n, wholes: s.G, shaded: count(s, 1), shaded2: count(s, 2), decimal: dec(count(s), s.n), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, L = layout(s), a = cells(s), n = s.n, sel = ctx.sel;
+      const { s, v } = ctx, L = layout(s), a = cells(s), n = s.n;
       let g = '';
       a.forEach((x, i) => {
         const [cx, cy, cw, ch] = cellRect(s, L, i), fill = s.col[i] || (x === 1 ? A : x === 2 ? B : null);
-        g += `<rect class="g-u${sel === i ? ' hi' : ''}" data-u="${i}" x="${cx.toFixed(2)}" y="${cy.toFixed(2)}" width="${cw.toFixed(2)}" height="${ch.toFixed(2)}" stroke-width="${n === 1000 ? 0.5 : 1.5}"${fill ? ` style="fill:${esc(fill)}"` : ''}/>`;
+        g += `<rect class="g-u" data-u="${i}" x="${cx.toFixed(2)}" y="${cy.toFixed(2)}" width="${cw.toFixed(2)}" height="${ch.toFixed(2)}" stroke-width="${n === 1000 ? 0.5 : 1.5}"${fill ? ` style="fill:${esc(fill)}"` : ''}/>`;
       });
       for (let gi = 0; gi < s.G; gi++) {
         const x0 = L.x0(gi), y0 = L.y0, S = L.S;
@@ -166,21 +187,18 @@
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const s = ctx.s, i = +id.slice(1), a = cells(s); if (i >= a.length) return; if (c) { s.col[i] = c; if (!a[i]) { a[i] = c === B ? 2 : 1; setCells(s, a); } } else delete s.col[i]; },
     paint(s, i, v) { const a = cells(s); if (i >= a.length) return; a[i] = v; if (!v) delete s.col[i]; setCells(s, a); },
-    acts(ctx, ref) {
-      const s = ctx.s, i = ref.i, n = s.n, unit = UNIT[n], a = cells(s); if (i >= a.length) return null; ctx.sel = i;
-      const on = !!a[i], finer = n === 10 ? 100 : n === 100 && s.thou ? 1000 : 0, coarser = n === 1000 ? 100 : n === 100 ? 10 : 0;
-      const acts = [
-        { id: 'to', ic: 'fill', label: 'Shade up to here', hint: 'Or drag across the grid', pri: true, run: () => { const b = cells(s); for (let j = 0; j <= i; j++) if (!b[j]) b[j] = s.paint; setCells(s, b); s.rounded = false; } },
-        on ? { id: 'off', ic: 'minus', label: `Unshade this ${unit}`, hint: 'Takes the shading off this part', run: () => { this.paint(s, i, 0); s.rounded = false; } }
-          : { id: 'on', ic: 'plus', label: `Shade this ${unit}`, hint: 'Or drag over it', run: () => { this.paint(s, i, s.paint); s.rounded = false; } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Two colors show 0.3 + 0.4', colour: { get: () => s.col[ref.i] || null, set: x => this.setCol(ctx, 'c' + ref.i, x) } }];
-      if (finer) acts.push({ id: 'cut', ic: 'split', label: `Cut into ${UNIT[finer]}s`, hint: 'Or use the switch at the top', run: () => { regrid(s, finer); ref.i = ref.i * (finer / n) + (finer / n) - 1; ctx.sel = ref.i; } });
-      else if (coarser) acts.push({ id: 'join', ic: 'join', label: `Join into ${UNIT[coarser]}s`, hint: 'Or use the switch at the top', run: () => { regrid(s, coarser); ref.i = Math.floor(ref.i / (n / coarser)); ctx.sel = ref.i; if (s.rounded) ctx.toast('Rounded: this grid cannot show that amount exactly'); } });
-      return { title: `This ${unit}`, acts };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): shade / unshade the part; with "Up to it" (the gear) a part not shaded shades every
+    // part up to it, a shaded part unshades it and every part after it
+    tap(ctx, el) {
       TK.closePops(); const u = el.closest && el.closest('[data-u]'); if (!u) return;
-      const ref = { i: +u.dataset.u }; ctx.sel = ref.i; ctx.draw(); ctx.bubble(at, () => this.acts(ctx, ref));
+      const s = ctx.s, i = +u.dataset.u, a = cells(s); if (i >= a.length) return;
+      ctx.act(() => {
+        s.rounded = false;
+        if (s.tap !== 'to') return this.paint(s, i, a[i] ? 0 : s.paint);
+        if (a[i]) { for (let j = i; j < a.length; j++) { a[j] = 0; delete s.col[j]; } }
+        else for (let j = 0; j <= i; j++) if (!a[j]) a[j] = s.paint;
+        setCells(s, a);
+      });
     },
     mount(ctx) {
       const { v } = ctx; let g = null;
@@ -199,18 +217,18 @@
     cellC(ctx, i) { const s = ctx.s, L = layout(s), [x, y, w, h] = cellRect(s, L, Math.min(i, s.c.length - 1)); return P2S(ctx, x + w / 2, y + h / 2); },
     help: [
       { demo: 'paint', say: 'Drag across the grid to shade it.', show: ctx => { const L = layout(ctx.s); return { pts: [P2S(ctx, L.x0(0) + 20, L.y0 + L.S / 2), P2S(ctx, L.x0(0) + L.S * 0.35, L.y0 + L.S / 2), P2S(ctx, L.x0(0) + L.S * 0.65, L.y0 + L.S / 2)] }; } },
-      { demo: 'tap', say: 'Tap a part. A bubble shows what you can do with it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.35))] }) },
-      { demo: 'colour', say: 'Color parts in two colors to show 0.3 + 0.4.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.15))] }) },
-      { demo: 'step', say: 'Switch to hundredths: 0.7 is the same as 0.70.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-mode="100"]')] }) },
-      { demo: 'field', say: 'Tap a ? to see it. Tap the decimal to type a new one.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="d"]')] }) },
+      { demo: 'tap', say: 'Tap a part to shade it. Tap it again to unshade it.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.floor(ctx.s.n * 0.35))] }) },
+      { demo: 'step', say: 'Use − and + under the grid to shade one more or one less.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="n"][data-cd="1"]')] }) },
+      { demo: 'step', say: 'Switch to Hundredths: the shading stays, so 0.7 is the same as 0.70.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="g"][data-cv="100"]')] }) },
+      { demo: 'field', say: 'Tap the ? to see the decimal.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="d"]')] }) },
     ],
-    tips: ['Shade 7 tenths, then switch to hundredths: the shading stays, so 0.7 = 0.70 is seen, not told.',
-      'Use the two shades for addition: 3 tenths blue + 4 tenths orange = 0.7 (the header adds them).',
-      'The 🪄 Color parts pen (✎ in the title bar) colors many parts fast: drag it across the strips.',
-      'Hide the reading (tap a value, or set show: "hidden") and ask students to read the shading first.'],
+    tips: ['Shade 7 tenths, then switch to Hundredths: the shading stays, so 0.7 = 0.70 is seen, not told.',
+      'Use the two colors for addition: in the gear, Shade with Orange. 3 tenths blue + 4 tenths orange: the note reads 0.3 + 0.4 = 0.7.',
+      'The gear has A tap shades: Up to it, so one tap on the 7th strip shows 0.7.',
+      'Hide the decimal (tap it, or set show: "hidden") and ask students to read the shading first.'],
     coach: [
-      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0), L.y0, L.S * 0.3, L.S); }, say: 'Drag across the grid to shade it.', side: 'right' },
-      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0) + L.S * 0.3, L.y0, L.S * 0.1, L.S); }, say: 'Tap a part to color it or cut it into hundredths.', side: 'right' },
+      { at: ctx => { const L = layout(ctx.s); return R2S(ctx, L.x0(0), L.y0, L.S * 0.3, L.S); }, say: 'Tap or drag across the grid to shade it.', side: 'right' },
+      { at: ctx => { const b = ctx.root.querySelector('[data-ck="g"]'); return b && b.getBoundingClientRect(); }, say: 'Cut the whole into tenths or hundredths. The shading stays.', side: 'above' },
       HELPBTN],
     regrid, setTotal, count,
   };

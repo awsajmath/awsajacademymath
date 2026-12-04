@@ -16,7 +16,7 @@
    "ask": "What is 400 + 70 + 3?",
    "look_for": {
     "right": "1: 9 · 2: 473 · 3: 40 dirhams · 4: 17",
-    "mistake": "Writing 40073."
+    "mistake": "Writes 40073 for box 2: writes the parts side by side, not 473."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 125 + 2?",
    "look_for": {
     "right": "27 · 127",
-    "mistake": "Writing 145."
+    "mistake": "Writes 145: adds 2 tens, not 2 ones."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 421 + 3?",
    "look_for": {
     "right": "424 · the ones column changes",
-    "mistake": "Writing 451."
+    "mistake": "Writes 451: adds 3 tens, not 3 ones."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 344 − 2?",
    "look_for": {
     "right": "342 · the ones column changes",
-    "mistake": "Writing 324."
+    "mistake": "Writes 324: takes away 2 tens, not 2 ones."
    }
   },
   {

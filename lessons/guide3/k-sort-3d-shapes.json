@@ -1,9 +1,9 @@
 {"slug": "k-sort-3d-shapes",
  "slides": [
   {"n": 1, "say": "Today we will sort 3D shapes into groups.", "ask": "What will we learn today?", "look_for": {"right": "I can sort 3D shapes into groups and say my rule.", "mistake": "Sorts by color."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 4 + 1?", "look_for": {"right": "1: 5 · 2: 6 · 3: 9 · 4: B", "mistake": "Writes 41 or 4."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 7 or 9?", "look_for": {"right": "1: 5 · 2: 6 · 3: 9 · 4: B", "mistake": "Circles 7."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "Which is the sphere: A, B or C?", "look_for": {"right": "A: B · B: B (the cylinder) · C: C", "mistake": "Circles the cone."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 4 + 1?", "look_for": {"right": "1: 5 · 2: 6 · 3: 9 · 4: B", "mistake": "Writes 41: writes 4 and 1, not 4 + 1."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 7 or 9?", "look_for": {"right": "1: 5 · 2: 6 · 3: 9 · 4: B", "mistake": "Circles 7: mixes up bigger and smaller."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "Which is the sphere: A, B or C?", "look_for": {"right": "A: B · B: B (the cylinder) · C: C", "mistake": "Circles the cone: thinks any round shape is a sphere."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which one is a different color?", "look_for": {"right": "A: B · B: B (the cylinder) · C: C", "mistake": "Circles a red one."}},
   {"n": 6, "say": "Let's learn 3 words: sort, flat face and curved surface.", "ask": "What does “sort” mean?", "look_for": {"right": "Sort means put things that are the same in a group.", "mistake": "Sorts by color."}},
   {"n": 7, "say": "Let's find the odd one out.", "ask": "Which shape is the odd one out?", "look_for": {"right": "C, the cylinder. It has a curved surface.", "mistake": "Circles a cuboid: does not see the curved surface."}},

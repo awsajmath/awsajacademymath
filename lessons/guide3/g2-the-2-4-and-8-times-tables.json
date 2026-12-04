@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "5 × 4 = 20, so double 20 for 5 × 8.",
+   "say": "Use 5 × 4 to help find 5 × 8.",
    "ask": "What is 5 × 8?",
    "look_for": {
     "right": "20; 40",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "4 × 6 = 24, so double 24 for 8 × 6.",
+   "say": "Use 4 × 6 to check Tiny.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "24; double 24 is 48, so 8 × 6 = 48",

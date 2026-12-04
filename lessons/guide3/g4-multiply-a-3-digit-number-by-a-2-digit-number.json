@@ -16,7 +16,7 @@
    "ask": "How many degrees do angles on a straight line add to?",
    "look_for": {
     "right": "1: 56 · 2: 12 · 3: 180 · 4: 20",
-    "mistake": "Writes 90 or 360."
+    "mistake": "Writes 90 for box 3: mixes up a straight line and a right angle."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many degrees do angles on a straight line add to?",
    "look_for": {
     "right": "1: 56 · 2: 12 · 3: 180 · 4: 20",
-    "mistake": "Writes 90 or 360."
+    "mistake": "Writes 90 for box 3: mixes up a straight line and a right angle."
    }
   },
   {

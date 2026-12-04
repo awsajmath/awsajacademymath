@@ -34,7 +34,7 @@
    "ask": "What is 140 ÷ 2?",
    "look_for": {
     "right": "5: 180 · 6: 140 · 7: 70",
-    "mistake": "Writing 60 or 80."
+    "mistake": "Writes 60 for C: halves the 120 in 140 and drops the 20."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What do the angles in a triangle add to?",
    "look_for": {
     "right": "5: 180 · 6: 140 · 7: 70",
-    "mistake": "Saying 360."
+    "mistake": "Says 360 for A: uses the quadrilateral sum for a triangle."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is each angle in an equilateral triangle?",
    "look_for": {
     "right": "60°, because 180° ÷ 3 = 60°.",
-    "mistake": "Saying 90°."
+    "mistake": "Says 90°: divides 180° by 2, not by 3."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 180 ÷ 3?",
    "look_for": {
     "right": "60",
-    "mistake": "Writing 90°."
+    "mistake": "Writes 90°: divides 180 by 2, not by 3."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is a?",
    "look_for": {
     "right": "45",
-    "mistake": "Writing 90°."
+    "mistake": "Writes 90°: gives the right angle, but a is one of the 2 equal angles."
    }
   },
   {

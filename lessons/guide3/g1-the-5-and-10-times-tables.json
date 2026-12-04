@@ -15,8 +15,8 @@
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 3 × 5?", "look_for": {"right": "1: 40 · 40 dirhams · 2: 25 · 50 · 3: 25, 30, 45, 50 · 4: 35 dh. 3 × 5 = 15, 2 × 10 = 20, 15 + 20 = 35.", "mistake": "For 3 stars, writes 25, adding 5 and 20."}},
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is 5 × 5?", "look_for": {"right": "1: 40 · 40 dirhams · 2: 25 · 50 · 3: 25, 30, 45, 50 · 4: 35 dh. 3 × 5 = 15, 2 × 10 = 20, 15 + 20 = 35.", "mistake": "Leaves out 50 as a multiple of 5."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What is 7 × 5?", "look_for": {"right": "1: 35 · 70 · 2: 8", "mistake": "Writes 4 for the missing number, copying the 4."}},
-  {"n": 16, "say": "Look at the last digit.", "ask": "Does 40 end in 0?", "look_for": {"right": "20, 40, 60", "mistake": "Circles 15 or 35."}},
+  {"n": 16, "say": "Look at the last digit.", "ask": "Does 40 end in 0?", "look_for": {"right": "20, 40, 60", "mistake": "Circles 15 or 35: picks multiples of 5, not numbers ending in 0."}},
   {"n": 17, "say": "Find the answer you know, then match it.", "ask": "What is 2 × 5?", "look_for": {"right": "1 · 10", "mistake": "Writes 5 × 10 = 5 × 5."}},
-  {"n": 18, "say": "Look at the last digit.", "ask": "Does 40 end in 0?", "look_for": {"right": "b) 40", "mistake": "Circles 25 or 45."}},
+  {"n": 18, "say": "Look at the last digit.", "ask": "Does 40 end in 0?", "look_for": {"right": "b) 40", "mistake": "Circles 25 or 45: checks the 5s only, not the 10s."}},
   {"n": 19, "say": "Find each side first.", "ask": "Does 35 end in 0?", "look_for": {"right": "True · True · False", "mistake": "Says True for 35 in the 10s."}}
  ]}

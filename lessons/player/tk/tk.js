@@ -89,7 +89,13 @@
   function closePops() { if (pop) { const el = pop; pop = null; el.remove(); const c = popClose; popClose = null; if (c) c(); } }
   document.addEventListener('pointerdown', e => { if (pop && !pop.contains(e.target) && !(e.target.closest && e.target.closest('[data-keep-pop]'))) closePops(); }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { closePops(); e.stopPropagation(); } }, true);
-  function place(el, r, pref = 'below') {
+  // the gear's panel closes with one tap anywhere outside it (TOOLS_PLAN: Tim, 4 Dec)
+  document.addEventListener('pointerdown', e => {
+    LIVE.forEach(ctx => { if (!ctx.gearOn) return; const t = e.target; if (!t.closest) return;
+      if (t.closest('.wy-gp') && ctx.v.gear.contains(t)) return; if (t.closest('[data-t="gear"]') && ctx.root.contains(t)) return;
+      if (pop && pop.contains(t)) return; gear(ctx, false); });
+  }, true);
+  function place(el, r, pref = 'below', avoid) {
     const pw = el.offsetWidth, ph = el.offsetHeight, m = 8;
     let x = r.left + r.width / 2 - pw / 2, y = pref === 'above' ? r.top - ph - 12 : r.bottom + 12;
     if (pref !== 'above' && y + ph > innerHeight - m) y = r.top - ph - 12;
@@ -97,7 +103,10 @@
     if (pref === 'right') { x = r.right + 12; y = r.top + r.height / 2 - ph / 2; if (x + pw > innerWidth - m) x = r.left - pw - 12; }
     // never over the A+ header (Settings) or bottom bar: inside the area tools live in (flip below / above first)
     const A = window.AwsajAplus && window.AwsajAplus.area ? window.AwsajAplus.area() : { t: m, b: innerHeight - m };
-    const T0 = Math.max(m, A.t), B0 = Math.min(innerHeight - m, A.b);
+    const T0 = Math.max(m, A.t);
+    // a tool's bubble never covers that tool's bottom bar (Start again, Show answer): it stays above the bar when it fits
+    let B0 = Math.min(innerHeight - m, A.b);
+    if (avoid && avoid.height && avoid.top - 8 - T0 >= ph && r.top < avoid.top) B0 = Math.min(B0, avoid.top - 8);
     if (pref !== 'right' && y < T0 && r.bottom + 12 + ph <= B0) y = r.bottom + 12;
     if (pref !== 'right' && y + ph > B0 && r.top - ph - 12 >= T0) y = r.top - ph - 12;
     el.style.left = clamp(x, m, Math.max(m, innerWidth - pw - m)) + 'px'; el.style.top = clamp(y, T0, Math.max(T0, B0 - ph)) + 'px';
@@ -173,16 +182,17 @@
     const cfg = norm(cfgRaw);
     const root = document.createElement('div');
     root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
-    root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
-      `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
-      `<button type="button" class="wyfb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
-      `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
-      `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
-      `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
-      `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>`;
+    // the shared tool frame (TOOLS_PLAN, 4 Dec): the picture fills the top; under it the step words, then the tool's own
+    // readings and big buttons / steppers, then the frame's bottom bar (Load this problem, Start again, Show steps,
+    // Show answer, Undo, pen, A− / A+, help, Feedback). The window's title bar keeps only the title and close.
+    root.innerHTML = `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
+      `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>` +
+      `<div class="wy-say" aria-live="polite" hidden></div><div class="wy-note" aria-live="polite"></div>` +
+      `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div>` +
+      `<div class="wy-bar" role="toolbar" aria-label="Tool buttons"></div><div class="wy-gear" hidden></div>`;
     host.appendChild(root);
     const q = x => root.querySelector(x);
-    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic') };
+    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic'), bar: q('.wy-bar'), say: q('.wy-say'), gear: q('.wy-gear') };
     const pkey = opts.problem != null ? opts.problem : (Object.keys(cfg).length ? probKey() : 'menu');
     const store = opts.store || (K_STATE + lessonId() + ':' + pkey + ':' + def.key + ':' + hash(cfg));
     const pref = LS.get(K_PREF + def.key, {}) || {};
@@ -192,6 +202,10 @@
     let s = def.init(cfg, ctx) || {};
     s.rev = s.rev || {}; s.all = !!s.all; s.col = s.col || (def.col0 ? def.col0(s) : {}); s.ink = [];
     ctx.s = s; ctx.start = snap(s);
+    // a problem loaded with "Load this problem" (or opened with its numbers): Start again goes back to it, not to blank
+    ctx.offer = opts.offer ? norm(opts.offer) : null;
+    if (real(cfg)) { ctx.loaded = cfg; ctx.ldSteps = opts.steps || null; }
+    else { const ld = LS.get(store + ':ld', null); if (ld && ld.cfg) { try { const s1 = def.init(norm(ld.cfg), ctx) || {}; fresh(ctx, s1); ctx.start = snap(s1); ctx.loaded = norm(ld.cfg); ctx.ldSteps = ld.steps || null; } catch (e) { /* an old set-up */ } } }
     const saved = LS.get(store, null);
     if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { try { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; } catch (e) { ctx.s = s; } }
     else if (def.load) def.load(ctx);
@@ -199,10 +213,10 @@
     ctx.svg = () => v.box.querySelector('svg');
     ctx.toast = m => toast(root, m);
     ctx.save = () => { ctx.hist.push(snap(ctx.s)); if (ctx.hist.length > 30) ctx.hist.shift(); };
-    ctx.act = fn => { ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
-    ctx.undo = () => { const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
-    ctx.reset = () => { ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); persist(ctx); fit(ctx); };
+    ctx.act = fn => { leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
+    ctx.undo = () => { if (ctx.stp) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
+    ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); persist(ctx); fit(ctx); };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -226,13 +240,22 @@
     ctx.inkMode = on => setInk(ctx, on);
     ctx.help = (i, tab) => help(ctx, i || 0, tab);
     ctx.coach = force => coach(ctx, force);
-    ctx.destroy = () => { if (!LIVE.has(ctx)) return; clearTimeout(ctx._saveT); persist(ctx, true); LIVE.delete(ctx); if (coachCtx === ctx) dropCoach(); if (ctx.ro) ctx.ro.disconnect(); if (pop && pop._ctx === ctx) closePops(); };
+    ctx.load = () => loadThis(ctx);
+    ctx.showSteps = () => nextStep(ctx);
+    ctx.destroy = () => { if (!LIVE.has(ctx)) return; stopLoop(ctx); clearTimeout(ctx._saveT); persist(ctx, true); LIVE.delete(ctx); if (coachCtx === ctx) dropCoach(); if (ctx.ro) ctx.ro.disconnect(); if (pop && pop._ctx === ctx) closePops(); };
     ctx.close = () => { ctx.s.ink = []; persist(ctx, true); ctx.destroy(); };    // ✕: keeps the values, clears the ink (Tim)
     root._tk = ctx;
     if (ctx.win) ctx.win._tk = ctx;
     // the picture keeps its shape inside its box
     ctx.ro = window.ResizeObserver ? new ResizeObserver(() => fit(ctx)) : null; if (ctx.ro) ctx.ro.observe(v.host);
     v.vals.addEventListener('click', e => headClick(ctx, e));
+    v.vals.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
+    v.bar.addEventListener('click', e => barClick(ctx, e));
+    v.gear.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button'); if (!b) return; if (b.dataset.cc) return headClick(ctx, e); barClick(ctx, e); });
+    v.gear.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
+    v.gear.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); gear(ctx, false); } });
+    // a press on the picture while the steps play pauses them (the class takes over)
+    v.box.addEventListener('pointerdown', () => { if (ctx.stp && ctx.stp.play) { pauseLoop(ctx); paintBar(ctx); } }, true);
     inkBar(ctx); pen(ctx);
     // a magic pen over the tool: magic.js colours the part (partAt / setColour), so the tool's own gestures stand aside
     root.addEventListener('pointerdown', e => { if (document.body.classList.contains('mg-color') && v.box.contains(e.target)) e.stopPropagation(); }, true);
@@ -241,7 +264,6 @@
       const el = document.activeElement; if (!el || !v.box.contains(el)) return;
       e.preventDefault(); def.tap(ctx, el, rectAt(el));
     });
-    if (opts.chrome) chromeRow(ctx);
     if (def.mount) def.mount(ctx);
     ctx.draw();
     ctx.pk = pkey; LIVE.add(ctx); syncPlayerPen();
@@ -256,13 +278,15 @@
     LIVE.forEach(ctx => {
       if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
       try {
-        clearTimeout(ctx._saveT); persist(ctx, true);
-        let cfg = { k: ctx.key };
-        if (loadProblem()) { const su = setupFor(ctx.key); if (su) cfg = norm(su); }
+        stopLoop(ctx); ctx.stp = null; clearTimeout(ctx._saveT); persist(ctx, true);
+        let cfg = { k: ctx.key }, steps = null;
+        if (loadProblem()) { const r = resolve(ctx.key); if (r) { cfg = r.cfg; steps = r.steps; } }
+        ctx.loaded = real(cfg) ? cfg : null; ctx.ldSteps = steps; ctx.offer = null; ctx._canLoad = null;
         const def = ctx.def, store = K_STATE + lessonId() + ':' + pk + ':' + def.key + ':' + hash(cfg);
         const s0 = def.init(cfg, ctx) || {}; s0.rev = s0.rev || {}; s0.all = !!s0.all; s0.col = s0.col || (def.col0 ? def.col0(s0) : {}); s0.ink = [];
         ctx.cfg = cfg; ctx.store = store; ctx.pk = pk; ctx.hist = []; ctx.sel = null;
         restore(ctx, JSON.parse(snap(s0))); ctx.s.ink = []; ctx.start = snap(ctx.s);
+        if (!ctx.loaded) { const ld = LS.get(store + ':ld', null); if (ld && ld.cfg) { try { const s1 = def.init(norm(ld.cfg), ctx) || {}; fresh(ctx, s1); restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s); ctx.loaded = norm(ld.cfg); ctx.ldSteps = ld.steps || null; } catch (e) { /* an old set-up */ } } }
         const saved = LS.get(store, null);
         if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; }
         else if (def.load) def.load(ctx);
@@ -273,7 +297,8 @@
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
   function persist(ctx, now) {
-    const go = () => LS.set(ctx.store, { v: 1, at: Date.now(), s: JSON.parse(JSON.stringify(ctx.s)) });
+    // while the steps play, the state under them is what is kept (the steps are a replay, not the class's work)
+    const go = () => LS.set(ctx.store, { v: 1, at: Date.now(), s: ctx.stp ? Object.assign(JSON.parse(ctx.stp.base), { ink: ctx.s.ink }) : JSON.parse(JSON.stringify(ctx.s)) });
     if (now) return go();
     clearTimeout(ctx._saveT); ctx._saveT = setTimeout(go, 150); void saveT;
   }
@@ -290,6 +315,7 @@
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
     if (aw <= 0) return;
+    if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
     if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
     // a tool laid out for its room (def.fluid): drawn again when the room's width changes (never for a height change)
     if (def.fluid && ctx._rw != null && (Math.abs(aw - ctx._rw) > 1 || (def.fluid === 'both' && Math.abs(ah - ctx._rh) > 8)) && !ctx._rq) {
@@ -311,28 +337,39 @@
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
   }
-  /* A+ on a picture held by its room's height (a tab or split as tall as the screen): the bigger header would take the
+  /* A+ (or a Guide-panel tab) on a picture held by its room's height (a tab or split as tall as the screen): the bigger header would take the
      height the picture needs, while the wider room leaves space at the side. The header then stands in a column beside the
      picture whenever that draws the picture at least 8% bigger (tool audit A8). Never at normal size, never for a tool
      laid out for its room (def.fluid). Returns true when it switched (the ResizeObserver fits again). */
   function side(ctx, aw, ah) {
-    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1;
-    if (z <= 1 || ctx.def.fluid || ctx.def.noSide || !(ctx.W > 0 && ctx.H > 0)) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
-    const sw = Math.round(250 * z), mb = r.querySelector(':scope > .wy-mbar');
-    // the header must fit its column without scrolling (a short band): else it stays on top at this size
-    if (on && (ctx.v.vals.parentNode.offsetHeight + ctx.v.note.offsetHeight + (mb ? mb.offsetHeight : 0) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
-      ctx._sideNo = z; r.classList.remove('wy-side'); return true;
+    // Tim, 4 Dec (base-ten layout C): in a Guide-panel tab the column is used at normal size too, whenever it draws the
+    // picture bigger; elsewhere (a window, a band) only with A+
+    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool'));
+    // def.ctrlAt (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
+    // always go beside it; 'under' = a wide model (a number line, bar model, strips): the controls always go under it;
+    // none = a grid or array (square fit): beside whenever that draws it bigger
+    const L = typeof ctx.def.ctrlAt === 'function' ? ctx.def.ctrlAt(ctx) : ctx.def.ctrlAt,   // or by problem type: a function of ctx
+    tall = L === 'side' && tab;
+    if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
+    const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
+    // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
+    if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
+    if (on && (ctrlH(ctx) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+      ctx._sideNo = z + ':' + nCtl(ctx); r.classList.remove('wy-side'); return true;
     }
-    if (!on && ctx._sideNo === z) return false;
-    if (!on) ctx._topH = (ctx.v.vals.parentNode.offsetHeight || 0) + (ctx.v.note.offsetHeight || 0);
+    if (!on && ctx._sideNo === z + ':' + nCtl(ctx)) return false;   // tried at this size with these controls: they did not fit
+    if (!on) ctx._topH = ctrlH(ctx);
     const topH = ctx._topH || 0;
     const top = on ? [aw + sw, ah - topH] : [aw, ah], sid = on ? [aw, ah] : [aw - sw, ah + topH];
     const wOf = q => (q[0] > 0 && q[1] > 0 ? Math.min(q[0], q[1] * ctx.W / ctx.H) : 0);
-    const want = wOf(sid) > wOf(top) * (on ? 1.0 : 1.08);
+    const want = tall || wOf(sid) > wOf(top) * (on ? 1.0 : 1.08);
     if (want === on) return false;
     r.style.setProperty('--wy-sw', sw + 'px'); r.classList.toggle('wy-side', want);
     return true;
   }
+  const nCtl = ctx => ctx.v.vals.innerText.length + '.' + ctx.v.vals.querySelectorAll('button').length;   // which controls show
+  // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
+  const ctrlH = ctx => ['say', 'note', 'bar'].reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
   function wantH(ctx) {
     const { v } = ctx; if (!ctx.root.isConnected) return 0;
@@ -345,34 +382,80 @@
   function toast(host, msg) {
     host.querySelectorAll('.wy-toast').forEach(t => t.remove());
     const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg; host.appendChild(t);
+    // over the picture, never over the tool's bottom bar (Start again, Show answer) or its own buttons
+    const bar = host.querySelector(':scope > .wy-bar'), top = host.querySelector(':scope > .wy-top');
+    const say = host.querySelector(':scope > .wy-say:not([hidden])');
+    if (bar && !host.classList.contains('wy-side')) t.style.bottom = (bar.offsetHeight + (top ? top.offsetHeight : 0) + (say ? say.offsetHeight : 0) + 12) + 'px';
     setTimeout(() => t.remove(), 1900);
   }
 
-  /* ---------------- header: value fields, settings, Undo, Start again, Show answer */
+  /* ---------------- the readings and the tool's own controls (under the picture)
+     def.read(ctx) -> readings [{ k, label, val, html, big, small }]: a "?" until shown (tap it to show it).
+     def.controls(ctx) -> the tool's big buttons, always visible (no pop-up menus, no keypad; TOOLS_PLAN decisions 2, 8):
+       { t: 'step', k, label, val, html, min, max, inc(), dec() }   a − / + stepper (hold a button to go faster)
+       { t: 'seg', k, label, val, opts: [[value, text], ...], pick(v) } a row of big choice buttons, one pressed
+       { t: 'btn', k, label, ic, on, dis, why, run() }                 one big button (on: pressed)
+     Each change is one move (Undo). Tools not converted yet keep def.extras / def.edit / def.settings here. */
   function header(ctx) {
-    const { s, def, v } = ctx, items = def.read ? def.read(ctx) : [], all = !!s.all;
+    const { def, v } = ctx, items = def.read ? def.read(ctx) : [];
     v.vals.innerHTML = '<div class="wy-fields">' + items.map((it, i) => {
       const on = ctx.shown(it.k), ed = def.edit && def.edit[it.k];
       return (it.big && i ? '<span class="wy-eq">=</span>' : '') + `<label class="wy-f${it.big ? ' big' : ''}${it.small ? ' small' : ''}"><span>${esc(it.label)}</span>` +
         `<button type="button" data-k="${esc(it.k)}" class="${on ? 'on' : 'q'}" aria-label="${esc(it.label)}${on ? ': ' + esc(it.val) + (ed ? ', tap to change' : '') : ', hidden, tap to show'}">${on ? (it.html || esc(it.val)) : '?'}</button></label>`;
-    }).join('') + '</div><div class="wy-right">' + (def.extras ? def.extras(ctx) : '') +
-      `<button type="button" class="wy-tb" data-t="undo" title="Undo" aria-label="Undo"${ctx.hist.length ? '' : ' disabled'}>${icon('undo')}<span>Undo</span></button>` +
-      `<button type="button" class="wy-tb" data-t="reset" title="Start again: back to how it opened" aria-label="Start again">${icon('reset')}<span class="wl">Start again</span><span class="ws">Again</span></button>` +
-      `<button type="button" class="wy-eye" data-t="eye"${all || ctx._hid || def.answer ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button></div>`;
+    }).join('') + '</div><div class="wy-right">' + (def.controls ? ctlHTML(ctx) : def.extras ? def.extras(ctx) : '') + '</div>';
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
+    stackRow(ctx);
+  }
+  // the readings and the tool's buttons in as few rows as they can take: when they wrap, each stepper's label goes over
+  // it (narrower), kept only when that saves a row
+  function stackRow(ctx) {
+    const V = ctx.v.vals; if (!V.isConnected || !V.clientWidth) return;
+    const rows = () => new Set([...V.querySelectorAll('.wy-fields > *, .wy-right > *')].filter(e => e.offsetParent).map(e => Math.round(e.offsetTop / 12))).size;
+    V.classList.remove('wy-stack'); const r1 = rows(); if (r1 < 2) return;
+    V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack');
+  }
+  const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
+  function ctlHTML(ctx, inGear) {
+    return ctlList(ctx).filter(c => !!c.opt === !!inGear).map(c => {
+      const k = esc(c.k), lab = esc(c.label || '');
+      if (c.t === 'step') {
+        const lo = c.min != null && +c.val <= c.min, hi = c.max != null && +c.val >= c.max;
+        return `<div class="wy-c wy-cs" data-ck="${k}"><span class="wy-cl">${lab}</span><span class="wy-sg">` +
+          `<button type="button" class="wy-sb" data-cc="${k}" data-cd="-1" aria-label="${lab}: less"${lo || c.dis ? ' disabled' : ''}>${icon('minus')}</button>` +
+          `<output class="wy-cv" aria-label="${lab}">${c.html || esc(c.val)}</output>` +
+          `<button type="button" class="wy-sb" data-cc="${k}" data-cd="1" aria-label="${lab}: more"${hi || c.dis ? ' disabled' : ''}>${icon('plus')}</button></span></div>`;
+      }
+      if (c.t === 'seg') return `<div class="wy-c" data-ck="${k}">${lab ? `<span class="wy-cl">${lab}</span>` : ''}<span class="wy-seg" role="group" aria-label="${lab}">` +
+        c.opts.map(([ov, ot]) => `<button type="button" data-cc="${k}" data-cv="${esc(ov)}" aria-pressed="${String(ov) === String(c.val)}">${ot}</button>`).join('') + '</span></div>';
+      return `<button type="button" class="wy-tb wy-cb${c.pri ? ' pri' : ''}" data-cc="${k}" data-cb="1"${c.on != null ? ` aria-pressed="${!!c.on}"` : ''}${c.dis ? ' aria-disabled="true"' : ''} aria-label="${lab}">${c.ic ? icon(c.ic) : ''}<span>${c.html || lab}</span></button>`;
+    }).join('');
+  }
+  // hold a − / + button: once at once, then faster and faster until it is let go (TOOLS_PLAN decision 8)
+  function hold(ctx, b, e) {
+    e.preventDefault();
+    const id = b.dataset.cc, d = +b.dataset.cd;
+    const one = () => { const c = ctlList(ctx).find(x => x.k === id); if (!c || c.dis) return false;
+      if (d > 0 ? (c.max != null && +c.val >= c.max) : (c.min != null && +c.val <= c.min)) return false;
+      const r = (d > 0 ? c.inc : c.dec)(); ctx.draw(); return r !== false; };
+    leaveSteps(ctx); ctx.save();
+    if (!one()) { ctx.hist.pop(); ctx.draw(); return; }
+    let n = 0;
+    const stop = () => { clearTimeout(ctx._hold); window.removeEventListener('pointerup', stop, true); window.removeEventListener('pointercancel', stop, true); };
+    const tick = () => { n++; if (!one()) return stop(); ctx._hold = setTimeout(tick, n < 4 ? 260 : n < 12 ? 130 : 60); };
+    clearTimeout(ctx._hold); ctx._hold = setTimeout(tick, 480);
+    window.addEventListener('pointerup', stop, true); window.addEventListener('pointercancel', stop, true);
   }
   function headClick(ctx, e) {
     const { s, def } = ctx, b = e.target.closest('button'); if (!b) return;
-    const t = b.dataset.t;
-    if (t === 'undo') return ctx.undo();
-    if (t === 'reset') { ctx.reset(); return ctx.toast('Back to the start'); }
-    if (t === 'eye') {
-      const all = b.getAttribute('aria-pressed') === 'true';
-      // showing or hiding the answer is not a move (tool audit, 29 Nov): Undo stays for the class's own moves
-      if (all) { s.all = false; s.rev = s.revBefore || {}; delete s.revBefore; if (def.answer) def.answer(ctx, false); }
-      else { s.revBefore = Object.assign({}, s.rev); s.all = true; if (def.answer) def.answer(ctx, true); }
-      return ctx.draw();
+    if (b.dataset.cc) {
+      const c = ctlList(ctx).find(x => x.k === b.dataset.cc); if (!c) return;
+      if (b.dataset.cd) { if (e.detail === 0) { leaveSteps(ctx); ctx.act(() => (+b.dataset.cd > 0 ? c.inc : c.dec)()); } return; }   // a key press (a pointer press is hold())
+      if (b.dataset.cv != null) { const o = c.opts.find(x => String(x[0]) === b.dataset.cv); if (!o || String(o[0]) === String(c.val)) return; return ctx.act(() => c.pick(o[0])); }
+      if (c.dis) return ctx.toast(c.why || 'Not now');
+      return c.noUndo ? (c.run(), ctx.draw()) : ctx.act(() => c.run());
     }
+    const t = b.dataset.t;
+    if (t) return barAct(ctx, t);
     const kk = b.dataset.k, f = b.dataset.f;
     if (kk && !ctx.shown(kk)) { s.rev[kk] = true; return ctx.draw(); }
     const ed = kk ? def.edit && def.edit[kk] : f ? def.settings && def.settings[f] : null;
@@ -380,11 +463,289 @@
     if (kk) { s.all = false; s.rev[kk] = false; return ctx.draw(); }
     if (def.headClick) def.headClick(ctx, b);
   }
+
+  /* ---------------- the bottom bar: the same buttons on every tool, in the same place, big enough for a child at the board */
+  const hasAnswer = ctx => !!(ctx.s.all || ctx._hid || ctx.stp || (ctx.def.hasAnswer ? ctx.def.hasAnswer(ctx) : ctx.def.answer));
+  // Tim, 4 Dec (after the times chart): few buttons at once. Always in the bar: Load this problem, Show answer, Show steps,
+  // Start again (and Pause / Play while the steps play), Feedback (always visible, Tim 4 Dec) and ONE big gear. Behind the
+  // gear, in one large panel over the tool (never a small drop-down): the tool's options (opt: true), Undo, pen, A− / A+, help.
+  function paintBar(ctx) {
+    const { s, v } = ctx, all = !!s.all, ans = hasAnswer(ctx), st = ctx.stp, n = st ? st.list.length : 0;
+    const can = canLoad(ctx), playing = !!(st && st.play);
+    v.bar.innerHTML = '<div class="wy-bl">' +
+      BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load',
+        title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' }) +
+      `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
+      BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
+      BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' }) +
+      BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' }) +
+      '</div>' + `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
+      BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help' });
+    // the words of the step on show, big, under the picture
+    const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
+    v.say.hidden = !say;
+    v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${fracText(say)}</span>` : '';
+    if (ctx.gearOn) paintGear(ctx);
+    barRow(ctx);
+  }
+  // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only,
+  // else (a narrow tab) two rows
+  function barRow(ctx) {
+    const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
+    const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
+      const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
+    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short4'); if (one()) return;
+    bar.classList.add('wy-short'); if (one()) return;
+    bar.classList.add('wy-short2'); if (one()) return;
+    bar.classList.add('wy-short3'); if (one()) return;
+    bar.classList.add('wy-short4');
+  }
+  const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
+    `${o.dis ? ' disabled' : ''}${o.adis ? ' aria-disabled="true"' : ''}${o.hid ? ' hidden' : ''}${o.pr != null ? ` aria-pressed="${o.pr}"` : ''}>${icon(ic)}<span class="wl">${w}</span>${o.ws ? `<span class="ws">${o.ws}</span>` : ''}</button>`;
+  // the gear's panel: over the tool, big buttons in labeled groups, a big Close; a tap outside it closes it
+  function paintGear(ctx) {
+    const g = ctx.v.gear, opts = ctx.def.controls ? ctlHTML(ctx, true) : '';
+    g.innerHTML = `<div class="wy-gp" role="dialog" aria-label="More buttons"><div class="wy-gh"><b>More</b>` +
+      `<button type="button" class="wy-b wy-gx" data-t="gear" aria-label="Close" title="Close">${icon('close')}<span class="wl">Close</span></button></div>` +
+      `<div class="wy-gg"><div class="wy-gt">Buttons</div><div class="wy-gr">` +
+      BB('undo', 'undo', 'Undo', { dis: !ctx.hist.length && !ctx.stp, title: 'Undo the last move' }) +
+      BB('ink', 'pencil', ctx.ink.on ? 'Stop drawing' : 'Draw (pen)', { cls: 'wyink', pr: !!ctx.ink.on, title: 'Draw on this tool' }) +
+      `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
+      `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
+      BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
+      `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
+  }
+  function gear(ctx, on) {
+    ctx.gearOn = on == null ? !ctx.gearOn : !!on;
+    // the panel covers the whole tool (the bar too: a short band has no room to spare); a tap anywhere outside it closes it
+    ctx.v.gear.hidden = !ctx.gearOn; ctx.v.gear.style.bottom = '0px';
+    if (ctx.gearOn) { closePops(); paintGear(ctx); const f = ctx.v.gear.querySelector('.wy-gx'); if (f) f.focus({ preventScroll: true }); }
+    paintBar(ctx);
+  }
+  function barClick(ctx, e) { const b = e.target.closest('button[data-t]'); if (b) barAct(ctx, b.dataset.t, b); }
+  function barAct(ctx, t, b) {
+    const { s, def } = ctx;
+    if (t === 'gear') return gear(ctx);
+    if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
+    if (t === 'undo') return ctx.undo();
+    if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
+    if (t === 'load') return loadThis(ctx);
+    if (t === 'steps') return nextStep(ctx);
+    if (t === 'play') { if (!ctx.stp) return; if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
+    if (t === 'eye') {
+      // showing or hiding the answer is not a move (tool audit, 29 Nov): Undo stays for the class's own moves
+      if (s.all) { leaveSteps(ctx, true); s.all = false; if (s.revBefore) { s.rev = s.revBefore; delete s.revBefore; } if (def.answer) def.answer(ctx, false); return ctx.draw(); }
+      if (!ctx.stp) ctx.stp = mkSteps(ctx);
+      goStep(ctx, ctx.stp.list.length);
+      return startLoop(ctx);
+    }
+    if (t === 'ink') return setInk(ctx, !ctx.ink.on);
+    if (t === 'zo') return ctx.setZoom(ctx.z - 0.15);
+    if (t === 'zi') return ctx.setZoom(ctx.z + 0.15);
+    if (t === 'help') return help(ctx, 0, 'use', b || helpAnchor(ctx));
+    if (t === 'fb') return feedback(ctx, b || ctx.v.bar);
+  }
+
+  /* ---------------- "Load this problem" (TOOLS_PLAN decision 4): the WHOLE set-up of the problem on screen, the answer hidden.
+     Where the set-up comes from, first found wins:
+       1. window.LESSON.best[problem key].tools[] (handoff/tools-audit/BEST_TOOLS_FORMAT.md: gives, answer, tools with
+          their config, why, covers, models + align, steps), the entry for this tool;
+       2. the ★ chip that opened the tool (opts.offer), then the problem's ★ row, support card and old tools row (setupFor).
+     Then prepare(): a value the tool would show that is the problem's answer (and not one of its given numbers) becomes a
+     "?" with that answer, so Show answer reveals it (def.hideAnswer, per tool). */
+  const real = c => !!c && Object.keys(c).some(x => x !== 'k' && x !== 'label');
+  function fresh(ctx, s1) { s1.rev = s1.rev || {}; s1.all = !!s1.all; s1.col = s1.col || (ctx.def.col0 ? ctx.def.col0(s1) : {}); s1.ink = []; return s1; }
+  const GP = () => ((window.LESSON || {}).guideProblems) || {};
+  function probRec() { const L = window.LESSON || {}, pk = probKey(); return (L.best && pk && L.best[pk] && typeof L.best[pk] === 'object') ? L.best[pk] : null; }
+  // the problem on screen in the lesson (a picked cell, the You Do pop-up, the sheet's problem, else the slide's one problem)
+  function probEl() {
+    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
+    if (pick) return pick;
+    const sec = document.querySelector('#stage section.on'); if (!sec) return null;
+    const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell');
+    return cells.length === 1 ? cells[0] : sec;
+  }
+  // text with stacked fractions written a/b (nav.js cleanText loses the slash)
+  function textOf(el, keepAns) {
+    if (!el) return '';
+    const c = el.cloneNode(true);
+    if (!keepAns) c.querySelectorAll('.answer').forEach(x => x.remove());
+    c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
+    return c.textContent.replace(/\s+/g, ' ').trim();
+  }
+  // every number in a text: "3/4", "2 1/3", "6,175", "0.25"
+  function numsIn(t) {
+    const out = []; String(t || '').replace(/(\d+\s+\d+\/\d+|\d+\/\d+|\d[\d,]*(?:\.\d+)?|\.\d+)/g, m => { const v = parseNum(m.replace(/\s+/, ' ')); if (Number.isFinite(v)) out.push(v); return m; });
+    return out;
+  }
+  function answersOf(rec, cfg) {
+    const a = [];
+    if (rec && rec.answer != null) (Array.isArray(rec.answer) ? rec.answer : [rec.answer]).forEach(x => a.push(...numsIn(String(x))));
+    if (!a.length) { const el = probEl(), an = el && (el.querySelector('.answer') || (el.matches && el.matches('.answer') ? el : null)); if (an) a.push(...numsIn(textOf(an, true).replace(/^\s*Answer\s*:?/i, ''))); }
+    void cfg; return a;
+  }
+  function givensOf(rec) {
+    if (rec && Array.isArray(rec.gives)) { const g = []; rec.gives.forEach(x => g.push(...numsIn(String(x)))); return g; }
+    return numsIn(textOf(probEl()));
+  }
+  // the guide's own steps for this problem ("How to do it"): the words for steps when the data has no step list
+  function guideSteps() {
+    const g = GP()[probKey()]; if (!g || !g.html) return [];
+    const m = String(g.html).match(/<h4>\s*How to do it\s*<\/h4>\s*<ol>([\s\S]*?)<\/ol>/i); if (!m) return [];
+    return [...m[1].matchAll(/<li>([\s\S]*?)<\/li>/gi)].map(x => x[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim()).filter(Boolean);
+  }
+  const near = (a, b) => Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(a));
+  function prepare(key, cfg, rec) {
+    const def = DEFS[key]; if (!def || !def.hideAnswer) return cfg;
+    const ans = answersOf(rec, cfg), giv = givensOf(rec);
+    if (!ans.length) return cfg;
+    // A.hit(v): v is the problem's answer and not a number the problem gives
+    const A = { vals: ans, gives: giv, hit: v => { const x = typeof v === 'number' ? v : parseNum(v); return Number.isFinite(x) && ans.some(a => near(a, x)) && !giv.some(g => near(g, x)); } };
+    try { return def.hideAnswer(norm(cfg), A) || cfg; } catch (e) { return cfg; }
+  }
+  function resolve(key, offer) {
+    const def = DEFS[key]; if (!def) return null;
+    const ks = [def.key].concat(def.aliases || []).concat([key]), rec = probRec();
+    const t = rec && Array.isArray(rec.tools) ? rec.tools.find(x => x && ks.includes(x.k) && !x.planned) : null;
+    let cfg = null, src = null;
+    if (t) { cfg = norm(t); src = 'best'; }
+    else if (real(offer)) { cfg = norm(offer); src = 'offer'; }
+    else { const su = setupFor(key); if (su) { cfg = norm(su); src = 'row'; } }
+    if (!cfg) return null;
+    const steps = t && Array.isArray(t.steps) ? t.steps : null;
+    ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => { delete cfg[x]; });
+    cfg.k = cfg.k || key;
+    return { cfg: prepare(key, cfg, rec), steps, src, rec };
+  }
+  function canLoad(ctx) {
+    const pk = probKey() + '|' + (ctx.offer ? 'o' : '');
+    if (!ctx._canLoad || ctx._canLoad.pk !== pk) { let ok = false; try { ok = !!resolve(ctx.key, ctx.offer); } catch (e) { ok = false; } ctx._canLoad = { pk, ok }; }
+    return ctx._canLoad.ok;
+  }
+  function loadThis(ctx) {
+    const r = resolve(ctx.key, ctx.offer);
+    if (!r) return ctx.toast('This problem has nothing to load in this tool');
+    stopLoop(ctx); ctx.stp = null; ctx.save();
+    const def = ctx.def, s1 = fresh(ctx, def.init(r.cfg, ctx) || {});
+    ctx.loaded = r.cfg; ctx.ldSteps = r.steps; ctx.sel = null;
+    restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s);
+    LS.set(ctx.store + ':ld', { cfg: r.cfg, steps: r.steps || null });
+    if (def.onReset) def.onReset(ctx);
+    closePops(); ctx.draw();
+    ctx.toast('This problem is loaded. The answer is hidden.');
+  }
+
+  /* ---------------- Show steps (Tim, 4 Dec): each tap shows the next step of how the answer is found, on the picture, with
+     its words in big plain type under it. The steps:
+       1. the problem data's step list for this tool (LESSON.best[key].tools[].steps: [{ say, ...a small state change }]),
+          each applied by def.step(ctx, s, step, i);
+       2. else the tool's own steps for what it shows (def.steps(ctx) -> [{ say, run(s) }]), worded with the guide's
+          "How to do it" steps when there are as many;
+       3. else one step: the answer.
+     The last step is the answer (everything shown). After the answer is shown (Show answer, or the last step), the steps
+     play by themselves in a loop (TK.stepMs each, a pause, again) under a big Pause / Play button; Start again stops them.
+     With "reduce motion" on they never play by themselves (the steps still go one tap at a time). */
+  function mkSteps(ctx) {
+    const def = ctx.def, base = snap(ctx.s), gs = guideSteps();
+    let list = [];
+    const data = ctx.ldSteps && ctx.ldSteps.length ? ctx.ldSteps : null;
+    if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
+    else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } if (list.length && gs.length === list.length) list = list.map((x, i) => Object.assign({}, x, { say: gs[i] })); }
+    if (!list.length) list = [{ say: gs.length ? gs[gs.length - 1] : 'The answer', run: null }];
+    return { base, list, i: 0, play: false, looped: false, t: 0 };
+  }
+  function goStep(ctx, i) {
+    const st = ctx.stp, def = ctx.def, n = st.list.length; i = clamp(i, 0, n);
+    restore(ctx, JSON.parse(st.base)); ctx.s.ink = ctx.s.ink || [];
+    for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) { try { f(ctx.s); } catch (e) { /* a step that does not fit */ } } }
+    if (i === n) { ctx.s.revBefore = Object.assign({}, ctx.s.rev); ctx.s.all = true; if (def.answer) def.answer(ctx, true); }
+    else ctx.s.all = false;
+    st.i = i; ctx.sel = null; ctx.stepI = i; ctx.draw();
+  }
+  function nextStep(ctx) {
+    if (!ctx.stp) ctx.stp = mkSteps(ctx);
+    pauseLoop(ctx);
+    const n = ctx.stp.list.length, i = ctx.stp.i >= n ? 1 : ctx.stp.i + 1;
+    goStep(ctx, i);
+    if (i === n) startLoop(ctx);
+  }
+  // leave the steps: keep what shows now (keep) or go back to the state under the steps
+  function leaveSteps(ctx, back) {
+    const st = ctx.stp; if (!st) return;
+    stopLoop(ctx); ctx.stp = null; ctx.stepI = null;
+    if (back) { restore(ctx, JSON.parse(st.base)); }
+    else if (ctx.s.all) { ctx.s.all = false; ctx.s.rev = Object.assign({}, ctx.s.revBefore || ctx.s.rev); delete ctx.s.revBefore; }
+  }
+  function stopLoop(ctx) { if (ctx.stp) { clearTimeout(ctx.stp.t); ctx.stp.play = false; } }
+  function pauseLoop(ctx) { stopLoop(ctx); }
+  function startLoop(ctx, now) {
+    const st = ctx.stp; if (!st || RM()) return paintBar(ctx);
+    clearTimeout(st.t); st.play = true; st.looped = true;
+    const n = st.list.length;
+    const tick = () => {
+      if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play) return;
+      goStep(ctx, st.i >= n ? 0 : st.i + 1);
+      st.t = setTimeout(tick, st.i >= n ? TKX.loopPause : TKX.stepMs);
+    };
+    st.t = setTimeout(tick, now ? 60 : TKX.loopPause);
+    paintBar(ctx);
+  }
+  const TKX = { stepMs: 1500, loopPause: 2600 };
+
+  /* ---------------- models (TOOLS_PLAN decision 5): a set-up with models: [cfg, cfg, ...] and align: 'stack' | 'side' |
+     'overlay' draws them in ONE tool, lined up for comparison. models(cfg) gives the list (each model gets the set-up's
+     shared keys; answer / answers / label stay with their own model) and the alignment. */
+  function models(cfg) {
+    cfg = cfg || {};
+    const base = {}; Object.keys(cfg).forEach(x => { if (!['models', 'align', 'answer', 'answers', 'label', 'k'].includes(x)) base[x] = cfg[x]; });
+    const list = Array.isArray(cfg.models) && cfg.models.length ? cfg.models.filter(m => m && typeof m === 'object').map(m => Object.assign({}, base, m)) : [Object.assign({}, cfg)];
+    return { list, align: cfg.align || (list.length > 1 ? 'stack' : null), many: list.length > 1 };
+  }
+
+  /* ---------------- touch (TOOLS_PLAN decision 7): tap to add, drag to move, drag off the tool to take away.
+     touch(ctx, o) on the picture: o.grab(el) -> a ref when the press is on a thing that moves; o.tap(el, p, e) a tap
+     (no drag) anywhere; o.over(ref, p, out) -> words for the ghost while dragging; o.drop(ref, p, e) a drop on the
+     picture; o.remove(ref) a drop off the picture (the ghost says "Take it away"); o.paint(g, el, first) a drag from a
+     press that grabbed nothing (fraction bar shading). p is in drawing units. Every change is one move (Undo). */
+  function touch(ctx, o) {
+    const { v } = ctx; let g = null, ghost = null;
+    const outside = e => { const r = (ctx.svg() || v.box).getBoundingClientRect(), m = 14; return e.clientX < r.left - m || e.clientX > r.right + m || e.clientY < r.top - m || e.clientY > r.bottom + m; };
+    v.box.addEventListener('pointerdown', e => {
+      if (e.button || !ctx.svg() || document.body.classList.contains('mg-color')) return;
+      g = { x: e.clientX, y: e.clientY, el: e.target, ref: o.grab ? o.grab(e.target) : null, mode: null };
+      try { v.box.setPointerCapture(e.pointerId); } catch (er) { /* synthetic */ }
+    });
+    v.box.addEventListener('pointermove', e => {
+      if (!g) return;
+      if (!g.mode && Math.hypot(e.clientX - g.x, e.clientY - g.y) > 12) {
+        if (g.ref) { closePops(); g.mode = 'drag'; ghost = document.createElement('div'); ghost.className = 'wy wy-ghost'; document.body.appendChild(ghost); if (o.lift) o.lift(g.ref, true); }
+        else if (o.paint) { g.mode = 'paint'; o.paint(g, g.el, true); }
+        else g.mode = 'none';
+      }
+      if (g.mode === 'drag') {
+        const out = outside(e), t = out ? { text: 'Take it away', out: true } : (o.over ? o.over(g.ref, svgPt(ctx.svg(), e), e) : null);
+        ghost.style.left = e.clientX + 'px'; ghost.style.top = e.clientY + 'px';
+        ghost.textContent = t && t.text ? t.text : ''; ghost.hidden = !(t && t.text); ghost.classList.toggle('go', !!(t && t.go)); ghost.classList.toggle('out', !!(t && t.out));
+      } else if (g.mode === 'paint') { const el = document.elementFromPoint(e.clientX, e.clientY); if (el && v.box.contains(el)) o.paint(g, el, false); }
+    });
+    const end = e => {
+      if (!g) return; const G0 = g; g = null;
+      if (ghost) { ghost.remove(); ghost = null; }
+      if (o.lift && G0.ref && G0.mode === 'drag') o.lift(G0.ref, false);
+      if (e.type !== 'pointerup') return ctx.draw();
+      if (!G0.mode) return o.tap ? o.tap(G0.el, ctx.svg() ? svgPt(ctx.svg(), e) : [0, 0], e) : null;
+      if (G0.mode === 'drag') { if (outside(e)) return o.remove ? ctx.act(() => o.remove(G0.ref)) : ctx.draw(); return o.drop ? o.drop(G0.ref, svgPt(ctx.svg(), e), e) : ctx.draw(); }
+      if (G0.mode === 'paint' && o.paintEnd) return o.paintEnd(G0);
+      ctx.draw();
+    };
+    v.box.addEventListener('pointerup', end); v.box.addEventListener('pointercancel', end);
+  }
+
   // big keypad, the 0-9 digit picker for a single digit, or a choice list; ok() returns false when the value does not fit
   function askValue(ctx, anchor, ed) {
     if (!ed) return;
     const done = n => { ctx.save(); if (ed.ok(n) === false) { ctx.hist.pop(); ctx.toast(ed.bad || 'That number does not fit'); } ctx.draw(); };
-    const zz = () => { if (pop) pop.style.setProperty('--z', ctx.z || 1); };
+    const zz = () => { if (pop) { pop.style.setProperty('--z', ctx.z || 1); place(pop, anchor.getBoundingClientRect ? anchor.getBoundingClientRect() : anchor, 'below', ctx.v.bar.getBoundingClientRect()); } };
     if (ed.choice) { choice({ anchor, title: ed.title, value: ed.value, options: ed.choice, onPick: done }); return zz(); }
     if (ed.digits) { digits({ anchor, value: ed.value, title: ed.title, max: ed.max != null ? ed.max : 9, onPick: done }); return zz(); }
     keypad({ anchor, title: ed.title, value: ed.value, dot: ed.dot, neg: ed.neg, onOk: x => { const n = ed.text ? x : parseNum(x); if (!ed.text && !Number.isFinite(n)) return ctx.toast(ed.bad || 'That number does not fit'); done(n); } }); zz();
@@ -409,7 +770,7 @@
         el.innerHTML = `<div class="wy-bt">${esc(sp.title)}</div>` + sp.acts.map(a => `<button type="button" class="wy-act${a.pri ? ' pri' : ''}" role="menuitem" data-a="${a.id}"${a.dis ? ' aria-disabled="true"' : ''}>` +
           `${icon(a.ic)}<span><b>${esc(a.label)}</b>${a.hint ? `<small>${esc(a.hint)}</small>` : ''}</span>${a.colour ? icon('fwd') : ''}</button>`).join('');
       }
-      place(el, at, 'above');
+      place(el, at, 'above', ctx.v.bar.getBoundingClientRect());
     };
     el.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
@@ -440,18 +801,6 @@
     ctx.v.box.querySelectorAll(ctx.def.parts).forEach(el => { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); el.setAttribute('aria-label', ctx.def.partLabel ? ctx.def.partLabel(ctx, el) : 'Part'); });
   }
 
-  /* ---------------- chrome: the window's ? ✎ 💬 A− A+ (or the mounted tool's own row) */
-  function chromeRow(ctx) {
-    const bar = ctx.root.querySelector('.wy-mbar');
-    bar.addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
-      if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b);
-      if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on);
-      if (b.classList.contains('wyfb')) feedback(ctx, b);
-      if (b.classList.contains('wyzo')) ctx.setZoom(ctx.z - 0.15);
-      if (b.classList.contains('wyzi')) ctx.setZoom(ctx.z + 0.15);
-    });
-  }
   /* ---------------- feedback on a tool (lessons/_kit/TRACKER_FEEDBACK.md)
      With the lesson player: its dialog, scope "This tool", the tool tags below. Without it (a page that mounts a tool on its
      own): a small form here that sends the same note the same way (POST TRACKER/api/feedback; a note that cannot be sent
@@ -537,10 +886,10 @@
   }
 
   /* ---------------- ink on the tool (pen, highlighter, eraser, 🪄 colour parts) */
-  function inkBtn(ctx) { return ctx.win ? ctx.win.querySelector('.wyink') : ctx.root.querySelector('.wy-mbar .wyink'); }
+  function inkBtn(ctx) { return ctx.v.bar.querySelector('.wyink'); }
   function setInk(ctx, on) {
     ctx.ink.on = on; closePops();
-    ctx.v.inkbar.hidden = !on; ctx.v.vals.hidden = on; ctx.v.pen.hidden = !(on || ctx.ink.player);
+    ctx.v.inkbar.hidden = !on; ctx.v.vals.hidden = on; ctx.v.pen.hidden = !(on || ctx.ink.player); if (on && ctx.gearOn) gear(ctx, false);
     const b = inkBtn(ctx); if (b) b.setAttribute('aria-pressed', String(on));
     paintInkBar(ctx); fit(ctx);
   }
@@ -743,7 +1092,7 @@
   }
   // the window's natural height for a width: title bar + header + the picture at its own shape
   function naturalH(p, ctx, w) {
-    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = ctx.v.vals.parentNode.offsetHeight || 80, note = ctx.v.note.offsetHeight || 0;
+    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.v.say.offsetHeight || 0), note = ctx.v.note.offsetHeight || 0;
     const picW = Math.max(100, w - 34);
     return Math.round(ph + top + note + 22 + HH(ctx) + picW * ctx.H / ctx.W);
   }
@@ -780,12 +1129,9 @@
     p.classList.add('wyp', 'wy'); p.dataset.tk = ctx.def.key; p.dataset.place = ctx.def.place || 'tab';
     p.style.setProperty('--z', ctx.z);
     if (pt && ctx.def.icon && !pt.querySelector('.wyico')) pt.insertAdjacentHTML('afterbegin', `<span class="wyico" aria-hidden="true">${ctx.def.icon}</span>`);
-    const extra = document.createElement('span'); extra.className = 'wybtns pbx';
-    extra.innerHTML = `<button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
-      `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>`;
-    ph.insertBefore(extra, btns);
-    extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
-      if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
+    // the title bar holds only the title and close (TOOLS_PLAN, 4 Dec): help, pen, A− / A+ and Feedback are in the bottom
+    // bar's gear (the player's own title-bar buttons stay wired but are hidden by tk.css)
+    void btns;
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
     // the feedback button is a pill with its word ("Feedback"), so teachers find it (the curriculum lead, Dec 2026);
     // in a narrow title bar (an A+ tab) only the icon shows, still a 44 px pill with an outline
@@ -827,7 +1173,8 @@
   // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
   // Automated test browsers keep the problem's numbers, as before.
   const LOADP = 'awsajTK:loadProblem';
-  function loadProblem() { try { const v = localStorage.getItem(LOADP); return v == null ? !!navigator.webdriver : v === 'true'; } catch (e) { return !!navigator.webdriver; } }
+  // OFF unless a teacher turns it on (TOOLS_PLAN, 4 Dec): opening a tool never loads the problem; "Load this problem" does
+  function loadProblem() { try { return localStorage.getItem(LOADP) === 'true'; } catch (e) { return false; } }
   function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
@@ -856,10 +1203,12 @@
   // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
   function openWin(key, cfgRaw) {
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
-    let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0;
+    let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
+    const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
-    if (!old && loadProblem() && !Object.keys(cfg).some(x => x !== 'k')) { const su = setupFor(key); if (su) { cfg = norm(su); has = true; } }
-    if (!loadProblem() && Object.keys(cfg).some(x => x !== 'k')) cfg = { k: cfg.k || key };   // blank: the tool's own start
+    // with the setting on, the tool opens loaded: the same set-up as "Load this problem" (whole problem, answer hidden)
+    if (loadProblem() && (offer || !old)) { const r = resolve(key, offer); if (r) { cfg = r.cfg; steps = r.steps; has = true; } }
+    else if (offer) cfg = { k: cfg.k || key };   // blank: the tool's own start
     let keep = null;
     if (old) {
       if (!has) { closeWin(old, false); return null; }
@@ -871,7 +1220,7 @@
     AP.panel(id, title, body => {
       const p = body.closest('.panel') || body.parentNode;
       p.classList.add('wyp', 'wy'); p.style.width = '860px'; p.style.height = '600px';
-      ctx = mount(key, body, cfg, { win: p });
+      ctx = mount(key, body, cfg, { win: p, offer, steps });
     });
     const p = document.getElementById(id);
     if (!p || !ctx) return ctx;
@@ -927,6 +1276,8 @@
     live: () => [...LIVE], closePops, fbTags: TOOL_FB_TAGS, fbAsk: TOOL_FB_ASK, fbFlush, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
+    // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
+    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();

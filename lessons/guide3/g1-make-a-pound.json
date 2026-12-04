@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you already know about bonds.", "ask": "What goes with 60 to make 100?", "look_for": {"right": "A: 4 · B: 40 · C: 45 dh", "mistake": "C: writes 3 dh, counting the coins."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "How much is 25, 10 and 10 dh?", "look_for": {"right": "A: 4 · B: 40 · C: 45 dh", "mistake": "B: writes 4, using ones not tens."}},
   {"n": 6, "say": "Coins that make 100 dh make 1 riyal.", "ask": "Do 2 coins of 50 dh make QR 1?", "look_for": {"right": "Yes. 50 + 50 = 100 dh.", "mistake": "Says No because there are only 2 coins."}},
-  {"n": 7, "say": "100 dirhams make 1 riyal.", "ask": "How many dirhams are there?", "look_for": {"right": "100 dh. Yes, it makes QR 1.", "mistake": "Counts the coins, not the value."}},
+  {"n": 7, "say": "Let's count the coins in 10s.", "ask": "How many dirhams are there?", "look_for": {"right": "100 dh. Yes, it makes QR 1.", "mistake": "Counts the coins, not the value."}},
   {"n": 8, "say": "Count on from 32 to 100.", "ask": "What goes with 32 to make 100?", "look_for": {"right": "68 dh", "mistake": "Writes 78, mixing up the tens."}},
   {"n": 9, "say": "Count in 25s to 100.", "ask": "What comes after 75 in 25s?", "look_for": {"right": "4 coins", "mistake": "Writes 25 coins."}},
   {"n": 10, "say": "Use the bond to 10 to help.", "ask": "What goes with 70 to make 100?", "look_for": {"right": "30 dh", "mistake": "Writes 3 dh."}},

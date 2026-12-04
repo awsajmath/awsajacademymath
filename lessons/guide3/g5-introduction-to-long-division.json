@@ -52,7 +52,7 @@
    "ask": "What is 19 × 3?",
    "look_for": {
     "right": "57",
-    "mistake": "Writing 47 or 67."
+    "mistake": "Writes 47: adds 38 + 19 but forgets to carry the ten."
    }
   },
   {

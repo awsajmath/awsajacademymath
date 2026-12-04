@@ -34,7 +34,7 @@
    "ask": "How many quarters make 1 whole?",
    "look_for": {
     "right": "5: 4 · 6: 3 · 7: 15",
-    "mistake": "Saying 1."
+    "mistake": "Says 1 for A: counts the whole as 1 part, not 4 quarters."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many thirds make 1 whole?",
    "look_for": {
     "right": "5: 4 · 6: 3 · 7: 15",
-    "mistake": "Saying 1 or 2."
+    "mistake": "Writes 1/3 for B: names one part, not how many thirds fit in 1."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many quarters are in 3?",
    "look_for": {
     "right": "12 · 12 × 1/4 = 3",
-    "mistake": "Writing 3/4."
+    "mistake": "Writes 3/4: multiplies 3 × 1/4 instead of counting quarters in 3."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How many thirds are in 3?",
    "look_for": {
     "right": "9",
-    "mistake": "Writing 1."
+    "mistake": "Writes 1: does 3 ÷ 3, dividing by 3, not by 1/3."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many fifths are in 1?",
    "look_for": {
     "right": "1: 5 · 2: 8 · 3: 12 · 4: 24 cups (4 ÷ 1/6 = 24)",
-    "mistake": "Writing 1/5."
+    "mistake": "Writes 1/5 for 1: names one part, not how many fifths fit in 1."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many fifths are in 3?",
    "look_for": {
     "right": "1: 15 · 2: 12 pieces (4 ÷ 1/3 = 12)",
-    "mistake": "Writing 3/5."
+    "mistake": "Writes 3/5 for 1: multiplies 3 × 1/5 instead of counting fifths in 3."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many halves are in 3?",
    "look_for": {
     "right": "6",
-    "mistake": "Writing 1.5."
+    "mistake": "Writes 1.5: finds half of 3, not how many halves are in 3."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 6 ÷ 1/2?",
    "look_for": {
     "right": "12",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: finds half of 6, not how many halves are in 6."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How many eighths are in 2?",
    "look_for": {
     "right": "16",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: counts the hops to 1 only, not all the way to 2."
    }
   },
   {

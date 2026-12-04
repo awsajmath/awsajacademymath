@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Use the subtract rule: 10 before 50.",
+   "say": "Let's explain why 40 is written XL.",
    "ask": "Why is 40 XL, not XXXX?",
    "look_for": {
     "right": "10; 40: we never write the same symbol 4 times.",

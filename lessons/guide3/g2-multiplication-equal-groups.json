@@ -43,7 +43,7 @@
    "ask": "Does equal mean the same or different?",
    "look_for": {
     "right": "A: 6 · B: not equal (4, 4 and 3) · C: the same",
-    "mistake": "Choosing different."
+    "mistake": "Says different for C: mixes up equal and not equal."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "3 plates with 5 on each make 15.",
+   "say": "I count the plates, then the counters on each plate.",
    "ask": "How many are there altogether?",
    "look_for": {
     "right": "3 equal groups of 5. 15 altogether",

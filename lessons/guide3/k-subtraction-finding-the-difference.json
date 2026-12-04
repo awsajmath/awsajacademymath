@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will find the difference.", "ask": "What will we learn today?", "look_for": {"right": "I can line up 2 groups and find the difference.", "mistake": "Adds the 2 groups instead of finding the extra ones."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cubes are there?", "look_for": {"right": "1: 6 · 2: the circle (on the right) · 3: 12 · 4: 60", "mistake": "Counts a cube twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the smaller number: 17 or 12?", "look_for": {"right": "1: 6 · 2: the circle (on the right) · 3: 12 · 4: 60", "mistake": "Circles 17."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the smaller number: 17 or 12?", "look_for": {"right": "1: 6 · 2: the circle (on the right) · 3: 12 · 4: 60", "mistake": "Circles 17: mixes up smaller and bigger."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What is 6 − 2?", "look_for": {"right": "A: 4 · B: B · C: 8", "mistake": "Writes 8: adds instead of taking away."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What comes after 7?", "look_for": {"right": "A: 4 · B: B · C: 8", "mistake": "Writes 6: counts back, not on."}},
   {"n": 6, "say": "Let's learn 3 words: difference, more and fewer.", "ask": "What does “difference” mean?", "look_for": {"right": "Difference means how many more or how many fewer.", "mistake": "Adds the 2 groups."}},

@@ -34,7 +34,7 @@
    "ask": "What comes next: 100, 150, 200?",
    "look_for": {
     "right": "A: 60 · B: 250, 300 · C: 10",
-    "mistake": "Writing 210."
+    "mistake": "Writes 210 for B: counts on in 10s, not 50s."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 50 ÷ 5?",
    "look_for": {
     "right": "A: 60 · B: 250, 300 · C: 10",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5 for C: thinks 50 ÷ 5 gives 5 again."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the mass of the melon?",
    "look_for": {
     "right": "300 g",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: reads the label without the hundreds."
    }
   },
   {
@@ -70,16 +70,16 @@
    "ask": "What is the mass of the apples?",
    "look_for": {
     "right": "650 g",
-    "mistake": "Writing 700."
+    "mistake": "Writes 700: reads the next number, not halfway."
    }
   },
   {
    "n": 9,
-   "say": "50 ÷ 5 is 10, so each interval is 10 g.",
+   "say": "Find 1 interval first, then count to the arrow.",
    "ask": "What is the mass of the box?",
    "look_for": {
     "right": "10 g; 30 g",
-    "mistake": "Counting 6 lines."
+    "mistake": "Writes 60 g: counts the 6 lines, not the 3 gaps of 10 g."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is the mass of the rice?",
    "look_for": {
     "right": "800 g",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: reads the label without the hundreds."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the mass of the book?",
    "look_for": {
     "right": "170 g",
-    "mistake": "Writing 152."
+    "mistake": "Writes 152: counts each small gap as 1 g, not 10 g."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the mass of the can?",
    "look_for": {
     "right": "1: 200 g · 2: 450 g · 3: 10 g; 60 g · 4: b) 200 g · 5: 68 g · 6: 150 g; 150 ÷ 3 = 50 g",
-    "mistake": "Writing 2."
+    "mistake": "Writes 2 for 1: reads the label without the hundreds."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "What is 1 interval worth?",
    "look_for": {
     "right": "10 g; 40 g",
-    "mistake": "Writing 4 or 200."
+    "mistake": "Writes 4 g: counts the gaps but forgets each is 10 g."
    }
   },
   {
    "n": 17,
-   "say": "The arrow is halfway between 600 g and 700 g.",
+   "say": "Look at where the arrow points.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. The arrow is halfway between 600 g and 700 g: 650 g.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: reads the next number, not halfway."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Halfway between 600 g and 700 g is 650 g.",
+   "say": "Find the number halfway between the two masses.",
    "ask": "What is the mass?",
    "look_for": {
     "right": "650 g",
-    "mistake": "Writing 700."
+    "mistake": "Writes 700: picks the next hundred, not halfway."
    }
   }
  ]

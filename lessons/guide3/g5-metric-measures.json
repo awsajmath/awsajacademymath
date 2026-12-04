@@ -25,7 +25,7 @@
    "ask": "What is 4,500 ÷ 100?",
    "look_for": {
     "right": "1: 72 · 2: 4 · 3: 45 · 4: 884",
-    "mistake": "Writing 450."
+    "mistake": "Writes 450: divides by 10, not 100, so moves the digits only 1 place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "Which is a unit of mass?",
    "look_for": {
     "right": "5: kg · 6: 1 km · 7: 7 cm",
-    "mistake": "Choosing mL."
+    "mistake": "Chooses mL: mixes up capacity (how much it holds) with mass (how heavy)."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What unit is best for a glass of water?",
    "look_for": {
     "right": "mL",
-    "mistake": "Choosing L."
+    "mistake": "Chooses L: thinks a glass holds a liter, but a liter is a big bottle."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What unit is best for a car?",
    "look_for": {
     "right": "car: t. apple: g. bag of rice: kg.",
-    "mistake": "Choosing g."
+    "mistake": "Chooses kg: knows a car is heavy but forgets the bigger unit, the ton (t)."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What unit is best?",
    "look_for": {
     "right": "mL (about 200 mL)",
-    "mistake": "Choosing L."
+    "mistake": "Chooses L: thinks a glass holds a liter, but a liter fills about 5 glasses."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Which units measure length?",
    "look_for": {
     "right": "1: cm, km, mm, m · 2: b) cm · 3: L · 4: a) 150 g · 5: No. 100 km is a long drive. A field is about 100 m long.",
-    "mistake": "Circling g or mL."
+    "mistake": "Circles mL too: sees the m and thinks it means meters."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What unit is best for a soccer field?",
    "look_for": {
     "right": "1: mL · 2: m (about 100 m). A km is 1,000 m: too long.",
-    "mistake": "Choosing km."
+    "mistake": "Chooses km: thinks a big field needs the biggest unit, but 1 km is 1,000 m."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is a door about 2 km tall?",
    "look_for": {
     "right": "True. False (about 2 m). True.",
-    "mistake": "Saying true."
+    "mistake": "Says true: thinks 2 km is short, like 2 m."
    }
   },
   {

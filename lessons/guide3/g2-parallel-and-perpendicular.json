@@ -16,7 +16,7 @@
    "ask": "What is 36 + 25?",
    "look_for": {
     "right": "1: 61 · 2: 5 sides · 3: B · 4: 60",
-    "mistake": "Writing 511 or 51."
+    "mistake": "Writes 51 for box 1: drops the 1 ten from 11 ones."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many seconds are in 1 minute?",
    "look_for": {
     "right": "1: 61 · 2: 5 sides · 3: B · 4: 60",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for box 4: thinks a minute has 100 seconds."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Is the line horizontal or vertical?",
    "look_for": {
     "right": "A: B · B: 4 · C: horizontal",
-    "mistake": "Circling vertical."
+    "mistake": "Says vertical for C: mixes up the words horizontal and vertical."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is Amir right about different lengths?",
    "look_for": {
     "right": "1: B · 2: Parallel: 2 lines the same distance apart. Perpendicular: 2 lines that meet at a right angle. · 3: False. They are always the same distance apart, so they are parallel. Length does not matter.",
-    "mistake": "Circling true."
+    "mistake": "Circles true for 3: thinks parallel lines must be the same length."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which shapes have a right angle?",
    "look_for": {
     "right": "Circle A, C and E",
-    "mistake": "Circling the parallelogram."
+    "mistake": "Circles a slanted shape: thinks any corner is a right angle."
    }
   },
   {

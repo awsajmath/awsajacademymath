@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "There are 60 minutes in an hour, so 41 + 19 = 60.",
+   "say": "Count on from 41 minutes to 60.",
    "ask": "How many minutes to 2?",
    "look_for": {
     "right": "19",

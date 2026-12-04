@@ -22,6 +22,6 @@
   {"n": 20, "say": "Top is shaded and bottom is all.", "ask": "How many equal parts are there?", "look_for": {"right": "3/4", "mistake": "Writes 4/3, swapping."}},
   {"n": 21, "say": "Count every apple, circled or not.", "ask": "How many apples are circled?", "look_for": {"right": "3/4", "mistake": "Writes 3/1, counting only the circled ones."}},
   {"n": 22, "say": "The top number tells how many to shade.", "ask": "How many parts do we shade?", "look_for": {"right": "any 2 of the 5 parts shaded", "mistake": "Shades 5 parts."}},
-  {"n": 23, "say": "Check the parts are equal first.", "ask": "Are the parts in B equal?", "look_for": {"right": "A. B has parts that are not equal. C shows 1/4 .", "mistake": "Circles B."}},
+  {"n": 23, "say": "Check the parts are equal first.", "ask": "Are the parts in B equal?", "look_for": {"right": "A. B has parts that are not equal. C shows 1/4.", "mistake": "Circles B: sees 2 parts shaded but the parts are not equal."}},
   {"n": 24, "say": "More than 1 on top is non-unit.", "ask": "Which fraction has more than 1 on top?", "look_for": {"right": "2/3", "mistake": "Circles the unit fraction."}}
  ]}

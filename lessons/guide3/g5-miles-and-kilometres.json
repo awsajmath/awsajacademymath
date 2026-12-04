@@ -34,7 +34,7 @@
    "ask": "What is 8 × 4?",
    "look_for": {
     "right": "5: 20 · 6: 32 · 7: approximately equal to",
-    "mistake": "Writing 24 or 36."
+    "mistake": "Writes 12: adds 8 + 4 instead of multiplying."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 20 miles in km?",
    "look_for": {
     "right": "32",
-    "mistake": "Writing 28."
+    "mistake": "Writes 28: adds 4 to 24 instead of 8 for the next 5 miles."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which sentence is true?",
    "look_for": {
     "right": "b) 1 mile is longer than 1 km.",
-    "mistake": "Choosing a)."
+    "mistake": "Chooses a): sees 8 km for 5 miles and thinks the bigger number means longer."
    }
   },
   {

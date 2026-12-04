@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "4 × 8 = 32, so double 32 for 8 × 8.",
+   "say": "Use 4 × 8 to help find 8 × 8.",
    "ask": "What is 8 × 8?",
    "look_for": {
     "right": "32. 64.",

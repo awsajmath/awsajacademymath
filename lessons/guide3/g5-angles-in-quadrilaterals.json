@@ -7,7 +7,7 @@
    "ask": "What do the 4 angles in a quadrilateral add to?",
    "look_for": {
     "right": "They add to 360°.",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: uses the triangle sum for a 4-sided shape."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What angle is vertically opposite 40°?",
    "look_for": {
     "right": "1: 96 · 2: 40 · 3: 30 · 4: 15",
-    "mistake": "Writing 140°."
+    "mistake": "Writes 140° for 2: finds the angle next to 40°, not across from it."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 360 − 285?",
    "look_for": {
     "right": "5: 180 · 6: 60 · 7: 75",
-    "mistake": "Writing 85 or 125."
+    "mistake": "Writes 125 for C: takes the smaller digit from the larger in each column."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What do the angles add to?",
    "look_for": {
     "right": "360°, because 2 × 180° = 360°.",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: uses one triangle, not the 2 triangles."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 4 × 90°?",
    "look_for": {
     "right": "360",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: counts 2 right angles, not 4."
    }
   },
   {

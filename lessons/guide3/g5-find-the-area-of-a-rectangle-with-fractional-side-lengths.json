@@ -16,7 +16,7 @@
    "ask": "What is 5/6 − 2/6?",
    "look_for": {
     "right": "1: 48 · 2: 3/6 · 3: 2,848 · 4: 16",
-    "mistake": "Writing 3/0."
+    "mistake": "Writes 3/0 for 2: subtracts the bottoms as well as the tops."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many parts are shaded?",
    "look_for": {
     "right": "1/6 square units",
-    "mistake": "Writing 2/5."
+    "mistake": "Writes 2/5: adds the tops and adds the bottoms."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 2/3 × 1/2?",
    "look_for": {
     "right": "2/6 square units",
-    "mistake": "Writing 3/5."
+    "mistake": "Writes 3/5: adds the tops and adds the bottoms."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 3/5 × 1/2?",
    "look_for": {
     "right": "3/10 square units",
-    "mistake": "Writing 4/7."
+    "mistake": "Writes 4/7: adds the tops and adds the bottoms."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 2/3 × 3/4?",
    "look_for": {
     "right": "6/12 square units (= 1/2 )",
-    "mistake": "Writing 5/7."
+    "mistake": "Writes 5/7: adds the tops and adds the bottoms."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 3/4 × 1/2?",
    "look_for": {
     "right": "3/8 square units",
-    "mistake": "Writing 4/6."
+    "mistake": "Writes 4/6: adds the tops and adds the bottoms."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 4/5 × 2/3?",
    "look_for": {
     "right": "8/15 square units",
-    "mistake": "Writing 6/8."
+    "mistake": "Writes 6/8: adds the tops and adds the bottoms."
    }
   },
   {

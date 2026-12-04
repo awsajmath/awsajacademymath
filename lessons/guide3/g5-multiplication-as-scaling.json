@@ -25,7 +25,7 @@
    "ask": "What is 3/8 + 2/8?",
    "look_for": {
     "right": "1: 63 · 2: 5/8 · 3: 3,836 · 4: 24 cm²",
-    "mistake": "Writing 5/16."
+    "mistake": "Writes 5/16: adds the denominators as well as the numerators."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 1/2 × 6?",
    "look_for": {
     "right": "5: 3 · 6: 3/8 · 7: greater",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12: multiplies 6 by 2 instead of finding half of 6."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Is 2 × 6 greater or less than 6?",
    "look_for": {
     "right": "greater (2 is greater than 1)",
-    "mistake": "Saying less."
+    "mistake": "Says less: compares 2 with 6, not 2 with 1."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Is 3/4 × 8 more or less than 8?",
    "look_for": {
     "right": "< ( 3/4 is less than 1)",
-    "mistake": "Choosing >."
+    "mistake": "Chooses >: thinks multiplying always makes a number bigger."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Is 2/3 × 9 more or less than 9?",
    "look_for": {
     "right": "< ( 2/3 is less than 1)",
-    "mistake": "Choosing >."
+    "mistake": "Chooses >: looks at the big 9, not at the fraction 2/3."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is 4/4 × 12 more, less or equal to 12?",
    "look_for": {
     "right": "= ( 4/4 = 1)",
-    "mistake": "Choosing <."
+    "mistake": "Chooses <: thinks any fraction makes less, but 4/4 is 1 whole."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is 3 × 4 greater or less than 4?",
    "look_for": {
     "right": "1: greater · 2: less · 3: < · 4: > · 5: 5/3 × 15 · 6: A, because 1/2 is greater than 1/3.",
-    "mistake": "Saying less."
+    "mistake": "Says less: compares 3 with 4, not 3 with 1."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is 3/5 × 40 more or less than 40?",
    "look_for": {
     "right": "1: < ( 3/5 is less than 1) · 2: > ( 9/4 is greater than 1)",
-    "mistake": "Choosing >."
+    "mistake": "Chooses >: thinks multiplying always makes more, but 3/5 is less than 1."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Is Omar's plant taller or shorter?",
    "look_for": {
     "right": "shorter · 20 cm",
-    "mistake": "Choosing taller."
+    "mistake": "Chooses taller: thinks multiplying always makes more, but 2/3 is less than 1."
    }
   },
   {

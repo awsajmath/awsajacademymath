@@ -16,7 +16,7 @@
    "ask": "What is 4 hundreds, 0 tens and 7 ones?",
    "look_for": {
     "right": "1: 8 · 2: 85 dirhams · 3: 407 · 4: 77",
-    "mistake": "Writing 47."
+    "mistake": "Writes 47 for box 3: leaves out the 0 that holds the tens place."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 605 − 48?",
    "look_for": {
     "right": "557",
-    "mistake": "Circling 643."
+    "mistake": "Circles 643: takes the smaller digit from the bigger in each column."
    }
   },
   {

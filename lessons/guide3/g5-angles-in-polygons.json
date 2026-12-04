@@ -16,7 +16,7 @@
    "ask": "What is 9 × 12?",
    "look_for": {
     "right": "1: 108 · 2: 70 · 3: 2,500 · 4: 4,245",
-    "mistake": "Writing 98 or 118."
+    "mistake": "Writes 98 for 1: does 9 × 10 + 8, not 9 × 10 + 9 × 2."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What do the angles in a quadrilateral add to?",
    "look_for": {
     "right": "5: 180 · 6: 360 · 7: 540",
-    "mistake": "Saying 180."
+    "mistake": "Says 180 for B: uses the triangle sum for a 4-sided shape."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 180 × 3?",
    "look_for": {
     "right": "5: 180 · 6: 360 · 7: 540",
-    "mistake": "Writing 360 or 480."
+    "mistake": "Writes 340 for C: works 80 × 3 as 40, not 240."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Dani used 10 triangles instead of 8.",
+   "say": "Let's count the triangles a decagon really makes.",
    "ask": "How many triangles does a decagon make?",
    "look_for": {
     "right": "8; 8, 1,440",

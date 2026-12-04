@@ -22,7 +22,7 @@
   {"n": 20, "say": "Read which way first.", "ask": "Which is the greatest?", "look_for": {"right": "50, 35, 15", "mistake": "Writes 15 first, smallest first."}},
   {"n": 21, "say": "Same tens, so look at the ones.", "ask": "Which is greatest, 68, 64 or 61?", "look_for": {"right": "68, 64, 61", "mistake": "Writes 61 first."}},
   {"n": 22, "say": "Count the rods first.", "ask": "Which number is the smallest?", "look_for": {"right": "23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C).", "mistake": "Counts each rod as 1."}},
-  {"n": 23, "say": "Try it with numbers.", "ask": "Is 19 greater than 31?", "look_for": {"right": "Sometimes. 24 > 21 (more ones, same tens), but 19 < 31 (more ones, fewer tens).", "mistake": "Says Always."}},
+  {"n": 23, "say": "Try it with numbers.", "ask": "Is 19 greater than 31?", "look_for": {"right": "Sometimes. 24 > 21 (more ones, same tens), but 19 < 31 (more ones, fewer tens).", "mistake": "Says Always: tries only numbers with the same tens, like 24 and 21."}},
   {"n": 24, "say": "Find the smallest, cross it out, then find the next.", "ask": "Which number is the smallest?", "look_for": {"right": "12, 49, 57, 59, 75", "mistake": "Puts 75 before 57."}},
   {"n": 25, "say": "Write the digits first.", "ask": "What is fourteen in numerals?", "look_for": {"right": "14, 48, 84", "mistake": "Writes 41 for fourteen."}},
   {"n": 26, "say": "Fewest tens first, then the ones.", "ask": "Which is smaller, 83 or 87?", "look_for": {"right": "78, 83, 87", "mistake": "Writes 87 before 83."}},

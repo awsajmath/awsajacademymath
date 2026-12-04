@@ -16,7 +16,7 @@
    "ask": "What is 12 × 12?",
    "look_for": {
     "right": "1: 144 · 2: 7,000 · 3: 2,000 · 4: 55°",
-    "mistake": "Writing 124 or 142."
+    "mistake": "Writes 124 for 1: does 10 × 12 = 120, then adds 2 × 2, not 2 × 12."
    }
   },
   {

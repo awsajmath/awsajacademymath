@@ -43,7 +43,7 @@
    "ask": "Which number is the numerator in 5 eighths?",
    "look_for": {
     "right": "A: 3/7 · B: 5 (the top number) · C: 1/4 > 1/6",
-    "mistake": "Circling 8."
+    "mistake": "Circles 8 for B: mixes up the numerator and the denominator."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Which is greater, 4 sevenths or 2 sevenths?",
    "look_for": {
     "right": "4/7 > 2/7",
-    "mistake": "Writing <."
+    "mistake": "Writes <: points the open side at 2/7, the smaller fraction."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "Which is greater, 5 ninths or 7 ninths?",
    "look_for": {
     "right": "5/9 < 7/9",
-    "mistake": "Writing >."
+    "mistake": "Writes >: points the open side at 5/9, the smaller fraction."
    }
   },
   {

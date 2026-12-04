@@ -79,7 +79,7 @@
    "ask": "What is 830 − 50?",
    "look_for": {
     "right": "780",
-    "mistake": "Writing 825 or 330."
+    "mistake": "Writes 825: takes away 5 ones, not 5 tens."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "8 tens + 5 tens = 13 tens.",
+   "say": "Add the tens, then say what they are worth.",
    "ask": "What is 8 tens + 5 tens?",
    "look_for": {
     "right": "b) 130 (13 tens)",
-    "mistake": "Circling 13."
+    "mistake": "Circles 13: forgets that 13 tens is worth 130."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "13 − 6 = 7, so 13 tens − 6 tens = 7 tens.",
+   "say": "Use 13 − 6 = 7 to help you.",
    "ask": "What is 130 − 60?",
    "look_for": {
     "right": "70. 7 tens.",
-    "mistake": "Writing 124."
+    "mistake": "Writes 124: takes away 6 ones, not 6 tens."
    }
   }
  ]

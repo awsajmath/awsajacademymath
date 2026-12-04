@@ -16,7 +16,7 @@
   {"n": 14, "say": "Let's check your answers.", "ask": "Why is 410 ÷ 10 equal to 41?", "look_for": {"right": "1: 3 · 2: 41 · 3: 340 dh ÷ 10 = 34 coins", "mistake": "Writes 3 coins for box 3: counts only the riyals."}},
   {"n": 15, "say": "Do the exit ticket on your own.", "ask": "What number divided by 10 is 36?", "look_for": {"right": "1: 48 and 84 · 2: 360", "mistake": "Writes 408 for 480 ÷ 10: moves only one digit."}},
   {"n": 16, "say": "Count the rows of 10 in the array.", "ask": "How many groups of 10 make 50?", "look_for": {"right": "5 groups of 10, so 50 ÷ 10 = 5.", "mistake": "Counts the dots and writes 50."}},
-  {"n": 17, "say": "The 2 hundreds are 20 tens, plus 3 tens.", "ask": "How many tens are in 230?", "look_for": {"right": "230 ÷ 10 = 23", "mistake": "Writes 3: counts only the tens rods."}},
+  {"n": 17, "say": "Let's split 230 into hundreds and tens first.", "ask": "How many tens are in 230?", "look_for": {"right": "230 ÷ 10 = 23", "mistake": "Writes 3: counts only the tens rods."}},
   {"n": 18, "say": "Same digits, but in different places.", "ask": "How many tens are in 720?", "look_for": {"right": "27 and 72", "mistake": "Writes 72 for both."}},
   {"n": 19, "say": "Times 10 undoes divide by 10.", "ask": "What is 52 × 10?", "look_for": {"right": "520 and 90", "mistake": "Writes 52 or 5,200 for the first box."}},
   {"n": 20, "say": "Divide by 10 first, then divide by 3.", "ask": "What is 360 ÷ 10?", "look_for": {"right": "36, then 36 ÷ 3 = 12", "mistake": "Stops at 36 and skips the second step."}},

@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will write 4 addition facts for 2 parts.", "ask": "What will we learn today?", "look_for": {"right": "I can write 4 addition facts for 2 parts and a whole.", "mistake": "Writes only 1 or 2 of the 4 facts."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What comes after 6?", "look_for": {"right": "1: 7 · 2: the top row (6) · 3: 17 · 4: 70", "mistake": "Writes 8: skips 7."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is bigger: 17 or 12?", "look_for": {"right": "1: 7 · 2: the top row (6) · 3: 17 · 4: 70", "mistake": "Circles 12."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is bigger: 17 or 12?", "look_for": {"right": "1: 7 · 2: the top row (6) · 3: 17 · 4: 70", "mistake": "Circles 12: mixes up bigger and smaller."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What is the whole?", "look_for": {"right": "A: 6 · B: 4 · C: True", "mistake": "Writes 4 or 2 in the whole."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Is 6 = 5 + 1 true?", "look_for": {"right": "A: 6 · B: 4 · C: True", "mistake": "Says false because the answer is not at the end."}},
   {"n": 6, "say": "Let's learn 3 words: part, whole, fact family.", "ask": "What does “part” mean?", "look_for": {"right": "Part means some of it.", "mistake": "Says part means all of it."}},

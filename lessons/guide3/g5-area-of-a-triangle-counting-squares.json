@@ -43,7 +43,7 @@
    "ask": "What is half of 16?",
    "look_for": {
     "right": "5: 12 · 6: 1 · 7: 8",
-    "mistake": "Writing 32."
+    "mistake": "Writes 32 for C: doubles 16 instead of halving it."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Count 1 full and 2 half squares.",
+   "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "1 full and 2 half squares. 1 + 1 = 2 square cm.",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: counts the 2 half squares as 2 whole squares."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count 2 full and 4 half squares.",
+   "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "2 full and 4 half squares. 4 square cm.",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6: counts the 4 half squares as 4 whole squares."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "What is 3 + 2?",
    "look_for": {
     "right": "3 + 2 = 5 square cm",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: counts the 4 half squares as 4 whole squares."
    }
   },
   {
    "n": 19,
-   "say": "Count 12 full and 8 half squares.",
+   "say": "Count the full squares row by row, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "12 full and 8 half squares. 16 square cm.",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20: counts the 8 half squares as 8 whole squares."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Count 6 full and 6 half squares.",
+   "say": "Count the full squares, then the half squares.",
    "ask": "What is the area?",
    "look_for": {
     "right": "6 full and 6 half squares. 9 square cm.",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12: counts the 6 half squares as 6 whole squares."
    }
   },
   {

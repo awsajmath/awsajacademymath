@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "After 26 comes 30.",
+   "say": "Keep adding 4 and watch the units digits.",
    "ask": "What units digit comes next?",
    "look_for": {
     "right": "18, 22, 26. Units 6, 0, 4, 8, 2, 6. Next: 0 (30).",

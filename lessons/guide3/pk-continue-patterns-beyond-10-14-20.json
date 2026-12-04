@@ -16,7 +16,7 @@
   {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "Which tower is missing?", "look_for": {"right": "1: 14 · 2: 16", "mistake": "Circles 17: the tower after the gap."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "What comes after 15?", "look_for": {"right": "1: 14 · 2: 16", "mistake": "Circles 18: skips a number."}},
   {"n": 16, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "13: 13 comes after 12 and before 14.", "mistake": "Says 14: the tower after the gap."}},
-  {"n": 17, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 17."}},
+  {"n": 17, "say": "Find the missing tower.", "ask": "Which tower is missing?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 17: picks a number already in the row."}},
   {"n": 18, "say": "Look at the numbers.", "ask": "What comes after 19?", "look_for": {"right": "20.", "mistake": "Circles 18: the number before."}},
   {"n": 19, "say": "Look at the numbers.", "ask": "What comes before 20?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 21: the number after."}},
   {"n": 20, "say": "Color the missing tower.", "ask": "How many cubes will you color?", "look_for": {"right": "17 cubes: 10 yellow and 7 blue.", "mistake": "Colors the wrong number of cubes."}}

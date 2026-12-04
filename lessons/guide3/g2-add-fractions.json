@@ -178,7 +178,7 @@
    "ask": "Is it true or false?",
    "look_for": {
     "right": "False. The total is 3 fifths: add the numerators, keep the denominator.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: adds the denominators too, 5 + 5 = 10."
    }
   }
  ]

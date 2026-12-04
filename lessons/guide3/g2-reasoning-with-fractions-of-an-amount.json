@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "32 ÷ 8 is 4, and 1 part does not.",
+   "say": "Find 1 eighth of 32 first.",
    "ask": "How many children do not have a brother or sister?",
    "look_for": {
     "right": "32 ÷ 8 = 4. 1 part does not: 4 children.",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Half of 100 is 50, and half of 70 is 35.",
+   "say": "Split 170 into 100 and 70, then halve each part.",
    "ask": "How much does each child get?",
    "look_for": {
     "right": "100 ÷ 2 = 50. 70 ÷ 2 = 35. 50 + 35 = 85 dirhams.",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "20 ÷ 4 is 5, and 1 part is left.",
+   "say": "Find 1 quarter of 20 first.",
    "ask": "How far is left?",
    "look_for": {
     "right": "5 km (20 ÷ 4 = 5, 1 part left)",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Half of 100 is 50, and half of 70 is 35.",
+   "say": "Split 170 into 100 and 70, then halve each part.",
    "ask": "How much does each child get?",
    "look_for": {
     "right": "100 ÷ 2 = 50. 70 ÷ 2 = 35. 50 + 35 = 85 dirhams.",
