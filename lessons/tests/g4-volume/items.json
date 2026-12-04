@@ -327,9 +327,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "1,000",
        "accept": [
-        "1"
+        "1,000",
+        "1000"
        ],
        "paper_answer": "1,000 mL",
        "answer_full": "1,000 mL (1 L)",

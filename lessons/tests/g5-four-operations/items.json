@@ -303,10 +303,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "8,300; 8,300; 8,217",
        "accept": [
-        "8,217",
-        "8217"
+        "8,300; 8,300; 8,217",
+        "8300; 8300; 8217",
+        "8,300, 8,300, 8,217"
        ],
        "paper_answer": "8,217",
        "answer_full": "8,300; 8,217",
@@ -546,14 +547,15 @@
        "review": true,
        "ccss_label": "Review · 4.OA.B.4",
        "prompt": "List the factors of 43. Is 43 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Is 43 prime? (c) ___ (yes or no) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 43",
+       "answer": "1; 43; yes",
        "accept": [
-        "1; 43",
-        "1, 43"
+        "1; 43; yes",
+        "1, 43, yes",
+        "43; 1; yes"
        ],
        "paper_answer": "1, 43",
        "answer_full": "1, 43. Yes, 43 is prime.",
@@ -591,8 +593,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -638,10 +641,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7,227",
+       "answer": "7,300; 7,300; 7,227",
        "accept": [
-        "7,227",
-        "7227"
+        "7,300; 7,300; 7,227",
+        "7300; 7300; 7227",
+        "7,300, 7,300, 7,227"
        ],
        "paper_answer": "7,227",
        "answer_full": "7,300; 7,227",
@@ -881,14 +885,15 @@
        "review": true,
        "ccss_label": "Review · 4.OA.B.4",
        "prompt": "List the factors of 23. Is 23 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Is 23 prime? (c) ___ (yes or no) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 23",
+       "answer": "1; 23; yes",
        "accept": [
-        "1; 23",
-        "1, 23"
+        "1; 23; yes",
+        "1, 23, yes",
+        "23; 1; yes"
        ],
        "paper_answer": "1, 23",
        "answer_full": "1, 23. Yes, 23 is prime.",
@@ -926,8 +931,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -1234,10 +1240,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "8,300; 8,300; 8,217",
        "accept": [
-        "8,217",
-        "8217"
+        "8,300; 8,300; 8,217",
+        "8300; 8300; 8217",
+        "8,300, 8,300, 8,217"
        ],
        "paper_answer": "8,217",
        "answer_full": "8,300; 8,217",
@@ -1477,14 +1484,15 @@
        "review": true,
        "ccss_label": "Review · 4.OA.B.4",
        "prompt": "List the factors of 43. Is 43 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Is 43 prime? (c) ___ (yes or no) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 43",
+       "answer": "1; 43; yes",
        "accept": [
-        "1; 43",
-        "1, 43"
+        "1; 43; yes",
+        "1, 43, yes",
+        "43; 1; yes"
        ],
        "paper_answer": "1, 43",
        "answer_full": "1, 43. Yes, 43 is prime.",
@@ -1522,8 +1530,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -1569,10 +1578,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7,227",
+       "answer": "7,300; 7,300; 7,227",
        "accept": [
-        "7,227",
-        "7227"
+        "7,300; 7,300; 7,227",
+        "7300; 7300; 7227",
+        "7,300, 7,300, 7,227"
        ],
        "paper_answer": "7,227",
        "answer_full": "7,300; 7,227",
@@ -1812,14 +1822,15 @@
        "review": true,
        "ccss_label": "Review · 4.OA.B.4",
        "prompt": "List the factors of 23. Is 23 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Is 23 prime? (c) ___ (yes or no) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 23",
+       "answer": "1; 23; yes",
        "accept": [
-        "1; 23",
-        "1, 23"
+        "1; 23; yes",
+        "1, 23, yes",
+        "23; 1; yes"
        ],
        "paper_answer": "1, 23",
        "answer_full": "1, 23. Yes, 23 is prime.",
@@ -1857,8 +1868,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -2168,10 +2180,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8,217",
+       "answer": "8,300; 8,300; 8,217",
        "accept": [
-        "8,217",
-        "8217"
+        "8,300; 8,300; 8,217",
+        "8300; 8300; 8217",
+        "8,300, 8,300, 8,217"
        ],
        "paper_answer": "8,217",
        "answer_full": "8,300; 8,217",
@@ -2365,14 +2378,15 @@
        "review": true,
        "ccss_label": "Review · 4.OA.B.4",
        "prompt": "List the factors of 43. Is 43 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 43. Is 43 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Is 43 prime? (c) ___ (yes or no) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 43",
+       "answer": "1; 43; yes",
        "accept": [
-        "1; 43",
-        "1, 43"
+        "1; 43; yes",
+        "1, 43, yes",
+        "43; 1; yes"
        ],
        "paper_answer": "1, 43",
        "answer_full": "1, 43. Yes, 43 is prime.",
@@ -2410,8 +2424,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -2502,10 +2517,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7,227",
+       "answer": "7,300; 7,300; 7,227",
        "accept": [
-        "7,227",
-        "7227"
+        "7,300; 7,300; 7,227",
+        "7300; 7300; 7227",
+        "7,300, 7,300, 7,227"
        ],
        "paper_answer": "7,227",
        "answer_full": "7,300; 7,227",
@@ -2699,14 +2715,15 @@
        "review": true,
        "ccss_label": "Review · 4.OA.B.4",
        "prompt": "List the factors of 23. Is 23 prime? Circle Yes or No.",
-       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "List the factors of 23. Is 23 prime? Circle Yes or No. Factors: (a) ___ (b) ___ Is 23 prime? (c) ___ (yes or no) Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 23",
+       "answer": "1; 23; yes",
        "accept": [
-        "1; 23",
-        "1, 23"
+        "1; 23; yes",
+        "1, 23, yes",
+        "23; 1; yes"
        ],
        "paper_answer": "1, 23",
        "answer_full": "1, 23. Yes, 23 is prime.",
@@ -2744,8 +2761,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",

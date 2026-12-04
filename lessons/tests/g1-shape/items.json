@@ -129,7 +129,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 20,
+    "warn": 21,
     "findings": [
      {
       "level": "WARN",
@@ -176,12 +176,18 @@
      {
       "level": "WARN",
       "where": "G1.G.1 Standard pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Standard pre 9",
       "rule": "ccss",
       "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
-      "where": "G1.G.1 Standard pre 8",
+      "where": "G1.G.1 Standard pre 9",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
      },
@@ -258,8 +264,8 @@
      "name": "Pre-test",
      "paper": "g1-shape/standard-pre.pdf",
      "key": "g1-shape/standard-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 4,
+     "minutes": 9,
      "items": [
       {
        "id": "G1_G_1-standard-pre-1",
@@ -389,9 +395,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "rectangular prism 6 faces",
+       "answer": "6; 2",
        "accept": [
-        "rectangular prism 6 faces"
+        "6; 2",
+        "6, 2"
        ],
        "paper_answer": "rectangular prism 6 faces",
        "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
@@ -465,10 +472,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A square-based pyramid has 5",
+       "answer": "5",
        "accept": [
-        "A square-based pyramid has 5",
-        "a square-based pyramid has 5"
+        "5"
        ],
        "paper_answer": "A square-based pyramid has 5 vertices",
        "answer_full": "A square-based pyramid has 5 vertices.",
@@ -508,18 +514,17 @@
         "B",
         "C"
        ],
-       "answer": "C, the sphere",
+       "answer": "C",
        "accept": [
-        "C, the sphere",
-        "c, the sphere"
+        "C"
        ],
-       "paper_answer": "C, the sphere",
-       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "paper_answer": "C",
+       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a rectangular prism has only flat faces))",
        "points": 1,
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C It is the only one with a .",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-7.png",
@@ -532,11 +537,61 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "looked at color or size, not at the faces (a cube has only flat faces)",
+        "B": "looked at color or size, not at the faces (a rectangular prism has only flat faces)"
+       }
       },
       {
        "id": "G1_G_1-standard-pre-8",
        "n": 8,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form_prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "curved surface",
+        "flat face",
+        "corner"
+       ],
+       "answer": "curved surface",
+       "accept": [
+        "curved surface"
+       ],
+       "paper_answer": "curved surface",
+       "answer_full": "curved surface (flat face = the cube and the rectangular prism have flat faces too; the sphere has none; corner = the sphere has no corners; the cube and the rectangular prism do)",
+       "points": 1,
+       "help": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A curved surface B flat face C corner",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "flat face": "the cube and the rectangular prism have flat faces too; the sphere has none",
+        "corner": "the sphere has no corners; the cube and the rectangular prism do"
+       }
+      },
+      {
+       "id": "G1_G_1-standard-pre-9",
+       "n": 9,
        "ccss": [
         "K.G.A.2"
        ],
@@ -564,7 +619,7 @@
        "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -800,18 +855,17 @@
         "more",
         "fewer"
        ],
-       "answer": "A cylinder has fewer vertices than a cube",
+       "answer": "fewer",
        "accept": [
-        "A cylinder has fewer vertices than a cube",
-        "a cylinder has fewer vertices than a cube"
+        "fewer"
        ],
-       "paper_answer": "A cylinder has fewer vertices than a cube",
-       "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
+       "paper_answer": "fewer",
+       "answer_full": "fewer (more = counted the curved edges as corners)",
        "points": 1,
        "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "more fewer A cylinder has vertices than a cube.",
+       "answer_line": "A more B fewer A cylinder has vertices than a cube.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-6.png",
@@ -824,7 +878,10 @@
         "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "more": "counted the curved edges as corners"
+       }
       },
       {
        "id": "G1_G_1-standard-post-7",
@@ -843,13 +900,12 @@
         "B",
         "C"
        ],
-       "answer": "B, the cylinder",
+       "answer": "B",
        "accept": [
-        "B, the cylinder",
-        "b, the cylinder"
+        "B"
        ],
-       "paper_answer": "B, the cylinder",
-       "answer_full": "B, the cylinder (it has a curved surface)",
+       "paper_answer": "B",
+       "answer_full": "B (A = a rectangular prism has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
        "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -867,7 +923,11 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "a rectangular prism has only flat faces: it slides, it does not roll",
+        "C": "a pyramid has flat faces and a point: it does not roll"
+       }
       },
       {
        "id": "G1_G_1-standard-post-8",
@@ -988,7 +1048,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -1023,12 +1083,18 @@
      {
       "level": "WARN",
       "where": "G1.G.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Sort_3D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.G.1 Priority pre 7",
       "rule": "ccss",
       "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
      },
      {
       "level": "WARN",
-      "where": "G1.G.1 Priority pre 6",
+      "where": "G1.G.1 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
      },
@@ -1088,7 +1154,7 @@
      "paper": "g1-shape/priority-pre.pdf",
      "key": "g1-shape/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_G_1-priority-pre-1",
@@ -1219,9 +1285,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "rectangular prism 6 faces",
+       "answer": "6; 2",
        "accept": [
-        "rectangular prism 6 faces"
+        "6; 2",
+        "6, 2"
        ],
        "paper_answer": "rectangular prism 6 faces",
        "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
@@ -1261,18 +1328,17 @@
         "B",
         "C"
        ],
-       "answer": "C, the sphere",
+       "answer": "C",
        "accept": [
-        "C, the sphere",
-        "c, the sphere"
+        "C"
        ],
-       "paper_answer": "C, the sphere",
-       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "paper_answer": "C",
+       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a rectangular prism has only flat faces))",
        "points": 1,
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C It is the only one with a .",
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-5.png",
@@ -1285,11 +1351,61 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "looked at color or size, not at the faces (a cube has only flat faces)",
+        "B": "looked at color or size, not at the faces (a rectangular prism has only flat faces)"
+       }
       },
       {
        "id": "G1_G_1-priority-pre-6",
        "n": 6,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
+       "prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form_prompt": "Look at the odd one out. It is the only one with a ___. Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "curved surface",
+        "flat face",
+        "corner"
+       ],
+       "answer": "curved surface",
+       "accept": [
+        "curved surface"
+       ],
+       "paper_answer": "curved surface",
+       "answer_full": "curved surface (flat face = the cube and the rectangular prism have flat faces too; the sphere has none; corner = the sphere has no corners; the cube and the rectangular prism do)",
+       "points": 1,
+       "help": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Look at the odd one out. It is the only one with a ___. Circle.\" Point to the picture. Read the choices: \"curved surface\", \"flat face\", \"corner\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A curved surface B flat face C corner",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Sort_3D_shapes",
+        "title": "Sort 3D shapes",
+        "url": "/lessons/g1-sort-3d-shapes/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "vsolids"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "flat face": "the cube and the rectangular prism have flat faces too; the sphere has none",
+        "corner": "the sphere has no corners; the cube and the rectangular prism do"
+       }
+      },
+      {
+       "id": "G1_G_1-priority-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.A.2"
        ],
@@ -1317,7 +1433,7 @@
        "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Make_patterns_with_2D_and_3D_shapes",
         "title": "Make patterns with 2D and 3D shapes",
@@ -1517,13 +1633,12 @@
         "B",
         "C"
        ],
-       "answer": "B, the cylinder",
+       "answer": "B",
        "accept": [
-        "B, the cylinder",
-        "b, the cylinder"
+        "B"
        ],
-       "paper_answer": "B, the cylinder",
-       "answer_full": "B, the cylinder (it has a curved surface)",
+       "paper_answer": "B",
+       "answer_full": "B (A = a rectangular prism has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
        "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -1541,7 +1656,11 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "a rectangular prism has only flat faces: it slides, it does not roll",
+        "C": "a pyramid has flat faces and a point: it does not roll"
+       }
       },
       {
        "id": "G1_G_1-priority-post-6",

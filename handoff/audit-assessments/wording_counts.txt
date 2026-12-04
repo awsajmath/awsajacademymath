@@ -1,0 +1,27 @@
+totals: {'em dash': 53, 'US': 1946, 'kept': 384, 'test': 483, 'TA': 1110} | files changed: 586
+    1110  TA    {'lessons/<lesson>/index.html': 1095, 'old/': 14, 'index.html': 1}
+     814  US: sweets    {'lessons/<lesson>/index.html': 686, 'lessons/<lesson>/group.html': 70, 'lessons/<lesson>/sheet.html': 41, 'lessons/<lesson>/extra.html': 17}
+     474  US: subitising    {'lessons/<lesson>/index.html': 474}
+     384  kept: lesson title    {'lessons/<lesson>/intervention_units.json': 145, 'lessons/<lesson>/index.html': 142, 'index.html': 36, 'lessons/<lesson>/group.html': 18}
+     174  test: a test X    {'lessons/<lesson>/index.html': 174}
+     171  test: test X    {'lessons/<lesson>/index.html': 169, 'lessons/<lesson>/assessments.html': 1, 'lessons/<lesson>/streams.html': 1}
+     158  US: spotty    {'lessons/<lesson>/index.html': 140, 'lessons/<lesson>/group.html': 14, 'lessons/<lesson>/sheet.html': 3, 'lessons/<lesson>/cards.html': 1}
+     133  test: X test    {'lessons/<lesson>/index.html': 118, 'index.html': 10, 'lessons/<lesson>/assessments.html': 2, 'lessons/<lesson>/group.html': 1}
+     118  US: biscuit    {'lessons/<lesson>/index.html': 109, 'lessons/<lesson>/group.html': 7, 'lessons/<lesson>/sheet.html': 2}
+     113  US: biscuits    {'lessons/<lesson>/index.html': 92, 'lessons/<lesson>/group.html': 14, 'lessons/<lesson>/extra.html': 4, 'lessons/<lesson>/sheet.html': 3}
+      95  US: stripy    {'lessons/<lesson>/index.html': 87, 'lessons/<lesson>/group.html': 7, 'lessons/<lesson>/sheet.html': 1}
+      53  em dash    {'old/': 26, 'index.html': 25, 'lessons/feedback.html/': 2}
+      50  US: subitise    {'lessons/<lesson>/index.html': 44, 'lessons/<lesson>/group.html': 6}
+      42  US: labelled    {'lessons/<lesson>/index.html': 40, 'lessons/<lesson>/group.html': 2}
+      39  US: practise    {'lessons/<lesson>/index.html': 39}
+      12  US: maths    {'index.html': 6, 'old/': 6}
+      11  US: recognise    {'lessons/<lesson>/index.html': 11}
+       5  test: pre/post-test    {'index.html': 2, 'lessons/<lesson>/assessments.html': 2, 'lessons/<lesson>/streams.html': 1}
+       4  US: metres    {'lessons/<lesson>/index.html': 4}
+       3  US: coloured    {'index.html': 2, 'old/': 1}
+       3  US: centimetres    {'lessons/<lesson>/index.html': 3}
+       3  US: millimetres    {'lessons/<lesson>/index.html': 3}
+       3  US: cancelled    {'lessons/player/': 3}
+       2  US: neighbours    {'lessons/<lesson>/index.html': 2}
+       1  US: colour    {'lessons/player/': 1}
+       1  US: centre    {'lessons/player/': 1}

@@ -95,7 +95,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 15,
     "findings": [
      {
       "level": "WARN",
@@ -131,11 +131,17 @@
       "level": "WARN",
       "where": "RUNG.geometry.K Rung pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Build_and_draw_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.K Rung pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Sort_2D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.K Rung pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
      },
@@ -189,7 +195,7 @@
      "paper": "rung-geometry-k/rung-pre.pdf",
      "key": "rung-geometry-k/rung-pre-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 8,
      "items": [
       {
        "id": "RUNG_geometry_K-rung-pre-1",
@@ -238,13 +244,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 4th square"
+        "1"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -339,23 +345,20 @@
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "1. Count the sides. 2. Circle the shape.",
-       "form_prompt": "1. Count the sides. 2. Circle the shape.",
+       "prompt": "Count the sides.",
+       "form_prompt": "Count the sides. ___ sides",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "square",
-        "triangle"
-       ],
-       "answer": "4 sticks",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
        "accept": [
-        "4 sticks"
+        "4"
        ],
-       "paper_answer": "4 sticks",
-       "answer_full": "4 sticks · square",
+       "paper_answer": "4 sides",
+       "answer_full": "4 sides",
        "points": 1,
-       "help": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the sides.\" Point to the picture. Read the answer line: \"blank sides\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-5.png",
@@ -373,6 +376,46 @@
       {
        "id": "RUNG_geometry_K-rung-pre-6",
        "n": 6,
+       "ccss": [
+        "K.G.B.5"
+       ],
+       "prompt": "Circle the shape.",
+       "form_prompt": "Circle the shape.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "square",
+        "triangle"
+       ],
+       "answer": "square",
+       "accept": [
+        "square"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square (triangle = miscounted the sides (3))",
+       "points": 1,
+       "help": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shape.\" Point to the picture. Read the choices: \"square\", \"triangle\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-6.png",
+       "source_lesson": {
+        "id": "K_Build_and_draw_shapes",
+        "title": "Build and draw shapes",
+        "url": "/lessons/k-build-and-draw-shapes/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "sticks"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "mistakes": {
+        "triangle": "miscounted the sides (3)"
+       }
+      },
+      {
+       "id": "RUNG_geometry_K-rung-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.A.2",
         "K.G.B.4"
@@ -393,7 +436,7 @@
        "read_aloud": "Say: \"Sort the shapes. Write the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-6.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-7.png",
        "source_lesson": {
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
@@ -406,8 +449,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "RUNG_geometry_K-rung-pre-7",
-       "n": 7,
+       "id": "RUNG_geometry_K-rung-pre-8",
+       "n": 8,
        "ccss": [
         "K.G.A.2"
        ],
@@ -427,7 +470,7 @@
        "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-7.png",
+       "image": "/lessons/tests/rung-geometry-k/paper/RUNG_geometry_K-rung-pre-8.png",
        "source_lesson": {
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
@@ -489,13 +532,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -523,13 +566,13 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a dot in the 3rd square"
+        "1"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",

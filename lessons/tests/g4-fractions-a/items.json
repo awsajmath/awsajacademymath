@@ -106,7 +106,7 @@
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
      "week": "W13",
      "codes": [
-      "4.NF.B.3.b",
+      "4.NF.B.3.B",
       "4.NF.B.3"
      ],
      "tested": false
@@ -443,7 +443,8 @@
        "choices": [],
        "answer": "2/5, 1/2, 7/10, 4/5",
        "accept": [
-        "2/5, 1/2, 7/10, 4/5"
+        "2/5, 1/2, 7/10, 4/5",
+        "2/5; 1/2; 7/10; 4/5"
        ],
        "paper_answer": "2/5, 1/2, 7/10, 4/5",
        "answer_full": "2/5, 1/2, 7/10, 4/5",
@@ -473,13 +474,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
-       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
+       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =. 5/2 ___ 9/4",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/2 = 10/4, so 5/2 > 9/4",
+       "answer": ">",
        "accept": [
-        "5/2 = 10/4, so 5/2 > 9/4"
+        ">"
        ],
        "paper_answer": "5/2 = 10/4, so 5/2 > 9/4",
        "answer_full": "5/2 = 10/4, so 5/2 > 9/4",
@@ -513,8 +514,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
+        "1 6/9",
         "15/9 = 1 6/9"
        ],
        "paper_answer": "15/9 = 1 6/9",
@@ -625,8 +627,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10/100 + 8/100 = 18/100",
+       "answer": "18/100",
        "accept": [
+        "18/100",
         "10/100 + 8/100 = 18/100"
        ],
        "paper_answer": "10/100 + 8/100 = 18/100",
@@ -673,8 +676,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -751,7 +755,8 @@
        "choices": [],
        "answer": "10/12, 2/6, 1/4, 5/24",
        "accept": [
-        "10/12, 2/6, 1/4, 5/24"
+        "10/12, 2/6, 1/4, 5/24",
+        "10/12; 2/6; 1/4; 5/24"
        ],
        "paper_answer": "10/12, 2/6, 1/4, 5/24",
        "answer_full": "10/12, 2/6, 1/4, 5/24",
@@ -781,13 +786,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
-       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
+       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =. 2 3/7 ___ 2 9/14",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+       "answer": "<",
        "accept": [
-        "3/7 = 6/14, so 2 3/7 < 2 9/14"
+        "<"
        ],
        "paper_answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
        "answer_full": "3/7 = 6/14, so 2 3/7 < 2 9/14",
@@ -821,8 +826,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 − 5/7 = 2 2/7",
+       "answer": "2 2/7",
        "accept": [
+        "2 2/7",
         "3 − 5/7 = 2 2/7"
        ],
        "paper_answer": "3 − 5/7 = 2 2/7",
@@ -933,8 +939,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10/100 + 5/100 = 15/100",
+       "answer": "15/100",
        "accept": [
+        "15/100",
         "10/100 + 5/100 = 15/100"
        ],
        "paper_answer": "10/100 + 5/100 = 15/100",
@@ -1047,7 +1054,7 @@
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
      "week": "W13",
      "codes": [
-      "4.NF.B.3.b",
+      "4.NF.B.3.B",
       "4.NF.B.3"
      ],
      "tested": false
@@ -1369,7 +1376,8 @@
        "choices": [],
        "answer": "2/5, 1/2, 7/10, 4/5",
        "accept": [
-        "2/5, 1/2, 7/10, 4/5"
+        "2/5, 1/2, 7/10, 4/5",
+        "2/5; 1/2; 7/10; 4/5"
        ],
        "paper_answer": "2/5, 1/2, 7/10, 4/5",
        "answer_full": "2/5, 1/2, 7/10, 4/5",
@@ -1399,13 +1407,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
-       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
+       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =. 5/2 ___ 9/4",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/2 = 10/4, so 5/2 > 9/4",
+       "answer": ">",
        "accept": [
-        "5/2 = 10/4, so 5/2 > 9/4"
+        ">"
        ],
        "paper_answer": "5/2 = 10/4, so 5/2 > 9/4",
        "answer_full": "5/2 = 10/4, so 5/2 > 9/4",
@@ -1439,8 +1447,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
+        "1 6/9",
         "15/9 = 1 6/9"
        ],
        "paper_answer": "15/9 = 1 6/9",
@@ -1475,8 +1484,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/10 + 5/10 + 6/10 = 17/10 = 1 7/10",
+       "answer": "1 7/10",
        "accept": [
+        "1 7/10",
+        "17/10",
         "6/10 + 5/10 + 6/10 = 17/10 = 1 7/10"
        ],
        "paper_answer": "6/10 + 5/10 + 6/10 = 17/10 = 1 7/10",
@@ -1551,8 +1562,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10/100 + 8/100 = 18/100",
+       "answer": "18/100",
        "accept": [
+        "18/100",
         "10/100 + 8/100 = 18/100"
        ],
        "paper_answer": "10/100 + 8/100 = 18/100",
@@ -1599,8 +1611,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -1677,7 +1690,8 @@
        "choices": [],
        "answer": "10/12, 2/6, 1/4, 5/24",
        "accept": [
-        "10/12, 2/6, 1/4, 5/24"
+        "10/12, 2/6, 1/4, 5/24",
+        "10/12; 2/6; 1/4; 5/24"
        ],
        "paper_answer": "10/12, 2/6, 1/4, 5/24",
        "answer_full": "10/12, 2/6, 1/4, 5/24",
@@ -1707,13 +1721,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
-       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
+       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =. 2 3/7 ___ 2 9/14",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+       "answer": "<",
        "accept": [
-        "3/7 = 6/14, so 2 3/7 < 2 9/14"
+        "<"
        ],
        "paper_answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
        "answer_full": "3/7 = 6/14, so 2 3/7 < 2 9/14",
@@ -1747,8 +1761,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 − 5/7 = 2 2/7",
+       "answer": "2 2/7",
        "accept": [
+        "2 2/7",
         "3 − 5/7 = 2 2/7"
        ],
        "paper_answer": "3 − 5/7 = 2 2/7",
@@ -1859,8 +1874,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10/100 + 5/100 = 15/100",
+       "answer": "15/100",
        "accept": [
+        "15/100",
         "10/100 + 5/100 = 15/100"
        ],
        "paper_answer": "10/100 + 5/100 = 15/100",
@@ -1955,7 +1971,7 @@
      "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
      "week": "W13",
      "codes": [
-      "4.NF.B.3.b",
+      "4.NF.B.3.B",
       "4.NF.B.3"
      ],
      "tested": true
@@ -2222,13 +2238,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Compare 3/4 and 5/8. Write <, > or =.",
-       "form_prompt": "Compare 3/4 and 5/8. Write <, > or =.",
+       "form_prompt": "Compare 3/4 and 5/8. Write <, > or =. 3/4 ___ 5/8",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/4 = 6/8, so 3/4 > 5/8",
+       "answer": ">",
        "accept": [
-        "3/4 = 6/8, so 3/4 > 5/8"
+        ">"
        ],
        "paper_answer": "3/4 = 6/8, so 3/4 > 5/8",
        "answer_full": "3/4 = 6/8, so 3/4 > 5/8",
@@ -2264,7 +2280,8 @@
        "choices": [],
        "answer": "2/5, 1/2, 7/10, 4/5",
        "accept": [
-        "2/5, 1/2, 7/10, 4/5"
+        "2/5, 1/2, 7/10, 4/5",
+        "2/5; 1/2; 7/10; 4/5"
        ],
        "paper_answer": "2/5, 1/2, 7/10, 4/5",
        "answer_full": "2/5, 1/2, 7/10, 4/5",
@@ -2291,7 +2308,7 @@
        "id": "G4_NF_1-essential-pre-5",
        "n": 5,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3"
        ],
        "prompt": "Write 4/6 as a sum in two different ways.",
@@ -2412,8 +2429,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10/100 + 8/100 = 18/100",
+       "answer": "18/100",
        "accept": [
+        "18/100",
         "10/100 + 8/100 = 18/100"
        ],
        "paper_answer": "10/100 + 8/100 = 18/100",
@@ -2460,8 +2478,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -2528,13 +2547,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Compare 3/10 and 3/23. Write <, > or =.",
-       "form_prompt": "Compare 3/10 and 3/23. Write <, > or =.",
+       "form_prompt": "Compare 3/10 and 3/23. Write <, > or =. 3/10 ___ 3/23",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/10 > 3/23",
+       "answer": ">",
        "accept": [
-        "3/10 > 3/23"
+        ">"
        ],
        "paper_answer": "3/10 > 3/23",
        "answer_full": "3/10 > 3/23",
@@ -2570,7 +2589,8 @@
        "choices": [],
        "answer": "10/12, 2/6, 1/4, 5/24",
        "accept": [
-        "10/12, 2/6, 1/4, 5/24"
+        "10/12, 2/6, 1/4, 5/24",
+        "10/12; 2/6; 1/4; 5/24"
        ],
        "paper_answer": "10/12, 2/6, 1/4, 5/24",
        "answer_full": "10/12, 2/6, 1/4, 5/24",
@@ -2597,12 +2617,12 @@
        "id": "G4_NF_1-essential-post-5",
        "n": 5,
        "ccss": [
-        "4.NF.B.3.b",
+        "4.NF.B.3.B",
         "4.NF.B.3"
        ],
        "prompt": "Complete the sum.",
-       "form_prompt": "Complete the sum. How many do you complete? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Complete the sum. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -2673,14 +2693,13 @@
         "4.NF.B.3"
        ],
        "prompt": "Explain why 3/5 − 1/10 is not 2/5.",
-       "form_prompt": "Explain why 3/5 − 1/10 is not 2/5.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why 3/5 − 1/10 is not 2/5. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "The parts are different sizes",
+       "answer": "1",
        "accept": [
-        "The parts are different sizes",
-        "the parts are different sizes"
+        "1"
        ],
        "paper_answer": "The parts are different sizes",
        "answer_full": "The parts are different sizes. 3/5 = 6/10, so 6/10 − 1/10 = 5/10.",
@@ -2714,8 +2733,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10/100 + 5/100 = 15/100",
+       "answer": "15/100",
        "accept": [
+        "15/100",
         "10/100 + 5/100 = 15/100"
        ],
        "paper_answer": "10/100 + 5/100 = 15/100",

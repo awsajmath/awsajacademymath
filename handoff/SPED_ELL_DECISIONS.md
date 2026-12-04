@@ -146,3 +146,34 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Drive layout (Tim, 4 Dec)
 - Fit the new resources into the existing White Rose Maths Primary folders: lessons in Lessons > Year > existing Block folder > NN Lesson; assessments in Training > Assessments 2026-27; new top-level folders Intervention pathway and Weekly quizzes. Upload when everything is finished.
+
+## Tool window placement (Tim, 4 Dec)
+- Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
+
+## Answer-box pilot (Tim, 4 Dec)
+- Fix two things before rollout: multi-box lines stay on one line on the sheet (G4 item 3 "7,000 − [ ] = [ ]"), and the slide boxes get bigger with nothing cut off at 1366 x 768. New screenshots, then roll out one grade at a time, Grade 4 first.
+
+## Slide size fix (Tim, 4 Dec)
+- The player scales each problem UP to fill the usable area (cap about 2x) and centers it, mirroring today's shrink-to-fit. Go-ahead given after the round 2 pilot: now ON for every lesson. Slides that need working out keep NO labeled box: the work space is left blank or shown as grid paper (Tim, 4 Dec). Pilot on one lesson per grade first, with screenshots, before turning it on everywhere.
+
+## Answer-box rollout approved (Tim, 4 Dec)
+- Approved. Rule: every number answer with a known answer uses ONE large outer box split into digit spaces by dashed lines (the joined box), on sheets, slides, assessments and keys. No plain single box where the digit count is known. Roll out one grade at a time, Grade 4 first, with screenshots after each grade.
+
+## Slide fill on everywhere; slide content bugs (Tim, 4 Dec)
+- Slide fill (round 2 pilot): Tim said turn ON for every lesson; ?fill=0 switches it off. Merged to main 4 Dec (menus_test 110/0).
+- Fix all six slide content bugs in the lesson builder (handoff/slide-size-audit/REPORT.md, "Content problems"): You Do rows show the real problem, choices become separate boxes to circle, every "Which...?" gets a way to answer, no stray "A B", no "&lt;" shown as text, no broken "38 [ ] 83: write". Pilot on g2 Compare numbers to 1,000 first, screenshots to Tim, then roll out. Owner: cpv-lesson-fixes session (it already edits render_html.py).
+
+## Tool tabs approved (Tim, 4 Dec)
+- The tool-as-a-tab layout (handoff/tools-frame/tool-window-tabs-1/2.png) is approved, with three fixes: draw the base-ten blocks bigger, keep only one Hide button, and let slide fill use the space left of the panel. Then convert the other 79 tools.
+
+## Slide content fixes approved (Tim, 4 Dec)
+- The 6 content fixes on g2 Compare numbers to 1,000 are approved. Make the You Do problems and the choice boxes bigger so they fill the space, then roll out to every lesson grade by grade (cpv-lesson-fixes session).
+
+## Wording and small answers (Tim, 4 Dec)
+- The verb "test" (try or check, e.g. "Test each corner") stays. Only the noun meaning an assessment changes.
+- Lesson titles: rename to US spelling everywhere in one coordinated change (home app lookups included).
+- Run the wording pass on the lesson and assessment generators too, so a re-render keeps it.
+- G1 split question 8: number the shapes 1, 2, 3 in part 2; the choices stay A, B, C.
+- K practice sheets: allow a 5th page, as in G1 to G5.
+- PK4 and K: use "in all" everywhere (not "altogether").
+- PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.

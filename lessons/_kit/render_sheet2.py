@@ -1159,7 +1159,7 @@ def _num_space(html, grade, f=1, maxw=180, avail=None, hmax=None):
 # answer needs, every line is centered, and a problem never splits from its boxes.
 ANS_H = {'PK4': 22, 'Kindergarten': 20, 'Grade 1': 18, 'Grade 2': 17, 'Grade 3': 16, 'Grade 4': 15, 'Grade 5': 15}
 _ANS = re.compile(r'<p class="(frame|big)((?: [\w-]+)*)">(.*?)</p>', re.S)
-_BOXT = re.compile(r'<span class="box( sm)?"(?: data-aw="(\d+)")?(?: data-an="([^"]*)")?></span>')   # data-aw: a word answer's length in letters; data-an: the answer
+_BOXT = re.compile(r'<span class="box( sm| dgt)?"(?: data-aw="(\d+)")?(?: data-an="([^"]*)")?></span>')   # data-aw: a word answer's length in letters; data-an: the answer
 # Tim, 25 Nov (request 10): every answer box is sized from its answer: width >= characters x 9 mm (G3 to G5; 11 mm
 # K to G2) + margin, landscape. Answers of 5+ characters or with a decimal point get a digit strip: one square per
 # digit, the comma / decimal point printed between the squares.
@@ -1191,6 +1191,19 @@ def digit_strip(an, grade, style=''):
             f'{cells}</span>')
 
 
+DGT_MM = {'PK4': 20, 'Kindergarten': 20, 'Grade 1': 15, 'Grade 2': 15, 'Grade 3': 12, 'Grade 4': 12, 'Grade 5': 12}
+
+
+def dgt_strip(an, grade):
+    """DESIGN_RULES 1 (Tim, 4 Dec): one box per digit, PK and K 2.0 cm, G1 and G2 1.5 cm, G3 to G5 1.2 cm; commas and
+    points printed between the boxes. Used for boxes marked dgt (the audit 05 split items)."""
+    S = DGT_MM.get(grade, 12)
+    nd = sum(c.isdigit() for c in an)
+    cells = ''.join(f'<span class="dsep">{c}</span>' if not c.isdigit() else f'<span class="dc" data-d="{c}"></span>' for c in an)
+    return (f'<span class="box dstrip dgt" data-an="{an}" style="height:{S:.1f}mm;width:{nd * S + (len(an) - nd) * SEP_MM:.1f}mm;--dsq:{S:.1f}mm">'
+            f'{cells}</span>')
+
+
 _ANUM = re.compile(r'(?<![\d/])\d[\d,]*(?:\.\d+)?(?:[:]\d\d)?(?![\d/])')
 
 
@@ -1212,7 +1225,7 @@ def annotate_answers(p):
     for key in ('work', 'q'):
         w = p.get(key)
         if not isinstance(w, str) or 'class="box' not in w: continue
-        boxes = re.findall(r'<span class="box( sm)?"></span>', w)
+        boxes = re.findall(r'<span class="box( sm| dgt)?"></span>', w)     # dgt: one box per digit (audit 05 items)
         if not boxes or len(boxes) != len(BOXRE_ALL.findall(w)): continue
         if 'class="sfrac' in w or 'frac' in w and 'fbox' in w: continue
         seen = _an_tokens(' '.join(str(p.get(k) or '') for k in ('prompt', 'q', 'work')))
@@ -1225,7 +1238,7 @@ def annotate_answers(p):
         else: continue
         if not ans: continue
         it = iter(ans)
-        out[key] = re.sub(r'<span class="box( sm)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-an="{next(it)}"></span>', w)
+        out[key] = re.sub(r'<span class="box( sm| dgt)?"></span>', lambda m: f'<span class="box{m.group(1) or ""}" data-an="{next(it)}"></span>', w)
     return out
 _CW = {**{c: .56 for c in '0123456789'}, ',': .28, '.': .28, ' ': .28, '+': .62, '−': .62, '-': .4, '×': .62, '÷': .62, '=': .62,
        '<': .62, '>': .62, '¢': .5, '$': .56, '(': .33, ')': .33, '/': .4, ':': .28}
@@ -1255,7 +1268,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
     fits = [True]
     def one(m):
         kind, extra, inner = m.group(1), m.group(2), m.group(3)
-        inner = re.sub(r'<span class="box( sm)?" style="[^"]*"></span>', lambda b: f'<span class="box{b.group(1) or ""}"></span>', inner)   # sized here, not by hand
+        inner = re.sub(r'<span class="box( sm| dgt)?" style="[^"]*"></span>', lambda b: f'<span class="box{b.group(1) or ""}"></span>', inner)   # sized here, not by hand
         if 'class="box' not in inner or '<svg' in inner or 'class="pick"' in inner: return m.group(0)
         units = [u for u in _split_top(inner) if u.strip()]
         lead = re.match(r'^((?:[^<]|</?b>){4,}?[.?!:])\s+(.+)$', units[0], re.S) if units else None
@@ -1366,6 +1379,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'(<span class="box[^"]*\bwbx\b[^"]*" style="width:)max\(', lambda m: m.group(1) + f'max({2.5 * H_:.1f}mm, ', html)
         def anbox(b):                                                  # boxes sized from their answer; long answers: a digit strip
             an, st = b.group(2), b.group(3)
+            if 'dgt' in b.group(1): return dgt_strip(an, grade)
             if is_strip(an): return digit_strip(an, grade)
             return f'<span class="{b.group(1)}" data-an="{an}" style="width:max({an_mm(an, grade):.1f}mm, {st[len("width:max("):]}"></span>' if st.startswith('width:max(') else b.group(0)
         html = re.sub(r'<span class="(box[^"]*)" data-an="([^"]*)" style="([^"]*)"></span>', anbox, html)

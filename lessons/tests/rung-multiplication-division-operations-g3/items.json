@@ -477,7 +477,8 @@
        "choices": [],
        "answer": "16, 20",
        "accept": [
-        "16, 20"
+        "16, 20",
+        "16; 20"
        ],
        "paper_answer": "16, 20",
        "answer_full": "16, 20",
@@ -509,10 +510,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 0. 20; 14",
+       "answer": "20; 20; 14",
        "accept": [
-        "2; 0. 20; 14",
-        "2, 0. 20, 14"
+        "20; 20; 14",
+        "20, 20, 14"
        ],
        "paper_answer": "5 × 4 = 20",
        "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
@@ -548,7 +549,8 @@
        "answer": "3; 4; 12",
        "accept": [
         "3; 4; 12",
-        "3, 4, 12"
+        "3, 4, 12",
+        "4; 3; 12"
        ],
        "paper_answer": "3 × 4 = 12",
        "answer_full": "3 × 4 = 12",
@@ -776,7 +778,8 @@
        "choices": [],
        "answer": "6, 8",
        "accept": [
-        "6, 8"
+        "6, 8",
+        "6; 8"
        ],
        "paper_answer": "6, 8",
        "answer_full": "6, 8",
@@ -808,10 +811,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 8. 28; 7",
+       "answer": "28; 28; 7",
        "accept": [
-        "2; 8. 28; 7",
-        "2, 8. 28, 7"
+        "28; 28; 7",
+        "28, 28, 7"
        ],
        "paper_answer": "16 + 12 = 28",
        "answer_full": "16 + 12 = 28. 28 ÷ 4 = 7 teams.",
@@ -847,7 +850,8 @@
        "answer": "6; 7; 42",
        "accept": [
         "6; 7; 42",
-        "6, 7, 42"
+        "6, 7, 42",
+        "7; 6; 42"
        ],
        "paper_answer": "6 × 7 = 42",
        "answer_full": "6 × 7 = 42",

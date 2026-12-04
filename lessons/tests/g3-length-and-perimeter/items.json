@@ -267,9 +267,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "12",
        "accept": [
-        "4"
+        "12"
        ],
        "paper_answer": "12 square units",
        "answer_full": "12 square units (3 × 4)",
@@ -308,10 +308,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 20",
+       "answer": "32",
        "accept": [
-        "A = 20",
-        "a = 20"
+        "32",
+        "A = 20"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -587,9 +587,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "21",
        "accept": [
-        "7"
+        "21"
        ],
        "paper_answer": "21 square units",
        "answer_full": "21 square units (3 × 7)",
@@ -628,10 +628,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 6 × 2 = 12",
+       "answer": "24",
        "accept": [
-        "A = 6 × 2 = 12",
-        "a = 6 × 2 = 12"
+        "24",
+        "A = 6 × 2 = 12"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -1060,9 +1060,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "12",
        "accept": [
-        "4"
+        "12"
        ],
        "paper_answer": "12 square units",
        "answer_full": "12 square units (3 × 4)",
@@ -1101,10 +1101,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 20",
+       "answer": "32",
        "accept": [
-        "A = 20",
-        "a = 20"
+        "32",
+        "A = 20"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -1374,9 +1374,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "21",
        "accept": [
-        "7"
+        "21"
        ],
        "paper_answer": "21 square units",
        "answer_full": "21 square units (3 × 7)",
@@ -1415,10 +1415,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 6 × 2 = 12",
+       "answer": "24",
        "accept": [
-        "A = 6 × 2 = 12",
-        "a = 6 × 2 = 12"
+        "24",
+        "A = 6 × 2 = 12"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
@@ -1842,9 +1842,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "12",
        "accept": [
-        "4"
+        "12"
        ],
        "paper_answer": "12 square units",
        "answer_full": "12 square units (3 × 4)",
@@ -1883,10 +1883,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 20",
+       "answer": "32",
        "accept": [
-        "A = 20",
-        "a = 20"
+        "32",
+        "A = 20"
        ],
        "paper_answer": "A = 20",
        "answer_full": "A = 20. B = 12. 20 + 12 = 32 square units.",
@@ -2156,9 +2156,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "21",
        "accept": [
-        "7"
+        "21"
        ],
        "paper_answer": "21 square units",
        "answer_full": "21 square units (3 × 7)",
@@ -2197,10 +2197,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A = 6 × 2 = 12",
+       "answer": "24",
        "accept": [
-        "A = 6 × 2 = 12",
-        "a = 6 × 2 = 12"
+        "24",
+        "A = 6 × 2 = 12"
        ],
        "paper_answer": "A = 6 × 2 = 12",
        "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",

@@ -236,8 +236,136 @@
       k *= Math.max(0.6, Math.min(maxH() / box.scrollHeight, maxW() / box.scrollWidth, 0.98)); w.style.zoom = k;
     }
   }
+  /* ---------- slide fill (Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"; approved after the pilot): ON by default; off with
+     ?fill=0 (or #...&fill=0, or body.nofill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x for an instruction, 2.5x for a problem line, 3x for a picture) and is
+     centered, the mirror of the shrink-to-fit below; on grid slides (warm-up, check, exit) each problem grows and is centered
+     in its own box; a prompt-only problem ("Draw ...", "Explain ...") shows its prompt large over its work space (grid paper for numbers, blank for drawing; no label).
+     It shrinks too (never below 0.35x), so nothing is cut off. Off: nothing here runs and the slides are as they were before. */
+  const FILL = !/[?&#]fill=0\b/.test(location.search + location.hash) && !document.body.classList.contains('nofill');
+  if (FILL) document.body.classList.add('fill');
+  // growth caps: an instruction ("Write <, > or =.") 2x, a problem line ("153 ☐ 160") 2.5x, a picture 3x (a very sparse slide)
+  const FILL_MAX = 3, FILL_LINE = 2.5, FILL_TEXT = 2, FILL_MIN = 0.35;
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn';
+  const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
+  const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
+  // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
+  function inkBox(root) {
+    const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    const add = r => { if (r.width < 1 || r.height < 1) return; x0 = Math.min(x0, r.left); y0 = Math.min(y0, r.top); x1 = Math.max(x1, r.right); y1 = Math.max(y1, r.bottom); };
+    const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    for (let n = tw.nextNode(); n; n = tw.nextNode()) {
+      if (!n.nodeValue.trim()) continue; const p = n.parentElement; if (!p || p.closest(FILL_SKIP) || p.closest('svg')) continue;
+      const rg = document.createRange(); rg.selectNodeContents(n); [...rg.getClientRects()].forEach(add);
+    }
+    root.querySelectorAll('img, svg, canvas, .sbox, td, th').forEach(e => {
+      if (e.closest(FILL_SKIP) || (e.tagName.toLowerCase() === 'svg' && e.parentElement.closest('svg'))) return; add(e.getBoundingClientRect()); });
+    return x1 < x0 ? null : { x: (x0 - t.left) / k, y: (y0 - t.top) / k, w: (x1 - x0) / k, h: (y1 - y0) / k };
+  }
+  const slideRect = el => { const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1, r = el.getBoundingClientRect();
+    return { x: (r.left - t.left) / k, y: (r.top - t.top) / k, w: r.width / k, h: r.height / k }; };
+  // move the flowing children of box into .fillarea > .fillin (once)
+  function fillWrap(box, keep) {
+    let area = box.querySelector(':scope > .fillarea');
+    if (area) return area;
+    const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
+    if (!kids.length) return null;
+    area = document.createElement('div'); area.className = 'fillarea';
+    const inn = document.createElement('div'); inn.className = 'fillin'; area.appendChild(inn);
+    kids[0].before(area); kids.forEach(n => inn.appendChild(n));
+    return area;
+  }
+  // each block (instruction, problem line, picture) grows on its own, up to the area's width and its cap; when the blocks
+  // do not fit the height together, every block's growth is pulled back by the same share (binary search); still too tall
+  // at their own size: everything shrinks (never below 0.35x). Nothing ends up past the area.
+  function fillBlocks(area, hShare) {
+    const inn = area.querySelector(':scope > .fillin');
+    const kids = [...inn.children].filter(e => !e.matches('style, script, template'));
+    inn.style.zoom = ''; inn.style.width = ''; kids.forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    const A = slideRect(area), W = A.w, H = A.h * (hShare || 1);
+    if (!W || !H || !kids.length) return;
+    const top = kids.map(e => { const b = inkBox(e); if (!b) return 1;
+      const cap = e.matches(FILL_INSTR) ? FILL_TEXT : e.matches(FILL_PIC) ? FILL_MAX : FILL_LINE;
+      return Math.max(1, Math.min(cap, W / b.w, H / Math.max(b.h, slideRect(e).h))); });
+    const set = (g, f) => kids.forEach((e, i) => { const k = (1 + (top[i] - 1) * g) * f; e.style.zoom = k; e.style.width = (W / k) + 'px'; });
+    const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
+      // the box and its ink together (stacked fractions hang past their line box), and nothing past the area's edges
+      const span = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y), past = Math.max(0, i.y + i.h - (A.y + A.h), A.y - i.y);
+      return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
+    set(1, 1); if (over() <= 1.005) return;
+    set(0, 1);
+    if (over() <= 1.005) {
+      let lo = 0, hi = 1;
+      for (let n = 0; n < 7; n++) { const m = (lo + hi) / 2; set(m, 1); if (over() <= 1.005) lo = m; else hi = m; }
+      set(lo, 1); return;
+    }
+    let f = 1;
+    for (let n = 0; n < 8 && f > FILL_MIN; n++) { const o = over(); if (o <= 1.005) break; f = Math.max(FILL_MIN, f * Math.min(0.97, 1 / o)); set(0, f); }
+  }
+  // the You Do list (and its answers): the rows share the full height, text about 50 px; shrink only if it cannot fit
+  function fillList(area) {
+    const inn = area.querySelector(':scope > .fillin'), A = slideRect(area);
+    let k = 1;
+    const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
+    set();
+    for (let n = 0; n < 10 && k > FILL_MIN; n++) {
+      // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
+      const all = inkBox(inn), rows = [...inn.querySelectorAll('.ylist > li')];
+      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4; });
+      if (!tall) break; k *= 0.93; set();
+    }
+  }
+  // work space under a prompt-only problem (Tim, 4 Dec): no label, no dashed box. Grid paper (the sheets' faint grid)
+  // where students work out numbers; blank for drawing (and for a prompt with no numbers).
+  const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
+  function fillSlide(sec) {
+    if (sec.dataset.sec === 'Title') return;
+    const cells = [...sec.querySelectorAll(FILL_CELLS)];
+    if (cells.length) {
+      // grid slides: each problem grows in its own box; one exit problem gets the full width
+      const eg = sec.querySelector('.egrid'); if (eg) eg.classList.toggle('fillone', eg.querySelectorAll(':scope > .ecell').length === 1);
+      cells.forEach(c => {
+        c.classList.add('fillcell'); const a = fillWrap(c, '.badge, .wtag, .aval, template, style, script'); if (!a) return;
+        const av = c.querySelector(':scope > .aval');        // an answer stays pinned at the bottom: the question centers above it
+        a.style.top = a.style.bottom = '';
+        fillBlocks(a);                                       // centered in the whole box, like the warm-up
+        if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
+          const i = inkBox(a), r = slideRect(av);
+          if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
+            a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillBlocks(a); }
+        }
+      });
+      return;
+    }
+    const area = fillWrap(sec, '.bar, style, script, template, .answer, .badge, .enrbadge');
+    if (!area) return;
+    sec.classList.add('fillsec');
+    const bar = sec.querySelector(':scope > .bar');
+    const top = bar ? slideRect(bar).y + slideRect(bar).h + 14 : 40, side = sec.querySelector(':scope > .badge.pb') ? 110 : 50;
+    Object.assign(area.style, { top: top + 'px', left: side + 'px', right: side + 'px' });
+    const inn = area.querySelector(':scope > .fillin');
+    const onlyPrompt = inn.querySelector(':scope > .prompt') && !inn.querySelector(':scope > :not(.prompt)');
+    sec.classList.toggle('filllist', !!inn.querySelector(':scope > .ylist'));
+    if (sec.classList.contains('filllist')) return fillList(area);
+    if (onlyPrompt) {               // prompt large, the work space under it (grid paper or blank)
+      sec.classList.add('fillprompt');
+      if (!area.querySelector('.fillwork')) { const w = document.createElement('div');
+        w.className = 'fillwork' + (workGrid(inn.textContent) ? ' fillgrid' : ''); area.appendChild(w); }
+      fillBlocks(area, 0.26);
+      const w = area.querySelector('.fillwork');            // grid paper: whole squares only
+      if (w.classList.contains('fillgrid')) {
+        Object.assign(w.style, { flex: '', height: '', width: '', alignSelf: '' }); const r = slideRect(w), SQ = 56;
+        Object.assign(w.style, { flex: 'none', height: (Math.floor((r.h - 4) / SQ) * SQ + 4) + 'px', width: (Math.floor((r.w - 4) / SQ) * SQ + 4) + 'px', alignSelf: 'center' });
+      }
+    } else fillBlocks(area);
+  }
+  function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
+    sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
+  }
+  if (FILL && document.fonts && document.fonts.ready) document.fonts.ready.then(() => { const s = slides[cur]; if (s) fitSlide(s); });
+
   function fitSlide(sec) {
     if (!sec || !sec.classList.contains('on')) return;
+    if (FILL) { try { fillSlide(sec); fillAgain(sec); return; } catch (e) { } }
     try {
       sec.querySelectorAll(PROB_SEL).forEach(c => fitBox(c, () => c.clientHeight, () => c.clientWidth));
       // the slide itself: everything inside 1600 × 900

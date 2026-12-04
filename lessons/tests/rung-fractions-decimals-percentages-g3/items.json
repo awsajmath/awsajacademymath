@@ -162,9 +162,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6",
        "accept": [
-        "6 equal"
+        "6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -197,9 +197,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -228,13 +228,14 @@
         "3.NF.A.3.A"
        ],
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2; 4",
        "accept": [
-        "1"
+        "2; 4",
+        "2, 4"
        ],
        "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
        "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
@@ -253,7 +254,8 @@
         "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "answer_line": "1/3 = ___/6 and 2/3 = ___/6"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-4",
@@ -266,8 +268,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -300,9 +303,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal intervals",
+       "answer": "6",
        "accept": [
-        "6 equal intervals"
+        "6"
        ],
        "paper_answer": "6 equal intervals",
        "answer_full": "6 equal intervals. Each interval is 1/6.",
@@ -343,10 +346,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Shade 3 more",
+       "answer": "3/8",
        "accept": [
-        "Shade 3 more",
-        "shade 3 more"
+        "3/8",
+        "3"
        ],
        "paper_answer": "Shade 3 more",
        "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
@@ -410,13 +413,14 @@
         "3.NF.A.3.A"
        ],
        "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "8; 4",
        "accept": [
-        "1"
+        "8; 4",
+        "8, 4"
        ],
        "paper_answer": "4/5 = 8/10 and 2/5 = 4/10",
        "answer_full": "4/5 = 8/10 and 2/5 = 4/10",
@@ -435,7 +439,8 @@
         "helper": "nc"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "answer_line": "4/5 = ___/10 and 2/5 = ___/10"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G3-rung-post-4",

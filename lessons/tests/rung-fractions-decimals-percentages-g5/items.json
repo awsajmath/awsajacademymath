@@ -501,9 +501,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 1/2 m",
+       "answer": "4 1/2",
        "accept": [
-        "4 1/2 m"
+        "4 1/2"
        ],
        "paper_answer": "4 1/2 m",
        "answer_full": "4 1/2 m (1 1/2 + 3/4 = 2 1/4; 2 1/4 × 2)",
@@ -535,9 +535,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9/10",
+       "answer": "9/10; 9/100",
        "accept": [
-        "9/10"
+        "9/10; 9/100",
+        "9/10, 9/100"
        ],
        "paper_answer": "9/10",
        "answer_full": "9/10. 9/100.",
@@ -802,9 +803,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/5 = 1 1/5",
+       "answer": "1 1/5",
        "accept": [
-        "6/5 = 1 1/5"
+        "1 1/5"
        ],
        "paper_answer": "6/5 = 1 1/5",
        "answer_full": "6/5 = 1 1/5",
@@ -836,9 +837,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5/10",
+       "answer": "5/10; 5/100",
        "accept": [
-        "5/10"
+        "5/10; 5/100",
+        "5/10, 5/100"
        ],
        "paper_answer": "5/10",
        "answer_full": "5/10. 5/100.",

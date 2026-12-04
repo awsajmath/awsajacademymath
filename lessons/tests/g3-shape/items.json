@@ -153,8 +153,8 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "This polygon has 8 straight sides. Write the name.",
-       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
-       "form": "as on paper",
+       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an (a) ___ . Are its sides equal or different? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "octagon; equal",
@@ -474,11 +474,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A; C and D (D has 3 equal sides; so",
+       "answer": "A; C; D",
        "accept": [
-        "A; C and D (D has 3 equal sides; so",
-        "A, C and D (D has 3 equal sides, so",
-        "a; c and d (d has 3 equal sides; so"
+        "A; C; D",
+        "A, C, D"
        ],
        "paper_answer": "A, C and D",
        "answer_full": "A, C and D (D has 3 equal sides, so it has 2 equal sides too)",
@@ -754,8 +753,8 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "This polygon has 8 straight sides. Write the name.",
-       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
-       "form": "as on paper",
+       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an (a) ___ . Are its sides equal or different? (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "octagon; equal",
@@ -1075,11 +1074,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A; C and D (D has 3 equal sides; so",
+       "answer": "A; C; D",
        "accept": [
-        "A; C and D (D has 3 equal sides; so",
-        "A, C and D (D has 3 equal sides, so",
-        "a; c and d (d has 3 equal sides; so"
+        "A; C; D",
+        "A, C, D"
        ],
        "paper_answer": "A, C and D",
        "answer_full": "A, C and D (D has 3 equal sides, so it has 2 equal sides too)",
@@ -1435,11 +1433,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A; C and D (D has 3 equal sides; so",
+       "answer": "A; C; D",
        "accept": [
-        "A; C and D (D has 3 equal sides; so",
-        "A, C and D (D has 3 equal sides, so",
-        "a; c and d (d has 3 equal sides; so"
+        "A; C; D",
+        "A, C, D"
        ],
        "paper_answer": "A, C and D",
        "answer_full": "A, C and D (D has 3 equal sides, so it has 2 equal sides too)",

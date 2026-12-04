@@ -329,9 +329,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",

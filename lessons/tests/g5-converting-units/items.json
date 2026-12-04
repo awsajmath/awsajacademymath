@@ -407,10 +407,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m",
+        "150; 1.5",
+        "150, 1.5"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -825,10 +827,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m",
+        "150; 1.5",
+        "150, 1.5"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -1409,10 +1413,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m",
+        "150; 1.5",
+        "150, 1.5"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
