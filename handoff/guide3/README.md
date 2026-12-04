@@ -58,10 +58,11 @@ Notes:
 
 1. Every slide covered once, in order (`n` = 1..N, N = number of `<section>`s); right keys; slug = file name.
 2. `right` matches the slide's own answer where the slide has one. Numbers are compared after normalizing (commas in numbers, "seven" = 7, 3.50 = 3.5, fractions n/d, "·" and "|" separators):
-   - every number in `right` appears in the slide answer, and `right` names the first or the last number of the slide answer (so "16" passes for "16 (200 ÷ 50 = 4; 4 × 4 = 16)");
+   - every number in `right` appears in the slide answer;
+   - the "core" of the slide answer is the part before the first "(", ". " or "; ". If the core has numbers, `right` names the first or the last number of the core or of the whole answer outside brackets (so "16" passes for "16 (200 ÷ 50 = 4; 4 × 4 = 16)" and "QR 1,149" for "About 1,200, so ... The answer is QR 1,149."). Numbers only in brackets are hints ("the circle (3rd)"): name them or not;
    - answers that start Yes / No / True / False: `right` starts with the same word;
    - a bare `<`, `>` or `=` answer: `right` contains that sign;
-   - answers with no numbers: `right` shares a key word with the slide answer ("the letter" for "the letter. The letter is lighter than the hat.").
+   - a core with no numbers: `right` shares a key word with the core ("the letter" for "the letter. The letter is lighter than the hat.").
    - multi-problem slides: `right` lists every badge label in order (`1: ... · 2: ...`) and each part is matched to its own answer.
 3. SAY is one sentence (ends . or !, no ?); ASK is one question ending in ?; `mistake` differs from `right`.
 4. Word limits (words per line):

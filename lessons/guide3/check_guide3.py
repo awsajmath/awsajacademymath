@@ -162,22 +162,30 @@ def match_one(r, a):
     sym_a = re.fullmatch(r"[<>=]", an)
     if sym_a:
         return None if an in rn else f'the slide answer is "{an}"'
-    R, A = nums(r), nums(a)
-    extra = [x for x in R if x not in A]
+    R, Aall = nums(r), nums(a)
+    extra = [x for x in R if x not in Aall]
     if extra:
         return f"number(s) {extra} are not in the slide answer"
-    if A and not lead_a:
+    # numbers only inside brackets ("the circle (3rd)", "the 2 fish (bottom)") are hints, not the answer
+    A = nums(re.sub(r"\([^)]*\)", " ", a))
+    # the core of the answer: before any "(", ". " or "; " (what follows is often the reason, and may name
+    # the other object or other numbers, e.g. "the letter. The letter is lighter than the hat.")
+    core = re.split(r"\s*\(|\.\s|;\s", a.strip(), maxsplit=1)[0]
+    cn = nums(core)
+    if lead_a:
+        return None
+    if cn:
         if not R:
             return "the slide answer has numbers; LOOK FOR names none"
-        if A[0] not in R and A[-1] not in R:
-            return f"neither the first ({A[0]}) nor the last ({A[-1]}) number of the slide answer is named"
-    if not A and not lead_a:
-        # key words come from the core of the answer: before any "(", ". " or "; " (the reason that follows
-        # often names the other object, e.g. "the letter. The letter is lighter than the hat.")
-        core = re.split(r"\s*\(|\.\s|;\s", a.strip(), maxsplit=1)[0]
-        wa, wr = words(core) or words(a), words(r)
-        if wa and not (wa & wr):
-            return "no key word of the slide answer is named"
+        ok = {cn[0], cn[-1]} | ({A[0], A[-1]} if A else set())
+        if not ok & set(R):
+            return f"names none of {sorted(ok)} (first or last number of the slide answer)"
+        return None
+    wa, wr = words(core) or words(a), words(r)
+    if wa and not (wa & wr) and not R:
+        return "no key word of the slide answer is named"
+    if wa and not (wa & wr) and A and not set(A) & set(R):
+        return f"no key word of the slide answer is named, and none of its numbers {A}"
     return None
 
 
