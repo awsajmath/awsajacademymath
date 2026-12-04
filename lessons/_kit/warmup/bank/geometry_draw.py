@@ -373,23 +373,17 @@ def compass(face, W=300, H=250, turn=None, cw=True):
     return svg(W, H, body)
 
 
-def arrow_turn(start, end, cw=True, W=380, H=180):
-    """Before and after: an arrow facing `start`, a turn arrow, the arrow facing `end` (G1 turns)."""
-    def arr(cx, cy, d, r=56):
-        a = math.radians(90 - 90 * DIRS.index(d))
-        dx, dy = math.cos(a), -math.sin(a)
-        t = (cx + r * dx, cy + r * dy); b = (cx - r * dx, cy - r * dy); h = (cx + (r - 26) * dx, cy + (r - 26) * dy)
-        px, py = -dy, dx
-        return (f'<circle cx="{cx}" cy="{cy}" r="{r + 10}" fill="#f4f8fc" stroke="#9aa6b2" stroke-width="2"/>'
-                f'<line class="arw" data-d="{d}" x1="{b[0]:.1f}" y1="{b[1]:.1f}" x2="{h[0]:.1f}" y2="{h[1]:.1f}" stroke="#C62828" stroke-width="9" stroke-linecap="round"/>'
-                f'<polygon points="{t[0]:.1f},{t[1]:.1f} {h[0] + 18 * px:.1f},{h[1] + 18 * py:.1f} {h[0] - 18 * px:.1f},{h[1] - 18 * py:.1f}" fill="#C62828"/>')
-    cy = H / 2
-    body = arr(78, cy, start) + arr(W - 78, cy, end)
-    x0, x1 = 160, W - 160
-    body += (f'<path d="M{x0},{cy + 6} Q{W / 2},{cy - 44} {x1},{cy + 6}" fill="none" stroke="#1F4E8C" stroke-width="4"/>'
-             f'<polygon points="{x1 + 4},{cy + 12} {x1 - 12},{cy + 4} {x1 + 2},{cy - 6}" fill="#1F4E8C"/>')
-    body += text(W / 2, cy + 40, 'clockwise' if cw else 'counter-', fs=20, bold=False)
-    if not cw: body += text(W / 2, cy + 62, 'clockwise', fs=20, bold=False)
+def arrow_only(d, W=170, H=170):
+    """One big arrow (class arw, data-d) in a circle, pointing N (up), E, S or W."""
+    cx, cy = W / 2, H / 2
+    r = min(W, H) / 2 - 18
+    a = math.radians(90 - 90 * DIRS.index(d))
+    dx, dy = math.cos(a), -math.sin(a)
+    t = (cx + r * dx, cy + r * dy); b = (cx - r * dx, cy - r * dy); h = (cx + (r - 30) * dx, cy + (r - 30) * dy)
+    px, py = -dy, dx
+    body = (f'<circle cx="{cx}" cy="{cy}" r="{r + 10}" fill="#f4f8fc" stroke="#9aa6b2" stroke-width="2.4"/>'
+            f'<line class="arw" data-d="{d}" x1="{b[0]:.1f}" y1="{b[1]:.1f}" x2="{h[0]:.1f}" y2="{h[1]:.1f}" stroke="#C62828" stroke-width="11" stroke-linecap="round"/>'
+            f'<polygon points="{t[0]:.1f},{t[1]:.1f} {h[0] + 22 * px:.1f},{h[1] + 22 * py:.1f} {h[0] - 22 * px:.1f},{h[1] - 22 * py:.1f}" fill="#C62828"/>')
     return svg(W, H, body)
 
 

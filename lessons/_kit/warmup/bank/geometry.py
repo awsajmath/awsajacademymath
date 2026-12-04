@@ -153,7 +153,7 @@ def make(skill, grade, level, rng, title=''):
 def sides2d(grade, level, rng, what=None):
     sup = level == 'Support'
     r = rng.random()
-    if sup or r < .4:
+    if sup or r < .5:
         kinds = ['triangle', 'square', 'pentagon', 'hexagon'] if sup else ['house', 'arrow pentagon', 'tall hexagon', 'L hexagon', 'kite',
                                                                          'trapezoid', 'quad', 'octagon', 'right trapezoid', 'thin triangle']
         k = rng.choice(kinds)
@@ -170,21 +170,6 @@ def sides2d(grade, level, rng, what=None):
                   calc=dict(what=what),
                   steps=[S(f'Start at one {one}. Mark it.', ''), S(f'Touch each {one} as you count.', f'1, 2, … {n}'),
                          S(f'It has {n} {what}.', n)])
-    if r < .7:
-        n = rng.choice([4, 5, 6])
-        k = rng.choice([x for x in ('kite', 'trapezoid', 'quad', 'parallelogram', 'right trapezoid', 'house', 'arrow pentagon',
-                                    'tall hexagon', 'L hexagon') if SIDES[x] == n])
-        opts = shuffled(rng, ['quadrilateral', 'pentagon', 'hexagon'])
-        name = D.NAME[n]
-        return mk('sides2d', grade, level, 'Which is the name of the shape?', choice(opts, opts.index(name)),
-                  D.shape(k, 300, 210, fill=rng.choice(D.FILLS)), read='Which is the name of the shape? Count the sides.',
-                  mistakes='Named it by how it looks (a house, an arrow), not by its sides. A shape that is not regular keeps its name.',
-                  say='Count the straight sides. The number of sides gives the name.',
-                  stuck='4 sides: quadrilateral. 5 sides: pentagon. 6 sides: hexagon. Count with the student. Reteach: name 2D shapes by their sides.',
-                  ell='Say the names with the student: "quad: 4", "penta: 5", "hexa: 6". Accept pointing to the name.',
-                  tier2='Make tally marks for the sides first, then match the number to the name.',
-                  calc=dict(),
-                  steps=[S('Count the straight sides.', f'1 … {n}'), S(f'{n} sides: a {name}.', f'{n} → {name}'), S(f'The answer is {name}.', name)])
     want = rng.choice(['quadrilateral', 'pentagon', 'hexagon'])
     pool = {4: ['kite', 'trapezoid', 'quad', 'square', 'parallelogram'], 5: ['house', 'pentagon', 'arrow pentagon'],
             6: ['hexagon', 'tall hexagon', 'L hexagon']}
@@ -290,7 +275,8 @@ def fev(grade, level, rng, what=None, kinds=None):
     if not kinds and not sup and rng.random() < .2:
         k = rng.choice(['cylinder', 'cone'])
         n = FLAT[k]
-        return mk('fev', grade, level, f'How many flat faces does the {k} have?', digits(n), D.solid(k, 260, 220, color=rng.choice(list(D.SOLID))),
+        return mk('fev', grade, level, 'How many flat faces?', digits(n), D.solid(k, 240, 220, color=rng.choice(list(D.SOLID))),
+                  read=f'How many flat faces does the {k} have?',
                   mistakes=f'{n - 1 if n > 1 else 2}: missed the hidden face, or counted the curved surface as flat.',
                   say='A flat face is flat like a table. The curved surface is not flat.',
                   stuck=f'Stand a real {k} on the table. Which faces sit flat? Reteach: count faces on 3D shapes (G1).',
@@ -308,7 +294,8 @@ def fev(grade, level, rng, what=None, kinds=None):
             'vertices': {'cube': 7, 'rectangular prism': 7, 'square pyramid': 4, 'triangular prism': 6}}[what].get(k, n - 1)
     one = {'faces': 'face', 'edges': 'edge', 'vertices': 'vertex'}[what]
     word = {'faces': 'A face is a flat surface.', 'edges': 'An edge is where 2 faces meet.', 'vertices': 'A vertex is a corner, where edges meet.'}[what]
-    return mk('fev', grade, level, f'How many {what} does the {k} have?', digits(n), D.solid(k, 280, 220, color=rng.choice(list(D.SOLID))),
+    return mk('fev', grade, level, f'How many {what}?', digits(n), D.solid(k, 260, 220, color=rng.choice(list(D.SOLID))),
+              read=f'How many {what} does the {k} have? Count the hidden ones too.',
               mistakes=f'{seen}: counted only the {what} you can see. Count the hidden ones too (dashed lines).' if seen != n else f'{n + 1}: counted one twice.',
               say=f'{word} Count the hidden ones too.',
               stuck=f'Hold a real {k}. Touch each {one} and count. Reteach: count {what} on 3D shapes (G1).',
@@ -389,123 +376,93 @@ def rightangle(grade, level, rng):
 
 
 def acuteobtuse(grade, level, rng):
+    """Circle the acute (or obtuse) angle. The choices are angles drawn at one size (no A, B, C list: the picture is
+    the question, so it stays big on a small homework card)."""
     sup = level == 'Support'
-    r = rng.random()
-    WORDS3 = ['acute', 'right angle', 'obtuse']
-    if sup or r < .4:
-        d = rng.choice([rng.randint(30, 60), rng.randint(120, 150)] if sup else [rng.randint(25, 75), rng.randint(105, 160), 90] if rng.random() < .2
-                       else [rng.randint(25, 75), rng.randint(105, 160)])
-        opts = ['acute', 'obtuse'] if sup else WORDS3
-        name = 'acute' if d < 90 else 'obtuse' if d > 90 else 'right angle'
-        pic = D.angle(d, 0 if sup else rng.randint(0, 50), 300, 210, checker=sup, L=(1, 1) if sup else (rng.choice([1, .7]), 1))
-        return mk('acuteobtuse', grade, level, 'Is the angle acute or obtuse?' if sup else 'Which word is right for this angle?', choice(opts, opts.index(name)), pic,
-                  read='Is the angle acute or obtuse?' if sup else 'Is the angle acute, a right angle or obtuse?',
-                  mistakes='Mixed up the words: acute is smaller than a right angle, obtuse is greater.',
-                  say='Compare with a right angle. Smaller: acute. Greater: obtuse.',
-                  stuck='Put the right-angle checker on the angle (the dashed corner). Does the line go inside or outside it? Reteach: right angles.',
-                  ell='Show with arms: acute (small, "a cute little angle"), obtuse (wide open). Student copies and says the word.',
-                  tier2='Use a paper corner as a checker. Inside the corner: acute. Outside: obtuse.',
-                  calc=dict(),
-                  steps=[S('Put a right angle on the angle.', '90°'),
-                         S('The second line is inside the right angle.' if d < 90 else 'The second line is outside the right angle.' if d > 90 else 'The lines fit the right angle.',
-                           'smaller' if d < 90 else 'greater' if d > 90 else 'the same'),
-                         S(f'The angle is {name}.' if name != 'right angle' else 'It is a right angle.', name)])
-    if r < .7:
-        want = rng.choice(['acute', 'obtuse'])
+    want = rng.choice(['acute', 'obtuse'])
+    if sup:
+        degs = [rng.randint(35, 60), 90, rng.randint(120, 145)]
+        if rng.random() < .5: degs = [d for d in degs if d != 90]
+        lens = [(1, 1)] * len(degs)
+        rots = [0] * len(degs)
+    else:
         tgt = rng.randint(30, 70) if want == 'acute' else rng.randint(110, 150)
-        oth = [90, rng.randint(110, 150) if want == 'acute' else rng.randint(30, 70)]
-        degs = [tgt] + oth
-        lens = [(.55, .55), (1, 1), (1, 1)] if want == 'obtuse' else [(1, 1), (.55, .55), (.55, .55)]
-        order = shuffled(rng, range(3))
-        degs = [degs[i] for i in order]; lens = [lens[i] for i in order]
-        opts = [D.angle(d, rng.randint(0, 40), 200, 160, L=l) for d, l in zip(degs, lens)]
-        return mk('acuteobtuse', grade, level, f'Circle the {want} angle.', circle(opts, degs.index(tgt)), '', focus=False,
-                  mistakes='Picked by the length of the lines. Longer lines do not make a bigger turn.',
-                  say=f'{"Acute: smaller than a right angle." if want == "acute" else "Obtuse: greater than a right angle."} Look at the turn, not the lines.',
-                  stuck='Put the right-angle checker on each angle. Reteach: right angles.',
-                  ell=f'Show "{want}" with your arms. Student copies, then points.',
-                  tier2='Use a paper corner as a checker on each angle.',
-                  calc=dict(want=want),
-                  steps=[S('Put a right angle on each angle.', ''), S('Long or short lines do not matter: look at the turn.', ''),
-                         S(f'Circle the {want} angle.', f'{tgt}°' if False else want)])
-    h = rng.choice([1, 2, 4, 5, 7, 8, 10, 11])
-    a = min(30 * h, 360 - 30 * h)
-    name = 'acute' if a < 90 else 'obtuse'
-    return mk('acuteobtuse', grade, level, 'Is the angle between the hands acute or obtuse?', choice(WORDS3, WORDS3.index(name)), D.shared_clock(h, 0, 240),
-              read=f"It is {h} o'clock. Is the angle between the hands acute, a right angle or obtuse?",
-              mistakes="Right angle: thought every o'clock time makes a square corner (only 3:00 and 9:00 do).",
-              say=f"{h} o'clock. Look at the angle between the 2 hands. Compare it with a right angle.",
-              stuck="Show 3 o'clock on a clock: a right angle. Is this angle smaller or greater? Reteach: right angles.",
-              ell='Trace the 2 hands with a finger. Say "small" or "wide". Then the word.',
-              tier2='Put a paper corner between the hands.',
-              calc=dict(),
-              steps=[S("3 o'clock makes a right angle.", '90°'), S(f'The hands at {h}:00 make a {"smaller" if a < 90 else "greater"} angle.', f'{"<" if a < 90 else ">"} right angle'),
-                     S(f'The angle is {name}.', name)])
+        degs = [tgt, 90, rng.randint(110, 150) if want == 'acute' else rng.randint(30, 70)]
+        short = rng.random() < .6                 # the classic mistake: longer lines look like a bigger angle
+        lens = ([(.55, .55), (1, 1), (1, 1)] if want == 'obtuse' else [(1, 1), (.55, .55), (.55, .55)]) if short else [(1, 1)] * 3
+        rots = [rng.randint(0, 40) for _ in degs]
+    order = shuffled(rng, range(len(degs)))
+    degs = [degs[i] for i in order]; lens = [lens[i] for i in order]; rots = [rots[i] for i in order]
+    tgt = [d for d in degs if (d < 90) == (want == 'acute') and d != 90][0]
+    opts = [D.angle(d, r, 200, 160, L=l, checker=sup) for d, r, l in zip(degs, rots, lens)]
+    rule = 'Acute: smaller than a right angle.' if want == 'acute' else 'Obtuse: greater than a right angle.'
+    return mk('acuteobtuse', grade, level, f'Circle the {want} angle.', circle(opts, degs.index(tgt)), '', focus=False,
+              mistakes=('Picked by the length of the lines: longer lines do not make a bigger turn. ' if not sup else '')
+              + f'Mixed up the words: {"obtuse is greater" if want == "acute" else "acute is smaller"} than a right angle.',
+              say=f'{rule} Look at the turn, not the lines.',
+              stuck='Put the right-angle checker (a paper corner) on each angle: inside the corner is acute, outside is obtuse. Reteach: right angles.',
+              ell=f'Show "{want}" with your arms ({"a small angle" if want == "acute" else "a wide angle"}). Student copies, then points.',
+              tier2='Use a paper corner as a checker on each angle.' if not sup else 'Look at the dashed corner on each angle: does the line go inside or outside it?',
+              calc=dict(want=want),
+              steps=[S('Put a right angle on each angle.', '90°'), S(rule, '< 90°' if want == 'acute' else '> 90°'),
+                     S(f'Circle the {want} angle.', want)])
 
 
 # ---------------------------------------------------------------- turns
 QNAME = {1: 'quarter turn', 2: 'half turn', 3: 'three-quarter turn'}
+UP = {'N': 'up', 'E': 'right', 'S': 'down', 'W': 'left'}
 
 
-def turns(grade, level, rng):
-    sup = level == 'Support'
-    if not sup and rng.random() < .4:
-        end = rng.choice([3, 6, 9])
-        q = end // 3
-        opts = ['quarter turn', 'half turn', 'three-quarter turn']
-        return mk('turns', grade, level, f'The red minute hand turned from 12 to {end}: which turn is it?', choice(opts, opts.index(QNAME[q])),
-                  D.shared_clock(rng.choice([1, 2, 4, 7, 10]), end * 5, 240),
-                  read=f'The minute hand turns clockwise from 12 to {end}. Is it a quarter turn, a half turn or a three-quarter turn?',
-                  mistakes='Counted the numbers it passed, not the quarters: 12 to 3 is a quarter, 12 to 6 a half, 12 to 9 three quarters.',
-                  say='12 to 3 is a quarter turn. Count the quarters.',
-                  stuck='Fold a paper circle into quarters. Turn a pencil round it. Reteach: turns and angles (quarter, half, full).',
-                  ell='Turn your body with the student: quarter, half, three-quarter. Say each word.',
-                  tier2='Use a clock with a moving hand. Stop at 3, 6 and 9.',
-                  calc=dict(end=end),
-                  steps=[S('12 to 3 is 1 quarter turn.', '¼'), S(f'12 to {end} is {q} quarter{"s" if q > 1 else ""}.', f'{q} × ¼'),
-                         S(f'It is a {QNAME[q]}.', QNAME[q])])
-    start = rng.choice(D.DIRS)
-    q = 1 if sup else rng.choice([1, 2, 3])
-    cw = rng.random() < .6
+def _turn_opts(start, q, cw, sup):
     i0 = D.DIRS.index(start)
     right = D.DIRS[(i0 + (q if cw else -q)) % 4]
     if q == 1: wrong = [D.DIRS[(i0 + (-1 if cw else 1)) % 4], start if sup else D.DIRS[(i0 + 2) % 4]]
     elif q == 2: wrong = [D.DIRS[(i0 + 1) % 4], D.DIRS[(i0 - 1) % 4]]
     else: wrong = [D.DIRS[(i0 + (-3 if cw else 3)) % 4], D.DIRS[(i0 + 2) % 4]]
-    opts = sorted([right] + wrong, key=D.DIRS.index)
+    return right, wrong, sorted([right] + wrong, key=D.DIRS.index)
+
+
+def turns(grade, level, rng):
+    """The arrow faces N (in words); circle the compass that shows it after the turn."""
+    sup = level == 'Support'
+    start = rng.choice(D.DIRS)
+    q = 1 if sup else rng.choice([1, 2, 3])
+    cw = rng.random() < .6
+    right, wrong, opts = _turn_opts(start, q, cw, sup)
+    i0 = D.DIRS.index(start)
     way = 'clockwise' if cw else 'counterclockwise'
-    full = {'N': 'N (north)', 'E': 'E (east)', 'S': 'S (south)', 'W': 'W (west)'}
-    return mk('turns', grade, level, f'The arrow makes a {QNAME[q]} {way}: where does it face now?',
-              choice([full[o] for o in opts], opts.index(right)), D.compass(start, 300, 250, turn=True, cw=cw),
-              read=f'The arrow faces {start}. It makes a {QNAME[q]} {way}. Where does it face now?',
+    return mk('turns', grade, level, f'Face {start}. Make a {QNAME[q]} {way}. Circle where you face.',
+              circle([D.compass(o, 200, 200) for o in opts], opts.index(right)), '', focus=False,
+              read=f'The arrow faces {start}. It makes a {QNAME[q]} {way}. Circle where it faces now.',
               mistakes=f'{wrong[0]}: turned the wrong way.' + (f' {wrong[1]}: did not turn.' if wrong[1] == start else f' {wrong[1]}: turned the wrong amount.'),
               say=f'Start at {start}. {"Clockwise: the way clock hands go." if cw else "Counterclockwise: the other way to the clock hands."} Count {q} quarter{"s" if q > 1 else ""}.',
-              stuck='Stand up and face the N sign in the room. Turn with the student. Reteach: describe turns (quarter, half).',
+              stuck='Stand up and face the N sign in the room. Turn with the student, one quarter at a time. Reteach: describe turns (quarter, half).',
               ell='Act it out: point, turn your body, say "quarter turn", "clockwise".',
-              tier2='Put a pencil on the compass. Turn it one quarter at a time.',
+              tier2='Put a pencil on a compass. Turn it one quarter at a time.',
               calc=dict(start=start, q=q, cw=cw),
-              steps=[S(f'The arrow starts at {start}.', start), S(f'Turn {way}, {q} quarter{"s" if q > 1 else ""}.',
-                                                                 ' → '.join(D.DIRS[(i0 + (j if cw else -j)) % 4] for j in range(q + 1))),
-                     S(f'It faces {right} now.', right)])
+              steps=[S(f'Start facing {start}.', start), S(f'Turn {way}, {q} quarter{"s" if q > 1 else ""}.',
+                                                         ' → '.join(D.DIRS[(i0 + (j if cw else -j)) % 4] for j in range(q + 1))),
+                     S(f'You face {right} now. Circle it.', right)])
 
 
 def turnsize(grade, level, rng):
+    """G1 (and K) turns: the arrow points up; circle the arrow after a quarter or half turn."""
     sup = level == 'Support'
     q = rng.choice([1, 2] if sup else [1, 2, 3])
     cw = True if sup else rng.random() < .6
     start = 'N' if sup else rng.choice(D.DIRS)
-    end = D.DIRS[(D.DIRS.index(start) + (q if cw else -q)) % 4]
-    opts = ['quarter turn', 'half turn'] if sup else ['quarter turn', 'half turn', 'three-quarter turn']
-    return mk('turnsize', grade, level, 'Which turn does the arrow make?', choice(opts, opts.index(QNAME[q])),
-              D.arrow_turn(start, end, cw, 380, 190),
-              read=f'The arrow turns {"clockwise" if cw else "counterclockwise"}. Is it a quarter turn{"" if sup else ", a half turn or a three-quarter turn"}{" or a half turn" if sup else ""}?',
-              mistakes='Half turn and quarter turn mixed up: a half turn faces the other way.',
-              say='Look at the first arrow, then the second. Count the quarter turns.',
+    right, wrong, opts = _turn_opts(start, q, cw, sup)
+    way = '' if sup else (' clockwise' if cw else ' counterclockwise')
+    return mk('turnsize', grade, level, f'The arrow points {UP[start]}. Circle it after a {QNAME[q]}{way}.',
+              circle([D.arrow_only(o, 170, 170) for o in opts], opts.index(right)), '', focus=False,
+              read=f'The arrow points {UP[start]}. It makes a {QNAME[q]}{way or " clockwise"}. Circle the arrow now.',
+              mistakes='Half turn and quarter turn mixed up: a half turn points the other way.' + (' Or turned the wrong way.' if not sup else ''),
+              say=f'Point {UP[start]} with your arm. Turn {"clockwise" if cw else "counterclockwise"}, {q} quarter{"s" if q > 1 else ""}.',
               stuck='Stand up. Face the front. Turn with the student: a quarter turn, a half turn. Reteach: describe turns.',
               ell='Turn your body: "quarter", "half". Student copies and says the word.', tier2='Turn a pencil on the table, one quarter at a time.',
-              calc=dict(start=start, end=end, cw=cw),
-              steps=[S('Look at where the arrow starts and ends.', f'{start} → {end}'), S('Count the quarter turns.', f'{q}'),
-                     S(f'It is a {QNAME[q]}.', QNAME[q])])
+              calc=dict(start=start, q=q, cw=cw),
+              steps=[S(f'The arrow points {UP[start]}.', UP[start]), S(f'Turn it {q} quarter{"s" if q > 1 else ""}.', f'{q} × ¼'),
+                     S(f'It points {UP[right]} now. Circle it.', UP[right])])
 
 
 # ---------------------------------------------------------------- lines
@@ -544,33 +501,20 @@ def parallel(grade, level, rng):
 
 def hv(grade, level, rng):
     sup = level == 'Support'
-    if sup or rng.random() < .6:
-        want = rng.choice(['horizontal', 'vertical'])
-        ks = shuffled(rng, ['horizontal', 'vertical', 'slant'])
-        slope = rng.choice([30, 40, 55, 125, 140])
-        opts = [D.one_line(k, slope, 180, 150) for k in ks]
-        return mk('hv', grade, level, f'Circle the {want} line.', circle(opts, ks.index(want)), '', focus=False,
-                  mistakes=('The slanted line: it slopes, so it is neither. ' if not sup else '') + 'Horizontal and vertical mixed up.',
-                  say='Horizontal: straight across, like the horizon. Vertical: straight up and down, like a flagpole.',
-                  stuck='Lay a pencil flat on the table (horizontal), then stand it up (vertical). Reteach: horizontal and vertical lines.',
-                  ell='Arms out flat: "horizontal". Arms up: "vertical". Student copies and says the word.',
-                  tier2='Hold a ruler along the paper edges: across is horizontal, up and down is vertical.',
-                  calc=dict(want=want),
-                  steps=[S('Horizontal goes straight across. Vertical goes straight up and down.', ''), S('Check each line.', ''),
-                         S(f'Circle the {want} line.', want)])
-    k = rng.choice(['horizontal', 'vertical', 'slant'])
-    opts = ['horizontal', 'vertical', 'neither']
-    name = 'neither' if k == 'slant' else k
-    return mk('hv', grade, level, 'Is the line horizontal, vertical or neither?', choice(opts, opts.index(name)),
-              D.one_line(k, rng.choice([25, 35, 50, 130, 145]), 260, 200),
-              mistakes='A slanted line is neither: it is not straight across and not straight up and down. Length does not matter.',
-              say='Straight across: horizontal. Straight up and down: vertical. Sloping: neither.',
-              stuck='Line up a pencil with the edge of the paper. Reteach: horizontal and vertical lines.',
-              ell='Arms out flat: "horizontal". Arms up: "vertical". Arms sloping: "neither".',
-              tier2='Put a ruler along the bottom edge of the page, then along the side edge. Does the line match either?',
-              calc=dict(),
-              steps=[S('Compare with the edges of the page.', ''), S({'horizontal': 'It goes straight across.', 'vertical': 'It goes straight up and down.',
-                                                                    'slant': 'It slopes.'}[k], ''), S(f'The line is {name}.', name)])
+    want = rng.choice(['horizontal', 'vertical'])
+    ks = shuffled(rng, ['horizontal', 'vertical', 'slant'])
+    slope = rng.choice([35, 45, 55, 125, 140]) if sup else rng.choice([15, 20, 70, 75, 160, 110])   # Core: nearly level or upright
+    opts = [D.one_line(k, slope, 180, 150) for k in ks]
+    return mk('hv', grade, level, f'Circle the {want} line.', circle(opts, ks.index(want)), '', focus=False,
+              mistakes=('The slanted line: it slopes, so it is neither, even when it is nearly level or upright. ' if not sup else '')
+              + 'Horizontal and vertical mixed up.',
+              say='Horizontal: straight across, like the horizon. Vertical: straight up and down, like a flagpole.',
+              stuck='Lay a pencil flat on the table (horizontal), then stand it up (vertical). Reteach: horizontal and vertical lines.',
+              ell='Arms out flat: "horizontal". Arms up: "vertical". Student copies and says the word.',
+              tier2='Hold a ruler along the paper edges: across is horizontal, up and down is vertical.',
+              calc=dict(want=want),
+              steps=[S('Horizontal goes straight across. Vertical goes straight up and down.', ''),
+                     S('Compare each line with the edges of the page.', ''), S(f'Circle the {want} line.', want)])
 
 
 # ---------------------------------------------------------------- measuring
@@ -583,7 +527,7 @@ def ruler(grade, level, rng):
         else:
             start = rng.randint(1, 3); L = rng.randint(2, 6 - start)
         pic = D.ruler(start, L * 10, 6, 360, 150, mm=False)
-        return mk('ruler', grade, level, 'How long is the line?' if start == 0 else 'The line does not start at 0: how long is it?',
+        return mk('ruler', grade, level, 'How long is the line?',
                   digits(L, 'cm'), pic,
                   read='How long is the line?' if start == 0 else 'The line does not start at 0. How long is the line?',
                   mistakes=(f'{start + L}: read the number at the end. The line starts at {start}, not 0.' if start else f'{L + 1}: counted the marks, not the spaces.'),
@@ -623,17 +567,18 @@ def where(grade, level, rng):
 
 
 def rel(grade, level, rng):
-    r_ = rng.choice(['above', 'below', 'next to'])
-    opts = ['above', 'below', 'next to']
-    return mk('rel', grade, level, 'The star is ___ the square: which word?', choice(opts, opts.index(r_)), D.two_shapes(r_, 300, 220),
-              read='Look at the star and the square. The star is above, below or next to the square?',
-              mistakes='Above and below mixed up.', say='Find the square. Is the star higher, lower or beside it?',
+    rels = shuffled(rng, ['above', 'below', 'next to'])
+    want = rng.choice(rels)
+    opts = [D.two_shapes(r_, 240, 220) for r_ in rels]
+    return mk('rel', grade, level, f'Circle the star {want} the square.', circle(opts, rels.index(want)), '', focus=False,
+              mistakes='Above and below mixed up.' if want != 'next to' else 'Above or below: not beside it.',
+              say=f'Find the square in each picture. Is the star {want} it?',
               stuck='Hold a book. Put a pencil above it, below it, next to it. Say the words. Reteach: describe position above and below (K).',
-              ell='Point up: "above". Point down: "below". Point beside: "next to". Student copies.',
-              tier2='Use 2 real blocks to copy the picture, then say the word.',
-              calc=dict(),
-              steps=[S('Find the square.', ''), S('Look where the star is.', {'above': 'higher', 'below': 'lower', 'next to': 'beside'}[r_]),
-                     S(f'The star is {r_} the square.', r_)])
+              ell='Point up: "above". Point down: "below". Point beside: "next to". Student copies, then points.',
+              tier2='Use 2 real blocks to copy each picture, then say the word.',
+              calc=dict(want=want),
+              steps=[S('Find the square in each picture.', ''), S('Look where the star is.', {'above': 'higher', 'below': 'lower', 'next to': 'beside'}[want]),
+                     S(f'Circle the star {want} the square.', want)])
 
 
 def symmetry(grade, level, rng):
@@ -769,8 +714,6 @@ def solve(it):
     plain = lambda o: re.sub(r'<[^>]+>', '', o).strip()
     if sk == 'sides2d':
         if a['type'] == 'digits': return str(len(_pts(pic)))
-        if a['type'] == 'choice':
-            n = len(_pts(pic)); return opts.index({4: 'quadrilateral', 5: 'pentagon', 6: 'hexagon'}[n])
         n = {'quadrilateral': 4, 'pentagon': 5, 'hexagon': 6}[c['want']]
         return [len(_pts(o)) for o in opts].index(n)
     if sk == 'name2d':
@@ -793,31 +736,17 @@ def solve(it):
         return [abs(_ray_angle(o) - 90) < 1 for o in opts].index(True)
     if sk == 'acuteobtuse':
         word = lambda d: 'acute' if d < 89.5 else 'obtuse' if d > 90.5 else 'right angle'
-        if a['type'] == 'circle': return [word(_ray_angle(o)) for o in opts].index(c['want'])
-        if 'aclock' in pic:
-            h = int(re.search(r'clock showing (\d+):00', pic).group(1)); d = 30 * h % 360; d = min(d, 360 - d)
-        else:
-            d = _ray_angle(pic)
-        return opts.index(word(d))
-    if sk == 'turns':
-        if 'aclock' in pic:
-            q = int(re.search(r'clock showing \d+:(\d+)', pic).group(1)) // 15
-            return opts.index({1: 'quarter turn', 2: 'half turn', 3: 'three-quarter turn'}[q])
+        return [word(_ray_angle(o)) for o in opts].index(c['want'])
+    if sk in ('turns', 'turnsize'):
         dirs = ['N', 'E', 'S', 'W']
-        start = _attr(_els(pic, 'line', 'arrow')[0], 'data-face')
-        end = dirs[(dirs.index(start) + (c['q'] if c['cw'] else -c['q'])) % 4]
-        return [plain(o)[0] for o in opts].index(end)
-    if sk == 'turnsize':
-        dirs = ['N', 'E', 'S', 'W']
-        d0, d1 = [_attr(e, 'data-d') for e in _els(pic, 'line', 'arw')]
-        q = (dirs.index(d1) - dirs.index(d0)) % 4
-        if not c['cw']: q = (4 - q) % 4
-        return opts.index({1: 'quarter turn', 2: 'half turn', 3: 'three-quarter turn'}[q])
+        end = dirs[(dirs.index(c['start']) + (c['q'] if c['cw'] else -c['q'])) % 4]
+        cls, att = ('arrow', 'data-face') if sk == 'turns' else ('arw', 'data-d')
+        return [_attr(_els(o, 'line', cls)[0], att) for o in opts].index(end)
     if sk == 'hv':
         def kind(o):
             x1, y1, x2, y2 = _lines(o, 'ln')[0]
             return 'horizontal' if abs(y2 - y1) < 1 else 'vertical' if abs(x2 - x1) < 1 else 'neither'
-        return [kind(o) for o in opts].index(c['want']) if a['type'] == 'circle' else opts.index(kind(pic))
+        return [kind(o) for o in opts].index(c['want'])
     if sk == 'parallel':
         return [_pair_kind(o) for o in opts].index(c['want'])
     if sk == 'ruler':
@@ -828,11 +757,12 @@ def solve(it):
     if sk == 'where':
         return [_table_pos(o) for o in opts].index(c['want'])
     if sk == 'rel':
-        sq = _els(pic, 'rect', 'sq')[0]; st = _attr(_els(pic, 'polygon', 'star')[0], 'points').split()
-        sy = float(_attr(sq, 'y')); sh = float(_attr(sq, 'height'))
-        ys = [float(p.split(',')[1]) for p in st]
-        r_ = 'above' if max(ys) < sy else 'below' if min(ys) > sy + sh else 'next to'
-        return opts.index(r_)
+        def where_star(o):
+            sq = _els(o, 'rect', 'sq')[0]
+            ys = [float(p.split(',')[1]) for p in _attr(_els(o, 'polygon', 'star')[0], 'points').split()]
+            sy, sh = float(_attr(sq, 'y')), float(_attr(sq, 'height'))
+            return 'above' if max(ys) < sy else 'below' if min(ys) > sy + sh else 'next to'
+        return [where_star(o) for o in opts].index(c['want'])
     if sk == 'symmetry':
         return [_reflect_ok(o) for o in opts].index(True)
     raise KeyError(sk)
