@@ -6,7 +6,8 @@ Paper and key (HTML) plus items JSON for the student walkthrough. Blank items an
 Paper rules (Tim, 4 Dec; handoff/README.md "Choices", "Answer box sizes" on claude/keen-feynman-ve68yu):
 - one answer box per digit; commas and decimal points printed between boxes; G1 and G2 boxes 1.5 cm;
   shrink only to stay on one line; the key uses the same boxes with the answer digits in red;
-- choices: blue letter circles A, B, C, bare numbers, in a row at the bottom of the card; room to work in the middle;
+- choices: blue letter circles A, B, C, bare numbers, one choice per line as a list at the bottom of the card (option 5);
+  room to work in the middle;
 - each card sized to its content plus work room; a card whose words describe a picture shows it;
 - no read-aloud buttons (no quality voice yet); the read-aloud text stays in week1-items.json.
 
@@ -106,7 +107,7 @@ h1{font-size:19pt;margin:0}.meta{font-size:12pt;color:#333}.name{font-size:13pt;
   color:%(red)s;font-weight:700;font-size:%(bf)smm;line-height:1}
 .punct{font-size:%(bf)smm;line-height:1;margin:0 -0.5mm}
 .work{height:14mm}
-.choices{display:flex;gap:10mm;align-items:center;margin-top:2mm}
+.choices{display:flex;flex-direction:column;gap:2mm;margin-top:2mm}
 .ch{display:inline-flex;align-items:center;gap:3mm;font-size:20pt}
 .let{display:inline-flex;align-items:center;justify-content:center;width:10mm;height:10mm;border:2px solid %(blue)s;border-radius:50%%;color:%(blue)s;font-weight:700;font-size:13pt}
 .ch.key .let{background:%(red)s;border-color:%(red)s;color:#fff}
