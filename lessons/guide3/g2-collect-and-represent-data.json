@@ -1,0 +1,167 @@
+{
+ "slug": "g2-collect-and-represent-data",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we collect data in a tally chart and show it in a graph.",
+   "ask": "How many marks are in one tally group?",
+   "look_for": {
+    "right": "5 marks: 4 lines and 1 across.",
+    "mistake": "Drawing 5 lines in a row with no cross line."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 8 + 7?",
+   "look_for": {
+    "right": "1: 15 · 2: 2 · 3: 75 dh · 4: 73",
+    "mistake": "Writing 14 for 8 + 7."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 46 + 27?",
+   "look_for": {
+    "right": "1: 15 · 2: 2 · 3: 75 dh · 4: 73",
+    "mistake": "Writing 63: forgetting the exchange."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many tally marks are there?",
+   "look_for": {
+    "right": "A: 11 · B: 15, 20 · C: 6",
+    "mistake": "Counting the marks one by one and losing count."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What comes after 5, 10 when we count in 5s?",
+   "look_for": {
+    "right": "A: 11 · B: 15, 20 · C: 6",
+    "mistake": "Writing 11, 12: counting in 1s."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Make 1 tally mark for each answer, then show the totals in a graph.",
+   "ask": "What does the key tell us?",
+   "look_for": {
+    "right": "What 1 picture means.",
+    "mistake": "Drawing 5 marks in a row."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I make 1 tally mark for each shape and cross it off.",
+   "ask": "How many squares are there?",
+   "look_for": {
+    "right": "square 5, circle 3, triangle 4",
+    "mistake": "Counting a shape twice."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I draw 1 circle for each child, all the same size.",
+   "ask": "How many circles go in each row?",
+   "look_for": {
+    "right": "4, 2 and 3 circles",
+    "mistake": "Drawing circles of different sizes far apart."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count each group of 5, then count on.",
+   "ask": "What are the totals?",
+   "look_for": {
+    "right": "7, 5, 0, 3",
+    "mistake": "Leaving Fish blank instead of writing 0."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Draw 1 circle for each child.",
+   "ask": "How many circles go in each row?",
+   "look_for": {
+    "right": "5, 3 and 6 circles",
+    "mistake": "Missing the key."
+   }
+  },
+  {
+   "n": 11,
+   "say": "In all means add; how many more means compare.",
+   "ask": "How many children are there in all?",
+   "look_for": {
+    "right": "14; 3",
+    "mistake": "Adding 6 + 3 for how many more."
+   }
+  },
+  {
+   "n": 12,
+   "say": "A graph has one key for every row.",
+   "ask": "Is Dev's sentence true or false?",
+   "look_for": {
+    "right": "False. One key is for the whole graph.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How do you show 8 with tally marks?",
+   "look_for": {
+    "right": "1: 1 group of 5 and 3 more · 2: 6; 9 · 3: 5 · 4: 4, 6 and 2 circles · 5: 6, 7, 5 and 2 circles",
+    "mistake": "Drawing 8 marks in a row."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many chose blue?",
+   "look_for": {
+    "right": "1: 1 group of 5 and 3 more · 2: 6; 9 · 3: 5 · 4: 4, 6 and 2 circles · 5: 6, 7, 5 and 2 circles",
+    "mistake": "Reading the Red row."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "How many circles show 5 children?",
+   "look_for": {
+    "right": "1: 2 groups of 5 and 3 more · 2: 5",
+    "mistake": "Drawing 13 marks in a row."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Make 1 tally mark for each shape.",
+   "ask": "How many circles are there?",
+   "look_for": {
+    "right": "circle 6, star 4",
+    "mistake": "Missing a shape."
+   }
+  },
+  {
+   "n": 17,
+   "say": "In all means add; how many more means compare.",
+   "ask": "How many more chose Dog than Cat?",
+   "look_for": {
+    "right": "13; 3",
+    "mistake": "Writing 11: adding 7 + 4."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add every row for the total.",
+   "ask": "How many children voted?",
+   "look_for": {
+    "right": "20; 5",
+    "mistake": "Adding only 2 rows."
+   }
+  }
+ ]
+}

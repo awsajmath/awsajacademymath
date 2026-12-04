@@ -1,0 +1,22 @@
+{"slug": "pk-find-0-to-5",
+ "slides": [
+  {"n": 1, "say": "Today we find how many, from 0 to 5.", "ask": "What does zero mean?", "look_for": {"right": "Zero means none.", "mistake": "Thinks zero means 1 or a small number."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots?", "look_for": {"right": "1: the night (right) · 2: 4 · 3: the square (in the middle) · 4: the teddy", "mistake": "Counts a dot twice and says 5."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which one is heavier?", "look_for": {"right": "1: the night (right) · 2: 4 · 3: the square (in the middle) · 4: the teddy", "mistake": "Circles the feather, the side that is up."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which card shows zero?", "look_for": {"right": "A: the empty card (in the middle) · B: 3", "mistake": "Circles the card with 2 dots."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many fingers are up?", "look_for": {"right": "A: the empty card (in the middle) · B: 3", "mistake": "Counts the thumb that is down and says 4."}},
+  {"n": 6, "say": "We can find 0 to 5 in many ways.", "ask": "How many when there is none?", "look_for": {"right": "Zero: there is none.", "mistake": "Says 1 when the plate is empty."}},
+  {"n": 7, "say": "I touch each dot and count.", "ask": "How many dots?", "look_for": {"right": "5. I can see 5.", "mistake": "Touches a dot twice and says 6."}},
+  {"n": 8, "say": "I count the strawberries, row by row.", "ask": "How many strawberries?", "look_for": {"right": "4. I can see 4.", "mistake": "Starts again at 1 at the new row."}},
+  {"n": 9, "say": "Let's count each ball to the end.", "ask": "How many balls?", "look_for": {"right": "4. I can see 4.", "mistake": "Says 3, the last number shown, and stops."}},
+  {"n": 10, "say": "Sort the cards: 0 or not 0.", "ask": "Which cards show 0?", "look_for": {"right": "0: the blank card and the fist; not 0: the others.", "mistake": "Puts the fist in not 0."}},
+  {"n": 11, "say": "Count the bean bags in the bucket.", "ask": "How many bean bags now?", "look_for": {"right": "2 bean bags, then 0 bean bags.", "mistake": "Counts the bucket and says 1."}},
+  {"n": 12, "say": "Find your partner with the same amount.", "ask": "Which ones show 3?", "look_for": {"right": "3 dots and 3 fingers show the same amount.", "mistake": "Matches by color, not by how many."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "How many balls?", "look_for": {"right": "1: 2 · 2: 4", "mistake": "Circles 1: does not touch each ball."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "How many ducks?", "look_for": {"right": "1: 2 · 2: 4", "mistake": "Counts a duck twice and circles 5."}},
+  {"n": 15, "say": "Find the card that shows zero.", "ask": "Which card shows zero?", "look_for": {"right": "The empty card.", "mistake": "Says 1 for the blank card."}},
+  {"n": 16, "say": "Touch each dot and count.", "ask": "How many dots?", "look_for": {"right": "5", "mistake": "Counts a dot twice and circles 6."}},
+  {"n": 17, "say": "Look at each plate.", "ask": "Which plate has 0 dates?", "look_for": {"right": "The empty plate (in the middle).", "mistake": "Circles the plate with 1 date."}},
+  {"n": 18, "say": "Match the cards with the same amount.", "ask": "Where does the empty card go?", "look_for": {"right": "2 fingers to 2; the empty card to 0.", "mistake": "Matches the empty card to 2."}},
+  {"n": 19, "say": "Look for the fish.", "ask": "How many fish?", "look_for": {"right": "0", "mistake": "Circles 1 because the bowl is there."}}
+ ]}

@@ -1,0 +1,176 @@
+{
+ "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to find fractions that are equivalent to a non-unit fraction.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find fractions that are equivalent to a non-unit fraction.",
+    "mistake": "Adds the same number to the top and the bottom: says 8/12 = 10/14."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is a common multiple of 3 and 4: 8, 12 or 16?",
+   "look_for": {
+    "right": "1: 24 · 2: 7 (28 ÷ 4 = 7) · 3: 4,503 < 4,530 · 4: 12",
+    "mistake": "Picks 8 or 16: checks only the 4 times table."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is a common multiple of 3 and 4: 8, 12 or 16?",
+   "look_for": {
+    "right": "1: 24 · 2: 7 (28 ÷ 4 = 7) · 3: 4,503 < 4,530 · 4: 12",
+    "mistake": "Picks 8 or 16: checks only the 4 times table."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which fractions are non-unit fractions?",
+   "look_for": {
+    "right": "A: 3/5 and 5/6 · B: 2 · C: 9 and 5",
+    "mistake": "Circles 1/8 and 1/3: mixes up unit and non-unit."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which fractions are non-unit fractions?",
+   "look_for": {
+    "right": "A: 3/5 and 5/6 · B: 2 · C: 9 and 5",
+    "mistake": "Circles 1/8 and 1/3: mixes up unit and non-unit."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do to the numerator and the denominator?",
+   "look_for": {
+    "right": "Whatever you do to the numerator, you do to the denominator.",
+    "mistake": "Changes only the denominator."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Each quarter is split into 2 eighths.",
+   "ask": "What fraction is equal to 2/4?",
+   "look_for": {
+    "right": "2/4 = 4/8",
+    "mistake": "Writes 2/8: changes only the bottom."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Each third is now 2 sixths.",
+   "ask": "What fraction is equal to 2/3?",
+   "look_for": {
+    "right": "2/3 = 4/6",
+    "mistake": "Writes 2/6: changes only the bottom."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Whatever we do to the top, we do to the bottom.",
+   "ask": "What is 3/5 with both numbers times 3?",
+   "look_for": {
+    "right": "3/5 = 9/15",
+    "mistake": "Writes 9/5: multiplies only the top."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Each fifth is split into 2 parts.",
+   "ask": "What fraction is equal to 2/5?",
+   "look_for": {
+    "right": "2/5 = 4/10",
+    "mistake": "Writes 2/10: changes only the bottom."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Each quarter is 3 small parts.",
+   "ask": "What fraction is equal to 3/4?",
+   "look_for": {
+    "right": "Shade 9 small parts: 3/4 = 9/12",
+    "mistake": "Shades 3 small parts: writes 3/12."
+   }
+  },
+  {
+   "n": 12,
+   "say": "18 and 21 are both in the 3 times table.",
+   "ask": "What is 18/21 divided by 3?",
+   "look_for": {
+    "right": "18/21 = 6/7",
+    "mistake": "Writes 6/21: divides only the top."
+   }
+  },
+  {
+   "n": 13,
+   "say": "3 times 2 is 6, so 7 times 2 is 14.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "3/7 = 6/14 and 5/8 = 30/48",
+    "mistake": "Writes 6/10: adds 3 to the top and the bottom."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 12/18 and 2/3",
+    "mistake": "Adds instead of multiplying: changes the top and the bottom by the same amount."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 2/3 = 6/9 · 2: 4/5 = 8/10 · 3: 2/5 = 6/15 · 4: × 3: 4/7 = 12/21 · 5: 4/5 = 12/15 and 7/9 = 21/27 · 6: 12/18 and 2/3",
+    "mistake": "Adds instead of multiplying: changes the top and the bottom by the same amount."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the missing numbers?",
+   "look_for": {
+    "right": "3/4 = 6/8 and 4/9 = 20/45",
+    "mistake": "Adds the same number to the top and the bottom."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Pick a number and multiply the top and the bottom by it.",
+   "ask": "What are three fractions equal to 4/7?",
+   "look_for": {
+    "right": "For example 8/14, 12/21, 16/28",
+    "mistake": "Multiplies the top and the bottom by different numbers."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check the top arrow and the bottom arrow.",
+   "ask": "Is 2/7 equal to 10/30?",
+   "look_for": {
+    "right": "No. 7 × 5 = 35, not 30. 2/7 = 10/35.",
+    "mistake": "Says yes: checks only the top."
+   }
+  },
+  {
+   "n": 19,
+   "say": "We must multiply or divide, not add.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
+    "mistake": "Agrees with Tiny: adds 2 to the top and the bottom."
+   }
+  }
+ ]
+}

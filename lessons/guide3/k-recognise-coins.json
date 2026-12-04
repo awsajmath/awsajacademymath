@@ -1,0 +1,20 @@
+{"slug": "k-recognise-coins",
+ "slides": [
+  {"n": 1, "say": "Today we will name coins.", "ask": "What will we learn today?", "look_for": {"right": "I can name coins and say their value in dirhams.", "mistake": "Calls a coin “25” with no unit."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples?", "look_for": {"right": "1: 7 · 2: the square (2nd shape) · 3: 40 · 4: 52", "mistake": "Counts an apple twice."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "10, 20, 30, ___ : 31 or 40?", "look_for": {"right": "1: 7 · 2: the square (2nd shape) · 3: 40 · 4: 52", "mistake": "Circles 31."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "Which number is 25: 52 or 25?", "look_for": {"right": "A: 25 · B: 50 · C: 10", "mistake": "Circles 52."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which is more: 10 or 1?", "look_for": {"right": "A: 25 · B: 50 · C: 10", "mistake": "Circles 1."}},
+  {"n": 6, "say": "Let's learn 3 words: coin, note and value.", "ask": "What does “coin” mean?", "look_for": {"right": "Coin means round money.", "mistake": "Calls a coin “25” with no unit."}},
+  {"n": 7, "say": "Let's name each coin.", "ask": "Which one is the 10 dh coin?", "look_for": {"right": "Circle the 10 dh coin. This is a 10 dirham coin.", "mistake": "Says “10” only."}},
+  {"n": 8, "say": "Let's count coins and notes.", "ask": "How many notes?", "look_for": {"right": "3 coins. 2 notes.", "mistake": "Counts the notes as coins."}},
+  {"n": 9, "say": "Let's find the 25 dh coin.", "ask": "Which one is the 25 dh coin?", "look_for": {"right": "the 2nd coin (25 dh)", "mistake": "Circles 5."}},
+  {"n": 10, "say": "Let's count the 5 dh coins.", "ask": "How many 5 dh coins?", "look_for": {"right": "3", "mistake": "Counts all 5 coins."}},
+  {"n": 11, "say": "Let's find the greatest value.", "ask": "Which coin has the greatest value?", "look_for": {"right": "the 50 dh coin", "mistake": "Chooses by size."}},
+  {"n": 12, "say": "Turn to your page and start at 1 star.", "ask": "Which one is the 1 dh coin?", "look_for": {"right": "1: the 3rd coin (1 dh) · 2: 4 · 3: the 1st, 3rd and 6th coins (3 coins) · 4: the 1 dh coin", "mistake": "Circles 10."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: the 3rd coin (1 dh) · 2: 4 · 3: the 1st, 3rd and 6th coins (3 coins) · 4: the 1 dh coin", "mistake": "Circles 10."}},
+  {"n": 14, "say": "Show me what you learned today.", "ask": "Which one is the 50 dh coin?", "look_for": {"right": "the 50 dh coin (2nd)", "mistake": "Circles 5."}},
+  {"n": 15, "say": "Let's find the greatest value.", "ask": "Which coin has the greatest value?", "look_for": {"right": "the 50 dh coin", "mistake": "Chooses by size."}},
+  {"n": 16, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "No.", "mistake": "Says yes because it says 1."}},
+  {"n": 17, "say": "Let's count the 25 dh coins.", "ask": "How many 25 dh coins?", "look_for": {"right": "2", "mistake": "Writes 3 (all)."}}
+ ]}
