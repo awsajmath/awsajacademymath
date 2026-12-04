@@ -28,7 +28,7 @@ Date: 4 Dec 2026. Source: `handoff/TOOLS_PLAN.md`. Nothing in the repo was chang
 - `lessons/player/tk/` holds **67 tool files** (one `AwsajTool.define` each) plus 9 shared files (`tk.js` frame;
   `w1a`, `w2`, `w3`, `w4`, `p1`, `pa`, `pb`, `pc` helpers). With aliases they answer **83 keys**. The player's `TOOLS`
   list has **86 keys**: those 83 plus 3 old non-kit tools (`rod`, `flat`, `dots` paper). That is the "85 tools" of the plan.
-- The lesson data also names **29 planned tools that are not built** (shown as grey "coming soon" chips), in 2,629 problems'
+- The lesson data also names **29 planned tools that are not built** (shown as gray "coming soon" chips), in 2,629 problems'
   ★ rows; for **764 problems the ★1 tool is one of them** (top: `percentgrid` 204, `estimateline` 185, `ratiotable` 167,
   `flashdots` 167, `storymat` 165, `shapehunt` 145, `perimeter` 139, `thousandgrid` 131, `fractionofset` 129, `venn` 124).
 
