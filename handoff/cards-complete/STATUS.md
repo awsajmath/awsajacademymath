@@ -26,3 +26,7 @@ Tim (4 Dec): each lesson's "No writing access cards" file (`lessons/<slug>/cards
   - g1-make-patterns-with-2d-and-3d-shapes: the def now says "rectangular prism" (US wording); the lesson page still says "cuboid" until the page is re-rendered. The cards follow the def.
   - g2-reasoning-about-multiplication: a word card on the lesson page has an empty choice (`['', '5 + 4']`, "Show the card:  or 5 + 4?"). This is a content bug in that lesson.
   On main the same check (lesson file plus master set) flags 26 lessons.
+
+## Merge with main (4 Dec, later)
+- origin/main merged; 161 cards files conflicted (G1 and K re-renders on main). Took main's side for those, then ran `rebuild_cards.py` on the merged defs: all 506 lessons rebuilt, 0 overflow, 0 skipped (`g1_the_5_and_10_times_tables` loads on main now).
+- Tests after the merge: check_guide3 935 lessons, 19637 slides, 0 failures; cards_test 27056 passed, 32 failed (the known PK fails); menus_test 110 passed, 0 failed; cards_complete_check the same 3 known flags (see above). 0 cards files mention the master set.
