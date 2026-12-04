@@ -63,9 +63,9 @@ function pdfText(file) {
       ok(keys.length >= 10, `${vp} ${slug}: ${keys.length} problems have a No-pencil way`);
       if (w === 1366) {          // cards.pdf holds every needed card (checked once per lesson)
         if (layout === 'aplus') {
-          // the lesson sheet prints what the laminated master set lacks (Tim, 29 Nov): a card is in one of them
-          const t = [path.join(ROOT, 'lessons', slug, 'cards.pdf'), path.join(ROOT, 'lessons', 'cards', 'master.pdf'), path.join(ROOT, 'lessons', 'cards', 'master_digits.pdf')]
-            .filter(f => fs.existsSync(f)).map(pdfText).join('\n').toLowerCase();
+          // the lesson's own cards.pdf holds every card it needs, with no reference to the master set (Tim, 4 Dec)
+          const t = pdfText(path.join(ROOT, 'lessons', slug, 'cards.pdf')).toLowerCase();
+          ok(!/master set|master\.html/.test(t), `${slug}: cards.pdf does not point to the master set`);
           const miss = cardWords(NP).filter(x => !x.split('/').some(y => new RegExp('(^|\\s)' + y.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(\\s|$)').test(t)));
           ok(!miss.length, `${slug}: cards.pdf has every needed card (missing: ${miss.join(', ')})`);
         }
