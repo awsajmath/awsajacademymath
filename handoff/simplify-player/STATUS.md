@@ -60,12 +60,29 @@ Branch `simplify-player` (off main, with `origin/tools-frame` merged in).
    - "I can" now comes from the lesson's objective (studentIntro), not the Title slide: 0 real contradictions left
      (was 3 slides in pk-compare-mass and 1 in pk-compare-amounts). Report: `ican_check.md`.
 
-## Left
-2. Guide (item 2) with Tim's supports design C (tools at the top, SAY / ASK / LOOK FOR, No writing access switch,
-   one line per group from Class setup, More fold): in progress.
+2. **Guide (item 2) + supports option C** (merged from the Guide agent, commit 0826e4a05): `lessons/player/guide3.js` +
+   `guide3.css`. Top to bottom: best tool buttons; SAY / ASK / LOOK FOR (from `lessons/guide3/<slug>.json` first, field by
+   field, else built from the lesson's notes); Supports: No writing access switch (off -> hides into Settings with a note,
+   remembered), "Your groups: ... (change)" (awsaj_class.groups picker + Class setup link) and one ELL / Tier 2-3 line;
+   "More help" holding ALL the original Guide D wording for the slide, unchanged, in the same order; every part pinnable
+   (awsajPlayer:guidePins); Whole guide unchanged. The A+ "Additional supports" tab and support pills are hidden.
+   Counts: `guide_counts.md` (PK4 + G3, 254 lessons: with guide3 nothing missing; notes-only fallback: no ASK 43.6%,
+   no mistake 2.0%). Screenshots `02-guide-*.png` incl. `02-guide-g3-aplus-after-more-pinned.png` (More open, Point and
+   Steps pinned). Test `simplify_guide_test.js` 96/0.
 
-## Tests (step 1)
-See the table at the end (updated after each step).
+## Not done / next (stopped at the coordinator's usage limit, 4 Dec)
+- `guide_tabs_test.js` FAILS (45 FAIL lines): it checks the support pills and the Additional supports tab that option C
+  removes. It needs rewriting for option C.
+- Guide: on slides with several problems the guide3 lines are per slide, so SAY / ASK / LOOK FOR do not change with the
+  picked problem (only the box name does). The No writing access switch shows / hides itself; it does not change the
+  board. At 1366x768 the supports sit partly below the fold (the panel scrolls). guide_counts.md covers PK4 + G3 fully,
+  other grades only a 40-lesson sample.
+- Re-run after the Guide merge: tools_touch_test, tools_aplus_test, nopencil_test, aplus_test, pl1_player_test (not re-run).
+- Remember the Guide panel width across lessons (A+ keeps it per lesson).
+
+## Test results (after the Guide merge, 4 Dec)
+simplify_guide 96/0, simplify_bar 330/0, simplify_coach 125/0, menus_test 110/0; earlier on this branch: simplify_stems
+638/0, simplify_partbar 271/0, lessonlist_test 2879/0, tools_touch 0 failed. guide_tabs_test: fails (see above).
 
 ## Tests that fail on main itself (origin/main, 4 Dec, before any of this branch)
 - `pl1_player_test`: "tool feedback" on pk-1-more, k-count-from-50-to-100, g2-the-3-times-table,
