@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The cubes are not the same size.",
+   "say": "We can compare by counting only when the cubes are the same size.",
    "ask": "Is Jo right?",
    "look_for": {
     "right": "False. The cubes are not the same size, so we cannot compare by counting. Jo's cubes are bigger.",

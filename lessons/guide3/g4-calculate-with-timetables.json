@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count on to 09:00 first.",
+   "say": "Count on to 09:00, then add the extra minutes.",
    "ask": "How long is it from 08:40 to 09:20?",
    "look_for": {
     "right": "False. 08:40 to 09:00 is 20 min, then 20 min: 40 minutes.",
-    "mistake": "Agrees with Omar: writes 80 minutes."
+    "mistake": "Agrees with Omar: subtracts like whole numbers."
    }
   },
   {

@@ -74,8 +74,11 @@ Notes:
 - g2-fractions-and-scales slide 14 (You Do answers), problem 3: the answer text ends with a stray "Choose liter." (looks like a leftover from the problem wording).
 
 ## G4
-40 / 150 lessons done, 794 slides. Checker: 0 failures (--grade g4).
+45 / 150 lessons done, 895 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
+Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
+Lesson answers that look wrong (the guide line gives the right math, so the checker flags these on purpose):
+- g4-decimals-up-to-2-decimal-places slide 12 (We Do 3): "Which number has 5 in the tenths? a) 53 b) 5.3 c) 0.53 d) 0.35". The key says b) 5.3, but in 5.3 the 5 is in the ones; the right choice is c) 0.53. The def (lessons/_kit/defs/g4_decimals_up_to_2_decimal_places.py line 56) and its teacher notes need the fix. Guide line: right "c) 0.53".
 
 ## G5
 In progress: 45 / 135 lessons, 916 slides (alphabetical order; next: g5-equivalent-fractions-on-a-number-line). Checker: 0 failures.

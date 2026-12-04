@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count the shaded squares, not the numbers on top.",
+   "say": "Count the shaded squares on the grid.",
    "ask": "What is 3/10 + 4/100?",
    "look_for": {
     "right": "No. 3/10 + 4/100 = 34/100.",
-    "mistake": "Agrees with Tiny: adds the tops and the bottoms."
+    "mistake": "Agrees with Tiny: writes 7/110."
    }
   },
   {

@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "There are 0 hundreds, so we exchange 1 thousand first.",
+   "say": "There are 0 hundreds, so we exchange 1 thousand for 10 hundreds.",
    "ask": "What is 100 less than 2,062?",
    "look_for": {
     "right": "False. 1,962",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Find the thousands column and add 1 there.",
+   "say": "1,000 lives in the thousands, and 9 thousands and 1 more make 10 thousands.",
    "ask": "Which number is 1,000 more than 49,500?",
    "look_for": {
     "right": "b) 50,500",

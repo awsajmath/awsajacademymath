@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Check each calculation against the shape.",
+   "say": "Find the calculation that splits the shape into 2 rectangles.",
    "ask": "Which calculation finds the area?",
    "look_for": {
     "right": "a) 4 × 9 + 6 × 3",
-    "mistake": "Picks b): uses the full length 10, so a part is counted twice."
+    "mistake": "Picks c) 10 × 9: treats the shape as one big rectangle."
    }
   },
   {

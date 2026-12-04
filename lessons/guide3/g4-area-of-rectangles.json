@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Multiply the length by the width.",
+   "say": "Area is length times width, not length plus width.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Tiny added. 4 × 3 = 12 square cm.",
