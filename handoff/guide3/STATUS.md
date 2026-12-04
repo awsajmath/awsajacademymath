@@ -63,8 +63,8 @@ G3 part B: 21 of 70 done
 
 ## G1
 
-- Lessons done: 119 / 128. Slides written: 2591.
-- Checker (`--grade g1`): 119 lessons, 2591 slides checked: 0 failures
+- Lessons done: 124 / 128. Slides written: 2702.
+- Checker (`--grade g1`): 124 lessons, 2702 slides checked: 0 failures
 - Odd things found so far (lessons not changed; for Tim):
   - Some slides use non-Qatar names (Max, Rosie, Sam, Jack, Kim, Alex, Ben, Ana, Lin, Dora, Ron, Eva, Tommy, Jo, Annie, Kay). The lines use the slide's own names.
   - g1-find-three-quarters slide 12 (We Do 4) and its Extra copy: the choices are labeled A to D but the answer says "b) 6" (lowercase). The lines say "b) 6" as the slide does.
