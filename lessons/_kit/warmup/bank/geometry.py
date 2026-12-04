@@ -4,7 +4,8 @@ Lesson skills follow the G2 lessons' own questions (lessons/_kit/defs/g2_*.py): 
 sides and vertices, polygons on dot paper, 3D shapes by faces, edges and vertices (hidden edges dashed), straw and clay
 ball models, right angles, acute and obtuse angles, quarter, half and three-quarter turns, parallel and perpendicular
 lines, measuring a line with a centimeter ruler. Long-term review (REVIEW) covers the earlier grades: 2D shapes (PK),
-3D shapes (K), position and turns (PK), symmetry (G1).
+3D shapes (K), position and turns (PK), symmetry (G1). The G3 lessons (angles, triangles, quadrilaterals, polygons,
+symmetry, coordinates and translation, the number line to 10,000) are in geometry_g3.py; review on G3 content uses them.
 Question types are adapted from our lessons and from Flashback- and 5-a-day-style questions; numbers, words and drawings
 are our own (geometry_draw.py).
 
@@ -17,6 +18,7 @@ import re
 
 from .. import items as I
 from . import geometry_draw as D
+from . import geometry_g3 as G3
 
 G = I.G_ORDER
 
@@ -38,6 +40,7 @@ SKILLS = {
     'rel': 'the star is above, below or next to the square (K, G1)',
     'symmetry': 'circle the line of symmetry',
 }
+SKILLS.update(G3.SKILLS)
 REVIEW = {'shape2d': 'PK', 'shape3d': 'K', 'position': 'PK', 'symmetry': 'G1'}
 DOMAIN_NAME = {'shape2d': '2D shapes', 'shape3d': '3D shapes', 'position': 'Position and turns', 'symmetry': 'Symmetry'}
 
@@ -107,7 +110,8 @@ def shuffled(rng, xs):
 # ---------------------------------------------------------------- skill from the lesson title
 def skill_of(title, grade):
     t = title.lower()
-    if gi(grade) > gi('G2'): raise NotImplementedError    # G3 to G5: phase 2
+    if grade == 'G3': return G3.skill_of(title)
+    if gi(grade) > gi('G2'): raise NotImplementedError    # G4 and G5: phase 2
     rules = [('symmetr', 'symmetry'), ('parallel', 'parallel'), ('perpendicular', 'parallel'), ('right angle', 'rightangle'),
              ('horizontal', 'hv'), ('vertical', 'hv'),
              ('compare angles', 'acuteobtuse'), ('turns and angles', 'turns'), ('turn', 'turns'), ('measure and draw', 'ruler'),
@@ -127,6 +131,7 @@ def skill_of(title, grade):
 def make(skill, grade, level, rng, title=''):
     sup = level == 'Support'
     t = title.lower()
+    if skill in G3.FN: return G3.make(skill, grade, level, rng, title)
     if skill == 'position': return review('position', grade, level, rng)
     if skill == 'symmetry': return symmetry(grade, level, rng)
     if skill == 'name2d': return name2d(grade, level, rng)
@@ -605,6 +610,9 @@ def symmetry(grade, level, rng):
 def review(domain, grade, level, rng):
     sup = level == 'Support'
     g = gi(grade)
+    if grade == 'G3':                                   # Grade 3 content: the G3 lessons' own skills
+        it = G3.g3_review(domain, level, rng)
+        if it: return it
     if domain == 'shape2d':
         if g <= gi('K'): return name2d(grade, level, rng)
         if g == gi('G1'): return sides2d(grade, 'Support', rng) if sup or rng.random() < .5 else name2d(grade, level, rng)
@@ -710,6 +718,7 @@ def _table_pos(s):
 
 def solve(it):
     sk, c, a, pic = it['skill'], it['calc'], it['answer'], it.get('picture', '')
+    if sk in G3.FN: return G3.solve(it)
     opts = a.get('options', [])
     plain = lambda o: re.sub(r'<[^>]+>', '', o).strip()
     if sk == 'sides2d':
