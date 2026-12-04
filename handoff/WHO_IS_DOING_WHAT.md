@@ -34,6 +34,8 @@ One session per strand, from `handoff/STRAND_ROLLOUT_PROMPTS.md`, on branch `str
 - Read-aloud play button, quality voice or off (16)
 - Regenerate and Practice pages
 
+- Teacher wording for tools (goes with the tool frame branch), for Intervention rung lessons and for support options. Audit first: what exists, what's missing.
+
 Start the fixes for 6, 7, 8, 12 and 15 after the audit reports land.
 
 ## Cloudflare

@@ -70,3 +70,10 @@ Every new warm-up, homework page, weekly quiz, preskills pre-assessment and revi
 - what to do next from the results.
 
 Homework also gets a short, picture-based note for families, with little English.
+
+**Also (Tim, 4 Dec): teacher wording for everything a teacher runs:**
+- Intervention rung lessons and review lessons;
+- every tool, in the collapsible teacher-wording bar the tool frame redesign plans: what to say while modeling with the tool, and "if stuck" prompts;
+- every support option: Additional supports, ELL access, Tier 2-3 access, Concrete/visual access, No-writing access.
+
+Check which of these already have wording, and fill the gaps in the same format.
