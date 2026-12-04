@@ -1,5 +1,5 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G1.G.1",
  "name": "Shape",
  "grade": "G1",
@@ -255,13 +255,13 @@
       "level": "WARN",
       "where": "G1.G.1 Standard",
       "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes a test item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-shape/standard-pre.pdf",
      "key": "g1-shape/standard-pre-key.pdf",
      "pages": 4,
@@ -634,7 +634,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-shape/standard-post.pdf",
      "key": "g1-shape/standard-post-key.pdf",
      "pages": 3,
@@ -1144,13 +1144,13 @@
       "level": "WARN",
       "where": "G1.G.1 Priority",
       "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes a test item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W15) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-shape/priority-pre.pdf",
      "key": "g1-shape/priority-pre-key.pdf",
      "pages": 3,
@@ -1447,7 +1447,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-shape/priority-post.pdf",
      "key": "g1-shape/priority-post-key.pdf",
      "pages": 3,
@@ -1886,13 +1886,13 @@
       "level": "WARN",
       "where": "G1.G.1 Essential",
       "rule": "sampled",
-      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W14) has no problem that makes a test item"
+      "msg": "\"Recognize 2D and 3D shapes\" (G1_Recognise_2D_and_3D_shapes, W14) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g1-shape/essential-pre.pdf",
      "key": "g1-shape/essential-pre-key.pdf",
      "pages": 4,
@@ -2220,7 +2220,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g1-shape/essential-post.pdf",
      "key": "g1-shape/essential-post-key.pdf",
      "pages": 3,

@@ -31,6 +31,10 @@ def clk(h=None, m=0, r=92, hands=True, write=False, shade=None, five=False, hour
     five=True: 5, 10 ... 60 in small blue type round the outside (minutes past).
     arc=("past"|"to"): a labeled arrow round the right (past) or left (to) side.
     hdeg: put the hour hand at this angle instead (a WRONG clock to spot, e.g. the hour hand left on the number)."""
+    if not (shade or five or arc or hour_only or min_only or hdeg is not None) and ticks:   # the one shared clock (Tim, 4 Dec)
+        from clock import clock_svg
+        s = (clock_svg(h if h is not None else 12, m, size=max(200, 2 * r + 16), hands=bool(hands and h is not None)).replace('px" height=', '" height=', 1).replace('px" role=', '" role=', 1))
+        return W(s) if write else nc(s)
     pad = 34 if (five or arc) else 8
     c = r + pad
     b = ""
