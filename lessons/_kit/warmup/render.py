@@ -206,27 +206,33 @@ def row_sizes(facts, size, card_mm):
     return bx, fs
 
 
+def fact_pic_svg(f):
+    """The picture for a quick fact (a count fact's dots, a Support fact's ten frames), or '' for none."""
+    if not (f.get('pic') or f.get('form') == 'count'): return ''
+    from . import items as I
+    p = f.get('pic') or ('dots', int(f['answer']))
+    k = p[0]
+    if k == 'dots': s = I.dot_card(p[1])
+    elif k == 'frame': s = I.svg.ten_frame(p[1], 16)
+    elif k == 'line': s = I.svg.dots(p[1], 5, 11, 28)
+    elif k == 'frame2': s = I.ten_frame_two(p[1], p[2], 16)
+    elif k == 'framex': s = I.ten_frame_cross(p[1], p[2], 16)
+    elif k == 'frames': s = I.frames_row(p[1], 12)
+    elif k == 'frames2': s = I.svg.side_by_side(I.ten_frame_two(p[1], 0, 11), I.ten_frame_two(0, p[2], 11), gap=4)
+    elif k == 'b10': s = I.svg.base10_hto(0, p[1], p[2], s=5)
+    elif k == 'array': s = I.svg.dot_array(p[1], p[2], 6, 15)
+    else: s = ''
+    return s
+
+
 def fact_card(i, f, size, key, card_mm, pich=46, bx=None, fs=None):
     ans = f['answer']
     nd = ndig(ans)
     bx = bx or min(size, (card_mm - 3) / max(nd, 1))
     txt = fact_html(f, bx)
     pic = ''
-    if f.get('pic') or f.get('form') == 'count':
-        from . import items as I
-        p = f.get('pic') or ('dots', int(ans))
-        k = p[0]
-        if k == 'dots': s = I.dot_card(p[1])
-        elif k == 'frame': s = I.svg.ten_frame(p[1], 16)
-        elif k == 'line': s = I.svg.dots(p[1], 5, 11, 28)
-        elif k == 'frame2': s = I.ten_frame_two(p[1], p[2], 16)
-        elif k == 'framex': s = I.ten_frame_cross(p[1], p[2], 16)
-        elif k == 'frames': s = I.frames_row(p[1], 12)
-        elif k == 'frames2': s = I.svg.side_by_side(I.ten_frame_two(p[1], 0, 11), I.ten_frame_two(0, p[2], 11), gap=4)
-        elif k == 'b10': s = I.svg.base10_hto(0, p[1], p[2], s=5)
-        elif k == 'array': s = I.svg.dot_array(p[1], p[2], 6, 15)
-        else: s = ''
-        if s: pic = f'<div class="vis" style="margin:0 0 1mm">{fit_svg(s, card_mm * 3.2, pich * (1.5 if f.get("form") == "count" else 1))}</div>'
+    s = fact_pic_svg(f)
+    if s: pic = f'<div class="vis" style="margin:0 0 1mm">{fit_svg(s, card_mm * 3.2, pich * (1.5 if f.get("form") == "count" else 1))}</div>'
     if fs is None:
         vis_len = len(re.sub(r'<[^>]+>', '', txt or ''))
         fs = min(24, int(card_mm * 3.6 / max(4, vis_len * .52))) if txt else 24
@@ -531,6 +537,8 @@ def _fact_item(n, f, slug, kind):
           'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': line if display == 'sentence' else None,
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
+    svg = fact_pic_svg(f)
+    if svg: it['svg'] = svg
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
