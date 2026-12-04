@@ -391,6 +391,7 @@ async function features(browser, slug, W, H, theme) {
     await p.click('#apViews [data-v=slides]', { timeout: 6000 }); await settle(p);
     // a band tool across views
     const nl = await openFromBox(p, 'numberline');
+    await p.evaluate(id => AwsajAplus.toStage(id), nl); await settle(p);   // tools open as tabs (Tim, 4 Dec); move it out to the stage (⤢)
     ok(nl && (await st(p)).stage === nl, `${label}: number line band`);
     await V('band');
     if (SHOTS && big) await shot(p, `${tag}-${theme}-band`);
@@ -417,6 +418,7 @@ async function features(browser, slug, W, H, theme) {
     await V('after reload');
     // base-ten bundles: a split at the right; drag to the left
     const bu = await openFromBox(p, 'bundles');
+    await p.evaluate(id => AwsajAplus.toStage(id), bu); await settle(p);   // tools open as tabs (Tim, 4 Dec); move it out to the stage (⤢)
     ok(await p.evaluate(id => AwsajAplus.S.stage === id && document.querySelector('#apStage').classList.contains('e-right'), bu), `${label}: base-ten bundles split right`);
     await V('split right');
     if (SHOTS && big) await shot(p, `${tag}-${theme}-split`);
@@ -466,7 +468,11 @@ async function features(browser, slug, W, H, theme) {
     ok(await p.evaluate(() => /closed/.test(document.querySelector('#toast').textContent)), `${label}: a toast says which tool closed`);
     await V('cap');
     if (SHOTS && big) await shot(p, `${tag}-${theme}-five-tools`);
-    // a split beside the problem on a laptop folds the deck to its rail by itself (the problem stays readable); Tidy: open again
+    // a split beside the problem on a laptop folds the deck to its rail by itself (the problem stays readable); Tidy: open again.
+    // Tools open as tabs (Tim, 4 Dec: tools-frame tab dock): show the Guide tab, then put a fresh split on the stage (the
+    // place value chart, ⤢). (A tap on a tab unfolds the deck, so the tab comes first.)
+    await p.click(tabSel('guide')); await settle(p);
+    await p.evaluate(() => { const w = Object.values(AwsajAplus.W).find(x => x.k === 'pvchart'); if (w) AwsajAplus.toStage(w.id); }); await settle(p);
     s = await st(p);
     const split = s.stage && await p.evaluate(() => document.querySelector('#apStage').classList.contains('split'));
     if (split && W <= 1366) ok(s.autoFold && Math.abs(s.deckW - 76) < 2, `${label}: a split on a laptop folds the deck (${s.deckW})`);
@@ -585,6 +591,7 @@ async function gaps(browser, slug, W, H, theme) {
     // a band: the kit number line, as wide as the stage
     await p.evaluate(() => AwsajAplus.openTool({ k: 'numberline' })); await settle(p); await p.waitForTimeout(300);
     const nl = await p.evaluate(() => (Object.values(AwsajAplus.W).find(w => w.k === 'numberline') || {}).id);
+    await p.evaluate(id => AwsajAplus.toStage(id), nl); await settle(p);   // tools open as tabs (Tim, 4 Dec); move it out to the stage (⤢) await p.waitForTimeout(300);
     t = await tkOf(nl); s = await st(p);
     const fr = await p.evaluate(() => AwsajAplus.freeRect());
     ok(t && t.tk && s.stage === nl && t.inHost && !t.zoom && t.w > fr.w * 0.9, `${label}: number line: kit tool in a band as wide as the stage ${JSON.stringify(t)}`);
@@ -622,6 +629,7 @@ async function gaps(browser, slug, W, H, theme) {
     // a split: the kit place value chart beside the problem
     await p.evaluate(() => AwsajAplus.openTool({ k: 'pvchart' })); await settle(p); await p.waitForTimeout(250);
     const pv = await p.evaluate(() => (Object.values(AwsajAplus.W).find(w => w.k === 'pvchart') || {}).id);
+    await p.evaluate(id => AwsajAplus.toStage(id), pv); await settle(p);   // tools open as tabs (Tim, 4 Dec); move it out to the stage (⤢) await p.waitForTimeout(250);
     t = await tkOf(pv);
     ok(t && t.tk && /st-in/.test(t.par) && t.inHost && t.rootIn && !t.zoom, `${label}: place value chart: kit tool in a split ${JSON.stringify(t)}`);
     await V('kit split');
