@@ -78,6 +78,48 @@ function shift(str, p) {
   return out;
 }
 
+// The rounding number line, read from the drawing: the two end labels (the candidates), halfway,
+// the marked number and the arrow position, plus a layout check (nothing cut off or overlapping).
+function readRoundLine(p, n, place, a) {
+  const svg = p.picture, what = 'round: ';
+  if (!ok(/aria-label="rounding number line"/.test(svg), what + 'draws a rounding number line')) return;
+  const vb = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(svg), VW = +vb[1], VH = +vb[2];
+  const texts = [...svg.matchAll(/<text x="([\d.]+)" y="([\d.]+)"[^>]*font-size="([\d.]+)"([^>]*)>([^<]*)<\/text>/g)]
+    .map((m) => ({ x: +m[1], y: +m[2], fs: +m[3], attrs: m[4], t: m[5] }));
+  const wid = (t) => [...t.t].reduce((w, c) => w + (c === ',' ? 0.3 : 0.58), 0) * t.fs;
+  const cand = texts.filter((t) => /data-cand="1"/.test(t.attrs)).sort((u, v) => u.x - v.x);
+  const halfT = texts.filter((t) => /data-half="1"/.test(t.attrs)), nT = texts.filter((t) => /data-n="1"/.test(t.attrs));
+  ok(cand.length === 2, what + 'two end labels');
+  ok(halfT.length === 1 && nT.length === 1, what + 'one halfway label and one marked number');
+  if (cand.length !== 2 || halfT.length !== 1 || nT.length !== 1) return;
+  const lo = num(cand[0].t), hi = num(cand[1].t), half = num(halfT[0].t);
+  ok(hi - lo === place && lo % place === 0, what + 'the ends are the multiples of the place, one place apart');
+  ok(lo <= n && n <= hi, what + 'the number lies between the ends');
+  ok(half * 2 === lo + hi, what + 'halfway is halfway');
+  ok(num(nT[0].t) === n, what + 'the marked number matches the prompt');
+  ok(fmt(a) === cand[0].t || fmt(a) === cand[1].t, what + 'the answer is one of the two ends');
+  ok(/>halfway<\/text>/.test(svg), what + 'the word halfway is shown');
+  // marks: the ends and 9 inner marks, evenly spaced; the red halfway mark sits halfway between the end labels
+  const ticks = [...svg.matchAll(/<line x1="([\d.]+)" y1="([\d.]+)" x2="\1" y2="([\d.]+)" stroke="#222"/g)].map((m) => +m[1]).sort((u, v) => u - v);
+  const hm = /<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+" stroke="#c0392b"[^>]*data-half="1"/.exec(svg);
+  ok(ticks.length === 10 && !!hm, what + '10 equal jumps with a red halfway mark');
+  if (!hm || ticks.length !== 10) return;
+  const all = ticks.concat(+hm[1]).sort((u, v) => u - v), gap = (all[10] - all[0]) / 10;
+  ok(all.every((x, i) => Math.abs(x - (all[0] + i * gap)) < 0.05), what + 'the marks are evenly spaced');
+  ok(Math.abs(all[0] - cand[0].x) < 0.05 && Math.abs(all[10] - cand[1].x) < 0.05 && Math.abs(+hm[1] - halfT[0].x) < 0.05, what + 'labels sit under their marks');
+  const ax = +/<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+" stroke="#e07b00"[^>]*data-arrow="1"/.exec(svg)[1];
+  ok(Math.abs(ax - (all[0] + (n - lo) / (hi - lo) * (all[10] - all[0]))) < 0.05, what + 'the arrow points at the number');
+  const dot = /<circle cx="([\d.]+)"/.exec(svg);
+  ok(dot && Math.abs(+dot[1] - ax) < 0.05, what + 'the dot on the line is at the number');
+  // nothing cut off; the labels on one row never overlap
+  ok(texts.every((t) => t.x - wid(t) / 2 >= 0 && t.x + wid(t) / 2 <= VW && t.y - t.fs * 0.8 >= 0 && t.y + t.fs * 0.25 <= VH), what + 'no label is cut off');
+  const row = cand.concat(halfT).sort((u, v) => u.x - v.x);
+  ok(row.every((t, i) => i === 0 || row[i - 1].x + wid(row[i - 1]) / 2 + 8 <= t.x - wid(t) / 2), what + 'the labels under the line never overlap');
+  const box = /<rect x="([\d.-]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/.exec(svg);
+  ok(+box[1] >= 0 && +box[1] + +box[3] <= VW && ax > +box[1] && ax < +box[1] + +box[3], what + 'the number box is inside the picture, above the arrow');
+  ok(wid(nT[0]) + 8 <= +box[3], what + 'the number fits in its box');
+}
+
 // ---------------------------------------------------------- independent solvers
 // Each returns { answer: [strings], score: [difficulty tuple] }
 const FAMILY_PARAMS = {};
@@ -148,6 +190,7 @@ const solve = {
   round(p) {
     const m = /^Round ([\d,]+) to the nearest ([\d,]+)\.$/.exec(p.prompt), n = num(m[1]), place = num(m[2]);
     const below = n % place, down = n - below, a = below * 2 >= place ? down + place : down;
+    readRoundLine(p, n, place, a);
     const dd = Math.floor(below / (place / 10));
     const kind = dd === 5 && Math.floor(n / place) % 10 !== 9 ? 1 : (a !== down && Math.floor(n / place) % 10 === 9 ? 2 : 0);
     return { answer: [fmt(a)], score: [digits(n), kind] };
@@ -267,7 +310,12 @@ function checkProblem(p, what) {
   // no answer in the student page text
   const text = R.studentText(p);
   const toks = (text.match(/\d[\d,.]*\d|\d/g) || []).map((x) => x.replace(/,/g, ''));
-  if (p.type === 'order') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
+  if (p.type === 'round') {
+    // the two end labels are the candidates (like the lessons); without them the answer must not be on the page
+    const rest = R.studentText(Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-cand="1"[^>]*>[^<]*<\/text>/g, '') }));
+    const rt = (rest.match(/\d[\d,.]*\d|\d/g) || []).map((x) => x.replace(/,/g, ''));
+    ok(!s.answer.some((a) => rt.includes(a.replace(/,/g, ''))), what + ': answer not on the student page (beyond the two end candidates)');
+  } else if (p.type === 'order') ok(text.replace(/\s+/g, ' ').indexOf(p.answer) < 0, what + ': answer not on the student page');
   else if (p.type !== 'compare') ok(!s.answer.some((a) => toks.includes(a.replace(/,/g, ''))), what + ': answer not on the student page');
   else ok(!/[<>=]/.test(p.frame), what + ': answer not on the student page');
   // steps: short, numbered, the last one gives the answer
