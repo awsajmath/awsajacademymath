@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-show-measurement-data-on-a-line-plot",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-show-measurement-data-on-a-line-plot/warmup-core.json",
+    "support": "lessons/papers/g2-show-measurement-data-on-a-line-plot/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-show-measurement-data-on-a-line-plot/homework-core.json",
+    "support": "lessons/papers/g2-show-measurement-data-on-a-line-plot/homework-support.json"
+   }
+  }
+ ]
+}

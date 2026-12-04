@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-reasoning-about-multiplication",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-reasoning-about-multiplication/warmup-core.json",
+    "support": "lessons/papers/g2-reasoning-about-multiplication/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-reasoning-about-multiplication/homework-core.json",
+    "support": "lessons/papers/g2-reasoning-about-multiplication/homework-support.json"
+   }
+  }
+ ]
+}

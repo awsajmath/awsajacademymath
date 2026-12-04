@@ -345,7 +345,7 @@ def card_html(n, it, size, key, w_mm, h_px=150, box_aspect=1.6):
     q = f'<div class="q">{esc(it["prompt"])}</div>' if t != 'sign' else ''
     pic = ''
     if it.get('picture'):
-        if it['skill'] == 'time': ph, pw = h_px * 1.35, maxw * .62
+        if it['skill'] == 'time' or 'class="aclock"' in it['picture']: ph, pw = h_px * 1.35, maxw * .62
         elif it['skill'] == 'shape': ph, pw = h_px * .75, maxw * .6
         else: ph, pw = h_px * .8, maxw * .92
         pic = f'<div class="vis">{fit_svg(it["picture"], pw, ph)}</div>'
@@ -364,7 +364,7 @@ def card_html(n, it, size, key, w_mm, h_px=150, box_aspect=1.6):
             for i, o in enumerate(a['options']):
                 o2 = fit_svg(o, (maxw - 26 * len(a['options'])) / len(a['options']), h_px * .7) if str(o).startswith('<svg') else o
                 cells += f'<div class="{"ok" if key and i == a["right"] else ""}">{o2}</div>'
-            body = q + pic + f'<div class="circ">{cells}</div>'
+            body = q + pic + f'<div class="circ{" stack" if a.get("stack") else ""}">{cells}</div>'
     elif t == 'sign':
         L, R = (f'{x:,}' if isinstance(x, int) else esc(x) for x in (a['left'], a['right_n']))
         body = f'<div class="q">{esc(it.get("prompt") or "Write <, > or =.")}</div>' + pic + f'<div class="sign">{L} <span>{esc(a["value"]) if key else ""}</span> {R}</div>'

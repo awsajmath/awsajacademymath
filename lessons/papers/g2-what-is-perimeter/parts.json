@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-what-is-perimeter",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-what-is-perimeter/warmup-core.json",
+    "support": "lessons/papers/g2-what-is-perimeter/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-what-is-perimeter/homework-core.json",
+    "support": "lessons/papers/g2-what-is-perimeter/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-make-connections",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-make-connections/warmup-core.json",
+    "support": "lessons/papers/g2-make-connections/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-make-connections/homework-core.json",
+    "support": "lessons/papers/g2-make-connections/homework-support.json"
+   }
+  }
+ ]
+}
