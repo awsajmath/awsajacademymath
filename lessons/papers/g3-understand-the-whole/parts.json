@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-understand-the-whole",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-understand-the-whole/warmup-core.json",
+    "support": "lessons/papers/g3-understand-the-whole/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-understand-the-whole/homework-core.json",
+    "support": "lessons/papers/g3-understand-the-whole/homework-support.json"
+   }
+  }
+ ]
+}

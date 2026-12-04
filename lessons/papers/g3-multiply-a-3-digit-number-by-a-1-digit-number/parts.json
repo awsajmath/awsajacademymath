@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-multiply-a-3-digit-number-by-a-1-digit-number",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-multiply-a-3-digit-number-by-a-1-digit-number/warmup-core.json",
+    "support": "lessons/papers/g3-multiply-a-3-digit-number-by-a-1-digit-number/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-multiply-a-3-digit-number-by-a-1-digit-number/homework-core.json",
+    "support": "lessons/papers/g3-multiply-a-3-digit-number-by-a-1-digit-number/homework-support.json"
+   }
+  }
+ ]
+}
