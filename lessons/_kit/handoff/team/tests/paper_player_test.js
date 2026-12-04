@@ -188,6 +188,36 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(w.length === 2 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
     await ctx.close();
   }
+  { // small grids, graphs and charts (Tim, 4 Dec, mockup C, question left): question and boxes left, drawing right at
+    // the card's height; x axis blue, y axis red; coordinate boxes blue (x across) and red (y up); labels big, not touching
+    const G = 'lessons/paper/?src=lessons/paper/samples/g5-grids-and-charts.json';
+    for (const key of [false, true]) {
+      const p = await open(b, G + (key ? '&view=key' : '') + '&layout=aplus');
+      await p.keyboard.press('ArrowRight'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(700);
+      const r = await p.evaluate(() => { const S = document.querySelector('#stage section.on'), c = S.querySelector('.pp-card.pp-side'); if (!c) return null;
+        const f = c.querySelector('.pp-fig').getBoundingClientRect(), q = c.querySelector('.pp-ch').getBoundingClientRect(), a = c.querySelector('.pp-aline').getBoundingClientRect(), cr = c.getBoundingClientRect();
+        const ax = [...c.querySelectorAll('.pp-fig line')].map(l => l.getAttribute('stroke'));
+        const L = [...c.querySelectorAll('text.pp-axl')].filter(t => /^\d+$/.test(t.textContent.trim())).map(t => { const b = t.getBoundingClientRect(), k = 0.22 * b.height;      // the glyphs, not the line box
+          return { left: b.left, right: b.right, top: b.top + k, bottom: b.bottom - k, height: b.height }; });
+        const touch = L.some((x, i) => L.some((y, j) => j > i && x.left < y.right - 1 && y.left < x.right - 1 && x.top < y.bottom - 1 && y.top < x.bottom - 1));
+        const d = c.querySelector('.pp-box i'), dpx = parseFloat(getComputedStyle(d).fontSize) * document.getElementById('stage').getBoundingClientRect().width / 1600;
+        return { left: q.right <= f.left + 2 && a.right <= f.left + 2, tall: f.height > 0.7 * cr.height, blue: ax.includes('#1565C0'), red: ax.includes('#D32F2F'),
+          x: !!c.querySelector('.pp-x .pp-box') && /x across/.test(c.textContent), y: !!c.querySelector('.pp-y .pp-box') && /y up/.test(c.textContent),
+          oneLine: c.querySelector('.pp-x').getBoundingClientRect().top === c.querySelector('.pp-y').getBoundingClientRect().top, touch,
+          big: Math.min(...L.map(x => x.height)) >= 0.75 * dpx || key }; });
+      ok(r && r.left && r.tall && r.blue && r.red && r.x && r.y && r.oneLine && !r.touch && r.big, `grid card ${key ? 'key' : 'student'} slide: question left, grid right and tall, x blue / y red, boxes "x across" / "y up" on one line, labels big and apart ${JSON.stringify(r)}`);
+      if (!key) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(500);
+        ok(await p.evaluate(() => !!document.querySelector('#stage section.on .pp-card.pp-side')), 'a tally chart card is laid out question-left too'); }
+      ok(!p.errs.length, `grid card: no console errors ${JSON.stringify(p.errs.slice(0, 3))}`);
+      await p.context().close();
+    }
+    const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
+    await q.goto(BASE + G + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
+    const pr = await q.evaluate(() => ({ side: document.querySelectorAll('.page .pp-card.pp-side').length, pages: document.querySelectorAll('.page').length,
+      xy: !!document.querySelector('.page .pp-x') && !!document.querySelector('.page .pp-y') }));
+    ok(pr.side === 2 && pr.pages === 1 && pr.xy, `grid card print: question-left cards, coordinate boxes, one page ${JSON.stringify(pr)}`);
+    await ctx.close();
+  }
   { // homework (Tim, 4 Dec, decision 7): the answers upside down in a strip at the bottom of the student paper, not on the key
     const H = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json&print=sheet.html';
     const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/papers/g2-compare-numbers-to-1000/homework-core.json'), 'utf8'));
