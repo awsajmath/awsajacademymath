@@ -1,5 +1,7 @@
 # Warm-up and homework: audit and design (4 Dec)
 
+> **Update, 4 Dec (after Tim's decisions):** the Counting and Place Value pilot is built. See section 11, "Pilot build", at the end. Tim's answers to the 10 decisions are in `handoff/SPED_ELL_DECISIONS.md` on main. The G4 and G5 fluency columns in C3b were replaced by the from-the-beginning sequences in `lessons/_kit/warmup/fluency.py`.
+
 Report and mockups only. No lesson file was changed. The mockups follow `handoff/DESIGN_RULES.md`.
 
 This version includes Tim's decisions from 4 Dec (now in `handoff/SPED_ELL_DECISIONS.md` on main):
@@ -565,3 +567,72 @@ Lesson *Compare numbers to 1,000*, G2 week 3. The full table is on page 6 of eac
 10. **Pilot order:** G2.NBT.1 and its rungs first.
 11. **Answer-box style:** the mockups use the joined box (Option 2) from DESIGN_RULES 1.
 12. **Rule check:** "Which is longer?" with pencils side by side (DESIGN_RULES 2, circle in place). For lengths, pencils one above the other with their ends lined up compare better. The rung mockup follows the rule as written; Tim may want an exception for length.
+
+---
+
+## 11. Pilot build: Counting and Place Value (4 Dec, after Tim's decisions)
+
+### What is built (branch `warmup-audit`; no lesson file changed)
+
+**`lessons/_kit/warmup/`:** a new engine. It replaces `spaced.py`, which is left untouched and unused.
+- **`fluency.py`** and **`fluency_ss.json`:** the fluency scope and sequence for PK4 to G5, by school week.
+  - K to G3 follow the Bee calendars.
+  - PK4, G4 and G5 are the approved drafts. **G4 and G5 start from the beginning:** bonds and addition, then subtraction, then × and ÷, then ×/÷ by 10 and 100. Division facts are written **three ways, mixed**: 12 ÷ 3, the fraction bar, and the long division bracket.
+  - `quick_facts()` builds the row (Core 6, Support 4): about half the current step (already taught; on Monday that means last week's step), the rest spaced at 1, 2, 4, 8 and 16 weeks back plus last year's facts. At most 3 current-step facts on Core and 2 on Support. Revisit weeks are all review.
+  - The teacher can set a lower fluency level (another grade's sequence).
+  - Core shows numbers only. Support adds a picture that shows the numbers.
+- **`data.py`:** the calendars for **all 3 pacings**.
+  - `taught_before()` is a step taught before this lesson in **every** pacing that has it (the pacings reorder steps).
+  - It covers the CPV unit steps and rung steps: 147 lessons, all matched to a pacing week.
+- **`items.py`:** structured question generators (prompt, picture as SVG, answer, choices, read-aloud, mistakes, teacher SAY and "if stuck").
+  - **11 CPV skills,** picked from the lesson title: how many, compose, 1/10/100 more or less, compare, order, number line, count on, partition, round, × powers of 10, odd one out.
+  - **6 other domains** for long-term recall: time, shape, length, half, add and subtract, arrays.
+  - "Which is longer?" is lined up on Support and the easier grades, and offset on Core (decision 10).
+- **`scheduler.py`:** per lesson and level.
+  - **Warm-up:** Quick facts, then recent lesson, earlier this year (another strand when possible, otherwise the end of last year), an earlier year in another domain, and today's prerequisite (the old Check, decision 4).
+  - **Homework:** Facts (Core 8, Support 6), This year (today, recent, prerequisite) and Before (Core 3, Support 2, different domains).
+  - Everything is seeded by slug, so the output is stable.
+- **`render.py`:** for each lesson, `handoff/warmup-audit/pilot/papers/<slug>/` gets:
+  - `warmup.html` and `homework.html`, each with 6 pages: Core, Support, Core key, Support key, teacher wording, sources and mistakes;
+  - `warmup.json` and `homework.json` with the items for the lesson player.
+  - It also writes `pilot/index.html`, the button mockup.
+- **`pilot/check_pages.js`:** an overflow check on every paper. The final run: **294 papers, 0 problems.**
+
+**Rules applied:**
+- joined dashed digit boxes at the grade size, shrunk only to keep a fact row on one line;
+- numbering runs straight through;
+- circle-in-place for compared things, A/B/C only for times;
+- the focus picture is big and centered;
+- **no grade printed** on student pages (decision 8): the same paper serves the class and the rung, and the boxes follow the lesson's level;
+- no strand tags on student pages;
+- the full warm-up on quiz day (decision 5);
+- no Arabic line, and answers upside down on the homework (decision 7).
+
+### Run it
+```
+cd lessons/_kit
+python3 -m warmup.fluency        # writes fluency_ss.json
+python3 -m warmup.render         # all 147 CPV lessons (about 2 s), or: python3 -m warmup.render <slug> ...
+cd ../../handoff/warmup-audit/pilot && NODE_PATH=$(npm root -g) node check_pages.js papers
+```
+
+### Screenshots (`pilot/screens/`)
+For each sample, page 1 is Core, page 2 is Support and page 5 is the teacher page:
+- `g2-compare-numbers-to-1000-warmup-*` and `-homework-*`;
+- `k-compare-numbers-to-20-*` (a K rung step of G2.NBT.1);
+- `pk-compare-numbers-to-10-*`;
+- `g4-round-within-100000-*`;
+- `g5-powers-of-10-*` (division three ways in the Quick facts row);
+- `index.png` (the buttons).
+
+### Limits and next steps
+- **Item variety:** each CPV skill is one generator with number ranges by grade and level. They are correct and stable, but plainer than the lesson problems.
+  - **Next:** pull the lesson's own exit-ticket and You Do items in as sister items (the existing guides and pictures come with them).
+- **The `reserved` flag is not enforced yet,** because the Weekly quiz and Preskills items don't exist as data yet. Add it when they do.
+- **The item JSON is a draft.** `handoff/assessment-player/PAPER_ITEM_FORMAT.md` had not been pushed when this was built. Match it when it lands.
+- **Answer boxes are drawn locally** in `render.py`, Option 2 style. Swap in the shared component from `answer-boxes-joined` once it's merged.
+- **PK and K homework:** 6 (Core) or 4 (Support) facts in one row, not 8 or 6. With 2 cm boxes and pictures, 8 + 3 + 3 doesn't fit one page. **Tim to confirm.**
+- **Fluency week:** the static papers use the lesson's Standard week. Once wired to the site, the row follows the school week of the print date (decision 2).
+- **Fluency step contents** come from the Bee calendar block names; the step decks weren't opened. Check a few against the decks.
+- **Teacher wording** is template-based per skill, in the lesson labels (STUDENTS / SAY / DO / WATCH FOR / ELL / TIER 2).
+- **Site wiring** (lesson row tiles, player Contents and Print entries) is left for later, as asked. `pilot/index.html` shows where the buttons go.
