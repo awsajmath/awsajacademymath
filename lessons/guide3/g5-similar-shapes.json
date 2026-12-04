@@ -1,0 +1,167 @@
+{
+ "slug": "g5-similar-shapes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we check if 2 shapes are similar and find a missing side.",
+   "ask": "What does similar mean?",
+   "look_for": {
+    "right": "The same shape, and every side × the same number.",
+    "mistake": "Thinks any 2 rectangles are similar."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 360 − 90 − 90 − 100?",
+   "look_for": {
+    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
+    "mistake": "Writing 4,600 for box 2."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1 quarter + 2 quarters?",
+   "look_for": {
+    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
+    "mistake": "Writing 3 eighths: adds the denominators."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 5 × 2?",
+   "look_for": {
+    "right": "A: 10 cm · B: 2 · C: 3",
+    "mistake": "Writing 3 for B: finds 6 − 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What times 3 makes 6?",
+   "look_for": {
+    "right": "A: 10 cm · B: 2 · C: 3",
+    "mistake": "Writing 7 cm for A: adds 2."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Every side is multiplied by the same scale factor.",
+   "ask": "Is 6 by 4 similar to 3 by 2?",
+   "look_for": {
+    "right": "Yes: 3 × 2 = 6 and 2 × 2 = 4.",
+    "mistake": "Adds the same number to each side."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Compare the matching sides.",
+   "ask": "What times 3 makes 6, and what times 2 makes 4?",
+   "look_for": {
+    "right": "similar · 2",
+    "mistake": "Writing 3 for the scale factor: finds 6 − 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Match each side of A to a side of B.",
+   "ask": "What is the scale factor from 4 cm to 8 cm?",
+   "look_for": {
+    "right": "10 cm",
+    "mistake": "Writing 9 cm: adds 4 to 5."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find the scale factor from 10 cm to 5 cm.",
+   "ask": "What is half of 6 cm?",
+   "look_for": {
+    "right": "3 cm",
+    "mistake": "Writing 1 cm: takes away 5."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Check both sides of each rectangle.",
+   "ask": "Which rectangle has both sides × the same number?",
+   "look_for": {
+    "right": "B",
+    "mistake": "Choosing the rectangle with only one side changed."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Turning a shape does not change its sides.",
+   "ask": "Are both sides of A × 2?",
+   "look_for": {
+    "right": "False. 3 × 2 = 6 and 2 × 2 = 4. Every side × 2. Turning does not change it.",
+    "mistake": "Saying True because B is turned."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Adding is not the same as multiplying.",
+   "ask": "What is 4 × 2?",
+   "look_for": {
+    "right": "No. 2 was added to each side. 4 × 2 = 8, not 6.",
+    "mistake": "Saying Yes: 2 more on each side."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Every side must be × the same number.",
+   "ask": "Which triangle has every side × 2?",
+   "look_for": {
+    "right": "a) 4, 6, 8 cm",
+    "mistake": "Choosing b): 2 added to each side."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What times 4 makes 8?",
+   "look_for": {
+    "right": "1: 2 · 2: Similar · 3: Not similar · 4: 12 cm and 6 cm · 5: 4 by 6, 6 by 9 and 10 by 15 · 6: 40 cm (B is 12 cm by 8 cm)",
+    "mistake": "Writing 10 cm for 6: finds the perimeter of A only."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 3 cm by 4 cm similar to 2 cm by 3 cm?",
+   "look_for": {
+    "right": "1: 2 · 2: Similar · 3: Not similar · 4: 12 cm and 6 cm · 5: 4 by 6, 6 by 9 and 10 by 15 · 6: 40 cm (B is 12 cm by 8 cm)",
+    "mistake": "Circling 3 by 4 for 5: 1 added to each side."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the scale factor from 4 cm to 12 cm?",
+   "look_for": {
+    "right": "1: Yes · 2 · 2: 18 cm (scale factor 3)",
+    "mistake": "Writing 14 cm for 2: adds 8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "B is smaller, so the scale factor is a half.",
+   "ask": "What is half of 8 cm?",
+   "look_for": {
+    "right": "y = 4 cm, z = 5 cm",
+    "mistake": "Writing y = 5 cm: takes away 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Every side of a square is the same length.",
+   "ask": "If one side of a square is × 3, what are the others?",
+   "look_for": {
+    "right": "Yes. same",
+    "mistake": "Saying No because squares have different sizes."
+   }
+  }
+ ]
+}
