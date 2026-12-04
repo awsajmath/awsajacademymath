@@ -65,13 +65,16 @@ def blocks_body(x, n, s=13, add=0, take=0):
         b += _rod(x, y0, s, ROD if i < t else ADD, t - tt <= i < t)
         x += s + 6
     if t + at: x += 8
-    for k, (n_, col) in enumerate(((o, CUBE), (ao, ADD))):     # cubes in columns of 5, from the bottom; added ones apart
+    groups = ((o - to, CUBE, False), (to, CUBE, True), (ao, ADD, False))
+    first = True
+    for n_, col, xd in groups:                                  # cubes in columns of 5, from the bottom: kept, crossed, added
         if not n_: continue
-        if k and o: x += 6
+        if not first: x += 6
+        first = False
         for i in range(n_):
             cx = x + (i // 5) * (s + 6)
             cy = y0 + 10 * s - (i % 5 + 1) * (s + 6) + 6
-            b += _cube(cx, cy, s, col, k == 0 and o - to <= i < o)
+            b += _cube(cx, cy, s, col, xd)
         x += ((n_ + 4) // 5) * (s + 6)
     return b, x
 
@@ -120,9 +123,13 @@ def counters_sum(groups, op='+', take=0, r=30):
             cx = x + r + (i % per) * d
             cy = 6 + r + (i // per) * d
             crossed = gi == 0 and i >= k - take
-            b += (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#3f9b3a" stroke="{INK}" stroke-width="2" data-v="100"'
-                  + (' data-x="1"' if crossed else '') + '/>' + text(cx, cy + 8, '100', 22, '#fff'))
-            if crossed: b += cross(cx - r * .75, cy - r * .75, r * 1.5, r * 1.5)
+            b += (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{"#b9dcb6" if crossed else "#3f9b3a"}" stroke="{INK}" stroke-width="2" data-v="100"'
+                  + (' data-x="1"' if crossed else '') + '/>')
+            if crossed:                                    # pale counter, the X behind a dark label: 100 still reads
+                b += cross(cx - r * .75, cy - r * .75, r * 1.5, r * 1.5)
+                b += text(cx, cy + 8, '100', 22, INK).replace('<text ', '<text stroke="#fff" stroke-width="5" paint-order="stroke" ', 1)
+            else:
+                b += text(cx, cy + 8, '100', 22, '#fff')
         x += cols * d + 4
     return svg(x + 4, H, b)
 
@@ -170,7 +177,7 @@ def jump_line(marks, jumps, unknown=None, tick=1, w=340, fs=28, labels=True):
     last_x, row, bottom = -1e9, 0, y
     for v in sorted(marks):
         lw = fs * .62 * max(2, len(f'{v:,}')) + (16 if v == unknown else 4)
-        row = 1 if X(v) - lw / 2 < last_x + 6 and row == 0 else 0
+        row = 1 if X(v) - lw / 2 < last_x + 14 and row == 0 else 0
         ty = y + 18 + row * (fs * 1.6)
         if row: b += f'<line x1="{X(v):.1f}" y1="{y + 14}" x2="{X(v):.1f}" y2="{ty - 2:.1f}" stroke="#888" stroke-width="1.5"/>'
         if v == unknown:

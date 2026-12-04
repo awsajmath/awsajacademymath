@@ -62,6 +62,7 @@ GIRLS = ['Mariam', 'Fatima', 'Noor', 'Aisha', 'Salma']
 BOYS = ['Ahmed', 'Khalid', 'Hamad', 'Omar', 'Yousef']
 THINGS = ['stickers', 'beads', 'marbles', 'pencils', 'dates', 'shells']
 MINUS = '−'
+NBSP = '\u00a0'                                     # keeps a number sentence on one line ("70 − 10 =")
 
 
 def skill_of(title, grade):
@@ -195,7 +196,7 @@ COLUMN = {   # skill: (op, Core (nd a, nd b, exchanges), Support (nd a, nd b, ex
     'subnox': ('-', [(3, 3, set())], (2, 2, set(), None)),
     'subx10': ('-', [(3, 3, {'o'})], (2, 2, {'o'}, None)),
     'subx100': ('-', [(3, 3, {'t'}), (3, 3, {'o', 't'})], (3, 2, {'t'}, (101, 199))),
-    'sub23': ('-', [(3, 2, set()), (3, 2, {'o'}), (3, 2, {'t'})], (3, 2, set(), (101, 299))),
+    'sub23': ('-', [(3, 2, set()), (3, 2, {'o'}), (3, 2, {'t'})], (3, 2, set(), (101, 199))),
 }
 
 
@@ -399,13 +400,13 @@ def bonds(skill, grade, level, rng):
                  S(f'The answer is {w if add else x} tens.', str(w if add else x))]
         read = f'{a} tens {"plus" if add else "minus"} {b} tens equals how many tens?'
     else:
-        prompt = f'Use {fact}. {q} ='
+        prompt = f'Use {fact.replace(" ", NBSP)}. {(q + " =").replace(" ", NBSP)}'
+        read = f'Use {fact}. {q} ='.replace(' + ', ' plus ').replace(f' {MINUS} ', ' minus ').replace(' =', ' equals')
         ans = dig(r)
         unit = 'tens' if m == 10 else 'hundreds'
         steps = [S('Find the fact you know.', fact),
                  S(f'Use it with {unit}.', f'{x if add else w} {unit} {sgn("+" if add else "-")} {y} {unit} = {r // m} {unit}'),
                  S(f'{q} = {r}.', str(r))]
-        read = None
     other = r * 10 if m == 10 else r // 10
     return mk(skill, grade, level, prompt, ans, pic, calc,
               mistakes=f'{w if add else x}: wrote the fact, not the {"tens" if m == 10 else "hundreds"}; {other}: one zero too many or too few.',
@@ -581,7 +582,8 @@ def decide(skill, grade, level, rng):
                   tier2='Draw a bar model first: is the whole known or not?')
     if not s and v < .55:
         opts = [I.big('+', 44), I.big(MINUS, 44)]
-        return mk(skill, grade, level, f'{story} {q} Circle + or {MINUS}.', {'type': 'circle', 'options': opts, 'right': 0 if add else 1}, '',
+        short = f'{a} {th}, then {b} more.' if add else f'{a} {th}. {b} are lost.'
+        return mk(skill, grade, level, f'{short} Circle + or {MINUS}.', {'type': 'circle', 'options': opts, 'right': 0 if add else 1}, '',
                   dict(calc, circle=True), mistakes=f'{"−" if add else "+"}: did not think about more or fewer.',
                   say='Do we put together (add) or take away (subtract)?',
                   steps=[S('Read the story. ' + ('They join: more.' if add else 'Some go: fewer.'), ''),
