@@ -51,12 +51,12 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Order the dominoes: fewer than 9, 9, more than 9.",
-             svg=stack(side(domino(4, 5, s=64), domino(5, 5, s=64), domino(3, 3, s=64), domino(5, 4, s=64), gap=22),
+             svg=stack(side(domino(4, 5, s=64), domino(5, 5, s=64), domino(3, 3, s=64), gap=30),
                        side(caption(F(drawspace(150, 70)), "fewer than 9", fs=22), caption(F(drawspace(150, 70)), "9 spots", fs=22),
                             caption(F(drawspace(150, 70)), "more than 9", fs=22), gap=24), gap=30),
-             a="fewer than 9: 3 and 3 (6); 9 spots: 4 and 5, 5 and 4; more than 9: 5 and 5 (10)",
+             a="fewer than 9: 3 and 3 (6); 9 spots: 4 and 5; more than 9: 5 and 5 (10)",
              notes="Children count the spots on each domino. ASK: 'Is it 9? Fewer than 9? More than 9?' A child moves each domino into a box. "
-                   "SAY: '6 is fewer than 9. 10 is more than 9.' Point out that 4 and 5 and 5 and 4 both make 9."),
+                   "SAY: '6 is fewer than 9. 10 is more than 9. 4 and 5 is 9.'"),
         dict(prompt="Find the ten frame with more.", svg=side(F(tenframe(10, s=62)), F(tenframe(9, s=62)), gap=50),
              a="the full ten frame: 10 is more than 9",
              notes="ASK: 'Which has more? How do you know?' A child points to the empty box: 'This one has a gap. It has 9. The full one has 10.' "
@@ -66,7 +66,7 @@ L = dict(
              a="Book B: 8 votes is more than 6 votes",
              notes="Each child puts a cube on the book they like. Build a cube tower for each book and stand them side by side. "
                    "ASK: 'Which tower is taller? Which book has more votes?' Count each tower: 6 and 8. '8 is more than 6.'"),
-        dict(prompt="Find who has more buttons.", svg=stack(caption(F(tenframe(7, s=50, col=PUR)), "Mariam", fs=26), caption(F(tenframe(7, s=50, col=GRN)), "Hamad", fs=26), gap=20),
+        dict(prompt="Who has more buttons, or is it the same?", svg=stack(caption(F(tenframe(7, s=50, col=PUR)), "Mariam", fs=26), caption(F(tenframe(7, s=50, col=GRN)), "Hamad", fs=26), gap=20),
              a="They have the same: 7 and 7",
              notes="Grab a handful of buttons and put them on a ten frame; a partner does the same. ASK: 'Who has more?' "
                    "Match the rows one to one: 'None left over. Mariam and Hamad have the same number.'"),
@@ -247,7 +247,7 @@ _add26(L, {
                   "“6 here and 3 here. 9 in all.”", [TF(6, 3), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [6, 3]}])),
     ],
     "wedo": [
-        (None, _S(["Make each domino with counters on a ten frame.", "Count: 9, 10, 6, 9.", "Put each on the floor track: before 9, on 9, or after 9."],
+        (None, _S(["Make each domino with counters on a ten frame.", "Count: 9, 10, 6.", "Put each on the floor track: before 9, on 9, or after 9."],
                   ["Point to 9 on the track.", "Before 9 is fewer. After 9 is more."], "“6 is fewer than 9. 10 is more than 9.”",
                   [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9}, TF(9)])),
         (None, _S(["Fill one ten frame. Put 9 on the other.", "Match the rows: 1 box has no partner."], ["Draw both frames.", "Ring the empty box."],
@@ -367,10 +367,12 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me what you see.', frame='There are 6 here and 3 here. There are ___ dots in all.', correct_when='Says it (or points while the adult says it): “There are 6 here and 3 here. There are 9 dots in all.”', tool={'k': 'tenframe', 'count': 6, 'count2': 3, 'frames': 2}),
     ],
     "wedo": [
-        dict(mode='build', prompt='Order the dominoes: fewer than 9, 9, more than 9.', correct_when='Builds it: fewer than 9: 3 and 3 (6); 9 spots: 4 and 5, 5 and 4; more than 9: 5 and 5 (10)', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 9}),
+        dict(mode='sort', prompt='Put each domino in its box.', groups={'fewer than 9': ['3 and 3'], '9 spots': ['4 and 5'], 'more than 9': ['5 and 5']},
+             pics={'3 and 3': domino(3, 3, s=64), '4 and 5': domino(4, 5, s=64), '5 and 5': domino(5, 5, s=64)},
+             correct_when='Sorts it: fewer than 9: 3 and 3 (6); 9 spots: 4 and 5; more than 9: 5 and 5 (10)', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 9}),
         dict(mode='point', prompt='Point to the ten frame with more.', correct_when='Points to the full ten frame: 10 is more than 9', tool={'k': 'tenframe', 'count': 10, 'count2': 9, 'frames': 2}),
         dict(mode='point', prompt='Point to the book with more votes.', correct_when='Points to Book B: 8 votes is more than 6 votes', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'Book A', 'len': 6, 'color': 'blue'}, {'name': 'Book B', 'len': 8, 'color': 'red'}], 'unit': 'cubes', 'units': True}),
-        dict(mode='point', prompt='Point to who has more buttons.', correct_when='Points to They have the same: 7 and 7', tool={'k': 'matchline', 'a': 7, 'b': 7, 'kind_a': 'button', 'kind_b': 'button'}),
+        dict(mode='tap', card='word', prompt='Who has more buttons, or is it the same?', choices=['Mariam', 'Hamad', 'the same'], answer='the same', correct_when='Taps “the same”: 7 and 7', tool={'k': 'matchline', 'a': 7, 'b': 7, 'kind_a': 'button', 'kind_b': 'button'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the group with more.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the balls (top row): 9 is more than 6', tool={'k': 'matchline', 'a': 9, 'b': 6, 'kind_a': 'ball', 'kind_b': 'car', 'spread': 'tricky'}),
