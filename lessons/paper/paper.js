@@ -454,7 +454,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-pr{font:700 var(--pf) Andika,sans-serif;line-height:1.2;padding-top:.5mm}
 .knote{font:700 10pt Lexend,sans-serif;color:#C62828}
 .pp-fig{flex:0 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.pp-fig svg{width:100%;height:100%;display:block}
+.pp-fig > svg{width:100%;height:100%;display:block}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
 .pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:1mm;margin-left:1.5mm;vertical-align:middle}.pp-fbox b{display:block;width:100%;border-top:.6mm solid #111}
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
@@ -468,9 +468,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
 .pp-circle{flex-wrap:wrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
-.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}
-.pp-circle.pcx.p2{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:2mm 3mm}.pp-circle.p2 .pp-chsvg svg{height:calc((var(--fh) - (var(--r) - 1) * 2mm) / var(--r))}.pp-circle.p2 span{flex:none!important}
-.pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
+.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg > svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg > svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}
+.pp-circle.pcx.p2{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:2mm 3mm}.pp-circle.p2 .pp-chsvg > svg{height:calc((var(--fh) - (var(--r) - 1) * 2mm) / var(--r))}.pp-circle.p2 span{flex:none!important}
+.pp-circle.pcx.pstack{flex-direction:column;align-items:flex-start;gap:2mm}.pp-circle.pstack .pp-chsvg > svg{height:calc((var(--fh) - (var(--n) - 1) * 2mm) / var(--n))}.pp-circle.pstack span{flex:none!important}.pp-chsvg.clk > svg{flex:none;width:45mm;height:45mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap;gap:1mm}.pp-card:has(.clk){padding-left:1.5mm;padding-right:1.5mm}.pp-circle:has(.clk) span{padding:0}.pp-chsvg > svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
@@ -534,7 +534,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     if (printOrig == null) {
       const pg = pagesEl.querySelector('.page');
       pg.querySelectorAll('.pp-card').forEach(c => {
-        const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
+        const f = c.querySelector('.pp-fig > svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
         const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
         // a quick fact: one short line (1); a fact with its box inside a sentence ("Fill in the box." 54 + [ ] = 100,
@@ -550,7 +550,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0; });
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
-      pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg svg');
+      pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg > svg');
         if (sv.length && !isClock(x.innerHTML)) { x.classList.add('pcx'); x.dataset.n = sv.length; x.dataset.min = 15;
           x.dataset.ar = Math.max(...[...sv].map(v => (+v.getAttribute('width') || 1) / (+v.getAttribute('height') || 1)));
           // long thin things to compare (pencils, ribbons): one under the other from the same left edge (DESIGN_RULES 2)
