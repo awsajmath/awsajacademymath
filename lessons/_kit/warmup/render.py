@@ -225,6 +225,24 @@ def fact_pic_svg(f):
     return s
 
 
+def fact_pic_paper(f, young):
+    """A quick fact's picture for the paper player, drawn small so the fact stays a card in the facts grid: (svg sized at
+    its print size, its height in mm), or ('', 0). About 20 mm tall (PK4 and K: ten frames and dot rows 22 mm, count dots
+    25 mm), and no wider than one facts column (40 mm; PK4 and K 52 mm). Two ten frames side by side and base-ten blocks
+    may take two columns (88 mm; PK4 and K 120 mm)."""
+    s = fact_pic_svg(f)
+    m = re.match(r'(<svg\b[^>]*?\bwidth=")([\d.]+)("[^>]*?\bheight=")([\d.]+)(")', s)
+    if not m: return s, 0
+    ar = float(m.group(2)) / float(m.group(4))
+    k = (f.get('pic') or ('dots',))[0]
+    h = (25 if k == 'dots' else 22) if young else 20
+    wmax = (120 if young else 88) if k in ('frames', 'frames2', 'b10') else (52 if young else 40)
+    h = round(min(h, wmax / ar), 1)
+    px = 96 / 25.4
+    s = f'{m.group(1)}{h * ar * px:.0f}{m.group(3)}{h * px:.0f}{m.group(5)}' + s[m.end():]
+    return s, h
+
+
 def fact_card(i, f, size, key, card_mm, pich=46, bx=None, fs=None):
     ans = f['answer']
     nd = ndig(ans)
@@ -537,8 +555,9 @@ def _fact_item(n, f, slug, kind):
           'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': line if display == 'sentence' else None,
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
-    svg = fact_pic_svg(f)
+    svg, ph = fact_pic_paper(f, slug.split('-')[0] in ('pk', 'k'))
     if svg: it['svg'] = svg
+    if ph: it['pic_mm'] = ph          # the player draws it this tall above the answer, inside the facts grid
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it

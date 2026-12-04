@@ -49,6 +49,7 @@ The existing `items.json` files (unit, rung and strand assessments, weekly quizz
 | `prompt` | all | The student's words, as on the paper. Short, present tense, beginning English. |
 | `image` | all | The question's cut-out picture (`lessons/_kit/paper_cutouts.py`). It must not show the answer. When it is there, the slide shows only the picture (it already has the number, the words and the answer boxes). |
 | `svg` | all | Instead of `image`: an inline drawing (the focus picture only). The player adds the number, the words and the answer boxes. |
+| `pic_mm` | all | Optional, a quick fact's `svg` (count dots, Support ten frames): the picture's printed height in mm. The player draws it that tall above the answer, and the card stays a quick fact in the facts grid (it spans 2 columns when the picture is wider than one). |
 | `kind` | all | `number`, `text`, `choice`, `fraction`, `time`, `measure`, `money`, `circle` (the choices are the things to compare: shown big, side by side, to circle, no letters). |
 | `choices` | all | Choice items: the choices in paper order (words, or an inline `<svg>` drawing). The player letters them A, B, C as a list at the bottom (Option 5); with `kind: "circle"` they are shown big, side by side, to circle. |
 | `boxes` | all | Number items with no `image`: how many digit spaces the joined answer box has (the same count as the paper). |
