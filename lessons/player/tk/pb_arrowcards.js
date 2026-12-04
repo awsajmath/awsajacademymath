@@ -234,6 +234,7 @@
             `<text x="${c.x + c.w / 2}" y="${c.y + CH / 2}" font-size="24" text-anchor="middle" dominant-baseline="middle" font-weight="700">0 ${ONE[c.p]}s</text></g>`;
         }
       });
+      if (A.cards.every(c => D(s, c.p) && !s.out[c.p]) && A.cards.length) g += `<text class="w2-lab" x="${W / 2}" y="${A.cards[0].y + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Tap a card to pull it out</text>`;
       // the expanded form and the words, written from the cards ("?" until tapped)
       const ex = expanded(s), exS = W1.fitSize(ex, W - 120, 46);
       g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="22">Expanded form</text>`;

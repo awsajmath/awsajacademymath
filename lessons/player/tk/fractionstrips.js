@@ -14,11 +14,13 @@
    the next part end (past the end: put away); tap a piece in the tray = take it out. Drag the red handle (it snaps to part
    ends: the strips that line up are ringed), drag a part into the tray (pieces snap end to end), drag a strip's name to
    move the strip, drag a piece out of the tray; draw a ring round parts = shade them (all shaded: clear them).
-   Under the picture: Line − / + (part end to part end; its place as a fraction), and Strips − / + (none picked) or the
-   picked strip's Parts − / + and Cut in 2. Reading: Equal (the line) or Compare (2 shaded strips), "?" until tapped.
-   Behind the gear: Strips − / + (a strip picked), Join pairs, Shade / clear the strip, Take this strip away, Labels
-   Fractions | Words | None, Clear all the shading, Empty the tray. The parts grow taller to fill a short wide room.
-   Show steps: each shaded strip's fraction, then the equal fractions at the line (or the comparison), then the tray. */
+   Beside each strip (part of the picture, no readings row): a "?" box, tap to show: where the line stands on it (a ringed
+   strip: 3/4 = 6/8 reads down the column), else its shaded amount; beside the tray, the pieces' sum.
+   Under the picture: Line − / + (part end to part end; its place as a fraction), and Strips − / + (no strip picked) or
+   Cut in 2 (a strip picked). Behind the gear: Strips − / + (a strip picked), the picked strip's Parts − / +, Join pairs,
+   Shade / clear the strip, Take this strip away; Labels Fractions | Words | None, Clear all the shading, Empty the tray.
+   The parts grow taller to fill a short wide room.
+   Show steps: each shaded strip's fraction, then where the line stands on the ringed strips (or the comparison), then the tray. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, P1 = window.AwsajP1; if (!TK || !W1 || !W2 || !P1) return;
@@ -87,19 +89,11 @@
       return s;
     },
     fix(ctx) { const s = ctx.s; s.rows = s.rows || []; s.tray = s.tray || []; },
-    // the shaded fractions and the tray's sum are "?" boxes on the picture, the line's place is the Line stepper: the
-    // one reading is the equal fractions at the line (or, with no line, how 2 shaded strips compare)
-    eqRows(s) { return s.line != null && s.line > EPS ? aligned(s, s.line).filter(r => r.d > 1 || Math.abs(s.line - Math.round(s.line)) < EPS) : []; },
-    read(ctx) {
-      const s = ctx.s, out = [], al = this.eqRows(s);
-      if (al.length >= 2) out.push({ k: 'eq', label: 'Equal', val: al.map(r => words(Math.round(s.line * r.d), r.d)).join(' = '), html: al.map(r => fr(Math.round(s.line * r.d), r.d)).join(' = '), big: true });
-      const shd = s.rows.filter(r => r.d > 1 && shN(r));
-      if (s.line == null && shd.length >= 2) {
-        const [a, b] = shd, va = shN(a) / a.d, vb = shN(b) / b.d, c = Math.abs(va - vb) < EPS ? '=' : va > vb ? '>' : '<';
-        out.push({ k: 'cmp', label: 'Compare', val: `${words(shN(a), a.d)} ${c} ${words(shN(b), b.d)}`, html: `${fr(shN(a), a.d)} ${c} ${fr(shN(b), b.d)}`, big: true });
-      }
-      return out;
-    },
+    // the strips that end at the line (not the 1 whole strip, unless the line is at a whole)
+    eqRows(s) { return s.line != null && s.line > EPS ? aligned(s, s.line).filter(r => r.d > 1) : []; },
+    // every value is on the picture ("?" boxes beside the strips and the tray, the line's place on the Line stepper): no
+    // readings row, so the wall keeps its room
+    read: () => [],
     // the line's place as a fraction: as the problem gave it, else in lowest terms
     lineF(s) { if (s.line == null || s.line < EPS) return null; if (s.lf && Math.abs(fv(s.lf) - s.line) < EPS) return s.lf; return frac(String(s.line)) || { n: Math.round(s.line * 100), d: 100 }; },
     picked(ctx) { const id = ctx.sel && ctx.sel.row; return id != null ? ctx.s.rows.find(r => r.id === id) || null : null; },
@@ -114,8 +108,8 @@
         { t: 'step', k: 'rows', label: 'Strips', val: s.rows.length, min: 1, max: 8, opt: !!r,
           inc: () => { if (s.rows.length >= 8) { ctx.toast('Up to 8 strips'); return false; } addRow(s, nd); },
           dec: () => { if (s.rows.length < 2) { ctx.toast('The wall needs a strip'); return false; } const x = s.rows.pop(); if (ctx.sel && ctx.sel.row === x.id) ctx.sel = null; } },
-        r ? { t: 'step', k: 'd', label: `Parts in the strip`, html: String(r.d), val: r.d, min: 1, max: 100, inc: () => this.setD(ctx, r, r.d + 1), dec: () => this.setD(ctx, r, r.d - 1) } : null,
-        r ? { t: 'btn', k: 'cut', label: 'Cut every part in 2', html: 'Cut in 2', ic: 'split', dis: r.d * 2 > 100, why: 'Up to 100 parts in a strip', run: () => this.split(ctx, r) } : null,
+        r ? { t: 'btn', k: 'cut', label: 'Cut every part in 2', html: 'Cut in 2', ic: 'split', pri: true, dis: r.d * 2 > 100, why: 'Up to 100 parts in a strip', run: () => this.split(ctx, r) } : null,
+        r ? { t: 'step', k: 'd', label: 'Parts in the strip', html: String(r.d), val: r.d, min: 1, max: 100, opt: true, inc: () => this.setD(ctx, r, r.d + 1), dec: () => this.setD(ctx, r, r.d - 1) } : null,
         r ? { t: 'btn', k: 'join', label: 'Join the parts in pairs', ic: 'join', opt: true, dis: !!this.joinWhy(r), why: this.joinWhy(r), run: () => this.join(ctx, r) } : null,
         r ? { t: 'btn', k: 'all', label: all ? 'Clear the strip' : 'Shade the whole strip', ic: all ? 'none' : 'fill', opt: true, run: () => { r.sh = all ? [] : Array.from({ length: r.d * s.W }, (_, i) => i); } } : null,
         r ? { t: 'btn', k: 'del', label: 'Take this strip away', ic: 'trash', opt: true, dis: s.rows.length < 2, why: 'The wall needs a strip', run: () => { s.rows = s.rows.filter(x => x !== r); ctx.sel = null; } } : null,
@@ -132,22 +126,25 @@
     // what the model shows (tools_touch_test): the strips' unit fractions, the line's place, the "?" values on show
     shows(ctx) {
       const s = ctx.s, out = [], lf = this.lineF(s), sm = sumOf(s);
-      s.rows.forEach(r => { if (r.d === 1) out.push('1'); else if (s.lab === 'fraction') out.push(`1/${r.d}`); if (r.d > 1 && shN(r) && ctx.shown('r' + r.id)) out.push(`${shN(r)}/${r.d}`); });
+      s.rows.forEach(r => { if (r.d === 1) out.push('1'); else if (s.lab === 'fraction') out.push(`1/${r.d}`); if (r.d > 1 && shN(r) && !this.eqRows(s).includes(r) && ctx.shown('r' + r.id)) out.push(`${shN(r)}/${r.d}`); });
       const pk = this.picked(ctx); if (pk) out.push(String(pk.d));
       if (lf) out.push(lf.d === 1 ? String(lf.n) : `${lf.n}/${lf.d}`);
-      const al = this.eqRows(s); if (al.length >= 2 && ctx.shown('eq')) al.forEach(r => out.push(`${Math.round(s.line * r.d)}/${r.d}`));
-      if (s.line == null) { const shd = s.rows.filter(r => r.d > 1 && shN(r)); if (shd.length >= 2 && ctx.shown('cmp')) shd.slice(0, 2).forEach(r => out.push(`${shN(r)}/${r.d}`)); }
+      this.eqRows(s).forEach(r => { if (ctx.shown('e' + r.id)) out.push(`${Math.round(s.line * r.d)}/${r.d}`); });
       if (sm) { s.tray.forEach(p => out.push(`1/${p.d}`)); if (ctx.shown('sum')) out.push(sm.d === 1 ? String(sm.n) : `${sm.n}/${sm.d}`); }
       return [...new Set(out)];
     },
-    // Show steps: each shaded strip's fraction, the equal fractions at the line (or the comparison), then the tray's sum
+    // Show steps: each shaded strip's fraction, the fractions where the line stands (equal), the comparison, the tray's sum
     steps(ctx) {
-      const s = ctx.s, out = [], shd = s.rows.filter(r => r.d > 1 && shN(r)), al = this.eqRows(s), sm = sumOf(s);
+      const s = ctx.s, out = [], al = this.eqRows(s), shd = s.rows.filter(r => r.d > 1 && shN(r) && !al.includes(r)), sm = sumOf(s);
       shd.slice(0, 6).forEach(r => out.push({ say: `The strip of ${P1.partWord(r.d, 2)}: ${shN(r)} parts are shaded, ${shN(r)}/${r.d}`, run: S => { S.rev['r' + r.id] = true; } }));
-      if (al.length >= 2) out.push({ say: `These strips end at the line: ${al.map(r => `${Math.round(s.line * r.d)}/${r.d}`).join(' = ')}`, run: S => { S.rev.eq = true; } });
-      else if (s.line == null && shd.length >= 2) {
-        const [a, b] = shd, va = shN(a) / a.d, vb = shN(b) / b.d;
-        out.push({ say: Math.abs(va - vb) < EPS ? `The shading is the same length: ${shN(a)}/${a.d} = ${shN(b)}/${b.d}` : `The longer shading is more: ${shN(va > vb ? a : b)}/${(va > vb ? a : b).d} is more than ${shN(va > vb ? b : a)}/${(va > vb ? b : a).d}`, run: S => { S.rev.cmp = true; } });
+      const at = r => `${Math.round(s.line * r.d)}/${r.d}`;
+      const sh0 = al.find(r => Math.abs(shN(r) / r.d - s.line) < EPS);
+      if (sh0 && al.length >= 2) out.push({ say: `${at(sh0)} is shaded. The line stands at the end of the shading`, run: S => { S.rev['e' + sh0.id] = true; } });
+      if (al.length >= 2) out.push({ say: `These strips end at the line: ${al.map(at).join(' = ')}`, run: S => { al.forEach(r => { S.rev['e' + r.id] = true; }); } });
+      else if (al.length) out.push({ say: `The line stands at ${at(al[0])}`, run: S => { S.rev['e' + al[0].id] = true; } });
+      if (s.line == null && shd.length >= 2) {
+        const [a, b] = shd, va = shN(a) / a.d, vb = shN(b) / b.d, [x, y] = va >= vb ? [a, b] : [b, a];
+        out.push({ say: Math.abs(va - vb) < EPS ? `The shading is the same length: ${shN(a)}/${a.d} = ${shN(b)}/${b.d}` : `The longer shading is more: ${shN(x)}/${x.d} is more than ${shN(y)}/${y.d}`, run: () => { } });
       }
       if (sm) out.push({ say: `Put the pieces end to end: ${sm.runs.map(x => `${x.n}/${x.d}`).join(' + ')} = ${sm.n}/${sm.d}`, run: S => { S.rev.sum = true; } });
       return out.slice(0, 10);
@@ -155,7 +152,7 @@
     summary: ctx => { const s = ctx.s; return { W: s.W, rows: s.rows.map(r => [r.d, shN(r)]), line: s.line, aligned: s.line != null ? aligned(s, s.line).map(r => r.d) : [], tray: s.tray.map(p => p.d), lab: s.lab, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     fluid: 'both',                 // drawn again when its room changes (the label size and the parts' height follow the room)
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [];
+      const { s, v } = ctx, sel = ctx.sel || {}, al = s.line != null ? aligned(s, s.line) : [], eqR = this.eqRows(s);
       // the parts grow taller (88 to 160) when the room is short and wide, so the wall fills its room
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, nr = s.rows.length;
       RHM.set(s, rm.w > 0 && rm.h > 0 ? clamp(Math.floor((GW * rm.h / rm.w - TOP - nr * GAP - 46) / (nr + 1)), 64, 160) : 88);
@@ -185,12 +182,12 @@
         if (al.includes(r) && s.line > EPS) g += `<rect class="fs-eq" x="${X0 - 4}" y="${y - 4}" width="${s.line * G.Lw + 8}" height="${RH + 8}" rx="10"/>`;
         const ek = contig(r) && r.d > 1 ? (shN(r) / r.d).toFixed(6) : null;
         if (ek && eqSh[ek] && eqSh[ek].length >= 2 && s.line == null) g += `<rect class="fs-eq" x="${X0 - 4}" y="${y - 4}" width="${shN(r) * pw + 8}" height="${RH + 8}" rx="10"/>` + T(X0 + shN(r) * pw + 40, y + 16, 'equal', Math.min(18 * F, 30), 'fs-eqt');
-        // the shaded amount beside the row (? until tapped)
-        const rx = X0 + SL + 16, q = 'r' + r.id, shw = ctx.shown(q);
-        if (r.d > 1 && shN(r)) {
-          g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, shN(r), r.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
+        // beside the strip (? until tapped): where the line stands on it (a ringed strip), else its shaded amount
+        const rx = X0 + SL + 16, atL = eqR.includes(r), q = (atL ? 'e' : 'r') + r.id, shw = ctx.shown(q), bn = atL ? Math.round(s.line * r.d) : shN(r);
+        if (r.d > 1 && (atL || shN(r))) {
+          g += `<g class="w2-q${shw ? ' on' : ''}" data-q="${q}"><rect x="${rx}" y="${y + 4}" width="${RO - 22}" height="${RH - 8}" rx="12"/>` + (shw ? W1.fracSVG(rx + (RO - 22) / 2, y + RH / 2, bn, r.d, Math.min(26 * F, RH * 0.42)) : T(rx + (RO - 22) / 2, y + RH / 2, '?', Math.min(30 * F, RH * 0.7), '')) + '</g>';
           const other = s.rows.filter(o => o !== r && o.d > 1 && shN(o));
-          if (other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
+          if (!atL && s.line == null && other.length === 1 && shw && ctx.shown('r' + other[0].id) && shN(r) / r.d > shN(other[0]) / other[0].d + EPS) g += T(rx + (RO - 22) / 2, y - 2, 'more', Math.min(18 * F, 30), 'fs-more');
         }
         g += '</g>';
       });
@@ -294,7 +291,7 @@
       { demo: 'drag', say: 'Drag a part down into the tray. Pieces snap end to end, so you can add them and see past 1 whole.', show: ctx => { const s = ctx.s, G = geo(s); return { pts: [def.partC(ctx, Math.min(1, s.rows.length - 1), 0), P2S(ctx, X0 + 40, G.trayY + G.RH / 2)] }; } },
       { demo: 'circle', say: 'Draw a ring around parts to shade them all at once.', show: ctx => { const s = ctx.s, G = geo(s), ri = Math.min(1, s.rows.length - 1); return { pts: ellipse(ctx, X0 + G.Lw * 0.3, G.ry[ri] + G.RH / 2, G.Lw * 0.3, G.RH * 0.7) }; } },
       { demo: 'tap', say: 'Tap the name of a strip (at the left) to pick it: Parts − and + and Cut in 2 show under the picture. Drag the name to move the strip.', show: ctx => { const G = geo(ctx.s); return { tap: true, pts: [P2S(ctx, X0 / 2, G.ry[0] + G.RH / 2)] }; } },
-      { demo: 'field', say: 'Tap a ? to show the shaded fraction or the equal fractions.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button') || elC(ctx, '[data-q]') || def.partC(ctx, 0, 0)] }) },
+      { demo: 'field', say: 'Tap a ? beside a strip to show its shaded fraction, or where the line stands on it.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-q]') || def.partC(ctx, 0, 0)] }) },
     ],
     tips: ['Name the whole first: "This strip is 1 whole. How many fourths make 1 whole?"',
       '"Which is bigger, 1 third or 1 fourth?" Put one of each in the tray: more parts means smaller parts.',

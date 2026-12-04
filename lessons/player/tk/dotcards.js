@@ -2,17 +2,17 @@
    { k: 'dotcards', n: 0-10, layout: 'dice' | 'domino' | 'frame' | 'line' | 'scatter', parts: [3, 2] (two colours), flash: seconds },
    { k: 'dots', n } (dot cards when n is given or in a PK lesson; with no n `dots` is still the dot paper background on / off).
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a dot = flip it red / blue (two colours show two parts);
-   tap the card = flash it (the dots show for a moment, then hide); tap the cover = see the dots again; tap a "?" beside
-   the card = show it / hide it; draw a ring round dots = make them blue (all blue already: red). Beside the card (part of
-   the picture, no readings row): How many? and, with two colours, Red and blue, "?" boxes. Under the picture: Dots − / +
-   (its number a "?" until How many? is shown) and Flash. Behind the gear: Layout Dice | Domino | Ten frame | Line |
-   Scattered, Two colors on / off, Mix up, Flash for − / + seconds.
+   tap the card = flash it (the dots show for a moment, then hide); tap the cover = see the dots again; tap a "?" = show
+   it / hide it; draw a ring round dots = make them blue (all blue already: red). Beside the card, or under it in a narrow
+   room (part of the picture, no readings row): How many? and, with two colours, the red and blue parts, "?" boxes.
+   Under the picture: Dots − / + (its number a "?" until How many? is shown) and Flash. Behind the gear: Layout Dice |
+   Domino | Ten frame | Line | Scattered, Two colors on / off, Mix up, Flash for − / + seconds.
    Show steps: count the red, count on the blue (or count the dots), then how many. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
   const { clamp, int, num, NS, P2S, R2S, elC, ellipse, HELPBTN, size } = TK.util;
-  const CW = 600, CH = 360, RD = 32, QX = CW + 14, QW = 124, VW = QX + QW + 6;
+  const CW = 600, CH = 360, RD = 32, QX = CW + 14, QW = 150, SW = QX + QW + 6, BH = CH + 124;
   const T = TK.util.T;
   const LAYS = [['dice', 'Dice'], ['domino', 'Domino'], ['frame', 'Ten frame'], ['line', 'Line'], ['scatter', 'Scattered']];
   const pos = s => { const f = window.AwsajTools2 && window.AwsajTools2.dotPos; return f ? f(s.n, s.lay === 'domino' && s.n > 12 ? 'dice' : s.lay, s.seed) : Array.from({ length: s.n }, (_, i) => [100 + (i % 5) * 100, 120 + Math.floor(i / 5) * 120]); };
@@ -20,6 +20,7 @@
   const def = {
     key: 'dotcards', title: 'Dot cards', icon: '⚄', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-dotcards',
     winW: (ctx, AW) => Math.min(AW * 0.5, 640),
+    fluid: 'both',                 // the "?" boxes go beside the card or under it, whichever draws the picture bigger in its room
     init(cfg) {
       const n = clamp(int(cfg.n, 3), 0, 10), lay = LAYS.some(l => l[0] === cfg.layout) ? cfg.layout : 'dice';
       const pa = Array.isArray(cfg.parts) ? cfg.parts.map(x => int(x, 0)) : [], a = pa.length >= 2 ? clamp(pa[0], 0, n) : n;
@@ -75,19 +76,26 @@
         g += `<g class="dc-dot${sel.has(i) ? ' sel' : ''}" data-dot="${i}"><circle class="w2-hit" cx="${q[0]}" cy="${q[1]}" r="${RD + 10}"/><circle class="dc-d ${two ? 'dc-d2' : 'dc-d1'}" cx="${q[0]}" cy="${q[1]}" r="${RD}"${cc ? ` style="fill:${cc}"` : ''}/></g>`;
       });
       if (ctx.cov) g += `<g data-cover="1"><rect class="w2-cover" x="6" y="6" width="${CW - 12}" height="${CH - 12}" rx="26"/><text class="w2-cover-t" x="300" y="170" font-size="50" text-anchor="middle" dominant-baseline="middle">How many?</text><text class="w2-cover-t" x="300" y="236" font-size="24" text-anchor="middle" dominant-baseline="middle">Tap to see the dots again</text></g>`;
-      // beside the card: How many? and, with two colours, the red and blue parts ("?" until tapped)
-      const on = ctx.shown('n'), qc = QX + QW / 2;
-      g += T(qc, 30, 'How many?', W1.fitSize('How many?', QW, 24), 't-ink');
-      g += `<g class="w2-q${on ? ' on' : ''}" data-q="n"><rect x="${QX}" y="52" width="${QW}" height="104" rx="16"/>` + T(qc, 106, on ? String(s.n) : '?', 64, '', 'middle', 700) + '</g>';
-      if (s.two) {
-        const [a, b] = parts(s), po = ctx.shown('p');
-        g += T(qc, 196, 'Red and blue', W1.fitSize('Red and blue', QW, 22), 't-ink');
-        g += `<g class="w2-q${po ? ' on' : ''}" data-q="p"><rect x="${QX}" y="216" width="${QW}" height="138" rx="16"/>` +
-          (po ? T(qc, 252, String(a), 46, '', 'middle', 700).replace('<text', '<text style="fill:var(--w1-red)"') + T(qc, 320, String(b), 46, '', 'middle', 700).replace('<text', '<text style="fill:var(--w2-cube)"') + `<line x1="${QX + 24}" x2="${QX + QW - 24}" y1="286" y2="286" stroke="var(--line)" stroke-width="3"/>`
-            : T(qc, 286, '?', 56, '', 'middle', 700)) + '</g>';
+      // How many? and, with two colours, the red and blue parts ("?" until tapped): beside the card, or under it when
+      // that draws the picture bigger in its room (a narrow tab)
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, below = rm.w > 0 && rm.h > 0 && Math.min(rm.w / CW, rm.h / BH) > Math.min(rm.w / SW, rm.h / CH);
+      const W = below ? CW : SW, H = below ? BH : CH, on = ctx.shown('n'), [a, b] = parts(s), po = ctx.shown('p');
+      const red = (x, y, t, z) => T(x, y, t, z, '', 'middle', 700).replace('<text', '<text style="fill:var(--w1-red)"'), blue = (x, y, t, z) => T(x, y, t, z, '', 'middle', 700).replace('<text', '<text style="fill:var(--w2-cube)"');
+      if (below) {
+        const y0 = CH + 12;
+        g += T(118, y0 + 50, 'How many?', W1.fitSize('How many?', 220, 34), 't-ink');
+        g += `<g class="w2-q${on ? ' on' : ''}" data-q="n"><rect x="236" y="${y0}" width="120" height="100" rx="16"/>` + T(296, y0 + 52, on ? String(s.n) : '?', 64, '', 'middle', 700) + '</g>';
+        if (s.two) g += `<g class="w2-q${po ? ' on' : ''}" data-q="p"><rect x="380" y="${y0}" width="214" height="100" rx="16"/>` +
+          (po ? red(432, y0 + 52, String(a), 56) + T(487, y0 + 54, 'and', 26, '') + blue(542, y0 + 52, String(b), 56) : T(487, y0 + 52, '?', 64, '', 'middle', 700)) + '</g>';
+      } else {
+        const qc = QX + QW / 2;
+        g += T(qc, 30, 'How many?', W1.fitSize('How many?', QW, 30), 't-ink');
+        g += `<g class="w2-q${on ? ' on' : ''}" data-q="n"><rect x="${QX}" y="56" width="${QW}" height="120" rx="16"/>` + T(qc, 118, on ? String(s.n) : '?', 72, '', 'middle', 700) + '</g>';
+        if (s.two) g += `<g class="w2-q${po ? ' on' : ''}" data-q="p"><rect x="${QX}" y="196" width="${QW}" height="158" rx="16"/>` +
+          (po ? red(qc, 238, String(a), 54) + `<line x1="${QX + 30}" x2="${QX + QW - 30}" y1="275" y2="275" stroke="var(--line)" stroke-width="3"/>` + blue(qc, 314, String(b), 54) : T(qc, 275, '?', 64, '', 'middle', 700)) + '</g>';
       }
-      v.box.innerHTML = `<svg viewBox="0 0 ${VW} ${CH}" xmlns="${NS}" role="img" aria-label="Dot card">${g}</svg>`;
-      size(ctx, VW, CH);
+      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Dot card">${g}</svg>`;
+      size(ctx, W, H);
     },
     flash(ctx) {
       clearTimeout(ctx._fl); ctx.cov = false; ctx.draw();
