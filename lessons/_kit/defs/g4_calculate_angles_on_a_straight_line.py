@@ -44,7 +44,7 @@ L = dict(
              notes="3 equal angles share 180°: 180 ÷ 3 = 60. Check: 60 + 60 + 60 = 180."),
     ],
     wedo=[
-        dict(prompt="Find angle a.", svg=sline([45, 135], ["135°", "a"]), work=fr("a = 180° − 135° = {B}°"), a="45"),
+        dict(prompt="Find angle a.", svg=sline([45, 135], ["a", "135°"]), work=fr("a = 180° − 135° = {B}°"), a="45"),
         dict(prompt="Find angle a.", svg=sline([40, 50, 90], ["40°", "a", ""], right=[2]), work=fr("a = 180° − 90° − 40° = {B}°"), a="50"),
         dict(prompt="Tiny says: “a = 360° − 100° = 260°.” Circle True or False.", svg=sline([80, 100], ["a", "100°"]), work=TF,
              a="False. Angles on a straight line sum to 180°. a = 80°."),
