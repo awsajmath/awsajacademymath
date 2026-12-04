@@ -360,11 +360,13 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 /* request 10: digit strips (one square per digit, comma / point printed) */
 .box.dstrip, body.fillg p.ans .box.dstrip { display: inline-block; border: 0 !important; background: none; min-width: 0; padding: 0; margin: 0 0.15em;
   vertical-align: middle; flex: none; box-sizing: content-box; white-space: nowrap; line-height: 0; font-size: 0; }
-.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 0.45mm solid #111; background: #fff; box-sizing: border-box;
-  vertical-align: top; }
-.dstrip .dc + .dc { margin-left: -0.45mm; }
-.dstrip .dsep { display: inline-block; width: 4.2mm; height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
-  font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.18); }
+.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 0.45mm solid #111; border-radius: 0.8mm; background: #fff;
+  box-sizing: border-box; vertical-align: top; text-align: center; }
+.dstrip .dc + .dc { margin-left: calc(var(--dsq) * 0.12); }
+.dstrip .dsep { display: inline-block; width: calc(var(--dsq) * 0.36); height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
+  font-family: Andika, sans-serif; font-size: calc(var(--dsq) * .8); line-height: calc(var(--dsq) * 1.12); color: #111; }
+/* answer keys: the same boxes, the digits in red */
+.dstrip .dc .kd { display: block; color: #c62828; font: 700 calc(var(--dsq) * .74)/calc(var(--dsq) - 0.9mm) Andika, sans-serif; }
 /* Q6: an exit ticket taller than half a page is made a little smaller first */
 .exitblk.exsm { --k: .88; }
 
@@ -958,12 +960,18 @@ def _plain(p, n):
 
 
 def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False):
+    # Warm-up and Check boxes get their answers too (data-an), so they print as digit boxes like every other answer
+    L = dict(L, prereq=[annotate_answers(p) for p in L['prereq']])
+    # Tim, 4 Dec: Check problems are numbered on from the Warm-up (5, 6, 7), so their choices can be lettered A, B, C
+    NW = len(RH.warm4(L))
+    def CHKN(i): return str(NW + 1 + i)
     # ---- page 1: I can, warm-up, check (always one page)
     ican = L['ican'][6:] if L['ican'].startswith('I can ') else L['ican']
     # warm-up (Tim, 24 Nov, Q1 and Q2): ONE set of 4 large boxes in a 2 x 2 grid (about 90 x 65 mm), 1 and 2 easier,
     # 3 and 4 harder; a box takes the whole row only when its picture needs it. Bare calculations are option A cells.
     wc = []
     for i, w in enumerate(RH.warm4(L)):
+        w = annotate_answers(w)
         tag = f'<span class="dtag">{w.get("strand", "")}</span>'
         if w['calc']:
             wc.append(calc_cell(RH.calc_text(w), f'warm-{i}', str(i + 1), tag, 'wcell', avail=92.5))
@@ -991,7 +999,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     def chk(i, p):
         if RH.is_calc(p):
             nck = len(L['prereq']) - (FULL_CHK >= 0); frac = 1 / (nck + len(WIDES))   # (a full-row check leaves the others its row)
-            c = calc_cell(RH.calc_text(p), f'pre-{i}', chr(65 + i), '', 'third narrow' if WIDES else 'third', avail=(182 - 3 * (nck - 1)) * frac)
+            c = calc_cell(RH.calc_text(p), f'pre-{i}', CHKN(i), '', 'third narrow' if WIDES else 'third', avail=(182 - 3 * (nck - 1)) * frac)
             if WIDES: c = c.replace('class="cell calcA', f'style="width:calc((100% - {3 * (nck - 1)}mm) * {frac:.4f}) !important" class="cell calcA', 1)
             return c
         q = _vis(_pull(RH.frac_box(p['q'], p.get('a'))))
@@ -1003,7 +1011,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
         frac = (2 if wide else 1) / shares
         wmm = (182 - 3 * (nck - 1)) * frac
         sty = f' style="width:calc((100% - {3 * (nck - 1)}mm) * {frac:.4f}) !important"' if WIDES else ''
-        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}{" narrow" if narrow else ""}{" vcell" if 'class="vis"' in q else ""}"{sty}><span class="num">{chr(65+i)}</span>{q}</div>', True), G_, wmm - 8, floor=True)[0], G_, avail=wmm - 6, hmax=22)
+        return _num_space(_answers(gridify(f'<div data-q="pre-{i}" class="cell third{" wide2" if wide else ""}{" narrow" if narrow else ""}{" vcell" if 'class="vis"' in q else ""}"{sty}><span class="num">{CHKN(i)}</span>{q}</div>', True), G_, wmm - 8, floor=True)[0], G_, avail=wmm - 6, hmax=22)
     if G_ in FILL_GRADES:                   # a check line that will not fit a third takes two thirds (one cell a row)
         _w = [not RH.is_calc(p) and not _answers(f'<div class="cell">{_vis(_pull(p["q"]))}</div>', G_, 48)[1] for p in L['prereq']]
         WIDE_CHK = _w.index(True) if True in _w else -1
@@ -1025,7 +1033,7 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             FULL_CHK = min(WIDES); WIDES = set()
     if FULL_CHK >= 0:
         p0 = L['prereq'][FULL_CHK]; q0 = _vis(_pull(p0['q']))
-        top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full{" vcell" if 'class="vis"' in q0 else ""}"><span class="num">{chr(65 + FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
+        top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full{" vcell" if 'class="vis"' in q0 else ""}"><span class="num">{CHKN(FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
         rest = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i != FULL_CHK)
         checkrows = f'<div class="row checkrow">{top}</div><div class="row checkrow">{rest}</div>'
     else:
@@ -1164,31 +1172,45 @@ _BOXT = re.compile(r'<span class="box( sm)?"(?: data-aw="(\d+)")?(?: data-an="([
 # K to G2) + margin, landscape. Answers of 5+ characters or with a decimal point get a digit strip: one square per
 # digit, the comma / decimal point printed between the squares.
 CH_MM = {'PK4': 11, 'Kindergarten': 11, 'Grade 1': 11, 'Grade 2': 11, 'Grade 3': 9, 'Grade 4': 9, 'Grade 5': 9}
-SEP_MM = 4.2
+# Tim, 4 Dec (handoff/mockups/answer-boxes): EVERY number answer gets one square box per digit, the comma, decimal
+# point or colon printed between the boxes (never one wide box). Box size by grade: PK4 and K 2.0 cm, G1 and G2 1.5 cm,
+# G3 to G5 1.2 cm; the gap between two boxes is 0.12 x the size, the line 0.45 mm. Boxes and the text beside them
+# shrink together only as much as a line needs to stay on one line (down to 80%); after that the words before "="
+# move to the line above. The boxes never split. Answer keys: the same boxes with the digits in red (key=True).
+DIGIT_MM = {'PK4': 20, 'Kindergarten': 20, 'Grade 1': 15, 'Grade 2': 15, 'Grade 3': 12, 'Grade 4': 12, 'Grade 5': 12}
+DGAP, DSEP, DLINE, DMIN = .12, .36, .45, .8         # gap and separator width (x the box size), line (mm), smallest scale
+KEY = False                                          # set by a key renderer: digit boxes print their digits in red
 
 
 def is_strip(an):
-    return len(an) >= 5 or '.' in an
+    """a number answer (digits with commas, a decimal point or a colon): it gets one box per digit."""
+    return bool(an) and bool(re.fullmatch(r'\d[\d,.:]*', an)) and an[-1].isdigit()
 
 
-def strip_sq(grade):
-    return max(CH_MM.get(grade, 9), .8 * ANS_H.get(grade, 15))
+def strip_sq(grade, k=1):
+    return DIGIT_MM.get(grade, 12) * k
 
 
-def an_mm(an, grade):
-    """the width in mm an answer needs: a box (characters x 9/11 mm + 4 mm margin) or a digit strip."""
+def an_mm(an, grade, k=1):
+    """the width in mm an answer's boxes need (digit boxes, gaps and the printed separators), at scale k."""
     if not an: return 0
     if is_strip(an):
+        S = strip_sq(grade, k)
         nd = sum(c.isdigit() for c in an)
-        return nd * strip_sq(grade) + (len(an) - nd) * SEP_MM + 1
+        pairs = sum(a.isdigit() and b.isdigit() for a, b in zip(an, an[1:]))
+        return nd * S + pairs * DGAP * S + (len(an) - nd) * DSEP * S + .6
     return len(an) * CH_MM.get(grade, 9) + 4
 
 
-def digit_strip(an, grade, style=''):
-    S = strip_sq(grade)
-    cells = ''.join(f'<span class="dsep">{c}</span>' if not c.isdigit() else '<span class="dc"></span>' for c in an)
-    return (f'<span class="box dstrip" data-an="{an}" style="height:{S:.1f}mm;width:{an_mm(an, grade) - 1:.1f}mm;--dsq:{S:.1f}mm">'
-            f'{cells}</span>')
+def digit_strip(an, grade, style='', k=1, key=None):
+    """one square box per digit; ',' '.' ':' printed between the boxes. k: the line's scale (0.8 to 1). key: the digits
+    in red (an answer key; default the module's KEY)."""
+    key = KEY if key is None else key
+    S = strip_sq(grade, k)
+    cells = ''.join(f'<span class="dsep">{c}</span>' if not c.isdigit() else
+                    (f'<span class="dc"><span class="kd">{c}</span></span>' if key else '<span class="dc"></span>') for c in an)
+    return (f'<span class="box dstrip" data-an="{an}" data-nd="{sum(c.isdigit() for c in an)}" '
+            f'style="height:{S:.2f}mm;width:{an_mm(an, grade, k) - .6:.2f}mm;--dsq:{S:.2f}mm">{cells}</span>')
 
 
 _ANUM = re.compile(r'(?<![\d/])\d[\d,]*(?:\.\d+)?(?:[:]\d\d)?(?![\d/])')
@@ -1198,10 +1220,63 @@ def _an_tokens(s):
     return [x.rstrip(',') for x in _ANUM.findall(_text(re.sub(r'<svg\b.*?</svg>', ' ', s, flags=re.S)))]
 
 
+def _num(t):
+    try: return float(t.replace(',', '')) if ':' not in t else None
+    except ValueError: return None
+
+
+def _eval_before_box(w):
+    """the value of a bare calculation printed right before the (only) box: "0.629 × 1,000 = [ ]" -> 629.0."""
+    pre = _text(re.sub(r'<svg\b.*?</svg>', ' ', w.split('<span class="box', 1)[0], flags=re.S)).replace('&nbsp;', ' ')
+    m = re.search(r'((?:\d[\d,]*(?:\.\d+)?\s*[+−×÷x*/-]\s*)+\d[\d,]*(?:\.\d+)?)\s*=\s*$', pre)
+    if not m: return None
+    ex = m.group(1).replace(',', '').replace('×', '*').replace('x', '*').replace('÷', '/').replace('−', '-')
+    if not re.fullmatch(r'[\d.\s+*/-]+', ex): return None
+    try: return float(eval(ex, {'__builtins__': {}}))
+    except Exception: return None
+
+
+def _one_answer(w, a, seen, new):
+    """The number for a single answer box (the real answer, not the explanation after it):
+    1. a calculation printed before the box ("0.629 × 1,000 = [ ]"): its value, when the answer gives it;
+    2. the words around the box in the answer ("6,432 rounds to [ ]" -> "It rounds to 6,000");
+    3. the first new number of the answer once its explanations are taken off: "( ... )" and what follows the first
+       ". " or ":" ("8,000 (200 to 8,000, 800 to 7,000)" -> 8,000; "629. No: the digits move 3 places" -> 629);
+    4. else the answer's last new number (the old rule)."""
+    v = _eval_before_box(w)
+    if v is not None:
+        for t in _an_tokens(a):
+            n_ = _num(t)
+            if n_ is not None and abs(n_ - v) < 1e-9: return t
+    plain = _text(re.sub(r'<svg\b.*?</svg>', ' ', w, flags=re.S).replace('<span class="box', ' \x00<span class="box')).replace('&nbsp;', ' ')
+    i = plain.find('\x00')
+    at = _text(a)
+    if i >= 0:
+        run = re.search(r'((?:[A-Za-z]{2,}\s+){1,3})(?:[=:]\s*)?$', plain[:i] + ' ')      # the words right before the box
+        before = run.group(1).split()[-3:] if run else []
+        after = re.findall(r'^\s*([A-Za-z]{2,})', plain[i + 1:])
+        if before and (len(before) >= 2 or len(before[0]) >= 4):
+            m = re.search(r'\b' + r'\s+'.join(map(re.escape, before)) + r'\s*[=:]?\s*(?:QR\s*)?(\d[\d,]*(?:\.\d+)?(?::\d\d)?)', at, re.I)
+            if m and m.group(1).rstrip(',') in new: return m.group(1).rstrip(',')
+        if after and after[0].lower() not in ('and', 'or', 'is', 'the', 'in', 'of', 'more', 'less'):
+            ms = [x.group(1).rstrip(',') for x in re.finditer(r'(\d[\d,]*(?:\.\d+)?)\s+' + re.escape(after[0]) + r'\b', at, re.I)]
+            ms = [x for x in ms if x in new]
+            if len(set(ms)) == 1: return ms[0]
+    # the answer opens with its number, an explanation after it: "8,000 (200 to 8,000 ...)", "629. No: ...", "About 35 (...)"
+    m = re.match(r'\s*(?:about\s+|QR\s*)?(\d[\d,]*(?:\.\d+)?(?::\d\d)?)(?=\s*$|\s*[(.:;,·]|\s+(?!(?:tens?|ones?|hundreds?|thousands?|in|and|or|lots?|groups?|rows?|of|more|less|x|times)\b)[A-Za-z]+(?!\s+(?:is|are)\b))', at, re.I)
+    if m and m.group(1).rstrip(',') in new: return m.group(1).rstrip(',')
+    # a part of the answer that is the number alone: "3 tens 2 ones · 32", "4 in Tens, 0 in Ones. 40."
+    segs = [s.strip(' .') for s in re.split(r'·|;|\.\s', at)]
+    bare = [s.rstrip(',') for s in segs if re.fullmatch(r'(?:= ?)?\d[\d,]*(?:\.\d+)?', s)]
+    bare = [s.lstrip('= ') for s in bare]
+    if len(bare) == 1 and bare[0] in new: return bare[0]
+    return new[-1]
+
+
 def annotate_answers(p):
     """Mark each answer box in p['work'] / p['q'] with its answer (data-an), read from p['a'] (numbers only; fractions,
-    words and expressions are left as they are). One box: the answer's last number not printed in the problem.
-    Several boxes: only when the answer has exactly one new number per box (in order)."""
+    words and expressions are left as they are). One box: the real answer (_one_answer). Several boxes: only when the
+    answer has exactly one new number per box (in order)."""
     p = dict(p)
     for key in ('work', 'q'):                     # boxes the defs sized by hand are sized by the renderer (it can then see them)
         if isinstance(p.get(key), str) and 'class="box' in p[key]:
@@ -1220,7 +1295,7 @@ def annotate_answers(p):
         new = list(toks)
         for s_ in seen:
             if s_ in new and len(new) > len(boxes): new.remove(s_)
-        if len(boxes) == 1: ans = [new[-1]] if new else []
+        if len(boxes) == 1: ans = [_one_answer(w, a, seen, new)] if new else []
         elif len(new) == len(boxes): ans = new
         else: continue
         if not ans: continue
@@ -1336,15 +1411,21 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         wordyf = any('u wd' in o and ' ns"' not in o for o in out)    # a sentence or lead line (not a wrapped number sentence)
         lo = FD if digits and not wordyf else .5 * F                   # a sentence: its digits are enlarged instead (below)
         f = max(F * (wr if wordyf else 1), lo if digits else 0)        # sentence words print a little smaller
+        f0 = f                                                         # the line's full size (digit boxes at 100%)
         floor_w = 1.5 * H_                                             # boxes are never narrower than 1.5 x their height (mm)
         def need(f):
             g = max(f, FD) if digits and wordyf else f                 # number units in a sentence line print at FD
-            return max([1.12 * t * (max(g, FD) if pp[4:] and pp[4] else g) + 1.04 * n * (max(b * ((lambda x: min(F, 1.6 * x) if wordy else x)(max(g, FD) if pp[4:] and pp[4] else g)), floor_w, fl) + .3 * g)
+            ks = max(DMIN, min(1, f / f0))                             # digit boxes shrink with the line (to 80%)
+            # a box sized from its answer (fl: digit boxes, or a word box) needs fl mm; any other box is landscape (floor_w)
+            return max([1.12 * t * (max(g, FD) if pp[4:] and pp[4] else g) + 1.04 * n * (max(b * ((lambda x: min(F, 1.6 * x) if wordy else x)(max(g, FD) if pp[4:] and pp[4] else g)), fl * ks if fl else floor_w) + .3 * g)
                         for pp in parts for t, n, b, fl in [pp[:4]]] + [widest * 1.08 * f if wordy or any('u wd' in o for o in out) else 0])
         av = avail * .94                                               # room for rounding in the estimate
+        strips = any(is_strip(x) for x in re.findall(r'data-an="([^"]*)"', inner))
         if need(f) > av:
             while need(f) > av and f > lo: f = max(lo, f * .97)
-            if need(f) > av * 1.02: fits[0] = False
+            if need(f) > av * 1.02: fits[0] = False                    # (the caller may give the problem more room)
+            # Tim, 4 Dec: digit boxes and the text beside them shrink together, down to 80%, to stay on one line
+            while strips and need(f) > av and f > DMIN * f0: f = max(DMIN * f0, f * .97)
         # a number line (or number unit) held at its digit floor that still needs more than the cell (a long sequence
         # "2, 4, 6, 8, [ ]" in a half cell): its digits and boxes keep their size, its spaces close up a little so it
         # stays inside the cell (since R8 the row is exactly the cell's width and can no longer grow past it)
@@ -1366,7 +1447,7 @@ def _answers(cell, grade, avail, wr=.72, floor=False):
         html = re.sub(r'(<span class="box[^"]*\bwbx\b[^"]*" style="width:)max\(', lambda m: m.group(1) + f'max({2.5 * H_:.1f}mm, ', html)
         def anbox(b):                                                  # boxes sized from their answer; long answers: a digit strip
             an, st = b.group(2), b.group(3)
-            if is_strip(an): return digit_strip(an, grade)
+            if is_strip(an): return digit_strip(an, grade, k=max(DMIN, min(1, f / f0)))
             return f'<span class="{b.group(1)}" data-an="{an}" style="width:max({an_mm(an, grade):.1f}mm, {st[len("width:max("):]}"></span>' if st.startswith('width:max(') else b.group(0)
         html = re.sub(r'<span class="(box[^"]*)" data-an="([^"]*)" style="([^"]*)"></span>', anbox, html)
         if 'class="u nu"' in html and f < FD:                         # number units keep the digit size (FD) whatever the line's type
