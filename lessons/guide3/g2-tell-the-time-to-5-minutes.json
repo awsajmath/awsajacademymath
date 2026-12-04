@@ -34,7 +34,7 @@
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
     "right": "A: 60 · B: 35 · C: 3",
-    "mistake": "Writes 100 minutes in 1 hour."
+    "mistake": "Writes 100 for A: thinks an hour is 100 minutes, like 100 cm in a meter."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Which side of the clock is past?",
    "look_for": {
     "right": "The right side is past.",
-    "mistake": "Mixes up past and to."
+    "mistake": "Says the left side: mixes up past and to."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What time is it?",
    "look_for": {
     "right": "10 minutes past 2",
-    "mistake": "Says 2 minutes past 2."
+    "mistake": "Says 2 minutes past 2: counts 1 minute for each number."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What time is it?",
    "look_for": {
     "right": "10 minutes to 9",
-    "mistake": "Says 10 minutes to 8: the hour hand is nearly at 9."
+    "mistake": "Says 10 minutes to 8: names the hour just gone, not the next hour."
    }
   },
   {
@@ -88,12 +88,12 @@
    "ask": "Where does the long hand go?",
    "look_for": {
     "right": "Long hand on 8. Short hand between 10 and 11.",
-    "mistake": "Puts the long hand on 10 or on 4."
+    "mistake": "Puts the long hand on 4: thinks 40 minutes means the number 4."
    }
   },
   {
    "n": 11,
-   "say": "The long hand is on 5, and 5 fives is 25.",
+   "say": "Find the long hand, then count in 5s from the 12.",
    "ask": "Which time is it?",
    "look_for": {
     "right": "25 minutes past 3",
@@ -124,7 +124,7 @@
    "ask": "Who is correct in problem 5?",
    "look_for": {
     "right": "1: 20 minutes past 5 · 2: 5 minutes past 11 · 3: Long hand on 7 · 4: 15 minutes to 2 · 5: Both, the same time",
-    "mistake": "Picks only Huda or only Omar."
+    "mistake": "Picks only Omar: does not see that both times are the same."
    }
   },
   {
@@ -133,12 +133,12 @@
    "ask": "Where do the hands go for 10:40?",
    "look_for": {
     "right": "Long hand on 8. Short hand between 10 and 11.",
-    "mistake": "Puts the long hand on 4 or on 10."
+    "mistake": "Puts the long hand on 4: thinks 40 minutes means the number 4."
    }
   },
   {
    "n": 16,
-   "say": "Each number is 5 minutes, not 1 minute.",
+   "say": "Count in 5s from the 12 to the long hand.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. It is 10 minutes past 5.",
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "The long hand is on 4, and 4 × 5 = 20.",
+   "say": "Count in 5s from the 12 to the long hand.",
    "ask": "What time is it?",
    "look_for": {
     "right": "20 minutes past 5",
-    "mistake": "Writes 4 minutes past 5."
+    "mistake": "Writes 4 minutes past 5: counts 1 minute for each number."
    }
   }
  ]
