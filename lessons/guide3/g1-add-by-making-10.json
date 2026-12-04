@@ -1,0 +1,23 @@
+{"slug": "g1-add-by-making-10",
+ "slides": [
+  {"n": 1, "say": "Today we add by making 10 first.", "ask": "What goes with 7 to make 10?", "look_for": {"right": "3. A good answer says 7 and 3 make 10.", "mistake": "Says 4, counting the wrong way."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What goes with 7 to make 10?", "look_for": {"right": "1: 10 · 2: 3 · 3: 43 · 4: 5", "mistake": "Box 2: writes 17, adding 7 and 10."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "How do we write 4 tens and 3 ones?", "look_for": {"right": "1: 10 · 2: 3 · 3: 43 · 4: 5", "mistake": "Box 3: writes 34, swapping the digits."}},
+  {"n": 4, "say": "Show me what you already know about 10.", "ask": "What goes with 6 to make 10?", "look_for": {"right": "A: 4 · B: 13 · C: 3", "mistake": "C: writes 7 for 5 = 2 + _, adding instead of finding the part."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is 10 + 3?", "look_for": {"right": "A: 4 · B: 13 · C: 3", "mistake": "B: writes 103, putting the numbers side by side."}},
+  {"n": 6, "say": "Fill the ten frame first, then add the rest.", "ask": "For 8 + 5, how many fill the frame?", "look_for": {"right": "2. Then 3 are left, so 10 + 3 = 13.", "mistake": "Fills the frame with 5 and loses count of the rest."}},
+  {"n": 7, "say": "Ask how many more make 10.", "ask": "How many empty spaces are in the frame?", "look_for": {"right": "2; 3; 13", "mistake": "Writes 10 + 5 = 15, forgetting 2 were used."}},
+  {"n": 8, "say": "Jump to 10 first, then add the rest.", "ask": "How many are left after the jump to 10?", "look_for": {"right": "3; 13", "mistake": "Writes 4 = 1 + 4, not taking away the 1."}},
+  {"n": 9, "say": "Fill the ten frame first.", "ask": "What goes with 7 to make 10?", "look_for": {"right": "3; 3; 13", "mistake": "Writes 10 + 6 = 16, forgetting 3 were used."}},
+  {"n": 10, "say": "Make 10 from the bigger number.", "ask": "9 + 7 is the same as 10 plus what?", "look_for": {"right": "6; 4", "mistake": "Writes 7, not taking 1 from the 7."}},
+  {"n": 11, "say": "Work out each side before you circle.", "ask": "What is 8 + 6?", "look_for": {"right": "False: 8 + 6 = 10 + 4. True.", "mistake": "Says 8 + 6 = 10 + 5 is True."}},
+  {"n": 12, "say": "Start at 1 star and go as far as you can.", "ask": "What goes with 9 to make 10?", "look_for": {"right": "1: 1; 2; 12 · 2: 2; 7 · 3: 14; 14 + 2 = 16. 16 cars.", "mistake": "Writes 9 + 3 = 13, counting 9 again."}},
+  {"n": 13, "say": "Mark your own work with a colored pen.", "ask": "How many cars are there before the 2 come?", "look_for": {"right": "1: 1; 2; 12 · 2: 2; 7 · 3: 14; 14 + 2 = 16. 16 cars.", "mistake": "Stops at 14 and forgets the 2 more cars."}},
+  {"n": 14, "say": "Show me what you learned today on your own.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "1: 2; 3; 13 · 2: 6", "mistake": "Writes 10 + 5 = 15, forgetting 2 were used."}},
+  {"n": 15, "say": "Work out each side before you circle.", "ask": "What is 9 + 3?", "look_for": {"right": "False: 8 + 6 = 10 + 4. True.", "mistake": "Circles True for 8 + 6 = 10 + 5."}},
+  {"n": 16, "say": "Count the empty spaces.", "ask": "How many empty spaces are next to 6?", "look_for": {"right": "4; 1; 11", "mistake": "Writes 10 + 5 = 15, forgetting 4 were used."}},
+  {"n": 17, "say": "Look where the jumps stop.", "ask": "What is 8 + 2?", "look_for": {"right": "15", "mistake": "Writes 16, counting 8 as a jump."}},
+  {"n": 18, "say": "Make 10 first to help you add.", "ask": "How many fill the ten first?", "look_for": {"right": "14", "mistake": "Writes the answer with 1 digit in each box the wrong way round."}},
+  {"n": 19, "say": "Check all 4 before you circle.", "ask": "What is 7 + 5?", "look_for": {"right": "a), b) and d). 7 + 5 = 12.", "mistake": "Circles 7 + 5, thinking it makes 13."}},
+  {"n": 20, "say": "Work out both first.", "ask": "What is 9 + 6?", "look_for": {"right": "15; 15. 10 + 5 is easier: 10 and 5 is 15. They are the same.", "mistake": "Says 9 + 6 and 10 + 5 are not the same."}}
+ ]}

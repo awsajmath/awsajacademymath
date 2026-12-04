@@ -13,6 +13,9 @@ In progress.
 
 ## G1
 
+- Lessons done: 13 / 128. Slides written: 289.
+- Checker (`--grade g1`): 13 lessons, 289 slides checked: 0 failures
+
 ## G2
 
 Lessons done: 10 / 149. Slides written: 219. Checker (`--grade g2`): 0 failures.
