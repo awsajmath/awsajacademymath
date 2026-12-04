@@ -196,7 +196,7 @@ def _swap_review(it, g, level, rng, avoid, need_below, need, k=4):
     the card's height), the k smallest first."""
     gg = it.get('source_grade') or g
     out = []
-    for b, d in B.review_domains(gg) + B.review_domains(g):
+    for b, d in B.review_domains(gg):                     # only domains that have content of grade gg
         if d in avoid: continue
         for j in range(3):
             c = B.review_item(b, d, gg, level, random.Random(f'{rng.random()}|{b}|{d}|{j}'))
