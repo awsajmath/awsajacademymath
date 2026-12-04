@@ -18,6 +18,7 @@ Only the first copy that is not a review moves; a title not on a pacing is skipp
 Same edits to handoff/scripts/pacing.json (the kit's copy); schedule.json is rebuilt from it (spaced.build_schedule).
 PK4 (Patterns and relationships, W39) and Grade 5 Projects & Taskmaster (W38) are already last: no week changes; their
 strand changes in lessons/_kit/strands/units.json.
+The site's app code gets the 8-strand labels, icon and the new block's end note (APP).
 The site's Units tab (CURRICULUM) gets the same change: a core unit "Operations and Algebra" in each grade's OA domain
 (see patch_curriculum). The run log goes to handoff/ops-algebra-strand/pacing_moves.json.
 """
@@ -237,6 +238,35 @@ def patch_curriculum(C, log):
     return changed
 
 
+# the site's app code (index.html <script id="__app">): 8 strands, the strand 8 icon, a part 2 block's end note,
+# each CCSS domain once on the Overview. (old, new) pairs; a pair already applied is skipped.
+APP = [
+    ('// [color, short name, strand number of 7] (Tim: always say "strand", e.g. "Strand 1/7 · Place Value")',
+     '// [color, short name, strand number of 8] (Tim: always say "strand", e.g. "Strand 1/8 · Place Value"; strand 8, Operations and Algebra, 4 Dec)'),
+    ('"geometry": ["#2C3E50", "Geometry", 6], "statistics-data": ["#117A65", "Statistics", 7] };',
+     '"geometry": ["#2C3E50", "Geometry", 6], "statistics-data": ["#117A65", "Statistics", 7],\n  "operations-algebra": ["#9B2C55", "Ops & Algebra", 8] };'),
+    ('"Strand " + MA_STR[sl][2] + "/7 · "', '"Strand " + MA_STR[sl][2] + "/" + Object.keys(MA_STR).length + " · "'),
+    ('" (one of 7, PK4 to Grade 5)"', '" (one of " + Object.keys(MA_STR).length + ", PK4 to Grade 5)"'),
+    ('Intervention pathway: 7 strands from lessons/intervention/pathways.json', 'Intervention pathway: 8 strands from lessons/intervention/pathways.json'),
+    ('  times: "<path d=\\"M18 6 6 18\\"/><path d=\\"m6 6 12 12\\"/>",',
+     '  times: "<path d=\\"M18 6 6 18\\"/><path d=\\"m6 6 12 12\\"/>",\n  algebra: "<path d=\\"M8 21s-4-3-4-9 4-9 4-9\\"/><path d=\\"M16 3s4 3 4 9-4 9-4 9\\"/><line x1=\\"15\\" x2=\\"9\\" y1=\\"9\\" y2=\\"15\\"/><line x1=\\"9\\" x2=\\"15\\" y1=\\"9\\" y2=\\"15\\"/>",'),
+    ('  const ex = exW.find(w => (DOMAINS[u.dom] || {}).name && String(w.exam.n).indexOf((DOMAINS[u.dom] || {}).name) >= 0) || exW[exW.length - 1];',
+     '  // a part 2 block (Operations and Algebra, Tim 4 Dec) has no CCSS assessment of its own: the domain\'s is after part 1\n  const part1 = u.part === 2 ? plan.order.map(c => plan.blocks[c]).find(x => x.u.kind === "domain" && x.u.dom === u.dom && x.u.part !== 2) : null;\n  const ex = u.part === 2 ? null : exW.find(w => (DOMAINS[u.dom] || {}).name && String(w.exam.n).indexOf((DOMAINS[u.dom] || {}).name) >= 0) || exW[exW.length - 1];'),
+    ('      !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b,',
+     '      !enrich && asA && u.part === 2 ? h("p", { className: "ll-help", "data-block-note": b }, "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (part1 ? maBlockName(part1) : "the domain") + "; the unit post-assessment checks these lessons.") :\n      !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b,'),
+    ('const domains=units.filter(u=>u.kind==="domain").sort((a,b)=>a.a.localeCompare(b.a)).map(u=>data.domains.find(d=>d.code===u.dom)).filter(Boolean);',
+     'const domains=units.filter(u=>u.kind==="domain").sort((a,b)=>a.a.localeCompare(b.a)).map(u=>data.domains.find(d=>d.code===u.dom)).filter((d,i,all)=>d&&all.indexOf(d)===i);'),
+]
+
+
+def patch_app(s, log):
+    for old, new in APP:
+        if new in s: continue
+        if s.count(old) != 1: raise SystemExit(f'app code: expected one copy of {old[:70]!r}')
+        s = s.replace(old, new); log.append(f'app: {old[:60]}')
+    return s
+
+
 def main():
     dry = '--dry' in sys.argv
     s = open(SITE, encoding='utf-8').read()
@@ -254,7 +284,13 @@ def main():
         return
     if site_changed:
         blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
-        open(SITE, 'w', encoding='utf-8').write(s[:m.start(2)] + blob + s[m.end(2):])
+        s = s[:m.start(2)] + blob + s[m.end(2):]
+    alog = []
+    s2 = patch_app(s, alog)
+    if site_changed or alog:
+        open(SITE, 'w', encoding='utf-8').write(s2)
+        print(f'app code: {len(alog)} edits')
+    if site_changed:
         os.makedirs(os.path.dirname(LOG), exist_ok=True)
         old = json.load(open(LOG, encoding='utf-8')) if os.path.exists(LOG) else {}
         done = lambda L: [x for x in L if not (isinstance(x, str) and x.endswith('already done'))]

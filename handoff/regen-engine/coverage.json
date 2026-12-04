@@ -1,6 +1,6 @@
 {
- "problems": 2476,
- "covered": 1125,
+ "problems": 2833,
+ "covered": 1141,
  "lessons": 147,
  "skipped_lessons": [
   [
@@ -17,119 +17,247 @@
   ]
  ],
  "by_type": {
-  "not yet": 1351,
-  "count": 252,
-  "sequence": 209,
-  "round": 101,
-  "moreless": 97,
-  "compare": 96,
-  "numberline": 92,
-  "tensones": 88,
-  "partition": 69,
-  "order": 53,
+  "not yet": 1692,
+  "count": 195,
+  "sequence": 175,
+  "round": 96,
+  "compare": 95,
+  "tensones": 89,
+  "moreless": 87,
+  "partition": 66,
+  "numberline": 60,
+  "order": 51,
   "times10": 32,
   "digitvalue": 28,
-  "numwords": 8
+  "est_arrow": 18,
+  "est_half": 14,
+  "sort_compare": 11,
+  "tiny_tensones": 11,
+  "tf_partition": 8,
+  "story_moreless": 7,
+  "tiny_numberline": 7,
+  "est_closer": 7,
+  "match_words": 6,
+  "match_blocks": 6,
+  "est_which": 6,
+  "match_numeral": 6,
+  "tiny_partition": 5,
+  "match_expanded": 5,
+  "sort_place": 5,
+  "tiny_moreless": 4,
+  "tf_compare": 4,
+  "tf_place": 4,
+  "match_parts": 4,
+  "numwords": 4,
+  "sort_round": 4,
+  "tiny_count": 3,
+  "match_ways": 3,
+  "story_tensones": 3,
+  "tiny_compare": 3,
+  "tiny_round": 3,
+  "tf_round": 3,
+  "tf_moreless": 2,
+  "story_round": 1
  },
  "lessons_by_type": {
-  "count": 80,
-  "sequence": 51,
-  "tensones": 21,
-  "numwords": 3,
-  "order": 8,
-  "moreless": 19,
+  "count": 63,
+  "sequence": 40,
+  "tiny_count": 3,
+  "match_words": 1,
+  "match_blocks": 4,
+  "moreless": 16,
+  "tiny_moreless": 4,
+  "tf_moreless": 2,
   "compare": 16,
-  "numberline": 23,
-  "partition": 16,
+  "tf_compare": 3,
+  "sort_compare": 8,
+  "order": 7,
+  "story_moreless": 1,
+  "numberline": 15,
+  "tiny_numberline": 4,
+  "est_closer": 4,
+  "est_half": 7,
+  "est_which": 3,
+  "est_arrow": 6,
+  "match_numeral": 5,
+  "tiny_tensones": 10,
+  "tf_place": 3,
+  "match_parts": 4,
+  "tensones": 17,
+  "partition": 15,
+  "tiny_partition": 5,
+  "match_ways": 3,
+  "story_tensones": 3,
+  "match_expanded": 4,
+  "tf_partition": 7,
+  "tiny_compare": 3,
+  "numwords": 2,
   "digitvalue": 12,
   "times10": 6,
-  "round": 7
+  "round": 7,
+  "tiny_round": 3,
+  "sort_place": 5,
+  "sort_round": 3,
+  "story_round": 1,
+  "tf_round": 3
  },
  "by_grade": {
   "PK": {
-   "not yet": 448,
-   "count": 119,
-   "sequence": 22
+   "not yet": 591,
+   "count": 110,
+   "sequence": 22,
+   "tiny_count": 1
   },
   "K": {
-   "sequence": 103,
-   "count": 104,
-   "not yet": 349,
-   "tensones": 15,
-   "numwords": 2,
+   "sequence": 96,
+   "count": 68,
+   "not yet": 451,
+   "match_words": 6,
+   "match_blocks": 5,
+   "moreless": 52,
+   "tiny_moreless": 2,
+   "tiny_count": 2,
+   "tf_moreless": 1,
+   "compare": 32,
+   "tf_compare": 1,
+   "sort_compare": 4,
    "order": 17,
-   "moreless": 60,
-   "compare": 31,
-   "numberline": 27,
-   "partition": 8
+   "story_moreless": 7,
+   "numberline": 12,
+   "tiny_numberline": 2,
+   "est_closer": 5,
+   "est_half": 5,
+   "est_which": 6,
+   "est_arrow": 5,
+   "match_numeral": 4,
+   "tiny_tensones": 3,
+   "tf_place": 1,
+   "match_parts": 1,
+   "tensones": 10,
+   "partition": 8,
+   "tiny_partition": 1
   },
   "G1": {
-   "sequence": 41,
-   "not yet": 140,
-   "count": 29,
-   "tensones": 40,
-   "partition": 16,
+   "sequence": 43,
+   "not yet": 175,
+   "count": 17,
+   "tensones": 39,
+   "match_ways": 1,
+   "story_tensones": 2,
+   "tiny_tensones": 4,
+   "tf_place": 3,
+   "match_parts": 1,
+   "partition": 13,
+   "tiny_partition": 2,
+   "match_expanded": 3,
+   "match_numeral": 1,
+   "tf_partition": 3,
    "moreless": 1,
-   "numberline": 30,
-   "compare": 21,
-   "order": 11
+   "numberline": 18,
+   "tiny_numberline": 4,
+   "est_closer": 1,
+   "est_half": 1,
+   "est_arrow": 8,
+   "compare": 22,
+   "tiny_compare": 1,
+   "order": 9
   },
   "G2": {
-   "sequence": 34,
-   "not yet": 154,
-   "tensones": 16,
-   "partition": 20,
-   "moreless": 20,
-   "numwords": 5,
+   "not yet": 196,
+   "tensones": 13,
+   "tiny_tensones": 2,
+   "partition": 15,
+   "tiny_partition": 1,
+   "match_expanded": 1,
+   "tf_partition": 2,
+   "moreless": 18,
+   "sequence": 13,
+   "numwords": 3,
+   "match_ways": 1,
    "digitvalue": 6,
+   "match_parts": 2,
+   "story_tensones": 1,
+   "tiny_moreless": 1,
    "compare": 13,
+   "sort_compare": 4,
    "order": 14,
-   "numberline": 12
+   "numberline": 6,
+   "est_arrow": 1,
+   "est_half": 6,
+   "est_closer": 1
   },
   "G3": {
-   "not yet": 39,
-   "sequence": 5,
-   "tensones": 12,
-   "partition": 10,
+   "not yet": 46,
+   "tensones": 15,
+   "match_blocks": 1,
+   "partition": 12,
+   "tiny_partition": 1,
    "moreless": 1,
    "times10": 1,
-   "numberline": 7,
-   "round": 45
+   "numberline": 8,
+   "sequence": 1,
+   "round": 44,
+   "tiny_round": 1
   },
   "G4": {
-   "not yet": 156,
+   "not yet": 166,
    "digitvalue": 13,
-   "partition": 10,
-   "moreless": 15,
-   "numberline": 10,
-   "sequence": 3,
-   "compare": 21,
+   "sort_place": 3,
+   "partition": 13,
+   "numberline": 9,
+   "tensones": 1,
+   "tiny_tensones": 1,
+   "compare": 19,
    "numwords": 1,
-   "times10": 15,
+   "match_ways": 1,
+   "tf_partition": 2,
+   "times10": 16,
+   "moreless": 15,
+   "tiny_moreless": 1,
+   "tf_moreless": 1,
+   "match_expanded": 1,
+   "est_arrow": 2,
+   "tiny_numberline": 1,
    "order": 7,
-   "round": 41
+   "tf_compare": 3,
+   "sort_compare": 1,
+   "tiny_compare": 1,
+   "round": 40,
+   "est_half": 2,
+   "sort_round": 3,
+   "tiny_round": 2,
+   "story_round": 1,
+   "tf_round": 2
   },
   "G5": {
-   "tensones": 5,
-   "not yet": 65,
+   "tensones": 11,
+   "not yet": 67,
    "digitvalue": 9,
    "partition": 5,
-   "compare": 10,
-   "times10": 16,
-   "numberline": 6,
+   "tiny_tensones": 1,
+   "sort_place": 2,
+   "compare": 9,
+   "tf_partition": 1,
+   "match_numeral": 1,
+   "sort_compare": 2,
+   "times10": 15,
+   "numberline": 7,
+   "est_arrow": 2,
+   "tiny_compare": 1,
    "order": 4,
-   "sequence": 1,
-   "round": 15
+   "round": 12,
+   "sort_round": 1,
+   "tf_round": 1
   }
  },
  "total_by_grade": {
-  "PK": 589,
-  "K": 716,
-  "G1": 329,
-  "G2": 294,
-  "G3": 120,
-  "G4": 292,
-  "G5": 136
+  "PK": 724,
+  "K": 807,
+  "G1": 372,
+  "G2": 320,
+  "G3": 131,
+  "G4": 328,
+  "G5": 151
  },
  "samples": {
   "not yet": [
@@ -142,7 +270,7 @@
    "PK PK_Compare_amounts prereq: | How many? Touch and count. [PIC]",
    "PK PK_Find_1_2_and_3 prereq: | Touch and count the balls. [PIC]",
    "PK PK_Find_1_2_and_3 ido: Count the pencils. |",
-   "PK PK_Find_1_2_and_3 youdo: Count the fish. Circle the number. |"
+   "PK PK_Find_1_2_and_3 wedo: Count the ducks. Circle the number. |"
   ],
   "sequence": [
    "PK PK_1_more prereq: | Which number comes next? [PIC][PIC][PIC] [PIC]",
@@ -150,29 +278,38 @@
    "PK PK_1_less wedo: Count back: 5, 4, 3, 2, 1, blast off! What number is before 3? |",
    "PK PK_Introduce_zero wedo: Count back: 3, 2, 1, 0. |"
   ],
-  "tensones": [
-   "K K_Count_objects exit: 1 space is empty. How many counters? | There are counters.",
-   "K K_Represent_objects youdo: How many counters? Write the number. |",
-   "K K_Represent_objects exit: How many counters? Write the number. |",
-   "K K_Understand_20 exit: Complete the sentence. | 20 is tens and ones."
+  "tiny_count": [
+   "PK PK_Continue_patterns_beyond_10_10_13 wedo: Tiny counts: 10, 11, 13. Fix it. |",
+   "K K_Count_backwards_within_10 wedo: Tiny counts back: 6, 5, 3, 2. Is Tiny right? Circle True or False. | True False",
+   "K K_Count_from_50_to_100 wedo: Tiny counts from 87 to 92: \u201c87, 88, 89, 91, 92.\u201d What number is missing? | The missing number is ."
   ],
-  "numwords": [
-   "K K_Recognise_numbers_as_words youdo: Write the numeral for each word. | one ten",
-   "K K_Recognise_numbers_as_words exit: Write the numeral for each word. | eight three",
-   "G2 G2_Read_write_numbers_to_1000 wedo: Write the numeral for four hundred twenty-three. |",
-   "G2 G2_Read_write_numbers_to_1000 wedo: Write the numeral for 600 + 5. |"
+  "match_words": [
+   "K K_Recognise_numbers_as_words ido: Match the numerals to the words. |",
+   "K K_Recognise_numbers_as_words wedo: Match the numerals to the words. |",
+   "K K_Recognise_numbers_as_words wedo: Match the numerals to the words. |",
+   "K K_Recognise_numbers_as_words youdo: Match the numerals to the words. |"
   ],
-  "order": [
-   "K K_Recognise_numbers_as_words youdo: Write the numerals in order. | , ,",
-   "K K_Order_objects_and_numbers ido: Order the cube trains from greatest to smallest. | , ,",
-   "K K_Order_objects_and_numbers wedo: Order from smallest to greatest. | , ,",
-   "K K_Order_objects_and_numbers youdo: Order the cube trains from smallest to greatest. | , ,"
+  "match_blocks": [
+   "K K_Recognise_numbers_as_words ido: Count the counters. Circle the word. | four five six",
+   "K K_Recognise_numbers_as_words youdo: Count the cubes. Circle the word. | six eight three",
+   "K K_Understand_17_18_and_19 wedo: Circle the number. | a) 17 b) 18 c) 19",
+   "K K_Understand_17_18_and_19 youdo: Circle the number. | a) 71 b) 17 c) 107"
   ],
   "moreless": [
    "K K_1_more ido: Use the track. Find 1 more than 8. | 1 more than 8 is .",
    "K K_1_more wedo: Circle 1 more than 6. |",
-   "K K_1_more wedo: Write the missing number. | 1 more than is 5.",
-   "K K_1_more youdo: Circle 1 more than 1. |"
+   "K K_1_more youdo: Circle 1 more than 1. |",
+   "K K_1_more youdo: Which is 1 more than 7? Circle it. | 6 8 9"
+  ],
+  "tiny_moreless": [
+   "K K_1_more wedo: Tiny says: \u201c1 more than 5 is 4.\u201d Circle True or False. | True False",
+   "K K_1_less wedo: Tiny says: \u201c1 less than 6 is 7.\u201d Circle True or False. | True False",
+   "G2 G2_Find_1_10_or_100_more_or_less youdo: Tiny says: \u201c1 more than 459 is 4510.\u201d Is Tiny right? Circle Yes or No. | Yes No 1 more than 459 is",
+   "G4 G4_10_100_1000_10000_100000_more_or_less wedo: Tiny says: \u201c100 less than 2,062 is 2,962.\u201d Circle True or False. Explain. | True False 100 less than 2,062 is "
+  ],
+  "tf_moreless": [
+   "K K_1_less youdo: Tiny says: \u201c1 less than 1 is 0.\u201d Circle True or False. | True False",
+   "G4 G4_10_100_1000_10000_100000_more_or_less youdo: Omar says: \u201c10 more than 312,368 is 3,123,680.\u201d Circle True or False. Explain. | True False 10 more is ."
   ],
   "compare": [
    "K K_Fewer_more_same prereq: | Which number is bigger? Circle it. 2 5",
@@ -180,17 +317,140 @@
    "K K_Less_than_greater_than_equal_to ido: Count. Write <, > or =. | 4 4",
    "K K_Less_than_greater_than_equal_to wedo: Count. Write <, > or =. | 7 9"
   ],
+  "tf_compare": [
+   "K K_Less_than_greater_than_equal_to youdo: Tiny says: \u201c7 > 4.\u201d Circle True or False. | True False",
+   "G4 G4_Compare_and_order_numbers_to_100000 wedo: Hamad says: \u201c9,345 is greater than 34,975 because 9 is greater than 3.\u201d Circle True or False. Explain. | True ",
+   "G4 G4_Compare_and_order_numbers_to_100000 youdo: \u201c32,011 > 31,520.\u201d Circle True or False. Explain. | True False because",
+   "G4 G4_Compare_and_order_numbers_to_1000000 youdo: Circle True or False. | 206,000 < 260,000 True False 54,321 > 543,210 True False 1,000,000 > 999,999 True Fals"
+  ],
+  "sort_compare": [
+   "K K_Less_than_greater_than_equal_to youdo: Circle all the numbers that make it true. | 6 < 3 7 9 6",
+   "K K_Compare_numbers exit: 8 is greater than my number. Circle the numbers it could be. | 9 7 8 2",
+   "K K_The_number_line_to_50 wedo: Circle all the numbers that are less than 23. |",
+   "K K_The_number_line_to_50 wedo: Circle all the numbers that are greater than 45. |"
+  ],
+  "order": [
+   "K K_Order_objects_and_numbers ido: Order the cube trains from greatest to smallest. | , ,",
+   "K K_Order_objects_and_numbers wedo: Order from smallest to greatest. | , ,",
+   "K K_Order_objects_and_numbers youdo: Order the cube trains from smallest to greatest. | , ,",
+   "K K_Order_objects_and_numbers youdo: Order from smallest to greatest. | , ,"
+  ],
+  "story_moreless": [
+   "K K_1_more_and_1_less ido: Omar has 13 balls. He gets 1 more ball. How many balls now? | 1 more than 13 is .",
+   "K K_1_more_and_1_less ido: Hamad has 11 apples. He eats 1 apple. How many apples are left? | 1 less than 11 is .",
+   "K K_1_more_and_1_less wedo: Aisha has 16 balls. She gets 1 more ball. How many balls now? | 16 and 1 more. 1 more than 16 is .",
+   "K K_1_more_and_1_less youdo: 13 children sit down. 1 more child sits down. How many children now? | 1 more than 13 is ."
+  ],
   "numberline": [
    "K K_The_number_line_to_20 youdo: Write the number at the arrow. |",
    "K K_Use_a_number_line_to_20 ido: What number is the arrow pointing to? | The arrow points to .",
    "K K_Use_a_number_line_to_20 wedo: What number is the arrow pointing to? | The arrow points to .",
-   "K K_Use_a_number_line_to_20 youdo: What number is the arrow pointing to? | The arrow points to ."
+   "K K_Use_a_number_line_to_20 wedo: What number is the arrow pointing to? | The arrow points to ."
+  ],
+  "tiny_numberline": [
+   "K K_Use_a_number_line_to_20 wedo: Tiny says the arrow points to 7. Circle True or False. | True False",
+   "K K_Use_a_number_line_to_20 youdo: Tiny says the arrow points to 16. Circle True or False. | True False",
+   "G1 G1_10s_on_the_number_line_to_100 wedo: Tiny says: \u201cThe arrow is on 50.\u201d Circle True or False. | True False The arrow is on .",
+   "G1 G1_10s_on_the_number_line_to_100 youdo: Tiny says: \u201cThe arrow is on 50.\u201d Circle True or False. | True False The arrow is on ."
+  ],
+  "est_closer": [
+   "K K_Use_a_number_line_to_20 youdo: Is 13 closer to 10 or to 20? Circle. | 10 20",
+   "K K_Estimate_on_a_number_line_to_20 prereq: | Is 2 closer to 0 or to 10? Circle. [PIC] 0 10",
+   "K K_Estimate_on_a_number_line_to_20 youdo: Is 19 closer to 10 or to 20? Circle. | 10 20",
+   "K K_Estimate_on_a_number_line_to_20 youdo: Is 12 closer to 10 or to 20? Circle. | 10 20"
+  ],
+  "est_half": [
+   "K K_Estimate_on_a_number_line_to_20 prereq: | Write the number halfway. [PIC]",
+   "K K_Estimate_on_a_number_line_to_20 ido: Find halfway on the 10 to 20 line. |",
+   "K K_Estimate_on_a_number_line_to_20 youdo: This line is 0 to 20. Write the number halfway. |",
+   "K K_Estimate_on_a_number_line_to_50 prereq: | What number is halfway ? [PIC]"
+  ],
+  "est_which": [
+   "K K_Estimate_on_a_number_line_to_20 wedo: Which arrow shows 12? Circle. | A B",
+   "K K_Estimate_on_a_number_line_to_20 youdo: Which arrow shows 18? Circle. | A B C",
+   "K K_Estimate_on_a_number_line_to_20 exit: Which arrow shows 14? Circle. | A B",
+   "K K_Estimate_on_a_number_line_to_50 wedo: Which arrow shows 24? Circle. | A B C"
+  ],
+  "est_arrow": [
+   "K K_Estimate_on_a_number_line_to_20 wedo: The arrow is close to 20. What number could it be? | It could be .",
+   "K K_Estimate_on_a_number_line_to_20 youdo: Estimate the number at the arrow. | It is about .",
+   "K K_Estimate_on_a_number_line_to_50 wedo: Mariam draws an arrow. What could Mariam's number be? | It could be .",
+   "K K_Estimate_on_a_number_line_to_50 wedo: The arrow is close to 40. What number could it be? | It could be ."
+  ],
+  "match_numeral": [
+   "K K_Count_from_20_to_50 wedo: Which number is forty-one ? Circle it. | 14 41 40",
+   "K K_Understand_11_12_and_13 wedo: Circle the number for twelve. | 21 12 102",
+   "K K_Understand_11_12_and_13 youdo: Circle the number for thirteen. | 31 13 103",
+   "K K_Understand_14_15_and_16 youdo: Circle the number for fifteen. | 51 15 105"
+  ],
+  "tiny_tensones": [
+   "K K_Tens_to_100 youdo: Tiny says there are 9 straws. Is Tiny right? | Yes No There are straws.",
+   "K K_Understand_11_12_and_13 wedo: Tiny says: \u201c1 ten and 3 ones is 103.\u201d Circle True or False. | True False It is .",
+   "K K_Understand_14_15_and_16 wedo: Tiny says: \u201c1 ten and 4 ones is 41.\u201d Circle True or False. | True False It is .",
+   "G1 G1_Numbers_to_20 youdo: Tiny makes a number with 2 tens. Tiny says: \u201cThat is 2.\u201d Circle True or False. Explain. | True False The numbe"
+  ],
+  "tf_place": [
+   "K K_Tens_to_100 exit: 1 ten is equal to 10 ones. True or false? | True False",
+   "G1 G1_Count_objects_to_100_by_making_10s youdo: Circle True or False. | 5 groups of 10 and 3 more is 53. True False 8 groups of 10 is 18. True False",
+   "G1 G1_Use_a_place_value_chart youdo: Circle True or False for each one. | In 64, the 6 is 6 tens. True False In 40, the 0 shows no ones. True False",
+   "G1 G1_Use_a_place_value_chart youdo: Hamad has 3 ones and 6 tens. Tiny says the number is 63. Is Tiny correct? Explain. | Yes No"
+  ],
+  "match_parts": [
+   "K K_Count_by_making_groups_of_tens youdo: Circle the number for 4 groups of ten and 5 more. | a) 405 b) 45 c) 54",
+   "G1 G1_Use_a_place_value_chart youdo: Which number has 8 tens and 1 one? Circle it. | a) 18 b) 81 c) 80",
+   "G2 G2_Partition_numbers_to_1000 prereq: | Circle the number. 1 hundred, 2 tens, 5 ones 125 152 521",
+   "G2 G2_Find_1_10_or_100_more_or_less prereq: | Circle the number. 2 hundreds, 4 tens, 1 one 214 241 412"
+  ],
+  "tensones": [
+   "K K_Groups_of_tens_and_ones ido: Count the pencils. Complete. | tens and ones",
+   "K K_Groups_of_tens_and_ones ido: Count the tens and ones. Complete. | tens and ones",
+   "K K_Groups_of_tens_and_ones wedo: Count the pencils. Complete. | 10, 20, 30: 3 tens. 3 tens and ones",
+   "K K_Groups_of_tens_and_ones wedo: Count the counters. Complete. | tens and ones"
   ],
   "partition": [
    "K K_Partition_into_tens_and_ones ido: Partition 47 into tens and ones. Write the parts. | is a part and is a part.",
-   "K K_Partition_into_tens_and_ones ido: The parts are 1 and 30. Find the whole. | is the whole.",
+   "K K_Partition_into_tens_and_ones wedo: Partition 26 into tens and ones. Write the parts. | 20 is a part and is a part.",
    "K K_Partition_into_tens_and_ones wedo: Partition 35 into tens and ones. |",
    "K K_Partition_into_tens_and_ones wedo: Partition 50 into tens and ones. |"
+  ],
+  "tiny_partition": [
+   "K K_Partition_into_tens_and_ones wedo: Tiny says: \u201cThe parts of 32 are 3 and 2.\u201d Circle True or False. | True False The parts are and .",
+   "G1 G1_Partition_numbers_to_100 wedo: Tiny partitions 32 into 3 and 2. Is Tiny right? Circle. | Yes No 32 = + 2",
+   "G1 G1_Flexibly_partition_numbers_to_100 wedo: Tiny says: \u201c56 = 40 + 6.\u201d Circle True or False. Explain. | True False 56 = 40 +",
+   "G2 G2_Partition_numbers_to_100 wedo: Tiny says: \u201c43 = 4 + 3.\u201d Is Tiny right? Circle Yes or No. | Yes No"
+  ],
+  "match_ways": [
+   "G1 G1_Numbers_to_20 youdo: Circle all the ways to show 14. | 1 ten and 4 ones fourteen 41 10 + 4",
+   "G2 G2_Read_write_numbers_to_1000 youdo: Circle the 2 that are the same as 470. | 400 + 70 four hundred seven four hundred seventy 4 + 7 + 0",
+   "G4 G4_Read_and_write_numbers_to_1000000 youdo: Circle all the ways to show 45,060. | 40,000 + 5,000 + 60 forty-five thousand, sixty 4,000 + 500 + 60 45 thous"
+  ],
+  "story_tensones": [
+   "G1 G1_Numbers_to_20 youdo: Rami has 1 full ten frame. Rami has 2 more counters. What is Rami's number? | Rami's number is .",
+   "G1 G1_Count_objects_to_100_by_making_10s youdo: Each bag has 10 dates. There are 6 bags. There are 4 more dates. How many dates are there in all? | groups of ",
+   "G2 G2_Hundreds_tens_and_ones wedo: Huda has 3 tens, 8 ones and 4 hundreds. What is Huda\u2019s number? |"
+  ],
+  "match_expanded": [
+   "G1 G1_Partition_numbers_to_100 wedo: Circle the one that makes 87. | 8 + 7 80 + 7 70 + 8",
+   "G1 G1_Write_numbers_to_100_in_expanded_form youdo: Circle all that are equal to 58. | 50 + 8 5 + 8 8 + 50 80 + 5",
+   "G1 G1_Write_numbers_to_100_in_expanded_form youdo: Which is equal to 93? Circle it. | a) 9 + 3 b) 90 + 3 c) 30 + 9",
+   "G2 G2_Partition_numbers_to_100 youdo: Circle the one that is the same as 58. | a) 5 + 8 b) 50 + 8 c) 80 + 5 d) 58 + 10"
+  ],
+  "tf_partition": [
+   "G1 G1_Flexibly_partition_numbers_to_100 exit: Tiny says: \u201c74 = 30 + 40.\u201d Circle True or False. | True False",
+   "G1 G1_Write_numbers_to_100_in_expanded_form wedo: Salma says the missing number is 48. Circle True or False. What is the number? | True False = 4 + 80",
+   "G1 G1_Write_numbers_to_100_in_expanded_form exit: Is 7 + 60 = 76? Circle True or False. | True False",
+   "G2 G2_Partition_numbers_to_100 youdo: Circle True or False. | 45 = 30 + 15 True False 45 = 20 + 15 True False 45 = 35 + 10 True False"
+  ],
+  "tiny_compare": [
+   "G1 G1_Compare_numbers ido: Tiny says: \u201c18 is greater than 81, because 8 ones is more than 1 one.\u201d Circle True or False. | True False 81 1",
+   "G4 G4_Compare_and_order_numbers_to_1000000 wedo: Tiny says: \u201c7,489 > 74,890 because 7 > 4.\u201d Circle True or False. | True False",
+   "G5 G5_Compare_and_order_any_integers ido: Tiny says: \u201c73,421 > 132,812 because 7 > 1.\u201d Compare. Write <, > or =. | 73,421 132,812"
+  ],
+  "numwords": [
+   "G2 G2_Read_write_numbers_to_1000 wedo: Write the numeral for four hundred twenty-three. |",
+   "G2 G2_Read_write_numbers_to_1000 wedo: Circle the numeral for six hundred fifty. | 615 650 6050",
+   "G2 G2_Read_write_numbers_to_1000 youdo: Write the numeral for two hundred thirty-nine. |",
+   "G4 G4_Numbers_to_1000000 exit: Write the numeral for three hundred thousand, forty-two. |"
   ],
   "digitvalue": [
    "G2 G2_Partition_numbers_to_1000 prereq: | What is the 3 worth in 38? 3 30",
@@ -201,14 +461,39 @@
   "times10": [
    "G3 G3_Number_line_to_1000 prereq: | 1,000 \u00f7 10 =",
    "G4 G4_Powers_of_10 prereq: | Complete. 6 \u00d7 10 =",
-   "G4 G4_Powers_of_10 ido: Find 10 times the size of 513. Then 100 times the size. | 513 \u00d7 10 = 513 \u00d7 100 =",
-   "G4 G4_Powers_of_10 wedo: Complete. | 430 is times the size of 43."
+   "G4 G4_Powers_of_10 ido: What is 10 times the size of 513? What is 100 times the size? | 513 \u00d7 10 = 513 \u00d7 100 =",
+   "G4 G4_Powers_of_10 wedo: What is 100 times the size of 361? | 361 \u00d7 10 = 3,610. 361 \u00d7 100 ="
   ],
   "round": [
    "G3 G3_Round_to_the_nearest_10 ido: Round 73 to the nearest 10. | 73 rounds to",
    "G3 G3_Round_to_the_nearest_10 ido: Round 75 to the nearest 10. | 75 rounds to",
    "G3 G3_Round_to_the_nearest_10 ido: Round 144 to the nearest 10. | 144 rounds to",
-   "G3 G3_Round_to_the_nearest_10 wedo: Round 78 to the nearest 10. | 78 is between and . 78 rounds to"
+   "G3 G3_Round_to_the_nearest_10 wedo: Round 86 to the nearest 10. | 86 is between 80 and 90. It is after halfway. 86 rounds to"
+  ],
+  "tiny_round": [
+   "G3 G3_Round_to_the_nearest_100 wedo: Tiny says 523 rounded to the nearest 100 is 520. Is Tiny correct? | Yes No 523 rounds to",
+   "G4 G4_Round_to_nearest_10_100_or_1000 wedo: Tiny says 4,725 rounds to 5,025 (nearest 1,000). Circle True or False. Explain. | True False 4,725 rounds to",
+   "G4 G4_Round_within_100000 youdo: Tiny says: \u201c24,555 rounds to 30,000 (nearest 10,000).\u201d Explain why Tiny is wrong. | The thousands digit is . I"
+  ],
+  "sort_place": [
+   "G4 G4_Numbers_to_10000 youdo: Circle all the numbers with a 2 in the hundreds place. | 295 2,095 8,216 1,207",
+   "G4 G4_Numbers_to_100000 youdo: Circle all the numbers with a 7 in the ten thousands place. | 71,035 17,350 70,503 7,350",
+   "G4 G4_Numbers_to_1000000 youdo: Circle all the numbers with a 5 in the hundred thousands place. | 512,064 152,064 500,300 50,300",
+   "G5 G5_Numbers_to_1000000 youdo: Circle all the numbers with a 4 worth 40,000. | 142,300 41,230 400,123 324,001"
+  ],
+  "sort_round": [
+   "G4 G4_Round_to_nearest_10_100_or_1000 wedo: Circle all the numbers that round to 650 (nearest 10). | 653 655 645 545 648 641",
+   "G4 G4_Round_to_nearest_10_100_or_1000 youdo: Circle all the numbers that round to 5,400 (nearest 100). | 5,430 5,450 5,380 5,340 5,425 5,325",
+   "G4 G4_Round_within_100000 wedo: Circle all the numbers that round to 90,000 (nearest 10,000). | 84,999 85,000 91,500 95,000",
+   "G5 G5_Round_any_integer wedo: Circle all the numbers that round to 38,000 (nearest 1,000). | 37,500 38,499 38,500 37,499 38,050"
+  ],
+  "story_round": [
+   "G4 G4_Round_to_nearest_10_100_or_1000 youdo: 36,482 people come to a match. Round the number of people to the nearest 1,000. | about people"
+  ],
+  "tf_round": [
+   "G4 G4_Round_within_100000 wedo: Circle True or False: 53,555 rounded to the nearest 10,000 is 60,000. | True False It rounds to .",
+   "G4 G4_Round_within_1000000 youdo: Circle True or False. | 96,000 rounds to 100,000 (nearest 10,000) True False 849,999 rounds to 900,000 (neares",
+   "G5 G5_Round_any_integer youdo: Ali says: \u201c428,513 rounded to the nearest 100,000 is 328,513.\u201d Circle True or False. Explain. | True False It "
   ]
  }
 }

@@ -71,8 +71,11 @@ L = dict(
              a="24 (on the right): 21, 22, 23, 24 is the same pattern as 1, 2, 3, 4"),
     ],
     exit=[
-        dict(wide=True, prompt="Say what comes after 19. Say what comes after 29.", svg=stack(ntrack(17, 20, s=90, hide=(20,)), ntrack(27, 30, s=90, hide=(30,)), gap=40), work="",
-             a="20 and 30"),
+        # picture fixes (4 Dec): number cards under each track to circle, like every other item in the lesson
+        dict(wide=True, prompt="Circle what comes next.",
+             svg=side(stack(ntrack(17, 20, s=80, hide=(20,)), cards([20, 10], w=80, h=92, fs=56, gap=50), gap=24),
+                      stack(ntrack(27, 30, s=80, hide=(30,)), cards([20, 30], w=80, h=92, fs=56, gap=50), gap=24), gap=70), work="",
+             a="20 (after 19), then 30 (after 29)"),
     ],
 )
 
@@ -102,7 +105,7 @@ L["guide"] = gdict(
     wedo_watch=("Says “twenty-ten” for 30", "“After twenty-nine comes thirty.”"),
     youdo="Read each prompt aloud. A hundred square on the tables. Children point and say the next number before they circle.",
     skip="Protect: after 39 and before 20. Leave the missing number (★★) and the 21, 22, 23 pattern (★★★) for children who cross a ten.",
-    exit_items=["“What comes after 19? What comes after 29?” (20, 30)", "“Start at 27 and count on.” (27, 28, 29, 30, 31)"],
+    exit_items=["On paper: circle what comes after 19 and after 29. (20, 30)", "“Start at 27 and count on.” (27, 28, 29, 30, 31)"],
     showcall="Play one round of I count, you count across a ten. “I say 29. You say?” Then: “What do you notice?”",
     stems=["“The number that comes after ___ is ___.”", "“___ comes before ___.”", "“I will start counting from ___.”"],
     support="Count real objects (snack-time fruit onto a ten frame) so each number goes with a thing.",
@@ -192,7 +195,7 @@ attach(L,
     ],
     exit=[
         _gd(intro="In this problem we cross a ten.",
-            steps=["Point to 19. Say the next: 20.", "Point to 29. Say the next: 30.", "Start at 27 and count on."],
+            steps=["Point to 19. Say the next: 20. Circle 20.", "Point to 29. Say the next: 30. Circle 30.", "Then start at 27 and count on aloud."],
             tools=[NT(15, 35, hide=[20, 30])],
             point="Cross a ten; use the pattern to count on.", reveals="Says 20 after 19 and 30 after 29; counts 27 to 31. Note who says “twenty-ten”.",
             ell="Frame: “The number that comes after ___ is ___.”", tier2="Allow pointing on the track.",
@@ -338,7 +341,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[23, 24, 25], answer=24, correct_when='Points to or taps 24: 24 (on the right): 21, 22, 23, 24 is the same pattern as 1, 2, 3, 4', tool={'k': 'hundred', 'window': [1, 40], 'shade': [1, 2, 3, 4, 21, 22, 23], 'hide': [24]}),
     ],
     "exit": [
-        dict(mode='tap', card='number', prompt='Point to the number that comes after 29.', choices=[19, 20, 21], answer=20, correct_when='Points to or taps 20: 20 and 30', tool={'k': 'numbertrack', 'from': 15, 'to': 35, 'hide': [20, 30]}),
+        dict(mode='tap', card='number', prompt='Point to the number that comes after 29.', choices=[20, 30], answer=30, correct_when='Points to or taps 30 (and says 20 after 19)', tool={'k': 'numbertrack', 'from': 15, 'to': 35, 'hide': [20, 30]}),
     ],
 })
 

@@ -130,7 +130,7 @@ def slide_text(t, has_pic):
 
 def which_prompt(prompt, has_pic, has_work):
     """an I Do / We Do / exit prompt "Which ...?" with a picture and nothing to write: add "Circle." (Tim, 4 Dec)."""
-    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and prompt.rstrip().endswith("?"):
+    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and "?" in prompt:
         return prompt + " Circle."
     return prompt
 
@@ -352,7 +352,16 @@ CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radiu
               ".frame:has(.sch),.frame:has(.spick){white-space:nowrap}")   # the choices stay on one line, side by side
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
 YD_CSS = ("<style>.ylist .yw{margin-left:.7em;color:#222;white-space:nowrap;font-size:1.45em}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.7em;vertical-align:middle}"
-          ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}</style>")
+          ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}"
+          # a row with a picture (coordinator, 4 Dec): the prompt, then the picture (with its number choices) centered under it,
+          # as tall as the row allows; the row is a size container, so the picture takes the row's height (cqh) less the prompt
+          ".ylist li.ypic{container-type:size}.ylist li.ypic .q{flex:1;align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}"
+          ".ylist li.ypic .ymini{margin:.1em 0 0;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%}"
+          ".ylist li.ypic .ymini svg,.ylist li.ypic .ymini img{height:calc(100cqh - 2.1em);max-height:none;width:auto;max-width:100%}"
+          # a wide picture (wider than 3 x its height) stays beside the prompt and takes the row's height
+          ".ylist li.ypicw{container-type:size}.ylist li.ypicw .q{flex:1;align-self:stretch;display:flex;align-items:center;min-width:0}"
+          ".ylist li.ypicw .ymini{flex:1;min-width:0;height:100%;display:flex;align-items:center;justify-content:center}"
+          ".ylist li.ypicw .ymini svg,.ylist li.ypicw .ymini img{height:calc(100cqh - .4em);width:auto;max-width:100%}</style>")
 
 
 def slide(sec, inner, notes="", answer=""):
@@ -476,13 +485,18 @@ def build(L, youdo=None, extra=None, exits=None):
         v = visual(p, "ymini") if (p.get("img") or p.get("svg")) else ""
         if not v and outer_svg(_wk(p)): v = f'<div class="ymini">{outer_svg(_wk(p))}</div>'
         return v.replace('<div class="ymini">', '<span class="ymini">').replace("</div>", "</span>") if v.endswith("</div>") else v
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{yrow(p)}</span></li>' for i, p in enumerate(ys))
+    def _yc(r):                             # a picture row: tall pictures go under the prompt, wide ones beside it
+        if 'class="ymini"' not in r: return ""
+        m = re.search(r'viewBox="[-0-9.]+ [-0-9.]+ ([0-9.]+) ([0-9.]+)"', r)
+        wide = m and float(m.group(1)) > 3 * float(m.group(2))
+        return ' class="ypicw"' if wide else ' class="ypic"'
+    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
                    for i, p in enumerate(ys))
     S.append(slide("You Do", bar("You Do", T, "You Do") + YD_CSS + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
                    notes_text("Now you try. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.")))
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{yrow(p)}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
+    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
         v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""

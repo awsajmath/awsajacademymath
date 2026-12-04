@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Share 3 apples between 3 teddies. Circle how many each.", svg=stack(to_share(3, 3, "apple", s=54, ws=84, w=150), numcards([1, 2, 3], w=64, h=76, fs=50), gap=16), multistep=False,
              a="1"),
         dict(stars=2, prompt="Share 8 buttons between 4 teddies. Draw them.", svg=to_share(8, 4, "button", s=44, ws=80, w=130, per=4),
-             a="2 buttons on each plate"),
+             a="2 buttons for each teddy"),
         dict(stars=3, prompt="Share 5 cookies between 2 plates. Circle the one left over.", svg=to_share(5, 2, "cookie", s=56, ws=96, w=200),
              a="2 on each plate; 1 cookie circled (left over)"),
     ],
@@ -309,7 +309,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='build', prompt='Share 4 cookies between 2 plates.', correct_when='Builds it: 2 cookies on each plate', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': 4, 'item': 'cookies'}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[0, 1, 2], answer=1, correct_when='Points to or taps 1: 1', tool={'k': 'equalgroups', 'groups': 3, 'each': 1, 'total': 3, 'item': 'apples'}),
-        dict(mode='build', prompt='Share 8 buttons between 4 teddies.', correct_when='Builds it: 2 buttons on each plate', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'buttons'}),
+        dict(mode='build', prompt='Share 8 buttons between 4 teddies.', correct_when='Builds it: 2 buttons for each teddy', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'buttons'}),
         dict(mode='point', prompt='Point to the one left over.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 2 on each plate; 1 cookie circled (left over)', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': 5, 'remainder': 1, 'item': 'cookies'}),
     ],
     "exit": [

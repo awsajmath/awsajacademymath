@@ -92,8 +92,9 @@ L = dict(
              a="4 dots in a new arrangement (not a line)"),
     ],
     exit=[
-        dict(wide=True, prompt="How many counters? Show me the same number on your fingers.", svg=fiveframe(5, s=110), work="",
-             a="5 (the five frame is full); shows 5 fingers"),
+        # picture fixes (4 Dec): number cards to circle on paper; showing it on fingers stays in the teacher note
+        dict(wide=True, prompt="How many counters? Circle the number.", svg=stack(fiveframe(5, s=110), numcards([4, 5, 6], w=80, h=96, fs=60, gap=50, write=False), gap=24), work="",
+             a="5 (the five frame is full). Then: shows 5 fingers"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
@@ -118,7 +119,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts the gap on the five frame:</b> “Count only the counters.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Counters and a five frame on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: make 5, make 4. Leave the camels (★★) and the new arrangement (★★★) until children can make 4 and 5 with objects.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Point to the full five frame: “How many?” (5) “Show me 5 on your fingers. Can you show it a different way?” (one hand, or 3 and 2)</li><li>If time: move 4 shells into a new shape. “How many now?” (still 4)</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>On paper: circle 5 (the five frame is full). Then, one child at a time: “Show me 5 on your fingers. Can you show it a different way?” (one hand, or 3 and 2)</li><li>If time: move 4 shells into a new shape. “How many now?” (still 4)</li></ul>
 <h4>Show call</h4><p>Show 5 on one hand and 5 on two hands (3 and 2). “Is it the same number? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___ in all.” “I can see ___ and ___.” “It is still ___.”</p><h4>Support</h4><p>Counters to place on the pictures; a five frame to check 4 or 5.</p>
@@ -198,7 +199,7 @@ for p, g in zip(L["youdo"], [
         watch="Copying the line. Response: “Can you make a square? A tower?”", reveals="Can show 4 in a new arrangement. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="In this problem we say how many counters and show it on our fingers.", steps=["Look at the five frame: full.", "Say how many: 5.", "Show 5 fingers."],
+    _gd(intro="In this problem we say how many counters and show it on our fingers.", steps=["Look at the five frame: full.", "Say how many: 5.", "Circle 5.", "Show 5 fingers."],
         tools=[TF5(5), FG(5)],
         point="A full five frame is 5; show 5 on fingers.", reveals="Says 5 (by sight or by counting) and shows 5 fingers. Note who counts one by one.",
         ell="Frame: “There are 5.”", tier2="Allow the child to touch each counter.",
@@ -349,7 +350,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 4 counters a different way.', correct_when='Builds it: 4 dots in a new arrangement (not a line)', tool={'k': 'dotcards', 'n': 4, 'layout': 'dice'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (the five frame is full); shows 5 fingers', tool={'k': 'tenframe', 'count': 5, 'five': True}),
+        dict(mode='hold_up', card='number', prompt='Show the number card for how many counters.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (the five frame is full); shows 5 fingers', tool={'k': 'tenframe', 'count': 5, 'five': True}),
     ],
 })
 
@@ -418,6 +419,6 @@ fill_teacher(L, {
              (None, "Reteach the prerequisite: show 1 to 5 on one hand, one finger at a time."), (None, _FF), (None, _ST)],
     "youdo": [(None, _ST), (None, None), (None, None), (None, "Reteach the prerequisite: count out 5. Push 5 straws into dough, one for each number."),
               (None, _FF), (None, "Reteach the prerequisite: 4 in a line, then move the same 4 counters into a square. Count both.")],
-    "exit": [("“How many counters? Show me on your fingers.”", None)],
+    "exit": [("“How many counters? Circle the number. Then show me on your fingers.”", None)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many? Circle the number" problems

@@ -2,7 +2,7 @@
  "RUNG.multiplication-division-operations.PK rung-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2
+  "warn": 1
  },
  "RUNG.multiplication-division-operations.PK rung-post": {
   "pages": 2,

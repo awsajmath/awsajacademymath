@@ -354,12 +354,12 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the heavier one.', correct_when='Points to the melon (its side is down)', tool={'k': 'scale', 'mode': 'balance', 'left': ['apple'], 'right': ['ball']}),
     ],
     "prereq": [
-        dict(mode='point', prompt='Point to the repeat.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the red, red, blue card (on the left)', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'blanks': 0, 'repeats': 2}),
+        dict(mode='point', prompt='Point to the repeat.', correct_when='Points to the red, red, blue card (on the left)', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'blanks': 0, 'repeats': 2}),
         dict(mode='tap', card='picture', prompt='Point to what comes next.', choices=['stone', 'stick'], answer='stick', correct_when='Points to or taps stick: the stick', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 2, 'repeats': 2}),
     ],
     "ido": [
         dict(mode='say', prompt='Find the rule of the pattern.', frame='The rule is green, blue, ___.', correct_when='Points to it and says it (or points while the adult says it): “The rule is green, blue, red.”', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
-        dict(mode='build', prompt='Show my pattern.', correct_when='Builds it: Yes: stick, stone, stone, again and again.', tool={'k': 'patternmaker', 'pattern': 'ABB', 'items': 'objects', 'blanks': 0, 'repeats': 3}),
+        dict(mode='say', prompt='Say my rule.', frame='My rule is stick, ___, ___.', correct_when='Says it (or points while the adult says it): “My rule is stick, stone, stone.” Then builds it with real sticks and stones.'),
     ],
     "wedo": [
         dict(mode='build', prompt='Show a bracelet: red, red, blue.', correct_when='Builds it: red, red, blue (the last 3 beads)', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'blanks': 3, 'repeats': 2}),
@@ -369,7 +369,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='build', prompt='Use cubes to show the plate: blue, yellow.', correct_when='Builds it: blue, yellow, blue, yellow, blue, yellow around the plate', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 6, 'repeats': 1}),
-        dict(mode='point', prompt='Point to the pattern with the rule: star, flower.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top line (star, flower, star, flower)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 0, 'repeats': 2}),
+        dict(mode='point', prompt='Point to the pattern with the rule: star, flower.', correct_when='Points to the top line (star, flower, star, flower)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 0, 'repeats': 2}),
         dict(mode='build', prompt='Use cubes to show your rule 3 times.', correct_when='Builds it: the same 2-color rule in all 3 boxes (e.g. green, yellow)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
         dict(mode='build', prompt='Use cubes to show your rule 2 times.', correct_when='Builds it: the same 3-color rule in both boxes (e.g. red, blue, yellow)', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'blanks': 0, 'repeats': 2}),
     ],

@@ -5,6 +5,7 @@ Sources: WRM Reception Autumn Block 1 Step 4: the teaching slides (a mix of leav
 adult-led activities: The Button Box, mixed-up farm and wild animals, loose parts, two sets such as leaves and not leaves)
 and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
+from defs._pk_a import samediff
 from defs._pk_b1 import (one, choose, frame, side, stack, row, hoop, mixed, lunchbox, find_side, _w, V, RED, BLU, YEL, GRN, BRN)
 
 NAT = ["leaf", "acorn", "stone", "leaf", "stick", "acorn", "leaf", "stone"]
@@ -30,8 +31,9 @@ L = dict(
              high=dict(q=f'Circle the match.{V(find_side("frog", ["cat", "frog"], s=66, ts=76))}', a="the frog", slide="Circle the match.")),
     ],
     prereq=[
-        dict(q=f'Compare the leaf and the stone. Show same or different.{V(side(one("leaf", 100), one("stone", 100), gap=60))}', a="different", slide="Compare the leaf and the stone. Show same or different."),
-        dict(q=f'Find the color of each leaf.{V(side(one("leaf", 110, GRN), one("leaf", 110, "#d9412b"), gap=60))}', a="green; red", slide="Find the color of each leaf."),
+        # picture fixes (4 Dec): paper tasks to circle (they were oral: nothing to mark)
+        dict(q=f'The leaf and the stone: same or different? Circle.{V(stack(side(one("leaf", 100), one("stone", 100), gap=60), samediff(), gap=30))}', a="different", slide="The leaf and the stone: same or different? Circle."),
+        dict(q=f'Circle the red leaf.{V(side(one("leaf", 110, GRN), one("leaf", 110, "#d9412b"), gap=60))}', a="the red leaf (on the right). Then name both colors: green, red", slide="Circle the red leaf."),
     ],
     intro=dict(
         vocab=[("sort", "put things that are the same together"), ("group", "things that are together"), ("not", "it is not this")],
@@ -73,8 +75,9 @@ L = dict(
              a="any fruit drawn in the hoop"),
     ],
     exit=[
-        dict(wide=True, prompt="Sort. Say: “These are ___. These are not ___.”", svg=mixed(["car", "duck", "car", "ball", "car", "teddy"], w=480, h=240, s=92, seed=5), work="",
-             a="cars and not cars (or any one clear rule)"),
+        # picture fixes (4 Dec): a paper action (circle the cars); sorting real toys and saying the rule stay in the teacher note
+        dict(wide=True, prompt="Circle the cars.", svg=mixed(["car", "duck", "car", "ball", "car", "teddy"], w=480, h=240, s=92, seed=5), work="",
+             a="the 3 cars. Then: “These are cars. These are not cars.”"),
     ],
 )
 L["warm4"] = [dict(L["warm"][0]["low"], strand="Sets", when="last week"), dict(L["warm"][1]["high"], strand="Matching", when="last week")]
@@ -89,7 +92,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Two hoops on the floor: one for “leaves”, one for “not leaves”.</p>
 <h4>Avoid</h4><p>Counting the groups. Sorting by two rules at once.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes from last week: find what does not belong in a lunch set, match objects. Read each prompt aloud.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Same or different: a leaf and a stone.</li><li>Name a color: green, red.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Same or different: a leaf and a stone. Circle <b>different</b>.</li><li>Circle the red leaf, then name both colors: green, red.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say same or different, compare two objects and name one thing that is the same.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put things that are the same together</li><li><b>group</b> = things that are together</li><li><b>not</b> = it is not this</li></ul>
 <h4>Teacher words</h4><ul><li>“How can you sort the objects?”</li><li>“How do you know they are the same?”</li><li>“How could you sort them a different way?”</li></ul>
@@ -100,7 +103,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Only ever sorts by color:</b> “Can we sort by what it is? Leaves, stones?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Loose parts and two small hoops on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: sort by one rule and say the stem. Leave the ★★★ drawing until sorting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child sorts the toys into two groups and says: “These are cars. These are not cars.”</li><li>If time: “Now sort them a different way.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>On paper: the child circles the 3 cars.</li><li>Then with real toys: the child sorts them into two groups and says: “These are cars. These are not cars.”</li><li>If time: “Now sort them a different way.”</li></ul>
 <h4>Show call</h4><p>Show two groups sorted by the teacher. “How did I sort them?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“These are ___. These are not ___.” “I have sorted the objects by ___.”</p><h4>Support</h4><p>Real objects and two hoops before the pictures.</p>
@@ -110,11 +113,11 @@ L["warm_guide"] = _gd(intro="We start with sets and matching from last week.", p
                       ell="Say “belong” and “match”, children repeat.", tier2="Hold up each real item: “Do we eat it?”",
                       watch="Circling the apple. Response: “Do we eat an apple? Do we eat a ball?”")
 for p, g in zip(L["prereq"], [
-    _gd(intro="Look at the leaf and the stone. Same or different?", tools=[{"k": "objects", "label": "Picture counters: a leaf and a stone", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "brown"}]}], steps=["Look at both.", "Say: “They are different.”"],
+    _gd(intro="Look at the leaf and the stone. Same or different?", tools=[{"k": "objects", "label": "Picture counters: a leaf and a stone", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "cube", "n": 1, "color": "brown"}]}], steps=["Look at both.", "Circle different.", "Say: “They are different.”"],
         point="Look at shape and color. Things are the same when they match in that way.", say="“What is the same? What is different?”", ell="Gesture: hands together same, apart different.",
         tier2="Give a real leaf and stone to hold.", watch="Saying “same” because both are from outside. Response: “Same shape? Same color?”",
         stuck="Gate: compare two objects and name one thing that is the same."),
-    _gd(intro="Look at the leaves. What color?", tools=[{"k": "objects", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "leaf", "n": 1, "color": "red"}]}], steps=["Point to the first leaf: “green”.", "Point to the second leaf: “red”."],
+    _gd(intro="Look at the leaves. What color?", tools=[{"k": "objects", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "leaf", "n": 1, "color": "red"}]}], steps=["Point to the first leaf: “green”.", "Point to the second leaf: “red”.", "Circle the red leaf."],
         point="Name a color, so we can sort by it. The color word is the rule.", say="“What color is it?”", ell="Frame: “It is ___.”", tier2="Hold a color card next to each leaf.",
         watch="Naming the object, not the color. Response: “Yes, a leaf. What color?”"),
 ]): p["guide"] = g
@@ -161,7 +164,7 @@ for p, g in zip(L["youdo"], [
         reveals="Knows the sorting rule. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Sort these toys into 2 groups.", steps=["Choose a rule: cars and not cars.", "Sort each toy.", "Say: “These are cars. These are not cars.”"],
+    _gd(intro="Sort these toys into 2 groups.", steps=["Find each car.", "Circle the 3 cars.", "Say: “These are cars. These are not cars.”"],
         tools=[{"k": "objects", "label": "Picture counters: 3 cars, 3 not cars", "items": [{"kind": "car", "n": 3}, {"kind": "fish", "n": 1, "color": "yellow"}, {"kind": "ball", "n": 1}, {"kind": "teddy", "n": 1}]}], point="Sort by one rule and say it.", reveals="Sorts by one rule and says it. Note who needs the rule given.",
         ell="Frame: “These are ___. These are not ___.”", tier2="Give the rule: “Find the cars.”",
         watch="Mixing rules (a car and the yellow duck). Note it; do not correct during the exit ticket."),
@@ -295,7 +298,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='samediff', prompt='Show the same card or the different card.', choices=['same', 'different'], answer='different', correct_when='Shows different: different', tool={'k': 'objects', 'label': 'Picture counters: a leaf and a stone', 'items': [{'kind': 'leaf', 'n': 1, 'color': 'green'}, {'kind': 'cube', 'n': 1, 'color': 'brown'}]}),
-        dict(mode='point', prompt='Point to the color of each leaf.', correct_when='Points to green; red', tool={'k': 'objects', 'items': [{'kind': 'leaf', 'n': 1, 'color': 'green'}, {'kind': 'leaf', 'n': 1, 'color': 'red'}]}),
+        dict(mode='point', prompt='Point to the red leaf.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the red leaf (on the right), then names green and red', tool={'k': 'objects', 'items': [{'kind': 'leaf', 'n': 1, 'color': 'green'}, {'kind': 'leaf', 'n': 1, 'color': 'red'}]}),
     ],
     "ido": [
         dict(mode='say', prompt='Sort them, then tell me your rule.', frame='I sorted by ___.', correct_when='Sorts by one rule and names it: leaves and not leaves (or any one rule)', tool={'k': 'objects', 'label': 'Picture counters: 3 leaves, 5 not leaves', 'items': [{'kind': 'leaf', 'n': 3, 'color': 'green'}, {'kind': 'cube', 'n': 5, 'color': 'brown'}]}),

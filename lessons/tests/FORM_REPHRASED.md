@@ -634,9 +634,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-compose-decompose-shapes | standard-post 6 | Circle the copy that is the same. | Circle the copy that is the same. Which one? Type left, middle or right. | right |
 | pk-length-height-time | standard-pre 5 | Circle the timer that has finished. | Circle the timer that has finished. Which one? Type left, middle or right. | right |
 | pk-mass-capacity | standard-post 3 | Circle the full cup. | Circle the full cup. Which one? Type left, middle or right. | middle |
-| pk-match-sort-compare | standard-pre 3 | Circle the lunch box that is a set. | Circle the lunch box that is a set. Which one? Type first, second or third. | second |
+| pk-match-sort-compare | standard-pre 3 | Circle the lunch box with only food. | Circle the lunch box with only food. Which one? Type first or second. | second |
 | pk-match-sort-compare | standard-post 4 | Circle all the big buttons. | Circle all the big buttons. How many do you circle? Type the number. | 3 |
-| pk-match-sort-compare | priority-pre 3 | Circle the lunch box that is a set. | Circle the lunch box that is a set. Which one? Type first, second or third. | second |
+| pk-match-sort-compare | priority-pre 3 | Circle the lunch box with only food. | Circle the lunch box with only food. Which one? Type first or second. | second |
 | pk-match-sort-compare | priority-post 4 | Circle all the big buttons. | Circle all the big buttons. How many do you circle? Type the number. | 3 |
 | pk-match-sort-compare | essential-pre 4 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | pk-match-sort-compare | essential-post 3 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
@@ -647,24 +647,24 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-0-to-5 | essential-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
 | pk-numbers-0-to-5 | essential-post 6 | Circle how many altogether. | Circle how many altogether. How many do you circle? Type the number. | 3 |
 | pk-numbers-1-2-3 | standard-pre 4 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
-| pk-numbers-1-2-3 | standard-pre 5 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-1-2-3 | standard-pre 5 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-1-2-3 | standard-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
 | pk-numbers-1-2-3 | priority-pre 4 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
-| pk-numbers-1-2-3 | priority-pre 5 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-1-2-3 | priority-pre 5 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-1-2-3 | priority-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
 | pk-numbers-1-2-3 | essential-pre 4 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
-| pk-numbers-1-2-3 | essential-pre 5 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-1-2-3 | essential-pre 5 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-1-2-3 | essential-post 2 | Circle the plates with 2 dots. | Circle the plates with 2 dots. Which one? Type first, second or third. | first |
 | pk-numbers-4-5 | standard-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
 | pk-numbers-4-5 | priority-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
 | pk-numbers-4-5 | essential-pre 1 | Put 1 more counter. Point to how many now on the track. | Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number. | 4 |
-| pk-numbers-6-7-8-doubles | standard-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-6-7-8-doubles | standard-pre 1 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | standard-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number. | 5 |
 | pk-numbers-6-7-8-doubles | standard-post 4 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
-| pk-numbers-6-7-8-doubles | priority-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-6-7-8-doubles | priority-pre 1 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | priority-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number. | 5 |
 | pk-numbers-6-7-8-doubles | priority-post 4 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
-| pk-numbers-6-7-8-doubles | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-6-7-8-doubles | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-6-7-8-doubles | essential-pre 2 | 1. Build 7 on the ten frame. 2. Find how many in the top row. | 1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number. | 5 |
 | pk-numbers-6-7-8-doubles | essential-post 5 | Circle the double. | Circle the double. Which one? Type top or bottom. | top |
 | pk-numbers-9-10-bonds-to-10 | standard-pre 4 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number. | 2 |
@@ -675,7 +675,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-9-10-bonds-to-10 | priority-post 1 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
 | pk-numbers-9-10-bonds-to-10 | priority-post 3 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
 | pk-numbers-9-10-bonds-to-10 | priority-post 4 | Draw counters to make 10. | Draw counters to make 10. How many do you draw? Type the number. | 4 |
-| pk-numbers-9-10-bonds-to-10 | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? | Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number. | 4 |
+| pk-numbers-9-10-bonds-to-10 | essential-pre 1 | Show me 5 fingers. Fold 1 down. How many now? Circle the number. | Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number. | 4 |
 | pk-numbers-9-10-bonds-to-10 | essential-pre 6 | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. | 1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number. | 2 |
 | pk-numbers-9-10-bonds-to-10 | essential-post 2 | Circle the ten frame that shows 9. | Circle the ten frame that shows 9. Which one? Type left, middle or right. | middle |
 | pk-numbers-9-10-bonds-to-10 | essential-post 4 | Circle the bead string that shows 9. | Circle the bead string that shows 9. Which one? Type top or bottom. | bottom |
@@ -690,8 +690,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-patterns-position-maps | priority-pre 3 | Circle the copy that is the same. | Circle the copy that is the same. Which one? Type left, middle or right. | right |
 | pk-patterns-position-maps | priority-pre 4 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
 | pk-patterns-position-maps | essential-pre 3 | Circle the dog under the bench. | Circle the dog under the bench. Which one? Type left, middle or right. | right |
-| pk-sharing-grouping-doubles | standard-pre 3 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many fields do you use? Type the number. | 3 |
-| pk-sharing-grouping-doubles | priority-pre 5 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many fields do you use? Type the number. | 3 |
+| pk-sharing-grouping-doubles | standard-pre 3 | Draw 2 sheep in each field. Circle how many fields you use. | Draw 2 sheep in each field. How many fields do you use? Type the number. | 3 |
+| pk-sharing-grouping-doubles | priority-pre 5 | Draw 2 sheep in each field. Circle how many fields you use. | Draw 2 sheep in each field. How many fields do you use? Type the number. | 3 |
 | pk-sharing-grouping-doubles | priority-post 2 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | quiz-cpv-g1-place-value | standard-w04 1 | Count. Use the full ten frame first. | Count. Use the full ten frame first. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
 | quiz-cpv-g1-place-value | standard-w04 6 | How many tens? How many ones? | How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them. | 1; 4 |
@@ -1194,7 +1194,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-k | rung-pre 3 | How many muffins? | How many muffins? There are (a) ___ trays of 10. There are (b) ___ muffins. Type the answers in order, with a ; between them. | 3; 30 |
 | rung-multiplication-division-operations-k | rung-post 1 | How many apples? | How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them. | 2; 20 |
 | rung-multiplication-division-operations-k | rung-post 2 | How many counters? | How many counters? I have (a) ___ full ten frames. I have (b) ___ in total. Type the answers in order, with a ; between them. | 2; 20 |
-| rung-multiplication-division-operations-pk | rung-pre 3 | Draw 2 sheep in each field. Count the fields you use. | Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number. | 3 |
+| rung-multiplication-division-operations-pk | rung-pre 3 | Put the 6 sheep 2 in a field. How many fields do you use? Circle. | Put the 6 sheep 2 in a field. How many fields do you use? Circle. How many do you put? Type the number. | 3 |
 | rung-multiplication-division-operations-pk | rung-post 1 | Circle the plates that are fair. | Circle the plates that are fair. Which one? Type top or bottom. | top |
 | rung-operations-algebra-g2 | rung-pre 3 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 25 |
 | rung-operations-algebra-g2 | rung-pre 4 | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? | Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them. | 45 |
@@ -1214,7 +1214,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-g4 | rung-pre 8 | Find a and b. | Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them. | 13; 20 |
 | rung-statistics-data-g5 | rung-pre 4 | Find how much colder London is than Doha in March. | Find how much colder London is than Doha in March. (a) ___ − (b) ___ = (c) ___ °C Type the answers in order, with a ; between them. | 22; 8; 14 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1087)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1085)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -1540,7 +1540,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-3-d-shapes-patterns | standard-pre 1 | Circle the cylinder. | the cylinder |
 | pk-3-d-shapes-patterns | standard-pre 2 | Circle the shape of a cube face. | the square |
 | pk-3-d-shapes-patterns | standard-pre 3 | Circle the shape that will roll down the ramp. | the cylinder |
-| pk-3-d-shapes-patterns | standard-pre 4 | 1. Show the same pattern. 2. Show the part that repeats. | clap, clap, stamp; the part that repeats is clap, clap, stamp |
+| pk-3-d-shapes-patterns | standard-pre 4 | Circle the part that repeats. | clap, clap, stamp |
 | pk-3-d-shapes-patterns | standard-pre 5 | 1. Show the same pattern. 2. Show the next 2. | copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.” |
 | pk-3-d-shapes-patterns | standard-pre 6 | Circle the pattern. Say: “This is a ___ pattern.” | the star, moon fabric |
 | pk-3-d-shapes-patterns | standard-post 1 | Circle the cube. | the cube |
@@ -1595,7 +1595,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-circles-triangles-position | essential-post 1 | Trace the circle. | the circle traced |
 | pk-circles-triangles-position | essential-post 3 | Color the duck under the chair. | the duck under the chair |
 | pk-circles-triangles-position | essential-post 4 | Draw a ball on the table. | a ball drawn on top of the table |
-| pk-compare-size-mass-capacity-patterns | standard-pre 2 | Hold a book and a pencil. Say: “The ___ is heavier than the ___.” | “The book is heavier than the pencil.” |
+| pk-compare-size-mass-capacity-patterns | standard-pre 2 | Circle the heavier one. | the book |
 | pk-compare-size-mass-capacity-patterns | standard-pre 3 | Show the cup that holds more. Say: “The ___ holds more.” | the big cup. “The big cup holds more.” |
 | pk-compare-size-mass-capacity-patterns | standard-pre 4 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: striped, spotted or flower pattern |
 | pk-compare-size-mass-capacity-patterns | standard-pre 5 | Copy the train. Add the next cube. | blue, yellow, blue, yellow, then blue. “The blue comes next.” |
@@ -1607,7 +1607,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-compare-size-mass-capacity-patterns | standard-post 5 | Color the next cube. | red |
 | pk-compare-size-mass-capacity-patterns | standard-post 6 | Color a pattern. Use 2 colors. | any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue |
 | pk-compare-size-mass-capacity-patterns | priority-pre 2 | Circle the big ball. | the big ball |
-| pk-compare-size-mass-capacity-patterns | priority-pre 3 | Hold a book and a pencil. Say: “The ___ is heavier than the ___.” | “The book is heavier than the pencil.” |
+| pk-compare-size-mass-capacity-patterns | priority-pre 3 | Circle the heavier one. | the book |
 | pk-compare-size-mass-capacity-patterns | priority-pre 4 | Circle the heavier one. | the melon |
 | pk-compare-size-mass-capacity-patterns | priority-pre 5 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: striped, spotted or flower pattern |
 | pk-compare-size-mass-capacity-patterns | priority-pre 6 | Copy the train. Add the next cube. | blue, yellow, blue, yellow, then blue. “The blue comes next.” |
@@ -1630,7 +1630,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-compare-size-mass-capacity-patterns | essential-post 6 | Color to copy the pattern. | red, yellow, red, yellow |
 | pk-compose-decompose-shapes | standard-pre 1 | Circle the shape of a cube face. | the square |
 | pk-compose-decompose-shapes | standard-pre 2 | Compare the 2 shapes. Circle yes if they are the same shape. | yes: both are squares; one is turned |
-| pk-compose-decompose-shapes | standard-pre 3 | Circle the shape that fits the door. | the rectangle |
+| pk-compose-decompose-shapes | standard-pre 3 | Circle the shape that fits the door. You may turn it. | the rectangle |
 | pk-compose-decompose-shapes | standard-pre 4 | Circle the shape next to the circle. | the orange square |
 | pk-compose-decompose-shapes | standard-pre 5 | Show the triangle with shapes. Count the pieces. | any build with no gaps: 2 pieces |
 | pk-compose-decompose-shapes | standard-pre 6 | Copy the house. Draw the 2 missing shapes. | a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.” |
@@ -1640,7 +1640,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-compose-decompose-shapes | standard-post 4 | Circle the shape between the 2 circles. | the orange square |
 | pk-compose-decompose-shapes | priority-pre 1 | Circle the shape of a cube face. | the square |
 | pk-compose-decompose-shapes | priority-pre 2 | Compare the 2 shapes. Circle yes if they are the same shape. | yes: both are squares; one is turned |
-| pk-compose-decompose-shapes | priority-pre 3 | Circle the shape that fits the door. | the rectangle |
+| pk-compose-decompose-shapes | priority-pre 3 | Circle the shape that fits the door. You may turn it. | the rectangle |
 | pk-compose-decompose-shapes | priority-pre 4 | Circle the shape that fits the space. | the triangle; the child turns it to fit and says “I turned it.” |
 | pk-compose-decompose-shapes | priority-pre 5 | Show the triangle with shapes. Count the pieces. | any build with no gaps: 2 pieces |
 | pk-compose-decompose-shapes | priority-pre 6 | Cut the rectangle on the line. Circle the shapes you make. | the 2 triangles |
@@ -1655,7 +1655,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-compose-decompose-shapes | essential-post 2 | Circle the 2 shapes that make the triangle. | the red shape and the green triangle |
 | pk-compose-decompose-shapes | essential-post 3 | Cut on the line. Circle the shapes you make. | the 2 rectangles |
 | pk-compose-decompose-shapes | essential-post 4 | Circle the shape the 2 triangles make. | the big triangle |
-| pk-length-height-time | standard-pre 1 | Point to the long one. Point to the short one. | “The scarf is long |
+| pk-length-height-time | standard-pre 1 | Circle the long one. Cross out the short one. | the long scarf circled, the short scarf crossed out |
 | pk-length-height-time | standard-pre 2 | Compare the ends. Circle the longer one. | the purple ribbon. “The ribbon is longer than the pencil.” |
 | pk-length-height-time | standard-pre 3 | 1. Show the tall tower. 2. Show the short tower. | tall: green tower; short: yellow tower. “The green tower is tall.” Then builds a tower taller than the teacher's |
 | pk-length-height-time | standard-pre 4 | Circle the taller one. | the tree |
@@ -1683,25 +1683,25 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-length-height-time | essential-post 2 | Circle the 2 ribbons that are the same length. | the red ribbon and the green ribbon |
 | pk-length-height-time | essential-post 3 | Circle the tallest flower. | the yellow flower |
 | pk-length-height-time | essential-post 4 | Find the taller one. Explain: “The ___ is taller.” | the child in green. “The girl is taller than the boy.” |
-| pk-mass-capacity | standard-pre 1 | Hold a book and a pencil. Say: “The ___ is heavier than the ___.” | “The book is heavier than the pencil.” |
+| pk-mass-capacity | standard-pre 1 | Circle the heavier one. | the book |
 | pk-mass-capacity | standard-pre 2 | Circle the heavier one. | the melon |
 | pk-mass-capacity | standard-pre 3 | Show the cup that holds more. Say: “The ___ holds more.” | the big cup. “The big cup holds more.” |
 | pk-mass-capacity | standard-pre 4 | Circle the one that holds more. | the bucket |
-| pk-mass-capacity | standard-pre 6 | 1. Fill the cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
+| pk-mass-capacity | standard-pre 6 | Circle the one that holds more. | the bowl |
 | pk-mass-capacity | standard-post 1 | Circle the lighter one. | the feather |
 | pk-mass-capacity | standard-post 2 | Circle the heavier one. | the key |
 | pk-mass-capacity | standard-post 4 | Match each toy to a box it fits in. Draw a line. | the big teddy to the big box; the small ball to the small box |
 | pk-mass-capacity | standard-post 6 | Color the water. Fill the glass to the top. | the glass colored blue right to the top |
-| pk-mass-capacity | priority-pre 1 | Hold a book and a pencil. Say: “The ___ is heavier than the ___.” | “The book is heavier than the pencil.” |
+| pk-mass-capacity | priority-pre 1 | Circle the heavier one. | the book |
 | pk-mass-capacity | priority-pre 2 | Circle the heavier one. | the melon |
-| pk-mass-capacity | priority-pre 3 | 1. Fill the cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
+| pk-mass-capacity | priority-pre 3 | Circle the one that holds more. | the bowl |
 | pk-mass-capacity | priority-pre 4 | Color the water. Fill the glass to the top. | the glass colored blue right to the top |
 | pk-mass-capacity | priority-post 1 | Circle the lighter one. | the feather |
 | pk-mass-capacity | priority-post 2 | Circle the heavier one. | the key |
 | pk-mass-capacity | priority-post 4 | Draw stones. Fill the jug to the top. | stones drawn up to the top of the jug |
-| pk-mass-capacity | essential-pre 1 | Hold a book and a pencil. Say: “The ___ is heavier than the ___.” | “The book is heavier than the pencil.” |
+| pk-mass-capacity | essential-pre 1 | Circle the heavier one. | the book |
 | pk-mass-capacity | essential-pre 2 | Circle the heavier one. | the melon |
-| pk-mass-capacity | essential-pre 3 | 1. Fill the cup with stones. Count. 2. Circle the one that holds more. | The cup holds about 3 or 4 stones |
+| pk-mass-capacity | essential-pre 3 | Circle the one that holds more. | the bowl |
 | pk-mass-capacity | essential-pre 4 | Color the water. Fill the glass to the top. | the glass colored blue right to the top |
 | pk-mass-capacity | essential-post 1 | Circle the lighter one. | the feather |
 | pk-mass-capacity | essential-post 2 | Circle the heavier one. | the key |
@@ -1736,21 +1736,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-0-to-5 | standard-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
 | pk-numbers-0-to-5 | standard-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
 | pk-numbers-0-to-5 | standard-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |
-| pk-numbers-0-to-5 | standard-pre 6 | Show what you see. | “I see 1 and 4 |
 | pk-numbers-0-to-5 | standard-post 2 | Circle the bowl with zero fish. | the empty bowl |
 | pk-numbers-0-to-5 | standard-post 4 | Match the same number. | the five frame of 2 to 2; 5 fingers to 5 |
 | pk-numbers-0-to-5 | standard-post 5 | Color 1 red. Color 2 yellow. | 1 red and 2 yellow; the whole is 3 |
 | pk-numbers-0-to-5 | priority-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
 | pk-numbers-0-to-5 | priority-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
 | pk-numbers-0-to-5 | priority-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |
-| pk-numbers-0-to-5 | priority-pre 6 | Show what you see. | “I see 1 and 4 |
 | pk-numbers-0-to-5 | priority-post 2 | Circle the bowl with zero fish. | the empty bowl |
 | pk-numbers-0-to-5 | priority-post 4 | Match the same number. | the five frame of 2 to 2; 5 fingers to 5 |
 | pk-numbers-0-to-5 | priority-post 5 | Color 1 red. Color 2 yellow. | 1 red and 2 yellow; the whole is 3 |
 | pk-numbers-0-to-5 | essential-pre 2 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
 | pk-numbers-0-to-5 | essential-pre 3 | Circle the card that shows zero. | the empty card; on each card: 4, 0, 2 |
 | pk-numbers-0-to-5 | essential-pre 5 | Color 1 red. Color 3 yellow. | 1 red and 3 yellow; the whole is 4 |
-| pk-numbers-0-to-5 | essential-pre 6 | Show what you see. | “I see 1 and 4 |
 | pk-numbers-0-to-5 | essential-post 2 | Circle the bowl with zero fish. | the empty bowl |
 | pk-numbers-0-to-5 | essential-post 4 | Match the same number. | the five frame of 2 to 2; 5 fingers to 5 |
 | pk-numbers-0-to-5 | essential-post 5 | Color 1 red. Color 2 yellow. | 1 red and 2 yellow; the whole is 3 |
@@ -1784,17 +1781,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-4-5 | essential-pre 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 4 to 4 fingers |
 | pk-numbers-4-5 | essential-post 3 | Match each plate to a hand. | the cross of 5 to 5 fingers, the line of 2 to 2 fingers |
 | pk-numbers-4-5 | essential-post 4 | Draw 5 candles on the cake. | 5 candles drawn on the cake |
-| pk-numbers-6-7-8-doubles | standard-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 6 is even |
+| pk-numbers-6-7-8-doubles | standard-pre 3 | Make pairs. Circle odd or even. | even |
 | pk-numbers-6-7-8-doubles | standard-pre 4 | Point to the double. | the 3 and 3 domino; double 4 is 8 |
 | pk-numbers-6-7-8-doubles | standard-pre 6 | Say the parts and the whole. Then show 7 a different way. | “6 is a part and 1 is a part |
 | pk-numbers-6-7-8-doubles | standard-post 1 | Cross out 1 balloon. | 1 balloon crossed out; 2 balloons left |
 | pk-numbers-6-7-8-doubles | standard-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
-| pk-numbers-6-7-8-doubles | priority-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 6 is even |
+| pk-numbers-6-7-8-doubles | priority-pre 3 | Make pairs. Circle odd or even. | even |
 | pk-numbers-6-7-8-doubles | priority-pre 4 | Point to the double. | the 3 and 3 domino; double 4 is 8 |
 | pk-numbers-6-7-8-doubles | priority-pre 6 | Say the parts and the whole. Then show 7 a different way. | “6 is a part and 1 is a part |
 | pk-numbers-6-7-8-doubles | priority-post 1 | Cross out 1 balloon. | 1 balloon crossed out; 2 balloons left |
 | pk-numbers-6-7-8-doubles | priority-post 3 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
-| pk-numbers-6-7-8-doubles | essential-pre 4 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 6 is even |
+| pk-numbers-6-7-8-doubles | essential-pre 4 | Make pairs. Circle odd or even. | even |
 | pk-numbers-6-7-8-doubles | essential-pre 5 | Point to the double. | the 3 and 3 domino; double 4 is 8 |
 | pk-numbers-6-7-8-doubles | essential-post 1 | Cross out 1 balloon. | 1 balloon crossed out; 2 balloons left |
 | pk-numbers-6-7-8-doubles | essential-post 4 | Draw a loop around each pair. | 3 loops, each around 2 socks of one color |
@@ -1819,16 +1816,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-numbers-beyond-10-to-20-beyond | essential-pre 3 | Color 16 cubes. Say: “16 has 10 and ___.” | 10 cubes and 6 more: “16 has 10 and 6.” |
 | pk-patterns-position-maps | standard-pre 1 | Show the repeat. Say: “The repeat is ___.” | red, blue, blue |
 | pk-patterns-position-maps | standard-pre 2 | Draw the same pattern. | shell, stone, shell, stone |
+| pk-patterns-position-maps | standard-pre 4 | Circle the road on the map. | the road |
 | pk-patterns-position-maps | standard-pre 5 | 1. Find the house on the map. 2. Find it on the model. | points to the house on both; “The house is next to the tree.” |
-| pk-patterns-position-maps | standard-pre 6 | Find the end of the map path. | to the park. “I followed the map |
+| pk-patterns-position-maps | standard-pre 6 | The girl starts at the school. Circle the end of the path. | the park |
 | pk-patterns-position-maps | standard-post 1 | Circle the repeat. | the stone, shell card |
 | pk-patterns-position-maps | standard-post 2 | Color the jewels. Show the same pattern. | purple, red, green |
 | pk-patterns-position-maps | standard-post 3 | Circle the fruit under the bananas. | the strawberries |
 | pk-patterns-position-maps | standard-post 4 | Circle the playground. | the playground |
 | pk-patterns-position-maps | standard-post 5 | Circle the tree on the map and the model. | the tree on the map and the tree on the model |
-| pk-patterns-position-maps | standard-post 6 | Draw the way to Grandma's house. | a line traced along the path to Grandma's house |
+| pk-patterns-position-maps | standard-post 6 | Draw the way to Grandma's house. | a line drawn along the path to Grandma's house |
 | pk-patterns-position-maps | priority-pre 1 | Show the repeat. Say: “The repeat is ___.” | red, blue, blue |
 | pk-patterns-position-maps | priority-pre 2 | Color a necklace with your rule. Say: “My rule is ___.” | any rule repeated |
+| pk-patterns-position-maps | priority-pre 5 | Circle the road on the map. | the road |
 | pk-patterns-position-maps | priority-post 1 | Circle the repeat. | the stone, shell card |
 | pk-patterns-position-maps | priority-post 2 | Color the plate: blue, yellow. | blue, yellow, blue, yellow, blue, yellow around the plate |
 | pk-patterns-position-maps | priority-post 3 | Color the tower the same. | green at the bottom, red in the middle, blue at the top |
@@ -1874,15 +1873,14 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | pk-shapes-with-4-sides-day-night | essential-post 4 | Match each picture to day or night. | the bed to night |
 | pk-sharing-grouping-doubles | standard-pre 4 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
 | pk-sharing-grouping-doubles | standard-pre 5 | Draw the 4 counters on the 2 plates. | 2 counters on each plate |
-| pk-sharing-grouping-doubles | standard-pre 6 | Show double 4. Count it. | 4 and 4 make 8: “Double 4 is 8.” |
-| pk-sharing-grouping-doubles | standard-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | standard-post 4 | Circle groups of 2. Circle the number of groups. | 3 loops of 2; circle 3 |
 | pk-sharing-grouping-doubles | standard-post 6 | Draw the same spots on the other wing. | 2 spots drawn; double 2 is 4 |
 | pk-sharing-grouping-doubles | priority-pre 6 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
-| pk-sharing-grouping-doubles | priority-post 6 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | priority-post 6 | Circle groups of 2. Circle the number of groups. | 3 loops of 2; circle 3 |
 | pk-sharing-grouping-doubles | essential-pre 3 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
-| pk-sharing-grouping-doubles | essential-pre 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
-| pk-sharing-grouping-doubles | essential-post 3 | 1. Circle groups of 3. 2. Color the one left over. | 2 loops of 3 seeds; 1 seed left over, colored |
-| pk-sharing-grouping-doubles | essential-post 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | essential-pre 4 | Circle groups of 2. Circle the number of groups. | 3 loops of 2; circle 3 |
+| pk-sharing-grouping-doubles | essential-post 3 | Circle groups of 3. Color the one left over. | 2 loops of 3 seeds; 1 seed left over, colored |
+| pk-sharing-grouping-doubles | essential-post 4 | Circle groups of 2. Circle the number of groups. | 3 loops of 2; circle 3 |
 | quiz-cpv-g1-place-value | standard-w04 2 | Complete the number track. | 9, 12, 13, 15 |
 | quiz-cpv-g1-place-value | standard-w04 5 | Circle each group. | a ring round the 3 apples, a ring round the 4 pears |
 | quiz-cpv-g1-place-value | standard-w07 5 | Write <, > or =. | 63 > 49 |
@@ -2208,7 +2206,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-addition-subtraction-g2 | rung-post 7 | Circle True or False. 20 + 30 + 10 + 20 = 80 | True: 8 tens = 80 |
 | rung-addition-subtraction-k | rung-pre 2 | The whole is 7. The parts are 2 and 5. Finish the subtraction facts. | 7 − 2 = 5, 7 − 5 = 2 |
 | rung-addition-subtraction-pk | rung-post 1 | There are 4 apples. Draw 2 more. | 2 apples drawn: now there are 6 |
-| rung-addition-subtraction-pk | rung-post 4 | First 6. Now 8. Color yellow counters to make 8. | 2 counters colored yellow: 2 were added |
+| rung-addition-subtraction-pk | rung-post 4 | First 6. Now 8. Draw yellow counters to make 8. | 2 yellow counters drawn: 2 were added |
 | rung-counting-place-value-g2 | rung-pre 8 | Is 934 closer to 900 or 1,000? | 900 |
 | rung-counting-place-value-g2 | rung-post 4 | Complete the part-whole model. | 50 and 7 |
 | rung-counting-place-value-g3 | rung-post 1 | Complete the part-whole model. | 491 = 400 + 90 + 1 |
@@ -2218,8 +2216,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-counting-place-value-k | rung-post 2 | Circle the box with fewer balls. | A |
 | rung-counting-place-value-k | rung-post 8 | Circle another way to sort. | size |
 | rung-counting-place-value-pk | rung-pre 1 | Circle the picture that shows zero. | the empty plate; the child says “There are zero dates.” |
-| rung-counting-place-value-pk | rung-pre 2 | Show what you see. | “I see 1 and 4 |
-| rung-counting-place-value-pk | rung-pre 3 | 1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. | 6 is even |
+| rung-counting-place-value-pk | rung-pre 3 | Make pairs. Circle odd or even. | even |
 | rung-counting-place-value-pk | rung-pre 5 | Circle the group with more. | the balls |
 | rung-counting-place-value-pk | rung-pre 7 | Build 13. Say: “13 has 10 and ___.” | 10 and 3: “13 has 10 and 3.” |
 | rung-counting-place-value-pk | rung-post 1 | Circle the bowl with zero fish. | the empty bowl |
@@ -2279,10 +2276,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-measurement-k | rung-pre 2 | Circle all the words for the butterfly. | light, small, short |
 | rung-measurement-k | rung-pre 6 | Draw the water. Make the glass half full. | water halfway up |
 | rung-measurement-k | rung-post 3 | Circle all the words for the melon. | heavy, large |
-| rung-measurement-pk | rung-pre 1 | Hold a book and a pencil. Say: “The ___ is heavier than the ___.” | “The book is heavier than the pencil.” |
+| rung-measurement-pk | rung-pre 1 | Circle the heavier one. | the book |
 | rung-measurement-pk | rung-pre 2 | Show a pattern. Say: “This is a ___ pattern.” | any shirt named: striped, spotted or flower pattern |
 | rung-measurement-pk | rung-pre 3 | Copy the train. Add the next cube. | blue, yellow, blue, yellow, then blue. “The blue comes next.” |
-| rung-measurement-pk | rung-pre 5 | Point to the long one. Point to the short one. | “The scarf is long |
+| rung-measurement-pk | rung-pre 5 | Circle the long one. Cross out the short one. | the long scarf circled, the short scarf crossed out |
 | rung-measurement-pk | rung-pre 6 | Circle the taller one. | the tree |
 | rung-measurement-pk | rung-post 1 | Circle the heavier one. | the melon |
 | rung-measurement-pk | rung-post 2 | Circle the spotted T-shirt. | the spotted T-shirt |
@@ -2295,9 +2292,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-g4 | rung-post 7 | 20 = 4 × 5. Finish the sentence. | 20 is 4 times as many as 5 |
 | rung-multiplication-division-operations-k | rung-pre 1 | Fill the track. Count back in 10s. | 30, 20 |
 | rung-multiplication-division-operations-k | rung-post 3 | Complete the number track. | 30, 40, 50 |
-| rung-multiplication-division-operations-pk | rung-pre 4 | Show 3 raisins on each cookie. Count the cookies. | 3 cookies |
-| rung-multiplication-division-operations-pk | rung-pre 5 | Draw the 4 counters on the 2 plates. | 2 counters on each plate |
+| rung-multiplication-division-operations-pk | rung-pre 4 | Show 3 raisins on each cookie. How many cookies have 3 raisins? | 3 cookies |
+| rung-multiplication-division-operations-pk | rung-pre 5 | Show 8 counters in 2 groups. Circle odd or even. | 4 and 4: even |
 | rung-multiplication-division-operations-pk | rung-post 4 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
+| rung-multiplication-division-operations-pk | rung-post 5 | Draw the 4 counters on the 2 plates. | 2 counters on each plate |
 | rung-operations-algebra-g3 | rung-pre 3 | Complete. | 45 |
 | rung-operations-algebra-g3 | rung-post 3 | Complete. | 75 |
 | rung-statistics-data-g1 | rung-pre 1 | Draw tally marks for 14. | 2 groups of 5 and 4 marks |

@@ -191,6 +191,34 @@
         '<path d="M' + (x - R) + ' ' + y + ' Q' + x + ' ' + (y - R * 0.6) + ' ' + (x + R) + ' ' + y + '" fill="none" stroke="#fff" stroke-width="1.6"/>';
     }
   };
+  // Counting objects drawn with the lessons' own picture code (Tim, 4 Dec): lessons/regen/pictures/objects.js,
+  // built by lessons/regen/pictures/build_pictures.js and checked by eye (handoff/regen-engine/pictures-sheet.png).
+  // In the browser, load pictures/objects.js before regen.js. The list order is fixed (the seed picks from it).
+  var LESSON_OBJECTS = ['apple', 'orange', 'banana', 'strawberry', 'date', 'cookie', 'sweet', 'fish', 'frog', 'duck', 'chick', 'bird',
+    'camel', 'sheep', 'cow', 'shell', 'car', 'ball', 'balloon', 'star', 'flower', 'pencil', 'crayon', 'beanbag', 'cube', 'counter'];
+  var LO = null;
+  function lessonObjects() {
+    if (LO) return LO;
+    LO = root && root.RegenObjects;
+    if (!LO && typeof require === 'function') { try { LO = require('./pictures/objects.js'); } catch (e) { LO = null; } }
+    if (!LO) throw new Error('Load lessons/regen/pictures/objects.js before regen.js');
+    return LO;
+  }
+  // the noun for a kind: objNoun('fish', 2) = 'fish', objNoun('apple', 1) = 'apple'
+  function objNoun(kind, n) {
+    if (OBJECTS[kind]) return n === 1 ? kind.replace(/s$/, '') : kind;
+    var o = lessonObjects()[kind];
+    return n === 1 ? o.one : o.many;
+  }
+  // one object centered at (x, y), about 0.86 s across; lesson objects carry data-obj="kind" (counted by the checker).
+  // room: how tall a thin object (pencil, crayon) may be, as a share of s, where the layout has space (scatter, rows).
+  function drawObj(kind, x, y, s, room) {
+    if (OBJECTS[kind]) return OBJECTS[kind](x, y, s);
+    var o = lessonObjects()[kind];
+    if (!o) throw new Error('No picture for ' + kind);
+    var b = o.box, thin = b[3] > 2 * b[2], k = s * (thin && room ? room : 0.86) / Math.max(b[2], b[3]), cx = b[0] + b[2] / 2, cy = b[1] + b[3] / 2;
+    return '<g data-obj="' + kind + '" transform="translate(' + (x - cx * k).toFixed(2) + ' ' + (y - cy * k).toFixed(2) + ') scale(' + k.toFixed(4) + ')">' + o.body + '</g>';
+  }
   function tenFrames(n, obj, s) {
     s = s || 40; var frames = Math.max(1, Math.ceil(n / 10)), body = '', fw = 5 * s, gap = 16;
     for (var f = 0; f < frames; f++) {
@@ -198,14 +226,14 @@
       for (var i = 0; i < 10; i++) {
         var cx = (i % 5) * s, cy = y0 + Math.floor(i / 5) * s;
         body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
-        if (f * 10 + i < n) body += OBJECTS[obj](cx + s / 2, cy + s / 2, s);
+        if (f * 10 + i < n) body += drawObj(obj, cx + s / 2, cy + s / 2, s);
       }
     }
     return svgWrap(fw + 4, frames * 2 * s + (frames - 1) * gap + 4, '<g transform="translate(2,2)">' + body + '</g>', 'ten frame');
   }
   function rowsOf(n, obj, per, s) {
     s = s || 34; var body = '', rows = Math.ceil(n / per);
-    for (var i = 0; i < n; i++) body += OBJECTS[obj]((i % per) * s + s / 2 + Math.floor((i % per) / 5) * 10, Math.floor(i / per) * (s + 6) + s / 2, s);
+    for (var i = 0; i < n; i++) body += drawObj(obj, (i % per) * s + s / 2 + Math.floor((i % per) / 5) * 10, Math.floor(i / per) * (s + 6) + s / 2, s, 1);
     return svgWrap(per * s + (per > 5 ? 10 * Math.floor((per - 1) / 5) : 0) + 2, rows * (s + 6), body, 'objects in rows');
   }
   function scatter(r, n, obj, s) {
@@ -216,7 +244,7 @@
     cells.forEach(function (c) {
       var x = (c % cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
       var y = Math.floor(c / cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
-      body += OBJECTS[obj](x, y, s);
+      body += drawObj(obj, x, y, s, 1.05);
     });
     return svgWrap(cols * (s + pad * 2), rows * (s + pad * 2), body, 'objects');
   }
@@ -236,6 +264,45 @@
         '<polygon points="' + (ax - 12) + ',' + (y - 30) + ' ' + (ax + 12) + ',' + (y - 30) + ' ' + ax + ',' + (y - 14) + '" fill="#1F4E8C"/>';
     }
     return svgWrap(W, 128, body, 'number line');
+  }
+  // Rounding number line, drawn like the rounding lessons (lessons/_kit/defs/_g3_rounding.py rline):
+  // the multiple before to the next multiple in 10 equal jumps, halfway as a tall red mark with its
+  // number and the word "halfway", the number to round in a box with an orange arrow and a dot on the line.
+  // The two end labels are the two candidates (the answer is one of them, as in the lessons), so they
+  // carry data-cand="1": leaks() takes them out of the leak check for this picture only (leak: 'ends').
+  var ROUND_ORANGE = '#e07b00', ROUND_RED = '#c0392b';
+  function textW(s, fs) { var w = 0; for (var i = 0; i < s.length; i++) w += s[i] === ',' ? 0.3 : 0.58; return w * fs; }
+  function roundLine(lo, hi, n) {
+    // narrow and tall enough to show big in a card; the labels shrink only when long numbers would touch
+    var W = 400, y = 120, FS = 32, BFS = 30, half = (lo + hi) / 2, F = ' font-family="Andika,sans-serif"', m, L, R;
+    for (; FS > 18; FS--) {
+      var we = Math.max(textW(fmt(lo), FS), textW(fmt(hi), FS));
+      m = Math.max(44, we / 2 + 8); L = m; R = W - m;
+      if ((R - L) / 2 >= (we + textW(fmt(half), FS)) / 2 + 10) break;
+    }
+    var X = function (v) { return +(L + (v - lo) / (hi - lo) * (R - L)).toFixed(2); };
+    var body = '<line x1="' + (L - 16) + '" y1="' + y + '" x2="' + (R + 16) + '" y2="' + y + '" stroke="#222" stroke-width="3"/>';
+    for (var i = 0; i <= 10; i++) {
+      if (i === 5) continue;
+      var x = X(lo + i * (hi - lo) / 10), big = i === 0 || i === 10, hh = big ? 18 : 11;
+      body += '<line x1="' + x + '" y1="' + (y - hh) + '" x2="' + x + '" y2="' + (y + hh) + '" stroke="#222" stroke-width="' + (big ? 3 : 2.2) + '"/>';
+    }
+    var hx = X(half);
+    body += '<line x1="' + hx + '" y1="' + (y - 26) + '" x2="' + hx + '" y2="' + (y + 26) + '" stroke="' + ROUND_RED + '" stroke-width="4" data-half="1"/>';
+    [lo, hi].forEach(function (v) {
+      body += '<text x="' + X(v) + '" y="' + (y + 56) + '" text-anchor="middle" font-size="' + FS + '" font-weight="700" fill="#111"' + F + ' data-cand="1">' + fmt(v) + '</text>';
+    });
+    body += '<text x="' + hx + '" y="' + (y + 56) + '" text-anchor="middle" font-size="' + FS + '" font-weight="700" fill="' + ROUND_RED + '"' + F + ' data-half="1">' + fmt(half) + '</text>';
+    body += '<text x="' + hx + '" y="' + (y + 90) + '" text-anchor="middle" font-size="24" font-weight="700" fill="' + ROUND_RED + '"' + F + '>halfway</text>';
+    // the number: a box above the line, an arrow down to it and a dot on the line
+    var ax = X(n), bw = Math.ceil(textW(fmt(n), BFS) + 28), bx = +Math.min(Math.max(ax, bw / 2 + 2), W - bw / 2 - 2).toFixed(2);
+    body += '<rect x="' + +(bx - bw / 2).toFixed(2) + '" y="4" width="' + bw + '" height="44" rx="6" fill="#fff" stroke="#555" stroke-width="2"/>' +
+      '<text x="' + bx + '" y="37" text-anchor="middle" font-size="' + BFS + '" font-weight="700" fill="#111"' + F + ' data-n="1">' + fmt(n) + '</text>';
+    // the shaft ends exactly where the arrowhead's base starts; the tip stops just above the tallest mark
+    body += '<line x1="' + ax + '" y1="48" x2="' + ax + '" y2="' + (y - 44) + '" stroke="' + ROUND_ORANGE + '" stroke-width="3.6" data-arrow="1"/>' +
+      '<polygon points="' + +(ax - 9).toFixed(2) + ',' + (y - 44) + ' ' + +(ax + 9).toFixed(2) + ',' + (y - 44) + ' ' + ax + ',' + (y - 30) + '" fill="' + ROUND_ORANGE + '"/>' +
+      '<circle cx="' + ax + '" cy="' + y + '" r="7" fill="' + ROUND_ORANGE + '" stroke="#fff" stroke-width="1.5"/>';
+    return svgWrap(W, y + 100, body, 'rounding number line');
   }
   // Place value chart with hops (variant 1b): the leading digit hops p places.
   function hopsChart(numStr, p, dir, cols) {
@@ -307,7 +374,7 @@
         { lo: 6, hi: 10, show: 'scatter' }, { lo: 11, hi: 20, show: 'frame', simple: 1 }, { lo: 11, hi: 20, show: 'scatter' },
         { lo: 21, hi: 50, show: 'rows', simple: 1 }, { lo: 51, hi: 99, show: 'rows' }];
     },
-    pick: function (r, t) { return { n: ri(r, t.lo, t.hi), obj: pick(r, Object.keys(OBJECTS)), show: t.show, layout: Math.floor(r() * 1e9) }; },
+    pick: function (r, t) { return { n: ri(r, t.lo, t.hi), obj: pick(r, LESSON_OBJECTS), show: t.show, layout: Math.floor(r() * 1e9) }; },
     build: function (v, P) {
       var r = mulberry(v.layout || 1), pic;
       if (v.show === 'frame') pic = tenFrames(v.n, v.obj);
@@ -321,18 +388,36 @@
         steps.push({ text: 'Count in tens.', change: seq.join(', '), say: 'Count in tens with me: ' + seq.join(', ') + '.' });
         steps.push({ text: 'Count on the ones.', change: ones ? ones + ' more' : 'no more', say: ones ? 'Now count on the ones from ' + tens * 10 + '.' : 'There are no more.' });
       } else {
-        steps.push({ text: 'Touch each one. Say one number.', change: '1, 2, 3, ...', say: 'Touch and count. One number for each ' + v.obj.replace(/s$/, '') + '.' });
+        steps.push({ text: 'Touch each one. Say one number.', change: '1, 2, 3, ...', say: 'Touch and count. One number for each ' + objNoun(v.obj, 1) + '.' });
         if (v.show === 'frame') steps.push({ text: v.n > 5 ? 'A full row is 5.' : 'Look at the ten frame.', change: v.n > 5 ? '5 and ' + (v.n - 5 > 5 ? '5 and ' + (v.n - 10) : v.n - 5) : v.n + ' in the row', say: v.n > 5 ? 'A full row is 5. Count on.' : 'Count the row.' });
         else steps.push({ text: 'Count each one once.', change: 'no skips', say: 'Move each one as you count it.' });
       }
-      steps.push({ text: 'The last number tells how many.', change: String(v.n), say: 'There are ' + v.n + ' ' + v.obj + '.' });
-      return {
-        prompt: 'How many ' + v.obj + '?', picture: pic, ans: [String(v.n)],
-        story: P.story ? storyName(r) + ' has some ' + v.obj + '.' : '',
-        steps: steps, mistake: 'Counting one twice gives ' + (v.n + 1) + '.', meta: { n: v.n, show: v.show, max: v.n }
+      steps.push({ text: 'The last number tells how many.', change: String(v.n), say: (v.n === 1 ? 'There is 1 ' : 'There are ' + v.n + ' ') + objNoun(v.obj, v.n) + '.' });
+      var out = {
+        prompt: 'How many ' + objNoun(v.obj, 2) + '?', picture: pic, ans: [String(v.n)],
+        story: P.story ? storyName(r) + ' has some ' + objNoun(v.obj, 2) + '.' : '',
+        steps: steps, mistake: 'Counting one twice gives ' + (v.n + 1) + '.', meta: { n: v.n, show: v.show, max: v.n, obj: v.obj }
       };
+      if (P.form === 'circle') {
+        // circle the number that tells how many: the count, a neighbor and a common miscount (DESIGN_RULES 2)
+        var c = countChoices(v);
+        out.prompt += ' Circle the number.';
+        out.choices = { style: 'circle', items: c.items, right: c.right, why: c.why };
+        steps[steps.length - 1] = { text: 'The last number tells how many. Circle it.', change: 'circle ' + v.n, say: (v.n === 1 ? 'There is 1 ' : 'There are ' + v.n + ' ') + objNoun(v.obj, v.n) + '. Circle ' + v.n + '.' };
+      }
+      return out;
     }
   };
+
+  // the 3 numbers for "Circle the number": the count, and two real miscounts, in an order set by the layout seed
+  function countChoices(v) {
+    var n = v.n, r = mulberry(((v.layout || 1) ^ 0x5bd1e995) >>> 0), wrong;
+    if (n === 1) wrong = [[2, 'counted one twice'], [3, 'kept counting past the last one']];
+    else if (n <= 20) wrong = [[n - 1, 'missed one'], [n + 1, 'counted one twice']];
+    else wrong = [r() < 0.5 ? [n - 1, 'missed one'] : [n + 1, 'counted one twice'], r() < 0.5 ? [n - 10, 'missed a row of 10'] : [n + 10, 'counted a row of 10 twice']];
+    var all = shuffle(r, [[n, '']].concat(wrong));
+    return { items: all.map(function (x) { return String(x[0]); }), why: all.map(function (x) { return x[1]; }), right: all.map(function (x) { return x[0]; }).indexOf(n) };
+  }
 
   // ---- 2. one more / less, ten more / less, ... (params.delta, params.dir)
   function crossOK(n, k, dir) { return dir === 'more' ? digitAt(n, k) === 9 : digitAt(n, k) === 0; }
@@ -345,8 +430,11 @@
         var lo = Math.pow(10, D - 1), hi = Math.pow(10, D) - 1;
         if (dir === 'less' && D === k + 1) lo = Math.max(lo, 2 * Math.pow(10, k));
         if (D === 1) { list.push({ D: 1, lo: dir === 'less' ? 2 : 1, hi: 4, cross: false, simple: 1 }); list.push({ D: 1, lo: dir === 'less' ? 6 : 5, hi: dir === 'less' ? 9 : 8, cross: false, simple: 1 }); }
-        else if (D === k + 1) { list.push({ D: D, lo: lo, hi: Math.floor((lo + hi) / 2), cross: false, simple: 1 }); list.push({ D: D, lo: Math.floor((lo + hi) / 2) + 1, hi: hi, cross: false, simple: 1 }); }
-        else list.push({ D: D, lo: lo, hi: hi, cross: false, simple: 1 });
+        else if (D === k + 1) {
+          list.push({ D: D, lo: lo, hi: Math.floor((lo + hi) / 2), cross: false, simple: 1 }); list.push({ D: D, lo: Math.floor((lo + hi) / 2) + 1, hi: hi, cross: false, simple: 1 }); }
+        else if (D === 2 && k === 0) {  // 1 more / 1 less: the teens first, then 20 to 99
+          list.push({ D: 2, lo: dir === 'less' ? 11 : 10, hi: 19, cross: false, simple: 1 }); list.push({ D: 2, lo: 20, hi: 99, cross: false, simple: 1 });
+        } else list.push({ D: D, lo: lo, hi: hi, cross: false, simple: 1 });
         if (dir === 'more' || D >= k + 2) list.push({ D: D, lo: lo, hi: hi, cross: true });
       }
       return list;
@@ -483,16 +571,22 @@
   T.compare = {
     label: 'Compare with < > =', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: { D: 1, kind: 'far' }, K: { D: 2, kind: 'digits' }, G1: { D: 2, kind: 'lead' }, G2: { D: 3, kind: 'lead' }, G3: { D: 3, kind: 'inner' }, G4: { D: 5, kind: 'lead' }, G5: { D: 6, kind: 'inner' } },
-    tiers: function () {
-      var list = [{ D: 1, kind: 'far', simple: 1 }, { D: 1, kind: 'near' }, { D: 2, kind: 'digits', simple: 1 }];
+    tiers: function (P) {
+      // PK and K start with numbers to 5 (match audit, 4 Dec); K also compares two teens, like its lessons
+      var early = P && (P.grade === 'PK' || P.grade === 'K');
+      var list = (early ? [{ D: 1, kind: 'small', simple: 1 }] : []).concat([{ D: 1, kind: 'far', simple: 1 }, { D: 1, kind: 'near' }, { D: 2, kind: 'digits', simple: 1 }]);
+      if (P && P.grade === 'K') list.push({ D: 2, kind: 'teen' });
       for (var D = 2; D <= 7; D++) { list.push({ D: D, kind: 'lead', simple: 1 }); list.push({ D: D, kind: 'inner' }); }
       return list;
     },
     pick: function (r, t) {
       for (var tries = 0; tries < 400; tries++) {
         var a, b;
-        if (t.D === 1) {
+        if (t.kind === 'small') { a = ri(r, 1, 5); b = ri(r, 1, 5); }
+        else if (t.kind === 'teen') { a = ri(r, 11, 20); b = ri(r, 11, 20); }
+        else if (t.D === 1) {
           a = ri(r, 1, 9); b = ri(r, 1, 9);
+          if (Math.max(a, b) < 6) continue;
           if (t.kind === 'far' && Math.abs(a - b) < 4) continue;
           if (t.kind === 'near' && Math.abs(a - b) !== 1) continue;
         } else if (t.kind === 'digits') { a = randD(r, t.D); b = randD(r, t.D - 1); if (t.D === 2 && b < 3) continue; }
@@ -525,6 +619,21 @@
         if (j > 0) steps.push({ text: 'The same ' + PLACE.slice(k + 1, Da).reverse().join(', ') + '.', change: 'look further', say: 'These are the same, so we look at the next place.' });
         steps.push({ text: 'Compare the ' + PLACE[k] + '.', change: sa[j] + ' and ' + sb[j], say: (sa[j] > sb[j] ? sa[j] + ' is greater than ' + sb[j] : sa[j] + ' is less than ' + sb[j]) + '.' });
       }
+      if (P.form === 'circle') {
+        // circle the greater (or smaller) number, in place: the two numbers are the choices (DESIGN_RULES 2)
+        var small = P.which === 'smaller', right = (v.a > v.b) !== small ? 0 : 1, nums = [v.a, v.b], other = nums[1 - right];
+        var word = small ? 'smaller' : 'greater';
+        steps.push({ text: 'Circle the ' + word + ' number.', change: 'circle ' + fmt(nums[right]), say: fmt(nums[right]) + ' is ' + word + ' than ' + fmt(other) + '.' });
+        var why = compareMistake(nums[right], other, small), whys = ['', ''];
+        whys[1 - right] = why;
+        return {
+          prompt: 'Circle the ' + word + ' number.', frame: '',
+          picture: v.pic ? (v.a <= 10 && v.b <= 10 && gi(P.grade) <= 1 ? sideBySide(tenFrames(v.a, 'counters', 30), tenFrames(v.b, 'counters', 30)) : sideBySide(blocks(v.a, { c: 9 }), blocks(v.b, { c: 9 }))) : '',
+          ans: [fmt(nums[right])], steps: steps, mistake: fmt(other) + ' = ' + why + '.',
+          choices: { style: 'circle', items: [fmt(v.a), fmt(v.b)], right: right, why: whys },
+          meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), pic: !!v.pic }
+        };
+      }
       steps.push({ text: 'Write the sign.', change: fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), say: fmt(v.a) + (sym === '>' ? ' is greater than ' : ' is less than ') + fmt(v.b) + '.' });
       return {
         prompt: 'Write <, > or =.', frame: fmt(v.a) + ' [] ' + fmt(v.b),
@@ -534,6 +643,16 @@
       };
     }
   };
+  // the mistake behind circling the wrong one of two numbers (right = the one to circle)
+  function compareMistake(right, wrong, small) {
+    var sr = String(right), sw = String(wrong), word = small ? 'greater' : 'smaller';
+    if (sr.length !== sw.length) return (small ? sw[0] < sr[0] : sw[0] > sr[0]) ? 'looked at the first digit, not how many digits' : 'chose the ' + word + ' number';
+    var j = 0; while (sr[j] === sw[j]) j++;
+    var D = sr.length, k = D - 1 - j;
+    // the wrong number wins at a lower place: looked at that place first
+    for (var i = j + 1; i < D; i++) if (small ? sw[i] < sr[i] : sw[i] > sr[i]) return 'looked at the ' + PLACE[D - 1 - i] + ', not the ' + PLACE[k];
+    return 'chose the ' + word + ' number';
+  }
   function sideBySide(s1, s2) {
     var w1 = +/width="([\d.]+)"/.exec(s1)[1], w2 = +/width="([\d.]+)"/.exec(s2)[1];
     var h1 = +/height="([\d.]+)"/.exec(s1)[1], h2 = +/height="([\d.]+)"/.exec(s2)[1], g = 70, H = Math.max(h1, h2);
@@ -642,6 +761,7 @@
     defaults: { G2: 1, G3: 1, G4: 4, G5: 7 },
     tiers: function (P) {
       var p = P.place || 10, k = Math.round(Math.log10(p)), list = [];
+      if (k >= 2) list.push({ D: k, kind: 'under', simple: 1 });  // e.g. 31 to the nearest 100 is 0 (G3 lessons)
       for (var D = k + 1; D <= 7; D++) { list.push({ D: D, kind: 'clear', simple: 1 }); list.push({ D: D, kind: 'half' }); list.push({ D: D, kind: 'bridge' }); }
       return list;
     },
@@ -655,6 +775,7 @@
       var p = P.place || 10, k = Math.round(Math.log10(p));
       for (var tries = 0; tries < 600; tries++) {
         var n = randD(r, t.D), dd = digitAt(n, k - 1), below = n % p;
+        if (t.kind === 'under') { if (n * 2 >= p || n < 10) continue; return { n: n, ans: 0 }; }
         if (below === 0) continue;
         if (t.kind === 'clear') { if (dd === 5 || digitAt(n, k) === 9) continue; }
         if (t.kind === 'half') { if (dd !== 5 || digitAt(n, k) === 9) continue; }
@@ -668,12 +789,14 @@
     build: function (v, P) {
       var p = P.place || 10, k = Math.round(Math.log10(p)), lo = Math.floor(v.n / p) * p, hi = lo + p, half = lo + p / 2, dd = digitAt(v.n, k - 1);
       var steps = [
-        { text: 'Find the two multiples of ' + fmt(p) + '.', change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between?' },
-        { text: 'Find the halfway number.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
-        { text: 'Look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
+        { text: 'Find the two multiples of ' + fmt(p) + ' at the ends.', change: fmt(v.n) + ' is between ' + fmt(lo) + ' and ' + fmt(hi), say: 'Which ' + fmt(p) + 's is it between? Look at the two ends of the line.' },
+        { text: 'Find halfway: the red mark.', change: 'halfway is ' + fmt(half), say: 'Halfway between ' + fmt(lo) + ' and ' + fmt(hi) + ' is ' + fmt(half) + '.' },
+        { text: 'Is the arrow before or after halfway?', change: v.n < half ? 'before halfway: round down' : v.n === half ? 'at halfway: round up' : 'after halfway: round up',
+          say: v.n === half ? 'It is on halfway. Halfway or more: we round up.' : 'Which end is the arrow closer to?' },
+        { text: 'Check: look at the ' + PLACE[k - 1] + ' digit.', change: dd + (dd >= 5 ? ' : 5 or more, round up' : ' : less than 5, round down'), say: dd === 5 ? 'Halfway or more: we round up.' : 'Is it 5 or more?' },
         { text: 'Write the rounded number.', change: fmt(v.ans), say: fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.ans) + '.' }];
       return {
-        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: '', ans: [fmt(v.ans)], focus: fmt(v.n), steps: steps,
+        prompt: 'Round ' + fmt(v.n) + ' to the nearest ' + fmt(p) + '.', picture: roundLine(lo, hi, v.n), ans: [fmt(v.ans)], leak: 'ends', steps: steps,
         mistake: fmt(v.ans === lo ? hi : lo) + ' = rounded the wrong way.', meta: { n: v.n, ans: v.ans, max: v.n }
       };
     }
@@ -697,16 +820,31 @@
       }
       throw new Error('digitvalue');
     },
-    build: function (v) {
+    build: function (v, P) {
       var d = digitAt(v.n, v.k), val = d * Math.pow(10, v.k);
       var steps = [
         { text: 'Find the ' + d + '.', change: fmt(v.n), say: 'Point to the ' + d + '.' },
         { text: 'Name its place.', change: PLACE[v.k], say: 'The ' + d + ' is in the ' + PLACE[v.k] + ' place.' },
         { text: d + ' ' + unitWord(v.k, d) + ' is worth ' + fmt(val) + '.', change: fmt(val), say: 'The value of the ' + d + ' is ' + fmt(val) + '.' }];
-      return {
+      var out = {
         prompt: 'What is the value of the ' + d + ' in ' + fmt(v.n) + '?', picture: v.chart ? pvChart(v.n) : '', ans: [fmt(val)], focus: v.chart ? '' : fmt(v.n), steps: steps,
         mistake: d + ' = the digit, not its value.', meta: { n: v.n, k: v.k, max: v.n, pic: !!v.chart }
       };
+      if (P.form === 'circle') {
+        // circle the value (6, 60, 600): the digit itself and the values one place off (DESIGN_RULES 2)
+        var D = nd(v.n), js = [], whyOf = function (j) {
+          return j === 0 ? 'the digit, not its value' : j === v.k + 1 ? 'one place too far: one 0 too many' : j === v.k - 1 ? 'one place short: one 0 too few' : 'two places short: two 0s too few';
+        };
+        [v.k, 0, v.k + 1 <= D - 1 ? v.k + 1 : -1, v.k - 1, v.k - 2].forEach(function (j) { if (j >= 0 && js.indexOf(j) < 0 && js.length < 4) js.push(j); });
+        if (js.length < 3) js.push(v.k + 1);
+        js.sort(function (a, b) { return a - b; });
+        out.prompt = 'Circle the value of the ' + d + ' in ' + fmt(v.n) + '.';
+        out.focus = '';  // the number is in the prompt; the values are the focus
+        out.choices = { style: 'circle', items: js.map(function (j) { return fmt(d * Math.pow(10, j)); }), right: js.indexOf(v.k), why: js.map(function (j) { return j === v.k ? '' : whyOf(j); }) };
+        out.mistake = js.filter(function (j) { return j !== v.k; }).map(function (j) { return fmt(d * Math.pow(10, j)) + ' = ' + whyOf(j); }).join('; ') + '.';
+        steps[2] = { text: d + ' ' + unitWord(v.k, d) + ' is worth ' + fmt(val) + '. Circle it.', change: 'circle ' + fmt(val), say: 'The value of the ' + d + ' is ' + fmt(val) + '. Circle ' + fmt(val) + '.' };
+      }
+      return out;
     }
   };
 
@@ -716,14 +854,23 @@
     label: '× and ÷ by 10, 100, 1,000 (hops)', grades: ['G3', 'G4', 'G5'],
     defaults: { G3: 1, G4: 1, G5: 2 },
     tiers: function (P) {
-      var div = (P.op || '×') !== '×';
-      return [div ? { D: 2, lo: 11, hi: 49, kind: 'whole', simple: 1 } : { D: 1, kind: 'whole', simple: 1 }, div ? { D: 2, lo: 51, hi: 99, kind: 'whole', simple: 1 } : { D: 2, kind: 'whole', simple: 1 }, { D: 3, kind: 'whole' }, { D: 3, kind: 'zero' },
-        { D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }];
+      var div = (P.op || '×') !== '×', p = P.power || 1, top = { G4: 1000000, G5: 10000000 }[P.grade] || 0;
+      var list = [div ? { D: 2, lo: 11, hi: 49, kind: 'whole', simple: 1 } : { D: 1, kind: 'whole', simple: 1 }, div ? { D: 2, lo: 51, hi: 99, kind: 'whole', simple: 1 } : { D: 2, kind: 'whole', simple: 1 }, { D: 3, kind: 'whole' }, { D: 3, kind: 'zero' }];
+      // big round numbers, as on the G4 and G5 number line lessons (100,000 ÷ 10, 5,241 × 100): only where they fit the grade
+      for (var e = 3 + p; Math.pow(10, e) <= top; e++) list.push({ kind: 'big', e: e, top: top });
+      return list.concat([{ D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }]);
     },
     pick: function (r, t, P) {
       var op = P.op || '×', p = P.power || 1, f = Math.pow(10, p);
       for (var tries = 0; tries < 400; tries++) {
         var a, ans, dp = 0;
+        if (t.kind === 'big') {
+          // the bigger number (a for ÷, the answer for ×) has more digits than any 3-digit tier, and stays in the grade
+          var big = ri(r, 1, Math.min(9, Math.floor(t.top / Math.pow(10, t.e)))) * Math.pow(10, t.e);
+          a = op === '×' ? big / f : big; ans = op === '×' ? big : big / f;
+          if (a < 1 || a % 1) continue;
+          return { a: decStr(a, 6), ans: decStr(ans, 6) };
+        }
         if (t.kind === 'dec') {
           if (op === '×') { dp = ri(r, 1, Math.min(2, t.D - 1)); var digits = randD(r, t.D); if (digits % 10 === 0) continue; a = digits / Math.pow(10, dp); ans = Math.round(a * f * 1e6) / 1e6; }
           else { a = randD(r, t.D); if (a % 10 === 0) continue; dp = p; ans = a / f; }
@@ -760,18 +907,37 @@
   function fmtDec(s) { s = String(s); var p = s.split('.'); return fmt(Number(p[0])) + (p[1] ? '.' + p[1] : ''); }
 
   // ---- 11. count on / back in steps (number track)
+  var SEQ_OK = {};
   T.sequence = {
     label: 'Count in steps: complete the number track', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
-    tiers: function () {
-      return [{ from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
-        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }];
+    // Same is the plain count-on tier (not from 0, not the PK to-5 tier)
+    defaultTier: function (P, list) { for (var i = 0; i < list.length; i++) if (list[i].simple && !list[i].from0 && !list[i].upto) return i; return 1; },
+    tiers: function (P) {
+      var all = [{ back: false, upto: 5, len: 5, grades: 'PK', simple: 1 }, { from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
+        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' },
+        { back: false, teen: true, grades: 'PK G1' }];  // PK to 5 and the teens (PK, G1): match audit, 4 Dec
+      // only the tiers that can be made for this step and grade (an offset needs a step of 10 or more,
+      // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
+      var key = P.grade + '|' + (P.step || 1);
+      if (!SEQ_OK[key]) SEQ_OK[key] = all.map(function (t) { try { T.sequence.pick(mulberry(7), t, P); return true; } catch (e) { return false; } });
+      return all.filter(function (t, i) { return SEQ_OK[key][i]; });
     },
     pick: function (r, t, P) {
-      var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = 6;
+      var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = t.len || 6;
+      if (t.grades && t.grades.split(' ').indexOf(P.grade) < 0) throw new Error('sequence');
+      if (t.upto) cap = P.grade === 'PK' && t.upto === 100 ? 40 : t.upto;  // K works to 10 and counts to 100; PK counts past 20, and to 5
+      if (t.upto === 5 && s !== 1) throw new Error('sequence');
+      if (t.teen) {  // a track that ends in the teens: 8, 9, ... 13; 10, 12, ... 20; 3, 6, ... 18
+        var lo = Math.max(s, 11 - (len - 1) * s), hi = 20 - (len - 1) * s;
+        if (Math.ceil(lo / s) > Math.floor(hi / s)) throw new Error('sequence');
+        var f0 = s * ri(r, Math.ceil(lo / s), Math.floor(hi / s)), tseq = [];
+        for (var q = 0; q < len; q++) tseq.push(f0 + q * s);
+        return { seq: tseq, blanks: P.grade === 'PK' ? [ri(r, 3, len - 1)] : shuffle(r, [2, 3, 4, 5]).slice(0, 2).sort(), back: false };
+      }
       var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
       for (var tries = 0; tries < 600; tries++) {
-        var first = t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
+        var first = t.upto === 5 ? ri(r, 0, 1) : t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
         if (t.offset) { if (s < 10) continue; first += ri(r, 1, s - 1); }
         var seq = []; for (var i = 0; i < len; i++) seq.push(first + i * s);
         if (seq[len - 1] > cap) continue;
@@ -780,7 +946,7 @@
         if (!t.cross && !t.from0 && crosses && unit < cap) continue;
         if (t.back) seq.reverse();
         var blanks = shuffle(r, [2, 3, 4, 5]).slice(0, 2).sort();
-        if (P.grade === 'PK' || P.grade === 'K') blanks = [ri(r, 3, 5)];
+        if (P.grade === 'PK' || P.grade === 'K') blanks = [ri(r, 3, len - 1)];
         return { seq: seq, blanks: blanks, back: t.back };
       }
       throw new Error('sequence');
@@ -855,6 +1021,44 @@
     }
     return { list: list, index: t, same: s };
   }
+  // Tim, 4 Dec: hide Easier on a problem that is already the easiest kind (no gray-out, no same-level problem).
+  // canEasier(problem): false when the problem shown sits on the lowest tier.
+  // canEasier(type, params): false when the lesson problem's own Same tier is the lowest one.
+  // To step down from a problem on screen, pass its tier: generate(type, Object.assign({}, params, {tier: p.tier}), 'easier').
+  function canEasier(a, params) {
+    if (a && typeof a === 'object') return a.tier != null ? a.tier > 0 : !!a.canEasier;
+    return levelTier(a, norm(params), 'same').same > 0;
+  }
+  // The tier whose numbers fit a lesson problem's own number n (for tagging lesson problems: params.tier).
+  // The size of a problem is compared in bands: 1 to 5, 6 to 10, 11 to 20, 21 to 99, then by number of digits.
+  // Among the tiers that fit, the lowest one wins (the plainest problem of that size).
+  function band(n) { n = Math.abs(n); return n <= 5 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : n <= 99 ? 3 : 2 + String(Math.floor(n)).length; }
+  function sizeOf(p) {
+    if (['count', 'tensones', 'numwords', 'numberline', 'est_half'].indexOf(p.type) >= 0) {
+      var ns = (p.answer.match(/\d[\d,]*/g) || []).map(function (x) { return Number(x.replace(/,/g, '')); });
+      return Math.max.apply(null, ns);
+    }
+    return p.meta.max;
+  }
+  function tierFor(type, params, n) {
+    var P = norm(params), list = tiersFor(type, P), want = band(n), best = -1, bestHits = 0, near = 0, nearGap = 1e9;
+    // the answer form (circle or write) does not change the numbers: size the tiers the same either way
+    P = Object.assign({}, P); delete P.form; delete P.which;
+    for (var i = 0; i < list.length; i++) {
+      var hits = 0, gap = 1e9;
+      for (var sd = 1; sd <= 4; sd++) {
+        try {
+          var b = band(sizeOf(generate(type, Object.assign({}, P, { tier: i }), 'same', sd)));
+          if (b === want) hits++;
+          gap = Math.min(gap, Math.abs(b - want));
+        } catch (e) { /* this tier cannot be made for these params */ }
+      }
+      if (hits > bestHits) { best = i; bestHits = hits; }
+      if (gap < nearGap) { near = i; nearGap = gap; }
+      if (hits === 4) break;
+    }
+    return best >= 0 ? best : near;
+  }
   function studentText(p) {
     var pic = (p.picture || '').replace(/<[^>]+>/g, ' ');
     return [p.story, p.prompt, (p.frame || '').replace(/\[\]/g, ' '), pic].join(' ');
@@ -862,7 +1066,18 @@
   function tokens(s) { return (String(s).match(/\d[\d,.]*\d|\d/g) || []).map(function (x) { return x.replace(/,/g, ''); }); }
   function leaks(p) {
     var text = studentText(p), tk = tokens(text);
+    if (p.choices) return false; // the choices are on the page by design; the checker proves exactly one is right
     if (p.boxes.some(function (b) { return b.symbol; })) return (p.frame || '').indexOf(p.answer) >= 0;
+    // round: the picture's two end labels are the two candidates (data-cand), as on the lessons' number lines.
+    // Exactly two may be shown and the answer must be one of them; everything else on the page is checked as usual.
+    if (p.leak === 'ends') {
+      var cand = (p.picture.match(/<text[^>]*data-cand="1"[^>]*>[^<]*<\/text>/g) || []);
+      if (cand.length !== 2) return true;
+      var vals = cand.map(function (c) { return />([^<]*)</.exec(c)[1]; });
+      if (vals.indexOf(p.answer) < 0 || vals[0] === vals[1]) return true;
+      var rest = Object.assign({}, p, { picture: p.picture.replace(/<text[^>]*data-cand="1"[^>]*>[^<]*<\/text>/g, ''), leak: '' });
+      return leaks(rest);
+    }
     if (p.leak === 'joined') return text.replace(/\s+/g, ' ').indexOf(p.answer) >= 0 || text.replace(/\s+/g, ' ').indexOf(p.answer.replace(/, /g, ' ')) >= 0;
     return p.answerParts.some(function (part, i) {
       var b = p.boxes[i], v = b.point ? part.slice(0, b.pointAt + 1) + '.' + part.slice(b.pointAt + 1) : part;
@@ -878,8 +1093,44 @@
       boxSize: ['PK', 'K'].indexOf(P.grade) >= 0 ? 2.0 : ['G1', 'G2'].indexOf(P.grade) >= 0 ? 1.5 : 1.2,
       steps: core.steps, meta: core.meta, leak: core.leak || '', readAloud: [core.story, core.prompt, (core.frame || '').replace(/\[\]/g, 'blank')].filter(Boolean).join(' ')
     };
-    p.key = { answer: a.answer, parts: a.answerParts, mistake: core.mistake || '' };
+    // A teacher-readable answer (a mixed number reads "2 3/4", not the joined "2/3/4") wins when the type gives one.
+    if (core.meta && core.meta.answerText) p.answer = String(core.meta.answerText);
+    p.key = { answer: p.answer, parts: a.answerParts, mistake: core.mistake || '' };
+    if (core.choices) choiceAnswer(p, core.choices);
     return p;
+  }
+  // Lettered choices (DESIGN_RULES 2, option 5): blue letter circles A, B, C (D), one choice per line as a
+  // list at the bottom of the card. core.choices = { items: [strings], right: index, why?: [the mistake each
+  // wrong choice shows] }. The answer is the letter; there are no digit boxes.
+  // style 'circle' (core.choices.style = 'circle', from params.form 'circle' on count, compare, digitvalue): the items
+  // sit big, side by side on one line, no letters, and the student circles one; the answer is the item itself and
+  // the key names the mistake behind each wrong item.
+  // canHarder(problem): false when the problem shown already sits on the hardest tier.
+  // canHarder(type, params): false when the lesson problem's own Same tier is the hardest one.
+  function canHarder(a, params) {
+    if (a && typeof a === 'object') return a.canHarder != null ? !!a.canHarder : true;
+    var lt = levelTier(a, norm(params), 'same');
+    return lt.same < lt.list.length - 1;
+  }
+  var LETTERS = ['A', 'B', 'C', 'D'];
+  function choiceAnswer(p, ch) {
+    if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
+    if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
+    if (ch.style === 'circle') {
+      // circle in place (DESIGN_RULES 2: when the choices ARE the question): no letters; the answer is the circled item
+      var it = ch.items.map(String), right = it[ch.right], why = ch.why || [];
+      if (it.some(function (x, i) { return i !== ch.right && !why[i]; })) throw new Error('circle choices: every wrong item names its mistake');
+      p.choices = { style: 'circle', items: it, letters: [], right: ch.right, why: why };
+      p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
+      p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
+      p.readAloud = [p.readAloud, it.join(', ') + '.'].join(' ');
+      return;
+    }
+    var L = LETTERS[ch.right];
+    p.choices = { style: 'list', items: ch.items.map(String), letters: LETTERS.slice(0, ch.items.length), right: ch.right, why: ch.why || [] };
+    p.answer = L; p.answerParts = [L]; p.answerDigits = []; p.boxes = [];
+    p.key = { answer: L + ' (' + ch.items[ch.right] + ')', parts: [L], mistake: p.key.mistake };
+    p.readAloud = [p.readAloud].concat(p.choices.letters.map(function (l, i) { return l + ': ' + ch.items[i] + '.'; })).join(' ');
   }
   function norm(P) { P = Object.assign({}, P || {}); if (!P.grade) throw new Error('params.grade is required'); gi(P.grade); return P; }
 
@@ -890,12 +1141,15 @@
     var P = norm(params), code = codeOf(seed == null ? 1 : seed);
     if (P.story == null) P.story = true;
     var lt = levelTier(type, P, level), t = lt.list[lt.index];
-    var r = makeRng([type, stable(P), level, code]);
+    // the circle form draws the same numbers as the written form (only how the student answers changes)
+    var rk = Object.assign({}, P); delete rk.form; delete rk.which;
+    var r = makeRng([type, stable(rk), level, code]);
     for (var tries = 0; tries < 60; tries++) {
       var v = T[type].pick(r, t, P), core = T[type].build(v, P);
       var p = finish(type, P, level, lt.index, code, core);
+      p.canEasier = lt.index > 0;
       if (P.avoid && P.avoid.indexOf(sig(p)) >= 0) continue;
-      if (!leaks(p)) { p.values = v; return p; }
+      if (!leaks(p)) { p.values = v; p.canEasier = lt.index > 0; p.canHarder = lt.index < lt.list.length - 1; return p; }
     }
     throw new Error('Could not make a safe ' + type + ' problem');
   }
@@ -903,7 +1157,7 @@
   function build(type, params, values) {
     var P = norm(params); P.story = false;
     var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core);
-    p.values = values;
+    p.values = values; p.canEasier = canEasier(type, P); p.canHarder = canHarder(type, P);
     return p;
   }
   function example(type, params, seed) {
@@ -911,7 +1165,7 @@
     p.example = true; p.title = 'Example: watch first';
     return p;
   }
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer; }
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture : ''); }
 
   // items: [{type, params}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {
@@ -940,13 +1194,31 @@
   }
 
   var Regen = {
-    version: '0.1', TYPES: T, GRADES: GRADES, GRADE_LABEL: GRADE_LABEL,
+    version: '0.2', TYPES: T, LESSON_OBJECTS: LESSON_OBJECTS, objNoun: objNoun, drawObj: drawObj, GRADES: GRADES, GRADE_LABEL: GRADE_LABEL,
     list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
     tiers: function (type, params) { return tiersFor(type, norm(params)); },
     levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
-    generate: generate, build: build, example: example, practicePage: practicePage,
+    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, canHarder: canHarder, tierFor: tierFor, sizeOf: sizeOf,
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
+  };
+  // Plug-in hook for other strands (lessons/regen/strands/*.js): register a type with
+  // { label, grades, defaults, tiers(P), pick(r, tier, P), build(values, P), defaultTier?, demo? }.
+  // build() returns { prompt, story?, frame?, picture?, focus?, ans: [strings], join?, leak?, steps, mistake, meta, choices? }.
+  // demo: [{ label, params, values, src }] adds the type to demo.html (Original is Regen.build(type, params, values)).
+  // CPV problem families (true or false, Tiny's mistakes, matching, sorting, estimating, story banks) live in
+  // lessons/regen/types/<family>.js, with their solvers in <family>_solve.js (run by regen_test.js).
+  Regen.register = function (type, def) {
+    if (T[type]) throw new Error('Type already registered: ' + type);
+    T[type] = def; return Regen;
+  };
+  Regen.kit = {
+    ri: ri, pick: pick, shuffle: shuffle, mulberry: mulberry, fnv: fnv, fmt: fmt, fmtDec: fmtDec, words: words,
+    nd: nd, digitAt: digitAt, randD: randD, gi: gi, PLACE: PLACE, PLACE1: PLACE1, PLACE_SHORT: PLACE_SHORT, PV_COLOR: PV_COLOR,
+    unitWord: unitWord, storyName: storyName, NAMES: NAMES, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
+    svgWrap: svgWrap, blocks: blocks, counters: counters, numPicture: numPicture, tenFrames: tenFrames, rowsOf: rowsOf,
+    scatter: scatter, numberLine: numberLine, hopsChart: hopsChart, placeDigits: placeDigits, pvChart: pvChart,
+    track: track, sideBySide: sideBySide, decStr: decStr, LETTERS: LETTERS, roundTo: roundTo, GRADE_LABEL: GRADE_LABEL
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = Regen;
   else root.Regen = Regen;

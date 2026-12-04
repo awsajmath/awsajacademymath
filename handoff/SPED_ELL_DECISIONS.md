@@ -261,4 +261,21 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Two switches: "I can" and "Say it", each on or off, in More and pinnable. "Say it" starts on when My class has an ELL group, off otherwise, then follows the teacher's choice (remembered on the device). No stems on grid slides.
 
 - Approved (Tim, 4 Dec, after the report): a new last block "Operations and Algebra" before Enrichment (21 lessons: PK 2, G2 2, G3 4, G4 4, G5 9; earlier versions never had them at the end, Tim chose the end anyway). Lesson in/out list as recommended; G1 equal-sign lessons stay in Addition and Subtraction (no K or G1 level); G5 "Add or multiply?" joins, Projects stays last in the new strand; the OA domain assessment stays after Multiplication and Division; strand 3 renamed "Multiplication and Division" (slug kept); new units go in the record template Sheet first; 30 new strand placement items reviewed by Tim before Forms.
-- Update (Tim, 4 Dec): clocks bigger, at least 4.5 cm on paper and 70% of their space on slides. Red hour hand (short, thick), blue minute hand (long); they still differ by length and thickness in grayscale. One shared clock drawing (picture-fixes).
+- Update (Tim, 4 Dec): clocks bigger, at least 4.5 cm on paper and 70% of their space on slides. Blue hour hand (short, thick), red minute hand (long), matching the clock tool (Tim confirmed); they still differ by length and thickness in grayscale. One shared clock drawing (picture-fixes).
+- Review lessons (Tim, 4 Dec): a review copy keeps its own slot labeled Review, moves to the last slot of its week, and never counts as a unit lesson (fixes the jumbled weeks; lesson counts unchanged).
+
+## Intervention tracker look (Tim, 4 Dec)
+- Tim likes **B (the slim strip under Today)** best, but found all three mockups (A, B, C on branch simplify-home, handoff/simplify-home/intervention-tracker/) confusing.
+- Next: make B much simpler before building. One plain line, for example "Grade 2 Intervention: day 4 of 6. Assessment Tue 15 Dec. Back with the class Wed 16 Dec." The levels, prerequisites and over-run choices go behind a tap, and only show when the group is behind. Show Tim 3 simple versions of B first; build nothing until he picks.
+
+## Keep the paperclips on the pacing guides (Tim, 4 Dec)
+- Every lesson on the pacing guides (Weekly Pacing, lesson lists) keeps its paperclip: the hover panel with the original White Rose papers and the other resources (Twinkl, IXL, MW4K, prerequisites). New pages (Today, This week, Parts) must not replace it.
+- Any change that moves lessons (the Operations and Algebra move, review lessons going last in the week) must keep each lesson's own paperclip: it follows the lesson, not the slot.
+- Checked on main 4 Dec: G3 Weekly Pacing shows the clips. Each branch that touches the pacing guides adds a test: every lesson row on Weekly Pacing has its clip, and a moved lesson's clip still opens its own files.
+
+## Small grids, graphs and charts on cards (Tim, 4 Dec)
+- Picked **C with the question on the left** (mockup: `handoff/mockups/coord-grid/C-question-left.png`).
+- The question sits in a left column with the answer boxes under it; the grid takes the full card height on the right.
+- The grid is big: labels at least as big as the answer-box digits, a big point, thick axes.
+- The **x axis is blue, the y axis red** (as in the Grid map tool), and the answer boxes match: blue box for x, red box for y, with "x across" and "y up" under them.
+- Applies to every coordinate grid, graph and chart on warm-ups, homework, slides and papers: no small picture in a big card.

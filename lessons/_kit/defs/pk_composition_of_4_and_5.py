@@ -75,7 +75,7 @@ L = dict(
              a="3 apples on the empty plate (1 and 3 make 4)"),
     ],
     exit=[
-        dict(wide=True, prompt="There are 5 frogs. 2 are on the log. How many are in the pool?", svg=side(log_pond(2, 0, s=56, W=380, H=230), ff2(2, 0, s=70), gap=40), work="",
+        dict(wide=True, prompt="There are 5 frogs. 2 are on the log. How many are in the pool? Circle the number.", svg=side(log_pond(2, 0, s=56, W=380, H=230), stack(ff2(2, 0, s=60), numcards([2, 3, 4], w=56, h=66, fs=44, gap=12), gap=24), gap=40), work="",
              a="3. “2 is a part and 3 is a part. The whole is 5.”"),
     ],
 )
@@ -302,9 +302,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 on the log, 2 in the pool. “3 is a part and 2 is a part. The whole ...', tool={'k': 'partmat', 'whole': 5, 'parts': [3, 2], 'start': 'whole', 'kind': 'frog'}),
     ],
     "wedo": [
-        dict(mode='say', prompt='How many are in the pool?', frame='0 is a part and 5 is a part. The whole is ___.', correct_when='Points to it and says it (or points while the adult says it): “0 is a part and 5 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [0, 5], 'start': 'whole', 'kind': 'frog'}),
-        dict(mode='say', prompt='How many are in the pool?', frame='1 is a part and 4 is a part. The whole is ___.', correct_when='Points to it and says it (or points while the adult says it): “1 is a part and 4 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [1, 4], 'start': 'whole', 'kind': 'frog'}),
-        dict(mode='say', prompt='How many in the pool?', frame='3 is a part and 1 is a part. The whole is ___.', correct_when='Points to it and says it (or points while the adult says it): “3 is a part and 1 is a part. The whole is 4.”', tool={'k': 'partmat', 'whole': 4, 'parts': [3, 1], 'start': 'whole', 'kind': 'frog'}),
+        dict(mode='say', prompt='How many are on the log and in the pool?', frame='___ on the log and ___ in the pool. The whole is 5.', correct_when='Points to it and says it (or points while the adult says it): “0 is a part and 5 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [0, 5], 'start': 'whole', 'kind': 'frog'}),
+        dict(mode='say', prompt='How many are on the log and in the pool?', frame='___ on the log and ___ in the pool. The whole is 5.', correct_when='Points to it and says it (or points while the adult says it): “1 is a part and 4 is a part. The whole is 5.”', tool={'k': 'partmat', 'whole': 5, 'parts': [1, 4], 'start': 'whole', 'kind': 'frog'}),
+        dict(mode='say', prompt='How many are on the log and in the pool?', frame='___ on the log and ___ in the pool. The whole is 4.', correct_when='Points to it and says it (or points while the adult says it): “3 is a part and 1 is a part. The whole is 4.”', tool={'k': 'partmat', 'whole': 4, 'parts': [3, 1], 'start': 'whole', 'kind': 'frog'}),
         dict(mode='build', prompt='Build a tower of 4, then use 2 colors.', correct_when='Builds it: 2 and 2, 1 and 3, 3 and 1: all make 4', tool={'k': 'cube', 'towers': [2, 2]}),
     ],
     "youdo": [

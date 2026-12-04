@@ -15,7 +15,7 @@
   {"n": 13, "say": "Show it on your ten frame.", "ask": "How many counters in all?", "look_for": {"right": "5 and 3: 8 counters in all.", "mistake": "Builds 5 only."}},
   {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many dots in all?", "look_for": {"right": "1: 6 (3 and 3) · 2: 7 (5 and 2)", "mistake": "Circles 5: one group only."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "How many counters in all?", "look_for": {"right": "1: 6 (3 and 3) · 2: 7 (5 and 2)", "mistake": "Circles 2: one group only."}},
-  {"n": 16, "say": "Say the groups, then show 10 in 2 parts.", "ask": "How many in all?", "look_for": {"right": "6 and 2: 8 in all; 10 is 9 and 1.", "mistake": "Counts every dot."}},
+  {"n": 16, "say": "Say the groups, then show 10 in 2 parts.", "ask": "How many in all?", "look_for": {"right": "1: I see 6 and 2. There are 8. · 2: 10 in two parts, like 9 and 1.", "mistake": "Counts every dot."}},
   {"n": 17, "say": "Find the small groups.", "ask": "How many dots in all?", "look_for": {"right": "9 (4 and 5).", "mistake": "Circles 8: misses a dot."}},
   {"n": 18, "say": "Look at the plates.", "ask": "Which 2 plates show 8?", "look_for": {"right": "4 and 4 (top left) and 5 and 3 (bottom).", "mistake": "Circles 6 and 1: that is 7."}},
   {"n": 19, "say": "Draw 10 dots in 2 groups.", "ask": "What are your 2 parts?", "look_for": {"right": "10 dots in two groups, like 5 and 5.", "mistake": "Draws 10 in one group."}}
