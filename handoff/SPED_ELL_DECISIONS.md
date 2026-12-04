@@ -279,3 +279,4 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - The grid is big: labels at least as big as the answer-box digits, a big point, thick axes.
 - The **x axis is blue, the y axis red** (as in the Grid map tool), and the answer boxes match: blue box for x, red box for y, with "x across" and "y up" under them.
 - Applies to every coordinate grid, graph and chart on warm-ups, homework, slides and papers: no small picture in a big card.
+- **Picked (Tim, 4 Dec): B2**, the one plain line plus 6 small day dots (today ringed, the assessment day red). Mockup: branch simplify-home, `handoff/simplify-home/intervention-tracker/simple/B2-line-and-dots.png`. Build it, with the paperclip on Today's lesson.
