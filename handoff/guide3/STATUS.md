@@ -105,11 +105,16 @@ Still to do (5 lessons):
 - g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## G5
-Lessons done: 132 / 135. Slides written: 2626. Checker (`--grade g5`): 0 failures.
-Still to do (3): g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words.
+Lessons done: 135 / 135. Slides written: 2679. Checker (`--grade g5`): 0 failures.
+All 135 G5 lessons done.
 - Multi-problem slides (Warm-up, Check, You Do lists and answers, 2-card exits) list every badge answer exactly as the slide gives it.
 - Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (found by matching the slide HTML).
 - Slides that say "Test ..." (e.g. g5-rules-of-divisibility) get "check" in the lines.
 - Odd: several lessons use names that are not Qatar names (Dora, Tommy, Whitney, Rosie, Scott, Ron, Eva, Max, Sam, Jack, Huan ...); the lines avoid adding new ones.
 - Odd: some exit tickets have only 1 card (e.g. g5-number-line-to-10000000, g5-ratio-and-fractions, g5-primes-to-100, g5-read-and-interpret-pie-charts).
 - Odd: g5-formulae We Do 3 says "Test it with 1 spider." on the slide itself; lessons/index.json slide counts are stale for some lessons.
+Lesson errors (lessons not changed):
+- No wrong slide keys found in the last 28 lessons (g5-round-any-integer to g5-write-and-interpret-numerical-expressions...); every LOOK FOR matches its slide's own answer.
+- Wording on slides (not keys): g5-rules-of-divisibility slides 8, 9, 14-16 say "Test 513 ...", "Test 84 ...", "Test 7,425 ...", "Test 702 ..." (house rule: "check"). The guide lines say "check".
+- g5-similar-shapes slide 18 key is just "Yes. same" (fill-in for "Every side is × the same number"); fine but terse.
+- g5-solve-1-step-equations and g5-square-and-cube-numbers You Do slides say "Turn to page 3" (most lessons say page 4); the lines follow the slide.
