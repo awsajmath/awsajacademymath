@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the rule for 5, 10, 15, 20?",
    "look_for": {
-    "right": "A: 16 · B: Add 5 · C: 3",
+    "right": "5: 16 · 6: Add 5 · 7: 3",
     "mistake": "Saying times 5."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What times 4 makes 12?",
    "look_for": {
-    "right": "A: 16 · B: Add 5 · C: 3",
+    "right": "5: 16 · 6: Add 5 · 7: 3",
     "mistake": "Writes 8 for C: does 12 − 4 instead of finding 4 × ? = 12."
    }
   },

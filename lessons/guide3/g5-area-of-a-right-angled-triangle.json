@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is half of 24?",
    "look_for": {
-    "right": "A: 24 · B: 12 · C: 15",
+    "right": "5: 24 · 6: 12 · 7: 15",
     "mistake": "Writing 48 by doubling."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 30 ÷ 2?",
    "look_for": {
-    "right": "A: 24 · B: 12 · C: 15",
+    "right": "5: 24 · 6: 12 · 7: 15",
     "mistake": "Writes 60 for C: multiplies 30 by 2 instead of dividing."
    }
   },

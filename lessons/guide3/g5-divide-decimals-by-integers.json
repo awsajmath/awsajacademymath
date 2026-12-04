@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many tenths are in 1 one?",
    "look_for": {
-    "right": "A: 12 · B: 10 · C: 32",
+    "right": "5: 12 · 6: 10 · 7: 32",
     "mistake": "Says 100 for B: mixes up tenths with hundredths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 96 ÷ 3?",
    "look_for": {
-    "right": "A: 12 · B: 10 · C: 32",
+    "right": "5: 12 · 6: 10 · 7: 32",
     "mistake": "Writes 23 for C: shares the ones first and writes the digits backward."
    }
   },

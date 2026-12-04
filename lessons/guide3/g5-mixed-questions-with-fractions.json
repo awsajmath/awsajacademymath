@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 2/3 × 3?",
    "look_for": {
-    "right": "A: 4/3 = 1 1/3 · B: 6/3 = 2 · C: 3/10",
+    "right": "5: 4/3 = 1 1/3 · 6: 6/3 = 2 · 7: 3/10",
     "mistake": "Writes 6/9: multiplies the denominator by 3 as well as the numerator."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 1/2 × 3/5?",
    "look_for": {
-    "right": "A: 4/3 = 1 1/3 · B: 6/3 = 2 · C: 3/10",
+    "right": "5: 4/3 = 1 1/3 · 6: 6/3 = 2 · 7: 3/10",
     "mistake": "Writing 4/7 by adding."
    }
   },

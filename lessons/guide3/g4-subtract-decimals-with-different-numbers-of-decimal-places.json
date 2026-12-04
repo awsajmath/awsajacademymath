@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 8.6 − 4.3?",
    "look_for": {
-    "right": "A: 4.3 · B: 4.70 · C: 10",
+    "right": "5: 4.3 · 6: 4.70 · 7: 10",
     "mistake": "Starts from the left, not the smallest place."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 8.6 − 4.3?",
    "look_for": {
-    "right": "A: 4.3 · B: 4.70 · C: 10",
+    "right": "5: 4.3 · 6: 4.70 · 7: 10",
     "mistake": "Starts from the left, not the smallest place."
    }
   },

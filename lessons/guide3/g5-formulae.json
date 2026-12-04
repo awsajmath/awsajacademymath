@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "If a = 10 and b = 4, what is 3a + b?",
    "look_for": {
-    "right": "A: 34 · B: × 2 · C: 24 cm²",
+    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
     "mistake": "Writing 314 by putting the digits side by side."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the rule for squares and circles?",
    "look_for": {
-    "right": "A: 34 · B: × 2 · C: 24 cm²",
+    "right": "5: 34 · 6: × 2 · 7: 24 cm²",
     "mistake": "Writing + 1."
    }
   },

@@ -33,8 +33,8 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 15 ÷ 3?",
    "look_for": {
-    "right": "A: 15 · B: 5 · C: 24",
-    "mistake": "Writing 3 for B."
+    "right": "5: 15 · 6: 5 · 7: 24",
+    "mistake": "Writing 3 for problem 6."
    }
   },
   {
@@ -42,8 +42,8 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 7 + 3 + 5?",
    "look_for": {
-    "right": "A: 15 · B: 5 · C: 24",
-    "mistake": "Writing 10 for C: adds 6 + 4."
+    "right": "5: 15 · 6: 5 · 7: 24",
+    "mistake": "Writing 10 for problem 7: adds 6 + 4."
    }
   },
   {

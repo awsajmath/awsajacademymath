@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
-    "right": "A: 20 cm · B: 8 · C: 28",
+    "right": "5: 20 cm · 6: 8 · 7: 28",
     "mistake": "Writes 10 in box A: adds only 2 sides."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
-    "right": "A: 20 cm · B: 8 · C: 28",
+    "right": "5: 20 cm · 6: 8 · 7: 28",
     "mistake": "Writes 10 in box A: adds only 2 sides."
    }
   },

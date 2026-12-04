@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is a factor pair of 12?",
    "look_for": {
-    "right": "A: 24 · B: 1 × 12, 2 × 6 or 3 × 4 · C: No: 20 ÷ 5 = 4",
+    "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
     "mistake": "Writes 2 × 5: that makes 10, not 12."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is any left over when 20 is shared into 5 groups?",
    "look_for": {
-    "right": "A: 24 · B: 1 × 12, 2 × 6 or 3 × 4 · C: No: 20 ÷ 5 = 4",
+    "right": "5: 24 · 6: 1 × 12, 2 × 6 or 3 × 4 · 7: No: 20 ÷ 5 = 4",
     "mistake": "Says yes for C: thinks sharing leaves some over, but 5 × 4 = 20."
    }
   },

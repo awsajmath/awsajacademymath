@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 74 ÷ 2?",
    "look_for": {
-    "right": "A: 308 · B: 37 · C: 10",
+    "right": "5: 308 · 6: 37 · 7: 10",
     "mistake": "Writes 32 for B: halves 70 as 30 instead of 35."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How far did Eva run?",
    "look_for": {
-    "right": "A: 308 · B: 37 · C: 10",
+    "right": "5: 308 · 6: 37 · 7: 10",
     "mistake": "Writing 7 km by adding."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
    "look_for": {
-    "right": "A: 0.4 · B: 100 · C: 8",
+    "right": "5: 0.4 · 6: 100 · 7: 8",
     "mistake": "Picks 0: reads the tenths digit."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which digit of 19.08 is in the hundredths place: 0, 8 or 9?",
    "look_for": {
-    "right": "A: 0.4 · B: 100 · C: 8",
+    "right": "5: 0.4 · 6: 100 · 7: 8",
     "mistake": "Picks 0: reads the tenths digit."
    }
   },

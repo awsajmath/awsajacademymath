@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many X marks are above 2/4?",
    "look_for": {
-    "right": "A: 5/8 · B: 3 · C: 4/8",
+    "right": "5: 5/8 · 6: 3 · 7: 4/8",
     "mistake": "Counts the X marks above another value."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many X marks are above 2/4?",
    "look_for": {
-    "right": "A: 5/8 · B: 3 · C: 4/8",
+    "right": "5: 5/8 · 6: 3 · 7: 4/8",
     "mistake": "Counts the X marks above another value."
    }
   },

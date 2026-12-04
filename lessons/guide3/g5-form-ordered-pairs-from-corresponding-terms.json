@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the point across 2, up 6?",
    "look_for": {
-    "right": "A: (2, 6) · B: 9 · C: 8",
+    "right": "5: (2, 6) · 6: 9 · 7: 8",
     "mistake": "Writing (6, 2)."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "In (4, 8), which is the y-coordinate?",
    "look_for": {
-    "right": "A: (2, 6) · B: 9 · C: 8",
+    "right": "5: (2, 6) · 6: 9 · 7: 8",
     "mistake": "Says 4 for C: mixes up x and y; the first number is x."
    }
   },

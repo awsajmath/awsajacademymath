@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many squares are in the rectangle?",
    "look_for": {
-    "right": "A: 12 · B: 1 · C: 8",
+    "right": "5: 12 · 6: 1 · 7: 8",
     "mistake": "Counting the lines, not the squares."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is half of 16?",
    "look_for": {
-    "right": "A: 12 · B: 1 · C: 8",
+    "right": "5: 12 · 6: 1 · 7: 8",
     "mistake": "Writes 32 for C: doubles 16 instead of halving it."
    }
   },

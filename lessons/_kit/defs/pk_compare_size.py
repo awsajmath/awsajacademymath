@@ -35,8 +35,8 @@ L = dict(
     wrm="WRM Reception · Autumn Block 2 · Step 1",
     warm_domains=["Compare amounts", "Sorting"],
     warm=[
-        dict(low=dict(q=f'Circle the set with more.{V(_w(stack(frame(row(["star"] * 4, s=50, gap=12), pad=8), frame(row(["star"], s=50), pad=8), gap=14)))}', a="the 4 stars (top)", slide="Circle the set with more."),
-             high=dict(q=f'Circle the set with more.{V(_w(stack(frame(row(["star"] * 4, s=50, gap=12), pad=8), frame(row(["star"], s=50), pad=8), gap=14)))}', a="the 4 stars (top)", slide="Circle the set with more.")),
+        dict(low=dict(q=f'Circle the set with more.{V(_w(side(frame(row(["star"] * 4, s=50, gap=12), pad=8), frame(row(["star"], s=50), pad=8), gap=40)))}', a="the 4 stars (left)", slide="Circle the set with more."),
+             high=dict(q=f'Circle the set with more.{V(_w(side(frame(row(["star"] * 4, s=50, gap=12), pad=8), frame(row(["star"], s=50), pad=8), gap=40)))}', a="the 4 stars (left)", slide="Circle the set with more.")),
         dict(low=dict(q=f'Circle the odd one out.{V(_w(row(["apple", "apple", "car", "apple"], s=64, gap=20)))}', a="the car", slide="Circle the odd one out."),
              high=dict(q=f'Circle the odd one out.{V(_w(row(["apple", "apple", "car", "apple"], s=64, gap=20)))}', a="the car", slide="Circle the odd one out.")),
     ],

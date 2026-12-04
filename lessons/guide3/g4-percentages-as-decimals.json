@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 34 hundredths as a decimal?",
    "look_for": {
-    "right": "A: 0.1 · B: 0.34 · C: 0.01",
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
     "mistake": "Writes 3.4: puts the point in the wrong place."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 34 hundredths as a decimal?",
    "look_for": {
-    "right": "A: 0.1 · B: 0.34 · C: 0.01",
+    "right": "5: 0.1 · 6: 0.34 · 7: 0.01",
     "mistake": "Writes 3.4: puts the point in the wrong place."
    }
   },

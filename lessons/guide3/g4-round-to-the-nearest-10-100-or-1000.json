@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 728 to the nearest 10?",
    "look_for": {
-    "right": "A: 730 · B: 800 · C: 750",
+    "right": "5: 730 · 6: 800 · 7: 750",
     "mistake": "Writes 720 in box A: does not check the halfway point."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 728 to the nearest 10?",
    "look_for": {
-    "right": "A: 730 · B: 800 · C: 750",
+    "right": "5: 730 · 6: 800 · 7: 750",
     "mistake": "Writes 720 in box A: does not check the halfway point."
    }
   },

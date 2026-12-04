@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
-    "right": "A: b) 3 tenths · B: 10 · C: 49",
+    "right": "5: b) 3 tenths · 6: 10 · 7: 49",
     "mistake": "Circles 3 hundredths in box A."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the 3 worth in 0.34?",
    "look_for": {
-    "right": "A: b) 3 tenths · B: 10 · C: 49",
+    "right": "5: b) 3 tenths · 6: 10 · 7: 49",
     "mistake": "Circles 3 hundredths in box A."
    }
   },

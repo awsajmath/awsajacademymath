@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 30 × 40?",
    "look_for": {
-    "right": "A: 390 · B: 1,200 · C: 6",
+    "right": "5: 390 · 6: 1,200 · 7: 6",
     "mistake": "Writes 120: forgets a 0."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 30 × 40?",
    "look_for": {
-    "right": "A: 390 · B: 1,200 · C: 6",
+    "right": "5: 390 · 6: 1,200 · 7: 6",
     "mistake": "Writes 120: forgets a 0."
    }
   },

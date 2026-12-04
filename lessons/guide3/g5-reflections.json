@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 0 − 4?",
    "look_for": {
-    "right": "A: −3 · B: −4 · C: (−2, 1)",
+    "right": "5: −3 · 6: −4 · 7: (−2, 1)",
     "mistake": "Writes 4: takes 0 from 4 instead and does not go left of 0."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What are the coordinates of B?",
    "look_for": {
-    "right": "A: −3 · B: −4 · C: (−2, 1)",
+    "right": "5: −3 · 6: −4 · 7: (−2, 1)",
     "mistake": "Writing (1, −2)."
    }
   },

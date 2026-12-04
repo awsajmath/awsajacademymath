@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which is a unit of mass?",
    "look_for": {
-    "right": "A: kg · B: 1 km · C: 7 cm",
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
     "mistake": "Chooses mL: mixes up capacity (how much it holds) with mass (how heavy)."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Which is longer, 1 m or 1 km?",
    "look_for": {
-    "right": "A: kg · B: 1 km · C: 7 cm",
+    "right": "5: kg · 6: 1 km · 7: 7 cm",
     "mistake": "Choosing 1 m."
    }
   },

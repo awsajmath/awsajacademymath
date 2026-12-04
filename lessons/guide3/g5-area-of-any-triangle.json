@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 9 × 4 ÷ 2?",
    "look_for": {
-    "right": "A: 6 · B: 18 · C: 21",
+    "right": "5: 6 · 6: 18 · 7: 21",
     "mistake": "Writing 36, forgetting to halve."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is half of 42?",
    "look_for": {
-    "right": "A: 6 · B: 18 · C: 21",
+    "right": "5: 6 · 6: 18 · 7: 21",
     "mistake": "Writes 84 for C: doubles 42 instead of halving it."
    }
   },
