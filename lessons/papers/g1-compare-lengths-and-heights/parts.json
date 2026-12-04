@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-compare-lengths-and-heights",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-compare-lengths-and-heights/warmup-core.json",
+    "support": "lessons/papers/g1-compare-lengths-and-heights/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-compare-lengths-and-heights/homework-core.json",
+    "support": "lessons/papers/g1-compare-lengths-and-heights/homework-support.json"
+   }
+  }
+ ]
+}

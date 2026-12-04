@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-describe-movement",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-describe-movement/warmup-core.json",
+    "support": "lessons/papers/g1-describe-movement/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-describe-movement/homework-core.json",
+    "support": "lessons/papers/g1-describe-movement/homework-support.json"
+   }
+  }
+ ]
+}

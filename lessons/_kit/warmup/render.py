@@ -621,6 +621,27 @@ def paper_json(kind, X, slug):
             'sections': sections}
 
 
+# US spelling (handoff rules) for text the papers print; many lesson titles keep UK spelling ("Recognise a half"), and
+# their slugs and links keep it too (never inside a word joined by - or /, so URLs and slugs are untouched)
+_US = {'recognise': 'recognize', 'recognised': 'recognized', 'recognising': 'recognizing', 'subitise': 'subitize',
+       'subitising': 'subitizing', 'unitising': 'unitizing', 'visualise': 'visualize', 'organise': 'organize',
+       'analogue': 'analog', 'millilitres': 'milliliters', 'millilitre': 'milliliter', 'litres': 'liters', 'litre': 'liter',
+       'centimetres': 'centimeters', 'centimetre': 'centimeter', 'kilometres': 'kilometers', 'kilometre': 'kilometer',
+       'millimetres': 'millimeters', 'millimetre': 'millimeter', 'metres': 'meters', 'metre': 'meter', 'colour': 'color',
+       'colours': 'colors', 'centre': 'center', 'favourite': 'favorite', 'grey': 'gray', 'neighbour': 'neighbor'}
+_US_RE = re.compile(r'(?<![\w/-])(' + '|'.join(sorted(_US, key=len, reverse=True)) + r')(?![\w/-])', re.I)
+
+
+def us_spell(x, key=None):
+    """x with UK spellings in its printed text made US; ids, slugs, links and file paths left as they are."""
+    if isinstance(x, str):
+        if key in ('url', 'src', 'html', 'slug', 'id', 'lesson'): return x
+        return _US_RE.sub(lambda m: (lambda w: w[0].upper() + w[1:] if m.group(1)[0].isupper() else w)(_US[m.group(1).lower()]), x)
+    if isinstance(x, list): return [us_spell(v) for v in x]
+    if isinstance(x, dict): return {k: us_spell(v, k) for k, v in x.items()}
+    return x
+
+
 def strip_svg(it):
     """Item JSON for the player: pictures stay as SVG strings; nothing else is HTML."""
     return it
@@ -641,7 +662,7 @@ def build(slug, out=OUT, week=None, folder=None):
     for lv in ('Core', 'Support'):
         for kind, X in (('warm-up', Wp[lv]), ('homework', Hp[lv])):
             fn = f'{"warmup" if kind == "warm-up" else "homework"}-{lv.lower()}.json'
-            json.dump(paper_json(kind, X, slug), open(os.path.join(d, fn), 'w', encoding='utf-8'),
+            json.dump(us_spell(paper_json(kind, X, slug)), open(os.path.join(d, fn), 'w', encoding='utf-8'),
                       ensure_ascii=False, separators=(',', ':'))
     return d
 

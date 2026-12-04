@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-recognise-three-quarters",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-recognise-three-quarters/warmup-core.json",
+    "support": "lessons/papers/g1-recognise-three-quarters/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-recognise-three-quarters/homework-core.json",
+    "support": "lessons/papers/g1-recognise-three-quarters/homework-support.json"
+   }
+  }
+ ]
+}

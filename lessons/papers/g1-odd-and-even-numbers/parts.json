@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-odd-and-even-numbers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-odd-and-even-numbers/warmup-core.json",
+    "support": "lessons/papers/g1-odd-and-even-numbers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-odd-and-even-numbers/homework-core.json",
+    "support": "lessons/papers/g1-odd-and-even-numbers/homework-support.json"
+   }
+  }
+ ]
+}

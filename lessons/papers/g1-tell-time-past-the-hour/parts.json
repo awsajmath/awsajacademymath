@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-tell-time-past-the-hour",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-tell-time-past-the-hour/warmup-core.json",
+    "support": "lessons/papers/g1-tell-time-past-the-hour/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-tell-time-past-the-hour/homework-core.json",
+    "support": "lessons/papers/g1-tell-time-past-the-hour/homework-support.json"
+   }
+  }
+ ]
+}

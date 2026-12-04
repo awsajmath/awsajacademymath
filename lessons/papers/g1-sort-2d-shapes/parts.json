@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-sort-2d-shapes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-sort-2d-shapes/warmup-core.json",
+    "support": "lessons/papers/g1-sort-2d-shapes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-sort-2d-shapes/homework-core.json",
+    "support": "lessons/papers/g1-sort-2d-shapes/homework-support.json"
+   }
+  }
+ ]
+}
