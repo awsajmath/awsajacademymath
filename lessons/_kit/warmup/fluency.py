@@ -86,7 +86,7 @@ SS = {
         (28, 39, 'revisit', {}, 'Revisit circuit', 'Bee Y4'),
     ],
     'G4': [   # draft: from the beginning (Tim, decision 3)
-        (1, 3, 'bond', {'total': 10}, 'Bonds to 10; add within 10', 'draft'),
+        (1, 3, 'bond', {'total': [6, 7, 8, 9, 10]}, 'Bonds within 10; add within 10', 'draft'),
         (4, 6, 'make10', {}, 'Add within 20 (make 10, doubles)', 'draft'),
         (7, 9, 'sub10', {}, 'Subtract within 20', 'draft'),
         (10, 12, 'mul', {'t': [2, 10, 5], 'div': True, 'forms3': True}, '×2, ×10, ×5 and ÷ (three ways)', 'draft'),
@@ -131,7 +131,7 @@ def fact(stage, rng, support=False):
     g = stage['grade']
     if k == 'count':
         n = _pick(rng, p['lo'], min(p['hi'], 5 if support else p['hi']))
-        return dict(expr='', answer=str(n), pic=('dots', n), form='count')
+        return dict(expr='', answer=str(n), pic=(rng.choice(['dots', 'frame', 'line']), n), form='count')
     if k == 'more1':
         hi = min(p['hi'], 5) if support else p['hi']
         n = _pick(rng, 1, hi - 1)
@@ -192,7 +192,7 @@ def fact(stage, rng, support=False):
     if k in ('mul', 'div'):
         t = rng.choice(p['t'] if not support else [x for x in p['t'] if x in (2, 5, 10)] or p['t'][:1])
         n = _pick(rng, 2, 5 if support else 10 if t != 11 and t != 12 else 12)
-        if k == 'div' or (p.get('div') and rng.random() < .4):
+        if k == 'div' or (p.get('div') and rng.random() < .5):
             form = rng.choice(['sign', 'bar', 'bracket']) if p.get('forms3') else 'sign'
             return dict(expr=(t * n, t), answer=str(n), pic=None, form='div-' + form)
         return dict(expr=f'{n} × {t}' if rng.random() < .5 else f'{t} × {n}', answer=str(t * n),
@@ -230,43 +230,67 @@ def prev_grade(g):
     return GRADES[i - 1] if i > 0 else None
 
 
+def _key(f):
+    """Same fact or its turn-around (6 + 4 and 4 + 6, 3 × 5 and 5 × 3, 12 ÷ 3 in any form) gives the same key."""
+    e = f['expr']
+    if f.get('form') == 'count': return ('count', f['answer'], f['pic'][0])
+    if isinstance(e, tuple): return ('div',) + tuple(e)
+    for op in ('+', '×'):
+        if f' {op} ' in e:
+            a, b = e.split(f' {op} ', 1)
+            return (op,) + tuple(sorted([a.strip(), b.strip()]))
+    return (e, f['answer'])
+
+
 def quick_facts(grade, week, day=1, support=False, n=None, level=None, seed=''):
-    """The Quick facts row for a school week and day. level: a lower grade's sequence set by the teacher.
-    About half come from the current step (already taught: Monday uses last week's step), the rest are spaced
-    (1, 2, 4, 8, 16 weeks back, then last year's sequence). At most 3 (Core) or 2 (Support) current-step facts."""
+    """The Quick facts row for a school week and day (Tim, 4 Dec). level: a lower grade's sequence set by the teacher.
+    ONE coherent step: the class's current step (already taught: Monday uses last week's step) gives most of the row
+    (Core 4 of 6, Support 3 of 4; Homework 6 of 8, 4 of 6), plus a little spaced review from at most 2 EARLIER steps of the
+    same sequence (1 week back, then an older one). Never a step not yet reached; never a repeat or a turn-around pair
+    (6 + 4 and 4 + 6) in one row. G4 and G5 start from the beginning, so they never borrow last year's (G3) facts.
+    G4 and G5 division facts cycle through the three forms: ÷ sign, fraction bar, long division bracket."""
     g = level or grade
     n = n or (4 if support else 6)
     rng = random.Random(f'{g}|{week}|{day}|{support}|{seed}')
     week_now = week if day > 1 else max(1, week - 1)
     cur = stage_at(g, week_now)
-    done = [s for s in stages(g) if s['w0'] <= week_now and s['kind'] != 'revisit']
+    done = [s for s in stages(g) if s['w1'] < cur['w0'] and s['kind'] != 'revisit']      # steps before the current one
     pg = prev_grade(g)
-    last_year = [s for s in stages(pg) if s['kind'] != 'revisit'][-4:] if pg else []
-    spaced = []
-    for back in (1, 2, 4, 8, 16):
-        s = stage_at(g, max(1, week_now - back))
-        if s['kind'] != 'revisit' and s['id'] != cur['id'] and s not in spaced and s['w0'] <= week_now: spaced.append(s)
-    spaced += [s for s in done if s not in spaced and s['id'] != cur['id']]
-    spaced += last_year
-    if cur['kind'] == 'revisit':          # revisit circuit: everything learned this year, spread
-        pool = done or last_year
-        plan = [pool[i % len(pool)] for i in range(n)]; rng.shuffle(plan)
+    if not done and pg and g not in ('G4', 'G5'):
+        done = [s for s in stages(pg) if s['kind'] != 'revisit'][-2:]                  # week 1 to 3: last year's end
+    if cur['kind'] == 'revisit':          # revisit circuit: everything learned this year, 2 or 3 steps a day
+        pool = [s for s in stages(g) if s['kind'] != 'revisit']
+        k = rng.randint(0, len(pool) - 1)
+        picks = [pool[k], pool[(k + len(pool) // 2) % len(pool)]]
+        plan = [picks[i % 2] for i in range(n)]
     else:
-        k_cur = min((n + 1) // 2, 2 if support else 3)
-        plan = [cur] * k_cur
-        sp = spaced or [cur]
-        plan += [sp[i % len(sp)] for i in range(n - k_cur)]
-    out, seen = [], set()
+        n_sp = 0 if not done else (1 if support else 2 if n <= 6 else 2)
+        spaced = []
+        if done:
+            spaced.append(done[-1])                                     # the step just before
+            older = [s for s in done[:-1]]
+            if older: spaced.append(older[(week_now + day) % len(older)])  # one older step, rotating
+        plan = [cur] * (n - n_sp) + [spaced[i % len(spaced)] for i in range(n_sp)]
+    out, seen, forms = [], set(), ['sign', 'bar', 'bracket']
+    fi = 0
+    backups = list(reversed(done)) + [cur]
     for st in plan:
-        for _ in range(12):
-            f = fact(st, rng, support)
-            key = str(f['expr'])
-            if key not in seen: break
-        seen.add(key)
+        f = None
+        for cand in [st] + [b for b in backups if b is not st]:      # a small step can run out of new facts:
+            for _ in range(25):                                      # then use an earlier step, never a repeat
+                g_ = fact(cand, rng, support)
+                if _key(g_) not in seen: f = g_; st = cand; break
+            if f: break
+        if not f: continue
+        seen.add(_key(f))
+        if f.get('form', '').startswith('div') and st['p'].get('forms3'):
+            f['form'] = 'div-' + forms[fi % 3]; fi += 1
         if not support and f.get('form') != 'count': f['pic'] = None     # Core: numbers only
         f['stage'] = st['id']; f['stage_name'] = st['name']; f['src'] = st['src']
-        f['role'] = 'current step' if st is cur and cur['kind'] != 'revisit' else 'spaced review'
+        f['role'] = 'current step' if st is cur and cur['kind'] != 'revisit' else ('revisit' if cur['kind'] == 'revisit' else 'spaced review')
         out.append(f)
+    # current step first, then the spaced review (the row reads as one step)
+    out.sort(key=lambda f: f['role'] != 'current step')
     return out
 
 

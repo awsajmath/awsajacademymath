@@ -766,9 +766,15 @@
     "w1": 3,
     "kind": "bond",
     "p": {
-     "total": 10
+     "total": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
     },
-    "name": "Bonds to 10; add within 10",
+    "name": "Bonds within 10; add within 10",
     "src": "draft"
    },
    {

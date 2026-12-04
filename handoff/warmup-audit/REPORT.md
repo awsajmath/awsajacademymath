@@ -636,3 +636,20 @@ For each sample, page 1 is Core, page 2 is Support and page 5 is the teacher pag
 - **Fluency step contents** come from the Bee calendar block names; the step decks weren't opened. Check a few against the decks.
 - **Teacher wording** is template-based per skill, in the lesson labels (STUDENTS / SAY / DO / WATCH FOR / ELL / TIER 2).
 - **Site wiring** (lesson row tiles, player Contents and Print entries) is left for later, as asked. `pilot/index.html` shows where the buttons go.
+
+### Update after review (4 Dec)
+- **Quick facts rows are one coherent step.** Each row now shows:
+  - mostly the class's current step (Core 4 of 6, Support 3 of 4; homework 6 of 8 and 4 of 6);
+  - plus spaced review from at most 2 earlier steps of the same sequence.
+
+  The rows never repeat a fact or show a turn-around pair (6 + 4 and 4 + 6), and never reach a step the class hasn't got to. G4 and G5 never borrow G3's tables. Division facts cycle through the three forms in order.
+  - A check over every grade, week, day and level found 0 repeats and 0 short rows.
+- **Even rows:** every fact in a row shares one box size and one font size. Fact cards are sized to their content.
+- **Commas** sit on the divider line inside the joined box.
+- **No dead space:** the 4 warm-up cards fill the page, and the focus picture grows to fill its card.
+- **Show steps** in the player data: each item has `steps` (one short line per press, in order, with the number change beside it; the last step states the answer) and `steps_detail` (`{text, change}`), from `lessons/_kit/warmup/steps.py` (DESIGN_RULES 4b).
+- **Division in three forms:** the sample pages show the ÷ sign, the fraction bar and the long division bracket in one row. They are in `pilot/samples/g4-round-within-100000-week25/` and `pilot/samples/g5-powers-of-10-week10/` (printed for a division week), with screenshots `screens/sample-*`.
+- **Tim's answers:**
+  - PK and K homework at 6 + 3 + 3 (Core) and 4 + 3 + 2 (Support) is approved.
+  - The lesson row is Option A: a 4-part switch (Warm-up | Lesson | Exit ticket | Homework, Lesson selected by default). Tapping a part pops up PDF, Slides and Print. `pilot/index.html` now shows this; screenshot `screens/index.png`.
+- **Overflow check:** 294 lesson papers, 0 problems. The G4 week-25 homework sample still pushes its family strip down by a few millimeters; that is a known item.

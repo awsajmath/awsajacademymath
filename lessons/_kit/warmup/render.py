@@ -18,6 +18,7 @@ import sys
 
 from . import data as D
 from . import scheduler as S
+from . import steps as STEPS
 
 ROOT = os.path.abspath(os.path.join(D.KIT, '..', '..'))
 OUT = os.path.join(ROOT, 'handoff', 'warmup-audit', 'pilot')
@@ -45,7 +46,8 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .band{color:#fff;font-family:Lexend;font-weight:700;font-size:16px;padding:1.6mm 4mm;margin:1mm 0 2mm;display:flex;justify-content:space-between;align-items:center}
 .score{font-family:Andika;font-weight:400;font-size:14px;display:flex;align-items:center;gap:2mm}
 .score b{display:inline-flex;width:10mm;height:8mm;background:#fff;border:2px solid #222;border-radius:3px;color:RED;align-items:center;justify-content:center;font-size:16px}
-.row{display:flex;gap:2.5mm}
+.row{display:flex;gap:2.5mm;align-items:flex-start}
+.row .ans{margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5mm}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .card{border:1.6px solid BLUE;padding:2mm 2.5mm 2.5mm 10.5mm;position:relative;display:flex;flex-direction:column;min-width:0}
@@ -56,10 +58,14 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .fact{white-space:nowrap;margin:0 0 1.5mm;text-align:center}
 .vis{display:flex;justify-content:center;align-items:center;margin:2mm 0;flex:1}
 .vis svg{max-width:100%;height:auto}
+.fillg{flex:1;grid-auto-rows:minmax(0,1fr);min-height:0}
+.fillg .card{min-height:0}
+.fillg .vis{flex:1 1 0;min-height:0}
+.fillg .vis svg{height:100%;width:auto;max-width:100%;max-height:100%}
 .ans{display:flex;justify-content:center;align-items:flex-end;white-space:nowrap;margin-top:auto;padding-top:1.5mm}
 .jb{display:inline-flex;border:2.5px solid #222;border-radius:3px;background:#fff}
 .dc{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:RED}
-.dc .cm{position:absolute;left:-1.5mm;bottom:-4.2mm;font-size:28px;line-height:1;color:#111;font-weight:700;z-index:2}
+.dc .cm{position:absolute;left:-1.3mm;bottom:.9mm;font-size:24px;line-height:1;color:#111;font-weight:700;z-index:2;background:#fff;padding:0 .2mm}
 .ch{margin-top:auto;display:flex;flex-direction:column;gap:1.2mm;padding-top:1.5mm}
 .opt{display:flex;align-items:center;gap:3.5mm;font-size:23px}
 .lt{display:inline-flex;width:8mm;height:8mm;border-radius:50%;border:1.6px solid BLUE;color:BLUE;font-family:Lexend;font-weight:700;font-size:13px;align-items:center;justify-content:center;flex:none}
@@ -80,7 +86,7 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .ld .dv{display:flex;align-items:stretch}
 .ld .dv b{font-weight:400;padding-right:1.2mm}
 .ld .dv span{border-top:2px solid #111;border-left:2px solid #111;border-top-left-radius:9px;padding:0 1.2mm 0 1.8mm}
-.sec{display:flex;align-items:center;gap:2.5mm;font-family:Lexend;font-weight:700;font-size:14.5px;margin:2.5mm 0 1.6mm;color:#333}
+.sec{display:flex;align-items:center;gap:2.5mm;font-family:Lexend;font-weight:700;font-size:14.5px;margin:1.6mm 0 1.2mm;color:#333}
 .sec .t{color:#fff;border-radius:2mm;padding:1mm 3mm}
 .look{border:1.6px dashed BLUE;border-radius:3mm;padding:1.5mm 4mm;display:flex;align-items:center;gap:5mm;font-size:20px}
 .look .lb{font-family:Lexend;font-weight:700;color:BLUE;font-size:15px}
@@ -147,10 +153,18 @@ def fact_html(f, size):
     return esc(e) + ' ='
 
 
-def fact_card(i, f, size, key, card_mm, pich=46):
+def row_sizes(facts, size, card_mm):
+    """One box size and one font size for the whole row (all facts in a row look the same)."""
+    bx = min([size] + [(card_mm - 3) / max(ndig(f['answer']), 1) for f in facts])
+    lens = [len(re.sub(r'<[^>]+>', '', fact_html(f, bx) or '')) for f in facts if f.get('form') != 'div-bracket']
+    fs = min([24] + [int(card_mm * 3.6 / max(4, L * .52)) for L in lens if L])
+    return bx, fs
+
+
+def fact_card(i, f, size, key, card_mm, pich=46, bx=None, fs=None):
     ans = f['answer']
     nd = ndig(ans)
-    bx = min(size, (card_mm - 3) / max(nd, 1))
+    bx = bx or min(size, (card_mm - 3) / max(nd, 1))
     txt = fact_html(f, bx)
     pic = ''
     if f.get('pic') or f.get('form') == 'count':
@@ -158,6 +172,8 @@ def fact_card(i, f, size, key, card_mm, pich=46):
         p = f.get('pic') or ('dots', int(ans))
         k = p[0]
         if k == 'dots': s = I.dot_card(p[1])
+        elif k == 'frame': s = I.svg.ten_frame(p[1], 16)
+        elif k == 'line': s = I.svg.dots(p[1], 5, 11, 28)
         elif k == 'frame2': s = I.ten_frame_two(p[1], p[2], 16)
         elif k == 'framex': s = I.ten_frame_cross(p[1], p[2], 16)
         elif k == 'frames': s = I.frames_row(p[1], 12)
@@ -166,8 +182,9 @@ def fact_card(i, f, size, key, card_mm, pich=46):
         elif k == 'array': s = I.svg.dot_array(p[1], p[2], 6, 15)
         else: s = ''
         if s: pic = f'<div class="vis" style="margin:0 0 1mm">{fit_svg(s, card_mm * 3.2, pich * (1.5 if f.get("form") == "count" else 1))}</div>'
-    vis_len = len(re.sub(r'<[^>]+>', '', txt or ''))
-    fs = min(24, int(card_mm * 3.6 / max(4, vis_len * .52))) if txt else 24
+    if fs is None:
+        vis_len = len(re.sub(r'<[^>]+>', '', txt or ''))
+        fs = min(24, int(card_mm * 3.6 / max(4, vis_len * .52))) if txt else 24
     if f.get('form') == 'div-bracket':
         a, b = f['expr']
         body = (f'<div class="fact" style="font-size:{fs}px"><span class="ld">{boxes(ans, bx, key)}'
@@ -185,8 +202,9 @@ def facts_row(facts, grade, key, cols=None, pich=46):
     k = 0
     for r in rows:
         cells = ''
+        bx, fs = row_sizes(r, size, card_mm)
         for f in r:
-            k += 1; cells += fact_card(k, f, size, key, card_mm, pich)
+            k += 1; cells += fact_card(k, f, size, key, card_mm, pich, bx, fs)
         out += f'<div class="row" style="margin-bottom:2mm">{cells}</div>'
     return out
 
@@ -197,7 +215,7 @@ def card_html(n, it, size, key, w_mm, h_px=150):
     q = f'<div class="q">{esc(it["prompt"])}</div>' if t != 'sign' else ''
     pic = ''
     if it.get('picture'):
-        if it['skill'] == 'time': ph, pw = h_px * 1.15, maxw * .6
+        if it['skill'] == 'time': ph, pw = h_px * 1.35, maxw * .62
         elif it['skill'] == 'shape': ph, pw = h_px * .75, maxw * .6
         else: ph, pw = h_px * .8, maxw * .92
         pic = f'<div class="vis">{fit_svg(it["picture"], pw, ph)}</div>'
@@ -245,15 +263,15 @@ def warm_page(W, key):
     nf = len(W['facts'])
     score = f'<span class="score">✓ <b>{nf if key else ""}</b> / {nf}</span>'
     body = f'<div class="band" style="background:{ORANGE}">Quick facts{score}</div>' + facts_row(W['facts'], g, key)
-    cards = ''.join(card_html(nf + i + 1, c, size, key, 88) for i, c in enumerate(W['cards']))
-    body += f'<div class="grid" style="margin-top:1mm">{cards}</div>'
+    cards = ''.join(card_html(nf + i + 1, c, size, key, 88, 215) for i, c in enumerate(W['cards']))
+    body += f'<div class="grid fillg" style="margin-top:1mm">{cards}</div>'
     return page('Warm-up', W['title'], W['level'], body, key, f'{W["level"]}{" · key" if key else ""}')
 
 
 def home_page(H, key):
     g = H['grade']; size = BOXMM[g]
     nf = len(H['facts'])
-    hp = 78 if g in ('PK', 'K') else (82 if H['level'] == 'Support' else 88)
+    hp = 78 if g in ('PK', 'K') else (80 if H['level'] == 'Support' else 80)
     cols = nf if g in ('PK', 'K') else (4 if nf == 8 else 3)
     body = (f'<div class="sec"><span class="t" style="background:{ORANGE}">1</span>Facts</div>' + facts_row(H['facts'], g, key, cols, 34))
     n0 = nf
@@ -369,6 +387,8 @@ def _fact_item(n, f, slug, kind):
           'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'},
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
+    st = STEPS.steps_fact(f)
+    it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
 
 
@@ -390,6 +410,8 @@ def _item(n, c, slug, kind):
     elif t == 'sign':
         it.update(kind='text', answer_line=f'{a["left"]:,} ___ {a["right_n"]:,}', answer=a['value'], paper_answer=a['value'])
     it['mistakes'] = it.get('mistakes') or c['mistakes']
+    st = STEPS.steps_item(c)
+    it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
 
 
@@ -435,10 +457,11 @@ def strip_svg(it):
     return it
 
 
-def build(slug, out=OUT):
-    d = os.path.join(out, 'papers', slug); os.makedirs(d, exist_ok=True)
-    Wp = {lv: S.warmup(slug, lv) for lv in ('Core', 'Support')}
-    Hp = {lv: S.homework(slug, lv) for lv in ('Core', 'Support')}
+def build(slug, out=OUT, week=None, folder=None):
+    """week: print the papers for another school week (the Quick facts follow the week; the review cards follow the lesson)."""
+    d = os.path.join(out, 'papers' if not folder else folder, slug if not week else f'{slug}-week{week}'); os.makedirs(d, exist_ok=True)
+    Wp = {lv: S.warmup(slug, lv, week=week) for lv in ('Core', 'Support')}
+    Hp = {lv: S.homework(slug, lv, week=week) for lv in ('Core', 'Support')}
     t = Wp['Core']['title']
     open(os.path.join(d, 'warmup.html'), 'w', encoding='utf-8').write(doc(f'{t}: Warm-up', [
         warm_page(Wp['Core'], False), warm_page(Wp['Support'], False), warm_page(Wp['Core'], True), warm_page(Wp['Support'], True),
@@ -455,45 +478,73 @@ def build(slug, out=OUT):
 
 
 def index(out=OUT):
-    """Mockup of the buttons: the lesson row (home page unit list) and the lesson page (player top bar)."""
+    """Mockup of the lesson row, Option A (Tim, 4 Dec): a 4-part switch Warm-up | Lesson | Exit ticket | Homework (Lesson
+    selected by default); tapping a part pops up PDF, Slides and Print. Only the Warm-up and Homework PDFs link here."""
     P = D.prereq()
     rows, cur = '', None
     for slug, unit, kind in D.cpv_lessons():
+        u = D.units()[unit]
         if unit != cur:
-            cur = unit; u = D.units()[unit]
-            rows += f'<tr class="u"><td colspan="3">{esc(u["grade"])} · {esc(u["name"])} ({unit})</td></tr>'
+            cur = unit
+            rows += f'<h2>{esc(u["grade"])} · {esc(u["name"])} <small>({unit})</small></h2>'
         t = P[slug]['title']
-        rows += (f'<tr><td>{esc(t)}{" <small>(rung step)</small>" if kind == "rung" else ""}</td><td class="b">'
-                 f'<span class="pill">🖥 Presentation</span><span class="pill">📄 Student sheet</span>'
-                 f'<a class="pill wu" href="papers/{slug}/warmup.html">Warm-up</a><a class="pill hw" href="papers/{slug}/homework.html">Homework</a>'
-                 f'</td><td class="w">W{D.week_of(slug) or "?"}</td></tr>')
-    page_ = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Warm-up pilot</title><style>
-body{{font-family:Andika,system-ui,sans-serif;margin:0;background:#f6f4ef;color:#222}}
-.wrap{{max-width:1000px;margin:0 auto;padding:16px}}
-h1{{font-size:22px}} .note{{background:#fff8e1;border:1px solid #e0c66a;padding:8px 12px;border-radius:8px;font-size:14px}}
-table{{width:100%;border-collapse:collapse;background:#fff;font-size:14px}} td{{border-bottom:1px solid #e6e1d6;padding:6px 8px}}
-tr.u td{{background:#0F7C7A;color:#fff;font-weight:700}} .w{{color:#777;width:50px}}
-.pill{{display:inline-block;border:1.5px solid #2E7D32;color:#1B5E20;border-radius:14px;padding:2px 10px;margin:2px 4px 2px 0;font-size:13px;text-decoration:none}}
-.pill.wu{{border-color:{ORANGE};color:#fff;background:{ORANGE};font-weight:700}} .pill.hw{{border-color:{GREEN};color:#fff;background:{GREEN};font-weight:700}}
-.player{{background:#1d2733;color:#fff;border-radius:10px;padding:8px 12px;margin:14px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}}
-.player span{{border:1px solid #556;border-radius:6px;padding:3px 8px}} .player .on{{background:{ORANGE};border-color:{ORANGE}}}
-.player .hw2{{background:{GREEN};border-color:{GREEN}}}
-@media (max-width:600px){{td.b .pill{{font-size:12px}}}}
-</style></head><body><div class="wrap">
-<h1>Counting and Place Value: Warm-up and Homework pilot (mockup)</h1>
-<p class="note">Mockup of the buttons only; the site is not wired yet. Each lesson row gets <b>Warm-up</b> and <b>Homework</b>
-(the same paper whatever the pacing; each opens Core, Support, both keys, teacher wording and sources). In the lesson player the Contents
-panel starts with Warm-up and ends with Homework, and the Print menu lists both (Core / Support / keys).</p>
-<div class="player"><b>Lesson player (mock top bar):</b><span class="on">Warm-up</span><span>Learn</span><span>Practice together</span>
-<span>On your own</span><span>Exit ticket</span><span class="hw2">Homework</span><span>🖨 Print: Warm-up · Homework (Core / Support / keys)</span></div>
-<table>{rows}</table></div></body></html>"""
+        steps = u['steps']
+        pos = f'Lesson {steps.index(slug) + 1} of {len(steps)}' if slug in steps else 'Rung step'
+        rows += (f'<div class="lrow"><div class="lt"><b>{esc(t)}</b><span>Unit: {esc(u["name"])} · W{D.week_of(slug) or "?"} · {pos}</span></div>'
+                 f'<div class="sw" data-slug="{slug}"><button data-p="warmup">☀️ Warm-up</button><button data-p="lesson" class="on">📘 Lesson</button>'
+                 f'<button data-p="exit">✅ Exit ticket</button><button data-p="homework">🏠 Homework</button></div>'
+                 f'<button class="grp">👥 Group</button></div>')
+    page_ = INDEX_HTML.replace('@@ROWS@@', rows)
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page_)
+
+
+INDEX_HTML = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Warm-up pilot</title><style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f7f5f0;color:#1d1d1d}
+.wrap{max-width:1040px;margin:0 auto;padding:16px}
+h1{font-size:22px} h2{font-size:16px;margin:22px 0 8px;color:#0F7C7A} h2 small{color:#888;font-weight:400}
+.note{background:#fff8e1;border:1px solid #e0c66a;padding:8px 12px;border-radius:8px;font-size:14px;line-height:1.45}
+.lrow{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e4e0d6;border-radius:14px;padding:10px 14px;margin:8px 0;flex-wrap:wrap;position:relative}
+.lt{flex:1;min-width:200px;display:flex;flex-direction:column} .lt b{font-size:16px} .lt span{font-size:12.5px;color:#666}
+.sw{display:inline-flex;border:1px solid #d6d2c8;border-radius:12px;overflow:hidden;background:#fff}
+.sw button{border:0;border-right:1px solid #e4e0d6;background:#fff;padding:7px 12px;font-size:14px;cursor:pointer}
+.sw button:last-child{border-right:0} .sw button.on{background:#1d1d1d;color:#fff}
+.grp{border:1px solid #d6d2c8;border-radius:12px;background:#fff;padding:7px 12px;font-size:14px}
+.pop{position:absolute;z-index:5;background:#fff;border:1.5px solid #1d1d1d;border-radius:14px;padding:7px;display:flex;gap:7px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.pop a,.pop span{border:1px solid #d6d2c8;border-radius:10px;padding:6px 12px;font-size:14px;color:#1d1d1d;text-decoration:none;background:#fff}
+.pop .dim{color:#aaa}
+@media (max-width:640px){.sw button{padding:6px 7px;font-size:12.5px}}
+</style></head><body><div class="wrap">
+<h1>Counting and Place Value: lesson rows with Warm-up and Homework (mockup)</h1>
+<p class="note">Option A (Tim, 4 Dec): the row keeps its look; a 4-part switch <b>Warm-up | Lesson | Exit ticket | Homework</b> replaces Sheet and Slides
+(Lesson is selected by default). Tap a part: <b>PDF, Slides, Print</b> pop up. Warm-up and Homework are the same paper whatever the pacing;
+their PDF opens Core, Support, both keys, teacher wording and sources. In this mockup only those two PDFs link; the rest is wired by the
+player helper (<code>assessment-player</code>), which also adds the "Warm-up › Lesson › Exit ticket › Homework" strip in the player.</p>
+@@ROWS@@</div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('.sw button');
+  document.querySelectorAll('.pop').forEach(function (p) { p.parentNode.removeChild(p); });
+  if (!b) return;
+  var sw = b.parentElement, slug = sw.dataset.slug, part = b.dataset.p;
+  sw.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); });
+  var pdf = part === 'warmup' ? 'papers/' + slug + '/warmup.html' : part === 'homework' ? 'papers/' + slug + '/homework.html' : null;
+  var pop = document.createElement('div'); pop.className = 'pop';
+  pop.innerHTML = (pdf ? '<a href="' + pdf + '">📄 PDF</a>' : '<span class="dim">📄 PDF</span>') + '<span class="dim">▶ Slides</span><span class="dim">🖨 Print</span>';
+  var row = sw.closest('.lrow'); row.appendChild(pop);
+  pop.style.left = b.offsetLeft + 'px'; pop.style.top = (b.offsetTop + b.offsetHeight + 6) + 'px';
+  e.stopPropagation();
+});
+</script></body></html>"""
 
 
 if __name__ == '__main__':
     slugs = sys.argv[1:] or [s for s, _, _ in D.cpv_lessons()]
     for s in slugs: build(s)
+    if not sys.argv[1:]:
+        # samples: G4 and G5 papers printed in a division week (÷ sign, fraction bar and long division bracket mixed)
+        build('g4-round-within-100000', week=25, folder='samples')
+        build('g5-powers-of-10', week=10, folder='samples')
     index()
     print('built', len(slugs), 'lessons into', OUT)
