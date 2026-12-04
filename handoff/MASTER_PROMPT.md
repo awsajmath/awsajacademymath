@@ -73,7 +73,7 @@ You are taking over work on the **Awsaj Academy K to 5 math site** for Tim, the 
   - `render_sheet2.py` (sheets), `render_html.py` (slides), `lessons.py`, `render_unit_test.py` (unit assessments).
   - 1,329 missing build-kit files were restored to main on 4 Dec.
 - **Assessments:** `lessons/tests/<form>/`, with `items.json`, the forms, the keys, PDFs and `paper/*.png` cut-outs for the Google Forms.
-  - **Blocker:** `render_strand_test.py`, `paper_cutouts.py` and `tests/strand_items.json` may still be missing. Check main first. If they're missing, strand assessments can't be re-rendered, so tell Tim.
+  - `render_strand_test.py`, `paper_cutouts.py` and `tests/strand_items.json` are on main (restored 4 Dec). Run `paper_cutouts.py <port> <folder>` after any assessment re-render.
 - **Tests:** `lessons/_kit/handoff/team/tests/`. Serve the repo with `python3 -m http.server 8977`.
   - `node menus_test.js 8977`: 0 failed is required before any merge to main;
   - `lessonlist_test.js`, `toolfb_test.js`, `tools_aplus_test.js`;
@@ -109,7 +109,7 @@ You are taking over work on the **Awsaj Academy K to 5 math site** for Tim, the 
 **Waiting on Tim:**
 - the tool bar option in `mockups/toolbar/` (option 1 is recommended; do tool windows float?);
 - the Measurement strand wording;
-- the Regenerate questions: do students see it? worksheet length? mix in earlier lessons?
+- (answered) Regenerate: see `handoff/REGENERATE_SPEC.md` (Tim's 20 answers; Placement A, the tiny corner button).
 - the open lesson-list notes in the README.
 
 **Known leftovers:**
@@ -119,9 +119,55 @@ You are taking over work on the **Awsaj Academy K to 5 math site** for Tim, the 
 - 238 mixed-answer cards say "fingers or number cards";
 - moved lessons don't move in My Teaching or the tracker.
 
+## 7. The first account's work (all stopped 4 Dec; you own these branches now)
+The first account (main session "Awsaj Math Website") ran helpers on the branches below. **All of them are stopped.** Each has a `handoff/<branch>/STATUS.md` (or a REPORT) saying what's done and what's left. Review and test each, then merge per section 4. Tim's decisions for all of this are in `SPED_ELL_DECISIONS.md`, `PRESKILLS_PLAN.md`, `REGENERATE_SPEC.md` and `DESIGN_RULES.md`. Follow them exactly.
+
+**Finished, waiting for Tim's OK to merge:**
+
+| Branch | What | Next |
+|---|---|---|
+| `warmup-audit` | **Warm-up and Homework pilot, Counting and Place Value (CPV).** 147 lessons, Core and Support, keys, teacher wording. Fluency sequences for every grade (G4 and G5 start from the beginning; division appears as ÷, the fraction bar and the long division bracket). New engine `lessons/_kit/warmup/` (replaces the broken `spaced.py`). Player JSON. `pilot/index.html` is the Option A lesson row mockup. Report: `handoff/warmup-audit/REPORT.md` section 11. | Tim approves, then merge. Then pull each lesson's own exit-ticket items into the review cards, wire the buttons into the real lesson row (Option A), and roll out to the other 6 strands. The papers are about 31 MB. |
+| `preskills-pilot` | **Short pre-assessments plus review lessons, CPV.** PS1 to PS3 with a "For the teacher" decision box; RC1 and RC2 readiness checks for the very first skill; PK4 prerequisite links in `lessons/_kit/strands/cpv_preskills_links.json`; G4.NBT.5 built; 2 review lessons built and 21 specified. Walkthrough: `handoff/preskills-pilot/walkthrough.html` (step 6, the weekly quiz, is a placeholder). | Tim checks the 9 PK4 links and G4.NBT.5's 2 steps. Build the other 21 review lessons. Then the other strands. |
+| `regenerate-mockups` | 13 static mockups for Regenerate, Example, Practice page, Quick facts redraw and Retake. **Tim chose Placement A (the tiny corner button).** | Build the working pilot on 3 CPV lessons per `REGENERATE_SPEC.md`, with a checker that runs thousands of generations with 0 failures. Practice page decisions: see `SPED_ELL_DECISIONS.md` (it opens as a 5th part, etc.). |
+| `answer-boxes-joined` | Joined dashed answer box (Tim's Option 2) applied to the existing digit strips only: 445 pages in G2 to G5, PDFs re-printed, Form pictures re-cut. Report and before/after screenshots: `handoff/answer-boxes-joined/`. | Merge after review. **Not done:** about 13,600 answers are still one wide box (for example, "Round 453 to the nearest 10"), plus the slide blanks, and PK, K and G1 have none. Tim noticed this. See the next table. |
+| `audit-reports-4dec` | Report-only audits (`handoff/audits/`): 927 of 934 lessons have no partly worked step; 135 start with numbers; 1,062 word problems flagged; 0 of 210 keys name the mistake. | Use them to drive the lesson fixes. |
+
+**Stopped mid-way (WIP; read STATUS.md first):**
+
+| Branch | What | Next |
+|---|---|---|
+| `assessment-player` | **One player for every paper** (assessments, warm-ups, homework, quizzes, pre-assessments, review sheets), in the lesson player. Item format: `handoff/assessment-player/PAPER_ITEM_FORMAT.md`. Show steps one step at a time (DESIGN_RULES 4b). **The four-part lesson:** Warm-up, Lesson, Exit ticket, Homework, with Option A (a part switch, then PDF, Slides, Print) and up/down navigation in the player. | Finish per STATUS.md. Fix the student view so the question fills the slide. Check for overlap with `tools-frame`, which also edits the player. |
+| `weekly-quiz-pilot` | Weekly quizzes for CPV, both pathways, **one per pacing** (Standard, Priority, Essential), 6 to 8 questions, this week plus 2 or 3 spaced review. Joined boxes, circle-in-place choices. | Finish per STATUS.md. Output the player item format. Fill step 6 of the preskills walkthrough. |
+| `cpv-lesson-fixes` | CPV lessons: plain-English word problems, a partly worked "We do" step, at least 3 of one problem type in a row, picture options, teacher-wording gaps. | Finish per STATUS.md; coordinate with the audit fixes. |
+| `fix-answer-choices` | The 24 assessment questions with no right option on the Google Form. **Must be done before the Forms are built.** | Finish. It may overlap `audit-assessments` (both touch `lessons/tests/*/items.json`). |
+
+**Jobs not started (from `handoff/ORCHESTRATOR_PROMPT.md`, which has the full details):**
+1. **Every number answer in a joined dashed box, at the grade size** (PK4 and K 2.0 cm, G1 and G2 1.5 cm, G3 to G5 1.2 cm), on slides and paper, in every grade. **Tim wants this. He saw single wide boxes still on the G4 place value pre-assessment.**
+   - It overlaps `paper-pilot`, which changes the same `render_sheet2.py` functions. Do them together, or ask Tim which goes first.
+   - A full `render_site.py` re-render drifts content (it drops data-meta and newer CSS), so use targeted changes as `answer-boxes-joined` did.
+   - In the same pass, fix the visible wording "Pre-test", "Unit test", "Strand test" and "Rung test" on the papers.
+2. **Tool bar:** 3 mockups exist in `handoff/mockups/toolbar/`; Tim picks, then build.
+3. **PK4 "Numbers 1, 2 & 3" Q1 hand card** with the approved hands; re-render and re-cut.
+4. **Tool leftovers:** A+ doesn't enlarge the picture in about 17 to 22 tools; Start again in the place value tools.
+5. **Audit fixes for CPV** from `audit-reports-4dec`.
+6. **Strand rollouts** (warm-up and homework, preskills, quizzes, lesson fixes) for the other 6 strands, after Tim approves each CPV pilot (`STRAND_ROLLOUT_PROMPTS.md`).
+
+**Tim's newest design rules (4 Dec; all in `DESIGN_RULES.md`):**
+- **Answer boxes:** a joined box with light dashed dividers (Option 2).
+- **The focus picture** (clock, blocks, ruler, numbers) is centered and the biggest thing on the card.
+- **Compare questions:** circle the things in place, with no letters.
+- **Show steps** teaches one step at a time, in an orderly numbered column, with the picture changing in the same color.
+- **"Which is longer":** lined up at easier levels, offset at harder ones.
+
+**Tim's working style:**
+- mockups first, usually 3 to choose from;
+- questions one at a time, each with a recommendation;
+- screenshots of every visual change, checked against DESIGN_RULES before he sees them;
+- remind him to type `/compact` past 400,000 tokens.
+
 ## 6. Your first steps
 1. Read section 1.
-2. Run `git fetch --all` and check each branch above: what is new since the WIP commits?
+2. Run `git fetch --all` and check each branch in sections 5 and 7: what is new since the WIP commits? Read each branch's STATUS.md or REPORT.
 3. Tell Tim in 5 lines what you found and what you will do first.
 4. Use parallel agents or sessions for independent pieces, one branch each. Register each in `WHO_IS_DOING_WHAT.md`.
 5. Merge each branch as its tests pass, push, and show Tim screenshots.
