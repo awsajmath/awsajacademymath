@@ -30,7 +30,8 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
   'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
   'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert',
-  'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap'];
+  'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
+  'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -48,6 +49,22 @@ const PROB = {
   convert: { k: 'convert', pair: 'wk-d', rows: [1, 2, 3], answer: 14 },
   cube: { k: 'cube', towers: [6, 4], answer: 2 }, shapes2d: { k: 'shapes2d', shapes: ['equilateral', 'pentagon', 'hexagon'], show: ['symmetry'], answer: 6 },
   mixedfrac: {"k": "mixedfrac", "whole": 2, "num": 1, "den": 4, "show": "mixed", "answer": "9/4"}, compare: {"k": "compare", "a": 34, "b": 36, "answer": "<"}, fractionlines: {"k": "fractionlines", "dens": [3, 6], "marks": ["2/3", {"at": "4/6", "show": "?"}], "answer": "4/6"}, gridmap: {"k": "gridmap", "coords": true, "size": 6, "start": [2, 4], "route": "3 down", "hide": true}, doublenumberline: {"k": "doublenumberline", "top": {"from": 0, "to": 4, "step": 1, "label": "m"}, "bottom": {"from": 0, "to": 400, "step": 100, "label": "cm"}, "pairs": [[1, 100], [3, "?"]], "answers": [300]}, objects: {"k": "objects", "items": [{"kind": "apple", "n": 3}, {"kind": "ball", "n": 2, "color": "blue"}], "answer": 5},
+  areamodel: {"k": "areamodel", "a": 34, "b": 6, "split": "place", "answer": 204},
+  sharemat: {"k": "sharemat", "mode": "share", "total": 12, "groups": 3, "item": "apple", "answer": 4},
+  matchline: {"k": "matchline", "a": 5, "b": 3, "kind_a": "apple", "kind_b": "apple", "answer": 2},
+  ruler: {"k": "ruler", "unit": "cm", "length": 10, "start": 0, "end": 7, "object": "crayon", "answer": 7},
+  countmat: {"k": "countmat", "n": 6, "kind": "apple", "layout": "line", "answer": 6},
+  numcards: {"k": "numcards", "from": 3, "to": 9, "hide": [6], "answer": 6},
+  rekenrek: {"k": "rekenrek", "beads": 20, "show": 13, "answer": 13},
+  zoomline: {"k": "zoomline", "n": 437, "round": 100, "answer": 400},
+  angle: {"k": "angle", "deg": 90, "split": 28, "hide": "b", "answer": 62},
+  fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7},
+  patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
+  shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},
+  datatable: {"k": "datatable", "title": "Favorite fruit", "cols": ["Girls", "Boys"], "rows": ["Apple", "Banana", "Grape"], "data": [[5, 3], [4, "?"], [2, 6]], "answers": [7]},
+  partmat: {"k": "partmat", "whole": 10, "parts": [6, "?"], "answer": 4, "hide": "part"},
+  unitmeasure: {"k": "unitmeasure", "mode": "length", "unit": "cubes", "units": true, "items": [{"name": "pencil", "len": 7, "color": "red"}, {"name": "crayon", "len": 4, "color": "blue"}], "answer": 3},
+  partition: {"k": "partition", "shape": "circle", "parts": 4, "shade": 3, "answer": "3/4"},
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems
 if (process.env.TOOLS) process.env.TOOLS.split(',').forEach(k => { if (!TOOLS.includes(k)) TOOLS.push(k); });

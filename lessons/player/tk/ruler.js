@@ -1,14 +1,17 @@
 /* Kit tool: ruler (Ruler). Key and set-up keys as before: { k: 'ruler', unit: 'in' | 'cm', length (the ruler: up to 12 in or
    30 cm), start, end (where the object starts and ends on the ruler), object ('pencil' | 'crayon' | 'ribbon' | 'stick'),
    mm: true (cm with mm marks), marks: 1 | 2 | 4 | 8 (inch marks) }.
-   Gestures: drag the ruler; drag the object; drag the dashed end of the object (its length, snapped to the marks);
-   tap the ruler -> bubble at the nearest mark (read here, put a pin, line up 0 with the object); tap the object -> bubble
-   (line up at 0, move the ruler away, colour). Header: the object's length (the answer, stacked fractions), the unit, the marks. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. Taps act at once: tap the ruler = put a pin on the
+   nearest mark (it shows the number there); tap a pin = take it away; tap the object = line it up at 0. Drags stay: drag
+   the ruler; drag the object; drag the white circle at the object's end (its length, snapped to the marks). The object's
+   length (the answer, stacked fractions) is the "?" reading. Under the picture: Line up 0, Start at 2. Behind the gear:
+   Unit (inches, cm), Ruler − / +, Marks, Length − / + (one mark at a time), Take the pins away. Show steps: where the
+   object starts, where it ends, then its length. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { esc, clamp, num, int, NS, P2S, HELPBTN, elC, size, svgPt } = TK.util;
-  const W = 1000, H = 360, RY = 200, OY = 92, OH = 72;
+  const H = 340, RY = 200, OY = 92, OH = 72, RX0 = 60;
   const OBJC = { pencil: '#f5c518', crayon: '#3b7dd8', ribbon: '#e5484d', stick: '#b07a46' };
   function objSVG(k, x, y, w, h, c) {
     const tip = Math.min(40, w / 3);
@@ -17,38 +20,67 @@
     if (k === 'stick') return `<rect class="ru-o" x="${x}" y="${y + h * 0.2}" width="${w}" height="${h * 0.6}" rx="${h * 0.3}" style="fill:${c}"/>`;
     return `<path class="ru-o" d="M${x} ${y + h / 2} l${tip} ${-h / 2} h${w - tip} v${h} h${-(w - tip)} z" style="fill:${c}"/><path class="ru-lead" d="M${x} ${y + h / 2} l${Math.min(14, w / 8)} ${-h * 0.17} v${h * 0.34} z"/>`;
   }
-  const P = s => Math.min(s.cm ? 60 : 110, 860 / s.len);           // drawing units per cm / inch
+  const P = s => Math.min(s.cm ? 90 : 140, 880 / s.len);          // drawing units per cm / inch (the ruler fills the width)
+  const WOf = s => RX0 + s.len * P(s) + 60;                          // the drawing is as wide as the ruler (no empty margin)
   const D = s => s.cm ? (s.mm ? 10 : 2) : s.sub;                      // marks per unit
   const val = (s, x) => (x - s.rx) / P(s);                            // a point on the ruler, in units
   const snapU = (s, v) => Math.round(v * D(s)) / D(s);
   const uWord = (s, v) => s.cm ? 'cm' : (Math.abs(v - 1) < 1e-9 ? 'inch' : 'inches');
+  // a length written for the board and the steps: 4 1/2 (mixed, lowest terms)
+  const ftx = (s, v) => { const { w, n, d } = W3.parts(v, D(s)); return n ? (w ? `${w} ${n}/${d}` : `${n}/${d}`) : String(w); };
+  const MARKS_IN = [[1, 'Whole'], [2, 'Halves'], [4, 'Quarters'], [8, 'Eighths']];
   const def = {
-    key: 'ruler', title: 'Ruler', icon: '📏', place: 'overlay', kit: 'Line', headH: 0, winId: 'p-ruler',
+    key: 'ruler', title: 'Ruler', icon: '📏', place: 'overlay', kit: 'Line', layout: 'under', headH: 0, winId: 'p-ruler',
     winW: (ctx, AW) => Math.min(AW * 0.62, 960),
     init(cfg) {
       const cm = /^c/i.test(cfg.unit || ''), len = clamp(int(cfg.length, cm ? 30 : 12), 2, cm ? 30 : 12);
       const s = { cm, len, mm: !!cfg.mm, sub: cm ? 2 : [1, 2, 4, 8].includes(int(cfg.marks, 4)) ? int(cfg.marks, 4) : 4, object: OBJC[cfg.object] ? cfg.object : 'pencil', pins: [] };
       const a = Number.isFinite(num(cfg.start)) ? num(cfg.start) : 0, z = Number.isFinite(num(cfg.end)) ? num(cfg.end) : Math.min(len - 1, cm ? 9 : 5);
-      s.rx = 60; s.ox = s.rx + clamp(a, 0, len) * P(s); s.olen = clamp(z - a, 1 / D(s), len);
+      s.rx = RX0; s.ox = s.rx + clamp(a, 0, len) * P(s); s.olen = clamp(z - a, 1 / D(s), len);
       return s;
     },
+    // the numbers on the ruler are on the picture: only the length is a reading (a "?" until tapped)
     read(ctx) { const s = ctx.s; return [{ k: 'l', label: 'Length', val: W3.fracT(s.olen, D(s), uWord(s, s.olen)), html: W3.fracH(s.olen, D(s), uWord(s, s.olen)), big: true }]; },
-    edit: { l: ctx => ({ title: `How long? (up to ${ctx.s.len} ${ctx.s.cm ? 'cm' : 'inches'}; 2.5 is 2 and a half)`, value: '', dot: true, ok: v => v > 0 && v <= ctx.s.len ? void (ctx.s.olen = snapU(ctx.s, v) || 1 / D(ctx.s)) : false }) },
-    settings: {
-      len: ctx => ({ title: `Ruler length (2 to ${ctx.s.cm ? 30 : 12})`, value: '', ok: v => v >= 2 && v <= (ctx.s.cm ? 30 : 12) ? void def.reset(ctx.s, { len: Math.round(v) }) : false }),
-      sub: ctx => ctx.s.cm ? { title: 'Marks', value: ctx.s.mm ? 'mm' : 'half', choice: [['half', 'half centimeters'], ['mm', 'millimeters']], ok: v => { ctx.s.mm = v === 'mm'; } }
-        : { title: 'Inch marks', value: ctx.s.sub, choice: [[1, 'whole inches'], [2, 'halves'], [4, 'quarters'], [8, 'eighths']], ok: v => { ctx.s.sub = +v; ctx.s.olen = Math.max(1 / ctx.s.sub, snapU(ctx.s, ctx.s.olen)); } },
+    // what the model shows (tools_touch_test): the ruler's numbers, the pins' numbers, the length once shown
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      for (let k = 0; k <= s.len; k++) out.push(String(k));
+      s.pins.forEach(u => out.push(ftx(s, u)));
+      if (ctx.shown('l')) out.push(ftx(s, s.olen));
+      return out;
     },
-    reset(s, o) { Object.assign(s, o); s.len = clamp(s.len, 2, s.cm ? 30 : 12); s.rx = 60; s.ox = 60; s.olen = Math.min(s.olen, s.len); s.pins = []; },
-    extras(ctx) {
-      const s = ctx.s;
-      return W3.seg('Unit', [['in', 'inches'], ['cm', 'cm']], s.cm ? 'cm' : 'in', 'data-u') +
-        `<span class="wy-set small">Ruler <button type="button" data-f="len" aria-label="Ruler length">${s.len}</button> marks <button type="button" data-f="sub" aria-label="Marks">${s.cm ? (s.mm ? 'mm' : 'half cm') : ({ 1: 'whole', 2: 'halves', 4: 'quarters', 8: 'eighths' })[s.sub]}</button></span>`;
+    reset(s, o) { Object.assign(s, o); s.len = clamp(s.len, 2, s.cm ? 30 : 12); s.rx = RX0; s.ox = RX0; s.olen = Math.min(s.olen, s.len); s.pins = []; s.rev = {}; s.all = false; },
+    start: s => snapU(s, val(s, s.ox)),
+    controls(ctx) {
+      const s = ctx.s, a = val(s, s.ox), lined = Math.abs(a) < 1e-6, two = Math.min(2, s.len - s.olen), at2 = Math.abs(a - two) < 1e-6;
+      return [
+        { t: 'btn', k: 'zero', label: 'Line up 0 with the ' + s.object, html: 'Line up 0', ic: 'tap', pri: !lined, dis: lined, why: 'It starts at 0 already', run: () => { s.rx = s.ox; } },
+        { t: 'btn', k: 'two', label: 'Start it at ' + ftx(s, two), html: 'Start at ' + ftx(s, two), ic: 'next', dis: at2 || two <= 0, why: two <= 0 ? 'It is as long as the ruler' : 'It starts there already', run: () => { s.ox = s.rx + two * P(s); } },
+        { t: 'seg', k: 'unit', label: 'Unit', val: s.cm ? 'cm' : 'in', opt: true, opts: [['in', 'inches'], ['cm', 'cm']], pick: v => { const cm = v === 'cm'; this.reset(s, { cm, len: cm ? 15 : 12, sub: cm ? 2 : 4, olen: cm ? 8 : 5 }); } },
+        { t: 'step', k: 'len', label: 'Ruler', val: s.len, min: 2, max: s.cm ? 30 : 12, opt: true, inc: () => this.reset(s, { len: s.len + 1 }), dec: () => this.reset(s, { len: s.len - 1 }) },
+        s.cm ? { t: 'seg', k: 'sub', label: 'Marks', val: s.mm ? 'mm' : 'half', opt: true, opts: [['half', 'Half cm'], ['mm', 'mm']], pick: v => { s.mm = v === 'mm'; } }
+          : { t: 'seg', k: 'sub', label: 'Marks', val: s.sub, opt: true, opts: MARKS_IN, pick: v => { s.sub = +v; s.olen = Math.max(1 / s.sub, snapU(s, s.olen)); s.pins = s.pins.map(u => snapU(s, u)); } },
+        { t: 'step', k: 'olen', label: 'Length', val: s.olen, html: ctx.shown('l') ? W3.fracH(s.olen, D(s)) : '?', min: 1 / D(s), max: s.len, opt: true,
+          inc: () => { s.olen = Math.min(s.len, snapU(s, s.olen + 1 / D(s))); }, dec: () => { s.olen = Math.max(1 / D(s), snapU(s, s.olen - 1 / D(s))); } },
+        { t: 'btn', k: 'pins', label: 'Take the pins away', ic: 'trash', opt: true, dis: !s.pins.length, why: 'There are no pins', run: () => { s.pins = []; } },
+      ];
     },
-    headClick(ctx, b) { const u = b.dataset.u; if (u && (u === 'cm') !== ctx.s.cm) ctx.act(() => { const s = ctx.s; s.cm = u === 'cm'; this.reset(s, { len: s.cm ? 15 : 12, sub: s.cm ? 2 : 4, olen: s.cm ? 8 : 5 }); }); },
+    // Show steps: where it starts (lined up with 0, or a pin), where it ends, then its length
+    steps(ctx) {
+      const s = ctx.s, a = this.start(s), b = snapU(s, a + s.olen), u = s.cm ? 'cm' : 'inches', o = s.object;
+      const pin = (S, v) => { if (!S.pins.some(x => Math.abs(x - v) < 1e-9) && S.pins.length < 6) S.pins.push(v); };
+      if (Math.abs(a) < 1e-9) return [
+        { say: `The ${o} starts at 0`, run: S => pin(S, 0) },
+        { say: `It ends at ${ftx(s, b)}`, run: S => pin(S, b) },
+        { say: `The ${o} is ${ftx(s, s.olen)} ${u} long`, run: S => { S.rev.l = true; } }];
+      return [
+        { say: `The ${o} starts at ${ftx(s, a)}, not 0`, run: S => pin(S, a) },
+        { say: `It ends at ${ftx(s, b)}`, run: S => pin(S, b) },
+        { say: `Count on from ${ftx(s, a)} to ${ftx(s, b)}: ${ftx(s, s.olen)} ${u}`, run: S => { S.rev.l = true; } }];
+    },
     summary: ctx => { const s = ctx.s, a = val(s, s.ox); return { unit: s.cm ? 'cm' : 'in', len: s.len, marks: D(s), length: Math.round(s.olen * 1000) / 1000, start: Math.round(a * 1000) / 1000, end: Math.round((a + s.olen) * 1000) / 1000, pins: s.pins.slice(), object: s.object, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {}, p = P(s), n = s.len * D(s), RW = s.len * p + 40, ex = s.ox + s.olen * p;
+      const { s, v } = ctx, sel = ctx.sel || {}, W = WOf(s), p = P(s), n = s.len * D(s), RW = s.len * p + 40, ex = s.ox + s.olen * p;
       let g = `<g data-obj="1"${sel.obj ? ' class="sel"' : ''}><rect class="w3-hit" x="${s.ox - 8}" y="${OY - 10}" width="${s.olen * p + 16}" height="${OH + 20}" rx="10"/>${objSVG(s.object, s.ox, OY, s.olen * p, OH, s.col.obj || OBJC[s.object])}</g>`;
       g += `<line class="ru-guide" x1="${s.ox}" y1="${OY - 14}" x2="${s.ox}" y2="${RY + 54}"/><line class="ru-guide" x1="${ex}" y1="${OY - 14}" x2="${ex}" y2="${RY + 54}"/>`;
       g += `<g data-end="1"><rect class="w3-hit" x="${ex - 26}" y="${OY - 26}" width="52" height="${OH + 52}" rx="12"/><circle class="w3-grip${sel.end ? ' hi' : ''}" cx="${ex}" cy="${OY - 30}" r="18"/></g>`;
@@ -57,9 +89,9 @@
         const x = s.rx + k * p / D(s), d = D(s), whole = k % d === 0, half = !whole && (2 * k) % d === 0, q = !whole && !half && (4 * k) % d === 0;
         const h = whole ? 44 : half ? (s.cm && s.mm ? 30 : 32) : q ? 24 : 15;
         g += `<line class="ru-tick" x1="${x}" y1="${RY}" x2="${x}" y2="${RY + h}" stroke-width="${whole ? 3.2 : 2}"/>`;
-        if (whole) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 19 : 26}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
+        if (whole) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 22 : p < 60 ? 28 : 34}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
       }
-      g += `<text class="ru-unit" x="${s.rx + s.len * p / 2}" y="${RY + 102}" font-size="18" text-anchor="middle" dominant-baseline="middle">${s.cm ? 'centimeters' : 'inches'}</text></g>`;
+      g += `<text class="ru-unit" x="${s.rx + s.len * p / 2}" y="${RY + 102}" font-size="22" text-anchor="middle" dominant-baseline="middle">${s.cm ? 'centimeters' : 'inches'}</text></g>`;
       s.pins.forEach((u, i) => {
         const x = s.rx + u * p, c = s.col['p' + i];
         g += `<g data-pin="${i}"><path class="ru-pin" d="M${x} ${RY - 4} l-12 -22 h24 z"${c ? ` style="fill:${c}"` : ''}/>` + this.lab(s, x, RY - 52, u, 'ru-pinlab') + '</g>';
@@ -75,32 +107,24 @@
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-ruler], .wyt [data-obj], .wyt [data-pin]'); return !g ? null : g.dataset.ruler ? 'ruler' : g.dataset.obj ? 'obj' : 'p' + g.dataset.pin; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^(ruler|obj|p\d+)$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    rulerActs(ctx, u) {
-      const s = ctx.s, has = s.pins.findIndex(x => Math.abs(x - u) < 1e-9); ctx.sel = { ruler: u };
-      return { title: `At ${W3.fracT(u, D(s))} ${uWord(s, u)}`, acts: [
-        has < 0 ? { id: 'pin', ic: 'plus', label: 'Put a pin here', hint: 'It shows the number on this mark', pri: true, dis: s.pins.length >= 6, why: 'Up to 6 pins', run: () => { s.pins.push(u); } }
-          : { id: 'pin', ic: 'minus', label: 'Take the pin away', hint: 'The pin on this mark goes', run: () => { s.pins.splice(has, 1); } },
-        { id: 'zero', ic: 'tap', label: 'Line up 0 with the ' + s.object, hint: 'Or drag the ruler', run: () => { s.rx = s.ox; } },
-        W3.colAct(() => s.col.ruler || null, c => this.setCol(ctx, 'ruler', c), 'Color the ruler')] };
-    },
-    objActs(ctx) {
-      const s = ctx.s, a = val(s, s.ox), lined = Math.abs(a) < 1e-6; ctx.sel = { obj: true };
-      return { title: 'The ' + s.object, acts: [
-        { id: 'zero', ic: 'tap', label: 'Line up at 0', hint: 'Or drag the ' + s.object + ' to 0', pri: !lined, dis: lined, why: 'It starts at 0 already', run: () => { s.ox = s.rx; } },
-        { id: 'away', ic: 'next', label: 'Start it at 2', hint: 'Count on from 2 to find the length', run: () => { s.ox = s.rx + Math.min(2, s.len - s.olen) * P(s); } },
-        W3.colAct(() => s.col.obj || null, c => this.setCol(ctx, 'obj', c), 'Color the ' + s.object)] };
-    },
+    // a tap acts at once (no pop-up): the ruler gets a pin on the nearest mark, a pin goes, the object lines up at 0
     tap(ctx, el, at) {
       TK.closePops();
-      const r = el.closest && el.closest('[data-ruler]'), o = el.closest && el.closest('[data-obj], [data-end]'), pn = el.closest && el.closest('[data-pin]');
-      if (pn) { const u = ctx.s.pins[+pn.dataset.pin]; ctx.sel = { ruler: u }; ctx.draw(); return ctx.bubble(at, () => this.rulerActs(ctx, u)); }
-      if (r) { const u = this.near(ctx, at); ctx.sel = { ruler: u }; ctx.draw(); return ctx.bubble(at, () => this.rulerActs(ctx, u)); }
-      if (o) { ctx.sel = { obj: true }; ctx.draw(); return ctx.bubble(at, () => this.objActs(ctx)); }
+      const s = ctx.s, r = el.closest && el.closest('[data-ruler]'), o = el.closest && el.closest('[data-obj], [data-end]'), pn = el.closest && el.closest('[data-pin]');
+      ctx.sel = null;
+      if (pn) { const i = +pn.dataset.pin; return ctx.act(() => { s.pins.splice(i, 1); }); }
+      if (r) {
+        const u = this.near(ctx, at), has = s.pins.findIndex(x => Math.abs(x - u) < 1e-9);
+        if (has >= 0) return ctx.act(() => { s.pins.splice(has, 1); });
+        if (s.pins.length >= 6) return ctx.toast('Up to 6 pins: tap a pin to take it away');
+        ctx.act(() => { s.pins.push(u); }); return ctx.toast(`At ${ftx(s, u)} ${uWord(s, u)}`);
+      }
+      if (o) { if (Math.abs(val(s, s.ox)) < 1e-6) return ctx.toast('It starts at 0 already'); return ctx.act(() => { s.rx = s.ox; }); }
     },
     mount(ctx) {
       W3.live(ctx, {
         grab: (el, p) => { const s = ctx.s; const e = el.closest && el.closest('[data-end]'); if (e) return { k: 'end' }; const o = el.closest && el.closest('[data-obj]'); if (o) return { k: 'obj', dx: p[0] - s.ox }; const r = el.closest && el.closest('[data-ruler]'); return r ? { k: 'rul', dx: p[0] - s.rx } : null; },
-        move: (ref, p) => { const s = ctx.s; if (ref.k === 'end') { s.olen = clamp(snapU(s, (p[0] - s.ox) / P(s)), 1 / D(s), s.len); ctx.sel = { end: true }; } else if (ref.k === 'obj') s.ox = clamp(p[0] - ref.dx, 0, W - 20 - s.olen * P(s)); else s.rx = clamp(p[0] - ref.dx, 40 - s.len * P(s), W - 60); },
+        move: (ref, p) => { const s = ctx.s, W = WOf(s); if (ref.k === 'end') { s.olen = clamp(snapU(s, (p[0] - s.ox) / P(s)), 1 / D(s), s.len); ctx.sel = { end: true }; } else if (ref.k === 'obj') s.ox = clamp(p[0] - ref.dx, 0, W - 20 - s.olen * P(s)); else s.rx = clamp(p[0] - ref.dx, 40 - s.len * P(s), W - 60); },
         end: ref => { const s = ctx.s; if (ref.k === 'obj') s.ox = s.rx + snapU(s, val(s, s.ox)) * P(s); if (ref.k === 'rul') s.rx = s.ox - snapU(s, val(s, s.ox)) * P(s); ctx.sel = null; },
       });
     },
@@ -109,14 +133,15 @@
     help: [
       { demo: 'drag', say: 'Drag the ruler so 0 lines up with the end of the object.', show: ctx => ({ pts: [def.rulerC(ctx, 3), def.rulerC(ctx, 4)] }) },
       { demo: 'drag', say: 'Drag the white circle to make the object longer or shorter.', show: ctx => { const a = def.endC(ctx); return { pts: [a, [a[0] + 60, a[1]], [a[0] - 30, a[1]]] }; } },
-      { demo: 'tap', say: 'Tap the ruler to put a pin on a mark and read it.', show: ctx => ({ tap: true, pts: [def.rulerC(ctx, 2)] }) },
-      { demo: 'field', say: 'Tap the ? at the top to see the length.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="l"]')] }) },
+      { demo: 'tap', say: 'Tap the ruler to put a pin on a mark and read it. Tap a pin to take it away.', show: ctx => ({ tap: true, pts: [def.rulerC(ctx, 2)] }) },
+      { demo: 'tap', say: 'Line up 0 and Start at 2 are under the picture.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="zero"]') || def.rulerC(ctx, 0)] }) },
+      { demo: 'tap', say: 'The gear has inches or cm, the ruler, the marks and the length.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
-    tips: ['Ask "Where does it start? Where does it end?" Line up 0 first; then try a start that is not 0 and count on.',
-      'Inches: pick halves or quarters (at the top) to match the lesson; the length reads as a stacked fraction.',
+    tips: ['Ask "Where does it start? Where does it end?" Line up 0 first; then try Start at 2 and count on.',
+      'Inches: pick halves or quarters (behind the gear) to match the lesson; the length reads as a stacked fraction.',
       'Put pins on the two ends (tap the ruler) to show the start and the end numbers.'],
     coach: [{ at: ctx => { const p = def.endC(ctx); return p && { left: p[0] - 28, top: p[1] - 28, right: p[0] + 28, bottom: p[1] + 28, width: 56, height: 56 }; }, say: 'Drag the white circle to change the length.', side: 'right' },
-      { at: ctx => { const p = def.rulerC(ctx, 1); return p && { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 }; }, say: 'Drag the ruler, or tap it to read a mark.', side: 'below' }, HELPBTN],
+      { at: ctx => { const p = def.rulerC(ctx, 1); return p && { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 }; }, say: 'Drag the ruler, or tap it to put a pin.', side: 'below' }, HELPBTN],
   };
   TK.define(def);
 })();
