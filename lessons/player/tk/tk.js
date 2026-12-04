@@ -219,7 +219,10 @@
     ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
     ctx.setColour = (id, c) => { if (!def.setCol || !id) return false; ctx.save(); def.setCol(ctx, id, c || null); ctx.draw(); return true; };
     ctx.summary = () => def.summary ? def.summary(ctx) : JSON.parse(snap(ctx.s));
-    ctx.setZoom = z => { ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); ctx.draw(); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit(); };
+    ctx.setZoom = z => { const z0 = ctx.z; ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); ctx.draw();
+      if (ctx.win && ctx.win._wyZoom) ctx.win._wyZoom(z0, ctx.z); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit();
+      // the A+ layout grows (or shrinks) the tool's tab, band or split with A+ / A− (tool audit A8)
+      (ctx.win || root).dispatchEvent(new CustomEvent('wy-zoom', { bubbles: true, detail: { z0, z: ctx.z } })); };
     ctx.inkMode = on => setInk(ctx, on);
     ctx.help = (i, tab) => help(ctx, i || 0, tab);
     ctx.coach = force => coach(ctx, force);
@@ -282,20 +285,24 @@
   function fit(ctx) {
     const { v, def } = ctx, headH = HH(ctx);
     const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
-    const rw = ctx.root.clientWidth; ctx.root.classList.toggle('narrow', rw > 0 && rw < 600); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
+    // narrow / compact / slim in A+ units: a room that grew with A+ keeps the header's layout (it does not wrap to more rows)
+    // (its fixed margins grow the room a little more than z: 20 px of slack)
+    const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
     if (aw <= 0) return;
+    if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
     // a tool laid out for its room (def.fluid): drawn again when the room's width changes (never for a height change)
     if (def.fluid && ctx._rw != null && (Math.abs(aw - ctx._rw) > 1 || (def.fluid === 'both' && Math.abs(ah - ctx._rh) > 8)) && !ctx._rq) {
       ctx._rq = requestAnimationFrame(() => { ctx._rq = 0; if (LIVE.has(ctx) && ctx.root.isConnected) ctx.draw(); });
     }
     let w = Math.max(10, Math.min(aw, Math.max(40, ah) * ctx.W / ctx.H));
-    // A+ grows every picture (tool audit A8): a tool with no text size of its own is drawn z times bigger, up to the room's width
-    if (!ctx.minFs && (ctx.z || 1) > 1) w = Math.min(aw, w * ctx.z);
+    // A+ grows the picture by growing its room (tool audit A8): the window, tab, band or split is z times bigger
+    // (aplus.js, winChrome), and the picture always fits its room, so A+ never makes it scroll
     // readable: the picture is at least wide enough for its smallest text to show at txtPx (up to the room's width)
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
-    // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture
-    if (w < wMin * 0.85) w = wMin;
+    // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
+    // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
+    if (w < wMin * 0.85 && (ctx.z || 1) <= 1) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
@@ -303,6 +310,28 @@
     // the A+ band hears it: it takes the height its tool needs to be read without scrolling
     const p = ctx.win || ctx.root, wh = wantH(ctx);
     if (p && p.isConnected && (ctx._wh == null || Math.abs(wh - ctx._wh) > 4)) { ctx._wh = wh; p.dispatchEvent(new CustomEvent('wy-want', { bubbles: true })); }
+  }
+  /* A+ on a picture held by its room's height (a tab or split as tall as the screen): the bigger header would take the
+     height the picture needs, while the wider room leaves space at the side. The header then stands in a column beside the
+     picture whenever that draws the picture at least 8% bigger (tool audit A8). Never at normal size, never for a tool
+     laid out for its room (def.fluid). Returns true when it switched (the ResizeObserver fits again). */
+  function side(ctx, aw, ah) {
+    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1;
+    if (z <= 1 || ctx.def.fluid || ctx.def.noSide || !(ctx.W > 0 && ctx.H > 0)) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
+    const sw = Math.round(250 * z), mb = r.querySelector(':scope > .wy-mbar');
+    // the header must fit its column without scrolling (a short band): else it stays on top at this size
+    if (on && (ctx.v.vals.parentNode.offsetHeight + ctx.v.note.offsetHeight + (mb ? mb.offsetHeight : 0) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+      ctx._sideNo = z; r.classList.remove('wy-side'); return true;
+    }
+    if (!on && ctx._sideNo === z) return false;
+    if (!on) ctx._topH = (ctx.v.vals.parentNode.offsetHeight || 0) + (ctx.v.note.offsetHeight || 0);
+    const topH = ctx._topH || 0;
+    const top = on ? [aw + sw, ah - topH] : [aw, ah], sid = on ? [aw, ah] : [aw - sw, ah + topH];
+    const wOf = q => (q[0] > 0 && q[1] > 0 ? Math.min(q[0], q[1] * ctx.W / ctx.H) : 0);
+    const want = wOf(sid) > wOf(top) * (on ? 1.0 : 1.08);
+    if (want === on) return false;
+    r.style.setProperty('--wy-sw', sw + 'px'); r.classList.toggle('wy-side', want);
+    return true;
   }
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
   function wantH(ctx) {
@@ -702,6 +731,9 @@
     rz.addEventListener('pointerup', end); rz.addEventListener('pointercancel', end);
     p._fit = () => keepOn(p);
     p._wyFit = () => { if (p.dataset.docked === '1') return; const h = naturalH(p, ctx, p.offsetWidth), A = area(); if (Math.abs(h - p.offsetHeight) > 4) p.style.height = clamp(h, 240, A.b - A.t) + 'px'; keepOn(p); };
+    // A+ / A− on a floating window: the window grows (or shrinks) with the writing, so the picture grows and still fits (tool audit A8)
+    p._wyZoom = (z0, z1) => { if (p.dataset.docked === '1' || p.parentElement !== document.body || !z0 || z0 === z1) return; const A = area();
+      p.style.width = Math.round(clamp(p.offsetWidth * z1 / z0, 380, A.r - A.l)) + 'px'; fit(ctx); };
     p._tkH = w => naturalH(p, ctx, w);
     p._tkWant = () => wantH(ctx);
   }
