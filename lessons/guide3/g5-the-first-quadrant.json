@@ -114,57 +114,21 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "How far across is A?",
    "look_for": {
-    "right": "A (4, 7) · B (8, 2)",
+    "right": "1: A (4, 7) · B (8, 2) · 2: x across, y up, origin (0, 0). A: across 8, up 9. E: on the y-axis, up 5. · 3: (9, 2) and (9, 6), or (1, 2) and (1, 6)",
     "mistake": "Plotting E at (5, 0) for 2: on the wrong axis."
    }
   },
   {
    "n": 14,
-   "say": "The first number is across.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5.",
-    "mistake": "Plotting Q at (2, 6)."
-   }
-  },
-  {
-   "n": 15,
-   "say": "In this problem we read 2 points on the axes.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "D (0, 7) · E (5, 0)",
-    "mistake": "Writing (7, 0) for D."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Number the lines, not the squares.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "x across, y up, origin (0, 0), axes 0 to 10. A: across 8, up 9. E: on the y-axis, up 5.",
-    "mistake": "Numbering the squares (1 in the first square)."
-   }
-  },
-  {
-   "n": 17,
-   "say": "All sides of a square are the same length.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "(9, 2) and (9, 6), or (1, 2) and (1, 6)",
-    "mistake": "Making a rectangle, e.g."
-   }
-  },
-  {
-   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How long is each side of the square in 3?",
    "look_for": {
-    "right": "1: A (4, 7) · B (8, 2) · 2: P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5. · 3: D (0, 7) · E (5, 0) · 4: x across, y up, origin (0, 0), axes 0 to 10. A: across 8, up 9. E: on the y-axis, up 5. · 5: (9, 2) and (9, 6), or (1, 2) and (1, 6)",
+    "right": "1: A (4, 7) · B (8, 2) · 2: x across, y up, origin (0, 0). A: across 8, up 9. E: on the y-axis, up 5. · 3: (9, 2) and (9, 6), or (1, 2) and (1, 6)",
     "mistake": "Writing A (7, 4) for 1: goes up first."
    }
   },
   {
-   "n": 19,
+   "n": 15,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "How far across is a point on the y-axis?",
    "look_for": {
@@ -173,7 +137,25 @@
    }
   },
   {
-   "n": 20,
+   "n": 16,
+   "say": "Plot each point across, then up.",
+   "ask": "Where is Q (6, 2)?",
+   "look_for": {
+    "right": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5.",
+    "mistake": "Plots Q at (2, 6): goes up first."
+   }
+  },
+  {
+   "n": 17,
+   "say": "A point on an axis has a 0.",
+   "ask": "How far across is D?",
+   "look_for": {
+    "right": "D (0, 7) · E (5, 0)",
+    "mistake": "Writing D (7, 0): swaps x and y."
+   }
+  },
+  {
+   "n": 18,
    "say": "Go across from 0 to T first, then up.",
    "ask": "How far across is T?",
    "look_for": {
@@ -182,7 +164,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 19,
    "say": "Opposite sides of a rectangle line up.",
    "ask": "Which corner has the same y as the missing one?",
    "look_for": {
@@ -191,7 +173,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 20,
    "say": "J and K are on a line going up.",
    "ask": "What is the x-coordinate of J and K?",
    "look_for": {
@@ -200,7 +182,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "The red corner lines up with 2 of the corners.",
    "ask": "Which corner has the same x as the red one?",
    "look_for": {

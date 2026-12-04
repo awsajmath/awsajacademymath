@@ -114,89 +114,26 @@
    "say": "Turn to page 3, start at ★, and go as far as you can.",
    "ask": "Which layer do you work out first?",
    "look_for": {
-    "right": "( ) = 8 · Answer 16",
+    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: 4 and 4. = (equal) · 7: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50 · 8: 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
     "mistake": "Working left to right."
    }
   },
   {
    "n": 14,
-   "say": "Start in the middle with the blue layer.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "( ) = 5 · [ ] = 5 · Answer 20",
-    "mistake": "10 − 2 = 8 first, giving [8 + 3]."
-   }
-  },
-  {
-   "n": 15,
-   "say": "The 2 × waits outside.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "( ) = 9 · [ ] = 3 · Answer 6",
-    "mistake": "2 × 12 first."
-   }
-  },
-  {
-   "n": 16,
-   "say": "After the brackets, check for a sign outside.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "( ) = 6 · [ ] = 30 · Answer 10",
-    "mistake": "Forgetting the ÷ 3 and writing 30."
-   }
-  },
-  {
-   "n": 17,
-   "say": "Three layers: blue, green, purple, then outside.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "( ) = 5 · [ ] = 20 · { } = 30 · Answer 10",
-    "mistake": "Dropping a number when rewriting."
-   }
-  },
-  {
-   "n": 18,
-   "say": "The braces are the outside layer.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "( ) = 8 · [ ] = 16 · { } = 10 · Answer 50",
-    "mistake": "Removing the braces before they hold one number."
-   }
-  },
-  {
-   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is the value of each layer?",
    "look_for": {
-    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50",
+    "right": "1: ( ) = 8 · Answer 16 · 2: ( ) = 5 · [ ] = 5 · Answer 20 · 3: ( ) = 9 · [ ] = 3 · Answer 6 · 4: ( ) = 6 · [ ] = 30 · Answer 10 · 5: ( ) = 5 · [ ] = 20 · { } = 30 · Answer 10 · 6: 4 and 4. = (equal) · 7: ( ) = 8 · [ ] = 16 · { } = 10 · Answer 50 · 8: 2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
     "mistake": "Skipping a layer."
    }
   },
   {
-   "n": 20,
+   "n": 15,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is ( 8 + 2 ) × 3?",
    "look_for": {
     "right": "1: ( ) = 10 · [ ] = 30 · Answer 26 · 2: ( ) = 3 · [ ] = 6 · { } = 4 · Answer 9",
     "mistake": "Writes 10 for 1: does 2 × 3 before 8 + 2."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Work out both before you circle.",
-   "ask": "Are they equal?",
-   "look_for": {
-    "right": "4 and 4. = (equal)",
-    "mistake": "Circling ≠ because the expressions look different."
-   }
-  },
-  {
-   "n": 22,
-   "say": "In this problem we draw ( ) and [ ] to make it true.",
-   "ask": "What is your answer?",
-   "look_for": {
-    "right": "2 × [(3 + 4) − 1] = 2 × [7 − 1] = 2 × 6 = 12 (2 × (3 + 4 − 1) also works)",
-    "mistake": "Putting ( ) round 2 × 3 (gives 9)."
    }
   }
  ]

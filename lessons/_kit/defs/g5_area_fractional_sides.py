@@ -254,12 +254,12 @@ L["warm4_guides"] = [
                      ["Open number line: 1,358 to 1,400 (+42), to 4,200 (+2,800), to 4,206 (+6).", "42 + 2,800 + 6 = 2,848."], "“Exchange 1 for 10 when a column is not enough.”",
                      [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": "4,206"},
                       {"k": "numberline", "open": True, "from": 1358, "to": 4206, "jumps": [[1358, 1400, "+42"], [1400, 4200, "+2,800"], [4200, 4206, "+6"]]}])),
-    _gd(intro="In this box we work out (5 + 3) × 2.", steps=["Parentheses first: 5 + 3 = 8.", "Then 8 × 2 = 16.", "Write 16."],
-        point="Parentheses tell us what to do first: 5 + 3 is one group of 8, and we have 2 groups.", ell="Frame: “First 5 + 3. Then × 2.”",
-        tier2="Cover × 2 with a finger. Do the parentheses, then uncover.", watch="Writing 11 (5 + 3 × 2). Response: “What do the parentheses tell you?”",
+    _gd(intro="In this box we work out (5 + 3) × 2.", steps=["Brackets first: 5 + 3 = 8.", "Then 8 × 2 = 16.", "Write 16."],
+        point="Brackets tell us what to do first: 5 + 3 is one group of 8, and we have 2 groups.", ell="Frame: “First 5 + 3. Then × 2.”",
+        tier2="Cover × 2 with a finger. Do the brackets, then uncover.", watch="Writing 11 (5 + 3 × 2). Response: “What do the brackets tell you?”",
         tools=[{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}],
         support=_sup(["Make 5 red and 3 yellow counters: 1 group of 8.", "Make the same group again. Count: 16."], ["Draw 2 bars, each 5 + 3.", "2 bars of 8: 16."],
-                     "“The parentheses make one group. Then we double it.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}])),
+                     "“The brackets make one group. Then we double it.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

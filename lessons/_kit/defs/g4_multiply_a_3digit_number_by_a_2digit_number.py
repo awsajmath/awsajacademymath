@@ -94,7 +94,7 @@ L["guide"] = guide(
            "Ones row + tens row is the same as (516 × 2) + (516 × 40).", "Brett forgot the placeholder."],
     ido_watch=["<b>No placeholder (246 for 123 × 20):</b> “We multiply by 2 TENS. Ones place: 0.”", "<b>Forgets the carried digit:</b> “Add the small digit.”"],
     talk="Partner A does the ones row, partner B the tens row with the placeholder, both add and check the estimate.",
-    wedo_watch=["<b>Agrees with Brett:</b> “Estimate: 100 × 20 = 2,000. Is 396 close?”", "<b>Says False for the parentheses:</b> “Point to each row.”"],
+    wedo_watch=["<b>Agrees with Brett:</b> “Estimate: 100 × 20 = 2,000. Is 396 close?”", "<b>Says False for the brackets:</b> “Point to each row.”"],
     stuck="Write the 2 rows as separate calculations first (214 × 2 and 214 × 30), then put them in the grid.",
     indep="Check every student's first ★ problem within 2 minutes. Grid paper and multiplication charts on the tables.",
     skip="Protect: the column grids (★). Leave the money word problem and Explain until the method is secure.",

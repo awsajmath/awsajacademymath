@@ -204,7 +204,7 @@ done(L, warm=[
     wmul(9, 6),
     W("In this box we find the perimeter: 2 × (7 + 2).", ["Add one long side and one short side: 7 + 2 = 9.", "There are 2 of each: 2 × 9.", "18 cm."],
       "Perimeter of a rectangle: add a long side and a short side, then double.", "Frame: “The perimeter is ___ cm.”", "Draw a 7 by 2 rectangle on cm grid paper.",
-      "Writing 14 or 16 (doubles one side only). Response: “Do the parentheses first: 7 + 2.”", [GRID(7, 2)],
+      "Writing 14 or 16 (doubles one side only). Response: “Do the brackets first: 7 + 2.”", [GRID(7, 2)],
       S(["Make the rectangle with straws: 2 of 7 cm and 2 of 2 cm.", "Lay them end to end: 18 cm."], ["Draw the rectangle. Write 7, 2, 7, 2 on the sides.", "7 + 2 + 7 + 2 = 18."], "“All 4 sides.”", [GRID(7, 2)])),
     wdiv(72, 3),
     W("In this box we name the turn of the arrow.", ["The arrow starts pointing up.", "It turns clockwise to point right.", "1 quarter turn."],

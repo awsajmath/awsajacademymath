@@ -222,7 +222,7 @@ for p, g in zip(L["youdo"], [
         tier2="Skip if overloaded.", watch="Removing the braces before they hold one number."),
     _gd(point="★★★ Insert grouping symbols to make a target.",
         steps="1. Ask: “What times 2 makes 12?” (6). 2. Can 3 + 4 − 1 make 6? 3. Draw ( ) round 3 + 4 and [ ] round (3 + 4) − 1. 4. Check: 2 × 6 = 12.",
-        tell="“Try a place, then check by working it out. Look out: without parentheses it is 2 × 3 + 4 − 1 = 9.”",
+        tell="“Try a place, then check by working it out. Look out: without brackets it is 2 × 3 + 4 − 1 = 9.”",
         ell="Pre-teach “draw” and “make it true”. Frame: “I put the ( ) round ___.”",
         watch="Putting ( ) round 2 × 3 (gives 9). Say: “Work it out. Is it 12?”",
         say="“Try it, then check by working it out.”", reveals="Uses grouping to control the order (5.OA.A.1 “use parentheses”).", tier2="Skip if overloaded."),
@@ -306,7 +306,7 @@ _SUP = {
            [{"k": "barmodel", "mode": "share", "total": 12, "groups": 3, "each": 4}, EG(2, 2)]),
         _LY("{[(3 + 5) × 2] − 6} × 5", "3 + 5 = 8, 8 × 2 = 16, 16 − 6 = 10, 10 × 5 = 50.", [EG(2, 8), EG(5, 10)]),
         _S(["Write 2, ×, 3, +, 4, −, 1 on cards.", "Put a cup over 3 + 4 − 1: 6. Then 2 × 6 = 12."], ["Draw ( ) round 3 + 4 and [ ] round (3 + 4) − 1.", "Check: 2 × 6 = 12."],
-           "“What times 2 makes 12? Make the parentheses give 6.”", [EG(2, 6)]),
+           "“What times 2 makes 12? Make the brackets give 6.”", [EG(2, 6)]),
     ],
     "exit": [
         _LY("[(8 + 2) × 3] − 4", "8 + 2 = 10, 10 × 3 = 30, 30 − 4 = 26.", [EG(3, 10)]),
