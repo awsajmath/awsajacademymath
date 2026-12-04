@@ -132,7 +132,7 @@
    "say": "All in cm first.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 5 m (500 cm) · 2: 1 m, 1 m 5 cm, 130 cm · 3: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
+    "right": "1 m, 1 m 5 cm, 130 cm",
     "mistake": "Putting 1 m 5 cm first."
    }
   },

@@ -34,7 +34,7 @@
    "ask": "How many X marks are above 2/4?",
    "look_for": {
     "right": "5: 5/8 · 6: 3 · 7: 4/8",
-    "mistake": "Counts the X marks above another value."
+    "mistake": "6: writes 5: counts all the X marks, not just the ones above 2/4."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many X marks are above 2/4?",
    "look_for": {
     "right": "5: 5/8 · 6: 3 · 7: 4/8",
-    "mistake": "Counts the X marks above another value."
+    "mistake": "6: writes 5: counts all the X marks, not just the ones above 2/4."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 3 shells · 2: 2/8: 1 X, 4/8: 3 X, 5/8: 1 X, 7/8: 1 X · 3: 24/8 = 3 laps",
-    "mistake": "Adds each column once, not each X."
+    "mistake": "3: writes 21/8: adds 3/8 only once, not once for each X."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 3 shells · 2: 2/8: 1 X, 4/8: 3 X, 5/8: 1 X, 7/8: 1 X · 3: 24/8 = 3 laps",
-    "mistake": "Adds each column once, not each X."
+    "mistake": "3: writes 21/8: adds 3/8 only once, not once for each X."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "How much longer is the longest than 4/8 inch?",
    "look_for": {
     "right": "1. 7/8 inch 2. 7/8 − 4/8 = 3/8 inch",
-    "mistake": "Uses 5/8 as the longest."
+    "mistake": "Picks 5/8 as the longest: looks for the tallest stack of X marks."
    }
   }
  ]

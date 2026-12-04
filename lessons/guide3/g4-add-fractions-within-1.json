@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "1/2 is 2/4, so we add quarters.",
+   "say": "1/2 is 2/4, so we add fourths.",
    "ask": "What is 1/2 + 1/4?",
    "look_for": {
     "right": "No. 2/4 + 1/4 = 3/4.",

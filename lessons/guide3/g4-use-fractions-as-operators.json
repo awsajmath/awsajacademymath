@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "7 ÷ 5 is not a whole number.",
+   "say": "Try both ways and see which one is easier.",
    "ask": "Which way is easier?",
    "look_for": {
     "right": "1/5 × 7 = 7/5 = 1 2/5: multiplying is easier.",
@@ -142,12 +142,12 @@
    "ask": "Which ones are true?",
    "look_for": {
     "right": "True. False (6). True.",
-    "mistake": "Says 3/4 of 8 = 8 is true."
+    "mistake": "Circles False for 4 × 3/10 = 12/10: thinks the denominator is multiplied too."
    }
   },
   {
    "n": 17,
-   "say": "15 tenths is the same as 1 and a half.",
+   "say": "Work out 3/10 × 5, then look at every choice.",
    "ask": "What is 3/10 of 5?",
    "look_for": {
     "right": "c) both: 15/10 = 1 1/2",
@@ -160,7 +160,7 @@
    "ask": "How many boxes are left?",
    "look_for": {
     "right": "45 boxes",
-    "mistake": "Adds the fractions first and gets lost."
+    "mistake": "Writes 75: finds the boxes sold, not the boxes left."
    }
   },
   {

@@ -79,7 +79,7 @@
    "ask": "How many grams is 2 kg 300 g?",
    "look_for": {
     "right": "2,300 g",
-    "mistake": "Writes 2,300 kg or 302 g."
+    "mistake": "Writes 302 g: adds 2 and 300, and forgets that 1 kg = 1,000 g."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "km to m: multiply. m to km: divide.",
+   "say": "To change km to m we multiply, and to change m to km we divide.",
    "ask": "What are 9 km in m and 12,000 m in km?",
    "look_for": {
     "right": "9,000 m; 12 km",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Grams to kilograms is small to big, so divide.",
+   "say": "Think about which unit is small and which unit is big.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Grams to kilograms: divide by 1,000.",
@@ -123,8 +123,8 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
-    "mistake": "Multiplies when it should divide, or divides when it should multiply."
+    "right": "6,000 g",
+    "mistake": "Circles True for 2 kg = 200 g in problem 3: multiplies by 100, not 1,000."
    }
   },
   {
@@ -132,7 +132,7 @@
    "say": "m to km: divide by 1,000.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
+    "right": "4 km",
     "mistake": "Answers without counting or checking."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Change to grams.",
    "ask": "How many grams are left?",
    "look_for": {
-    "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
+    "right": "2,000 g; 1,250 g",
     "mistake": "Writing 2 − 750."
    }
   },
@@ -160,7 +160,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
-    "mistake": "Multiplies when it should divide, or divides when it should multiply."
+    "mistake": "Circles True for 2 kg = 200 g in problem 3: multiplies by 100, not 1,000."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 4,750 g in kg and g?",
    "look_for": {
     "right": "4 kg 750 g",
-    "mistake": "Writes 47 kg 50 g."
+    "mistake": "Writes 47 kg 50 g: splits the digits in the wrong place, not at 1,000."
    }
   },
   {

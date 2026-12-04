@@ -17,8 +17,8 @@
   {"n": 15, "say": "Let's check your answers.", "ask": "How do we write 49?", "look_for": {"right": "1: VII · XII · XXIII · 2: 24 · 3: LV · LXXII · XLI · 4: False, 49 = XLIX", "mistake": "Says true for 4: thinks 4 of a letter is allowed."}},
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is XC?", "look_for": {"right": "1: LXIV · XCIX · 2: XC = 90, VII = 7, so XCVII = 97", "mistake": "Writes IC for 99: subtracts I from C."}},
   {"n": 17, "say": "Tiny says VI + IV = X.", "ask": "Is Tiny correct?", "look_for": {"right": "Yes: VI = 6, IV = 4, and 6 + 4 = 10 = X.", "mistake": "Says no: reads IV as 6."}},
-  {"n": 18, "say": "Add the letters from left to right.", "ask": "What is XVIII?", "look_for": {"right": "71 · 18", "mistake": "Writes 13 for XVIII: counts only one I."}},
+  {"n": 18, "say": "Add the letters from left to right.", "ask": "What is XVIII?", "look_for": {"right": "71 · 18", "mistake": "Writes 16 for XVIII: counts only one I."}},
   {"n": 19, "say": "Change each number to digits first.", "ask": "What is LXI + 10?", "look_for": {"right": "LXXI (71) · LXXIV (74)", "mistake": "Writes LXXIIII for 74: does not use IV."}},
   {"n": 20, "say": "Split each number into tens and ones.", "ask": "What is XIII?", "look_for": {"right": "XXVI · 13, thirteen", "mistake": "Writes XXIV for 26: mixes up IV and VI."}},
-  {"n": 21, "say": "Jack rolls V and II, which make 7.", "ask": "What else makes 7?", "look_for": {"right": "For example VI and I, or IV and III (the total is 7).", "mistake": "Picks numbers that make a different total."}}
+  {"n": 21, "say": "Jack rolls V and II, which make 7.", "ask": "What else makes 7?", "look_for": {"right": "For example VI and I, or IV and III (the total is 7).", "mistake": "Picks IV and II: reads IV as 5, so the total looks like 7."}}
  ]}

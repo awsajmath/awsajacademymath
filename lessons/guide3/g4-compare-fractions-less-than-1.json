@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Say each new word with me, then we read the rule.",
-   "ask": "Which is greater, 1/3 or 1/7?",
+   "ask": "Which is greater, 2/5 or 4/5?",
    "look_for": {
-    "right": "1/3, because thirds are bigger parts.",
-    "mistake": "Says 1/7, because 7 is greater than 3."
+    "right": "4/5 is greater than 2/5 because 4 fifths is more than 2 fifths.",
+    "mistake": "Says 2/5: thinks the point of < faces the greater fraction."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "5 times 3 is 15, so 2/5 is 6/15.",
+   "say": "Make fifteenths first: multiply the top and the bottom by the same number.",
    "ask": "Which sign goes between 2/5 and 7/15?",
    "look_for": {
     "right": "2/5 = 6/15, so 2/5 < 7/15",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Fifths are bigger than ninths.",
+   "say": "Look at the numerators first, then the size of the parts.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 4/5 > 4/9 (fifths are bigger than ninths).",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "Shade 1 and 3 quarters: 1/4 < 3/4",
-    "mistake": "Thinks a bigger denominator means a bigger fraction."
+    "mistake": "Writes 4/10 > 4/7: thinks tenths are bigger because 10 is bigger."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: Shade 1 and 3 quarters: 1/4 < 3/4 · 2: Shade 1 quarter and 1 third: 1/4 < 1/3 · 3: 4/10 < 4/7 and 5/9 < 5/6 · 4: Esther. Same numerator: eighths are bigger than elevenths, so 3/8 > 3/11 .",
-    "mistake": "Thinks a bigger denominator means a bigger fraction."
+    "mistake": "Writes 4/10 > 4/7: thinks tenths are bigger because 10 is bigger."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Which signs go in the 2 boxes?",
    "look_for": {
     "right": "2/3 = 8/12, so 2/3 > 7/12. 4/5 = 8/10, so 7/10 < 4/5",
-    "mistake": "Changes only the denominators."
+    "mistake": "Writes 2/3 = 2/12, so 2/3 < 7/12: changes only the denominator."
    }
   },
   {

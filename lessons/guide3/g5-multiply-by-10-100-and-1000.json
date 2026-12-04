@@ -123,7 +123,7 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 5.7 × 10?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "right": "57",
     "mistake": "Writes 5.70: adds a zero on the end instead of moving the digits."
    }
   },
@@ -141,7 +141,7 @@
    "say": "The gray 0 only holds a place.",
    "ask": "0.86 × 100 = ?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "right": "86",
     "mistake": "Writing 8.6 (1 place) or 860 (3 places)."
    }
   },

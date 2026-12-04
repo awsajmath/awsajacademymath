@@ -123,7 +123,7 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "How many pints are in 3 gallons?",
    "look_for": {
-    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "right": "12",
     "mistake": "Dividing: 3 ÷ 8."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Use the fact box.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "right": "16",
     "mistake": "Answers without counting or checking."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Big to small: multiply.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "right": "24",
     "mistake": "Answers without counting or checking."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Small to big: divide.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "right": "6",
     "mistake": "Answers without counting or checking."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Big to small: multiply.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 4 gallons = 32 pints",
+    "right": "240",
     "mistake": "Answers without counting or checking."
    }
   },

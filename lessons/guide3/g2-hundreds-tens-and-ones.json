@@ -123,7 +123,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What number is shown in problem 1?",
    "look_for": {
-    "right": "1: 268 · 2: 374 · 3: 135",
+    "right": "268",
     "mistake": "Writing 16: counting the counters."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Now do problem 2 the same way.",
    "ask": "What number is shown in problem 2?",
    "look_for": {
-    "right": "1: 268 · 2: 374 · 3: 135",
+    "right": "374",
     "mistake": "Writing 473: hundreds and ones swapped."
    }
   },
@@ -141,7 +141,7 @@
    "say": "Now do problem 3.",
    "ask": "What number is shown in problem 3?",
    "look_for": {
-    "right": "1: 268 · 2: 374 · 3: 135",
+    "right": "135",
     "mistake": "Writing 9: counting the counters."
    }
   },

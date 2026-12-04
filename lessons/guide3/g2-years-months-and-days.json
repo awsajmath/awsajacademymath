@@ -123,7 +123,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "How many months are in 1 year?",
    "look_for": {
-    "right": "1: 12 · 2: July · 3: 28 days · 4: April and June · 5: 35 days; more than 30 days",
+    "right": "12",
     "mistake": "Writes 365 for problem 1: days, not months."
    }
   },

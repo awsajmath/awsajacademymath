@@ -19,7 +19,7 @@
   {"n": 17, "say": "Try the digits one by one.", "ask": "What is your answer?", "look_for": {"right": "6, 7, 8 or 9 (4,638, 4,738, 4,838, 4,938)", "mistake": "Writing only 7, 8, 9."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "Why can the missing digit be 6?", "look_for": {"right": "1: < · 2: < · 3: > (800 has 0 thousands) · 4: 6, 7, 8 or 9 (4,638, 4,738, 4,838, 4,938)", "mistake": "Writes only 7, 8, 9 for box 4: does not try 6."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "Which has more tens, 7,050 or 7,005?", "look_for": {"right": "1: <: 6 tens < 7 tens · 2: 7,050: the thousands and hundreds are the same; 5 tens is greater than 0 tens", "mistake": "Says 7,050 and 7,005 are equal: same digits."}},
-  {"n": 20, "say": "Find the first place that is different.", "ask": "Which has more tens?", "look_for": {"right": "6,235", "mistake": "Circles 6,201 because 1 looks like the end."}},
+  {"n": 20, "say": "Find the first place that is different.", "ask": "Which has more tens?", "look_for": {"right": "6,235", "mistake": "Says they are equal: sees 6 thousands and 2 hundreds in both and stops."}},
   {"n": 21, "say": "Check if 4,512 > 4,521 is true.", "ask": "Which has more tens?", "look_for": {"right": "False: 4,512 < 4,521", "mistake": "Circles True because 2 ones is more than 1 one."}},
   {"n": 22, "say": "Compare 2,500 m and 2,060 m, hundreds after thousands.", "ask": "Which has more hundreds?", "look_for": {"right": "> (5 hundreds > 0 hundreds)", "mistake": "Writes < because 6 is more than 5."}},
   {"n": 23, "say": "Use each card once to make the greatest number.", "ask": "Which digit goes in the thousands?", "look_for": {"right": "7,541", "mistake": "Writes 1,457: makes the smallest number."}}

@@ -123,7 +123,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "How long is the pencil?",
    "look_for": {
-    "right": "1: 7 − 3 = 4 cm · 2: 2 m = 200 cm. 200 − 65 = 135 cm. 135 − 40 = 95 cm. · 3: No. It starts at 2, not 0. 7 − 2 = 5 cm.",
+    "right": "7 − 3 = 4 cm",
     "mistake": "Writes 7 for 1: reads the end number when the pencil starts at 3."
    }
   },

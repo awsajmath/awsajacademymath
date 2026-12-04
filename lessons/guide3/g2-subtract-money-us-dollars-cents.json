@@ -123,7 +123,7 @@
    "say": "The top is the whole.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: QR 3 and 50 dh · 2: 90 dh · 3: QR 3 and 25 dh",
+    "right": "90 dh",
     "mistake": "Writing QR 1 and 10 dh (bigger minus smaller)."
    }
   },

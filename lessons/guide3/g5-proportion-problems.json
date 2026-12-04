@@ -123,7 +123,7 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What do 5 notebooks cost?",
    "look_for": {
-    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "right": "QR 15",
     "mistake": "Writes QR 8 for 1: adds 3 + 5 instead of multiplying."
    }
   },
@@ -141,7 +141,7 @@
    "say": "In this problem we find 1 first.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "right": "QR 75",
     "mistake": "Writing QR 47 (45 + 2)."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Grams, not kilograms.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: QR 15 · 2: 15 liters · 3: QR 75 · 4: 300 g",
+    "right": "300 g",
     "mistake": "Answers without counting or checking."
    }
   },

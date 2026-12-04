@@ -52,7 +52,7 @@
    "ask": "How many parts does the area model have?",
    "look_for": {
     "right": "4 parts: multiply in each part, then add.",
-    "mistake": "Multiplies only 2 parts."
+    "mistake": "Writes 230 for 26 × 15: multiplies only 20 × 10 and 6 × 5."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 26 × 15?",
    "look_for": {
     "right": "200 + 60 + 100 + 30 = 390",
-    "mistake": "Leaves out 2 of the 4 parts."
+    "mistake": "Writes 230: multiplies only 20 × 10 and 6 × 5."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 14 × 21?",
    "look_for": {
     "right": "200 + 80 + 10 + 4 = 294",
-    "mistake": "Writes 204: leaves out 4 × 20."
+    "mistake": "Writes 214: leaves out 4 × 20 = 80."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Eva missed 2 of the 4 parts.",
+   "say": "Draw the area model for 23 × 57 and check each part.",
    "ask": "Is Eva right?",
    "look_for": {
     "right": "False. Eva missed 20 × 7 and 3 × 50. 1,000 + 140 + 150 + 21 = 1,311.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 252 · 2: 312 · 3: b) 80 · 4: 1,440 · 5: 832 chairs · 6: 22",
-    "mistake": "Leaves out 2 of the 4 parts."
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 252 · 2: 312 · 3: b) 80 · 4: 1,440 · 5: 832 chairs · 6: 22",
-    "mistake": "Leaves out 2 of the 4 parts."
+    "mistake": "Writes 1,210 for 45 × 32: multiplies only 40 × 30 and 5 × 2."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 26 × 31?",
    "look_for": {
     "right": "1: 600 + 180 + 20 + 6 = 806 · 2: a) 30 × 6 and 4 × 20",
-    "mistake": "Leaves out 20 × 1 and 6 × 30."
+    "mistake": "Writes 606: leaves out 20 × 1 and 6 × 30."
    }
   },
   {

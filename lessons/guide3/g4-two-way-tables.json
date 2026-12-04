@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "How many more means subtract.",
-   "ask": "How many more Grade 4 children like bananas?",
+   "ask": "How many more Grade 4 children like bananas than apples?",
    "look_for": {
     "right": "b) 13",
     "mistake": "Circles c) 29: does not subtract."

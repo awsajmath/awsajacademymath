@@ -132,7 +132,7 @@
    "say": "Split 36 into 12 × 3.",
    "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 5,140; 5,140 + 5,140 + 514 = 10,794 · 2: 860; 430 · 3: 12; 144 · 4: QR 6,000; QR 6,000 − QR 3 = QR 5,997",
+    "right": "12; 144",
     "mistake": "Writing 12 × 4."
    }
   },

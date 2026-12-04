@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "The 6 is in the hundreds.",
+   "say": "Look at the place of the 6 in 2,607.",
    "ask": "What is the missing number?",
    "look_for": {
     "right": "600",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Take away 1 ten and keep the 0.",
+   "say": "Take away 1 ten, then check Yousef's answer.",
    "ask": "Is Yousef right?",
    "look_for": {
     "right": "False. The tens place is empty, so write 0: 6,500.",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 2,416 · 2: 3,508 · 3: 1,762",
-    "mistake": "Leaves out the 0 placeholder, or puts the comma in the wrong place."
+    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 2,416 · 2: 3,508 · 3: 1,762",
-    "mistake": "Leaves out the 0 placeholder, or puts the comma in the wrong place."
+    "mistake": "2: writes 358: leaves out the 0 for the empty tens."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What are 4,382 + 1,000 and 4,382 + 10?",
    "look_for": {
     "right": "5,382; 4,392",
-    "mistake": "Changes the wrong place."
+    "mistake": "Writes 4,482 for 4,382 + 1,000: adds to the hundreds, not the thousands."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is 6,904 + 100?",
    "look_for": {
     "right": "7,004",
-    "mistake": "Writes 6,1004 or 6,004."
+    "mistake": "Writes 6,1004: does not exchange 10 hundreds for 1 thousand."
    }
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "The 0 holds the hundreds place.",
+   "say": "Look at each place in 3,050.",
    "ask": "Why does 3,050 have a 0?",
    "look_for": {
     "right": "There are no hundreds. The 0 holds the place, so the 3 stays in the thousands (3,000).",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Only the hundreds change.",
+   "say": "Take away 1 hundred, then look at each place.",
    "ask": "What is 1,256 − 100?",
    "look_for": {
     "right": "1,156; the hundreds",
