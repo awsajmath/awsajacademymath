@@ -1,0 +1,88 @@
+# Paper item format (paper player)
+
+One format for every paper a teacher goes over on the board: unit, rung and strand assessments, short pre-assessments (Preskills), weekly quizzes, warm-ups, homework and review lesson sheets. The paper player (`lessons/paper/`) turns it into the lesson player's format: **one question per slide**, with the same options as lesson problems (A+ layout, pens, tools, teacher wording, No writing access, Concrete/visual access, read-aloud only with a quality voice). Builders write this format; nothing else in the player changes.
+
+- Open a paper: `lessons/paper/?pdf=<site path of the paper or key PDF>` (the player finds `items.json` in the same folder), or `lessons/paper/?src=<site path of a .json file>&form=<form id>`.
+- **Student view** (default): answers are **never** in the page. The player does not copy any key-only field (marked **KEY** below) into the page or into `window.LESSON`.
+- **Key view**: `&view=key`, or a `?pdf=` that names the key PDF. The Answer button becomes **Show answer**: each click shows the next step, then **Hide**.
+
+The existing `items.json` files (unit, rung and strand assessments, weekly quizzes) are already read as they are (see "Shapes the player reads now"). New builders (warm-ups, homework, Preskills, review lesson sheets) should write the generic shape below.
+
+## The generic shape
+
+```json
+{
+  "format": "awsaj-paper/1",
+  "paper": {
+    "kind": "warm-up",
+    "title": "Warm-up",
+    "subtitle": "Compare numbers to 1,000 · Core",
+    "grade": "G2",
+    "pdf": "lessons/warmups/g2-w03/core.pdf",
+    "key_pdf": "lessons/warmups/g2-w03/core-key.pdf",
+    "minutes": 10,
+    "teacher": {
+      "launch": ["Say: \"Warm-up time. Do your best.\""],
+      "routine": ["Quick facts first: 3 minutes.", "Then the bigger problems."],
+      "access": "Point, say or write: every answer counts.",
+      "going_over": "Go over each answer with Show answer, one step at a time.",
+      "next": ["Most students miss one problem: reteach it tomorrow."]
+    }
+  },
+  "sections": [
+    { "title": "Quick facts", "color": "#D9731A", "items": [ ... ] },
+    { "title": "Review", "items": [ ... ] }
+  ]
+}
+```
+
+`sections` is optional: a flat `"items": [...]` works too. `paper.kind` is one of `assessment`, `pre-assessment`, `preskills`, `weekly-quiz`, `warm-up`, `homework`, `review`; it picks the default teacher wording and the slide color. All paths are site paths from the repository root (with or without a leading `/`).
+
+## One item (one slide)
+
+| Field | Who sees it | What it is |
+|---|---|---|
+| `id` | all | Unique id (for example `G5_OA_2-standard-pre-2`). |
+| `n` | all | The question number printed on the paper. |
+| `prompt` | all | The student's words, as on the paper. Short, present tense, beginning English. |
+| `image` | all | The question's cut-out picture (`lessons/_kit/paper_cutouts.py`). It must not show the answer. When it is there, the slide shows only the picture (it already has the number, the words and the answer boxes). |
+| `svg` | all | Instead of `image`: an inline drawing (the focus picture only). The player adds the number, the words and the answer boxes. |
+| `kind` | all | `number`, `text`, `choice`, `fraction`, `time`, `measure`, `money`, `circle` (the choices are the things to compare: shown big, side by side, to circle, no letters). |
+| `choices` | all | Choice items: the choices in paper order. The player letters them A, B, C as a list at the bottom (Option 5). |
+| `boxes` | all | Number items with no `image`: how many digit spaces the joined answer box has (the same count as the paper). |
+| `answer_line` | all | The answer line on the paper, with `___` for the blank (for example `There are ___ cubes.`). It is also the No writing "say" frame. |
+| `read_aloud` | all | The read-aloud line, as the teacher says it (`Say: "..." Point to the picture.`). Shown as teacher wording. |
+| `audio` | all | Optional: a recorded, high-quality reading of the question (mp3 or m4a). Only then does a play button appear. With no `audio`, there is a play button only when the browser has a natural (neural) voice; otherwise **no speaker icon**. |
+| `ccss` | all | Standards, for the teacher wording. |
+| `source_lesson` | all | `{title, url, problem}`: the lesson the question comes from. It is the reteach ("If stuck"). |
+| `teacher` | all | Optional per-question wording: `{introduce, say, ell, tier2, if_stuck}`. Missing parts get the paper kind's default wording. |
+| `supports` | all | Optional: `{visual, concrete, tools}`. `visual` and `concrete` are short steps (a string or a list); `tools` is a list of tool set-ups in the lesson guide format (`[{"k": "numberline", ...}]`). They make the Concrete/visual access card. |
+| `nowrite` | all | Optional: `{mode, prompt}` for No writing access. `mode` is `point` or `say`. The player never gives the board a key in the student view. |
+| `picture_alt` | **KEY** | A description of the picture (it can give counts away, so key only). |
+| `answer` | **KEY** | The answer, as it is marked. |
+| `paper_answer` | **KEY** | The answer as written on the key (digits that go in the boxes). |
+| `answer_full` | **KEY** | The full answer with its working, parts joined by ` · ` (for example `( ) = 11 · Answer 33`). Each part is one step of Show answer. |
+| `steps` | **KEY** | Optional: the worked steps, in order, one short line each. When present they are used instead of `answer_full`. The last step should state the answer. |
+| `mistakes` | **KEY** | Optional: for choice items, `{choice: "the mistake it shows"}` (for example `{"37": "tens and ones swapped"}`). Shown on the key with the steps. |
+| `accept` | **KEY** | Other answers to accept (Forms marking). Never shown. |
+
+Rules the builder keeps (`handoff/DESIGN_RULES.md`): one question per item; every item has a `read_aloud`; choices are common mistakes and the key names them; the cut-out or drawing helps solve the problem; "assessment", never "test", in any shown text; US spelling; no em dashes.
+
+## Shapes the player reads now (no change needed)
+
+| Source | Where the items are | Form id (`&form=`) |
+|---|---|---|
+| Unit assessments (`render_unit_test.py`), weekly quizzes (`render_weekly_quiz.py`) | `versions.<version>.forms.<pre|post>.items` | `standard/pre`, `essential/post`, ... |
+| Rung assessments (`render_rung_test.py`) | `versions.rung.forms.<pre|post>.items` | `rung/pre`, `rung/post` |
+| Strand assessments (`render_strand_test.py`) | `forms.<A|B>.sections[].items`, PDFs in `paper.<A|B>` | `A`, `B` |
+| Preskills (`preskills_cpv.json`, preskills-pilot) | `preskills[].questions` and `targets[].core`: write the generic shape from the renderer | |
+| Anything new | the generic shape above | (none) |
+
+From these sources, `help` and `read_aloud` become the teacher wording, `picture` (when it is a description) becomes `picture_alt` (key only), and the form `name` "Pre-test" / "Post-test" is shown as "Pre-assessment" / "Post-assessment".
+
+## What the player makes from it
+- A title slide (paper title, grade, number of questions, minutes) with the launch and routine wording.
+- One slide per item, labeled "Question n" (Contents lists them).
+- Teacher wording per question (Guide): Introduce, Say (the read-aloud line), ELL access, Tier 2-3 access, If stuck (the source lesson), and in the key view "Going over it" with the steps.
+- Concrete/visual access card (picture way and hands-on way, with the tools), and a No writing access strip (point or say; the adult records what the student shows).
+- The Sheet view shows the paper PDF (student view) or the key PDF (key view).
