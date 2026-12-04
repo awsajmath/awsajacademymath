@@ -231,6 +231,25 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(pr.side === 2 && pr.pages <= 2 && pr.xy && pr.col, `grid card print: question-left cards, coordinate boxes, the column problem ${JSON.stringify(pr)}`);
     await ctx.close();
   }
+  { // the fluency level switch (Tim, 4 Dec): Easier / Same / Harder change the fluency row only, one level a press,
+    // remembered (localStorage, per grade and class), Same back to the lesson's level; the print view follows
+    const U = 'lessons/paper/?src=lessons/paper/samples/g2-warmup-fluency.json';
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = [];
+    p.on('pageerror', e => errs.push(String(e)));
+    const read = () => p.evaluate(() => { const qs = [...document.querySelectorAll('#stage section[data-sec="Question"]')];
+      return { lv: +(document.querySelector('.pp-flu') || {}).dataset.level, row: qs.slice(0, 6).map(s => s.querySelector('.pp-pr').textContent).join('|'), rest: qs.slice(6).map(s => s.querySelector('.pp-pr').textContent).join('|') }; });
+    await p.goto(BASE + U + '&layout=aplus'); await p.waitForTimeout(2500); const a = await read();
+    await p.click('.pp-flu [data-flu="1"]'); await p.waitForTimeout(2500); await p.click('.pp-flu [data-flu="1"]'); await p.waitForTimeout(2500); const c = await read();
+    ok(c.lv === a.lv + 2 && c.row !== a.row && c.rest === a.rest, `fluency switch: Harder twice moves 2 levels and changes the fluency row only ${JSON.stringify([a.lv, c.lv])}`);
+    await p.click('.pp-flu [data-flu="0"]'); await p.waitForTimeout(2500); const d = await read();
+    ok(d.lv === a.lv && d.row === a.row, 'fluency switch: Same goes back to the lesson\'s level');
+    await p.click('.pp-flu [data-flu="-1"]'); await p.waitForTimeout(2500);
+    await p.goto(BASE + U + '&print=sheet.html'); await p.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
+    const pr = await p.evaluate(() => ({ lv: +document.querySelector('.ptools .pp-flu').dataset.level, pages: document.querySelectorAll('.page').length, flu: !!document.querySelector('.page .pp-flu') }));
+    ok(pr.lv === a.lv - 1 && pr.pages === 1 && !pr.flu, `fluency switch: remembered in the print view (one level easier), the buttons not on the paper ${JSON.stringify(pr)}`);
+    ok(!errs.length, `fluency switch: no errors ${JSON.stringify(errs.slice(0, 3))}`);
+    await ctx.close();
+  }
   { // homework (Tim, 4 Dec, decision 7): the answers upside down in a strip at the bottom of the student paper, not on the key
     const H = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json&print=sheet.html';
     const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/papers/g2-compare-numbers-to-1000/homework-core.json'), 'utf8'));
