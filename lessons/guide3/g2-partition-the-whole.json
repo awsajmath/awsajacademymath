@@ -25,7 +25,7 @@
    "ask": "What number is 6 hundreds, 0 tens and 4 ones?",
    "look_for": {
     "right": "1: 20 · 2: 80 dirhams · 3: 604 · 4: 1/3",
-    "mistake": "Writing 64."
+    "mistake": "Writes 64 for box 3: leaves out the 0 tens."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 10 = 6 + what?",
    "look_for": {
     "right": "A: 4 · B: 2/5 · C: 8",
-    "mistake": "Writing 16."
+    "mistake": "Writes 16 for A: adds 10 + 6, not finding the missing part."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "3/5",
-    "mistake": "Writing 3/3."
+    "mistake": "Writes 3/3: counts the missing parts but uses them as the denominator."
    }
   },
   {
    "n": 11,
-   "say": "8 eighths make 1 whole, so 8 − 5 is 3.",
+   "say": "Think how many eighths make 1 whole.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "3/8",
-    "mistake": "Writing 5/8."
+    "mistake": "Writes 5/8: copies the part that is given."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the missing part in problem 1?",
    "look_for": {
     "right": "1: 2/6 · 2: 6/9 · 3: 3/10 · 4: 5/7 · 5: 5/5 and 8/8 · 6: 7/28 (12 + 9 = 21, and 21 + 7 = 28)",
-    "mistake": "Writing 4/6."
+    "mistake": "Writes 4/6 for 1: gives the shaded part, not the rest."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What fraction drink juice?",
    "look_for": {
     "right": "1: 2/6 · 2: 6/9 · 3: 3/10 · 4: 5/7 · 5: 5/5 and 8/8 · 6: 7/28 (12 + 9 = 21, and 21 + 7 = 28)",
-    "mistake": "Writing 2/7."
+    "mistake": "Writes 21/28 for 6: adds milk and water and stops."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "1: 4/9 · 2: True: all the equal parts are 1 whole.",
-    "mistake": "Writing 5/9 or 4/18."
+    "mistake": "Writes 5/9 for 1: gives the part shown, not the missing part."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "3 + 3 is 6, not 8.",
+   "say": "Shade 3 eighths twice and check the bar.",
    "ask": "Is Tiny right that 3/8 + 3/8 = 1?",
    "look_for": {
     "right": "False. 3/8 + 5/8 = 1 (3 + 5 = 8).",
-    "mistake": "Circling True."
+    "mistake": "Circles True: thinks any two equal parts make 1 whole."
    }
   }
  ]
