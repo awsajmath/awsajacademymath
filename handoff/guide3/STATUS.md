@@ -75,35 +75,19 @@ G3 part A: 46 of 69 done (6s times-table to correspondence problems, then count 
 
 ## G2
 
-Lessons done: 149 / 149. Slides written: 3153. Checker (`--grade g2`): 0 failures.
+Lessons done: 149 / 149. Slides written: 3153. Checker (`--grade g2`): 149 lessons, 3153 slides checked: 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
+- Some slides use names that are not Qatar names (Kim, Max, Rosie, Mo, Jo, Eva, Dexter, Teddy, Dora). The lines use the slide's own names.
+
+Lesson errors found (lessons not changed; for Tim):
 - g2-fractions-and-scales slide 14 (You Do answers), problem 3: the answer text ends with a stray "Choose liter." (looks like a leftover from the problem wording).
 - g2-number-line-to-100 slide 22 (also teacher notes): the answer says 27 is "a little before halfway between 20 and 30". 27 is a little PAST halfway (25). The guide says "past".
-- g2-read-time-on-a-digital-clock slide 3, warm-up box 2: the answer is just "20" for "What time does the clock show?" (it means 20 minutes past). A time would be clearer.
-- Left (15): g2-the-3-times-table, g2-the-4-times-table, g2-the-8-times-table, g2-turns-and-angles, g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
-- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
-- Left (15): g2-the-3-times-table, g2-the-4-times-table, g2-the-8-times-table, g2-turns-and-angles, g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
-- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
-- Left (11): g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
-- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
+- g2-read-time-on-a-digital-clock slide 3, warm-up box 2: the answer is just "20" for "What time does the clock show?" (it means 20 minutes past). A time would be clearer. g2-tell-the-time-to-the-minute slide 3, warm-up box 2 has the same short "20".
 - g2-understand-the-numerators-of-non-unit-fractions slides 12 and 21 ("Complete the sentence." / "Complete."): the slide shows only the bar; the sentence ("3/4 is ___ lots of 1/4", "5/6 is ___ lots of 1/6") is missing. Slide 19 shows it.
-- Left (8): g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
-- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
-- g2-understand-the-numerators-of-non-unit-fractions slides 12 and 21 ("Complete the sentence." / "Complete."): the slide shows only the bar; the sentence ("3/4 is ___ lots of 1/4", "5/6 is ___ lots of 1/6") is missing. Slide 19 shows it.
-- "Compare. Write or =." with the "<, >" missing from the prompt: g2-units-of-time slides 8, 11, 14 (problem 2), 15, 18; the same text is in g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange and g2-metres-centimetres-and-millimetres.
-- Left (5): g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
-- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
-- g2-understand-the-numerators-of-non-unit-fractions slides 12 and 21 ("Complete the sentence." / "Complete."): the slide shows only the bar; the sentence ("3/4 is ___ lots of 1/4", "5/6 is ___ lots of 1/6") is missing. Slide 19 shows it.
-- "Compare. Write or =." with the "<, >" missing from the prompt: g2-units-of-time slides 8, 11, 14 (problem 2), 15, 18; the same text is in g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange and g2-metres-centimetres-and-millimetres.
+- "Compare. Write or =." with the "<, >" missing from the prompt: g2-units-of-time slides 8, 11, 14 and 15 (problem 2), 18; the same missing signs are in g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange and g2-metres-centimetres-and-millimetres.
 - g2-use-arrays slide 21: the answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2 is 10, 5 rows of 3 is 15".
-- Left (2): g2-what-is-perimeter, g2-years-months-and-days.
-- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
-- g2-understand-the-numerators-of-non-unit-fractions slides 12 and 21 ("Complete the sentence." / "Complete."): the slide shows only the bar; the sentence ("3/4 is ___ lots of 1/4", "5/6 is ___ lots of 1/6") is missing. Slide 19 shows it.
-- "Compare. Write or =." with the "<, >" missing from the prompt: g2-units-of-time slides 8, 11, 14 (problem 2), 15, 18; the same text is in g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange and g2-metres-centimetres-and-millimetres.
-- g2-use-arrays slide 21: the answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2 is 10, 5 rows of 3 is 15".
-- All 149 G2 lessons done.
 
 ## G4
 133 / 150 lessons done, 2701 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
