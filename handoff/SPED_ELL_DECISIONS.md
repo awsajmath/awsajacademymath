@@ -219,3 +219,9 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Teacher screen (Tim, 4 Dec; handoff/simplify/screen/A-pk4.png): layout A, the Coach panel: part bar on top, slide large on the left, Guide panel on the right (tool buttons, SAY, ASK, LOOK FOR, supports), 7-button toolbar at the bottom, top bar Back, title, Print. The panels are RESIZABLE (drag the edge between slide and Guide; the slide refits) and COLLAPSIBLE (the Guide panel and the bottom toolbar can each collapse to a small handle and come back with one tap). Sizes and collapsed states are remembered on the device.
 - Pacing timer (Tim, 4 Dec): the Coach panel gets the pacing timer from mockup C (handoff/simplify/screen/screen-ABC.png): a timer for the current part ("We Do 5:48 of 10 min") and the whole lesson ("24:10 of 45 min"), set from what the teacher plans to go through (which parts, and minutes per part; sensible defaults per grade). It shows ahead/behind gently. Remembered on the device.
 - Thin top (Tim, 4 Dec): in layout A the top bar can also collapse into a thin strip, like screen option B, if the teacher wants it. The thin strip keeps Back and the part bar track; one tap expands it. Remembered on the device.
+
+## Regenerate round 2 (Tim, 4 Dec)
+- Rounding problems draw a number line, like the lessons.
+- Problems that ask students to circle or point get a "circle the answer" form (tap to circle on screen, pencil circle on paper).
+- Missing counting objects (pom-poms, beads and others) are drawn first in our own style; Tim sees a picture sheet before they are used.
+- Mixed numbers in answer keys read "2 3/4" (meta.answerText); treated as a bug fix.
