@@ -45,6 +45,22 @@ def money(qr):
                 '<text x="50" y="59" font-size="26" font-weight="700" text-anchor="middle" font-family="sans-serif">dh</text>')
 
 
+def circles(n, half=False):
+    """n pictogram circles in rows (up to 5 a row when small, 8 a row when many), then a half circle when half."""
+    k = n + (1 if half else 0)
+    per = 5 if k <= 10 else 8
+    rows = -(-k // per); r = min(8.0, 40 / per, 40 / max(rows, 1))
+    gap = 2 * r + 2; x0 = 50 - (min(k, per) - 1) * gap / 2; y0 = 50 - (rows - 1) * gap / 2
+    b = ''
+    for i in range(k):
+        cx, cy = x0 + (i % per) * gap, y0 + (i // per) * gap
+        if half and i == k - 1:
+            b += f'<path d="M{cx:.1f} {cy - r:.1f} A{r:.1f} {r:.1f} 0 0 0 {cx:.1f} {cy + r:.1f} Z" fill="#2f6fd1" stroke="#111" stroke-width="1.5"/>'
+        else:
+            b += f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="#2f6fd1" stroke="#111" stroke-width="1.5"/>'
+    return _svg(b)
+
+
 def tick(ok):
     if ok: return _svg('<path d="M18 52 L42 76 L84 26" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>')
     return _svg('<path d="M24 24 L76 76 M76 24 L24 76" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round"/>')
@@ -65,6 +81,12 @@ def pic(word):
     if m and m.group(2) in DEN:
         n = 1 if m.group(1) in ('a', 'an', 'one') else int(m.group(1)); d = DEN[m.group(2)]
         if 0 <= n <= d: return bar(n, d)
+    if lw in ('half circle', 'half circles', 'semicircle'):                 # not a whole circle (picture audit G1)
+        return _svg('<path d="M8 66 A42 42 0 0 1 92 66 Z" fill="#f08a24" stroke="#111" stroke-width="4"/>')
+    if lw in ('quarter circle', 'quarter circles'):
+        return _svg('<path d="M20 84 L20 20 A64 64 0 0 1 84 84 Z" fill="#7b4bb7" stroke="#111" stroke-width="4"/>')
+    m = re.fullmatch(r'(\d+)( and a half)? circles?', lw)        # pictogram symbols: that many circles (a half is a half circle)
+    if m and 0 < int(m.group(1)) <= 40: return circles(int(m.group(1)), bool(m.group(2)))
     if re.fullmatch(r'qr \d+( and \d+ dh)?', lw): return money(True)
     if re.fullmatch(r'\d+ (dh|dirhams?)', lw): return money(False)
     return None

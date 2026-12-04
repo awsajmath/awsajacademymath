@@ -80,8 +80,21 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 0,
-    "findings": []
+    "warn": 2,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Standard post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     }
+    ]
    },
    "forms": {
     "pre": {
@@ -97,6 +110,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -136,6 +151,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the pictures. Complete the table.",
        "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
@@ -175,6 +192,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Shade 3 blocks for red.",
        "form_prompt": "Shade 3 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -213,6 +232,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -252,22 +273,28 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 4 − 1 = ___",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Which lunch did the most teachers have? Circle.",
+       "form_prompt": "Which lunch did the most teachers have? Circle.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "rice",
+        "fish",
+        "salad"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 4 − 1 = 3 more.",
+       "answer": "rice",
+       "accept": [
+        "rice"
+       ],
+       "paper_answer": "rice",
+       "answer_full": "rice",
        "points": 1,
-       "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which lunch did the most teachers have? Circle.\" Point to the picture. Read the choices: \"rice\", \"fish\", \"salad\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 4 − 1 = ___",
+       "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-5.png",
@@ -276,15 +303,11 @@
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 1",
         "helper": "Name"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "5": "3",
-        "4": "2"
-       }
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       }
      ]
     },
@@ -301,6 +324,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -340,6 +365,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the pictures. Complete the table.",
        "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
@@ -379,6 +406,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Shade 5 blocks for red.",
        "form_prompt": "Shade 5 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -417,6 +446,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -456,22 +487,24 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 7 − 1 = ___",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6 − 3 = 3",
        "accept": [
-        "6"
+        "6 − 3 = 3"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 7 − 1 = 6 more.",
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
        "points": 1,
-       "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 7 − 1 = ___",
+       "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-5.png",
@@ -480,15 +513,11 @@
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 2",
         "helper": "Name"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "7",
-        "5": "6",
-        "4": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }
@@ -540,7 +569,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -556,9 +585,15 @@
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Priority pre 8",
+      "where": "G1.MD.5 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -574,9 +609,15 @@
      },
      {
       "level": "WARN",
+      "where": "G1.MD.5 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.MD.5 Priority post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      }
     ]
    },
@@ -585,7 +626,7 @@
      "name": "Pre-test",
      "paper": "g1-statistics/priority-pre.pdf",
      "key": "g1-statistics/priority-pre-key.pdf",
-     "pages": 4,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -594,6 +635,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -633,6 +676,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Draw tally marks for 14.",
        "form_prompt": "Draw tally marks for 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -642,8 +687,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 groups of 5 and 4 marks",
-       "answer_full": "2 groups of 5 and 4 marks",
+       "paper_answer": "2 gates and 4 marks",
+       "answer_full": "2 gates and 4 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -669,6 +714,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the pictures. Complete the table.",
        "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
@@ -708,14 +755,16 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Find how many more chose chocolate than vanilla.",
        "form_prompt": "Find how many more chose chocolate than vanilla. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "13 − 7 = 6",
        "accept": [
-        "6"
+        "13 − 7 = 6"
        ],
        "paper_answer": "13 − 7 = 6 more",
        "answer_full": "13 − 7 = 6 more",
@@ -744,6 +793,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -783,6 +834,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "2 children chose red. Draw the circles.",
        "form_prompt": "2 children chose red. Draw the circles.",
        "form": "as on paper",
@@ -821,46 +874,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 4 − 1 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. 4 − 1 = 3 more.",
-       "points": 1,
-       "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No 4 − 1 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-7.png",
-       "source_lesson": {
-        "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
-        "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 6",
-        "helper": "Name"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "5": "3",
-        "4": "2"
-       }
-      },
-      {
-       "id": "G1_MD_5-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.MD.C.4"
-       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Which lunch did the most teachers have? Circle.",
        "form_prompt": "Which lunch did the most teachers have? Circle.",
        "form": "as on paper",
@@ -883,7 +898,7 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-8.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -893,6 +908,44 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 − 3 = 3",
+       "accept": [
+        "6 − 3 = 3"
+       ],
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
+       "points": 1,
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]
@@ -910,6 +963,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -949,6 +1004,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -985,6 +1042,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the pictures. Complete the table.",
        "form_prompt": "Count the pictures. Complete the table.",
        "form": "as on paper",
@@ -1024,6 +1083,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Which pet is the most popular? Circle.",
        "form_prompt": "Which pet is the most popular? Circle.",
        "form": "as on paper",
@@ -1064,6 +1125,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1103,6 +1166,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "3 children chose red. Draw the circles.",
        "form_prompt": "3 children chose red. Draw the circles.",
        "form": "as on paper",
@@ -1141,8 +1206,10 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 7 − 1 = ___",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many children chose yellow.",
+       "form_prompt": "Find how many children chose yellow.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1150,13 +1217,13 @@
        "accept": [
         "6"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 7 − 1 = 6 more.",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 7 − 1 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-7.png",
@@ -1165,15 +1232,11 @@
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "Name"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "7",
-        "5": "6",
-        "4": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_5-priority-post-8",
@@ -1181,22 +1244,29 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Find how many more teachers had rice than fish.",
-       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Which color is the least popular? Circle.",
+       "form_prompt": "Which color is the least popular? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "green",
+        "purple",
+        "blue",
+        "yellow"
        ],
-       "paper_answer": "6 − 3 = 3 more",
-       "answer_full": "6 − 3 = 3 more",
+       "answer": "green",
+       "accept": [
+        "green"
+       ],
+       "paper_answer": "green",
+       "answer_full": "green",
        "points": 1,
-       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"purple\", \"blue\", \"yellow\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"purple\", \"blue\", \"yellow\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ more",
+       "answer_line": "green purple blue yellow",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-8.png",
@@ -1205,10 +1275,10 @@
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "Name"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
      ]
@@ -1252,7 +1322,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -1262,9 +1332,15 @@
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Essential pre 6",
+      "where": "G1.MD.5 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1274,9 +1350,15 @@
      },
      {
       "level": "WARN",
+      "where": "G1.MD.5 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.MD.5 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      }
     ]
    },
@@ -1294,6 +1376,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -1333,6 +1417,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Draw tally marks for 14.",
        "form_prompt": "Draw tally marks for 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1342,8 +1428,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 groups of 5 and 4 marks",
-       "answer_full": "2 groups of 5 and 4 marks",
+       "paper_answer": "2 gates and 4 marks",
+       "answer_full": "2 gates and 4 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1369,6 +1455,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1408,6 +1496,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "2 children chose red. Draw the circles.",
        "form_prompt": "2 children chose red. Draw the circles.",
        "form": "as on paper",
@@ -1446,46 +1536,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 4 − 1 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. 4 − 1 = 3 more.",
-       "points": 1,
-       "help": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “2 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 4 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No 4 − 1 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
-        "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 6",
-        "helper": "Name"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "5": "3",
-        "4": "2"
-       }
-      },
-      {
-       "id": "G1_MD_5-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.C.4"
-       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Which lunch did the most teachers have? Circle.",
        "form_prompt": "Which lunch did the most teachers have? Circle.",
        "form": "as on paper",
@@ -1508,7 +1560,7 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-6.png",
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
@@ -1519,6 +1571,44 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 − 3 = 3",
+       "accept": [
+        "6 − 3 = 3"
+       ],
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
+       "points": 1,
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     },
@@ -1526,7 +1616,7 @@
      "name": "Post-test",
      "paper": "g1-statistics/essential-post.pdf",
      "key": "g1-statistics/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
@@ -1535,6 +1625,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -1574,6 +1666,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Count the tally marks.",
        "form_prompt": "Count the tally marks.",
        "form": "as on paper",
@@ -1610,6 +1704,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "Complete the pictogram. Use the numbers.",
        "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1649,6 +1745,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
        "prompt": "3 children chose red. Draw the circles.",
        "form_prompt": "3 children chose red. Draw the circles.",
        "form": "as on paper",
@@ -1687,8 +1785,10 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.",
-       "form_prompt": "Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 7 − 1 = ___",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many children chose yellow.",
+       "form_prompt": "Find how many children chose yellow.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1696,13 +1796,13 @@
        "accept": [
         "6"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 7 − 1 = 6 more.",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “5 more children chose yellow than green.” Is Tiny right? Explain why.\" Point to the picture. Read the answer line: \"Yes No 7 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No 7 − 1 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-5.png",
@@ -1711,15 +1811,11 @@
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "You Do 6",
+        "problem": "You Do 1",
         "helper": "Name"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "7",
-        "5": "6",
-        "4": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_5-essential-post-6",
@@ -1727,22 +1823,29 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "Find how many more teachers had rice than fish.",
-       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Which color is the least popular? Circle.",
+       "form_prompt": "Which color is the least popular? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "green",
+        "purple",
+        "blue",
+        "yellow"
        ],
-       "paper_answer": "6 − 3 = 3 more",
-       "answer_full": "6 − 3 = 3 more",
+       "answer": "green",
+       "accept": [
+        "green"
+       ],
+       "paper_answer": "green",
+       "answer_full": "green",
        "points": 1,
-       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"purple\", \"blue\", \"yellow\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"purple\", \"blue\", \"yellow\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ more",
+       "answer_line": "green purple blue yellow",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-6.png",
@@ -1751,10 +1854,10 @@
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
         "week": "W25",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": "Name"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
      ]
