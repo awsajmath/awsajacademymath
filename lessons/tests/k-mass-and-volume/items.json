@@ -1512,6 +1512,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one.",
        "form": "as on paper",
@@ -1524,13 +1526,13 @@
        "accept": [
         "book"
        ],
-       "paper_answer": "the book",
-       "answer_full": "the book",
+       "paper_answer": "book",
+       "answer_full": "book (clip = mixes up heavier and lighter)",
        "points": 1,
        "help": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. Read the choices: \"clip\", \"book\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "clip book",
+       "answer_line": "A clip B book",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-1.png",
@@ -1543,7 +1545,10 @@
         "helper": "balance"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "clip": "mixes up heavier and lighter"
+       }
       },
       {
        "id": "K_MD_2-essential-post-2",
@@ -1552,6 +1557,8 @@
         "K.MD.A.1",
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
        "prompt": "Circle the lighter one.",
        "form_prompt": "Circle the lighter one.",
        "form": "as on paper",
@@ -1564,13 +1571,13 @@
        "accept": [
         "spoon"
        ],
-       "paper_answer": "the spoon",
-       "answer_full": "the spoon",
+       "paper_answer": "spoon",
+       "answer_full": "spoon (bucket = mixes up lighter and heavier (chose the bigger one))",
        "points": 1,
        "help": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the lighter one.\" Point to the picture. Read the choices: \"spoon\", \"bucket\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "spoon bucket",
+       "answer_line": "A spoon B bucket",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-mass-and-volume/paper/K_MD_2-essential-post-2.png",
@@ -1583,7 +1590,10 @@
         "helper": "balance"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "bucket": "mixes up lighter and heavier (chose the bigger one)"
+       }
       },
       {
        "id": "K_MD_2-essential-post-3",
@@ -1591,6 +1601,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "How much heavier is the book?",
        "form_prompt": "How much heavier is the book? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1630,6 +1642,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes. ___ cubes",
        "form": "as on paper",
@@ -1668,6 +1682,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Count the cups. Write <, > or =.",
        "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
        "form": "as on paper",
@@ -1706,6 +1722,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the container with the greater capacity.",
        "form_prompt": "Circle the container with the greater capacity.",
        "form": "as on paper",

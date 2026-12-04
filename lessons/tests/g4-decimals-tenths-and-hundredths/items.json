@@ -134,6 +134,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the number on the chart.",
        "form_prompt": "Write the number on the chart. The number is ___",
        "form": "as on paper",
@@ -170,6 +172,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal.",
        "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -207,6 +211,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the fraction as a decimal.",
        "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
        "form": "as on paper",
@@ -246,6 +252,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which are equal to 0.6? Circle all that apply.",
        "form_prompt": "Which are equal to 0.6? Circle all that apply.",
        "form": "as on paper",
@@ -258,15 +266,16 @@
        ],
        "answer": "6/10 and 6 tenths",
        "accept": [
-        "6/10 and 6 tenths"
+        "6/10",
+        "6 tenths"
        ],
        "paper_answer": "6/10 and 6 tenths",
-       "answer_full": "6/10 and 6 tenths.",
+       "answer_full": "6/10 and 6 tenths (0.06 = tenths read as hundredths; 6/100 = tenths read as hundredths)",
        "points": 1,
-       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6/10\", \"6 tenths\", \"0.06\", \"6/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6/10\", \"6 tenths\", \"0.06\", \"6/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6/10 6 tenths 0.06 6/100",
+       "answer_line": "A 6/10 B 6 tenths C 0.06 D 6/100",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-pre-4.png",
@@ -283,6 +292,11 @@
         "7": "6",
         "0.07": "0.06",
         "0.7": "0.6"
+       },
+       "multi": true,
+       "mistakes": {
+        "0.06": "tenths read as hundredths",
+        "6/100": "tenths read as hundredths"
        }
       },
       {
@@ -291,6 +305,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
        "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -333,6 +349,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which decimal is 9/100? Circle.",
        "form_prompt": "Which decimal is 9/100? Circle.",
        "form": "as on paper",
@@ -380,6 +398,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete the number line.",
        "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -416,6 +436,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 1/4 and 3/5 as decimals.",
        "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -462,6 +484,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
        "form_prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths. The number is ___",
        "form": "as on paper",
@@ -498,6 +522,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "What is the value of the 7 in 3.07?",
        "form_prompt": "What is the value of the 7 in 3.07? The value is ___",
        "form": "as on paper",
@@ -534,6 +560,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the fraction as a decimal.",
        "form_prompt": "Write the fraction as a decimal. 2/10 = ___",
        "form": "as on paper",
@@ -573,6 +601,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which are equal to 0.9? Circle all that apply.",
        "form_prompt": "Which are equal to 0.9? Circle all that apply.",
        "form": "as on paper",
@@ -585,15 +615,16 @@
        ],
        "answer": "9/10 and 9 tenths",
        "accept": [
-        "9/10 and 9 tenths"
+        "9/10",
+        "9 tenths"
        ],
        "paper_answer": "9/10 and 9 tenths",
-       "answer_full": "9/10 and 9 tenths.",
+       "answer_full": "9/10 and 9 tenths (0.09 = tenths read as hundredths; 9/100 = tenths read as hundredths)",
        "points": 1,
-       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9/10\", \"9 tenths\", \"0.09\", \"9/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9/10\", \"9 tenths\", \"0.09\", \"9/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9/10 9 tenths 0.09 9/100",
+       "answer_line": "A 9/10 B 9 tenths C 0.09 D 9/100",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-standard-post-4.png",
@@ -610,6 +641,11 @@
         "7": "9",
         "0.07": "0.09",
         "0.7": "0.9"
+       },
+       "multi": true,
+       "mistakes": {
+        "0.09": "tenths read as hundredths",
+        "9/100": "tenths read as hundredths"
        }
       },
       {
@@ -618,6 +654,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
        "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -660,6 +698,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which decimal is 8/100? Circle.",
        "form_prompt": "Which decimal is 8/100? Circle.",
        "form": "as on paper",
@@ -707,6 +747,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -744,6 +786,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -889,6 +933,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the number on the chart.",
        "form_prompt": "Write the number on the chart. The number is ___",
        "form": "as on paper",
@@ -925,6 +971,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal.",
        "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -962,6 +1010,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the fraction as a decimal.",
        "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
        "form": "as on paper",
@@ -1001,6 +1051,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which are equal to 0.6? Circle all that apply.",
        "form_prompt": "Which are equal to 0.6? Circle all that apply.",
        "form": "as on paper",
@@ -1013,15 +1065,16 @@
        ],
        "answer": "6/10 and 6 tenths",
        "accept": [
-        "6/10 and 6 tenths"
+        "6/10",
+        "6 tenths"
        ],
        "paper_answer": "6/10 and 6 tenths",
-       "answer_full": "6/10 and 6 tenths.",
+       "answer_full": "6/10 and 6 tenths (0.06 = tenths read as hundredths; 6/100 = tenths read as hundredths)",
        "points": 1,
-       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6/10\", \"6 tenths\", \"0.06\", \"6/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6/10\", \"6 tenths\", \"0.06\", \"6/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6/10 6 tenths 0.06 6/100",
+       "answer_line": "A 6/10 B 6 tenths C 0.06 D 6/100",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-pre-4.png",
@@ -1038,6 +1091,11 @@
         "7": "6",
         "0.07": "0.06",
         "0.7": "0.6"
+       },
+       "multi": true,
+       "mistakes": {
+        "0.06": "tenths read as hundredths",
+        "6/100": "tenths read as hundredths"
        }
       },
       {
@@ -1046,6 +1104,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
        "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1088,6 +1148,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which decimal is 9/100? Circle.",
        "form_prompt": "Which decimal is 9/100? Circle.",
        "form": "as on paper",
@@ -1135,6 +1197,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete the number line.",
        "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1171,6 +1235,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 1/4 and 3/5 as decimals.",
        "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1217,6 +1283,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
        "form_prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths. The number is ___",
        "form": "as on paper",
@@ -1253,6 +1321,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "What is the value of the 7 in 3.07?",
        "form_prompt": "What is the value of the 7 in 3.07? The value is ___",
        "form": "as on paper",
@@ -1289,6 +1359,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the fraction as a decimal.",
        "form_prompt": "Write the fraction as a decimal. 2/10 = ___",
        "form": "as on paper",
@@ -1328,6 +1400,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which are equal to 0.9? Circle all that apply.",
        "form_prompt": "Which are equal to 0.9? Circle all that apply.",
        "form": "as on paper",
@@ -1340,15 +1414,16 @@
        ],
        "answer": "9/10 and 9 tenths",
        "accept": [
-        "9/10 and 9 tenths"
+        "9/10",
+        "9 tenths"
        ],
        "paper_answer": "9/10 and 9 tenths",
-       "answer_full": "9/10 and 9 tenths.",
+       "answer_full": "9/10 and 9 tenths (0.09 = tenths read as hundredths; 9/100 = tenths read as hundredths)",
        "points": 1,
-       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9/10\", \"9 tenths\", \"0.09\", \"9/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9/10\", \"9 tenths\", \"0.09\", \"9/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9/10 9 tenths 0.09 9/100",
+       "answer_line": "A 9/10 B 9 tenths C 0.09 D 9/100",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-priority-post-4.png",
@@ -1365,6 +1440,11 @@
         "7": "9",
         "0.07": "0.09",
         "0.7": "0.9"
+       },
+       "multi": true,
+       "mistakes": {
+        "0.09": "tenths read as hundredths",
+        "9/100": "tenths read as hundredths"
        }
       },
       {
@@ -1373,6 +1453,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
        "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1415,6 +1497,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which decimal is 8/100? Circle.",
        "form_prompt": "Which decimal is 8/100? Circle.",
        "form": "as on paper",
@@ -1462,6 +1546,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1499,6 +1585,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1644,6 +1732,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the number on the chart.",
        "form_prompt": "Write the number on the chart. The number is ___",
        "form": "as on paper",
@@ -1680,6 +1770,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal.",
        "form_prompt": "Each small square is 1 hundredth. Write the shaded part as a decimal. (a) ___ hundredths The decimal is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1717,6 +1809,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the fraction as a decimal.",
        "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
        "form": "as on paper",
@@ -1756,6 +1850,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which are equal to 0.6? Circle all that apply.",
        "form_prompt": "Which are equal to 0.6? Circle all that apply.",
        "form": "as on paper",
@@ -1768,15 +1864,16 @@
        ],
        "answer": "6/10 and 6 tenths",
        "accept": [
-        "6/10 and 6 tenths"
+        "6/10",
+        "6 tenths"
        ],
        "paper_answer": "6/10 and 6 tenths",
-       "answer_full": "6/10 and 6 tenths.",
+       "answer_full": "6/10 and 6 tenths (0.06 = tenths read as hundredths; 6/100 = tenths read as hundredths)",
        "points": 1,
-       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6\", \"6 tenths\", \"0.06\", \"6\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6/10\", \"6 tenths\", \"0.06\", \"6/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.6? Circle all that apply.\" Read the choices: \"6/10\", \"6 tenths\", \"0.06\", \"6/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6/10 6 tenths 0.06 6/100",
+       "answer_line": "A 6/10 B 6 tenths C 0.06 D 6/100",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-pre-4.png",
@@ -1793,6 +1890,11 @@
         "7": "6",
         "0.07": "0.06",
         "0.7": "0.6"
+       },
+       "multi": true,
+       "mistakes": {
+        "0.06": "tenths read as hundredths",
+        "6/100": "tenths read as hundredths"
        }
       },
       {
@@ -1801,6 +1903,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
        "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1843,6 +1947,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which decimal is 9/100? Circle.",
        "form_prompt": "Which decimal is 9/100? Circle.",
        "form": "as on paper",
@@ -1890,6 +1996,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete the number line.",
        "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1926,6 +2034,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 1/4 and 3/5 as decimals.",
        "form_prompt": "Write 1/4 and 3/5 as decimals. 1/4 = (a) ___ 3/5 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1972,6 +2082,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths.",
        "form_prompt": "Write the number: 0 ones, 5 tenths and 6 hundredths. The number is ___",
        "form": "as on paper",
@@ -2008,6 +2120,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "What is the value of the 7 in 3.07?",
        "form_prompt": "What is the value of the 7 in 3.07? The value is ___",
        "form": "as on paper",
@@ -2044,6 +2158,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write the fraction as a decimal.",
        "form_prompt": "Write the fraction as a decimal. 2/10 = ___",
        "form": "as on paper",
@@ -2083,6 +2199,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which are equal to 0.9? Circle all that apply.",
        "form_prompt": "Which are equal to 0.9? Circle all that apply.",
        "form": "as on paper",
@@ -2095,15 +2213,16 @@
        ],
        "answer": "9/10 and 9 tenths",
        "accept": [
-        "9/10 and 9 tenths"
+        "9/10",
+        "9 tenths"
        ],
        "paper_answer": "9/10 and 9 tenths",
-       "answer_full": "9/10 and 9 tenths.",
+       "answer_full": "9/10 and 9 tenths (0.09 = tenths read as hundredths; 9/100 = tenths read as hundredths)",
        "points": 1,
-       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9\", \"9 tenths\", \"0.09\", \"9\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9/10\", \"9 tenths\", \"0.09\", \"9/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which are equal to 0.9? Circle all that apply.\" Read the choices: \"9/10\", \"9 tenths\", \"0.09\", \"9/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9/10 9 tenths 0.09 9/100",
+       "answer_line": "A 9/10 B 9 tenths C 0.09 D 9/100",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g4-decimals-tenths-and-hundredths/paper/G4_NF_3-essential-post-4.png",
@@ -2120,6 +2239,11 @@
         "7": "9",
         "0.07": "0.09",
         "0.7": "0.9"
+       },
+       "multi": true,
+       "mistakes": {
+        "0.09": "tenths read as hundredths",
+        "9/100": "tenths read as hundredths"
        }
       },
       {
@@ -2128,6 +2252,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
        "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2170,6 +2296,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Which decimal is 8/100? Circle.",
        "form_prompt": "Which decimal is 8/100? Circle.",
        "form": "as on paper",
@@ -2217,6 +2345,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. 2/5 = (a) ___ /10 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2254,6 +2384,8 @@
        "ccss": [
         "4.NF.C.6"
        ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
        "prompt": "Complete.",
        "form_prompt": "Complete. 4/5 = (a) ___ /100 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",

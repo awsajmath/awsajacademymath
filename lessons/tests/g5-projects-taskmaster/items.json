@@ -132,6 +132,8 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Circle all the expressions with a value of 24.",
        "form_prompt": "Circle all the expressions with a value of 24.",
        "form": "as on paper",
@@ -144,15 +146,17 @@
        ],
        "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
        "accept": [
-        "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4"
+        "30 − 3 × 2",
+        "48 ÷ (4 − 2)",
+        "(2 + 4) × 4"
        ],
-       "paper_answer": "(2 + 4) × 4, 48 ÷",
-       "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+       "paper_answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
+       "answer_full": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4 (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
        "points": 1,
        "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"30 − 3 × 2\", \"2 + 4 × 4\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "30 − 3 × 2 2 + 4 × 4 48 ÷ (4 − 2) (2 + 4) × 4",
+       "answer_line": "A 30 − 3 × 2 B 2 + 4 × 4 C 48 ÷ (4 − 2) D (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-1.png",
@@ -165,7 +169,11 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
+       }
       },
       {
        "id": "G5_OA_3-standard-pre-2",
@@ -174,6 +182,8 @@
         "5.MD.A.1",
         "5.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1 · 5.NBT.B.7",
        "prompt": "5 tickets cost QR 5.50 each. Find the total cost.",
        "form_prompt": "5 tickets cost QR 5.50 each. Find the total cost. QR ___",
        "form": "as on paper",
@@ -216,6 +226,8 @@
         "5.MD.A.1",
         "5.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1 · 5.NBT.B.7",
        "prompt": "Ali has QR 40. He buys a pen for QR 4.45. How much is left?",
        "form_prompt": "Ali has QR 40. He buys a pen for QR 4.45. How much is left? QR ___",
        "form": "as on paper",
@@ -257,6 +269,8 @@
         "5.NBT.B.7",
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
        "prompt": "30 students chose a color. 6 chose red. What fraction chose red?",
        "form_prompt": "30 students chose a color. 6 chose red. What fraction chose red?",
        "form": "as on paper",
@@ -298,6 +312,8 @@
         "5.NBT.B.7",
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
        "prompt": "A garden bed is 6 m long and 4 m wide. Find the area.",
        "form_prompt": "A garden bed is 6 m long and 4 m wide. Find the area. ___ m²",
        "form": "as on paper",
@@ -335,6 +351,8 @@
         "5.NBT.A.3.B",
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
        "prompt": "0.4 is greater than 0.38. Circle True or False.",
        "form_prompt": "0.4 is greater than 0.38. Circle True or False.",
        "form": "as on paper",
@@ -376,6 +394,8 @@
         "5.NBT.A.3.B",
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
        "prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
        "form_prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
        "form": "as on paper",
@@ -425,6 +445,8 @@
        "ccss": [
         "5.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
        "prompt": "Circle all the expressions with a value of 24.",
        "form_prompt": "Circle all the expressions with a value of 24.",
        "form": "as on paper",
@@ -437,15 +459,17 @@
        ],
        "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
        "accept": [
-        "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4"
+        "30 − 3 × 2",
+        "48 ÷ (4 − 2)",
+        "(2 + 4) × 4"
        ],
-       "paper_answer": "(2 + 4) × 4, 48 ÷",
-       "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
+       "paper_answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
+       "answer_full": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4 (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
        "points": 1,
        "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 + 4 × 4 30 − 3 × 2 48 ÷ (4 − 2) (2 + 4) × 4",
+       "answer_line": "A 2 + 4 × 4 B 30 − 3 × 2 C 48 ÷ (4 − 2) D (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-1.png",
@@ -458,7 +482,11 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
+       }
       },
       {
        "id": "G5_OA_3-standard-post-2",
@@ -467,6 +495,8 @@
         "5.MD.A.1",
         "5.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1 · 5.NBT.B.7",
        "prompt": "5 tickets cost QR 8.50 each. Find the total cost.",
        "form_prompt": "5 tickets cost QR 8.50 each. Find the total cost. QR ___",
        "form": "as on paper",
@@ -509,6 +539,8 @@
         "5.MD.A.1",
         "5.NBT.B.7"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1 · 5.NBT.B.7",
        "prompt": "Ali has QR 40. He buys a pen for QR 1.75. How much is left?",
        "form_prompt": "Ali has QR 40. He buys a pen for QR 1.75. How much is left? QR ___",
        "form": "as on paper",
@@ -550,6 +582,8 @@
         "5.NBT.B.7",
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
        "prompt": "12 students chose a color. 4 chose red. What fraction chose red?",
        "form_prompt": "12 students chose a color. 4 chose red. What fraction chose red?",
        "form": "as on paper",
@@ -591,6 +625,8 @@
         "5.NBT.B.7",
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
        "prompt": "Find the perimeter of the garden bed.",
        "form_prompt": "Find the perimeter of the garden bed. ___ m",
        "form": "as on paper",
@@ -628,6 +664,8 @@
         "5.NBT.A.3.B",
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
        "prompt": "0.7 is greater than 0.68. Circle True or False.",
        "form_prompt": "0.7 is greater than 0.68. Circle True or False.",
        "form": "as on paper",
@@ -669,6 +707,8 @@
         "5.NBT.A.3.B",
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
        "prompt": "An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.",
        "form_prompt": "An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.",
        "form": "as on paper",

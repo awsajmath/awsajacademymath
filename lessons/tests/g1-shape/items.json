@@ -510,11 +510,10 @@
        ],
        "answer": "C",
        "accept": [
-        "C",
-        "c"
+        "C"
        ],
-       "paper_answer": "C, the sphere",
-       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "paper_answer": "C",
+       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a cuboid has only flat faces))",
        "points": 1,
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -532,7 +531,11 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "looked at color or size, not at the faces (a cube has only flat faces)",
+        "B": "looked at color or size, not at the faces (a cuboid has only flat faces)"
+       }
       },
       {
        "id": "G1_G_1-standard-pre-8",
@@ -804,13 +807,13 @@
        "accept": [
         "fewer"
        ],
-       "paper_answer": "A cylinder has fewer vertices than a cube",
-       "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
+       "paper_answer": "fewer",
+       "answer_full": "fewer (more = counted the curved edges as corners)",
        "points": 1,
        "help": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Choose a word. Complete the sentence.\" Point to the picture. Read the choices: \"more\", \"fewer\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "more fewer A cylinder has vertices than a cube.",
+       "answer_line": "A more B fewer A cylinder has vertices than a cube.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-post-6.png",
@@ -823,7 +826,10 @@
         "helper": "mh"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "more": "counted the curved edges as corners"
+       }
       },
       {
        "id": "G1_G_1-standard-post-7",
@@ -844,11 +850,10 @@
        ],
        "answer": "B",
        "accept": [
-        "B",
-        "b"
+        "B"
        ],
-       "paper_answer": "B, the cylinder",
-       "answer_full": "B, the cylinder (it has a curved surface)",
+       "paper_answer": "B",
+       "answer_full": "B (A = a cuboid has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
        "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -866,7 +871,11 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "a cuboid has only flat faces: it slides, it does not roll",
+        "C": "a pyramid has flat faces and a point: it does not roll"
+       }
       },
       {
        "id": "G1_G_1-standard-post-8",
@@ -1263,11 +1272,10 @@
        ],
        "answer": "C",
        "accept": [
-        "C",
-        "c"
+        "C"
        ],
-       "paper_answer": "C, the sphere",
-       "answer_full": "C, the sphere. It is the only one with a curved surface.",
+       "paper_answer": "C",
+       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a cuboid has only flat faces))",
        "points": 1,
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -1285,7 +1293,11 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "looked at color or size, not at the faces (a cube has only flat faces)",
+        "B": "looked at color or size, not at the faces (a cuboid has only flat faces)"
+       }
       },
       {
        "id": "G1_G_1-priority-pre-6",
@@ -1519,11 +1531,10 @@
        ],
        "answer": "B",
        "accept": [
-        "B",
-        "b"
+        "B"
        ],
-       "paper_answer": "B, the cylinder",
-       "answer_full": "B, the cylinder (it has a curved surface)",
+       "paper_answer": "B",
+       "answer_full": "B (A = a cuboid has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
        "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -1541,7 +1552,11 @@
         "helper": "vsolids"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "A": "a cuboid has only flat faces: it slides, it does not roll",
+        "C": "a pyramid has flat faces and a point: it does not roll"
+       }
       },
       {
        "id": "G1_G_1-priority-post-6",

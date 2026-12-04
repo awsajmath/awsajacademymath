@@ -185,6 +185,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
@@ -221,6 +223,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Circle all the shapes with equal parts.",
        "form_prompt": "Circle all the shapes with equal parts.",
        "form": "as on paper",
@@ -233,11 +237,11 @@
        ],
        "answer": "A and C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer_full": "A and C (B = counted 3 parts, but they are not the same size; D = counted 2 parts, but they are not the same size)",
        "points": 1,
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
@@ -255,7 +259,12 @@
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "B": "counted 3 parts, but they are not the same size",
+        "D": "counted 2 parts, but they are not the same size"
+       }
       },
       {
        "id": "G3_NF_1-standard-pre-3",
@@ -264,6 +273,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
@@ -301,6 +312,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Circle the improper fractions.",
        "form_prompt": "Circle the improper fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -338,6 +351,8 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
        "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -376,6 +391,8 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
        "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -413,6 +430,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each third into 3 equal parts. Complete.",
        "form_prompt": "Split each third into 3 equal parts. Complete.",
        "form": "as on paper",
@@ -450,6 +469,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Write one fraction equal to 4/6.",
        "form_prompt": "Write one fraction equal to 4/6.",
        "form": "as on paper",
@@ -949,6 +970,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
@@ -985,6 +1008,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Circle all the shapes with equal parts.",
        "form_prompt": "Circle all the shapes with equal parts.",
        "form": "as on paper",
@@ -997,11 +1022,11 @@
        ],
        "answer": "A and C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer_full": "A and C (B = counted 3 parts, but they are not the same size; D = counted 2 parts, but they are not the same size)",
        "points": 1,
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
@@ -1019,7 +1044,12 @@
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "B": "counted 3 parts, but they are not the same size",
+        "D": "counted 2 parts, but they are not the same size"
+       }
       },
       {
        "id": "G3_NF_1-priority-pre-3",
@@ -1028,6 +1058,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
@@ -1065,6 +1097,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Circle the improper fractions.",
        "form_prompt": "Circle the improper fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1102,6 +1136,8 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
        "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1140,6 +1176,8 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
        "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1177,6 +1215,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each third into 3 equal parts. Complete.",
        "form_prompt": "Split each third into 3 equal parts. Complete.",
        "form": "as on paper",
@@ -1214,6 +1254,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Write one fraction equal to 4/6.",
        "form_prompt": "Write one fraction equal to 4/6.",
        "form": "as on paper",
@@ -1713,6 +1755,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
@@ -1749,6 +1793,8 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "Circle all the shapes with equal parts.",
        "form_prompt": "Circle all the shapes with equal parts.",
        "form": "as on paper",
@@ -1761,11 +1807,11 @@
        ],
        "answer": "A and C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "answer_full": "A and C (B = counted 3 parts, but they are not the same size; D = counted 2 parts, but they are not the same size)",
        "points": 1,
        "help": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the shapes with equal parts.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
@@ -1783,7 +1829,12 @@
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "B": "counted 3 parts, but they are not the same size",
+        "D": "counted 2 parts, but they are not the same size"
+       }
       },
       {
        "id": "G3_NF_1-essential-pre-3",
@@ -1792,6 +1843,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
@@ -1829,6 +1882,8 @@
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "Circle the improper fractions.",
        "form_prompt": "Circle the improper fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1866,6 +1921,8 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
        "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1904,6 +1961,8 @@
         "3.NF.A.2",
         "3.NF.A.3.A"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
        "prompt": "Complete the equivalent fractions.",
        "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1941,6 +2000,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each third into 3 equal parts. Complete.",
        "form_prompt": "Split each third into 3 equal parts. Complete.",
        "form": "as on paper",
@@ -1978,6 +2039,8 @@
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Write one fraction equal to 4/6.",
        "form_prompt": "Write one fraction equal to 4/6.",
        "form": "as on paper",

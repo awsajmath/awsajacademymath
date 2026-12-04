@@ -172,51 +172,12 @@
      "name": "Pre-test",
      "paper": "rung-geometry-g5/rung-pre.pdf",
      "key": "rung-geometry-g5/rung-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 6,
      "items": [
       {
        "id": "RUNG_geometry_G5-rung-pre-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 9; 7; 0",
-       "accept": [
-        "0; 9; 7; 0",
-        "0, 9, 7, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 9) · E (7, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7",
-        "7": "9"
-       }
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-pre-2",
-       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -237,7 +198,7 @@
        "read_aloud": "Say: \"Write the coordinates of a point 5 across and 7 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -250,6 +211,44 @@
        "numbers_changed": {
         "3": "5",
         "5": "7"
+       }
+      },
+      {
+       "id": "RUNG_geometry_G5-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 8 up. Write its coordinates.",
+       "form_prompt": "A point is on the y-axis, 8 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0; 8",
+       "accept": [
+        "0; 8",
+        "0, 8"
+       ],
+       "paper_answer": "(0, 8)",
+       "answer_full": "(0, 8)",
+       "points": 1,
+       "help": "Say: \"A point is on the y-axis, 8 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A point is on the y-axis, 8 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8"
        }
       },
       {
@@ -345,11 +344,10 @@
        ],
        "answer": "True",
        "accept": [
-        "True",
-        "true"
+        "True"
        ],
-       "paper_answer": "True: a square has 4 equal sides",
-       "answer_full": "True: a square has 4 equal sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks the right angles stop a square being a rhombus)",
        "points": 1,
        "help": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All squares are rhombuses.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
@@ -365,7 +363,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks the right angles stop a square being a rhombus"
+       }
       },
       {
        "id": "RUNG_geometry_G5-rung-pre-6",
@@ -387,10 +388,12 @@
        ],
        "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral and parallelogram and rhombus"
+        "quadrilateral",
+        "parallelogram",
+        "rhombus"
        ],
-       "paper_answer": "quadrilateral, parallelogram, rhombus",
-       "answer_full": "quadrilateral, parallelogram, rhombus",
+       "paper_answer": "quadrilateral and parallelogram and rhombus",
+       "answer_full": "quadrilateral and parallelogram and rhombus (rectangle = any 4-sided shape is a rectangle (a rhombus has no right angles); square = equal sides make it a square (a square also needs right angles))",
        "points": 1,
        "help": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle every name for this rhombus.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
@@ -406,7 +409,12 @@
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "rectangle": "any 4-sided shape is a rectangle (a rhombus has no right angles)",
+        "square": "equal sides make it a square (a square also needs right angles)"
+       }
       }
      ]
     },
@@ -420,45 +428,6 @@
       {
        "id": "RUNG_geometry_G5-rung-post-1",
        "n": 1,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "These points are on an axis. Write their coordinates.",
-       "form_prompt": "These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0; 9; 4; 0",
-       "accept": [
-        "0; 9; 4; 0",
-        "0, 9, 4, 0"
-       ],
-       "paper_answer": "D",
-       "answer_full": "D (0, 9) · E (4, 0)",
-       "points": 1,
-       "help": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"These points are on an axis. Write their coordinates.\" Point to the picture. Read the answer line: \"D ( blank , blank ) E ( blank , blank )\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-1.png",
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": "RG"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "7": "9"
-       }
-      },
-      {
-       "id": "RUNG_geometry_G5-rung-post-2",
-       "n": 2,
        "ccss": [
         "5.G.A.1",
         "5.G.A.2"
@@ -479,7 +448,7 @@
        "read_aloud": "Say: \"Write the coordinates of a point 5 across and 6 up.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
-       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-1.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -495,6 +464,44 @@
        }
       },
       {
+       "id": "RUNG_geometry_G5-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "A point is on the y-axis, 5 up. Write its coordinates.",
+       "form_prompt": "A point is on the y-axis, 5 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0; 5",
+       "accept": [
+        "0; 5",
+        "0, 5"
+       ],
+       "paper_answer": "(0, 5)",
+       "answer_full": "(0, 5)",
+       "points": 1,
+       "help": "Say: \"A point is on the y-axis, 5 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A point is on the y-axis, 5 up. Write its coordinates.\" Read the answer line: \"( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "picture": false,
+       "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-2.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5"
+       }
+      },
+      {
        "id": "RUNG_geometry_G5-rung-post-3",
        "n": 3,
        "ccss": [
@@ -506,19 +513,19 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) angles 90° and 95°",
-        "b) angles 60° and 60°",
-        "c) angles 120° and 70°"
+        "angles 90° and 95°",
+        "angles 60° and 60°",
+        "angles 120° and 70°"
        ],
-       "answer": "b) angles 60° and 60°",
+       "answer": "angles 60° and 60°",
        "accept": [
-        "b) angles 60° and 60°"
+        "angles 60° and 60°"
        ],
-       "paper_answer": "b) 60° and 60°",
-       "answer_full": "b) 60° and 60°",
+       "paper_answer": "angles 60° and 60°",
+       "answer_full": "angles 60° and 60° (angles 90° and 95° = did not add the angles: 90° + 95° is more than 180°; angles 120° and 70° = did not add the angles: 120° + 70° is more than 180°)",
        "points": 1,
-       "help": "Say: \"Which triangle can you draw? Circle.\" Read the choices: \"a) angles 90° and 95°\", \"b) angles 60° and 60°\", \"c) angles 120° and 70°\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which triangle can you draw? Circle.\" Read the choices: \"a) angles 90° and 95°\", \"b) angles 60° and 60°\", \"c) angles 120° and 70°\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which triangle can you draw? Circle.\" Read the choices: \"angles 90° and 95°\", \"angles 60° and 60°\", \"angles 120° and 70°\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which triangle can you draw? Circle.\" Read the choices: \"angles 90° and 95°\", \"angles 60° and 60°\", \"angles 120° and 70°\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": false,
        "image": "/lessons/tests/rung-geometry-g5/paper/RUNG_geometry_G5-rung-post-3.png",
@@ -531,7 +538,11 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "angles 90° and 95°": "did not add the angles: 90° + 95° is more than 180°",
+        "angles 120° and 70°": "did not add the angles: 120° + 70° is more than 180°"
+       }
       },
       {
        "id": "RUNG_geometry_G5-rung-post-4",
@@ -585,11 +596,10 @@
        ],
        "answer": "True",
        "accept": [
-        "True",
-        "true"
+        "True"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "True",
+       "answer_full": "True (False = thinks a rhombus is not a parallelogram because its sides slant)",
        "points": 1,
        "help": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle True or False. All rhombuses are parallelograms.\" Point to the picture. Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
@@ -605,7 +615,10 @@
         "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "mistakes": {
+        "False": "thinks a rhombus is not a parallelogram because its sides slant"
+       }
       },
       {
        "id": "RUNG_geometry_G5-rung-post-6",
