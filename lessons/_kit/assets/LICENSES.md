@@ -6,7 +6,11 @@ clearly in black and white.
 
 ## Microsoft Fluent Emoji (Flat style), MIT License
 
-Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`).
+Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`),
+`catbody.svg` (Fluent `Cat`, used for the kind `catbody`, a whole cat), `child_light.svg`, `child_medium.svg`,
+`child_dark.svg` (Fluent `Child`, Light / Medium / Dark skin tones, kinds `childlight`, `childmedium`, `childdark`), `old_woman.svg` (from `assets/Old woman/Default/Flat/`, used for the kind `grandma`).
+Added Dec 2026 (picture fixes): `school.svg` (kind `mapschool`) and `playground_slide.svg` (kind `mapslide`), the icons on the
+Explore mapping school map.
 
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 

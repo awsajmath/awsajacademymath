@@ -15,7 +15,7 @@
   {"n": 13, "say": "The same things can be sorted another way.", "ask": "How else can you sort them?", "look_for": {"right": "Stones and not stones, or smooth and not smooth.", "mistake": "Sorts the same way again."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "Is it an acorn?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves", "mistake": "Circles one acorn and stops."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "How many leaves did you circle?", "look_for": {"right": "1: the 3 acorns · 2: the 3 star buttons · 3: the 3 leaves", "mistake": "Circles only the green leaf, not the red and brown."}},
-  {"n": 16, "say": "Sort the toys and tell me your rule.", "ask": "What is your rule?", "look_for": {"right": "Cars and not cars (or any one clear rule).", "mistake": "Sorts but cannot say the rule."}},
+  {"n": 16, "say": "Sort the toys and tell me your rule.", "ask": "What is your rule?", "look_for": {"right": "The 3 cars: these are cars, these are not.", "mistake": "Sorts but cannot say the rule."}},
   {"n": 17, "say": "Look at the picture on each hoop.", "ask": "Is it a leaf or a stone?", "look_for": {"right": "Leaves to the leaf hoop, stones to the stone hoop.", "mistake": "Draws a line to the hoop with the same color."}},
   {"n": 18, "say": "This hoop has fruit.", "ask": "What else belongs?", "look_for": {"right": "Any fruit drawn in the hoop.", "mistake": "Draws a thing that is not fruit, like a ball."}}
  ]}

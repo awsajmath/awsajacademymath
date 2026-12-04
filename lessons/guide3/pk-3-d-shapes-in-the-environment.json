@@ -14,7 +14,7 @@
   {"n": 12, "say": "Look at the castle tower.", "ask": "Is it a cylinder?", "look_for": {"right": "Almost: the bumps on top stop it being a cylinder.", "mistake": "Says it is a cylinder and misses the bumps."}},
   {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which things are spheres?", "look_for": {"right": "1: the ball and the orange · 2: drum to cylinder, party hat to cone, orange to sphere", "mistake": "Circles the tin as a sphere."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "What shape is the drum?", "look_for": {"right": "1: the ball and the orange · 2: drum to cylinder, party hat to cone, orange to sphere", "mistake": "Joins the party hat to the cylinder."}},
-  {"n": 15, "say": "Find a cylinder, then a cube in our room.", "ask": "Which one is the cylinder?", "look_for": {"right": "1. The tin. 2. A cube in the room, like a box.", "mistake": "Points to a long box for a cube."}},
+  {"n": 15, "say": "Find a cylinder, then a cube in our room.", "ask": "Which one is the cylinder?", "look_for": {"right": "The tin: a curved surface and circle faces.", "mistake": "Points to a long box for a cube."}},
   {"n": 16, "say": "Look at the shapes.", "ask": "Which one is the cylinder?", "look_for": {"right": "The drum.", "mistake": "Circles the party hat: it is a cone."}},
   {"n": 17, "say": "Draw a cuboid from our classroom.", "ask": "What is shaped like a cuboid?", "look_for": {"right": "Any cuboid object, like a book, a box or a brick.", "mistake": "Draws a ball: it is a sphere."}}
  ]}

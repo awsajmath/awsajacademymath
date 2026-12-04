@@ -94,7 +94,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle the dog under the bench.",
-             svg=_w(side(F(scene([("bench", 110, 195, 120), ("dog", 110, 118, 62)], 220, 220)), F(scene([("bench", 110, 195, 120), ("dog", 110, 200, 64)], 220, 220)), gap=20)),
+             svg=_w(side(F(scene([("bench", 115, 205, 150), ("dog", 115, 138, 58)], 230, 220)), F(scene([("bench", 115, 205, 150), ("dog", 115, 204, 46)], 230, 220)), gap=20)),
              a="the picture on the right"),
         dict(stars=1, prompt="Circle the fruit under the bananas.", svg=_w(shelf(["banana", "strawberry", "pear"], W=330, s=60)),
              a="the strawberries (the middle shelf)"),
@@ -392,8 +392,8 @@ set_nopencil(L, {
         dict(mode='say', prompt='Find the bird.', frame='The bird is ___ the bus.', correct_when='Points to it and says it (or points while the adult says it): “The bird is above the bus.”', tool={'k': 'gridmap', 'cols': 3, 'rows': 3, 'items': [[1, 2, 'bird'], [1, 0, 'bus']], 'char': 'none', 'label': 'Picture map'}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the dog under the bench.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the picture on the right', tool={'k': 'position', 'obj': 'ball', 'hide': True}),
-        dict(mode='point', prompt='Point to the fruit under the bananas.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the strawberries (the middle shelf)', tool={'k': 'gridmap', 'cols': 1, 'rows': 3, 'items': [[0, 2, 'bananas'], [0, 1, 'strawberries'], [0, 0, 'pears']], 'char': 'none', 'label': 'Picture map'}),
+        dict(mode='point', prompt='Point to the dog under the bench.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the picture on the right (the dog under the bench)'),
+        dict(mode='tap', card='picture', prompt='Point to the fruit under the bananas.', choices=['banana', 'strawberry', 'pear'], answer='strawberry', correct_when='Points to or taps the strawberry (the middle shelf)', tool={'k': 'gridmap', 'cols': 1, 'rows': 3, 'items': [[0, 2, 'bananas'], [0, 1, 'strawberries'], [0, 0, 'pears']], 'char': 'none', 'label': 'Picture map'}),
         dict(mode='build', prompt='Put a counter in front of the school.', correct_when='Builds it: a ball drawn at the front of the school (on the grass)', tool={'k': 'gridmap', 'cols': 3, 'rows': 2, 'items': [[1, 1, 'school']], 'char': 'none', 'label': 'Picture map'}),
         dict(mode='build', prompt='Put a counter above the bus.', correct_when='Builds it: a sun drawn higher up than the bus, not touching it', tool={'k': 'gridmap', 'cols': 3, 'rows': 3, 'items': [[1, 0, 'bus']], 'char': 'none', 'label': 'Picture map'}),
     ],

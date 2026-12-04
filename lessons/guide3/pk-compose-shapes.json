@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's make the hexagon a new way.", "ask": "How many pieces did you use?", "look_for": {"right": "3 blue shapes, or 6 green triangles.", "mistake": "Leaves gaps between the triangles."}},
   {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "How many pieces?", "look_for": {"right": "1: 3 · 2: the red shape and the green triangle", "mistake": "Circles 2: misses a piece."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Which 2 shapes make the triangle?", "look_for": {"right": "1: 3 · 2: the red shape and the green triangle", "mistake": "Circles the circle."}},
-  {"n": 15, "say": "Make the triangle with shapes.", "ask": "How many pieces did you use?", "look_for": {"right": "Any build with no gaps: 2 pieces, 3 pieces or 4 triangles.", "mistake": "Leaves gaps or lets pieces overlap."}},
+  {"n": 15, "say": "Make the triangle with shapes.", "ask": "How many pieces did you use?", "look_for": {"right": "The red shape and a green triangle (2 pieces).", "mistake": "Leaves gaps or lets pieces overlap."}},
   {"n": 16, "say": "Count the pieces in the hexagon.", "ask": "How many pieces?", "look_for": {"right": "6.", "mistake": "Counts a piece twice and says 7."}},
   {"n": 17, "say": "Draw 3 lines to make 4 small triangles.", "ask": "Where do the lines go?", "look_for": {"right": "3 lines join the dots: 4 small triangles.", "mistake": "Draws lines that miss the dots."}}
  ]}

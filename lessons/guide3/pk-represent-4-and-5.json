@@ -14,9 +14,9 @@
   {"n": 12, "say": "Count the counters, then the gaps.", "ask": "How many counters?", "look_for": {"right": "4 counters, 1 gap. Full would be 5.", "mistake": "Counts the empty box too."}},
   {"n": 13, "say": "Kipper is 4.", "ask": "Which cake has 4 candles?", "look_for": {"right": "The cake on the right (4 candles).", "mistake": "Picks the cake with 5 candles."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "How many camels?", "look_for": {"right": "1: 4 · 2: 4", "mistake": "Circles 5 camels: counts one twice."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "How many dates?", "look_for": {"right": "1: 4 · 2: 4", "mistake": "Circles 3 dates: misses one."}},
-  {"n": 16, "say": "Count the counters and show it on your fingers.", "ask": "How many counters?", "look_for": {"right": "5: the five frame is full.", "mistake": "Says 4 or 6."}},
-  {"n": 17, "say": "Count the shells and circle the number.", "ask": "How many shells?", "look_for": {"right": "5 (the 5 circled).", "mistake": "Circles 4: misses one shell."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "How many shells?", "look_for": {"right": "1: 4 · 2: 4", "mistake": "Circles 4 shells: misses one."}},
+  {"n": 16, "say": "Count the counters and show it on your fingers.", "ask": "How many counters?", "look_for": {"right": "5: the five frame is full. Then 5 fingers.", "mistake": "Says 4 or 6."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "How many shells?", "look_for": {"right": "5 (the 5 circled).", "mistake": "Says 4: misses one shell."}},
   {"n": 18, "say": "Draw 5 candles on the cake.", "ask": "How many candles?", "look_for": {"right": "5 candles drawn on the cake.", "mistake": "Draws more than 5."}},
   {"n": 19, "say": "Color 4 boxes and leave 1 gap.", "ask": "How many boxes are white?", "look_for": {"right": "4 boxes colored, 1 box left white.", "mistake": "Colors all 5 boxes."}},
   {"n": 20, "say": "Draw 4 dots a new way.", "ask": "How else can 4 dots look?", "look_for": {"right": "4 dots in a new way, not a line.", "mistake": "Copies the line again."}}

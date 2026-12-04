@@ -88,8 +88,9 @@ L = dict(
              a="5 (double 5 is 10)"),
     ],
     exit=[
-        dict(wide=True, prompt="Show double 4. Count it.", svg=tenframe(4, s=112, col=RED), work="",
-             a="4 and 4 make 8: “Double 4 is 8.” (If time: “This is 6. Which number was doubled?” 3)"),
+        # picture fixes (4 Dec): a paper action (draw 4 more, circle how many); the "If time" question is in the teacher note only
+        dict(wide=True, prompt="Double 4. Draw 4 more counters. Circle how many.", svg=stack(tenframe(4, s=100, col=RED, write=True), numcards([6, 8, 10], w=80, h=96, fs=60, gap=50, write=False), gap=24), work="",
+             a="8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”"),
     ],
 )
 L["warm4"] = [
@@ -125,7 +126,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Confuses double with 1 more:</b> “Double 4 is not 5. It is 4 and 4.”</li><li><b>Guesses the number doubled:</b> “Build it. Split it into 2 equal towers.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Cubes and dominoes on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: build a double and say “Double ___ is ___”. Leave working back from 10 (★★★) until doubles to 6 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, cubes or a ten frame)</h4><ul><li>“Show me double 4.” The child builds 4 and 4: “Double 4 is 8.”</li><li>If time: “This is 6. Which number was doubled?” “3. Double 3 is 6.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, cubes or a ten frame)</h4><ul><li>On paper: draw 4 more counters and circle 8. “Double 4 is 8.” (Or build 4 and 4 with cubes first.)</li><li>If time: “This is 6. Which number was doubled?” “3. Double 3 is 6.”</li></ul>
 <h4>Show call</h4><p>Hold up a numeral card. “How can you show me this double? Which number was doubled?” A child builds it with cubes.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___.” “I can see ___ and ___.” “I can see ___ in all.” “This is double ___.”</p>
@@ -217,7 +218,7 @@ attach(L,
     ],
     exit=[
         _gd(intro="In this problem we show double 4.",
-            steps=["Build 4.", "Build the same: 4.", "Count all: 8.", "Say: “Double 4 is 8.”"],
+            steps=["Look: 4 counters.", "Draw the same: 4 more.", "Count all: 8. Circle 8.", "Say: “Double 4 is 8.”"],
             tools=[{"k": "tenframe", "count": 8}, {"k": "objects", "kind": "cube", "n": 8, "color": "red"}],
             point="Build and name a double; then work back.", reveals="Says “Double 4 is 8.” Then “This is 6”: says 3. Note who needs cubes for each fact.",
             ell="Frame: “Double ___ is ___.”", tier2="Allow cubes or a ten frame.",
@@ -369,6 +370,6 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number doubled to make 10.', choices=[4, 5, 6], answer=5, correct_when='Points to or taps 5: 5 (double 5 is 10)', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 and 4 make 8: “Double 4 is 8.” (If time: “This is 6. Which number ...', tool={'k': 'cube', 'towers': [4, 4]}),
+        dict(mode='hold_up', card='number', prompt='Show the number card for double 4.', choices=[6, 8, 10], answer=8, correct_when='Shows the 8 card: 4 and 4 make 8. “Double 4 is 8.”', tool={'k': 'cube', 'towers': [4, 4]}),
     ],
 })

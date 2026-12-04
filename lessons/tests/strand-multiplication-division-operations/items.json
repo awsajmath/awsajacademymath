@@ -60,9 +60,9 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Share 6 cookies between 2 plates.",
+       "prompt": "Share 6 cookies between 2 teddies. How many does each teddy get?",
        "form_prompt": "There are 6 cookies and 2 plates. How many cookies go on each plate?",
-       "help": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+       "help": "Share 6 cookies between 2 teddies. How many cookies does each teddy get?",
        "kind": "number",
        "choices": [],
        "answer": "3",
@@ -70,7 +70,7 @@
         "3",
         "three"
        ],
-       "read_aloud": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+       "read_aloud": "Share 6 cookies between 2 teddies. How many cookies does each teddy get?",
        "picture": "to_share(6, 2, 'cookie', s=54, ws=96, w=200): 6 cookies in a pile on top, 2 teddies with empty plates below to draw on",
        "image": "/lessons/tests/strand-multiplication-division-operations/paper/MDO-PK-A2.png",
        "source_lesson": "pk-sharing"
@@ -589,7 +589,7 @@
        "ccss": [
         "K.CC.B.5"
        ],
-       "prompt": "Share 4 strawberries between 2 children.",
+       "prompt": "Share 4 strawberries between 2 children. How many does each child get?",
        "form_prompt": "There are 4 strawberries and 2 children. How many strawberries does each child get?",
        "help": "Share 4 strawberries between 2 children. How many strawberries does each child get?",
        "kind": "number",

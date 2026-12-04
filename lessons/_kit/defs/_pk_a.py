@@ -241,6 +241,24 @@ def numcards(nums, gap=40, write=True, **k):
     return side(*[numcard(n, **k) for n in nums], gap=gap, write=write)
 
 
+def samediff(gap=40, w=190, h=130):
+    """a "same" card and a "different" card to circle one (picture fixes, 4 Dec): the word with the No writing card's
+    picture under it (same: 2 circles; different: a circle and a triangle), so a child who cannot read can still choose."""
+    out = []
+    for word, diff in (("same", False), ("different", True)):
+        b = f'<rect x="4" y="4" width="{w}" height="{h}" rx="14" fill="#fffffe" stroke="{INK}" stroke-width="2.6"/>'
+        b += f'<text x="{4+w/2}" y="46" {_F} font-size="34" font-weight="700" text-anchor="middle">{word}</text>'
+        cy, r = h - 30, 22
+        b += f'<circle cx="{4+w/2-34}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="4"/>'
+        if diff:
+            x = 4 + w / 2 + 34
+            b += f'<polygon points="{x},{cy-r} {x+r*1.1},{cy+r} {x-r*1.1},{cy+r}" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+        else:
+            b += f'<circle cx="{4+w/2+34}" cy="{cy}" r="{r}" fill="none" stroke="{INK}" stroke-width="4"/>'
+        out.append(svg._svg(w + 8, h + 8, b))
+    return side(*out, gap=gap)
+
+
 def caption(inner, text, fs=26, gap=12):
     """a picture with a word under it."""
     w, h = _size(inner)
@@ -602,6 +620,33 @@ def _tree(x, y, w, h):
             f'<ellipse cx="{x+w/2}" cy="{y+h*0.3}" rx="{w*0.48}" ry="{h*0.3}" fill="#4caf50" {K}/>')
 
 
+_LOW = {}
+
+
+def _pos_low(kind, s):
+    """how far below its center a picture reaches (about), so pos() can rest it ON a surface (picture fixes, 4 Dec)."""
+    if kind not in _LOW:
+        import re as _re
+        try:
+            m = pkpic(kind, 0, 1000, 100)
+        except Exception:
+            m = ""
+        ys = []
+        for t in _re.finditer(r'<(circle|ellipse)\b[^>]*>', m):
+            a = dict(_re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "cy" in a:
+                ys.append(float(a["cy"]) + float(a.get("ry", a.get("r", 0))))
+        for t in _re.finditer(r'<(rect|svg)\b[^>]*>', m):
+            a = dict(_re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "y" in a:
+                ys.append(float(a["y"]) + float(a.get("height", 0)))
+        for t in _re.finditer(r'(?:points|d|y1|y2)="([^"]*)"', m):
+            ys += [float(v) for v in _re.findall(r'-?\d+\.?\d*', t.group(1)) if 940 <= float(v) <= 1070]
+        ys = [v for v in ys if 940 <= v <= 1070]
+        _LOW[kind] = (max(ys) - 1000) / 100 if ys else 0.5
+    return _LOW[kind] * s
+
+
 def pos(item, where, ref, W=260, H=200, s=None, icol=None):
     """one position picture: `item` (a picture kind) placed `where` (on, under, in, behind, front, between, next, beside)
     a `ref` (table, chair, box, cones, bush, tree, trees)."""
@@ -609,13 +654,15 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
     gy = H - 6                                  # ground line
     body = f'<line x1="2" y1="{gy}" x2="{W-2}" y2="{gy}" stroke="#9aa3ad" stroke-width="3"/>'
     it = lambda x, y: pkpic(item, x, y, s, icol) if item else ""      # item None: the place alone (to draw in)
+    # "on": the item's lowest point rests ON the surface (picture fixes, 4 Dec: it floated above the lid or seat)
+    sit = lambda y: y - (_pos_low(item, s) if item else s / 2) + 2
     if ref in ("table", "chair"):
         tw, th = W * 0.62, H * 0.5
         tx, ty = (W - tw) / 2, gy - th
         draw = _table(tx, ty, tw, th) if ref == "table" else _chair(tx, gy - th * 1.5, tw, th * 1.5)
         top = ty if ref == "table" else gy - th * 1.5 + th * 1.5 * 0.45
         if where == "on":
-            body += draw + it(W / 2, top - s / 2)
+            body += draw + it(W / 2, sit(top))
         elif where == "under":
             body += draw + it(W / 2, gy - s / 2 - 2)
         else:                                    # next to
@@ -624,13 +671,23 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
         bw, bh = W * 0.45, H * 0.36
         bx, by = (W - bw * 1.12) / 2, gy - bh
         if where == "in":
-            body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by - s * 0.12) + _box_front(bx, by, bw, bh)
+            # picture fixes (4 Dec): sit lower, so the box's front rim hides more than half of it and it reads as IN the
+            # box, not on top of it (was half above the rim)
+            body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by + s * 0.0) + _box_front(bx, by, bw, bh)
         elif where == "on":
-            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, by - bh * 0.09 - s / 2)
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, sit(by - bh * 0.09))
         elif where == "behind":                  # at the back, peeking out at the side: part hidden, not in
             body += it(bx + bw * 1.1, gy - bh * 0.22 - s / 2) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
         elif where == "front":
-            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.5, gy - s / 2 - 2)
+            # picture fixes (4 Dec): the box stands further back on a floor, and the item stands on the floor nearer to us,
+            # lower than the box and off to one side, so it is plainly in front of the box (not read as inside it)
+            fy = gy - s * 0.42                          # the box's base: further back
+            by = fy - bh
+            body = (f'<polygon points="2,{gy} {W-2},{gy} {W-12},{fy-4} 12,{fy-4}" fill="#eef0f3"/>'
+                    f'<line x1="2" y1="{gy}" x2="{W-2}" y2="{gy}" stroke="#9aa3ad" stroke-width="3"/>')
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
+            ix = max(s / 2 + 4, bx + bw * 0.02)
+            body += f'<ellipse cx="{ix}" cy="{gy-3}" rx="{s*0.42}" ry="{s*0.08}" fill="#c9ccd1"/>' + it(ix, gy - s / 2 - 3)
         else:                                    # next to
             bx = 8
             body += _box_back(bx, by, bw, bh) + _box_front(bx, by, bw, bh) + it(W - s / 2 - 8, gy - s / 2 - 2)
@@ -700,8 +757,42 @@ def balance(left, right, heavy="left", s=110, W=None, col=(None, None)):
     for x, y, k, c in ((lx, ly, left, col[0]), (rx, ry, right, col[1])):
         body += (f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y+18}" stroke="{INK}" stroke-width="2"/>'
                  f'<path d="M{x-s*0.62},{y+18} L{x+s*0.62},{y+18} Q{x},{y+42} {x-s*0.62},{y+18} Z" fill="#c9ccd1" {K}/>')
-        body += pkpic(k, x, y + 18 - s / 2 + 4, s, c)
+        # the object sits IN its pan (picture fixes, 4 Dec): its lowest point rests on the pan floor, the pan's front
+        # lip is drawn again on top so the object is inside the pan, not floating above it
+        b = pic_bottom(k, s)
+        body += pkpic(k, x, y + 27 - b, s, c)
+        body += f'<path d="M{x-s*0.62},{y+18} Q{x},{y+42} {x+s*0.62},{y+18}" fill="none" stroke="{INK}" stroke-width="2.6"/>'
     return svg._svg(W, cy + s * 0.75 + 6, body)
+
+
+_BOT = {}
+
+
+def pic_bottom(kind, s):
+    """how far below its centre a picture reaches (about), so it can be stood on a line or in a pan."""
+    if kind not in _BOT:
+        try:
+            m = pkpic(kind, 0, 1000, 100)
+        except Exception:
+            m = ""
+        ys = []
+        for t in re.finditer(r'<(circle|ellipse)\b[^>]*>', m):
+            a = dict(re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "cy" in a:
+                ys.append(float(a["cy"]) + float(a.get("ry", a.get("r", 0))))
+        for t in re.finditer(r'<rect\b[^>]*>', m):
+            a = dict(re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "y" in a:
+                ys.append(float(a["y"]) + float(a.get("height", 0)))
+        for t in re.finditer(r'<svg\b[^>]*>', m):
+            a = dict(re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "y" in a:
+                ys.append(float(a["y"]) + float(a.get("height", 0)))
+        for t in re.finditer(r'(?:points|d|y1|y2)="([^"]*)"', m):
+            ys += [float(v) for v in re.findall(r'-?\d+\.?\d*', t.group(1)) if 940 <= float(v) <= 1070]
+        ys = [v for v in ys if 940 <= v <= 1070]
+        _BOT[kind] = (max(ys) - 1000) / 100 if ys else 0.5
+    return _BOT[kind] * s
 
 
 # ---------- numbers ----------
@@ -729,6 +820,15 @@ def hand(n, s=150, col=None, tone=None, side="R"):
     (col is ignored: the old flat hand's color.)"""
     import hands
     return hands.hand_svg(n, tone=tone, side=side, h=s)
+
+
+def np_pic(s):
+    """any picture (an svg string) fitted into the 100 x 100 card the no-pencil board and cards.pdf draw
+    (set_nopencil pics={name: np_pic(...)}): so a "3 balls" card shows 3 balls, as on the slide."""
+    vb = re.search(r'viewBox="([^"]+)"', s).group(1)
+    inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s.strip())
+    return (f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">'
+            f'<svg x="3" y="3" width="94" height="94" viewBox="{vb}">{inner}</svg></svg>')
 
 
 def fiveframe(n, kind="counter", s=70, col=None, ghost=0, write=False):

@@ -22,6 +22,17 @@ def house_sqwin(u=50):
     return pic([P(rect(0, 1.2, 2.2, 1.9), C_SQ), P([(-0.2, 1.2), (2.4, 1.2), (1.1, 0)], RED), P(rect(0.35, 1.6, 0.55, 0.55), "#7cc4f0")], u=u)
 
 
+def dog_pieces(u=55):
+    """all 7 loose pieces of the dog, at the model's size and colors (picture fixes, 4 Dec): body, head, tail and 2 ears
+    (3 triangles), 2 legs, so the dog can really be copied."""
+    d = [pic([it], u=u) for it in dog()]          # body, leg, leg, tail, head, ear, ear
+    return tray_rows(side(d[0], d[4], gap=24), side(d[3], d[5], d[6], gap=24), side(d[1], d[2], gap=40))
+
+
+def tray_rows(*rows):
+    return frame(stack(*rows, gap=16), pad=12, fill="#eef3f7")
+
+
 def dog_nohead(u=60):
     return pic([it for i, it in enumerate(dog()) if i != 4], u=u)
 
@@ -50,7 +61,7 @@ L = dict(
              a="a rectangle (body), a circle (head), triangles (ears and tail), thin rectangles (legs)",
              notes="Point to each part. ASK: 'What shape is the body?' (a rectangle) 'The head?' (a circle) 'The ears?' (triangles) "
                    "ASK: 'Where is the head?' (next to the body, at the top) All say: 'I can see a circle. It is the head.'"),
-        dict(prompt="Copy the dog. Same shapes, same places.", svg=side(MODEL(pic(dog(), u=60)), tray(shp("rect", 90, C_SQ), shp("circle", 60, "#3fae5a"), shp("tri", 50, PUR), shp("tall", 60, BLU)), gap=40),
+        dict(prompt="Copy the dog. Same shapes, same places.", svg=side(MODEL(pic(dog(), u=55)), dog_pieces(u=55), gap=40),
              a="the same dog made with real shapes: each shape in the same place, turned the same way",
              notes="SAY: 'First I put the body.' Place a rectangle. 'Next the head: a circle, at the top, next to the body.' "
                    "Then the legs, ears and tail. Turn the ears: 'I turned the triangle to match.' ASK: 'Is it the same?'"),
