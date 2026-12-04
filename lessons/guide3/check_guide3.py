@@ -59,7 +59,7 @@ def frac_text(h):
     """slide HTML -> plain text, with stacked fractions written n/d and mixed numbers 'w n/d'."""
     h = re.sub(r'<span class="fn">\s*([^<]*?)\s*</span>\s*<span class="fd">\s*([^<]*?)\s*</span>', r" \1/\2 ", h)
     h = re.sub(r"<br\s*/?>", " ", h)
-    t = html.unescape(re.sub(r"<[^>]+>", "", h))
+    t = html.unescape(html.unescape(re.sub(r"<[^>]+>", "", h)))  # some answers are escaped twice (&amp;lt;)
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -174,6 +174,13 @@ def match_one(r, a):
     cn = nums(core)
     if lead_a:
         return None
+    sym_core = re.fullmatch(r"\s*([<>=])\s*", norm(core))
+    if sym_core:
+        return None if sym_core.group(1) in rn else f'the slide answer is "{sym_core.group(1)}"'
+    m_choice = re.fullmatch(r"\s*([a-d])\)?\s*", core.lower())  # "a (b is 4, c is 6)" or "a) 5 tenths"
+    if m_choice and not re.match(r"\s*" + m_choice.group(1) + r"\b", rn):
+        return f'the slide answer is choice "{m_choice.group(1)}"'
+
     if cn:
         if not R:
             return "the slide answer has numbers; LOOK FOR names none"

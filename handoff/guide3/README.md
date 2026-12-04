@@ -61,7 +61,7 @@ Notes:
    - every number in `right` appears in the slide answer;
    - the "core" of the slide answer is the part before the first "(", ". " or "; ". If the core has numbers, `right` names the first or the last number of the core or of the whole answer outside brackets (so "16" passes for "16 (200 ÷ 50 = 4; 4 × 4 = 16)" and "QR 1,149" for "About 1,200, so ... The answer is QR 1,149."). Numbers only in brackets are hints ("the circle (3rd)"): name them or not;
    - answers that start Yes / No / True / False: `right` starts with the same word;
-   - a bare `<`, `>` or `=` answer: `right` contains that sign;
+   - an answer whose core is `<`, `>` or `=`: `right` contains that sign; a core that is a choice letter ("a (b is 4, c is 6)", "a) 5 tenths"): `right` starts with that letter;
    - a core with no numbers: `right` shares a key word with the core ("the letter" for "the letter. The letter is lighter than the hat.").
    - multi-problem slides: `right` lists every badge label in order (`1: ... · 2: ...`) and each part is matched to its own answer.
 3. SAY is one sentence (ends . or !, no ?); ASK is one question ending in ?; `mistake` differs from `right`.
