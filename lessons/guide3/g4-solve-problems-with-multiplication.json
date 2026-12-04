@@ -61,7 +61,7 @@
    "ask": "How far does the plane fly?",
    "look_for": {
     "right": "17,964 miles",
-    "mistake": "Adds 1,497 + 12."
+    "mistake": "Writes 1,509: adds 1,497 + 12 instead of multiplying."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 152 × 18?",
    "look_for": {
     "right": "2,736",
-    "mistake": "Uses 9 + 9: adds the factors."
+    "mistake": "Multiplies by 6, then adds 3: writes 915."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 121 × 12?",
    "look_for": {
     "right": "1,452",
-    "mistake": "Uses × 3 then × 9: adds the factors."
+    "mistake": "Multiplies by 3, then adds 4: writes 367."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many dinners in 5 days?",
    "look_for": {
     "right": "670 dinners",
-    "mistake": "Adds 134 + 5."
+    "mistake": "Writes 139: adds 134 + 5 instead of multiplying."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 235 × 8?",
    "look_for": {
     "right": "1,880",
-    "mistake": "Uses 235 × 6: adds 2 + 4."
+    "mistake": "Multiplies by 2, then adds 4: writes 474."
    }
   },
   {
