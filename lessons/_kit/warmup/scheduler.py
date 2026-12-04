@@ -173,6 +173,10 @@ def homework(slug, level, week=None):
     if len([x for x in this_year if x]) < 3:                 # the first lessons of the year: another Check question
         pc2 = check_card(slug, level, 2, rng('prereq2'))
         if pc2 and (not pc or pc2['prompt'] != pc['prompt'] or pc2['answer'] != pc['answer']): this_year.append(pc2)
+    for k in range(6):                                       # nothing earlier at all (a week 1 enrichment lesson):
+        if len([x for x in this_year if x]) >= 3: break      # one more question on today's lesson
+        t2 = step_item(slug, level, rng(f'today{k + 2}'), 'today')
+        if t2 and all((t2['prompt'], str(t2['answer'])) != (x['prompt'], str(x['answer'])) for x in this_year if x): this_year.append(t2)
     this_year = [x for x in this_year if x][:3]
     warm = warmup(slug, level, week)
     avoid = {c.get('bank') for c in warm['cards'] if c['part'] == 'before'} | {c.get('domain') for c in warm['cards'] if c.get('domain')}
