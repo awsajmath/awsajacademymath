@@ -437,7 +437,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
 .pp-circle{flex-wrap:nowrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
-.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
+.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-chsvg.clk svg{flex:none;width:35mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
@@ -445,6 +445,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
+.pans{margin-top:auto;border-top:0.4mm dashed #999;padding-top:1.2mm;font:400 9pt Lexend,sans-serif;color:#444}
+.pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
 .pkey .pp-choices li.pp-right b{background:#C62828;border-color:#C62828;color:#fff}`;
 
   function printPage(d, F, isKey) {
@@ -467,6 +469,13 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const HINT = { 'This week': 'Show what you learned.', Review: 'Do you remember?' };
     const body = secs.map((S, i) => (S.t ? `<div class="sbar" style="--sc:${esc(S.col || pc)}">${esc(S.t)}${HINT[S.t] ? `<span>${HINT[S.t]}</span>` : ''}</div>` : '') +
       `<div class="grid">${S.items.map(cellOf).join('')}</div>`).join('');
+    // homework (Tim, 4 Dec, decision 7): the answers printed upside down in a small strip at the bottom, to check at home
+    // ("1: 34 · 2: 83 ..."), on the student paper only (the key has them in red already)
+    // a choice: the words or number to circle (a picture: "1st", "2nd"...), a lettered list: its letter
+    const ansText = it => { const ch = Array.isArray(it.choices) ? it.choices : [], i = typeof it.answer === 'number' ? it.answer : -1;
+      if (ch[i] != null) return it.kind === 'circle' ? (isSvg(ch[i]) ? plain(it.paper_answer || String(i + 1)) : plain(ch[i])) : String.fromCharCode(65 + i);
+      const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
+    const strip = A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${F.items.map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pn"></span>`;
     document.title = A.title + (isKey ? ' (key)' : '');
     document.querySelectorAll('link[rel="stylesheet"]').forEach(x => x.remove());      // the slide styles (paper.css) are not for paper
@@ -475,7 +484,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     document.head.appendChild(st);
     document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span></div>` +
-      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}</div><div class="pfoot">${foot}</div></div></div>`;
+      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
     fitPrint();
     window.addEventListener('load', fitPrint);
     (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { fitPrint(); window.__report = { pages: document.querySelectorAll('.page').length }; window.__done = true; });
@@ -503,6 +512,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           const fs = Math.max(0, ...[...fg.querySelectorAll('text')].map(t => parseFloat(t.getAttribute('font-size') || (t.getAttribute('style') || '').replace(/.*font-size:\s*([\d.]+).*/, '$1')) || 0));
           fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0; });
       });
+      const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
+      pg.querySelectorAll('.pp-chsvg').forEach(x => { if (isClock(x.innerHTML)) { x.classList.add('clk'); x.closest('.pp-card').dataset.wide = 1; x.closest('.pp-card').dataset.force = 1; } });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
       printOrig = pagesEl.innerHTML;
     }
@@ -519,10 +530,10 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
       pg.querySelectorAll('.pbody > .grid').forEach(g => {
         const n = g.classList.contains('gf') ? (young ? 3 : 4) : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
-        let run = 0; [...g.children].forEach((c, i, a) => { const full = cols === 2 && !g.classList.contains('gf') && !!c.dataset.wide;   // 3 to a row: wide cards share the row too
+        let run = 0; [...g.children].forEach((c, i, a) => { const full = !g.classList.contains('gf') && (cols === 2 && !!c.dataset.wide || !!c.dataset.force);   // 3 to a row: wide cards share the row too
           c.classList.toggle('full', full); if (full) run = 0; else run++;
           // the last card of a run that leaves a row part-empty takes the rest of the row
-          const end = i === a.length - 1 || cols === 2 && a[i + 1].dataset.wide && !g.classList.contains('gf');
+          const end = i === a.length - 1 || (cols === 2 && a[i + 1].dataset.wide || a[i + 1].dataset.force) && !g.classList.contains('gf');
           c.style.gridColumn = !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
       });
       cs.forEach(c => c.querySelectorAll('.pp-fig').forEach(fg => fg.style.setProperty('--fh', '0px')));
@@ -563,6 +574,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           made.push(pg);
         }
         made.forEach(pg => pagesEl.appendChild(pg));
+        const sa = pg1.querySelector('.pans'); if (sa && made.length) made[made.length - 1].querySelector('.pbody').appendChild(sa);
         const R = [pg1, ...made].map(best);
         return { ok: R.every(r => r.ok), fill: Math.min(...R.map(r => r.need / r.room)) };
       };

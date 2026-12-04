@@ -18,7 +18,7 @@ const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
         c.querySelectorAll('.pp-fig').forEach(fg => { if (fg.getBoundingClientRect().height < 8 * MM) out.missing.push(q); }); });
       out.over = [...new Set(out.over)]; out.missing = [...new Set(out.missing)];
       const pgs = [...document.querySelectorAll('.page')]; out.pages = pgs.length; out.blank = []; out.thin = [];
-      pgs.forEach((pg, i) => { const pb = pg.querySelector('.pbody'), r = pb.getBoundingClientRect(), kids = [...pb.children].map(k => k.getBoundingClientRect());
+      pgs.forEach((pg, i) => { const pb = pg.querySelector('.pbody'), r = pb.getBoundingClientRect(), kids = [...pb.children].filter(k => !k.matches('.pans')).map(k => k.getBoundingClientRect());   // the homework answer strip sits at the bottom on purpose
         if (kids.length && kids[0].top - r.top > 8 * MM) out.blank.push('p' + (i + 1) + ' top');
         kids.forEach((k, j) => { if (j && k.top - kids[j - 1].bottom > 8 * MM) out.blank.push('p' + (i + 1) + ' gap'); });
         const used = kids.length ? kids[kids.length - 1].bottom - kids[0].top : 0;
