@@ -484,7 +484,7 @@ html.aplus[data-theme="dark"] #fbm .fbscope button.on{background:#5b9be6;color:#
 html.aplus[data-theme="dark"] #fbm .row button{background:#2a3340;color:#e9eef4;border-color:#5d6d80}
 html.aplus[data-theme="dark"] #fbm .row button.go{background:#5b9be6;color:#0d1520;border-color:#5b9be6}
 html.aplus[data-theme="dark"] #fbm .msg.err{color:#ef8a7c}html.aplus[data-theme="dark"] #fbm .fbwait{color:#f2b36b}
-/* fill PILOT (?fill=1; player.js fillSlide): problems grow to the usable area and are centered; off unless body.fill */
+/* slide fill (player.js fillSlide; ON by default, off with ?fill=0): problems grow to the usable area and are centered; rules apply under body.fill */
 body.fill .fillarea{position:absolute;bottom:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:visible}
 body.fill .fillin{flex:none;text-align:center}
 body.fill .fillin > *:first-child{margin-top:0!important}body.fill .fillin > *:last-child{margin-bottom:0!important}

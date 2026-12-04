@@ -236,12 +236,12 @@
       k *= Math.max(0.6, Math.min(maxH() / box.scrollHeight, maxW() / box.scrollWidth, 0.98)); w.style.zoom = k;
     }
   }
-  /* ---------- fill PILOT (Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"): OFF unless the page is opened with ?fill=1
-     (or #fill=1, or body.fill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x for an instruction, 2.5x for a problem line, 3x for a picture) and is
+  /* ---------- slide fill (Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"; approved after the pilot): ON by default; off with
+     ?fill=0 (or #...&fill=0, or body.nofill). The problem grows UP to the usable area under the bar (slide margins kept, at most 2x for an instruction, 2.5x for a problem line, 3x for a picture) and is
      centered, the mirror of the shrink-to-fit below; on grid slides (warm-up, check, exit) each problem grows and is centered
      in its own box; a prompt-only problem ("Draw ...", "Explain ...") shows its prompt large over its work space (grid paper for numbers, blank for drawing; no label).
-     It shrinks too (never below 0.35x), so nothing is cut off. Off: nothing here runs and the slides are as before. */
-  const FILL = /[?&#]fill=1\b/.test(location.search + location.hash) || document.body.classList.contains('fill');
+     It shrinks too (never below 0.35x), so nothing is cut off. Off: nothing here runs and the slides are as they were before. */
+  const FILL = !/[?&#]fill=0\b/.test(location.search + location.hash) && !document.body.classList.contains('nofill');
   if (FILL) document.body.classList.add('fill');
   // growth caps: an instruction ("Write <, > or =.") 2x, a problem line ("153 ☐ 160") 2.5x, a picture 3x (a very sparse slide)
   const FILL_MAX = 3, FILL_LINE = 2.5, FILL_TEXT = 2, FILL_MIN = 0.35;

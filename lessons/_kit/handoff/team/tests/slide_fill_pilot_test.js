@@ -1,11 +1,11 @@
-// Fill PILOT (?fill=1, player.js fillSlide; Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"): checks and screenshots.
+// Slide fill (ON by default, off with fill=0; player.js fillSlide; Tim, 4 Dec, SPED_ELL_DECISIONS "Slide size fix"): checks and screenshots.
 //   node lessons/_kit/handoff/team/tests/slide_fill_pilot_test.js [PORT] [--lessons=a,b] [--per-grade=N] [--shots=<dir>]
 // No PORT: the lessons are opened from disk (file://), no server needed.
 // For each lesson (default: the 7 pilot lessons, one per grade; --per-grade=N adds N more per grade, spread across the list),
-// at 1366 x 768 and 1920 x 1080, every slide, with ?fill=1:
+// at 1366 x 768 and 1920 x 1080, every slide, with the default (fill on):
 //  - nothing is cut off or covered: the content (text, pictures, answer boxes) is inside the slide (0..1600 x 0..900), below
 //    the bar, and on grid slides inside its own box; the prompt-only work box is inside the slide
-//  - the switch: without fill=1 no slide has a .fillarea (the live site is unchanged)
+//  - the switch: with fill=0 no slide has a .fillarea (the slides as they were)
 // --shots=<dir>: before / after screenshots (1366 x 768, guide closed): every G2 Compare numbers to 1,000 slide, 2 per other lesson.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -38,7 +38,7 @@ async function page(b, W, H) {
 }
 async function open(p, L, n, fill) {
   await p.goto('about:blank');
-  await p.goto(`${BASE}lessons/${L}/index.html#slide=${n}${fill ? '&fill=1' : ''}`, { waitUntil: 'load' });
+  await p.goto(`${BASE}lessons/${L}/index.html#slide=${n}${fill ? '' : '&fill=0'}`, { waitUntil: 'load' });   // fill is the default
   await p.waitForTimeout(500);
   await p.evaluate(() => document.fonts && document.fonts.ready);
   await p.waitForTimeout(150);
@@ -118,8 +118,8 @@ async function run() {
       }
       ok(!p.errs.length, `${W} ${L}: page errors ${p.errs.slice(0, 2).join(' | ')}`); p.errs = [];
       if (W === 1366) console.log(`  ${L}: ${n} slides, slide zoom ${Math.min(...grow)}..${Math.max(...grow)}`);
-      // the switch: off without fill=1
-      if (W === 1366) { await open(p, L, 2, false); ok(await p.evaluate(() => !document.querySelector('.fillarea') && !document.body.classList.contains('fill')), `${L}: fill off without ?fill=1`); }
+      // the switch: off with fill=0
+      if (W === 1366) { await open(p, L, 2, false); ok(await p.evaluate(() => !document.querySelector('.fillarea') && !document.body.classList.contains('fill')), `${L}: fill off with fill=0`); }
     }
   }
   await b.close();
