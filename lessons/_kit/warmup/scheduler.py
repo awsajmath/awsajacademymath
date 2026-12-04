@@ -108,12 +108,12 @@ def check_card(slug, level, which, rng):
     return step_item(ps, level, rng, 'prereq') if ps else None
 
 
-def warmup(slug, level, week=None, day=2, fluency_level=None):
+def warmup(slug, level, week=None, day=None, fluency_level=None):
     r = C.row(slug); g = r['grade']
     week = week or r['week'] or 1
     rng = lambda part: random.Random(f'{slug}|warm|{level}|{part}')
     sup = level == 'Support'
-    facts = F.quick_facts(g, week, day, sup, level=fluency_level, seed=slug)
+    facts = F.quick_facts(g, week, C.day_of(slug) if day is None else day, sup, level=fluency_level, paper='warm')
     cards = []
     rs = recent_step(slug)
     if rs: cards.append(step_item(rs, level, rng('recent'), 'recent'))
@@ -143,7 +143,7 @@ def homework(slug, level, week=None):
     rng = lambda part: random.Random(f'{slug}|home|{level}|{part}')
     sup = level == 'Support'
     small = g in ('PK', 'K')
-    facts = F.quick_facts(g, week, 4, sup, n=(4 if sup else 6) if small else (6 if sup else 8), seed=slug + 'hw')
+    facts = F.quick_facts(g, week, C.day_of(slug), sup, paper='home')
     this_year = [step_item(slug, level, rng('today'), 'today')]
     rs = recent_step(slug)
     if rs: this_year.append(step_item(rs, level, rng('recent'), 'recent'))

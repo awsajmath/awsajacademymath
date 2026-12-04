@@ -55,7 +55,8 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .n{position:absolute;left:2mm;top:2mm;display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:BLUE;color:#fff;font-weight:700;font-size:13.5px;align-items:center;justify-content:center}
 .row .n{width:5.6mm;height:5.6mm;font-size:11.5px;left:1.3mm;top:1.3mm}
 .q{font-size:21px;line-height:1.25;min-height:7mm}
-.fact{white-space:nowrap;margin:0 0 1.5mm;text-align:center}
+.fact{margin:0 0 1.5mm;text-align:center;line-height:1.2;overflow-wrap:normal}
+.mbox{display:inline-block;width:.9em;height:.9em;border:2px solid #222;border-radius:2px;vertical-align:-.1em}
 .vis{display:flex;justify-content:center;align-items:center;margin:2mm 0;flex:1}
 .vis svg{max-width:100%;height:auto}
 .fillg{flex:1;grid-auto-rows:minmax(0,1fr);min-height:0}
@@ -189,6 +190,8 @@ def fact_html(f, size):
         return f'{a} ÷ {b} ='
     if form == 'seq':
         return esc(e)
+    if form == 'mental':                       # printed as written: the box may sit inside the sentence
+        return esc(e).replace('□', '<span class="mbox"></span>')
     return esc(e) + ' ='
 
 
@@ -196,7 +199,8 @@ def row_sizes(facts, size, card_mm):
     """One box size and one font size for the whole row (all facts in a row look the same)."""
     bx = min([size] + [(card_mm - 3) / max(ndig(f['answer']), 1) for f in facts])
     lens = [len(re.sub(r'<[^>]+>', '', fact_html(f, bx) or '')) for f in facts if f.get('form') != 'div-bracket']
-    fs = min([24] + [int(card_mm * 3.6 / max(4, L * .52)) for L in lens if L])
+    # one font for the row; long sentences wrap onto 2 lines rather than shrink below 14 pt (19 px)
+    fs = max(19, min([24] + [int(card_mm * 3.6 / max(4, min(L, 11) * .52)) for L in lens if L]))
     return bx, fs
 
 
@@ -506,14 +510,16 @@ def _fact_item(n, f, slug, kind):
         display = {'div-sign': 'sign', 'div-bar': 'fraction-bar', 'div-bracket': 'long-division-bracket'}[form]
     elif form == 'count':
         prompt, display = 'How many?', 'picture'
+    elif form == 'mental':
+        prompt, display = e.replace('□', '___'), 'sentence'
     else:
         prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'
     it = {'id': f'{slug}-{kind}-f{n}', 'n': n, 'prompt': prompt, 'kind': 'number', 'boxes': ndig(f['answer']),
           'display': display, 'read_aloud': f'Say: "{prompt.replace("=", "equals").replace("÷", "divided by").replace("×", "times")}"',
-          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'},
+          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': prompt if '___' in prompt else None,
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
-    st = STEPS.steps_fact(f)
+    st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
     it['steps'] = STEPS.as_strings(st); it['steps_detail'] = st
     return it
 

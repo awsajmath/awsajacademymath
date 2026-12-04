@@ -242,56 +242,226 @@ def _key(f):
     return (e, f['answer'])
 
 
-def quick_facts(grade, week, day=1, support=False, n=None, level=None, seed=''):
-    """The Quick facts row for a school week and day (Tim, 4 Dec). level: a lower grade's sequence set by the teacher.
-    ONE coherent step: the class's current step (already taught: Monday uses last week's step) gives most of the row
-    (Core 4 of 6, Support 3 of 4; Homework 6 of 8, 4 of 6), plus a little spaced review from at most 2 EARLIER steps of the
-    same sequence (1 week back, then an older one). Never a step not yet reached; never a repeat or a turn-around pair
-    (6 + 4 and 4 + 6) in one row. G4 and G5 start from the beginning, so they never borrow last year's (G3) facts.
-    G4 and G5 division facts cycle through the three forms: ÷ sign, fraction bar, long division bracket."""
-    g = level or grade
-    n = n or (4 if support else 6)
-    rng = random.Random(f'{g}|{week}|{day}|{support}|{seed}')
-    week_now = week if day > 1 else max(1, week - 1)
-    cur = stage_at(g, week_now)
-    done = [s for s in stages(g) if s['w1'] < cur['w0'] and s['kind'] != 'revisit']      # steps before the current one
-    pg = prev_grade(g)
-    if not done and pg and g not in ('G4', 'G5'):
-        done = [s for s in stages(pg) if s['kind'] != 'revisit'][-2:]                  # week 1 to 3: last year's end
-    if cur['kind'] == 'revisit':          # revisit circuit: everything learned this year, 2 or 3 steps a day
-        pool = [s for s in stages(g) if s['kind'] != 'revisit']
-        k = rng.randint(0, len(pool) - 1)
-        picks = [pool[k], pool[(k + len(pool) // 2) % len(pool)]]
-        plan = [picks[i % 2] for i in range(n)]
-    else:
-        n_sp = 0 if not done else (1 if support else 2 if n <= 6 else 2)
-        spaced = []
-        if done:
-            spaced.append(done[-1])                                     # the step just before
-            older = [s for s in done[:-1]]
-            if older: spaced.append(older[(week_now + day) % len(older)])  # one older step, rotating
-        plan = [cur] * (n - n_sp) + [spaced[i % len(spaced)] for i in range(n_sp)]
-    out, seen, forms = [], set(), ['sign', 'bar', 'bracket']
-    fi = 0
-    backups = list(reversed(done)) + [cur]
-    for st in plan:
-        f = None
-        for cand in [st] + [b for b in backups if b is not st]:      # a small step can run out of new facts:
-            for _ in range(25):                                      # then use an earlier step, never a repeat
-                g_ = fact(cand, rng, support)
-                if _key(g_) not in seen: f = g_; st = cand; break
-            if f: break
-        if not f: continue
-        seen.add(_key(f))
-        if f.get('form', '').startswith('div') and st['p'].get('forms3'):
-            f['form'] = 'div-' + forms[fi % 3]; fi += 1
-        if not support and f.get('form') != 'count': f['pic'] = None     # Core: numbers only
-        f['stage'] = st['id']; f['stage_name'] = st['name']; f['src'] = st['src']
-        f['role'] = 'current step' if st is cur and cur['kind'] != 'revisit' else ('revisit' if cur['kind'] == 'revisit' else 'spaced review')
-        out.append(f)
-    # current step first, then the spaced review (the row reads as one step)
-    out.sort(key=lambda f: f['role'] != 'current step')
+# ---------------------------------------------------------------- the interleaved, spaced plan (Tim, 4 Dec, update)
+# "Don't do addition and subtraction first; mix it up, as it should be in all the grades, using best practice."
+# Every row MIXES, from week 1: about half fluency facts from the grade's strands, run IN PARALLEL (plus: addition and
+# subtraction facts; times: the grade's times-table and division facts), each strand keeping the order of its steps in SS
+# above; and about half rotating mental number skills (mental.py, MIXED_SKILLS.md). New facts come in small sets (the
+# current step of each strand); earlier steps come back on expanding gaps (1, 2, 4, 8, 16 weeks); times-table steps are
+# DECKS that are dealt in order, so every fact of the step is reached, and from week END on the review deals the facts
+# not yet seen first. Changes from the block sequence: the steps of each strand are spread over weeks 1 to END (the
+# order kept); the revisit weeks are replaced by spaced review all year; G3 gets a plus strand (G2's mental addition and
+# subtraction steps); ×1 joins the all-tables steps so the full 1 × 1 to 12 × 12 set is reached.
+import functools
+
+END = 30                                   # every strand's steps are introduced by this week; then spaced review only
+TIMES = {'mul', 'div', 'x10', 'related', 'm2x1', 'skip'}
+G3_PLUS = [(0, 0, 'through10s', {}, 'Add and subtract through 10s (G2 step)', 'Bee Y3 S2·B3 to B4'),
+           (0, 0, 'comp100', {}, 'Bonds and complements to 100 (G2 step)', 'Bee Y3 S3·B1 to B2'),
+           (0, 0, 'addtens', {}, 'Add and subtract 10s (G2 step)', 'Bee Y3 S2·B2')]
+GAPS = [1, 2, 4, 8, 16]
+PAPERS = {('warm', False): 6, ('warm', True): 4, ('home', False): 8, ('home', True): 6}
+
+
+def _small(g): return g in ('PK', 'K')
+
+
+def paper_n(g, paper, support):
+    if paper == 'home' and _small(g): return 4 if support else 6
+    return PAPERS[(paper, support)]
+
+
+@functools.lru_cache(None)
+def strands(g):
+    """{'plus': [stage...], 'times': [stage...]}, each stage with its window (w0, w1) spread over weeks 1..END."""
+    st = [s for s in stages(g) if s['kind'] != 'revisit']
+    out = {'plus': [s for s in st if s['kind'] not in TIMES], 'times': [s for s in st if s['kind'] in TIMES]}
+    if g == 'G3':
+        out['plus'] = [dict(id=f'G3-p{i + 1}', grade='G3', w0=0, w1=0, kind=k, p=p, name=n, src=src)
+                       for i, (_, _, k, p, n, src) in enumerate(G3_PLUS)]
+    for k, L in list(out.items()):
+        if not L: del out[k]; continue
+        lens = [max(1, s['w1'] - s['w0'] + 1) for s in L]
+        tot, acc = sum(lens), 0
+        for s, n in zip(L, lens):
+            s = s; s['w0'] = 1 + round(acc * END / tot); acc += n; s['w1'] = max(s['w0'], round(acc * END / tot))
     return out
+
+
+def _tables(s):
+    t = list(s['p'].get('t', []))
+    if set(range(2, 13)) <= set(t): t = [1] + t                 # the all-tables steps include ×1
+    return t
+
+
+@functools.lru_cache(None)
+def deck(g, sid, support):
+    """Every fact of a times-table step, in a fixed shuffled order (× and its ÷ when the step has division)."""
+    s = next(x for L in strands(g).values() for x in L if x['id'] == sid)
+    if s['kind'] not in ('mul', 'div'): return None
+    ns = range(1, 13) if g in ('G3', 'G4', 'G5') else range(2, 11)
+    tabs = _tables(s)
+    if support: tabs = [t for t in tabs if t in (1, 2, 5, 10)] or tabs[:2]; ns = range(1, 6) if not g in ('G4', 'G5') else range(1, 11)
+    out = []
+    for t in tabs:
+        for n in ns:
+            if s['kind'] == 'mul' or '×' in s['name']: out.append(('x', n, t))
+            if s['kind'] == 'div' or s['p'].get('div'): out.append(('d', t * n, t))
+            if t == 1 and s['kind'] == 'div' and ('x', n, t) not in out: out.append(('x', n, t))
+    rng = random.Random(f'deck|{g}|{sid}|{support}')
+    rng.shuffle(out)
+    return out
+
+
+def _deal(f, s, forms_i):
+    k = f[0]
+    if k == 'x':
+        n, t = f[1], f[2]
+        return dict(expr=f'{n} × {t}' if (n + t) % 2 else f'{t} × {n}', answer=str(n * t), pic=None, form='', key=('×',) + tuple(sorted((n, t))))
+    a, b = f[1], f[2]
+    form = 'div-' + ('sign', 'bar', 'bracket')[forms_i % 3] if s['p'].get('forms3') else 'div-sign'
+    return dict(expr=(a, b), answer=str(a // b), pic=None, form=form, key=('÷', a, b))
+
+
+def _now(s, week):
+    return s['w0'] <= week <= s['w1']
+
+
+def current(g, strand, week):
+    L = strands(g)[strand]
+    cur = [s for s in L if s['w0'] <= week] or L[:1]
+    return cur[-1]
+
+
+def done(g, strand, week):
+    c = current(g, strand, week)
+    return [s for s in strands(g)[strand] if s['w1'] < c['w0'] or (s is not c and s['w0'] < c['w0'])]
+
+
+@functools.lru_cache(None)
+def year_plan(g, support):
+    """Every school day's rows, dealt in order so the decks advance: {(week, day, paper): [fact, ...]}."""
+    from . import mental as M
+    ptr, seen, plan, fi, times = {}, set(), {}, [0], {}
+    names = list(strands(g))
+    for week in range(1, 40):
+        for day in range(1, 6):
+            wk = week if day > 1 else max(1, week - 1)         # Monday: last week's step is "current"
+            for paper in ('warm', 'home'):
+                n = paper_n(g, paper, support)
+                nf = n - n // 2
+                rng = random.Random(f'plan|{g}|{week}|{day}|{paper}|{support}')
+                # fluency slots: the current step of each strand, then spaced review on expanding gaps
+                slots = []
+                for i in range(nf):
+                    st = names[(i + day + week) % len(names)]
+                    if i < len(names) and wk <= END: slots.append(('cur', st))
+                    else: slots.append(('rev', st))
+                facts, keys = [], set()
+                for kind, st in slots:
+                    if kind == 'cur':
+                        s = current(g, st, wk)
+                    else:
+                        older = done(g, st, wk) or [current(g, st, wk)]
+                        if wk > END:                        # the review deals what is not yet seen, first
+                            older = sorted(strands(g)[st], key=lambda x: -sum(1 for f in (deck(g, x['id'], support) or []) if ('×',) + tuple(sorted(f[1:])) not in seen and ('÷',) + f[1:] not in seen))
+                            s = older[0] if rng.random() < .7 else rng.choice(strands(g)[st])
+                        else:
+                            gap = GAPS[(week + day + len(facts)) % len(GAPS)]
+                            back = [x for x in older if x['w1'] <= wk - gap] or older
+                            s = back[-1]
+                    f = None
+                    D = deck(g, s['id'], support)
+                    for _ in range(40):
+                        if D:                                   # deal the next fact not seen yet (else go round again)
+                            k = ptr.get(s['id'], 0)              # the least-seen fact, from the deck's place on
+                            ck = lambda c: ('×',) + tuple(sorted(c[1:])) if c[0] == 'x' else ('÷',) + c[1:]
+                            step = min((st_ for st_ in range(len(D)) if ck(D[(k + st_) % len(D)]) not in keys),
+                                       key=lambda st_: (times.get(ck(D[(k + st_) % len(D)]), 0), st_), default=0)
+                            ptr[s['id']] = k + step + 1
+                            f = _deal(D[(k + step) % len(D)], s, fi[0])
+                        else:
+                            f = fact(s, rng, support); f['key'] = _key(f)
+                        if f['key'] not in keys: break
+                    if f['key'] in keys: continue
+                    if f.get('form', '').startswith('div') and s['p'].get('forms3'): fi[0] += 1
+                    keys.add(f['key']); seen.add(f['key']); times[f['key']] = times.get(f['key'], 0) + 1
+                    if not support and f.get('form') != 'count': f['pic'] = None
+                    f.update(stage=s['id'], stage_name=s['name'], src=s['src'], strand=st,
+                             role='current step' if kind == 'cur' else 'spaced review')
+                    facts.append(f)
+                # mental slots: the week's group of skills, rotating
+                grp = M.skill_group(g, week)
+                ment = []
+                for j in range(n - len(facts)):
+                    sk = grp[(day + j + (paper == 'home')) % len(grp)]
+                    for _ in range(20):
+                        m = M.make(sk, g, random.Random(f'm|{g}|{week}|{day}|{paper}|{j}|{support}|{_}'), support)
+                        if m['answer'] not in [x['answer'] for x in ment] and m['expr'] not in [x['expr'] for x in ment]: break
+                    if not support: m['pic'] = None if m.get('form') != 'count' else m['pic']
+                    m.update(stage=f'{g}-m-{sk}', stage_name=dict(M.SKILLS[g])[sk], src='mental skills (MIXED_SKILLS.md)',
+                             strand='mental', role='mental skill', key=('m', m['expr']))
+                    ment.append(m)
+                row = []                                        # alternate: fact, mental, fact, mental ...
+                for i in range(max(len(facts), len(ment))):
+                    if i < len(facts): row.append(facts[i])
+                    if i < len(ment): row.append(ment[i])
+                plan[(week, day, paper)] = row[:n]
+    return plan
+
+
+def quick_facts(grade, week, day=1, support=False, n=None, level=None, seed='', paper=None):
+    """The Quick facts row (paper 'warm') or homework Facts (paper 'home') for a school week and day. level: a lower
+    grade's sequence set by the teacher. n: kept for the old call shape; the plan's sizes are the decided ones."""
+    g = level or grade
+    paper = paper or ('home' if n and n >= 6 and n != paper_n(g, 'warm', support) or (n and _small(g) and day == 4) else 'warm')
+    week = max(1, min(39, int(week))); day = max(1, min(5, int(day)))
+    import copy
+    return copy.deepcopy(year_plan(g, support)[(week, day, paper)])
+
+
+def coverage(g, support=False):
+    """Which ×/÷ facts and mental skills the year's Core rows reach, and how often."""
+    from collections import Counter
+    from . import mental as M
+    P = year_plan(g, support)
+    c, msk, last_seen, gaps = Counter(), Counter(), {}, Counter()
+    for (w, d, paper), row in sorted(P.items()):
+        for f in row:
+            c[f['key']] += 1
+            if f['strand'] == 'mental':
+                msk[f['skill']] += 1
+                if f['skill'] in last_seen: gaps[f['skill']] = max(gaps[f['skill']], w - last_seen[f['skill']])
+                last_seen[f['skill']] = w
+    mul = {(a, b): c[('×', a, b)] for a in range(1, 13) for b in range(a, 13)}
+    div = {(a * b, a): c[('÷', a * b, a)] for a in range(1, 13) for b in range(1, 13)}
+    return mul, div, msk, gaps
+
+
+def coverage_report():
+    lines = ['| Grade | × facts reached (of 78: 1×1 to 12×12) | min / median times seen | ÷ facts reached (of 144) | mental skills: times seen (longest gap in weeks) |',
+             '|---|---|---|---|---|']
+    for g in GRADES:
+        mul, div, msk, gaps = coverage(g)
+        got = sorted(v for v in mul.values() if v)
+        miss = [f'{a}×{b}' for (a, b), v in mul.items() if not v]
+        dgot = sum(1 for v in div.values() if v)
+        lines.append(f'| {g} | {len(got)}' + (f' (missing {", ".join(miss[:12])}{" …" if len(miss) > 12 else ""})' if miss and len(got) else '') +
+                     f' | {got[0] if got else 0} / {got[len(got) // 2] if got else 0} | {dgot} | ' +
+                     ', '.join(f'{k} {v} ({gaps[k]})' for k, v in sorted(msk.items())) + ' |')
+    return '\n'.join(lines)
+
+
+def week_mix(g, weeks=range(1, 40)):
+    """The week-by-week mix for a grade: the current step of each strand and the week's mental skills."""
+    from . import mental as M
+    rows = ['| Week | ' + ' | '.join(strands(g)) + ' | mental skills | sample Quick facts row (Core, Wednesday) |', '|---' * (len(strands(g)) + 3) + '|']
+    for w in weeks:
+        cur = [current(g, st, w)['name'] if w <= END else 'spaced review (unseen facts first)' for st in strands(g)]
+        row = year_plan(g, False)[(w, 3, 'warm')]
+        ex = ' · '.join((f['expr'] if isinstance(f['expr'], str) else f'{f["expr"][0]} ÷ {f["expr"][1]} ({f["form"][4:]})') for f in row)
+        rows.append(f'| {w} | ' + ' | '.join(cur) + ' | ' + ', '.join(dict(M.SKILLS[g])[s] for s in M.skill_group(g, w)) + f' | {ex} |')
+    return '\n'.join(rows)
 
 
 def write_json():
@@ -304,6 +474,11 @@ def write_json():
 
 
 if __name__ == '__main__':
+    import sys
+    if '--coverage' in sys.argv:
+        print(coverage_report()); sys.exit(0)
+    if '--mix' in sys.argv:
+        print(week_mix(sys.argv[sys.argv.index('--mix') + 1])); sys.exit(0)
     print(write_json())
     for g in GRADES:
         for sup in (False, True):

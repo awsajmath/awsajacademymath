@@ -138,6 +138,18 @@ def rows():
 def row(slug): return rows()[slug]
 
 
+@lru_cache(None)
+def day_of(slug):
+    """The lesson's school day in its Standard week (1 to 5, by its place in the week); off the calendar: Wednesday."""
+    r = rows()[slug]
+    if not r['on_calendar']: return 3
+    pos = D.positions().get(slug, {})
+    wk, order = pos.get('standard') or next(iter(pos.values()))
+    tr = 'standard' if 'standard' in pos else next(iter(pos))
+    same = sorted(o for w, o, s, _ in D.calendars()[r['grade']][tr] if w == wk)
+    return min(5, same.index(order) + 1) if order in same else 3
+
+
 def lesson_checks(slug):
     return checks().get(row(slug)['id']) or []
 

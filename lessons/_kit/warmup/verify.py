@@ -36,8 +36,35 @@ def num(s):
     return Fraction(s)
 
 
+def chk_eval(src):
+    """Work out a mental item's chk: + - * / on numbers, cmp(a, b) -> '<' '>' '=', rnd(v, to) (half up),
+    frac(n, d), words(n) -> n after checking the printed words spell n. Nothing else is allowed."""
+    import ast, operator as op
+    ops = {ast.Add: op.add, ast.Sub: op.sub, ast.Mult: op.mul, ast.Div: op.truediv, ast.USub: op.neg}
+    def ev(n):
+        if isinstance(n, ast.Expression): return ev(n.body)
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)): return Fraction(str(n.value))
+        if isinstance(n, ast.BinOp) and type(n.op) in ops: return ops[type(n.op)](ev(n.left), ev(n.right))
+        if isinstance(n, ast.UnaryOp) and type(n.op) in ops: return ops[type(n.op)](ev(n.operand))
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name):
+            a = [ev(x) for x in n.args]
+            if n.func.id == 'cmp': return '<' if a[0] < a[1] else '>' if a[0] > a[1] else '='
+            if n.func.id == 'rnd':
+                q = a[0] / a[1]; return (q.numerator * 2 + q.denominator) // (2 * q.denominator) * a[1]
+            if n.func.id == 'frac': return a[0] / a[1]
+            if n.func.id == 'words': return a[0]
+        raise ValueError(ast.dump(n))
+    return ev(ast.parse(src, mode='eval'))
+
+
 def fact_answer(f):
     e, form = f['expr'], f.get('form', '')
+    if 'chk' in f:
+        v = chk_eval(f['chk'])
+        if f['chk'].startswith('words('):
+            from .cpv_words import words
+            if words(int(v)) not in e: raise ValueError('the words do not spell the answer')
+        return v
     if form == 'count': return Fraction(f['pic'][1])
     if isinstance(e, (tuple, list)): return Fraction(e[0]) / Fraction(e[1])
     if form == 'seq':
@@ -119,7 +146,8 @@ def run(slugs):
                 cnt['papers'] += 1
                 for i, f in enumerate(P['facts']):
                     try:
-                        ok = fact_answer(f) == num(f['answer'])
+                        v = fact_answer(f)
+                        ok = v == f['answer'] if isinstance(v, str) else v == num(f['answer'])
                     except Exception as e:
                         ok = False
                     cnt['facts'] += 1
