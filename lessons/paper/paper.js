@@ -177,7 +177,9 @@
   // a choice may be words, marked-up words or a drawing (the warm-up builder writes <span> and <svg> choices)
   const plain = x => String(x == null ? '' : x).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
   const isSvg = x => /^\s*<svg[\s>]/i.test(String(x || ''));
-  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : esc(plain(x)));
+  // a stacked fraction choice (data-fr="3/4" or "1 3/4", warm-up banks): drawn with its bar, from the numbers only
+  const frFace = x => { const m = /data-fr="(?:(\d+) )?(\d+)\/(\d+)"/.exec(x); return m && `<span class="pp-fr">${m[1] ? esc(m[1]) : ''}<span class="frac"><i>${esc(m[2])}</i><u>${esc(m[3])}</u></span></span>`; };
+  const chFace = x => (isSvg(x) ? `<span class="pp-chsvg">${x}</span>` : frFace(x) || esc(plain(x)));
   // the right choice: an index (warm-up builder) or the choice's words
   const rightIx = o => typeof o.answer === 'number' ? o.answer : o.choices.findIndex(c => plain(c).toLowerCase() === String(o.answer).toLowerCase());
   // the key's steps: the builder's own steps, else the parts of answer_full (no invented working), then the answer
