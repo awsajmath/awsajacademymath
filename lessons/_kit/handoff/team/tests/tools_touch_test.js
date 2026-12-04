@@ -184,7 +184,7 @@ async function load(b) {
       const back = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) === loadedState;
       const eye = c.v.bar.querySelector('[data-t="eye"]'); let shownAns = null;
       if (eye && !eye.hidden) { eye.click(); await sleep(120); shownAns = sh(); c.v.bar.querySelector('[data-t="reset"]').click(); await sleep(60); }
-      return { opened, loaded, moved, back, shownAns, bars: c.s.m ? c.s.m.map(m => m.d) : null, hasShows: !!c.def.shows };
+      return { opened, loaded, moved, back, shownAns, bars: Array.isArray(c.s.m) ? c.s.m.map(m => m.d) : null, hasShows: !!c.def.shows };
     }, [k, C, r.cfg, giv, ans]);
     const tag = `${k} ${r.lesson} ${r.problem_key}`;
     // a fraction on show shows its numerator and denominator too (1/2 shows 1 and 2)
@@ -225,7 +225,7 @@ async function steps(b) {
         out.all = !!c.s.all;
         const play = c.v.bar.querySelector('[data-t="play"]'); out.play = !!play && !play.hidden && getComputedStyle(play).display !== 'none';
         out.playing = !!(c.stp && c.stp.play);
-        const i0 = c.stp ? c.stp.i : -1; await sleep(4400); out.moved = c.stp ? c.stp.i !== i0 : false;
+        const i0 = c.stp ? c.stp.i : -1; out.moved = false; for (let t = 0; t < 22; t++) { await sleep(200); if (c.stp && c.stp.i !== i0) out.moved = true; }
         c.v.bar.querySelector('[data-t="reset"]').click(); await sleep(60);
         out.stopped = !c.stp; return out;
       }, [k, C, probs[k]]);
