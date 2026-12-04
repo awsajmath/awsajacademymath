@@ -59,8 +59,8 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 
 ## G1
 
-- Lessons done: 43 / 128. Slides written: 953.
-- Checker (`--grade g1`): 43 lessons, 953 slides checked: 0 failures
+- Lessons done: 51 / 128. Slides written: 1121.
+- Checker (`--grade g1`): 51 lessons, 1121 slides checked: 0 failures
 - Odd things found so far (lessons not changed; for Tim):
   - Some slides use non-Qatar names (Max, Rosie, Sam, Jack, Kim, Alex). The lines use the slide's own names.
 
