@@ -189,3 +189,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 ## Picture fixes (Tim, 4 Dec)
 - The picture audit is done (3,546 rows; branch picture-audit-all). Fix now, grade by grade, PK4 first. Any picture where you can't tell what the object is counts as misleading. Order: wrong, then misleading, then cosmetic. Every picture must be clearly recognizable, named in the words, and show the math (e.g. objects on a balance for heavier and lighter; no third figure between the choices). Before/after screenshots after each grade. Session: picture audits (session_013pHDnM4DJcYiH5ifWqzeCt), branch picture-fixes.
 - Commas in joined boxes (Tim, 4 Dec): as big as the decimal circles. Each comma is bold, at least 40% of the digit height, on the baseline between digit spaces, on paper, keys and slides.
+
+## Simplify (Tim, 4 Dec; mockups in handoff/simplify/)
+- 1. Today card: home opens on Today + This week, for BOTH the grade-level pathway and the intervention pathway. Pacing is saved for each. The teacher's setup also saves which assessments are included or not: strand, unit, intervention, weekly quiz, CCSS domain assessments. Today/This week then shows only the included ones.
