@@ -350,8 +350,62 @@ async function catchUp(b) {
   await noErr(p, 'exit mark'); await ctx.close();
 }
 
+// the intervention group of a grade level class (Tim, 4 Dec, B2): one line, a dot per day, assessment day red
+async function groupLine(b) {
+  const SHOT = process.env.HOME_SHOTS;
+  const G = Object.assign({}, CLASS, { iv: { strand: '' }, teach: 'group', ivg: { 'counting-place-value': { lv: 'G2', pre: false } } });
+  const read = p => p.evaluate(() => { const g = document.querySelector('#maGroup'); if (!g) return null;
+    return { text: g.querySelector('.hm-gline').innerText, lag: +g.dataset.lag, unit: g.dataset.groupUnit, dots: [...g.querySelectorAll('[data-dot]')].map(d => d.dataset.dot + (d.classList.contains('d') ? 'd' : '') + (d.classList.contains('c') ? 'c' : '')), open: !!g.querySelector('[data-group-catchup]') }; });
+  // on track: Tuesday 8 December
+  let { ctx, p } = await withClass(b, G, '2026-12-08T08:00:00');
+  await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
+  let R = await read(p);
+  ok(R && /Grade 2 Intervention: day 4 of 6\. Assessment Tue 15 Dec\. Back with the class Wed 16 Dec\./.test(R.text), 'the one line: ' + (R && R.text));
+  ok(R.unit === 'G3.NBT.1' && R.dots.length === 6 && R.dots[5] === 'a' && R.dots.filter(d => /c/.test(d)).length === 1 && /c/.test(R.dots[3]), '6 day dots, today ringed, the assessment day last ' + R.dots.join(' '));
+  ok(!/\brung\b|\btest\b|—/i.test(R.text), 'line wording');
+  ok(await p.evaluate(() => { const g = document.querySelector('#maGroup').getBoundingClientRect(), t = document.querySelector('#maToday [data-today=grade]').getBoundingClientRect(); return g.bottom <= t.top && g.height < 130; }), 'a slim line above the Today card');
+  ok(await p.evaluate(() => !!document.querySelector('#maToday [data-today=grade] [data-clip]')), "the lesson's paperclip on Today");
+  if (SHOT) await p.screenshot({ path: SHOT + '/7-group-on-track.png' });
+  // behind: the group has done 1 day; today is day 4
+  await p.evaluate(() => { const c = AwsajHome.load(); c.ivg['counting-place-value'].unit = 'G3.NBT.1'; c.ivg['counting-place-value'].done = 1; AwsajHome.save(c); }); await p.waitForTimeout(300);
+  R = await read(p);
+  ok(R.lag === 2 && /day 2 of 6/.test(R.text) && /2 days behind/.test(R.text), 'behind: "2 days behind" ' + R.text);
+  await p.click('#maGroup [data-act=groupbehind]'); await p.waitForSelector('[data-group-catchup]');
+  const sug = await p.evaluate(() => document.querySelector('[data-group-catchup]').innerText);
+  ok(/To catch up:/.test(sug) && /in one day|optional/.test(sug) && /Do that/.test(sug) && /Levels:/.test(sug), 'one suggestion, Do that, the levels ' + sug.replace(/\n/g, ' | '));
+  if (SHOT) { await p.evaluate(() => scrollTo(0, document.querySelector('#maGroup').getBoundingClientRect().top + scrollY - 160)); await p.waitForTimeout(150); await p.screenshot({ path: SHOT + '/7-group-behind-tapped.png' }); }
+  await p.click('[data-group-catchup] [data-act=groupdo]'); await p.waitForTimeout(300);
+  R = await read(p); ok(R.lag === 1, 'Do that: one day caught up ' + R.text);
+  // Move up now: the next level, the plan works out again
+  await p.click('#maGroup [data-act=groupbehind]'); await p.click('[data-group-catchup] [data-act=moveup]'); await p.waitForTimeout(300);
+  R = await read(p); const c1 = await store(p);
+  ok(c1.ivg['counting-place-value'].now === 'G3' && R && /back with the class for this unit/.test(R.text) && !(R.dots || []).length, 'Move up from Grade 2 Intervention in a G3 class: "Back with the class now" ' + (R && R.text));
+  // Group lesson done, prerequisite switch, setup link
+  await p.evaluate(() => { const c = AwsajHome.load(); c.ivg['counting-place-value'] = { lv: 'G1', pre: true }; AwsajHome.save(c); }); await p.waitForTimeout(300);
+  R = await read(p); ok(R && /Grade 1 Intervention/.test(R.text), 'start level Grade 1: ' + R.text);
+  ok(await p.evaluate(() => /&teach=group&ivg=counting-place-value:G1:1/.test(AwsajHome.toHash(AwsajHome.load()))), 'teach and the group start levels are in the setup link');
+  await p.click('#maGroup [data-act=groupdone]'); await p.waitForTimeout(200);
+  ok((await store(p)).ivg['counting-place-value'].done === 4, 'Group lesson done counts the day');
+  // My class: I teach; per strand start level and prerequisite lessons
+  await p.click('#maToday [data-act=setup]'); await p.waitForSelector('#maSetup [data-teach=group]');
+  const M = await p.evaluate(() => ({ rows: document.querySelectorAll('#maSetup [data-ivg]').length, opts: [...document.querySelectorAll('#maSetup [data-ivg-lv="addition-subtraction"] option')].map(o => o.textContent), pre: !!document.querySelector('#maSetup [data-ivg-pre="counting-place-value"]') }));
+  ok(M.rows === 7 && M.opts.join('|') === 'Grade level|PK4 Intervention|Kindergarten Intervention|Grade 1 Intervention|Grade 2 Intervention' && M.pre, 'My class: 7 strands, start levels below the class grade, the prerequisite switch ' + M.opts.join(', '));
+  if (SHOT) { await p.evaluate(() => document.querySelector('#maSetup [data-ivg]').scrollIntoView({ block: 'center' })); await p.screenshot({ path: SHOT + '/7-my-class-group.png' }); }
+  await p.click('#maSetup [data-teach=grade]'); await p.click('#maSetup [data-close]'); await p.waitForTimeout(300);
+  ok(!(await p.$('#maGroup')), 'Grade level only: no group line');
+  await noErr(p, 'group'); await sideways(p, 'group'); await ctx.close();
+  // the assessment day
+  ({ ctx, p } = await withClass(b, G, '2026-12-15T08:00:00'));
+  await home(p); await p.waitForSelector('#maGroup', { timeout: 20000 }); await p.waitForTimeout(300);
+  R = await read(p);
+  ok(/day 6 of 6/.test(R.text) && /c/.test(R.dots[5]) && /^a/.test(R.dots[5]), 'Tue 15 Dec: day 6, the assessment day ' + R.text);
+  if (SHOT) await p.screenshot({ path: SHOT + '/7-group-assessment-day.png' });
+  await noErr(p, 'group day 6'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
+  try { await groupLine(b); } catch (e) { ok(false, 'group line crashed: ' + e.message); }
   try { await catchUp(b); } catch (e) { ok(false, 'catch-up crashed: ' + e.message); }
   try { await teachParts(b); } catch (e) { ok(false, 'teach and parts crashed: ' + e.message); }
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }
