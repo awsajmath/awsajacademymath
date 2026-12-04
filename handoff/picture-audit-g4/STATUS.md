@@ -5,27 +5,27 @@ Branch `picture-audit-g4`. Report: `handoff/picture-audit/G4.md`. Report only: n
 ## Done
 
 - Assessments and keys: all done (earlier pass).
-- Lessons: 139 of 150 checked. Pass 2 (this agent) checked 61 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
+- Lessons: 143 of 150 checked. Pass 2 (this agent) checked 65 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
 
 ## Left
 
-- 11 lessons: g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
+- 7 lessons: g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## Counts
 
-- Whole grade: 376 rows: wrong 11, misleading 115, cosmetic 250.
-- Pass 2 rows: 95 of these rows: wrong 3, misleading 28, cosmetic 64.
+- Whole grade: 378 rows: wrong 11, misleading 115, cosmetic 252.
+- Pass 2 rows: 97 of these rows: wrong 3, misleading 28, cosmetic 66.
 
 | Fault type | Rows |
 |---|---|
-| answer box too small, missing or not matching the answer | 110 |
-| cut off or overlapping | 78 |
+| answer box too small, missing or not matching the answer | 111 |
+| cut off or overlapping | 79 |
 | picture looks unfinished or too small | 62 |
 | other | 58 |
 | picture not matching the words | 51 |
 | details that do not match (labels, arrowheads, scale) | 11 |
 | wrong or unclear count | 6 |
-| **Total** | 376 |
+| **Total** | 378 |
 
 ## Screenshots and examples
 
