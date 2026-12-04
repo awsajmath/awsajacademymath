@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 38 + 54?", "look_for": {"right": "1: 92 · 2: 600 · 3: QR 6 and 50 dh · 4: 3:10", "mistake": "Writes 812 for 38 + 54: does not exchange 12 ones."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which place is the 6 in, in 615?", "look_for": {"right": "1: 92 · 2: 600 · 3: QR 6 and 50 dh · 4: 3:10", "mistake": "Writes QR 56 for the money: puts dirhams with riyals."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "What is 8 × 10?", "look_for": {"right": "5: 80 · 6: 32 · 7: 4", "mistake": "Writes 26 for double 16: forgets to double the ones."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "2 times what is 8?", "look_for": {"right": "5: 80 · 6: 32 · 7: 4", "mistake": "Writes 6 for C: subtracts instead."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "2 times what is 8?", "look_for": {"right": "5: 80 · 6: 32 · 7: 4", "mistake": "Writes 6 for problem 7: subtracts instead."}},
   {"n": 6, "say": "Partition, double, or use a fact you know and adjust.", "ask": "Do different ways give the same answer?", "look_for": {"right": "Yes, the total never changes.", "mistake": "Thinks a new way gives a new answer."}},
   {"n": 7, "say": "I split 6 rows into 5 rows and 1 row.", "ask": "What is 5 × 8 and 1 × 8?", "look_for": {"right": "40 + 8 = 48", "mistake": "Adds 5 + 8 instead of multiplying each part."}},
   {"n": 8, "say": "8 is 4 and 4, so I find 6 × 4 and double it.", "ask": "What is double 24?", "look_for": {"right": "6 × 4 = 24; double 24 = 48", "mistake": "Doubles 6 instead of 24."}},

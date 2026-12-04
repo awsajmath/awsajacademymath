@@ -9,7 +9,7 @@
   {"n": 7, "say": "I look at the children.", "ask": "Where are the children?", "look_for": {"right": "The children are in front of the school.", "mistake": "Says at school, not in front of."}},
   {"n": 8, "say": "I look at the fruit shelves.", "ask": "Where are the plums?", "look_for": {"right": "The plums are under the bananas.", "mistake": "Says above: mixes up above and under."}},
   {"n": 9, "say": "Look at the playground.", "ask": "Where are the trees?", "look_for": {"right": "The trees are behind the playground.", "mistake": "Says up, not behind."}},
-  {"n": 10, "say": "Look at the fruit shelves.", "ask": "Are the apples above or under?", "look_for": {"right": "The apples are above the strawberries.", "mistake": "Names the pears as the other thing."}},
+  {"n": 10, "say": "Look at the fruit shelves.", "ask": "Where are the apples?", "look_for": {"right": "The apples are above the strawberries.", "mistake": "Says the apples are under the strawberries: mixes up the words."}},
   {"n": 11, "say": "Look at the bird and the bus.", "ask": "Where is the bird?", "look_for": {"right": "The bird is above the bus.", "mistake": "Says on the bus."}},
   {"n": 12, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the picture on the right", "mistake": "Guesses without looking at the picture."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "a ball drawn at the front of the school", "mistake": "Guesses without looking at the picture."}},

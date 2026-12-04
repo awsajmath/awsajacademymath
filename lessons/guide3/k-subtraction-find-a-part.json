@@ -1,7 +1,7 @@
 {"slug": "k-subtraction-find-a-part",
  "slides": [
   {"n": 1, "say": "Today we use minus to find a part.", "ask": "What will we learn today?", "look_for": {"right": "I can write a subtraction to find a part.", "mistake": "Adds instead and says 6 − 2 = 8."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (2nd shape) · 2: the bottom pencil · 3: 11 · 4: 10", "mistake": "Circles the square."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (2nd shape) · 2: the bottom pencil · 3: 11 · 4: 10", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the smaller number: 14 or 11?", "look_for": {"right": "1: the triangle (2nd shape) · 2: the bottom pencil · 3: 11 · 4: 10", "mistake": "Circles 14: picks the bigger number."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What is the other part?", "look_for": {"right": "5: 2 · 6: 9 · 7: 3", "mistake": "Writes 10: adds 6 and 4."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many green cubes are there?", "look_for": {"right": "5: 2 · 6: 9 · 7: 3", "mistake": "Counts all the cubes, not just the green ones."}},

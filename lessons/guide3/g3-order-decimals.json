@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we order decimals from smallest to greatest and back.", "ask": "Which digit do we compare first?", "look_for": {"right": "The ones, then the tenths, then the hundredths.", "mistake": "Thinks a decimal with more digits is always greater."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 54 ÷ 6?", "look_for": {"right": "1: 9 · 2: 7 · 3: 18 cm · 4: 357", "mistake": "Writes 9 cm for the perimeter: adds only 2 sides."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many tenths is 0.7?", "look_for": {"right": "1: 9 · 2: 7 · 3: 18 cm · 4: 357", "mistake": "Writes 443 for 602 − 245: takes the small digit from the big one."}},
-  {"n": 4, "say": "Show me what you already know.", "ask": "Which is greater, 2.31 or 2.38?", "look_for": {"right": "5: > · 6: 2.38 · 7: 207", "mistake": "Writes < for 6.19 and 4.76: compares the hundredths first."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which is greater, 2.31 or 2.38?", "look_for": {"right": "5: > · 6: 2.38 · 7: 207", "mistake": "Writes < for problem 6.19 and 4.76: compares the hundredths first."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "Why is 207 the smallest?", "look_for": {"right": "5: > · 6: 2.38 · 7: 207", "mistake": "Picks 252 as smallest: looks at the ones digit."}},
   {"n": 6, "say": "Find the smallest, write it, cross it out, and do it again.", "ask": "What does ascending mean?", "look_for": {"right": "Smallest to greatest.", "mistake": "Orders by the hundredths digit first."}},
   {"n": 7, "say": "Descending means greatest first.", "ask": "Which number is the greatest?", "look_for": {"right": "1.68, 1.35, 1.32, 1.18", "mistake": "Writes 1.18 first: puts the smallest first."}},

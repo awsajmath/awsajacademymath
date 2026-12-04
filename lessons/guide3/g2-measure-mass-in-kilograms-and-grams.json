@@ -25,7 +25,7 @@
    "ask": "What comes next: 600, 700, 800?",
    "look_for": {
     "right": "1: 20 · 2: 6:15 · 3: 34 · 4: 900",
-    "mistake": "Writing 801."
+    "mistake": "Writes 801 for box 4: counts on in 1s, not 100s."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many grams are in 1 kilogram?",
    "look_for": {
     "right": "A: 1,000 · B: 100 · C: 300",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for A: forgets kilo means 1,000."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 1,000 ÷ 10?",
    "look_for": {
     "right": "A: 1,000 · B: 100 · C: 300",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10 for B: divides 100 by 10, not 1,000."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is the mass?",
    "look_for": {
     "right": "3 kg",
-    "mistake": "Writing 30."
+    "mistake": "Writes 3 g: reads the number but uses the wrong unit."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "2 kg, then 1 more interval of 100 g.",
+   "say": "Find the kg first, then count the 100 g intervals.",
    "ask": "What is the mass?",
    "look_for": {
     "right": "2 kg 100 g",
@@ -124,7 +124,7 @@
    "ask": "What is the mass in problem 1?",
    "look_for": {
     "right": "1: 2 kg · 2: 3 kg 400 g · 3: An arrow on the 8th mark after 1 kg.",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20 for 1: thinks the dial numbers are tens, not kg."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which unit fits a pencil?",
    "look_for": {
     "right": "g",
-    "mistake": "Circling kg."
+    "mistake": "Circles kg: thinks 5 is small, so any unit fits."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "200 g",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100: thinks every interval is 100 g, not 1,000 ÷ 5."
    }
   },
   {

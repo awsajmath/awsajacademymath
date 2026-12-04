@@ -224,10 +224,11 @@
   });
 
   // ------------------------------------------------------------ 6. compare (Tiny looks at the wrong digits)
-  // the two numbers, big, with an empty circle between them for the sign (an SVG, so it scales to the card)
+  // the two numbers, big, with an empty circle between them for the sign (an SVG, so it scales to the card);
+  // 64 high: the circle's outline (to 61.3) and a comma (to 58.8) are the lowest ink
   function pair(a, b) {
     var A = fmt(a), B = fmt(b), cw = 25, wa = A.length * cw, wb = B.length * cw, g = 90, W = wa + wb + g + 8;
-    return K.svgWrap(W, 70, '<text x="' + (4 + wa / 2) + '" y="50" text-anchor="middle" font-size="44" font-weight="700" font-family="Andika,sans-serif">' + A + '</text>' +
+    return K.svgWrap(W, 64, '<text x="' + (4 + wa / 2) + '" y="50" text-anchor="middle" font-size="44" font-weight="700" font-family="Andika,sans-serif">' + A + '</text>' +
       '<circle cx="' + (4 + wa + g / 2) + '" cy="35" r="25" fill="#fff" stroke="#1F4E8C" stroke-width="2.5" stroke-dasharray="6 5"/>' +
       '<text x="' + (4 + wa + g + wb / 2) + '" y="50" text-anchor="middle" font-size="44" font-weight="700" font-family="Andika,sans-serif">' + B + '</text>', 'two numbers to compare');
   }

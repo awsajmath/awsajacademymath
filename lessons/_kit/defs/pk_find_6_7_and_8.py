@@ -34,9 +34,9 @@ L = dict(
         dict(prompt="How many can you see?", svg=tenframe(8, s=100), a="8. “I can see 8.”",
              notes="SAY: 'How many counters?' Touch and count: 1 to 8. SAY: 'The last number is 8. There are 8 in all.' "
                    "All say: 'I can see 8.' Point out the full top row: 5, then 6, 7, 8."),
-        dict(prompt="There are 6 chicks. Does the dot card show 6 too?", svg=side(F(grid_of("chick", 6, per=3, s=70, gap=16)), F(die(6, s=150), pad=8), gap=60),
+        dict(prompt="There are 6 chicks. Is the dice 6 too?", svg=side(F(grid_of("chick", 6, per=3, s=70, gap=16)), F(die(6, s=150), pad=8), gap=60),
              a="Yes. 6 chicks and 6 dots: both 6.",
-             notes="Count the chicks together: 1 to 6. SAY: 'There are 6 chicks.' Count the dots on the dot card: 6. "
+             notes="Count the chicks together: 1 to 6. SAY: 'There are 6 chicks.' Count the dots on the dice: 6. "
                    "SAY: 'Chicks and dots look different. Both are 6.'"),
     ],
     wedo=[
@@ -46,7 +46,7 @@ L = dict(
              notes="A child points to each pencil while the class counts. ASK: 'How many in all?' All say: 'There are 8 pencils.'"),
         dict(prompt="Sort the cards: 6, 7 or 8?", svg=stack(side(card(tenframe(7, s=40), size=170), card(die(6, s=110), size=170), card(grid_of("chick", 8, per=4, s=36, gap=8), size=170), gap=30),
                                                              numcards([6, 7, 8], w=80, h=90, fs=60, gap=110, write=False), gap=30),
-             a="ten frame: 7; dot card: 6; chicks: 8",
+             a="ten frame: 7; dice: 6; chicks: 8",
              notes="Put 3 hoops on the floor with the numbers 6, 7 and 8. A child counts each card and puts it in the right hoop. "
                    "ASK: 'How do you know?' Children say: 'There are 7. I counted.'"),
         dict(prompt="Count out 6 buttons from the pile.", svg=scat("button", 10, w=460, h=230, s=60, seed=5), a="6 buttons counted out (4 left in the pile)",
@@ -63,7 +63,7 @@ L = dict(
              a="7 circles colored; 3 left white"),
         dict(stars=3, prompt="Match each card to its number.",
              svg=match([die(6, s=90), hands(7, s=80), grid_of("fish", 8, per=4, s=36, gap=8)], [8, 6, 7], gap=50, vgap=18),
-             a="dot card to 6; fingers to 7; fish to 8"),
+             a="dice to 6; fingers to 7; fish to 8"),
     ],
     exit=[
         dict(wide=True, prompt="Count the dots. Point to the number.", svg=side(dotplate(P6["ring"], s=200), numcards([6, 7, 8], w=80, h=96, fs=64, gap=30, write=False), gap=70),
@@ -84,7 +84,7 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 1 · Find 6, 7 and 8"
 L["guide_url"] = "https://drive.google.com/file/d/1pObWlBopEXPuMQTcGKQB38p_laP07EsS/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>6, 7 and 8 can be found in many pictures: dot cards, fingers, chicks, pencils. “There are 7 fingers.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>6, 7 and 8 can be found in many pictures: dice, dots, fingers, chicks, pencils. “There are 7 fingers.”</p>
 <div class="dnm"><b>Do not miss:</b> one touch, one number. The last number tells how many.</div>
 <h4>Key model</h4><p>A ten frame: a full top row (5), then 6, 7, 8 below.</p>
 <h4>Avoid</h4><p>Numbers past 8. Writing numbers. Mixing up “how many” and “which number”.</p>""",
@@ -94,8 +94,8 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>how many</b> = count them: the last number we say</li><li><b>in all</b> = all of them</li><li><b>same</b> = an equal amount</li></ul>
 <h4>Teacher words</h4><ul><li>“How many can you see?”</li><li>“How many in all?”</li><li>“Where else can you find 7?”</li></ul>
 <h4>Routine</h4><p>Touch, count, say the last number, say the stem.</p>
-<h4>Resources</h4><p>Ten frames, counters, dot cards, picture cards of 6, 7 and 8, 3 hoops, numeral cards 6, 7, 8, a pencil pot, buttons.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Count 8 on a ten frame: “I can see 8.”</li><li>6 chicks and a dot card with 6: both 6.</li></ol>
+<h4>Resources</h4><p>Ten frames, counters, dice, picture cards of 6, 7 and 8, 3 hoops, numeral cards 6, 7, 8, a pencil pot, buttons.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Count 8 on a ten frame: “I can see 8.”</li><li>6 chicks and a dice of 6: both 6.</li></ol>
 <h4>Watch for</h4><ul><li><b>Recounts to answer “how many”:</b> “You said 8 last. There are 8.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the top row of a ten frame is counted (1 to 5); children count on 6, 7 and circle 7. Then count 7 fingers, 8 pencils, sort cards into 6, 7 and 8 hoops, count out 6 from a pile.</p>
 <h4>Watch for</h4><ul><li><b>Spread out means more:</b> spread 6 buttons, then bunch them. “Count: still 6.”</li></ul>""",
@@ -126,7 +126,7 @@ attach(L,
         _gd(intro="In this problem we find the number 5.", steps=["Look at each card.", "Say each number.", "Circle 5."],
             tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 5}],
             point="The numeral 5 stands for 5 things: 5 fingers, 5 dots.", say="“Show me the 5. How many fingers is that?”", ell="Hold up 5 fingers and say “five”.",
-            tier2="Match a dot card with 5 to the 5 card.",
+            tier2="Match a dice of 5 to the 5 card.",
             watch="Circling 2. Response: “Count 5 fingers. Which card says five?”",
             stuck="Gate: if numerals to 5 are not secure, match dot plates to numeral cards 1 to 5 first."),
     ],
@@ -223,7 +223,7 @@ _add26(L, {
         _S(["Put 8 counters in a real ten frame: 5 on top, 3 below.", "Count: 5, then 6, 7, 8."], ["Point to the full top row: 5.", "Count on: 6, 7, 8."],
            "“5 and 3 more: 8. The last number is 8.”", [_TF(8), {"k": "fingers", "n": 8}]),
         _S(["Put a counter on each chick, then on each dot.", "Line up the 2 rows side by side: they match."], ["Draw a line from each chick to a dot.", "None left over: both 6."],
-           "“They look different. Both are 6.”", [{"k": "dotcards", "n": 6, "layout": "dice"}, _TF(6)]),
+           "“They look different. Both are 6.”", [{"k": "dice", "n": 1, "value": 6}, _TF(6)]),
     ],
     "wedo": [
         _S(["Hold up 5 fingers on one hand and 2 on the other.", "Count each finger: 1 to 7."], ["Put a counter in a ten frame for each finger.", "5 on top, 2 below: 7."],
@@ -231,7 +231,7 @@ _add26(L, {
         _S(["Take the 8 pencils out of the pot.", "Lay them in a line and count: 1 to 8."], ["Put a counter on each pencil.", "Move the counters to a ten frame: 8."],
            "“There are 8 pencils in all.”", [_TF(8), {"k": "counters", "n": 8, "color": "red"}]),
         _S(["Put 3 hoops with the cards 6, 7 and 8.", "Put a counter on each thing on a card and count.", "Put the card in its hoop."], ["Point to each card and count.", "Point to the number you said last."],
-           "“Count it, then sort it: 7, 6, 8.”", [_TF(7), {"k": "dotcards", "n": 6, "layout": "dice"}, _NC]),
+           "“Count it, then sort it: 7, 6, 8.”", [_TF(7), {"k": "dice", "n": 1, "value": 6}, _NC]),
         _S(["Put a pile of 10 real buttons on a tray.", "Move 1 button at a time into a ten frame.", "Stop when you say 6."], ["Put 6 counters in a ten frame: 5 and 1 more.", "Stop at 6."],
            "“We need 6. Stop when you say 6.”", [_TF(6), {"k": "counters", "n": 10, "color": "red"}]),
     ],
@@ -243,7 +243,7 @@ _add26(L, {
         _S(["Count out 7 counters.", "Put 1 counter on a circle, then the next, to 7.", "Color the circles with counters."], ["Color a circle and say 1.", "Go on to 7. Stop."],
            "“We need 7. Stop when you say 7.”", [{"k": "counters", "n": 7, "color": "red"}, _TF(7)]),
         _S(["Put cards 6, 7 and 8 on the table.", "Count each picture with counters.", "Put the picture by its number."], ["Count one card. Cover the others.", "Draw a line to the number you said last."],
-           "“Count first. Then find that number.”", [{"k": "dotcards", "n": 6, "layout": "dice"}, {"k": "fingers", "n": 7}, _NC]),
+           "“Count first. Then find that number.”", [{"k": "dice", "n": 1, "value": 6}, {"k": "fingers", "n": 7}, _NC]),
     ],
     "exit": [
         _S(["Put a counter on each dot.", "Count: 1 to 6. Find the 6 card.", "Then count out 8 cubes from a pile."], ["Touch each dot once.", "Point to the number you said last."],
@@ -254,8 +254,8 @@ _add26(L, {
 L["warm4_guides"] = [
     _gd(intro="In this box we count the dots.", steps=["Touch each dot.", "Say one number for each dot.", "The last number is how many: 4."],
         point="The last number we say tells how many: 4.", ell="Frame: “There are 4 dots.”", tier2="Put a counter on each dot.",
-        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dotcards", "n": 4, "layout": "dice"}],
-        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dot card.", "Tick each dot as you count."], "“The last number tells how many: 4.”",
+        watch="Counting a dot twice. Response: “One touch, one number.”", tools=[{"k": "dice", "n": 1, "value": 4}],
+        support=_S(["Put a counter on each dot.", "Count: 1, 2, 3, 4."], ["Draw 4 dots like the dice.", "Tick each dot as you count."], "“The last number tells how many: 4.”",
                    [{"k": "dotcards", "n": 4}, {"k": "fingers", "n": 4}])),
     _gd(intro="In this box we see how many without counting.", steps=["Look at the 2 groups.", "See 3 and see 2.", "Say: “5.”"],
         point="We know small groups by sight: 3 and 2 make 5.", ell="Frame: “I see 3 and 2. That is 5.”", tier2="Flash 3 fingers and 2 fingers.",
@@ -312,7 +312,7 @@ from defs._pk_a import np_pic  # noqa: E402
 from defs._hands import ahand  # noqa: E402
 set_nopencil(L, {
     "warm": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={"k": "dotcards", "n": 4, "layout": "dice"}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'dice', 'n': 1, 'value': 4}),
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (3 and 2)', tool={'k': 'dotcards', 'n': 5, 'parts': [3, 2], 'flash': 2}),
         dict(mode='point', prompt='Point to the night picture.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the night (right)', tool={'k': 'clock', 'time': '8:00'}),
         dict(mode='point', prompt='Point to the cat under the table.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the right picture', tool={'k': 'position', 'obj': 'teddy'}),
@@ -323,7 +323,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. “I can see 8.”', tool={'k': 'tenframe', 'count': 8}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: does the dot card show 6 too?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 6 chicks and 6 dots: both 6.', tool={'k': 'matchline', 'a': 6, 'b': 6, 'kind_a': 'chick', 'kind_b': 'dot'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the dice 6 too?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 6 chicks and 6 dots: both 6.', tool={'k': 'matchline', 'a': 6, 'b': 6, 'kind_a': 'chick', 'kind_b': 'dot'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Hold up the same number of fingers.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7. “There are 7 fingers.”', tool={'k': 'fingers', 'n': 7}),

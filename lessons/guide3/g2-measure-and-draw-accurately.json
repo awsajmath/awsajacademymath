@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "40 mm is 4 cm.",
+   "say": "Change 40 mm to cm before you draw.",
    "ask": "How long is your line in cm?",
    "look_for": {
     "right": "a 4 cm line (40 mm = 4 cm)",
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "40 mm is 4 cm.",
+   "say": "Change 40 mm to cm before you draw.",
    "ask": "How long is your line in cm?",
    "look_for": {
     "right": "a 4 cm line (40 mm = 4 cm)",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "80 mm is 8 cm.",
+   "say": "Change 80 mm to cm before you draw.",
    "ask": "How long is your line in cm?",
    "look_for": {
     "right": "an 8 cm line (80 mm = 8 cm)",

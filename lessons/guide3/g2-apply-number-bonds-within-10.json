@@ -79,7 +79,7 @@
    "ask": "What is 300 + 100?",
    "look_for": {
     "right": "400",
-    "mistake": "Writing 4000."
+    "mistake": "Writes 4000: writes all the zeros from 300 and 100."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 3 + 5 = 8, so 30 + 50 = 80",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: does not see that 5 is 5 ones, so 30 + 5 = 35."
    }
   }
  ]

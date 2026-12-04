@@ -43,17 +43,17 @@ L = dict(
              notes="SAY: 'How many pencils?' Touch each pencil and count: 1, 2, 3. Sweep your hand over all of them: 'There are 3 pencils in all.' "
                    "The last number we say is how many. Children count with you, then say the stem."),
         dict(prompt="Find the cards that show 2.", svg=side(C(dice(2, 90)), C(ROWS("strawberry", 3, 40)), C(ROWS("chick", 2, 52)), C(one("apple", 80)), C(H(2)), gap=18),
-             a="the dot card (2), the 2 chicks and the hand with 2 fingers",
+             a="the dice (2), the 2 chicks and the hand with 2 fingers",
              notes="Make 2 hoops on the floor: '2' and 'not 2'. Hold up each card. ASK: 'Is it 2?' Touch and count to check. "
                    "Put it in a hoop. SAY: 'There are 2 chicks.' 'There is 1 apple. It is not 2.'"),
     ],
     wedo=[
         dict(prompt="Find the cards that show 3.", svg=side(C(ROWS("pear", 3, 40)), C(dice(1, 90)), C(dice(3, 90)), C(ROWS("ball", 2, 50)), C(H(3)), gap=18),
-             a="the 3 pears, the dot card (3) and the hand with 3 fingers",
+             a="the 3 pears, the dice (3) and the hand with 3 fingers",
              notes="Children come up and sort each card into the '3' or 'not 3' hoop. The class checks: touch and count. "
                    "All say: 'There are 3 pears.' Ask: 'How do you know it is 3?'"),
         dict(prompt="Find the cards that show 1.", svg=side(C(one("strawberry", 80)), C(dice(2, 90)), C(H(1)), C(ROWS("pear", 2, 50)), C(dice(1, 90)), gap=18),
-             a="the strawberry, the hand with 1 finger and the dot card (1)",
+             a="the strawberry, the hand with 1 finger and the dice (1)",
              notes="Sort into '1' and 'not 1'. SAY: 'There is 1 strawberry.' Note the word 'is' for 1. "
                    "Children find 1 thing in the classroom: 1 door, 1 clock."),
         dict(prompt="Match the cards to the numbers.", svg=match([ROWS("ball", 3, 52), one("cat", 70), ROWS("fish", 2, 60)], [1, 2, 3], write=False),
@@ -81,9 +81,9 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 3 · Step 1 · Find 1, 2 and 3"
 L["guide_url"] = "https://drive.google.com/file/d/19BNWfAM4L3M-Ia7E-t6weD70XX3uCAzj/view"
 L["guide"] = guide(
-    one_line="1, 2 and 3 can look many ways (dot cards, fingers, real objects, a picture) but the number is the same. Children say: “There are ___ in all.”",
+    one_line="1, 2 and 3 can look many ways (dice dots, fingers, real objects, a picture) but the number is the same. Children say: “There are ___ in all.”",
     dnm="touch each object once; the last number we say is how many.",
-    model="Picture cards (objects, dot cards, fingers) sorted into 2 hoops on the floor: “2” and “not 2”.",
+    model="Picture cards (objects, dice, fingers) sorted into 2 hoops on the floor: “2” and “not 2”.",
     avoid="Numbers past 3. Asking children to make their own set (next lessons).",
     rotate="size, patterns",
     check=["Touch and count 3 balls.", "Count 2 cars and show 2 fingers."],
@@ -98,12 +98,12 @@ L["guide"] = guide(
     youdo="Read each prompt aloud. Counters on the tables to put on each picture. Check every child's first ★ problem.",
     skip="Protect: the 3 ★ problems (count, then circle the number). Leave the cards and the matching (Extra Practice) until counting 1 to 3 is secure.",
     exit_items=["Child circles all the cards that show 2.", "Child counts 3 objects: “There are 3 in all.”"],
-    showcall="Hold up a dot card with 2 and 2 chicks. “Are they the same number? How do you know?”",
+    showcall="Hold up a dice 2 and 2 chicks. “Are they the same number? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
     stems="“There is 1 ___.” “There are 2 ___.” “There are ___ in all.”",
     support="Put a counter on each picture as you count. Start with “Is it 2 or not 2?”",
     resources="WRM Reception Autumn Block 3 Step 1 slides and adult-led ideas (picture cards to match and sort, a number hunt, number cards). "
-              "Get ready: picture cards for 1, 2 and 3, 2 hoops, numeral cards 1 to 3, dot cards, five frames and counters, a pencil pot.",
+              "Get ready: picture cards for 1, 2 and 3, 2 hoops, numeral cards 1 to 3, dice, five frames and counters, a pencil pot.",
 )
 L["warm_guide"] = WARM_GUIDE
 L["learn_guide"] = _gd(intro="In this lesson we will find 1, 2 and 3 in many ways.",
@@ -136,7 +136,7 @@ attach(L, {
         _gd(intro="Which cards show 3?", steps=["Look at each card.", "Count: 1, 2, 3.", "Sort it: “3” or “not 3”."],
             tools=[{"k": "dotcards", "n": 3}, {"k": "tenframe", "count": 3}], point="3 can look many ways: pears, dots, fingers. Each one counts to 3.", say="“How do you know it is 3?”",
             student="“There are 3 pears.”", ell="Frame: “There are 3 ___.”", tier2="Count with a finger on each picture.",
-            watch="Thinking only the dot card shows 3. Response: “Count the pears: 3. Count the dots: 3. Both are 3.”"),
+            watch="Thinking only the dice shows 3. Response: “Count the pears: 3. Count the dots: 3. Both are 3.”"),
         _gd(intro="Which cards show 1?", steps=["Look at each card.", "Is there just 1?", "Sort it: “1” or “not 1”."],
             tools=[{"k": "dotcards", "n": 1}, {"k": "tenframe", "count": 1}], point="1 is a number too: one thing on its own.", say="“Is it 1 or not 1? How do you know?”",
             student="“There is 1 strawberry.”", ell="For 1 we say “There is”.", tier2="Hold 1 real object.",
@@ -166,7 +166,7 @@ attach(L, {
         _gd(intro="Look at the cards. Which ones show 2?", steps=["Count each card.", "Circle the cards that show 2.", "Say: “There are 2 stars.”"],
             tools=[{"k": "dotcards", "n": 2}], point="Find 2 in different pictures by counting each one.", reveals="Circles the 2 stars and the 2 fingers. Note who counts each card.",
             ell="Frame: “There are 2 ___.”", tier2="Allow counters on the pictures.",
-            watch="Circling the dot card with 3. Note it; do not correct during the exit ticket."),
+            watch="Circling the dice 3. Note it; do not correct during the exit ticket."),
     ],
 })
 
@@ -309,11 +309,11 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show how many pencils on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 pencils in all.”', tool={'k': 'countmat', 'n': 3, 'kind': 'pencil', 'layout': 'line'}),
-        dict(mode='point', prompt='Point to the cards that show 2.', correct_when='Points to the dot card (2), the 2 chicks and the hand with 2 fingers', tool={'k': 'dotcards', 'n': 2, 'layout': 'dice'}),
+        dict(mode='point', prompt='Point to the cards that show 2.', correct_when='Points to the dice (2), the 2 chicks and the hand with 2 fingers', tool={'k': 'dotcards', 'n': 2, 'layout': 'dice'}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to the cards that show 3.', correct_when='Points to the 3 pears, the dot card (3) and the hand with 3 fingers', tool={'k': 'dotcards', 'n': 3, 'layout': 'dot card'}),
-        dict(mode='point', prompt='Point to the cards that show 1.', correct_when='Points to the strawberry, the hand with 1 finger and the dot card (1)', tool={'k': 'dotcards', 'n': 1, 'layout': 'dot card'}),
+        dict(mode='point', prompt='Point to the cards that show 3.', correct_when='Points to the 3 pears, the dot card (3) and the hand with 3 fingers', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
+        dict(mode='point', prompt='Point to the cards that show 1.', correct_when='Points to the strawberry, the hand with 1 finger and the dot card (1)', tool={'k': 'dotcards', 'n': 1, 'layout': 'dice'}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['3 balls', '3'], ['1 cat', '1'], ['2 fish', '2']], pics=_P(('3 balls', ROWS('ball', 3, 52)), ('1 cat', one('cat', 70)), ('2 fish', ROWS('fish', 2, 60))), correct_when='Moves or points each one to its match: 3 balls to 3; 1 cat to 1; 2 fish to 2', tool={'k': 'numcards', 'from': 1, 'to': 3}),
     ],
     "youdo": [

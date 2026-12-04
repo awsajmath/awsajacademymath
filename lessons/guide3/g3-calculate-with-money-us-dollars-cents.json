@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 8?", "look_for": {"right": "1: 48 · 2: 350 · 3: 275 · 4: 5", "mistake": "Writes 340 for 347: rounds down every time."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 523 − 248?", "look_for": {"right": "1: 48 · 2: 350 · 3: 275 · 4: 5", "mistake": "Writes 325 for 523 − 248: takes the smaller digit from the bigger."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "How many riyals is 135 dh?", "look_for": {"right": "5: QR 1 and 35 dh · 6: QR 6 and 42 dh · 7: 27", "mistake": "Writes QR 13 and 5 dh for 135 dh: splits at the tens."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "What is QR 1 more than QR 5 and 42 dh?", "look_for": {"right": "5: QR 1 and 35 dh · 6: QR 6 and 42 dh · 7: 27", "mistake": "Writes QR 5 and 43 dh for B: adds 1 dh, not QR 1."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is QR 1 more than QR 5 and 42 dh?", "look_for": {"right": "5: QR 1 and 35 dh · 6: QR 6 and 42 dh · 7: 27", "mistake": "Writes QR 5 and 43 dh for problem 6: adds 1 dh, not QR 1."}},
   {"n": 6, "say": "Add the riyals, then add the dirhams.", "ask": "What is QR 3 and 19 dh + QR 1 and 54 dh?", "look_for": {"right": "QR 4 and 73 dh", "mistake": "Adds riyals to dirhams, like 3 + 19."}},
   {"n": 7, "say": "I add the riyals, then the dirhams.", "ask": "What is 19 dh + 54 dh?", "look_for": {"right": "QR 4 and 73 dh", "mistake": "Writes QR 4 and 37 dh: swaps the dirham digits."}},
   {"n": 8, "say": "The dirhams make more than 100, so I exchange.", "ask": "What is 65 dh + 50 dh?", "look_for": {"right": "QR 4 and 15 dh", "mistake": "Leaves QR 3 and 115 dh: does not exchange 100 dh for QR 1."}},

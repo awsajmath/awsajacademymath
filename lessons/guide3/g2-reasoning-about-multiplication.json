@@ -25,7 +25,7 @@
    "ask": "What is 70 + what = 100?",
    "look_for": {
     "right": "1: 15 · 2: 65 dirhams · 3: 30 · 4: 45",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3 for box 3: counts 3 tens but writes 3."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "8 × 3 is 3 eights, so the box needs fewer than 3.",
+   "say": "Compare the groups of 8 on each side.",
    "ask": "What number can go in the box?",
    "look_for": {
     "right": "0, 1 or 2 (any number less than 3)",
-    "mistake": "Writing 4 or more."
+    "mistake": "Writes 4: thinks more groups make the right side smaller."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "7 × 3 is 7 threes, so use fewer than 7.",
+   "say": "Compare the groups of 3 on each side.",
    "ask": "What number makes 7 × 3 more than the box × 3?",
    "look_for": {
     "right": "any number 0 to 6 · 6 · 10 or more",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: makes both sides equal, not greater."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "8 × 3 is 3 eights, so the box needs fewer than 3.",
+   "say": "Compare the groups of 8 on each side.",
    "ask": "What number can go in the box?",
    "look_for": {
     "right": "0, 1 or 2 (any number less than 3)",
-    "mistake": "Writing 4 or more."
+    "mistake": "Writes 4: thinks more groups make the right side smaller."
    }
   }
  ]

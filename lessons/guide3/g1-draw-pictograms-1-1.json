@@ -2,20 +2,20 @@
  "slides": [
   {"n": 1, "say": "Today we draw a pictogram with 1 symbol for each one.", "ask": "If 3 children chose red, how many circles do we draw?", "look_for": {"right": "3 circles, one for each child.", "mistake": "Draws 1 circle for the whole group."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is half of 12?", "look_for": {"right": "1: 14 · 2: melon · 3: 6 · 4: 50", "mistake": "Box 3: writes 10, taking away 2."}},
-  {"n": 3, "say": "Let's check each box together.", "ask": "What is 20 + 30?", "look_for": {"right": "1: 14 · 2: melon · 3: 6 · 4: 50", "mistake": "Box 2: picks the bigger looking thing without checking the scale."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 20 + 30?", "look_for": {"right": "1: 14 · 2: melon · 3: 6 · 4: 50", "mistake": "Box 2: picks the apple: thinks the side that goes up is heavier."}},
   {"n": 4, "say": "Show me what you already know about counting.", "ask": "How many tally marks are there?", "look_for": {"right": "A: 9 · B: 6 · C: 7", "mistake": "A: counts a group of 5 tally marks as 1."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "What is double 3?", "look_for": {"right": "A: 9 · B: 6 · C: 7", "mistake": "C: counts an apple twice and writes 8."}},
-  {"n": 6, "say": "Read the key and draw 1 circle for each one.", "ask": "What does 1 circle show?", "look_for": {"right": "1 circle shows 1.", "mistake": "Draws circles of different sizes."}},
-  {"n": 7, "say": "Use the numbers to draw the circles.", "ask": "How many circles for spotted socks?", "look_for": {"right": "spotted 5, striped 4, plain 6 circles", "mistake": "Draws one circle too many or too few."}},
-  {"n": 8, "say": "Count the animals, then draw the circles.", "ask": "How many cats are there?", "look_for": {"right": "cat 4, dog 6, bird 3 circles", "mistake": "Counts an animal twice."}},
+  {"n": 6, "say": "Read the key and draw 1 circle for each one.", "ask": "What does 1 circle show?", "look_for": {"right": "1 circle shows 1 sock.", "mistake": "Draws circles of different sizes."}},
+  {"n": 7, "say": "Use the numbers to draw the circles.", "ask": "How many circles for spotted socks?", "look_for": {"right": "spotted 5, striped 4, plain 6 circles", "mistake": "Writes the number 5 in the box, not 5 circles."}},
+  {"n": 8, "say": "Count the animals, then draw the circles.", "ask": "How many cats are there?", "look_for": {"right": "cat 4, dog 6, bird 3 circles", "mistake": "Says 5 dogs: misses one dog in the long line."}},
   {"n": 9, "say": "Count the tally, then draw the circles.", "ask": "How many tally marks for apple?", "look_for": {"right": "apple 7, banana 3, pear 5 circles", "mistake": "Counts a group of 5 tally marks as 1."}},
-  {"n": 10, "say": "An empty row means 0.", "ask": "How many circles are in the tennis row?", "look_for": {"right": "0 children", "mistake": "Says 1 because the row has a name."}},
-  {"n": 11, "say": "1 circle is 1 vote.", "ask": "How many circles for yellow?", "look_for": {"right": "blue 6, yellow 7, green 5 circles", "mistake": "Draws one circle too many or too few."}},
+  {"n": 10, "say": "Look at the tennis row and count the squares.", "ask": "How many squares are in the tennis row?", "look_for": {"right": "0 children", "mistake": "Says 1 because the row has a name."}},
+  {"n": 11, "say": "1 circle is 1 vote.", "ask": "How many circles for yellow?", "look_for": {"right": "blue 6, yellow 7, green 5 circles", "mistake": "Draws 6 circles for yellow: stops one short of 7."}},
   {"n": 12, "say": "Start at 1 star and go as far as you can.", "ask": "How many circles for red?", "look_for": {"right": "1: 4 circles · 2: cat 3, dog 5 circles · 3: pencil 4, eraser 7, ruler 6 circles · 4: daisy: 3 stars", "mistake": "For daisies, draws 5, adding 1 instead of taking away."}},
   {"n": 13, "say": "Mark your own work with a colored pen.", "ask": "What is 1 fewer than 4?", "look_for": {"right": "1: 4 circles · 2: cat 3, dog 5 circles · 3: pencil 4, eraser 7, ruler 6 circles · 4: daisy: 3 stars", "mistake": "Draws 4 circles for daisies, missing 1 fewer."}},
   {"n": 14, "say": "Show me what you learned today on your own.", "ask": "How many circles show 8 votes?", "look_for": {"right": "1: blue 5, red 3 circles · 2: 8 circles", "mistake": "Draws 1 circle for 8 votes."}},
-  {"n": 15, "say": "Cross off each shape as you count.", "ask": "How many squares are there?", "look_for": {"right": "square 5, triangle 3 circles", "mistake": "Counts a shape twice."}},
+  {"n": 15, "say": "Cross off each shape as you count.", "ask": "How many squares are there?", "look_for": {"right": "square 5, triangle 3 circles", "mistake": "Says 4 squares: misses the square at the end."}},
   {"n": 16, "say": "Every pictogram needs a key.", "ask": "What tells us what 1 circle means?", "look_for": {"right": "a key", "mistake": "Circles a row because one looks short."}},
   {"n": 17, "say": "Count every circle.", "ask": "How many circles does Sam need?", "look_for": {"right": "No. 7 children: 7 circles, not 6.", "mistake": "Says Yes without counting the circles."}},
-  {"n": 18, "say": "In total means add every row.", "ask": "What is 4 + 3 + 5?", "look_for": {"right": "4 + 3 + 5 = 12 flowers", "mistake": "Adds only 2 of the rows."}}
+  {"n": 18, "say": "In total means add every row.", "ask": "What is 4 + 3 + 5?", "look_for": {"right": "4 + 3 + 5 = 12 flowers", "mistake": "Writes 4 + 3 = 7: forgets the tulip row."}}
  ]}

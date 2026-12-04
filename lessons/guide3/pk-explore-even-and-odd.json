@@ -10,7 +10,7 @@
   {"n": 8, "say": "I count 2 eyes and pair them.", "ask": "Is one left over?", "look_for": {"right": "2 eyes. Everyone has a partner: 2 is even.", "mistake": "Says odd because 2 is small."}},
   {"n": 9, "say": "4 spots are in pairs; put the last one.", "ask": "Does the last spot have a partner?", "look_for": {"right": "5 spots. One is left over: 5 is odd.", "mistake": "Says 5 is even: forgets the last spot."}},
   {"n": 10, "say": "Count the teeth and pair them up.", "ask": "Is anyone left over?", "look_for": {"right": "5 teeth. One is left over: 5 is odd.", "mistake": "Misses a tooth, counts 4, and says even."}},
-  {"n": 11, "say": "Count the arms and pair them up.", "ask": "Does everyone have a partner?", "look_for": {"right": "4 arms. Everyone has a partner: 4 is even.", "mistake": "Pairs 3 and leaves 1, and says odd."}},
+  {"n": 11, "say": "Count the arms and pair them up.", "ask": "Does everyone have a partner?", "look_for": {"right": "4 arms. Everyone has a partner: 4 is even.", "mistake": "Misses an arm, counts 3, and says odd."}},
   {"n": 12, "say": "Pair the hairs up, 2 by 2.", "ask": "Is 6 odd or even?", "look_for": {"right": "6 hairs. Everyone has a partner: 6 is even.", "mistake": "Counts 7 hairs: touches one twice."}},
   {"n": 13, "say": "Do not guess by size; pair to check.", "ask": "Is 7 odd or even?", "look_for": {"right": "7 spots. One is left over: 7 is odd.", "mistake": "Says 7 is even because it is big."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the apple on its own", "mistake": "Guesses without looking at the picture."}},

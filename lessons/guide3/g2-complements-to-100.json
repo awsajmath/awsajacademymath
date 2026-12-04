@@ -43,7 +43,7 @@
    "ask": "What is 70 + 20?",
    "look_for": {
     "right": "A: 6 · B: 60 · C: 90",
-    "mistake": "Writing 72."
+    "mistake": "Writes 72 for C: adds 2 ones, not 2 tens."
    }
   },
   {

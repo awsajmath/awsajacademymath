@@ -7,7 +7,7 @@
   {"n": 5, "say": "Tick each answer that matches.", "ask": "How many tens and ones are there?", "look_for": {"right": "A: nine · B: seventeen · C: 3 tens 5 ones", "mistake": "C: writes 5 tens 3 ones, swapping them."}},
   {"n": 6, "say": "Write the tens word, then the ones word, with a hyphen.", "ask": "What is the tens word for 7 tens?", "look_for": {"right": "seventy", "mistake": "Says seventeen, mixing up -ty and -teen."}},
   {"n": 7, "say": "Let's find the tens word and the ones word.", "ask": "How do we write 76 in words?", "look_for": {"right": "seventy-six", "mistake": "Writes seven-six, using the ones word for the tens."}},
-  {"n": 8, "say": "83 is 80 and 3.", "ask": "What is the word for 80?", "look_for": {"right": "eighty-three", "mistake": "Writes eight-three or eighteen-three."}},
+  {"n": 8, "say": "83 is 80 and 3.", "ask": "What is the word for 80?", "look_for": {"right": "eighty-three", "mistake": "Writes eight-three: uses the word for 8, not for 8 tens."}},
   {"n": 9, "say": "Now we go from words to digits.", "ask": "What is fifty-eight as a numeral?", "look_for": {"right": "58", "mistake": "Writes 508, writing fifty as 50 then 8."}},
   {"n": 10, "say": "5 tens is fifty and 4 ones is four.", "ask": "How do we write 54 in words?", "look_for": {"right": "fifty-four", "mistake": "Writes five-four, not fifty."}},
   {"n": 11, "say": "Count the tens and ones, then write it 2 ways.", "ask": "What is the number in words?", "look_for": {"right": "45; forty-five", "mistake": "Spells forty as fourty."}},

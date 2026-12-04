@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you know.", "ask": "How many apples are there?", "look_for": {"right": "5: 1, 2, 3, 4, 5 · 6: 3", "mistake": "Skips a stone or says a number out of order."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What number comes after 4?", "look_for": {"right": "5: 1, 2, 3, 4, 5 · 6: 3", "mistake": "Says 4 apples: touches one apple twice."}},
   {"n": 6, "say": "The last number tells how many.", "ask": "What does the last number tell us?", "look_for": {"right": "It tells how many.", "mistake": "Counts again and again, and never says how many."}},
-  {"n": 7, "say": "I touch each chick and count.", "ask": "How many chicks?", "look_for": {"right": "4 chicks.", "mistake": "Skips a chick or says 5."}},
+  {"n": 7, "say": "I touch each chick and count.", "ask": "How many chicks?", "look_for": {"right": "4 chicks.", "mistake": "Says 5: touches one chick twice."}},
   {"n": 8, "say": "Count the strawberries, then the dots.", "ask": "Are they the same amount?", "look_for": {"right": "5 strawberries and 5 dots: the same amount.", "mistake": "Thinks the strawberries are more because they look bigger."}},
   {"n": 9, "say": "3 fish are counted, so we count on.", "ask": "How many fish?", "look_for": {"right": "5 fish.", "mistake": "Starts again at 1 and loses track."}},
   {"n": 10, "say": "Count each one, then match.", "ask": "How many pencils are in the pot?", "look_for": {"right": "The dots go to 5; the pencil pot goes to 4.", "mistake": "Matches the big pot to 5 because it is big."}},

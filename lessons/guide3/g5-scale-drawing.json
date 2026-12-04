@@ -43,7 +43,7 @@
    "ask": "What is 15 ÷ 2 as a decimal?",
    "look_for": {
     "right": "5: 6 · 6: 4 · 7: 7.5",
-    "mistake": "Writing 7 for C."
+    "mistake": "Writing 7 for problem 7."
    }
   },
   {

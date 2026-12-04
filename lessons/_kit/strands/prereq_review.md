@@ -4,13 +4,14 @@ Built by `build_prereq.py`. Every edge below was inferred (chosen by the script 
 
 Score: shared CCSS codes (2 each, up to 4), same topic class such as money, time or angles (2), same domain (1), same cluster and standard number (1.5), title words (Jaccard, up to 4), the lower unit is in the unit's `comes_from` in unit_map.json (1). Under 2 is a weak match.
 
-Pilot strand Multiplication, Division, Operations: hand-checked (see the notes at the top of its section). Other strands: drafted by script and spot-checked (about 10 chains each).
+Pilot strand Multiplication and Division (with Operations and Algebra, split from it on 4 Dec): hand-checked (see the notes at the top of its section). Other strands: drafted by script and spot-checked (about 10 chains each).
 
 ## To build
 
 Strand Map cells with no published step yet. Chains show these as `to_build`:
 
 - Fractions, Decimals and Percentages K: K.G.2
+- Operations and Algebra G1: 
 
 - Geometry G4: Position and direction: describe position on a grid with coordinates (no G4 step does this; G5 The first quadrant needs it) (hand entry, EXTRA_TO_BUILD)
 
@@ -217,7 +218,7 @@ Steps 81; chain length (grades below) average 2.3; chains with a to-build rung 0
 | G4 | g4-round-to-check-answers | g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models | 2.0 |  |
 | G4 | g4-subtract-whole-numbers-with-more-than-four-digits | g3-subtract-two-4-digit-numbers-more-than-one-exchange | 3.3 |  |
 
-## Multiplication, Division, Operations (91 edges, 0 weak)
+## Multiplication and Division (68 edges, 0 weak)
 
 Hand check (pilot strand, every cross-grade edge read and set in `HAND`):
 - The rungs below G2 are thin. G1 has one step on its Strand Map unit (G1.OA.2: Doubling and halving) and K has two (K.OA.3: Count in 10s, Make doubles). The G1 equal-groups, sharing and grouping lessons exist but are enrichment, so they are not chain steps. G2 counting-in-steps edges go to G1 Count in 2s, 5s and 10s and Count in 3s (Counting and Place Value).
@@ -225,7 +226,7 @@ Hand check (pilot strand, every cross-grade edge read and set in `HAND`):
 - G5 Add and subtract integers sits in Four Operations (G5.NBT.2) but is addition and subtraction; its edges go to the G4 addition and subtraction steps, and its chain follows the Addition and Subtraction strand.
 - G5.NBT.2 pilot chains (Four Operations) were read in full; each reaches PK through division (sharing, grouping) or multiplication (doubles).
 
-Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 0.
+Steps 77; chain length (grades below) average 4.1; chains with a to-build rung 0.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|
@@ -238,8 +239,6 @@ Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 
 | G2 | g2-multiply-by-3 | g1-count-in-3s |  | hand-checked; other strand |
 | G2 | g2-multiply-by-4 | g1-doubling-and-halving |  | hand-checked |
 | G2 | g2-odd-and-even-numbers | g1-count-in-2s-5s-and-10s |  | hand-checked; other strand |
-| G2 | g2-solve-one-step-word-problems-using-bar-models | g1-solve-one-step-word-problems-within-20-using-bar-models |  | hand-checked; other strand |
-| G2 | g2-solve-two-step-word-problems-identifying-both-operations | g1-solve-one-step-word-problems-within-20-using-bar-models |  | hand-checked; other strand |
 | G2 | g2-the-3-times-table | g1-count-in-3s |  | hand-checked; other strand |
 | G2 | g2-the-4-times-table | g1-doubling-and-halving |  | hand-checked |
 | G2 | g2-use-arrays | g1-count-in-2s-5s-and-10s |  | hand-checked; other strand |
@@ -256,35 +255,27 @@ Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 
 | G3 | g3-multiply-and-divide-by-7 | g2-reasoning-about-multiplication |  | hand-checked |
 | G3 | g3-multiply-and-divide-by-9 | g2-the-3-times-table |  | hand-checked |
 | G3 | g3-multiply-three-numbers | g2-reasoning-about-multiplication |  | hand-checked |
-| G3 | g3-patterns-on-the-multiplication-table | g2-odd-and-even-numbers |  | hand-checked |
 | G3 | g3-the-3-6-and-9-times-tables | g2-the-3-times-table |  | hand-checked |
 | G3 | g3-correspondence-problems | g2-multiplication-equal-groups |  | hand-checked |
 | G3 | g3-divide-a-2-digit-number-by-a-1-digit-number-1 | g2-multiplication-equal-groups |  | hand-checked |
 | G3 | g3-divide-a-number-by-1-and-itself | g2-reasoning-about-multiplication |  | hand-checked |
 | G3 | g3-efficient-multiplication | g2-reasoning-about-multiplication |  | hand-checked |
 | G3 | g3-factor-pairs | g2-use-arrays |  | hand-checked |
-| G3 | g3-find-the-rule-in-an-input-output-table | g2-reasoning-about-multiplication |  | hand-checked |
 | G3 | g3-multiply-by-1-and-0 | g2-multiplication-equal-groups |  | hand-checked |
 | G3 | g3-multiply-by-10 | g2-multiples-of-10 |  | hand-checked |
-| G3 | g3-properties-of-multiplication-commutative-identity-and-distributive | g2-reasoning-about-multiplication |  | hand-checked |
 | G3 | g3-related-facts-multiplication-and-division | g2-reasoning-about-multiplication |  | hand-checked |
-| G3 | g3-two-step-word-problems-with-the-four-operations | g2-solve-two-step-word-problems-identifying-both-operations |  | hand-checked |
 | G3 | g3-use-factor-pairs | g2-use-arrays |  | hand-checked |
 | G4 | g4-divide-a-4-digit-number-by-a-1-digit-number | g3-divide-a-2-digit-number-by-a-1-digit-number-1 |  | hand-checked |
 | G4 | g4-divide-with-remainders | g3-divide-a-2-digit-number-by-a-1-digit-number-1 |  | hand-checked |
 | G4 | g4-efficient-division | g3-divide-a-2-digit-number-by-a-1-digit-number-1 |  | hand-checked |
 | G4 | g4-multiply-a-2-digit-number-by-a-2-digit-number | g3-multiply-by-10 |  | hand-checked |
-| G4 | g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model | g3-properties-of-multiplication-commutative-identity-and-distributive |  | hand-checked |
-| G4 | g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number | g3-properties-of-multiplication-commutative-identity-and-distributive |  | hand-checked |
+| G4 | g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model | g3-properties-of-multiplication-commutative-identity-and-distributive |  | hand-checked; other strand |
+| G4 | g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number | g3-properties-of-multiplication-commutative-identity-and-distributive |  | hand-checked; other strand |
 | G4 | g4-short-division | g3-divide-a-2-digit-number-by-a-1-digit-number-1 |  | hand-checked |
-| G4 | g4-solve-problems-with-multiplication | g3-two-step-word-problems-with-the-four-operations |  | hand-checked |
-| G4 | g4-solve-problems-with-multiplication-and-division | g3-two-step-word-problems-with-the-four-operations |  | hand-checked |
+| G4 | g4-solve-problems-with-multiplication | g3-two-step-word-problems-with-the-four-operations |  | hand-checked; other strand |
+| G4 | g4-solve-problems-with-multiplication-and-division | g3-two-step-word-problems-with-the-four-operations |  | hand-checked; other strand |
 | G4 | g4-divide-by-10-100-and-1000 | g3-multiply-by-10 |  | hand-checked |
-| G4 | g4-extend-growing-shape-patterns | g3-find-the-rule-in-an-input-output-table |  | hand-checked |
 | G4 | g4-factors | g3-factor-pairs |  | hand-checked |
-| G4 | g4-find-emergent-features-e-g-units-digit-cycle | g3-patterns-on-the-multiplication-table |  | hand-checked |
-| G4 | g4-follow-a-given-rule-to-extend-a-number-pattern | g3-find-the-rule-in-an-input-output-table |  | hand-checked |
-| G4 | g4-multi-step-word-problems-divide-and-interpret-the-remainder | g3-two-step-word-problems-with-the-four-operations |  | hand-checked |
 | G4 | g4-multiples | g3-multiples-of-3 |  | hand-checked |
 | G4 | g4-multiples-of-10-100-and-1000 | g3-multiply-by-10 |  | hand-checked |
 | G4 | g4-multiplicative-comparison-times-as-many | g3-correspondence-problems |  | hand-checked |
@@ -301,25 +292,12 @@ Steps 102; chain length (grades below) average 4.3; chains with a to-build rung 
 | G5 | g5-mental-calculations-and-estimation | g4-round-to-check-answers |  | hand-checked; other strand |
 | G5 | g5-multiply-by-10-100-and-1000 | g4-multiply-by-10-100-and-1000 |  | hand-checked |
 | G5 | g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number | g4-multiply-a-2-digit-number-by-a-2-digit-number |  | hand-checked |
-| G5 | g5-order-of-operations | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
 | G5 | g5-primes-to-100 | g4-prime-numbers |  | hand-checked |
 | G5 | g5-reason-from-known-facts | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
 | G5 | g5-rules-of-divisibility | g4-multiples |  | hand-checked |
 | G5 | g5-short-division | g4-short-division |  | hand-checked |
-| G5 | g5-solve-multi-step-problems | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
-| G5 | g5-solve-problems-with-division | g4-multi-step-word-problems-divide-and-interpret-the-remainder |  | hand-checked |
+| G5 | g5-solve-problems-with-division | g4-multi-step-word-problems-divide-and-interpret-the-remainder |  | hand-checked; other strand |
 | G5 | g5-solve-problems-with-multiplication | g4-solve-problems-with-multiplication |  | hand-checked |
-| G5 | g5-add-or-multiply | g4-multiplicative-comparison-times-as-many |  | hand-checked |
-| G5 | g5-1-step-function-machines | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
-| G5 | g5-2-step-function-machines | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
-| G5 | g5-evaluate-expressions-with-parentheses-brackets-and-braces | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
-| G5 | g5-form-ordered-pairs-from-corresponding-terms | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
-| G5 | g5-generate-two-sequences-using-two-different-rules | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
-| G5 | g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words | g4-multiplicative-comparison-times-as-many |  | hand-checked |
-| G5 | g5-consolidation-of-arithmetic | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
-| G5 | g5-end-of-year-investigation-projects | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
-| G5 | g5-problem-solving-across-strands | g4-multi-step-word-problems-divide-and-interpret-the-remainder |  | hand-checked |
-| G5 | g5-reasoning-tasks | g4-solve-problems-with-multiplication-and-division |  | hand-checked |
 
 ## Fractions, Decimals and Percentages (116 edges, 23 weak)
 
@@ -655,4 +633,36 @@ Steps 19; chain length (grades below) average 3.6; chains with a to-build rung 0
 | G5 | g5-dual-bar-charts | g4-two-way-tables | 3.0 |  |
 | G5 | g5-line-graphs | g4-two-way-tables | 3.0 |  |
 | G5 | g5-the-mean | g4-two-way-tables | 3.0 |  |
+
+## Operations and Algebra (23 edges, 0 weak)
+
+Split from the pilot strand (Tim, 4 Dec): its cross-grade edges are the pilot's hand-checked edges. No K or Grade 1 unit: G2 word problems chain to G1 Solve one-step word problems (Addition and Subtraction), and PK patterns end the chain.
+
+Steps 25; chain length (grades below) average 4.8; chains with a to-build rung 23.
+
+| Grade | Step | Requires (grade below) | Score | Flag |
+|---|---|---|---|---|
+| G2 | g2-solve-one-step-word-problems-using-bar-models | g1-solve-one-step-word-problems-within-20-using-bar-models |  | hand-checked; other strand |
+| G2 | g2-solve-two-step-word-problems-identifying-both-operations | g1-solve-one-step-word-problems-within-20-using-bar-models |  | hand-checked; other strand |
+| G3 | g3-find-the-rule-in-an-input-output-table | g2-reasoning-about-multiplication |  | hand-checked; other strand |
+| G3 | g3-patterns-on-the-multiplication-table | g2-odd-and-even-numbers |  | hand-checked; other strand |
+| G3 | g3-properties-of-multiplication-commutative-identity-and-distributive | g2-reasoning-about-multiplication |  | hand-checked; other strand |
+| G3 | g3-two-step-word-problems-with-the-four-operations | g2-solve-two-step-word-problems-identifying-both-operations |  | hand-checked |
+| G4 | g4-extend-growing-shape-patterns | g3-find-the-rule-in-an-input-output-table |  | hand-checked |
+| G4 | g4-find-emergent-features-e-g-units-digit-cycle | g3-patterns-on-the-multiplication-table |  | hand-checked |
+| G4 | g4-follow-a-given-rule-to-extend-a-number-pattern | g3-find-the-rule-in-an-input-output-table |  | hand-checked |
+| G4 | g4-multi-step-word-problems-divide-and-interpret-the-remainder | g3-two-step-word-problems-with-the-four-operations |  | hand-checked |
+| G5 | g5-add-or-multiply | g4-multiplicative-comparison-times-as-many |  | hand-checked; other strand |
+| G5 | g5-1-step-function-machines | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
+| G5 | g5-2-step-function-machines | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
+| G5 | g5-evaluate-expressions-with-parentheses-brackets-and-braces | g4-solve-problems-with-multiplication-and-division |  | hand-checked; other strand |
+| G5 | g5-form-ordered-pairs-from-corresponding-terms | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
+| G5 | g5-generate-two-sequences-using-two-different-rules | g4-follow-a-given-rule-to-extend-a-number-pattern |  | hand-checked |
+| G5 | g5-order-of-operations | g4-solve-problems-with-multiplication-and-division |  | hand-checked; other strand |
+| G5 | g5-solve-multi-step-problems | g4-solve-problems-with-multiplication-and-division |  | hand-checked; other strand |
+| G5 | g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words | g4-multiplicative-comparison-times-as-many |  | hand-checked; other strand |
+| G5 | g5-consolidation-of-arithmetic | g4-solve-problems-with-multiplication-and-division |  | hand-checked; other strand |
+| G5 | g5-end-of-year-investigation-projects | g4-solve-problems-with-multiplication-and-division |  | hand-checked; other strand |
+| G5 | g5-problem-solving-across-strands | g4-multi-step-word-problems-divide-and-interpret-the-remainder |  | hand-checked |
+| G5 | g5-reasoning-tasks | g4-solve-problems-with-multiplication-and-division |  | hand-checked; other strand |
 

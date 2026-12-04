@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we translate a point or a shape and write the new coordinates.", "ask": "What does translate mean?", "look_for": {"right": "Slide it, with no turn and no flip.", "mistake": "Turns or flips the shape as it moves."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 6 × 7?", "look_for": {"right": "1: 42 · 2: 9 · 3: 16 · 4: 85", "mistake": "Writes 8 cm for the perimeter: adds only 2 sides."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 72 ÷ 8?", "look_for": {"right": "1: 42 · 2: 9 · 3: 16 · 4: 85", "mistake": "Writes 8 for 72 ÷ 8: mixes up the facts."}},
-  {"n": 4, "say": "Show me what you already know.", "ask": "What are the coordinates of A?", "look_for": {"right": "5: (4, 3) · 6: 5 · 7: translate", "mistake": "Writes (3, 4) for A: writes up before across."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What are the coordinates of A?", "look_for": {"right": "5: (4, 3) · 6: 5 · 7: translate", "mistake": "Writes (3, 4) for problem 5: writes up before across."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "How many squares from A to B?", "look_for": {"right": "5: (4, 3) · 6: 5 · 7: translate", "mistake": "Counts the start square and says 6."}},
   {"n": 6, "say": "Move across first, then up or down; every vertex moves the same way.", "ask": "Which way do we move first?", "look_for": {"right": "Across first: left or right.", "mistake": "Moves each vertex a different way."}},
   {"n": 7, "say": "I move (2, 4) 4 squares right.", "ask": "Which number changes?", "look_for": {"right": "(6, 4)", "mistake": "Writes (2, 8): adds 4 to the second number."}},

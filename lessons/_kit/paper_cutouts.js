@@ -2,7 +2,8 @@
 // For every test in lessons/tests/*/items.json, opens the student paper page (never the key), finds each question by its printed
 // number, and saves a picture of exactly that question as it is on paper: number, words, picture and answer space.
 // Writes lessons/tests/<test>/paper/<item id>.png and a map of them; paper_cutouts.py runs this and puts each path on its item.
-// Run after the tests are rendered:  python3 lessons/_kit/paper_cutouts.py 8977 [folder ...]  (needs a server on that port)
+// Run after the tests are rendered:  python3 lessons/_kit/paper_cutouts.py 8977 [folder ...]  (needs a server on that port;
+// with port 'disk' the files are served from disk through Playwright, no server)
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..', 'tests'), PORT = process.argv[2] || '8977';
@@ -17,6 +18,15 @@ function groups(d) {            // [{file, items}] : which paper page each list 
 
 (async () => {
   const b = await chromium.launch(), pg = await (await b.newContext({ viewport: { width: 1000, height: 1400 }, deviceScaleFactor: 2 })).newPage();
+  if (PORT === 'disk') {          // no local server: serve the repo's files from disk (paper_cutouts.py disk [folder ...])
+    const REPO = path.resolve(ROOT, '..', '..');
+    await pg.route('**/*', r => {
+      const u = new URL(r.request().url());
+      if (u.hostname !== 'localhost') return r.fulfill({ status: 204, body: '' });
+      let f = path.join(REPO, decodeURIComponent(u.pathname)); if (f.endsWith('/')) f += 'index.html';
+      return fs.existsSync(f) ? r.fulfill({ path: f }) : r.fulfill({ status: 404, body: '' });
+    });
+  }
   const errs = []; const cut = {}; let nIt = 0, nOk = 0, nTests = 0;
   const dirs = fs.readdirSync(ROOT).filter(x => fs.existsSync(path.join(ROOT, x, 'items.json')) && (!only.length || only.includes(x))).sort();
   for (const t of dirs) {
@@ -26,7 +36,7 @@ function groups(d) {            // [{file, items}] : which paper page each list 
       if (!g.items.length) continue;
       if (!fs.existsSync(path.join(ROOT, t, g.file))) { errs.push(`${t}: no paper page ${g.file}`); continue; }
       nTests++;
-      await pg.goto(`http://localhost:${PORT}/lessons/tests/${t}/${g.file}`, { waitUntil: 'networkidle' });
+      await pg.goto(`http://localhost${PORT === 'disk' ? '' : ':' + PORT}/lessons/tests/${t}/${g.file}`, { waitUntil: 'networkidle' });
       await pg.evaluate(() => document.fonts && document.fonts.ready);
       // mark each question's own box: its cell when the cell holds only this question, else the question's parent
       const nums = await pg.evaluate(() => {

@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "4 triangles show 8 children, so each triangle is 2.",
+   "say": "Share the 8 children equally between the 4 triangles.",
    "ask": "What is the key?",
    "look_for": {
     "right": "1 triangle = 2 children",

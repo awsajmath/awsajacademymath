@@ -34,7 +34,7 @@
    "ask": "Which axis goes up?",
    "look_for": {
     "right": "5: 4 · 6: the y-axis · 7: 5",
-    "mistake": "Choosing the x-axis for B."
+    "mistake": "Choosing the x-axis for problem 6."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "In (5, 7), which number comes first?",
    "look_for": {
     "right": "5: 4 · 6: the y-axis · 7: 5",
-    "mistake": "Writing 7 for C."
+    "mistake": "Writing 7 for problem 7."
    }
   },
   {

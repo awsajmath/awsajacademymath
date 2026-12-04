@@ -16,7 +16,7 @@
    "ask": "What is 36 + 47?",
    "look_for": {
     "right": "1: 55 · 2: 20 · 3: 6 · 4: 83",
-    "mistake": "Writing 713 or 73."
+    "mistake": "Writes 73 for box 4: does not regroup the 13 ones."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What comes after 60 when we count in 10s?",
    "look_for": {
     "right": "A: 9 cm · B: 15 cm · C: 70",
-    "mistake": "Writing 61."
+    "mistake": "Writes 61 for C: counts on in 1s, not 10s."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How long is the green line in mm?",
    "look_for": {
     "right": "40 mm",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: reads the cm number, not the mm."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How long is the blue line in mm?",
    "look_for": {
     "right": "64 mm (60 mm and 4 more)",
-    "mistake": "Writing 6 or 6.4."
+    "mistake": "Writes 6: reads the cm number and skips the 4 small mm."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "50 mm, then 5 more.",
+   "say": "Find the last 10 mark, then count the small marks.",
    "ask": "How long is the crayon in mm?",
    "look_for": {
     "right": "55 mm",
-    "mistake": "Writing 60."
+    "mistake": "Writes 60: reads the next 10 mark, not the crayon's end."
    }
   },
   {

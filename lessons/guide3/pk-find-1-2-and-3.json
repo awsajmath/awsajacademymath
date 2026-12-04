@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's look at each card.", "ask": "Which cards show 2?", "look_for": {"right": "The 2 dots, the 2 chicks and 2 fingers.", "mistake": "Puts 3 strawberries with 2."}},
   {"n": 9, "say": "Let's count the ducks to the end.", "ask": "How many ducks?", "look_for": {"right": "3. There are 3 ducks in all.", "mistake": "Starts again at 1 on the last duck."}},
   {"n": 10, "say": "Count each card.", "ask": "Which cards show 3?", "look_for": {"right": "The 3 pears, the 3 dots and 3 fingers.", "mistake": "Thinks only the dots card shows 3."}},
-  {"n": 11, "say": "Count each card.", "ask": "Which cards show 1?", "look_for": {"right": "The strawberry, 1 finger and the 1 dot card.", "mistake": "Says there are 1, not there is 1."}},
+  {"n": 11, "say": "Count each card.", "ask": "Which cards show 1?", "look_for": {"right": "The strawberry, 1 finger and the 1 dot card.", "mistake": "Circles the 2 pears: does not count them."}},
   {"n": 12, "say": "Count the card first, then find the number.", "ask": "Which number goes with the fish?", "look_for": {"right": "3 balls to 3, 1 cat to 1, 2 fish to 2.", "mistake": "Matches straight across, not by how many."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2", "mistake": "Guesses without looking at the picture."}},

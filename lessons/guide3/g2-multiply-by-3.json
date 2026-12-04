@@ -16,7 +16,7 @@
    "ask": "What is 50 − 20?",
    "look_for": {
     "right": "1: 30 · 2: 149 · 3: 55 dirhams · 4: half past 5",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3 for box 1: does 5 − 2 and forgets the tens."
    }
   },
   {

@@ -3,8 +3,8 @@
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items
    (handoff/assessment-player/PAPER_ITEM_FORMAT.md), writes the slides and window.LESSON in the lesson format, then
    loads the lesson player (player.js, nav.js; A+ is the default layout as in every lesson).
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf        the paper (items.json in the same folder)
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf    its key (the key view)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf        the paper (items.json in the same folder)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf    its key (the key view)
      lessons/paper/?src=<file.json>&form=standard/pre[&view=key]
    Student view: no answer is ever written into the page or window.LESSON (only fields the format marks for all are
    copied). Key view: the Answer button shows the answer one step at a time (Show answer), then hides it.
@@ -66,6 +66,51 @@
     const sub = [d.kind === 'rung' ? 'Intervention rung' : d.unit, words(F.version || ''), F.minutes ? F.minutes + ' minutes' : ''].filter(Boolean).join(' · ');
     return { kind, title, sub, grade: d.grade || '', minutes: F.minutes, teacher: {} };
   }
+
+  /* the fluency level switch (Tim, 4 Dec, "Fluency level switch"): Easier, Same, Harder for a warm-up's or homework's
+     fluency row only. Each press moves one more level on the grade's ladder (paper.fluency = {ladder, level}; ladder:
+     awsaj-fluency/1, levels[].items); Same goes back to the lesson's own level. Remembered on this device for the grade
+     and class (&class=, else "my class"). The row's items are swapped for as many from that level, in a fixed order for
+     this paper; nothing else on the page changes, and the page is fitted again. */
+  const FKEY = g => 'awsajFluency:' + g + ':' + (Q.get('class') || 'my class');
+  const fOffset = g => { try { return parseInt(localStorage.getItem(FKEY(g)) || '0', 10) || 0; } catch (e) { return 0; } };
+  // the grade's ladder: paper.fluency.ladder, else lessons/papers/fluency/<grade>.json (warmups-all, awsaj-fluency/1) for a
+  // warm-up or homework with a fluency row
+  function ladderUrl(F) {
+    const g = F.generic; if (!g || !F.items.some(it => it.fluency)) return '';
+    if (g.fluency && g.fluency.ladder) return g.fluency.ladder;
+    return /^(PK|K|G[1-5])$/i.test(g.grade || '') && /warm|home/i.test(g.kind || g.title || '') ? 'lessons/papers/fluency/' + String(g.grade).toUpperCase() + '.json' : '';
+  }
+  function applyFluency(F, ladder) {
+    const P = F.generic || {}; if (!ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
+    const max = ladder.levels.length, slug = (String(P.lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1];
+    // the lesson's own level: paper.fluency.level, else the ladder's lessons map, else from the paper's fluency week
+    const own = (P.fluency && +P.fluency.level) || (ladder.lessons && slug && +ladder.lessons[slug]) || (P.fluency_week && Math.ceil(P.fluency_week / 2)) || 0;
+    if (!own) return null;
+    const g = String(ladder.grade || P.grade || ''), base = Math.max(1, Math.min(max, own));
+    const lv = Math.max(1, Math.min(max, base + fOffset(g))), L = ladder.levels[lv - 1] || {};
+    const info = { grade: g, base, level: lv, max, name: L.name || '' };
+    const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
+    // Support keeps the Support pool (its pictures and number ranges)
+    const src = /support/i.test(P.level || '') && (L.items_support || []).length ? L.items_support : L.items || [];
+    if (lv === base || !row.length || !src.length) return info;
+    // a fixed order for this paper (a small seeded shuffle), then as many as the row has
+    let seed = [...String(F.generic.title || '') + String(F.generic.subtitle || '') + lv].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const pool = src.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    row.forEach((ix, k) => { const old = F.items[ix], nw = pool[k % pool.length];
+      F.items[ix] = Object.assign({}, nw, { n: old.n, id: (old.id || 'f') + '-L' + lv, _sec: old._sec, _col: old._col, fluency: nw.fluency || { stage: L.stages && L.stages[0] } }); });
+    return info;
+  }
+  const fluencyBar = (info, print, small) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}${small ? ' pp-flu-s' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
+    `<span>${small ? `Level ${info.level}` : `<b>Fluency row</b> level ${info.level} of ${info.max}`}${small ? '' : info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
+    `<button type="button" data-flu="-1"${info.level <= 1 ? ' disabled' : ''}>Easier</button><button type="button" data-flu="0"${info.level === info.base ? ' disabled' : ''}>Same</button>` +
+    `<button type="button" data-flu="1"${info.level >= info.max ? ' disabled' : ''}>Harder</button></div>`;
+  // a press: one more level (from where it is now), or back to the lesson's level; then the page is built and fitted again
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-flu]'); if (!b) return;
+    const bar = b.closest('.pp-flu'), g = bar.dataset.grade, step = +b.dataset.flu, base = +bar.dataset.base, max = +bar.dataset.max;
+    const now = +bar.dataset.level, next = step ? Math.max(1, Math.min(max, now + step)) : base;
+    try { localStorage.setItem(FKEY(g), String(next - base)); } catch (x) { }
+    e.preventDefault(); e.stopPropagation(); location.reload(); }, true);
 
   /* ---------------------------------------------------------------- 1b. the paper's own question, laid out for the slide
      The cut-outs are portrait cards, small on a 16:9 slide. When the paper has its HTML twin (standard-pre.html, A.html,
@@ -155,10 +200,83 @@
     return window.AwsajClock.clockSVG(h, m, { size: 200 });
   }
   const clocksIn = x => String(x == null ? '' : x).replace(/<svg\b[\s\S]*?<\/svg>/g, newClock);
+  /* small grids, graphs and charts on cards (Tim, 4 Dec, mockup handoff/mockups/coord-grid/C-question-left.png): the
+     question and its answer boxes in a left column, the drawing big on the right at the card's full height; the x axis
+     blue (#1565C0), the y axis red (#D32F2F), as in the Grid map tool; axis labels at least the answer digits' size
+     (sizeAxisLabels, once the slide or page is laid out). A grid: 6 or more light grid lines and two axes; a graph or
+     chart: two axes and bars, or a prompt about a graph, chart or what people chose. */
+  const XC = '#1565C0', YC = '#D32F2F';
+  function chartSvg(sv, prompt) {
+    if (!/^\s*<svg[\s>]/i.test(sv || '') || isClockSvg(sv)) return null;
+    const doc = new DOMParser().parseFromString(sv, 'image/svg+xml'), root = doc.documentElement;
+    if (!root || root.nodeName !== 'svg') return null;
+    const num = (e, k) => parseFloat(e.getAttribute(k));
+    const lines = [...root.querySelectorAll('line')], dark = l => /^#(222|000|111|333)/i.test(l.getAttribute('stroke') || '') && num(l, 'stroke-width') >= 1.8;
+    const hx = lines.filter(l => dark(l) && Math.abs(num(l, 'y1') - num(l, 'y2')) < 0.5 && Math.abs(num(l, 'x2') - num(l, 'x1')) > 60);
+    const vy = lines.filter(l => dark(l) && Math.abs(num(l, 'x1') - num(l, 'x2')) < 0.5 && Math.abs(num(l, 'y2') - num(l, 'y1')) > 60);
+    const light = lines.filter(l => /#c9d3de|#ccc|#ddd|#d0d7e1/i.test(l.getAttribute('stroke') || '')).length;
+    const bars = root.querySelectorAll('rect').length, about = /graph|chart|chose|pictogram|tally|table/i.test(prompt || '') && !/place.value/i.test(prompt || '');
+    // a table chart (tally, pictogram) has no axes: the same layout, nothing to colour
+    if (!hx.length || !vy.length) return about && bars >= 2 ? new XMLSerializer().serializeToString(root) : null;
+    const isGrid = light >= 6, isChart = bars >= 2 || about;
+    if (!isGrid && !isChart) return null;
+    // the axes: the lowest long horizontal line (x) and the leftmost long vertical line (y)
+    const X = hx.sort((a, b) => num(b, 'y1') - num(a, 'y1'))[0], Y = vy.sort((a, b) => num(a, 'x1') - num(b, 'x1'))[0];
+    const ax = num(X, 'y1'), ay = num(Y, 'x1');
+    X.setAttribute('stroke', XC); X.setAttribute('stroke-width', Math.max(3.5, num(X, 'stroke-width') * 1.4));
+    Y.setAttribute('stroke', YC); Y.setAttribute('stroke-width', Math.max(3.5, num(Y, 'stroke-width') * 1.4));
+    // arrowheads at the axes' ends take their axis's colour
+    root.querySelectorAll('polygon').forEach(pg => { const pts = (pg.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number);
+      const ys = pts.filter((v, i) => i % 2), xs = pts.filter((v, i) => !(i % 2));
+      if (ys.every(v => Math.abs(v - ax) < 9)) pg.setAttribute('fill', XC); else if (xs.every(v => Math.abs(v - ay) < 9)) pg.setAttribute('fill', YC); });
+    // labels: under the x axis blue, left of the y axis red (bold, marked to be sized later)
+    root.querySelectorAll('text').forEach(t => { const x = num(t, 'x'), y = num(t, 'y'), w = t.textContent.trim();
+      if (!/^-?[\d.,]+$|^[xy]$/i.test(w)) return;
+      if (y > ax + 2 && (/^x$/i.test(w) || x >= ay - 2)) { t.setAttribute('fill', XC); t.setAttribute('class', 'pp-axl'); t.setAttribute('font-weight', '700'); }
+      else if (x < ay - 2 || /^y$/i.test(w)) { t.setAttribute('fill', YC); t.setAttribute('class', 'pp-axl'); t.setAttribute('font-weight', '700'); } });
+    // the axis letters at the axes' ends (clear of the numbers once they grow); a big point
+    const xR = Math.max(num(X, 'x1'), num(X, 'x2')), yT = Math.min(num(Y, 'y1'), num(Y, 'y2'));
+    root.querySelectorAll('text').forEach(t => { const w = t.textContent.trim();
+      if (w === 'x') { t.setAttribute('x', xR + 14); t.setAttribute('y', ax); t.setAttribute('text-anchor', 'start'); t.setAttribute('dominant-baseline', 'central'); }
+      if (w === 'y') { t.setAttribute('x', ay); t.setAttribute('y', yT - 14); t.setAttribute('text-anchor', 'middle'); } });
+    if (isGrid) root.querySelectorAll('circle').forEach(c => { const r = num(c, 'r'), f = (c.getAttribute('fill') || '').toLowerCase();
+      if (r > 0 && r < 12 && f && f !== 'none' && !/^#?fff/.test(f) && f !== 'white') c.setAttribute('r', (r * 1.8).toFixed(1)); });
+    return new XMLSerializer().serializeToString(root);
+  }
+  /* the axis labels at least as big as the answer digits (px on screen), then the drawing's viewBox around its ink so
+     the bigger labels are not cut off. digitPx: the rendered height of an answer digit's font. */
+  const gapOf = (ts, key) => { const v = ts.map(t => parseFloat(t.getAttribute(key))).sort((a, b) => a - b), d = v.slice(1).map((x, i) => x - v[i]).filter(x => x > 1); return d.length ? Math.min(...d) : 1e9; };
+  function sizeAxisLabels(sv, digitPx) {
+    const vb = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number); if (vb.length !== 4 || !digitPx) return;
+    for (let k = 0; k < 3; k++) {
+      const r = sv.getBoundingClientRect(), v = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+      const sc = Math.min(r.width / v[2], r.height / v[3]); if (!(sc > 0)) return;
+      // never so big that neighbouring numbers touch: at most 85% of the spacing between them
+      const lab = [...sv.querySelectorAll('text.pp-axl')].filter(t => /^-?[\d.,]+$/.test(t.textContent.trim()));
+      const xs = lab.filter(t => t.getAttribute('fill') === XC), ys = lab.filter(t => t.getAttribute('fill') === YC);
+      const cap = t => t.getAttribute('fill') === XC ? (xs.length > 1 ? gapOf(xs, 'x') / Math.max(1, ...xs.map(u => u.textContent.trim().length * 0.6)) : 1e9) : (ys.length > 1 ? gapOf(ys, 'y') : 1e9);
+      sv.querySelectorAll('text.pp-axl').forEach(t => { const f = parseFloat(t.getAttribute('font-size')) || 16; const want = Math.min(digitPx / sc, 0.85 * cap(t));
+        if (want > f) t.setAttribute('font-size', want.toFixed(1)); });
+      try { const b = sv.getBBox(), pad = 4; sv.setAttribute('viewBox', `${(b.x - pad).toFixed(1)} ${(b.y - pad).toFixed(1)} ${(b.width + 2 * pad).toFixed(1)} ${(b.height + 2 * pad).toFixed(1)}`); } catch (e) { return; }
+    }
+  }
 
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
   // accept, picture_alt); key view adds them
+  /* long additions and subtractions as a column problem (Tim, 4 Dec, Practice engine answers 4): "4,527 + 1,386 =" with
+     both numbers 3 digits or more, in a grade that has learned the column method (Grade 2 up: White Rose Year 3), not
+     in Quick facts (mental): place value headings, the numbers in their columns, the answer row under a line */
+  let curGrade = '';
+  const COLUMN_GRADES = /^G[2-5]$/;
+  const PVH = [['O', '#e04a3a'], ['T', '#f2b705'], ['H', '#3f9b3a'], ['Th', '#2f6fbd'], ['TTh', '#8e44ad'], ['HTh', '#d35400'], ['M', '#16a085']];
+  function columnOf(o) {
+    if (!COLUMN_GRADES.test(curGrade) || o.svg || o.image || o.choices.length || (o.work && o.work.trim()) || /fact/i.test(o.sec || '')) return null;
+    const m = String(o.prompt).match(/^\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*([+\-−–])\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*=\s*\??\s*$/);
+    if (!m) return null;
+    const a = m[1].replace(/,/g, ''), b = m[3].replace(/,/g, ''); if (a.length < 3 || b.length < 3) return null;
+    return { a, b, op: /[+]/.test(m[2]) ? '+' : '−' };
+  }
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
     const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
@@ -171,6 +289,8 @@
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
       picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : ''), box_answers: it.box_answers, pick_answers: it.pick_answers });
+    if (o.svg) { const c = chartSvg(o.svg, o.prompt); if (c) { o.svg = c; o.side = true; } }
+    o.column = columnOf(o);
     if (o.work != null) o.parts = workParts(o, isKey);
     return o;
   }
@@ -237,11 +357,32 @@
       return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
         body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
     }
-    if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
+    if (o.column) {
+      const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
+      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, kdig.length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
+      const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
+      const row = (d, op) => `<div class="pp-crow"><b>${op || ''}</b>${[...Array(n).keys()].map(i => cell(d, i)).join('')}</div>`;
+      const heads = [...Array(n).keys()].map(i => { const h = PVH[n - 1 - i] || ['', '#888']; return `<i style="--pv:${h[1]}">${h[0]}</i>`; }).join('');
+      ans = `<div class="pp-column"><div class="pp-crow pp-chead"><b></b>${heads}</div>${row(C.a)}${row(C.b, C.op)}<div class="pp-crule"></div>` +
+        `<div class="pp-crow pp-cans"><b></b>${digitBox(n, kdig || null, true)}</div></div>`;
+      cls = ' pp-hascol';
+    } else if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
-    else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;
+    else if (o.answer_line) {
+      // each blank its own joined box (boxes: a count, or one count per blank); the key fills them from the answer's numbers.
+      // Coordinates "( ___ , ___ )": the x box blue and the y box red, with "x across" and "y up" under them (Tim, 4 Dec)
+      const nb = (o.answer_line.match(/_{3,}/g) || []).length, nums = key ? String(o.paper_answer || o.answer || '').match(/\d[\d,]*/g) || [] : [];
+      const xy = nb === 2 && /\(\s*_{3,}\s*,\s*_{3,}\s*\)/.test(o.answer_line);
+      let bi = 0;
+      ans = `<div class="pp-aline${xy ? ' pp-xyline' : ''}">${esc(o.answer_line).replace(/_{3,}/g, () => { const i = bi++;
+        const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
+        const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
+        return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; })}</div>`;
+    }
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
-    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+    if (o.side) cls += ' pp-side';
+    const pr = o.column ? (o.column.op === '+' ? 'Add.' : 'Subtract.') : o.prompt;
+    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(pr)}</span></div>` +
       (o.svg ? `<div class="pp-fig vis">${o.svg}</div>` : '') + ans + '</div>';
   }
   /* key view (DESIGN_RULES 4b): Show steps teaches one step at a time, in one fixed numbered column whose room is kept
@@ -350,9 +491,10 @@
       return { key: pt.key, name: pt.name, slides: pt.slides, level: cur || lv[0], levels: L, url: L[cur || lv[0]], current: !!cur };
     }));
   }
-  function build(d, F, isKey, srcPath, cells, nav) {
+  function build(d, F, isKey, srcPath, cells, nav, flu) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
+    curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
     const items = F.items.map(it => pickItem(it, isKey));
     const multi = new Set(items.map(o => o.sec)).size > 1;
     const label = o => (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
@@ -362,7 +504,7 @@
     stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
       `<div class="ican">${esc(items.length + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : ''))}</div>` +
       `<div class="pp-view ${isKey ? 'pp-vkey' : ''}">${isKey ? 'Key: for the teacher' : 'Student view: no answers'}</div>` +
-      `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div></section>`);
+      `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div>${fluencyBar(flu)}</section>`);
     const launch = `<h4>Introduce</h4><p>${esc('This ' + K.name + ' has ' + items.length + ' questions.')}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
       `<h4>No writing access</h4><p>${esc(T.access)}</p>` + (isKey ? `<h4>Going over the answers</h4><p>${esc(T.going_over)}</p><h4>What to do next</h4>${ul(T.next)}` : '');
     notes.push(list(T.launch).concat(list(T.routine)).map(esc).join('<br>'));
@@ -375,7 +517,7 @@
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
+      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
@@ -422,6 +564,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ptools{font:16px Lexend,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;padding:10px}
+.ptools .pp-flu{display:flex;align-items:center;gap:8px;margin-left:12px}.ptools .pp-flu button{background:#fff;color:#0F7C7A}.ptools .pp-flu button:disabled{opacity:.4;cursor:default}
 .ptools button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #0F7C7A;background:#0F7C7A;color:#fff;cursor:pointer}
 .page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 9mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
 @media print{html,body{background:#fff}.ptools{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}}
@@ -465,6 +608,18 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
+/* a column addition or subtraction: headings, the numbers in their columns, a line, the answer row (joined box) */
+.pp-column{display:flex;flex-direction:column;align-items:center;font:400 calc(var(--dw) * .72) Andika,sans-serif;margin:1mm auto}
+.pp-crow{display:flex;align-items:center}.pp-crow > b{width:calc(var(--dw) * .8);text-align:center;font-weight:700}
+.pp-crow > i{font-style:normal;width:var(--dw);text-align:center;line-height:1.15}
+.pp-chead > i{font:700 9pt Lexend,sans-serif;color:#fff;background:var(--pv);border-radius:1mm;margin:0 .3mm;width:calc(var(--dw) - .6mm);line-height:1.6}
+.pp-crule{align-self:stretch;border-top:0.6mm solid #111;margin:.8mm 0}.pp-cans .pp-box{margin:0}
+/* grids, graphs and charts: the question and its boxes on the left, the drawing on the right at the card's full height */
+.pp-card.pp-side{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:4mm;align-items:start}
+.pp-side > *{grid-column:1}.pp-side > .pp-fig{grid-column:2;grid-row:1 / span 9;align-self:stretch;height:auto;min-height:var(--fh,0)}
+.pp-side .pp-aline{justify-content:flex-start;flex-wrap:wrap}
+.pp-xy{display:inline-flex;flex-direction:column;align-items:center;gap:.5mm}.pp-xy small{font:700 9pt Lexend,sans-serif}
+.pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}
 .pkey .pp-right{color:#C62828;font-weight:700}
 .pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
 .pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
@@ -472,9 +627,10 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
 .pkey .pp-choices li.pp-right b{background:#C62828;border-color:#C62828;color:#fff}`;
 
-  function printPage(d, F, isKey) {
+  function printPage(d, F, isKey, flu) {
     const A = about(d, F, isKey), G = F.generic || {};
     const g = String(A.grade || d.grade || '').toUpperCase(), dw = DIGIT_MM[g] || 12, young = /^(PK|K)$/.test(g);
+    curGrade = g;
     const items = F.items.map(it => pickItem(it, isKey));
     const pc = G.color || '#0F7C7A';
     const cellOf = o => {
@@ -506,7 +662,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
     document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '');
-    document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span></div>` +
+    document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span>${fluencyBar(flu, true)}</div>` +
       `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
     fitPrint();
     window.addEventListener('load', fitPrint);
@@ -527,7 +683,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
         const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
-        c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs') && line <= 18 ? 1 : '';
+        c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs, .pp-column') && line <= 18 ? 1 : '';
         // a clock: a circle with 12, 3, 6 and 9 on it
         c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
@@ -551,6 +707,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           w = Math.max(w, Math.min(hmin * ar, 186)); });
         c.querySelectorAll('.pp-circle').forEach(x => { const n = x.querySelectorAll('.pp-chsvg').length; if (!n) return;
           w = Math.max(w, x.classList.contains('pstack') ? 40 : x.classList.contains('p2') ? 2 * 20 + 3 : x.querySelector('.clk') ? n * 45 + (n - 1) + 3 - 6 : n * 25 + (n - 1) * 3); });   // clocks: 1 mm apart, 1.5 mm card padding
+        if (c.classList.contains('pp-side')) w = Math.max(w, 150);      // question left, drawing right: the full row
         c.dataset.minw = w ? Math.ceil(w + 6) : 0; });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
       printOrig = pagesEl.innerHTML;
@@ -568,9 +725,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - (n - 1) * 3 * PX) / n;
         const wmax = Math.min(per, 45 * PX) / ar, wmin = 25 * PX / ar;
         return { fg, w: Math.max(wmax, wmin), m: wmin, tooNarrow: false }; }
-      const f = fg.querySelector('svg');
+      const f = fg.querySelector('svg'), side = c.classList.contains('pp-side');
       const ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 1;
-      const w = Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
+      const w = Math.min((side ? c.clientWidth * 0.58 : c.clientWidth - 8 * PX) / (ar || 1), side ? 110 * PX : 75 * PX), m = Math.min((side ? 55 : +fg.dataset.min) * PX, w);
       // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
       const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
       return { fg, w: Math.max(w, +fg.dataset.min === 45 ? 45 * PX : 0, lab), m: Math.max(+fg.dataset.min === 45 ? 45 * PX : m, lab),
@@ -597,16 +754,17 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
       let narrow = false;
       // each card: its height without drawings (rest) and its drawings (minimum m, full size w)
-      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F }; });
+      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F, side: c.classList.contains('pp-side') }; });
       const R = Object.values(rows).map(r => r.map(c => C[cs.indexOf(c)]));
       /* the drawings share the room by need (Tim's review, 4 Dec): one common drawing height h for the page, each drawing
          held between its minimum and its full size, and at most about half of its card (its drawings no taller than the
          rest of the card); so small drawings grow first and drawings in a row look alike. Spare room after that goes to
          the drawings up to their full size: never blank space while a drawing could still grow. */
       const figH = (f, h, cap) => Math.max(f.m, Math.min(h, f.w, cap));
-      const capOf = (x, f, capped) => Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left)
+      const capOf = (x, f, capped) => x.side ? 1e9 : Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left); beside the question: no cap
+      const cardH = (x, h, capped) => { const fs = x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0); return x.side ? Math.max(x.rest, fs + 6 * PX) : x.rest + fs; };
       const total = (h, capped) => used + R.reduce((a, r) => { const h0 = Math.max(...r.map(x => x.rest));
-        const h1 = Math.max(...r.map(x => x.rest + x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0))); return a + h1 - h0; }, 0);
+        const h1 = Math.max(...r.map(x => cardH(x, h, capped))); return a + h1 - h0; }, 0);
       const room = pb.clientHeight, fits = total(0, true) <= room + 1;
       const search = capped => { let lo = 0, hi = 400 * PX; for (let k = 0; k < 28; k++) { const mid = (lo + hi) / 2; if (total(mid, capped) <= room) lo = mid; else hi = mid; } return lo; };
       let h = search(true), capped = true;
@@ -616,7 +774,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const gs = [...pb.querySelectorAll(':scope > .grid:not(.gf)')];
       const res = { ok: !narrow && fits && pb.scrollHeight <= pb.clientHeight + 2, t: n ? grown / n : 1, need: total(0, true) / PX, room: room / PX };
       // the spare height goes into the last review block (cards taller, content spread), unless it is most of the page
-      if (gs.length && room - total(h, capped) < 0.3 * room) gs[gs.length - 1].classList.add('gstretch');
+      // (a page with more after it always fills to its foot: no part-empty page before the last)
+      if (gs.length && (room - total(h, capped) < 0.3 * room || (pg.nextElementSibling && pg.nextElementSibling.matches('.page')))) gs[gs.length - 1].classList.add('gstretch');
       return res;
     };
     const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
@@ -667,6 +826,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       }
       build(bounds); done = true;
     }
+    // axis labels at least the answer digits' size (the digit font is 0.72 of the digit space)
+    const dmm = parseFloat(getComputedStyle(pagesEl.querySelector('.page')).getPropertyValue('--dw')) || 12;
+    pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room) }; });
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
@@ -710,6 +872,13 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const L = window.LESSON || {};
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
     if (L.paper && L.paper.key) keyView();
+    // grids and charts: the axis labels at least as big as the answer digits on the shown slide
+    const sizeOn = () => { const S = document.querySelector('#stage section.on'); if (!S) return;
+      const st = document.getElementById('stage'), k = st ? st.getBoundingClientRect().width / 1600 : 1, d = S.querySelector('.pp-box i');
+      const px = (d ? parseFloat(getComputedStyle(d).fontSize) : 76) * k;
+      S.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, px)); };
+    new MutationObserver(() => requestAnimationFrame(sizeOn)).observe(document.getElementById('stage') || document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
+    setTimeout(sizeOn, 300);
     return;
   }
   if (Q.get('print')) {
@@ -719,7 +888,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     catch (e) { return fail('The paper\'s questions were not found (' + src + ').'); }
     const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
     if (!F || !F.items.length) return fail('This paper has no questions yet.');
-    printPage(d, F, isKey);
+    let flu = null;
+    if (ladderUrl(F)) { try { const x = new XMLHttpRequest(); x.open('GET', site(ladderUrl(F)), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
+    printPage(d, F, isKey, flu);
     return;
   }
   (async function main() {
@@ -741,7 +912,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     if (!F.items.length) return fail('This paper has no questions yet.');
     const cells = F.generic ? null : await paperCells(F, F.items.length, isKey);
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
-    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav);
+    let flu = null;
+    if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
+    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu);
     document.open(); document.write(html); document.close();
   })();
 })();

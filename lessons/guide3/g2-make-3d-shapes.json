@@ -97,7 +97,7 @@
    "ask": "How many cubes make this shape?",
    "look_for": {
     "right": "6",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5: misses the hidden cube under the top layer."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Count the edges: straws = edges.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: does not see that counting the edges gives the straws."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Can you make a cone from cubes?",
    "look_for": {
     "right": "False. Cubes make flat faces and straight edges. A cone has a curved surface.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: thinks stacking cubes can make a curved surface."
    }
   },
   {
@@ -151,16 +151,16 @@
    "ask": "How many cubes make this shape?",
    "look_for": {
     "right": "4",
-    "mistake": "Writing 2."
+    "mistake": "Writes 2: counts only the top layer, not both layers."
    }
   },
   {
    "n": 18,
-   "say": "A cube has 12 edges and 8 vertices.",
+   "say": "Count the edges and the vertices of a cube.",
    "ask": "Which kit makes a cube?",
    "look_for": {
     "right": "b) 12 straws, 8 balls",
-    "mistake": "Circling a."
+    "mistake": "Circles a: picks the pyramid kit, 8 straws and 5 balls."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How many cubes make this shape?",
    "look_for": {
     "right": "5",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: misses the cube on top."
    }
   },
   {
@@ -178,25 +178,25 @@
    "ask": "Is it a new shape?",
    "look_for": {
     "right": "No. It is the same shape, turned: the edges are the same lengths.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: thinks a turned shape is a new shape."
    }
   },
   {
    "n": 21,
-   "say": "A rectangular prism has 12 edges.",
+   "say": "Each edge of the prism needs one straw.",
    "ask": "Does a rectangular prism need 12 straws?",
    "look_for": {
     "right": "True. It has 12 edges.",
-    "mistake": "Circling False."
+    "mistake": "Circles False: counts only the edges it can see."
    }
   },
   {
    "n": 22,
-   "say": "One prism needs 12 straws, so two need 24.",
+   "say": "Find the straws for one prism, then for two.",
    "ask": "How many straws make 2 rectangular prisms?",
    "look_for": {
     "right": "12; 24",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12 for 2: gives the straws for 1 prism, not 2."
    }
   }
  ]

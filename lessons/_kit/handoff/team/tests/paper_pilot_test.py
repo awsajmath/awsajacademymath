@@ -43,13 +43,14 @@ def body(h):
 def static():
     for slug, g, f, h in sheets():
         b = body(h); S = SIZE[g]; where = f'{slug}/{f}'
-        CELLS = r'((?:<span class="dc">(?:<span class="kd">\d</span>)?</span>|<span class="dsep">[^<]*</span>)*)</span>'
+        CELLS = r'((?:<span class="dc">(?:<span class="kd">\d</span>)?</span>|<span class="dsep"(?: data-c="[^"]*")?>[^<]*</span>|<span class="dpt(?: on)?"></span>)*)</span>'
         for m in re.finditer(r'<span class="box dstrip" data-an="([^"]*)" data-nd="(\d+)" style="[^"]*--dsq:([0-9.]+)mm">' + CELLS, b):
             an, nd, dsq, cells = m.group(1), int(m.group(2)), float(m.group(3)), m.group(4)
             ndc = cells.count('class="dc"')
             ok(nd == sum(c.isdigit() for c in an) == ndc, f'{where}: answer {an}: {ndc} boxes for {sum(c.isdigit() for c in an)} digits')
-            seps = re.findall(r'class="dsep">([^<]*)<', cells)
-            ok(seps == [c for c in an if not c.isdigit()], f'{where}: answer {an}: separators {seps}')
+            seps = re.findall(r'class="dsep"(?: data-c="[^"]*")?>([^<]*)<', cells)
+            want = [] if '.' in an or 'class="dpt' in cells else [c for c in an if not c.isdigit()]
+            ok(seps == want, f'{where}: answer {an}: separators {seps}')
             ok(.8 * S - .01 <= dsq <= S + .01, f'{where}: answer {an}: box {dsq} mm, grade size {S} mm')
         n_all = len(re.findall(r'class="box dstrip"', b))
         ok(n_all == len(re.findall(r'<span class="box dstrip" data-an="[^"]*" data-nd="\d+" style="[^"]*">' + CELLS, b)), f'{where}: a digit strip with other content')
@@ -82,10 +83,10 @@ def static():
         p = os.path.join(ROOT, 'lessons', '_pp', slug, 'index.html')
         if not os.path.exists(p): ok(False, f'{slug}: no slides'); continue
         h = open(p, encoding='utf-8').read()
-        for m in re.finditer(r'<span class="jbox" data-an="([^"]*)" style="--js:([^"]+)">((?:<span class="j[ds]"[^>]*>(?:<span class="kd">\d</span>)?</span>)*)</span>', h):
+        for m in re.finditer(r'<span class="jbox" data-an="([^"]*)" style="--js:([^"]+)">((?:<span class="j[dsp][^"]*"[^>]*>(?:<span class="kd(?: ans)?">\d</span>)?</span>)*)</span>', h):
             an, cells = m.group(1), m.group(3)
             ok(cells.count('class="jd"') == sum(c.isdigit() for c in an), f'{slug} slides: {an} digit spaces')
-        ok(h.count('class="jbox"') == len(re.findall(r'<span class="jbox" data-an="[^"]*" style="--js:[^"]+">(?:<span class="j[ds]"[^>]*>(?:<span class="kd">\d</span>)?</span>)*</span>', h)), f'{slug} slides: a joined box with other content')
+        ok(h.count('class="jbox"') == len(re.findall(r'<span class="jbox" data-an="[^"]*" style="--js:[^"]+">(?:<span class="j[dsp][^"]*"[^>]*>(?:<span class="kd(?: ans)?">\d</span>)?</span>)*</span>', h)), f'{slug} slides: a joined box with other content')
         ok('class="sbox"' not in h or g == 'PK4' or True, '')
         ok(g == 'PK4' or 'class="jbox"' in h, f'{slug} slides: joined boxes')
         for v in re.findall(r'class="badge">(\d+|[A-Z])</b><div class="ctxt', h):
@@ -107,7 +108,11 @@ def kit():
     for g, S in SIZE.items():
         ok(abs(R2.strip_sq(g) - S) < 1e-9, f'{g}: box size {R2.strip_sq(g)} mm')
         s = R2.digit_strip('3,120.5', g)
-        ok(s.count('class="dc"') == 5 and re.findall(r'class="dsep">(.)<', s) == [',', '.'], f'{g}: 3,120.5 -> 5 boxes, comma and point')
+        # Tim, 4 Dec: a decimal answer has a blank circle on every divider (no printed point); the key fills the right one
+        ok(s.count('class="dc"') == 5 and s.count('class="dpt"') == 4, f'{g}: 3,120.5 -> 5 boxes, 4 blank circles')
+        kk = R2.digit_strip('3,120.5', g, key=True)
+        ok(kk.count('class="dpt on"') == 1 and kk.index('class="dpt on"') > kk.rindex('<span class="kd">2</span>'), f'{g}: 3,120.5 key: the circle after 3120 is red')
+        ok(re.findall(r'class="dsep" data-c="(.)"', R2.digit_strip('5,000', g)) == [','], f'{g}: 5,000 -> a comma between the boxes')
         k = R2.digit_strip('45', g, key=True)
         ok(re.findall(r'class="kd">(\d)<', k) == ['4', '5'], f'{g}: key digits in the boxes')
     ok(R2.is_strip('7') and R2.is_strip('0.629') and R2.is_strip('12:41') and not R2.is_strip('1 3/4'), 'every number answer is a digit strip')

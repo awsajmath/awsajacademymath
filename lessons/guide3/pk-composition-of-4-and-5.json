@@ -9,7 +9,7 @@
   {"n": 7, "say": "5 frogs: some on the log, some in the pool.", "ask": "How many on the log?", "look_for": {"right": "4 on the log, 1 in the pool. The whole is 5.", "mistake": "Says the whole is 4."}},
   {"n": 8, "say": "One more frog jumps in.", "ask": "How many on the log now?", "look_for": {"right": "3 on the log, 2 in the pool. The whole is 5.", "mistake": "Thinks there are now 6 frogs."}},
   {"n": 9, "say": "2 frogs are on the log.", "ask": "How many are in the pool?", "look_for": {"right": "3 in the pool. The whole is 5.", "mistake": "Says 5 are in the pool."}},
-  {"n": 10, "say": "All the frogs jump in.", "ask": "How many are on the log?", "look_for": {"right": "0 and 5 are the parts; the whole is 5.", "mistake": "Counts one part only."}},
+  {"n": 10, "say": "All the frogs jump in.", "ask": "How many are on the log?", "look_for": {"right": "0 and 5 are the parts; the whole is 5.", "mistake": "Says 5 on the log: counts the frogs in the pool."}},
   {"n": 11, "say": "Let's act it out: 5 frogs.", "ask": "How many on the log?", "look_for": {"right": "1 and 4 are the parts; the whole is 5.", "mistake": "Counts a child twice."}},
   {"n": 12, "say": "Now there are 4 frogs.", "ask": "How many in the pool?", "look_for": {"right": "3 and 1 are the parts; the whole is 4.", "mistake": "Says the whole is 5."}},
   {"n": 13, "say": "Build a tower of 4 with 2 colors.", "ask": "What are your 2 parts?", "look_for": {"right": "2 and 2, 1 and 3, 3 and 1: all make 4.", "mistake": "Builds 5 cubes."}},

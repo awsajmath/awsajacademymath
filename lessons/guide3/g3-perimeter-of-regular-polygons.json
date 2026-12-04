@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we find the perimeter of a regular polygon: number of sides × one side.", "ask": "What does regular mean?", "look_for": {"right": "All sides are equal and all angles are equal.", "mistake": "Thinks equal sides alone make a shape regular."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 8?", "look_for": {"right": "1: 56 · 2: 18 square cm · 3: 9 · 4: 850", "mistake": "Rounds 846 to 840: 6 ones round up."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 27 ÷ 3?", "look_for": {"right": "1: 56 · 2: 18 square cm · 3: 9 · 4: 850", "mistake": "Writes 54 for 7 × 8: mixes up the facts."}},
-  {"n": 4, "say": "Show me what you already know.", "ask": "What is 5 × 6?", "look_for": {"right": "5: 30 · 6: 6 sides · 7: 14 cm", "mistake": "Writes 12 cm for C: does 2 × 5 + 2."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is 5 × 6?", "look_for": {"right": "5: 30 · 6: 6 sides · 7: 14 cm", "mistake": "Writes 12 cm for problem 7: does 2 × 5 + 2."}},
   {"n": 5, "say": "Let's check what we know.", "ask": "How many sides does a hexagon have?", "look_for": {"right": "5: 30 · 6: 6 sides · 7: 14 cm", "mistake": "Says 8 sides: mixes up hexagon and octagon."}},
   {"n": 6, "say": "A regular polygon has equal sides, so perimeter = number of sides × 1 side.", "ask": "How many 6 cm sides do we add?", "look_for": {"right": "One for each side: sides × 6 cm.", "mistake": "Gives one side as the perimeter."}},
   {"n": 7, "say": "The triangle is regular, so all 3 sides are 5 cm.", "ask": "What is 5 + 5 + 5?", "look_for": {"right": "15 cm", "mistake": "Writes 5 cm: gives one side only."}},

@@ -5,7 +5,7 @@
   {"n": 3, "say": "Let's check each box together.", "ask": "What comes after 60 in 10s?", "look_for": {"right": "1: 7 · 2: 6 · 3: 30 dirhams · 4: 70", "mistake": "Box 2: writes 10, taking away 2."}},
   {"n": 4, "say": "Show me what you already know about 5s.", "ask": "What is 4 × 5?", "look_for": {"right": "A: 20 · B: 20 · C: 3", "mistake": "A: writes 16 after 15, counting in 1s."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "How many groups of 5 are there?", "look_for": {"right": "A: 20 · B: 20 · C: 3", "mistake": "C: writes 15, counting all the dots."}},
-  {"n": 6, "say": "Use a 5 times fact to divide by 5.", "ask": "What is 30 ÷ 5?", "look_for": {"right": "6. 6 × 5 = 30.", "mistake": "Writes 25, taking away 5."}},
+  {"n": 6, "say": "Use a 5 times fact to divide by 5.", "ask": "How many groups of 5 make 20?", "look_for": {"right": "4. 4 × 5 = 20, so 20 ÷ 5 = 4.", "mistake": "Says 5: gives the number in each group, not the groups."}},
   {"n": 7, "say": "Groups of 5 means 5 in each group.", "ask": "How many groups of 5 make 15?", "look_for": {"right": "3", "mistake": "Writes 5, the size of each group."}},
   {"n": 8, "say": "Share 10 into 5 equal groups.", "ask": "How many are in each group?", "look_for": {"right": "2", "mistake": "Writes 5, the number of groups."}},
   {"n": 9, "say": "Count the jumps of 5.", "ask": "How many jumps of 5 make 30?", "look_for": {"right": "6", "mistake": "Counts the marks and gets 7."}},

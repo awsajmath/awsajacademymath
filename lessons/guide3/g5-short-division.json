@@ -43,7 +43,7 @@
    "ask": "What is 900 ÷ 3?",
    "look_for": {
     "right": "5: 7 · 6: 300 · 7: 10",
-    "mistake": "Writes 100 for C: counts tens, not hundreds."
+    "mistake": "Writes 100 for problem 7: counts tens, not hundreds."
    }
   },
   {

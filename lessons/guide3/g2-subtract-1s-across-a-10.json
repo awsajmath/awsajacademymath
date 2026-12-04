@@ -34,7 +34,7 @@
    "ask": "What is 8 = 5 + what?",
    "look_for": {
     "right": "A: 6 · B: 3 · C: 47",
-    "mistake": "Writing 13."
+    "mistake": "Writes 13 for B: adds 8 + 5, not finding the missing part."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 50 − 3?",
    "look_for": {
     "right": "A: 6 · B: 3 · C: 47",
-    "mistake": "Writing 53."
+    "mistake": "Writes 53 for C: adds 3, not taking it away."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 341 − 5?",
    "look_for": {
     "right": "−1 to 340, −4 to 336. 336.",
-    "mistake": "Writing 346."
+    "mistake": "Writes 346: adds 5, not taking it away."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is the answer in problem 1?",
    "look_for": {
     "right": "1: 58 · 2: −6 to 520, −3 to 517. 517. · 3: 67; 67 − 4 = 63. 63 dh.",
-    "mistake": "Writing 68."
+    "mistake": "Writes 68 for 1: adds 5, not taking it away."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 452 − 6?",
    "look_for": {
     "right": "−2 to 450, −4 to 446. 446.",
-    "mistake": "Writing 454 or 456."
+    "mistake": "Writes 456: counts on 4 from 452, not back."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "561 has only 1 one, so it crosses a 10.",
+   "say": "Look at how many ones 561 has.",
    "ask": "Does 561 − 3 cross a 10?",
    "look_for": {
     "right": "Yes: there is only 1 one. 561 − 1 = 560, 560 − 2 = 558.",
-    "mistake": "Circling No."
+    "mistake": "Circles No: thinks taking a small number never crosses a 10."
    }
   },
   {

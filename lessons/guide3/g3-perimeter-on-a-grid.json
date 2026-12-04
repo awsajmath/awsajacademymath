@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 3 × 7?", "look_for": {"right": "1: 21 · 2: 350 dh · 3: 3/4 · 4: 484", "mistake": "Writes 474 for 356 + 128: forgets the new ten."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What is 500 dh − 150 dh?", "look_for": {"right": "1: 21 · 2: 350 dh · 3: 3/4 · 4: 484", "mistake": "Writes 450 dh: takes away 50, not 150."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "How long is the strip?", "look_for": {"right": "5: 5 cm · 6: 20 · 7: the distance around", "mistake": "Picks the space inside for perimeter."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "What is 8 + 2 + 8 + 2?", "look_for": {"right": "5: 5 cm · 6: 20 · 7: the distance around", "mistake": "Writes 10 for B: adds only 8 + 2."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is 8 + 2 + 8 + 2?", "look_for": {"right": "5: 5 cm · 6: 20 · 7: the distance around", "mistake": "Writes 10 for problem 6: adds only 8 + 2."}},
   {"n": 6, "say": "Each square is 1 cm, so count the squares along each side.", "ask": "What is 6 + 3 + 6 + 3?", "look_for": {"right": "18 cm: I add all 4 sides.", "mistake": "Counts the corner squares twice or counts squares inside."}},
   {"n": 7, "say": "I add all 4 sides of the rectangle.", "ask": "What is 9 + 3 + 9 + 3?", "look_for": {"right": "9 + 3 + 9 + 3 = 24 cm", "mistake": "Writes 12 cm: adds only 2 sides."}},
   {"n": 8, "say": "I count the squares along each side.", "ask": "How long is each side?", "look_for": {"right": "4 + 2 + 4 + 2 = 12 cm", "mistake": "Writes 8 cm: counts the squares inside."}},

@@ -43,7 +43,7 @@
    "ask": "Which number is the denominator in 5/6?",
    "look_for": {
     "right": "5: 300 · 6: 4 · 7: 6",
-    "mistake": "Saying 5."
+    "mistake": "Says 5 for C: mixes up the numerator and the denominator."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 30 ÷ 6?",
    "look_for": {
     "right": "30 ÷ 6 = 5",
-    "mistake": "Writing 180."
+    "mistake": "Writes 180: multiplies 30 by 6 instead of dividing."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 3/4 of 28?",
    "look_for": {
     "right": "21",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: finds 1/4 of 28 and stops, not taking 3 parts."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 2/5 of 45?",
    "look_for": {
     "right": "18 (45 ÷ 5 = 9, 9 × 2 = 18)",
-    "mistake": "Writing 9."
+    "mistake": "Writes 9: finds 1/5 of 45 and stops, not taking 2 parts."
    }
   },
   {

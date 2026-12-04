@@ -43,7 +43,7 @@
    "ask": "What is 3 × 3?",
    "look_for": {
     "right": "5: 6 · 6: 24 · 7: 1 × 8 and 2 × 4",
-    "mistake": "Writing 5 for A: adds 2 + 3."
+    "mistake": "Writing 5 for problem 5: adds 2 + 3."
    }
   },
   {

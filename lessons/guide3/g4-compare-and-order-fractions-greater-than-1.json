@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Make ninths: 5/3 is 15/9.",
+   "say": "Let's change 5/3 into ninths first.",
    "ask": "Which sign goes between 5/3 and 15/9?",
    "look_for": {
     "right": "5/3 = 15/9, so 5/3 = 15/9",

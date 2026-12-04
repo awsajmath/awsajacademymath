@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 47 + 38?", "look_for": {"right": "1: 85 · 2: 3,750 · 3: 3 and 4 · 4: 5 sides", "mistake": "Picks 5 and 2 for box 3: adds to 7, not multiplies to 12."}},
   {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Why is 3 and 4 a factor pair of 12?", "look_for": {"right": "1: 85 · 2: 3,750 · 3: 3 and 4 · 4: 5 sides", "mistake": "Writes 4,250 for 5,000 − 1,250: takes the small digit from the big one."}},
   {"n": 4, "say": "Show me what you already know.", "ask": "How many hundreds are in 1,000?", "look_for": {"right": "5: 10 · 6: 30 · 7: 8", "mistake": "Writes 3 for 300 ÷ 10: moves 2 places."}},
-  {"n": 5, "say": "Let's check what we know.", "ask": "How many hundreds are in 800?", "look_for": {"right": "5: 10 · 6: 30 · 7: 8", "mistake": "Writes 80 for C: counts tens, not hundreds."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many hundreds are in 800?", "look_for": {"right": "5: 10 · 6: 30 · 7: 8", "mistake": "Writes 80 for problem 7: counts tens, not hundreds."}},
   {"n": 6, "say": "To divide by 100, count the hundreds; digits move 2 places right.", "ask": "What is ÷ 100 the same as?", "look_for": {"right": "÷ 10, then ÷ 10 again.", "mistake": "Moves the digits only 1 place."}},
   {"n": 7, "say": "I count the counters of 100 in 700.", "ask": "How many groups of 100 make 700?", "look_for": {"right": "7 hundreds, so 700 ÷ 100 = 7.", "mistake": "Writes 70: divides by 10."}},
   {"n": 8, "say": "I exchange each thousand for 10 hundreds.", "ask": "How many hundreds are in 2,100?", "look_for": {"right": "2,100 ÷ 100 = 21", "mistake": "Writes 2: counts only the thousands."}},

@@ -34,7 +34,7 @@
    "ask": "What do 4 quarter turns make?",
    "look_for": {
     "right": "A: full · B: 4 · C: half",
-    "mistake": "Saying half."
+    "mistake": "Says half for A: counts 2 quarters, not all 4."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What do 2 quarter turns make?",
    "look_for": {
     "right": "A: full · B: 4 · C: half",
-    "mistake": "Saying full."
+    "mistake": "Says full for C: thinks any 2 turns go all the way round."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is the angle in problem 1 a right angle?",
    "look_for": {
     "right": "1: Yes · 2: No. It is smaller than a right angle. · 3: 4 · 4: Any, e.g. a house shape or a trapezoid with 2 square corners.",
-    "mistake": "Circling No."
+    "mistake": "Circles No for 1: the angle is turned, so it does not look square."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many right angles does the square have?",
    "look_for": {
     "right": "1: Yes · 2: No. It is smaller than a right angle. · 3: 4 · 4: Any, e.g. a house shape or a trapezoid with 2 square corners.",
-    "mistake": "Writing 2."
+    "mistake": "Writes 2 for 3: counts only the bottom corners."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How many right angles does the triangle have?",
    "look_for": {
     "right": "1",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: thinks every corner of a triangle is a right angle."
    }
   },
   {
@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "A quarter turn is 1 right angle, a half turn is 2.",
+   "say": "Change each turn into right angles, then add.",
    "ask": "How many right angles did Sam turn?",
    "look_for": {
-    "right": "A quarter turn is 1 right angle",
-    "mistake": "Writing 2."
+    "right": "A quarter turn is 1 right angle, a half turn is 2: 3 in all.",
+    "mistake": "Writes 2: counts the half turn but forgets the quarter turn."
    }
   },
   {
    "n": 20,
-   "say": "The checker fits, so it is a quarter turn.",
+   "say": "Put the checker on the corner.",
    "ask": "Is this a right angle?",
    "look_for": {
     "right": "Yes. The checker fits. It is a quarter turn.",
-    "mistake": "Saying no."
+    "mistake": "Says no: the angle is turned, so it does not look square."
    }
   }
  ]

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "3 parts are 30, so 1 part is 10.",
+   "say": "Let's find 1 part first, then the whole.",
    "ask": "What is the whole?",
    "look_for": {
     "right": "10. 40.",

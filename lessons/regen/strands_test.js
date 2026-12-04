@@ -111,6 +111,15 @@ function checkProblem(mod, p, what) {
   const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
   ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
   ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
+  // Tim, 4 Dec: an addition or subtraction with big numbers (4,527 + 1,386) is written as a column problem
+  // in grades that have the column method (G2 and up), never as one long line to work out
+  const lng = /^([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(p.frame || '');
+  // (adding ones, tens or hundreds to a big number, 2,999 + 5, 5,524 + 70 or 8,639 + 700, is mental math and stays on one line)
+  if (lng && ['G2', 'G3', 'G4', 'G5'].indexOf(p.grade) >= 0) {
+    const a = +lng[1].replace(/,/g, ''), b = +lng[3].replace(/,/g, '');
+    const one = (x) => String(x).replace(/0/g, '').length === 1;
+    ok(!(Math.max(a, b) >= 1000 && Math.min(a, b) >= 100 && !one(Math.min(a, b))), what + ': a big addition or subtraction is a column problem, not a long line');
+  }
   if (p.story && !mod.storyNoName) ok(R.kit.NAMES.concat(mod.names || []).some((n) => p.story.indexOf(n) >= 0), what + ': story uses a checked Qatar name');
   return s;
 }

@@ -34,7 +34,7 @@
    "ask": "What is 800 − 300?",
    "look_for": {
     "right": "A: 60 · B: 500 · C: 70",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5 for B: does 8 − 3 and forgets the hundreds."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 20 more than 50?",
    "look_for": {
     "right": "A: 60 · B: 500 · C: 70",
-    "mistake": "Writing 52."
+    "mistake": "Writes 52 for C: adds 2 ones, not 2 tens."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "20 is 2 tens, so the tens digit changes.",
+   "say": "Compare 315 and 335 digit by digit.",
    "ask": "Which digit changed?",
    "look_for": {
     "right": "tens",
-    "mistake": "Circling ones."
+    "mistake": "Circles ones: thinks adding always changes the ones."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What comes out of the machine?",
    "look_for": {
     "right": "367",
-    "mistake": "Writing 322."
+    "mistake": "Writes 322: adds 5 ones, not 5 tens."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the answer?",
    "look_for": {
     "right": "728",
-    "mistake": "Writing 746."
+    "mistake": "Writes 746: lines up the 2 under the ones, not the tens."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which digit changed?",
    "look_for": {
     "right": "1: tens · 2: 445 (495 − 50)",
-    "mistake": "Circling ones."
+    "mistake": "Circles ones for 1: thinks adding always changes the ones."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the answer?",
    "look_for": {
     "right": "728",
-    "mistake": "Writing 746."
+    "mistake": "Writes 746: lines up the 2 under the ones, not the tens."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the answer?",
    "look_for": {
     "right": "435",
-    "mistake": "Writing 408."
+    "mistake": "Writes 408: lines up the 3 under the ones, not the tens."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "30 is 3 tens, so only the tens change.",
+   "say": "Look at which place the 3 in 30 is in.",
    "ask": "What is 548 + 30?",
    "look_for": {
     "right": "False · 578 (30 is 3 tens, so the tens digit changes)",
-    "mistake": "Circling True."
+    "mistake": "Circles True: adds 3 hundreds, not 3 tens."
    }
   },
   {

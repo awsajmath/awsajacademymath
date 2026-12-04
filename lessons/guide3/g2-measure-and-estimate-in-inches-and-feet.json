@@ -16,7 +16,7 @@
    "ask": "Which number is even, 7 or 12?",
    "look_for": {
     "right": "1: 3 o’clock · 2: 12 · 3: 12 · 4: 30",
-    "mistake": "Circling 7."
+    "mistake": "Circles 7 for box 2: mixes up odd and even."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Where do we start measuring on a ruler?",
    "look_for": {
     "right": "A: the pencil · B: 0 · C: 1 m",
-    "mistake": "Writing 1."
+    "mistake": "Writes 1 for B: starts measuring at the 1 mark, not 0."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which unit is better for a door?",
    "look_for": {
     "right": "feet",
-    "mistake": "Circling inches."
+    "mistake": "Circles inches: picks the small unit for a big door."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How many inches is 1 foot?",
    "look_for": {
     "right": "12 inches",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10: stops counting at 10, not at the end of the ruler."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How long is the key?",
    "look_for": {
     "right": "2 inches",
-    "mistake": "Writing 1."
+    "mistake": "Writes 1: reads the end of the ring, not the end of the key."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is the pencil 6 inches long?",
    "look_for": {
     "right": "1: 2 inches · 2: 6 inches · 3: 3 inches (from 2 to 5) · 4: False. It goes from 1 to 6, so it is 5 inches.",
-    "mistake": "Circling True."
+    "mistake": "Circles True for 4: reads the end number, 6, but the pencil starts at 1."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "A pencil is small, so we use inches.",
+   "say": "Think about how long a pencil is next to a ruler.",
    "ask": "Which unit is better for a pencil?",
    "look_for": {
     "right": "inches",
-    "mistake": "Circling feet."
+    "mistake": "Circles feet: picks the big unit for a short pencil."
    }
   },
   {

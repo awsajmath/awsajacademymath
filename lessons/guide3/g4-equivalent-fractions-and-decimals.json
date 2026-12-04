@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "5 equal intervals means each one is 1/5, or 0.2.",
+   "say": "The line from 0 to 1 has 5 equal intervals.",
    "ask": "What are the fraction and decimal for the first mark?",
    "look_for": {
     "right": "1/5 and 0.2",

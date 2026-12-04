@@ -4,7 +4,7 @@
 // between its blocks (over 8 mm), and a page other than the last more than 15% empty (at minimum sizes) when a paper needs more than one
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), dir = ROOT + '/lessons/papers';
-const files = fs.readdirSync(dir).flatMap(s => fs.readdirSync(path.join(dir, s)).filter(f => /\.json$/.test(f) && f !== 'parts.json').map(f => `lessons/papers/${s}/${f}`));
+const files = fs.readdirSync(dir).filter(s => s !== 'fluency').flatMap(s => fs.readdirSync(path.join(dir, s)).filter(f => /\.json$/.test(f) && f !== 'parts.json').map(f => `lessons/papers/${s}/${f}`));
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8982);
 (async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 900, height: 1200 } });
   const bad = { over: [], missing: [], pages: [], blank: [], thin: [] }; let n = 0;

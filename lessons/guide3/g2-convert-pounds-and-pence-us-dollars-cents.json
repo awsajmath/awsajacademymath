@@ -88,7 +88,7 @@
    "ask": "What is QR 3 and 7 dh in dirhams?",
    "look_for": {
     "right": "307 dh",
-    "mistake": "Writing 37."
+    "mistake": "Writes 37: forgets that QR 3 is 300 dh."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. QR 5 is 500 dh, so it is 501 dh.",
-    "mistake": "Saying true."
+    "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. QR 5 is 500 dh, so it is 501 dh.",
-    "mistake": "Saying true."
+    "mistake": "Says true: thinks QR 5 is 50 dh, not 500 dh."
    }
   },
   {

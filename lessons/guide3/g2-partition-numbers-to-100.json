@@ -25,7 +25,7 @@
    "ask": "What comes next: 30, 40, 50?",
    "look_for": {
     "right": "1: 70 · 2: 8 · 3: 25 dh · 4: 60",
-    "mistake": "Writing 51."
+    "mistake": "Writes 51 for box 4: counts on in 1s, not 10s."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What are 6 tens worth?",
    "look_for": {
     "right": "A: 4 tens · B: 15 · C: 60",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6 for C: counts the rods, not their value."
    }
   },
   {
@@ -57,16 +57,16 @@
   },
   {
    "n": 7,
-   "say": "32 has 3 tens and 2 ones.",
+   "say": "Let's count the rods and the cubes.",
    "ask": "What is 32 split into tens and ones?",
    "look_for": {
     "right": "30 and 2; 32 = 30 + 2",
-    "mistake": "Writing 3 and 2."
+    "mistake": "Writes 3 and 2: gives the digits, not 30 and 2."
    }
   },
   {
    "n": 8,
-   "say": "Break 1 ten into 10 ones: 40 and 13.",
+   "say": "Let's break 1 ten into 10 ones and count again.",
    "ask": "What is 53 = 40 + what?",
    "look_for": {
     "right": "13",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "57 has 5 tens and 7 ones.",
+   "say": "Let's count the tens, then the ones.",
    "ask": "What is 57 = 50 + what?",
    "look_for": {
     "right": "7 (57 = 50 + 7)",
@@ -84,38 +84,38 @@
   },
   {
    "n": 10,
-   "say": "The tens part is 60 and the ones part is 5.",
+   "say": "Let's count the tens, then the ones.",
    "ask": "What are the two parts?",
    "look_for": {
     "right": "60 and 5",
-    "mistake": "Writing 6 and 5."
+    "mistake": "Writes 6 and 5: gives the digits, not 60 and 5."
    }
   },
   {
    "n": 11,
-   "say": "78 is 70 and 8.",
+   "say": "Let's split 78 into tens and ones.",
    "ask": "What is the missing tens part?",
    "look_for": {
     "right": "70; 8",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: gives the tens digit, not 70."
    }
   },
   {
    "n": 12,
-   "say": "34 is 20 and 14 if we break a ten.",
+   "say": "Break 1 ten into 10 ones, then count the cubes.",
    "ask": "What is 34 = 20 + what?",
    "look_for": {
     "right": "14",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: forgets the 10 ones from the broken ten."
    }
   },
   {
    "n": 13,
-   "say": "The 4 in 43 is worth 40.",
+   "say": "Let's add 4 + 3 and check.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 43 = 40 + 3. The 4 is worth 40.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What are the parts in problem 1?",
    "look_for": {
     "right": "1: 40 and 6 · 2: 70 and 2 · 3: 30 and 9",
-    "mistake": "Writing 4 and 6."
+    "mistake": "Writes 4 and 6 for 1: gives the digits, not 40 and 6."
    }
   },
   {
@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "91 is 9 tens and 1 one.",
+   "say": "Let's look at the tens and the ones in 91.",
    "ask": "What is 91 = 90 + what?",
    "look_for": {
     "right": "1",
-    "mistake": "Writing 9."
+    "mistake": "Writes 9: copies the tens digit, not the 1 one left."
    }
   },
   {
    "n": 18,
-   "say": "7 tens and 4 ones make 74.",
+   "say": "Let's put the tens and the ones together.",
    "ask": "What is 70 + 4?",
    "look_for": {
     "right": "74",
-    "mistake": "Writing 11."
+    "mistake": "Writes 11: adds 7 + 4 as ones."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "62 is 50 and 12 if we break a ten.",
+   "say": "Break 1 ten into 10 ones to start.",
    "ask": "What is 62 = 50 + what?",
    "look_for": {
     "right": "12; 30",
-    "mistake": "Writing 2."
+    "mistake": "Writes 2: keeps the old ones, but 50 + 2 is 52."
    }
   },
   {
@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "The 4 in 43 is worth 40.",
+   "say": "Let's add 4 + 3 and check.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 43 = 40 + 3. The 4 is worth 40.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."
    }
   },
   {
    "n": 23,
-   "say": "34 is 20 and 14 if we break a ten.",
+   "say": "Break 1 ten into 10 ones, then count the cubes.",
    "ask": "What is 34 = 20 + what?",
    "look_for": {
     "right": "14",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: forgets the 10 ones from the broken ten."
    }
   },
   {

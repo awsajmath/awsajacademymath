@@ -9,13 +9,13 @@
   {"n": 7, "say": "Each block is 1, so read across from the top.", "ask": "How many chose strawberry?", "look_for": {"right": "7 children", "mistake": "Reads the line above the top block and says 8."}},
   {"n": 8, "say": "Look at the gap between the two columns.", "ask": "How many more chose chocolate?", "look_for": {"right": "9 − 7 = 2 more", "mistake": "Writes 16, adding the columns."}},
   {"n": 9, "say": "Look for a column with no blocks.", "ask": "Which flavor has 0 blocks?", "look_for": {"right": "lemon", "mistake": "Circles the shortest column with some blocks."}},
-  {"n": 10, "say": "The tallest column is the most popular.", "ask": "Which color has the most blocks?", "look_for": {"right": "yellow (11)", "mistake": "Circles the shortest column."}},
+  {"n": 10, "say": "The tallest column is the most popular.", "ask": "Which color has the most blocks?", "look_for": {"right": "yellow (11)", "mistake": "Circles red: picks the shortest column, not the tallest."}},
   {"n": 11, "say": "Find the gap between yellow and red.", "ask": "What is 11 − 5?", "look_for": {"right": "11 − 5 = 6 more", "mistake": "Writes 16, adding the two columns."}},
-  {"n": 12, "say": "Count each number in the table, then shade.", "ask": "How many blocks for football?", "look_for": {"right": "football 8, tennis 5, running 2 blocks", "mistake": "Shades one block too many or too few."}},
+  {"n": 12, "say": "Count each number in the table, then shade.", "ask": "How many blocks for football?", "look_for": {"right": "football 8, tennis 5, running 2 blocks", "mistake": "Shades 9 for football: counts the 0 line as a block."}},
   {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many chose a dog?", "look_for": {"right": "1: 8 · 2: fish (2) · 3: 4 blocks shaded · 4: 8 − 6 = 2 more · 5: 6 + 8 + 5 = 19 children", "mistake": "For the least popular, circles the tallest column."}},
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "How many chose a cat, a dog or a bird?", "look_for": {"right": "1: 8 · 2: fish (2) · 3: 4 blocks shaded · 4: 8 − 6 = 2 more · 5: 6 + 8 + 5 = 19 children", "mistake": "Adds only two of the pets."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How many more like yellow than red?", "look_for": {"right": "1: 11 − 5 = 6 more · 2: 3", "mistake": "Writes 16, adding the columns."}},
-  {"n": 16, "say": "Count the tally, then shade.", "ask": "How many tally marks for eraser?", "look_for": {"right": "scissors 4, eraser 9, pen 6 blocks", "mistake": "Counts a group of 5 tally marks as 1."}},
+  {"n": 16, "say": "Count the tally, then shade.", "ask": "How many tally marks for eraser?", "look_for": {"right": "scissors 4, eraser 9, pen 6 blocks", "mistake": "Shades 5 for eraser: counts a group of 5 tally marks as 1."}},
   {"n": 17, "say": "Circle all the pets above 5.", "ask": "Is 5 more than 5?", "look_for": {"right": "cat and dog", "mistake": "Circles bird too, which is exactly 5."}},
   {"n": 18, "say": "Read both columns, then find the gap.", "ask": "How many chose orange?", "look_for": {"right": "No. Orange 9, red 5. 9 − 5 = 4 more.", "mistake": "Agrees with Tiny without reading the scale."}}
  ]}

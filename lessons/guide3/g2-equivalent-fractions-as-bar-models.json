@@ -133,7 +133,7 @@
    "ask": "Which bars can show 3 fourths?",
    "look_for": {
     "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A (6/8) and C (9/12). B does not work: 6 parts cannot make 3/4.",
-    "mistake": "Circling B."
+    "mistake": "Circles B for 4: shades 3 of 6 parts, which is 1 half, not 3 fourths."
    }
   },
   {

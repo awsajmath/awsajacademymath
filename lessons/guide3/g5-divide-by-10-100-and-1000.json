@@ -16,7 +16,7 @@
    "ask": "What is 34 × 100?",
    "look_for": {
     "right": "1: 8 · 2: 3,400 · 3: 632 · 4: right",
-    "mistake": "Writing 340."
+    "mistake": "Writes 340 for 2: moves the digits 1 place, not 2."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 1,000 − 368?",
    "look_for": {
     "right": "1: 8 · 2: 3,400 · 3: 632 · 4: right",
-    "mistake": "Writing 742."
+    "mistake": "Writes 742 for 3: makes every column 10, not 9 hundreds, 9 tens, 10 ones."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 4,200 ÷ 100?",
    "look_for": {
     "right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42",
-    "mistake": "Choosing 420."
+    "mistake": "Circles 420 for C: moves the digits 1 place, not 2."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the 6 worth in 5.06?",
    "look_for": {
     "right": "5: 320 · 6: 0.06 (6 hundredths) · 7: 42",
-    "mistake": "Choosing 0.6."
+    "mistake": "Circles 0.6 for B: thinks the 6 is in the tenths, but the 0 is."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 45 ÷ 10?",
    "look_for": {
     "right": "4.5",
-    "mistake": "Writing 450."
+    "mistake": "Writes 450: moves the digits left, as when multiplying by 10."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 3 ÷ 10?",
    "look_for": {
     "right": "0.3 and 0.8",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: multiplies by 10 instead of dividing."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 210 ÷ 1,000?",
    "look_for": {
     "right": "0.21",
-    "mistake": "Writing 2.1."
+    "mistake": "Writes 2.1: moves the digits 2 places, not 3."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 43.4 ÷ 100?",
    "look_for": {
     "right": "0.434",
-    "mistake": "Writing 4.34."
+    "mistake": "Writes 4.34: moves the digits 1 place, not 2."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 123 ÷ 100?",
    "look_for": {
     "right": "123, 12.3, 1.23, 0.123",
-    "mistake": "Writing 12.3."
+    "mistake": "Writes 12.3 for ÷ 100: moves the digits 1 place, not 2."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 40.8 ÷ 20?",
    "look_for": {
     "right": "20.4, then 2.04",
-    "mistake": "Writing 20.4 and stopping."
+    "mistake": "Writes 20.4: divides by 2 and forgets to divide by 10."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 64 ÷ 10?",
    "look_for": {
     "right": "1: 6.4 · 2: b) 0.48 (the digits move 2 places to the right) · 3: 0.35 · 4: 2.9, 0.614, 0.075 · 5: True. False (5,400 ÷ 100 = 54). True.",
-    "mistake": "Writing 640."
+    "mistake": "Writes 640 for 1: multiplies by 10 instead of dividing."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 5,400 ÷ 100?",
    "look_for": {
     "right": "1: 6.4 · 2: b) 0.48 (the digits move 2 places to the right) · 3: 0.35 · 4: 2.9, 0.614, 0.075 · 5: True. False (5,400 ÷ 100 = 54). True.",
-    "mistake": "Writing 540."
+    "mistake": "Circles True for 5,400 ÷ 100 = 540: moves the digits 1 place, not 2."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What number ÷ 10 is 5.09?",
    "look_for": {
     "right": "1,000. 50.9. 0.207.",
-    "mistake": "Writing 0.509."
+    "mistake": "Writes 0.509: divides 5.09 by 10 instead of multiplying back."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 586 ÷ 1,000?",
    "look_for": {
     "right": "58.6, 5.86, 0.586. 586 ÷ 1,000 = 0.586 (÷ 10 ÷ 10 ÷ 10 = ÷ 1,000).",
-    "mistake": "Writing 5.86."
+    "mistake": "Writes 5.86: stops after 2 steps of ÷ 10, not 3."
    }
   },
   {

@@ -88,7 +88,7 @@
    "ask": "How long is the marker to the nearest inch?",
    "look_for": {
     "right": "about 5 inches",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: reads the number before the end, not the closer one."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How long is the ribbon to the nearest cm?",
    "look_for": {
     "right": "about 9 cm",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10: rounds up because the end is past 9."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the crayon to the nearest inch?",
    "look_for": {
     "right": "1: about 3 inches · 2: A: 3 in · B: 5 in · C: 4 in · 3: about 4 inches (from 2 to about 6)",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4 for 1: rounds up because the end is past 3."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How long is the ribbon to the nearest inch?",
    "look_for": {
     "right": "1: about 6 inches · 2: about 9 cm",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7 for 1: rounds up because the end is past 6."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How long is the stick to the nearest cm?",
    "look_for": {
     "right": "about 6 cm",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: rounds up because the end is past 6."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How long is the glue stick to the nearest cm?",
    "look_for": {
     "right": "about 7 cm",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8: rounds up because the end is past 7."
    }
   },
   {
