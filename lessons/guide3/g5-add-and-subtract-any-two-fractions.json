@@ -1,0 +1,194 @@
+{
+ "slug": "g5-add-and-subtract-any-two-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we add and subtract fractions with any denominators.",
+   "ask": "What must be the same before we add two fractions?",
+   "look_for": {
+    "right": "The denominators must be the same.",
+    "mistake": "Adding the denominators too: 1/3 + 1/4 = 2/7."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 8/12 in its simplest form?",
+   "look_for": {
+    "right": "1: 56 · 2: 2/3 · 3: 4,700 · 4: 312",
+    "mistake": "Dividing only the top: 4/12."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What number divides both 8 and 12?",
+   "look_for": {
+    "right": "1: 56 · 2: 2/3 · 3: 4,700 · 4: 312",
+    "mistake": "Dividing by 2 only and stopping at 4/6."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is a common multiple of 4 and 6?",
+   "look_for": {
+    "right": "A: 12 (or 24) · B: 4/12 · C: 7/8 ( 1/4 = 2/8 )",
+    "mistake": "Choosing 10 (4 + 6) as the common multiple."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "Why is 1/3 the same as 4/12?",
+   "look_for": {
+    "right": "A: 12 (or 24) · B: 4/12 · C: 7/8 ( 1/4 = 2/8 )",
+    "mistake": "Multiplying only the denominator: 1/12."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find a common multiple, change both fractions, then add or subtract the numerators.",
+   "ask": "What is a common multiple of 4 and 6?",
+   "look_for": {
+    "right": "12: 1/4 = 3/12 and 1/6 = 2/12.",
+    "mistake": "Using 4 × 6 = 24 every time and not simplifying at the end."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The 3s and the 4s meet at 12.",
+   "ask": "What is 1/3 in twelfths?",
+   "look_for": {
+    "right": "4/12 + 3/12 = 7/12",
+    "mistake": "Writing 2/7 by adding tops and bottoms."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Change both fractions to twelfths.",
+   "ask": "What is 5/6 in twelfths?",
+   "look_for": {
+    "right": "3/12 + 10/12 = 13/12 = 1 1/12",
+    "mistake": "Leaving 13/12 and not writing it as a mixed number."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The 4s and the 5s meet at 20.",
+   "ask": "What is 3/4 in twentieths?",
+   "look_for": {
+    "right": "15/20 − 8/20 = 7/20",
+    "mistake": "Subtracting tops and bottoms: 1/1."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Change both fractions to fifteenths.",
+   "ask": "What is 2/3 in fifteenths?",
+   "look_for": {
+    "right": "10/15 + 3/15 = 13/15",
+    "mistake": "Writing 3/8 by adding tops and bottoms."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Change both fractions to twelfths.",
+   "ask": "What is 5/6 − 1/4?",
+   "look_for": {
+    "right": "10/12 − 3/12 = 7/12",
+    "mistake": "Writing 4/2 by subtracting tops and bottoms."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Tiny added the tops and added the bottoms.",
+   "ask": "Is 2/7 the right answer?",
+   "look_for": {
+    "right": "No. 3/12 + 4/12 = 7/12.",
+    "mistake": "Agreeing with Tiny because 1 + 1 = 2 and 4 + 3 = 7."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Ron and Eva use different common multiples.",
+   "ask": "Are their answers equal?",
+   "look_for": {
+    "right": "Yes. 13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12.",
+    "mistake": "Thinking a different denominator gives a different answer."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 1/2 + 1/3?",
+   "look_for": {
+    "right": "1: 1/2 = 3/6 ; 1/3 = 2/6 ; 3/6 + 2/6 = 5/6 · 2: 3/4 = 9/12 ; 1/3 = 4/12 ; 9/12 − 4/12 = 5/12 · 3: 1/4 = 3/12 ; 5/6 = 10/12 ; 3/12 + 10/12 = 13/12 = 1 1/12 · 4: 4/5 = 16/20 ; 5/4 = 25/20 ; 16/20 + 25/20 = 41/20 = 2 1/20",
+    "mistake": "Writing 2/5 by adding tops and bottoms."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 4/5 + 5/4 as a mixed number?",
+   "look_for": {
+    "right": "1: 1/2 = 3/6 ; 1/3 = 2/6 ; 3/6 + 2/6 = 5/6 · 2: 3/4 = 9/12 ; 1/3 = 4/12 ; 9/12 − 4/12 = 5/12 · 3: 1/4 = 3/12 ; 5/6 = 10/12 ; 3/12 + 10/12 = 13/12 = 1 1/12 · 4: 4/5 = 16/20 ; 5/4 = 25/20 ; 16/20 + 25/20 = 41/20 = 2 1/20",
+    "mistake": "Leaving 41/20 as the final answer."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1/5 + 3/4?",
+   "look_for": {
+    "right": "1: 1/5 = 4/20 ; 3/4 = 15/20 ; 4/20 + 15/20 = 19/20 · 2: 2/3 = 8/12 ; 3/4 = 9/12 ; 8/12 + 9/12 = 17/12 = 1 5/12",
+    "mistake": "Writing 4/9 by adding tops and bottoms."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Ron and Eva use different common multiples.",
+   "ask": "Is 26/24 equal to 13/12?",
+   "look_for": {
+    "right": "13/12 = 1 1/12 and 26/24 = 1 2/24 = 1 1/12 . Yes, equal. 12 is the smallest common multiple.",
+    "mistake": "Thinking 26/24 is bigger because the numbers are bigger."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Change both fractions to tenths.",
+   "ask": "What is 1/5 + 1/2?",
+   "look_for": {
+    "right": "7/10",
+    "mistake": "Choosing 2/7 by adding tops and bottoms."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The 8s and the 3s meet at 24.",
+   "ask": "What is 7/8 in twenty-fourths?",
+   "look_for": {
+    "right": "21/24 − 16/24 = 5/24",
+    "mistake": "Subtracting tops and bottoms: 5/5."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Noor drinks milk and water, so we add.",
+   "ask": "What is 1/5 + 3/4?",
+   "look_for": {
+    "right": "4/20 + 15/20 = 19/20 liter",
+    "mistake": "Writing 4/9 liter."
+   }
+  },
+  {
+   "n": 21,
+   "say": "First subtract 1/4, then add 1/3.",
+   "ask": "How full is the tank now?",
+   "look_for": {
+    "right": "7/12 + 4/12 = 11/12 full",
+    "mistake": "Adding 1/4 instead of taking it away."
+   }
+  }
+ ]
+}
