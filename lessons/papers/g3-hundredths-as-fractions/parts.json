@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-hundredths-as-fractions",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-hundredths-as-fractions/warmup-core.json",
+    "support": "lessons/papers/g3-hundredths-as-fractions/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-hundredths-as-fractions/homework-core.json",
+    "support": "lessons/papers/g3-hundredths-as-fractions/homework-support.json"
+   }
+  }
+ ]
+}

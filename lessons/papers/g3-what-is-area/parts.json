@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-what-is-area",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-what-is-area/warmup-core.json",
+    "support": "lessons/papers/g3-what-is-area/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-what-is-area/homework-core.json",
+    "support": "lessons/papers/g3-what-is-area/homework-support.json"
+   }
+  }
+ ]
+}

@@ -306,3 +306,11 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - **Always visual and color-coded:** every step has a visual (no text-only steps). Colors keep the same meaning everywhere (current part, running result, regrouping, given numbers), match between the problem, the visual and the note, and show the central idea (rods, groups, shaded parts, labeled hops). Earlier steps stay muted. AA contrast, never color alone.
 - **On the student sheet:** Steps on a sheet problem opens its matching slide in a pop-up to play the steps; closing returns to the sheet in the same spot (one engine, the sheet keeps its look). Printed steps key: not decided.
 - **Pen on the steps:** the full pen toolbar (pen, highlighter, colors, Magic color, eraser, Clear) works on the steps view and pop-up; ink is kept per step through Next/Back.
+
+## Help pages (Tim, 4 Dec, later)
+- Build a help page for each tool and for each page of the site, once things are close to final. Not started.
+
+## Station rotation (Tim, 4 Dec, idea, not built)
+- Mixed classes rotate three groups (15 to 20 minutes each): teacher, instructional assistant, on their own.
+- **New learning only at the teacher table.** The instructional assistant station practices what the teacher taught most recently (yesterday's lesson, guided, using the guide SAY lines). The on-their-own station is spaced review and fluency on older lessons (review-last, fluency ladders). No group meets new content without the teacher.
+- Next: 3 mockups of a lesson "Stations" view for Tim to pick.

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-equivalent-fractions-as-bar-models",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-equivalent-fractions-as-bar-models/warmup-core.json",
+    "support": "lessons/papers/g2-equivalent-fractions-as-bar-models/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-equivalent-fractions-as-bar-models/homework-core.json",
+    "support": "lessons/papers/g2-equivalent-fractions-as-bar-models/homework-support.json"
+   }
+  }
+ ]
+}
