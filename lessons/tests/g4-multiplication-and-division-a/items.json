@@ -350,9 +350,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "Subtract 4",
        "accept": [
-        "14"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -396,9 +401,10 @@
         "All odd",
         "All even"
        ],
-       "answer": "11, 14",
+       "answer": "Alternate",
        "accept": [
-        "11, 14"
+        "Alternate",
+        "alternate"
        ],
        "paper_answer": "11, 14",
        "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
@@ -473,10 +479,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -514,9 +520,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3r4; 3",
+        "3 R 4; 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -670,9 +679,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "Subtract 4",
        "accept": [
-        "24"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 24",
@@ -714,7 +728,8 @@
        "choices": [],
        "answer": "12, 16, 20",
        "accept": [
-        "12, 16, 20"
+        "12, 16, 20",
+        "12; 16; 20"
        ],
        "paper_answer": "12, 16, 20",
        "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
@@ -789,10 +804,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -830,9 +845,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5r2; 6",
+        "5 R 2; 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
@@ -1185,9 +1203,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "Subtract 4",
        "accept": [
-        "14"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -1231,9 +1254,10 @@
         "All odd",
         "All even"
        ],
-       "answer": "11, 14",
+       "answer": "Alternate",
        "accept": [
-        "11, 14"
+        "Alternate",
+        "alternate"
        ],
        "paper_answer": "11, 14",
        "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
@@ -1308,10 +1332,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -1349,9 +1373,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3r4; 3",
+        "3 R 4; 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -1505,9 +1532,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "Subtract 4",
        "accept": [
-        "24"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 24",
@@ -1549,7 +1581,8 @@
        "choices": [],
        "answer": "12, 16, 20",
        "accept": [
-        "12, 16, 20"
+        "12, 16, 20",
+        "12; 16; 20"
        ],
        "paper_answer": "12, 16, 20",
        "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
@@ -1624,10 +1657,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -1665,9 +1698,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5r2; 6",
+        "5 R 2; 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
@@ -1997,9 +2033,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "Subtract 4",
        "accept": [
-        "14"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -2043,9 +2084,10 @@
         "All odd",
         "All even"
        ],
-       "answer": "11, 14",
+       "answer": "Alternate",
        "accept": [
-        "11, 14"
+        "Alternate",
+        "alternate"
        ],
        "paper_answer": "11, 14",
        "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
@@ -2120,10 +2162,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -2161,9 +2203,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3r4; 3",
+        "3 R 4; 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -2321,9 +2366,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "Subtract 4",
        "accept": [
-        "24"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 24",
@@ -2365,7 +2415,8 @@
        "choices": [],
        "answer": "12, 16, 20",
        "accept": [
-        "12, 16, 20"
+        "12, 16, 20",
+        "12; 16; 20"
        ],
        "paper_answer": "12, 16, 20",
        "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
@@ -2440,10 +2491,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -2481,9 +2532,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5r2; 6",
+        "5 R 2; 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",

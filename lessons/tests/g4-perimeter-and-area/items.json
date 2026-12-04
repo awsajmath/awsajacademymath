@@ -464,9 +464,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10 − 3 = 7",
+       "answer": "7",
        "accept": [
-        "10 − 3 = 7"
+        "7"
        ],
        "paper_answer": "a = 10 − 3 = 7 cm",
        "answer_full": "a = 10 − 3 = 7 cm",
@@ -614,10 +614,18 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "23 squares, so about 2,300",
+       "answer": "2,300",
        "accept": [
-        "23 squares, so about 2,300",
-        "23 squares, so about 2300"
+        "2,300",
+        "2300",
+        "2,100",
+        "2,200",
+        "2,400",
+        "2,500",
+        "2100",
+        "2200",
+        "2400",
+        "2500"
        ],
        "paper_answer": "about 23 squares, so about 2,300 m²",
        "answer_full": "about 23 squares, so about 2,300 m² (accept 2,100 to 2,500)",
@@ -1177,9 +1185,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "70 − 12 = 58",
+       "answer": "58",
        "accept": [
-        "70 − 12 = 58"
+        "58"
        ],
        "paper_answer": "70 − 12 = 58 m²",
        "answer_full": "70 − 12 = 58 m²",
@@ -1739,9 +1747,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "70 − 12 = 58",
+       "answer": "58",
        "accept": [
-        "70 − 12 = 58"
+        "58"
        ],
        "paper_answer": "70 − 12 = 58 m²",
        "answer_full": "70 − 12 = 58 m²",

@@ -155,10 +155,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "octagon; equal",
+       "answer": "octagon",
        "accept": [
-        "octagon; equal",
-        "octagon, equal"
+        "octagon"
        ],
        "paper_answer": "octagon; equal",
        "answer_full": "octagon; equal",
@@ -456,10 +455,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A; C",
+        "A, C",
+        "C; A",
+        "C, A"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C (D has 3 equal sides: equilateral)",
@@ -731,10 +732,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "octagon; equal",
+       "answer": "octagon",
        "accept": [
-        "octagon; equal",
-        "octagon, equal"
+        "octagon"
        ],
        "paper_answer": "octagon; equal",
        "answer_full": "octagon; equal",
@@ -1032,10 +1032,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A; C",
+        "A, C",
+        "C; A",
+        "C, A"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C (D has 3 equal sides: equilateral)",
@@ -1377,10 +1379,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A; C",
+        "A, C",
+        "C; A",
+        "C, A"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C (D has 3 equal sides: equilateral)",

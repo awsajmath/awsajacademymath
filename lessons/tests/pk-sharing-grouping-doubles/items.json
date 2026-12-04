@@ -275,7 +275,7 @@
         "K.OA.A.1"
        ],
        "prompt": "Draw 2 sheep in each field. Count the fields you use.",
-       "form_prompt": "Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number.",
+       "form_prompt": "Draw 2 sheep in each field. Count the fields you use. How many fields do you use? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -972,7 +972,7 @@
         "K.OA.A.1"
        ],
        "prompt": "Draw 2 sheep in each field. Count the fields you use.",
-       "form_prompt": "Draw 2 sheep in each field. Count the fields you use. How many do you draw? Type the number.",
+       "form_prompt": "Draw 2 sheep in each field. Count the fields you use. How many fields do you use? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1610,13 +1610,13 @@
         "K.OA.A.1"
        ],
        "prompt": "1. Circle groups of 3. 2. Color the one left over.",
-       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "1. Circle groups of 3. 2. Color the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "2 loops of 3 seeds; 1 seed left over, colored",
        "answer_full": "2 loops of 3 seeds; 1 seed left over, colored",

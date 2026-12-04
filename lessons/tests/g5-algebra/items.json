@@ -133,8 +133,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 11",
+       "answer": "11",
        "accept": [
+        "11",
         "( ) = 11"
        ],
        "paper_answer": "( ) = 11",
@@ -173,9 +174,16 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (8 + 5)",
        "accept": [
-        "4"
+        "4 × (8 + 5)",
+        "(8 + 5) × 4",
+        "4 x (8 + 5)",
+        "(8 + 5) x 4",
+        "4×(8+5)",
+        "(8+5)×4",
+        "4x(8+5)",
+        "(8+5)x4"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -253,8 +261,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "30 ÷ 3 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "30 ÷ 3 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "30 ÷ 3 = 10, 10 + 2 = 12",
@@ -296,7 +305,8 @@
        "choices": [],
        "answer": "0, 4, 8, 12",
        "accept": [
-        "0, 4, 8, 12"
+        "0, 4, 8, 12",
+        "0; 4; 8; 12"
        ],
        "paper_answer": "0, 4, 8, 12",
        "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
@@ -375,8 +385,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 14",
+       "answer": "14",
        "accept": [
+        "14",
         "( ) = 14"
        ],
        "paper_answer": "( ) = 14",
@@ -415,9 +426,16 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "6 × (8 + 7)",
        "accept": [
-        "6"
+        "6 × (8 + 7)",
+        "(8 + 7) × 6",
+        "6 x (8 + 7)",
+        "(8 + 7) x 6",
+        "6×(8+7)",
+        "(8+7)×6",
+        "6x(8+7)",
+        "(8+7)x6"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -495,8 +513,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "50 ÷ 5 = 10, 10 + 2 = 12",
+       "answer": "12",
        "accept": [
+        "12",
         "50 ÷ 5 = 10, 10 + 2 = 12"
        ],
        "paper_answer": "50 ÷ 5 = 10, 10 + 2 = 12",
@@ -538,7 +557,8 @@
        "choices": [],
        "answer": "15, 20",
        "accept": [
-        "15, 20"
+        "15, 20",
+        "15; 20"
        ],
        "paper_answer": "15, 20",
        "answer_full": "15, 20",
@@ -701,8 +721,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 11",
+       "answer": "11",
        "accept": [
+        "11",
         "( ) = 11"
        ],
        "paper_answer": "( ) = 11",
@@ -741,9 +762,16 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (8 + 5)",
        "accept": [
-        "4"
+        "4 × (8 + 5)",
+        "(8 + 5) × 4",
+        "4 x (8 + 5)",
+        "(8 + 5) x 4",
+        "4×(8+5)",
+        "(8+5)×4",
+        "4x(8+5)",
+        "(8+5)x4"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -823,7 +851,8 @@
        "choices": [],
        "answer": "0, 4, 8, 12",
        "accept": [
-        "0, 4, 8, 12"
+        "0, 4, 8, 12",
+        "0; 4; 8; 12"
        ],
        "paper_answer": "0, 4, 8, 12",
        "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
@@ -902,8 +931,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 14",
+       "answer": "14",
        "accept": [
+        "14",
         "( ) = 14"
        ],
        "paper_answer": "( ) = 14",
@@ -942,9 +972,16 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "6 × (8 + 7)",
        "accept": [
-        "6"
+        "6 × (8 + 7)",
+        "(8 + 7) × 6",
+        "6 x (8 + 7)",
+        "(8 + 7) x 6",
+        "6×(8+7)",
+        "(8+7)×6",
+        "6x(8+7)",
+        "(8+7)x6"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -1024,7 +1061,8 @@
        "choices": [],
        "answer": "15, 20",
        "accept": [
-        "15, 20"
+        "15, 20",
+        "15; 20"
        ],
        "paper_answer": "15, 20",
        "answer_full": "15, 20",
@@ -1187,8 +1225,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 11",
+       "answer": "11",
        "accept": [
+        "11",
         "( ) = 11"
        ],
        "paper_answer": "( ) = 11",
@@ -1227,9 +1266,16 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (8 + 5)",
        "accept": [
-        "4"
+        "4 × (8 + 5)",
+        "(8 + 5) × 4",
+        "4 x (8 + 5)",
+        "(8 + 5) x 4",
+        "4×(8+5)",
+        "(8+5)×4",
+        "4x(8+5)",
+        "(8+5)x4"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (8 + 5)",
@@ -1309,7 +1355,8 @@
        "choices": [],
        "answer": "0, 4, 8, 12",
        "accept": [
-        "0, 4, 8, 12"
+        "0, 4, 8, 12",
+        "0; 4; 8; 12"
        ],
        "paper_answer": "0, 4, 8, 12",
        "answer_full": "0, 4, 8, 12 · 0, 8, 16, 24",
@@ -1388,8 +1435,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 14",
+       "answer": "14",
        "accept": [
+        "14",
         "( ) = 14"
        ],
        "paper_answer": "( ) = 14",
@@ -1428,9 +1476,16 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "6 × (8 + 7)",
        "accept": [
-        "6"
+        "6 × (8 + 7)",
+        "(8 + 7) × 6",
+        "6 x (8 + 7)",
+        "(8 + 7) x 6",
+        "6×(8+7)",
+        "(8+7)×6",
+        "6x(8+7)",
+        "(8+7)x6"
        ],
        "paper_answer": "6 ×",
        "answer_full": "6 × (8 + 7)",
@@ -1510,7 +1565,8 @@
        "choices": [],
        "answer": "15, 20",
        "accept": [
-        "15, 20"
+        "15, 20",
+        "15; 20"
        ],
        "paper_answer": "15, 20",
        "answer_full": "15, 20",

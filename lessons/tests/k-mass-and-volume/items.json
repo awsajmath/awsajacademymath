@@ -1520,9 +1520,9 @@
         "clip",
         "book"
        ],
-       "answer": "the book",
+       "answer": "book",
        "accept": [
-        "the book"
+        "book"
        ],
        "paper_answer": "the book",
        "answer_full": "the book",
@@ -1560,9 +1560,9 @@
         "spoon",
         "bucket"
        ],
-       "answer": "the spoon",
+       "answer": "spoon",
        "accept": [
-        "the spoon"
+        "spoon"
        ],
        "paper_answer": "the spoon",
        "answer_full": "the spoon",

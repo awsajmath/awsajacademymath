@@ -147,10 +147,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
-        "half past 6; 6:30",
-        "half past 6, 6:30"
+        "6; 6; 30",
+        "6, 6, 30"
        ],
        "paper_answer": "half past 6; 6:30",
        "answer_full": "half past 6; 6:30",
@@ -381,10 +381,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
-        "half past 9; 9:30",
-        "half past 9, 9:30"
+        "9; 9; 30",
+        "9, 9, 30"
        ],
        "paper_answer": "half past 9; 9:30",
        "answer_full": "half past 9; 9:30",
@@ -461,11 +461,9 @@
         "c) half past 10 at night",
         "d) half past 10 in the morning"
        ],
-       "answer": "a) and c)",
+       "answer": "a) 2 at night and c) half past 10 at night",
        "accept": [
-        "a) and c)",
-        "a",
-        "and c)"
+        "a) 2 at night and c) half past 10 at night"
        ],
        "paper_answer": "a) and c)",
        "answer_full": "a) and c)",
@@ -664,10 +662,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
-        "half past 6; 6:30",
-        "half past 6, 6:30"
+        "6; 6; 30",
+        "6, 6, 30"
        ],
        "paper_answer": "half past 6; 6:30",
        "answer_full": "half past 6; 6:30",
@@ -784,10 +782,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
-        "half past 9; 9:30",
-        "half past 9, 9:30"
+        "9; 9; 30",
+        "9, 9, 30"
        ],
        "paper_answer": "half past 9; 9:30",
        "answer_full": "half past 9; 9:30",
@@ -953,10 +951,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
-        "half past 6; 6:30",
-        "half past 6, 6:30"
+        "6; 6; 30",
+        "6, 6, 30"
        ],
        "paper_answer": "half past 6; 6:30",
        "answer_full": "half past 6; 6:30",
@@ -1073,10 +1071,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
-        "half past 9; 9:30",
-        "half past 9, 9:30"
+        "9; 9; 30",
+        "9, 9, 30"
        ],
        "paper_answer": "half past 9; 9:30",
        "answer_full": "half past 9; 9:30",

@@ -190,9 +190,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6",
        "accept": [
-        "6 equal"
+        "6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -269,9 +269,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -416,8 +416,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -609,7 +610,8 @@
        "choices": [],
        "answer": "6, 3, 2",
        "accept": [
-        "6, 3, 2"
+        "6, 3, 2",
+        "6; 3; 2"
        ],
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
@@ -948,9 +950,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6",
        "accept": [
-        "6 equal"
+        "6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -1027,9 +1029,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -1174,8 +1176,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -1367,7 +1370,8 @@
        "choices": [],
        "answer": "6, 3, 2",
        "accept": [
-        "6, 3, 2"
+        "6, 3, 2",
+        "6; 3; 2"
        ],
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",
@@ -1706,9 +1710,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6",
        "accept": [
-        "6 equal"
+        "6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -1785,9 +1789,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -1932,8 +1936,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -2125,7 +2130,8 @@
        "choices": [],
        "answer": "6, 3, 2",
        "accept": [
-        "6, 3, 2"
+        "6, 3, 2",
+        "6; 3; 2"
        ],
        "paper_answer": "6, 3, 2",
        "answer_full": "6, 3, 2",

@@ -666,10 +666,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 32",
+       "answer": "8; 32",
        "accept": [
-        "8; ; 32",
-        "8, , 32"
+        "8; 32",
+        "8, 32"
        ],
        "paper_answer": "8 sides; 32 cm",
        "answer_full": "8 sides; 32 cm",

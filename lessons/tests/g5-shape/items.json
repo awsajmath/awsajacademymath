@@ -501,10 +501,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a square has 4 equal sides",
        "answer_full": "True: a square has 4 equal sides.",
@@ -545,9 +545,9 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral, parallelogram, rhombus"
+        "quadrilateral and parallelogram and rhombus"
        ],
        "paper_answer": "quadrilateral, parallelogram, rhombus",
        "answer_full": "quadrilateral, parallelogram, rhombus",
@@ -835,10 +835,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
        "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
@@ -1232,10 +1232,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a square has 4 equal sides",
        "answer_full": "True: a square has 4 equal sides.",
@@ -1276,9 +1276,9 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral, parallelogram, rhombus"
+        "quadrilateral and parallelogram and rhombus"
        ],
        "paper_answer": "quadrilateral, parallelogram, rhombus",
        "answer_full": "quadrilateral, parallelogram, rhombus",
@@ -1483,10 +1483,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
        "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
@@ -1880,10 +1880,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a square has 4 equal sides",
        "answer_full": "True: a square has 4 equal sides.",
@@ -1924,9 +1924,9 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram, rhombus",
+       "answer": "quadrilateral and parallelogram and rhombus",
        "accept": [
-        "quadrilateral, parallelogram, rhombus"
+        "quadrilateral and parallelogram and rhombus"
        ],
        "paper_answer": "quadrilateral, parallelogram, rhombus",
        "answer_full": "quadrilateral, parallelogram, rhombus",
@@ -2131,10 +2131,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
        "answer_full": "True: a rhombus has 2 pairs of parallel sides.",

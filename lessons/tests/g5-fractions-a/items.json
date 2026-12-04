@@ -274,8 +274,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 3: 9/12 = 3/4",
+       "answer": "3/4",
        "accept": [
+        "3/4",
         "÷ 3: 9/12 = 3/4"
        ],
        "paper_answer": "÷ 3: 9/12 = 3/4",
@@ -386,8 +387,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -542,9 +544,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20",
+       "answer": "11/20",
        "accept": [
-        "3/4 − 1/5 = 15/20 − 4/20 = 11/20"
+        "11/20"
        ],
        "paper_answer": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
        "answer_full": "3/4 − 1/5 = 15/20 − 4/20 = 11/20 cup",
@@ -699,8 +701,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "1/2",
        "accept": [
+        "1/2",
+        "5/10",
         "9/10 − 4/10 = 5/10 = 1/2"
        ],
        "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
@@ -855,8 +859,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
+       "answer": "1 7/12",
        "accept": [
+        "1 7/12",
+        "19/12",
         "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12"
        ],
        "paper_answer": "9/12 + 16/12 − 6/12 = 19/12 = 1 7/12",
@@ -1131,8 +1137,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 3: 9/12 = 3/4",
+       "answer": "3/4",
        "accept": [
+        "3/4",
         "÷ 3: 9/12 = 3/4"
        ],
        "paper_answer": "÷ 3: 9/12 = 3/4",
@@ -1239,14 +1246,14 @@
         "4.NF.A.2"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (a) 4/7 ___ 4/5 (b) 3/10 ___ 3/11 Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4/7 < 4/5; 3/10 > 3/11",
+       "answer": "<; >",
        "accept": [
-        "4/7 < 4/5; 3/10 > 3/11",
-        "4/7 < 4/5, 3/10 > 3/11"
+        "<; >",
+        "<, >"
        ],
        "paper_answer": "4/7 < 4/5; 3/10 > 3/11",
        "answer_full": "4/7 < 4/5; 3/10 > 3/11",
@@ -1280,8 +1287,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -1559,7 +1567,8 @@
        "choices": [],
        "answer": "3/11, 3/8, 3/5",
        "accept": [
-        "3/11, 3/8, 3/5"
+        "3/11, 3/8, 3/5",
+        "3/11; 3/8; 3/5"
        ],
        "paper_answer": "3/11, 3/8, 3/5",
        "answer_full": "3/11, 3/8, 3/5",
@@ -1593,8 +1602,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "1/2",
        "accept": [
+        "1/2",
+        "5/10",
         "9/10 − 4/10 = 5/10 = 1/2"
        ],
        "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",
@@ -1956,8 +1967,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "÷ 3: 9/12 = 3/4",
+       "answer": "3/4",
        "accept": [
+        "3/4",
         "÷ 3: 9/12 = 3/4"
        ],
        "paper_answer": "÷ 3: 9/12 = 3/4",
@@ -2068,8 +2080,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -2345,8 +2358,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/10 − 4/10 = 5/10 = 1/2",
+       "answer": "1/2",
        "accept": [
+        "1/2",
+        "5/10",
         "9/10 − 4/10 = 5/10 = 1/2"
        ],
        "paper_answer": "9/10 − 4/10 = 5/10 = 1/2",

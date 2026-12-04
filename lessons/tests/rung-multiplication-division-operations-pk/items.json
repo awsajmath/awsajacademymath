@@ -377,12 +377,11 @@
        "prompt": "Count the marbles. Color 1 box for each marble.",
        "form_prompt": "Count the marbles. Color 1 box for each marble.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”",
+       "answer": "6",
        "accept": [
-        "6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”",
-        "6. “there are 6 altogether.” then: “i would make the boat bigger because ...”"
+        "6"
        ],
        "paper_answer": "6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”",
        "answer_full": "6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”",
@@ -413,12 +412,11 @@
        "prompt": "Count the red rods. Match the brown rod.",
        "form_prompt": "Count the red rods. Match the brown rod.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "answer": "4",
        "accept": [
-        "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
-        "4. “4 red rods measure the same as 1 brown rod.” check: line up and count again"
+        "4"
        ],
        "paper_answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
        "answer_full": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again.",

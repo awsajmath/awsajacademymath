@@ -245,14 +245,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -354,14 +353,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -878,14 +876,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -987,14 +984,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1562,14 +1558,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",

@@ -162,9 +162,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "6",
        "accept": [
-        "6 equal"
+        "6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -197,9 +197,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 quarters: 12/4",
+       "answer": "12",
        "accept": [
-        "12 quarters: 12/4"
+        "12"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -266,8 +266,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -300,9 +301,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 equal intervals",
+       "answer": "6",
        "accept": [
-        "6 equal intervals"
+        "6"
        ],
        "paper_answer": "6 equal intervals",
        "answer_full": "6 equal intervals. Each interval is 1/6.",
@@ -343,10 +344,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Shade 3 more",
+       "answer": "3/8",
        "accept": [
-        "Shade 3 more",
-        "shade 3 more"
+        "3/8",
+        "3"
        ],
        "paper_answer": "Shade 3 more",
        "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",

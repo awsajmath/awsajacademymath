@@ -101,7 +101,8 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250"
+        "220, 240, 250",
+        "220; 240; 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -213,9 +214,9 @@
         "bowl",
         "plate"
        ],
-       "answer": "5",
+       "answer": "plate",
        "accept": [
-        "5"
+        "plate"
        ],
        "paper_answer": "5",
        "answer_full": "5 · 6 · a plate (6 > 5)",
@@ -258,13 +259,13 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 700, 120, 510",
+       "answer": "1",
        "accept": [
-        "50, 700, 120, 510"
+        "1"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -377,9 +378,9 @@
         "bowl",
         "plate"
        ],
-       "answer": "4",
+       "answer": "plate",
        "accept": [
-        "4"
+        "plate"
        ],
        "paper_answer": "4",
        "answer_full": "4 · 5 · a plate (5 > 4)",
@@ -487,7 +488,8 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250"
+        "220, 240, 250",
+        "220; 240; 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -599,9 +601,9 @@
         "bowl",
         "plate"
        ],
-       "answer": "5",
+       "answer": "plate",
        "accept": [
-        "5"
+        "plate"
        ],
        "paper_answer": "5",
        "answer_full": "5 · 6 · a plate (6 > 5)",
@@ -644,13 +646,13 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 700, 120, 510",
+       "answer": "1",
        "accept": [
-        "50, 700, 120, 510"
+        "1"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -763,9 +765,9 @@
         "bowl",
         "plate"
        ],
-       "answer": "4",
+       "answer": "plate",
        "accept": [
-        "4"
+        "plate"
        ],
        "paper_answer": "4",
        "answer_full": "4 · 5 · a plate (5 > 4)",
@@ -875,7 +877,8 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250"
+        "220, 240, 250",
+        "220; 240; 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -941,13 +944,13 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 700, 120, 510",
+       "answer": "1",
        "accept": [
-        "50, 700, 120, 510"
+        "1"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -1023,13 +1026,13 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10. How do you know?",
-       "form_prompt": "Circle the multiples of 10. How do you know? I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. How do you know? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "70 and 300",
+       "answer": "1",
        "accept": [
-        "70 and 300"
+        "1"
        ],
        "paper_answer": "70 and 300",
        "answer_full": "70 and 300. They end in 0 (they are made of only tens)",

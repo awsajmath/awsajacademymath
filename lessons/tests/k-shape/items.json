@@ -284,9 +284,9 @@
         "triangle",
         "square"
        ],
-       "answer": "4 sides",
+       "answer": "square",
        "accept": [
-        "4 sides"
+        "square"
        ],
        "paper_answer": "4 sides",
        "answer_full": "4 sides · square",
@@ -396,9 +396,9 @@
         "square",
         "triangle"
        ],
-       "answer": "4 sticks",
+       "answer": "square",
        "accept": [
-        "4 sticks"
+        "square"
        ],
        "paper_answer": "4 sticks",
        "answer_full": "4 sticks · square",
@@ -974,9 +974,9 @@
         "triangle",
         "square"
        ],
-       "answer": "4 sides",
+       "answer": "square",
        "accept": [
-        "4 sides"
+        "square"
        ],
        "paper_answer": "4 sides",
        "answer_full": "4 sides · square",
@@ -1050,9 +1050,9 @@
         "square",
         "triangle"
        ],
-       "answer": "4 sticks",
+       "answer": "square",
        "accept": [
-        "4 sticks"
+        "square"
        ],
        "paper_answer": "4 sticks",
        "answer_full": "4 sticks · square",
@@ -1593,9 +1593,9 @@
         "triangle",
         "square"
        ],
-       "answer": "4 sides",
+       "answer": "square",
        "accept": [
-        "4 sides"
+        "square"
        ],
        "paper_answer": "4 sides",
        "answer_full": "4 sides · square",
@@ -1669,9 +1669,9 @@
         "square",
         "triangle"
        ],
-       "answer": "4 sticks",
+       "answer": "square",
        "accept": [
-        "4 sticks"
+        "square"
        ],
        "paper_answer": "4 sticks",
        "answer_full": "4 sticks · square",

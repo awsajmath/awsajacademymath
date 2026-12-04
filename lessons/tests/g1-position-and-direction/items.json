@@ -398,9 +398,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "quarter",
        "accept": [
-        "2"
+        "quarter",
+        "quarter turn",
+        "a quarter turn",
+        "a quarter"
        ],
        "paper_answer": "quarter; the next half circle turned once more",
        "answer_full": "quarter; the next half circle turned once more (like the 2nd turned upside down)",
@@ -1047,10 +1050,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; ; 3",
+       "answer": "5; 3",
        "accept": [
-        "5; ; 3",
-        "5, , 3"
+        "5; 3",
+        "5, 3"
        ],
        "paper_answer": "3 squares right",
        "answer_full": "5 squares up; 3 squares right",
@@ -1363,10 +1366,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; ; 3",
+       "answer": "4; 3",
        "accept": [
-        "4; ; 3",
-        "4, , 3"
+        "4; 3",
+        "4, 3"
        ],
        "paper_answer": "3 squares right",
        "answer_full": "4 squares up; 3 squares right",
@@ -1438,13 +1441,13 @@
         "K.G.A.1"
        ],
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the arrow points right",
+       "answer": "1",
        "accept": [
-        "the arrow points right"
+        "1"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",
@@ -2059,13 +2062,13 @@
         "K.G.A.1"
        ],
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the arrow points right",
+       "answer": "1",
        "accept": [
-        "the arrow points right"
+        "1"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",

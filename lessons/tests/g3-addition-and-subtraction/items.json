@@ -149,7 +149,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -185,7 +185,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -221,7 +221,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. What is the difference? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -298,9 +298,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -343,7 +343,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -379,7 +379,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -415,7 +415,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. What is the difference? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -492,9 +492,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -650,7 +650,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -686,7 +686,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -722,7 +722,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. What is the difference? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -799,9 +799,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -844,7 +844,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -880,7 +880,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -916,7 +916,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. What is the difference? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -993,9 +993,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",
@@ -1151,7 +1151,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1187,7 +1187,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1223,7 +1223,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. What is the difference? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1300,9 +1300,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "625 + 138 = 763",
+       "answer": "763",
        "accept": [
-        "625 + 138 = 763"
+        "763"
        ],
        "paper_answer": "625 + 138 = 763 books",
        "answer_full": "625 + 138 = 763 books",
@@ -1345,7 +1345,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1381,7 +1381,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1417,7 +1417,7 @@
         "3.NBT.A.2"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. What is the difference? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1494,9 +1494,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "725 + 138 = 863",
+       "answer": "863",
        "accept": [
-        "725 + 138 = 863"
+        "863"
        ],
        "paper_answer": "725 + 138 = 863 books",
        "answer_full": "725 + 138 = 863 books",

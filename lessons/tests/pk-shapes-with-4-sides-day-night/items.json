@@ -181,13 +181,13 @@
         "K.G.A.1"
        ],
        "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "points to a flag",
+       "answer": "1",
        "accept": [
-        "points to a flag"
+        "1"
        ],
        "paper_answer": "points to a flag",
        "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
@@ -329,8 +329,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the rectangle",
+       "answer": "rectangle",
        "accept": [
+        "rectangle",
         "the rectangle"
        ],
        "paper_answer": "the rectangle",
@@ -362,13 +363,13 @@
         "K.G.A.2"
        ],
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
@@ -407,13 +408,13 @@
         "K.G.A.1"
        ],
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -793,13 +794,13 @@
         "K.G.A.1"
        ],
        "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "points to a flag",
+       "answer": "1",
        "accept": [
-        "points to a flag"
+        "1"
        ],
        "paper_answer": "points to a flag",
        "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
@@ -938,13 +939,13 @@
         "K.G.A.2"
        ],
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
@@ -1020,13 +1021,13 @@
         "K.G.A.1"
        ],
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -1447,13 +1448,13 @@
         "K.G.A.2"
        ],
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",

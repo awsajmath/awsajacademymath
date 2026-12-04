@@ -390,13 +390,13 @@
         "K.OA.A.4"
        ],
        "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
-       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "2",
        "accept": [
-        "10"
+        "2"
        ],
        "paper_answer": "any two parts that make 10",
        "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
@@ -698,13 +698,13 @@
         "K.OA.A.4"
        ],
        "prompt": "Count the red and the yellow. Draw blue counters to make 10.",
-       "form_prompt": "Count the red and the yellow. Draw blue counters to make 10.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Count the red and the yellow. Draw blue counters to make 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 blue counters drawn",
+       "answer": "1",
        "accept": [
-        "4 blue counters drawn"
+        "1"
        ],
        "paper_answer": "4 blue counters drawn",
        "answer_full": "4 blue counters drawn",
@@ -1097,13 +1097,13 @@
         "K.OA.A.4"
        ],
        "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
-       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "2",
        "accept": [
-        "10"
+        "2"
        ],
        "paper_answer": "any two parts that make 10",
        "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
@@ -1405,13 +1405,13 @@
         "K.OA.A.4"
        ],
        "prompt": "Count the red and the yellow. Draw blue counters to make 10.",
-       "form_prompt": "Count the red and the yellow. Draw blue counters to make 10.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Count the red and the yellow. Draw blue counters to make 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4 blue counters drawn",
+       "answer": "1",
        "accept": [
-        "4 blue counters drawn"
+        "1"
        ],
        "paper_answer": "4 blue counters drawn",
        "answer_full": "4 blue counters drawn",
@@ -1630,7 +1630,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1817,13 +1817,13 @@
         "K.OA.A.4"
        ],
        "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
-       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "2",
        "accept": [
-        "10"
+        "2"
        ],
        "paper_answer": "any two parts that make 10",
        "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
@@ -1862,13 +1862,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",

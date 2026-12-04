@@ -199,7 +199,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -826,7 +826,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1453,7 +1453,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],

@@ -221,9 +221,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "11 − 5 = 6",
+       "answer": "6",
        "accept": [
-        "11 − 5 = 6"
+        "6"
        ],
        "paper_answer": "11 − 5 = 6 more",
        "answer_full": "11 − 5 = 6 more",
@@ -701,9 +701,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 3 = 3",
+       "answer": "3",
        "accept": [
-        "6 − 3 = 3"
+        "3"
        ],
        "paper_answer": "6 − 3 = 3 more",
        "answer_full": "6 − 3 = 3 more",

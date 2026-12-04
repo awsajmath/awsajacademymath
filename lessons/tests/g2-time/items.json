@@ -963,9 +963,9 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
        "paper_answer": "8:15 p.m",
        "answer_full": "8:15 p.m.",
@@ -1203,9 +1203,11 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m",
+       "answer": "a.m.",
        "accept": [
-        "a.m"
+        "a.m.",
+        "a.m",
+        "am"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",
@@ -1500,9 +1502,9 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
        "paper_answer": "8:15 p.m",
        "answer_full": "8:15 p.m.",
@@ -1740,9 +1742,11 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a.m",
+       "answer": "a.m.",
        "accept": [
-        "a.m"
+        "a.m.",
+        "a.m",
+        "am"
        ],
        "paper_answer": "a.m",
        "answer_full": "a.m.",

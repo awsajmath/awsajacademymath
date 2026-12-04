@@ -467,9 +467,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": ">",
        "accept": [
-        "17"
+        ">"
        ],
        "paper_answer": "23 > 17",
        "answer_full": "23 > 17",
@@ -797,9 +797,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": ">",
        "accept": [
-        "17"
+        ">"
        ],
        "paper_answer": "63 > 17",
        "answer_full": "63 > 17",

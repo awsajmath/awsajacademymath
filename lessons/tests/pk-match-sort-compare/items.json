@@ -269,8 +269,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the pencil",
+       "answer": "pencil",
        "accept": [
+        "pencil",
         "the pencil"
        ],
        "paper_answer": "the pencil",
@@ -302,13 +303,13 @@
         "K.MD.B.3"
        ],
        "prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the ball card",
+       "answer": "1",
        "accept": [
-        "the ball card"
+        "1"
        ],
        "paper_answer": "the ball card",
        "answer_full": "the ball card (last). “The ball matches the picture.”",
@@ -411,14 +412,13 @@
         "K.MD.B.3"
        ],
        "prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the round button. “My rule is: all the buttons are stars.”",
+       "answer": "1",
        "accept": [
-        "the round button. “My rule is: all the buttons are stars.”",
-        "the round button. “my rule is: all the buttons are stars.”"
+        "1"
        ],
        "paper_answer": "the round button. “My rule is: all the buttons are stars.”",
        "answer_full": "the round button. “My rule is: all the buttons are stars.”",
@@ -448,8 +448,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -954,8 +954,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the pencil",
+       "answer": "pencil",
        "accept": [
+        "pencil",
         "the pencil"
        ],
        "paper_answer": "the pencil",
@@ -987,13 +988,13 @@
         "K.MD.B.3"
        ],
        "prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the card that matches. Say: “The ball matches the picture.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the ball card",
+       "answer": "1",
        "accept": [
-        "the ball card"
+        "1"
        ],
        "paper_answer": "the ball card",
        "answer_full": "the ball card (last). “The ball matches the picture.”",
@@ -1096,14 +1097,13 @@
         "K.MD.B.3"
        ],
        "prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the odd one out. Say: “My rule is: all the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the round button. “My rule is: all the buttons are stars.”",
+       "answer": "1",
        "accept": [
-        "the round button. “My rule is: all the buttons are stars.”",
-        "the round button. “my rule is: all the buttons are stars.”"
+        "1"
        ],
        "paper_answer": "the round button. “My rule is: all the buttons are stars.”",
        "answer_full": "the round button. “My rule is: all the buttons are stars.”",
@@ -1133,8 +1133,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1573,8 +1573,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the pencil",
+       "answer": "pencil",
        "accept": [
+        "pencil",
         "the pencil"
        ],
        "paper_answer": "the pencil",
@@ -1714,8 +1715,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -1941,8 +1942,8 @@
         "K.CC.C.6"
        ],
        "prompt": "Circle the set with fewer.",
-       "form_prompt": "Circle the set with fewer. How many do you circle? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Circle the set with fewer. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",

@@ -498,7 +498,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -538,7 +538,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -826,7 +826,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -866,7 +866,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1436,7 +1436,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1764,7 +1764,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2252,7 +2252,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2377,10 +2377,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Add: 97",
+       "answer": "+; 97",
        "accept": [
-        "Add: 97",
-        "add: 97"
+        "+; 97",
+        "+, 97",
+        "add; 97",
+        "add, 97"
        ],
        "paper_answer": "Add: 97",
        "answer_full": "Add: 97",
@@ -2580,7 +2582,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. What is the total? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2704,10 +2706,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Add: 97",
+       "answer": "+; 97",
        "accept": [
-        "Add: 97",
-        "add: 97"
+        "+; 97",
+        "+, 97",
+        "add; 97",
+        "add, 97"
        ],
        "paper_answer": "Add: 97",
        "answer_full": "Add: 97",

@@ -159,14 +159,13 @@
         "K.G.A.2"
        ],
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -232,14 +231,13 @@
         "K.G.B.4"
        ],
        "prompt": "Is this a triangle? Say how you know.",
-       "form_prompt": "Is this a triangle? Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Is this a triangle? Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "yes: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "yes: “It has 3 straight sides and 3 corners.”",
-        "yes: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "yes: “It has 3 straight sides and 3 corners.”",
        "answer_full": "yes: “It has 3 straight sides and 3 corners.” (Turning does not change the shape.)",
@@ -305,13 +303,13 @@
         "K.G.A.1"
        ],
        "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "points to a flag",
+       "answer": "1",
        "accept": [
-        "points to a flag"
+        "1"
        ],
        "paper_answer": "points to a flag",
        "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
@@ -341,14 +339,13 @@
         "K.G.A.1"
        ],
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "1",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "1"
        ],
        "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
        "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
@@ -387,13 +384,13 @@
         "K.G.A.2"
        ],
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -726,14 +723,13 @@
         "K.G.A.2"
        ],
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -799,13 +795,13 @@
         "K.G.A.1"
        ],
        "prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to a triangle. Point to a circle. Say: I can see a ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "points to a flag",
+       "answer": "1",
        "accept": [
-        "points to a flag"
+        "1"
        ],
        "paper_answer": "points to a flag",
        "answer_full": "points to a flag (triangle) and the sign (circle); says “I can see a triangle / circle.”",
@@ -871,14 +867,13 @@
         "K.G.A.1"
        ],
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "1",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "1"
        ],
        "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
        "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
@@ -953,13 +948,13 @@
         "K.G.A.2"
        ],
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -1025,13 +1020,13 @@
         "K.G.A.1"
        ],
        "prompt": "Trace the triangles.",
-       "form_prompt": "Trace the triangles.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the hat and the sail traced along the dots",
+       "answer": "1",
        "accept": [
-        "the hat and the sail traced along the dots"
+        "1"
        ],
        "paper_answer": "the hat and the sail traced along the dots",
        "answer_full": "the hat and the sail traced along the dots",
@@ -1133,13 +1128,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a ball on the table.",
-       "form_prompt": "Draw a ball on the table. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a ball on the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "a ball drawn on top of the table",
        "answer_full": "a ball drawn on top of the table",
@@ -1259,14 +1254,13 @@
         "K.G.A.2"
        ],
        "prompt": "Find the triangle. Say how you know.",
-       "form_prompt": "Find the triangle. Say how you know.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the triangle. Say how you know. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer": "1",
        "accept": [
-        "the middle shape: “It has 3 straight sides and 3 corners.”",
-        "the middle shape: “it has 3 straight sides and 3 corners.”"
+        "1"
        ],
        "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
        "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
@@ -1332,14 +1326,13 @@
         "K.G.A.1"
        ],
        "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Where is teddy? Say: Teddy is ___ the ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+       "answer": "1",
        "accept": [
-        "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
-        "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+        "1"
        ],
        "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
        "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
@@ -1414,13 +1407,13 @@
         "K.G.A.2"
        ],
        "prompt": "Trace the circle.",
-       "form_prompt": "Trace the circle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Trace the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the circle traced",
+       "answer": "1",
        "accept": [
-        "the circle traced"
+        "1"
        ],
        "paper_answer": "the circle traced",
        "answer_full": "the circle traced",
@@ -1522,13 +1515,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a ball on the table.",
-       "form_prompt": "Draw a ball on the table. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a ball on the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "a ball drawn on top of the table",
        "answer_full": "a ball drawn on top of the table",

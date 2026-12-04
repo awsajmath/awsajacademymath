@@ -483,13 +483,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Compare 3/4 and 5/8. Write <, > or =.",
-       "form_prompt": "Compare 3/4 and 5/8. Write <, > or =.",
+       "form_prompt": "Compare 3/4 and 5/8. Write <, > or =. 3/4 ___ 5/8",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/4 = 6/8, so 3/4 > 5/8",
+       "answer": ">",
        "accept": [
-        "3/4 = 6/8, so 3/4 > 5/8"
+        ">"
        ],
        "paper_answer": "3/4 = 6/8, so 3/4 > 5/8",
        "answer_full": "3/4 = 6/8, so 3/4 > 5/8",
@@ -517,13 +517,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
-       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =.",
+       "form_prompt": "Which is greater: 5/2 or 9/4? Write <, > or =. 5/2 ___ 9/4",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/2 = 10/4, so 5/2 > 9/4",
+       "answer": ">",
        "accept": [
-        "5/2 = 10/4, so 5/2 > 9/4"
+        ">"
        ],
        "paper_answer": "5/2 = 10/4, so 5/2 > 9/4",
        "answer_full": "5/2 = 10/4, so 5/2 > 9/4",
@@ -555,8 +555,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "15/9 = 1 6/9",
+       "answer": "1 6/9",
        "accept": [
+        "1 6/9",
         "15/9 = 1 6/9"
        ],
        "paper_answer": "15/9 = 1 6/9",
@@ -742,8 +743,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "6/9",
        "accept": [
+        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -772,13 +774,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Compare 3/10 and 3/23. Write <, > or =.",
-       "form_prompt": "Compare 3/10 and 3/23. Write <, > or =.",
+       "form_prompt": "Compare 3/10 and 3/23. Write <, > or =. 3/10 ___ 3/23",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/10 > 3/23",
+       "answer": ">",
        "accept": [
-        "3/10 > 3/23"
+        ">"
        ],
        "paper_answer": "3/10 > 3/23",
        "answer_full": "3/10 > 3/23",
@@ -806,13 +808,13 @@
         "4.NF.A.2"
        ],
        "prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
-       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =.",
+       "form_prompt": "Which is greater: 2 3/7 or 2 9/14? Write <, > or =. 2 3/7 ___ 2 9/14",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
+       "answer": "<",
        "accept": [
-        "3/7 = 6/14, so 2 3/7 < 2 9/14"
+        "<"
        ],
        "paper_answer": "3/7 = 6/14, so 2 3/7 < 2 9/14",
        "answer_full": "3/7 = 6/14, so 2 3/7 < 2 9/14",
@@ -844,8 +846,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 − 5/7 = 2 2/7",
+       "answer": "2 2/7",
        "accept": [
+        "2 2/7",
         "3 − 5/7 = 2 2/7"
        ],
        "paper_answer": "3 − 5/7 = 2 2/7",

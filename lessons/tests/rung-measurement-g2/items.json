@@ -509,9 +509,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "<",
        "accept": [
-        "200"
+        "<"
        ],
        "paper_answer": "<",
        "answer_full": "< (2 m = 200 cm)",

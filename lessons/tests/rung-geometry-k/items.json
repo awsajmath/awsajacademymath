@@ -238,13 +238,13 @@
         "K.G.A.1"
        ],
        "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "1",
        "accept": [
-        "a triangle in the 4th square"
+        "1"
        ],
        "paper_answer": "a triangle in the 4th square",
        "answer_full": "a triangle in the 4th square",
@@ -347,9 +347,9 @@
         "square",
         "triangle"
        ],
-       "answer": "4 sticks",
+       "answer": "square",
        "accept": [
-        "4 sticks"
+        "square"
        ],
        "paper_answer": "4 sticks",
        "answer_full": "4 sticks · square",
@@ -489,13 +489,13 @@
         "K.G.A.1"
        ],
        "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw a square to the right of the star. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "a square in a square to the right of the star",
        "answer_full": "a square in a square to the right of the star",
@@ -523,13 +523,13 @@
         "K.G.A.1"
        ],
        "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a dot in the 3rd square",
+       "answer": "1",
        "accept": [
-        "a dot in the 3rd square"
+        "1"
        ],
        "paper_answer": "a dot in the 3rd square",
        "answer_full": "a dot in the 3rd square",

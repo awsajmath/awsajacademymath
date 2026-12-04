@@ -142,9 +142,9 @@
         "48 ÷ (4 − 2)",
         "(2 + 4) × 4"
        ],
-       "answer": "(2 + 4) × 4, 48 ÷",
+       "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
        "accept": [
-        "(2 + 4) × 4, 48 ÷"
+        "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4"
        ],
        "paper_answer": "(2 + 4) × 4, 48 ÷",
        "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
@@ -179,9 +179,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "27",
+       "answer": "27.50",
        "accept": [
-        "27"
+        "27.50",
+        "27.5"
        ],
        "paper_answer": "QR 27.50",
        "answer_full": "QR 27.50",
@@ -220,9 +221,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "35.55",
        "accept": [
-        "35"
+        "35.55"
        ],
        "paper_answer": "QR 35.55",
        "answer_full": "QR 35.55",
@@ -434,9 +435,9 @@
         "48 ÷ (4 − 2)",
         "(2 + 4) × 4"
        ],
-       "answer": "(2 + 4) × 4, 48 ÷",
+       "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
        "accept": [
-        "(2 + 4) × 4, 48 ÷"
+        "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4"
        ],
        "paper_answer": "(2 + 4) × 4, 48 ÷",
        "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
@@ -471,9 +472,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "42",
+       "answer": "42.50",
        "accept": [
-        "42"
+        "42.50",
+        "42.5"
        ],
        "paper_answer": "QR 42.50",
        "answer_full": "QR 42.50",
@@ -512,9 +514,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "38",
+       "answer": "38.25",
        "accept": [
-        "38"
+        "38.25"
        ],
        "paper_answer": "QR 38.25",
        "answer_full": "QR 38.25",

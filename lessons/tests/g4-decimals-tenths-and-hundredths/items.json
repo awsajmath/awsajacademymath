@@ -251,10 +251,10 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "6",
+        "6/10",
         "6 tenths",
         "0.06",
-        "6"
+        "6/100"
        ],
        "answer": "6/10 and 6 tenths",
        "accept": [
@@ -296,9 +296,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.04 and 8/100",
+       "answer": "0.04; 8/100",
        "accept": [
-        "0.04 and 8/100"
+        "0.04; 8/100",
+        "0.04, 8/100"
        ],
        "paper_answer": "0.04 and 8/100",
        "answer_full": "0.04 and 8/100",
@@ -577,10 +578,10 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "9",
+        "9/10",
         "9 tenths",
         "0.09",
-        "9"
+        "9/100"
        ],
        "answer": "9/10 and 9 tenths",
        "accept": [
@@ -622,9 +623,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.02 and 4/100",
+       "answer": "0.02; 4/100",
        "accept": [
-        "0.02 and 4/100"
+        "0.02; 4/100",
+        "0.02, 4/100"
        ],
        "paper_answer": "0.02 and 4/100",
        "answer_full": "0.02 and 4/100",
@@ -710,9 +712,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/10 = 0.4",
+       "answer": "4; 0.4",
        "accept": [
-        "4/10 = 0.4"
+        "4; 0.4",
+        "4, 0.4"
        ],
        "paper_answer": "4/10 = 0.4",
        "answer_full": "4/10 = 0.4",
@@ -746,9 +749,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80/100 = 0.8",
+       "answer": "80; 0.8",
        "accept": [
-        "80/100 = 0.8"
+        "80; 0.8",
+        "80, 0.8"
        ],
        "paper_answer": "80/100 = 0.8",
        "answer_full": "80/100 = 0.8",
@@ -1002,10 +1006,10 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "6",
+        "6/10",
         "6 tenths",
         "0.06",
-        "6"
+        "6/100"
        ],
        "answer": "6/10 and 6 tenths",
        "accept": [
@@ -1047,9 +1051,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.04 and 8/100",
+       "answer": "0.04; 8/100",
        "accept": [
-        "0.04 and 8/100"
+        "0.04; 8/100",
+        "0.04, 8/100"
        ],
        "paper_answer": "0.04 and 8/100",
        "answer_full": "0.04 and 8/100",
@@ -1328,10 +1333,10 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "9",
+        "9/10",
         "9 tenths",
         "0.09",
-        "9"
+        "9/100"
        ],
        "answer": "9/10 and 9 tenths",
        "accept": [
@@ -1373,9 +1378,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.02 and 4/100",
+       "answer": "0.02; 4/100",
        "accept": [
-        "0.02 and 4/100"
+        "0.02; 4/100",
+        "0.02, 4/100"
        ],
        "paper_answer": "0.02 and 4/100",
        "answer_full": "0.02 and 4/100",
@@ -1461,9 +1467,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/10 = 0.4",
+       "answer": "4; 0.4",
        "accept": [
-        "4/10 = 0.4"
+        "4; 0.4",
+        "4, 0.4"
        ],
        "paper_answer": "4/10 = 0.4",
        "answer_full": "4/10 = 0.4",
@@ -1497,9 +1504,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80/100 = 0.8",
+       "answer": "80; 0.8",
        "accept": [
-        "80/100 = 0.8"
+        "80; 0.8",
+        "80, 0.8"
        ],
        "paper_answer": "80/100 = 0.8",
        "answer_full": "80/100 = 0.8",
@@ -1753,10 +1761,10 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "6",
+        "6/10",
         "6 tenths",
         "0.06",
-        "6"
+        "6/100"
        ],
        "answer": "6/10 and 6 tenths",
        "accept": [
@@ -1798,9 +1806,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.04 and 8/100",
+       "answer": "0.04; 8/100",
        "accept": [
-        "0.04 and 8/100"
+        "0.04; 8/100",
+        "0.04, 8/100"
        ],
        "paper_answer": "0.04 and 8/100",
        "answer_full": "0.04 and 8/100",
@@ -2079,10 +2088,10 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "9",
+        "9/10",
         "9 tenths",
         "0.09",
-        "9"
+        "9/100"
        ],
        "answer": "9/10 and 9 tenths",
        "accept": [
@@ -2124,9 +2133,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "0.02 and 4/100",
+       "answer": "0.02; 4/100",
        "accept": [
-        "0.02 and 4/100"
+        "0.02; 4/100",
+        "0.02, 4/100"
        ],
        "paper_answer": "0.02 and 4/100",
        "answer_full": "0.02 and 4/100",
@@ -2212,9 +2222,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/10 = 0.4",
+       "answer": "4; 0.4",
        "accept": [
-        "4/10 = 0.4"
+        "4; 0.4",
+        "4, 0.4"
        ],
        "paper_answer": "4/10 = 0.4",
        "answer_full": "4/10 = 0.4",
@@ -2248,9 +2259,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "80/100 = 0.8",
+       "answer": "80; 0.8",
        "accept": [
-        "80/100 = 0.8"
+        "80; 0.8",
+        "80, 0.8"
        ],
        "paper_answer": "80/100 = 0.8",
        "answer_full": "80/100 = 0.8",
