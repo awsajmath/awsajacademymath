@@ -33,8 +33,9 @@ L = dict(
              a="the middle cup", slide="Circle the empty cup.", strand="Capacity", when="last week"),
     ],
     prereq=[
-        dict(q=f'Count the stars. Show how many on your fingers.{V(line_of("star", 3, s=80, gap=30))}', a="3 (shows 3 fingers)",
-             slide="Count the stars. Show how many on your fingers."),
+        # picture fixes (4 Dec): number cards to circle, so the paper check can be marked; the fingers stay in the teacher note
+        dict(q=f'Count the stars. Circle how many.{V(stack(line_of("star", 3, s=80, gap=30), numcards([1, 2, 3], w=70, h=84, fs=56, gap=30), gap=20))}', a="3 (the last card). Then shows 3 fingers",
+             slide="Count the stars. Circle how many."),
         dict(q=f'Circle 2.{V(numcards([1, 2, 3], w=80, h=96, fs=64, gap=30))}', a="the 2 (middle card)", slide="Circle 2."),
     ],
     intro=dict(
@@ -82,8 +83,9 @@ L = dict(
              a="3 dots drawn on the empty plate"),
     ],
     exit=[
-        dict(wide=True, prompt="Look at the dots. Show how many on your fingers.", svg=P("3up", 220), work="",
-             a="3, shows 3 fingers without counting each dot"),
+        # picture fixes (4 Dec): number cards to circle (as in Extra 1); showing it on fingers stays in the teacher note
+        dict(wide=True, prompt="Look at the dots. Circle how many.", svg=side(P("3up", 220), numcards([1, 2, 3], w=80, h=96, fs=60, gap=30), gap=60), work="",
+             a="3 (the last card), seen without counting each dot. Then shows 3 fingers"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -96,7 +98,7 @@ L["guide"] = guide(
     model="Paper dot plates: 1, 2 and 3 dots in different arrangements; children answer with fingers.",
     avoid="Numbers past 3. Counting each dot. Only showing 3 as a dice pattern.",
     rotate="matching, capacity",
-    check=["Count 3 stars and show 3 fingers.", "Find the numeral 2."],
+    check=["Count 3 stars, circle 3 and show 3 fingers.", "Find the numeral 2."],
     gate="if a child cannot say or show 1, 2 and 3 on fingers, chant 1, 2, 3 with fingers before the lesson.",
     words=["<b>subitize</b> = see how many without counting", "<b>dot plate</b> = a plate with dots on it", "<b>same</b> = the same number"],
     tw=["“How many dots? Just look.”", "“Show me on your fingers.”", "“How do you know?”"],
@@ -107,7 +109,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Thinks 3 only looks like a dice:</b> show 3 in a line, a triangle, spread out: “Still 3.”"],
     youdo="Read each prompt aloud. Children look quickly, then circle. Real dot plates on the tables to check. Check every child's first ★ problem.",
     skip="Protect: circle the plates with 2 dots. Leave the drawing (★★★) until 1, 2 and 3 are seen at once.",
-    exit_items=["Flash a plate of 3 (a triangle). “How many?” Child says 3 and shows 3 fingers.", "Show 2 dots in 2 new places. “Is it the same number? How many?” (yes, 2)"],
+    exit_items=["On paper: the child circles 3 for the plate of 3 dots. Then flash a plate of 3 (a triangle): “How many?” Child says 3 and shows 3 fingers.", "Show 2 dots in 2 new places. “Is it the same number? How many?” (yes, 2)"],
     showcall="Show 2 plates with 3 dots in different places. “Are they the same? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
     stems="“There is 1 dot.” “There are ___ dots.” “I can see ___ without counting.”",
@@ -124,7 +126,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will see how many dots without c
 D = lambda n: [{"k": "dotcards", "n": n}, {"k": "fingers", "n": n}]
 attach(L, {
     "prereq": [
-        _gd(intro="Here are some stars. Count them. Show me on your fingers.", steps=["Count the stars: 1, 2, 3.", "Show 3 fingers.", "Say: “3.”"],
+        _gd(intro="Here are some stars. Count them. Circle how many.", steps=["Count the stars: 1, 2, 3.", "Circle 3.", "Show 3 fingers. Say: “3.”"],
             tools=[{"k": "counters", "n": 3, "color": "red"}, {"k": "fingers", "n": 3}], point="Say 1, 2, 3 and show it on fingers: one finger for each star.",
             ell="Count with fingers: 1, 2, 3.", tier2="Touch each star as you count.", watch="Showing 2 fingers. Response: “Count again with me.”"),
         _gd(intro="Here are some numbers. Find 2.", steps=["Point to each card: 1, 2, 3.", "Find 2.", "Circle 2."],
@@ -176,7 +178,7 @@ attach(L, {
             reveals="Shows 3 in a new arrangement. Skip if overloaded."),
     ],
     "exit": [
-        _gd(intro="Look at the plate. How many dots?", steps=["Flash the plate. Hide it.", "Child says how many.", "Child shows 3 fingers."],
+        _gd(intro="Look at the plate. How many dots?", steps=["Look at the plate.", "Child says how many.", "Child circles 3.", "Then: child shows 3 fingers."],
             tools=D(3), point="See 3 without counting.", reveals="Says 3 at once and shows 3 fingers. Note who counts each dot.",
             ell="Frame: “There are 3 dots.”", tier2="Allow a second look.",
             watch="Counting each dot. Note it; do not correct during the exit ticket."),
