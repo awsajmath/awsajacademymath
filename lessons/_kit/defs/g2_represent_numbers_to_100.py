@@ -424,7 +424,8 @@ fill_teacher(L, {
 })
 
 # decision 7 (4 Dec): the partly worked problem (written last in every list above) is We Do 1
-L["wedo"].insert(0, L["wedo"].pop())
+from defs._cpvfix import move  # noqa: E402
+move(L, "wedo", len(L["wedo"]) - 1, 0)
 # decision 7: the main sheet's You Do is the 3 ★ problems of one type (read tens and ones); ★★ and ★★★ go to Extra Practice
 for _p in L["youdo"][3:]: _p["extra"] = True
 for _p in L["wedo"][2:]: _p["extra"] = True          # taught on the slides; on the Extra Practice sheet, so the ★ block fits

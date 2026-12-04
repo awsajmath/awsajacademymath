@@ -32,3 +32,41 @@ def fill_teacher(L, notes):
         for p, (say, stuck) in zip(L[sec], lst):
             if say: p['guide'] = _insert(p.get('guide'), 'Teacher words', say)
             if stuck: p['guide'] = _insert(p.get('guide'), 'If stuck', stuck)
+
+
+def _rekey(L, sec):
+    """after a reorder: each No writing way's key follows its problem's new place (the player opens the board by key)."""
+    import json, html
+    pre = 'pre' if sec == 'prereq' else sec
+    out = []
+    for i, p in enumerate(L[sec]):
+        g = p.get('guide')
+        m = re.search(r'<div class="gnopencil" data-np="([^"]*)"></div>', str(g or ''))
+        if not m: out.append(None); continue
+        e = json.loads(html.unescape(m.group(1))); e['key'] = f'{pre}-{i}'; out.append(e)
+        ns = str(g).replace(m.group(0), f'<div class="gnopencil" data-np="{html.escape(json.dumps(e))}"></div>')
+        if hasattr(g, 'kw'):
+            n2 = type(g)(ns); n2.kw = dict(g.kw); ns = n2
+        p['guide'] = ns
+    if 'nopencil' in L: L['nopencil'][sec] = out
+
+
+def move(L, sec, frm, to):
+    """move problem frm of a section to place to (after every list of the def is set), keeping the No writing keys right."""
+    L[sec].insert(to, L[sec].pop(frm))
+    _rekey(L, sec)
+
+
+def add_problem(L, sec, prob, note, support, best=None, tools=None, nopencil=None, at=None):
+    """add one finished problem after the def has built its lists: note = the _gd fields (intro, point, steps, say, ell,
+    tier2, watch, stuck ...), support = the Concrete/visual access card dict, best = its best tools, tools = (concrete_tool,
+    visual_tool), nopencil = its No writing way. at = its place in the section (default: the end)."""
+    import lessons as LS
+    one = {'id': L['id'], 'grade': L.get('grade'), sec: [prob]}
+    prob['guide'] = LS._gd(**dict(note, support=support))
+    if best: LS.set_best(one, {sec: [best]})
+    if tools: LS.set_support_tools(one, {sec: [tools]})
+    if nopencil: LS.set_nopencil(one, {sec: [nopencil]})
+    L[sec].append(prob)
+    if 'nopencil' in L: L['nopencil'].setdefault(sec, [None] * (len(L[sec]) - 1)).append(None)
+    move(L, sec, len(L[sec]) - 1, len(L[sec]) - 1 if at is None else at)
