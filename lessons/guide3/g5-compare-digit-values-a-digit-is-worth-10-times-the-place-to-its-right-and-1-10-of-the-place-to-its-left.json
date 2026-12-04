@@ -1,0 +1,212 @@
+{
+ "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare the values of the same digit in different places.",
+   "ask": "What happens when a digit moves 1 place to the left?",
+   "look_for": {
+    "right": "Its value is 10 times as much.",
+    "mistake": "Thinking the value goes up by 10, not 10 times."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 84 ÷ 4?",
+   "look_for": {
+    "right": "1: 54 · 2: 21 · 3: 2/4 · 4: 55° (35° + 55° = 90°)",
+    "mistake": "Writing 12 or 24."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Which fraction is equal to 1/2?",
+   "look_for": {
+    "right": "1: 54 · 2: 21 · 3: 2/4 · 4: 55° (35° + 55° = 90°)",
+    "mistake": "Choosing 3/4."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the value of the 4 in 3,456?",
+   "look_for": {
+    "right": "A: 400 · B: 300 · C: 50",
+    "mistake": "Saying 4 or 40."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 500 ÷ 10?",
+   "look_for": {
+    "right": "A: 400 · B: 300 · C: 50",
+    "mistake": "Writing 5,000."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Each place is 10 times the place to its right.",
+   "ask": "How many times as much is 1 ten as 1 one?",
+   "look_for": {
+    "right": "10 times",
+    "mistake": "Saying 9 times or 1 more."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The two 3s are in different places.",
+   "ask": "How many times as much is 30 as 3?",
+   "look_for": {
+    "right": "30 · 10 (30 is 10 times 3)",
+    "mistake": "Saying the 3s are worth the same."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The 4 in the tenths is worth 0.4.",
+   "ask": "How many times as much is 0.4 as 0.04?",
+   "look_for": {
+    "right": "10 · 0.4 (0.4 is 10 times 0.04; 0.04 is 1/10 of 0.4)",
+    "mistake": "Saying 0.04 is bigger because it has more digits."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The first 5 is worth 500 and the next is worth 50.",
+   "ask": "How many times as much is 500 as 50?",
+   "look_for": {
+    "right": "10",
+    "mistake": "Saying 100 times."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The 2s are worth 200 and 20.",
+   "ask": "How many times as much is 200 as 20?",
+   "look_for": {
+    "right": "10 · 10",
+    "mistake": "Saying 2 times."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The 6 moves 1 place to the right.",
+   "ask": "Is 0.6 10 times 6 or 1/10 of 6?",
+   "look_for": {
+    "right": "1/10 of 6",
+    "mistake": "Saying 0.6 is 10 times 6."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply by 10 to move 1 place to the left.",
+   "ask": "What is 10 × 0.07?",
+   "look_for": {
+    "right": "0.7",
+    "mistake": "Writing 0.070 or 70."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the value of each 7.",
+   "ask": "How many times as much is 7,000 as 700?",
+   "look_for": {
+    "right": "7,000 · 700 · 10 (7,000 is 10 times 700)",
+    "mistake": "Saying 7,000 is 100 times 700."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is each 5 worth?",
+   "look_for": {
+    "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 4,613.82 (its 3 is worth 3; 3 is 10 times 0.3)",
+    "mistake": "Writing 5 for both 5s."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which 3 is worth 10 times 0.3?",
+   "look_for": {
+    "right": "1: 50 · 5 · 2: 400 · 3: b) 851.36 (the 5 is worth 50; 50 is 10 times 5) · 4: 4,613.82 (its 3 is worth 3; 3 is 10 times 0.3)",
+    "mistake": "Choosing a 3 worth 30."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 1/10 of 0.8?",
+   "look_for": {
+    "right": "1: b) 3.08 (0.08 is 1/10 of 0.8) · 2: 10 (4 is 10 times 0.4)",
+    "mistake": "Choosing 618.5 because it has an 8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the value of each 7.",
+   "ask": "What is A compared to B?",
+   "look_for": {
+    "right": "7,000 · 700 · 10 (7,000 is 10 times 700)",
+    "mistake": "Saying 7,000 is 7 times 700."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The 8s are worth 800 and 80.",
+   "ask": "Is 800 10 times 80?",
+   "look_for": {
+    "right": "10 times 80",
+    "mistake": "Choosing \"800 is 1/10 of 80\"."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The 3s are in the tenths and the hundredths.",
+   "ask": "How many times as much is 0.3 as 0.03?",
+   "look_for": {
+    "right": "0.3 · 0.03 · 10",
+    "mistake": "Writing 0.3 as 3."
+   }
+  },
+  {
+   "n": 20,
+   "say": "1/10 of a number is 1 place to the right.",
+   "ask": "What is 1/10 of 600?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writing 6,000."
+   }
+  },
+  {
+   "n": 21,
+   "say": "1/10 of a number is 1 place to the right.",
+   "ask": "What is 1/10 of 0.5?",
+   "look_for": {
+    "right": "0.05",
+    "mistake": "Writing 5 or 0.005."
+   }
+  },
+  {
+   "n": 22,
+   "say": "The 6 in 236.45 is worth 6.",
+   "ask": "Which number has a 6 worth 0.6?",
+   "look_for": {
+    "right": "41.67 (its 6 is worth 0.6, 1/10 of 6)",
+    "mistake": "Choosing 6.14 because the 6 is first."
+   }
+  },
+  {
+   "n": 23,
+   "say": "The tenths place is to the right of the ones.",
+   "ask": "Is Sami right?",
+   "look_for": {
+    "right": "Sami is wrong. 7 is 10 times 0.7 (0.7 is 1/10 of 7).",
+    "mistake": "Agreeing with Sami."
+   }
+  }
+ ]
+}
