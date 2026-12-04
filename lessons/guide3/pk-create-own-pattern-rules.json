@@ -14,7 +14,7 @@
   {"n": 12, "say": "Guess my rule.", "ask": "What is my rule?", "look_for": {"right": "Palm, palm, camel.", "mistake": "Says palm, camel: misses a palm."}},
   {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "What comes after blue?", "look_for": {"right": "1: blue, yellow around the plate · 2: the same 2-color rule in all 3 boxes", "mistake": "Colors two blues together."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Is your rule the same in each box?", "look_for": {"right": "1: blue, yellow around the plate · 2: the same 2-color rule in all 3 boxes", "mistake": "Uses different colors in each box."}},
-  {"n": 15, "say": "Color a necklace with your rule.", "ask": "What is your rule?", "look_for": {"right": "Any rule repeated, like red, red, blue 3 times.", "mistake": "Colors a random line."}},
+  {"n": 15, "say": "Color a necklace with your rule.", "ask": "What is your rule?", "look_for": {"right": "Any rule repeated, like red, red, blue 3 times.", "mistake": "Colors the beads with no rule that repeats."}},
   {"n": 16, "say": "The rule is star, flower.", "ask": "Which line has this rule?", "look_for": {"right": "The top line (star, flower, star, flower).", "mistake": "Circles star, star, flower, flower."}},
   {"n": 17, "say": "Choose 3 colors and color your rule 2 times.", "ask": "Is the order the same each time?", "look_for": {"right": "The same 3-color rule in both boxes.", "mistake": "Changes the order in the second box."}}
  ]}

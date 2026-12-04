@@ -30,6 +30,63 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | pk-create-own-maps-from-familiar-places | 12 | The shop's dashed box is above the road by the school; "next to the park" (below the road) is loose. |
 | g5-similar-shapes | 18 | Key is just "Yes. same". |
 
+### Added by the PK4 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| pk-1-more | 13 | Answer says "4 strawberries" (from the book); the picture shows an apple, pears, plums and empty circles. |
+| pk-introduce-zero | 10 | Answer key and notes talk about monkeys; the slide shows counters in five frames. |
+| pk-explore-sorting-techniques | 9 | Answer says "in the red hoop"; every hoop on the slide is green. |
+| pk-how-many-did-i-take-away | 8 | Says "8 pieces of fruit" but shows red counters. |
+| pk-verbal-counting-patterns | 11 | Says "hundred square"; the grid goes 1 to 30. |
+| pk-give-instructions-to-build | 11, 16 | "The cow is next to the tree" (it is by the hay); "Draw a hen on top of the hay" but the picture shows a sheep. |
+| pk-composition-of-4-and-5 | 15 | You Do answers: the frog pictures are missing. |
+| pk-composition-of-1-5 | 14, 15 | You Do 1 picture is tiny on 14 and missing on 15. |
+| pk-talk-about-time | 14 | You Do answers item 2 ("toast in the longest") shows no toast. |
+| pk-order-and-sequence-time | 14, 15 | You Do answers omit the 3, 1, 2 tower numbers; Exit answer adds a "day after Tuesday" question not on the card. |
+| pk-double-to-8-find-a-double, pk-how-many-did-i-add, pk-continue-patterns-beyond-10-14-20, pk-represent-9-and-10, pk-explore-grouping | Exit (15 or 16) | The exit answer adds a part that is not on the card. |
+| pk-continue-patterns-beyond-10-10-13 (8), pk-subitise-0-to-5 (7) | | The slide's own text prints the answer. |
+| pk-my-day-and-night | 11 | The picture shows "3 sleeps". |
+| pk-explore-mapping (13, 14), pk-how-many-did-i-take-away (13, 14), pk-make-pairs-odd-and-even (14), pk-find-a-balance (12, 13), pk-represent-maps-with-models (13, 14), pk-copy-2-d-shape-pictures (14) | You Do | Pictures draw tiny, hard to read. |
+| pk-compare-mass-spring | 11 | "Big or heavy? Test it." |
+| pk-create-own-maps-and-plans-from-story-situations | 14 | Built page says "Draw the way to Grandma's house"; the def says "Circle where the map leads" (stale page?). |
+| all PK4 | You Do answers, Warm-up answers | In screenshots the answers slides show no circled answers (may be revealed on click; check). |
+
+### Added by the G1 full read (picture checks)
+**Build bug (likely many lessons):** a raw "<" and stacked fractions are lost when the page is built. The def for g1-the-5-and-10-times-tables has `choices(["<", ">", "="])` and "Circle <, > or =.", but slide 11 shows "Circle or =." and only "> =" (the right answer "<" is missing). Same pattern in g1_the_5_times_table.py and g4_customary_length_and_weight.py, and the G2 "Compare. Write or =." slides. Fractions lose their bar: "1 4" for 1/4 (g1-find-a-quarter 7 to 12, 15 to 18), "1 2 of 8" (g1-find-a-half 7 to 10, 16, 20), "1 3 of 9" (g1-find-a-third), "4 4 3 5 5 4" (g1-count-in-fractions-up-to-a-whole 17).
+
+| lesson | slide(s) | problem |
+|---|---|---|
+| g1-shape-patterns-with-turns | 19 | Answer "flag turned to 270 (pointing left)" is wrong: at 270 the flag points up; the 3rd flag points left. |
+| g1-block-diagrams | 12, 16 | "Use the table" / "Use the tally chart" but no table or tally chart is on the slide (data only in the notes); not doable as shown. |
+| g1-interpret-pictograms-2-5-and-10 | 17 to 19 | Half symbols drawn as full circles with a line; they read as whole (golf 20, not 15). |
+| g1-add-two-2-digit-numbers-not-across-a-10 | 12, 20 | Khalid's bar shows 10 + 3 (the 13 more), not his 25; label cut off "Khalid: 13 mo". |
+| g1-introduction-to-parts-and-whole | 10 | "Find the whole" already prints 15 in the whole circle. |
+| g1-describe-movement | 13, 14 (You Do 5) | Answer "c) both" but no a/b/c choices. |
+| g1-measure-in-litres | Warm-up 3, Check B | Answers "b) 20", "b) 8" but no lettered choices. |
+| g1-hours-in-a-day | 14, 15; Check C | You Do item 2 has no question text; Check C answer reads "moon up". |
+| g1-the-2-times-table | 13, 14 | You Do item 2 has no instruction text. |
+| g1-count-vertices-on-3d-shapes (9), g1-write-numbers-to-100-in-expanded-form (11, 24), g1-tell-the-time-to-5-minutes (Warm-up 3, Check C) | | The answer is printed on the slide. |
+| g1-tell-time-to-the-hour | all | Title says "to the hour" but the lesson teaches "minutes to" the hour. |
+| g1-measure-in-kilograms | 11, 19 | "Complete the number line" but shows a sequence, not a line. |
+| g1-subtract-two-2-digit-numbers-across-a-10 | 22 | "33 − 17 =" with no answer box. |
+| g1-use-a-place-value-chart | You Do answers | "7 tens and 1 ones". |
+| g1-non-unit-fractions | You Do item 3 | Opening quote mark on its own line. |
+| several G1 | answers | Answer stems cut off: "Both sides are the", "The dots do not", "When I fold it, the sides do not". |
+| many G1 | You Do | Slides show only instructions, no numbers or pictures (work is on the printed sheet). |
+| all grades | Check answers, Exit | Slides say "tick" (UK; US "check"). The guide's stock lines follow the slides ("Tick each answer ...", about 800 lines); change slides and guide together. |
+
+### Added by the sweep (G1 to G5)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g2-add-1s-across-a-10 | 14 | Number line labeled 348, 352, 353, but the jumps go through 350 to 355. |
+| g2-days-and-hours | 5, 19 | Watch-for says "Writing 44" for 24 + 24; no real error gives 44. |
+| g1-sort-3d-shapes | 12, 21 | Watch-for says "a point at the top"; the slide's rule is "has a curved surface". |
+| g5-compare-and-order-denominator (6), g5-divide-a-fraction-by-an-integer (7), g5-divide-any-fraction-by-an-integer (8) | | Garbled Watch-for text ("say 3/4 3", "3 thirds.5"). |
+| g5-divide-a-fraction-by-an-integer | 20 | Hands-on notes ("Pour 8 tenths") belong to another problem. |
+| g5-convert-customary-units | 7, 10, 11 | Notes say "Each feet is 12 inches", "36 36". |
+| g5-decimal-and-fraction-equivalents | 12, 15, Exit | Answer text "125/1 ,000" (stray space). |
+| g5-multiplication-as-scaling, g5-subtract-mixed-numbers | teaching points | Fractions lose their slash ("34 × 8" for 3/4 × 8). |
+
 ## House-rule wording on slides
 | lesson | slide(s) | problem |
 |---|---|---|

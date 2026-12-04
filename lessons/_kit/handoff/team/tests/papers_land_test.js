@@ -11,7 +11,7 @@ let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const nItems = d => (d.sections || [{ items: d.items || [] }]).reduce((a, s) => a + (s.items || []).length, 0);
 (async () => {
-  const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => fs.statSync(path.join(dir, x)).isDirectory());
+  const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => x !== 'fluency' && fs.statSync(path.join(dir, x)).isDirectory()); // fluency/: the grade ladders (warmups-all), not a lesson
   const papers = [];
   for (const s of slugs) {
     const P = JSON.parse(fs.readFileSync(path.join(dir, s, 'parts.json'), 'utf8'));

@@ -35,12 +35,12 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
 (async () => {
   const b = await chromium.launch();
-  const ITEMS = formItems('lessons/tests/g5-algebra/items.json', 'standard', 'pre');
+  const ITEMS = formItems('lessons/tests/g5-operations-and-algebra/items.json', 'standard', 'pre');
   const N = ITEMS.length;
 
   for (const layout of ['aplus', 'classic']) {
     const L = `unit assessment, student view (${layout})`;
-    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf&layout=${layout}`);
+    const p = await open(b, `lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf&layout=${layout}`);
     ok(layout !== 'aplus' || await p.evaluate(() => document.documentElement.classList.contains('aplus')), `${L}: A+ layout is on`);
     const info = await p.evaluate(() => ({ slides: document.querySelectorAll('#stage section').length, q: document.querySelectorAll('#stage section[data-sec="Question"]').length,
       title: document.title, toc: ((window.AwsajNav || {}).toc || []).map(pt => pt.items.map(i => i.label)).flat() }));
@@ -74,7 +74,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
 
   { // key view (DESIGN_RULES 4b): Show steps one at a time (Next, Back, Start over, "Step k of n"); Show answer = the final answer only
     const L = 'unit assessment, key view';
-    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf&layout=aplus');
+    const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf&layout=aplus');
     ok(await p.evaluate(() => window.AwsajPaper.key && document.querySelectorAll('#stage .pp-kp').length), `${L}: the key view has Show steps`);
     await p.keyboard.press('ArrowRight'); await p.waitForTimeout(200);
     for (const [i, it] of ITEMS.entries()) {
@@ -247,6 +247,21 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.goto(BASE + U + '&print=sheet.html'); await p.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
     const pr = await p.evaluate(() => ({ lv: +document.querySelector('.ptools .pp-flu').dataset.level, pages: document.querySelectorAll('.page').length, flu: !!document.querySelector('.page .pp-flu') }));
     ok(pr.lv === a.lv - 1 && pr.pages === 1 && !pr.flu, `fluency switch: remembered in the print view (one level easier), the buttons not on the paper ${JSON.stringify(pr)}`);
+    // a landed paper (no paper.fluency): the grade's ladder lessons/papers/fluency/<grade>.json and its lessons map; the switch
+    // on each fluency-row slide too, staying on that slide; Support keeps the Support pool
+    const lad = await p.evaluate(B => fetch(B + 'lessons/papers/fluency/G2.json').then(r => r.ok ? r.json() : null).catch(() => null), BASE);
+    if (lad) {
+      await p.evaluate(() => localStorage.clear());
+      await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/warmup-support.json&back=lessons/g2-compare-numbers-to-1000/'); await p.waitForTimeout(2500);
+      const s0 = await p.evaluate(() => ({ lv: +document.querySelector('.pp-flu').dataset.level, n: document.querySelectorAll('#stage .pp-flu-s').length }));
+      await p.keyboard.press('ArrowRight'); await p.waitForTimeout(600);
+      await p.click('#stage section.on .pp-flu-s [data-flu="1"]'); await p.waitForTimeout(2500);
+      const s1 = await p.evaluate(() => ({ lv: +document.querySelector('.pp-flu').dataset.level, sec: document.querySelector('#stage section.on').dataset.sec, q1: document.querySelector('#stage section[data-sec="Question"] .pp-pr').textContent }));
+      const pool = lad.levels[s0.lv].items_support.map(it => it.prompt);
+      ok(s0.lv === lad.lessons['g2-compare-numbers-to-1000'] && s0.n === 4 && s1.lv === s0.lv + 1 && s1.sec === 'Question' && pool.includes(s1.q1),
+        `fluency switch on a landed paper: the ladder's level, on each fluency slide, stays on the slide, Support pool ${JSON.stringify([s0, s1])}`);
+      await p.click('#stage section.on .pp-flu-s [data-flu="0"]'); await p.waitForTimeout(2000);
+    } else console.log('  (no lessons/papers/fluency/G2.json here yet: landed-paper fluency check skipped)');
     ok(!errs.length, `fluency switch: no errors ${JSON.stringify(errs.slice(0, 3))}`);
     await ctx.close();
   }

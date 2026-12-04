@@ -12,7 +12,7 @@
   {"n": 10, "say": "Look at this fabric with me.", "ask": "What pattern do you see?", "look_for": {"right": "A star pattern.", "mistake": "Names one star, not stars again and again."}},
   {"n": 11, "say": "Watch me: clap, jump, clap, jump.", "ask": "What do we do after clap?", "look_for": {"right": "Clap, jump, clap, jump.", "mistake": "Does clap, clap, jump."}},
   {"n": 12, "say": "Look around our classroom.", "ask": "Where do you see a pattern?", "look_for": {"right": "Any pattern named: This is a striped pattern.", "mistake": "Points to a plain wall with no repeat."}},
-  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which T-shirt is spotted?", "look_for": {"right": "1: the spotted T-shirt (middle) · 2: the check pattern (middle)", "mistake": "Circles the striped T-shirt."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which T-shirt is spotted?", "look_for": {"right": "1: the spotted T-shirt (middle) · 2: the check pattern (middle)", "mistake": "Circles the striped T-shirt: mixes up spots and stripes."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Which square has a check pattern?", "look_for": {"right": "1: the spotted T-shirt (middle) · 2: the check pattern (middle)", "mistake": "Circles the spotted square, not the check."}},
   {"n": 15, "say": "Show me a pattern and say its name.", "ask": "What pattern is on this shirt?", "look_for": {"right": "Any shirt named: striped, spotted or flower pattern.", "mistake": "Points but uses no pattern word."}},
   {"n": 16, "say": "Match the same patterns with a line.", "ask": "Which one matches the stripes?", "look_for": {"right": "Striped to striped, spotted to spotted, star to star.", "mistake": "Matches by color, not by pattern."}},

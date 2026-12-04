@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we make 10 with 3 parts.", "ask": "Can 10 have 3 parts?", "look_for": {"right": "Yes: like 4, 5 and 1 make 10.", "mistake": "Thinks 10 can only have 2 parts."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 4 · 2: picture 2 · 3: the teddy · 4: the car", "mistake": "Counts a dot twice and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes next: car, ball, car, ball?", "look_for": {"right": "1: 4 · 2: picture 2 · 3: the teddy · 4: the car", "mistake": "Circles the ball: repeats the last one."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "How many more make 10?", "look_for": {"right": "A: 4 · B: 10", "mistake": "Circles 6: counts the counters, not the gaps."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How many more make 10?", "look_for": {"right": "A: 4 · B: 10", "mistake": "Circles 5: thinks the bottom row has 5 gaps."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many ducks in all?", "look_for": {"right": "A: 4 · B: 10", "mistake": "Stops at the end of the first row: 5."}},
   {"n": 6, "say": "10 can be made of 3 parts.", "ask": "What does none mean?", "look_for": {"right": "None means not any: 0.", "mistake": "Thinks a place with none is not a part."}},
   {"n": 7, "say": "I count the ducks in 3 places.", "ask": "How many ducks in all?", "look_for": {"right": "4 here, 5 there and 1 there: 10 in all.", "mistake": "Misses the 1 duck on the grass."}},
@@ -15,9 +15,9 @@
   {"n": 13, "say": "Find the dots for the last carriage.", "ask": "How many dots make 10?", "look_for": {"right": "3 dots. 4, 3 and 3 make 10.", "mistake": "Starts again from 1 and loses count."}},
   {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many ducks in all?", "look_for": {"right": "1: 10 · 2: 10", "mistake": "Circles one part, like 5."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "Is it still 10 in all?", "look_for": {"right": "1: 10 · 2: 10", "mistake": "Circles 6: one part, not all."}},
-  {"n": 16, "say": "Say the 3 parts and how many in all.", "ask": "How many ducks in all?", "look_for": {"right": "6 here, 3 there and 1 there: 10 in all.", "mistake": "Misses the part of 1."}},
+  {"n": 16, "say": "Say the 3 parts and how many in all.", "ask": "How many counters in all?", "look_for": {"right": "6 here, 3 there and 1 there: 10 in all.", "mistake": "Misses the part of 1."}},
   {"n": 17, "say": "Count the ducks in each place.", "ask": "How many ducks in all?", "look_for": {"right": "10.", "mistake": "Circles 4: one part only."}},
-  {"n": 18, "say": "Color 6 red, 2 yellow and 2 blue.", "ask": "How many in all?", "look_for": {"right": "6 red, 2 yellow and 2 blue: 10 in all.", "mistake": "Colors 7 red."}},
+  {"n": 18, "say": "Color 6 red, 2 yellow and 2 blue.", "ask": "How many in all?", "look_for": {"right": "6 red, 2 yellow and 2 blue: 10 in all.", "mistake": "Colors 7 red: keeps going past 6."}},
   {"n": 19, "say": "Count the red and the yellow.", "ask": "How many blue counters make 10?", "look_for": {"right": "4 blue counters drawn.", "mistake": "Draws 10 blue counters."}},
   {"n": 20, "say": "Draw 10 ducks in 3 places.", "ask": "How many ducks in each place?", "look_for": {"right": "Any 3 parts that make 10, like 3, 5 and 2.", "mistake": "Draws more than 10 ducks."}}
  ]}

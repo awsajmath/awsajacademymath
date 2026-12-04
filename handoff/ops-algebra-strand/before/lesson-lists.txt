@@ -1,0 +1,145 @@
+G2: 1=D1 Number & Operations in Base Ten | 2=D2 Operations & Algebraic Thinking This week | 3=D3 Measurement & Data | 4=D4 Geometry | E=E Enrichment lessons
+  g2-block2-operations-algebraic-thinking.png
+    W09 - Apply number bonds within 10
+    W10 G2.OA.1 Solve one-step word problems using bar models
+    W10 G2.OA.1 Solve two-step word problems identifying both operations
+    W10 G2.OA.1 Multiplication - equal groups
+    W10 G2.OA.1 Use arrays
+    W10 G2.OA.1 Multiples of 2
+    W11 G2.OA.1 Multiples of 5 and 10
+    W11 G2.OA.1 Multiply by 3
+    W11 G2.OA.1 The 3 times-table
+    W11 G2.OA.1 Multiply by 4
+    W12 G2.OA.1 The 4 times-table
+    W12 G2.OA.1 Doubling and halving
+    W12 G2.OA.1 Odd and even numbers
+    W12 - Reasoning about multiplication
+  g2-block4-geometry.png
+    W26 - Count squares
+    W26 G2.G.1 Partition a rectangle into rows and columns of squares
+    W26 G2.G.1 Equal and unequal parts
+    W26 - Partition numbers to 100
+    W27 - Multiples of 2
+    W27 G2.G.1 Understand the whole
+    W27 - Represent numbers to 1,000
+    W28 - Recognize and describe 2D shapes
+    W28 - Recognize and describe 3D shapes
+    W28 G2.G.2 Turns and angles
+    W28 G2.G.2 Make 3D shapes
+    W29 G2.G.2 Right angles
+    W29 G2.G.2 Make 3D shapes
+    W29 - Recognize and describe 2D shapes
+    W29 - Recognize and describe 3D shapes
+    W29 G2.G.2 Draw polygons
+    W30 - Multiples of 5 and 10
+G3: 1=D1 Operations & Algebraic Thinking | 2=D2 Number & Operations: Fractions | 3=D3 Number & Operations in Base Ten This week | 4=D4 Measurement & Data | 5=D5 Geometry | E=E Enrichment lessons
+  g3-block1-operations-algebraic-thinking.png
+    W01 G3.OA.1 Multiplication - equal groups
+    W01 G3.OA.1 Sharing and grouping
+    W01 G3.OA.1 The 5 and 10 times-tables
+    W01 G3.OA.1 The 8 times-table
+    W01 G3.OA.1 The 2, 4 and 8 times-tables
+    W02 G3.OA.1 Multiples of 3
+    W02 G3.OA.1 Multiply and divide by 6
+    W02 G3.OA.1 6 times-table and division facts
+    W02 G3.OA.1 Multiply and divide by 9
+    W03 G3.OA.1 9 times-table and division facts
+    W03 G3.OA.1 The 3, 6 and 9 times-tables
+    W03 G3.OA.1 Multiply and divide by 7
+    W03 G3.OA.1 7 times-table and division facts
+    W03 G3.OA.1 11 times-table and division facts
+    W04 G3.OA.1 12 times-table and division facts
+    W04 G3.OA.1 Multiply three numbers
+    W04 G3.OA.1 Patterns on the multiplication table
+    W05 G3.OA.2 Multiply by 1 and 0
+    W05 G3.OA.2 Divide a number by 1 and itself
+    W05 G3.OA.2 Properties of multiplication: commutative, identity and distributive
+    W05 G3.OA.2 Find the rule in an input-output table
+    W06 G3.OA.2 Two-step word problems with the four operations
+    W06 G3.OA.2 Factor pairs
+    W06 G3.OA.2 Use factor pairs
+    W06 G3.OA.2 Correspondence problems
+    W07 G3.OA.2 Efficient multiplication
+  g3-block5-geometry.png
+    W28 G3.G.1 Polygons
+    W28 G3.G.1 Polygons
+    W29 G3.G.1 Triangles
+    W29 G3.G.1 Quadrilaterals
+    W29 G3.G.1 Triangles
+    W29 G3.MD.1 Compare areas
+    W29 G3.MD.1 Count squares
+    W30 G3.MD.1 Make shapes
+    W30 G3.MD.1 What is area?
+G4: 1=D1 Number & Operations in Base Ten | 2=D2 Operations & Algebraic Thinking | 3=D3 Number & Operations: Fractions This week | 4=D4 Geometry | 5=D5 Measurement & Data | E=E Enrichment lessons
+  g4-block2-operations-algebraic-thinking.png
+    W08 G4.OA.1 Multiples
+    W08 - Multi-step addition and subtraction problems
+    W08 G4.OA.1 Factors
+    W08 - Compare and order numbers to 100,000
+    W09 G4.OA.1 Prime numbers
+    W09 G4.OA.1 Multiples of 10, 100 and 1,000
+    W09 G4.OA.1 Follow a given rule to extend a number pattern
+    W09 G4.OA.1 Find emergent features (e.g., units digit cycle)
+    W10 G4.OA.1 Extend growing shape patterns
+    W10 G4.OA.1 Multiplicative comparison: times as many
+    W10 G4.OA.1 Multiplicative comparison word problems: how many times as many? (unknown multiplier)
+    W10 - Find missing numbers
+    W10 - Solve problems with multiplication
+    W11 - Solve problems with multiplication and division
+    W11 G4.OA.1 Multi-step word problems: divide and interpret the remainder
+  g4-block5-measurement-data.png
+    W26 G4.MD.1 Perimeter of rectangles
+    W26 G4.MD.1 Perimeter of rectilinear shapes
+    W26 G4.MD.1 Perimeter of polygons
+    W26 G4.MD.1 Area of rectangles
+    W26 G4.MD.1 Area of compound shapes
+    W27 G4.MD.1 Estimate area
+    W27 G4.MD.2 Read and interpret tables
+    W28 G4.MD.2 Read and interpret timetables
+    W28 G4.MD.2 Two-way tables
+    W28 G4.MD.2 Angles are additive: find an unknown angle in a decomposed angle
+    W28 G4.MD.3 Line plots with fractions
+    W28 G4.MD.3 Millimeters and milliliters
+    W29 G4.MD.3 Convert units of length
+    W29 G4.MD.3 Convert units of time
+    W29 G4.MD.3 Customary capacity: cups, pints, quarts and gallons
+    W29 - Kilograms and kilometers
+    W29 G4.MD.3 Customary length and weight - inches, feet, yards, ounces and pounds
+    W30 G4.MD.3 Convert between metric and imperial units
+    W30 G4.MD.3 Measurement word problems: distance, time, mass, money and capacity
+    W30 G4.MD.3 Calculate with timetables
+    W31 G4.MD.3 Metric measures
+    W31 G4.G.1 Estimate angles
+    W31 G4.G.1 Calculate angles around a point
+    W31 G4.G.1 Calculate angles on a straight line
+    W31 G4.G.1 Lengths and angles in shapes
+    W32 - Estimate capacity
+    W32 - Find fractions equivalent to a non-unit fraction
+    W32 G4.G.1 Understand and use degrees
+G5: 1=D1 Number & Operations in Base Ten | 2=D2 Operations & Algebraic Thinking This week | 3=D3 Number & Operations: Fractions | 4=D4 Measurement & Data | 5=D5 Geometry | E=E Enrichment lessons
+  g5-block2-operations-algebraic-thinking.png
+    W09 G5.NBT.2 Factors
+    W09 G5.NBT.2 Reason from known facts
+    W10 G5.NBT.2 Solve problems with division
+    W10 G5.NBT.2 Mental calculations and estimation
+    W10 G5.NBT.2 Rules of divisibility
+    W10 G5.NBT.2 Primes to 100
+    W11 G5.NBT.2 Solve multi-step problems
+    W11 G5.NBT.2 Order of operations
+    W11 G5.OA.2 Evaluate expressions with parentheses, brackets and braces
+    W11 G5.OA.2 Write and interpret numerical expressions (words to expressions, expressions to words)
+    W12 - Numbers to 1,000,000
+    W12 G5.OA.2 1-step function machines
+    W12 G5.OA.2 2-step function machines
+    W13 - The first quadrant
+    W13 G5.OA.2 Generate two sequences using two different rules
+    W13 G5.OA.2 Form ordered pairs from corresponding terms
+  g5-block5-geometry.png
+    W28 - Line graphs
+    W28 - Dual bar charts
+    W28 G5.G.1 Draw shapes accurately
+    W29 G5.G.1 Classify two-dimensional figures in a hierarchy
+    W29 G5.G.1 Draw shapes accurately
+    W29 - Mental calculations and estimation
+    W29 - Numbers to 10,000,000
+    W30 - Primes to 100

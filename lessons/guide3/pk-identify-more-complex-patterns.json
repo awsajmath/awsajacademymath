@@ -10,7 +10,7 @@
   {"n": 8, "say": "Watch me: clap, stamp, stamp.", "ask": "How many stamps?", "look_for": {"right": "Clap, stamp, stamp. That part repeats.", "mistake": "Mixes it up with clap, clap, stamp."}},
   {"n": 9, "say": "Let's do head, jump, stamp.", "ask": "What part repeats?", "look_for": {"right": "Head, jump, stamp: every one is different.", "mistake": "Starts again after head, jump."}},
   {"n": 10, "say": "Let's do clap, clap, jump, jump.", "ask": "How many claps and how many jumps?", "look_for": {"right": "Clap, clap, jump, jump.", "mistake": "Says clap, jump: one of each."}},
-  {"n": 11, "say": "Listen to the sound pattern.", "ask": "What part repeats?", "look_for": {"right": "Stamp, clap, clap, stamp: it starts and ends the same.", "mistake": "Thinks it ends after one stamp."}},
+  {"n": 11, "say": "Listen to the sound pattern.", "ask": "What part repeats?", "look_for": {"right": "Stamp, clap, clap, stamp: it starts and ends the same.", "mistake": "Circles stamp, clap, clap: misses the last stamp."}},
   {"n": 12, "say": "Look for when the fish comes again.", "ask": "What part repeats?", "look_for": {"right": "Fish, star, flower, duck.", "mistake": "Loops only fish, star."}},
   {"n": 13, "say": "Do the problems on page 2.", "ask": "How many ducks in the part?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles duck, fish: misses a duck."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "What comes after banana?", "look_for": {"right": "1: duck, duck, fish (the first 3) · 2: pear", "mistake": "Circles apple: skips the pear."}},

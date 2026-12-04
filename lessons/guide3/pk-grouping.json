@@ -15,6 +15,6 @@
   {"n": 13, "say": "Do the problems on page 2.", "ask": "How many raisins on each cookie?", "look_for": {"right": "1: 2 raisins on each cookie · 2: 2 loops of 3; 1 seed left over", "mistake": "Draws a different number on each cookie."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "How many seeds are left over?", "look_for": {"right": "1: 2 raisins on each cookie · 2: 2 loops of 3; 1 seed left over", "mistake": "Makes a loop of 4 to use every seed."}},
   {"n": 15, "say": "There are 9 raisins; put 3 on each cookie.", "ask": "How many cookies?", "look_for": {"right": "3 cookies: 3 groups of 3.", "mistake": "Uses all 4 cookies."}},
-  {"n": 16, "say": "Loop groups of 2.", "ask": "How many groups?", "look_for": {"right": "3 loops of 2; circle 3.", "mistake": "Circles 6: counts the counters, not the loops."}},
+  {"n": 16, "say": "Loop groups of 2.", "ask": "How many groups?", "look_for": {"right": "3 loops of 2; circle 3.", "mistake": "Circles 2: counts the counters in one loop."}},
   {"n": 17, "say": "There are 12 children; loop teams of 4.", "ask": "How many teams?", "look_for": {"right": "3 loops of 4 children; circle 3.", "mistake": "Makes loops of different sizes across the rows."}}
  ]}

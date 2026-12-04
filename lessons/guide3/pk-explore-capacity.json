@@ -8,7 +8,7 @@
   {"n": 6, "say": "Fill it to the top, then count.", "ask": "What does capacity mean?", "look_for": {"right": "How much a container holds.", "mistake": "Counts before the jug is full."}},
   {"n": 7, "say": "I fill the jug with stones.", "ask": "How many stones fill the jug?", "look_for": {"right": "3. The jug holds 3 stones.", "mistake": "Stops counting before the jug is full."}},
   {"n": 8, "say": "I fill the same jug with pine cones.", "ask": "How many pine cones fill it?", "look_for": {"right": "5. The jug holds 5 pine cones.", "mistake": "Says 3 again: thinks the jug always holds 3."}},
-  {"n": 9, "say": "Fill the same jug with bricks.", "ask": "How many bricks fill the jug?", "look_for": {"right": "3. The jug holds 3 bricks.", "mistake": "Thinks more bricks fit because they are big."}},
+  {"n": 9, "say": "Fill the same jug with bricks.", "ask": "How many bricks fill the jug?", "look_for": {"right": "3. The jug holds 3 bricks.", "mistake": "Says 5: thinks it holds 5, like the pine cones."}},
   {"n": 10, "say": "Look at the top of the jug.", "ask": "Is the jug full?", "look_for": {"right": "No. There is room at the top.", "mistake": "Says yes: does not see the gap at the top."}},
   {"n": 11, "say": "Pour the cup into the bucket.", "ask": "Which holds more?", "look_for": {"right": "The bucket holds more.", "mistake": "Picks the cup because it is full."}},
   {"n": 12, "say": "Do the problems on page 2.", "ask": "Where is the top of the glass?", "look_for": {"right": "1: the glass colored right to the top · 2: stones drawn to the top", "mistake": "Colors only half of the glass."}},

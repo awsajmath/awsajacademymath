@@ -5,19 +5,20 @@ Built by `lessons/_kit/strands/coverage_check.py` from `ccss_k5.json`, `units.js
 ## Summary
 
 - CCSS K-5: 64 clusters, 148 standards, 43 sub-standards.
-- Sheet units: 95 (the handoff says 96; the Sheet has 95, and the Sheet is the source of truth).
-- Published small steps (not enrichment): 689.
-- Leftovers: 44 (44 with an approved exception, 0 open).
+- Sheet units: 98 (the handoff says 96; the Sheet has 98, and the Sheet is the source of truth).
+- Published small steps (not enrichment): 674.
+- Leftovers: 29 (29 with an approved exception, 0 open).
 
 | Strand | Standards | Sub-standards | Steps | Steps by grade (PK K G1 G2 G3 G4 G5) |
 |---|---|---|---|---|
 | Counting and Place Value | 21 | 8 | 147 | 49 38 17 15 6 15 7 |
 | Addition and Subtraction | 25 | 0 | 81 | 4 23 18 23 5 8 0 |
-| Multiplication, Division, Operations | 24 | 0 | 102 | 8 2 1 14 24 23 30 |
-| Fractions, Decimals and Percentages | 23 | 22 | 127 | 0 0 9 2 25 51 40 |
+| Multiplication and Division | 16 | 0 | 73 | 6 2 1 12 20 17 15 |
+| Fractions, Decimals and Percentages | 23 | 22 | 116 | 0 0 9 2 25 47 33 |
 | Measurement | 26 | 11 | 123 | 16 12 9 27 29 17 13 |
 | Geometry | 21 | 2 | 89 | 33 13 16 7 3 12 5 |
 | Statistics and Data | 8 | 0 | 20 | 0 0 5 6 2 4 3 |
+| Operations and Algebra | 8 | 0 | 25 | 2 0 0 2 4 4 13 |
 
 Step counts include steps with no unit at their proposed strand (see Leftovers).
 
@@ -95,12 +96,12 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 | 1.G.A.2 | standard | Geometry | Compose two- or three-dimensional shapes to create a composite shape |  | 1 |
 | 1.G.A.3 | standard | Fractions, Decimals and Percentages | Partition circles and rectangles into two and four equal shares | G1.G.2 | 9 |
 | **2.OA.A** | cluster | Addition and Subtraction | Represent and solve problems involving addition and subtraction | | |
-| 2.OA.A.1 | standard | Addition and Subtraction | Use addition and subtraction within 100 to solve one- and two-step word problems |  | 2 |
+| 2.OA.A.1 | standard | Addition and Subtraction | Use addition and subtraction within 100 to solve one- and two-step word problems | G2.OA.4 | 2 |
 | **2.OA.B** | cluster | Addition and Subtraction | Add and subtract within 20 | | |
 | 2.OA.B.2 | standard | Addition and Subtraction | Fluently add and subtract within 20 using mental strategies | G2.NBT.2 | 1 |
-| **2.OA.C** | cluster | Multiplication, Division, Operations | Work with equal groups of objects to gain foundations for multiplication | | |
-| 2.OA.C.3 | standard | Multiplication, Division, Operations | Determine whether a group of objects has an odd or even number | G2.OA.1 | 4 |
-| 2.OA.C.4 | standard | Multiplication, Division, Operations | Use addition to find the total in a rectangular array | G2.OA.1, G2.OA.2 | 9 |
+| **2.OA.C** | cluster | Multiplication and Division | Work with equal groups of objects to gain foundations for multiplication | | |
+| 2.OA.C.3 | standard | Multiplication and Division | Determine whether a group of objects has an odd or even number | G2.OA.1 | 4 |
+| 2.OA.C.4 | standard | Multiplication and Division | Use addition to find the total in a rectangular array | G2.OA.1, G2.OA.2 | 9 |
 | **2.NBT.A** | cluster | Counting and Place Value | Understand place value | | |
 | 2.NBT.A.1 | standard | Counting and Place Value | Three-digit numbers are hundreds, tens and ones | G2.NBT.1 | 13 |
 | 2.NBT.A.1.A | sub | Counting and Place Value | (part of 2.NBT.A.1) | |  |
@@ -132,23 +133,23 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 | 2.G.A.1 | standard | Geometry | Recognize and draw shapes with given attributes | G2.G.2 | 8 |
 | 2.G.A.2 | standard | Geometry | Partition a rectangle into rows and columns of same-size squares |  | 2 |
 | 2.G.A.3 | standard | Fractions, Decimals and Percentages | Partition circles and rectangles into two, three or four equal shares | G2.G.1 | 2 |
-| **3.OA.A** | cluster | Multiplication, Division, Operations | Represent and solve problems involving multiplication and division | | |
-| 3.OA.A.1 | standard | Multiplication, Division, Operations | Interpret products of whole numbers |  | 5 |
-| 3.OA.A.2 | standard | Multiplication, Division, Operations | Interpret whole-number quotients |  | 2 |
-| 3.OA.A.3 | standard | Multiplication, Division, Operations | Use multiplication and division within 100 to solve word problems | G3.OA.2 | 1 |
-| 3.OA.A.4 | standard | Multiplication, Division, Operations | Find the unknown number in a multiplication or division equation | G3.OA.2 | 1 |
-| **3.OA.B** | cluster | Multiplication, Division, Operations | Understand properties of multiplication and the relationship between multiplication and division | | |
-| 3.OA.B.5 | standard | Multiplication, Division, Operations | Apply properties of operations as strategies to multiply and divide | G3.OA.1, G3.OA.2 | 13 |
-| 3.OA.B.6 | standard | Multiplication, Division, Operations | Understand division as an unknown-factor problem | G3.OA.1, G3.OA.2 | 7 |
-| **3.OA.C** | cluster | Multiplication, Division, Operations | Multiply and divide within 100 | | |
-| 3.OA.C.7 | standard | Multiplication, Division, Operations | Fluently multiply and divide within 100 | G3.OA.1 | 15 |
-| **3.OA.D** | cluster | Multiplication, Division, Operations | Solve problems involving the four operations, and identify and explain patterns in arithmetic | | |
-| 3.OA.D.8 | standard | Multiplication, Division, Operations | Solve two-step word problems using the four operations | G3.MD.3, G3.OA.2 | 4 |
-| 3.OA.D.9 | standard | Multiplication, Division, Operations | Identify arithmetic patterns and explain them | G3.OA.1 | 3 |
-| **3.NBT.A** | cluster | Counting and Place Value; Addition and Subtraction; Multiplication, Division, Operations | Use place value understanding and properties of operations to perform multi-digit arithmetic | | |
+| **3.OA.A** | cluster | Multiplication and Division | Represent and solve problems involving multiplication and division | | |
+| 3.OA.A.1 | standard | Multiplication and Division | Interpret products of whole numbers |  | 5 |
+| 3.OA.A.2 | standard | Multiplication and Division | Interpret whole-number quotients |  | 2 |
+| 3.OA.A.3 | standard | Multiplication and Division | Use multiplication and division within 100 to solve word problems | G3.OA.2 | 1 |
+| 3.OA.A.4 | standard | Multiplication and Division | Find the unknown number in a multiplication or division equation | G3.OA.2 | 1 |
+| **3.OA.B** | cluster | Multiplication and Division; Operations and Algebra | Understand properties of multiplication and the relationship between multiplication and division | | |
+| 3.OA.B.5 | standard | Operations and Algebra | Apply properties of operations as strategies to multiply and divide | G3.OA.1, G3.OA.2, G3.OA.4 | 13 |
+| 3.OA.B.6 | standard | Multiplication and Division | Understand division as an unknown-factor problem | G3.OA.1, G3.OA.2 | 7 |
+| **3.OA.C** | cluster | Multiplication and Division | Multiply and divide within 100 | | |
+| 3.OA.C.7 | standard | Multiplication and Division | Fluently multiply and divide within 100 | G3.OA.1 | 15 |
+| **3.OA.D** | cluster | Operations and Algebra | Solve problems involving the four operations, and identify and explain patterns in arithmetic | | |
+| 3.OA.D.8 | standard | Operations and Algebra | Solve two-step word problems using the four operations | G3.MD.3, G3.OA.2, G3.OA.4 | 4 |
+| 3.OA.D.9 | standard | Operations and Algebra | Identify arithmetic patterns and explain them | G3.OA.1, G3.OA.4 | 3 |
+| **3.NBT.A** | cluster | Counting and Place Value; Addition and Subtraction; Multiplication and Division | Use place value understanding and properties of operations to perform multi-digit arithmetic | | |
 | 3.NBT.A.1 | standard | Counting and Place Value | Round whole numbers to the nearest 10 or 100 | G3.MD.3, G3.NBT.1, G3.NBT.2 | 5 |
 | 3.NBT.A.2 | standard | Addition and Subtraction | Fluently add and subtract within 1000 | G3.NBT.2 | 7 |
-| 3.NBT.A.3 | standard | Multiplication, Division, Operations | Multiply one-digit numbers by multiples of 10 | G3.OA.2 | 3 |
+| 3.NBT.A.3 | standard | Multiplication and Division | Multiply one-digit numbers by multiples of 10 | G3.OA.2 | 3 |
 | **3.NF.A** | cluster | Fractions, Decimals and Percentages | Develop understanding of fractions as numbers | | |
 | 3.NF.A.1 | standard | Fractions, Decimals and Percentages | Understand a fraction 1/b and a/b | G3.NF.1 | 12 |
 | 3.NF.A.2 | standard | Fractions, Decimals and Percentages | Understand a fraction as a number on the number line | G3.NF.1 | 3 |
@@ -180,25 +181,25 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 | **3.G.A** | cluster | Fractions, Decimals and Percentages; Geometry | Reason with shapes and their attributes | | |
 | 3.G.A.1 | standard | Geometry | Understand that shapes in different categories may share attributes | G3.G.1, G3.G.2 | 3 |
 | 3.G.A.2 | standard | Fractions, Decimals and Percentages | Partition shapes into parts with equal areas; express each part as a unit fraction |  | 1 |
-| **4.OA.A** | cluster | Multiplication, Division, Operations | Use the four operations with whole numbers to solve problems | | |
-| 4.OA.A.1 | standard | Multiplication, Division, Operations | Interpret a multiplication equation as a comparison |  | 1 |
-| 4.OA.A.2 | standard | Multiplication, Division, Operations | Multiply or divide to solve multiplicative comparison word problems | G4.NBT.3 | 3 |
-| 4.OA.A.3 | standard | Multiplication, Division, Operations | Solve multistep word problems using the four operations | G4.MD.2, G4.NBT.2, G4.NBT.3 | 10 |
-| **4.OA.B** | cluster | Multiplication, Division, Operations | Gain familiarity with factors and multiples | | |
-| 4.OA.B.4 | standard | Multiplication, Division, Operations | Find factor pairs; recognize multiples; prime and composite numbers | G4.OA.1 | 15 |
-| **4.OA.C** | cluster | Multiplication, Division, Operations | Generate and analyze patterns | | |
-| 4.OA.C.5 | standard | Multiplication, Division, Operations | Generate a number or shape pattern that follows a given rule |  | 3 |
+| **4.OA.A** | cluster | Multiplication and Division; Operations and Algebra | Use the four operations with whole numbers to solve problems | | |
+| 4.OA.A.1 | standard | Multiplication and Division | Interpret a multiplication equation as a comparison |  | 1 |
+| 4.OA.A.2 | standard | Multiplication and Division | Multiply or divide to solve multiplicative comparison word problems | G4.NBT.3 | 3 |
+| 4.OA.A.3 | standard | Operations and Algebra | Solve multistep word problems using the four operations | G4.MD.2, G4.NBT.2, G4.NBT.3, G4.OA.3 | 10 |
+| **4.OA.B** | cluster | Multiplication and Division | Gain familiarity with factors and multiples | | |
+| 4.OA.B.4 | standard | Multiplication and Division | Find factor pairs; recognize multiples; prime and composite numbers | G4.OA.1 | 11 |
+| **4.OA.C** | cluster | Operations and Algebra | Generate and analyze patterns | | |
+| 4.OA.C.5 | standard | Operations and Algebra | Generate a number or shape pattern that follows a given rule | G4.OA.3 | 3 |
 | **4.NBT.A** | cluster | Counting and Place Value | Generalize place value understanding for multi-digit whole numbers | | |
 | 4.NBT.A.1 | standard | Counting and Place Value | A digit in one place is ten times what it is in the place to its right | G4.NBT.1, G4.OA.1 | 9 |
 | 4.NBT.A.2 | standard | Counting and Place Value | Read, write and compare multi-digit whole numbers | G4.NBT.1 | 12 |
 | 4.NBT.A.3 | standard | Counting and Place Value | Round multi-digit whole numbers to any place | G4.NBT.1, G4.NBT.2 | 7 |
-| **4.NBT.B** | cluster | Addition and Subtraction; Multiplication, Division, Operations | Use place value understanding and properties of operations to perform multi-digit arithmetic | | |
+| **4.NBT.B** | cluster | Addition and Subtraction; Multiplication and Division | Use place value understanding and properties of operations to perform multi-digit arithmetic | | |
 | 4.NBT.B.4 | standard | Addition and Subtraction | Fluently add and subtract multi-digit whole numbers | G4.NBT.2 | 14 |
-| 4.NBT.B.5 | standard | Multiplication, Division, Operations | Multiply up to four digits by one digit, and two two-digit numbers | G4.NBT.3 | 4 |
-| 4.NBT.B.6 | standard | Multiplication, Division, Operations | Divide up to four-digit dividends by one-digit divisors | G4.NBT.3 | 6 |
+| 4.NBT.B.5 | standard | Multiplication and Division | Multiply up to four digits by one digit, and two two-digit numbers | G4.NBT.3 | 4 |
+| 4.NBT.B.6 | standard | Multiplication and Division | Divide up to four-digit dividends by one-digit divisors | G4.NBT.3 | 6 |
 | **4.NF.A** | cluster | Fractions, Decimals and Percentages | Extend understanding of fraction equivalence and ordering | | |
 | 4.NF.A.1 | standard | Fractions, Decimals and Percentages | Explain why fractions are equivalent using visual fraction models | G4.NF.1 | 6 |
-| 4.NF.A.2 | standard | Fractions, Decimals and Percentages | Compare two fractions with different numerators and denominators | G4.NF.1 | 6 |
+| 4.NF.A.2 | standard | Fractions, Decimals and Percentages | Compare two fractions with different numerators and denominators | G4.NF.1 | 5 |
 | **4.NF.B** | cluster | Fractions, Decimals and Percentages | Build fractions from unit fractions by applying and extending previous understandings of operations on whole numbers | | |
 | 4.NF.B.3 | standard | Fractions, Decimals and Percentages | Understand a fraction a/b with a > 1 as a sum of fractions 1/b | G4.NF.1 | 12 |
 | 4.NF.B.3.A | sub | Fractions, Decimals and Percentages | (part of 4.NF.B.3) | |  |
@@ -210,8 +211,8 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 | 4.NF.B.4.B | sub | Fractions, Decimals and Percentages | (part of 4.NF.B.4) | |  |
 | 4.NF.B.4.C | sub | Fractions, Decimals and Percentages | (part of 4.NF.B.4) | |  |
 | **4.NF.C** | cluster | Fractions, Decimals and Percentages | Understand decimal notation for fractions, and compare decimal fractions | | |
-| 4.NF.C.5 | standard | Fractions, Decimals and Percentages | Express a fraction with denominator 10 as an equivalent fraction with denominator 100 | G4.NF.3 | 3 |
-| 4.NF.C.6 | standard | Fractions, Decimals and Percentages | Use decimal notation for fractions with denominators 10 or 100 | G4.NF.3 | 25 |
+| 4.NF.C.5 | standard | Fractions, Decimals and Percentages | Express a fraction with denominator 10 as an equivalent fraction with denominator 100 | G4.NF.3 | 2 |
+| 4.NF.C.6 | standard | Fractions, Decimals and Percentages | Use decimal notation for fractions with denominators 10 or 100 | G4.NF.3 | 20 |
 | 4.NF.C.7 | standard | Fractions, Decimals and Percentages | Compare two decimals to hundredths | G4.NF.3 | 4 |
 | **4.MD.A** | cluster | Measurement | Solve problems involving measurement and conversion of measurements from a larger unit to a smaller unit | | |
 | 4.MD.A.1 | standard | Measurement | Know relative sizes of measurement units; convert larger to smaller units | G4.MD.3 | 12 |
@@ -229,11 +230,11 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 | 4.G.A.1 | standard | Geometry | Draw points, lines, segments, rays, angles; perpendicular and parallel lines | G4.G.1, G4.G.2 | 4 |
 | 4.G.A.2 | standard | Geometry | Classify two-dimensional figures by parallel or perpendicular lines and angles | G4.G.1 | 2 |
 | 4.G.A.3 | standard | Geometry | Recognize and draw lines of symmetry | G4.G.2 | 1 |
-| **5.OA.A** | cluster | Multiplication, Division, Operations | Write and interpret numerical expressions | | |
-| 5.OA.A.1 | standard | Multiplication, Division, Operations | Use parentheses, brackets or braces in numerical expressions | G5.NBT.2, G5.OA.3 | 3 |
-| 5.OA.A.2 | standard | Multiplication, Division, Operations | Write simple expressions and interpret them without evaluating | G5.NBT.2, G5.OA.2 | 4 |
-| **5.OA.B** | cluster | Multiplication, Division, Operations | Analyze patterns and relationships | | |
-| 5.OA.B.3 | standard | Multiplication, Division, Operations | Generate two numerical patterns from two rules; graph the ordered pairs | G5.NBT.3 | 2 |
+| **5.OA.A** | cluster | Operations and Algebra | Write and interpret numerical expressions | | |
+| 5.OA.A.1 | standard | Operations and Algebra | Use parentheses, brackets or braces in numerical expressions | G5.NBT.2, G5.OA.2, G5.OA.3 | 3 |
+| 5.OA.A.2 | standard | Operations and Algebra | Write simple expressions and interpret them without evaluating | G5.NBT.2, G5.OA.2 | 4 |
+| **5.OA.B** | cluster | Operations and Algebra | Analyze patterns and relationships | | |
+| 5.OA.B.3 | standard | Operations and Algebra | Generate two numerical patterns from two rules; graph the ordered pairs | G5.NBT.3, G5.OA.2 | 2 |
 | **5.NBT.A** | cluster | Counting and Place Value; Fractions, Decimals and Percentages | Understand the place value system | | |
 | 5.NBT.A.1 | standard | Counting and Place Value | A digit in one place is 10 times the place to its right and 1/10 of the place to its left | G5.NBT.1, G5.NBT.3 | 10 |
 | 5.NBT.A.2 | standard | Counting and Place Value | Explain patterns when multiplying or dividing by powers of 10 | G5.NBT.1, G5.NBT.2, G5.NBT.3 | 9 |
@@ -241,9 +242,9 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 | 5.NBT.A.3.A | sub | Fractions, Decimals and Percentages | (part of 5.NBT.A.3) | | 3 |
 | 5.NBT.A.3.B | sub | Fractions, Decimals and Percentages | (part of 5.NBT.A.3) | | 1 |
 | 5.NBT.A.4 | standard | Fractions, Decimals and Percentages | Round decimals to any place | G5.NBT.3 | 3 |
-| **5.NBT.B** | cluster | Multiplication, Division, Operations; Fractions, Decimals and Percentages | Perform operations with multi-digit whole numbers and with decimals to hundredths | | |
-| 5.NBT.B.5 | standard | Multiplication, Division, Operations | Fluently multiply multi-digit whole numbers using the standard algorithm | G5.NBT.2 | 3 |
-| 5.NBT.B.6 | standard | Multiplication, Division, Operations | Find whole-number quotients with up to four-digit dividends and two-digit divisors | G5.NBT.2 | 5 |
+| **5.NBT.B** | cluster | Multiplication and Division; Fractions, Decimals and Percentages | Perform operations with multi-digit whole numbers and with decimals to hundredths | | |
+| 5.NBT.B.5 | standard | Multiplication and Division | Fluently multiply multi-digit whole numbers using the standard algorithm | G5.NBT.2 | 3 |
+| 5.NBT.B.6 | standard | Multiplication and Division | Find whole-number quotients with up to four-digit dividends and two-digit divisors | G5.NBT.2 | 5 |
 | 5.NBT.B.7 | standard | Fractions, Decimals and Percentages | Add, subtract, multiply and divide decimals to hundredths | G5.NBT.2, G5.NBT.3 | 17 |
 | **5.NF.A** | cluster | Fractions, Decimals and Percentages | Use equivalent fractions as a strategy to add and subtract fractions | | |
 | 5.NF.A.1 | standard | Fractions, Decimals and Percentages | Add and subtract fractions with unlike denominators | G5.NF.1 | 4 |
@@ -285,8 +286,8 @@ Step counts include steps with no unit at their proposed strand (see Leftovers).
 
 Not a Leftover (each still has a strand). These standards are not tagged on any published step of their own grade:
 
-- 3.OA.A.1 (Multiplication, Division, Operations): Interpret products of whole numbers
-- 3.OA.A.2 (Multiplication, Division, Operations): Interpret whole-number quotients
+- 3.OA.A.1 (Multiplication and Division): Interpret products of whole numbers
+- 3.OA.A.2 (Multiplication and Division): Interpret whole-number quotients
 
 ## Information: steps placed by their WRM block (not on any pacing)
 
@@ -300,24 +301,13 @@ Published lessons that are on no pacing calendar and in no site unit. They take 
 - g3-solve-problems-with-money-us-dollars-cents -> G3.MD.3 (Measurement)
 - g3-understand-the-numerators-of-non-unit-fractions -> G3.NF.1 (Fractions, Decimals and Percentages)
 - g3-write-money-using-decimals -> G3.MD.3 (Measurement)
-- g4-equivalent-fractions-decimals-and-percentages -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-order-and-compare-any-decimals-with-up-to-3-decimal-places -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-order-and-compare-decimals-same-number-of-decimal-places -> G4.NF.3 (Fractions, Decimals and Percentages)
-- g4-percentages-as-decimals -> G4.NF.3 (Fractions, Decimals and Percentages)
-- g4-percentages-as-fractions -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-round-to-1-decimal-place -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-round-to-the-nearest-whole-number -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-thousandths-as-decimals -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-thousandths-as-fractions -> G4.NF.3 (Fractions, Decimals and Percentages)
 - g4-thousandths-on-a-place-value-chart -> G4.NF.3 (Fractions, Decimals and Percentages)
-- g4-understand-percentages -> G4.NF.3 (Fractions, Decimals and Percentages)
-- g5-equivalent-fractions-decimals-and-percentages -> G5.NF.3 (Fractions, Decimals and Percentages)
-- g5-fractions-to-percentages -> G5.NF.3 (Fractions, Decimals and Percentages)
-- g5-order-fractions-decimals-and-percentages -> G5.NF.3 (Fractions, Decimals and Percentages)
-- g5-percentage-of-an-amount-multi-step -> G5.NF.3 (Fractions, Decimals and Percentages)
-- g5-percentage-of-an-amount-one-step -> G5.NF.3 (Fractions, Decimals and Percentages)
-- g5-percentages-missing-values -> G5.NF.3 (Fractions, Decimals and Percentages)
-- g5-understand-percentages -> G5.NF.3 (Fractions, Decimals and Percentages)
 - k-sort-3-d-shapes -> K.G.1 (Geometry)
 
 ## Information: standards taught only in another strand
@@ -325,7 +315,7 @@ Published lessons that are on no pacing calendar and in no site unit. They take 
 The standard's home strand (ccss_k5.json) differs from the strand of every step that carries it. Worth a look when strand tests are written:
 
 - K.MD.B.3 (home strand Statistics and Data): taught only in Counting and Place Value, Measurement
-- 2.OA.A.1 (home strand Addition and Subtraction): taught only in Multiplication, Division, Operations
+- 2.OA.A.1 (home strand Addition and Subtraction): taught only in Operations and Algebra
 - 2.MD.D.9 (home strand Statistics and Data): taught only in Measurement
 - 2.G.A.2 (home strand Geometry): taught only in Fractions, Decimals and Percentages, Measurement
 - 3.MD.B.4 (home strand Statistics and Data): taught only in Geometry, Measurement
@@ -348,22 +338,22 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | pk-create-sorting-rules | Create sorting rules | PK.CC.1 | Counting and Place Value | K.MD.B.3 | site unit, calendar agrees |
 | pk-explore-sorting-techniques | Explore sorting techniques | PK.CC.1 | Counting and Place Value | K.MD.B.3 | site unit, calendar agrees |
 | pk-find-1-2-and-3 | Find 1, 2 and 3 | PK.CC.2 | Counting and Place Value | K.CC.B.4, K.CC.B.5 | site unit, calendar agrees |
-| pk-subitise-1-2-and-3 | Subitise 1, 2 and 3 | PK.CC.2 | Counting and Place Value | K.CC.B.5 | site unit, calendar agrees |
+| pk-subitise-1-2-and-3 | Subitize 1, 2 and 3 | PK.CC.2 | Counting and Place Value | K.CC.B.5 | site unit, calendar agrees |
 | pk-1-less | 1 less | PK.CC.2 | Counting and Place Value | K.CC.B.4 | site unit, calendar agrees |
 | pk-1-more | 1 more | PK.CC.2 | Counting and Place Value | K.CC.B.4 | site unit, calendar agrees |
 | pk-represent-1-2-and-3 | Represent 1, 2 and 3 | PK.CC.2 | Counting and Place Value | K.CC.A.3, K.CC.B.5 | site unit, calendar agrees |
 | pk-composition-of-1-2-and-3 | Composition of 1, 2 and 3 | PK.CC.2 | Counting and Place Value | K.OA.A.3 | site unit, calendar agrees |
 | pk-find-4-and-5 | Find 4 and 5 | PK.CC.3 | Counting and Place Value | K.CC.B.4, K.CC.B.5 | site unit, calendar agrees |
-| pk-subitise-4-and-5 | Subitise 4 and 5 | PK.CC.3 | Counting and Place Value | K.CC.B.5 | site unit, calendar agrees |
+| pk-subitise-4-and-5 | Subitize 4 and 5 | PK.CC.3 | Counting and Place Value | K.CC.B.5 | site unit, calendar agrees |
 | pk-represent-4-and-5 | Represent 4 and 5 | PK.CC.3 | Counting and Place Value | K.CC.A.3, K.CC.B.5 | site unit, calendar agrees |
 | pk-composition-of-1-5 | Composition of 1 - 5 | PK.CC.3 | Counting and Place Value | K.OA.A.3 | site unit, calendar agrees |
 | pk-composition-of-4-and-5 | Composition of 4 and 5 | PK.CC.3 | Counting and Place Value | K.OA.A.3 | site unit, calendar agrees |
 | pk-find-0-to-5 | Find 0 to 5 | PK.CC.4 | Counting and Place Value | K.CC.B.4, K.CC.B.5 | site unit, calendar agrees |
 | pk-introduce-zero | Introduce zero | PK.CC.4 | Counting and Place Value | K.CC.A.3, K.CC.B.4 | site unit, calendar agrees |
 | pk-represent-0-to-5 | Represent 0 to 5 | PK.CC.4 | Counting and Place Value | K.CC.A.3, K.CC.B.5 | site unit, calendar agrees |
-| pk-subitise-0-to-5 | Subitise 0 to 5 | PK.CC.4 | Counting and Place Value | K.CC.B.5 | site unit, calendar agrees |
+| pk-subitise-0-to-5 | Subitize 0 to 5 | PK.CC.4 | Counting and Place Value | K.CC.B.5 | site unit, calendar agrees |
 | pk-composition | Composition | PK.CC.4 | Counting and Place Value | K.OA.A.3 | site unit, calendar agrees |
-| pk-conceptual-subitising-to-5 | Conceptual subitising to 5 | PK.CC.4 | Counting and Place Value | K.CC.B.5, K.OA.A.3 | site unit, calendar agrees |
+| pk-conceptual-subitising-to-5 | Conceptual subitizing to 5 | PK.CC.4 | Counting and Place Value | K.CC.B.5, K.OA.A.3 | site unit, calendar agrees |
 | pk-find-6-7-and-8 | Find 6, 7 and 8 | PK.CC.5 | Counting and Place Value | K.CC.B.4, K.CC.B.5 | site unit, calendar agrees |
 | pk-represent-6-7-and-8 | Represent 6, 7 and 8 | PK.CC.5 | Counting and Place Value | K.CC.A.3, K.CC.B.5 | site unit, calendar agrees |
 | pk-composition-of-6-7-and-8 | Composition of 6, 7 and 8 | PK.CC.5 | Counting and Place Value | K.OA.A.3 | site unit, calendar agrees |
@@ -371,9 +361,9 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | pk-double-to-8-make-a-double | Double to 8 (make a double) | PK.CC.5 | Counting and Place Value | K.OA.A.1 | site unit, calendar agrees |
 | pk-make-pairs-odd-and-even | Make pairs-odd and even | PK.CC.5 | Counting and Place Value |  | site unit, calendar agrees |
 | pk-combine-2-groups | Combine 2 groups | PK.CC.5 | Counting and Place Value | K.OA.A.1, K.OA.A.2 | site unit, calendar agrees |
-| pk-conceptual-subitising | Conceptual subitising | PK.CC.5 | Counting and Place Value | K.CC.B.5, K.OA.A.3 | site unit, calendar agrees |
+| pk-conceptual-subitising | Conceptual subitizing | PK.CC.5 | Counting and Place Value | K.CC.B.5, K.OA.A.3 | site unit, calendar agrees |
 | pk-compare-numbers-to-10 | Compare numbers to 10 | PK.CC.6 | Counting and Place Value | K.CC.C.6, K.CC.C.7 | site unit, calendar agrees |
-| pk-conceptual-subitising-to-10 | Conceptual subitising to 10 | PK.CC.6 | Counting and Place Value | K.CC.B.5, K.OA.A.3 | site unit, calendar agrees |
+| pk-conceptual-subitising-to-10 | Conceptual subitizing to 10 | PK.CC.6 | Counting and Place Value | K.CC.B.5, K.OA.A.3 | site unit, calendar agrees |
 | pk-find-9-and-10 | Find 9 and 10 | PK.CC.6 | Counting and Place Value | K.CC.B.4, K.CC.B.5 | site unit, calendar agrees |
 | pk-represent-9-and-10 | Represent 9 and 10 | PK.CC.6 | Counting and Place Value | K.CC.A.3, K.CC.B.5 | site unit, calendar agrees |
 | pk-bonds-to-10-2-parts | Bonds to 10 (2 parts) | PK.CC.6 | Counting and Place Value | K.OA.A.3, K.OA.A.4 | site unit, calendar agrees |
@@ -389,12 +379,12 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | pk-continue-patterns-beyond-10-14-20 | Continue patterns beyond 10 (14-20) | PK.CC.7 | Counting and Place Value | K.CC.A.2, K.CC.B.4 | site unit, calendar agrees |
 | pk-verbal-counting-beyond-20 | Verbal counting beyond 20 | PK.CC.7 | Counting and Place Value | K.CC.A.1 | site unit, calendar agrees |
 | pk-verbal-counting-patterns | Verbal counting patterns | PK.CC.7 | Counting and Place Value | K.CC.A.1, K.CC.A.2 | site unit, calendar agrees |
-| pk-explore-sharing | Explore sharing | PK.CC.8 | Multiplication, Division, Operations | K.CC.B.5 | site unit, calendar agrees |
-| pk-sharing | Sharing | PK.CC.8 | Multiplication, Division, Operations | K.CC.B.5 | site unit, calendar agrees |
-| pk-explore-grouping | Explore grouping | PK.CC.8 | Multiplication, Division, Operations | K.CC.B.5 | site unit, calendar agrees |
-| pk-grouping | Grouping | PK.CC.8 | Multiplication, Division, Operations | K.OA.A.1 | site unit, calendar agrees |
-| pk-even-and-odd-sharing | Even and odd sharing | PK.CC.8 | Multiplication, Division, Operations | K.OA.A.3 | site unit, calendar agrees |
-| pk-play-with-and-build-doubles | Play with and build doubles | PK.CC.8 | Multiplication, Division, Operations | K.OA.A.1 | site unit, calendar agrees |
+| pk-explore-sharing | Explore sharing | PK.CC.8 | Multiplication and Division | K.CC.B.5 | site unit, calendar agrees |
+| pk-sharing | Sharing | PK.CC.8 | Multiplication and Division | K.CC.B.5 | site unit, calendar agrees |
+| pk-explore-grouping | Explore grouping | PK.CC.8 | Multiplication and Division | K.CC.B.5 | site unit, calendar agrees |
+| pk-grouping | Grouping | PK.CC.8 | Multiplication and Division | K.OA.A.1 | site unit, calendar agrees |
+| pk-even-and-odd-sharing | Even and odd sharing | PK.CC.8 | Multiplication and Division | K.OA.A.3 | site unit, calendar agrees |
+| pk-play-with-and-build-doubles | Play with and build doubles | PK.CC.8 | Multiplication and Division | K.OA.A.1 | site unit, calendar agrees |
 | pk-compare-size | Compare size | PK.G.1 | Measurement | K.MD.A.2 | site unit, calendar agrees |
 | pk-explore-simple-patterns | Explore simple patterns | PK.G.1 | Measurement | PRE-KREADINESS(PATTERNS, LEADSTOK.OA) | site unit, calendar agrees |
 | pk-copy-and-continue-simple-patterns | Copy and continue simple patterns | PK.G.1 | Measurement |  | site unit, calendar agrees |
@@ -432,8 +422,8 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | pk-explore-mapping | Explore mapping | PK.G.6 | Geometry | K.G.A.1 | site unit, calendar agrees |
 | pk-represent-maps-with-models | Represent maps with models | PK.G.6 | Geometry |  | site unit, calendar agrees |
 | pk-create-own-maps-and-plans-from-story-situations | Create own maps and plans from story situations | PK.G.6 | Geometry |  | site unit, calendar agrees |
-| pk-deepen-understanding | Deepen understanding | PK.G.7 | Multiplication, Division, Operations |  | site unit, calendar agrees |
-| pk-patterns-and-relationships | Patterns and relationships | PK.G.7 | Multiplication, Division, Operations |  | site unit, calendar agrees |
+| pk-deepen-understanding | Deepen understanding | PK.G.7 | Operations and Algebra |  | site unit, calendar agrees |
+| pk-patterns-and-relationships | Patterns and relationships | PK.G.7 | Operations and Algebra |  | site unit, calendar agrees |
 | pk-compare-capacity | Compare capacity | PK.MD.1 | Measurement | K.MD.A.2 | site unit, calendar agrees |
 | pk-compare-capacity-spring | Compare capacity | PK.MD.1 | Measurement | K.MD.A.2 | site unit, calendar agrees |
 | pk-compare-mass | Compare mass | PK.MD.1 | Measurement | K.MD.A.2 | site unit, calendar agrees |
@@ -460,7 +450,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | k-represent-objects | Represent objects | K.CC.1 | Counting and Place Value | K.CC.A.3, K.CC.B.4 | site unit, calendar agrees |
 | k-1-more | 1 more | K.CC.1 | Counting and Place Value | K.CC.B.4 | site unit, calendar agrees |
 | k-count-on-from-any-number | Count on from any number | K.CC.1 | Counting and Place Value | K.CC.A.2 | site unit, calendar agrees |
-| k-recognise-numbers-as-words | Recognise numbers as words | K.CC.1 | Counting and Place Value | K.CC.A.3, 2.NBT.A.3 | site unit, calendar agrees |
+| k-recognise-numbers-as-words | Recognize numbers as words | K.CC.1 | Counting and Place Value | K.CC.A.3, 2.NBT.A.3 | site unit, calendar agrees |
 | k-1-less | 1 less | K.CC.1 | Counting and Place Value | K.CC.B.4 | site unit, calendar agrees |
 | k-compare-groups-by-matching | Compare groups by matching | K.CC.1 | Counting and Place Value | K.CC.C.6 | site unit, calendar agrees |
 | k-count-backwards-within-10 | Count backwards within 10 | K.CC.1 | Counting and Place Value |  | site unit, calendar agrees |
@@ -482,7 +472,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | k-understand-14-15-and-16 | Understand 14, 15 and 16 | K.CC.2 | Counting and Place Value | K.NBT.A.1 | site unit, calendar week outside its Sheet window |
 | k-understand-17-18-and-19 | Understand 17, 18 and 19 | K.CC.2 | Counting and Place Value | K.NBT.A.1 | site unit, calendar week outside its Sheet window |
 | k-understand-20 | Understand 20 | K.CC.2 | Counting and Place Value | K.CC.A.3, K.NBT.A.1 | site unit, calendar week outside its Sheet window |
-| k-recognise-and-name-3d-shapes | Recognise and name 3D shapes | K.G.1 | Geometry | K.G.A.2, K.G.A.3 | site unit, calendar agrees |
+| k-recognise-and-name-3d-shapes | Recognize and name 3D shapes | K.G.1 | Geometry | K.G.A.2, K.G.A.3 | site unit, calendar agrees |
 | k-sort-3d-shapes | Sort 3D shapes | K.G.1 | Geometry |  | site unit, calendar agrees |
 | k-recognise-and-name-2d-shapes | Recognize and name 2D shapes | K.G.1 | Geometry | K.G.A.2, K.G.A.3 | site unit, calendar agrees |
 | k-build-and-draw-shapes | Build and draw shapes | K.G.1 | Geometry | K.G.B.5 | site unit, calendar agrees |
@@ -541,8 +531,8 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | k-subtraction-counting-back | Subtraction - counting back | K.OA.2 | Addition and Subtraction | K.OA.A.2, K.OA.A.1 | site unit, calendar agrees |
 | k-missing-number-problems | Missing number problems | K.OA.2 | Addition and Subtraction | K.OA.A.1, 1.OA.D.8 | site unit, calendar agrees |
 | k-subtraction-finding-the-difference | Subtraction - finding the difference | K.OA.2 | Addition and Subtraction | K.OA.A.1, 1.OA.C.5 | site unit, calendar agrees |
-| k-count-in-10s | Count in 10s | K.OA.3 | Multiplication, Division, Operations | K.CC.A.1, 2.NBT.A.2 | site unit, calendar agrees |
-| k-make-doubles | Make doubles | K.OA.3 | Multiplication, Division, Operations | K.OA.A.1, 1.OA.C.6 | site unit, calendar agrees |
+| k-count-in-10s | Count in 10s | K.OA.3 | Multiplication and Division | K.CC.A.1, 2.NBT.A.2 | site unit, calendar agrees |
+| k-make-doubles | Make doubles | K.OA.3 | Multiplication and Division | K.OA.A.1, 1.OA.C.6 | site unit, calendar agrees |
 
 ### G1 (75 steps)
 
@@ -556,16 +546,16 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g1-count-edges-on-3d-shapes | Count edges on 3D shapes | G1.G.1 | Geometry | 1.G.A.1, 2.G.A.1 | site unit, calendar agrees |
 | g1-count-vertices-on-3d-shapes | Count vertices on 3D shapes | G1.G.1 | Geometry | 1.G.A.1, 2.G.A.1 | site unit, calendar agrees |
 | g1-make-patterns-with-2d-and-3d-shapes | Make patterns with 2D and 3D shapes | G1.G.1 | Geometry | K.G.A.2 | site unit, calendar agrees |
-| g1-recognise-2d-and-3d-shapes | Recognise 2D and 3D shapes | G1.G.1 | Geometry | 1.G.A.1 | site unit, calendar agrees |
+| g1-recognise-2d-and-3d-shapes | Recognize 2D and 3D shapes | G1.G.1 | Geometry | 1.G.A.1 | site unit, calendar agrees |
 | g1-sort-3d-shapes | Sort 3D shapes | G1.G.1 | Geometry | 1.G.A.1, K.G.B.4 | site unit, calendar agrees |
 | g1-introduction-to-parts-and-whole | Introduction to parts and whole | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
 | g1-equal-and-unequal-parts | Equal and unequal parts | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
-| g1-recognise-a-half | Recognise a half | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
+| g1-recognise-a-half | Recognize a half | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
 | g1-find-a-half | Find a half | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
 | g1-find-a-quarter | Find a quarter | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
 | g1-find-the-whole | Find the whole | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
-| g1-recognise-a-quarter | Recognise a quarter | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
-| g1-recognise-three-quarters | Recognise three quarters | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
+| g1-recognise-a-quarter | Recognize a quarter | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
+| g1-recognise-three-quarters | Recognize three quarters | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
 | g1-unit-fractions | Unit fractions | G1.G.2 | Fractions, Decimals and Percentages | 1.G.A.3 | site unit, calendar agrees |
 | g1-compose-and-recompose-shapes | Compose and recompose shapes | G1.G.3 | Geometry | 1.G.A.2 | site unit, calendar week outside its Sheet window |
 | g1-language-of-position | Language of position | G1.G.3 | Geometry | K.G.A.1 | site unit, calendar agrees |
@@ -622,7 +612,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g1-add-two-2-digit-numbers-not-across-a-10 | Add two 2-digit numbers (not across a 10) | G1.OA.1 | Addition and Subtraction | 1.NBT.C.4 | site unit, calendar week outside its Sheet window |
 | g1-add-two-2-digit-numbers-across-a-10 | Add two 2-digit numbers (across a 10) | G1.OA.1 | Addition and Subtraction | 1.NBT.C.4 | site unit, calendar week outside its Sheet window |
 | g1-mixed-addition-and-subtraction | Mixed addition and subtraction | G1.OA.1 | Addition and Subtraction | 1.NBT.C.4, 1.OA.A.1 | site unit, calendar week outside its Sheet window |
-| g1-doubling-and-halving | Doubling and halving | G1.OA.2 | Multiplication, Division, Operations | 2.OA.C.3, 3.OA.A.1, 3.OA.A.2 | site unit, calendar agrees |
+| g1-doubling-and-halving | Doubling and halving | G1.OA.2 | Multiplication and Division | 2.OA.C.3, 3.OA.A.1, 3.OA.A.2 | site unit, calendar agrees |
 
 ### G2 (94 steps)
 
@@ -632,8 +622,8 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g2-understand-the-whole | Understand the whole | G2.G.1 | Fractions, Decimals and Percentages | 2.G.A.3 | site unit, calendar agrees |
 | g2-measure-and-draw-accurately | Measure and draw accurately | G2.G.2 | Geometry | 2.MD.A.1, 3.MD.B.4 | site unit, calendar week outside its Sheet window |
 | g2-make-3d-shapes | Make 3D shapes | G2.G.2 | Geometry | 2.G.A.1 | site unit, calendar agrees |
-| g2-recognise-and-describe-2d-shapes | Recognise and describe 2D shapes | G2.G.2 | Geometry |  | site unit, calendar agrees |
-| g2-recognise-and-describe-3d-shapes | Recognise and describe 3D shapes | G2.G.2 | Geometry |  | site unit, calendar agrees |
+| g2-recognise-and-describe-2d-shapes | Recognize and describe 2D shapes | G2.G.2 | Geometry |  | site unit, calendar agrees |
+| g2-recognise-and-describe-3d-shapes | Recognize and describe 3D shapes | G2.G.2 | Geometry |  | site unit, calendar agrees |
 | g2-turns-and-angles | Turns and angles | G2.G.2 | Geometry | 2.G.A.1 | site unit, calendar agrees |
 | g2-draw-polygons | Draw polygons | G2.G.2 | Geometry | 2.G.A.1 | site unit, calendar agrees |
 | g2-right-angles | Right angles | G2.G.2 | Geometry | 2.G.A.1 | site unit, calendar agrees |
@@ -702,26 +692,26 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g2-subtract-two-numbers-across-a-10 | Subtract two numbers (across a 10) | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.7 | site unit, calendar agrees |
 | g2-subtract-two-numbers-across-a-100 | Subtract two numbers (across a 100) | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.7 | site unit, calendar agrees |
 | g2-complements-to-100 | Complements to 100 | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.5 | site unit, calendar agrees |
-| g2-estimate-answers | Estimate answers | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.7, 3.NBT.A.1 | site unit, calendar agrees |
+| g2-estimate-answers | Estimate answers | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.7, 3.NBT.A.1 | calendar |
 | g2-inverse-operations | Inverse operations | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.7, 3.NBT.A.2 | site unit, calendar agrees |
 | g2-make-decisions | Make decisions | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.5, 2.NBT.B.7 | site unit, calendar agrees |
 | g2-subtract-a-2-digit-number-from-a-3-digit-number | Subtract a 2-digit number from a 3-digit number | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.7 | site unit, calendar agrees |
 | g2-add-up-to-four-two-digit-numbers | Add up to four two-digit numbers | G2.NBT.2 | Addition and Subtraction | 2.NBT.B.6 | site unit, calendar agrees |
 | g2-apply-number-bonds-within-10 | Apply number bonds within 10 | G2.NBT.2 | Addition and Subtraction | 2.OA.B.2 | site unit, calendar agrees |
-| g2-solve-one-step-word-problems-using-bar-models | Solve one-step word problems using bar models | G2.OA.1 | Multiplication, Division, Operations | 2.OA.A.1 | site unit, calendar agrees |
-| g2-solve-two-step-word-problems-identifying-both-operations | Solve two-step word problems identifying both operations | G2.OA.1 | Multiplication, Division, Operations | 2.OA.A.1 | site unit, calendar agrees |
-| g2-multiples-of-2 | Multiples of 2 | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.3, 2.OA.C.4 | site unit, calendar agrees |
-| g2-multiplication-equal-groups | Multiplication - equal groups | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.4, 3.OA.A.1 | site unit, calendar agrees |
-| g2-use-arrays | Use arrays | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.4 | site unit, calendar agrees |
-| g2-multiples-of-5-and-10 | Multiples of 5 and 10 | G2.OA.1 | Multiplication, Division, Operations | 2.NBT.A.2, 2.OA.C.4 | site unit, calendar agrees |
-| g2-multiply-by-3 | Multiply by 3 | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | site unit, calendar agrees |
-| g2-multiply-by-4 | Multiply by 4 | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | site unit, calendar agrees |
-| g2-the-3-times-table | The 3 times table | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.4, 3.OA.C.7 | site unit, calendar agrees |
-| g2-odd-and-even-numbers | Odd and even numbers | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.3 | site unit, calendar agrees |
-| g2-the-4-times-table | The 4 times-table | G2.OA.1 | Multiplication, Division, Operations | 2.OA.C.4, 3.OA.C.7 | site unit, calendar agrees |
-| g2-multiples-of-10 | Multiples of 10 | G2.OA.2 | Multiplication, Division, Operations | 2.NBT.A.2, 3.NBT.A.3 | site unit, calendar agrees |
-| g2-reasoning-about-multiplication | Reasoning about multiplication | G2.OA.2 | Multiplication, Division, Operations | 2.OA.C.4, 3.OA.B.5 | site unit, calendar agrees |
-| g2-doubling-and-halving | Doubling and halving | none | (proposed) Multiplication, Division, Operations | 2.OA.C.3, 3.OA.A.1, 3.OA.A.2 | not on calendar, no site unit |
+| g2-multiplication-equal-groups | Multiplication - equal groups | G2.OA.1 | Multiplication and Division | 2.OA.C.4, 3.OA.A.1 | site unit, calendar agrees |
+| g2-use-arrays | Use arrays | G2.OA.1 | Multiplication and Division | 2.OA.C.4 | site unit, calendar agrees |
+| g2-multiples-of-2 | Multiples of 2 | G2.OA.1 | Multiplication and Division | 2.OA.C.3, 2.OA.C.4 | site unit, calendar agrees |
+| g2-multiples-of-5-and-10 | Multiples of 5 and 10 | G2.OA.1 | Multiplication and Division | 2.NBT.A.2, 2.OA.C.4 | site unit, calendar agrees |
+| g2-multiply-by-3 | Multiply by 3 | G2.OA.1 | Multiplication and Division | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | site unit, calendar agrees |
+| g2-multiply-by-4 | Multiply by 4 | G2.OA.1 | Multiplication and Division | 2.OA.C.4, 3.OA.A.1, 3.OA.C.7 | site unit, calendar agrees |
+| g2-the-3-times-table | The 3 times table | G2.OA.1 | Multiplication and Division | 2.OA.C.4, 3.OA.C.7 | site unit, calendar agrees |
+| g2-the-4-times-table | The 4 times-table | G2.OA.1 | Multiplication and Division | 2.OA.C.4, 3.OA.C.7 | site unit, calendar agrees |
+| g2-odd-and-even-numbers | Odd and even numbers | G2.OA.1 | Multiplication and Division | 2.OA.C.3 | site unit, calendar agrees |
+| g2-multiples-of-10 | Multiples of 10 | G2.OA.2 | Multiplication and Division | 2.NBT.A.2, 3.NBT.A.3 | site unit, calendar agrees |
+| g2-reasoning-about-multiplication | Reasoning about multiplication | G2.OA.2 | Multiplication and Division | 2.OA.C.4, 3.OA.B.5 | site unit, calendar agrees |
+| g2-solve-one-step-word-problems-using-bar-models | Solve one-step word problems using bar models | G2.OA.4 | Operations and Algebra | 2.OA.A.1 | site unit, calendar agrees |
+| g2-solve-two-step-word-problems-identifying-both-operations | Solve two-step word problems identifying both operations | G2.OA.4 | Operations and Algebra | 2.OA.A.1 | site unit, calendar agrees |
+| g2-doubling-and-halving | Doubling and halving | none | (proposed) Multiplication and Division | 2.OA.C.3, 3.OA.A.1, 3.OA.A.2 | not on calendar, no site unit |
 
 ### G3 (94 steps)
 
@@ -772,37 +762,37 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g3-subtract-two-4-digit-numbers-more-than-one-exchange | Subtract two 3-digit numbers - more than one exchange | G3.NBT.2 | Addition and Subtraction | 3.NBT.A.2 | site unit, calendar agrees |
 | g3-subtract-two-4-digit-numbers-one-exchange | Subtract two 3-digit numbers - one exchange | G3.NBT.2 | Addition and Subtraction | 3.NBT.A.2 | site unit, calendar agrees |
 | g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models | Solve addition and subtraction word problems within 1,000 using bar models | G3.NBT.2 | Addition and Subtraction | 3.NBT.A.2, 3.OA.D.8 | site unit, calendar agrees |
-| g3-understand-the-whole | Understand the whole | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.1 | site unit, calendar agrees |
+| g3-understand-the-whole | Understand the whole | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.1 | site unit, calendar week outside its Sheet window |
 | g3-equivalent-fractions-on-a-number-line | Equivalent fractions on a number line | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.2, 3.NF.A.3.A | site unit, calendar agrees |
 | g3-understand-improper-fractions | Understand improper fractions | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.1, 3.NF.A.3.C | site unit, calendar agrees |
 | g3-equivalent-fraction-families | Equivalent fraction families | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.3.B, 4.NF.A.1 | site unit, calendar agrees |
 | g3-compare-and-order-non-unit-fractions | Compare and order non-unit fractions | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.1, 3.NF.A.3.D | WRM block sibling (inferred; not on any pacing) |
 | g3-fractions-on-a-number-line | Fractions on a number line | G3.NF.1 | Fractions, Decimals and Percentages | 3.NF.A.2 | site unit (not on calendar) |
 | g3-understand-the-numerators-of-non-unit-fractions | Understand the numerators of non-unit fractions | G3.NF.1 | Fractions, Decimals and Percentages | 2.G.A.3, 3.NF.A.1 | WRM block sibling (inferred; not on any pacing) |
-| g3-6-times-table-and-division-facts | 6 times-table and division facts | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
-| g3-multiples-of-3 | Multiples of 3 | G3.OA.1 | Multiplication, Division, Operations | 3.OA.C.7, 4.OA.B.4 | site unit, calendar agrees |
-| g3-multiply-and-divide-by-6 | Multiply and divide by 6 | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.5, 3.OA.C.7 | site unit, calendar agrees |
-| g3-multiply-and-divide-by-9 | Multiply and divide by 9 | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.5, 3.OA.C.7 | site unit, calendar agrees |
-| g3-11-times-table-and-division-facts | 11 times-table and division facts | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
-| g3-7-times-table-and-division-facts | 7 times-table and division facts | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
-| g3-9-times-table-and-division-facts | 9 times-table and division facts | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
-| g3-multiply-and-divide-by-7 | Multiply and divide by 7 | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.5, 3.OA.C.7 | site unit, calendar agrees |
-| g3-the-3-6-and-9-times-tables | The 3, 6 and 9 times-tables | G3.OA.1 | Multiplication, Division, Operations | 3.OA.C.7, 3.OA.D.9 | site unit, calendar agrees |
-| g3-12-times-table-and-division-facts | 12 times-table and division facts | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
-| g3-multiply-three-numbers | Multiply three numbers | G3.OA.1 | Multiplication, Division, Operations | 3.OA.B.5 | site unit, calendar agrees |
-| g3-patterns-on-the-multiplication-table | Patterns on the multiplication table | G3.OA.1 | Multiplication, Division, Operations | 3.OA.D.9, 3.OA.C.7 | site unit, calendar agrees |
-| g3-divide-a-number-by-1-and-itself | Divide a number by 1 and itself | G3.OA.2 | Multiplication, Division, Operations | 3.OA.B.5, 3.OA.B.6 | site unit, calendar agrees |
-| g3-multiply-by-1-and-0 | Multiply by 1 and 0 | G3.OA.2 | Multiplication, Division, Operations | 3.OA.B.5 | site unit, calendar agrees |
-| g3-find-the-rule-in-an-input-output-table | Find the rule in an input-output table | G3.OA.2 | Multiplication, Division, Operations | 3.OA.D.9 | site unit, calendar agrees |
-| g3-properties-of-multiplication-commutative-identity-and-distributive | Properties of multiplication: commutative, identity and distributive | G3.OA.2 | Multiplication, Division, Operations | 3.OA.B.5 | site unit, calendar agrees |
-| g3-correspondence-problems | Correspondence problems | G3.OA.2 | Multiplication, Division, Operations | 3.OA.A.3, 3.OA.D.8 | site unit, calendar agrees |
-| g3-factor-pairs | Factor pairs | G3.OA.2 | Multiplication, Division, Operations | 3.OA.A.4, 4.OA.B.4 | site unit, calendar agrees |
-| g3-two-step-word-problems-with-the-four-operations | Two-step word problems with the four operations | G3.OA.2 | Multiplication, Division, Operations | 3.OA.D.8 | site unit, calendar agrees |
-| g3-use-factor-pairs | Use factor pairs | G3.OA.2 | Multiplication, Division, Operations | 3.OA.B.5, 4.OA.B.4 | site unit, calendar agrees |
-| g3-efficient-multiplication | Efficient multiplication | G3.OA.2 | Multiplication, Division, Operations | 3.OA.B.5 | site unit, calendar agrees |
-| g3-multiply-by-10 | Multiply by 10 | G3.OA.2 | Multiplication, Division, Operations | 3.NBT.A.3 | site unit, calendar week outside its Sheet window |
-| g3-related-facts-multiplication-and-division | Related facts - multiplication and division | G3.OA.2 | Multiplication, Division, Operations | 3.NBT.A.3, 3.OA.B.6 | site unit, calendar week outside its Sheet window |
-| g3-divide-a-2-digit-number-by-a-1-digit-number-1 | Divide a 2-digit number by a 1-digit number (1) | G3.OA.2 | Multiplication, Division, Operations | 3.OA.B.5, 4.NBT.B.6 | site unit, calendar week outside its Sheet window |
+| g3-6-times-table-and-division-facts | 6 times-table and division facts | G3.OA.1 | Multiplication and Division | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
+| g3-multiples-of-3 | Multiples of 3 | G3.OA.1 | Multiplication and Division | 3.OA.C.7, 4.OA.B.4 | site unit, calendar agrees |
+| g3-multiply-and-divide-by-6 | Multiply and divide by 6 | G3.OA.1 | Multiplication and Division | 3.OA.B.5, 3.OA.C.7 | site unit, calendar agrees |
+| g3-multiply-and-divide-by-9 | Multiply and divide by 9 | G3.OA.1 | Multiplication and Division | 3.OA.B.5, 3.OA.C.7 | site unit, calendar agrees |
+| g3-11-times-table-and-division-facts | 11 times-table and division facts | G3.OA.1 | Multiplication and Division | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
+| g3-7-times-table-and-division-facts | 7 times-table and division facts | G3.OA.1 | Multiplication and Division | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
+| g3-9-times-table-and-division-facts | 9 times-table and division facts | G3.OA.1 | Multiplication and Division | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
+| g3-multiply-and-divide-by-7 | Multiply and divide by 7 | G3.OA.1 | Multiplication and Division | 3.OA.B.5, 3.OA.C.7 | site unit, calendar agrees |
+| g3-the-3-6-and-9-times-tables | The 3, 6 and 9 times-tables | G3.OA.1 | Multiplication and Division | 3.OA.C.7, 3.OA.D.9 | site unit, calendar agrees |
+| g3-12-times-table-and-division-facts | 12 times-table and division facts | G3.OA.1 | Multiplication and Division | 3.OA.B.6, 3.OA.C.7 | site unit, calendar agrees |
+| g3-multiply-three-numbers | Multiply three numbers | G3.OA.1 | Multiplication and Division | 3.OA.B.5 | site unit, calendar agrees |
+| g3-divide-a-number-by-1-and-itself | Divide a number by 1 and itself | G3.OA.2 | Multiplication and Division | 3.OA.B.5, 3.OA.B.6 | site unit, calendar agrees |
+| g3-multiply-by-1-and-0 | Multiply by 1 and 0 | G3.OA.2 | Multiplication and Division | 3.OA.B.5 | site unit, calendar agrees |
+| g3-correspondence-problems | Correspondence problems | G3.OA.2 | Multiplication and Division | 3.OA.A.3, 3.OA.D.8 | site unit, calendar agrees |
+| g3-factor-pairs | Factor pairs | G3.OA.2 | Multiplication and Division | 3.OA.A.4, 4.OA.B.4 | site unit, calendar agrees |
+| g3-use-factor-pairs | Use factor pairs | G3.OA.2 | Multiplication and Division | 3.OA.B.5, 4.OA.B.4 | site unit, calendar agrees |
+| g3-efficient-multiplication | Efficient multiplication | G3.OA.2 | Multiplication and Division | 3.OA.B.5 | site unit, calendar agrees |
+| g3-multiply-by-10 | Multiply by 10 | G3.OA.2 | Multiplication and Division | 3.NBT.A.3 | site unit, calendar week outside its Sheet window |
+| g3-related-facts-multiplication-and-division | Related facts - multiplication and division | G3.OA.2 | Multiplication and Division | 3.NBT.A.3, 3.OA.B.6 | site unit, calendar week outside its Sheet window |
+| g3-divide-a-2-digit-number-by-a-1-digit-number-1 | Divide a 2-digit number by a 1-digit number (1) | G3.OA.2 | Multiplication and Division | 3.OA.B.5, 4.NBT.B.6 | site unit, calendar week outside its Sheet window |
+| g3-find-the-rule-in-an-input-output-table | Find the rule in an input-output table | G3.OA.4 | Operations and Algebra | 3.OA.D.9 | site unit, calendar agrees |
+| g3-patterns-on-the-multiplication-table | Patterns on the multiplication table | G3.OA.4 | Operations and Algebra | 3.OA.D.9, 3.OA.C.7 | site unit, calendar agrees |
+| g3-properties-of-multiplication-commutative-identity-and-distributive | Properties of multiplication: commutative, identity and distributive | G3.OA.4 | Operations and Algebra | 3.OA.B.5 | site unit, calendar agrees |
+| g3-two-step-word-problems-with-the-four-operations | Two-step word problems with the four operations | G3.OA.4 | Operations and Algebra | 3.OA.D.8 | site unit, calendar agrees |
 | g3-compare-decimals | Compare decimals | none | (proposed) Fractions, Decimals and Percentages | 4.NF.C.7 | not on calendar, no site unit |
 | g3-divide-a-1-digit-number-by-10 | Divide a 1-digit number by 10 | none | (proposed) Fractions, Decimals and Percentages | 4.NF.C.6, 5.NBT.A.2 | not on calendar, no site unit |
 | g3-divide-a-1-or-2-digit-number-by-100 | Divide a 1- or 2-digit number by 100 | none | (proposed) Fractions, Decimals and Percentages | 4.NF.C.6, 5.NBT.A.2 | not on calendar, no site unit |
@@ -822,7 +812,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g3-tenths-on-a-number-line | Tenths on a number line | none | (proposed) Fractions, Decimals and Percentages | 3.NF.A.2, 4.NF.C.6 | not on calendar, no site unit |
 | g3-tenths-on-a-place-value-chart | Tenths on a place value chart | none | (proposed) Fractions, Decimals and Percentages | 4.NF.C.6, 4.NBT.A.1 | not on calendar, no site unit |
 
-### G4 (130 steps)
+### G4 (124 steps)
 
 | Step (slug) | Title | Unit | Strand | CCSS | How |
 |---|---|---|---|---|---|
@@ -844,13 +834,13 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g4-perimeter-of-rectangles | Perimeter of rectangles | G4.MD.1 | Measurement | 4.MD.A.3, 3.MD.D.8 | site unit, calendar agrees |
 | g4-perimeter-of-rectilinear-shapes | Perimeter of rectilinear shapes | G4.MD.1 | Measurement | 3.MD.D.8 | site unit, calendar agrees |
 | g4-estimate-area | Estimate area | G4.MD.1 | Measurement | 3.MD.C.5, 3.MD.C.6, 4.MD.A.3 | site unit, calendar agrees |
-| g4-read-and-interpret-tables | Read and interpret tables | G4.MD.2 | Statistics and Data | 4.OA.A.3 | site unit, calendar agrees |
+| g4-read-and-interpret-tables | Read and interpret tables | G4.MD.2 | Statistics and Data | 4.OA.A.3 | site unit, calendar week outside its Sheet window |
 | g4-read-and-interpret-timetables | Read and interpret timetables | G4.MD.2 | Statistics and Data | 4.MD.A.2 | site unit, calendar agrees |
 | g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle | Angles are additive: find an unknown angle in a decomposed angle | G4.MD.2 | Statistics and Data | 4.MD.C.7 | site unit, calendar agrees |
 | g4-two-way-tables | Two-way tables | G4.MD.2 | Statistics and Data | 4.OA.A.3 | site unit, calendar agrees |
 | g4-line-plots-with-fractions | Line plots with fractions | G4.MD.3 | Measurement | 4.MD.B.4 | site unit, calendar week outside its Sheet window |
-| g4-kilograms-and-kilometres | Kilograms and kilometres | G4.MD.3 | Measurement | 4.MD.A.1 | site unit, calendar agrees |
-| g4-millimetres-and-millilitres | Millimetres and millilitres | G4.MD.3 | Measurement | 4.MD.A.1 | site unit, calendar agrees |
+| g4-kilograms-and-kilometres | Kilograms and kilometers | G4.MD.3 | Measurement | 4.MD.A.1 | site unit, calendar agrees |
+| g4-millimetres-and-millilitres | Millimeters and milliliters | G4.MD.3 | Measurement | 4.MD.A.1 | site unit, calendar agrees |
 | g4-convert-units-of-length | Convert units of length | G4.MD.3 | Measurement | 4.MD.A.1, 5.MD.A.1 | site unit, calendar agrees |
 | g4-convert-units-of-time | Convert units of time | G4.MD.3 | Measurement | 4.MD.A.1 | site unit, calendar agrees |
 | g4-customary-capacity-cups-pints-quarts-and-gallons | Customary capacity: cups, pints, quarts and gallons | G4.MD.3 | Measurement | 4.MD.A.1 | site unit, calendar agrees |
@@ -882,18 +872,18 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g4-compare-calculations | Compare calculations | G4.NBT.2 | Addition and Subtraction |  | site unit, calendar agrees |
 | g4-multi-step-addition-and-subtraction-problems | Multi-step addition and subtraction problems | G4.NBT.2 | Addition and Subtraction | 4.NBT.B.4, 4.OA.A.3 | site unit, calendar agrees |
 | g4-find-missing-numbers | Find missing numbers | G4.NBT.2 | Addition and Subtraction | 4.OA.A.3 | site unit, calendar agrees |
-| g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model | Multiply a 2-digit number by a 2-digit number (area model) | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.5 | site unit, calendar agrees |
-| g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number | Multiply up to a 4-digit number by a 1-digit number | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.5 | site unit, calendar agrees |
-| g4-divide-a-4-digit-number-by-a-1-digit-number | Divide a 4-digit number by a 1-digit number | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.6 | site unit, calendar agrees |
-| g4-divide-with-remainders | Divide with remainders | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.6 | site unit, calendar agrees |
-| g4-efficient-division | Efficient division | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.6 | site unit, calendar agrees |
-| g4-multiply-a-2-digit-number-by-a-2-digit-number | Multiply a 2-digit number by a 2-digit number | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.5 | site unit, calendar agrees |
-| g4-short-division | Short division | G4.NBT.3 | Multiplication, Division, Operations | 4.NBT.B.6 | site unit, calendar agrees |
-| g4-solve-problems-with-multiplication | Solve problems with multiplication | G4.NBT.3 | Multiplication, Division, Operations | 4.OA.A.3 | site unit, calendar agrees |
-| g4-solve-problems-with-multiplication-and-division | Solve problems with multiplication and division | G4.NBT.3 | Multiplication, Division, Operations | 4.OA.A.2, 4.OA.A.3 | site unit, calendar week outside its Sheet window |
+| g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model | Multiply a 2-digit number by a 2-digit number (area model) | G4.NBT.3 | Multiplication and Division | 4.NBT.B.5 | site unit, calendar agrees |
+| g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number | Multiply up to a 4-digit number by a 1-digit number | G4.NBT.3 | Multiplication and Division | 4.NBT.B.5 | site unit, calendar agrees |
+| g4-divide-a-4-digit-number-by-a-1-digit-number | Divide a 4-digit number by a 1-digit number | G4.NBT.3 | Multiplication and Division | 4.NBT.B.6 | site unit, calendar agrees |
+| g4-divide-with-remainders | Divide with remainders | G4.NBT.3 | Multiplication and Division | 4.NBT.B.6 | site unit, calendar agrees |
+| g4-efficient-division | Efficient division | G4.NBT.3 | Multiplication and Division | 4.NBT.B.6 | site unit, calendar agrees |
+| g4-multiply-a-2-digit-number-by-a-2-digit-number | Multiply a 2-digit number by a 2-digit number | G4.NBT.3 | Multiplication and Division | 4.NBT.B.5 | site unit, calendar agrees |
+| g4-short-division | Short division | G4.NBT.3 | Multiplication and Division | 4.NBT.B.6 | site unit, calendar agrees |
+| g4-solve-problems-with-multiplication | Solve problems with multiplication | G4.NBT.3 | Multiplication and Division | 4.OA.A.3 | site unit, calendar agrees |
+| g4-solve-problems-with-multiplication-and-division | Solve problems with multiplication and division | G4.NBT.3 | Multiplication and Division | 4.OA.A.2, 4.OA.A.3 | site unit, calendar agrees |
 | g4-convert-improper-fractions-to-mixed-numbers | Convert improper fractions to mixed numbers | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.B.3 | site unit, calendar agrees |
-| g4-find-fractions-equivalent-to-a-non-unit-fraction | Find fractions equivalent to a non-unit fraction | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.A.1 | site unit, calendar agrees |
-| g4-find-fractions-equivalent-to-a-unit-fraction | Find fractions equivalent to a unit fraction | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.A.1 | site unit, calendar agrees |
+| g4-find-fractions-equivalent-to-a-non-unit-fraction | Find fractions equivalent to a non-unit fraction | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.A.1 | site unit, calendar week outside its Sheet window |
+| g4-find-fractions-equivalent-to-a-unit-fraction | Find fractions equivalent to a unit fraction | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.A.1 | site unit, calendar week outside its Sheet window |
 | g4-recognise-equivalent-fractions | Recognize equivalent fractions | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.A.1 | site unit, calendar agrees |
 | g4-compare-fractions-less-than-1 | Compare fractions less than 1 | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.A.2 | site unit, calendar agrees |
 | g4-convert-mixed-numbers-to-improper-fractions | Convert mixed numbers to improper fractions | G4.NF.1 | Fractions, Decimals and Percentages | 4.NF.B.3 | site unit, calendar agrees |
@@ -921,31 +911,25 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g4-equivalent-fractions-and-decimals-hundredths | Equivalent fractions and decimals (hundredths) | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6 | site unit, calendar agrees |
 | g4-equivalent-fractions-and-decimals-tenths | Equivalent fractions and decimals (tenths) | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6 | site unit, calendar agrees |
 | g4-equivalent-fractions-and-decimals | Equivalent fractions and decimals | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6 | site unit, calendar agrees |
-| g4-equivalent-fractions-decimals-and-percentages | Equivalent fractions, decimals and percentages | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.5, 4.NF.C.6, 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
 | g4-order-and-compare-any-decimals-with-up-to-3-decimal-places | Order and compare any decimals with up to 3 decimal places | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.7, 5.NBT.A.3 | WRM block sibling (inferred; not on any pacing) |
 | g4-order-and-compare-decimals-same-number-of-decimal-places | Order and compare decimals (same number of decimal places) | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.7, 5.NBT.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g4-percentages-as-decimals | Percentages as decimals | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6, 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g4-percentages-as-fractions | Percentages as fractions | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6, 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
 | g4-round-to-1-decimal-place | Round to 1 decimal place | G4.NF.3 | Fractions, Decimals and Percentages | 5.NBT.A.4 | WRM block sibling (inferred; not on any pacing) |
 | g4-round-to-the-nearest-whole-number | Round to the nearest whole number | G4.NF.3 | Fractions, Decimals and Percentages | 5.NBT.A.4 | WRM block sibling (inferred; not on any pacing) |
 | g4-thousandths-as-decimals | Thousandths as decimals | G4.NF.3 | Fractions, Decimals and Percentages | 4.NBT.A.1, 5.NBT.A.3 | WRM block sibling (inferred; not on any pacing) |
 | g4-thousandths-as-fractions | Thousandths as fractions | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6, 5.NBT.A.3 | WRM block sibling (inferred; not on any pacing) |
 | g4-thousandths-on-a-place-value-chart | Thousandths on a place value chart | G4.NF.3 | Fractions, Decimals and Percentages | 4.NBT.A.1, 5.NBT.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g4-understand-percentages | Understand percentages | G4.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6, 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g4-multiply-by-10-100-and-1000 | Multiply by 10, 100 and 1,000 | G4.OA.1 | Multiplication, Division, Operations | 4.NBT.A.1 | site unit, calendar agrees |
-| g4-divide-by-10-100-and-1000 | Divide by 10, 100 and 1,000 | G4.OA.1 | Multiplication, Division, Operations | 4.NBT.A.1 | site unit, calendar agrees |
-| g4-common-factors | Common factors | G4.OA.1 | Multiplication, Division, Operations | 4.OA.B.4, 6.NS.B.4 | site unit, calendar agrees |
-| g4-common-multiples | Common multiples | G4.OA.1 | Multiplication, Division, Operations | 4.OA.B.4, 6.NS.B.4 | site unit, calendar agrees |
-| g4-factors | Factors | G4.OA.1 | Multiplication, Division, Operations | 4.OA.B.4 | site unit, calendar agrees |
-| g4-multiples | Multiples | G4.OA.1 | Multiplication, Division, Operations | 4.OA.B.4 | site unit, calendar agrees |
-| g4-prime-numbers | Prime numbers | G4.OA.1 | Multiplication, Division, Operations | 4.OA.B.4 | site unit, calendar agrees |
-| g4-extend-growing-shape-patterns | Extend growing shape patterns | G4.OA.1 | Multiplication, Division, Operations | 4.OA.C.5 | site unit, calendar agrees |
-| g4-find-emergent-features-e-g-units-digit-cycle | Find emergent features (e.g., units digit cycle) | G4.OA.1 | Multiplication, Division, Operations | 4.OA.C.5 | site unit, calendar agrees |
-| g4-follow-a-given-rule-to-extend-a-number-pattern | Follow a given rule to extend a number pattern | G4.OA.1 | Multiplication, Division, Operations | 4.OA.C.5 | site unit, calendar agrees |
-| g4-multiples-of-10-100-and-1000 | Multiples of 10, 100 and 1,000 | G4.OA.1 | Multiplication, Division, Operations | 4.OA.B.4 | site unit, calendar agrees |
-| g4-multiplicative-comparison-times-as-many | Multiplicative comparison: times as many | G4.OA.1 | Multiplication, Division, Operations | 4.OA.A.1 | site unit, calendar week outside its Sheet window |
-| g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier | Multiplicative comparison word problems: how many times as many? (unknown multiplier) | G4.OA.1 | Multiplication, Division, Operations | 4.OA.A.2 | site unit, calendar week outside its Sheet window |
-| g4-multi-step-word-problems-divide-and-interpret-the-remainder | Multi-step word problems: divide and interpret the remainder | G4.OA.1 | Multiplication, Division, Operations | 4.OA.A.3 | site unit, calendar week outside its Sheet window |
+| g4-multiply-by-10-100-and-1000 | Multiply by 10, 100 and 1,000 | G4.OA.1 | Multiplication and Division | 4.NBT.A.1 | site unit, calendar agrees |
+| g4-divide-by-10-100-and-1000 | Divide by 10, 100 and 1,000 | G4.OA.1 | Multiplication and Division | 4.NBT.A.1 | site unit, calendar agrees |
+| g4-factors | Factors | G4.OA.1 | Multiplication and Division | 4.OA.B.4 | site unit, calendar agrees |
+| g4-multiples | Multiples | G4.OA.1 | Multiplication and Division | 4.OA.B.4 | site unit, calendar agrees |
+| g4-prime-numbers | Prime numbers | G4.OA.1 | Multiplication and Division | 4.OA.B.4 | site unit, calendar agrees |
+| g4-multiples-of-10-100-and-1000 | Multiples of 10, 100 and 1,000 | G4.OA.1 | Multiplication and Division | 4.OA.B.4 | site unit, calendar agrees |
+| g4-multiplicative-comparison-times-as-many | Multiplicative comparison: times as many | G4.OA.1 | Multiplication and Division | 4.OA.A.1 | site unit, calendar agrees |
+| g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier | Multiplicative comparison word problems: how many times as many? (unknown multiplier) | G4.OA.1 | Multiplication and Division | 4.OA.A.2 | site unit, calendar agrees |
+| g4-extend-growing-shape-patterns | Extend growing shape patterns | G4.OA.3 | Operations and Algebra | 4.OA.C.5 | site unit, calendar agrees |
+| g4-find-emergent-features-e-g-units-digit-cycle | Find emergent features (e.g., units digit cycle) | G4.OA.3 | Operations and Algebra | 4.OA.C.5 | site unit, calendar agrees |
+| g4-follow-a-given-rule-to-extend-a-number-pattern | Follow a given rule to extend a number pattern | G4.OA.3 | Operations and Algebra | 4.OA.C.5 | site unit, calendar agrees |
+| g4-multi-step-word-problems-divide-and-interpret-the-remainder | Multi-step word problems: divide and interpret the remainder | G4.OA.3 | Operations and Algebra | 4.OA.A.3 | site unit, calendar agrees |
 | g4-add-and-subtract-decimals-across-1 | Add and subtract decimals across 1 | none | (proposed) Fractions, Decimals and Percentages | 4.NBT.B.4, 5.NBT.B.7 | not on calendar, no site unit |
 | g4-add-decimals-with-different-numbers-of-decimal-places | Add decimals with different numbers of decimal places | none | (proposed) Fractions, Decimals and Percentages | 4.NBT.B.4, 5.NBT.B.7 | not on calendar, no site unit |
 | g4-add-decimals-with-the-same-number-of-decimal-places | Add decimals with the same number of decimal places | none | (proposed) Fractions, Decimals and Percentages | 4.NBT.B.4, 5.NBT.B.7 | not on calendar, no site unit |
@@ -957,7 +941,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g4-subtract-decimals-with-the-same-number-of-decimal-places | Subtract decimals with the same number of decimal places | none | (proposed) Fractions, Decimals and Percentages | 4.NBT.B.4, 5.NBT.B.7 | not on calendar, no site unit |
 | g4-use-known-facts-to-add-and-subtract-decimals-within-1 | Use known facts to add and subtract decimals within 1 | none | (proposed) Fractions, Decimals and Percentages | 4.NBT.B.4, 5.NBT.B.7 | not on calendar, no site unit |
 
-### G5 (98 steps)
+### G5 (89 steps)
 
 | Step (slug) | Title | Unit | Strand | CCSS | How |
 |---|---|---|---|---|---|
@@ -970,7 +954,7 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g5-convert-metric-measures | Convert metric measures | G5.MD.1 | Measurement | 5.MD.A.1, 4.MD.A.1 | site unit, calendar agrees |
 | g5-metric-measures | Metric measures | G5.MD.1 | Measurement | 5.MD.A.1 | site unit, calendar agrees |
 | g5-imperial-measures | Imperial measures | G5.MD.1 | Measurement | 5.MD.A.1 | site unit, calendar agrees |
-| g5-miles-and-kilometres | Miles and kilometres | G5.MD.1 | Measurement | 5.MD.A.1 | site unit, calendar agrees |
+| g5-miles-and-kilometres | Miles and kilometers | G5.MD.1 | Measurement | 5.MD.A.1 | site unit, calendar agrees |
 | g5-convert-customary-units-of-length-inches-feet-yards-miles | Convert customary units of length (inches, feet, yards, miles) | G5.MD.2 | Measurement | 5.MD.A.1 | site unit, calendar agrees |
 | g5-shapes-same-area | Shapes - same area | G5.MD.2 | Measurement | 3.MD.D.8 | site unit, calendar agrees |
 | g5-area-and-perimeter | Area and perimeter | G5.MD.2 | Measurement | 3.MD.D.8, 4.MD.A.3 | site unit, calendar agrees |
@@ -989,25 +973,21 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g5-compare-and-order-any-integers | Compare and order any integers | G5.NBT.1 | Counting and Place Value | 5.NBT.A.1, 4.NBT.A.2 | site unit, calendar agrees |
 | g5-number-line-to-10000000 | Number line to 10,000,000 | G5.NBT.1 | Counting and Place Value | 5.NBT.A.1 | site unit, calendar agrees |
 | g5-round-any-integer | Round any integer | G5.NBT.1 | Counting and Place Value | 4.NBT.A.3, 5.NBT.A.1 | site unit, calendar agrees |
-| g5-add-and-subtract-integers | Add and subtract integers | G5.NBT.2 | Multiplication, Division, Operations | 4.NBT.B.4 | site unit, calendar agrees |
-| g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number | Multiply up to a 4-digit number by a 2-digit number | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.5 | site unit, calendar agrees |
-| g5-short-division | Short division | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.6 | site unit, calendar agrees |
-| g5-solve-problems-with-multiplication | Solve problems with multiplication | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.5, 4.OA.A.3 | site unit, calendar agrees |
-| g5-division-using-factors | Division using factors | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.6, 3.OA.B.5 | site unit, calendar agrees |
-| g5-introduction-to-long-division | Introduction to long division | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.6 | site unit, calendar agrees |
-| g5-long-division-with-remainders | Long division with remainders | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.6 | site unit, calendar agrees |
-| g5-reason-from-known-facts | Reason from known facts | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.5, 3.OA.B.5 | site unit, calendar agrees |
-| g5-solve-problems-with-division | Solve problems with division | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.B.6, 4.OA.A.3 | site unit, calendar agrees |
-| g5-divide-by-10-100-and-1000 | Divide by 10, 100 and 1,000 | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.A.2, 5.NBT.B.7 | site unit, calendar agrees |
-| g5-multiply-by-10-100-and-1000 | Multiply by 10, 100 and 1,000 | G5.NBT.2 | Multiplication, Division, Operations | 5.NBT.A.2 | site unit, calendar agrees |
-| g5-common-factors | Common factors | G5.NBT.2 | Multiplication, Division, Operations | 4.OA.B.4, 6.NS.B.4 | site unit, calendar agrees |
-| g5-common-multiples | Common multiples | G5.NBT.2 | Multiplication, Division, Operations | 4.OA.B.4, 6.NS.B.4 | site unit, calendar agrees |
-| g5-mental-calculations-and-estimation | Mental calculations and estimation | G5.NBT.2 | Multiplication, Division, Operations | 5.OA.A.2, 4.NBT.A.3 | site unit, calendar agrees |
-| g5-order-of-operations | Order of operations | G5.NBT.2 | Multiplication, Division, Operations | 5.OA.A.1 | site unit, calendar agrees |
-| g5-primes-to-100 | Primes to 100 | G5.NBT.2 | Multiplication, Division, Operations | 4.OA.B.4 | site unit, calendar agrees |
-| g5-rules-of-divisibility | Rules of divisibility | G5.NBT.2 | Multiplication, Division, Operations | 4.OA.B.4 | site unit, calendar agrees |
-| g5-solve-multi-step-problems | Solve multi-step problems | G5.NBT.2 | Multiplication, Division, Operations | 4.OA.A.3 | site unit, calendar agrees |
-| g5-factors | Factors | G5.NBT.2 | Multiplication, Division, Operations | 4.OA.B.4 | site unit (not on calendar) |
+| g5-add-and-subtract-integers | Add and subtract integers | G5.NBT.2 | Multiplication and Division | 4.NBT.B.4 | site unit, calendar agrees |
+| g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number | Multiply up to a 4-digit number by a 2-digit number | G5.NBT.2 | Multiplication and Division | 5.NBT.B.5 | site unit, calendar agrees |
+| g5-short-division | Short division | G5.NBT.2 | Multiplication and Division | 5.NBT.B.6 | site unit, calendar agrees |
+| g5-solve-problems-with-multiplication | Solve problems with multiplication | G5.NBT.2 | Multiplication and Division | 5.NBT.B.5, 4.OA.A.3 | site unit, calendar agrees |
+| g5-division-using-factors | Division using factors | G5.NBT.2 | Multiplication and Division | 5.NBT.B.6, 3.OA.B.5 | site unit, calendar agrees |
+| g5-introduction-to-long-division | Introduction to long division | G5.NBT.2 | Multiplication and Division | 5.NBT.B.6 | site unit, calendar agrees |
+| g5-long-division-with-remainders | Long division with remainders | G5.NBT.2 | Multiplication and Division | 5.NBT.B.6 | site unit, calendar agrees |
+| g5-reason-from-known-facts | Reason from known facts | G5.NBT.2 | Multiplication and Division | 5.NBT.B.5, 3.OA.B.5 | site unit, calendar agrees |
+| g5-solve-problems-with-division | Solve problems with division | G5.NBT.2 | Multiplication and Division | 5.NBT.B.6, 4.OA.A.3 | site unit, calendar agrees |
+| g5-divide-by-10-100-and-1000 | Divide by 10, 100 and 1,000 | G5.NBT.2 | Multiplication and Division | 5.NBT.A.2, 5.NBT.B.7 | site unit, calendar agrees |
+| g5-multiply-by-10-100-and-1000 | Multiply by 10, 100 and 1,000 | G5.NBT.2 | Multiplication and Division | 5.NBT.A.2 | site unit, calendar agrees |
+| g5-mental-calculations-and-estimation | Mental calculations and estimation | G5.NBT.2 | Multiplication and Division | 5.OA.A.2, 4.NBT.A.3 | site unit, calendar agrees |
+| g5-primes-to-100 | Primes to 100 | G5.NBT.2 | Multiplication and Division | 4.OA.B.4 | site unit, calendar agrees |
+| g5-rules-of-divisibility | Rules of divisibility | G5.NBT.2 | Multiplication and Division | 4.OA.B.4 | site unit, calendar agrees |
+| g5-factors | Factors | G5.NBT.2 | Multiplication and Division | 4.OA.B.4 | site unit (not on calendar) |
 | g5-place-value-integers-and-decimals | Place value - integers and decimals | G5.NBT.3 | Fractions, Decimals and Percentages | 5.NBT.A.1, 5.NBT.A.3 | site unit, calendar agrees |
 | g5-place-value-within-1 | Place value within 1 | G5.NBT.3 | Fractions, Decimals and Percentages | 5.NBT.A.1, 5.NBT.A.3 | site unit, calendar agrees |
 | g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left | Compare digit values: a digit is worth 10 times the place to its right and 1/10 of the place to its left | G5.NBT.3 | Fractions, Decimals and Percentages | 5.NBT.A.1 | site unit, calendar agrees |
@@ -1041,24 +1021,19 @@ How: "site unit" = the site's own unit list (the Units tab on the site); "calend
 | g5-fraction-of-an-amount-find-the-whole | Fraction of an amount - find the whole | G5.NF.2 | Fractions, Decimals and Percentages | 5.NF.B.4 | site unit, calendar agrees |
 | g5-decimal-and-fraction-equivalents | Decimal and fraction equivalents | G5.NF.3 | Fractions, Decimals and Percentages | 5.NF.B.3, 4.NF.C.6 | site unit, calendar agrees |
 | g5-fractions-as-division | Fractions as division | G5.NF.3 | Fractions, Decimals and Percentages | 5.NF.B.3 | site unit, calendar agrees |
-| g5-equivalent-fractions-decimals-and-percentages | Equivalent fractions, decimals and percentages | G5.NF.3 | Fractions, Decimals and Percentages | 4.NF.C.6, 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-fractions-to-percentages | Fractions to percentages | G5.NF.3 | Fractions, Decimals and Percentages | 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-order-fractions-decimals-and-percentages | Order fractions, decimals and percentages | G5.NF.3 | Fractions, Decimals and Percentages | 4.NF.A.2, 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-percentage-of-an-amount-multi-step | Percentage of an amount – multi-step | G5.NF.3 | Fractions, Decimals and Percentages | 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-percentage-of-an-amount-one-step | Percentage of an amount – one step | G5.NF.3 | Fractions, Decimals and Percentages | 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-percentages-missing-values | Percentages - missing values | G5.NF.3 | Fractions, Decimals and Percentages | 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-understand-percentages | Understand percentages | G5.NF.3 | Fractions, Decimals and Percentages | 6.RP.A.3 | WRM block sibling (inferred; not on any pacing) |
-| g5-add-or-multiply | Add or multiply? | G5.OA.1 | Multiplication, Division, Operations | 5.NF.B.5, 4.OA.A.2 | site unit, calendar week outside its Sheet window |
-| g5-evaluate-expressions-with-parentheses-brackets-and-braces | Evaluate expressions with parentheses, brackets and braces | G5.OA.2 | Multiplication, Division, Operations | 5.OA.A.1 | site unit, calendar week outside its Sheet window |
-| g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words | Write and interpret numerical expressions (words to expressions, expressions to words) | G5.OA.2 | Multiplication, Division, Operations | 5.OA.A.2 | site unit, calendar week outside its Sheet window |
-| g5-1-step-function-machines | 1-step function machines | G5.OA.2 | Multiplication, Division, Operations | 5.OA.A.2 | site unit, calendar agrees |
-| g5-2-step-function-machines | 2-step function machines | G5.OA.2 | Multiplication, Division, Operations | 5.OA.A.2 | site unit, calendar agrees |
-| g5-form-ordered-pairs-from-corresponding-terms | Form ordered pairs from corresponding terms | G5.OA.2 | Multiplication, Division, Operations | 5.OA.B.3 | site unit, calendar week outside its Sheet window |
-| g5-generate-two-sequences-using-two-different-rules | Generate two sequences using two different rules | G5.OA.2 | Multiplication, Division, Operations | 5.OA.B.3 | site unit, calendar week outside its Sheet window |
-| g5-consolidation-of-arithmetic | Consolidation of arithmetic | G5.OA.3 | Multiplication, Division, Operations | 5.OA.A.1 | site unit, calendar agrees |
-| g5-end-of-year-investigation-projects | End-of-year investigation projects | G5.OA.3 | Multiplication, Division, Operations | 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5 | site unit, calendar agrees |
-| g5-problem-solving-across-strands | Problem solving across strands | G5.OA.3 | Multiplication, Division, Operations | 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6 | site unit, calendar agrees |
-| g5-reasoning-tasks | Reasoning tasks | G5.OA.3 | Multiplication, Division, Operations | 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4 | site unit, calendar agrees |
+| g5-add-or-multiply | Add or multiply? | G5.OA.1 | Operations and Algebra | 5.NF.B.5, 4.OA.A.2 | site unit, calendar agrees |
+| g5-evaluate-expressions-with-parentheses-brackets-and-braces | Evaluate expressions with parentheses, brackets and braces | G5.OA.2 | Operations and Algebra | 5.OA.A.1 | site unit, calendar agrees |
+| g5-order-of-operations | Order of operations | G5.OA.2 | Operations and Algebra | 5.OA.A.1 | site unit, calendar agrees |
+| g5-solve-multi-step-problems | Solve multi-step problems | G5.OA.2 | Operations and Algebra | 4.OA.A.3 | site unit, calendar agrees |
+| g5-1-step-function-machines | 1-step function machines | G5.OA.2 | Operations and Algebra | 5.OA.A.2 | site unit, calendar agrees |
+| g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words | Write and interpret numerical expressions (words to expressions, expressions to words) | G5.OA.2 | Operations and Algebra | 5.OA.A.2 | site unit, calendar agrees |
+| g5-2-step-function-machines | 2-step function machines | G5.OA.2 | Operations and Algebra | 5.OA.A.2 | site unit, calendar agrees |
+| g5-form-ordered-pairs-from-corresponding-terms | Form ordered pairs from corresponding terms | G5.OA.2 | Operations and Algebra | 5.OA.B.3 | site unit, calendar agrees |
+| g5-generate-two-sequences-using-two-different-rules | Generate two sequences using two different rules | G5.OA.2 | Operations and Algebra | 5.OA.B.3 | site unit, calendar agrees |
+| g5-consolidation-of-arithmetic | Consolidation of arithmetic | G5.OA.3 | Operations and Algebra | 5.OA.A.1 | site unit, calendar agrees |
+| g5-end-of-year-investigation-projects | End-of-year investigation projects | G5.OA.3 | Operations and Algebra | 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5 | site unit, calendar agrees |
+| g5-problem-solving-across-strands | Problem solving across strands | G5.OA.3 | Operations and Algebra | 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6 | site unit, calendar agrees |
+| g5-reasoning-tasks | Reasoning tasks | G5.OA.3 | Operations and Algebra | 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4 | site unit, calendar agrees |
 
 ## Leftovers
 
@@ -1068,7 +1043,7 @@ Each item needs a fix or an exception in `coverage_exceptions.json` with a reaso
 
 | Key | Item | Proposed exception reason | Approved |
 |---|---|---|---|
-| g2-doubling-and-halving | G2 Doubling and halving (WRM Year 2 · Spring Block 2 · Step 11); CCSS 2.OA.C.3, 3.OA.A.1, 3.OA.A.2 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Multiplication, Division, Operations (for the Intervention stream), or add it to a unit. | yes |
+| g2-doubling-and-halving | G2 Doubling and halving (WRM Year 2 · Spring Block 2 · Step 11); CCSS 2.OA.C.3, 3.OA.A.1, 3.OA.A.2 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Multiplication and Division (for the Intervention stream), or add it to a unit. | yes |
 | g3-compare-decimals | G3 Compare decimals (WRM Year 4 · Summer Block 1 · Step 5); CCSS 4.NF.C.7 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. | yes |
 | g3-divide-a-1-or-2-digit-number-by-100 | G3 Divide a 1- or 2-digit number by 100 (WRM Year 4 · Spring Block 4 · Step 10); CCSS 4.NF.C.6, 5.NBT.A.2 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. | yes |
 | g3-divide-a-1-digit-number-by-10 | G3 Divide a 1-digit number by 10 (WRM Year 4 · Spring Block 4 · Step 5); CCSS 4.NF.C.6, 5.NBT.A.2 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. | yes |
@@ -1097,24 +1072,4 @@ Each item needs a fix or an exception in `coverage_exceptions.json` with a reaso
 | g4-subtract-decimals-with-different-numbers-of-decimal-places | G4 Subtract decimals with different numbers of decimal places (WRM Year 5 · Summer Block 3 · Step 7); CCSS 4.NBT.B.4, 5.NBT.B.7 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. | yes |
 | g4-subtract-decimals-with-the-same-number-of-decimal-places | G4 Subtract decimals with the same number of decimal places (WRM Year 5 · Summer Block 3 · Step 5); CCSS 4.NBT.B.4, 5.NBT.B.7 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. | yes |
 | g4-use-known-facts-to-add-and-subtract-decimals-within-1 | G4 Use known facts to add and subtract decimals within 1 (WRM Year 5 · Summer Block 3 · Step 1); CCSS 4.NBT.B.4, 5.NBT.B.7 | On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. | yes |
-
-### step-off-grade (15)
-
-| Key | Item | Proposed exception reason | Approved |
-|---|---|---|---|
-| g4-common-factors (off-grade) | G4 Common factors: 6.NS.B.4 | Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. | yes |
-| g4-common-multiples (off-grade) | G4 Common multiples: 6.NS.B.4 | Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. | yes |
-| g4-equivalent-fractions-decimals-and-percentages (off-grade) | G4 Equivalent fractions, decimals and percentages: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g4-percentages-as-decimals (off-grade) | G4 Percentages as decimals: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g4-percentages-as-fractions (off-grade) | G4 Percentages as fractions: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g4-understand-percentages (off-grade) | G4 Understand percentages: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-common-factors (off-grade) | G5 Common factors: 6.NS.B.4 | Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. | yes |
-| g5-common-multiples (off-grade) | G5 Common multiples: 6.NS.B.4 | Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. | yes |
-| g5-equivalent-fractions-decimals-and-percentages (off-grade) | G5 Equivalent fractions, decimals and percentages: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-fractions-to-percentages (off-grade) | G5 Fractions to percentages: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-order-fractions-decimals-and-percentages (off-grade) | G5 Order fractions, decimals and percentages: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-percentage-of-an-amount-multi-step (off-grade) | G5 Percentage of an amount – multi-step: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-percentage-of-an-amount-one-step (off-grade) | G5 Percentage of an amount – one step: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-percentages-missing-values (off-grade) | G5 Percentages - missing values: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
-| g5-understand-percentages (off-grade) | G5 Understand percentages: 6.RP.A.3 | Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). | yes |
 

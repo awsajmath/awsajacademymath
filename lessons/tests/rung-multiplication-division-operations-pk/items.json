@@ -1,9 +1,9 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.multiplication-division-operations.PK",
- "name": "Multiplication, Division, Operations, PK4",
+ "name": "Multiplication and Division",
  "grade": "PK",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Multiplication and Division",
  "slug": "rung-multiplication-division-operations-pk",
  "ways": [
   "Student online",
@@ -56,7 +56,7 @@
       "K.CC.B.5 (readiness)",
       "K.CC.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "PK_Grouping",
@@ -75,25 +75,11 @@
       "K.OA.A.3"
      ],
      "tested": true
-    },
-    {
-     "id": "PK_Deepen_understanding",
-     "title": "Deepen understanding",
-     "week": "W39",
-     "codes": [],
-     "tested": true
-    },
-    {
-     "id": "PK_Patterns_and_relationships",
-     "title": "Patterns and relationships",
-     "week": "W39",
-     "codes": [],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -111,49 +97,19 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Rung pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Grouping as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Rung pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Even_and_odd_sharing as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung pre 5",
-      "rule": "ccss",
-      "msg": "K.CC.B.5: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung pre 5",
-      "rule": "ccss",
-      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+      "msg": "no number to change: Exit ticket 1 of PK_Grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Rung pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Deepen_understanding as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung pre 6",
-      "rule": "ccss",
-      "msg": "K.CC.B.5: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung pre 6",
-      "rule": "ccss",
-      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Patterns_and_relationships as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Even_and_odd_sharing as the lesson has it"
      },
      {
       "level": "WARN",
@@ -171,65 +127,29 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Rung post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Explore_grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Rung post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Even_and_odd_sharing as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung post 5",
-      "rule": "ccss",
-      "msg": "K.CC.B.5: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung post 5",
-      "rule": "ccss",
-      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
+      "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Rung post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung post 6",
-      "rule": "ccss",
-      "msg": "K.CC.B.5: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung post 6",
-      "rule": "ccss",
-      "msg": "K.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Patterns_and_relationships as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.multiplication-division-operations.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Explore grouping\" (PK_Explore_grouping, W33) has no item: the 8-minute test samples the lessons"
+      "msg": "no number to change: You Do 1 of PK_Even_and_odd_sharing as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-multiplication-division-operations-pk/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-pk/rung-pre-key.pdf",
      "pages": 3,
-     "minutes": 7,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_PK-rung-pre-1",
@@ -237,6 +157,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Compare the plates. Circle yes if it is fair.",
        "form_prompt": "Compare the plates. Circle yes if it is fair.",
        "form": "as on paper",
@@ -252,6 +174,8 @@
        "help": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Compare the plates. Circle yes if it is fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-1.png",
        "source_lesson": {
@@ -271,6 +195,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
        "form": "as on paper",
@@ -281,11 +207,13 @@
         "4 on each plate"
        ],
        "paper_answer": "4 on each plate",
-       "answer_full": "4 on each plate (8 altogether)",
+       "answer_full": "4 on each plate (8 in all)",
        "points": 1,
        "help": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 8 cookies between 2 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-2.png",
        "source_lesson": {
@@ -303,25 +231,67 @@
        "id": "RUNG_multiplication-division-operations_PK-rung-pre-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1"
+        "K.CC.B.5"
        ],
-       "prompt": "Put 3 raisins on each cookie. How many cookies get 3 raisins? Circle the number.",
-       "form_prompt": "Put 3 raisins on each cookie. How many cookies get 3 raisins? Type the number.",
-       "form": "as on paper",
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle.",
+       "form_prompt": "Put the 6 sheep 2 in a field. How many fields do you use? Circle. How many do you put? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
        "answer": "3",
        "accept": [
         "3"
        ],
-       "paper_answer": "3",
-       "answer_full": "3 (3 groups of 3; 1 cookie has none)",
+       "paper_answer": "3 fields",
+       "answer_full": "3 fields (3 groups of 2; 6 sheep in all); then 7 pencils, 3 in each pot: 2 pots, 1 left over",
        "points": 1,
-       "help": "Say: \"Put 3 raisins on each cookie. How many cookies get 3 raisins? Circle the number.\" The child draws 3 raisins on each cookie, then circles a number. Record what they show.",
-       "read_aloud": "Say: \"Put 3 raisins on each cookie. How many cookies get 3 raisins? Circle the number.\" The child draws 3 raisins on each cookie, then circles a number. Record what they show.",
+       "help": "Say: \"Put the 6 sheep 2 in a field. How many fields do you use? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Put the 6 sheep 2 in a field. How many fields do you use? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_grouping",
+        "title": "Explore grouping",
+        "url": "/lessons/pk-explore-grouping/",
+        "week": "W33",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Show 3 raisins on each cookie. How many cookies have 3 raisins?",
+       "form_prompt": "Show 3 raisins on each cookie. How many cookies have 3 raisins? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 cookies",
+       "answer_full": "3 cookies (3 groups of 3); 1 cookie has none",
+       "points": 1,
+       "help": "Say: \"Show 3 raisins on each cookie. How many cookies have 3 raisins?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show 3 raisins on each cookie. How many cookies have 3 raisins?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_Grouping",
         "title": "Grouping",
@@ -334,13 +304,15 @@
        "numbers_changed": {}
       },
       {
-       "id": "RUNG_multiplication-division-operations_PK-rung-pre-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_PK-rung-pre-5",
+       "n": 5,
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Draw the 4 counters on the 2 plates.",
-       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Show 8 counters in 2 groups. Circle odd or even.",
+       "form_prompt": "Show 8 counters in 2 groups. Circle odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -348,91 +320,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 counters on each plate",
-       "answer_full": "2 counters on each plate (4 is even)",
+       "paper_answer": "4 and 4: even",
+       "answer_full": "4 and 4: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)",
        "points": 1,
-       "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show 8 counters in 2 groups. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show 8 counters in 2 groups. Circle odd or even.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-5.png",
        "source_lesson": {
         "id": "PK_Even_and_odd_sharing",
         "title": "Even and odd sharing",
         "url": "/lessons/pk-even-and-odd-sharing/",
         "week": "W34",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.1"
-       ],
-       "prompt": "Count the marbles. Color 1 box for each marble.",
-       "form_prompt": "Count the marbles. Color 1 box for each marble.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”",
-       "answer_full": "6. “There are 6 altogether.” Then: “I would make the boat bigger because ...”",
-       "points": 1,
-       "help": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-5.png",
-       "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
-        "week": "W39",
         "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.1"
-       ],
-       "prompt": "How many red rods make the brown rod? Circle the number.",
-       "form_prompt": "How many red rods make the brown rod? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4 (4 red rods are as long as 1 brown rod)",
-       "points": 1,
-       "help": "Say: \"How many red rods make the brown rod? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "read_aloud": "Say: \"How many red rods make the brown rod? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-pre-6.png",
-       "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
-        "week": "W39",
-        "problem": "Exit ticket 1",
-        "helper": "_rods"
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -440,11 +344,11 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-multiplication-division-operations-pk/rung-post.pdf",
      "key": "rung-multiplication-division-operations-pk/rung-post-key.pdf",
      "pages": 2,
-     "minutes": 7,
+     "minutes": 6,
      "items": [
       {
        "id": "RUNG_multiplication-division-operations_PK-rung-post-1",
@@ -452,6 +356,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Circle the plates that are fair.",
        "form_prompt": "Circle the plates that are fair. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -467,6 +373,8 @@
        "help": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the plates that are fair.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-1.png",
        "source_lesson": {
@@ -486,6 +394,8 @@
        "ccss": [
         "K.CC.B.5"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
        "prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
        "form": "as on paper",
@@ -501,6 +411,8 @@
        "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-2.png",
        "source_lesson": {
@@ -518,8 +430,48 @@
        "id": "RUNG_multiplication-division-operations_PK-rung-post-3",
        "n": 3,
        "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Count the groups of 2. Circle the number.",
+       "form_prompt": "Count the groups of 2. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Explore_grouping",
+        "title": "Explore grouping",
+        "url": "/lessons/pk-explore-grouping/",
+        "week": "W33",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-4",
+       "n": 4,
+       "ccss": [
         "K.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Draw 2 raisins on each cookie.",
        "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -535,8 +487,10 @@
        "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Grouping",
         "title": "Grouping",
@@ -549,105 +503,39 @@
        "numbers_changed": {}
       },
       {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-4",
-       "n": 4,
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-5",
+       "n": 5,
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Count all the counters. Circle even or odd.",
-       "form_prompt": "Count all the counters. Are they even or odd? Type even or odd.",
-       "form": "as on paper",
-       "kind": "text",
+       "review": false,
+       "ccss_label": "K.OA.A.3",
+       "prompt": "Draw the 4 counters on the 2 plates.",
+       "form_prompt": "Draw the 4 counters on the 2 plates. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "even",
+       "answer": "1",
        "accept": [
-        "even"
+        "1"
        ],
-       "paper_answer": "even",
-       "answer_full": "even (6: 3 and 3, none left over)",
+       "paper_answer": "2 counters on each plate",
+       "answer_full": "2 counters on each plate (4 is even)",
        "points": 1,
-       "help": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
-       "read_aloud": "Say: \"Count all the counters. Circle even or odd.\" Point to the picture. The child circles a card. Record what they show.",
+       "help": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the 4 counters on the 2 plates.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-5.png",
        "source_lesson": {
         "id": "PK_Even_and_odd_sharing",
         "title": "Even and odd sharing",
         "url": "/lessons/pk-even-and-odd-sharing/",
         "week": "W34",
-        "problem": "You Do 2",
+        "problem": "You Do 1",
         "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.1"
-       ],
-       "prompt": "Count the marbles. Circle the number.",
-       "form_prompt": "Count the marbles. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-5.png",
-       "source_lesson": {
-        "id": "PK_Deepen_understanding",
-        "title": "Deepen understanding",
-        "url": "/lessons/pk-deepen-understanding/",
-        "week": "W39",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.CC.B.5",
-        "K.OA.A.1"
-       ],
-       "prompt": "Count the small rods. Circle the number.",
-       "form_prompt": "Count the small rods. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"Count the small rods. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the small rods. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/paper/RUNG_multiplication-division-operations_PK-rung-post-6.png",
-       "source_lesson": {
-        "id": "PK_Patterns_and_relationships",
-        "title": "Patterns and relationships",
-        "url": "/lessons/pk-patterns-and-relationships/",
-        "week": "W39",
-        "problem": "You Do 1",
-        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -709,26 +597,6 @@
    "connection": true,
    "lessons": [
     "PK_Even_and_odd_sharing"
-   ]
-  },
-  {
-   "step": "pk-deepen-understanding",
-   "title": "Deepen understanding",
-   "ccss": "",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Deepen_understanding"
-   ]
-  },
-  {
-   "step": "pk-patterns-and-relationships",
-   "title": "Patterns and relationships",
-   "ccss": "",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Patterns_and_relationships"
    ]
   }
  ],

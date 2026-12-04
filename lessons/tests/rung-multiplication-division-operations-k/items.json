@@ -1,9 +1,9 @@
 {
- "about": "Intervention pathway rung test items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.multiplication-division-operations.K",
- "name": "Multiplication, Division, Operations, Kindergarten",
+ "name": "Multiplication and Division",
  "grade": "K",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Multiplication and Division",
  "slug": "rung-multiplication-division-operations-k",
  "ways": [
   "Student online",
@@ -83,7 +83,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "rung-multiplication-division-operations-k/rung-pre.pdf",
      "key": "rung-multiplication-division-operations-k/rung-pre-key.pdf",
      "pages": 2,
@@ -208,7 +208,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "rung-multiplication-division-operations-k/rung-post.pdf",
      "key": "rung-multiplication-division-operations-k/rung-post-key.pdf",
      "pages": 2,

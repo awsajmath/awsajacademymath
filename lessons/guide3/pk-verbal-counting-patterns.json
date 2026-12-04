@@ -1,8 +1,8 @@
 {"slug": "pk-verbal-counting-patterns",
  "slides": [
   {"n": 1, "say": "Today we say what comes after 19 and 29.", "ask": "What comes after 29?", "look_for": {"right": "30 comes after 29.", "mistake": "Says twenty-ten after 29."}},
-  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty jug · 4: 16", "mistake": "Counts the empty boxes and says 10."}},
-  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which jug is empty?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty jug · 4: 16", "mistake": "Circles 61 for 16: swaps the digits."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many counters are there?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty jug · 4: 16", "mistake": "Counts a counter twice and says 7."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which jug is empty?", "look_for": {"right": "1: 6 · 2: the dark sky · 3: the empty jug · 4: 16", "mistake": "Circles 6 for the cubes: counts only the blue ones."}},
   {"n": 4, "say": "Show me what you know.", "ask": "What comes after 20?", "look_for": {"right": "A: 21 · B: 10 (on the right)", "mistake": "Circles 30 after 20."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What comes after 9?", "look_for": {"right": "A: 21 · B: 10 (on the right)", "mistake": "Circles 8: goes back one."}},
   {"n": 6, "say": "After 19 comes 20; after 29 comes 30.", "ask": "What is a pattern?", "look_for": {"right": "It happens again: 1, 2, 3 then 21, 22, 23.", "mistake": "Says twenty-ten after 29."}},
@@ -14,9 +14,9 @@
   {"n": 12, "say": "Point and say 1, 2, 3, then 21, 22, 23.", "ask": "What do you notice?", "look_for": {"right": "The same pattern again: 21, 22, 23 sound like 1, 2, 3.", "mistake": "Hears no pattern and says new number names."}},
   {"n": 13, "say": "Count back from 32.", "ask": "What comes before 30?", "look_for": {"right": "32, 31, 30, 29, 28, 27, 26", "mistake": "Says 20 before 30: jumps back a ten."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "What comes after 39?", "look_for": {"right": "1: 40 · 2: 30 · 3: 31", "mistake": "Says thirty-ten after 39."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "What comes after 30?", "look_for": {"right": "1: 40 · 2: 30 · 3: 31", "mistake": "Circles 40 after 30."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "What comes after 30?", "look_for": {"right": "1: 40 · 2: 30 · 3: 31", "mistake": "Circles 13 after 30: swaps the digits of 31."}},
   {"n": 16, "say": "Say what comes after 19 and after 29.", "ask": "What comes after 29?", "look_for": {"right": "20 and 30.", "mistake": "Says twenty-ten after 29."}},
   {"n": 17, "say": "Step back 1.", "ask": "What comes before 20?", "look_for": {"right": "19 (on the right).", "mistake": "Circles 21: goes forward, not back."}},
   {"n": 18, "say": "Count along the row to the gap.", "ask": "What is the missing number?", "look_for": {"right": "23 (on the right).", "mistake": "Circles 32: swaps the digits."}},
-  {"n": 19, "say": "Listen: 4 and 24 end the same.", "ask": "What comes after 23?", "look_for": {"right": "24: like 1, 2, 3, 4.", "mistake": "Circles 4: drops the twenty."}}
+  {"n": 19, "say": "Look at 1, 2, 3, 4 and 21, 22, 23.", "ask": "What comes after 23?", "look_for": {"right": "24: like 1, 2, 3, 4.", "mistake": "Circles 4: drops the twenty."}}
  ]}

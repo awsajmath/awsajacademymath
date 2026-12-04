@@ -1,0 +1,450 @@
+<!doctype html><html><head><meta charset="utf-8"><style>/*bodyclass:fillg g4*/.bar.sec-warmup { background:#D9731A; color:#fff; border:2px solid #D9731A; }
+.bar.sec-check { background:#6A4C93; color:#fff; border:2px solid #6A4C93; }
+.bar.sec-learn { background:#1E8C80; color:#fff; border:2px solid #1E8C80; }
+.bar.sec-ido { background:#1F5FA8; color:#fff; border:2px solid #1F5FA8; }
+.bar.sec-wedo { background:#2E7D32; color:#fff; border:2px solid #2E7D32; }
+.bar.sec-youdo { background:#C0392B; color:#fff; border:2px solid #C0392B; }
+.bar.sec-exit { background:#444444; color:#fff; border:2px solid #444444; }
+
+@font-face { font-family: Andika; src: url('../../player/fonts/andika-latin-400-normal.woff'); font-weight: 400; }
+@font-face { font-family: Andika; src: url('../../player/fonts/andika-latin-700-normal.woff'); font-weight: 700; }
+@font-face { font-family: Lexend; src: url('../../player/fonts/lexend-latin-400-normal.woff'); font-weight: 400; }
+@font-face { font-family: Lexend; src: url('../../player/fonts/lexend-latin-700-normal.woff'); font-weight: 700; }
+
+* { box-sizing: border-box; }
+body { font-family: Andika, 'DejaVu Sans', sans-serif; font-size: 12.5pt; color: #111; margin: 0; }
+.foot { string-set: foot content(); height: 0; overflow: hidden; font-size: 1pt; color: white; }
+.runhead { position: running(head); }
+.p1 { page-break-after: always; }
+.keep { page-break-inside: avoid; }
+.hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.hdr span { display: inline-block; border-bottom: 1px solid #111; }
+.title { font-family: Lexend, sans-serif; font-weight: 700; font-size: 16pt; text-align: center;
+  border-bottom: 2px solid #111; padding: 0.5mm 0 1mm; margin-bottom: 2mm; }
+.title small { font-family: Andika; font-weight: 400; font-size: 9.5pt; color: #555; display: block; }
+.ican { background: #e8f0fa; border: 2px solid #1f4e8c; border-radius: 0; padding: 1.5mm 3mm;
+  font-weight: 700; font-size: 13pt; margin-bottom: 1mm; }
+.bar { background: #1f4e8c; color: #fff; border: 2px solid #1f4e8c; border-radius: 0;
+  font-family: Lexend, sans-serif; font-weight: 700; font-size: 12pt; padding: 1mm 3mm; margin: 2.5mm 0 1.5mm; }
+.bar .hint { font-family: Andika; font-weight: 400; font-size: 10pt; margin-left: 3mm; }
+table.warm { width: 100%; border-collapse: collapse; }
+table.warm th { font-family: Lexend; font-size: 10.5pt; text-align: left; padding: 1mm 2mm; color: #1f4e8c; }
+table.warm td { border: 1px solid #1f4e8c; padding: 1.5mm 2.5mm; vertical-align: top; width: 47%; }
+table.warm td { width: 50%; height: 31mm; }
+table.warm .big { font-size: 21pt; }
+table.warm .box { width: 15mm; height: 12mm; }
+.dtag { float: right; font-size: 8pt; color: #777; }
+table.warm td.dom { width: 6%; border: 0; font-size: 8pt; color: #666; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; padding: 0; }
+.grid { display: block; }
+table.gt { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 2.2mm; margin: -2.2mm 0 0; }
+table.gt tr { page-break-inside: avoid; }
+table.gt td.gc { vertical-align: top; padding: 0; }
+table.gt td.gap { width: 2.5mm; }
+table.wide { width: 100%; } table.wide td { vertical-align: middle; }
+.cell { border: 1px solid #1f4e8c; border-radius: 0; padding: 2.5mm 3mm; height: 100%; }
+.cell.youdo { min-height: 50mm; }
+.cell.youdo.full { min-height: 0; }
+.frame .box { width: 12mm; }
+.cell.ex { min-height: 62mm; }
+.grid .cell:nth-child(2n) { margin-right: 0; }
+.cell.full { width: 100%; }
+.grid .cell.third:nth-child(2n) { margin-right: 2%; }
+.grid .cell.third:nth-child(3n) { margin-right: 0; }
+.num { display: inline-block; background: #1f4e8c; color: #fff; border-radius: 50%; width: 6mm; height: 6mm;
+  text-align: center; font-weight: 700; font-size: 10pt; line-height: 6mm; margin-right: 1.5mm; }
+.stars { color: #1f4e8c; font-size: 10pt; margin-right: 1mm; font-family: 'DejaVu Sans'; }
+.prompt { font-weight: 700; }
+.vis { text-align: center; margin: 1mm 0; }
+table.warm .vis svg { max-height: 15mm; width: auto; }
+.cell.third { min-height: 50mm; }
+.cell.third .vis svg { max-height: 26mm; }
+.cell.third .big { font-size: 20pt; }
+.vis img { max-width: 100%; max-height: 25mm; }
+.vis svg { max-width: 100%; max-height: 26mm; width: auto; height: auto; }
+.cell.full .vis svg { max-height: 30mm; }
+.cell.youdo .vis svg { max-height: 22mm; }
+.cell.youdo .vis img { max-height: 25mm; }
+.big { font-size: 18pt; text-align: center; margin: 1mm 0; letter-spacing: 0.5px; }
+.bigline { font-size: 17pt; text-align: center; margin: 2mm 0; word-spacing: 6mm; }
+.box { display: inline-block; width: 15mm; height: 12mm; border: 1px solid #111; vertical-align: middle; margin: 0 1mm; background: #fff; }
+.box.sm { width: 13mm; height: 11mm; }
+.frame { margin: 1mm 0; line-height: 13mm; }
+.wline { border-bottom: 1px solid #111; height: 12mm; }
+.choices { text-align: center; margin: 2mm 0; }
+.ch { display: inline-block; font-size: 20pt; padding: 0.5mm 3mm; margin: 0 1.2mm; }
+.pick { display: inline-block; border: 1px solid #111; border-radius: 6px; padding: 1.5mm 6mm; font-size: 14pt; margin-right: 4mm; font-weight: 700; }
+.drawbox { border: 1px dashed #777; height: 44mm; margin-top: 2mm; }
+.match { display: grid; grid-template-columns: 1fr 1fr; align-items: center; justify-items: center; row-gap: 2mm; }
+.match .mt { font-size: 18pt; font-weight: 700; border: 1px solid #111; padding: 0 4mm; }
+.remember { border-left: 8px solid #1E8C80 !important; border: 1px solid #1f4e8c; border-radius: 0; padding: 2mm 3mm; display: flex; gap: 4mm; align-items: center; }
+.remember { border-left: 8px solid #1E8C80; }
+.remember .words { flex: 1; }
+.chip { display: inline-block; border: 1px solid #111; border-radius: 4px; padding: 0.3mm 2mm; margin: 0 1mm 1mm 0; font-size: 10.5pt; }
+.chip b { font-weight: 700; }
+.rule { font-weight: 700; margin-top: 1mm; }
+.stem { font-size: 11pt; margin-top: 1mm; }
+.support { font-size: 11pt; margin: 1mm 0 3mm; display: flex; align-items: center; gap: 4mm; page-break-inside: avoid; }
+.support.side { float: right; width: 52mm; display: block; text-align: center; border: 1px dashed #777; padding: 2mm; margin: 0 0 2mm 3mm; font-size: 9.5pt; }
+.cut { border-top: 2px dashed #777; text-align: center; font-size: 9pt; color: #777; margin: 5mm 0; }
+.selfcheck { margin-top: 3mm; font-size: 12pt; }
+.selfcheck span { display: inline-block; margin-right: 8mm; }
+.selfcheck i { display: inline-block; width: 6mm; height: 6mm; border: 1px solid #111; vertical-align: middle; margin-right: 2mm; }
+.wrapside .grid .cell { width: 100%; }
+
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; background: #fff; }
+#pool { position: absolute; left: -9999px; top: 0; width: 188mm; }
+.page { width: 210mm; height: 296.5mm; padding: 9mm 11mm 7mm; box-sizing: border-box; display: flex; flex-direction: column;
+  page-break-after: always; break-after: page; overflow: hidden; position: relative; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.phead { flex: none; }
+.phead .hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
+.phead .hdr span { display: inline-block; border-bottom: 1px solid #111; }
+.pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
+.pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
+.blk { flex: none; }
+.fill .blk.grow { flex: 1 1 auto; }
+.blk.grow { display: flex; flex-direction: column; min-height: 0; }
+.row { display: flex; gap: 3mm; flex: 1 1 auto; min-height: 0; margin-top: 2.2mm; }
+.row > .cell { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; height: auto; }
+.cell .vis { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-height: 26mm; margin: 1mm 0; }
+:root { --pic: 26mm; --wpic: 14mm; }
+div[data-level="1"] { --pic: 21mm; --wpic: 12mm; } div[data-level="2"] { --pic: 17mm; --wpic: 11mm; }
+.cell .vis > img, .cell .vis > svg { max-width: 100% !important; max-height: var(--pic) !important; width: auto; height: auto; }
+.warmrow .cell .vis > img, .warmrow .cell .vis > svg, .checkrow .cell .vis > svg, .checkrow .cell .vis > img { max-height: var(--wpic) !important; }
+
+.cell.full .wide { flex: 1 1 auto; }
+.cell .frame, .cell .wline, .cell .choices, .cell .drawbox { flex: none; }
+.cell .drawbox { flex: 1 1 auto; min-height: 40mm; }
+.cell .gapfill { flex: 1 1 auto; min-height: 6mm; }
+.warmrow .cell { min-height: 19mm; display: block; } .checkrow .cell { display: block; }
+.qh { flex: none; line-height: 1.35; }
+.pw { flex: 1 1 auto; display: flex; gap: 4mm; align-items: stretch; min-height: 0; }
+.pw > .vis { flex: 1.3 1 0; margin: 0; } .pw > .pwork { flex: 1 1 0; display: flex; flex-direction: column; justify-content: center; }
+.support .hsq svg, .support > svg { max-height: none; }
+.support svg[data-hs] { height: 52mm; width: auto; max-width: 70%; }
+div[data-level="2"] .support svg[data-hs] { height: 46mm; }
+.support svg:not([data-hs]) { max-width: 100%; height: auto; }
+.row > .cell.youdo { min-height: 34mm; } div[data-level="1"] .row > .cell.youdo { min-height: 26mm; } div[data-level="2"] .row > .cell.youdo { min-height: 0; }
+.row > .cell.ex { min-height: 0; }
+.warmrow .cell .vis { min-height: var(--wpic); } .checkrow .cell .vis { min-height: var(--wpic) !important; }
+.warmrow .big { font-size: 21pt; }
+.whead { display: flex; gap: 3mm; margin-top: 1mm; } .whead div { flex: 1; font: 700 10.5pt Lexend, sans-serif; color: #1f4e8c; padding: 0 1mm; }
+.checkrow .cell { min-height: 32mm; }
+.checkrow .cell .vis { height: 24mm; } div[data-level="2"] .checkrow .cell .vis { height: 20mm; }
+.choices .ch { border: 1px solid #9aa3ad; border-radius: 3mm; padding: 0.3mm 4mm; margin: 0 2mm; }
+.frame.hto { white-space: nowrap; font-size: 12.5pt; }
+/* pictures students write into (part-whole models) get more room */
+.cell .vis:has(svg[data-write]) { min-height: 36mm !important; } div[data-level="2"] .cell .vis:has(svg[data-write]) { min-height: 30mm !important; }
+
+.exitblk .row .cell { min-height: 50mm; }
+div[data-level="1"] .cell .vis { min-height: 21mm; }
+div[data-level="1"] .exitblk .row .cell { min-height: 42mm; } div[data-level="1"] .cell .drawbox { min-height: 32mm; }
+div[data-level="1"] .support { margin: 0.5mm 0 1mm; }
+div[data-level="2"] .cell .vis { min-height: 17mm; }
+div[data-level="2"] .exitblk .row .cell { min-height: 36mm; } div[data-level="2"] .cell .drawbox { min-height: 26mm; }
+/* Teacher: the exit ticket is half a page (the other half is You Do practice), so its boxes keep their own size
+   and never stretch toward a full page */
+.exitblk .row .cell, div[data-level="1"] .exitblk .row .cell, div[data-level="2"] .exitblk .row .cell { min-height: 0; }
+.exitblk .cut, div[data-level="1"] .exitblk .cut, div[data-level="2"] .exitblk .cut { margin: 0.5mm 0 1mm; }
+.exitblk .bar.sec-exit { margin-top: 0.5mm; }
+div[data-level="2"] .row { margin-top: 1.6mm; } div[data-level="2"] .bar { margin-top: 2mm; }
+
+div[data-level="1"] .cut, div[data-level="2"] .cut { margin: 2mm 0; }
+div[data-level="1"] .wline { height: 11mm; } div[data-level="1"] .frame { line-height: 12mm; } div[data-level="1"] .gapfill { min-height: 3mm; }
+div[data-level="2"] .wline { height: 10mm; } div[data-level="2"] .frame { line-height: 11mm; } div[data-level="2"] .gapfill { min-height: 1mm; }
+div[data-level="2"] .selfcheck { margin-top: 1.5mm; } div[data-level="2"] .cell { padding: 2mm 2.5mm; }
+.remember { margin-top: 1mm; }
+/* multi-digit adding and subtracting: square grid paper so digits line up in columns (spec: lessons/README.md).
+   5 squares high (carry/exchange, first number, second number with its sign, answer, spare row for crossing out);
+   digits + 2 squares wide (the sign, and a column for an answer that grows). 4 squares high only when a sheet is tight. */
+.gridpad { --sq: 6mm; flex: 0 0 auto; align-self: center; height: calc(var(--gr, 5) * var(--sq) + 0.6mm); width: calc(var(--gc) * var(--sq) + 0.6mm); margin: 1.5mm auto 0.5mm; border: 1px solid #9fb6cf; box-sizing: border-box;
+  background-color: #fff; background-image: linear-gradient(#c5d5e6 0.3mm, transparent 0.3mm), linear-gradient(90deg, #c5d5e6 0.3mm, transparent 0.3mm);
+  background-size: var(--sq) var(--sq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.hasgrid { display: flex; flex-direction: column; }
+.warmrow .cell.hasgrid, .checkrow .cell.hasgrid { display: block; }
+div[data-level="1"] .gridpad, div[data-level="2"] .gridpad, .gwrap .gridpad { height: calc(var(--grs, 4) * var(--sq) + 0.6mm); }
+/* page 1 too tall: t1 then t2 tighten page 1 only */
+.p1.t1 .gwrap .gridpad { --sq: 5mm; } .p1.t1 .warmrow .big { font-size: 17pt; } .p1.t1 .warmrow .cell { padding-top: 1.5mm; padding-bottom: 1.5mm; }
+.p1.t2 .warmrow .big { font-size: 15pt; } .p1.t2 .checkrow .cell { min-height: 26mm; } .p1.t2 .checkrow .cell .vis { height: 19mm; }
+.p1.t2 { --wpic: 10mm; } .p1.t2 .bar { margin-top: 1.5mm; }
+.p1.t3 .warmrow .cell { min-height: 15mm; } .p1.t3 .checkrow .cell { min-height: 22mm; } .p1.t3 .checkrow .cell .vis { height: 16mm; } .p1.t3 .ican { margin-bottom: 0; }
+.gwrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1mm 3mm; }
+.gwrap > p { margin: 0; } .gwrap .gridpad { margin: 0.5mm 0; }
+div[data-level="1"] .hasgrid .big, div[data-level="2"] .hasgrid .big { font-size: 17pt; margin: 0.5mm 0; }
+.bar { margin: 3mm 0 0; }
+.p1 .bar:first-of-type { margin-top: 2mm; }
+
+body { --bw: 16mm; --bh: 12.5mm; --fl: 13.5mm; --wl: 12.5mm; --sqg: 8mm; --db: 42mm; --fs: 1; --pic: 34mm; --wpic: 18mm; --k: 1; }
+body.g3 { --bw: 26mm; --bh: 12.5mm; --fl: 16mm; --wl: 15mm; --sqg: 9mm; --db: 50mm; --fs: 1.12; --pic: 32mm; --wpic: 18mm; }
+body.g2 { --bw: 26mm; --bh: 13.5mm; --fl: 17mm; --wl: 16mm; --sqg: 9.5mm; --db: 55mm; --fs: 1.2; --pic: 36mm; --wpic: 20mm; }
+body.g1 { --bw: 26mm; --bh: 15mm; --fl: 19mm; --wl: 18mm; --sqg: 10mm; --db: 60mm; --fs: 1.3; --pic: 40mm; --wpic: 22mm; }
+body.gk { --bw: 24mm; --bh: 17mm; --fl: 21mm; --wl: 20mm; --sqg: 10.5mm; --db: 68mm; --fs: 1.4; --pic: 44mm; --wpic: 24mm; }
+body.gpk { --bw: 24mm; --bh: 19mm; --fl: 23mm; --wl: 22mm; --sqg: 11mm; --db: 75mm; --fs: 1.5; --pic: 48mm; --wpic: 26mm; }
+body.g4 div[data-level="1"], body.g5 div[data-level="1"] { --pic: 30mm; --wpic: 16mm; } body.g4 div[data-level="2"], body.g5 div[data-level="2"] { --pic: 26mm; --wpic: 14mm; }
+body.g3 div[data-level] { --pic: 32mm; --wpic: 18mm; } body.g2 div[data-level] { --pic: 36mm; --wpic: 20mm; } body.g1 div[data-level] { --pic: 40mm; --wpic: 22mm; }
+body.gk div[data-level] { --pic: 44mm; --wpic: 24mm; } body.gpk div[data-level] { --pic: 48mm; --wpic: 26mm; }
+/* plan pages with pictures at a small natural size; they grow into the room left on each page afterwards (never adding pages) */
+body.gk div[data-level="1"], body.gk div[data-level="1"] { --pic: 34mm; } body.gk div[data-level="2"], body.gk div[data-level="2"] { --pic: 26mm; --wpic: 18mm; }
+body.g1 div[data-level="1"], body.g1 div[data-level="1"] { --pic: 32mm; } body.g1 div[data-level="2"], body.g1 div[data-level="2"] { --pic: 25mm; --wpic: 17mm; }
+body.g2 div[data-level="1"], body.g2 div[data-level="1"] { --pic: 30mm; } body.g2 div[data-level="2"], body.g2 div[data-level="2"] { --pic: 24mm; --wpic: 16mm; }
+body.g3 div[data-level="1"], body.g3 div[data-level="1"] { --pic: 28mm; } body.g3 div[data-level="2"], body.g3 div[data-level="2"] { --pic: 23mm; --wpic: 15mm; }
+.p1.t1 { --k: .92; } .p1.t2 { --k: .84; } .p1.t3 { --k: .76; } .p1.t4 { --k: .66; } .p1.t5 { --k: .58; } .p1.t5 .warmrow.w4 .cell:not(.calcA) { min-height: 0 !important; } .p1.t5 .checkrow .cell:not(.calcA) { min-height: 0 !important; }
+.box { width: calc(var(--bw) * var(--k)); height: calc(var(--bh) * var(--k)); }
+.box.sm { width: calc(var(--bw) * var(--k) - 2mm); height: calc(var(--bh) * var(--k) - 1mm); }
+.frame .box { width: calc(var(--bw) * var(--k) - 3mm); }
+.frame { line-height: calc(var(--fl) * var(--k)); }
+.wline { height: calc(var(--wl) * var(--k)); }
+.cell .drawbox { min-height: calc(var(--db) * var(--k)); }
+.gridpad { --sq: calc(var(--sqx, var(--sqg)) * var(--k)); }
+.p1.t1 .gwrap .gridpad { --sq: calc(var(--sqx, var(--sqg)) * var(--k) - 1mm); }
+.cell { font-size: calc(12.5pt * var(--fs) * var(--k)); }
+.cell .big, .cell.third .big { font-size: calc(18pt * var(--fs) * var(--k)); }
+.warmrow .big, .p1.t1 .warmrow .big, .p1.t2 .warmrow .big { font-size: calc(21pt * var(--fs) * var(--k)); }
+.cell .bigline { font-size: calc(17pt * var(--fs) * var(--k)); }
+.ch, .choices .ch, .p1.t2 .choices .ch, .p1.t3 .choices .ch { font-size: calc(20pt * var(--fs) * var(--k)); }
+.p1.t3 .checkrow .big { font-size: calc(15pt * var(--fs)); }
+/* fill the box (lessons/README.md): numbers, answer boxes, sentence frames, word chips and the hundred square
+   grow into the space they sit in */
+body.fillg .warmrow .big, body.fillg .checkrow .big { font-size: calc(26pt * var(--fs) * var(--k)); line-height: 1.25; margin: 1mm 0; }
+body.fillg .p1.t2 .warmrow .big, body.fillg .p1.t2 .checkrow .big { font-size: calc(23pt * var(--fs) * var(--k)); }
+body.fillg .p1.t3 .warmrow .big, body.fillg .p1.t3 .checkrow .big { font-size: calc(20pt * var(--fs) * var(--k)); }
+body.fillg .cell .big { font-size: calc(22pt * var(--fs) * var(--k)); }
+body.fillg .big .box, body.fillg .big .box.sm { width: 1.8em; height: 1.3em; vertical-align: middle; }
+body.fillg .cell > .frame { font-size: 1.2em; line-height: calc(var(--fl) * 1.25 * var(--k)); margin-top: auto; margin-bottom: auto; }
+body.fillg .cell > .frame .box { width: calc(var(--bw) * 1.3 * var(--k)); height: calc(var(--bh) * 1.25 * var(--k)); vertical-align: middle; }
+body.fillg .cell:has(> .frame) > .gapfill { flex-grow: 0; min-height: 1.5mm; }
+.checkrow .cell.wide2 { flex: 2 1 0; }
+body.fillg .remember .words { display: flex; flex-wrap: wrap; gap: 1.5mm; }
+body.fillg .chip { flex: 1 1 auto; margin: 0; text-align: center; font-size: calc(11.5pt * var(--fs)); padding: 1mm 3mm; }
+body.fillg .rule { flex: 1 1 100%; font-size: calc(13pt * var(--fs)); margin-top: 1mm; }
+body.fillg .stem { flex: 1 1 100%; font-size: calc(12pt * var(--fs)); }
+body.fillg .support > div { flex: 1 1 0; width: auto !important; font-size: calc(12.5pt * var(--fs)); }
+body.fillg .support svg[data-hs] { height: 82mm; max-width: 62%; }
+body.fillg div[data-level="2"] .support svg[data-hs], div[data-level="2"] .support svg[data-hs] { height: 56mm; } body.fillg div[data-level="1"] .support svg[data-hs], div[data-level="1"] .support svg[data-hs] { height: 68mm; }
+/* answer lines (lessons/README.md "Design rules"): centered; a problem and its boxes stay on one line; numbers about
+   the size of the boxes; boxes taller than before and as wide as the answer needs (sizes set per line by _answers) */
+body.fillg p.ans { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 0.8em; row-gap: 0.3em;
+  line-height: 1.4; margin: 1.5mm 0; text-align: center; }
+/* a wrapping flex row inside a column-flex cell: without a definite width WeasyPrint sizes its height as if every
+   item wrapped onto its own line (the row then reserves 2x the height and starves the picture above it) */
+body.fillg p.ans { min-width: 100%; box-sizing: border-box; }
+/* but not in a .pwork column beside a picture (a flex: 1 1 0 item): there WeasyPrint resolves the 100% against half
+   the row (89 mm in a 77 mm column), so the frame stuck out of the cell and its lines sat off center */
+body.fillg .pwork > p.ans { min-width: 0; }
+/* a wrapped number sentence's last line in a warm-up box (fixed height): its glyph box (Andika's tall descent) hangs below the line; hold it in the unit */
+body.fillg .warmrow p.ans .u.wd.ns { padding-bottom: 0.1em; }
+body.fillg p.ans .u { white-space: nowrap; } body.fillg p.ans.tight { column-gap: 0.5em; } body.fillg p.ans.tight .u:not(.wd) { word-spacing: -0.12em; } body.fillg p.ans .u.wd { white-space: normal; max-width: 100%; } body.fillg p.ans .nw { white-space: nowrap; }
+body.fillg p.ans .box, body.fillg p.ans .box.sm { height: 1.35em; margin: 0 0.1em; vertical-align: middle; }
+body.fillg .cell > p.frame:not(.ans), body.fillg .cell > p.big:not(.ans), body.fillg .choices { text-align: center; }
+body.fillg .cell .vis { text-align: center; }
+body.fillg .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin-left: 0.5mm; margin-right: 0.5mm; }
+.nline { position: relative; height: 13mm; margin: 1mm 3mm 2mm; border-bottom: 1px solid #333; }
+.nline i { position: absolute; bottom: -2.2mm; width: 0; height: 4mm; border-left: 1px solid #333; } .nline i + i { right: 0; }
+.nline i:first-child { left: 0; }
+.cell .vis > svg[data-write] { max-height: calc(var(--pic) * 1.25 * var(--k)) !important; }
+.cell .vis:has(svg[data-write]) { min-height: calc(var(--pic) * 1.4 * var(--k)) !important; }
+.cell .vis { min-height: calc(var(--pic) * var(--k)); }
+body.g4 div[data-level="1"] .wline, body.g5 div[data-level="1"] .wline { height: calc(var(--wl) - 1mm); }
+body.g4 div[data-level="2"] .wline, body.g5 div[data-level="2"] .wline { height: calc(var(--wl) - 2mm); }
+body.g4 div[data-level="1"] .frame, body.g5 div[data-level="1"] .frame { line-height: calc(var(--fl) - 1mm); }
+body.g4 div[data-level="2"] .frame, body.g5 div[data-level="2"] .frame { line-height: calc(var(--fl) - 2mm); }
+body.g4 div[data-level="1"] .cell .drawbox, body.g5 div[data-level="1"] .cell .drawbox { min-height: calc(var(--db) - 8mm); }
+body.g4 div[data-level="2"] .cell .drawbox, body.g5 div[data-level="2"] .cell .drawbox { min-height: calc(var(--db) - 14mm); }
+body[data-level] .wline { height: calc(var(--wl) * var(--k)); } body[data-level] .frame { line-height: calc(var(--fl) * var(--k)); }
+body[data-level] .cell .drawbox { min-height: calc(var(--db) * var(--k)); } body[data-level] .cell .vis { min-height: calc(var(--pic) * var(--k)); }
+/* ---- Tim's answers, 24 Nov evening ---- */
+/* Q1, Q2: the warm-up is one set of 4 big boxes, 2 x 2 (about 90 x 65 mm) */
+body.gpk .warmrow.w4 .cell, body.gk .warmrow.w4 .cell { min-height: calc(36mm * var(--k)) !important; }
+.warmrow.w4 .cell { min-height: calc(44mm * var(--k)); display: flex; flex-direction: column; justify-content: center; position: relative; }
+.warmrow.w4 .cell:not(.calcA) { padding-top: 9mm; }
+.warmrow.w4 .cell > .num, .warmrow.w4 .cell > .qh > .num { position: absolute; left: 2.5mm; top: 2.5mm; }
+.warmrow.w4 .cell > .dtag { position: absolute; right: 3mm; top: 2mm; }
+.warmrow.w4 .cell .vis { flex: 1 1 auto; min-height: calc(var(--wpic) * 1.2 * var(--k)); }
+.warmrow.w4 .cell .vis > img, .warmrow.w4 .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
+.warmrow.w4 .cell.hasgrid { display: flex; }
+.warmrow.w4 .cell > .gridpad { width: calc(100% - 1mm); align-self: stretch; margin: 1mm 0.5mm 0; }
+.warmrow.w4 .cell.calcA, .checkrow .cell.calcA { display: flex; justify-content: flex-start; }
+.pw.pwl > .vis { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); } .pw.pwl > .pwork { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); }
+.cell.sidel { display: flex; flex-direction: column; } .cell.sidel > .pw { flex: 1 1 auto; }
+.pw.pwx > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.35); } .pw.pwx > .pwork { flex: 1.9 1 0; width: calc((100% - 4mm) * 0.65); }
+.pw.pwr > .vis { flex: 1 1 0; width: calc((100% - 4mm) * 0.42); } .pw.pwr > .pwork { flex: 1.4 1 0; width: calc((100% - 4mm) * 0.58); }
+.cell.stack > .vis { flex: 1 1 auto; }
+.cell.stack > .pw > .vis { flex: 1 1 0; min-width: 0; width: calc((100% - 4mm) / 2); }
+.cell.stack > .pw > .vis > svg, .cell.stack > .pw > .vis > img { max-width: 100%; height: auto; }
+.row > .cell.stack { min-width: 0; }
+.exitblk .cell.stack > .vis, div[data-level] .exitblk .cell.stack > .vis { min-height: 20mm !important; } .cell.stack > .pwork { flex: none; text-align: center; }
+/* working grids fill the rest of their cell: down to the bottom edge and out to both sides (teacher, 24 Nov) */
+.row > .cell.hasgrid > .gridpad, .warmrow.w4 .cell.hasgrid > .gridpad { flex: 1 1 auto; align-self: stretch; height: auto !important;
+  min-height: calc(var(--gr, 5) * var(--sq)); width: auto !important; margin: 1mm -3mm -2.5mm !important; border-left: 0; border-right: 0; border-bottom: 0; }
+div[data-level="1"] .row > .cell.hasgrid > .gridpad, div[data-level="2"] .row > .cell.hasgrid > .gridpad,
+div[data-level] .row > .cell.hasgrid > .gridpad { min-height: calc(var(--grs, 4) * var(--sq)); }
+/* page 1 step t1 and on: warm-up cells have 1.5 mm bottom padding, so their grid bleeds 1.5 mm (not 2.5) to the edge */
+.p1.t1 .warmrow .cell.hasgrid > .gridpad { margin-bottom: -1.5mm !important; }
+
+/* multi-step problems: the problem on the left (40%), grid paper to work on at the right (60%), edge to edge */
+.cell.mstep { display: flex !important; flex-direction: row !important; padding-right: 0 !important; padding-bottom: 0 !important; overflow: hidden; }
+.cell.mstep > .mleft { flex: none; width: 40%; display: flex; flex-direction: column; justify-content: center; padding-bottom: 2.5mm; box-sizing: border-box; position: relative; }
+.cell.mstep > .mgrid { flex: none; width: calc(60% - 3.5mm); margin: -2.5mm 0 0 3mm; align-self: stretch; border-left: 1px solid #9fb6cf; background-color: #fff;
+  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cell.mstep > .mleft > .num { position: absolute; left: 0; top: 0; } .cell.mstep > .mleft > .dtag { position: absolute; left: 8mm; top: 0.5mm; float: none; }
+.cell.mstep > .mleft { padding-top: 7mm; } .cell.mstep > .mleft > p.ans { justify-content: center; text-align: center; width: 100%; margin-left: 0; margin-right: 0; } .warmrow.w4 .cell.mstep { padding-top: 2.5mm !important; }
+body.fillg .cell.hasgrid > p.ans, body.fillg .cell.hasgrid > .frame { margin-top: 1mm !important; margin-bottom: 1mm !important; }
+.row > .cell > .vis:only-of-type { flex: 1 1 auto; }
+.row > .cell > svg { max-width: 100%; }   /* a bare picture in the work never runs past its cell */
+/* Q3: option A calculation cells: grid paper edge to edge, the problem big on a white band, no answer box */
+.cell.calcA { padding: 0 !important; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+.cell.calcA .cband { flex: none; background: #fff; border-bottom: 1px solid #9fb6cf; padding: 1.5mm 14mm 0.5mm 8mm; text-align: center; position: relative; }
+.cell.calcA .cband > .num { position: absolute; left: 2.5mm; top: 2.5mm; margin: 0; }
+.cell.calcA .cband.ntag { padding-right: 2.5mm; }
+.cell.calcA .cband .stars { position: static; margin: 0 1mm 0 0; }
+.cell.calcA .cpr { text-align: left; padding-left: 1.5mm; }
+.cell.calcA .cband > .dtag { position: absolute; right: 2mm; top: 1mm; float: none; line-height: 1; font-size: 7pt; }
+.cell.calcA .cmulti { flex: 1 1 auto; display: flex; gap: 0; } .cell.calcA .csub { flex: 1 1 0; display: flex; flex-direction: column; border-left: 1px solid #9fb6cf; }
+.cell.calcA .csub:first-child { border-left: 0; } .cell.calcA .chead { min-height: 7mm; text-align: left; padding-left: 9mm; }
+.cell.calcA .chead .cpr { margin-top: 0.5mm; }
+.cell.calcA .cpr { font-weight: 700; font-size: calc(12.5pt * var(--fs) * var(--k)); margin: 0 0 0.5mm; }
+/* a stacked fraction in a calculation band: digits have no descenders, so its two lines sit closer (same type size) */
+.cell.calcA .cq .sfrac { line-height: .9; } .cell.calcA .cband:has(.sfrac) { padding-top: 0.8mm; padding-bottom: 0.3mm; } .cell.calcA .cband:has(.sfrac) .cq { margin-top: 0; }
+.cell.calcA .cq { margin: 0.5mm 0 0; line-height: 1.2; white-space: nowrap; font-weight: 400; letter-spacing: 0.3px; }
+.cell.calcA .cgrid { flex: 1 1 auto; min-height: calc(2 * var(--csq)); background-color: #fff;
+  background-image: linear-gradient(#b9cde2 0.3mm, transparent 0.3mm), linear-gradient(90deg, #b9cde2 0.3mm, transparent 0.3mm);
+  background-size: var(--csq) var(--csq); background-position: -0.3mm -0.3mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.checkrow .cell.calcA { min-height: 0; }
+/* Q4: answer boxes are tall: at least the grade's box height (ANS_H), width fitted to the answer */
+.box, .box.sm { height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); flex: none; }
+p.choices, .cell p:not(.ans) { flex-wrap: wrap; }
+.frame .box { min-width: calc(1.5 * var(--ah) * var(--k)); }
+body.fillg .cell > .frame .box { min-width: calc(1.55 * max(var(--ah), var(--bh) * 1.25) * var(--k)); }
+body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { --ah: 18mm; } body.gk { --ah: 20mm; } body.gpk { --ah: 22mm; }
+/* request 10: digit strips (one square per digit, comma / point printed) */
+.box.dstrip, body.fillg p.ans .box.dstrip { display: inline-block; border: 0 !important; background: none; min-width: 0; padding: 0; margin: 0 0.15em;
+  vertical-align: middle; flex: none; box-sizing: content-box; white-space: nowrap; line-height: 0; font-size: 0; }
+.dstrip .dc { display: inline-block; width: var(--dsq); height: var(--dsq); border: 1px solid #111; background: #fff; box-sizing: border-box;
+  vertical-align: top; text-align: center; }
+.dstrip .dc + .dc { margin-left: -0.45mm; }
+.dstrip .dsep { display: inline-block; width: 4.2mm; height: var(--dsq); vertical-align: top; text-align: center; font-weight: 700;
+  font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.18); }
+/* (the joined look, Option 2, is answer_boxes.JOINED_CSS, added to FRAC_SHEET_CSS below: it wins over these lines) */
+/* answer keys: the same boxes, the digits in red */
+.dstrip .dc .kd { display: block; color: #c62828; font: 700 calc(var(--dsq) * .74)/calc(var(--dsq) - 0.9mm) Andika, sans-serif; }
+/* Q6: an exit ticket taller than half a page is made a little smaller first */
+.exitblk.exsm { --k: .88; }
+
+/* every cell a flex column: stem at the top, the picture area grows (teacher, 24 Nov) */
+.qtxt { flex: none; }
+.checkrow .cell.vcell { display: flex; flex-direction: column; }
+.checkrow .cell.vcell > .vis, .warmrow.w4 .cell > .vis, .row > .cell > .vis { width: auto; align-self: stretch; box-sizing: border-box; margin-left: 0; margin-right: 0; }
+.warmrow.w4 > .cell, .checkrow > .cell { flex: none; }
+.checkrow > .cell.wide2 { width: calc((100% - 6mm) * .5) !important; } .checkrow > .cell.narrow { width: calc((100% - 6mm) * .25) !important; }
+.checkrow .cell .vis, div[data-level="2"] .checkrow .cell .vis, .p1.t2 .checkrow .cell .vis, .p1.t3 .checkrow .cell .vis { height: auto; flex: 1 1 auto; min-height: calc(var(--wpic) * var(--k)) !important; }
+.checkrow .cell .vis > img, .checkrow .cell .vis > svg { max-height: calc(var(--pic) * var(--k)) !important; }
+.cell > p.choices { flex: none; }
+/* choice boxes: at least the grade's box height, landscape (1.5 x as wide as tall) */
+.choices .ch, .pick { display: inline-block; min-height: calc(var(--ah) * var(--k)); min-width: calc(1.5 * var(--ah) * var(--k)); box-sizing: border-box;
+  line-height: calc(var(--ah) * var(--k) - 1mm); text-align: center; vertical-align: middle; }
+/* a word to circle never runs past its cell: narrow cells (a third of the row) give it slimmer side padding */
+.cell .pick { max-width: 100%; } .cell.third .pick, .cell.narrow .pick { padding-left: 2.5mm; padding-right: 2.5mm; margin-right: 1.5mm; }
+/* Q10: Arabic key words under the Learn words (Arabic script + English-letter transliteration) */
+.chip .arw { display: block; margin-top: 0.6mm; font-weight: 400; color: #1E6F66; font-size: .92em; }
+.chip .arw .ar { font-family: 'DejaVu Sans', 'Noto Naskh Arabic', sans-serif; font-size: 1.05em; }
+.chip .arw i { color: #555; font-size: .85em; }
+/* Tim, 4 Dec (handoff/mockups/stacking/option-5): lettered choices. Numbers and words print bare beside a blue letter
+   circle; a list that ends its card sits at the card's bottom, leaving the middle empty for working out. Picture choices
+   keep their box with a lettered bubble beside it (option 4). */
+.cell.chbot { display: flex !important; flex-direction: column; }
+.cell.chbot > .gapfill { flex: 1 1 auto; min-height: 8mm; }
+.lch { font-size: calc(20pt * var(--fs) * var(--k)); line-height: 1.1; flex: none; }
+.lch.bot { margin-top: auto; display: grid; grid-auto-flow: column; justify-content: start; column-gap: 7mm; row-gap: 2.2mm; padding: 1mm 0 1.5mm 1mm; }
+.lch.mid { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 7mm; row-gap: 2mm; margin: 2mm 0; }
+.lch.inplace { column-gap: 14mm; }
+.lch .lc { display: inline-flex; align-items: center; gap: 0.55em; white-space: nowrap; }
+.lch .L { flex: none; font: 700 0.575em/1 Lexend, sans-serif; width: 2.1em; height: 2.1em; border-radius: 50%; border: 1px solid #1f4e8c;
+  color: #1f4e8c; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; }
+.lch .v { line-height: 1.1; }
+.lch.pic { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: 6mm; row-gap: 2mm; }
+.lch.pic .L { border: 2px solid #333; color: #8a94a0; width: 2.4em; height: 2.4em; }
+.lch.pic .v { display: inline-flex; align-items: center; justify-content: center; border: 2px solid #777; border-radius: 3mm; padding: 1.5mm; }
+.lch.pic .v svg, .lch.pic .v img { max-height: calc(var(--wpic) * 1.2 * var(--k)); width: auto; max-width: 100%; }
+.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}.sfrac.fbox>.fn,.sfrac.fbox>.fd{padding:.06em .1em}.mixw{margin-right:.06em}.sfrac.fbox > .fn .box, .sfrac.fbox > .fd .box { margin: 0.4mm 0; } p.ans .sfrac { vertical-align: middle; } .sfrac .box { display: inline-block; } .cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; } /* joined answer box (Option 2, Tim, 4 Dec): one box per number, dashed lines between the digit spaces */ .box.dstrip, body.fillg p.ans .box.dstrip { --jbw: 2.5px; border: var(--jbw) solid #111 !important; border-radius: 1.4mm; background: #fff; box-sizing: border-box; width: auto !important; overflow: visible; } .box.dstrip .dc { width: calc(var(--dsq) - 0.3mm); height: calc(var(--dsq) - 5px); border: 0; border-radius: 0; background: none; margin: 0; box-sizing: border-box; } .box.dstrip .dc + .dc, .box.dstrip .dsep + .dc { border-left: 2px dashed #888; margin-left: 0; } .box.dstrip .dsep { position: relative; z-index: 1; width: calc(var(--dsq) * .4); margin: 0 calc(var(--dsq) * -.2 - 1px) 0 calc(var(--dsq) * -.2 + 1px); height: calc(var(--dsq) - 5px); font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.06); color: #111; } .box.dstrip .dc .kd { line-height: calc(var(--dsq) - 5px); } /* joined box v2: big commas, decimal circles */ .box.dstrip .dsep { font-size: 0 !important; line-height: 0 !important; position: relative; overflow: hidden; } .box.dstrip .dsep::after { content: attr(data-c); position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(var(--dsq) * .02); font: 900 calc(var(--dsq) * 1.05)/1 Andika, sans-serif; color: #111; } .box.dstrip .dpt { display: inline-block; position: relative; width: 0; height: calc(var(--dsq) - 5px); vertical-align: top; z-index: 2; } .box.dstrip .dpt::after { content: ''; position: absolute; width: calc(var(--dsq) * .42); height: calc(var(--dsq) * .42); left: calc(var(--dsq) * -.21); bottom: calc(var(--dsq) * .05); border-radius: 50%; border: max(1px, calc(var(--dsq) * .03)) solid #333; background: #fff; box-sizing: border-box; } .box.dstrip .dpt.on::after { background: #c62828; border-color: #c62828; } .box.dstrip .dpt + .dc { border-left: 2px dashed #888; } .pfoot { gap: 4mm; } .pfoot > span:first-child { flex: 1 1 auto; min-width: 0; } .pfoot .pn { flex: none; white-space: nowrap; } b.gdp { font-weight: inherit; position: relative; -webkit-text-fill-color: transparent; } b.gdp::after { content: ''; position: absolute; left: 50%; bottom: 0.3em; width: 0.24em; height: 0.24em; margin-left: -0.12em; border-radius: 50%; background: currentColor; }
+.bar.sec-ready { background: #6b7480; border-color: #6b7480; color: #fff; }
+.bar.sec-new { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
+.bar.sec-exam { background: #c0392b; border-color: #c0392b; color: #fff; }
+.bar.sec-explain { background: #1e8c80; border-color: #1e8c80; color: #fff; }
+.phead .hdr > div { white-space: nowrap; }
+.title { border-bottom-width: 3px !important; }
+.title .gchip { display: inline-block; font: 700 9pt Lexend, sans-serif; color: #111; border-radius: 3mm; padding: 0.3mm 2.5mm;
+  margin-right: 2.5mm; vertical-align: middle; }
+.scorestrip { display: flex; justify-content: space-between; align-items: center; font: 10.5pt Andika, sans-serif; color: #333;
+  border: 1px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; margin-top: 0.5mm; }
+.scorestrip .sc { white-space: nowrap; margin-right: 4mm; } .scorestrip .sc b { font-family: Lexend, sans-serif; }
+.scorestrip .sbox { display: inline-block; width: 11mm; height: 7mm; border: 1px solid #333; vertical-align: middle; margin: 0 1mm; background: #fff; }
+.scorestrip .ra { font-size: 9.5pt; color: #555; }
+/* answer key */
+.kan { color: #c62828; font-weight: 700; font-family: Andika, sans-serif; display: block; position: absolute; left: 0; right: 0;
+  top: 50%; margin-top: -.55em; height: 1.1em; line-height: 1.1em; text-align: center; white-space: nowrap; font-size: .95em; }
+.box { position: relative; }
+.dstrip .dc { position: relative; }
+.dstrip .dc .kd { color: #c62828; font-weight: 700; font-family: Andika, sans-serif; position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+  text-align: center; line-height: var(--dsq); font-size: calc(var(--dsq) * .62); }
+.choices .ch.kc, .ch.kc { border: 3px solid #c62828 !important; border-radius: 50%; color: #c62828; }
+.kcalc { display: block; color: #c62828; font: 700 15pt Andika, sans-serif; text-align: center; padding-top: 3mm; }
+.cell { position: relative; }
+.ktag { position: absolute; right: 2mm; bottom: 1.2mm; font: 700 7.5pt Andika, sans-serif; color: #c62828; background: #fff;
+  padding: 0 1mm; z-index: 2; }
+.knote { font: 8.5pt Andika, sans-serif; color: #c62828; text-align: center; margin-top: 1mm; }
+
+/* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
+   bottom of the card; picture letters print as the circles alone, in one row */
+p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
+p.chl5 .r5 { display: flex; align-items: center; gap: 3.5mm; }
+p.chl5 .l5 { display: inline-flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box;
+  width: 9mm; height: 9mm; border: 1px solid #1f4e8c; border-radius: 50%; color: #1f4e8c; font: 700 12pt Lexend, sans-serif; }
+p.chl5 .ch { border: 0; margin: 0; padding: 0.3mm 2mm; min-height: 0; min-width: 0; line-height: 1.25; text-align: left;
+  font-size: calc(18pt * var(--k)); }
+p.choices.lets5 { white-space: nowrap; }
+p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * .8 * var(--k)); height: calc(var(--ah) * .8 * var(--k)); min-width: 0; min-height: 0;
+  line-height: calc(var(--ah) * .8 * var(--k) - 1.2mm); padding: 0; margin: 0 2.5mm; border: 2px solid #1f4e8c;
+  border-radius: 50%; color: #1f4e8c; font-family: Lexend, sans-serif; font-weight: 700; }
+.knote.kn5 { position: static; align-self: flex-end; flex: none; margin: 0.5mm 0 0.5mm auto; width: max-content; }
+p.chl5 .ch.kc { border: 3px solid #c62828 !important; border-radius: 4mm; color: #c62828; }
+p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
+.ccssl { text-align: right; line-height: 1; margin: 0.4mm 0 0.6mm; flex: none; }
+.ccssl .ccss { display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 1px solid #9aa6b2;
+  border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; }
+.title .trk { display: inline-block; font: 700 9pt Lexend, sans-serif; color: #fff; border-radius: 3mm; padding: 0.3mm 2.5mm;
+  margin-left: 2.5mm; vertical-align: middle; }
+.title .frm { display: inline-block; font: 700 9pt Lexend, sans-serif; color: #111; border: 1px solid #111; border-radius: 3mm;
+  padding: 0.2mm 2.4mm; margin-left: 2mm; vertical-align: middle; }
+
+.cband .ccss { font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 1px solid #9aa6b2; border-radius: 1.5mm; padding: 0.2mm 1.3mm; }
+.knote { position: absolute; right: 1.5mm; bottom: 1mm; max-width: 70%; font: 700 10pt Andika, sans-serif; color: #c62828; text-align: right;
+  background: rgba(255,255,255,.92); border: 1px solid #c62828; border-radius: 1.5mm; padding: 0.4mm 1.5mm; z-index: 4; }
+.row > *:only-child { width: 100%; }
+.row > *:first-child:nth-last-child(2), .row > *:first-child:nth-last-child(2) ~ * { width: calc((100% - 1 * 3mm) / 2); }
+.row > *:first-child:nth-last-child(3), .row > *:first-child:nth-last-child(3) ~ * { width: calc((100% - 2 * 3mm) / 3); }
+.row > *:first-child:nth-last-child(4), .row > *:first-child:nth-last-child(4) ~ * { width: calc((100% - 3 * 3mm) / 4); }
+.pw > .vis { width: calc((100% - 4mm) * 0.50000); } .pw > .pwork { width: calc((100% - 4mm) * 0.50000); }
+
+.exlv { display: flex; flex-direction: column; } .exlv > .blk { flex: 1 1 auto; }
+@page { size: A4; margin: 0; }
+@page tall { size: 210mm 6000mm; margin: 0; }
+.mwrap { page: tall; break-after: page; }
+.mwrap > .pbody { width: 188mm; display: block; }
+.pbody > .blk:not(.grow) { display: flow-root; }
+/* the page and its body are plain blocks here: build_pdf works out each block's height itself (as Chrome's flex
+   column would), which keeps WeasyPrint from laying the nested flex boxes out again and again */
+.page { display: block; break-inside: avoid; }
+.page > .pbody { display: block; overflow: visible; position: absolute; left: 11mm; right: 11mm; }
+.page > .pfoot { position: absolute; left: 11mm; right: 11mm; bottom: 7mm; }
+/* (absolute: WeasyPrint then never moves the footer or an overflowing body onto a page of its own; Chrome clips them) */
+.phead { display: flow-root; }
+.gridpad { background-repeat: repeat; }
+/* WeasyPrint works out min-height: auto of an item in a flex column at the item's max-content width; for a flex row
+   of growing items (the ★ / ★★ heads) that makes each head wrap and doubles its height. Chrome uses the real width. */
+.whead { min-height: 0; }
+/* the pages are planned here, so a break rule left in the sheet CSS (".p1 { page-break-after: always }" from the
+   older sheet style) must not split a page: in WeasyPrint it would push the rest of the page onto a new sheet. */
+.blk, .blk * { break-before: auto !important; break-after: auto !important; break-inside: auto !important; }
+</style><style>@media screen { body { background: #888; } .page { background: #fff; margin: 6mm auto; position: relative; width: 210mm; height: 296.5mm; box-shadow: 0 1px 6px rgba(0,0,0,.4); } }</style></head><body class="fillg g4"><div id="pages" data-level="1"><div class="page"><div class="phead"><div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div><div>Date: <span style="width:30mm">&nbsp;</span></div></div><div class="title" style="border-bottom-color:#C291B8"><span class="gchip" style="background:#C291B8">Grade 4</span>Unit assessment: Operations and Algebra<span class="trk" style="background:#1f5fa8">Standard pacing</span><span class="frm">Pre-assessment</span><small>Grade 4 · G4.OA.3 · Awsaj Academy</small></div></div><div class="pbody fill" style="height:923.480px;top:149.024px"><div data-bi="0" class="blk"><div class="scorestrip"><span class="sc"><b>Score</b> <span class="sbox"></span>/ 9</span><span class="ra">You may ask for any question to be read aloud.</span></div></div><div style="height:425.511px" data-bi="1" class="blk grow"><div class="bar sec-new">Operations and Algebra<span class="hint">Show what you know.</span></div><div class="row"><div data-q="youdo-0" class="cell youdo full"><div class="qh"><span class="num">1</span><span class="prompt">Draw step 4. How many squares?</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="1" style="max-height:none !important;max-width:none !important;width:671.874px;height:60.410px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 912 82" width="912" height="82"><g transform="translate(17.92,4) scale(1) translate(-0,-0)"><rect x="3" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="33" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/></g><text x="50.9" y="72.0" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#555" text-anchor="middle">Step 1</text><g transform="translate(119.84,4) scale(1) translate(-0,-0)"><rect x="3" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="33" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="63" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="93" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="123" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/></g><text x="197.8" y="72.0" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#555" text-anchor="middle">Step 2</text><g transform="translate(299.84,4) scale(1) translate(-0,-0)"><rect x="3" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="33" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="63" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="93" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="123" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="153" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="183" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/><rect x="213" y="3" width="30" height="30" fill="#8fc3ea" stroke="#2b4a66" stroke-width="2"/></g><text x="422.8" y="72.0" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#555" text-anchor="middle">Step 3</text><rect x="569.84" y="4" width="336" height="36.0" rx="8" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/><text x="737.8" y="72.0" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#555" text-anchor="middle">Step 4</text></svg></div><p class="frame" style="line-height:10mm">Step 4 has <span class="box sm" data-an="11"></span> squares.</p></div></div></div><div style="height:458.267px" data-bi="2" class="blk grow"><div class="row"><div data-q="youdo-1" class="cell youdo full mstep"><div class="mleft"><div class="qh"><span class="num">2</span><span class="prompt">Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="2" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 108" width="426" height="108" style="max-height:none !important;max-width:none !important;width:275.218px;height:69.774px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:19.4mm"><rect x="4" y="4" width="118" height="50" fill="#e9eef4" stroke="#555" stroke-width="2"/><text x="63.0" y="37.6" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#222" text-anchor="middle">Step</text><rect x="122" y="4" width="60" height="50" fill="#e9eef4" stroke="#555" stroke-width="2"/><text x="152.0" y="37.6" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#222" text-anchor="middle">1</text><rect x="182" y="4" width="60" height="50" fill="#e9eef4" stroke="#555" stroke-width="2"/><text x="212.0" y="37.6" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#222" text-anchor="middle">2</text><rect x="242" y="4" width="60" height="50" fill="#e9eef4" stroke="#555" stroke-width="2"/><text x="272.0" y="37.6" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#222" text-anchor="middle">3</text><rect x="302" y="4" width="60" height="50" fill="#e9eef4" stroke="#555" stroke-width="2"/><text x="332.0" y="37.6" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#222" text-anchor="middle">4</text><rect x="362" y="4" width="60" height="50" fill="#e9eef4" stroke="#555" stroke-width="2"/><text x="392.0" y="37.6" font-family="Andika, sans-serif" font-size="22" font-weight="700" fill="#222" text-anchor="middle">5</text><rect x="4" y="54" width="118" height="50" fill="white" stroke="#555" stroke-width="2"/><text x="63.0" y="87.6" font-family="Andika, sans-serif" font-size="24" font-weight="700" fill="#222" text-anchor="middle">Squares</text><rect x="122" y="54" width="60" height="50" fill="white" stroke="#555" stroke-width="2"/><text x="152.0" y="87.6" font-family="Andika, sans-serif" font-size="24" font-weight="400" fill="#222" text-anchor="middle">3</text><rect x="182" y="54" width="60" height="50" fill="white" stroke="#555" stroke-width="2"/><rect x="242" y="54" width="60" height="50" fill="white" stroke="#555" stroke-width="2"/><rect x="302" y="54" width="60" height="50" fill="white" stroke="#555" stroke-width="2"/><rect x="362" y="54" width="60" height="50" fill="white" stroke="#555" stroke-width="2"/></svg></div><p class="frame" style="line-height:10mm">Step 5 has <span class="box sm" data-an="11"></span> squares.</p></div><div class="mgrid" style="--csq:8mm;min-height:40mm"></div></div></div></div></div><div class="pfoot"><span>Grade 4 · G4.OA.3 Operations and Algebra · Unit assessment · Standard pacing · Pre-assessment · Awsaj Academy</span><span class="pn">Page 1 of 3</span></div></div><div class="page"><div class="phead"><div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div><div>Date: <span style="width:30mm">&nbsp;</span></div></div><div class="title" style="border-bottom-color:#C291B8"><span class="gchip" style="background:#C291B8">Grade 4</span>Unit assessment: Operations and Algebra<span class="trk" style="background:#1f5fa8">Standard pacing</span><span class="frm">Pre-assessment</span><small>Grade 4 · G4.OA.3 · Awsaj Academy</small></div></div><div class="pbody fill" style="height:923.480px;top:149.024px"><div style="height:246.535px" data-bi="3" class="blk grow"><div class="row"><div data-q="youdo-2" class="cell youdo full"><div class="qh"><span class="num">3</span><span class="prompt">Start at 2. Add 3. Write the next 2 numbers.</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="3" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 190" width="442" height="190" style="max-height:none !important;max-width:none !important;width:365.011px;height:156.905px;margin-left:auto !important;margin-right:auto !important;min-height:32.9mm"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="78" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="110.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">2</tspan></text><rect x="152" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="184.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">5</tspan></text><rect x="226" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="258.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">8</tspan></text><rect x="300" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="374" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><path d="M113,50 Q147,22 181,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="180.8,50.0 166.3,47.1 175.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="147.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><path d="M187,50 Q221,22 255,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="254.8,50.0 240.3,47.1 249.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="221.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><path d="M261,50 Q295,22 329,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="328.8,50.0 314.3,47.1 323.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="295.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><path d="M335,50 Q369,22 403,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="402.8,50.0 388.3,47.1 397.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="369.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><text x="4.0" y="92.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#555" text-anchor="start"> </text></g><g transform="translate(0,128) scale(1) translate(-0,-0)"><rect x="78" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="152" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="226" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="300" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="374" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><text x="4.0" y="38.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#555" text-anchor="start">O or E</text></g></svg></div></div></div></div><div style="height:430.409px" data-bi="4" class="blk grow"><div class="row"><div data-q="youdo-3" class="cell youdo full"><div class="qh"><span class="num">4</span><span class="prompt">Write O or E under each number. What do you notice? Circle.</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="4" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 190" width="442" height="190" style="max-height:none !important;max-width:none !important;width:365.011px;height:156.905px;margin-left:auto !important;margin-right:auto !important;min-height:32.9mm"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="78" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="110.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">2</tspan></text><rect x="152" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="184.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">5</tspan></text><rect x="226" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="258.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">8</tspan></text><rect x="300" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="374" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><path d="M113,50 Q147,22 181,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="180.8,50.0 166.3,47.1 175.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="147.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><path d="M187,50 Q221,22 255,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="254.8,50.0 240.3,47.1 249.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="221.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><path d="M261,50 Q295,22 329,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="328.8,50.0 314.3,47.1 323.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="295.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><path d="M335,50 Q369,22 403,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="402.8,50.0 388.3,47.1 397.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="369.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 3</text><text x="4.0" y="92.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#555" text-anchor="start"> </text></g><g transform="translate(0,128) scale(1) translate(-0,-0)"><rect x="78" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="152" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="226" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="300" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="374" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><text x="4.0" y="38.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#555" text-anchor="start">O or E</text></g></svg></div><p class="chl5"><span class="r5"><span class="l5">A</span><span class="ch">Alternate</span></span><span class="r5"><span class="l5">B</span><span class="ch">All odd</span></span><span class="r5"><span class="l5">C</span><span class="ch">All even</span></span></p></div></div></div><div style="height:246.535px" data-bi="5" class="blk grow"><div class="row"><div data-q="youdo-4" class="cell youdo full"><div class="qh"><span class="num">5</span><span class="prompt">Start at 4. Add 4. Write the units digits.</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="5" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 190" width="442" height="190" style="max-height:none !important;max-width:none !important;width:365.011px;height:156.905px;margin-left:auto !important;margin-right:auto !important;min-height:32.9mm"><g transform="translate(0,0) scale(1) translate(-0,-0)"><rect x="78" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="110.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">4</tspan></text><rect x="152" y="52" width="64" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="184.0" y="94.1" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="middle"><tspan fill="#E08A1E">8</tspan></text><rect x="226" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="300" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="374" y="52" width="64" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><path d="M113,50 Q147,22 181,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="180.8,50.0 166.3,47.1 175.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="147.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 4</text><path d="M187,50 Q221,22 255,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="254.8,50.0 240.3,47.1 249.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="221.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 4</text><path d="M261,50 Q295,22 329,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="328.8,50.0 314.3,47.1 323.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="295.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 4</text><path d="M335,50 Q369,22 403,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="402.8,50.0 388.3,47.1 397.3,36.3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="369.0" y="22.0" font-family="Andika, sans-serif" font-size="18" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 4</text><text x="4.0" y="92.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#555" text-anchor="start"> </text></g><g transform="translate(0,128) scale(1) translate(-0,-0)"><rect x="78" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="152" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="226" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="300" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="374" y="4" width="64" height="52" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><text x="4.0" y="38.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#555" text-anchor="start">units</text></g></svg></div></div></div></div></div><div class="pfoot"><span>Grade 4 · G4.OA.3 Operations and Algebra · Unit assessment · Standard pacing · Pre-assessment · Awsaj Academy</span><span class="pn">Page 2 of 3</span></div></div><div class="page"><div class="phead"><div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div><div>Date: <span style="width:30mm">&nbsp;</span></div></div><div class="title" style="border-bottom-color:#C291B8"><span class="gchip" style="background:#C291B8">Grade 4</span>Unit assessment: Operations and Algebra<span class="trk" style="background:#1f5fa8">Standard pacing</span><span class="frm">Pre-assessment</span><small>Grade 4 · G4.OA.3 · Awsaj Academy</small></div></div><div class="pbody fill" style="height:923.480px;top:149.024px"><div style="height:301.484px" data-bi="6" class="blk grow"><div class="row"><div data-q="youdo-5" class="cell youdo full"><div class="qh"><span class="num">6</span><span class="prompt">Find the rule. Write the next number.</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="6" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 74" width="424" height="74" style="max-height:none !important;max-width:none !important;width:671.874px;height:117.261px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:10.4mm"><rect x="4" y="4" width="72" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="40.0" y="46.8" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="middle">30</text><rect x="90" y="4" width="72" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="126.0" y="46.8" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="middle">26</text><rect x="176" y="4" width="72" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="212.0" y="46.8" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="middle">22</text><rect x="262" y="4" width="72" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="298.0" y="46.8" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="middle">18</text><rect x="348" y="4" width="72" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/></svg></div><p class="ans frame" style="font-size:calc(8.00mm * var(--k))"><span class="u wd">The rule <span class="nw">is <span class="box dstrip" data-an="14" data-nd="2" style="height:12.00mm;width:24.00mm;--dsq:12.00mm"><span class="dc"></span><span class="dc"></span></span></span></span></p></div></div></div><div style="height:250.165px" data-bi="7" class="blk grow"><div class="row"><div data-q="youdo-6" class="cell youdo full"><div class="qh"><span class="num">7</span><span class="prompt">Start at 9. Add 6 each time.</span></div><div class="ccssl"><span class="ccss">4.OA.C.5</span></div><div class="vis"><svg data-wp="7" data-write="1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 122" width="454" height="122" style="max-height:none !important;max-width:none !important;width:597.401px;height:160.535px;margin-left:auto !important;margin-right:auto !important;min-height:17.2mm"><rect x="4" y="52" width="78" height="64" rx="8" fill="#eef5fc" stroke="#444" stroke-width="2.5"/><text x="43.0" y="94.8" font-family="Andika, sans-serif" font-size="30" font-weight="700" fill="#222" text-anchor="middle">9</text><rect x="96" y="52" width="78" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="188" y="52" width="78" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="280" y="52" width="78" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><rect x="372" y="52" width="78" height="64" rx="8" fill="white" stroke="#444" stroke-width="2.5"/><path d="M47,50 Q89,22 131,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="131.1,50.0 116.4,48.6 124.2,37.0" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="89.0" y="22.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 6</text><path d="M139,50 Q181,22 223,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="223.1,50.0 208.4,48.6 216.2,37.0" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="181.0" y="22.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 6</text><path d="M231,50 Q273,22 315,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="315.1,50.0 300.4,48.6 308.2,37.0" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="273.0" y="22.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 6</text><path d="M323,50 Q365,22 407,50" fill="none" stroke="#E08A1E" stroke-width="2.6"/><polygon points="407.1,50.0 392.4,48.6 400.2,37.0" fill="#E08A1E" stroke="#E08A1E" stroke-width="1" stroke-linejoin="round"/><text x="365.0" y="22.0" font-family="Andika, sans-serif" font-size="20" font-weight="700" fill="#E08A1E" text-anchor="middle">+ 6</text></svg></div></div></div></div><div style="height:371.831px" data-bi="8" class="blk grow"><div class="row"><div data-q="youdo-7" class="cell youdo"><div class="qh"><span class="num">8</span><span class="prompt">22 eggs. A box holds 6. How many full boxes?</span></div><div class="ccssl"><span class="ccss">4.OA.A.3</span></div><div class="vis"><svg data-wp="8" style="max-height:none !important;max-width:none !important;width:310.929px;height:102.306px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 102" width="310" height="102"><rect x="6" y="6" width="64" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="25" cy="25" r="9" fill="#1f6fb2"/><circle cx="25" cy="51" r="9" fill="#1f6fb2"/><circle cx="25" cy="77" r="9" fill="#1f6fb2"/><circle cx="51" cy="25" r="9" fill="#1f6fb2"/><circle cx="51" cy="51" r="9" fill="#1f6fb2"/><circle cx="51" cy="77" r="9" fill="#1f6fb2"/><rect x="84" y="6" width="64" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="103" cy="25" r="9" fill="#1f6fb2"/><circle cx="103" cy="51" r="9" fill="#1f6fb2"/><circle cx="103" cy="77" r="9" fill="#1f6fb2"/><circle cx="129" cy="25" r="9" fill="#1f6fb2"/><circle cx="129" cy="51" r="9" fill="#1f6fb2"/><circle cx="129" cy="77" r="9" fill="#1f6fb2"/><rect x="162" y="6" width="64" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="181" cy="25" r="9" fill="#1f6fb2"/><circle cx="181" cy="51" r="9" fill="#1f6fb2"/><circle cx="181" cy="77" r="9" fill="#1f6fb2"/><circle cx="207" cy="25" r="9" fill="#1f6fb2"/><circle cx="207" cy="51" r="9" fill="#1f6fb2"/><circle cx="207" cy="77" r="9" fill="#1f6fb2"/><rect x="240" y="6" width="64" height="90" rx="12" fill="#fff6ea" stroke="#E08A1E" stroke-width="3" stroke-dasharray="7 5"/><circle cx="259" cy="25" r="9" fill="#E08A1E"/><circle cx="259" cy="51" r="9" fill="#E08A1E"/><circle cx="259" cy="77" r="9" fill="#E08A1E"/><circle cx="285" cy="25" r="9" fill="#E08A1E"/></svg></div><p class="frame" style="line-height:10mm">22 ÷ 6 = <span class="box sm"></span></p><p class="frame" style="white-space:nowrap;font-size:10pt;line-height:10mm"><span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">Round up</span> <span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">Drop it</span> <span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">The answer</span> <span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">Share it</span></p><p class="frame" style="line-height:10mm">Answer: <span class="box sm"></span> full boxes</p></div><div data-q="youdo-8" class="cell youdo"><div class="qh"><span class="num">9</span><span class="prompt">17 children. A tent sleeps 3. How many tents are needed?</span></div><div class="ccssl"><span class="ccss">4.OA.A.3</span></div><div class="vis"><svg data-wp="9" style="max-height:none !important;max-width:none !important;width:310.929px;height:102.306px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 102" width="310" height="102"><rect x="6" y="6" width="38" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="25" cy="25" r="9" fill="#1f6fb2"/><circle cx="25" cy="51" r="9" fill="#1f6fb2"/><circle cx="25" cy="77" r="9" fill="#1f6fb2"/><rect x="58" y="6" width="38" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="77" cy="25" r="9" fill="#1f6fb2"/><circle cx="77" cy="51" r="9" fill="#1f6fb2"/><circle cx="77" cy="77" r="9" fill="#1f6fb2"/><rect x="110" y="6" width="38" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="129" cy="25" r="9" fill="#1f6fb2"/><circle cx="129" cy="51" r="9" fill="#1f6fb2"/><circle cx="129" cy="77" r="9" fill="#1f6fb2"/><rect x="162" y="6" width="38" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="181" cy="25" r="9" fill="#1f6fb2"/><circle cx="181" cy="51" r="9" fill="#1f6fb2"/><circle cx="181" cy="77" r="9" fill="#1f6fb2"/><rect x="214" y="6" width="38" height="90" rx="12" fill="#eef5fb" stroke="#1f6fb2" stroke-width="3"/><circle cx="233" cy="25" r="9" fill="#1f6fb2"/><circle cx="233" cy="51" r="9" fill="#1f6fb2"/><circle cx="233" cy="77" r="9" fill="#1f6fb2"/><rect x="266" y="6" width="38" height="90" rx="12" fill="#fff6ea" stroke="#E08A1E" stroke-width="3" stroke-dasharray="7 5"/><circle cx="285" cy="25" r="9" fill="#E08A1E"/><circle cx="285" cy="51" r="9" fill="#E08A1E"/></svg></div><p class="frame" style="line-height:10mm">17 ÷ 3 = <span class="box sm"></span></p><p class="frame" style="white-space:nowrap;font-size:10pt;line-height:10mm"><span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">Round up</span> <span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">Drop it</span> <span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">The answer</span> <span style="border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">Share it</span></p><p class="frame" style="line-height:10mm">Answer: <span class="box sm"></span> tents</p></div></div></div></div><div class="pfoot"><span>Grade 4 · G4.OA.3 Operations and Algebra · Unit assessment · Standard pacing · Pre-assessment · Awsaj Academy</span><span class="pn">Page 3 of 3</span></div></div></div><script>window.__report = window.__report || {pages: document.querySelectorAll(".page").length}; window.__done = true;</script></body></html>

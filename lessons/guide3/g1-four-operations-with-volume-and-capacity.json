@@ -21,6 +21,6 @@
   {"n": 19, "say": "Each bottle has 2 L, so count in 2s.", "ask": "What is 10 × 2?", "look_for": {"right": "20 L", "mistake": "Writes 12 L, adding 10 and 2."}},
   {"n": 20, "say": "Count in 5s for the 5 spoons, then find that line.", "ask": "What is 5 × 5?", "look_for": {"right": "25 mL: a line at 25 mL", "mistake": "Draws the line at 20 or 30."}},
   {"n": 21, "say": "Check every card.", "ask": "What is 30 − 5?", "look_for": {"right": "4 × 5 L, 10 × 2 L and 15 L + 5 L, not 30 L − 5 L.", "mistake": "Circles 30 L − 5 L too."}},
-  {"n": 22, "say": "Do one step at a time.", "ask": "What is 12 − 7?", "look_for": {"right": "False. 12 − 7 = 5, 5 + 6 = 11 L.", "mistake": "Agrees with Tiny, adding 7 instead of taking it away."}},
+  {"n": 22, "say": "Do one step at a time.", "ask": "What is 12 − 7?", "look_for": {"right": "False. 12 − 7 = 5, 5 + 6 = 11 L.", "mistake": "Agrees with Tiny: adds 7 + 6 and forgets the 12 L."}},
   {"n": 23, "say": "Share equally means divide.", "ask": "What is 30 ÷ 2?", "look_for": {"right": "a) 15 mL (30 ÷ 2)", "mistake": "Circles 60 mL, doubling."}}
  ]}

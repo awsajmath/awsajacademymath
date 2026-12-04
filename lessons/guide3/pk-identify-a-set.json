@@ -15,7 +15,7 @@
   {"n": 13, "say": "Check each color in each set.", "ask": "Which set does not match?", "look_for": {"right": "The last set: 2 red buttons, no blue.", "mistake": "Picks a set that has all 3 colors."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "Do we eat a pencil?", "look_for": {"right": "1: the first lunch box · 2: the second lunch box · 3: the first lunch box", "mistake": "Circles the box with the pencil."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "Which box has the teddy?", "look_for": {"right": "1: the first lunch box · 2: the second lunch box · 3: the first lunch box", "mistake": "Circles the box with the teddy in it."}},
-  {"n": 16, "say": "Look in this lunch box and say why.", "ask": "Is it a set?", "look_for": {"right": "No: the pencil does not belong. Put in a drink.", "mistake": "Says yes, it is a set."}},
+  {"n": 16, "say": "Look in this lunch box and say why.", "ask": "Is it a set?", "look_for": {"right": "No: the pencil does not belong. Put in a drink.", "mistake": "Says yes: sees 3 things and misses the pencil."}},
   {"n": 17, "say": "Look at what is in each box.", "ask": "Which lunch box is a set?", "look_for": {"right": "The second lunch box: sandwich, apple, drink.", "mistake": "Circles the box with the car."}},
   {"n": 18, "say": "The apple is missing from the set.", "ask": "What will you draw?", "look_for": {"right": "An apple drawn in the empty space.", "mistake": "Draws a second sandwich."}},
   {"n": 19, "say": "One of these is not lunch.", "ask": "Which one does not belong?", "look_for": {"right": "The pencil.", "mistake": "Circles the drink, but a drink is lunch."}},
