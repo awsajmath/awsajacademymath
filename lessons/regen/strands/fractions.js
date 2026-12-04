@@ -107,16 +107,17 @@
   }
   // k parts shaded in all over several bars of d parts each (full bars first)
   function bars(d, k, nb, w, h) {
-    nb = nb || Math.max(1, Math.ceil(k / d)); w = w || 420; h = h || 52;
+    nb = nb || Math.max(1, Math.ceil(k / d)); w = w || 420; h = h || (nb === 1 ? 130 : nb === 2 ? 100 : 76);
     var s = '';
     for (var b = 0; b < nb; b++) s += barG('bar' + b, 4, 4 + b * (h + 14), w, h, d, fillsK(d, Math.max(0, Math.min(d, k - b * d))));
     return svgWrap(w + 8, nb * (h + 14) - 6, s, 'fraction bars');
   }
   function pies(d, k, n, r) {
     n = n || Math.max(1, Math.ceil(k / d)); r = r || 70;
-    var s = '', gap = 26;
-    for (var i = 0; i < n; i++) s += pieG('pie' + i, 4 + r + i * (2 * r + gap), 4 + r, r, d, Math.max(0, Math.min(d, k - i * d)));
-    return svgWrap(8 + n * 2 * r + (n - 1) * gap, 2 * r + 8, s, 'fraction circles');
+    // 3 or more circles: two in a row, so each circle stays big on the card
+    var s = '', gap = 26, cols = n <= 2 ? n : 2, rows = Math.ceil(n / cols);
+    for (var i = 0; i < n; i++) s += pieG('pie' + i, 4 + r + (i % cols) * (2 * r + gap), 4 + r + Math.floor(i / cols) * (2 * r + gap), r, d, Math.max(0, Math.min(d, k - i * d)));
+    return svgWrap(8 + cols * 2 * r + (cols - 1) * gap, 8 + rows * 2 * r + (rows - 1) * gap, s, 'fraction circles');
   }
   function arrowDown(x, yTop, yTip) {
     return '<g data-part="arrow"><line x1="' + f2(x) + '" y1="' + yTop + '" x2="' + f2(x) + '" y2="' + (yTip - 16) + '" stroke="#1F4E8C" stroke-width="5"/>' +
@@ -149,7 +150,7 @@
     pick: function (r, t) { return { d: pick(r, t.ds), shape: t.shape, ctx: ri(r, 1, 1e9) }; },
     build: function (v, P) {
       var pic, d = v.d;
-      if (v.shape === 'bar') pic = bars(d, 0, 1, 480, 70);
+      if (v.shape === 'bar') pic = bars(d, 0, 1, 480, 140);
       else if (v.shape === 'pie') pic = pies(d, 0, 1, 90);
       else { var rc = { 6: [2, 3], 8: [2, 4], 9: [3, 3], 10: [2, 5], 12: [3, 4], 16: [4, 4] }[d]; pic = svgWrap(rc[1] * 70 + 8, rc[0] * 70 + 8, gridG('grid0', 4, 4, rc[0], rc[1], 70, 0), 'grid'); }
       var r = mulberry(v.ctx || 1);
@@ -175,7 +176,7 @@
     },
     pick: function (r, t) { var d = pick(r, t.ds); return { d: d, k: t.unit ? 1 : ri(r, 2, d - 1), shape: t.shape, ctx: ri(r, 1, 1e9) }; },
     build: function (v, P) {
-      var pic = v.shape === 'pie' ? pies(v.d, v.k, 1, 92) : bars(v.d, v.k, 1, 480, 70), r = mulberry(v.ctx || 1);
+      var pic = v.shape === 'pie' ? pies(v.d, v.k, 1, 92) : bars(v.d, v.k, 1, 480, 140), r = mulberry(v.ctx || 1);
       return out({
         prompt: 'What fraction is shaded?', picture: pic,
         story: story(P, r, '{name} shades part of the ' + (v.shape === 'pie' ? 'circle.' : 'bar.')),
@@ -190,7 +191,7 @@
   // ================================================================ 3. fraction of an amount
   function amountPic(d, k, total, partLabel, wholeLabel) {
     // bar model: the whole above (a bracket with its label), d equal parts, k shaded; a bracket under the shaded parts
-    var W = 520, x = 10, y = 54, h = 60, cw = W / d;
+    var W = 520, x = 10, y = 54, h = 110, cw = W / d;
     var s = '<g data-part="whole"><line x1="' + x + '" y1="28" x2="' + (x + W) + '" y2="28" stroke="' + INK + '" stroke-width="2"/>' +
       '<line x1="' + x + '" y1="20" x2="' + x + '" y2="36" stroke="' + INK + '" stroke-width="2"/><line x1="' + (x + W) + '" y1="20" x2="' + (x + W) + '" y2="36" stroke="' + INK + '" stroke-width="2"/>' +
       '<rect x="' + (x + W / 2 - 36) + '" y="8" width="72" height="34" fill="#fff"/>' + txt(x + W / 2, 36, wholeLabel, 28) + '</g>';
@@ -274,7 +275,7 @@
 
   // ================================================================ 5. fraction on a number line
   function fracLine(d, wholes, at) {
-    var n = d * wholes, L = 40, Wd = Math.min(640, Math.max(360, n * 46)), u = (Wd - 2 * L) / n, y = 84, s = '';
+    var n = d * wholes, L = 40, Wd = Math.min(520, Math.max(360, n * 46)), u = (Wd - 2 * L) / n, y = 84, s = '';
     s += '<g data-part="line"><line x1="' + (L - 14) + '" y1="' + y + '" x2="' + f2(L + n * u + 14) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
     for (var i = 0; i <= n; i++) {
       var x = L + i * u, big = i % d === 0;
@@ -312,7 +313,7 @@
 
   // ================================================================ 6. equivalent fractions
   function twoBars(b, a, B, shadeBottom) {
-    var W = 480, h = 56;
+    var W = 480, h = 100;
     var s = barG('bar0', 4, 4, W, h, b, fillsK(b, a)) + barG('bar1', 4, h + 20, W, h, B, shadeBottom ? fillsK(B, shadeBottom) : []);
     return svgWrap(W + 8, 2 * h + 28, s, 'fraction bars');
   }
@@ -420,7 +421,7 @@
       steps.push({ text: 'Write the sign.', change: x + ' ' + sym + ' ' + y, say: x + ' is ' + word + ' ' + y + '.' });
       return out({
         prompt: 'Write <, > or =.', frame: x + ' [] ' + y,
-        picture: v.pic ? svgWrap(488, 132, barG('bar0', 4, 4, 480, 56, v.b, fillsK(v.b, v.a)) + barG('bar1', 4, 72, 480, 56, v.d, fillsK(v.d, v.c)), 'fraction bars') : '',
+        picture: v.pic ? svgWrap(488, 222, barG('bar0', 4, 4, 480, 100, v.b, fillsK(v.b, v.a)) + barG('bar1', 4, 118, 480, 100, v.d, fillsK(v.d, v.c)), 'fraction bars') : '',
         steps: steps, mistake: (sym === '=' ? '< = thought the bigger numbers are bigger.' : (sym === '>' ? '<' : '>') + ' = the sign turned around.')
       }, { ans: [sym], format: 'number', text: sym }, { kind: v.kind });
     }
@@ -476,7 +477,7 @@
   }
   function impPick(r, t) { var d = pick(r, t.ds), n = 1; for (var i = 0; i < 50; i++) { n = ri(r, 1, d - 1); if (gcd(n, d) === 1) break; } return { w: pick(r, t.ws), n: n, d: d, pic: t.pic }; }
   reg('fractions_improper_to_mixed', {
-    label: 'Improper fraction to mixed number', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 4 },
+    label: 'Improper fraction to mixed number', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 4, G5: 4 },
     tiers: impTiers, pick: impPick,
     build: function (v) {
       var N = v.w * v.d + v.n, a = ansMixed(v.w, v.n, v.d);
@@ -490,7 +491,7 @@
     }
   });
   reg('fractions_mixed_to_improper', {
-    label: 'Mixed number to improper fraction', grades: ['G4', 'G5'], defaults: { G4: 3, G5: 4 },
+    label: 'Mixed number to improper fraction', grades: ['G4', 'G5'], defaults: { G4: 4, G5: 4 },
     tiers: impTiers, pick: impPick,
     build: function (v) {
       var N = v.w * v.d + v.n, mx = M(v.w, v.n, v.d);
@@ -561,7 +562,7 @@
       if (v.pic) {
         var fills = fillsK(v.d1, add ? v.n1 + v.n2 : v.n1); if (add) for (var i = v.n1; i < v.n1 + v.n2; i++) fills[i] = ORNG;
         var cr = []; if (!add) for (var j = v.n1 - v.n2; j < v.n1; j++) cr.push(j);
-        pic = svgWrap(488, 82, barG('bar0', 4, 4, 480, 74, v.d1, fills, cr), 'fraction bar');
+        pic = svgWrap(488, 148, barG('bar0', 4, 4, 480, 140, v.d1, fills, cr), 'fraction bar');
       }
       return out({
         prompt: 'Find ' + x + ' ' + v.op + ' ' + y + '.' + (mixedOut ? ' Write the answer as a mixed number.' : ''), frame: x + ' ' + v.op + ' ' + y + ' = []',
@@ -597,7 +598,7 @@
       if (N > v.d) steps.push({ text: 'Change to a mixed number.', change: F(N, v.d) + ' = ' + a.text, say: v.d + ' ' + denWord(v.d) + ' make 1 whole.' });
       steps.push({ text: 'Write the answer.', change: expr + ' = ' + a.text, say: 'The answer is ' + a.text + '.' });
       var pic = '';
-      if (v.pic) { var s = ''; for (var i = 0; i < v.k; i++) s += barG('bar' + i, 4, 4 + i * 58, 420, 48, v.d, fillsK(v.d, v.n)); pic = svgWrap(428, v.k * 58, s, 'fraction bars'); }
+      if (v.pic) { var s = ''; for (var i = 0; i < v.k; i++) s += barG('bar' + i, 4, 4 + i * 84, 420, 72, v.d, fillsK(v.d, v.n)); pic = svgWrap(428, v.k * 84 - 4, s, 'fraction bars'); }
       return out({
         prompt: 'Find ' + expr + '.' + (N > v.d ? ' Write the answer as a mixed number.' : ''), frame: expr + ' = []', picture: pic, steps: steps,
         mistake: F(v.n * v.k, v.d * v.k) + ' = multiplied the denominator too.'
@@ -664,7 +665,7 @@
           { text: 'Multiply the denominator by ' + v.k + '.', change: v.b + ' × ' + v.k + ' = ' + v.b * v.k, say: 'The parts are now ' + v.k + ' times smaller.' }];
       steps.push({ text: 'Write the answer.', change: x + ' = ' + F(res[0], res[1]), say: 'The answer is ' + F(res[0], res[1]) + '.' });
       return out({
-        prompt: 'Find ' + x + '.', frame: x + ' = []', picture: v.pic ? bars(v.b, v.a, 1, 480, 64) : '', steps: steps,
+        prompt: 'Find ' + x + '.', frame: x + ' = []', picture: v.pic ? bars(v.b, v.a, 1, 480, 130) : '', steps: steps,
         mistake: div ? F(v.a / v.k, v.b * v.k) + ' = changed the denominator too.' : F(v.a * v.k, v.b) + ' = multiplied, not divided.'
       }, ansFrac(res[0], res[1]), {});
     }
@@ -685,7 +686,7 @@
     build: function (v) {
       var a = v.w * v.d, x = v.w + ' ÷ ' + F(1, v.d);
       return out({
-        prompt: 'How many ' + denWord(v.d) + ' are in ' + v.w + '?', frame: x + ' = []', picture: v.pic ? bars(v.d, 0, v.w, 480, 52) : '',
+        prompt: 'How many ' + denWord(v.d) + ' are in ' + v.w + '?', frame: x + ' = []', picture: v.pic ? bars(v.d, 0, v.w, 480) : '',
         steps: [{ text: 'There are ' + v.d + ' ' + denWord(v.d) + ' in 1 whole.', change: '1 = ' + F(v.d, v.d), say: 'Count the ' + denWord(v.d) + ' in one whole.' },
           { text: 'Multiply by the number of wholes.', change: v.w + ' × ' + v.d + ' = ' + a, say: v.w + ' wholes, ' + v.d + ' ' + denWord(v.d) + ' in each.' },
           { text: 'Write the answer.', change: x + ' = ' + a, say: 'There are ' + a + ' ' + denWord(v.d) + ' in ' + v.w + '.' }],
@@ -698,9 +699,10 @@
   function decGrids(k, hund) {
     // k = number of tenths (bars of 10) or hundredths (grids of 100); full ones first
     var per = hund ? 100 : 10, n = Math.max(1, Math.ceil(k / per)), s = '';
-    if (hund) { for (var i = 0; i < n; i++) s += gridG('grid' + i, 4 + i * 236, 4, 10, 10, 22, Math.max(0, Math.min(100, k - i * 100))); return svgWrap(n * 236 - 8, 228, s, 'hundred squares'); }
-    for (var b = 0; b < n; b++) s += barG('bar' + b, 4, 4 + b * 70, 520, 58, 10, fillsK(10, Math.max(0, Math.min(10, k - b * 10))));
-    return svgWrap(528, n * 70, s, 'tenths bars');
+    if (hund) { for (var i = 0; i < n; i++) s += gridG('grid' + i, 4, 4 + i * 236, 10, 10, 22, Math.max(0, Math.min(100, k - i * 100))); return svgWrap(228, n * 236 - 8, s, 'hundred squares'); }
+    var bh = n === 1 ? 120 : 96;
+    for (var b = 0; b < n; b++) s += barG('bar' + b, 4, 4 + b * (bh + 16), 520, bh, 10, fillsK(10, Math.max(0, Math.min(10, k - b * 10))));
+    return svgWrap(528, n * (bh + 16) - 8, s, 'tenths bars');
   }
   reg('fractions_dec_shaded', {
     label: 'Shaded tenths and hundredths as a decimal', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 2, G5: 2 },
@@ -776,11 +778,11 @@
 
   // ================================================================ 19. decimal on a number line
   function decLine(a, dp, labels, at) {
-    var L = 46, W = 640, u = (W - 2 * L) / 10, y = 84, s = '<g data-part="line"><line x1="' + (L - 14) + '" y1="' + y + '" x2="' + (W - L + 14) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
+    var L = 46, W = 520, u = (W - 2 * L) / 10, y = 84, s = '<g data-part="line"><line x1="' + (L - 14) + '" y1="' + y + '" x2="' + (W - L + 14) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
     for (var i = 0; i <= 10; i++) {
       var x = L + i * u, big = labels.indexOf(i) >= 0;
       s += '<line data-tick="1" x1="' + f2(x) + '" y1="' + (y - (big ? 14 : 10)) + '" x2="' + f2(x) + '" y2="' + (y + (big ? 14 : 10)) + '" stroke="' + INK + '" stroke-width="' + (big ? 3 : 2.2) + '"/>';
-      if (big) s += decTxt(x, y + 46, trim0(dstr(a + i, dp)), 28);
+      if (big) s += decTxt(x, y + 48, trim0(dstr(a + i, dp)), 32);
     }
     return svgWrap(W, 140, s + '</g>' + arrowDown(L + at * u, 6, y - 14), 'number line');
   }
@@ -1062,7 +1064,10 @@
     build: function (v, P) {
       var p = P.power || 1, div = (P.op || '÷') === '÷', op = div ? '÷' : '×', f = Math.pow(10, p), fs = P.exp ? '10' + SUP[p] : K.fmt(f);
       var dA = K.placeDigits(v.a), dR = K.placeDigits(v.ans), ks = Object.keys(dA).map(Number).concat(Object.keys(dR).map(Number));
-      var hiK = Math.max.apply(null, ks), loK = Math.min.apply(null, ks.concat([0, -1])), cols = [];
+      // the hops start at the start number's first digit (a leading 0 counts: 0.05 starts in the ones),
+      // so the chart must reach p places past it, or the last hop runs off the picture
+      var lead = Math.max.apply(null, Object.keys(dA).map(Number));
+      var hiK = Math.max.apply(null, ks.concat(div ? [] : [lead + p])), loK = Math.min.apply(null, ks.concat([0, -1], div ? [lead - p] : [])), cols = [];
       for (var k = hiK; k >= loK; k--) cols.push(k);
       var steps = [{ text: 'Put ' + v.a + ' in the chart.', change: v.a, say: 'Say each digit and its place.' }];
       if (P.exp) steps.push({ text: fs + ' means ' + K.fmt(f) + '.', change: fs + ' = ' + K.fmt(f), say: 'The exponent ' + p + ' tells us ' + p + ' zero' + (p > 1 ? 's' : '') + '.' });
