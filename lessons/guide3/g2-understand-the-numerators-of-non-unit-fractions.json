@@ -123,7 +123,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "How many parts are shaded in problem 1?",
    "look_for": {
-    "right": "1: 5 out of 8 · 2: 2/5 · 3: Any 2 of the 5 parts shaded · 4: 3/8",
+    "right": "1: 5 out of 8 · 2: 2/5 · 3: 4/9 · 4: Any 2 of the 5 parts shaded in each shape. · 5: 3/8",
     "mistake": "Writes 5/3 for problem 1: shaded over white."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "Which fraction is shaded in problem 4?",
    "look_for": {
-    "right": "1: 5 out of 8 · 2: 2/5 · 3: Any 2 of the 5 parts shaded · 4: 3/8",
+    "right": "1: 5 out of 8 · 2: 2/5 · 3: 4/9 · 4: Any 2 of the 5 parts shaded in each shape. · 5: 3/8",
     "mistake": "Circles 5/8: counts the white parts."
    }
   },
@@ -141,21 +141,12 @@
    "say": "Work alone, then tick how you feel.",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "5 sevenths",
+    "right": "1: 5 sevenths · 2: 5",
     "mistake": "Writes 5 halves: shaded over white."
    }
   },
   {
    "n": 17,
-   "say": "Count all the squares, then the shaded ones.",
-   "ask": "What fraction is shaded?",
-   "look_for": {
-    "right": "4/9",
-    "mistake": "Writes 4/3: counts only one row."
-   }
-  },
-  {
-   "n": 18,
    "say": "Look at the top number of each fraction.",
    "ask": "Which fractions are non-unit fractions?",
    "look_for": {
@@ -164,7 +155,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 18,
    "say": "4 fifths is 4 lots of 1 fifth.",
    "ask": "How many lots of 1 fifth?",
    "look_for": {
@@ -173,21 +164,12 @@
    }
   },
   {
-   "n": 20,
+   "n": 19,
    "say": "Count all the parts in the whole bar.",
    "ask": "What was Rosie's mistake?",
    "look_for": {
     "right": "Rosie counted the parts not shaded. The denominator is all 8 parts.",
     "mistake": "Agrees with Rosie: thinks 3/5 is right."
-   }
-  },
-  {
-   "n": 21,
-   "say": "5 sixths is 5 lots of 1 sixth.",
-   "ask": "How many lots of 1 sixth?",
-   "look_for": {
-    "right": "5",
-    "mistake": "Writes 6: uses the bottom number."
    }
   }
  ]

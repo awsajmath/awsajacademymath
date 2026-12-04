@@ -14,7 +14,7 @@
   {"n": 12, "say": "Draw the shop next to the park.", "ask": "Where does the shop go?", "look_for": {"right": "In the dashed box, next to the park.", "mistake": "Draws the shop at the end."}},
   {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which way goes to the school?", "look_for": {"right": "1: a line along the road to the school · 2: a park next to the trees", "mistake": "Draws the line off the road."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Where is the park?", "look_for": {"right": "1: a line along the road to the school · 2: a park next to the trees", "mistake": "Draws the park by the school."}},
-  {"n": 15, "say": "Show the way on the map.", "ask": "What do you pass first?", "look_for": {"right": "First the shop, next the palm trees, last the school.", "mistake": "Starts at the school."}},
+  {"n": 15, "say": "Show the way on the map.", "ask": "What do you pass first?", "look_for": {"right": "1: a line on the road from house to school · 2: the shop", "mistake": "Starts at the school."}},
   {"n": 16, "say": "Look at Sara's map.", "ask": "What does Sara pass first?", "look_for": {"right": "The palm trees (first after the house).", "mistake": "Circles the house or the school."}},
   {"n": 17, "say": "Draw your house and your school.", "ask": "What do you pass in the middle?", "look_for": {"right": "The house at the start, the school at the end.", "mistake": "Draws things out of order."}}
  ]}

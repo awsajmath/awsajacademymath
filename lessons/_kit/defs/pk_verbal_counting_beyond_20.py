@@ -71,8 +71,9 @@ L = dict(
              a="25 (on the right)"),
     ],
     exit=[
-        dict(wide=True, prompt="Start at 18. Count on. Say what comes after 24.", svg=ntrack(18, 26, s=90, hide=(25,)), work="",
-             a="18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24"),
+        # picture fixes (4 Dec): number cards to circle (as in Extra 2); counting on aloud from 18 stays in the teacher note
+        dict(wide=True, prompt="What comes after 24? Circle it.", svg=stack(ntrack(18, 26, s=90, hide=(25,)), cards([25, 52], w=90, h=104, fs=62, gap=70), gap=36), work="",
+             a="25 (on the left; 52 = the digits swapped). Then: count on from 18 aloud: 18, 19, 20, 21, 22, 23, 24, 25"),
     ],
 )
 
@@ -102,7 +103,7 @@ L["guide"] = gdict(
     wedo_watch=("Says “twenty-ten”", "Chant slowly: “twenty-eight, twenty-nine, thirty.”"),
     youdo="Read each prompt aloud. Children touch each picture as they count. A number track 1 to 30 on the tables.",
     skip="Protect: counting on past 20, one number for each object. Leave the shells (★★) and the missing number (★★★) until counting past 20 is secure.",
-    exit_items=["“Start at 18 and keep counting.” (18, 19, 20, 21, 22, 23 ...)", "“What comes after 24? What comes before 30?” (25, 29)"],
+    exit_items=["On paper: “What comes after 24? Circle it.” (25)", "Then aloud: “Start at 18 and keep counting.” (18, 19, 20, 21, 22, 23 ...) “What comes before 30?” (29)"],
     showcall="Show one caught set. “Count them with me. How many in all?” Then: “What comes after 23?”",
     stems=["“___ comes after ___.”", "“___ comes before ___.”", "“I will start counting from ___.”"],
     support="Play number ping pong and tap-a-leg every day for extra counting past 20.",
@@ -192,7 +193,7 @@ attach(L,
     ],
     exit=[
         _gd(intro="In this problem we count on from 18.",
-            steps=["Start at 18.", "Count on: 19, 20, 21 ...", "Stop at 24.", "Say what comes after 24: 25."],
+            steps=["Start at 18.", "Count on: 19, 20, 21 ...", "Stop at 24.", "What comes after 24? 25. Circle 25."],
             tools=[NT(18, 30, hide=[25], marker=18)],
             point="Count on across 20; say after and before in the 20s.", reveals="Counts 18 to 25 without stopping at 20; says 25 after 24 and 29 before 30. Note who restarts at 1.",
             ell="Frame: “___ comes after ___.”", tier2="Allow pointing along the track.",
@@ -337,7 +338,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[24, 25, 26], answer=25, correct_when='Points to or taps 25: 25 (on the right)', tool={'k': 'numbertrack', 'from': 20, 'to': 30, 'hide': [25]}),
     ],
     "exit": [
-        dict(mode='tap', card='number', prompt='Point to the number that comes after 24.', choices=[17, 18, 19], answer=18, correct_when='Points to or taps 18: 18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24', tool={'k': 'numbertrack', 'from': 18, 'to': 30, 'hide': [25], 'marker': 18}),
+        dict(mode='tap', card='number', prompt='Point to the number that comes after 24.', choices=[25, 52], answer=25, correct_when='Points to or taps 25: 25 comes after 24', tool={'k': 'numbertrack', 'from': 18, 'to': 30, 'hide': [25], 'marker': 18}),
     ],
 })
 

@@ -73,7 +73,9 @@ L = dict(
              a="2 (on the left)"),
         dict(stars=1, prompt="First 5 apples. Now 3. Circle how many were taken away.", svg=stack(side(panel(group("apple", 5, s=64, per=3), "First"), panel(group("apple", 3, s=64, per=3), "Now"), gap=30), cards([3, 2, 5], w=90, h=104, fs=62, gap=40), gap=30, write=True),
              a="2 (in the middle)"),
-        dict(stars=2, prompt="Now there are 6. Draw an X on the ones taken away.", svg=stack(NOW(6), tf(8, s=72), gap=20, write=True),
+        dict(stars=2, prompt="First 8. Now there are 6. Draw an X on the ones taken away.",
+             # picture fixes (4 Dec): say and show the first amount, so the frame of 8 is "first" and 6 is "now"
+             svg=side(FIRST(8), tf(8, s=60), NOW(6), gap=24),
              a="X on 2 counters: 2 were taken away"),
         dict(stars=3, prompt="First 10 fish. Now 4. Circle how many were taken away.", svg=stack(panel(group("fish", 10, s=50, per=5), "First"), panel(group("fish", 4, s=50, per=4), "Now"), cards([4, 6, 10], w=90, h=104, fs=62, gap=40), gap=30, write=True),
              a="6 (in the middle)"),
@@ -339,7 +341,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 (on the left)', tool={'k': 'tenframe', 'count': 6}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 (in the middle)', tool={'k': 'tenframe', 'count': 5}),
-        dict(mode='build', prompt='Put an counter on the ones taken away.', correct_when='Builds it: X on 2 counters: 2 were taken away', tool={'k': 'tenframe', 'count': 8}),
+        dict(mode='build', prompt='Put a counter on the ones taken away.', correct_when='Builds it: X on 2 counters: 2 were taken away', tool={'k': 'tenframe', 'count': 8}),
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[5, 6, 7], answer=6, correct_when='Points to or taps 6: 6 (in the middle)', tool={'k': 'tenframe', 'count': 10}),
     ],
     "exit": [

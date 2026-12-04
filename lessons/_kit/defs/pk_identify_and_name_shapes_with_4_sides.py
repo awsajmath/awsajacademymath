@@ -12,11 +12,38 @@ F = lambda s: frame(s, pad=10)
 
 
 def _sticks(n_sides, s=150):
-    """craft sticks laid out as a square (4) with the sticks drawn thick and brown."""
-    c = 'stroke="#c58b4a" stroke-width="12" stroke-linecap="round"'
-    a, b = 14, s - 14
-    sides = [(a, a, b, a), (b, a, b, b), (b, b, a, b), (a, b, a, a)][:n_sides]
-    return svg._svg(s, s, "".join(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" {c}/>' for x1, y1, x2, y2 in sides))
+    """craft sticks laid out as a square (4): each stick drawn on its own, with a small gap at every corner, so the
+    children can count 4 separate sticks (picture fixes, 4 Dec: was one solid frame)."""
+    t, g = 16, 10                      # stick thickness, corner gap
+    a, b = 6, s - 6                    # outer edge
+    n = b - a - 2 * t - 2 * g          # stick length between the corner gaps
+    o = a + t + g
+    st = f'fill="#d9a066" stroke="{INK}" stroke-width="2.2"'
+    sticks = [(o, a, n, t), (b - t, o, t, n), (o, b - t, n, t), (a, o, t, n)][:n_sides]
+    return svg._svg(s, s, "".join(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{t/2}" {st}/>' for x, y, w, h in sticks))
+
+
+def _cubes(n, s=64, gap=30):
+    """n separate solid cubes in a row, drawn with a front, a lighter top and a darker side so they read as 3-D cubes,
+    not flat squares (picture fixes, 4 Dec: in a lesson about squares, flat red squares were called cubes)."""
+    d = s * 0.38                                   # depth of the top and side faces
+    K = f'stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"'
+    body = ""
+    for i in range(n):
+        x, y = 4 + i * (s + d + gap), 4 + d
+        body += (f'<polygon points="{x},{y} {x+d},{y-d} {x+s+d},{y-d} {x+s},{y}" fill="#f07070" {K}/>'
+                 f'<polygon points="{x+s},{y} {x+s+d},{y-d} {x+s+d},{y+s-d} {x+s},{y+s}" fill="#a82020" {K}/>'
+                 f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="#d33" {K}/>')
+    return svg._svg(n * (s + d) + (n - 1) * gap + 8, s + d + 8, body)
+
+
+# the sort pop-up's cards: the rectangle and the turned square get pictures too, like the circle and the triangle
+# (picture fixes, 4 Dec: they showed as words only, which pre-K children cannot read)
+_PIC = lambda body: f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{body}</svg>'
+_NP_PICS = {
+    "rectangle": _PIC(f'<rect x="8" y="27" width="84" height="46" fill="{RC}" stroke="#222" stroke-width="2.4"/>'),
+    "turned square": _PIC(f'<rect x="24" y="24" width="52" height="52" fill="{SQ}" stroke="#222" stroke-width="2.4" transform="rotate(45 50 50)"/>'),
+}
 
 
 def _lines():
@@ -47,7 +74,7 @@ L = dict(
     wrm="WRM Reception · Autumn Block 6 · Step 1",
     warm_domains=["Number", "Size"],
     prereq=[
-        dict(q=f'Count the cubes. Touch each one.{V(line_of("cube", 4, s=72, gap=24))}', a="4", slide="Count the cubes. Touch each one."),
+        dict(q=f'Count the cubes. Touch each one.{V(_cubes(4))}', a="4", slide="Count the cubes. Touch each one."),
         dict(q=f'Circle the <b>straight</b> line.{V(_lines())}', a="the first line (it is straight)", slide="Circle the straight line."),
     ],
     intro=dict(
@@ -363,7 +390,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the shapes with 4 sides.', correct_when='Points to the square, the tall rectangle and the wide rectangle', tool={'k': 'shapes2d', 'shapes': ['square', 'circle', {'name': 'rectangle', 'rotate': 90}, 'triangle', 'rectangle'], 'show': ['sides']}),
-        dict(mode='sort', prompt='Put each one in its group.', groups={'4 sides': ['rectangle', 'turned square'], 'Not 4 sides': ['circle', 'triangle']}, correct_when='Moves or points each one to its group: 4 sides: rectangle, turned square; Not 4 sides: circle, triangle', tool={'k': 'shapes2d', 'shapes': ['rectangle', {'name': 'square', 'rotate': 45}, 'circle', 'triangle'], 'show': ['sides']}),
+        dict(mode='sort', prompt='Put each one in its group.', groups={'4 sides': ['rectangle', 'turned square'], 'Not 4 sides': ['circle', 'triangle']}, pics=_NP_PICS, correct_when='Moves or points each one to its group: 4 sides: rectangle, turned square; Not 4 sides: circle, triangle', tool={'k': 'shapes2d', 'shapes': ['rectangle', {'name': 'square', 'rotate': 45}, 'circle', 'triangle'], 'show': ['sides']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it still a square?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. It still has 4 sides. It is still a square.', tool={'k': 'shapes2d', 'shapes': ['square', {'name': 'square', 'rotate': 45}], 'show': ['sides']}),
         dict(mode='build', prompt='Make a square.', correct_when='Builds it: 4 sticks make a square.', tool={'k': 'geoboard', 'size': 5, 'shapes': [[[0, 0], [3, 0], [3, 3], [0, 3]]], 'show': ['sides']}),
     ],

@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The pyramid has 1 square base and 4 triangle faces.",
+   "say": "Start with the square base, then count the triangle faces.",
    "ask": "How many faces, edges and vertices does the square-based pyramid have?",
    "look_for": {
     "right": "5, 8, 5",
@@ -97,12 +97,12 @@
    "ask": "How many faces, edges and vertices does the cuboid have?",
    "look_for": {
     "right": "6, 12, 8",
-    "mistake": "Counts only what it can see: says 3 faces and 9 edges."
+    "mistake": "Counts only the lines they can see: says 3 faces and 9 edges."
    }
   },
   {
    "n": 12,
-   "say": "A sphere is all curved, so it has no edges and no corners.",
+   "say": "Look at the sphere and look for flat faces and corners.",
    "ask": "How many edges and vertices does a sphere have?",
    "look_for": {
     "right": "0, 0",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "A cone has 1 circle, a cylinder has 2 circles and a sphere has 0.",
+   "say": "Read each clue, then picture each shape.",
    "ask": "Which shape has 2 circle faces and 1 curved surface?",
    "look_for": {
     "right": "b) cylinder",
@@ -142,12 +142,12 @@
    "ask": "How many faces, edges and vertices does a cuboid have?",
    "look_for": {
     "right": "1: 6, 12, 8 · 2: False. A sphere has none.",
-    "mistake": "Counts only what it can see: says 3 faces."
+    "mistake": "Counts only the faces they can see: says 3 faces."
    }
   },
   {
    "n": 17,
-   "say": "Count the top, the bottom and the 4 faces around.",
+   "say": "Picture a cube and touch each flat face as you count.",
    "ask": "How many faces does a cube have?",
    "look_for": {
     "right": "b) 6",

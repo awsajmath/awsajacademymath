@@ -16,6 +16,16 @@ def sh(kind, col, s=110):
     return solid3(kind, s, col)
 
 
+def lying(kind, col, s=110):
+    """a solid turned onto its side (a cylinder lying down, so it can roll): the standing drawing turned a quarter
+    turn (picture fixes, 4 Dec)."""
+    import svg
+    from defs._w07_k import _place, _size
+    up = solid3(kind, s, col)
+    w, h = _size(up)
+    return svg._svg(h, w, f'<g transform="translate({h} 0) rotate(90)">{_place(up, 0, 0)}</g>')
+
+
 ROLL_ICON = caption(ramp([sh("sphere", "red", 80)], W=260, H=150), "rolls", fs=34)
 STACK_ICON = caption(tower([sh("cube", "blue", 80), sh("cube", "green", 80)]), "stacks", fs=34)
 
@@ -68,8 +78,8 @@ L = dict(
                    "SAY: 'The cone has a flat face at the bottom, so it sits. The sphere rolls off.' Children say: 'I have chosen the cone because ___.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle the shape that will roll down the ramp.", svg=stack(ramp([], W=300, H=140), row_fit([sh("pyramid", "pink"), sh("cylinder", "purple")], cw=100, ch=100, gap=60), gap=16),
-             a="the cylinder (lying down, it rolls on its curved surface)"),
+        dict(stars=1, prompt="Circle the shape that will roll down the ramp.", svg=stack(ramp([], W=300, H=140), row_fit([sh("pyramid", "pink"), lying("cylinder", "purple"), sh("cube", "blue")], cw=100, ch=100, gap=40), gap=16),
+             a="the cylinder (in the middle: lying down, it rolls on its curved surface)"),
         dict(stars=1, prompt="Circle the best shape for a ball game.", svg=row_fit([sh("cube", "blue", 130), sh("pyramid", "pink", 130), sh("sphere", "red", 130)], cw=110, ch=110, gap=30),
              a="the sphere (it rolls every way)"),
         dict(stars=2, prompt="Match each shape to roll or stack.", svg=match_cols([sh("sphere", "red", 120), sh("cube", "yellow", 120), sh("cuboid", "blue", 120)],
@@ -184,8 +194,8 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the shape that rolls.",
-        steps=["Look at the pyramid and the cylinder.", "Which has a curved surface?", "Circle the cylinder."],
-        tools=[{"k": "shapes3d", "shapes": ["square pyramid", "cylinder"]}],
+        steps=["Look at the pyramid, the cylinder and the cube.", "Which has a curved surface?", "Circle the cylinder: lying down, it rolls."],
+        tools=[{"k": "shapes3d", "shapes": ["square pyramid", "cylinder", "cube"]}],
         point="Look for a curved surface: it rolls. A pyramid has only flat faces, so it slides or stays.", ell="Frame: “The cylinder rolls.”", tier2="Roll real shapes down a ramp first.",
         tell="“Look for a curved surface.”",
         watch="Circling the pyramid. Response: “Can a pyramid roll? Try it.”"),
@@ -358,7 +368,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the best shape for the top.', correct_when='Points to the cone: its flat face sits on the tower and it makes a pointed roof', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere'], 'show': ['faces2d']}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the shape that will roll down the ramp.', correct_when='Points to the cylinder (lying down, it rolls on its curved surface)', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cylinder']}),
+        dict(mode='point', prompt='Point to the shape that will roll down the ramp.', correct_when='Points to the cylinder (lying down, it rolls on its curved surface)', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cylinder', 'cube']}),
         dict(mode='point', prompt='Point to the best shape for a ball game.', correct_when='Points to the sphere (it rolls every way)', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'sphere']}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['sphere', 'rolls'], ['cube and cuboid', 'stacks']], correct_when='Moves or points each one to its match: sphere to rolls; cube and cuboid to stacks', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cuboid']}),
         dict(mode='point', prompt='Point to shapes that stack.', correct_when='Points to a tower of cubes or cuboids (a cone or pyramid only on top)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid', 'cone']}),
