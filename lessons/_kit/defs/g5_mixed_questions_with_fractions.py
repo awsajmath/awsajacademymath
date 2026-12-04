@@ -31,7 +31,7 @@ L = dict(
     intro=dict(
         vocab=[("operation", "+, −, × or ÷"), ("perimeter", "the distance all around a shape"), ("area", "the space inside a shape: length × width")],
         svg=rect_pic((2, 3, 5), (1, 3, 10)),
-        rule="Read the question. Choose the operation first. Then use the rule. × and ÷ come before + and −, unless there are brackets. “of” means ×.",
+        rule="Read the question. Choose the operation first. Then use the rule. × and ÷ come before + and −, unless there are parentheses. “of” means ×.",
         stem="First I choose ___. Then I use the rule for ___.",
     ),
     ido=[
@@ -76,7 +76,7 @@ L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 4 · Step 5 · Mixed ques
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A mixed fraction problem is solved by choosing the operation first, then using the rule for it in the right order: “First I choose ___. Then I use the rule for ___.”</p>
-<div class="dnm"><b>Do not miss:</b> no new method. Read the words: “of” means ×, “shares” means ÷, “perimeter” means add all the sides. × and ÷ come before + and −, unless there are brackets.</div>
+<div class="dnm"><b>Do not miss:</b> no new method. Read the words: “of” means ×, “shares” means ÷, “perimeter” means add all the sides. × and ÷ come before + and −, unless there are parentheses.</div>
 <h4>Key model</h4><p>A rectangle with fraction side lengths; a fraction bar for “of”.</p>
 <h4>Avoid</h4><p>Re-teaching each rule from scratch. Working left to right without checking the order.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: division facts (fluency), subtract fractions (last week), sequences (last month), compare decimals (last term).</p>""",
@@ -85,7 +85,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = +, −, × or ÷</li><li><b>perimeter</b> = the distance all around a shape</li><li><b>area</b> = the space inside: length × width</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the question asking? Which operation?”</li><li>“Which part do we do first?”</li></ul>
 <h4>Routine</h4><p>Read → underline the key word → choose the operation → use the rule → check: does the answer make sense?</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Perimeter: add 2 sides, then double: 7 4/5 m.</li><li>Brackets first, then × before +: 4 and 2 2/3.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Perimeter: add 2 sides, then double: 7 4/5 m.</li><li>Parentheses first, then × before +: 4 and 2 2/3.</li></ol>
 <h4>Watch for</h4><ul><li><b>Adding only 2 sides:</b> “Walk all the way around the rectangle.”</li><li><b>Left to right for 2/3 + 2/3 × 3:</b> “× comes first.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A names the operation and why. B works it out. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Half of 1 1/2 = 1 1/4:</b> “Halve the whole and the fraction: change 1 1/2 to 3/2 first.”</li></ul>
@@ -121,11 +121,11 @@ for p, g in zip(L["ido"], [
         say="“Walk around the rectangle with your finger. How many sides?”", student="“First I choose +. Then I add the wholes and the fractions.”",
         ell="Gesture: trace around the shape. Frame: “Perimeter is the distance around.”", tier2="Label all 4 sides of the rectangle first.",
         watch="Adding only 2 sides (3 9/10 m). Response: “Walk all the way around. 4 sides.”", tools=[{"k": "mixedfrac", "whole": 3, "num": 9, "den": 10}]),
-    _gd(intro="In this problem we see why the order matters.", point="Brackets first: 4/3 × 3 = 4. No brackets: × first: 2/3 × 3 = 2, then 2/3 + 2 = 2 2/3.",
-        steps="1. Line 1: brackets first: 2/3 + 2/3 = 4/3. Then × 3 = 12/3 = 4. 2. Line 2: × first: 2/3 × 3 = 2. Then + 2/3 = 2 2/3.",
-        say="“Same numbers, different order, different answer.”", student="“× comes before +, unless there are brackets.”",
-        ell="Point to the brackets: “Do this first.”", tier2="Circle the part to do first in a color.",
-        watch="Working left to right in line 2 (answer 4). Response: “No brackets: × comes before +.”",
+    _gd(intro="In this problem we see why the order matters.", point="Parentheses first: 4/3 × 3 = 4. No parentheses: × first: 2/3 × 3 = 2, then 2/3 + 2 = 2 2/3.",
+        steps="1. Line 1: parentheses first: 2/3 + 2/3 = 4/3. Then × 3 = 12/3 = 4. 2. Line 2: × first: 2/3 × 3 = 2. Then + 2/3 = 2 2/3.",
+        say="“Same numbers, different order, different answer.”", student="“× comes before +, unless there are parentheses.”",
+        ell="Point to the parentheses: “Do this first.”", tier2="Circle the part to do first in a color.",
+        watch="Working left to right in line 2 (answer 4). Response: “No parentheses: × comes before +.”",
         tools=[{"k": "fractionbar", "den": 3, "shaded": 4, "bars": 2}, {"k": "mixedfrac", "whole": 2, "num": 2, "den": 3}]),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -135,7 +135,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find half of 1 1/2 cups.", point="“of” means ×. 1 1/2 = 3/2, and 1/2 × 3/2 = 3/4 cup.", say="“Half of 1 and a half. Change it to halves first.”",
         ell="Pre-teach “recipe” and “cups”. Frame: “1/2 of ___ is ___.”", tier2="Draw 1 1/2 bars; halve them.",
         watch="Writing 1/2 × 1 1/2 = 1 1/4 (halving only the fraction). Response: “Halve the whole cup too.”", tools=[{"k": "mixedfrac", "whole": 1, "num": 1, "den": 2}]),
-    _gd(intro="In this problem we do the brackets first, then divide.", point="(2/3 + 2/3) = 4/3. 4/3 ÷ 3 = 4/9: split every third into 3.", say="“Brackets first. Then ÷ 3.”",
+    _gd(intro="In this problem we do the parentheses first, then divide.", point="(2/3 + 2/3) = 4/3. 4/3 ÷ 3 = 4/9: split every third into 3.", say="“Parentheses first. Then ÷ 3.”",
         ell="Frame: “First I ___. Then I ___.”", tier2="Bar model: 4 thirds, split every third into 3.", watch="Writing 4/1. Response: “Divide makes it smaller: multiply the denominator.”",
         tools=[{"k": "fractionbar", "den": 9, "shaded": 4}]),
     _gd(intro="In this problem we check a statement and explain.", point="Half of a half is a quarter. Half of a quarter is an eighth: 1/2 × 1/2 × 1/2 = 1/8.", say="“Fold a strip in half 3 times.”",
@@ -173,9 +173,9 @@ for p, g in zip(L["youdo"], [
         tell="“There are 2 steps. Write each step on the grid.”", ell="Pre-teach “glasses”. Frame: “First I find ___. Then I find ___.”",
         tier2="Bar model on the grid: 24 in 3 parts, then 16 in 4 parts.", watch="Finding 1/4 of 24 (6). Response: “1/4 of the boys, not of the class.”",
         reveals="Chains 2 fraction-of steps. Skip if overloaded.", tools=[{"k": "barmodel", "mode": "share", "total": 24, "groups": 3, "each": "?", "answer": 8}, {"k": "barmodel", "mode": "share", "total": 16, "groups": 4, "each": "?", "answer": 4}]),
-    _gd(intro="In this problem we check if each statement is true.", point="★★★ No brackets: × first, so 2/3 + 2/3 × 3 = 2 2/3, not 4. With brackets it is 4. 1/9 > 1/12 because ninths are bigger parts.",
+    _gd(intro="In this problem we check if each statement is true.", point="★★★ No parentheses: × first, so 2/3 + 2/3 × 3 = 2 2/3, not 4. With parentheses it is 4. 1/9 > 1/12 because ninths are bigger parts.",
         steps="1. Find the part to do first. 2. Work it out. 3. Compare with the answer given. 4. Circle True or False.",
-        tell="“Check the order: brackets, then × and ÷, then + and −.”", ell="Teach True = right, False = not right.", tier2="Circle the first step in each line.",
+        tell="“Check the order: parentheses, then × and ÷, then + and −.”", ell="Teach True = right, False = not right.", tier2="Circle the first step in each line.",
         watch="Calling line 1 true (left to right). Response: “× comes before +.”", reveals="Applies the order of operations to fractions.",
         tools=[{"k": "mixedfrac", "whole": 2, "num": 2, "den": 3}, {"k": "fractionlines", "dens": [9, 12], "marks": [{"den": 9, "num": 1}, {"den": 12, "num": 1}]}]),
 ]): p["guide"] = g
@@ -246,7 +246,7 @@ _add_support(L, {
            ["Draw 1 1/2 bars. Cut every half in 2.", "Take half of the parts: 3 quarters."], "“Change 1 1/2 to 3 halves, then halve.”",
            [MX(1, 1, 2), FB(4, 3)]),
         _S(["Make 2/3 + 2/3 with strips: 4 thirds.", "Cut every third into 3 equal parts.", "Share into 3 groups: 4 ninths in each."],
-           ["Draw 4 thirds. Split every third into 3.", "One group of the 3: 4 ninths."], "“Brackets first. ÷ 3 makes 3 equal shares.”",
+           ["Draw 4 thirds. Split every third into 3.", "One group of the 3: 4 ninths."], "“Parentheses first. ÷ 3 makes 3 equal shares.”",
            [FB(3, 4, 2), FB(9, 4)]),
         _S(["Fold a paper strip in half, then in half, then in half.", "Open it: 8 equal parts.", "One part is 1 eighth."],
            ["Draw a bar. Halve it 3 times.", "1/2 × 1/2 × 1/2 = 1/8."], "“Each fold halves the part again.”", [FB(2, 1), FB(4, 1), FB(8, 1)]),

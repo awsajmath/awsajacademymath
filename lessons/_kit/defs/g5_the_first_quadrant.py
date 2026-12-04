@@ -181,7 +181,7 @@ for p, g in zip(L["prereq"], [
         tier2="Label the axes on a big grid with sticky notes x and y.", watch="Choosing x for up. Response: “x is a cross: across. So up is y.”"),
     _gd(intro="In this problem we find the first number in a pair.",
         point="An ordered pair has a first number and a second number.", say="“Which number comes first in (5, 7)?”", ell="Point to each number and say “first, second”. Students echo.",
-        tier2="Cover the 7 with a finger: “What do you see first?”", watch="Circling 7 (the greater number). Response: “First is the one on the left, after the bracket.”",
+        tier2="Cover the 7 with a finger: “What do you see first?”", watch="Circling 7 (the greater number). Response: “First is the one on the left, after the opening parenthesis.”",
         stuck="Gate: if the order of the pair is not secure, run the instructional assistant pre-teach: plot (5, 1) and (1, 5) and compare."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: axis, coordinates and origin.",

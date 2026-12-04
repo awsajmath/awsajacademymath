@@ -215,7 +215,7 @@ def SH(pts, route):
              "“Every vertex moves the same way. The shape does not change.”", "Tick each vertex after it moves.", [CG(pts, 8, 7)])
 _SUP = {
     "prereq": [
-        S(["Walk on a floor grid: 4 steps across, 3 steps up.", "Stand on A."], ["Trace across from 0 to under A, then up."], "“Across first, then up: (4, 3).”", "Across number goes first in the brackets.", [CG([(4, 3, "A")], 6, 5)]),
+        S(["Walk on a floor grid: 4 steps across, 3 steps up.", "Stand on A."], ["Trace across from 0 to under A, then up."], "“Across first, then up: (4, 3).”", "Across number goes first in the parentheses.", [CG([(4, 3, "A")], 6, 5)]),
         S(["Put a counter on A.", "Hop it to B. Count each hop: 5."], ["Draw the hops as arcs.", "Count the arcs."], "“Count the jumps, not the lines.”", "Start counting after A.", [GM((1, 2), "5 right")]),
         S(["Slide a book across the desk.", "Turn a book. Flip a book.", "Which one is a slide?"], ["Draw a shape and the same shape moved along."], "“Translate means slide: no turn, no flip.”", "Use hand actions for each word.", [{"k": "shapes2d", "shape": "triangle"}]),
     ],

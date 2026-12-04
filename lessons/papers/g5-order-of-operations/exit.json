@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order of operations",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Order_of_operations-exit-1",
+   "n": 1,
+   "prompt": "Work it out: 25 + 9 × 13",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Work it out: 25 + 9 × 13\" Point to the picture.",
+   "ccss": "5.OA.A.1",
+   "source_lesson": {
+    "title": "Order of operations",
+    "url": "lessons/g5-order-of-operations/",
+    "problem": "Exit 1"
+   },
+   "answer": "9 × 13 = 117, 25 + 117 = 142",
+   "answer_full": "9 × 13 = 117, 25 + 117 = 142",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 382.4 113.6\" width=\"382.4\" height=\"113.6\"><text x=\"33.6\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">25</text><text x=\"82.2\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"119.2\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"156.2\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"204.8\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">13</text><text x=\"254.4\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" text-anchor=\"middle\">=</text><rect x=\"278.4\" y=\"15.2\" width=\"92.0\" height=\"42.0\" rx=\"4\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"82.2\" y1=\"68.0\" x2=\"82.2\" y2=\"76.0\" stroke=\"#e07b00\" stroke-width=\"2\"/><circle cx=\"82.2\" cy=\"92.8\" r=\"16.8\" fill=\"#fff\" stroke=\"#e07b00\" stroke-width=\"2.4\"/><line x1=\"156.2\" y1=\"68.0\" x2=\"156.2\" y2=\"76.0\" stroke=\"#e07b00\" stroke-width=\"2\"/><circle cx=\"156.2\" cy=\"92.8\" r=\"16.8\" fill=\"#fff\" stroke=\"#e07b00\" stroke-width=\"2.4\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we work out 25 + 9 × 13.",
+    "ell": "Point to the pyramid once: “Which is higher?”",
+    "tier2": "Allow a times table square, or 9 × 13 as 9 × 10 + 9 × 3."
+   }
+  },
+  {
+   "id": "G5_Order_of_operations-exit-2",
+   "n": 2,
+   "prompt": "Draw parentheses to make it correct: 5 + 5 × 5 = 50",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Draw parentheses to make it correct: 5 + 5 × 5 = 50\" Point to the picture.",
+   "ccss": "5.OA.A.1",
+   "source_lesson": {
+    "title": "Order of operations",
+    "url": "lessons/g5-order-of-operations/",
+    "problem": "Exit 2"
+   },
+   "answer": "(5 + 5) × 5 = 50",
+   "answer_full": "(5 + 5) × 5 = 50",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 289.2 74.0\" width=\"289.2\" height=\"74.0\"><text x=\"22.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"59.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+</text><text x=\"96.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"133.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"170.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"207.0\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">=</text><text x=\"255.6\" y=\"53.2\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">50</text></svg>",
+   "teacher": {
+    "introduce": "In this problem we draw parentheses to make 50.",
+    "ell": "Read “make it correct” aloud once.",
+    "tier2": "Remind: “Try parentheses, then check.”"
+   }
+  }
+ ]
+}
