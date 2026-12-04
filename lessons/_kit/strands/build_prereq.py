@@ -26,7 +26,8 @@ SYN = {'division': 'divide', 'dividing': 'divide', 'multiplication': 'multiply',
        'grouping': 'group', 'groups': 'group', 'fractions': 'fraction', 'decimals': 'decimal', 'percentages': 'percent',
        'percentage': 'percent', 'multiples': 'multiple', 'factors': 'factor', 'doubling': 'double', 'doubles': 'double',
        'halving': 'half', 'halves': 'half', 'shapes': 'shape', 'lengths': 'length', 'tables': 'table', 'arrays': 'array'}
-# Pilot strand Multiplication, Division, Operations: every cross-grade edge hand-checked (28 Nov). Values are real slugs.
+# Pilot strand Multiplication, Division, Operations (28 Nov; since 4 Dec split into Multiplication and Division and
+# Operations and Algebra): every cross-grade edge hand-checked. Values are real slugs.
 # topic classes: a lower step in the same class as the step scores 2 more (keeps money with money, time with time ...)
 CLASSES = {
     'money': 'money coin coins note notes riyal riyals dirham dirhams dollar dollars cent cents pence pound pounds change price',
@@ -277,6 +278,23 @@ REVIEW_D15 = {
     'g1-bonds-to-100-tens': (['g1-missing-number-problems'], ['k-tens-to-100']),
     'g4-draw-lines-and-angles-accurately': (['g3-quadrilaterals'], ['g3-measure-to-the-half-and-quarter-inch']),
 }
+# Operations and Algebra (Tim, 4 Dec): its steps moved from the pilot strand into one block at the end of each grade, where
+# several share a week with a supplement lesson; the "previous step in the unit" rule would then order them by WRM block
+# (a supplement lesson has none, so it sorts first). These are the pilot strand's hand-checked links, kept as they were
+# (the new block teaches the steps in this order). Applied after the D15 review: step -> its full requires list.
+OPS_ALGEBRA_KEEP = {
+    'g3-patterns-on-the-multiplication-table': ['g3-12-times-table-and-division-facts', 'g2-odd-and-even-numbers'],
+    'g3-find-the-rule-in-an-input-output-table': ['g3-divide-a-number-by-1-and-itself', 'g2-reasoning-about-multiplication'],
+    'g3-properties-of-multiplication-commutative-identity-and-distributive': ['g3-find-the-rule-in-an-input-output-table', 'g2-reasoning-about-multiplication'],
+    'g3-two-step-word-problems-with-the-four-operations': ['g3-properties-of-multiplication-commutative-identity-and-distributive', 'g2-solve-two-step-word-problems-identifying-both-operations'],
+    'g4-extend-growing-shape-patterns': ['g4-prime-numbers', 'g3-find-the-rule-in-an-input-output-table'],
+    'g4-find-emergent-features-e-g-units-digit-cycle': ['g4-extend-growing-shape-patterns', 'g3-patterns-on-the-multiplication-table'],
+    'g4-multi-step-word-problems-divide-and-interpret-the-remainder': ['g3-two-step-word-problems-with-the-four-operations', 'g4-divide-with-remainders'],
+    'g5-solve-multi-step-problems': ['g5-primes-to-100', 'g4-solve-problems-with-multiplication-and-division'],
+    'g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words': ['g5-evaluate-expressions-with-parentheses-brackets-and-braces', 'g4-multiplicative-comparison-times-as-many'],
+    'g5-2-step-function-machines': ['g5-1-step-function-machines', 'g4-follow-a-given-rule-to-extend-a-number-pattern'],
+    'g5-form-ordered-pairs-from-corresponding-terms': ['g5-2-step-function-machines', 'g4-follow-a-given-rule-to-extend-a-number-pattern'],
+}
 # D15: steps whose unit sits in another strand on the Sheet but whose content belongs here (applied after the edges).
 STRAND_D15 = {
     'g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle': 'Geometry',
@@ -298,6 +316,9 @@ FULL_CHAIN_KEEP = [
 ]
 
 
+RENAMED = {'Multiplication, Division, Operations': 'Multiplication and Division'}   # strand 3, renamed 4 Dec
+
+
 def keep_full_chain(out):
     """Put FULL_CHAIN_KEEP steps that the builder did not produce back in, from the previous prereq.json, after the
     step that came before them there."""
@@ -310,6 +331,7 @@ def keep_full_chain(out):
         if e['step'] in FULL_CHAIN_KEEP and e['step'] not in have:
             after = next((prev[j]['step'] for j in range(i - 1, -1, -1) if prev[j]['step'] in have), None)
             k = next((n for n, x in enumerate(out) if x['step'] == after), -1)
+            e['strand'] = RENAMED.get(e['strand'], e['strand'])
             out.insert(k + 1, e); have.add(e['step']); kept.append(e['step'])
     return out, kept
 
@@ -406,6 +428,9 @@ def main():
         req[s] = [e for e in req.get(s, []) if e[0] not in dr] + [(a, 'review-d15', 'D15 review') for a in ad if a not in have]
     for s, sn in STRAND_D15.items():
         if s in steps: steps[s]['strand'] = sn
+    for s, rq in OPS_ALGEBRA_KEEP.items():
+        if s not in steps: d15_miss.append(s); continue
+        req[s] = [(a, 'ops-algebra', 'pilot link kept (4 Dec)') for a in rq if a in steps]
     # graph checks
     G = {s: [p for p, _, _ in req.get(s, [])] for s in steps}
     bad = [p for s in G for p in G[s] if p not in steps]
@@ -477,7 +502,7 @@ def review(out, steps, inferred, to_build, cells, pool, bridges):
          'Score: shared CCSS codes (2 each, up to 4), same topic class such as money, time or angles (2), same domain (1), '
          'same cluster and standard number (1.5), title words (Jaccard, up to 4), '
          'the lower unit is in the unit\'s `comes_from` in unit_map.json (1). Under 2 is a weak match.', '',
-         f'Pilot strand Multiplication, Division, Operations: hand-checked (see the notes at the top of its section). Other strands: '
+         f'Pilot strand Multiplication and Division (with Operations and Algebra, split from it on 4 Dec): hand-checked (see the notes at the top of its section). Other strands: '
          'drafted by script and spot-checked (about 10 chains each).', '']
     o += ['## To build', '', 'Strand Map cells with no published step yet. Chains show these as `to_build`:', '']
     o += [f'- {v[0]} {v[1]}: {k}' for k, v in sorted(to_build.items(), key=lambda kv: (kv[1][0], S.GN[kv[1][1]]))] or ['- none']
@@ -507,7 +532,11 @@ def review(out, steps, inferred, to_build, cells, pool, bridges):
 
 
 NOTES = {
-    'Multiplication, Division, Operations': [
+    'Operations and Algebra': [
+        'Split from the pilot strand (Tim, 4 Dec): its cross-grade edges are the pilot\'s hand-checked edges. No K or Grade 1 '
+        'unit: G2 word problems chain to G1 Solve one-step word problems (Addition and Subtraction), and PK patterns end the chain.',
+    ],
+    'Multiplication and Division': [
         'Hand check (pilot strand, every cross-grade edge read and set in `HAND`):',
         '- The rungs below G2 are thin. G1 has one step on its Strand Map unit (G1.OA.2: Doubling and halving) and K has two '
         '(K.OA.3: Count in 10s, Make doubles). The G1 equal-groups, sharing and grouping lessons exist but are enrichment, so they '

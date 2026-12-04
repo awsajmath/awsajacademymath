@@ -7,7 +7,7 @@
    "ask": "How many thousandths make 1 hundredth?",
    "look_for": {
     "right": "10",
-    "mistake": "Saying 100."
+    "mistake": "Says 100: mixes it up with 100 thousandths in 1 tenth."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many tenths are in 0.5?",
    "look_for": {
     "right": "5: 1 · 6: 5 · 7: 4",
-    "mistake": "Saying 50."
+    "mistake": "Says 50: counts hundredths, not tenths; 0.5 is 50 hundredths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "0.34 is 3 tenths and how many hundredths?",
    "look_for": {
     "right": "5: 1 · 6: 5 · 7: 4",
-    "mistake": "Saying 34."
+    "mistake": "Says 34: counts all the hundredths and forgets the 3 tenths are 30 of them."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many hundredths make 1 tenth?",
    "look_for": {
     "right": "10",
-    "mistake": "Saying 100."
+    "mistake": "Says 100: mixes it up with 100 hundredths in 1 whole."
    }
   },
   {
@@ -61,16 +61,16 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "0, 3, 5, 2. 0.352.",
-    "mistake": "Writing 352."
+    "mistake": "Writes 352: forgets the decimal point, but there are 0 ones."
    }
   },
   {
    "n": 8,
    "say": "10 counters make 1 counter to the left.",
-   "ask": "How many thousandths make 1 hundredth?",
+   "ask": "10 thousandths make how many hundredths?",
    "look_for": {
     "right": "1; 1; 1",
-    "mistake": "Saying 100."
+    "mistake": "Says 10: copies the 10 instead of swapping 10 counters for 1."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "0.063. There are no tenths, so we write 0 in the tenths.",
-    "mistake": "Writing 0.63."
+    "mistake": "Writes 0.63: leaves out the 0 tenths, so the 6 moves into the tenths."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which digit goes in the hundredths?",
    "look_for": {
     "right": "0, 2, 0, 8",
-    "mistake": "Writing 0.28."
+    "mistake": "Leaves the hundredths empty: thinks a 0 need not be written, so reads 0.28."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the smallest number you can make?",
    "look_for": {
     "right": "1: 0.257 · 2: 0.704 · 3: 0.04; 0.4 · 4: 0.358 (0 ones, then 3, 5, 8 from the smallest).",
-    "mistake": "Writing 0.853."
+    "mistake": "Writes 0.853: puts the biggest digit first, but the tenths are worth most."
    }
   },
   {
@@ -124,16 +124,16 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "1: 0.463 · 2: 0.5 + 0.07 + 0.003",
-    "mistake": "Writing 4.63 or 463."
+    "mistake": "Writes 463: forgets the decimal point, but there are 0 ones."
    }
   },
   {
    "n": 15,
-   "say": "The 9 is in the hundredths.",
+   "say": "Find the column the 9 is in.",
    "ask": "What is the 9 worth?",
    "look_for": {
     "right": "0.09 (9 hundredths)",
-    "mistake": "Saying 0.9."
+    "mistake": "Says 0.9: puts the 9 in the tenths, but it is the second place after the point."
    }
   },
   {
@@ -142,21 +142,21 @@
    "ask": "Which have 3 hundredths?",
    "look_for": {
     "right": "a) and b). 0.3 has 3 tenths. 0.703 has 3 thousandths.",
-    "mistake": "Circling 0.3."
+    "mistake": "Circles 0.3: sees a 3, but it is in the tenths, not the hundredths."
    }
   },
   {
    "n": 17,
-   "say": "0.07 is 7 hundredths.",
+   "say": "Look at the columns in each sentence.",
    "ask": "Is 0.07 equal to 7 tenths?",
    "look_for": {
     "right": "False (7 hundredths). True. True.",
-    "mistake": "Saying true."
+    "mistake": "Says true: reads the 7 as tenths and does not count the places."
    }
   },
   {
    "n": 18,
-   "say": "0.1 is 10 hundredths.",
+   "say": "Let's write both numbers as hundredths.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "10; 7. 0.1 is 10 hundredths, so 0.1 is greater.",

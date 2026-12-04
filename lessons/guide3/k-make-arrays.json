@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will make arrays.", "ask": "What will we learn today?", "look_for": {"right": "I can make an array in equal rows and columns.", "mistake": "Mixes rows and columns."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the square (3rd shape) · 3: 19 · 4: 70", "mistake": "Counts a counter twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 19 or 15?", "look_for": {"right": "1: 7 · 2: the square (3rd shape) · 3: 19 · 4: 70", "mistake": "Circles 15."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 19 or 15?", "look_for": {"right": "1: 7 · 2: the square (3rd shape) · 3: 19 · 4: 70", "mistake": "Circles 15: mixes up bigger and smaller."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 8 · 6: 20 · 7: 6", "mistake": "A: writes 7: counts in 1s, not 2s."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many counters?", "look_for": {"right": "5: 8 · 6: 20 · 7: 6", "mistake": "B: writes 16: counts in 1s, not 5s."}},
   {"n": 6, "say": "Let's learn 3 words: row, column and array.", "ask": "What does “row” mean?", "look_for": {"right": "A row goes across.", "mistake": "Mixes rows and columns."}},

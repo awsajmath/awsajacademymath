@@ -1,21 +1,27 @@
 /* Kit tool: datatable (Table). Key and set-up keys as before: { k: 'datatable', title, corner, cols: [...], rows: [...],
    data: [[...]] (numbers, words, "" or "?"), answers: [...] (the "?" cells in reading order), totals: 'rows' | 'cols' | 'both' |
    true, hideTotals: true (totals ? until shown), highlight: [[row, col]] }.
-   Gestures: tap a ? to show it; tap a cell -> bubble (hide / show it, compare with another cell, colour the cell or its row).
-   Header: How many more? after a compare (the answer), or the grand total; Totals on / off. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a "?" = show it (tap it again = hide it); tap a cell = pick
+   it; with Compare on, tap 2 cells with numbers = compare them (How many more? goes under the picture, a "?" to show).
+   Under the picture: for the picked cell Hide (?) / Show; Compare (on / off). Behind the gear: Totals Off | On, Stop
+   comparing. Show steps: find each "?" cell (its row and column), then the difference when 2 cells are compared. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { esc, clamp, num, NS, P2S, HELPBTN, elC, size } = TK.util;
-  const W = 900, RH = 66, TOP = 10;
+  const RH = 76, TOP = 4;
   const isQ = v => typeof v === 'string' && v.trim() === '?';
   const fin = Number.isFinite;
   const L = v => Array.isArray(v) ? v.map(String) : v == null ? [] : String(v).split(/\s*,\s*/);
   const valAt = (s, r, c) => { const v = s.d[r][c]; if (v === '?') { const a = s.ans[r + '_' + c]; return fin(num(a)) ? num(a) : NaN; } return typeof v === 'number' ? v : NaN; };
   const sumR = (s, r) => s.cols.reduce((t, _, c) => t + (fin(valAt(s, r, c)) ? valAt(s, r, c) : 0), 0);
   const sumC = (s, c) => s.rows.reduce((t, _, r) => t + (fin(valAt(s, r, c)) ? valAt(s, r, c) : 0), 0);
+  const sumAll = s => s.rows.reduce((t, _, r) => t + sumR(s, r), 0);
   const tr = s => s.tot === 'both' || s.tot === 'rows', tc = s => s.tot === 'both' || s.tot === 'cols';
   const name = (s, r, c) => (s.cols.length > 1 ? s.cols[c] + ', ' : '') + s.rows[r];
+  // the text a cell holds (a "?" cell: its answer when known)
+  const txtAt = (s, r, c) => { const v0 = s.d[r][c]; return v0 === '?' ? (fin(valAt(s, r, c)) ? W3.nice(valAt(s, r, c)) : (s.ans[r + '_' + c] != null ? String(s.ans[r + '_' + c]) : '?')) : typeof v0 === 'number' ? W3.nice(v0) : String(v0); };
+  const isQc = (s, id) => { const [r, c] = id.split('_').map(Number); return s.d[r][c] === '?' || s.hid.includes(id); };
   function cmp(s) {
     if (!s.cmp) return null; const [p, q] = s.cmp, a = valAt(s, ...p), b = valAt(s, ...q); if (!fin(a) || !fin(b)) return null;
     const [hi, lo] = a >= b ? [p, q] : [q, p], H = Math.max(a, b), Lo = Math.min(a, b);
@@ -27,87 +33,139 @@
     init(cfg) {
       const cols = L(cfg.cols || ['A', 'B']).slice(0, 8), rows = L(cfg.rows || ['1', '2']).slice(0, 12), d0 = Array.isArray(cfg.data) ? cfg.data : [];
       const d = rows.map((_, r) => cols.map((_, c) => { const v = Array.isArray(d0[r]) ? d0[r][c] : (cols.length === 1 ? d0[r] : null); return v == null ? '' : isQ(v) ? '?' : fin(num(v)) && String(v).trim() !== '' ? num(v) : String(v); }));
-      const ans = {}, A = cfg.answers; let k = 0;
+      const ans = {}, A = cfg.answers != null ? cfg.answers : cfg.answer; let k = 0;
       d.forEach((row, r) => row.forEach((v, c) => { if (v === '?') { if (A != null) ans[r + '_' + c] = Array.isArray(A) ? A[k] : A; k++; } }));
       const tot = cfg.totals === true || cfg.totals === 'both' ? 'both' : cfg.totals === 'rows' || cfg.totals === 'cols' ? cfg.totals : (cfg.twoWay ? 'both' : 'none');
       const hl = (window.AwsajTools2 && window.AwsajTools2.pairs ? window.AwsajTools2.pairs(cfg.highlight) : []).map(p => p[0] + '_' + p[1]);
-      return { title: cfg.title ? String(cfg.title) : '', corner: cfg.corner != null ? String(cfg.corner) : '', cols, rows, d, ans, tot, hideTot: !!cfg.hideTotals, hl, hid: [], pick: null, cmp: null };
+      return { title: cfg.title ? String(cfg.title) : '', corner: cfg.corner != null ? String(cfg.corner) : '', cols, rows, d, ans, tot, hideTot: !!cfg.hideTotals, hl, hid: [], pick: null, cmp: null, cmpOn: false };
     },
+    fix(ctx) { const s = ctx.s; s.hid = s.hid || []; s.hl = s.hl || []; },
+    // the table shows every value (a "?" until shown): only the difference of 2 compared cells is a reading
     read(ctx) {
-      const s = ctx.s, m = cmp(s);
-      if (m) return [{ k: 'diff', label: 'How many more?', val: `${W3.nice(m.H)} − ${W3.nice(m.Lo)} = ${W3.nice(m.d)}`, big: true }];
-      if (s.tot !== 'none') return [{ k: 'all', label: 'Total', val: W3.nice(s.rows.reduce((t, _, r) => t + sumR(s, r), 0)) }];
-      return [];
+      const m = cmp(ctx.s);
+      return m ? [{ k: 'diff', label: 'How many more?', val: `${W3.nice(m.H)} − ${W3.nice(m.Lo)} = ${W3.nice(m.d)}`, big: true }] : [];
     },
-    extras: ctx => W3.seg('Totals', [['on', 'Totals']], ctx.s.tot !== 'none' ? 'on' : '', 'data-tot'),
-    headClick(ctx, b) { if (b.dataset.tot) ctx.act(() => { ctx.s.tot = ctx.s.tot === 'none' ? (ctx.s.cols.length > 1 && ctx.s.rows.length > 1 ? 'both' : ctx.s.cols.length > 1 ? 'rows' : 'cols') : 'none'; }); },
+    pickId(ctx) { const id = ctx.sel && ctx.sel.cell; if (!id) return null; const [r, c] = id.split('_').map(Number); return ctx.s.d[r] && c < ctx.s.cols.length ? id : null; },
+    controls(ctx) {
+      const s = ctx.s, id = this.pickId(ctx), keep = () => { ctx.sel = { cell: id }; };
+      let cellBtn = null;
+      if (id) {
+        const [r, c] = id.split('_').map(Number), v0 = s.d[r][c], hid = isQc(s, id) && !ctx.shown('c' + id);
+        cellBtn = hid ? { t: 'btn', k: 'show', label: 'Show ' + name(s, r, c), html: 'Show', ic: 'eye', pri: true, run: () => { keep(); s.rev['c' + id] = true; } }
+          : { t: 'btn', k: 'hide', label: 'Hide (?)', ic: 'eyeoff', dis: v0 === '', why: 'The cell is empty', run: () => { keep(); if (v0 !== '?' && !s.hid.includes(id)) s.hid.push(id); s.rev['c' + id] = false; s.all = false; } };
+      }
+      return [
+        cellBtn,
+        { t: 'btn', k: 'cmp', label: s.cmpOn ? 'Comparing: tap 2 cells' : 'Compare 2 cells', html: s.cmpOn ? 'Comparing' : 'Compare', ic: 'tap', on: !!s.cmpOn,
+          run: () => { s.cmpOn = !s.cmpOn; s.pick = null; if (s.cmpOn) ctx.toast('Tap 2 cells with numbers'); } },
+        { t: 'seg', k: 'tot', label: 'Totals', val: s.tot === 'none' ? 0 : 1, opt: true, opts: [[0, 'No totals'], [1, 'Totals']],
+          pick: v => { s.tot = !+v ? 'none' : (s.cols.length > 1 && s.rows.length > 1 ? 'both' : s.cols.length > 1 ? 'rows' : 'cols'); } },
+        { t: 'btn', k: 'nocmp', label: 'Stop comparing', ic: 'trash', opt: true, dis: !s.cmp && !s.pick, why: 'No cells are compared', run: () => { s.cmp = null; s.pick = null; s.cmpOn = false; } },
+      ];
+    },
+    // what the model shows (tools_touch_test): the headers, every cell on show, the totals on show, the difference on show
+    shows(ctx) {
+      const s = ctx.s, out = []; if (s.title) out.push(s.title);
+      s.cols.forEach(x => out.push(x)); s.rows.forEach(x => out.push(x));
+      s.rows.forEach((_, r) => s.cols.forEach((_, c) => { const id = r + '_' + c; if (!isQc(s, id) || ctx.shown('c' + id)) { const t = txtAt(s, r, c); if (t !== '') out.push(t); } }));
+      const on = k => !s.hideTot || ctx.shown(k);
+      if (tr(s)) s.rows.forEach((_, r) => { if (on('tr' + r)) out.push(W3.nice(sumR(s, r))); });
+      if (tc(s)) s.cols.forEach((_, c) => { if (on('tc' + c)) out.push(W3.nice(sumC(s, c))); });
+      if (tr(s) && tc(s) && on('all')) out.push(W3.nice(sumAll(s)));
+      if (cmp(s) && ctx.shown('diff')) out.push(this.read(ctx)[0].val);
+      return out;
+    },
+    // a cell that is the problem's answer (not a number it gives) becomes a "?" (its answer kept, in reading order)
+    hideAnswer(cfg, A) {
+      if (!Array.isArray(cfg.data)) return cfg;
+      const old = cfg.answers != null ? [].concat(cfg.answers) : cfg.answer != null ? [cfg.answer] : []; let k = 0, hit = false; const ans = [];
+      cfg.data = cfg.data.map(row => !Array.isArray(row) ? row : row.map(v => {
+        if (isQ(v)) { ans.push(old[k++]); return v; }
+        if (v != null && String(v).trim() !== '' && fin(num(v)) && A.hit(num(v)) && !hit) { hit = true; ans.push(v); return '?'; }
+        return v;
+      }));
+      if (hit) { cfg.answers = ans; delete cfg.answer; }
+      return cfg;
+    },
+    // Show steps: find each "?" cell by its row and column; then the difference of the 2 compared cells
+    steps(ctx) {
+      const s = ctx.s, out = [];
+      s.rows.forEach((rw, r) => s.cols.forEach((cl, c) => { const id = r + '_' + c; if (isQc(s, id) && !ctx.shown('c' + id) && out.length < 9)
+        out.push({ say: `Find the row ${rw}${s.cols.length > 1 ? `, the column ${cl}` : ''}: ${txtAt(s, r, c)}`, run: S => { S.rev['c' + id] = true; } }); }));
+      const m = cmp(s); if (m) out.push({ say: `${W3.nice(m.H)} − ${W3.nice(m.Lo)} = ${W3.nice(m.d)}`, run: S => { S.rev.diff = true; } });
+      if (!out.length && s.tot !== 'none' && s.hideTot) out.push({ say: 'Add up each row and column', run: S => { S.all = true; } });
+      return out;
+    },
     summary: ctx => { const s = ctx.s, m = cmp(s); return { cols: s.cols.slice(), rows: s.rows.slice(), data: s.d.map(r => r.slice()), totals: s.tot, hidden: s.hid.slice(), shownQ: Object.keys(s.rev).filter(k => s.rev[k]), compare: s.cmp, diff: m ? m.d : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    geo(s) { const nc = s.cols.length + 1 + (tr(s) ? 1 : 0), cw = Math.min(220, Math.floor(860 / nc)), x0 = (W - nc * cw) / 2, y0 = TOP + (s.title ? 50 : 0); return { cw, x0, y0, nr: s.rows.length + 1 + (tc(s) ? 1 : 0) }; },
+    // the cells as wide as their longest word allows (the table fills its room; no wide empty margins)
+    geo(s) {
+      const nc = s.cols.length + 1 + (tr(s) ? 1 : 0), long = Math.max(3, ...s.cols.map(x => x.length), ...s.rows.map(x => x.length), ...s.d.flat().map(x => String(x).length));
+      const cw = clamp(Math.round(long * 17 + 40), 150, Math.min(260, Math.floor(1100 / nc))), y0 = TOP + (s.title ? 56 : 0);
+      return { cw, x0: 4, y0, nc, nr: s.rows.length + 1 + (tc(s) ? 1 : 0), W: nc * cw + 8 };
+    },
     draw(ctx) {
-      const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {}, H = G.y0 + G.nr * RH + 14;
-      const T = (x, y, t, cls, fs = 28) => `<text class="${cls}" x="${x}" y="${y + 1}" font-size="${Math.min(fs, (G.cw - 14) / Math.max(1, String(t).length) * 1.7)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text>`;
+      const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {}, H = G.y0 + G.nr * RH + 6, W = G.W, tz = ctx.z || 1;
+      const T = (x, y, t, cls, fs = 34) => `<text class="${cls}" x="${x}" y="${y + 1}" font-size="${Math.min(fs * Math.min(tz, 1.3), (G.cw - 14) / Math.max(1, String(t).length) * 1.7)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text>`;
       const box = (x, y, cls, extra = '') => `<rect class="dt-c ${cls}" x="${x}" y="${y}" width="${G.cw}" height="${RH}"${extra}/>`;
-      let g = s.title ? `<text class="dt-title" x="${W / 2}" y="${TOP + 22}" font-size="28" text-anchor="middle" dominant-baseline="middle">${esc(s.title)}</text>` : '';
+      let g = s.title ? `<text class="dt-title" x="${W / 2}" y="${TOP + 26}" font-size="${Math.min(34 * tz, 44)}" text-anchor="middle" dominant-baseline="middle">${esc(s.title)}</text>` : '';
       const hx = c => G.x0 + (c + 1) * G.cw, hy = r => G.y0 + (r + 1) * RH;
-      g += box(G.x0, G.y0, 'hd') + T(G.x0 + G.cw / 2, G.y0 + RH / 2, s.corner, 'dt-h', 24);
-      s.cols.forEach((c, j) => { g += box(hx(j), G.y0, 'hd') + T(hx(j) + G.cw / 2, G.y0 + RH / 2, c, 'dt-h', 24); });
-      if (tr(s)) g += box(hx(s.cols.length), G.y0, 'hd tot') + T(hx(s.cols.length) + G.cw / 2, G.y0 + RH / 2, 'Total', 'dt-h', 24);
+      g += box(G.x0, G.y0, 'hd') + T(G.x0 + G.cw / 2, G.y0 + RH / 2, s.corner, 'dt-h', 30);
+      s.cols.forEach((c, j) => { g += box(hx(j), G.y0, 'hd') + T(hx(j) + G.cw / 2, G.y0 + RH / 2, c, 'dt-h', 30); });
+      if (tr(s)) g += box(hx(s.cols.length), G.y0, 'hd tot') + T(hx(s.cols.length) + G.cw / 2, G.y0 + RH / 2, 'Total', 'dt-h', 30);
       s.rows.forEach((rw, r) => {
         const c0 = s.col['r' + r];
-        g += box(G.x0, hy(r), 'hd', c0 ? ` style="fill:${c0}"` : '') + T(G.x0 + G.cw / 2, hy(r) + RH / 2, rw, 'dt-h', 24);
+        g += box(G.x0, hy(r), 'hd', c0 ? ` style="fill:${c0}"` : '') + T(G.x0 + G.cw / 2, hy(r) + RH / 2, rw, 'dt-h', 30);
         s.cols.forEach((_, c) => {
-          const id = r + '_' + c, v0 = s.d[r][c], q = v0 === '?' || s.hid.includes(id), on = q ? ctx.shown('c' + id) : true, val = v0 === '?' ? (fin(valAt(s, r, c)) ? W3.nice(valAt(s, r, c)) : '?') : typeof v0 === 'number' ? W3.nice(v0) : v0;
+          const id = r + '_' + c, q = isQc(s, id), on = q ? ctx.shown('c' + id) : true, val = txtAt(s, r, c);
           const fill = s.col['c' + id] || c0, cls = (q && !on ? 'q' : '') + (s.hl.includes(id) ? ' hl' : '') + ((s.cmp || []).some(p => p[0] === r && p[1] === c) || (s.pick && s.pick[0] === r && s.pick[1] === c) ? ' pk' : '') + (sel.cell === id ? ' hi' : '');
           g += `<g data-cell="${id}"${q && !on ? ` data-q="c${id}"` : ''}>${box(hx(c), hy(r), cls, fill && !(q && !on) ? ` style="fill:${fill}"` : '')}${T(hx(c) + G.cw / 2, hy(r) + RH / 2, q && !on ? '?' : val, q && !on ? 'dt-q' : q ? 'dt-a' : 'dt-v')}</g>`;
         });
         if (tr(s)) { const k = 'tr' + r, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(s.cols.length), hy(r), 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, hy(r) + RH / 2, on ? W3.nice(sumR(s, r)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
       });
       if (tc(s)) {
-        const y = hy(s.rows.length); g += box(G.x0, y, 'hd tot') + T(G.x0 + G.cw / 2, y + RH / 2, 'Total', 'dt-h', 24);
+        const y = hy(s.rows.length); g += box(G.x0, y, 'hd tot') + T(G.x0 + G.cw / 2, y + RH / 2, 'Total', 'dt-h', 30);
         s.cols.forEach((_, c) => { const k = 'tc' + c, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(c), y, 'tot' + (on ? '' : ' q'))}${T(hx(c) + G.cw / 2, y + RH / 2, on ? W3.nice(sumC(s, c)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; });
-        if (tr(s)) { const on = !s.hideTot || ctx.shown('all'); g += `<g${on ? '' : ' data-q="all"'}>${box(hx(s.cols.length), y, 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, y + RH / 2, on ? W3.nice(s.rows.reduce((t, _, r) => t + sumR(s, r), 0)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
+        if (tr(s)) { const on = !s.hideTot || ctx.shown('all'); g += `<g${on ? '' : ' data-q="all"'}>${box(hx(s.cols.length), y, 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, y + RH / 2, on ? W3.nice(sumAll(s)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Table${s.title ? ': ' + esc(s.title) : ''}">${g}</svg>`;
-      size(ctx, W, H);
+      ctx.minFs = Math.min(30, 30 * tz); size(ctx, W, H);
     },
-    parts: '[data-cell]',
-    partLabel: (ctx, el) => { const [r, c] = el.dataset.cell.split('_').map(Number); return name(ctx.s, r, c); },
+    parts: '[data-cell], [data-q]',
+    partLabel: (ctx, el) => { if (!el.dataset.cell) return 'A total: tap to show it'; const [r, c] = el.dataset.cell.split('_').map(Number); return name(ctx.s, r, c); },
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-cell]'); return g ? 'c' + g.dataset.cell : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^(c\d+_\d+|r\d+)$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
     compareWith(ctx, r, c) {
       const s = ctx.s;
+      if (!fin(valAt(s, r, c))) { ctx.toast('Compare 2 cells with numbers'); return false; }
       if (!s.pick) { s.pick = [r, c]; s.cmp = null; ctx.toast('Now tap another cell to compare'); return; }
       if (s.pick[0] === r && s.pick[1] === c) { s.pick = null; return; }
-      s.cmp = [s.pick, [r, c]]; s.pick = null; s.rev.diff = false;
+      s.cmp = [s.pick, [r, c]]; s.pick = null; s.cmpOn = false; s.rev.diff = false;
       if (!cmp(s)) { s.cmp = null; ctx.toast('Compare 2 cells with numbers'); }
     },
-    cellActs(ctx, id) {
-      const s = ctx.s, [r, c] = id.split('_').map(Number), v0 = s.d[r][c], q = v0 === '?' || s.hid.includes(id), on = !q || ctx.shown('c' + id), num0 = fin(valAt(s, r, c)); ctx.sel = { cell: id };
-      return { title: name(s, r, c) + (on ? ': ' + (v0 === '?' ? W3.nice(valAt(s, r, c)) : v0 === '' ? 'empty' : (typeof v0 === 'number' ? W3.nice(v0) : v0)) : ': ?'), acts: [
-        on ? { id: 'hide', ic: 'eyeoff', label: 'Hide it', hint: 'It shows ? until tapped', dis: v0 === '', why: 'The cell is empty', run: () => { if (v0 !== '?' && !s.hid.includes(id)) s.hid.push(id); s.rev['c' + id] = false; s.all = false; } }
-          : { id: 'show', ic: 'eye', label: 'Show it', hint: 'Or tap the ?', pri: true, run: () => { s.rev['c' + id] = true; } },
-        { id: 'cmp', ic: 'tap', label: s.pick ? 'Compare with this one' : 'Compare with another cell', hint: 'How many more? shows at the top', pri: on && !!s.pick, dis: !num0, why: 'Pick a cell with a number', run: () => this.compareWith(ctx, r, c) },
-        W3.colAct(() => s.col['c' + id] || null, col => this.setCol(ctx, 'c' + id, col), 'Color this cell'),
-        W3.colAct(() => s.col['r' + r] || null, col => this.setCol(ctx, 'r' + r, col), 'Color the row: ' + s.rows[r], 'Color the row')].map((a, i) => i === 3 ? Object.assign(a, { id: 'rowcol' }) : a) };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
-      if (W3.tapQ(ctx, el)) return;
-      const g = el.closest && el.closest('[data-cell]'); if (!g) return;
-      const id = g.dataset.cell; ctx.sel = { cell: id }; ctx.draw(); ctx.bubble(at, () => this.cellActs(ctx, id));
+    // a tap acts at once (no pop-up): a "?" shows (again: hides); with Compare on, a cell is compared; else it is picked
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s;
+      const q = el.closest && el.closest('[data-q]'), g = el.closest && el.closest('[data-cell]');
+      if (q && (!s.cmpOn || !g)) { const k = q.dataset.q; return ctx.act(() => { s.rev[k] = true; if (g) ctx.sel = { cell: g.dataset.cell }; }); }
+      if (!g) return;
+      const id = g.dataset.cell, [r, c] = id.split('_').map(Number);
+      if (s.cmpOn) return ctx.act(() => this.compareWith(ctx, r, c));
+      if (isQc(s, id) && ctx.shown('c' + id) && ctx.sel && ctx.sel.cell === id) return ctx.act(() => { s.rev['c' + id] = false; s.all = false; ctx.sel = { cell: id }; });
+      ctx.sel = ctx.sel && ctx.sel.cell === id ? null : { cell: id }; ctx.draw();
     },
     mount(ctx) { W3.live(ctx, { grab: () => null, move: () => { } }); },
     cellC(ctx, r, c) { const s = ctx.s, G = this.geo(s); return P2S(ctx, G.x0 + (c + 1.5) * G.cw, G.y0 + (r + 1.5) * RH); },
     help: [
       { demo: 'tap', say: 'Tap a ? in the table to show the number.', show: ctx => { const s = ctx.s; let p = null; s.d.forEach((row, r) => row.forEach((v, c) => { if (!p && v === '?') p = [r, c]; })); return { tap: true, pts: [def.cellC(ctx, ...(p || [0, 0]))] }; } },
-      { demo: 'tap', say: 'Tap a cell, then Compare, then tap another cell.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, 0), def.cellC(ctx, Math.min(1, ctx.s.rows.length - 1), 0)] }) },
-      { demo: 'tap', say: 'Tap Totals at the top to add up the rows and columns.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-tot]')] }) },
+      { demo: 'tap', say: 'Tap a cell, then Hide (?) under the table to make it a missing number.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, 0)] }) },
+      { demo: 'tap', say: 'Tap Compare, then tap 2 cells: How many more? goes under the table.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="cmp"]'), def.cellC(ctx, 0, 0), def.cellC(ctx, Math.min(1, ctx.s.rows.length - 1), 0)] }) },
+      { demo: 'tap', say: 'The gear has Totals to add up the rows and columns.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
-    tips: ['Ask a question first ("How many more girls than boys swim?"), then compare the 2 cells: the answer is at the top.',
-      'Hide a number (tap the cell) to turn the table into a missing-number problem.',
-      'Color a row or a cell to point at it while you talk.'],
-    coach: [{ at: ctx => { const p = def.cellC(ctx, 0, 0); return p && { left: p[0] - 50, top: p[1] - 30, right: p[0] + 50, bottom: p[1] + 30, width: 100, height: 60 }; }, say: 'Tap a cell to see what you can do.', side: 'right' }, HELPBTN],
+    tips: ['Ask a question first ("How many more girls than boys swim?"), then compare the 2 cells: the answer goes under the table.',
+      'Hide a number (tap the cell, then Hide) to turn the table into a missing-number problem.',
+      'Totals (in the gear) add up each row and column.'],
+    coach: [{ at: ctx => { const p = def.cellC(ctx, 0, 0); return p && { left: p[0] - 50, top: p[1] - 30, right: p[0] + 50, bottom: p[1] + 30, width: 100, height: 60 }; }, say: 'Tap a cell to pick it. Tap a ? to show it.', side: 'right' }, HELPBTN],
     cmp,
   };
   TK.define(def);

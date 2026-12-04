@@ -34,7 +34,7 @@
    "ask": "How many tens are in 1 hundred?",
    "look_for": {
     "right": "A: 10 · B: 30 · C: 10 ones",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for A: mixes up 10 tens with 100 ones."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "16 · 226 = 200 + 10 + 16",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6: forgets the 10 ones from the exchanged ten."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 18 tens worth?",
    "look_for": {
     "right": "180",
-    "mistake": "Circling 18."
+    "mistake": "Circles 18: reads 18 tens as 18 ones."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 461 = 300 + ___ + 1?",
    "look_for": {
     "right": "160",
-    "mistake": "Writing 60."
+    "mistake": "Writes 60: does not exchange; 300 + 60 + 1 is only 361."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "150",
-    "mistake": "Writing 50."
+    "mistake": "Writes 50: 200 + 50 + 2 is only 252, not 352."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "140",
-    "mistake": "Writing 40."
+    "mistake": "Writes 40: 100 + 40 + 3 is only 143, not 243."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "257",
-    "mistake": "Writing 1157."
+    "mistake": "Writes 1157: writes 1 hundred, 15 tens and 7 ones side by side."
    }
   },
   {
@@ -169,25 +169,25 @@
    "ask": "What is 427 = 400 + 10 + ___?",
    "look_for": {
     "right": "17",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7: does not exchange; 400 + 10 + 7 is only 417."
    }
   },
   {
    "n": 20,
-   "say": "25 tens is 20 tens and 5 tens: 200 + 50.",
+   "say": "Each ten is worth 10, so count the tens in 10s.",
    "ask": "What is 25 tens worth?",
    "look_for": {
     "right": "250",
-    "mistake": "Circling 25."
+    "mistake": "Circles 25: reads 25 tens as 25 ones."
    }
   },
   {
    "n": 21,
-   "say": "180 is 18 tens, not 18 ones.",
+   "say": "Think about what 18 ones and 18 tens are worth.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No · 180 = 18 tens",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: mixes up 18 ones and 18 tens."
    }
   },
   {

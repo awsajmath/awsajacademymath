@@ -3,14 +3,17 @@
    "QR 4.50"; a plain number is dirhams unless only notes are shown), total: true (the total shows at once), grade }.
    Money words by grade (TOOL_SPECS 1.5, as tools.js): up to Grade 2 in dirhams, Grade 3 "QR 1 and 25 dh", Grade 4+ "QR 1.25".
    Generic plain coins (circles with the amount) and notes (rectangles): never the real designs.
-   Gestures: drag from the bank (top) onto the mat = a new coin; drag a coin on the mat to move it, back to the bank (or off) to
-   take it away; ring coins on the mat -> group bubble (make one coin / note, colour, take away); tap a coin -> bubble (break into
-   smaller coins, copy, colour, take away); tap the bank -> add one; tap the mat -> line them up / take all away. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a coin or note in the bank (top) = put one on the mat; tap
+   one on the mat = swap it for smaller ones (10 dh = 5 dh + 5 dh); drag from the bank onto the mat = a new one there; drag
+   one on the mat to move it, back to the bank (or off) to take it away; draw a ring around coins = swap them for 1 coin or
+   note (when one is worth the same). Readings: the Price (when there is one), the Total "?" and the Change / Still to pay
+   "?". Under the picture: Line them up (biggest first). Behind the gear: Price − / + (5 dh a tap) and Take them all away.
+   Show steps: line them up, count on from the biggest, the total, then the change. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
-  const { clamp, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size, esc } = TK.util;
-  const W = 1000, TRAY = 228, CR = { 1: 38, 5: 42, 10: 47, 25: 52, 50: 57 }, NW = 150, NH = 72;
+  const { clamp, NS, P2S, R2S, elC, ellipse, HELPBTN, size } = TK.util;
+  const W = 1000, TRAY = 236, CR = { 1: 42, 5: 46, 10: 51, 25: 56, 50: 62 }, NW = 150, NH = 74;
   const BREAK = { 5: [1, 1, 1, 1, 1], 10: [5, 5], 25: [10, 10, 5], 50: [25, 25], 100: [50, 50], 500: [100, 100, 100, 100, 100], 1000: [500, 500], 5000: [1000, 1000, 1000, 1000, 1000],
     10000: [5000, 5000], 20000: [10000, 10000], 50000: [20000, 20000, 10000] };
   const isNote = v => v >= 100;
@@ -33,7 +36,7 @@
       it.x = x + w / 2; it.y = y + h / 2; x += w + 16; rowH = Math.max(rowH, h);
     });
   }
-  const H = s => Math.max(TRAY + 320, ...s.it.map(it => it.y + dim(it.v)[1] / 2 + 24));
+  const H = s => Math.max(TRAY + 240, ...s.it.map(it => it.y + dim(it.v)[1] / 2 + 24));
   function coinSVG(ctx, v, x, y, attrs, cc) {
     const g = G(ctx);
     if (isNote(v)) return `<g class="mo-note" ${attrs}><rect class="n" x="${x - NW / 2}" y="${y - NH / 2}" width="${NW}" height="${NH}" rx="8"${cc ? ` style="fill:${cc}"` : ''}/>` +
@@ -46,8 +49,8 @@
   }
   function bankPos(g) {        // coins in the top row, then 2 notes; the other notes in the second row
     const B = bank(g), out = {};
-    let x = 30; B.filter(v => !isNote(v)).forEach(v => { const r = CR[v]; out[v] = [x + r, 62]; x += 2 * r + 34; });
-    B.filter(isNote).forEach((v, i) => { out[v] = i < 2 ? [x - 10 + NW / 2 + i * (NW + 14), 62] : [30 + NW / 2 + (i - 2) * (NW + 16), 166]; });
+    let x = 24; B.filter(v => !isNote(v)).forEach(v => { const r = CR[v]; out[v] = [x + r, 74]; x += 2 * r + 22; });
+    B.filter(isNote).forEach((v, i) => { out[v] = i < 2 ? [x - 4 + NW / 2 + i * (NW + 14), 74] : [24 + NW / 2 + (i - 2) * (NW + 16), 180]; });
     return out;
   }
   const word = (v, ctx) => isNote(v) ? 'QR ' + (v / 100).toLocaleString('en-US') + ' note' : (G(ctx) >= 4 ? 'QR ' + (v / 100).toFixed(2) : v + ' dh') + ' coin';
@@ -74,11 +77,40 @@
       if (p != null && t !== p) out.push({ k: 'd', label: t > p ? 'Change' : 'Still to pay', val: W2.money(Math.abs(t - p), g), small: true });
       return out;
     },
-    edit: {
-      p: ctx => { const g = G(ctx); return { title: g >= 4 ? 'The price in QR (like 4.50)' : 'The price in dirhams', value: '', dot: g >= 4, ok: v => v >= 0 && v <= 100000 ? void (ctx.s.price = g >= 4 ? 'QR ' + v : v + ' dh', ctx.s.rev.p = true) : false }; },
+    controls(ctx) {
+      const s = ctx.s, g = G(ctx), p = priceDh(s);
+      return [
+        { t: 'btn', k: 'line', label: 'Line them up, biggest first', html: 'Line them up', ic: 'split', dis: !s.it.length, why: 'The mat is empty', run: () => { s.it.sort((a, b) => b.v - a.v); layout(s); } },
+        { t: 'step', k: 'pr', label: 'Price', val: p || 0, html: p ? W2.money(p, g) : 'none', min: 0, max: 100000, opt: true, inc: () => this.setPrice(ctx, (p || 0) + 5), dec: () => this.setPrice(ctx, (p || 0) - 5) },
+        { t: 'btn', k: 'clear', label: 'Take them all away', ic: 'trash', opt: true, dis: !s.it.length, why: 'The mat is empty', run: () => { s.it = []; s.col = {}; } },
+      ];
+    },
+    setPrice(ctx, v) { const s = ctx.s; v = Math.max(0, Math.round(v)); s.price = v ? v + ' dh' : null; s.rev.p = true; },
+    // what the model shows (tools_touch_test): the money on the mat (as written on it), the price, the total and change once shown
+    shows(ctx) {
+      const s = ctx.s, g = G(ctx), out = [], p = priceDh(s);
+      [...new Set(s.it.map(x => x.v))].forEach(v => out.push(isNote(v) ? String(v / 100) : W2.coinTxt(v, g)));
+      this.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); });
+      void p; return out;
+    },
+    // the total that is the problem's answer stays a "?" (total: true would show it at once)
+    hideAnswer(cfg, A) {
+      if (cfg.total === true) { try { const s = def.init(Object.assign({}, cfg, { total: false }), {}); if (A.hit(total(s)) || A.hit(total(s) / 100)) cfg.total = false; } catch (e) { /* an odd set-up */ } }
+      return cfg;
+    },
+    // Show steps: line them up biggest first, count on, the total, then the change (or how much is still to pay)
+    steps(ctx) {
+      const s = ctx.s, g = G(ctx), t = total(s), p = priceDh(s); if (!s.it.length) return [];
+      const vs = s.it.map(x => x.v).sort((a, b) => b - a), run = []; let a = 0; vs.forEach(v => { a += v; run.push(a); });
+      const f = v => g <= 2 ? String(v) : W2.money(v, g), list = run.slice(0, 10).map(f).join(', ') + (run.length > 10 ? ' …' : '');
+      const out = [{ say: 'Line them up, biggest first', run: S => { S.it.sort((x, y) => y.v - x.v); layout(S); } },
+        { say: vs.length > 1 ? `Count on: ${list}` : `There is 1 ${word(vs[0], ctx)}`, run: () => { } },
+        { say: `The total is ${W2.money(t, g)}`, run: S => { S.rev.t = true; } }];
+      if (p != null && p !== t) out.push({ say: t > p ? `${W2.money(t, g)} − ${W2.money(p, g)}: the change is ${W2.money(t - p, g)}` : `${W2.money(p, g)} − ${W2.money(t, g)}: ${W2.money(p - t, g)} still to pay`, run: S => { S.rev.d = true; } });
+      return out;
     },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, total: total(s), price: priceDh(s), values: s.it.map(x => x.v), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    note(ctx) { const s = ctx.s; return s.it.length ? '' : '<span>Drag coins and notes from the bank onto the mat.</span>'; },
+    note(ctx) { const s = ctx.s; return s.it.length ? '' : '<span>Tap a coin or note in the bank to put it on the mat.</span>'; },
     draw(ctx) {
       const { s, v } = ctx, g = G(ctx), BP = bankPos(g), sel = new Set(ctx.sel && ctx.sel.ids || []), hh = H(s);
       let o = `<rect class="w2-tray${ctx.sel && ctx.sel.tray ? ' hi' : ''}" data-tray="1" x="6" y="6" width="${W - 12}" height="${TRAY - 12}" rx="18"/>` +
@@ -119,40 +151,16 @@
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-it]'); return c ? 'm' + c.dataset.it : null; },
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const i = +id.slice(1); if (!ctx.s.it.some(x => x.id === i)) return; if (c) ctx.s.col[i] = c; else delete ctx.s.col[i]; },
-    itActs(ctx, ref) {
-      const s = ctx.s, it = s.it.find(x => x.id === ref.id); if (!it) return null; ctx.sel = { ids: [it.id] };
-      return { title: word(it.v, ctx), acts: [
-        { id: 'brk', ic: 'brk', label: 'Swap for smaller ones', hint: BREAK[it.v] ? `${BREAK[it.v].length} ${isNote(BREAK[it.v][0]) ? 'notes' : 'coins'} that make the same` : '', pri: true, dis: !BREAK[it.v], why: '1 dirham is the smallest coin', close: true, run: () => this.brk(ctx, it.id) },
-        { id: 'copy', ic: 'plus', label: 'Add one more', hint: 'Or drag one from the bank', run: () => this.add(ctx, it.v) },
-        W2.colAct(() => s.col[it.id] || null, c => this.setCol(ctx, 'm' + it.id, c), 'Mark this one with a color'),
-        { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it back to the bank', close: true, run: () => this.take(ctx, [it.id]) }] };
-    },
-    bankActs(ctx, val) {
-      ctx.sel = { tray: true };
-      return { title: word(val, ctx), acts: [
-        { id: 'add', ic: 'plus', label: 'Put one on the mat', hint: 'Or drag it onto the mat', pri: true, run: () => this.add(ctx, val) },
-        { id: 'add5', ic: 'plus', label: 'Put 5 on the mat', hint: 'Count them in fives', run: () => { for (let i = 0; i < 5; i++) if (this.add(ctx, val) === false) break; } }] };
-    },
-    matActs(ctx) {
-      const s = ctx.s; ctx.sel = { mat: true };
-      return { title: 'The mat', acts: [
-        { id: 'line', ic: 'split', label: 'Line them up', hint: 'Biggest first: easier to count', pri: true, dis: !s.it.length, why: 'The mat is empty', run: () => { s.it.sort((a, b) => b.v - a.v); layout(s); } },
-        { id: 'clear', ic: 'trash', label: 'Take them all away', hint: 'Empties the mat', dis: !s.it.length, why: 'The mat is empty', close: true, run: () => { s.it = []; s.col = {}; } }] };
-    },
-    groupActs(ctx, ref) {
-      const s = ctx.s; if (ref.gone) return null; ref.ids = ref.ids.filter(i => s.it.some(x => x.id === i)); if (!ref.ids.length) return null;
-      ctx.sel = { ids: ref.ids }; const sum = s.it.filter(x => ref.ids.includes(x.id)).reduce((a, x) => a + x.v, 0), ok = this.canMake(s, ref.ids);
-      return { title: `${W2.plural(ref.ids.length, 'piece')} circled: ${W2.money(sum, G(ctx))}`, acts: [
-        { id: 'make', ic: 'make', label: ok ? `Swap for 1 ${word(sum, ctx)}` : 'Swap for 1 coin or note', hint: 'Same money, fewer pieces', pri: true, dis: !ok, why: ref.ids.length < 2 ? 'Circle 2 or more coins' : 'No one coin or note is worth that', close: true, run: () => { this.make(ctx, ref.ids); ref.gone = true; } },
-        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'm' + i, c)), 'Show this group in one color', 'Color them'),
-        { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes the circled money off the mat', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
+    // a tap acts at once (no pop-up): the bank puts one on the mat, a coin or note on the mat swaps for smaller ones
+    tap(ctx, el) {
+      TK.closePops(); ctx.sel = null;
       const it = el.closest && el.closest('[data-it]'), bk = el.closest && el.closest('[data-bank]');
-      if (it) { const ref = { id: +it.dataset.it }; ctx.sel = { ids: [ref.id] }; ctx.draw(); return ctx.bubble(at, () => this.itActs(ctx, ref)); }
-      if (bk) { const val = +bk.dataset.bank; ctx.sel = { tray: true }; ctx.draw(); return ctx.bubble(at, () => this.bankActs(ctx, val)); }
-      if (el.closest && el.closest('[data-mat]')) { ctx.sel = { mat: true }; ctx.draw(); return ctx.bubble(at, () => this.matActs(ctx)); }
+      if (bk) return ctx.act(() => this.add(ctx, +bk.dataset.bank));
+      if (it) {
+        const m = ctx.s.it.find(x => x.id === +it.dataset.it); if (!m) return;
+        if (!BREAK[m.v]) return ctx.toast('1 dirham is the smallest coin. Drag it to the bank to take it away.');
+        return ctx.act(() => this.brk(ctx, m.id));
+      }
     },
     mount(ctx) {
       const { v } = ctx;
@@ -168,7 +176,9 @@
           if (w !== 'mat') return ctx.act(() => this.take(ctx, [ref.id]));
           ctx.act(() => { const it = s.it.find(x => x.id === ref.id); if (!it) return false; const [ww, hh] = dim(it.v); it.x = clamp(p[0], 20 + ww / 2, W - 20 - ww / 2); it.y = Math.max(p[1], TRAY + 20 + hh / 2); s.it.splice(s.it.indexOf(it), 1); s.it.push(it); });
         },
-        ring: (ids, r, e) => { const ref = { ids }; ctx.sel = { ids }; ctx.draw(); ctx.bubble(pt(e), () => this.groupActs(ctx, ref)); },
+        // a ring swaps the coins in it for 1 coin or note worth the same (the one thing a ring does)
+        ring: ids => { const s = ctx.s; if (this.canMake(s, ids)) return ctx.act(() => this.make(ctx, ids));
+          ctx.draw(); ctx.toast(ids.length < 2 ? 'Draw a ring around 2 or more coins' : `${W2.money(s.it.filter(x => ids.includes(x.id)).reduce((a, x) => a + x.v, 0), G(ctx))}: no one coin or note is worth that`); },
         inside: r => { const s = ctx.s, ids = []; s.it.forEach(it => { const inn = W1.inRect(r, it.x, it.y); const el = v.box.querySelector(`[data-it="${it.id}"]`); if (el) el.classList.toggle('sel', inn); if (inn) ids.push(it.id); }); return ids; },
         good: ids => this.canMake(ctx.s, ids),
       });
@@ -176,18 +186,19 @@
     itC(ctx, i) { const it = ctx.s.it[clamp(i, 0, ctx.s.it.length - 1)]; return it ? P2S(ctx, it.x, it.y) : null; },
     bankC(ctx, val) { const p = bankPos(G(ctx))[val]; return p ? P2S(ctx, p[0], p[1]) : null; },
     help: [
-      { demo: 'drag', say: 'Drag a coin or a note from the bank onto the mat.', show: ctx => ({ pts: [def.bankC(ctx, 10), P2S(ctx, 500, TRAY + 200)] }) },
-      { demo: 'tap', say: 'Tap a coin to swap it for smaller ones, or take it away.', show: ctx => ({ tap: true, pts: [def.itC(ctx, 0) || def.bankC(ctx, 10)] }) },
+      { demo: 'tap', say: 'Tap a coin or a note in the bank to put one on the mat.', show: ctx => ({ tap: true, pts: [def.bankC(ctx, 10)] }) },
+      { demo: 'drag', say: 'Or drag it from the bank onto the mat. Drag it back to take it away.', show: ctx => ({ pts: [def.bankC(ctx, 10), P2S(ctx, 500, TRAY + 200)] }) },
+      { demo: 'tap', say: 'Tap a coin on the mat to swap it for smaller ones.', show: ctx => ({ tap: true, pts: [def.itC(ctx, 0) || def.bankC(ctx, 10)] }) },
       { demo: 'circle', say: 'Draw a ring around coins to swap them for 1 coin.', show: ctx => ({ pts: ellipse(ctx, 200, TRAY + 70, 190, 60) }) },
       { demo: 'field', say: 'Tap the ? to see the total.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="t"]')] }) },
     ],
-    tips: ['Ask "How much money is there? Which coin will you count first?" Lining them up biggest first helps.',
-      'Swap a 10 dh coin for two 5 dh coins (tap it) to show that money can be made in different ways.',
-      'Ring 5 one-dirham coins and swap them for one 5 dh coin: same money, fewer coins.',
-      'With a price, the header shows the change (or how much is still to pay); keep it ? until students work it out.'],
+    tips: ['Ask "How much money is there? Which coin will you count first?" Line them up (under the picture) puts the biggest first.',
+      'Tap a 10 dh coin to swap it for two 5 dh coins: money can be made in different ways.',
+      'Ring 5 one-dirham coins to swap them for one 5 dh coin: same money, fewer coins.',
+      'With a price (Price − / + in the gear), the change (or how much is still to pay) is a ? until students work it out.'],
     coach: [
-      { at: ctx => { const p = bankPos(G(ctx))[10]; return R2S(ctx, p[0] - 40, p[1] - 40, 80, 80); }, say: 'Drag a coin from the bank onto the mat.', side: 'below' },
-      { at: ctx => { const it = ctx.s.it[0]; return it ? R2S(ctx, it.x - 45, it.y - 45, 90, 90) : null; }, say: 'Tap a coin to see what you can do.', side: 'below' },
+      { at: ctx => { const p = bankPos(G(ctx))[10]; return R2S(ctx, p[0] - 50, p[1] - 50, 100, 100); }, say: 'Tap a coin in the bank to put it on the mat.', side: 'below' },
+      { at: ctx => { const it = ctx.s.it[0]; return it ? R2S(ctx, it.x - 50, it.y - 50, 100, 100) : null; }, say: 'Tap a coin on the mat to swap it for smaller ones.', side: 'below' },
       HELPBTN],
     BREAK, total, priceDh,
   };

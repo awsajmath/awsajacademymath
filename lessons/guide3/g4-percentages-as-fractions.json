@@ -52,7 +52,7 @@
    "ask": "What is 35% as a fraction?",
    "look_for": {
     "right": "35/100, because percent means out of 100.",
-    "mistake": "Writes 35/10 or 3/5."
+    "mistake": "Writes 35/10: thinks percent means out of 10."
    }
   },
   {
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "5 fifths make 100%, so 1 fifth is 20%.",
+   "say": "The whole bar is 100%, and it has 5 equal parts.",
    "ask": "What is 1/5 as a percent?",
    "look_for": {
     "right": "1/5 = 20/100 = 20%.",
-    "mistake": "Writes 1% or 5%."
+    "mistake": "Writes 5%: uses the number of parts, not 100 ÷ 5."
    }
   },
   {

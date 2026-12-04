@@ -169,7 +169,7 @@
    "ask": "What is 282 − 30?",
    "look_for": {
     "right": "252",
-    "mistake": "Circling 279 or 182."
+    "mistake": "Circles 279: counts back 3 ones, not 3 tens."
    }
   },
   {

@@ -147,8 +147,10 @@
   // Base-ten blocks for 0..999: flats, then rods, then cubes (2 rows of up to 5).
   function blocks(n, opts) {
     opts = opts || {};
-    var c = opts.c || 11, h = Math.floor(n / 100), t = Math.floor(n / 10) % 10, o = n % 10;
-    var x = 0, body = '', H = 10 * c, gap = c * 0.9;
+    var h = Math.floor(n / 100), t = Math.floor(n / 10) % 10, o = n % 10;
+    // ones only (no flat or rod sets the height): bigger cubes, and the picture only as tall as its rows of cubes
+    var onesOnly = !h && !t && o && !opts.c, c = opts.c || (onesOnly ? 22 : 11);
+    var x = 0, body = '', H = onesOnly ? Math.ceil(o / 5) * (c + 3) - 3 : 10 * c, gap = c * 0.9;
     for (var i = 0; i < h; i++) { body += flat(x, 0, c); x += 10 * c + gap; }
     for (i = 0; i < t; i++) { body += rod(x, 0, c); x += c + c * 0.55; }
     if (t) x += gap * 0.6;
@@ -157,7 +159,8 @@
       body += cube(x + col * (c + 3), H - c - row * (c + 3), c);
     }
     if (o) x += Math.min(o, 5) * (c + 3);
-    var w = Math.max(x, c) + 2;
+    // the right edge is the last block drawn (no spacing after it)
+    var w = Math.max(o ? x - 3 : t ? x - c * 0.55 - gap * 0.6 : h ? x - gap : x, c) + 2;
     return svgWrap(w, H + 2, '<g transform="translate(1,1)">' + body + '</g>', 'base ten blocks');
   }
   // Place value counters in a chart, for numbers with 4 or more digits.
@@ -240,22 +243,37 @@
     s = s || 40; var cols = n > 12 ? 6 : 5, rows = Math.ceil((n + 3) / cols), cells = [];
     for (var i = 0; i < cols * rows; i++) cells.push(i);
     cells = shuffle(r, cells).slice(0, n);
-    var body = '', pad = s * 0.2;
-    cells.forEach(function (c) {
+    var body = '', pad = s * 0.2, ext = objExtent(obj, s, 1.05), m = 3, x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    var at = cells.map(function (c) {
       var x = (c % cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
       var y = Math.floor(c / cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
-      body += drawObj(obj, x, y, s, 1.05);
+      x0 = Math.min(x0, x - ext[0] / 2); x1 = Math.max(x1, x + ext[0] / 2); y0 = Math.min(y0, y - ext[1] / 2); y1 = Math.max(y1, y + ext[1] / 2);
+      return [x, y];
     });
-    return svgWrap(cols * (s + pad * 2), rows * (s + pad * 2), body, 'objects');
+    // the picture is trimmed to the objects (the grid's empty edge rows and columns go), with a small margin for the outlines
+    at.forEach(function (q) { body += drawObj(obj, +(q[0] - x0 + m).toFixed(2), +(q[1] - y0 + m).toFixed(2), s, 1.05); });
+    return svgWrap(Math.ceil(x1 - x0 + 2 * m), Math.ceil(y1 - y0 + 2 * m), body, 'objects');
+  }
+  // the width and height drawObj gives an object (its box, without the outline's half width)
+  function objExtent(kind, s, room) {
+    if (OBJECTS[kind]) return [s * 0.96, s * 0.96];
+    var b = lessonObjects()[kind].box, thin = b[3] > 2 * b[2], k = s * (thin && room ? room : 0.86) / Math.max(b[2], b[3]);
+    return [b[2] * k, b[3] * k];
   }
   // Number line: ticks, labels only where given, a down arrow on one tick.
   function numberLine(start, step, count, labels, arrowAt) {
-    var W = 620, L = 56, R = W - 56, y = 74, body = '', u = (R - L) / count;
+    // room at each end for half the widest end label (Andika bold: about 0.62 em a digit, 0.32 em a comma),
+    // so 100,000 to 10,000,000 stay inside the picture; the labels shrink only if the end room passes 86
+    var W = 620, y = 74, body = '', FS = 30, ends = [0, count].filter(function (i) { return labels.indexOf(i) >= 0; });
+    var inkW = function (str, fs) { var w = 0; for (var j = 0; j < str.length; j++) w += str[j] === ',' ? 0.32 : 0.62; return w * fs; };
+    var room = function (fs) { return Math.max.apply(null, [56].concat(ends.map(function (i) { return inkW(fmt(start + i * step), fs) / 2 + 6; }))); };
+    while (FS > 22 && room(FS) > 86) FS--;
+    var L = Math.ceil(room(FS)), R = W - L, u = (R - L) / count;
     body += '<line x1="' + (L - 14) + '" y1="' + y + '" x2="' + (R + 14) + '" y2="' + y + '" stroke="#222" stroke-width="2.5"/>';
     for (var i = 0; i <= count; i++) {
       var x = L + i * u, big = labels.indexOf(i) >= 0;
       body += '<line x1="' + x + '" y1="' + (y - (big ? 12 : 8)) + '" x2="' + x + '" y2="' + (y + (big ? 12 : 8)) + '" stroke="#222" stroke-width="' + (big ? 2.5 : 1.8) + '"/>';
-      if (big) body += '<text x="' + x + '" y="' + (y + 44) + '" text-anchor="middle" font-size="30" font-weight="700" font-family="Andika,sans-serif">' + fmt(start + i * step) + '</text>';
+      if (big) body += '<text x="' + x + '" y="' + (y + 44) + '" text-anchor="middle" font-size="' + FS + '" font-weight="700" font-family="Andika,sans-serif">' + fmt(start + i * step) + '</text>';
     }
     if (arrowAt != null) {
       var ax = L + arrowAt * u;
@@ -307,12 +325,14 @@
   // Place value chart with hops (variant 1b): the leading digit hops p places.
   function hopsChart(numStr, p, dir, cols) {
     // cols: array of place indexes, high to low; place -1 = tenths, -2 = hundredths, -3 = thousandths
+    // place 7 (ten millions, TM) is only in this chart: G5 reaches 10,000,000 here (10,000 × 1,000)
     var cw = 64, top = 64, body = '', W = cols.length * cw, names = { '-1': 't', '-2': 'h', '-3': 'th' };
+    var SHORT = PLACE_SHORT.concat(['TM']), COLOR = PV_COLOR.concat(['#7a4a1e']);
     var digs = placeDigits(numStr);
     cols.forEach(function (k, i) {
-      var x = i * cw, col = k >= 0 ? PV_COLOR[k] : ['#e86fa6', '#7d5ba6', '#2e9fb0'][-k - 1];
+      var x = i * cw, col = k >= 0 ? COLOR[k] : ['#e86fa6', '#7d5ba6', '#2e9fb0'][-k - 1];
       body += '<rect x="' + x + '" y="' + top + '" width="' + cw + '" height="30" fill="' + col + '" stroke="#555" stroke-width="1.5"/>';
-      body += '<text x="' + (x + cw / 2) + '" y="' + (top + 21) + '" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">' + (k >= 0 ? PLACE_SHORT[k] : names[k]) + '</text>';
+      body += '<text x="' + (x + cw / 2) + '" y="' + (top + 21) + '" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">' + (k >= 0 ? SHORT[k] : names[k]) + '</text>';
       body += '<rect x="' + x + '" y="' + (top + 30) + '" width="' + cw + '" height="48" fill="#fff" stroke="#555" stroke-width="1.5"/>';
       if (digs[k] != null) body += '<text x="' + (x + cw / 2) + '" y="' + (top + 64) + '" text-anchor="middle" font-size="28" font-weight="700" font-family="Andika,sans-serif">' + digs[k] + '</text>';
       if (k === 0 && cols.indexOf(-1) >= 0) body += '<circle cx="' + (x + cw) + '" cy="' + (top + 66) + '" r="4.5" fill="#111"/>';
@@ -348,13 +368,21 @@
     return svgWrap(D * cw + 2, 82, '<g transform="translate(1,1)">' + body + '</g>', 'place value chart');
   }
   function track(cells) {
-    var cw = 74, body = '';
+    // each cell is wide enough for its widest number at font size 24 (Andika bold: about 0.62 em a digit, 0.32 em
+    // a comma, plus 7 a side), never under 74; everything sits 1.5 in from the left so the first outline is whole
+    var cw = 74, body = '', o = 1.5;
+    cells.forEach(function (c) {
+      if (c == null) return;
+      var t = fmt(c), w = 0;
+      for (var j = 0; j < t.length; j++) w += t[j] === ',' ? 0.32 : 0.62;
+      cw = Math.max(cw, Math.ceil(w * 24 + 14));
+    });
     cells.forEach(function (c, i) {
-      var x = i * (cw + 8);
+      var x = o + i * (cw + 8);
       body += '<rect x="' + x + '" y="2" width="' + cw + '" height="60" rx="4" fill="#fff" stroke="#222" stroke-width="' + (c == null ? 2 : 2.5) + '"' + (c == null ? ' stroke-dasharray="6 5"' : '') + '/>';
       body += '<text x="' + (x + cw / 2) + '" y="42" text-anchor="middle" font-size="' + (c == null ? 26 : 24) + '" font-weight="700" fill="' + (c == null ? '#1F4E8C' : '#111') + '" font-family="Andika,sans-serif">' + (c == null ? '?' : fmt(c)) + '</text>';
     });
-    return svgWrap(cells.length * (cw + 8), 66, body, 'number track');
+    return svgWrap(cells.length * (cw + 8) - 8 + 2 * o, 66, body, 'number track');
   }
 
   // ------------------------------------------------------------ context lines (checked lists)
@@ -857,7 +885,11 @@
       var div = (P.op || '×') !== '×', p = P.power || 1, top = { G4: 1000000, G5: 10000000 }[P.grade] || 0;
       var list = [div ? { D: 2, lo: 11, hi: 49, kind: 'whole', simple: 1 } : { D: 1, kind: 'whole', simple: 1 }, div ? { D: 2, lo: 51, hi: 99, kind: 'whole', simple: 1 } : { D: 2, kind: 'whole', simple: 1 }, { D: 3, kind: 'whole' }, { D: 3, kind: 'zero' }];
       // big round numbers, as on the G4 and G5 number line lessons (100,000 ÷ 10, 5,241 × 100): only where they fit the grade
-      for (var e = 3 + p; Math.pow(10, e) <= top; e++) list.push({ kind: 'big', e: e, top: top });
+      // (not for ÷ when the only number is 1 followed by 2p zeros: 1,000,000 ÷ 1,000 = 1,000 shows its answer in the question)
+      for (var e = 3 + p; Math.pow(10, e) <= top; e++) {
+        if (div && e === 2 * p && Math.floor(top / Math.pow(10, e)) === 1) continue;
+        list.push({ kind: 'big', e: e, top: top });
+      }
       return list.concat([{ D: 2, kind: 'dec' }, { D: 3, kind: 'dec' }]);
     },
     pick: function (r, t, P) {

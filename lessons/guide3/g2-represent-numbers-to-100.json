@@ -25,7 +25,7 @@
    "ask": "What comes next: 5, 10, 15?",
    "look_for": {
     "right": "1: 10 · 2: 8 · 3: 10 · 4: 20",
-    "mistake": "Writing 16."
+    "mistake": "Writes 16 for box 4: counts on in 1s, not 5s."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What comes next: 40, 50, 60?",
    "look_for": {
     "right": "A: 70 · B: 1 · C: 14",
-    "mistake": "Writing 61."
+    "mistake": "Writes 61 for A: counts on in 1s, not 10s."
    }
   },
   {
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "4 tens and 2 ones make 42.",
+   "say": "Let's count the rods, then the cubes.",
    "ask": "What is the number?",
    "look_for": {
     "right": "4 tens and 2 ones. 42.",
-    "mistake": "Writing 24."
+    "mistake": "Writes 24: writes the ones digit first."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "35",
-    "mistake": "Writing 53."
+    "mistake": "Writes 53: writes the ones digit first."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which pictures show 32?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circling B."
+    "mistake": "Circles B: sees a 3 and a 2 but does not check the tens and ones."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "4 tens and 3 ones is 43, not 34.",
+   "say": "Count the lines and the dots, then check Tiny.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 4 tens and 3 ones is 43.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: reads the ones before the tens."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the number in problem 1?",
    "look_for": {
     "right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64",
-    "mistake": "Writing 65."
+    "mistake": "Writes 65 for 1: writes the ones digit first."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the number in problem 3?",
    "look_for": {
     "right": "1: 56 · 2: 3 tens and 7 ones. 37. · 3: 64",
-    "mistake": "Writing 46."
+    "mistake": "Writes 46 for 3: writes the ones digit first."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 6 tens and 7 ones?",
    "look_for": {
     "right": "1: 5 lines, 2 dots. 5 tens and 2 ones. · 2: 67",
-    "mistake": "Writing 76."
+    "mistake": "Writes 76 for 2: writes the ones digit first."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "50 is 5 tens and 0 ones.",
+   "say": "Think how many tens and ones are in 50.",
    "ask": "How do you draw 50?",
    "look_for": {
     "right": "5 lines, 0 dots. 5 tens and 0 ones.",
@@ -178,7 +178,7 @@
    "ask": "Which number is 8 tens and 5 ones?",
    "look_for": {
     "right": "b) 85",
-    "mistake": "Circling 58."
+    "mistake": "Circles 58: writes the ones digit first."
    }
   },
   {
@@ -196,16 +196,16 @@
    "ask": "What is the smallest 2-digit number?",
    "look_for": {
     "right": "20. 0 tens is not a 2-digit number, so 2 goes in the tens.",
-    "mistake": "Writing 02."
+    "mistake": "Writes 02: puts the smallest digit first, but 02 is just 2."
    }
   },
   {
    "n": 23,
-   "say": "4 tens and 3 ones is 43, not 34.",
+   "say": "Count the lines and the dots, then check Tiny.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 4 tens and 3 ones is 43.",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: reads the ones before the tens."
    }
   },
   {

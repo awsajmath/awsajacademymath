@@ -61,7 +61,7 @@
    "ask": "Is 7:00 a.m. or p.m.?",
    "look_for": {
     "right": "a.m.",
-    "mistake": "Circles p.m."
+    "mistake": "Circles p.m.: thinks any time with the sun up is p.m."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Is 7:30 a.m. or p.m.?",
    "look_for": {
     "right": "a.m.",
-    "mistake": "Writes p.m."
+    "mistake": "Writes p.m.: mixes up a.m. (morning) and p.m. (afternoon)."
    }
   },
   {

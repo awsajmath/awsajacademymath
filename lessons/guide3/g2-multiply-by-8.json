@@ -97,21 +97,21 @@
    "ask": "What is 6 × 8?",
    "look_for": {
     "right": "48",
-    "mistake": "Writing 46."
+    "mistake": "Writes 24: finds 6 × 4 and forgets to double."
    }
   },
   {
    "n": 12,
-   "say": "6 × 4 is 24, and double 24 is 48.",
+   "say": "Let's try Jack's way with 6 × 8.",
    "ask": "Is Jack right?",
    "look_for": {
     "right": "Yes. 6 × 4 = 24. Double 24 is 48. 6 × 8 = 48.",
-    "mistake": "Saying no."
+    "mistake": "Says no: thinks × 8 needs counting in 8s, not doubling the 4s."
    }
   },
   {
    "n": 13,
-   "say": "Ron has 10 − 4 = 6 packets.",
+   "say": "Find Ron's packets first, then his seeds.",
    "ask": "How many seeds does Ron have?",
    "look_for": {
     "right": "10 − 4 = 6 packets; 6 × 8 = 48 seeds",
@@ -124,7 +124,7 @@
    "ask": "How many counters are in problem 1?",
    "look_for": {
     "right": "1: 16 · 2: 24 · 3: 16. 32. · 4: True. True. False (6 × 8 = 48).",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10 for 1: adds 2 + 8, not 2 groups of 8."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "3 × 8 is 24, then take away 5.",
+   "say": "Find all the pens first, then take some away.",
    "ask": "How many pens are left?",
    "look_for": {
     "right": "3 × 8 = 24; 24 − 5 = 19 pens",
@@ -187,7 +187,7 @@
    "ask": "What is 9 × 8?",
    "look_for": {
     "right": "72",
-    "mistake": "Writing 36."
+    "mistake": "Writes 36: copies 9 × 4 and forgets to double."
    }
   }
  ]

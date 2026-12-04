@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "x and y together are 120°, and y is 2 parts.",
+   "say": "Find what x and y make together, then share it into parts.",
    "ask": "What are x and y?",
    "look_for": {
     "right": "x + y = 180 − 60 = 120; 3 equal parts: 40. x = 40°, y = 80°",

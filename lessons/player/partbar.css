@@ -1,0 +1,39 @@
+/* Lesson part bar (partbar.js; Tim, 4 Dec, Simplify item 6, option B) in the top bar; it replaces the Contents list */
+html.pbar #navToc, html.pbar #navWhere{display:none!important}
+html.pbar.aplus #apTabs [data-tab="contents"], html.pbar.aplus #apTabs [data-id="contents"]{display:none!important}
+#partbar{display:flex;align-items:center;gap:8px;flex:none;height:100%;padding:3px 0;box-sizing:border-box;font-family:Lexend,'Segoe UI',system-ui,sans-serif}
+#partbar .pb-track{display:flex;align-items:stretch;height:100%;background:#fff;border-radius:10px;padding:0 6px 0 0;box-shadow:inset 0 0 0 1px #d4d6dc;overflow:hidden;flex:none}
+#partbar .pb-lab{writing-mode:vertical-rl;transform:rotate(180deg);font:800 9px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#2a2d34;display:flex;align-items:center;justify-content:center;padding:0 4px;border-radius:0 10px 10px 0}
+#partbar .pb-part{--pc:#555;display:flex;flex-direction:column;justify-content:center;gap:3px;padding:0 9px;border-right:1px solid #e3e5ea;flex:none}
+#partbar .pb-part:last-child{border-right:0}
+#partbar .pb-part.here{background:color-mix(in srgb,var(--pc) 12%,#fff)}
+#partbar .pb-top{display:flex;align-items:center;gap:6px;white-space:nowrap}
+#partbar .pb-name{border:0;background:none;padding:0;font:700 14px/1.1 Lexend,'Segoe UI',sans-serif;color:var(--pc);cursor:pointer}
+#partbar .pb-badge{font:700 11px/1 system-ui,sans-serif;color:#fff;background:var(--pc);border-radius:999px;padding:3px 7px;white-space:nowrap}
+#partbar .pb-paper{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;color:var(--pc);text-decoration:none;border:1px solid currentColor;border-radius:5px;margin-left:2px}
+#partbar .pb-paper span{display:none}
+#partbar .pb-paper .lu{width:12px;height:12px}
+#partbar .pb-dots{display:flex;align-items:center;gap:4px}
+#partbar .pb-dot{width:11px;height:11px;border-radius:50%;border:2px solid var(--pc);background:#fff;padding:0;cursor:pointer;flex:none;box-sizing:border-box}
+#partbar .pb-dot.f{background:var(--pc)}
+#partbar .pb-dot.c{width:15px;height:15px;background:var(--pc);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--pc)}
+#partbar .pb-pills{display:flex;align-items:center;gap:6px;height:100%}
+#partbar .pb-pill{flex:none;display:inline-flex;align-items:center;gap:6px;height:100%;box-sizing:border-box;padding:0 8px 0 10px;border-radius:12px;border:2px solid #0f766e;color:inherit;text-decoration:none;white-space:nowrap;background:transparent}
+#partbar .pb-pill .lu{width:18px;height:18px;flex:none}
+#partbar .pb-pill .pb-pt{display:flex;flex-direction:column;line-height:1.1}
+#partbar .pb-pill b{font:700 14px/1.1 Lexend,'Segoe UI',sans-serif}
+#partbar .pb-pill small{font:12px/1.1 system-ui,sans-serif;opacity:.85}
+#partbar .pb-pill.pk-practice{border-color:#6B4FBB}
+#partbar .pb-pill.pk-assessment{border-color:#D4A017}
+#partbar .pb-today{background:#D4A017;color:#1b1b1f;border-radius:4px;padding:0 4px;font-size:11px}
+#partbar .pb-pill.soon{opacity:.55;border-style:dashed}
+/* classic top bar: dark */
+#navbar #partbar .pb-pill{color:#f3f3f3}
+/* A+ top bar */
+html.aplus #aphdr #partbar{height:56px;margin:0 6px}
+html.aplus #aphdr #partbar .pb-pill{color:var(--c-ink,#1b1b1f)}
+html.pbar.aplus #aphdr .ttl{min-width:60px;flex:1 1 0;overflow:hidden}
+html.pbar.aplus #aphdr .ttl span{display:none}
+html.pbar.aplus #aphdr .ttl b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+html.pbar #navbar #navTitle{min-width:0;flex:1 1 auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px}
+@media (max-width:1400px){#partbar .pb-part{padding:0 7px}#partbar .pb-name{font-size:13px}#partbar .pb-pill{padding:0 6px}#partbar .pb-pill > .lu:last-child{display:none}}

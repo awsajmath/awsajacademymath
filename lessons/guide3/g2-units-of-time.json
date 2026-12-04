@@ -61,7 +61,7 @@
    "ask": "Which unit fits?",
    "look_for": {
     "right": "seconds",
-    "mistake": "Circles hours."
+    "mistake": "Circles minutes: thinks 30 minutes, but writing a name is quick."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which unit fits?",
    "look_for": {
     "right": "hours",
-    "mistake": "Circles minutes."
+    "mistake": "Circles minutes: does not see 9 minutes is far too short for a night."
    }
   },
   {

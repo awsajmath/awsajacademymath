@@ -34,7 +34,7 @@
    "ask": "How many mm make 3 cm?",
    "look_for": {
     "right": "A: 30 mm · B: 4 · C: 27",
-    "mistake": "Writing 3 or 300."
+    "mistake": "Writes 3 for A: keeps the cm number and forgets 10 mm in each."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the pencil?",
    "look_for": {
     "right": "1: 7 − 3 = 4 cm · 2: 2 m = 200 cm. 200 − 65 = 135 cm. 135 − 40 = 95 cm. · 3: No. It starts at 2, not 0. 7 − 2 = 5 cm.",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7 for 1: reads the end number when the pencil starts at 3."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "30 mm is 3 cm, so it is 8 − 3.",
+   "say": "Change 30 mm into cm first.",
    "ask": "What is 8 cm − 30 mm?",
    "look_for": {
     "right": "3 cm. 5 cm.",

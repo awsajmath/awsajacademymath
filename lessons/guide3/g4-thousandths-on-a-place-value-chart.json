@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "6 thousandths is 0.006.",
+   "say": "Let's split 0.016 into hundredths and thousandths.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "0.006; 16 thousandths",

@@ -1,6 +1,6 @@
 {"slug": "g1-tell-time-past-the-hour",
  "slides": [
-  {"n": 1, "say": "Today we tell the time in minutes past the hour.", "ask": "How many minutes is the minute hand on 4?", "look_for": {"right": "20 minutes past.", "mistake": "Says 4 minutes past."}},
+  {"n": 1, "say": "Today we tell the time in minutes past the hour.", "ask": "How many minutes is the minute hand on 4?", "look_for": {"right": "20 minutes past.", "mistake": "Says 4 minutes past: reads the number, not counting in 5s."}},
   {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 7 + 8?", "look_for": {"right": "1: 15 · 2: 9 · 3: half turn · 4: 50", "mistake": "Box 3: says quarter turn for upside down."}},
   {"n": 3, "say": "Let's check each box together.", "ask": "What is 30 + 20?", "look_for": {"right": "1: 15 · 2: 9 · 3: half turn · 4: 50", "mistake": "Box 2: says quarter past 10, reading the next number."}},
   {"n": 4, "say": "Show me what you already know about time.", "ask": "Is the minute hand long or short?", "look_for": {"right": "A: 6 (quarter past 6) · B: 20, 25 · C: long", "mistake": "A: says quarter past 7, reading the next number."}},
@@ -10,15 +10,15 @@
   {"n": 8, "say": "The minute hand points to 4.", "ask": "How many minutes past is the 4?", "look_for": {"right": "20 minutes past 10", "mistake": "Says 4 minutes past 10."}},
   {"n": 9, "say": "Check both hands.", "ask": "Where is the minute hand at 25 past?", "look_for": {"right": "A", "mistake": "Circles a clock with the minute hand on 3."}},
   {"n": 10, "say": "Count in 5s to the minute hand.", "ask": "How many minutes past is the 2?", "look_for": {"right": "10 minutes past 7", "mistake": "Says 2 minutes past 7."}},
-  {"n": 11, "say": "The minute hand goes to 4.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand to 4; hour hand just past 6", "mistake": "Puts the minute hand on 20 or on 6."}},
+  {"n": 11, "say": "Count in 5s to find where the minute hand goes.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand to 4; hour hand just past 6", "mistake": "Puts the minute hand on 6, mixing it up with the hour."}},
   {"n": 12, "say": "Each number is 5 minutes.", "ask": "How many minutes past is the 1?", "look_for": {"right": "False. It is 5 minutes past 2.", "mistake": "Agrees with Tiny that it is 1 minute past."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many minutes past is the 2?", "look_for": {"right": "1: 10 minutes past 4 · 2: 20 minutes past 11 · 3: 2; 10", "mistake": "For 3 stars, says Tiny is right."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many minutes past is the 2?", "look_for": {"right": "1: 10 minutes past 4 · 2: 20 minutes past 11 · 3: 2; 10", "mistake": "Box 3: draws the minute hand on 10, not on 2."}},
   {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "How many minutes past is the 4?", "look_for": {"right": "1: 10 minutes past 4 · 2: 20 minutes past 11 · 3: 2; 10", "mistake": "Writes 4 minutes past 11."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How many minutes past is the 4?", "look_for": {"right": "20 minutes past 2", "mistake": "Writes 4 minutes past 2."}},
   {"n": 16, "say": "Say minutes first, then the hour.", "ask": "How many minutes past is the 5?", "look_for": {"right": "25 minutes past 9", "mistake": "Writes 5 minutes past 9."}},
-  {"n": 17, "say": "5 minutes past means the minute hand on 1.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand to 1; hour hand just past 8", "mistake": "Puts the minute hand on 5."}},
-  {"n": 18, "say": "Check both hands.", "ask": "How many minutes past is the 5?", "look_for": {"right": "a) 25 minutes past 6", "mistake": "Circles 5 minutes past 6."}},
-  {"n": 19, "say": "A time can have 2 names.", "ask": "Is 15 minutes past the same as quarter past?", "look_for": {"right": "a) and b)", "mistake": "Circles only a)."}},
-  {"n": 20, "say": "Count to the 6.", "ask": "How many minutes past is the 6?", "look_for": {"right": "the same", "mistake": "Circles different."}},
-  {"n": 21, "say": "15 minutes past is a quarter past.", "ask": "Is 15 minutes a quarter of an hour?", "look_for": {"right": "a) quarter past 9", "mistake": "Circles quarter to 9."}}
+  {"n": 17, "say": "Count in 5s to find where the minute hand goes.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand to 1; hour hand just past 8", "mistake": "Puts the minute hand on 5: reads 5 as the number, not 5 minutes."}},
+  {"n": 18, "say": "Check both hands.", "ask": "How many minutes past is the 5?", "look_for": {"right": "a) 25 minutes past 6", "mistake": "Circles b) 5 minutes past 6: reads the 5 as 5 minutes."}},
+  {"n": 19, "say": "A time can have 2 names.", "ask": "Is 15 minutes past the same as quarter past?", "look_for": {"right": "a) and b)", "mistake": "Circles only a): misses that quarter past is 15 minutes past."}},
+  {"n": 20, "say": "Count to the 6.", "ask": "How many minutes past is the 6?", "look_for": {"right": "the same", "mistake": "Circles different: does not know half past is 30 minutes past."}},
+  {"n": 21, "say": "Think about a quarter of the way round the clock.", "ask": "Is 15 minutes a quarter of an hour?", "look_for": {"right": "a) quarter past 9", "mistake": "Circles quarter to 9."}}
  ]}

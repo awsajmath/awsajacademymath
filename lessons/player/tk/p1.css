@@ -17,7 +17,14 @@ html[data-tk-theme="dark"] .wy {
 .wyt .b10-p { cursor: grab; }
 .wyt .b10-b { fill: var(--p1-wood); stroke: var(--p1-wood-edge); stroke-width: 2.5; }
 .wyt .b10-gl { fill: none; stroke: var(--p1-wood-line); stroke-width: 1.2; pointer-events: none; }
-.wyt .b10-shade { pointer-events: none; } .wyt .b10-shade.t { fill: #fff; opacity: .35; } .wyt .b10-shade.s { fill: #000; opacity: .16; }
+/* base-ten pieces in the slides' own look (Tim, 4 Dec, style A): yellow tens, red ones, blue hundreds and thousands, dark
+   unit lines, 3D faces. The same colors wherever a tool draws base-ten pieces (--b10-* tokens, also the part-whole mat) */
+.wyt .b10-p.k1 .b10-b { fill: var(--b10-ten); stroke: var(--b10-ten-edge); }
+.wyt .b10-p.k1 .b10-gl { stroke: var(--b10-ten-edge); stroke-width: 2; }
+.wyt .b10-p.k0 .b10-b { fill: var(--b10-one); stroke: var(--b10-one-edge); }
+.wyt .b10-p.k2 .b10-b, .wyt .b10-p.k3 .b10-b { fill: var(--b10-hun); stroke: var(--b10-hun-edge); }
+.wyt .b10-p.k2 .b10-gl, .wyt .b10-p.k3 .b10-gl { stroke: var(--b10-hun-edge); stroke-width: 1.6; }
+.wyt .b10-shade { pointer-events: none; } .wyt .b10-shade.t { fill: #fff; opacity: .3; } .wyt .b10-shade.s { fill: #000; opacity: .28; }
 .wyt .b10-hit { fill: transparent; }
 .wyt .b10-p.sel .b10-b { stroke: var(--accent); stroke-width: 5; }
 .wyt .b10-p.new { animation: p1pop .45s ease-out; transform-box: fill-box; transform-origin: center; }
@@ -60,12 +67,8 @@ html[data-tk-theme="dark"] .wy {
 .wyt .cm-o .cm-glow { fill: var(--p1-lit); opacity: 0; }
 .wyt .cm-o.on .cm-glow { opacity: .9; }
 .wyt .cm-o.sel .cm-glow { opacity: 1; stroke: var(--accent); stroke-width: 4; }
-.wyt .cm-o.left .cm-glow { opacity: .6; fill: none; stroke: var(--q); stroke-width: 5; stroke-dasharray: 8 6; }
 .wyt .cm-o.wig { animation: p1wig .5s ease-in-out; transform-box: fill-box; transform-origin: center; }
 @keyframes p1wig { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
 .wyt .cm-badge circle { fill: var(--accent); stroke: var(--win); stroke-width: 3; } .wyt .cm-badge text { fill: var(--accent-ink); }
-.wyt .cm-hm { fill: var(--win); stroke: var(--accent); stroke-width: 4; cursor: pointer; }
-.wyt .cm-tf { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; }
-.wyt .cm-tfd { fill: #e53935; pointer-events: none; }
 .wyt .cm-tk { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; } .wyt .cm-tk.on { fill: var(--p1-lit); }
 .wyt .cm-cover { fill: #3d5a80; cursor: pointer; } .wyt .cm-cover-t { fill: #fff; font-weight: 700; pointer-events: none; }

@@ -16,7 +16,7 @@
    "ask": "What comes after 2, 5, 8, 11?",
    "look_for": {
     "right": "1: 12 · 2: 17 · 3: 14 · 4: 0.36",
-    "mistake": "Writing 13."
+    "mistake": "Writes 13 for 3: adds 2, not 3, to 11."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3 tenths and 6 hundredths as a decimal?",
    "look_for": {
     "right": "1: 12 · 2: 17 · 3: 14 · 4: 0.36",
-    "mistake": "Writing 3.6 or 0.306."
+    "mistake": "Writes 3.6 for 4: puts the 3 tenths in the ones place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 3/7 in fourteenths?",
    "look_for": {
     "right": "5: 3/7 < 5/7 · 6: 6/14 · 7: Yes ( 1/2 = 6/12 )",
-    "mistake": "Writing 3/14."
+    "mistake": "Writes 3/14 for B: changes the denominator but not the numerator."
    }
   },
   {
@@ -60,7 +60,7 @@
    "say": "The numerators are the same.",
    "ask": "Which fraction has bigger parts?",
    "look_for": {
-    "right": "4/9 &lt; 4/5 (ninths are smaller than fifths)",
+    "right": "4/9 < 4/5 (ninths are smaller than fifths)",
     "mistake": "Writing > because 9 > 5."
    }
   },
@@ -69,7 +69,7 @@
    "say": "Thirds are bigger than sevenths.",
    "ask": "Is 2/3 greater than 2/7?",
    "look_for": {
-    "right": "2/3 &gt; 2/7 (thirds are bigger than sevenths)",
+    "right": "2/3 > 2/7 (thirds are bigger than sevenths)",
     "mistake": "Writing < because 3 < 7."
    }
   },
@@ -78,7 +78,7 @@
    "say": "Make the numerators the same: 3/7 = 6/14.",
    "ask": "Which is greater, 6/14 or 6/11?",
    "look_for": {
-    "right": "3/7 = 6/14 ; 6/14 &lt; 6/11 , so 3/7 &lt; 6/11",
+    "right": "3/7 = 6/14 ; 6/14 < 6/11 , so 3/7 < 6/11",
     "mistake": "Writing > because 14 > 11."
    }
   },
@@ -87,7 +87,7 @@
    "say": "Fifths are bigger than eighths.",
    "ask": "Which is greater, 3/5 or 3/8?",
    "look_for": {
-    "right": "3/5 &gt; 3/8",
+    "right": "3/5 > 3/8",
     "mistake": "Writing < because 5 < 8."
    }
   },
@@ -105,7 +105,7 @@
    "say": "Change 2/5 into tenths.",
    "ask": "Which is greater, 4/10 or 4/9?",
    "look_for": {
-    "right": "2/5 = 4/10 ; 4/10 &lt; 4/9 , so 2/5 &lt; 4/9",
+    "right": "2/5 = 4/10 ; 4/10 < 4/9 , so 2/5 < 4/9",
     "mistake": "Writing > because 10 > 9."
    }
   },
@@ -114,7 +114,7 @@
    "say": "Fourths are bigger than fifths.",
    "ask": "Is Tiny right?",
    "look_for": {
-    "right": "No. Fourths are bigger than fifths, so 1/4 &gt; 1/5 .",
+    "right": "No. Fourths are bigger than fifths, so 1/4 > 1/5 .",
     "mistake": "Agreeing because 4 < 5."
    }
   },

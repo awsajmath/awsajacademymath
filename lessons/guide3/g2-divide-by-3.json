@@ -160,7 +160,7 @@
    "ask": "What is 12 ÷ 3?",
    "look_for": {
     "right": "4 groups. 12 ÷ 3 = 4.",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: writes the group size, not the number of groups."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many groups of 3 are in 24?",
    "look_for": {
     "right": "8 groups. 24 ÷ 3 = 8.",
-    "mistake": "Writing 21."
+    "mistake": "Writes 7: counts in 3s but stops at 21, one group short."
    }
   },
   {

@@ -34,7 +34,7 @@
    "ask": "How many minutes from 4:45 to 5:00?",
    "look_for": {
     "right": "A: 15 · B: 60 · C: 30",
-    "mistake": "Writing 55."
+    "mistake": "Writes 55 for A: counts on from 45 to 100, not to 60."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Is 1 hour 12, 60 or 100 minutes?",
    "look_for": {
     "right": "A: 15 · B: 60 · C: 30",
-    "mistake": "Circling 100."
+    "mistake": "Circles 100 for B: thinks there are 100 minutes in an hour."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "60 minutes is 1 hour, and 15 minutes are left.",
+   "say": "Take 60 minutes out for 1 hour, then see what is left.",
    "ask": "What is 75 minutes in hours and minutes?",
    "look_for": {
     "right": "1 hour and 15 minutes",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "60 minutes is 1 hour, and 15 minutes are left.",
+   "say": "Take 60 minutes out for 1 hour, then see what is left.",
    "ask": "What is 75 minutes in hours and minutes?",
    "look_for": {
     "right": "1 hour and 15 minutes",

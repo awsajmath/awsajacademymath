@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "4 quarts fill 1 gallon.",
+   "say": "Let's count the quart cartons that fill 1 gallon.",
    "ask": "How many quarts are in 1 gallon?",
    "look_for": {
     "right": "4 quarts",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "2 cups fill 1 pint.",
+   "say": "Let's count the cups that fill 1 pint.",
    "ask": "How many cups are in 1 pint?",
    "look_for": {
     "right": "2 cups",

@@ -43,7 +43,7 @@
    "ask": "What is 70 − what = 40?",
    "look_for": {
     "right": "A: 65 · B: subtract · C: 30",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3 for C: counts 3 tens but writes 3."
    }
   },
   {

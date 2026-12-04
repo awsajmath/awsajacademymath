@@ -187,7 +187,7 @@
    "ask": "Which object is the shortest?",
    "look_for": {
     "right": "key (3 inches)",
-    "mistake": "Circling brush."
+    "mistake": "Circles brush: picks the biggest number, not the smallest."
    }
   }
  ]

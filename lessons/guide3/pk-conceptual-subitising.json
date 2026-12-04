@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we see the parts in 6, 7 and 8.", "ask": "What small groups make 6?", "look_for": {"right": "Like 4 and 2: the whole is 6.", "mistake": "Counts every dot one by one."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many bees?", "look_for": {"right": "1: 4 · 2: 6 · 3: 5 · 4: the rectangle", "mistake": "Counts a bee twice and says 5."}},
-  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is double 3?", "look_for": {"right": "1: 4 · 2: 6 · 3: 5 · 4: the rectangle", "mistake": "Circles 3: does not double."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What is double 3?", "look_for": {"right": "1: 4 · 2: 6 · 3: 5 · 4: the rectangle", "mistake": "Circles 5 or 7: miscounts the dots on the 2 dice."}},
   {"n": 4, "say": "Show me what you know.", "ask": "How many dots, without counting?", "look_for": {"right": "A: 5 · B: 5", "mistake": "Counts each dot one by one."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "What are 2 and 3 in all?", "look_for": {"right": "A: 5 · B: 5", "mistake": "Says 3: one group only."}},
   {"n": 6, "say": "See the small groups, then the whole.", "ask": "What is a part?", "look_for": {"right": "A small group you can see.", "mistake": "Counts every dot and does not see groups."}},
@@ -13,11 +13,11 @@
   {"n": 11, "say": "Let's see 8 a different way.", "ask": "What are the parts now?", "look_for": {"right": "5 and 3 are the parts; the whole is 8.", "mistake": "Says 5 as the whole."}},
   {"n": 12, "say": "Let's find the small groups.", "ask": "What do you see?", "look_for": {"right": "5 and 2 are the parts; the whole is 7.", "mistake": "Says 8: counts a dot twice."}},
   {"n": 13, "say": "Let's see 7 a different way.", "ask": "What are the parts now?", "look_for": {"right": "4 and 3 are the parts; the whole is 7.", "mistake": "Counts in ones and loses track."}},
-  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "What is the whole?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 5: one part only."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "What are 5 and 2 in all?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 5: one part only."}},
+  {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "What is the whole?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 7: counts a dot twice."}},
+  {"n": 15, "say": "Let's check our answers.", "ask": "What are 5 and 2 in all?", "look_for": {"right": "1: 6 (5 and 1) · 2: 7 (5 and 2)", "mistake": "Circles 8: counts a dot twice."}},
   {"n": 16, "say": "Say the parts, then show 7 another way.", "ask": "What is the whole?", "look_for": {"right": "6 and 1: the whole is 7; then like 4 and 3.", "mistake": "Counts in ones before speaking."}},
-  {"n": 17, "say": "Find the parts.", "ask": "What is the whole?", "look_for": {"right": "8 (2 and 6).", "mistake": "Circles 2: one part only."}},
+  {"n": 17, "say": "Find the parts.", "ask": "What is the whole?", "look_for": {"right": "8 (2 and 6).", "mistake": "Circles 6: counts only the big part."}},
   {"n": 18, "say": "Draw a loop around each part.", "ask": "How many in each part?", "look_for": {"right": "A loop around the 4 and a loop around the 2.", "mistake": "Draws one loop around all."}},
-  {"n": 19, "say": "Color 7 in 2 parts: red and blue.", "ask": "How many red, how many blue?", "look_for": {"right": "7 in 2 parts, like 4 red and 3 blue.", "mistake": "Leaves dots white."}},
+  {"n": 19, "say": "Color 7 in 2 parts: red and blue.", "ask": "How many red, how many blue?", "look_for": {"right": "7 in 2 parts, like 4 red and 3 blue.", "mistake": "Colors all 7 red: makes only 1 part."}},
   {"n": 20, "say": "Find the card that shows 8.", "ask": "Which card shows 8?", "look_for": {"right": "The bottom card (4 and 4 make 8).", "mistake": "Circles 4 and 3: that is 7."}}
  ]}

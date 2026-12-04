@@ -16,7 +16,7 @@
    "ask": "How many hours are in 1 day?",
    "look_for": {
     "right": "1: 60 · 2: 55 · 3: 77 · 4: 24",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12 for box 4: counts only the hours on a clock face."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 60 + 17?",
    "look_for": {
     "right": "1: 60 · 2: 55 · 3: 77 · 4: 24",
-    "mistake": "Writing 67."
+    "mistake": "Writes 67 for box 3: adds 7 to the tens, not the 1 ten."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many seconds is 2 minutes and 17 seconds?",
    "look_for": {
     "right": "137",
-    "mistake": "Writing 217."
+    "mistake": "Writes 217: puts the 2 minutes next to 17, not 120 + 17."
    }
   },
   {
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "60 + 30 is 90.",
+   "say": "Change the minute to seconds, then add on the rest.",
    "ask": "How many seconds is 1 minute and 30 seconds?",
    "look_for": {
     "right": "90",
-    "mistake": "Writing 130."
+    "mistake": "Writes 130: counts 1 minute as 100 seconds."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many seconds are in 1 minute?",
    "look_for": {
     "right": "1: 60 · 2: 282 (240 + 42) · 3: 130 seconds; the 137 second ride is longer (by 7 seconds)",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for 1: thinks a minute has 100 seconds."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many seconds is 4 minutes and 42 seconds?",
    "look_for": {
     "right": "1: 60 · 2: 282 (240 + 42) · 3: 130 seconds; the 137 second ride is longer (by 7 seconds)",
-    "mistake": "Writing 442."
+    "mistake": "Writes 442 for 2: puts the 4 minutes next to 42."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many seconds is 2 minutes and 17 seconds?",
    "look_for": {
     "right": "137",
-    "mistake": "Writing 217."
+    "mistake": "Writes 217: puts the 2 minutes next to 17, not 120 + 17."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "60 + 60 is 120.",
+   "say": "Each minute is 60 seconds, so draw a bar for each minute.",
    "ask": "How many seconds is 2 minutes?",
    "look_for": {
     "right": "120",
-    "mistake": "Writing 200."
+    "mistake": "Writes 200: counts each minute as 100 seconds."
    }
   },
   {
@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "In a race, the winner has the shortest time.",
+   "say": "Think about who wins a race.",
    "ask": "Is Omar right?",
    "look_for": {
     "right": "No: the winner has the fewest seconds (the shortest time)",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: thinks the highest number always wins."
    }
   },
   {
    "n": 22,
-   "say": "5 minutes is 300 seconds, and 27 are left.",
+   "say": "Count in 60s to find the minutes in 327 seconds.",
    "ask": "Is 327 seconds 3 minutes and 27 seconds?",
    "look_for": {
     "right": "No: 5 minutes and 27 seconds",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: reads the 3 as minutes, like 3:27 on a clock."
    }
   }
  ]

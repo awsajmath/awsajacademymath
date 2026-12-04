@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will count to 20 and back.", "ask": "What will we learn today?", "look_for": {"right": "I can count to 20 and say the numbers in order.", "mistake": "Counts from 1 every time."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters on the ten frame?", "look_for": {"right": "1: 7 · 2: 7 · 3: the triangle (2nd shape) · 4: 6", "mistake": "Box 1: says 10: counts the empty boxes too."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the triangle?", "look_for": {"right": "1: 7 · 2: 7 · 3: the triangle (2nd shape) · 4: 6", "mistake": "Circles the square."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the triangle?", "look_for": {"right": "1: 7 · 2: 7 · 3: the triangle (2nd shape) · 4: 6", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many stars?", "look_for": {"right": "A: 8 · B: 10 · C: 10", "mistake": "Counts a star twice."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which is the number ten?", "look_for": {"right": "A: 8 · B: 10 · C: 10", "mistake": "Box C: circles 1: sees the 1 in 10."}},
   {"n": 6, "say": "Let's learn 3 words: count, after and before.", "ask": "What does “count” mean?", "look_for": {"right": "Count means say 1 number for each object.", "mistake": "Writes 41 for fourteen: writes the 4 first."}},

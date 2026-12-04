@@ -43,7 +43,7 @@
    "ask": "What is half of 42?",
    "look_for": {
     "right": "5: 6 · 6: 18 · 7: 21",
-    "mistake": "Writing 84 or 22."
+    "mistake": "Writes 84 for C: doubles 42 instead of halving it."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 6 × 3 ÷ 2?",
    "look_for": {
     "right": "6 × 3 ÷ 2 = 9 square cm",
-    "mistake": "Writing 18."
+    "mistake": "Writes 18: multiplies 6 × 3 but forgets to divide by 2."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 8 × 5 ÷ 2?",
    "look_for": {
     "right": "8 × 5 ÷ 2 = 20 square cm",
-    "mistake": "Writing 40."
+    "mistake": "Writes 40: multiplies 8 × 5 but forgets to divide by 2."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 10 × 3 ÷ 2?",
    "look_for": {
     "right": "10 × 3 ÷ 2 = 15 square cm",
-    "mistake": "Writing 30."
+    "mistake": "Writes 30: multiplies 10 × 3 but forgets to divide by 2."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 9 × 8 ÷ 2?",
    "look_for": {
     "right": "9 × 8 ÷ 2 = 36 square m",
-    "mistake": "Writing 72."
+    "mistake": "Writes 72: multiplies 9 × 8 but forgets to divide by 2."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 5 × 4 ÷ 2?",
    "look_for": {
     "right": "5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20: multiplies 5 × 4 but forgets to divide by 2."
    }
   }
  ]

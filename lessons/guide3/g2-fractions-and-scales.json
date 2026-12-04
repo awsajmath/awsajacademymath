@@ -178,7 +178,7 @@
    "ask": "Which bag is the heaviest?",
    "look_for": {
     "right": "b) B (3/4 kg)",
-    "mistake": "Circling C."
+    "mistake": "Circles C: does not read each needle; C is only 2/4 kg."
    }
   },
   {

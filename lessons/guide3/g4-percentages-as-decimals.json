@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "0.67 is 67 hundredths.",
+   "say": "Let's read the chart in hundredths.",
    "ask": "What is 0.67 as a percent?",
    "look_for": {
     "right": "67. 67%.",

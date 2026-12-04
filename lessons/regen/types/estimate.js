@@ -55,14 +55,22 @@
   // pointing down at the line, a capital letter over each lettered arrow, a red dot with its number for est_closer.
   var W = 500, FS = 30, BLUE = '#1F4E8C', RED = '#d62828';
   function textW(s, fs) { return String(s).length * 0.58 * (fs || FS); }
-  function geom(a, b, lettered) {
+  function geom(a, b, lettered, o) {
+    o = o || {};
     var L = Math.max(32, textW(fmt(a)) / 2 + 6), R = W - Math.max(32, textW(fmt(b)) / 2 + 6);
-    var y = lettered ? 128 : 92;
+    if (o.dot != null) {
+      // the dot's number is centered over the dot: move the ends in just enough that it stays inside the picture
+      var f = (o.dot - a) / (b - a), hw = fmt(o.dot).length * 0.6 * 28 / 2 + 4;
+      L = Math.max(L, (hw - f * R) / (1 - f));
+      R = Math.min(R, (W - hw - (1 - f) * L) / f);
+    }
+    // the line sits as high as what is above it allows: arrows (with letters), the dot's number, or nothing
+    var y = lettered ? 128 : (o.arrows || []).length ? 92 : o.dot != null ? 50 : 20;
     return { L: L, R: R, y: y, x: function (v) { return +(L + (v - a) / (b - a) * (R - L)).toFixed(2); } };
   }
   function estLine(a, b, o) {
     o = o || {};
-    var arrows = o.arrows || [], lettered = arrows.some(function (q) { return q.label; }), g = geom(a, b, lettered), y = g.y, body = '';
+    var arrows = o.arrows || [], lettered = arrows.some(function (q) { return q.label; }), g = geom(a, b, lettered, o), y = g.y, body = '';
     body += '<line x1="' + (g.L - 14) + '" y1="' + y + '" x2="' + (g.R + 14) + '" y2="' + y + '" stroke="#222" stroke-width="3"/>';
     [[a, g.L], [b, g.R]].forEach(function (e) {
       body += '<line data-k="end" x1="' + e[1] + '" y1="' + (y - 15) + '" x2="' + e[1] + '" y2="' + (y + 15) + '" stroke="#222" stroke-width="3"/>';

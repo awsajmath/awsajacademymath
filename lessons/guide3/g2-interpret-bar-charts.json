@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "The scale goes up in 2s, so halfway between 6 and 8 is 7.",
+   "say": "The scale goes up in 2s, so look between the marks.",
    "ask": "How many children chose running?",
    "look_for": {
     "right": "7 (halfway between 6 and 8)",
-    "mistake": "Saying 6."
+    "mistake": "Says 6: reads the mark below the bar, not halfway to 8."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many points did Ali get?",
    "look_for": {
     "right": "45 (halfway between 40 and 50)",
-    "mistake": "Writing 40 or 50."
+    "mistake": "Writes 40: reads the mark below the bar, not halfway to 50."
    }
   },
   {

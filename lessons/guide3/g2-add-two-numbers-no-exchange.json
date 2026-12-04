@@ -25,7 +25,7 @@
    "ask": "What number is 2 hundreds, 4 tens and 3 ones?",
    "look_for": {
     "right": "1: 9 · 2: 26 dirhams · 3: 243 · 4: 360",
-    "mistake": "Writing 200403."
+    "mistake": "Writes 200403 for box 3: writes 200, 40 and 3 side by side."
    }
   },
   {

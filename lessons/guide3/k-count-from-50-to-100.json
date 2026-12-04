@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will count from 50 to 100.", "ask": "What will we learn today?", "look_for": {"right": "I can count from 50 to 100, forwards and backwards.", "mistake": "Skips the ten (59, 61)."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 19 · 4: 40", "mistake": "Counts a counter twice."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 14 or 19?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 19 · 4: 40", "mistake": "Circles 14."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the bigger number: 14 or 19?", "look_for": {"right": "1: 7 · 2: the square (in the middle) · 3: 19 · 4: 40", "mistake": "Circles 14: mixes up bigger and smaller."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 46 · B: 39 · C: 60", "mistake": "B: writes 41: gives the number after, not before."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Which number is sixty: 16 or 60?", "look_for": {"right": "A: 46 · B: 39 · C: 60", "mistake": "C: circles 16: mixes up sixteen and sixty."}},
   {"n": 6, "say": "Let's learn the words after, before, forwards and backwards.", "ask": "What does “after” mean?", "look_for": {"right": "After means the number just after: 1 more.", "mistake": "Says the number after 50 is 49."}},

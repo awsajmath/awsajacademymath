@@ -23,7 +23,7 @@
   {"n": 21, "say": "Let's find the box with more stars.", "ask": "Which box has more stars?", "look_for": {"right": "B (7)", "mistake": "Circles A: picks the box with fewer."}},
   {"n": 22, "say": "Let's find the box with fewer apples.", "ask": "Which box has fewer apples?", "look_for": {"right": "B (6)", "mistake": "Circles A: picks the box with more."}},
   {"n": 23, "say": "Ali has 4 cubes, so draw more for you.", "ask": "How many cubes can you draw?", "look_for": {"right": "5, 6 or 7 cubes", "mistake": "Draws 4: the same as Ali, not more."}},
-  {"n": 24, "say": "Omar has 7, so draw fewer counters.", "ask": "How many counters can you draw?", "look_for": {"right": "0 to 6 counters", "mistake": "Draws 7 or more."}},
+  {"n": 24, "say": "Omar has 7, so draw fewer counters.", "ask": "How many counters can you draw?", "look_for": {"right": "0 to 6 counters", "mistake": "Draws 7: draws the same number, not fewer."}},
   {"n": 25, "say": "Let's use 2 clues.", "ask": "How many cubes could Hamad have?", "look_for": {"right": "4 or 5", "mistake": "Writes 3 or 6: uses the clue numbers."}},
   {"n": 26, "say": "Let's find the boxes with fewer than 5.", "ask": "Which boxes have fewer than 5 balls?", "look_for": {"right": "A and C", "mistake": "Circles only A."}},
   {"n": 27, "say": "Let's match Ali's cubes and Sara's cubes.", "ask": "Is it fewer, more or the same?", "look_for": {"right": "same", "mistake": "Circles more: does not see each cube has a partner."}},

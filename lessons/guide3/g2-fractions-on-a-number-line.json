@@ -43,7 +43,7 @@
    "ask": "What is half of 70?",
    "look_for": {
     "right": "A: 5 · B: 35 · C: 5/8",
-    "mistake": "Writing 30 or 40."
+    "mistake": "Writes 30 for B: halves 6 tens and forgets the last ten."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "4 equal parts need 3 lines.",
+   "say": "Split the line so you see 4 equal parts.",
    "ask": "How many lines do you draw?",
    "look_for": {
     "right": "3 lines at the dots",

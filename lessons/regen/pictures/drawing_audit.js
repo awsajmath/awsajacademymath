@@ -5,8 +5,8 @@
 //
 // What it draws:
 //   - every counting object (pictures/objects.js, the engine's own OBJECTS shapes, and the NEW objects in
-//     pictures/objects_new.js, added in memory only) in groups of 1 to 20 (ten frame and scattered, --seeds
-//     layouts each) and 21 to 50 (rows of 10);
+//     pictures/objects_new.js, added in memory only) in groups of 1 to 20 in a ten frame, 6 to 20 scattered
+//     (--seeds layouts each; the engine never scatters fewer than 6) and 21 to 50 (rows of 10);
 //   - every problem type in Regen.TYPES (and any registered from lessons/regen/types/*.js) over its grades,
 //     tiers and parameter variants: --seeds seeds per type and tier, through Regen.generate.
 // What it checks, for each picture, in Chrome (Playwright, page.setContent, Andika loaded from lessons/_kit/fonts):
@@ -65,7 +65,10 @@ function collect() {
   kinds.forEach((k) => {
     for (let n = 1; n <= 20; n++) {
       items.push({ group: 'object', obj: k, isNew: !!NEW[k] && OLD_KINDS.indexOf(k) < 0, show: 'frame', n, layout: 1 });
-      for (let s = 1; s <= SEEDS; s++) items.push({ group: 'object', obj: k, isNew: !!NEW[k] && OLD_KINDS.indexOf(k) < 0, show: 'scatter', n, layout: 1000 * n + s });
+      // scattered from 6 only: the engine never scatters 1 to 5 (T.count scatters 6 to 10 and 11 to 20; 1 to 5 are
+      // always in a ten frame). Trimmed to its objects, a 1 to 5 object picture is so small (one apple: 36 x 41) that
+      // the 3 px margin for the outlines alone takes it under 75% fill, and its antialiased edges under the render rule
+      if (n >= 6) for (let s = 1; s <= SEEDS; s++) items.push({ group: 'object', obj: k, isNew: !!NEW[k] && OLD_KINDS.indexOf(k) < 0, show: 'scatter', n, layout: 1000 * n + s });
     }
     [21, 30, 37, 50].forEach((n) => items.push({ group: 'object', obj: k, isNew: !!NEW[k] && OLD_KINDS.indexOf(k) < 0, show: 'rows', n, layout: n }));
   });
@@ -92,7 +95,7 @@ function collect() {
         if (seen.has(key)) continue;
         seen.add(key);
         items.push({ group: 'type', type, grade: g, tier: ti, seed: s, params: v, picture: p.picture, meta: p.meta, answer: p.answer,
-          answerParts: p.answerParts, prompt: p.prompt, obj: p.meta && p.meta.obj, values: p.values });
+          answerParts: p.answerParts, prompt: p.prompt, obj: p.meta && p.meta.obj, values: p.values, choices: p.choices });
       }
     }
   });
@@ -252,6 +255,52 @@ function pageCheck(batch) {
     } else if (/^place value chart$/.test(label)) {
       const d = big().sort((a, b) => a.getBBox().x - b.getBBox().x).map((t) => t.textContent).join('');
       if (num(d) !== meta.n) add('count', 'the chart shows ' + d + ', the number is ' + meta.n);
+    } else if (/^rounding number line$/.test(label)) {
+      // the rounding line (round, story_round): two candidates at the ends, halfway between them at the middle,
+      // the number in its box and its dot at its place, and the answer is one of the two candidates
+      const T = (sel) => [...root.querySelectorAll('text' + sel)].map((t) => ({ x: +t.getAttribute('x'), v: num(t.textContent) }));
+      const cand = T('[data-cand]').sort((a, b) => a.x - b.x), half = T('[data-half]'), nT = T('[data-n]');
+      const dot = root.querySelector('circle'), arrow = root.querySelector('line[data-arrow]');
+      if (cand.length !== 2 || half.length !== 1 || nT.length !== 1 || !dot || !arrow) add('count', 'the rounding line is missing its candidates, halfway, number, dot or arrow');
+      else {
+        const at = (x) => cand[0].v + (x - cand[0].x) * (cand[1].v - cand[0].v) / (cand[1].x - cand[0].x), tol = 1e-3 * (cand[1].v - cand[0].v);
+        const n = nT[0].v, dx = +dot.getAttribute('cx');
+        if (meta.n != null && n !== meta.n) add('count', 'the box shows ' + n + ', the number is ' + meta.n);
+        if (!(n >= cand[0].v && n <= cand[1].v)) add('count', 'the number ' + n + ' is not between ' + cand[0].v + ' and ' + cand[1].v);
+        if (Math.abs(at(dx) - n) > tol) add('count', 'the dot is at ' + at(dx) + ', the number is ' + n);
+        if (Math.abs(+arrow.getAttribute('x1') - dx) > 0.01) add('count', 'the arrow does not point at the dot');
+        if (half[0].v !== (cand[0].v + cand[1].v) / 2 || Math.abs(at(half[0].x) - half[0].v) > tol) add('count', 'halfway is not ' + (cand[0].v + cand[1].v) / 2 + ' at the middle');
+        if (cand.every((c) => c.v !== num(ans))) add('count', 'the answer ' + ans + ' is not one of the two candidates');
+      }
+    } else if (/^number line from /.test(label)) {
+      // the estimate line (est_*): end labels as named, each under its end mark, the halfway mark at halfway,
+      // arrows between the ends, the dot's number at the dot, the ? at halfway (and the answer is halfway)
+      const m = /^number line from ([\d,]+) to ([\d,]+)$/.exec(label), A = m ? num(m[1]) : NaN, B = m ? num(m[2]) : NaN;
+      const ends = [...root.querySelectorAll('text[data-k="end"]')].map((t) => ({ x: +t.getAttribute('x'), v: num(t.textContent) })).sort((a, b) => a.x - b.x);
+      const xs = (sel) => [...root.querySelectorAll(sel)].map((e) => +(e.getAttribute('x1') || e.getAttribute('cx') || e.getAttribute('x')));
+      if (ends.length !== 2 || ends[0].v !== A || ends[1].v !== B) add('count', 'the end labels are not ' + A + ' and ' + B);
+      else {
+        const at = (x) => A + (x - ends[0].x) * (B - A) / (ends[1].x - ends[0].x), tol = 1e-3 * (B - A);
+        const endX = xs('line[data-k="end"]').sort((a, b) => a - b);
+        if (endX.length !== 2 || Math.abs(endX[0] - ends[0].x) > 0.01 || Math.abs(endX[1] - ends[1].x) > 0.01) add('count', 'an end label is not under its end mark');
+        xs('line[data-k="half"]').forEach((x) => { if (Math.abs(at(x) - (A + B) / 2) > tol) add('count', 'the halfway mark is at ' + at(x)); });
+        xs('line[data-k="arrow"]').forEach((x) => { if (!(at(x) > A && at(x) < B)) add('count', 'an arrow is outside the line, at ' + at(x)); });
+        const dotC = xs('circle[data-k="dot"]'), dotT = [...root.querySelectorAll('text[data-k="dot"]')];
+        if (dotC.length !== dotT.length || dotC.some((x, i) => Math.abs(at(x) - num(dotT[i].textContent)) > tol || Math.abs(+dotT[i].getAttribute('x') - x) > 0.01)) add('count', 'the dot is not at its number');
+        const ask = xs('text[data-k="ask"]');
+        if (ask.length && (Math.abs(at(ask[0]) - (A + B) / 2) > tol || num(ans) !== (A + B) / 2)) add('count', 'the ? is not at halfway, or the answer ' + ans + ' is not halfway');
+      }
+    } else if (/^word card$/.test(label)) {
+      // the words the question names (match_numeral, match_parts), and the right choice is the number
+      const card = [...root.querySelectorAll('text')].map((t) => t.textContent).join(' ').replace(/\s+/g, ' ').trim();
+      const q = /^Which number (?:is|has) (.+)\?$/.exec(it.prompt || '');
+      if (!card || !q || q[1] !== card) add('count', 'the card says "' + card + '", the question names "' + (q ? q[1] : '') + '"');
+      const ch = it.choices;
+      if (!ch || meta.n == null || num(ch.items[ch.right]) !== meta.n) add('count', 'the right choice is not ' + meta.n);
+    } else if (/^two numbers to compare$/.test(label)) {
+      const ns = [...root.querySelectorAll('text')].sort((a, b) => +a.getAttribute('x') - +b.getAttribute('x')).map((t) => num(t.textContent));
+      if (ns.length !== 2 || ns[0] !== meta.a || ns[1] !== meta.b) add('count', 'the picture shows ' + ns.join(' and ') + ', the numbers are ' + meta.a + ' and ' + meta.b);
+      if (!root.querySelector('circle')) add('count', 'no circle for the sign');
     } else if (/number line/.test(label)) {
       const ticks = leaves.filter((c) => c.tag === 'line' && c.stroke === '#222' && Math.abs(c.el.getAttribute('x1') - c.el.getAttribute('x2')) < 0.01).map((c) => +c.el.getAttribute('x1')).sort((a, b) => a - b);
       const labs = [...root.querySelectorAll('text')].map((t) => ({ x: +t.getAttribute('x'), v: num(t.textContent) })).sort((a, b) => a.x - b.x);
@@ -271,8 +320,10 @@ function pageCheck(batch) {
       const P = it.params || {};
       if (P.power && hops !== P.power) add('count', hops + ' hops drawn for ' + (P.op || '×') + ' 10^' + P.power);
     } else if (/number track/.test(label)) {
-      const cellsT = [...root.querySelectorAll('text')].sort((a, b) => +a.getAttribute('x') - +b.getAttribute('x')).map((t) => t.textContent);
+      let cellsT = [...root.querySelectorAll('text')].sort((a, b) => +a.getAttribute('x') - +b.getAttribute('x')).map((t) => t.textContent);
       const seq = meta.seq || [], parts = it.answerParts || [];
+      // tiny_count: the track leaves the missed number out (no ? cell); put a ? where it belongs, then check as usual
+      if (cellsT.indexOf('?') < 0 && meta.m != null && seq.indexOf(meta.m) > 0) { cellsT = cellsT.slice(); cellsT.splice(seq.indexOf(meta.m), 0, '?'); }
       let bad = cellsT.length !== seq.length, qi = 0;
       cellsT.forEach((c, i) => {
         if (c === '?') { if (String(seq[i]) !== String(parts[qi])) bad = true; qi++; } else if (num(c) !== seq[i]) bad = true;
@@ -296,7 +347,11 @@ async function pagePixels(batch) {
     const vb = /viewBox="([^"]+)"/.exec(it.picture)[1].trim().split(/\s+/).map(Number);
     const W = vb[2], H = vb[3], res = {};
     const img = new Image();
-    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(it.picture.replace(/ width="[\d.]+" height="[\d.]+"/, ' width="' + W + '" height="' + H + '"'));
+    // an SVG drawn as an image cannot use the page's fonts, so the Andika @font-face goes inside it (as on a card,
+    // where the picture is inline and uses Andika); without it the text is measured in a fallback font
+    const fcss = (document.getElementById('fcss') || {}).textContent || '';
+    const svg = it.picture.replace(/ width="[\d.]+" height="[\d.]+"/, ' width="' + W + '" height="' + H + '"').replace(/(<svg[^>]*>)/, '$1<style>' + fcss + ' svg{font-family:Andika,sans-serif}</style>');
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     try { await img.decode(); } catch (e) { out.push({ error: 'image did not decode' }); continue; }
     for (const k of [1, 2]) {
       const cv = document.createElement('canvas'); cv.width = Math.ceil(W * k); cv.height = Math.ceil(H * k);
@@ -319,7 +374,8 @@ function pictureKind(it, label) {
   const sh = it.show || (it.meta && it.meta.show);
   if (it.type === 'count') return sh === 'frame' ? 'ten frame (objects)' : sh === 'scatter' ? 'scatter (objects)' : 'rows (objects)';
   return { 'base ten blocks': 'blocks', 'place value counters': 'place value counters', 'two pictures': 'side by side', 'number line': 'number line',
-    'place value chart with hops': 'hops chart', 'place value chart': 'place value chart', 'number track': 'track' }[label] || label || '(none)';
+    'place value chart with hops': 'hops chart', 'place value chart': 'place value chart', 'number track': 'track' }[label] ||
+    (/^number line from /.test(label) ? 'estimate number line' : label) || '(none)';
 }
 
 async function fontCss() {
@@ -341,13 +397,13 @@ async function main() {
   });
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1400, height: 1000 }, deviceScaleFactor: 1 });
-  await page.setContent(`<html><head><style>${await fontCss()} body{margin:0;font-family:Andika}</style></head><body><div id="host"></div>` +
+  await page.setContent(`<html><head><style id="fcss">${await fontCss()}</style><style>body{margin:0;font-family:Andika}</style></head><body><div id="host"></div>` +
     '<div style="font-family:Andika;font-weight:700">0123456789</div><div style="font-family:Andika">0123456789</div></body></html>');
   await page.evaluate(() => document.fonts.ready);
   const B = 200;
   for (let i = 0; i < items.length; i += B) {
     const batch = items.slice(i, i + B);
-    const slim = batch.map((it) => ({ picture: it.picture, meta: it.meta, answer: it.answer, answerParts: it.answerParts, type: it.type, prompt: it.prompt, noun: it.noun, bodyOk: it.bodyOk, params: it.params }));
+    const slim = batch.map((it) => ({ picture: it.picture, meta: it.meta, answer: it.answer, answerParts: it.answerParts, type: it.type, prompt: it.prompt, noun: it.noun, bodyOk: it.bodyOk, params: it.params, choices: it.choices }));
     const res = await page.evaluate(pageCheck, slim);
     const px = await page.evaluate(pagePixels, slim.map((s) => ({ picture: s.picture })));
     res.forEach((r, j) => {

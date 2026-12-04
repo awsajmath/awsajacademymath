@@ -79,7 +79,7 @@
    "ask": "What is 380 + 50?",
    "look_for": {
     "right": "13 tens = 1 hundred 3 tens · 380 + 50 = 430",
-    "mistake": "Writing 3130 or 330."
+    "mistake": "Writes 330: writes 3 tens but forgets the new hundred."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 376 + 50?",
    "look_for": {
     "right": "+30 to 406 · +20 to 426 · 426",
-    "mistake": "Writing 326 or 420."
+    "mistake": "Writes 326: makes 12 tens but forgets to move 1 hundred."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is the missing number?",
    "look_for": {
     "right": "90",
-    "mistake": "Circling 9 or 100."
+    "mistake": "Circles 9: counts 9 jumps but forgets each jump is 10."
    }
   },
   {

@@ -25,7 +25,7 @@
    "ask": "How many sides does the shape have?",
    "look_for": {
     "right": "1: 56 · 2: 612 · 3: 63 dirhams · 4: 8 sides",
-    "mistake": "Writing 7 or 9."
+    "mistake": "Writes 7 for box 4: misses a side when counting round."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "8 sets of 4 is 32, and 32 is more than 29.",
+   "say": "Find how many pencils in 8 sets, then compare with 29.",
    "ask": "Are there enough pencils?",
    "look_for": {
     "right": "8 × 4 = 32. Yes, 32 is more than 29",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "8 sets of 4 is 32, and 32 is more than 29.",
+   "say": "Find how many pencils in 8 sets, then compare with 29.",
    "ask": "Are there enough pencils?",
    "look_for": {
     "right": "8 × 4 = 32. Yes, 32 is more than 29",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Double 11 is 22, and double 22 is 44.",
+   "say": "Double 11, then double the answer again.",
    "ask": "What is 11 × 4?",
    "look_for": {
     "right": "22, 44. 11 × 4 = 44",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "7 bottles of 4 liters is 28 liters.",
+   "say": "Find how many liters in 7 bottles, then compare with 30.",
    "ask": "Are 7 bottles enough?",
    "look_for": {
     "right": "7 × 4 = 28. No, 28 is less than 30",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Double 6 is 12, and double 12 is 24.",
+   "say": "Double 6, then double the answer again.",
    "ask": "What is 6 × 4?",
    "look_for": {
     "right": "6 → 12 → 24. 6 × 4 = 24",

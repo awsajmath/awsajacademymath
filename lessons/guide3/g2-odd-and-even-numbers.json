@@ -16,7 +16,7 @@
    "ask": "What is 47 + 38?",
    "look_for": {
     "right": "1: 15 · 2: 40 · 3: 4 · 4: 85",
-    "mistake": "Writing 715 or 75."
+    "mistake": "Writes 75 for box 4: forgets to regroup the 15 ones."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "9 makes 4 pairs with 1 left over.",
+   "say": "Let's ring the objects 2 at a time.",
    "ask": "Is 9 odd or even?",
    "look_for": {
     "right": "4 pairs. 1 left over. 9 is odd.",
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "11 makes 5 pairs with 1 left over.",
+   "say": "Circle the stars 2 at a time, then look for one left over.",
    "ask": "Is 11 odd or even?",
    "look_for": {
     "right": "5 pairs. 1 left over. 11 is odd.",
@@ -160,7 +160,7 @@
    "ask": "Which numbers are even?",
    "look_for": {
     "right": "12, 20, 8, 14",
-    "mistake": "Choosing 15 or 17."
+    "mistake": "Circles 15 or 17: judges by the tens digit, not the ones."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "18 makes 2 equal groups of 9.",
+   "say": "Split 18 into 2 equal groups.",
    "ask": "What is the doubles fact for 18?",
    "look_for": {
     "right": "18 = 9 + 9",

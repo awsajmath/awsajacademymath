@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "0.5 means half, and half of 1,000 g is 500 g.",
+   "say": "Let's check Tiny's work with 1 kg = 1,000 g.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "500 g. 0.5 kg is half of 1 kg, and half of 1,000 g is 500 g.",

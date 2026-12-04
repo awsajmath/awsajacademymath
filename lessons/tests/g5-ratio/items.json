@@ -1,9 +1,9 @@
 {
- "about": "Lesson-focused unit test items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
+ "about": "Lesson-focused unit assessment items for the Forms generator (apps-script/Forms.gs): blank items and keys only, no student data. One Form per assessment covers the three ways to take it (Student online, Teacher entered paper copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.",
  "unit": "G5.OA.1",
  "name": "Ratio",
  "grade": "G5",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Operations and Algebra",
  "slug": "g5-ratio",
  "ways": [
   "Student online",
@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W18",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G5_Add_or_multiply",
      "title": "Add or multiply?",
-     "week": "W18",
+     "week": "W29",
      "codes": [
       "5.NF.B.5",
       "4.OA.A.2"
@@ -72,7 +72,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-test",
+     "name": "Pre-assessment",
      "paper": "g5-ratio/standard-pre.pdf",
      "key": "g5-ratio/standard-pre-key.pdf",
      "pages": 2,
@@ -84,6 +84,8 @@
        "ccss": [
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. B is ___ times the size of A.",
        "form": "as on paper",
@@ -107,7 +109,7 @@
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
         "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "cbars"
        },
@@ -124,6 +126,8 @@
        "ccss": [
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5",
        "prompt": "Link 3 and 9 in 2 ways.",
        "form_prompt": "Link 3 and 9 in 2 ways. 9 is (a) ___ more than 3. 9 is (b) ___ times the size of 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -148,7 +152,7 @@
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
         "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "arrows2"
        },
@@ -161,6 +165,8 @@
        "ccss": [
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5",
        "prompt": "Link 5 and 15 by adding. Fill the boxes.",
        "form_prompt": "Link 5 and 15 by adding. Fill the boxes.",
        "form": "as on paper",
@@ -184,7 +190,7 @@
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
         "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "arrows2"
        },
@@ -194,7 +200,7 @@
      ]
     },
     "post": {
-     "name": "Post-test",
+     "name": "Post-assessment",
      "paper": "g5-ratio/standard-post.pdf",
      "key": "g5-ratio/standard-post-key.pdf",
      "pages": 1,
@@ -206,6 +212,8 @@
        "ccss": [
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5",
        "prompt": "Complete.",
        "form_prompt": "Complete. B is ___ times the size of A.",
        "form": "as on paper",
@@ -229,7 +237,7 @@
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
         "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "cbars"
        },
@@ -246,6 +254,8 @@
        "ccss": [
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5",
        "prompt": "Link 5 and 15 by multiplying. Fill the boxes.",
        "form_prompt": "Link 5 and 15 by multiplying. Fill the boxes.",
        "form": "as on paper",
@@ -269,7 +279,7 @@
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
         "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "arrows2"
        },
@@ -282,6 +292,8 @@
        "ccss": [
         "5.NF.B.5"
        ],
+       "review": false,
+       "ccss_label": "5.NF.B.5",
        "prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
        "form_prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -306,7 +318,7 @@
         "id": "G5_Add_or_multiply",
         "title": "Add or multiply?",
         "url": "/lessons/g5-add-or-multiply/",
-        "week": "W18",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": ""
        },

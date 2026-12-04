@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will build shapes with sticks and clay.", "ask": "What will we learn today?", "look_for": {"right": "I can build shapes with sticks and clay, and draw shapes.", "mistake": "Leaves a gap: the sides do not meet."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What is 4 + 1?", "look_for": {"right": "1: 5 · 2: the top line · 3: 17 · 4: 15", "mistake": "Writes 41: puts the 4 and 1 together."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 5 · 2: the top line · 3: 17 · 4: 15", "mistake": "Writes 19: counts up, not back."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "Which one is the square?", "look_for": {"right": "A: the square (2nd shape) · B: 3 · C: 4", "mistake": "Circles the triangle."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "Which one is the square?", "look_for": {"right": "A: the square (2nd shape) · B: 3 · C: 4", "mistake": "Circles the triangle: does not count the 4 sides."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many corners does a square have?", "look_for": {"right": "A: the square (2nd shape) · B: 3 · C: 4", "mistake": "Counts a corner twice."}},
   {"n": 6, "say": "Let's learn 3 words: side, corner and build.", "ask": "What does “side” mean?", "look_for": {"right": "Side means a straight edge of a shape.", "mistake": "Calls the clay ball a side."}},
   {"n": 7, "say": "Let's count the sticks in a shape.", "ask": "What shape is it?", "look_for": {"right": "3 sticks · triangle", "mistake": "Writes 6 (sticks and balls)."}},

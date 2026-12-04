@@ -16,7 +16,7 @@
    "ask": "What is 3 hundreds, 2 tens and 0 ones?",
    "look_for": {
     "right": "1: 30 · 2: 320 · 3: 75 dirhams · 4: 60",
-    "mistake": "Writing 32."
+    "mistake": "Writes 32 for box 2: leaves out the 0 ones."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
     "right": "1: 30 · 2: 320 · 3: 75 dirhams · 4: 60",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for box 4: thinks an hour has 100 minutes."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What fraction is shaded if 4 of 6 parts are?",
    "look_for": {
     "right": "A: 5/7 · B: 6 · C: 4/6",
-    "mistake": "Writing 6/4."
+    "mistake": "Writes 6/4 for C: puts the whole on top."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Work out what to take away from the numerator.",
+   "say": "Add the parts back to find the whole.",
    "ask": "What is the missing numerator?",
    "look_for": {
     "right": "9",
-    "mistake": "Writing 1."
+    "mistake": "Writes 1: does 5 − 4, not adding the parts back."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the missing numerator in problem 3?",
    "look_for": {
     "right": "1: 2/5 · 2: 1/5 · 3: 3",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5 for 3: works out 8 − 3 and misses the + 2/9."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Work out what to take away from the numerator.",
+   "say": "Add the parts back to find the whole.",
    "ask": "What is the missing numerator?",
    "look_for": {
     "right": "9",
-    "mistake": "Writing 1."
+    "mistake": "Writes 1: does 5 − 4, not adding the parts back."
    }
   }
  ]
