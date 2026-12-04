@@ -323,3 +323,46 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (fingers or the 5 card), then 0 (a closed hand or the 0 card)', tool={'k': 'dotcards', 'n': 5, 'layout': 'dice'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the first cake is done (2 candles, 2 fingers); children show the second cake
+add_problem(L, "wedo", dict(prompt="Show how many candles on your fingers.", svg=side(frame(side(cake(2, 190), hand(2, 130), gap=20), pad=10), cake(4, 210), gap=70),
+                            a="4. “I can subitise 4.”",
+                            notes="Partly worked: the first cake is done: 2 candles, 2 fingers. Flash the second cake (4 candles) for 2 seconds. Children show 4 fingers and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="The first cake is done: 2 candles, 2 fingers. Now we just look at the second cake and know: 4.",
+                 steps=["Point to the first cake and hand: “2 candles. 2 fingers.”", "Flash the second cake for 2 seconds.", "Children show 4 fingers. All say: “I can subitise 4.”"],
+                 say="“This one is done: 2. Look at the next cake. Do not count. How many?”", student="“4. I can subitise 4.”",
+                 ell="Frame: “I can subitise ___.”", tier2="Show 4 real candles or sticks in a square, then hide them.",
+                 watch="Counting each candle aloud. Response: “Just look. 2 and 2 is 4.”",
+                 stuck="Reteach the prerequisite: see 1, 2 and 3 without counting. Flash dot plates of 1, 2 and 3 first.", tools=[_F(4), FG(4)]),
+            dict(concrete=["Push 4 sticks into dough: 2 and 2.", "Show it for 2 seconds. Hide it.", "Show 4 fingers."], visual=["Point to the first cake and hand: 2 and 2 fingers.", "Look at the second cake: 2 and 2 candles."],
+                 say="“I see 2 and 2. I just know: 4.”", tools=[_F(4), FG(4)]),
+            best=Q(4, "random", "line"), tools=(FG(4), DC(4, "line")),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many candles on your fingers.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'dotcards', 'n': 4, 'layout': 'line'}),
+            at=0)
+
+# decision 7: 3 ★ problems of one type in a row (circle how many): candles 2, dots 3, and a new empty plate: 0
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Circle how many dots.", svg=side(dplate(0, s=130), numcards([0, 1, 2], w=56, h=70, fs=50, gap=14, write=False), gap=60),
+                             a="0"),
+            dict(intro="In this problem we see an empty plate.", steps=["Look at the plate.", "No dots: zero.", "Circle 0."],
+                 point="★ An empty plate has no dots. None is zero: 0.", ell="Frame: “There are 0 dots.”", tier2="Show a real empty plate and a closed hand.",
+                 tell="“No dots is zero.”", watch="Circling 1. Response: “Are there any dots? None is zero.”",
+                 stuck="Reteach the prerequisite: zero means none. Show an empty cup and a closed hand: “zero”.", tools=[_F(0), FG(0)]),
+            dict(concrete=["Show a real empty plate.", "Show a closed hand: zero."], visual=["Point to the plate: no dots.", "Circle 0."], say="“No dots. Zero.”", tools=[FG(0), DC(0)]),
+            best=[DC(0), FG(0), bt.NC(0, 5)], tools=(FG(0), DC(0)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many dots.', choices=[0, 1, 2], answer=0, correct_when='Points to or taps 0: 0', tool={'k': 'dotcards', 'n': 0}),
+            at=2)
+_S3 = "Reteach the prerequisite: see 1, 2 and 3 without counting. Flash dot plates of 1, 2 and 3, then show fingers."
+_Z = "Reteach the prerequisite: zero means none. Show an empty cup and a closed hand: “zero”."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: the numerals 1 to 5. Match each card to that many fingers.")],
+    "ido": [(None, _S3), (None, _Z)],
+    "wedo": [(None, None), (None, _S3), (None, _S3), (None, _Z)],
+    "youdo": [(None, _S3), (None, _S3), (None, None), (None, _S3), (None, "Reteach the prerequisite: make 4 with counters as 2 and 2, then draw it.")],
+    "exit": [("“How many dots? Show me.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle how many" problems

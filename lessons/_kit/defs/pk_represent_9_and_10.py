@@ -352,3 +352,58 @@ set_nopencil(L, {
         dict(mode='build', prompt='Show me 10 on the ten frame.', correct_when='Builds it: fills the ten frame (10), then takes 1 counter off: 9', tool={'k': 'tenframe', 'count': 10}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the first plate is counted (5); children count on the second plate and show 10
+add_problem(L, "wedo", dict(prompt="Count the dots. Show the number on your fingers.",
+                            svg=side(caption(dotgroups([5], plate=True), "5", fs=44), dotgroups([5], plate=True), hands(5, s=120), gap=30),
+                            a="10: 5 and 5. Show all 10 fingers.",
+                            notes="Partly worked: the first plate is counted (5) and 5 fingers are up. Children count on along the second plate: 6, 7, 8, 9, 10, and show 10 fingers."),
+            dict(intro="In this problem we finish the last step.", point="The first plate is 5. Count on along the second plate: 6, 7, 8, 9, 10. All my fingers: 10.",
+                 steps=["Point to the first plate: “5.” Show 5 fingers.", "Touch each dot on the second plate: 6, 7, 8, 9, 10.", "Show 10 fingers. All say: “There are 10 altogether.”"],
+                 say="“This plate is 5. Count on: 6 ...”", student="“There are 10. 5 and 5.”",
+                 ell="Hold up one hand: “5.” Then the other: “10.”", tier2="Put a counter on each dot of the second plate as you count on.",
+                 watch="Counting the first plate again from 1. Response: “This plate is 5. Start at 6.”",
+                 stuck="Reteach the prerequisite: count to 10 in order. Count 10 fingers one at a time, then 10 cubes.", tools=[TF(10), RK(10), FG(10)]),
+            dict(concrete=["Put 5 counters on one plate and 5 on another.", "Say “5” for the first plate.", "Count on along the second: 6 to 10."],
+                 visual=["Point to the 5 under the first plate.", "Touch each dot on the second plate: 6, 7, 8, 9, 10."],
+                 say="“5 and 5 more is 10. All my fingers.”", tools=[FG(10), TF(10)]),
+            best=[TF(10), RK(10), FG(10)], tools=(FG(10), TF(10)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[9, 10], answer=10,
+                          correct_when='Shows 10 (fingers or the 10 card): 5 and 5', tool={'k': 'dotcards', 'n': 10, 'layout': 'domino', 'parts': [5, 5]}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row (how many? circle the number): a ten frame of 9, 10 fingers, 9 cubes (all new)
+def _count_circle(what, n, pic, best, at, wide=False):
+    add_problem(L, "youdo", dict(stars=1, wide=wide, prompt=f"How many {what}? Circle the number.",
+                                 svg=(side if wide else stack)(pic, numcards([8, 9, 10], w=56, h=66, fs=44, gap=20, write=False), gap=60 if wide else 18), a=str(n)),
+                dict(intro=f"In this problem we count the {what} and find the number.", point=f"★ Count each one once. 5 and {n - 5} more is {n}. Find that numeral.",
+                     steps=["Count the first 5.", f"Count on: {', '.join(str(i) for i in range(6, n + 1))}.", f"Circle {n}."], tell="“5, then count on.”",
+                     ell=f"Frame: “There are {n} {what}.”", tier2="Put a counter on each one, then count the counters on a ten frame.",
+                     watch=f"Circling {n - 1 if n == 10 else n + 1}. Response: “Touch each one once. How many?”",
+                     stuck="Reteach the prerequisite: count to 10 with one touch for each. Fill a ten frame with counters, one at a time.", tools=[TF(n), RK(n)]),
+                dict(concrete=["Put a counter on each one.", "Move the counters onto a ten frame: 5 on top.", f"Count on: {n}. Find the card."],
+                     visual=["Point to the first 5.", f"Count on to {n}. Circle {n}."], say=f"“5 and {n - 5} more is {n}.”", tools=[TF(n), {"k": "numcards", "from": 8, "to": 10}]),
+                best=best, tools=(bt.CT(n, rows=5), TF(n)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {what}.', choices=[8, 9, 10], answer=n,
+                              correct_when=f'Points to or taps {n}', tool={'k': 'tenframe', 'count': n}),
+                at=at)
+
+
+_count_circle("counters", 9, tens_of("counter", 9, s=40, gap=10, col=RED), [TF(9), NC(8, 10), RK(9)], 0)
+_count_circle("fingers", 10, hands(10, s=84), [FG(10), NC(8, 10), TF(10)], 1)
+_count_circle("cubes", 9, tens_of("cube", 9, s=38, gap=8), [bt.CM(9, "cube", "line"), NC(8, 10), TF(9)], 2, wide=True)
+_T = "Reteach the prerequisite: count to 10 with one touch for each. Fill a ten frame with counters, one at a time."
+_F5 = "Reteach the prerequisite: a full row is 5. Fill one row of a ten frame and say “5”, then count on."
+fill_teacher(L, {
+    "prereq": [(None, _T), (None, None)],
+    "ido": [(None, _F5), (None, _T)],
+    "wedo": [(None, None), (None, _F5), (None, _F5), (None, _F5), (None, "Reteach the prerequisite: say 1 to 10 in order. Count along a number track with a finger.")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _F5), (None, _T), (None, _F5), (None, "Reteach the prerequisite: 10 is 2 rows of 5. Fill a ten frame, then draw the same.")],
+    "exit": [("“Show me 10. Now make it 9.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many? Circle the number" problems

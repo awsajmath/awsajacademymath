@@ -333,3 +333,57 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3, shows 3 fingers without counting each dot', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do type): the first plate is done (1 dot, 1 finger); children show the second plate
+add_problem(L, "wedo", dict(prompt="Look at the dots. Show how many on your fingers.", svg=side(A.frame(side(P(1, 170), hand(1, s=140), gap=24), pad=10), P(3, 190), gap=80),
+                            a="3. “There are 3 dots.”",
+                            notes="Partly worked: the first plate is done: 1 dot, 1 finger. Flash the second plate for 2 seconds. Children show 3 fingers and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="The first plate is done: 1 dot, 1 finger. We look at the next plate and just know: 3.",
+                 steps=["Point to the first plate and hand: “1 dot. 1 finger.”", "Flash the second plate for 2 seconds.", "Children show 3 fingers. All say: “There are 3 dots.”"],
+                 say="“This one is done: 1. Look at the next plate. Do not count. How many?”", student="“There are 3 dots.”",
+                 ell="Frame: “There are ___ dots.”", tier2="Flash a real plate with 3 counters in a triangle.",
+                 watch="Counting each dot aloud. Response: “Just look. What shape do the dots make?”",
+                 stuck="Reteach the prerequisite: show 1, 2 and 3 on fingers. Hold up fingers and say the number together.", tools=[_F(3), _FG(3)]),
+            dict(concrete=["Put 3 counters on a plate in a triangle.", "Show it for 2 seconds. Hide it.", "Show 3 fingers."], visual=["Point to the first plate and hand: 1 and 1.", "Look at the next plate: a triangle of 3."],
+                 say="“3 dots make a triangle. I just know: 3.”", tools=[_F(3), _FG(3)]),
+            best=Q(3), tools=(FG(3), DC(3)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
+            at=0)
+
+# decision 7: 3 ★ problems of one type in a row (look at the dots, circle the number): the 3, then a new 2 and a new 1
+move(L, "youdo", 1, 0)
+
+
+def _look_circle(k, n, at, wide=False):
+    pic, cards_ = P(k, 140), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20)
+    add_problem(L, "youdo", dict(stars=1, wide=wide, prompt="Look at the dots. Circle the number.",
+                                 svg=side(pic, cards_, gap=60) if wide else stack(pic, cards_, gap=24), a=str(n)),
+                dict(intro=f"In this problem we see {n} without counting.", steps=["Look at the dots.", f"Say how many: {n}.", f"Circle {n}."],
+                     point=f"★ Just look: {n} dot{'s' if n > 1 else ''}. We know small groups without counting.", ell=f"Frame: “There {'are' if n > 1 else 'is'} {n} dot{'s' if n > 1 else ''}.”",
+                     tier2="Cover the plate, show it for 2 seconds, then let the child check.", tell="“Look. Do not count.”",
+                     watch="Touching each dot to count. Response: “Just look. How many?”",
+                     stuck="Reteach the prerequisite: show 1, 2 and 3 on fingers. Match fingers to the dots.", tools=[_F(n), _FG(n)]),
+                dict(concrete=[f"Put {n} counter{'s' if n > 1 else ''} on a plate.", "Show it for 2 seconds.", f"Show {n} finger{'s' if n > 1 else ''}. Find the card."],
+                     visual=["Look at the dots.", f"Circle {n}."], say=f"“I can see {n}. I did not count.”", tools=[_F(n), _FG(n)]),
+                best=[FD(n, "dice"), DC(n), bt.NC(1, 3)], tools=(FG(n), DC(n)),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many dots.', choices=[1, 2, 3], answer=n,
+                              correct_when=f'Points to or taps {n}', tool={'k': 'dotcards', 'n': n}),
+                at=at)
+
+
+_look_circle("2up", 2, 1)
+_look_circle(1, 1, 2, wide=True)
+_S = "Reteach the prerequisite: show 1, 2 and 3 on fingers. Flash 1, 2 and 3 fingers and say the number together."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: touch and count to 3. Move each star or counter as you count it."), (None, None)],
+    "ido": [(None, _S), (None, _S)],
+    "wedo": [(None, None), (None, _S), (None, _S), (None, "Reteach the prerequisite: the numerals 1, 2 and 3. Match each card to that many fingers."), (None, _S)],
+    "youdo": [(None, _S), (None, None), (None, None), (None, _S), (None, _S), (None, "Reteach the prerequisite: make 3 with counters on a plate, then draw the same.")],
+    "exit": [("“Look. How many dots? Show me.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Look at the dots. Circle the number." problems

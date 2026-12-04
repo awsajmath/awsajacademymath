@@ -50,7 +50,7 @@ L = dict(
         dict(prompt="Count the spoons.", svg=row(["spoon"] * 3, s=110, gap=40),
              a="3. “There are 3 spoons altogether.”",
              notes="A child counts out 3 spoons. SAY: '3 cups, 3 bowls, 3 spoons. They are all 3.' Children show 3 fingers."),
-        dict(prompt="Baby Bear is 3. Find how many candles.", svg=A.cake(0, s=260),
+        dict(prompt="Baby Bear is 3. How many candles?", svg=A.cake(0, s=260),
              a="3 candles (Baby Bear is 3)",
              notes="ASK: 'Baby Bear is 3. How many candles do we need?' A child puts 3 candles (or 3 sticks) on a play dough cake, counting aloud. "
                    "All say: 'There are 3 candles altogether.'"),
@@ -60,7 +60,7 @@ L = dict(
                    "Repeat with 1 and 3 claps, then drum beats."),
     ],
     youdo=[
-        dict(stars=1, wide=True, prompt="Count the apples. Circle the number.", svg=side(row(["apple"] * 2, s=90, gap=30), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=80),
+        dict(stars=1, prompt="Count the apples. Circle the number.", svg=stack(row(["apple"] * 2, s=80, gap=26), numcards([1, 2, 3], w=64, h=74, fs=52, gap=18), gap=24),
              a="2"),
         dict(stars=1, prompt="Draw 1 candle on the cake.", svg=A._w(A.cake(0, s=230)),
              a="1 candle drawn"),
@@ -317,3 +317,69 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 3 counters on the five frame.', correct_when='Builds it: 3 counters; touch-counts: “There are 3 altogether.”', tool={'k': 'tenframe', 'count': 3, 'five': True}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+import svg as _svgm  # noqa: E402
+
+
+def _counted(kind, n, k, s=110, gap=40):
+    """n pictures in a line; the first k are already counted (1, 2 ... under them); the children count the rest."""
+    pts = [(6 + s / 2 + i * (s + gap), 6 + s / 2) for i in range(n)]
+    body = A._pics(kind, pts, s)
+    body += "".join(f'<text x="{x}" y="{s + 50}" {A._F} font-size="36" font-weight="700" fill="{A.BLU}" text-anchor="middle">{i + 1}</text>'
+                    for i, (x, _) in enumerate(pts[:k]))
+    return _svgm._svg(12 + n * (s + gap) - gap, s + 62, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 2 plates are counted; children count the last one and say how many
+add_problem(L, "wedo", dict(prompt="Count the plates.", svg=_counted("plate", 3, 2), a="3. “There are 3 plates altogether.”",
+                            notes="Partly worked: plates 1 and 2 are counted (the numbers are under them). Children touch the last plate, say “3” and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="1, 2 are done. The next number is 3. The last number we say is how many: 3 plates.",
+                 steps=["Point to the 1 and the 2 under the plates.", "A child touches the last plate: 3.", "All say: “There are 3 plates altogether.”"],
+                 say="“1, 2 are counted. Touch the last plate. What number?”", student="“3. There are 3 plates altogether.”",
+                 ell="Frame: “There are ___ plates.”", tier2="Put 3 real plates out; the child touches the last one.",
+                 watch="Starting again at 1 on the last plate. Response: “1, 2 are done. What comes next?”",
+                 stuck="Reteach the prerequisite: say 1, 2, 3 in order. Count 3 claps together, then 3 cubes.", tools=N(3)),
+            dict(concrete=["Put 3 plates in a row.", "Touch 1, 2 with the child.", "The child touches the last one: 3."], visual=["Point to 1 and 2 under the plates.", "Point to the last plate: 3."],
+                 say="“1, 2 ... 3. The last number is how many.”", tools=[OB("plate", 3), TF5(3)]),
+            best=[CM(3, "plate", "line"), F5(3), FG(3)], tools=(CM(3, "plate", "line"), F5(3)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many plates on your fingers.', choices=[2, 3, 4], answer=3,
+                          correct_when='Shows 3 (fingers or the 3 card): 3 plates', tool={'k': 'countmat', 'n': 3, 'kind': 'plate', 'layout': 'line'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row (count and circle the number): 2 apples, then a new 3 cups and a new 1 banana
+def _count_circle(kind, name, n, nums, at):
+    nm, one_ = name + "s", name + ("s" if n > 1 else "")
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Count the {nm}. Circle the number.",
+                                 svg=stack(row([kind] * n, s=80, gap=26), numcards(nums, w=64, h=74, fs=52, gap=18), gap=24), a=str(n)),
+                dict(intro=f"In this problem we count the {nm}.", point="★ Touch each one once. The last number tells how many; find that numeral.",
+                     steps=["Touch and count.", f"Say the last number: {n}.", f"Circle {n}."], tell="“The last number is how many.”",
+                     ell=f"Frame: “There {'are' if n > 1 else 'is'} {n} {one_}.”", tier2=f"Put a counter on each {name}.",
+                     watch=f"Circling a different number. Response: “Touch each {name} once. How many?”",
+                     stuck="Reteach the prerequisite: touch and count. Move each object to one side as you count it.", tools=N(n)),
+                dict(concrete=[f"Put a counter on each {name}.", "Count the counters.", f"Find the {n} card."], visual=[f"Point to each {name}.", f"Circle {n}."],
+                     say=f"“{n}. The last number is {n}.”", tools=[OB(name, n), {"k": "numcards", "from": 1, "to": 3}]),
+                best=[CM(n, name, "line"), bt.NC(1, 3), F5(n)], tools=(CM(n, name, "line"), bt.NC(1, 3)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {nm}.', choices=[1, 2, 3], answer=n,
+                              correct_when=f'Points to or taps {n}: {n}', tool={'k': 'countmat', 'n': n, 'kind': name, 'layout': 'line'}),
+                at=at)
+
+
+_count_circle("mug", "cup", 3, [1, 2, 3], 1)
+_count_circle("banana", "banana", 1, [1, 2, 3], 2)
+_ST = "Reteach the prerequisite: touch and count to 3. Move each object to one side as you count it: 1, 2, 3."
+_SUB = "Reteach the prerequisite: see 1, 2 and 3 on dot plates and show the same on fingers."
+fill_teacher(L, {
+    "prereq": [(None, _SUB), (None, None)],
+    "ido": [(None, _ST), (None, "Reteach the prerequisite: 1 for each. Give each teddy 1 cube, then count the cubes.")],
+    "wedo": [(None, None), (None, _ST), (None, _ST), (None, "Reteach the prerequisite: count to 3 in order. Hold up 1, 2, 3 fingers as you say them."),
+             (None, "Reteach the prerequisite: 1 counter for 1 clap. Clap once, put 1 counter. Then 2 claps.")],
+    "youdo": [(None, _ST), (None, None), (None, None), (None, "Reteach the prerequisite: 1 is one thing on its own. Hold up 1 finger, then 1 cube."),
+              (None, "Reteach the prerequisite: stop at the number. Count 3 cubes out of a pile of 5, then stop."),
+              (None, "Reteach the prerequisite: count out 2. Put 2 real spoons in the box, then draw them.")],
+    "exit": [("“Show me 3. Count them for me.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count ... Circle the number" problems

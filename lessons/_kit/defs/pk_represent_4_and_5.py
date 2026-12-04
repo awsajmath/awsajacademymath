@@ -58,7 +58,7 @@ L = dict(
              a="4 shells. “There are 4 shells altogether.”",
              notes="SAY: 'I found shells on the beach.' DO: Touch and count: 1, 2, 3, 4. SAY: 'There are 4 shells altogether.' Children show 4 fingers. "
                    "Put 4 real shells in a line on the visualizer."),
-        dict(prompt="I moved the shells. How many now?", svg=grid_of("shell", 4, per=2, s=120, gap=50),
+        dict(prompt="I move the shells. How many now?", svg=grid_of("shell", 4, per=2, s=120, gap=50),
              a="Still 4. “I can see 2 and 2.”",
              notes="DO: Move the 4 real shells into 2 rows of 2. ASK: 'How many now? Did I add any? Did I take any away?' "
                    "SAY: 'I can see 2 and 2. There are still 4 shells.' Count to check: 1, 2, 3, 4. SAY: 'Different way, same number.'"),
@@ -86,7 +86,7 @@ L = dict(
              a="5 candles drawn on the cake"),
         dict(stars=1, prompt="Color 4 boxes. Leave 1 gap.", svg=_w(fiveframe(0, s=86)),
              a="4 boxes colored, 1 box left white"),
-        dict(stars=2, prompt="How many camels? Circle the number.", svg=_w(stack(grid_of("camel", 4, per=2, s=96, gap=34), numcards([3, 4, 5], w=74, h=86, fs=58, gap=40, write=False), gap=26)),
+        dict(stars=2, prompt="How many camels? Circle the number.", svg=stack(grid_of("camel", 4, per=2, s=54, gap=16), numcards([3, 4, 5], w=56, h=64, fs=46, gap=22, write=False), gap=18),
              a="4 (the 4 circled)"),
         dict(stars=3, prompt="Draw 4 dots a different way.", svg=_w(stack(line_of("dot", 4, s=44, gap=26), drawbox(260, 200, write=False), gap=26)),
              a="4 dots in a new arrangement (not a line)"),
@@ -352,3 +352,72 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (the five frame is full); shows 5 fingers', tool={'k': 'tenframe', 'count': 5, 'five': True}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs import _pk_a as _A  # noqa: E402
+
+
+def _counted(kind, n, k, s=110, gap=40):
+    """n pictures in a line; the first k are already counted (1, 2 ... under them); the children count the rest."""
+    pts = [(6 + s / 2 + i * (s + gap), 6 + s / 2) for i in range(n)]
+    body = _A._pics(kind, pts, s)
+    body += "".join(f'<text x="{x}" y="{s + 50}" {_A._F} font-size="36" font-weight="700" fill="{_A.BLU}" text-anchor="middle">{i + 1}</text>'
+                    for i, (x, _) in enumerate(pts[:k]))
+    return svg._svg(12 + n * (s + gap) - gap, s + 62, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 3 shells are counted; children count on to 5 and say how many
+add_problem(L, "wedo", dict(prompt="How many shells?", svg=_counted("shell", 5, 3), a="5 shells. “There are 5 shells altogether.”",
+                            notes="Partly worked: shells 1, 2 and 3 are counted (the numbers are under them). Children touch the last 2 shells: 4, 5, and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="1, 2, 3 are done. Count on: 4, 5. The last number we say is how many: 5 shells.",
+                 steps=["Point to 1, 2, 3 under the shells.", "A child touches the next shells: 4, 5.", "All say: “There are 5 shells altogether.”"],
+                 say="“1, 2, 3 are counted. Touch the next shells. What numbers?”", student="“4, 5. There are 5 shells altogether.”",
+                 ell="Show 5 fingers as you say 4, 5.", tier2="5 real shells; the child moves the last 2 as they count.",
+                 watch="Starting again at 1. Response: “1, 2, 3 are done. What comes after 3?”",
+                 stuck="Reteach the prerequisite: say the numbers to 5 in order. Count 5 fingers, then 5 cubes, one at a time.", tools=[TF5(5), FG(5)]),
+            dict(concrete=["Put 5 shells in a line.", "Touch 1, 2, 3 with the child.", "The child touches the last 2: 4, 5."], visual=["Point to 1, 2, 3 under the shells.", "Point to the next shells: 4, 5."],
+                 say="“1, 2, 3 ... 4, 5. The last number is how many.”", tools=[TF5(5), FG(5)]),
+            best=[CM(5, "shell", "line"), F5(5), FG(5)], tools=(CM(5, "shell", "line"), F5(5)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many shells on your fingers.', choices=[4, 5, 6], answer=5,
+                          correct_when='Shows 5 (fingers or the 5 card): 5 shells', tool={'k': 'countmat', 'n': 5, 'kind': 'shell', 'layout': 'line'}),
+            at=0)
+
+# decision 7: 3 ★ problems of one type in a row (how many? circle the number): the 4 camels, then a new 4 dates and a new 5 shells
+move(L, "youdo", 2, 0)
+set_stars(L["youdo"][0], 1)
+
+
+def _count_circle(kind, n, pic, at, wide=False):
+    cards_ = numcards([3, 4, 5], w=56, h=64, fs=46, gap=22, write=False)
+    add_problem(L, "youdo", dict(stars=1, wide=wide, prompt=f"How many {kind}s? Circle the number.",
+                                 svg=side(pic, cards_, gap=70) if wide else stack(pic, cards_, gap=18), a=f"{n} (the {n} circled)"),
+                dict(intro=f"In this problem we count {kind}s and find the number.", point=f"★ Touch each {kind} once. The last number tells how many: {n}. Find that numeral.",
+                     steps=[f"Touch and count the {kind}s.", f"Say {n}.", f"Find the card that says {n}.", "Circle it."], tell="“The last number tells how many.”",
+                     ell=f"Frame: “There are {n} {kind}s.”", tier2=f"Put a counter on each {kind}, then count the counters.",
+                     watch=f"Circling the wrong card (a {kind} counted twice). Response: “Touch each {kind} once. How many?”",
+                     stuck="Reteach the prerequisite: touch and count to 5. Move each object into a five frame box as you count.",
+                     tools=[{"k": "dotcards", "n": n, "layout": "dice"}, {"k": "numcards", "from": 3, "to": 5}]),
+                dict(concrete=[f"Put a counter on each {kind}.", f"Count the counters: {n}.", f"Find the {n} card."], visual=[f"Point to each {kind}.", f"Circle {n}."],
+                     say=f"“{n} {kind}s. The last number is {n}.”", tools=[TF5(n), {"k": "numcards", "from": 3, "to": 5}]),
+                best=[CM(n, kind, "line"), bt.NC(3, 5), F5(n)], tools=(CM(n, kind, "line"), bt.NC(3, 5)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {kind}s.', choices=[3, 4, 5], answer=n,
+                              correct_when=f'Points to or taps {n}', tool={'k': 'countmat', 'n': n, 'kind': kind, 'layout': 'line'}),
+                at=at)
+
+
+_count_circle("date", 4, line_of("date", 4, s=52, gap=16), 1)
+_count_circle("shell", 5, dice_of("shell", 5, s=120, ps=38), 2, wide=True)
+_ST = "Reteach the prerequisite: touch and count to 5. Move each object into a five frame box as you count it."
+_FF = "Reteach the prerequisite: the five frame. Fill a real five frame with counters, one in each box: full is 5."
+fill_teacher(L, {
+    "prereq": [(None, _ST), (None, None)],
+    "ido": [(None, _ST), (None, "Reteach the prerequisite: count to check. Count 3 cubes, move them, count again: still 3.")],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: count 4 in a line, one touch for each. Then see 1 and 3 with 2 plates."),
+             (None, "Reteach the prerequisite: show 1 to 5 on one hand, one finger at a time."), (None, _FF), (None, _ST)],
+    "youdo": [(None, _ST), (None, None), (None, None), (None, "Reteach the prerequisite: count out 5. Push 5 straws into dough, one for each number."),
+              (None, _FF), (None, "Reteach the prerequisite: 4 in a line, then move the same 4 counters into a square. Count both.")],
+    "exit": [("“How many counters? Show me on your fingers.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many? Circle the number" problems
