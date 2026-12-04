@@ -65,7 +65,7 @@ L = dict(
              work=eq("{B} and {B}"), a="31 and 31: the same number. 1 ten was exchanged for 10 ones."),
         dict(stars=1, prompt="Exchange 1 ten for 10 ones. Draw it. Work out 52 − 27.", svg=svg.stack(to_chart([(5, 2)], s=13, cs=20), draw_box(254, 120), gap=12).replace("<svg ", '<svg data-write="1" ', 1),
              work=eq("52 − 27 = {B}"), a="25 (4 tens and 12 ones, take away 2 tens 7 ones)"),
-        dict(stars=1, prompt="", work=calc("33 − 17"), calc=True, a="16"),
+        dict(stars=1, prompt="Work it out.", work=calc("33 − 17"), calc=True, a="16"),
         dict(stars=2, prompt="Work out the missing part.", svg=bar(64, [18, None], [18, 46]), work=eq("64 − 18 = {B}"), a="46"),
         dict(stars=2, prompt="Work out the missing part.", svg=svg.part_whole(53, [46, None], r=38, gap=40), work=eq("53 − 46 = {B}"), a="7"),
         dict(stars=2, work_grid=True, prompt="Mo has 33 bricks. Kim has 19 bricks. 1. Find how many altogether. 2. Find how many more Mo has.",

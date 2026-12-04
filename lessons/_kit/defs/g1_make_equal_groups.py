@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Draw 3 equal groups of 4.", svg=plates([0, 0, 0], empty=True), work="", a="3 plates with 4 counters on each"),
         dict(stars=2, wide=True, prompt="Circle all the pictures that show 4 equal groups of 3.",
              svg=labeled([plates([3, 3, 3, 3], r=9), plates([4, 4, 4], r=9), ring_grid(12, 3, 2, s=24)], gap=40), work=choices(["A", "B", "C"]), a="A and C"),
-        dict(stars=2, prompt="Ring groups of 2.", svg=ring_grid(10, 2, 5, ring=False, write=True, s=40), work=STEM, a="5 equal groups of 2"),
+        dict(stars=2, prompt="Ring groups of 2.", svg=loose(10, per=10, r=18).replace('<svg ', '<svg data-write="1" ', 1), work=STEM, a="5 equal groups of 2"),
         dict(stars=2, prompt="Make the groups equal. Move counters.", svg=plates([4, 2, 3], r=13), work=STEM, a="3 equal groups of 3"),
         dict(stars=3, wide=True, prompt="Ali has 2 bags with 5 dates in each. Sara has 2 bags with 5 dates in each. How many equal groups of 5? How many dates altogether?",
              work=True, multistep=True, a="4 equal groups of 5; 5, 10, 15, 20: 20 dates"),
