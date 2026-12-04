@@ -53,8 +53,8 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 .ll-grid .wh.t2{font-size:0}
 .ll-grid .lab{grid-column:1;font-size:13px;font-weight:700;color:var(--ink-3)}
 .ll-tick{height:8px;border-radius:3px;background:var(--line-2)}
-.ll-tick.u{background:#9FCFCB}
-.ll-bar{background:#0F7C7A;color:#fff;border-radius:10px;padding:6px 10px;font-size:17px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;align-self:stretch;display:flex;align-items:center}
+.ll-tick.u{background:var(--u-tick,#9FCFCB)}
+.ll-bar{background:var(--u,#0F7C7A);color:#fff;border-radius:10px;padding:6px 10px;font-size:17px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;align-self:stretch;display:flex;align-items:center}
 .ll-bar small{font-weight:500;font-size:14px;opacity:.9;margin-left:6px}
 .ll-dot{display:block;justify-self:center;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:1px 8px;color:var(--ink-2);background:var(--bg);white-space:nowrap}
 .ll-dot.sq{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
@@ -69,27 +69,43 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 .ll-wk.now .rail b{background:var(--yellow);color:#1A1614}
 .ll-wk .rail small{display:block;position:relative;z-index:1;font-size:12.5px;font-weight:700;color:var(--ink-3);margin-top:4px;background:var(--bg);padding-bottom:4px}
 .ll-items{display:grid;gap:8px;padding:8px 0 18px;min-width:0}
-.ll-ub{position:relative;border-radius:14px;padding:12px 14px 6px;background:var(--ll-unit-bg);border:1px solid var(--ll-unit-line);color:var(--ll-card-ink)}
-.ll-ub .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ll-unit);display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-height:44px}
+.ll-ub{position:relative;border-radius:14px;padding:12px 14px 6px;background:var(--u-bg,var(--ll-unit-bg));border:1px solid var(--u-line,var(--ll-unit-line));border-top:6px solid var(--u,#0F7C7A);color:var(--ll-card-ink)}
+.ll-ub .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--u-ink,var(--ll-unit));display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-height:44px}
 .ll-ub .k .as-ck{margin-left:auto;letter-spacing:0;text-transform:none;min-height:50px}
 #maUnits.ll .as-b{min-height:50px}
 .ll-ub h2{margin:0 0 2px;font-size:30px;line-height:1.1;color:var(--ll-card-ink)}
-.ll-ub h2 span{color:var(--ll-unit)}
+.ll-ub h2 span{color:var(--u-ink,var(--ll-unit))}
 .ll-ub .s{font-size:15.5px;color:var(--ll-card-ink2);margin-bottom:6px}
 .ll-ub .s b{color:var(--ll-card-ink)}
 .ll-ub .n{font-size:14.5px;color:var(--ll-card-ink2);margin:0 0 8px}
 .ll-ub .as-strip{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.ll-ue .as-strip{margin:0}
+.ll-ue .as-strip{margin:0;border:2px solid var(--u,var(--as-line));border-left:0}
 .ll-ue .as-step{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
 .ll-ue .as-when,.ll-ue .as-what{margin:0}
 .ll-ue .as-btns{margin-left:auto}
-.ll-note{border:1px dashed var(--ll-unit);border-radius:12px;padding:8px 12px;font-size:15px;color:var(--ink-2);background:var(--paper)}
-.ll-ls{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;padding:8px 12px;border:1px solid var(--line);border-left:6px solid #0F7C7A;border-radius:12px;background:var(--paper);color:var(--ink);min-height:60px}
+/* each unit its own color (Tim, 4 Dec: "so it's not all that blue"). Eight hues, white text on each >= 4.5:1; --u-ink on
+   --u-bg >= 4.5:1 in light and dark. The unit's pre/post buttons take its color (--as-t); STOP stays red, strand violet. */
+.ll-c0{--u:#0F7C7A;--u-bg:#E7F2F2;--u-ink:#0E7270;--u-line:#B7D8D7;--u-tick:#93C4C3}
+.ll-c1{--u:#B0500A;--u-bg:#F7EEE6;--u-ink:#A24A09;--u-line:#E7CAB6;--u-tick:#DBB091}
+.ll-c2{--u:#1F5FAD;--u-bg:#E9EFF7;--u-ink:#1F5FAD;--u-line:#BCCFE6;--u-tick:#9AB7DA}
+.ll-c3{--u:#2E7D32;--u-bg:#EAF2EA;--u-ink:#2A732E;--u-line:#C0D8C2;--u-tick:#A1C4A3}
+.ll-c4{--u:#A2346F;--u-bg:#F6EBF1;--u-ink:#A2346F;--u-line:#E3C2D4;--u-tick:#D5A4BE}
+.ll-c5{--u:#00708A;--u-bg:#E6F1F3;--u-ink:#00708A;--u-line:#B2D4DC;--u-tick:#8CBFCA}
+.ll-c6{--u:#7F5F00;--u-bg:#F2EFE6;--u-ink:#7F5F00;--u-line:#D9CFB2;--u-tick:#C5B78C}
+.ll-c7{--u:#4D5B6B;--u-bg:#EDEFF0;--u-ink:#4D5B6B;--u-line:#CACED3;--u-tick:#AFB5BC}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-c0{--u-bg:#143035;--u-ink:#87BEBC;--u-line:#125052}:root:not([data-theme="light"]) .ll-c1{--u-bg:#38271C;--u-ink:#D8A884;--u-line:#6B3814}:root:not([data-theme="light"]) .ll-c2{--u-bg:#182A40;--u-ink:#8FAFD6;--u-line:#1B406E}:root:not([data-theme="light"]) .ll-c3{--u-bg:#1B3125;--u-ink:#96BE98;--u-line:#23512A}:root:not([data-theme="light"]) .ll-c4{--u-bg:#352032;--u-ink:#D09AB7;--u-line:#63294C}:root:not([data-theme="light"]) .ll-c5{--u-bg:#112E38;--u-ink:#80B8C4;--u-line:#0A4A5B}:root:not([data-theme="light"]) .ll-c6{--u-bg:#2D2A1A;--u-ink:#BFAF80;--u-line:#50400F}:root:not([data-theme="light"]) .ll-c7{--u-bg:#222931;--u-ink:#A6ADB5;--u-line:#343E4A}}
+.ll-ub[class*="ll-c"],.ll-ue[class*="ll-c"]{--as-t:var(--u)}
+.ll-ub[class*="ll-c"] .as-unit .as-when{color:var(--u-ink)}
+.ll-ub[class*="ll-c"] .as-unit .as-b.as-key{color:var(--u-ink) !important}
+/* dark: the outline Key buttons on the dark assessment cards get a lighter violet and red so they stay readable */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #maLessonList .as-strand .as-b.as-key{color:#B9A8F0 !important}:root:not([data-theme="light"]) #maLessonList .as-stop .as-b.as-key{color:#F28B82 !important}}
+.ll-note{border:1px dashed var(--u,var(--ll-unit));border-left:6px solid var(--u,var(--ll-unit));border-radius:12px;padding:8px 12px;font-size:15px;color:var(--ink-2);background:var(--paper)}
+.ll-ls{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;padding:8px 12px;border:1px solid var(--line);border-left:6px solid var(--u,#0F7C7A);border-radius:12px;background:var(--paper);color:var(--ink);min-height:60px}
 .ll-ls.o{border-left:6px dashed var(--ink-3);background:var(--ll-other-bg)}
 .ll-ls .t{flex:1 1 260px;min-width:0}
 .ll-ls .t b{display:block;font-size:17px;font-weight:600;overflow-wrap:anywhere}
 .ll-ls .t small{font-size:13.5px;color:var(--ink-2)}
-.ll-ls .t small i{font-style:normal;font-weight:700;color:#0F7C7A}
+.ll-ls .t small i{font-style:normal;font-weight:700;color:var(--u,#0F7C7A)}
 .ll-why{display:inline-block;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:0 9px;color:var(--ink-2);margin-right:6px}
 .ll-lb{display:flex;gap:8px;flex-wrap:nowrap}
 .ll-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font-size:17px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.15}
@@ -988,6 +1004,24 @@ function maGradePlan(pg, track, LU, UN) {
   order.forEach(b => blocks[b].rows.forEach((r, j) => { if (r.finish) unitInfo[r.id].end = { b, j, wk: r.wk }; }));
   return (memo[ck] = { blocks, order, unitInfo });
 }
+// each unit its own color, the same on every pacing and in every domain; a unit never shares a color with the unit next
+// to it (teal and cyan, 0 and 5, count as alike). Greedy over the units in teaching order, round robin through 8 hues.
+const MA_UCOL_HEX = ["#0F7C7A", "#B0500A", "#1F5FAD", "#2E7D32", "#A2346F", "#00708A", "#7F5F00", "#4D5B6B"];
+const MA_UCOL_N = 8, MA_UCOL_FAM = [0, 1, 2, 3, 4, 0, 6, 7];
+const MA_UCOL_CACHE = new WeakMap();
+function maUnitColors(pg, LU, UN) {
+  const ck = Object.keys(LU || {}).length + "|" + Object.keys(UN || {}).length; let m = MA_UCOL_CACHE.get(pg);
+  if (m && m.ck === ck) return m.col;
+  const order = [], nb = {}, link = (a, b) => { if (a && b && a !== b) { (nb[a] = nb[a] || new Set()).add(b); (nb[b] = nb[b] || new Set()).add(a); } };
+  for (const tr of ["standard", "priority", "essential"]) { const P = maGradePlan(pg, tr, LU, UN); let last = "";
+    P.order.forEach(b => P.blocks[b].main.forEach(id => { if (!order.includes(id)) order.push(id); link(last, id); last = id; })); }
+  const col = {}; let rr = 0;
+  order.forEach(id => { const bad = new Set([...(nb[id] || [])].filter(x => x in col).map(x => MA_UCOL_FAM[col[x]]));
+    let c = rr; for (let k = 0; k < MA_UCOL_N; k++) { const t = (rr + k) % MA_UCOL_N; if (!bad.has(MA_UCOL_FAM[t])) { c = t; break; } }
+    col[id] = c; rr = (c + 1) % MA_UCOL_N; });
+  MA_UCOL_CACHE.set(pg, { ck, col });
+  return col;
+}
 /*LL_PLAN_END*/
 // [color, short name, strand number of 7] (Tim: always say "strand", e.g. "Strand 1/7 · Place Value")
 const MA_DOM_COL = { CC: "#F6C96A", OA: "#F2A99F", NBT: "#B9D2AE", NF: "#DDB9D6", MD: "#AFC4E0", G: "#C4BCE6" };
@@ -1015,7 +1049,7 @@ function MaGradeLessons({ grade }) {
   const setP = v => { setPace(v); maSet("awsajAssess:pace", v); };
   const trk = pace.toLowerCase(), A = window.AwsajAssess, T = asA ? asA.T || {} : {}, IU = asA ? asA.IU || {} : {};
   const LU = ((IU.lesson_unit) || {})[grade.id] || {}, UN = IU.units || {};
-  const plan = maGradePlan(pg, trk, LU, UN);
+  const plan = maGradePlan(pg, trk, LU, UN), UCOL = maUnitColors(pg, LU, UN), uc = id => (id in UCOL ? " ll-c" + UCOL[id] : "");
   const b = plan.blocks[sel] ? sel : units[0][0], B = plan.blocks[b], u = B.u, rows = B.rows, N = rows.length;
   const nDom = units.filter(([, x]) => x.kind !== "enrich").length;
   const code = (c, x) => (x.kind === "enrich" ? "E" : "D" + (plan.blocks[c].bi + 1));
@@ -1044,7 +1078,7 @@ function MaGradeLessons({ grade }) {
       if (st.rv) bits.push("Review");
       bits.forEach((x, i) => { if (i) meta.push(" · "); meta.push(x); });
     }
-    return h("div", { key: "r" + j, className: "ll-ls" + (r.other ? " o" : ""), "data-lesson-row": j, "data-lesson-unit": r.other ? "" : r.id, "data-other": r.other ? (r.why || "") : undefined,
+    return h("div", { key: "r" + j, className: "ll-ls" + (r.other ? " o" : uc(r.id)), "data-lesson-row": j, "data-ucolor": r.other ? undefined : UCOL[r.id], "data-lesson-unit": r.other ? "" : r.id, "data-other": r.other ? (r.why || "") : undefined,
         "data-week": r.wk, "data-src": st.wk + ":" + st.si, "data-moved": r.moved ? st.wk : undefined },
       h("div", { className: "t" }, h("b", null, st.n), h("small", null, ...meta)),
       cl ? h("div", { className: "ll-lb" },
@@ -1076,12 +1110,12 @@ function MaGradeLessons({ grade }) {
       body = [h("div", { key: "s", className: "s" }, h("b", null, "Continues"), " from " + maBlockName(fromB) + " (began in " + I.first.wk + ") · ", h("b", null, plural(here.length, "lesson") + " here"), ", " + wkRange(here)),
         h("p", { key: "n", className: "n" }, "Strand assessment and unit pre-assessment were given in " + I.first.wk + ", when this unit began." + (endsHere ? " Its post-assessment is on its last day, " + I.end.wk + "." : endNote))];
     }
-    return h("div", { key: "ub" + id, className: "ll-ub", "data-unit-card": id, "data-unit-start": starts ? "1" : "0" },
+    return h("div", { key: "ub" + id, className: "ll-ub" + uc(id), "data-ucolor": UCOL[id], "data-unit-card": id, "data-unit-start": starts ? "1" : "0" },
       h("div", { className: "k" }, k2, h("span", { style: { marginLeft: "auto" }, dangerouslySetInnerHTML: { __html: c.html } })),
       h("h2", null, h("span", null, "Unit: "), UNm(id)), ...body); };
   const stopCard = id => { const c = ckOf(id), post = A ? A.prePostSteps(c.L, "Unit")[1].html : "";
-    return h("div", { key: "ue" + id, className: "ll-ue", "data-unit-stop": id, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep(3, "stop", "Last day · STOP", "End of Unit: " + UNm(id) + ". Unit post-assessment", post) + "</div>" } }); };
-  const goesOn = id => { const I = plan.unitInfo[id]; return h("div", { key: "go" + id, className: "ll-note", "data-unit-goes-on": id }, "Unit: " + UNm(id) + " goes on in " + maBlockName(plan.blocks[I.end.b]) + ". Its post-assessment is on its last day there, " + I.end.wk + "."); };
+    return h("div", { key: "ue" + id, className: "ll-ue" + uc(id), "data-ucolor": UCOL[id], "data-unit-stop": id, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep(3, "stop", "Last day · STOP", "End of Unit: " + UNm(id) + ". Unit post-assessment", post) + "</div>" } }); };
+  const goesOn = id => { const I = plan.unitInfo[id]; return h("div", { key: "go" + id, className: "ll-note" + uc(id), "data-unit-goes-on": id }, "Unit: " + UNm(id) + " goes on in " + maBlockName(plan.blocks[I.end.b]) + ". Its post-assessment is on its last day there, " + I.end.wk + "."); };
   // ---- the timeline: weeks, each with its lessons and the unit cards in place
   const weeks = [];
   rows.forEach((r, j) => {
@@ -1098,11 +1132,11 @@ function MaGradeLessons({ grade }) {
     rows.forEach((r, j) => { const L = wkRuns[wkRuns.length - 1]; if (L && L.wk === r.wk) L.n++; else wkRuns.push({ wk: r.wk, j, n: 1 }); });
     wkRuns.forEach(W => cells.push(h("span", { key: "w" + W.j, className: "wh mono" + (W.wk === wkNow ? " now" : "") + (W.n / N * 330 < 28 ? " t1" : "") + (W.n / N * 880 < 30 ? " t2" : ""), title: W.wk + " · " + plural(W.n, "lesson"), style: { gridRow: 1, gridColumn: col(W.j) + " / " + (col(W.j) + W.n) } }, W.wk)));
     cells.push(h("span", { key: "l1", className: "lab", style: { gridRow: 2 } }, "Lessons"));
-    rows.forEach((r, j) => cells.push(h("span", { key: "t" + j, className: "ll-tick" + (r.other ? "" : " u"), title: r.st.n, style: { gridRow: 2, gridColumn: col(j) } })));
+    rows.forEach((r, j) => cells.push(h("span", { key: "t" + j, className: "ll-tick" + (r.other ? "" : " u" + uc(r.id)), title: r.st.n, style: { gridRow: 2, gridColumn: col(j) } })));
     if (B.main.length) {
       cells.push(h("span", { key: "l2", className: "lab", style: { gridRow: 3 } }, "Units"));
       B.main.forEach(id => { const js = rows.map((r, j) => (!r.other && r.id === id ? j : -1)).filter(j => j >= 0), n = js.length;
-        cells.push(h("div", { key: "b" + id, className: "ll-bar", "data-glance-unit": id, "data-from": js[0], "data-to": js[n - 1], title: "Unit: " + UNm(id) + " · " + plural(n, "lesson"), style: { gridRow: 3, gridColumn: col(js[0]) + " / " + (col(js[n - 1]) + 1) } }, "Unit: " + UNm(id), h("small", null, "· " + plural(n, "lesson")))); });
+        cells.push(h("div", { key: "b" + id, className: "ll-bar" + uc(id), "data-ucolor": UCOL[id], "data-glance-unit": id, "data-from": js[0], "data-to": js[n - 1], title: "Unit: " + UNm(id) + " · " + plural(n, "lesson"), style: { gridRow: 3, gridColumn: col(js[0]) + " / " + (col(js[n - 1]) + 1) } }, "Unit: " + UNm(id), h("small", null, "· " + plural(n, "lesson")))); });
     }
     const oth = rows.map((r, j) => (r.other && r.why ? j : -1)).filter(j => j >= 0);
     if (oth.length) {
@@ -1115,7 +1149,7 @@ function MaGradeLessons({ grade }) {
       h("div", { className: "ll-grid", style: { gridTemplateColumns: "var(--ll-lab, 110px) repeat(" + N + ", minmax(0, 1fr))" } }, ...cells),
       B.main.length ? h("div", { className: "ll-key" },
         strands.map(sl => h("span", { key: sl }, h("i", { className: "ll-sw", style: { background: "var(--ll-strand)" } }), strandLabel(sl) + ": the math strand " + (strands.length > 1 ? "of " + B.main.filter(id => (UN[id] || {}).strand_slug === sl).map(id => "Unit: " + UNm(id)).join(", ") : B.main.length > 1 ? "these units belong to" : "this unit belongs to") + " (one of 7, PK4 to Grade 5)")),
-        h("span", null, h("i", { className: "ll-sw", style: { background: "#0F7C7A" } }), "Unit: a set of lessons with its own pre-assessment and post-assessment"),
+        h("span", null, h("i", { className: "ll-sw", style: { background: B.main.length > 1 ? "linear-gradient(90deg, " + B.main.map((id, i) => (MA_UCOL_HEX[UCOL[id]] || "#0F7C7A") + " " + Math.round(100 * i / B.main.length) + "% " + Math.round(100 * (i + 1) / B.main.length) + "%").join(", ") + ")" : MA_UCOL_HEX[UCOL[B.main[0]]] || "#0F7C7A" } }), "Unit: a set of lessons with its own pre-assessment and post-assessment; each unit has its own color"),
         oth.length ? h("span", null, h("i", { className: "ll-sw", style: { border: "2px dashed var(--ink-3)" } }), "Other lesson: a review, the end of an earlier unit, an early start on a later one, or a lesson not in a unit yet") : null) : null); };
   const timeline = h("div", { className: "ll-tl" }, weeks.map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },
     h("div", { className: "rail" }, h("b", { className: "mono" }, W.wk), h("small", null, (W.wk === wkNow ? "This week · " : "") + plural(W.n, "lesson"), W.notes.length > 1 ? [h("br", { key: "br" }), W.notes.join(", ")] : null)),
