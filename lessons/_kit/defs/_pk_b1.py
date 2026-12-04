@@ -354,8 +354,10 @@ def scarf(pat=None, w=360, h=90, stripes_done=0):
     guides = ""
     if stripes_done:
         u = 40
-        for i in range(int(w / (2 * u)) + 1):
-            x = 4 + 14 + i * 2 * u
+        n = max(stripes_done + 1, int((w + u) / (2 * u)))          # only whole stripes (picture fixes, Dec: no cut-off last slot)
+        m = (w - (2 * n - 1) * u) / 2                                 # centered, so the white edges match the white gaps
+        for i in range(n):
+            x = 4 + m + i * 2 * u
             if i < stripes_done:
                 guides += f'<rect x="{x}" y="4" width="{u}" height="{h}" fill="{RED}"/>'
             else:
