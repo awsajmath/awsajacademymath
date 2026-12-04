@@ -415,6 +415,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:2mm}
 .sbar{font:700 11pt Lexend,sans-serif;color:#fff;background:var(--sc);border-radius:1.5mm;padding:1mm 3mm;margin:0}.sbar span{font-weight:400;margin-left:3mm}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
+.pbody > .grid.gstretch{flex:1 1 auto;align-content:stretch}.gstretch .pp-card{justify-content:flex-start}.gstretch .pp-card > .pp-ch + *{margin-top:auto}.gstretch .pp-card > :last-child{margin-bottom:auto}
 .gf .pp-card{flex-direction:row;align-items:center;flex-wrap:wrap;gap:.8mm 2mm;padding:1.2mm 2mm;--dw:var(--fdw)}.gf .pp-box i{height:calc(var(--dw) * 1.05)}.gf .pp-ch{align-items:center}.gf .pp-aline{flex:1;justify-content:flex-end}
 .pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
@@ -423,7 +424,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-n{flex:none;width:8mm;height:8mm;border-radius:50%;background:#1F4E8C;color:#fff;font:700 12pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-pr{font:700 var(--pf) Andika,sans-serif;line-height:1.2;padding-top:.5mm}
 .knote{font:700 10pt Lexend,sans-serif;color:#C62828}
-.pp-fig{flex:1 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pp-fig{flex:0 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .pp-fig svg{width:100%;height:100%;display:block}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
 .pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
@@ -436,8 +437,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-choices li{display:flex;align-items:center;gap:3mm;margin:.8mm 0}
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
 .pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
-.pp-circle{flex-wrap:nowrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
-.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-chsvg.clk svg{flex:none;width:35mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
+.pp-circle{flex-wrap:wrap;gap:2mm;min-width:0}.pp-circle span{padding:0 2mm;min-width:0;max-width:100%;text-align:center}.pp-circle span:has(.pp-chsvg){flex:1 1 0;padding:0}
+.pp-chsvg{display:flex;justify-content:center;max-width:100%}.pp-circle span:has(.pp-chsvg){flex:1 0 25mm}.pp-chsvg svg{min-width:25mm}.pp-circle.pcx{flex-wrap:nowrap}.pp-circle.pcx span:has(.pp-chsvg){flex:0 1 auto}.pp-circle.pcx .pp-chsvg svg{height:var(--fh);width:auto;min-width:0;max-width:none;max-height:none}.pp-chsvg.clk svg{flex:none;width:35mm;max-width:none;max-height:none}.pp-circle span:has(.clk){flex:none}.pp-circle:has(.clk){flex-wrap:wrap}.pp-chsvg svg{width:100%;max-width:30mm;height:auto;max-height:30mm}
 .pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
@@ -513,39 +514,65 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
           fg.dataset.lab = fs && vb.length === 4 ? vb[3] / fs : 0; });
       });
       const isClock = h => /<circle/.test(h) && ['12', '3', '6', '9'].every(n => h.includes('>' + n + '<'));
+      pg.querySelectorAll('.pp-circle').forEach(x => { const sv = x.querySelectorAll('.pp-chsvg svg');
+        if (sv.length && !isClock(x.innerHTML)) { x.classList.add('pcx'); x.dataset.n = sv.length; x.dataset.min = 15;
+          x.dataset.ar = Math.max(...[...sv].map(v => (+v.getAttribute('width') || 1) / (+v.getAttribute('height') || 1))); } });
       pg.querySelectorAll('.pp-chsvg').forEach(x => { if (isClock(x.innerHTML)) { x.classList.add('clk'); x.closest('.pp-card').dataset.wide = 1; x.closest('.pp-card').dataset.force = 1; } });
       pg.querySelectorAll('.pbody > .grid').forEach(g => { const cs = [...g.children]; g.classList.toggle('gf', cs.length >= 3 && cs.every(c => c.dataset.fact)); });
       printOrig = pagesEl.innerHTML;
     }
     pagesEl.innerHTML = printOrig;
     const young = document.body.classList.contains('pyoung');
-    const want = c => [...c.querySelectorAll('.pp-fig')].map(fg => { const f = fg.querySelector('svg');
+    const want = c => [...c.querySelectorAll('.pp-fig, .pp-circle.pcx')].map(fg => {
+      if (fg.matches('.pcx')) {        // picture choices side by side: each at least 2.5 cm wide, at most 4.5 cm
+        const n = +fg.dataset.n, ar = +fg.dataset.ar || 1, per = (c.clientWidth - 8 * PX - (n - 1) * 3 * PX) / n;
+        const wmax = Math.min(per, 45 * PX) / ar, wmin = 25 * PX / ar;
+        return { fg, w: Math.max(wmax, wmin), m: wmin, tooNarrow: false }; }
+      const f = fg.querySelector('svg');
       const ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 1;
       const w = Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX), m = Math.min(+fg.dataset.min * PX, w);
       // labels in a drawing print at least 3.5 mm (about 10 pt): the height that needs; past the card's width: not readable
       const lab = +fg.dataset.lab ? +fg.dataset.lab * 3.5 * PX : 0;
-      return { fg, w: Math.max(w, +fg.dataset.min === 35 ? 35 * PX : 0, lab), m: Math.max(+fg.dataset.min === 35 ? 35 * PX : m, lab), tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 }; });
+      return { fg, w: Math.max(w, +fg.dataset.min === 35 ? 35 * PX : 0, lab), m: Math.max(+fg.dataset.min === 35 ? 35 * PX : m, lab),
+        // too narrow: its labels would print under 3.5 mm, or the card's width leaves it under 10 mm tall
+        tooNarrow: lab > (c.clientWidth - 8 * PX) / (ar || 1) + 1 || (c.clientWidth - 8 * PX) / (ar || 1) < 10 * PX }; });
     // lay one page out with `cols` cards to a row (not facts); returns {ok, t}: t = how far the drawings grow (0 min, 1 full)
     const lay = (pg, cols) => {
       const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
+      pb.querySelectorAll(':scope > .gstretch').forEach(g => g.classList.remove('gstretch'));     // measure at natural height
       pg.querySelectorAll('.pbody > .grid').forEach(g => {
-        const n = g.classList.contains('gf') ? (young ? 3 : 4) : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
-        let run = 0; [...g.children].forEach((c, i, a) => { const full = !g.classList.contains('gf') && (cols === 2 && !!c.dataset.wide || !!c.dataset.force);   // 3 to a row: wide cards share the row too
+        const gf = g.classList.contains('gf'), n = gf ? (young ? 3 : 4) : cols; g.style.gridTemplateColumns = `repeat(${n},minmax(0,1fr))`;
+        let run = 0; [...g.children].forEach((c, i, a) => { const full = !gf && (cols === 2 && !!c.dataset.wide || !!c.dataset.force);   // 3 to a row: wide cards share the row too
           c.classList.toggle('full', full); if (full) run = 0; else run++;
-          // the last card of a run that leaves a row part-empty takes the rest of the row
-          const end = i === a.length - 1 || (cols === 2 && a[i + 1].dataset.wide || a[i + 1].dataset.force) && !g.classList.contains('gf');
-          c.style.gridColumn = !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
+          // a review card left alone at the end of a row takes the rest of the row; quick facts keep one width (left-aligned)
+          const end = i === a.length - 1 || (cols === 2 && a[i + 1].dataset.wide || a[i + 1].dataset.force);
+          c.style.gridColumn = !gf && !full && end && run % n ? `span ${n - (run % n) + 1}` : ''; });
       });
-      cs.forEach(c => c.querySelectorAll('.pp-fig').forEach(fg => fg.style.setProperty('--fh', '0px')));
+      cs.forEach(c => c.querySelectorAll('.pp-fig, .pp-circle.pcx').forEach(fg => fg.style.setProperty('--fh', '0px')));
       const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 2 * PX * Math.max(0, pb.children.length - 1);   // the flex gap
       const rows = {}; cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
-      let sMin = 0, sWant = 0, narrow = false;
-      cs.forEach(c => { if (want(c).some(f => f.tooNarrow)) narrow = true; });
-      Object.values(rows).forEach(r => { const W = r.map(c => want(c)); sMin += Math.max(0, ...W.map(x => x.reduce((a, f) => a + f.m, 0)));
-        sWant += Math.max(0, ...W.map(x => x.reduce((a, f) => a + f.w, 0))); });
-      const room = pb.clientHeight - used, t = sWant > sMin ? Math.max(0, Math.min(1, (room - sMin) / (sWant - sMin))) : 1;
-      cs.forEach(c => want(c).forEach(f => f.fg.style.setProperty('--fh', (f.m + t * (f.w - f.m)) + 'px')));
-      return { ok: !narrow && room >= sMin - 1 && pb.scrollHeight <= pb.clientHeight + 2, t, need: (used + sMin) / PX, room: pb.clientHeight / PX };
+      let narrow = false;
+      // each card: its height without drawings (rest) and its drawings (minimum m, full size w)
+      const C = cs.map(c => { const F = want(c); if (F.some(f => f.tooNarrow)) narrow = true; return { c, rest: c.getBoundingClientRect().height, F }; });
+      const R = Object.values(rows).map(r => r.map(c => C[cs.indexOf(c)]));
+      /* the drawings share the room by need (Tim's review, 4 Dec): one common drawing height h for the page, each drawing
+         held between its minimum and its full size, and at most about half of its card (its drawings no taller than the
+         rest of the card); so small drawings grow first and drawings in a row look alike. Spare room after that goes to
+         the drawings up to their full size: never blank space while a drawing could still grow. */
+      const figH = (f, h, cap) => Math.max(f.m, Math.min(h, f.w, cap));
+      const capOf = (x, f, capped) => Math.max(x.rest * (capped ? 1 : 2), f.m) / x.F.length;      // half the card (two thirds when room is left)
+      const total = (h, capped) => used + R.reduce((a, r) => { const h0 = Math.max(...r.map(x => x.rest));
+        const h1 = Math.max(...r.map(x => x.rest + x.F.reduce((s2, f) => s2 + figH(f, h, capOf(x, f, capped)), 0))); return a + h1 - h0; }, 0);
+      const room = pb.clientHeight, fits = total(0, true) <= room + 1;
+      const search = capped => { let lo = 0, hi = 400 * PX; for (let k = 0; k < 28; k++) { const mid = (lo + hi) / 2; if (total(mid, capped) <= room) lo = mid; else hi = mid; } return lo; };
+      let h = search(true), capped = true;
+      if (fits && total(400 * PX, true) <= room - 4 * PX) { h = search(false); capped = false; }       // still room: up to two thirds of the card
+      let grown = 0, n = 0;
+      C.forEach(x => x.F.forEach(f => { const v = figH(f, h, capOf(x, f, capped)); f.fg.style.setProperty('--fh', v + 'px'); grown += f.w > f.m ? (v - f.m) / (f.w - f.m) : 1; n++; }));
+      const gs = [...pb.querySelectorAll(':scope > .grid:not(.gf)')];
+      const res = { ok: !narrow && fits && pb.scrollHeight <= pb.clientHeight + 2, t: n ? grown / n : 1, need: total(0, true) / PX, room: room / PX };
+      if (gs.length) gs[gs.length - 1].classList.add('gstretch');
+      return res;
     };
     const best = pg => { let r = null, c0 = 2;
       for (const c of [2, 3]) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
