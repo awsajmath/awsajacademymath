@@ -67,7 +67,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 
 ## G2
 
-Lessons done: 70 / 149. Slides written: 1471. Checker (`--grade g2`): 0 failures.
+Lessons done: 80 / 149. Slides written: 1681. Checker (`--grade g2`): 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
