@@ -276,7 +276,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['40 dh', '41 dh', '42 dh'], answer='41 dh', correct_when='Points to or taps 41 dh: 41 dh', tool={'k': 'coins', 'bills': [], 'coins': [25, 10, 5, 1]}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 15', 'QR 16', 'QR 17'], answer='QR 16', correct_when='Points to or taps QR 16: QR 16', tool={'k': 'coins', 'bills': [10, 5, 1], 'coins': []}),
-        dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 4', 'QR 5', 'QR 6'], answer='QR 5', correct_when='Points to or taps QR 5: QR 5', tool={'k': 'coins', 'bills': [5], 'coins': [5]}),
+        dict(mode='tap', card='word', prompt='Point to the riyals.', choices=['QR 5', '5 dh'], answer='QR 5', correct_when='Points to or taps QR 5: QR 5', tool={'k': 'coins', 'bills': [5], 'coins': [5]}),
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'QR ___ and ... dh.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'QR 6 and ___ dh.', 'choices': [20, 21, 22], 'answer': 21, 'card': 'number'}], correct_when='Says 6 and 21 (or holds up the cards): QR 6 and 21 dh', tool={'k': 'coins', 'bills': [5, 1], 'coins': [10, 10, 1]}),

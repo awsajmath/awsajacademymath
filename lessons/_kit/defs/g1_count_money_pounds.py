@@ -320,6 +320,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 30', 'QR 31', 'QR 32'], answer='QR 31', correct_when='Points to or taps QR 31: QR 31', tool={'k': 'coins', 'bills': [10, 10, 5, 5, 1]}),
-        dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 11', 'QR 12', 'QR 13'], answer='QR 12', correct_when='Points to or taps QR 12: A (QR 12). B has QR 11.', tool={'k': 'coins', 'bills': [5, 5, 1, 1]}),
+        dict(mode='tap', card='word', prompt='Who has more money: A (QR 5, QR 5, QR 1, QR 1) or B (QR 10, QR 1)?', choices=['A', 'B'], answer='A', correct_when='Points to or taps A: A has QR 12. B has QR 11.', tool={'k': 'coins', 'bills': [5, 5, 1, 1]}),
     ],
 })

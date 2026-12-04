@@ -57,8 +57,8 @@ L = dict(
              a="5 (5 in each part)", notes="ASK: “4 equal parts. What number makes 20 with 4 equal parts?” Try 5: 5, 10, 15, 20."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find a quarter of 4.", svg=plates([1, 1, 1, 1], ring=(0,), r=16), work=big(f"{Q} of 4 = {{B}}"), a="1"),
-        dict(stars=1, prompt="Find a quarter of 8.", svg=cbar(4, fill=[2, 2, 2, 2], r=13), work=big(f"{Q} of 8 = {{B}}"), a="2"),
+        dict(stars=1, prompt="Find a quarter of 4.", svg=svg.stack(loose(4, per=4, r=16), plates([0] * 4, empty=True), gap=14), work=big(f"{Q} of 4 = {{B}}"), a="1"),
+        dict(stars=1, prompt="Find a quarter of 8.", svg=svg.stack(loose(8, per=8, r=13), W(cbar(4, r=13, bw=100)), gap=14), work=big(f"{Q} of 8 = {{B}}"), a="2"),
         dict(stars=1, prompt="Find a quarter of 12.", svg=array(4, 3, split="rows", ring=(0, 1), r=14), work=big(f"{Q} of 12 = {{B}}"), a="3"),
         dict(stars=2, prompt="Find a quarter of 16. Write the number in each part.", svg=W(numbar(4, whole=16, w=340)), work=big(f"{Q} of 16 = {{B}}"),
              a="4 (4 in each part)"),
@@ -368,7 +368,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is a quarter shaded?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: yes', tool={'k': 'fractionbar', 'den': 4, 'shaded': 1}),
-        dict(mode='build', prompt='Put 8 counters on 4 plates, then make the groups equal.', correct_when='Builds it: 2 on each plate', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'item': 'counters'}),
+        dict(mode='build', prompt='Put 8 counters on 4 plates, then make the groups equal.', correct_when='Builds it: 2 on each plate', tool={'k': 'equalgroups', 'groups': 4, 'each': '?', 'total': 8, 'item': 'counters'}),
     ],
     "ido": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ in each group, a quarter of 20 = ___', correct_when='Says 20, 5, 20 and 5 (or holds up the cards): 20 altogether, 5 in each group. A quarter of 20 is 5.', tool={'k': 'equalgroups', 'groups': 4, 'each': 5, 'item': 'counters'}),

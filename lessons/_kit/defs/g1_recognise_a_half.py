@@ -36,7 +36,7 @@ L = dict(
     prereq=[
         dict(q=wq("Are the 2 parts equal?", rect_parts([1, 1], w=170, h=90), None) + choices(["equal", "unequal"]), a="equal", slide="Are the 2 parts equal?"),
         dict(q=wq("How many equal parts?", circle_parts([180, 180], r=55), "{B}"), a="2", slide="How many equal parts?"),
-        dict(q=wq("Share 10 cubes onto 2 plates. How many on each?", W(plates([0, 0], per=3, s=52)), "{B}"), a="5", slide="Share 10 cubes onto 2 plates."),
+        dict(q=wq("Share 10 cubes onto 2 plates. How many on each?", W(svg.stack(svg.side_by_side(*[svg.cube(30) for _ in range(10)], gap=8), plates([0, 0], per=3, s=52), gap=14)), "{B}"), a="5", slide="Share 10 cubes onto 2 plates."),
     ],
     intro=dict(
         vocab=[("half", "1 of 2 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "all of the shape")],
@@ -73,7 +73,7 @@ L = dict(
              a="No. There are 3 parts, not 2 equal parts."),
         dict(stars=2, prompt="Draw 1 line. Split the rectangle in half.", svg=blank("rect", s=100), a="1 line through the middle"),
         dict(stars=3, prompt="Draw the other half of the triangle.", svg=other(TRI_H, 8, 7, 4), a="a matching half on the right of the red line"),
-        dict(stars=3, prompt="There are 8 cubes. Share them onto 2 plates. How many is one half?", svg=W(plates([0, 0], per=3, s=52)), work=fr("One half of 8 is {B}."),
+        dict(stars=3, prompt="There are 8 cubes. Share them onto 2 plates. How many is one half?", svg=W(svg.stack(svg.side_by_side(*[svg.cube(30) for _ in range(8)], gap=8), plates([0, 0], per=3, s=52), gap=14)), work=fr("One half of 8 is {B}."),
              a="4"),
     ],
     exit=[

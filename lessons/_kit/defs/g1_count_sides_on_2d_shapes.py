@@ -152,12 +152,12 @@ def circle_pic():
 
 
 YN_SIDES = yes_no() + f'<p class="frame">It has {BOX} sides.</p>'
-NAME = f'<p class="frame">It has {BOX} sides. It is a <span style="display:inline-block;min-width:24mm;border-bottom:1.5px solid #222"></span></p>'
+NAME = f'<p class="frame">It has {BOX} sides. It is a ________.</p>'
 
 
 def sides(name=None):
     """sentence frame: A ___ has ___ sides."""
-    nm = name if name else '<span class="gapfill wl" style="display:inline-block;min-width:34mm;border-bottom:1.5px solid #222"></span>'
+    nm = name if name else '________'
     return f'<p class="frame">A {nm} has {BOX} sides.</p>'
 
 

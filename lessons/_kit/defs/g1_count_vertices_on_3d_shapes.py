@@ -219,7 +219,7 @@ L = dict(
              work=frame(f'{SBOX} + {SBOX} = {SBOX}'), a="3 at the front and 3 at the back. A triangular prism has 6 vertices.",
              notes="Hold a triangular prism. Touch the 3 vertices of the front triangle: 1, 2, 3. Turn it round: 3 more at the back: 4, 5, 6. SAY: 'A triangular prism has 6 vertices.' ASK: 'Why is counting front, then back, a good way?' (We do not miss one or count one twice.)"),
         dict(prompt="How many vertices?", svg=mh(vsolids(["sphere", "cylinder"], 150, ["red", "yellow"], box=True), 26),
-             work=frame("Both shapes have 0 vertices."), a="sphere 0 · cylinder 0",
+             work="", a="sphere 0 · cylinder 0",
              notes="Pass round a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
     ],
     wedo=[
