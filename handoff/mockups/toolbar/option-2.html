@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option 2: tools pill and grid</title>
+<link rel="stylesheet" href="mock.css">
+<style>
+/* (2) one pill fixed at the top right; it opens a grid of tools below it */
+#pill{position:fixed;right:12px;top:72px;height:56px;width:384px;border-radius:28px;border:none;background:var(--c-acc);color:#fff;display:flex;align-items:center;gap:10px;padding:0 18px;font:700 17px Lexend;box-shadow:var(--shadow);z-index:16}
+#pill .best{font:700 12px Lexend;background:#FFF4DC;color:#7E5310;border-radius:12px;padding:4px 10px}
+#pill .sp{flex:1}
+#pill .act{font-size:14px;display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.16);border-radius:18px;padding:6px 12px}
+body.tools-closed #pill{width:auto}
+#grid{position:fixed;right:12px;top:140px;width:384px;bottom:calc(var(--bar) + 12px);background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:18px;box-shadow:var(--shadow);padding:12px 14px;overflow:auto;z-index:15}
+body.tools-closed #grid{display:none}
+#grid h4{margin:2px 0 8px;font:700 13px Lexend;color:var(--c-mute)}
+#grid h4.b{color:var(--c-star)}
+#grid .g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+#grid .t{position:relative;height:84px;border:1.5px solid var(--c-line);border-radius:14px;background:var(--c-panel2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font:700 12.5px Lexend;text-align:center;padding:4px}
+#grid .t .lu{width:28px;height:28px}
+#grid .t.best{background:var(--c-star-soft);border-color:var(--c-star-line)}
+#grid .t:hover{border-color:var(--c-acc)}
+#grid .lib{width:100%;justify-content:flex-start}
+/* teacher wording: a band at the top of the stage, left of the tools; it folds to one button beside the pill */
+#band{position:fixed;left:calc(var(--rail) + 12px);top:72px;right:calc(12px + 384px + 12px);background:var(--c-panel);border:1.5px solid var(--c-line);border-radius:16px;box-shadow:var(--shadow);padding:8px 8px 8px 14px;z-index:14}
+#band .bh{display:flex;align-items:center;gap:8px;font:700 15px Lexend;color:var(--c-acc);white-space:nowrap;margin-bottom:6px}
+#band .bh .sp{flex:1}
+#band .bb2{display:grid;grid-template-columns:1.15fr 1fr;gap:0 10px}
+#band .wr{margin-bottom:5px;font-size:14px}#band .wr.say{font-size:17px}
+#bandClosed{position:fixed;top:74px;height:52px;z-index:14;box-shadow:var(--shadow)}
+body:not(.words-closed) #bandClosed,body.words-closed #band{display:none}
+</style></head>
+<body>
+<button id="pill" class="obst" data-toggle="tools" aria-expanded="true" title="Math tools: tap to open or close"></button>
+<div id="grid" class="obst" role="dialog" aria-label="Math tools"></div>
+<section id="band" class="obst" aria-label="Teacher wording">
+  <div class="bh"><span id="bIc"></span> Teacher wording <span class="tag">CHECK A</span><span class="sp"></span><button class="ctl" data-toggle="words" id="bHide" aria-expanded="true" title="Hide the teacher wording"></button></div>
+  <div class="bb2"><div id="bL"></div><div id="bR"></div></div>
+</section>
+<button id="bandClosed" class="ctl obst" data-toggle="words" aria-expanded="false" title="Show the teacher wording"></button>
+<div id="mlabel">Option 2 · top-right pill that opens a grid of tools</div>
+
+<script src="../../../lessons/player/vendor/lucide.js"></script>
+<script src="mock.js"></script>
+<script>
+const I = M.I, $ = id => document.getElementById(id);
+$('grid').innerHTML = `<h4 class="b">&#9733; Best tools for Check A</h4><div class="g">${M.tools.map((t, i) => `<button class="t best"><span class="kbd">${i + 1}</span>${I(t[0])}${t[1]}</button>`).join('')}</div>
+<h4>All tools</h4><div class="g">${M.more.map(t => `<button class="t">${I(t[0])}${t[1]}</button>`).join('')}</div>
+<button class="ctl lib">${I('toolbox')} The whole tool library ${I('chevron-right')}</button>`;
+$('bIc').innerHTML = I('notebook-text');
+$('bHide').innerHTML = I('chevron-up') + ' Hide';
+$('bL').innerHTML = M.say + M.steps;
+$('bR').innerHTML = M.point + M.watch;
+$('bandClosed').innerHTML = I('notebook-text') + ' Teacher wording ' + I('chevron-down');
+M.sync = () => {
+  const open = !document.body.classList.contains('tools-closed');
+  $('pill').innerHTML = `${I('toolbox')} Tools <span class="best">&#9733; 3 best</span><span class="sp"></span>` +
+    (open ? `<span class="act">Close ${I('chevron-up')}</span>` : `${I('chevron-down')}`);
+  $('pill').setAttribute('aria-expanded', open);
+  // the folded teacher wording button sits just left of the pill
+  requestAnimationFrame(() => { const p = $('pill').getBoundingClientRect(); $('bandClosed').style.right = (innerWidth - p.left + 10) + 'px';
+    $('band').style.right = (open ? 12 + 384 + 12 : innerWidth - p.left + 10) + 'px'; M.fit(); });
+};
+M.start();
+</script>
+</body></html>
