@@ -34,7 +34,7 @@
   const bestStep = max => STEPS.filter(v => okStep(max, v)).find(v => max / v <= 10) || STEPS.filter(v => okStep(max, v)).pop() || max / 10;
   const UNITS = [['ml', 'ml'], ['L', 'L'], ['cups', 'cups'], ['fl oz', 'fl oz'], ['', 'none']];
   const def = {
-    key: 'jug', title: 'Measuring jug', icon: '🫗', place: 'tab', kit: 'Dial', layout: 'side', headH: 0, winId: 'p-jug',
+    key: 'jug', title: 'Measuring jug', icon: '🫗', place: 'tab', kit: 'Dial', ctrlAt: 'side', headH: 0, winId: 'p-jug',
     winW: (ctx, AW) => Math.min(AW * 0.5, 680),
     init(cfg, ctx) {
       const early = /^(PK|K)/.test(String(ctx.grade || '')), cups = /cup|pint|quart|gallon/i.test(String((window.LESSON || {}).title || ''));

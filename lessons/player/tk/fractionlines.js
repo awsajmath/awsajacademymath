@@ -31,7 +31,7 @@
   const onTick = (v, d) => Math.abs(v * d - Math.round(v * d)) < 1e-9;
   const word = d => DEN_WORD[d] || d + 'ths';
   const def = {
-    key: 'fractionlines', title: 'Compare fraction lines', icon: '📏', place: 'band', kit: 'Line', layout: 'under', headH: 0, winId: 'p-fractionlines', fluid: 'both',
+    key: 'fractionlines', title: 'Compare fraction lines', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-fractionlines', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.62, 940),
     init(cfg) {
       let dens = (Array.isArray(cfg.dens) ? cfg.dens : typeof cfg.dens === 'string' ? cfg.dens.split(/[\s,]+/) : [2, 4, 8]).map(x => clamp(Math.round(num(x)) || 2, 1, 24)).slice(0, 5);

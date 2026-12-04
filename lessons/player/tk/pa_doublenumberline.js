@@ -91,7 +91,7 @@
   const sayN = t => String(t).replace(/(\d+)\/(\d+)/g, '$1 over $2');
 
   const def = {
-    key: 'doublenumberline', title: 'Double number line', icon: '📏', place: 'tab', kit: 'Line', layout: 'under', headH: 0, winId: 'p-dnl', fluid: 'both',
+    key: 'doublenumberline', title: 'Double number line', icon: '📏', place: 'tab', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-dnl', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW, 1240),
     init,
     col0: () => ({}),

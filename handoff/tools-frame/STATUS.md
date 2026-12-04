@@ -47,14 +47,14 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
-## Layout by model type (Tim, 4 Dec): `layout` in each tool's def, read by `side()` in tk.js
+## Layout by model type (Tim, 4 Dec): `ctrlAt` in each tool's def, read by `side()` in tk.js
 | Rule | Models | Where the controls go (in the Guide-panel tab) | Tools so far |
 |---|---|---|---|
-| `layout: 'side'` (tall) | upright rods, upright lines, containers | always in a column beside the picture (falls back under it only if they do not fit the column; tried again when the controls change) | base10 |
-| `layout: 'under'` (wide) | number lines, bar models, fraction bars and strips, sticks | always under the picture | numberline, barmodel, fractionbar, fractionstrips, countingstick, barbuilder |
+| `ctrlAt: 'side'` (tall) | upright rods, upright lines, containers | always in a column beside the picture (falls back under it only if they do not fit the column; tried again when the controls change) | base10 |
+| `ctrlAt: 'under'` (wide) | number lines, bar models, fraction bars and strips, sticks | always under the picture | numberline, barmodel, fractionbar, fractionstrips, countingstick, barbuilder |
 | none (square fit) | grids, arrays, charts, frames, sets, shapes | beside when that draws the picture bigger, else under (the earlier rule) | all other converted tools |
 By problem type: base-ten with two rows (+ / −) and one row both use the column; the number track keeps its own row
-choice (one long row = wide, several rows = square). New conversions set `layout` from this table (CONVERT.md).
+choice (one long row = wide, several rows = square). New conversions set `ctrlAt` from this table (CONVERT.md).
 
 ## Base-ten style: 3 mockups for Tim (asked 4 Dec, not decided)
 Rods stay upright and are now wider and chunkier (Tim): each rod and cube has a 3D top and side face as deep as the

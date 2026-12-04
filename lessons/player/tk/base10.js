@@ -288,7 +288,7 @@
 
   /* ---------------- the tool */
   const def = {
-    key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both', layout: 'side',
+    key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both', ctrlAt: 'side',
     winW: (ctx, AW) => Math.min(AW * 0.72, Math.max(760, geo(ctx.s).W * 0.62 + 80)),
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },

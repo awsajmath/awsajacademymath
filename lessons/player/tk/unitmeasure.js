@@ -26,7 +26,7 @@
     return `The ${s.it[L.indexOf(mx)].name} is ${w}${by}`;
   }
   const def = {
-    key: 'unitmeasure', title: 'Measure with units', icon: '📐', place: 'band', kit: 'Line', layout: ctx => (ctx.s && ctx.s.h ? 'side' : 'under'), headH: 0, winId: 'p-unitmeasure',
+    key: 'unitmeasure', title: 'Measure with units', icon: '📐', place: 'band', kit: 'Line', ctrlAt: ctx => (ctx.s && ctx.s.h ? 'side' : 'under'), headH: 0, winId: 'p-unitmeasure',
     winW: (ctx, AW) => Math.min(AW * 0.6, 860),
     init(cfg) {
       const h = cfg.mode === 'height' || /tall|height|tower/i.test(cfg.label || '');

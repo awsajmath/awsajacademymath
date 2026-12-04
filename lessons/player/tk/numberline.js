@@ -106,7 +106,7 @@
   function addJump(s, a, b) { dropJ(s, s.shown); s.jumps = s.jumps.slice(0, s.shown); s.jumps.push({ a, b, t: '', user: true }); s.shown = s.jumps.length; s.marker = b; }
 
   const def = {
-    key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', layout: 'under', headH: 0, winId: 'p-nl',
+    key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-nl',
     winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;

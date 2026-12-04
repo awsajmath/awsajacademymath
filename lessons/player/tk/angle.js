@@ -18,7 +18,7 @@
   const KIND = d => d === 90 ? 'It fits the square corner: a right angle' : d < 90 ? 'Smaller than a right angle: an acute angle' : d < 180 ? 'Bigger than a right angle: an obtuse angle' : d === 180 ? 'A straight line: a straight angle' : d < 360 ? 'More than a straight line: a reflex angle' : 'All the way round: a full turn';
   const HK = { deg: 'd', d: 'd', a: 'a', b: 'b', type: 't', t: 't' };
   const def = {
-    key: 'angle', aliases: ['protractor'], title: 'Angle maker', icon: '∠', place: 'tab', kit: 'Dial', layout: 'under', headH: 0, winId: 'p-angle', fluid: 'both',
+    key: 'angle', aliases: ['protractor'], title: 'Angle maker', icon: '∠', place: 'tab', kit: 'Dial', ctrlAt: 'under', headH: 0, winId: 'p-angle', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg, ctx) {
       const deg = clamp(Math.round(num(cfg.deg)) || 60, 1, 360);

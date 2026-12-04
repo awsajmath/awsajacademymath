@@ -19,7 +19,7 @@
   }
   const inOrder = s => s.c.every((c, i) => i === 0 || c.v > s.c[i - 1].v);
   const def = {
-    key: 'numcards', title: 'Number cards', icon: '🃏', place: 'band', kit: 'Cards', layout: 'under', headH: 0, winId: 'p-numcards', fluid: 'both',
+    key: 'numcards', title: 'Number cards', icon: '🃏', place: 'band', kit: 'Cards', ctrlAt: 'under', headH: 0, winId: 'p-numcards', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) {
       let a = int(cfg.from, 1), z = int(cfg.to, 5); if (z < a) [a, z] = [z, a]; z = Math.min(z, a + 20);

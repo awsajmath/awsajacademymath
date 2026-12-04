@@ -41,10 +41,10 @@ Rules come from `handoff/TOOLS_PLAN.md` and the tools section of `handoff/DESIGN
 - The picture must fill its area: no wide empty margins inside the drawing (tighten fixed paddings, minimum cell sizes,
   label bands), shapes as big as their cells allow (dots, counters, cubes: about 80% of their cell), and nothing drawn
   that the readings already show. Compare a screenshot before and after: the main shapes should be clearly bigger.
-- Set `layout` in the def by model type (Tim, 4 Dec): `'side'` for a tall model (upright rods, upright lines,
+- Set `ctrlAt` in the def (never a def key named `layout`: some tools use it for their own function) by model type (Tim, 4 Dec): `'side'` for a tall model (upright rods, upright lines,
   containers: the controls go beside it), `'under'` for a wide model (number lines, bar models, strips: the controls go
   under it), nothing for a grid, array or set (square fit: beside when that draws it bigger). When it depends on the
-  problem, `layout` can be a function of ctx (unitmeasure: 'side' for upright towers, 'under' for lengths).
+  problem, `ctrlAt` can be a function of ctx (unitmeasure: 'side' for upright towers, 'under' for lengths).
 - A tool whose drawing can match its room's shape (fluid: 'both') may read `ctx.room()` in draw and lay out for it
   (see `fitRoom` in base10.js and the row choice in numbertrack.js).
 

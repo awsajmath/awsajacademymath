@@ -345,10 +345,10 @@
     // Tim, 4 Dec (base-ten layout C): in a Guide-panel tab the column is used at normal size too, whenever it draws the
     // picture bigger; elsewhere (a window, a band) only with A+
     const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool'));
-    // def.layout (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
+    // def.ctrlAt (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
     // always go beside it; 'under' = a wide model (a number line, bar model, strips): the controls always go under it;
     // none = a grid or array (square fit): beside whenever that draws it bigger
-    const L = typeof ctx.def.layout === 'function' ? ctx.def.layout(ctx) : ctx.def.layout,   // or by problem type: a function of ctx
+    const L = typeof ctx.def.ctrlAt === 'function' ? ctx.def.ctrlAt(ctx) : ctx.def.ctrlAt,   // or by problem type: a function of ctx
     tall = L === 'side' && tab;
     if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)

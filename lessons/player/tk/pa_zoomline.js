@@ -69,7 +69,7 @@
   }
   const ytop = k => Y0 + k * GAP;
   const def = {
-    key: 'zoomline', title: 'Zoom number line', icon: '🔍', place: 'tab', kit: 'Line', layout: 'under', headH: 0, winId: 'p-zoomline',
+    key: 'zoomline', title: 'Zoom number line', icon: '🔍', place: 'tab', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-zoomline',
     winW: (ctx, AW) => Math.min(AW, 1240),
     init,
     col0: () => ({}),

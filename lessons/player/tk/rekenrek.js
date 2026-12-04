@@ -14,7 +14,7 @@
   const fill = (nr, n) => Array.from({ length: nr }, (_, i) => clamp(n - i * 10, 0, 10));
   const total = s => s.rows.reduce((a, b) => a + b, 0);
   const def = {
-    key: 'rekenrek', title: 'Rekenrek', icon: '🧮', place: 'band', kit: 'Counting', layout: 'under', headH: 0, winId: 'p-rekenrek',
+    key: 'rekenrek', title: 'Rekenrek', icon: '🧮', place: 'band', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-rekenrek',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) { const nr = num(cfg.beads) >= 100 ? 10 : 2; return { rows: fill(nr, clamp(Math.round(num(cfg.show)) || 0, 0, nr * 10)) }; },
     read: ctx => [{ k: 'n', label: 'Beads on the left', val: String(total(ctx.s)), big: true }],

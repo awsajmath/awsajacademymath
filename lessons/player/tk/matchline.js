@@ -32,7 +32,7 @@
     return { W, z, even, YA, YB, H: YB + z / 2 + 40 };
   }
   const def = {
-    key: 'matchline', title: 'Match and compare', icon: '🔗', place: 'tab', kit: 'Counting', layout: 'under', headH: 0, winId: 'p-matchline',
+    key: 'matchline', title: 'Match and compare', icon: '🔗', place: 'tab', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-matchline',
     winW: (ctx, AW) => Math.min(AW * 0.6, 980),
     init(cfg) {
       const mode = ['towers', 'lengths'].includes(String(cfg.mode)) ? String(cfg.mode) : 'objects';

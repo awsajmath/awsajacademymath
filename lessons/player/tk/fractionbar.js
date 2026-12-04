@@ -39,7 +39,7 @@
   const isHid = (ctx, b) => ctx.s.m[b].tgt != null && !ctx.shown('f' + b);
 
   const def = {
-    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', layout: 'under', headH: 0, winId: 'p-fractionbar', models: true,
+    key: 'fractionbar', title: 'Fraction bars', icon: '▤', place: 'band', kit: 'Cells', ctrlAt: 'under', headH: 0, winId: 'p-fractionbar', models: true,
     winW: (ctx, AW) => Math.min(AW, 1300),
     init(cfg) {
       const has = Object.keys(cfg).some(k => k !== 'k');

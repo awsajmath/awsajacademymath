@@ -30,7 +30,7 @@
   const ftx = (s, v) => { const { w, n, d } = W3.parts(v, D(s)); return n ? (w ? `${w} ${n}/${d}` : `${n}/${d}`) : String(w); };
   const MARKS_IN = [[1, 'Whole'], [2, 'Halves'], [4, 'Quarters'], [8, 'Eighths']];
   const def = {
-    key: 'ruler', title: 'Ruler', icon: '📏', place: 'overlay', kit: 'Line', layout: 'under', headH: 0, winId: 'p-ruler',
+    key: 'ruler', title: 'Ruler', icon: '📏', place: 'overlay', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-ruler',
     winW: (ctx, AW) => Math.min(AW * 0.62, 960),
     init(cfg) {
       const cm = /^c/i.test(cfg.unit || ''), len = clamp(int(cfg.length, cm ? 30 : 12), 2, cm ? 30 : 12);
