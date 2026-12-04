@@ -13,10 +13,10 @@ GR = lambda c=10, r=8: {"k": "grid", "cols": c, "rows": r}
 AR = lambda r, c: {"k": "array", "rows": r, "cols": c, "showTotal": True}
 AP = lambda u="cm": fr("Area = {B} square&nbsp;" + u) + fr("Perimeter = {B} " + u)
 
-LA = shape([(0, 0), (7, 0), (7, 3), (3, 3), (3, 6), (0, 6)], {0: "7 cm", 1: "3 cm", 2: "4 cm", 3: "3 cm", 4: "3 cm", 5: "6 cm"}, unit=40, corners=True, fs=30, write=True)
-LB = shape([(0, 0), (4, 0), (4, 3), (8, 3), (8, 6), (0, 6)], {0: "4 cm", 1: "3 cm", 2: "4 cm", 3: "3 cm", 4: "8 cm", 5: "6 cm"}, unit=40, fill="g", corners=True, fs=30, write=True)
-LC = shape([(0, 0), (9, 0), (9, 3), (5, 3), (5, 6), (0, 6)], {0: "9 m", 1: "3 m", 2: "4 m", 3: "3 m", 4: "5 m", 5: "6 m"}, unit=40, fill="o", corners=True, fs=44)
-LD = shape([(0, 0), (5, 0), (5, 3), (8, 3), (8, 6), (0, 6)], {0: "5 cm", 1: "3 cm", 2: "3 cm", 3: "3 cm", 4: "8 cm", 5: "6 cm"}, unit=40, fill="y", corners=True, fs=30, write=True)
+LA = shape([(0, 0), (7, 0), (7, 3), (3, 3), (3, 6), (0, 6)], {0: "7 cm", 1: "3 cm", 2: "4 cm", 3: "3 cm", 4: "3 cm", 5: "6 cm"}, unit=48, corners=True, fs=30, write=True, along={2: 0.3, 3: 0.72})
+LB = shape([(0, 0), (4, 0), (4, 3), (8, 3), (8, 6), (0, 6)], {0: "4 cm", 1: "3 cm", 2: "4 cm", 3: "3 cm", 4: "8 cm", 5: "6 cm"}, unit=48, fill="g", corners=True, fs=30, write=True, along={1: 0.28, 2: 0.7})
+LC = shape([(0, 0), (9, 0), (9, 3), (5, 3), (5, 6), (0, 6)], {0: "9 m", 1: "3 m", 2: "4 m", 3: "3 m", 4: "5 m", 5: "6 m"}, unit=48, fill="o", corners=True, fs=40, along={2: 0.3, 3: 0.72})
+LD = shape([(0, 0), (5, 0), (5, 3), (8, 3), (8, 6), (0, 6)], {0: "5 cm", 1: "3 cm", 2: "3 cm", 3: "3 cm", 4: "8 cm", 5: "6 cm"}, unit=48, fill="y", corners=True, fs=30, write=True, along={1: 0.28, 2: 0.7})
 
 WARM4 = [
     calc("12 × 7 =", "84", "Multiplication", "fluency"),
@@ -65,7 +65,7 @@ L = dict(
              work=mc(["A", "B", "They are the same."]), a="a) A: 16 cm. B: 14 cm. Both have an area of 12 square cm.",
              notes="Same area (12), different perimeters: A 6 + 2 + 6 + 2 = 16, B 4 + 3 + 4 + 3 = 14."),
         dict(wide=True, prompt="Circle True or False.", work=tf_rows("Same area means same perimeter.", "A 5 cm square: area 25 square cm."),
-             a="False (see A and B) · True", notes="Area and perimeter measure different things."),
+             a="False (see A and B); True", notes="Area and perimeter measure different things."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Find the area and the perimeter.", svg=rect(8, 3, "8 cm", "3 cm", unit=30), work=AP(), a="Area: 24 square cm. Perimeter: 22 cm."),

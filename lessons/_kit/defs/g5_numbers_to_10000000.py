@@ -61,7 +61,7 @@ L = dict(
              a="2,437,105 and 5,031,284"),
         dict(stars=2, prompt="Complete.", svg=pwl("6,040,300", [None, "40,000", None]), work=fr("6,040,300 = {B} + 40,000 + {B}"), a="6,000,000 and 300"),
         dict(stars=3, prompt="Partition 7,305,062.", svg=expand(7305062, per=2)[0], work="", calc=False, a="7,000,000 + 300,000 + 5,000 + 60 + 2"),
-        dict(stars=3, prompt="Explain why 5,020,000 needs 2 zeros between the 5 and the 2.", work=fr("The {B} and the {B} places are empty.") + lines(1),
+        dict(stars=3, prompt="Explain why 5,002,000 needs 2 zeros between the 5 and the 2.", work=fr("The {B} and the {B} places are empty.") + lines(1),
              a="hundred thousands and ten thousands. Without the 0s the 2 would be in the wrong place (52,000)."),
     ],
     exit=[
@@ -159,7 +159,7 @@ attach(L, {
         N("In this problem we partition a 7-digit number.", "7,000,000 + 300,000 + 5,000 + 60 + 2. 0s make no part.", ["Chart.", "Write each value.", "Skip the 0s."],
           "Frame: “The ___ is worth ___.”", "Values under a chart.", "Writing 50,000 for the 5. Response: “Count the places.”", tell="“5 digits are not 0: 5 parts.”",
           reveals="Partition of a 7-digit number. Skip if overloaded.", tools=[PVT(7305062, C7)]),
-        N("In this problem we explain the 0s.", "5,020,000: 5 millions, 0 hundred thousands, 2 ten thousands. Without the 0s we get 52,000.",
+        N("In this problem we explain the 0s.", "5,002,000: 5 millions, 0 hundred thousands, 0 ten thousands, 2 thousands. Without the 0s we get 52,000.",
           ["Write it in a chart.", "Find the empty places.", "Write the reason."], "Frame: “The ___ and the ___ places are empty.”", "Chart.",
           "Saying “0 is nothing”. Response: “Take the 0s away. What number is left?”", tell="“Use place words.”", tools=[PVT(5020000, C7)]),
     ],
@@ -221,7 +221,7 @@ SUP = {
                  [{"k": "partwhole", "whole": 6040300, "parts": [6000000, 40000, 300]}]),
               _S(["Build 7,305,062 with counters.", "Make a card for each column with counters: 7,000,000, 300,000, 5,000, 60, 2."], ["Write each value under the chart. Skip the 0s."],
                  "“5 digits that are not 0 make 5 parts.”", [PVT(7305062, C7), {"k": "partwhole", "whole": 7305062, "parts": [7000000, 300000, 5000, 60, 2]}]),
-              _S(["Build 5,020,000 with counters. The HTh and TTh columns are empty.", "Take the 0s away: the 2 slides to the wrong place: 52,000."], ["Write the digits under column names. Ring the 2 zeros."],
+              _S(["Build 5,002,000 with counters. The HTh and TTh columns are empty.", "Take the 0s away: the 2 slides to the wrong place: 52,000."], ["Write the digits under column names. Ring the 2 zeros."],
                  "“A 0 holds an empty place.”", [PVT(5020000, C7)])],
     "exit": [_read(3020503), _val(2741906, 4, "40,000")],
 }

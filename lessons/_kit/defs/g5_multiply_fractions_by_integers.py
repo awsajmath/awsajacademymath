@@ -15,6 +15,9 @@ V = lambda *it, fs=36: f'<div class="vis">{E(*it, fs=fs)}</div>'
 FB_ = (None, None)
 MB = ("m", None, None, None)
 BAR = lambda d, k, n=None, w=420, h=42: barsm(d, k, n=n, w=w, h=h)
+# picture fixes (G5): "Use the bars" problems show the multiplication with the bars (the slide showed the bars only)
+# and color each group of fifths (4 groups of 2 fifths), so the picture shows which multiplication it is
+from defs._g5_pics import group_bars as _gb  # noqa: E402
 PART = lambda w, n, d, k: f'<div class="vis">{col(E(str(w), "×", str(k), "=", "box"), E((n, d), "×", str(k), "=", FB_), E(("m", w, n, d), "×", str(k), "=", MB), gap=4)}</div>'
 
 L = dict(
@@ -45,8 +48,8 @@ L = dict(
         stem="___ lots of ___ fifths is ___ fifths.",
     ),
     ido=[
-        dict(prompt="Use the bars. Write the answer 2 ways.", svg=BAR(5, 8),
-             work=V((2, 5), "×", "4", "=", FB_, "=", MB), a="8/5 = 1 3/5"),
+        dict(prompt="Use the bars. Write the answer 2 ways.", svg=col(_gb(5, 4, 2), E((2, 5), "×", "4", "=", FB_, "=", MB), gap=24),
+             work="", a="8/5 = 1 3/5"),
         dict(prompt="Partition the mixed number. Multiply each part.", svg=BAR(5, 11, n=3, w=360, h=34),
              work=PART(2, 1, 5, 3), a="2 × 3 = 6; 1/5 × 3 = 3/5; 2 1/5 × 3 = 6 3/5"),
     ],
@@ -62,8 +65,8 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find the product.", svg="", work=V((2, 7), "×", "3", "=", FB_), a="6/7"),
-        dict(stars=1, prompt="Use the bars. Write the answer 2 ways.", svg=BAR(5, 6, w=380, h=38),
-             work=V((3, 5), "×", "2", "=", FB_, "=", MB), a="6/5 = 1 1/5"),
+        dict(stars=1, prompt="Use the bars. Write the answer 2 ways.", svg=col(_gb(5, 2, 3, w=380, h=38), E((3, 5), "×", "2", "=", FB_, "=", MB), gap=24),
+             work="", a="6/5 = 1 1/5"),
         dict(stars=1, prompt="Find the product.", svg="", work=V("4", "×", (2, 9), "=", FB_), a="8/9"),
         dict(stars=2, prompt="Circle the answer.", svg=E((3, 4), "×", "6", "=", "?"), work=mc(["4 1/2", "3/24", "18/24", "3 1/4"]),
              a="a) 4 1/2 (18/4 = 4 2/4 = 4 1/2)"),

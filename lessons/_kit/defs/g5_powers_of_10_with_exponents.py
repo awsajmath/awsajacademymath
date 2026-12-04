@@ -95,7 +95,7 @@ L = dict(
              a="3, 2, 1"),
         dict(stars=2, prompt="Work out A, B and C. Then order them from smallest to greatest.",
              svg=ex_lines(["A: 6.5 × 10", P("2"), "=", None], ["B: 6,500 ÷ 10", P("2"), "=", None], ["C: 0.65 × 10", P("1"), "=", None]),
-             work=S("Order: □ &nbsp; □ &nbsp; □"), a="A = 650, B = 65, C = 6.5. Order: C, B, A."),
+             work=S("Order: □ &nbsp; □ &nbsp; □"), a="Order: C, B, A. C = 6.5, B = 65, A = 650."),
         dict(stars=3, prompt="Jo says: “5.6 × 10² = 5.600. 10² has 2 zeros, so I write 2 zeros.” Is Jo correct? Explain.",
              svg=svg.speech("Jo", "5.6 × 10² = 5.600", 230),
              work=yes_no() + f'<p class="frame">5.6 × 10² = {SBOX}</p>' + lines(1),
@@ -248,8 +248,8 @@ L["wedo"][1]["work"] = EXPL
 L["wedo"][3]["work"] = EXPL
 L["prereq"][0] = dict(q=f'10 × 10 × 10 = ? Circle.{choices(["30", "100", "1,000"])}', a="1,000",
                       slide="10 × 10 × 10 = ? 30, 100 or 1,000?", guide=L["prereq"][0]["guide"])
-L["prereq"][1] = dict(q=f'3.9 × 100 = ? Circle.{choices(["39", "390", "3.900"])}', a="390",
-                      slide="3.9 × 100 = ? 39, 390 or 3.900?", guide=L["prereq"][1]["guide"])
+L["prereq"][1] = dict(q=f'3.9 × 100 = ? Circle.{choices(["39", "390", "3,900"])}', a="390",
+                      slide="3.9 × 100 = ? 39, 390 or 3,900?", guide=L["prereq"][1]["guide"])
 L["prereq"][2] = dict(q=f'7.3 ÷ 10 = ? Circle.{choices(["73", "0.73", "0.073"])}', a="0.73",
                       slide="7.3 ÷ 10 = ? 73, 0.73 or 0.073?", guide=L["prereq"][2]["guide"])
 # test formats (5.NBT.A.2 test item: × and ÷ by 10¹, 10², 10³ and explain the pattern): multiple choice, true / false

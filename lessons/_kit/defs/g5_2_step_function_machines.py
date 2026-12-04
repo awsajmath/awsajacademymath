@@ -81,7 +81,7 @@ L = dict(
         dict(wide=True, stars=1, prompt="Find the output.", svg=machine(13, ["− 3", "÷ 2"], None, mids=[None]),
              work="", a="10, then 5"),
         dict(wide=True, stars=1, prompt="Use the function machine to complete the table.", svg=pair(machine("", ["× 5", "+ 4"], ""), io_table([1, 5, 8, None], [None, None, None, 39])),
-             work="", a="9 · 29 · 44 · 7 (39 − 4 = 35, 35 ÷ 5 = 7)"),
+             work="", a="9; 29; 44; 7 (39 − 4 = 35, 35 ÷ 5 = 7)"),
         dict(wide=True, stars=2, prompt="Find the input. Undo the last box first.", svg=machine(None, ["× 3", "+ 4"], 19, mids=[None], back=[None, None]),
              work="", a="19 − 4 = 15, 15 ÷ 3 = 5. The input is 5."),
         dict(wide=True, stars=2, prompt="Find the input. Undo the last box first.", svg=machine(None, ["− 3", "× 4"], 40, mids=[None], back=[None, None]),
@@ -91,7 +91,7 @@ L = dict(
              work=SAME, a="No. 1 × 5 = 5, 5 + 2 = 7. 1 + 2 = 3, 3 × 5 = 15. 7 and 15 are different."),
         dict(stars=3, prompt="Write one step that gives the same output. Check with an input.",
              work=(f'<p class="frame">× 5 then × 2 = {W}</p><p class="frame">+ 12 then − 2 = {W}</p>'
-                   f'<p class="frame">× 8 then ÷ 2 = {W}</p>'), a="× 10 · + 10 · × 4"),
+                   f'<p class="frame">× 8 then ÷ 2 = {W}</p>'), a="× 10; + 10; × 4"),
         dict(stars=3, prompt="A ticket costs QR 3. Delivery costs QR 2. Ali buys 4 tickets. Find how much Ali pays.",
              svg=machine(4, ["× 3", "+ 2"], None, mids=[None]),
              work=f'<p class="frame">Ali pays QR {SBOX}</p>',

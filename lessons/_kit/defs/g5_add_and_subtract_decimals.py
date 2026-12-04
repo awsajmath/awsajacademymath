@@ -224,7 +224,8 @@ from defs._yb22 import add_intros, add_tools, tf_rows, mc, calc, PV, COL, big_bo
 
 fix_prompts(L)
 def _calc(p, expr, prompt="Find the answer. Line up the decimal points."):
-    p.update(prompt=prompt, work=calc(expr + " ="), calc=True)
+    # picture fixes (G5): the prompt names the calculation, so the You Do list slide shows the question
+    p.update(prompt=f"Work out {expr}. Line up the decimal points.", work=calc(expr + " ="), calc=True)
 for p, e in [(L["wedo"][1], "15.027 + 9.58"), (L["wedo"][2], "0.468 − 0.28"), (L["youdo"][4], "23.42 − 1.06"),
              (L["youdo"][5], "1.825 + 4.67"), (L["exit"][0], "12.25 + 3.09")]:
     _calc(p, e)

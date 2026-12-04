@@ -362,3 +362,7 @@ _sst(L, {
         ({"k": "pvchart", "digits": "625,300", "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "numberline", "from": 400000, "to": 650000, "step": 50000, "labels": "all", "jumps": [[625300, 425300, "− 200,000"], [425300, 425301, "+ 1"]]}),
     ],
 })
+
+# picture fixes (G5): the You Do list slide shows each calculation (the prompts were empty)
+from defs._g5_pics import ylist_prompts
+ylist_prompts(L, "Work out")

@@ -153,12 +153,16 @@ def _inside(pts, x, y):
     return c
 
 
-def shape(pts, labels=None, unit=40, fill="b", fs=24, corners=False, letter=None, dashed=(), marks=(), write=False):
+def shape(pts, labels=None, unit=40, fill="b", fs=24, corners=False, letter=None, dashed=(), marks=(), write=False,
+          along=None):
     """a polygon from points in units [(x, y), ...] (y down), drawn `unit` px per unit. labels: {edge index: text}
     (edge i joins point i to point i+1), placed outside the edge. corners: right-angle marks in every 90° corner.
     dashed: [((x1, y1), (x2, y2)), ...] dashed lines (heights, cut lines). marks: [(x, y, dir)] right-angle marks at
-    a point, dir = (dx1, dy1, dx2, dy2) unit directions of the two arms. letter: a big letter in the middle."""
+    a point, dir = (dx1, dy1, dx2, dy2) unit directions of the two arms. letter: a big letter in the middle.
+    along: {edge index: t} where along the edge its label sits first (0 = point i, 1 = point i+1; default 0.5). Picture
+    fixes (G5): the 2 notch labels of an L-shape are moved apart, each to the open end of its own edge."""
     labels = labels or {}
+    along = along or {}
     P = [(x * unit, y * unit) for x, y in pts]
     minx, maxx = min(p[0] for p in P), max(p[0] for p in P)
     miny, maxy = min(p[1] for p in P), max(p[1] for p in P)
@@ -200,7 +204,7 @@ def shape(pts, labels=None, unit=40, fill="b", fs=24, corners=False, letter=None
         if isinstance(t, tuple):          # (text, "in"): put the label inside the shape (a height)
             t = t[0]; nx, ny = -nx, -ny
         tw = len(re.sub("<[^>]+>", "", str(t))) * fs * 0.55
-        tries = [(t_, k_) for k_ in range(5) for t_ in (0.5, 0.7, 0.3)]
+        tries = [(t_, k_) for k_ in range(5) for t_ in ((along[i],) if i in along else ()) + (0.5, 0.7, 0.3)]
         for t_, k_ in tries:                      # slide along the edge, then push out, until it clears earlier labels
             ex, ey = x1 + (x2 - x1) * t_, y1 + (y2 - y1) * t_
             d = 12 + abs(nx) * tw / 2 + abs(ny) * fs * 0.5 + k_ * fs * 0.6
@@ -233,9 +237,11 @@ def rects(*pics, gap=40, fs=28, letters=True):
 
 
 # ---------------------------------------------------------------- squared paper with triangles
-def grid_shape(cols, rows, polys, cell=36, key=True, fs=20, dashed=(), write=False, letters=None):
+def grid_shape(cols, rows, polys, cell=36, key=True, fs=20, dashed=(), write=False, letters=None, on_top=False):
     """squared paper cols x rows with polygons drawn on it: polys = [(points in grid units, fill), ...].
-    key: '1 cm' with arrows above the top right square. letters: [(x, y, 'A')] in grid units."""
+    key: '1 cm' with arrows above the top right square. letters: [(x, y, 'A')] in grid units.
+    on_top=True (picture fixes, G5): the grid lines are drawn again over the shapes in mid gray, so the squares
+    inside a shape can be counted."""
     top = 36 if key else 6
     x0, y0 = 6, top
     b = ""
@@ -246,6 +252,14 @@ def grid_shape(cols, rows, polys, cell=36, key=True, fs=20, dashed=(), write=Fal
     for pts, fill in polys:
         pp = " ".join(f"{x0+x*cell:.1f},{y0+y*cell:.1f}" for x, y in pts)
         b += f'<polygon points="{pp}" fill="{SH.get(fill, fill)}" fill-opacity="0.85" stroke="{INK}" stroke-width="3" stroke-linejoin="round" data-cell="0"/>'
+    if on_top and polys:
+        for r in range(rows + 1):
+            b += f'<line x1="{x0}" y1="{y0+r*cell}" x2="{x0+cols*cell}" y2="{y0+r*cell}" stroke="#7b8794" stroke-width="1.4"/>'
+        for c in range(cols + 1):
+            b += f'<line x1="{x0+c*cell}" y1="{y0}" x2="{x0+c*cell}" y2="{y0+rows*cell}" stroke="#7b8794" stroke-width="1.4"/>'
+        for pts, fill in polys:
+            pp = " ".join(f"{x0+x*cell:.1f},{y0+y*cell:.1f}" for x, y in pts)
+            b += f'<polygon points="{pp}" fill="none" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
     for (a, c) in dashed:
         b += (f'<line x1="{x0+a[0]*cell:.1f}" y1="{y0+a[1]*cell:.1f}" x2="{x0+c[0]*cell:.1f}" y2="{y0+c[1]*cell:.1f}" '
               f'stroke="{INK}" stroke-width="2.6" stroke-dasharray="8,6"/>')
@@ -289,6 +303,9 @@ def tri(pts, base=None, height=None, foot=None, top=None, sides=None, unit=34, f
         ox = 12 + lw - min(p[0] for p in P)
         oy = 12 + fs - min(p[1] for p in P)
         left = foot[0] > (pts[0][0] + pts[1][0]) / 2          # put the label on the wider side of the triangle
+        lo_, hi_ = min(pts[0][0], pts[1][0]), max(pts[0][0], pts[1][0])
+        if foot[0] > hi_ + 0.01 or foot[0] < lo_ - 0.01:      # picture fixes (G5): a height outside the triangle is
+            left = foot[0] < lo_                              # labeled on its outer side, away from the slanted side
         mx = (top[0] + foot[0]) / 2 * unit + ox + (-10 if left else 10)
         my = (top[1] * 0.35 + foot[1] * 0.65) * unit + oy + fs * 0.36
         lab = (f'<text x="{mx:.1f}" y="{my:.1f}" {F} font-size="{fs}" font-weight="700" fill="{INK}" text-anchor="{"end" if left else "start"}" '

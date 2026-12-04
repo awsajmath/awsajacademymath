@@ -14,7 +14,8 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 
 def D(top, bot, ut, ub, w=None):
-    return dnl2(top, bot, ut, ub, step=92 if len(top) > 3 else 112, fs=42, gap=66)
+    # picture fixes (G5): marks to scale, so the picture shows the proportion
+    return dnl2(top, bot, ut, ub, step=92 if len(top) > 3 else 112, fs=42, gap=66, scale=True)
 
 
 WARM4 = [
@@ -77,7 +78,7 @@ L = dict(
              work=fr("QR {B}"), a="QR 75", multistep=True),
         dict(stars=2, prompt="1 kg of rice costs QR 6. Circle all the true sentences.",
              work=choices(["2 kg cost QR 12", "3 kg cost QR 9", "10 kg cost QR 60", "5 kg cost QR 30"]),
-             a="2 kg cost QR 12 · 10 kg cost QR 60 · 5 kg cost QR 30"),
+             a="2 kg cost QR 12; 10 kg cost QR 60; 5 kg cost QR 30"),
         dict(stars=2, prompt="6 eggs cost QR 4.80. Find the cost of 9 eggs.", svg=D([0, 3, 6, 9], [0, "?", "4.80", "?"], "eggs", "QR"),
              work=fr("QR {B}"), a="QR 7.20", multistep=True),
         dict(stars=3, prompt="5 cakes need 0.5 kg of sugar. Find the sugar for 3 cakes in grams.", svg=D([0, 1, 3, 5], [0, "?", "?", "500"], "cakes", "g"),

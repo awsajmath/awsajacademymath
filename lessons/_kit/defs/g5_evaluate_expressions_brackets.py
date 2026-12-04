@@ -61,10 +61,10 @@ L = dict(
     ),
     ido=[
         dict(wide=True, prompt="Work from the inside out. Rewrite the line after each step.", svg=MODEL("2 × [3 + (10 − 4)]"), work="",
-             a="2 × [3 + 6] · 2 × 9 · 18",
+             a="2 × [3 + 6]; 2 × 9; 18",
              notes="Point to the colors: blue ( ) is inside, green [ ] is around it. SAY: 'Inside out. The blue parentheses first: 10 − 4 = 6.' Rewrite: 2 × [3 + 6]. 'Now the green brackets: 3 + 6 = 9.' Rewrite: 2 × 9. 'Last: 18.' One step on each line, and copy everything you did not use."),
         dict(wide=True, prompt="Three layers. Rewrite the line after each step.", svg=MODEL("{20 − [2 × (3 + 1)]} ÷ 4"), work="",
-             a="{20 − [2 × 4]} ÷ 4 · {20 − 8} ÷ 4 · 12 ÷ 4 · 3",
+             a="{20 − [2 × 4]} ÷ 4; {20 − 8} ÷ 4; 12 ÷ 4; 3",
              notes="SAY: 'Blue first: 3 + 1 = 4. Green next: 2 × 4 = 8. Purple next: 20 − 8 = 12. Then what is left: 12 ÷ 4 = 3.' Students point to each color as you say it. Watch for 20 − 2 = 18 (starting on the left)."),
     ],
     wedo=[

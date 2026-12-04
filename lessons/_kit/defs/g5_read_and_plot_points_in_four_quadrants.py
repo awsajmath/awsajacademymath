@@ -10,6 +10,10 @@ from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices
 XY = fr("({B}, {B})")
 Q4 = mc(["1st", "2nd", "3rd", "4th"])
 G = lambda **k: qgrid(5, cell=48, fs=30, **({"write": True} if "pts" in k else {}), **k)   # write=True: sized like the plot grids (a picture-sized grid printed tiny)
+# picture fixes (G5): grids print large on paper (they were a quarter of the card with 1 mm numbers)
+from defs._yb56 import big_pic  # noqa: E402
+_G0 = G
+G = lambda **k: big_pic(_G0(**k), 5)
 CG = lambda pts: {"k": "grid", "cols": 10, "rows": 10}
 NL = {"k": "numberline", "from": -6, "to": 6, "step": 1}
 
@@ -37,7 +41,7 @@ L = dict(
     wrm="WRM Year 6 · Summer Block 2 · Step 2",
     prereq=[
         dict(q=wq("Write the number at the arrow.", nline(-6, 6, unit=40, fs=24, arrow=-3), "{B}"), a="−3", slide="The arrow points to ___"),
-        dict(q=wq("Write the coordinates of A.", qgrid1(5, cell=40, pts={"A": (4, 2)}, fs=26), "({B}, {B})"), a="(4, 2)", slide="A = (___, ___)"),
+        dict(q=wq("Write the coordinates of A.", big_pic(qgrid1(5, cell=40, pts={"A": (4, 2)}, fs=26), 4.5), "({B}, {B})"), a="(4, 2)", slide="A = (___, ___)"),
         dict(q='<p class="big">3 − 5 =</p>', a="−2", slide="3 − 5 = ___", calc=True),
     ],
     intro=dict(
@@ -66,7 +70,7 @@ L = dict(
         dict(stars=1, prompt="Circle the quadrant of the point (−3, −2).", work=Q4, a="c) 3rd"),
         dict(stars=2, prompt="Plot J (−4, −4) and K (0, 3).", svg=G(write=True), work="", a="J: left 4, down 4. K: on the y axis, up 3."),
         dict(stars=2, prompt="Circle all the points in the 4th quadrant.", work=choices(["(3, −2)", "(−3, 2)", "(5, −1)", "(−1, −1)"]), a="(3, −2) and (5, −1)"),
-        dict(stars=2, prompt="Write the coordinates of M and N.", svg=G(pts={"M": (-5, -2), "N": (4, 4)}), work=frs("M = ({B}, {B})", "N = ({B}, {B})"), a="M (−5, −2); N (4, 4)"),
+        dict(stars=2, prompt="Write the coordinates of M and N.", svg=big_pic(qgrid(6, cell=44, fs=28, write=True, pts={"M": (-5, -2), "N": (4, 4)}), 5), work=frs("M = ({B}, {B})", "N = ({B}, {B})"), a="M (−5, −2); N (4, 4)"),
         dict(stars=3, prompt="Plot A (−3, 2), B (3, 2), C (3, −2) and D (−3, −2). Join them in order. Name the shape.", svg=G(write=True),
              work=fr("It is a {B}."), a="rectangle"),
         dict(stars=3, prompt="Mo says: “R is at (4, −2).” Explain why Mo is wrong.", svg=G(pts={"R": (-2, 4)}),

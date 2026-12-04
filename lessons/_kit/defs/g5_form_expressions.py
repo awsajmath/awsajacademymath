@@ -206,7 +206,7 @@ L = dict(
              work=EXPR, a="s + 5"),
         dict(stars=2, prompt="Write each one as an expression.",
              work=f'<p class="frame">4 more than n = {WBOX}</p><p class="frame">double n = {WBOX}</p><p class="frame">n multiplied by 3 = {WBOX}</p>',
-             a="n + 4 · 2n · 3n"),
+             a="n + 4; 2n; 3n"),
         dict(stars=2, prompt="Simplify. Use the cubes to help.", svg=cubes("bbbb1bb".replace("b", "x"), "b"),
              work=f'<p class="frame">4b + 1 + 2b = {WBOX}</p>', a="6b + 1"),
         dict(stars=2, prompt="Tiny says n + 3 is the same as 3n. Circle Yes or No.", svg=two_cubes(("n + 3", "x111"), ("3n", "xxx"), "n"),
@@ -217,7 +217,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Write each one as an expression.",
-             work=f'<p class="frame">5 more than y = {WBOX}</p><p class="frame">double y = {WBOX}</p>', a="y + 5 · 2y"),
+             work=f'<p class="frame">5 more than y = {WBOX}</p><p class="frame">double y = {WBOX}</p>', a="y + 5; 2y"),
         dict(wide=True, prompt="Simplify.", work=f'<p class="frame">3a + 2 + a + a = {WBOX}</p>', a="5a + 2"),
     ],
 )

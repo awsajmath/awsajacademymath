@@ -36,7 +36,7 @@ L = dict(
         stem="If ___ is ___, then one part is ___, so the whole is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Compare. Find the part. Then find the whole.", svg=FW(3, 1, "18", parts=["18", "", ""]),
+        dict(wide=True, prompt="Compare. Find the part. Then find the whole.", svg=col(fbar(3, "18", parts=["?", "", ""], shade=1, w=320, h=80, fs=44), FW(3, 1, "18"), gap=26),  # picture fixes (G5): a bar for each line
              work=fr(f"1/3 of 18 = {BOX}") + fr(f"1/3 of {BOX} = 18"), a="6 and 54",
              notes="SAY: “First line: the whole is 18. One part is 18 ÷ 3 = 6.” “The bar: the whole is ?. One part is 18.” “3 parts: 18 × 3 = 54.” ASK: “Which line has the whole missing?”"),
         dict(prompt="1/6 of a number is 30. Find the number.", svg=FW(6, 1, "30", w=480), work=fr(f"The whole is {BOX}"), a="30 × 6 = 180",
