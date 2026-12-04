@@ -3079,9 +3079,9 @@
    "steps": 4,
    "built": 4,
    "step_titles": [
-    "Properties of multiplication: commutative, identity and distributive",
     "Patterns on the multiplication table",
     "Find the rule in an input-output table",
+    "Properties of multiplication: commutative, identity and distributive",
     "Two-step word problems with the four operations"
    ],
    "ccss_grade": [
@@ -3713,9 +3713,9 @@
    "steps": 4,
    "built": 4,
    "step_titles": [
+    "Extend growing shape patterns",
     "Find emergent features (e.g., units digit cycle)",
     "Follow a given rule to extend a number pattern",
-    "Extend growing shape patterns",
     "Multi-step word problems: divide and interpret the remainder"
    ],
    "ccss_grade": [

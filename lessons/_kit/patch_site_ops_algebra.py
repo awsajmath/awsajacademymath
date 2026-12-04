@@ -5,12 +5,13 @@
 
 For Grades 2 to 5, the lessons in MOVE leave the Operations & Algebraic Thinking (OA) domain block and become a new
 last block, "Operations and Algebra" (a domain block, dom "OA", part 2), after the last CCSS domain and before the
-Enrichment weeks, in the order given (the old site's order; CCSS builds where they sit now). On every pacing:
+Enrichment weeks, in the order given: the old site's order, with the CCSS builds where the prerequisite chains put them (prereq.json). On every pacing:
   - the OA block keeps its other lessons, packed into its first weeks with the week sizes it had; it ends s weeks
     earlier (s = the moved Standard lessons / the OA block's Standard lessons per week, rounded);
   - every later domain moves up exactly s whole weeks, so the domain assessments stay in the same week on all three
     pacings (Standard, Priority, Essential finish each domain together);
-  - the moved lessons fill the freed weeks after the last domain assessment (the old last week stays the last week);
+  - the moved lessons fill the freed weeks after the last domain assessment (the old last week stays the last week),
+    each in the same week on every pacing (its place in MOVE);
   - MAP, Enrichment lessons (st.e) and week-level MAP flags stay in their own weeks; a lesson's first teaching copy is
     moved, its review copies (st.rv) stay.
 Only the first copy that is not a review moves; a title not on a pacing is skipped on that pacing.
@@ -33,13 +34,13 @@ NAME = 'Operations and Algebra'
 MOVE = {
     'G2': ['Solve one-step word problems using bar models',
            'Solve two-step word problems identifying both operations'],
-    'G3': ['Properties of multiplication: commutative, identity and distributive',
-           'Patterns on the multiplication table',
+    'G3': ['Patterns on the multiplication table',
            'Find the rule in an input-output table',
+           'Properties of multiplication: commutative, identity and distributive',
            'Two-step word problems with the four operations'],
-    'G4': ['Find emergent features (e.g., units digit cycle)',
+    'G4': ['Extend growing shape patterns',
+           'Find emergent features (e.g., units digit cycle)',
            'Follow a given rule to extend a number pattern',
-           'Extend growing shape patterns',
            'Multi-step word problems: divide and interpret the remainder'],
     'G5': ['Solve multi-step problems',
            'Order of operations',
@@ -142,9 +143,10 @@ def patch_grade(g, G, log):
         for x in seq:
             if x[2] == 'post' and id(x[1]) not in mids: new.append((x[0] - s, x[1]))
         span = list(range(Z - s, Z + 1))
-        per = -(-len(moved) // len(span)) if moved else 1
-        out_rec = []
-        for i, (n0, st) in enumerate(moved):
+        per = -(-len(keys) // len(span))         # the week comes from the lesson's place in MOVE, so it is the same
+        out_rec = []                             # on every pacing (a lesson missing from a pacing leaves a gap)
+        for n0, st in moved:
+            i = keys.index(norm(st['n']))
             wk = span[min(i // per, len(span) - 1)]
             new.append((wk, st)); out_rec.append({'n': st['n'], 'from': W(n0), 'to': W(wk)})
         # rebuild weeks A..Z: core items in teaching order, then the week's own fixed items (MAP, Enrichment lessons)

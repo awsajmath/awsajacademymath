@@ -53,3 +53,4 @@ export overwrites them. This session has no access to the Sheet.
 - Strand Map, Operations and Algebra G3: G3.OA.4
 - Strand Map, Operations and Algebra G4: G4.OA.3
 - Strand Map, Operations and Algebra G5: G5.OA.2, G5.OA.1, G5.OA.3
+- ccss_k5.json (repo only, not a Sheet tab): 3.OA.B.5, 3.OA.D.8, 3.OA.D.9, 4.OA.A.3, 4.OA.C.5, 5.OA.A.1, 5.OA.A.2, 5.OA.B.3 homed in Operations and Algebra; the rest of strand 3 renamed Multiplication and Division

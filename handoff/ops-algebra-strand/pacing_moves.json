@@ -67,17 +67,17 @@
      "standard": {
       "moved": [
        {
-        "n": "Properties of multiplication: commutative, identity and distributive",
-        "from": "W05",
-        "to": "W29"
-       },
-       {
         "n": "Patterns on the multiplication table",
         "from": "W05",
         "to": "W29"
        },
        {
         "n": "Find the rule in an input-output table",
+        "from": "W05",
+        "to": "W29"
+       },
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
         "from": "W05",
         "to": "W30"
        },
@@ -92,17 +92,17 @@
      "priority": {
       "moved": [
        {
-        "n": "Properties of multiplication: commutative, identity and distributive",
-        "from": "W06",
-        "to": "W29"
-       },
-       {
         "n": "Patterns on the multiplication table",
         "from": "W06",
         "to": "W29"
        },
        {
         "n": "Find the rule in an input-output table",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
         "from": "W06",
         "to": "W30"
        },
@@ -117,11 +117,6 @@
      "essential": {
       "moved": [
        {
-        "n": "Properties of multiplication: commutative, identity and distributive",
-        "from": "W06",
-        "to": "W29"
-       },
-       {
         "n": "Patterns on the multiplication table",
         "from": "W06",
         "to": "W29"
@@ -129,6 +124,11 @@
        {
         "n": "Find the rule in an input-output table",
         "from": "W07",
+        "to": "W29"
+       },
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W06",
         "to": "W30"
        },
        {
@@ -158,6 +158,11 @@
      "standard": {
       "moved": [
        {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W31"
+       },
+       {
         "n": "Find emergent features (e.g., units digit cycle)",
         "from": "W09",
         "to": "W31"
@@ -165,11 +170,6 @@
        {
         "n": "Follow a given rule to extend a number pattern",
         "from": "W09",
-        "to": "W31"
-       },
-       {
-        "n": "Extend growing shape patterns",
-        "from": "W10",
         "to": "W32"
        },
        {
@@ -183,6 +183,11 @@
      "priority": {
       "moved": [
        {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W31"
+       },
+       {
         "n": "Find emergent features (e.g., units digit cycle)",
         "from": "W09",
         "to": "W31"
@@ -190,11 +195,6 @@
        {
         "n": "Follow a given rule to extend a number pattern",
         "from": "W09",
-        "to": "W31"
-       },
-       {
-        "n": "Extend growing shape patterns",
-        "from": "W10",
         "to": "W32"
        },
        {
@@ -208,17 +208,17 @@
      "essential": {
       "moved": [
        {
+        "n": "Extend growing shape patterns",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
         "n": "Find emergent features (e.g., units digit cycle)",
         "from": "W09",
         "to": "W31"
        },
        {
         "n": "Follow a given rule to extend a number pattern",
-        "from": "W09",
-        "to": "W31"
-       },
-       {
-        "n": "Extend growing shape patterns",
         "from": "W09",
         "to": "W32"
        },
@@ -326,7 +326,7 @@
        {
         "n": "Form ordered pairs from corresponding terms",
         "from": "W13",
-        "to": "W29"
+        "to": "W30"
        },
        {
         "n": "Generate two sequences using two different rules",
@@ -459,17 +459,17 @@
      "standard": {
       "moved": [
        {
-        "n": "Properties of multiplication: commutative, identity and distributive",
-        "from": "W05",
-        "to": "W29"
-       },
-       {
         "n": "Patterns on the multiplication table",
         "from": "W05",
         "to": "W29"
        },
        {
         "n": "Find the rule in an input-output table",
+        "from": "W05",
+        "to": "W29"
+       },
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
         "from": "W05",
         "to": "W30"
        },
@@ -484,17 +484,17 @@
      "priority": {
       "moved": [
        {
-        "n": "Properties of multiplication: commutative, identity and distributive",
-        "from": "W06",
-        "to": "W29"
-       },
-       {
         "n": "Patterns on the multiplication table",
         "from": "W06",
         "to": "W29"
        },
        {
         "n": "Find the rule in an input-output table",
+        "from": "W06",
+        "to": "W29"
+       },
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
         "from": "W06",
         "to": "W30"
        },
@@ -509,11 +509,6 @@
      "essential": {
       "moved": [
        {
-        "n": "Properties of multiplication: commutative, identity and distributive",
-        "from": "W06",
-        "to": "W29"
-       },
-       {
         "n": "Patterns on the multiplication table",
         "from": "W06",
         "to": "W29"
@@ -521,6 +516,11 @@
        {
         "n": "Find the rule in an input-output table",
         "from": "W07",
+        "to": "W29"
+       },
+       {
+        "n": "Properties of multiplication: commutative, identity and distributive",
+        "from": "W06",
         "to": "W30"
        },
        {
@@ -550,6 +550,11 @@
      "standard": {
       "moved": [
        {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W31"
+       },
+       {
         "n": "Find emergent features (e.g., units digit cycle)",
         "from": "W09",
         "to": "W31"
@@ -557,11 +562,6 @@
        {
         "n": "Follow a given rule to extend a number pattern",
         "from": "W09",
-        "to": "W31"
-       },
-       {
-        "n": "Extend growing shape patterns",
-        "from": "W10",
         "to": "W32"
        },
        {
@@ -575,6 +575,11 @@
      "priority": {
       "moved": [
        {
+        "n": "Extend growing shape patterns",
+        "from": "W10",
+        "to": "W31"
+       },
+       {
         "n": "Find emergent features (e.g., units digit cycle)",
         "from": "W09",
         "to": "W31"
@@ -582,11 +587,6 @@
        {
         "n": "Follow a given rule to extend a number pattern",
         "from": "W09",
-        "to": "W31"
-       },
-       {
-        "n": "Extend growing shape patterns",
-        "from": "W10",
         "to": "W32"
        },
        {
@@ -600,17 +600,17 @@
      "essential": {
       "moved": [
        {
+        "n": "Extend growing shape patterns",
+        "from": "W09",
+        "to": "W31"
+       },
+       {
         "n": "Find emergent features (e.g., units digit cycle)",
         "from": "W09",
         "to": "W31"
        },
        {
         "n": "Follow a given rule to extend a number pattern",
-        "from": "W09",
-        "to": "W31"
-       },
-       {
-        "n": "Extend growing shape patterns",
         "from": "W09",
         "to": "W32"
        },
@@ -718,7 +718,7 @@
        {
         "n": "Form ordered pairs from corresponding terms",
         "from": "W13",
-        "to": "W29"
+        "to": "W30"
        },
        {
         "n": "Generate two sequences using two different rules",

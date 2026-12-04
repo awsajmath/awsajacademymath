@@ -45,6 +45,30 @@ def block_weeks():
     return out, ratio
 
 
+CK = os.path.join(ROOT, 'lessons', '_kit', 'strands', 'ccss_k5.json')
+OA_HOME = ['3.OA.B.5', '3.OA.D.8', '3.OA.D.9', '4.OA.A.3', '4.OA.C.5', '5.OA.A.1', '5.OA.A.2', '5.OA.B.3']
+
+
+def ccss_homes(log):
+    """ccss_k5.json (each standard's home strand; not a Sheet tab): strand 3 renamed, the operations and algebra
+    standards (and their sub-standards) homed in the 8th strand."""
+    C = json.load(open(CK, encoding='utf-8'))
+    if any(r.get('strand') == OA[0] for r in C['standards']):
+        print('ccss_k5.json: already done'); return
+    for r in C['standards']:
+        base = '.'.join(r['code'].split('.')[:4])
+        if base in OA_HOME:
+            r['strand'] = OA[0]
+            if r.get('note', '').startswith(OLD[0]) or OLD[0] in r.get('note', ''): r['note'] = r['note'].replace(OLD[0], OA[0])
+        elif r.get('strand') == OLD[0]:
+            r['strand'] = MD
+            if OLD[0] in r.get('note', ''): r['note'] = r['note'].replace(OLD[0], MD)
+    C['about'] = C['about'].replace('the 7-strand home', 'the 8-strand home').replace(
+        "(Tim's strands, HANDOFF_STREAMS section 2)", "(Tim's strands, HANDOFF_STREAMS section 2; Operations and Algebra added 4 Dec)")
+    json.dump(C, open(CK, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    log.append(f'ccss_k5.json (repo only, not a Sheet tab): {", ".join(OA_HOME)} homed in {OA[0]}; the rest of strand 3 renamed {MD}')
+
+
 def main():
     U = json.load(open(UJ, encoding='utf-8'))
     S = json.load(open(SM, encoding='utf-8'))
@@ -105,6 +129,13 @@ def main():
             S['cells'].append({'strand': OA[0], 'grade': g, 'units': us, 'note': '' if us else NO_UNIT, 'status': 'To build'})
             log.append(f'Strand Map, {OA[0]} {g}: ' + (', '.join(us) if us else 'no unit (' + NO_UNIT + ')'))
         json.dump(S, open(SM, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    clog = []
+    ccss_homes(clog)
+    if clog:
+        print('\n'.join(clog))
+        p = os.path.join(HERE, 'SHEET_CHANGES.md')
+        if os.path.exists(p) and clog[0] not in open(p, encoding='utf-8').read():
+            open(p, 'a', encoding='utf-8').write(f'- {clog[0]}\n')
     if log:
         md = ['# Record template Sheet: changes for the 8th strand', '',
               'Made in the repo copies (`lessons/_kit/strands/units.json`, `strand_map.json`) by `sheet_mirror.py`.',
