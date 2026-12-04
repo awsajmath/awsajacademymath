@@ -5,27 +5,27 @@ Branch `picture-audit-g4`. Report: `handoff/picture-audit/G4.md`. Report only: n
 ## Done
 
 - Assessments and keys: all done (earlier pass).
-- Lessons: 108 of 150 checked. Pass 2 (this agent) checked 30 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
+- Lessons: 114 of 150 checked. Pass 2 (this agent) checked 36 lessons; the rest were covered by the earlier slices (listed in the report under "Lessons checked").
 
 ## Left
 
-- 42 lessons: g4-estimate-angles, g4-estimate-area, g4-estimate-capacity, g4-estimate-volume, g4-extend-growing-shape-patterns, g4-factors, g4-find-emergent-features-e-g-units-digit-cycle, g4-inverse-operations-addition-and-subtraction, g4-kilograms-and-kilometres, g4-lengths-and-angles-in-shapes, g4-line-plots-with-fractions, g4-millimetres-and-millilitres, g4-multi-step-addition-and-subtraction-problems, g4-multi-step-word-problems-divide-and-interpret-the-remainder, g4-multiples, g4-multiples-of-10-100-and-1000, g4-multiplicative-comparison-times-as-many, g4-multiply-a-3-digit-number-by-a-2-digit-number, g4-multiply-a-4-digit-number-by-a-2-digit-number, g4-multiply-a-mixed-number-by-an-integer, g4-perimeter-of-rectilinear-shapes, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value, g4-points-lines-line-segments-and-rays, g4-powers-of-10, g4-prime-numbers, g4-problem-solving-with-coordinates, g4-read-and-interpret-line-graphs, g4-read-and-interpret-tables, g4-read-and-interpret-timetables, g4-read-and-plot-coordinates, g4-read-and-write-numbers-to-1000000, g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
+- 36 lessons: g4-find-emergent-features-e-g-units-digit-cycle, g4-inverse-operations-addition-and-subtraction, g4-kilograms-and-kilometres, g4-lengths-and-angles-in-shapes, g4-line-plots-with-fractions, g4-millimetres-and-millilitres, g4-multi-step-addition-and-subtraction-problems, g4-multi-step-word-problems-divide-and-interpret-the-remainder, g4-multiples, g4-multiples-of-10-100-and-1000, g4-multiplicative-comparison-times-as-many, g4-multiply-a-3-digit-number-by-a-2-digit-number, g4-multiply-a-4-digit-number-by-a-2-digit-number, g4-multiply-a-mixed-number-by-an-integer, g4-perimeter-of-rectilinear-shapes, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value, g4-points-lines-line-segments-and-rays, g4-powers-of-10, g4-prime-numbers, g4-problem-solving-with-coordinates, g4-read-and-interpret-line-graphs, g4-read-and-interpret-tables, g4-read-and-interpret-timetables, g4-read-and-plot-coordinates, g4-read-and-write-numbers-to-1000000, g4-recognise-equivalent-fractions, g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-subtract-from-a-mixed-number, g4-translation, g4-translation-with-coordinates, g4-two-way-tables, g4-understand-and-use-degrees, g4-understand-negative-numbers, g4-understand-percentages, g4-use-fractions-as-operators, g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## Counts
 
-- Whole grade: 333 rows: wrong 11, misleading 100, cosmetic 222.
-- Pass 2 rows: 52 of these rows: wrong 3, misleading 13, cosmetic 36.
+- Whole grade: 340 rows: wrong 11, misleading 101, cosmetic 228.
+- Pass 2 rows: 59 of these rows: wrong 3, misleading 14, cosmetic 42.
 
 | Fault type | Rows |
 |---|---|
-| answer box too small, missing or not matching the answer | 98 |
+| answer box too small, missing or not matching the answer | 102 |
 | cut off or overlapping | 75 |
-| picture looks unfinished or too small | 54 |
-| other | 50 |
+| picture looks unfinished or too small | 55 |
+| other | 52 |
 | picture not matching the words | 44 |
 | details that do not match (labels, arrowheads, scale) | 7 |
 | wrong or unclear count | 5 |
-| **Total** | 333 |
+| **Total** | 340 |
 
 ## Screenshots and examples
 
