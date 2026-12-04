@@ -40,6 +40,7 @@ Pilot done: 5 lessons, 91 slides, checker 0 failures (`--grade pk`).
 - Words: SAY at most 10 words, ASK at most 8; "in all", never "altogether".
 - Left: 105 PK4 lessons (after Tim checks the pilot).
 - PK4 part A: 11 of 52 done
+- PK4 part B: 13 of 53 done
 
 ## G3 (pilot)
 Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
