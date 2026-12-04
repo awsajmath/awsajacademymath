@@ -1,6 +1,6 @@
 {
  "format": "awsaj-paper/1",
- "about": "Sample for the paper player: grids, graphs and charts laid out question-left (Tim, 4 Dec, \"Small grids, graphs and charts on cards\"). Q2 is the G5 Equivalent fractions and simplifying warm-up 2 question; Q3 a bar graph from the warmups-all builder.",
+ "about": "Sample for the paper player: grids, graphs and charts laid out question-left (Tim, 4 Dec, \"Small grids, graphs and charts on cards\"). Q2 is the G5 Equivalent fractions and simplifying warm-up 2 question; Q3 a tally chart from the warmups-all builder; Q4 the same warm-up's long addition, shown as a column problem.",
  "paper": {
   "kind": "warm-up",
   "title": "Warm-up",
@@ -97,6 +97,39 @@
       {
        "text": "4 more.",
        "change": "4"
+      }
+     ]
+    },
+    {
+     "id": "sample-coord-4",
+     "n": 4,
+     "prompt": "4,527 + 1,386 =",
+     "kind": "number",
+     "boxes": 4,
+     "answer": "5913",
+     "paper_answer": "5,913",
+     "answer_full": "7 + 6 = 13: write 3, carry 1 · 2 + 8 + 1 = 11: write 1, carry 1 · 5 + 3 + 1 = 9 · 4 + 1 = 5 · 5,913",
+     "read_aloud": "Say: \"4,527 add 1,386.\" Point to each column.",
+     "steps": [
+      {
+       "do": "Ones: 7 + 6 = 13",
+       "change": "3, carry 1"
+      },
+      {
+       "do": "Tens: 2 + 8 + 1 = 11",
+       "change": "1, carry 1"
+      },
+      {
+       "do": "Hundreds: 5 + 3 + 1",
+       "change": "9"
+      },
+      {
+       "do": "Thousands: 4 + 1",
+       "change": "5"
+      },
+      {
+       "do": "The answer",
+       "change": "5,913"
       }
      ]
     }
