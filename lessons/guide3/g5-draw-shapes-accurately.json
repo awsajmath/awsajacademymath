@@ -1,0 +1,203 @@
+{
+ "slug": "g5-draw-shapes-accurately",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we draw shapes accurately with a ruler and a protractor.",
+   "ask": "What do we draw first?",
+   "look_for": {
+    "right": "The base, with a ruler.",
+    "mistake": "Drawing an angle before the base."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2/5 of 30?",
+   "look_for": {
+    "right": "1: 54 · 2: 26 · 3: 6,500 · 4: 12",
+    "mistake": "Writing 6, only 1 fifth."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the perimeter of an 8 cm by 5 cm rectangle?",
+   "look_for": {
+    "right": "1: 54 · 2: 26 · 3: 6,500 · 4: 12",
+    "mistake": "Writing 40, the area."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How long is the pencil?",
+   "look_for": {
+    "right": "A: 7 · B: 50 · C: 70",
+    "mistake": "Starting the count at 1, not 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What does the protractor read?",
+   "look_for": {
+    "right": "A: 7 · B: 50 · C: 70",
+    "mistake": "Reading the outer scale: 130°."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Draw the base, then the angles, then join and check.",
+   "ask": "Where does the protractor center go?",
+   "look_for": {
+    "right": "On the end of the base line.",
+    "mistake": "Lining up the edge of the protractor, not the center."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the squares for each side.",
+   "ask": "How many squares long is the rectangle?",
+   "look_for": {
+    "right": "A 6 by 4 rectangle on the squares; all corners are right angles.",
+    "mistake": "Counting the dots instead of the squares."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Draw the 8 cm base first.",
+   "ask": "Which angle goes at each end?",
+   "look_for": {
+    "right": "Base 8 cm; 30° at one end, 80° at the other.",
+    "mistake": "Reading the wrong scale and drawing 150°."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The angles add to 180°.",
+   "ask": "What is 180 − 30 − 80?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Writing 90°."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The right angle is between the 2 short sides.",
+   "ask": "How long are the 2 short sides?",
+   "look_for": {
+    "right": "A right triangle with sides 5 and 3 squares at the right angle.",
+    "mistake": "Putting the right angle at the wrong corner."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Start with what you know: the base.",
+   "ask": "What do you draw first?",
+   "look_for": {
+    "right": "b) the 6 cm base",
+    "mistake": "Choosing the 50° angle."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Draw the base, then 50° and 60°.",
+   "ask": "What is the 3rd angle?",
+   "look_for": {
+    "right": "70",
+    "mistake": "Writing 80°."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The angles in a triangle add to 180°.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
+    "mistake": "Agreeing that 100° and 90° can fit."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is the top angle when both base angles are 65°?",
+   "look_for": {
+    "right": "1: A 5 by 5 square on the squares. · 2: 80 · 3: 50 (180 − 65 − 65)",
+    "mistake": "Writing 115° by taking one 65 away."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 180 − 40 − 60?",
+   "look_for": {
+    "right": "1: A 5 by 5 square on the squares. · 2: 80 · 3: 50 (180 − 65 − 65)",
+    "mistake": "Writing 100."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which tool draws a 45° angle?",
+   "look_for": {
+    "right": "1: 65 · 2: b) a protractor",
+    "mistake": "Choosing a ruler."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The angles add to 180°.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The right angle is between the short sides.",
+   "ask": "How long are the short sides?",
+   "look_for": {
+    "right": "A right triangle with sides 4 and 6 squares.",
+    "mistake": "Drawing sides of 4 and 6 not at a right angle."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use a ruler for the line and a protractor for the angle.",
+   "ask": "Where does 0 go?",
+   "look_for": {
+    "right": "A 7 cm line with a 70° angle at one end.",
+    "mistake": "Reading the wrong scale and drawing 110°."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Two angles must add to less than 180°.",
+   "ask": "Which triangle can you draw?",
+   "look_for": {
+    "right": "b) 60° and 60°",
+    "mistake": "Choosing c) 120° and 70°."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Area 12 and perimeter 14.",
+   "ask": "Which rectangle works?",
+   "look_for": {
+    "right": "A 4 by 3 rectangle: 4 × 3 = 12 squares, 4 + 3 + 4 + 3 = 14.",
+    "mistake": "Drawing 6 by 2, which has perimeter 16."
+   }
+  },
+  {
+   "n": 22,
+   "say": "180 − 30 − 80 = 70.",
+   "ask": "Why is Mo's drawing wrong?",
+   "look_for": {
+    "right": "70; 70",
+    "mistake": "Thinking 80° is fine because it looks close."
+   }
+  }
+ ]
+}
