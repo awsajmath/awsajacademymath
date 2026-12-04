@@ -88,7 +88,7 @@
    "ask": "How can you write 5/6 as a sum?",
    "look_for": {
     "right": "For example 5/6 = 2/6 + 3/6 (or 1/6 + 4/6)",
-    "mistake": "Writes parts that make 6/6, not 5/6."
+    "mistake": "Writes 2/6 + 4/6: the parts make 6/6, not 5/6."
    }
   },
   {
@@ -106,12 +106,12 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "7/10 = 3/10 + 2/10 + 2/10",
-    "mistake": "Writes 2/5: changes the denominator."
+    "mistake": "Writes 5/10: reads where the orange hop lands, not how long it is."
    }
   },
   {
    "n": 13,
-   "say": "4 quarters make 1 whole.",
+   "say": "Count the parts in the whole bar first.",
    "ask": "What is 1 1/4 as a sum?",
    "look_for": {
     "right": "1 1/4 = 4/4 + 1/4",
@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 2 3/5 = 5/5 + 5/5 + 3/5",
-    "mistake": "Changes the denominator when splitting the fraction."
+    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 5/8 = 2/8 + 3/8 · 2: 6/7 = 1/7 + 2/7 + 3/7 · 3: 4/5 = 1/5 + 1/5 + 1/5 + 1/5 · 4: 2 3/5 = 5/5 + 5/5 + 3/5",
-    "mistake": "Changes the denominator when splitting the fraction."
+    "mistake": "Writes 4/5 = 2/5 + 2/5 for problem 3: uses parts that are not unit fractions."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 6/10 as a sum?",
    "look_for": {
     "right": "6/10 = 4/10 + 2/10",
-    "mistake": "Counts the lines and gets the parts wrong."
+    "mistake": "Writes 5/10 + 3/10: counts the tick marks, not the jumps."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What are two ways to write 5/7?",
    "look_for": {
     "right": "For example 5/7 = 1/7 + 4/7 and 5/7 = 2/7 + 3/7",
-    "mistake": "Writes parts that add to 6/7."
+    "mistake": "Writes 2/7 + 4/7: the parts add to 6/7, not 5/7."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What are the missing numerators?",
    "look_for": {
     "right": "2 (2/9) and 5 (5/12)",
-    "mistake": "Changes the denominator instead of the numerator."
+    "mistake": "Writes 13 for 9/12 = ?/12 + 4/12: adds 9 + 4 instead of taking away."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "5 fifths make 1 whole.",
+   "say": "Count the parts in the whole bar first.",
    "ask": "What is 1 2/5 as a sum?",
    "look_for": {
     "right": "1 2/5 = 5/5 + 2/5",

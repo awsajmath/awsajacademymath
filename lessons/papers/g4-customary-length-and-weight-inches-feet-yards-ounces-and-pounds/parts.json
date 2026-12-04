@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/exit.json"
+   }
+  }
+ ]
+}

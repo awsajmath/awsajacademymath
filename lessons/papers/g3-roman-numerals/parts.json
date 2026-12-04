@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-roman-numerals",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-roman-numerals/warmup-core.json",
+    "support": "lessons/papers/g3-roman-numerals/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-roman-numerals/homework-core.json",
+    "support": "lessons/papers/g3-roman-numerals/homework-support.json"
+   }
+  }
+ ]
+}

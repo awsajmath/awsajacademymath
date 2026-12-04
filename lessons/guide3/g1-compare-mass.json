@@ -13,12 +13,15 @@
   {"n": 11, "say": "Touch each cube as you count.", "ask": "How many cubes balance the cup?", "look_for": {"right": "4", "mistake": "Misses a cube and writes 3."}},
   {"n": 12, "say": "Look at which side is down.", "ask": "Which side is down, the can or the cubes?", "look_for": {"right": "False (the cubes go down)", "mistake": "Says True because a can looks heavy."}},
   {"n": 13, "say": "Fewer cubes means lighter.", "ask": "Which balances fewer cubes?", "look_for": {"right": "apple", "mistake": "Circles the ball because it is smaller."}},
-  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which is heavier, the bag or the book?", "look_for": {"right": "1: melon · 2: pencil · 3: the same mass · 4: the bag; 3 more cubes (7 − 4 = 3)", "mistake": "For the level scale, says the cup is heavier."}},
-  {"n": 15, "say": "Mark your own work with a colored pen.", "ask": "What is 7 − 4?", "look_for": {"right": "1: melon · 2: pencil · 3: the same mass · 4: the bag; 3 more cubes (7 − 4 = 3)", "mistake": "Writes 11 more cubes, adding 7 and 4."}},
-  {"n": 16, "say": "Show me what you learned today on your own.", "ask": "Which side is down?", "look_for": {"right": "ball: its side is down", "mistake": "Circles the apple because its side is up."}},
-  {"n": 17, "say": "Touch each cube as you count.", "ask": "How many cubes balance the car?", "look_for": {"right": "6", "mistake": "Counts a cube twice and writes 7."}},
-  {"n": 18, "say": "Fewer cubes is lighter.", "ask": "Which balances fewer cubes?", "look_for": {"right": "cup", "mistake": "Circles the bag because it has 6, a bigger number."}},
-  {"n": 19, "say": "More than 1 answer can be right.", "ask": "Which side is down?", "look_for": {"right": "The bottle is heavier. The pencil is lighter.", "mistake": "Circles only one true sentence."}},
-  {"n": 20, "say": "Look at which side is down.", "ask": "Which side is down?", "look_for": {"right": "No: the book side is down, so the book is heavier", "mistake": "Agrees with Tiny that the side that is up is heavier."}},
-  {"n": 21, "say": "More cubes means heavier.", "ask": "Which balances more cubes?", "look_for": {"right": "melon (5 cubes is more than 3)", "mistake": "Circles the apple: thinks fewer cubes means heavier."}}
+  {"n": 14, "say": "Start at 1 star and go as far as you can.", "ask": "Which is heavier, the melon or the spoon?", "look_for": {"right": "melon", "mistake": "Circles the spoon, mixing up heavier and lighter."}},
+  {"n": 15, "say": "A level scale means the same mass.", "ask": "Is one side of the scale down?", "look_for": {"right": "the same mass", "mistake": "Circles heavier for the cup, not seeing the scale is level."}},
+  {"n": 16, "say": "More cubes means heavier, then subtract to find how many more.", "ask": "How many more cubes is the bag?", "look_for": {"right": "the bag; 3 more cubes (7 − 4 = 3)", "mistake": "Writes 11 more cubes, adding 7 and 4."}},
+  {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 7 − 4?", "look_for": {"right": "1: melon · 2: the same mass · 3: the bag; 3 more cubes (7 − 4 = 3)", "mistake": "Writes 11 more cubes, adding 7 and 4."}},
+  {"n": 18, "say": "Show me what you learned today on your own.", "ask": "Which side is down?", "look_for": {"right": "ball: its side is down", "mistake": "Circles the apple because its side is up."}},
+  {"n": 19, "say": "Lighter means easier to lift.", "ask": "Which is lighter, the book or the pencil?", "look_for": {"right": "pencil", "mistake": "Circles the book, mixing up lighter and heavier."}},
+  {"n": 20, "say": "Touch each cube as you count.", "ask": "How many cubes balance the car?", "look_for": {"right": "6", "mistake": "Counts a cube twice and writes 7."}},
+  {"n": 21, "say": "Fewer cubes is lighter.", "ask": "Which balances fewer cubes?", "look_for": {"right": "cup", "mistake": "Circles the bag because it has 6, a bigger number."}},
+  {"n": 22, "say": "More than 1 answer can be right.", "ask": "Which side is down?", "look_for": {"right": "The bottle is heavier. The pencil is lighter.", "mistake": "Circles only one true sentence."}},
+  {"n": 23, "say": "Look at which side is down.", "ask": "Which side is down?", "look_for": {"right": "No: the book side is down, so the book is heavier", "mistake": "Agrees with Tiny that the side that is up is heavier."}},
+  {"n": 24, "say": "More cubes means heavier.", "ask": "Which balances more cubes?", "look_for": {"right": "melon (5 cubes is more than 3)", "mistake": "Circles the apple: thinks fewer cubes means heavier."}}
  ]}

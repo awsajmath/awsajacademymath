@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-make-a-whole-with-hundredths",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-make-a-whole-with-hundredths/warmup-core.json",
+    "support": "lessons/papers/g3-make-a-whole-with-hundredths/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g3-make-a-whole-with-hundredths/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-make-a-whole-with-hundredths/homework-core.json",
+    "support": "lessons/papers/g3-make-a-whole-with-hundredths/homework-support.json"
+   }
+  }
+ ]
+}

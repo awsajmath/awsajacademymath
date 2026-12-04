@@ -34,7 +34,7 @@
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "5: 20 cm · 6: 8 · 7: 28",
-    "mistake": "Writes 10 in box A: adds only 2 sides."
+    "mistake": "Writes 10 in box 5: adds only 2 sides."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the perimeter of the 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "5: 20 cm · 6: 8 · 7: 28",
-    "mistake": "Writes 10 in box A: adds only 2 sides."
+    "mistake": "Writes 10 in box 5: adds only 2 sides."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What are a, b and the perimeter?",
    "look_for": {
     "right": "a = 4 cm; b = 3 cm; 30 cm",
-    "mistake": "Uses the wrong long side to find a."
+    "mistake": "Writes a = 6 − 5 = 1: uses the 6 cm side, not the 9 cm side."
    }
   },
   {

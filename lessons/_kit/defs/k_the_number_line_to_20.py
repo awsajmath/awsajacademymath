@@ -71,7 +71,7 @@ L = dict(
                    "SAY: 'The first number is 8. The last number is 16.' This line does not start at 0 or 10."),
     ],
     wedo=[
-        dict(prompt="Write the missing numbers.", svg=nl(10, 20, 10, labels=[10, 11, 15, 19, 20], boxes=(13, 17), W=W, fs=28),
+        dict(prompt="Write the missing numbers.", svg=nl(10, 20, 10, labels=[10, 11, 12, 14, 15, 16, 18, 19, 20], boxes=(13, 17), W=W, fs=28),
              a="13, 17",
              notes="Partners: A puts a finger on 11 and counts on mark by mark; B writes 13. Then from 15: 16, 17. "
                    "ASK: 'How did you work it out?' ('I counted on from 11.')"),

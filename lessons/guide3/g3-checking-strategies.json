@@ -18,7 +18,7 @@
   {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 2,317 + 1,195?", "look_for": {"right": "1: 4,647 − 1,432 = 3,215 · 2: 3,512, not 3,412. No.", "mistake": "Writes 3,215 − 1,432 for box 1: part minus part."}},
   {"n": 17, "say": "Check 567 − 152 = 415 by adding the 2 parts.", "ask": "What is 415 + 152?", "look_for": {"right": "567. Correct.", "mistake": "Subtracts again instead of adding back."}},
   {"n": 18, "say": "Find the subtraction that starts from the whole.", "ask": "Which number is the whole?", "look_for": {"right": "a) 5,006 − 3,432", "mistake": "Circles b: part minus part."}},
-  {"n": 19, "say": "Check each one with the inverse or by adding again.", "ask": "What is 1,860 + 623?", "look_for": {"right": "True. True. False (2,483).", "mistake": "Circles True for 2,493: adds the tens wrong."}},
+  {"n": 19, "say": "Work out each one, then circle True or False.", "ask": "What is 1,860 + 623?", "look_for": {"right": "True. True. False (2,483).", "mistake": "Circles True for 2,493: adds the tens wrong."}},
   {"n": 20, "say": "Subtract, then add back to check.", "ask": "What is 4,014 + 1,189?", "look_for": {"right": "4,014. 4,014 + 1,189 = 5,203.", "mistake": "Writes 4,186: takes the smaller digit from the bigger."}},
   {"n": 21, "say": "Subtract 729 from 6,004, then add back.", "ask": "How do we take 9 from 4 ones?", "look_for": {"right": "5,275. 5,275 + 729 = 6,004.", "mistake": "Writes 6,725: takes the smaller digit from the bigger."}},
   {"n": 22, "say": "Let's write the fact family for 4,563.", "ask": "Which number starts each subtraction?", "look_for": {"right": "2,160 + 2,403 = 4,563. 4,563 − 2,403 = 2,160.", "mistake": "Writes 2,403 − 2,160: starts from a part."}},

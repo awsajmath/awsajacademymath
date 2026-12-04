@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-the-3-6-and-9-times-tables",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-the-3-6-and-9-times-tables/warmup-core.json",
+    "support": "lessons/papers/g3-the-3-6-and-9-times-tables/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-the-3-6-and-9-times-tables/homework-core.json",
+    "support": "lessons/papers/g3-the-3-6-and-9-times-tables/homework-support.json"
+   }
+  }
+ ]
+}

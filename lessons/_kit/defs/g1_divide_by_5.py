@@ -9,6 +9,7 @@ from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, 
 from defs._g2_mult import groups
 from defs._yb26 import arr, hands, nline, coins_row
 from defs.g1_recognise_equal_groups import grp
+from defs._yb02 import share_start
 from defs._k_w09 import trk
 
 EG = lambda g, e: {"k": "equalgroups", "groups": g, "each": e, "total": g * e}
@@ -46,7 +47,7 @@ L = dict(
     ido=[
         dict(prompt="Make groups of 5. Find the groups.", svg=G5(3), work=big("15 ÷ 5 = {B}"), a="3",
              notes="Groups OF 5: count the groups. 1, 2, 3 groups. 3 × 5 = 15, so 15 ÷ 5 = 3."),
-        dict(prompt="Share 10 into 5 equal groups. Find how many in each.", svg=nc(grp([2, 2, 2, 2, 2])), work=big("10 ÷ 5 = {B}"), a="2",
+        dict(prompt="Share 10 into 5 equal groups. Find how many in each.", svg=nc(share_start(10, 5, r=14, per_row=5)), work=big("10 ÷ 5 = {B}"), a="2",
              notes="INTO 5 groups: deal 1 to each plate, then again. 2 on each plate. 10 ÷ 5 = 2."),
         dict(wide=True, prompt="Count in 5s from 0 to 30. Count the jumps.", svg=nline(5, 6, unit=70, fs=24), work=big("30 ÷ 5 = {B}"), a="6",
              notes="Jump 5 each time: 5, 10, 15, 20, 25, 30. 6 jumps of 5 make 30. 30 ÷ 5 = 6."),

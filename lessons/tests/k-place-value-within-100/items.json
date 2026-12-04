@@ -102,7 +102,7 @@
       "level": "WARN",
       "where": "K.NBT.2 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Partition_into_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -114,7 +114,7 @@
       "level": "WARN",
       "where": "K.NBT.2 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Partition_into_tens_and_ones as the lesson has it"
      }
     ]
    },
@@ -132,8 +132,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Fill in the numbers.",
-       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -145,8 +147,8 @@
        "paper_answer": "18 and 19",
        "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
@@ -169,6 +171,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "What is 1 less than 20? Use the track.",
        "form_prompt": "What is 1 less than 20? Use the track. 1 less: ___",
        "form": "as on paper",
@@ -210,6 +214,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -254,6 +260,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "6 full ten frames. How many tens? What number?",
        "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -294,6 +302,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "What number is at the arrow?",
        "form_prompt": "What number is at the arrow? The arrow is at ___ .",
        "form": "as on paper",
@@ -334,6 +344,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
        "prompt": "How many tens? How many ones?",
        "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -359,7 +371,7 @@
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W20",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TO"
        },
        "how": "as in the lesson, no number to change",
@@ -380,8 +392,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "13 children sit down. 1 more child sits down. How many now?",
-       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -392,8 +406,8 @@
        "paper_answer": "1 more than 13 is 14",
        "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
@@ -416,6 +430,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "What is 1 less than 30? Use the track.",
        "form_prompt": "What is 1 less than 30? Use the track. 1 less: ___",
        "form": "as on paper",
@@ -457,6 +473,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -501,6 +519,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "5 full ten frames. How many tens? What number?",
        "form_prompt": "5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -541,6 +561,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "What number is at the arrow?",
        "form_prompt": "What number is at the arrow? The arrow is at ___ .",
        "form": "as on paper",
@@ -581,6 +603,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
        "prompt": "Circle the parts of 36.",
        "form_prompt": "Circle the parts of 36.",
        "form": "as on paper",
@@ -611,7 +635,7 @@
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W20",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -699,7 +723,7 @@
       "level": "WARN",
       "where": "K.NBT.2 Priority pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Partition_into_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -711,7 +735,7 @@
       "level": "WARN",
       "where": "K.NBT.2 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Partition_into_tens_and_ones as the lesson has it"
      }
     ]
    },
@@ -729,8 +753,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Fill in the numbers.",
-       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -742,8 +768,8 @@
        "paper_answer": "18 and 19",
        "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
@@ -766,6 +792,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "What is 1 less than 20? Use the track.",
        "form_prompt": "What is 1 less than 20? Use the track. 1 less: ___",
        "form": "as on paper",
@@ -807,6 +835,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -851,6 +881,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "6 full ten frames. How many tens? What number?",
        "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -891,6 +923,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "What number is at the arrow?",
        "form_prompt": "What number is at the arrow? The arrow is at ___ .",
        "form": "as on paper",
@@ -931,6 +965,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
        "prompt": "How many tens? How many ones?",
        "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -956,7 +992,7 @@
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W21",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TO"
        },
        "how": "as in the lesson, no number to change",
@@ -977,8 +1013,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "13 children sit down. 1 more child sits down. How many now?",
-       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -989,8 +1027,8 @@
        "paper_answer": "1 more than 13 is 14",
        "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
@@ -1013,6 +1051,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "What is 1 less than 30? Use the track.",
        "form_prompt": "What is 1 less than 30? Use the track. 1 less: ___",
        "form": "as on paper",
@@ -1054,6 +1094,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1098,6 +1140,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "5 full ten frames. How many tens? What number?",
        "form_prompt": "5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1138,6 +1182,8 @@
        "ccss": [
         "K.CC.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.2",
        "prompt": "What number is at the arrow?",
        "form_prompt": "What number is at the arrow? The arrow is at ___ .",
        "form": "as on paper",
@@ -1178,6 +1224,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
        "prompt": "Circle the parts of 36.",
        "form_prompt": "Circle the parts of 36.",
        "form": "as on paper",
@@ -1208,7 +1256,7 @@
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W21",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -1286,7 +1334,7 @@
       "level": "WARN",
       "where": "K.NBT.2 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Partition_into_tens_and_ones as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1298,7 +1346,7 @@
       "level": "WARN",
       "where": "K.NBT.2 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Partition_into_tens_and_ones as the lesson has it"
+      "msg": "no number to change: You Do 6 of K_Partition_into_tens_and_ones as the lesson has it"
      }
     ]
    },
@@ -1316,8 +1364,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Fill in the numbers.",
-       "form_prompt": "Fill in the numbers. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Use the track. Fill in the boxes.",
+       "form_prompt": "Use the track. Fill in the boxes. 1 more than 17 is (a) ___ . 1 less than 20 is (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -1329,8 +1379,8 @@
        "paper_answer": "18 and 19",
        "answer_full": "18 and 19",
        "points": 1,
-       "help": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Fill in the numbers.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Use the track. Fill in the boxes.\" Point to the picture. Read the answer line: \"1 more than 17 is blank . 1 less than 20 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 17 is ___ . 1 less than 20 is ___ .",
        "scoring": "auto",
@@ -1353,6 +1403,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "What is 1 less than 20? Use the track.",
        "form_prompt": "What is 1 less than 20? Use the track. 1 less: ___",
        "form": "as on paper",
@@ -1394,6 +1446,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1438,6 +1492,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "6 full ten frames. How many tens? What number?",
        "form_prompt": "6 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1478,6 +1534,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
        "prompt": "How many tens? How many ones?",
        "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1503,7 +1561,7 @@
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W21",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "TO"
        },
        "how": "as in the lesson, no number to change",
@@ -1524,8 +1582,10 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "13 children sit down. 1 more child sits down. How many now?",
-       "form_prompt": "13 children sit down. 1 more child sits down. How many now? 1 more than 13 is ___ .",
+       "review": false,
+       "ccss_label": "K.CC.B.4",
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1536,8 +1596,8 @@
        "paper_answer": "1 more than 13 is 14",
        "answer_full": "1 more than 13 is 14.",
        "points": 1,
-       "help": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Read the answer line: \"1 more than 13 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "1 more than 13 is ___ .",
        "scoring": "auto",
@@ -1560,6 +1620,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.CC.B.4",
        "prompt": "What is 1 less than 30? Use the track.",
        "form_prompt": "What is 1 less than 30? Use the track. 1 less: ___",
        "form": "as on paper",
@@ -1601,6 +1663,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "Complete the number track.",
        "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1645,6 +1709,8 @@
        "ccss": [
         "K.CC.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
        "prompt": "5 full ten frames. How many tens? What number?",
        "form_prompt": "5 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1685,6 +1751,8 @@
        "ccss": [
         "K.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
        "prompt": "Circle the parts of 36.",
        "form_prompt": "Circle the parts of 36.",
        "form": "as on paper",
@@ -1715,7 +1783,7 @@
         "title": "Partition into tens and ones",
         "url": "/lessons/k-partition-into-tens-and-ones/",
         "week": "W21",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

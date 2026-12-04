@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-hours-minutes-and-seconds",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-hours-minutes-and-seconds/warmup-core.json",
+    "support": "lessons/papers/g3-hours-minutes-and-seconds/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g3-hours-minutes-and-seconds/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-hours-minutes-and-seconds/homework-core.json",
+    "support": "lessons/papers/g3-hours-minutes-and-seconds/homework-support.json"
+   }
+  }
+ ]
+}

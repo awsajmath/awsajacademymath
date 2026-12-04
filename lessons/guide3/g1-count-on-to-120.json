@@ -14,11 +14,11 @@
   {"n": 12, "say": "Think about what comes after 100.", "ask": "What comes after 100?", "look_for": {"right": "101, 102, 104", "mistake": "Writes 1001 after 100."}},
   {"n": 13, "say": "Read each number out loud, then find one hundred seven.", "ask": "How do we write one hundred seven?", "look_for": {"right": "107", "mistake": "Circles 1007, writing 100 and 7 side by side."}},
   {"n": 14, "say": "Start at 89, but do not count 89.", "ask": "Where do we land after 7 jumps from 89?", "look_for": {"right": "96", "mistake": "Counts 89 as the first jump and writes 95."}},
-  {"n": 15, "say": "Start at the star on page 4 and go as far as you can.", "ask": "What comes after 103?", "look_for": {"right": "1: 104, 105, 106 · 2: 117, 118, 119, 120 · 3: 110, 111, 112", "mistake": "Writes 1010 after 109."}},
-  {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What comes after 119?", "look_for": {"right": "1: 104, 105, 106 · 2: 117, 118, 119, 120 · 3: 110, 111, 112", "mistake": "Writes 200 after 119."}},
-  {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What comes after 99?", "look_for": {"right": "1: 98, 99, 100, 101 · 2: 113", "mistake": "Writes 1013 for 11 tens and 3 ones."}},
-  {"n": 18, "say": "The number under 104 is 10 more.", "ask": "What is 10 more than 104?", "look_for": {"right": "104, 107 · 113, 116", "mistake": "Writes 105 under 104, adding 1."}},
-  {"n": 19, "say": "Think about what comes after 100.", "ask": "What comes after 100?", "look_for": {"right": "101, 102, 104", "mistake": "Writes 1001 after 100."}},
+  {"n": 15, "say": "Start at the star on page 4 and go as far as you can.", "ask": "What comes after 103?", "look_for": {"right": "104, 105, 106", "mistake": "Writes 104, 105, 107, skipping 106."}},
+  {"n": 16, "say": "Count on in 1s and stop at 120.", "ask": "What comes after 119?", "look_for": {"right": "117, 118, 119, 120", "mistake": "Writes 200 after 119."}},
+  {"n": 17, "say": "Count on in 1s past 109.", "ask": "What comes after 109?", "look_for": {"right": "110, 111, 112", "mistake": "Writes 1010 after 109."}},
+  {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What comes after 119?", "look_for": {"right": "1: 104, 105, 106 · 2: 117, 118, 119, 120 · 3: 110, 111, 112", "mistake": "Writes 200 after 119."}},
+  {"n": 19, "say": "Show me what you learned today on your own.", "ask": "What comes after 99?", "look_for": {"right": "1: 98, 99, 100, 101 · 2: 113", "mistake": "Writes 1013 for 11 tens and 3 ones."}},
   {"n": 20, "say": "Every number here has 3 digits.", "ask": "How do we write one hundred five?", "look_for": {"right": "112 · 120 · 105", "mistake": "Writes 1005 for one hundred five."}},
   {"n": 21, "say": "Count back, so the numbers get smaller.", "ask": "What comes before 119?", "look_for": {"right": "118, 117, 116", "mistake": "Counts up and writes 120, 121."}},
   {"n": 22, "say": "Count the bundles in 10s, then count the ones.", "ask": "How many bundles of 10 are there?", "look_for": {"right": "10 tens and 6 ones. 106.", "mistake": "Writes 16, counting the bundles as ones."}},
@@ -26,5 +26,7 @@
   {"n": 24, "say": "Tiny counts 108, 109, 200, so let's check Tiny's count.", "ask": "What is 1 more than 109?", "look_for": {"right": "After 109 comes 110, not 200.", "mistake": "Agrees with Tiny that 200 comes next."}},
   {"n": 25, "say": "Do not count 100, so start at 101.", "ask": "What is 10 more than 100?", "look_for": {"right": "110", "mistake": "Counts 100 as a jump and circles 109."}},
   {"n": 26, "say": "Start at 89, but do not count 89.", "ask": "Where do we land after 7 jumps from 89?", "look_for": {"right": "96", "mistake": "Counts 89 as the first jump and writes 95."}},
-  {"n": 27, "say": "Read each number out loud, then find one hundred seven.", "ask": "How do we write one hundred seven?", "look_for": {"right": "107", "mistake": "Circles 1007, writing 100 and 7 side by side."}}
+  {"n": 27, "say": "Read each number out loud, then find one hundred seven.", "ask": "How do we write one hundred seven?", "look_for": {"right": "107", "mistake": "Circles 1007, writing 100 and 7 side by side."}},
+  {"n": 28, "say": "Think about what comes after 100.", "ask": "What comes after 100?", "look_for": {"right": "101, 102, 104", "mistake": "Writes 1001 after 100."}},
+  {"n": 29, "say": "The number under 104 is 10 more.", "ask": "What is 10 more than 104?", "look_for": {"right": "104, 107 · 113, 116", "mistake": "Writes 105 under 104, adding 1."}}
  ]}

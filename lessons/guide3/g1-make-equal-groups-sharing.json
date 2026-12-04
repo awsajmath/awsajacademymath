@@ -12,12 +12,15 @@
   {"n": 10, "say": "Share the tens like counters.", "ask": "How many tens are in each group?", "look_for": {"right": "2 tens; 60 ÷ 3 = 20", "mistake": "Writes 2 for 60 ÷ 3, forgetting they are tens."}},
   {"n": 11, "say": "Share 18 counters into 2 equal groups.", "ask": "What is 9 + 9?", "look_for": {"right": "False. 18 ÷ 2 = 9.", "mistake": "Says True: counts 8 in a row and misses one counter."}},
   {"n": 12, "say": "Share 12 dates between 3 friends.", "ask": "How many dates does each friend get?", "look_for": {"right": "4 dates each; 12 ÷ 3 = 4", "mistake": "Writes 3, the number of friends."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 8 shared into 4 groups?", "look_for": {"right": "1: 2 · 2: 5 · 3: 4 · 4: 20 (2 tens in each group)", "mistake": "Writes 2 for 4 tens shared, forgetting they are tens."}},
-  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is 4 tens shared into 2 groups?", "look_for": {"right": "1: 2 · 2: 5 · 3: 4 · 4: 20 (2 tens in each group)", "mistake": "Writes 5 for 20 into 5 parts, giving the number of parts."}},
-  {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How many are in each group?", "look_for": {"right": "6; 18 ÷ 3 = 6", "mistake": "Writes 3, the number of groups."}},
-  {"n": 16, "say": "Draw one on each plate, then go around again.", "ask": "How many are on each plate?", "look_for": {"right": "3", "mistake": "Draws 4, 3 and 2: the groups are not equal."}},
-  {"n": 17, "say": "More than one answer can be right.", "ask": "Does picture A show 4 on each plate?", "look_for": {"right": "A and B", "mistake": "Circles C: does not check that the groups are equal."}},
-  {"n": 18, "say": "Find the total and the groups first.", "ask": "How many pencils are in each pot?", "look_for": {"right": "3 pencils; 15 ÷ 5 = 3", "mistake": "Writes 5, the number of pots."}},
-  {"n": 19, "say": "Find the total, then share.", "ask": "What is 10 + 10?", "look_for": {"right": "10 + 10 = 20; 20 ÷ 4 = 5 cookies on each plate", "mistake": "Shares only Sara's cookies."}},
-  {"n": 20, "say": "Write the total first.", "ask": "What is the total?", "look_for": {"right": "30 ÷ 5 = 6", "mistake": "Writes 5 ÷ 30: puts the vases first, not the flowers."}}
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is 8 shared into 4 groups?", "look_for": {"right": "2", "mistake": "Writes 4, the number of groups."}},
+  {"n": 14, "say": "Give 1 to each group, again and again.", "ask": "What is 10 shared into 2 groups?", "look_for": {"right": "5", "mistake": "Writes 2, the number of groups."}},
+  {"n": 15, "say": "Draw one on each plate, then go around again.", "ask": "How many are in each group?", "look_for": {"right": "3", "mistake": "Draws 4, 3 and 2: the groups are not equal."}},
+  {"n": 16, "say": "Write the same number in each part.", "ask": "What is 20 shared into 5 parts?", "look_for": {"right": "4", "mistake": "Writes 5, the number of parts."}},
+  {"n": 17, "say": "Share the tens like counters.", "ask": "How many tens are in each group?", "look_for": {"right": "20 (2 tens in each group)", "mistake": "Writes 2 for 4 tens shared, forgetting they are tens."}},
+  {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 4 tens shared into 2 groups?", "look_for": {"right": "1: 2 · 2: 5 · 3: 3 · 4: 4 · 5: 20 (2 tens in each group)", "mistake": "Writes 5 for 20 into 5 parts, giving the number of parts."}},
+  {"n": 19, "say": "Show me what you learned today on your own.", "ask": "How many are in each group?", "look_for": {"right": "6; 18 ÷ 3 = 6", "mistake": "Writes 3, the number of groups."}},
+  {"n": 20, "say": "More than one answer can be right.", "ask": "Does picture A show 4 on each plate?", "look_for": {"right": "A and B", "mistake": "Circles C: does not check that the groups are equal."}},
+  {"n": 21, "say": "Find the total and the groups first.", "ask": "How many pencils are in each pot?", "look_for": {"right": "3 pencils; 15 ÷ 5 = 3", "mistake": "Writes 5, the number of pots."}},
+  {"n": 22, "say": "Find the total, then share.", "ask": "What is 10 + 10?", "look_for": {"right": "10 + 10 = 20; 20 ÷ 4 = 5 cookies on each plate", "mistake": "Shares only Sara's cookies."}},
+  {"n": 23, "say": "Write the total first.", "ask": "What is the total?", "look_for": {"right": "30 ÷ 5 = 6", "mistake": "Writes 5 ÷ 30: puts the vases first, not the flowers."}}
  ]}

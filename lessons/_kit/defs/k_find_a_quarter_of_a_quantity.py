@@ -52,7 +52,7 @@ L = dict(
              work=QOF(8), a="2 on each plate. A quarter of 8 is 2."),
         dict(prompt="Tiny says: “A quarter of 8 is 4.” Circle True or False.", svg=plates4([2, 2, 2, 2]),
              work=TF + QOF(8), a="False. A quarter of 8 is 2. 4 is half of 8."),
-        dict(prompt="Complete the sentence.", svg=cbar(4, whole=20, num=[5, None, None, None]), work=QOF(20), a="5"),
+        dict(prompt="Complete the sentence.", svg=cbar(4, whole=20, num=["?", None, None, None]), work=QOF(20), a="5"),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the sentence.", svg=plates4([1, 1, 1, 1]), work=QOF(4), a="1"),
@@ -60,7 +60,7 @@ L = dict(
         dict(stars=1, prompt="Are the 4 groups equal? Circle yes or no.", svg=plates4([1, 3, 1, 3]), work=YN, a="no (1, 3, 1, 3)"),
         dict(stars=2, prompt="Share 12 counters. Draw them on the plates.", svg=nc(svg.stack(loose(12, s=30, per=12), plates4([0] * 4, empty=True), gap=20)),
              work=QOF(12), a="3 on each plate. A quarter of 12 is 3."),
-        dict(stars=2, prompt="Complete the sentence.", svg=cbar(4, whole=16, num=[4, None, None, None]), work=QOF(16), a="4"),
+        dict(stars=2, prompt="Complete the sentence.", svg=cbar(4, whole=16, num=["?", None, None, None]), work=QOF(16), a="4"),
         dict(stars=2, prompt="Circle a quarter of the apples.", svg=plates4([2, 2, 2, 2], kind="apple", s=36), work=QOF(8), a="Circle 1 plate (2 apples). 2."),
         dict(stars=3, prompt="A quarter is 2. How many in all?", svg=plates4([2, 0, 0, 0], ghost=0), work=fr("There are {B} in all."), a="8"),
         dict(stars=3, prompt="Complete the sentences.", svg=loose(12, s=34, per=6), work=fr("Half of 12 is {B}.") + QOF(12), a="6. 3."),

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Customary length and weight - inches, feet, yards, ounces and pounds",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Customary_length_and_weight-exit-1",
+   "n": 1,
+   "prompt": "Circle the best estimate for the height of a classroom door.",
+   "kind": "text",
+   "answer_line": "a) 7 inches b) 7 feet c) 7 yards d) 7 miles",
+   "read_aloud": "Say: \"Circle the best estimate for the height of a classroom door.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+    "url": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+    "problem": "Exit 1"
+   },
+   "answer": "b) 7 feet",
+   "answer_full": "b) 7 feet",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 7 inches</span><span class=\"ch\">b) 7 feet</span><span class=\"ch\">c) 7 yards</span><span class=\"ch\">d) 7 miles</span></p>",
+   "teacher": {
+    "introduce": "In this problem all 4 choices say 7. Only the unit changes. We picture each unit.",
+    "ell": "Read each choice aloud once. Hold up a 1-foot ruler. Frame: “A door is about ___.”",
+    "tier2": "Allow a ruler to hold up against a door."
+   }
+  },
+  {
+   "id": "G4_Customary_length_and_weight-exit-2",
+   "n": 2,
+   "prompt": "Find the best estimate for the mass of a laptop. Circle 1.",
+   "kind": "text",
+   "answer_line": "a) 4 ounces b) 4 pounds c) 4 grams d) 4 tons",
+   "read_aloud": "Say: \"Find the best estimate for the mass of a laptop. Circle 1.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
+    "url": "lessons/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/",
+    "problem": "Exit 2"
+   },
+   "answer": "b) 4 pounds",
+   "answer_full": "b) 4 pounds",
+   "work": "<p class=\"choices\"><span class=\"ch\">a) 4 ounces</span><span class=\"ch\">b) 4 pounds</span><span class=\"ch\">c) 4 grams</span><span class=\"ch\">d) 4 tons</span></p>",
+   "teacher": {
+    "introduce": "In this problem all 4 choices say 4. Only the unit changes. We picture each unit.",
+    "ell": "Read the choices aloud. Show a 1-pound bag.",
+    "tier2": "Read aloud; hold a 1-pound bag and a real laptop."
+   }
+  }
+ ]
+}

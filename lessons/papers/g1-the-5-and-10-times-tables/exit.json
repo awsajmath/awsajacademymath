@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The 5 and 10 times-tables",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_The_5_and_10_times_tables-exit-1",
+   "n": 1,
+   "prompt": "Find both.",
+   "kind": "text",
+   "answer_line": "7 × 5 = ___\n7 × 10 = ___",
+   "read_aloud": "Say: \"Find both.\"",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "source_lesson": {
+    "title": "The 5 and 10 times-tables",
+    "url": "lessons/g1-the-5-and-10-times-tables/",
+    "problem": "Exit 1"
+   },
+   "answer": "35 · 70",
+   "answer_full": "35 · 70",
+   "work": "<p class=\"frame\">7 × 5 = <span class=\"box\"></span></p><p class=\"frame\">7 × 10 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 7 × 5 and 7 × 10.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; allow number lines."
+   }
+  },
+  {
+   "id": "G1_The_5_and_10_times_tables-exit-2",
+   "n": 2,
+   "prompt": "Find the missing number.",
+   "kind": "number",
+   "answer_line": "4 × 10 = ___ × 5",
+   "read_aloud": "Say: \"Find the missing number.\"",
+   "ccss": "2.NBT.A.2, 2.OA.C.4",
+   "source_lesson": {
+    "title": "The 5 and 10 times-tables",
+    "url": "lessons/g1-the-5-and-10-times-tables/",
+    "problem": "Exit 2"
+   },
+   "answer": "8",
+   "answer_full": "8",
+   "work": "<p class=\"frame\">4 × 10 = <span class=\"box sm\"></span> × 5</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find 4 × 10 = ___ × 5.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; allow hands."
+   }
+  }
+ ]
+}

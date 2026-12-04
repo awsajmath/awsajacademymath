@@ -40,6 +40,12 @@ def strip_svgs(s):
 def plain(s):
     s = strip_svgs(s)
     s = re.sub(r'<span class="box[^"]*"[^>]*></span>', _box_mark, s)
+    # a "<" that cannot open a tag is a sign ("Circle <, > or =.", choices(["<", ">", "="])): keep it as text, or the
+    # tag strip below eats it up to the next ">" (G1 read, 4 Dec: slides showed "Circle or =.")
+    s = re.sub(r"<(?![A-Za-z/!?])", "&lt;", s)
+    # a stacked fraction in the work goes back to "n/d" text, so the slide stacks it again (stack_fracs), not "1 4"
+    s = re.sub(r'<span class="mixw">(\d+)</span>\s*(?=<span class="sfrac)', r"\1 ", s)
+    s = re.sub(r'<span class="sfrac"><span class="fn">\s*(\d+)\s*</span><span class="fd">\s*(\d+)\s*</span></span>', r"\1/\2", s)
     s = re.sub(r"</p>", "\n", s)
     s = re.sub(r"<[^>]+>", " ", s)
     s = H.unescape(s)

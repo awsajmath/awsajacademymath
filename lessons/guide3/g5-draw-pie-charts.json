@@ -16,7 +16,7 @@
    "ask": "What is 9 × 40?",
    "look_for": {
     "right": "1: 360 · 2: 45 · 3: 10 · 4: 7",
-    "mistake": "Writing 36 or 3,600."
+    "mistake": "Writes 3,600 for 1: adds two zeros, but 40 has only one."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 360 ÷ 36?",
    "look_for": {
     "right": "5: 360 · 6: 10 · 7: 1/4",
-    "mistake": "Writes 100 for B: thinks 36 × 100 is 360, not 3,600."
+    "mistake": "Writes 100 for 6: thinks 36 × 100 is 360, not 3,600."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "What is 5 out of 20 as a fraction?",
    "look_for": {
     "right": "5: 360 · 6: 10 · 7: 1/4",
-    "mistake": "Writes 5/15 for C: puts the part over the rest, not over the whole 20."
+    "mistake": "Writes 5/15 for 7: puts the part over the rest, not over the whole 20."
    }
   },
   {
    "n": 6,
    "say": "Find 360 ÷ the total to get the degrees for 1, then multiply.",
-   "ask": "What is each child worth if 36 children chose?",
+   "ask": "What do the 4 angles in the pie chart add to?",
    "look_for": {
-    "right": "10°, because 360 ÷ 36 = 10.",
-    "mistake": "Giving each child 1°."
+    "right": "100° + 50° + 30° + 180° = 360°, a full turn.",
+    "mistake": "Writes 330°: adds 100, 50 and 180 but misses the small 30° sector."
    }
   },
   {
@@ -69,7 +69,7 @@
    "say": "Put the protractor center on the middle and line up 0.",
    "ask": "Which sector is half the circle?",
    "look_for": {
-    "right": "The pie chart in the Learn box.",
+    "right": "Orange is half: draw it like the pie chart in the Learn box.",
     "mistake": "Reading the wrong scale on the protractor."
    }
   },
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Each child is 360 ÷ 30 = 12°.",
+   "say": "Find the degrees for 1 child first.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 360 ÷ 30 = 12°. 17 × 12° = 204°.",
@@ -106,7 +106,7 @@
    "ask": "How many people chose fish?",
    "look_for": {
     "right": "1: apple 10/40 = 1/4 , orange 15/40 = 3/8 , pear 10/40 = 1/4 · 2: swimming 90°, running 80°, basketball 70° · 3: 360 ÷ 60 = 6° each. Chicken 20 × 6 = 120°. Fish 96 ÷ 6 = 16 people.",
-    "mistake": "Writing 96 people."
+    "mistake": "Writes 96 people for 3: uses the angle as the number of people."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 360 ÷ 24?",
    "look_for": {
     "right": "15°. red 120°, blue 150°, green 90°.",
-    "mistake": "Writing 10° for each child."
+    "mistake": "Writes 10° each: does 360 ÷ 36, not 360 ÷ 24."
    }
   },
   {
@@ -133,12 +133,12 @@
    "ask": "How many eighths is 1/4?",
    "look_for": {
     "right": "apple 2 parts, banana 1 part, orange 3 parts, pear 2 parts",
-    "mistake": "Coloring 1 part for 1/4."
+    "mistake": "Colors 1 part for apple: reads 1/4 as 1 of the 8 parts."
    }
   },
   {
    "n": 16,
-   "say": "Each person is 6°.",
+   "say": "Find the degrees for 1 person first.",
    "ask": "What is the fish angle?",
    "look_for": {
     "right": "c) 90° (360 ÷ 60 = 6°, 15 × 6 = 90°)",

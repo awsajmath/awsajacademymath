@@ -34,7 +34,7 @@
    "ask": "How many children chose banana?",
    "look_for": {
     "right": "5: 12 · 6: 18 · 7: 72",
-    "mistake": "Writes 8 in box A: reads the top row."
+    "mistake": "Writes 8 in box 5: reads the top row."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many children chose banana?",
    "look_for": {
     "right": "5: 12 · 6: 18 · 7: 72",
-    "mistake": "Writes 8 in box A: reads the top row."
+    "mistake": "Writes 8 in box 5: reads the top row."
    }
   },
   {

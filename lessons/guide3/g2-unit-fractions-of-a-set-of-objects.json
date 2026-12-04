@@ -43,7 +43,7 @@
    "ask": "How many equal parts is 1 quarter?",
    "look_for": {
     "right": "5: 3 · 6: 4 on each plate · 7: 4",
-    "mistake": "Writes 1 for problem 7: reads the top number."
+    "mistake": "Writes 1 for C: reads the top number."
    }
   },
   {
@@ -123,21 +123,39 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What is 1 third of 9?",
    "look_for": {
-    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 quarter of 24 = 6.",
-    "mistake": "Writes 25 for problem 2: subtracts 5."
+    "right": "3",
+    "mistake": "Writes 27: multiplies 9 by 3, not divides."
    }
   },
   {
    "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Which is greater: 1 third of 24 or 1 quarter of 24?",
+   "say": "Divide by the bottom number.",
+   "ask": "What is 1 fifth of 30?",
    "look_for": {
-    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 quarter of 24 = 6.",
-    "mistake": "Picks 1 quarter: thinks 4 is bigger, so it is more."
+    "right": "6",
+    "mistake": "Writes 25: takes 5 away, not divides by 5."
    }
   },
   {
    "n": 16,
+   "say": "Find both.",
+   "ask": "Which is greater: 1 third of 24 or 1 quarter of 24?",
+   "look_for": {
+    "right": "1 third of 24 = 8. 1 quarter of 24 = 6. 1 third is greater.",
+    "mistake": "Choosing 1 quarter (4 is bigger)."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which is greater: 1 third of 24 or 1 quarter of 24?",
+   "look_for": {
+    "right": "1: 3 · 2: 6 · 3: 1 third of 24 = 8. 1 quarter of 24 = 6. 1 third is greater.",
+    "mistake": "Picks 1 quarter: thinks 4 is bigger, so it is more."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone, then tick how you feel.",
    "ask": "What is 1 fifth of 20?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "1 half means 2 equal parts.",
    "ask": "What is 1 half of 16?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "1 quarter means 4 equal parts.",
    "ask": "What is 1 quarter of 20?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "Share the tens, then share the ones.",
    "ask": "What is 1 third of 36?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "30 is one half, so find the whole.",
    "ask": "1 half of what number is 30?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "Find each child's counters, then add.",
    "ask": "How many counters do they have in total?",
    "look_for": {
@@ -191,7 +209,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 24,
    "say": "6 is one third, so find the whole.",
    "ask": "1 third of what number is 6?",
    "look_for": {

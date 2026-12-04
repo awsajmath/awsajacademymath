@@ -34,7 +34,7 @@
    "ask": "What is 470 to the nearest 100?",
    "look_for": {
     "right": "5: 500 · 6: 4,000 and 5,000 · 7: 50,000",
-    "mistake": "Writes 400 in box A: does not check the halfway point."
+    "mistake": "Writes 400 in box 5: does not check the halfway point."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 470 to the nearest 100?",
    "look_for": {
     "right": "5: 500 · 6: 4,000 and 5,000 · 7: 50,000",
-    "mistake": "Writes 400 in box A: does not check the halfway point."
+    "mistake": "Writes 400 in box 5: does not check the halfway point."
    }
   },
   {

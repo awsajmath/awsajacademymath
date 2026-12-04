@@ -196,16 +196,17 @@ RULE_ICON = {
 }
 
 
-def rules(names, s=60, cw=180, ch=130, gap=26, vertical=False):
+def rules(names, s=60, cw=180, ch=130, gap=26, vertical=False, icon_map=None):
     """rule cards to circle: each card has small pictures and the word (color, shape, size, kind, holes).
-    vertical=True puts the cards in a column (to sit beside wide hoops)."""
+    vertical=True puts the cards in a column (to sit beside wide hoops). icon_map (picture fixes, 4 Dec): {name: pictures}
+    to show on a card instead of the usual ones (e.g. fruit kinds when the things sorted are fruit)."""
     if vertical:
-        return stack(*[rules([nm], s=s, cw=cw, ch=ch) for nm in names], gap=gap * 0.6)
+        return stack(*[rules([nm], s=s, cw=cw, ch=ch, icon_map=icon_map) for nm in names], gap=gap * 0.6)
     body = ""
     for n, nm in enumerate(names):
         x = 6 + n * (cw + gap)
         body += f'<rect x="{x}" y="4" width="{cw}" height="{ch}" rx="16" fill="#f4f8ff" stroke="#5b7fb5" stroke-width="2.6"/>'
-        icons = RULE_ICON[nm]
+        icons = (icon_map or {}).get(nm) or RULE_ICON[nm]
         tot = sum(s * f for _, _, f in icons) + 8 * (len(icons) - 1)
         px = x + (cw - tot) / 2
         base = 4 + 18 + s * 0.85

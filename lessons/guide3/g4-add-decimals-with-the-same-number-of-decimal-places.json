@@ -124,7 +124,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
-    "mistake": "Does not exchange 10 hundredths for 1 tenth."
+    "mistake": "3: writes 12.513: does not exchange 13 hundredths for 1 tenth and 3 hundredths."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 7.8 · 2: 9.94 · 3: 12.63 · 4: 27.6 cm (4.5 + 9.3 + 4.5 + 9.3)",
-    "mistake": "Does not exchange 10 hundredths for 1 tenth."
+    "mistake": "3: writes 12.513: does not exchange 13 hundredths for 1 tenth and 3 hundredths."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A 0 at the end does not change the value.",
+   "say": "Add 1.62 + 1.18, then decide if Tiny is right.",
    "ask": "Is Tiny right about 1.62 + 1.18?",
    "look_for": {
     "right": "False. 1.62 + 1.18 = 2.80, and 2.80 = 2.8.",

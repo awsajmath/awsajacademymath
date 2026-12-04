@@ -16,7 +16,7 @@
    "ask": "What is 4,762 to the nearest 100?",
    "look_for": {
     "right": "1: 56 · 2: 4,800 · 3: 2,830 · 4: 4,750",
-    "mistake": "Writing 4,700."
+    "mistake": "Writes 4,700 for 2: rounds down, but 62 is more than 50."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 6,000 − 1,250?",
    "look_for": {
     "right": "1: 56 · 2: 4,800 · 3: 2,830 · 4: 4,750",
-    "mistake": "Writing 5,250."
+    "mistake": "Writes 5,250 for 4: takes the smaller digit from the bigger in each column."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Numbers to the left of 0 are negative.",
-   "ask": "What is 1 − 4?",
+   "ask": "What is 6 − 9?",
    "look_for": {
-    "right": "−3",
-    "mistake": "Writes 3: does 4 − 1 instead and does not go past 0."
+    "right": "−3: jump 6 back to 0, then 3 more past 0.",
+    "mistake": "Writes 3: does 9 − 6 instead and does not go past 0."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Add the part below and the part above.",
+   "say": "Mark sea level as 0, then look below and above it.",
    "ask": "How tall is the ship?",
    "look_for": {
     "right": "16 m (5 + 11)",
@@ -115,7 +115,7 @@
    "ask": "Which is the smallest?",
    "look_for": {
     "right": "−7, −4, −2, 0, 3",
-    "mistake": "Putting −2 before −7."
+    "mistake": "Writes −2, −4, −7 first: orders by the digits, not by the number line."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which floor is the lift on now?",
    "look_for": {
     "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
-    "mistake": "Writing floor 2."
+    "mistake": "Writes floor 2: finds 5 − 3 instead of counting down past 0."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is the temperature at 8 pm?",
    "look_for": {
     "right": "−4 + 9 = 5 °C; 5 − 6 = −1 °C",
-    "mistake": "Writing 1 °C."
+    "mistake": "Writes 1 °C: does 6 − 5, not 5 − 6."
    }
   }
  ]

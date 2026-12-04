@@ -7,7 +7,7 @@
    "ask": "Which place is the third digit after the point?",
    "look_for": {
     "right": "The thousandths.",
-    "mistake": "Writes 0.01 for 1 thousandth."
+    "mistake": "Writes 0.01 for 1 thousandth: puts the 1 in the hundredths place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
     "right": "5: 0.23 · 6: 1 · 7: 0.04",
-    "mistake": "Writes 0.023 in box A: puts the digits in the thousandths."
+    "mistake": "Writes 0.023 in box 5: puts the digits in the thousandths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
     "right": "5: 0.23 · 6: 1 · 7: 0.04",
-    "mistake": "Writes 0.023 in box A: puts the digits in the thousandths."
+    "mistake": "Writes 0.023 in box 5: puts the digits in the thousandths."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What number is at the arrow?",
    "look_for": {
     "right": "0.773",
-    "mistake": "Reads 0.8 or 0.73."
+    "mistake": "Writes 0.8: counts each step as 1 hundredth (0.77 + 0.03)."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What goes in the boxes?",
    "look_for": {
     "right": "6 and 2. Seven and four hundred sixty-two thousandths.",
-    "mistake": "Writes 62 in one box."
+    "mistake": "Writes 62 in the hundredths box: puts 2 digits in one place."
    }
   },
   {

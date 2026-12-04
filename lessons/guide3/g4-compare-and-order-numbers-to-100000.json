@@ -31,7 +31,7 @@
   {
    "n": 4,
    "say": "Answer the 3 checks on your own.",
-   "ask": "What is the missing number in 3,562 ___ 3,526: write <, > or =?",
+   "ask": "Which sign goes between 3,562 and 3,526?",
    "look_for": {
     "right": "A: > · B: 7,345 · C: 5,000",
     "mistake": "Writes <: compares the ones, 2 and 6."
@@ -40,7 +40,7 @@
   {
    "n": 5,
    "say": "Tick each answer you got right.",
-   "ask": "What is the missing number in 3,562 ___ 3,526: write <, > or =?",
+   "ask": "Which sign goes between 3,562 and 3,526?",
    "look_for": {
     "right": "A: > · B: 7,345 · C: 5,000",
     "mistake": "Writes <: compares the ones, 2 and 6."
@@ -106,7 +106,7 @@
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
     "right": "11,022, 5,122, 5,109, 99",
-    "mistake": "Writes the order with the smallest first."
+    "mistake": "Writes 99 first: mixes up greatest to smallest with smallest to greatest."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: < · 2: < · 3: >",
-    "mistake": "Compares the ones digits first."
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: < · 2: < · 3: >",
-    "mistake": "Compares the ones digits first."
+    "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
    }
   },
   {

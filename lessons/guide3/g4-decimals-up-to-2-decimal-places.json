@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "80 hundredths is 8 tenths.",
+   "say": "Let's change 80 hundredths into tenths.",
    "ask": "How many tenths and hundredths are in 0.83?",
    "look_for": {
     "right": "3. 8 tenths and 3 hundredths.",
-    "mistake": "Writes 83 tenths."
+    "mistake": "Writes 80 tenths: does not change 80 hundredths into 8 tenths."
    }
   },
   {
    "n": 10,
-   "say": "We have only 7 tenths, so the other tenth becomes 10 hundredths.",
+   "say": "We use only 7 tenths, so find where the other tenth goes.",
    "ask": "How many hundredths go with 7 tenths?",
    "look_for": {
     "right": "13. 13 hundredths.",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "There are 0 tenths, so write a 0 in the tenths.",
+   "say": "Let's put each digit in its column on the chart.",
    "ask": "What is 7 ones and 2 hundredths?",
    "look_for": {
     "right": "No. There are 0 tenths: 7.02.",
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
-    "mistake": "Puts the digits in the wrong place, or forgets the 0 placeholder."
+    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
-    "mistake": "Puts the digits in the wrong place, or forgets the 0 placeholder."
+    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
    }
   },
   {

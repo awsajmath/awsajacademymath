@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we will make doubles.", "ask": "What will we learn today?", "look_for": {"right": "Make a double: the same group again, then count them all.", "mistake": "Adds 1 more (double 3 is 4)."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cubes are there?", "look_for": {"right": "1: 7 · 2: the triangle (in the middle) · 3: 19 · 4: 50", "mistake": "1: says 6: skips a cube."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is greater: 14 or 19?", "look_for": {"right": "1: 7 · 2: the triangle (in the middle) · 3: 19 · 4: 50", "mistake": "3: circles 14: picks the first number."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "Are the 2 groups equal?", "look_for": {"right": "5: No · 6: 4 · 7: 7", "mistake": "A: circles Yes: sees 2 plates, not 3 and 2 apples."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many fingers are there?", "look_for": {"right": "5: No · 6: 4 · 7: 7", "mistake": "C: says 4: counts only one hand."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "Are the 2 groups equal?", "look_for": {"right": "5: No · 6: 4 · 7: 7", "mistake": "5: circles Yes: sees 2 plates, not 3 and 2 apples."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many fingers are there?", "look_for": {"right": "5: No · 6: 4 · 7: 7", "mistake": "7: says 4: counts only one hand."}},
   {"n": 6, "say": "Let's make doubles: the same group again.", "ask": "What does “double” mean?", "look_for": {"right": "Double means the same group again, then count them all.", "mistake": "Says double 3 is 4: adds 1 more."}},
   {"n": 7, "say": "Let's make the same again with fingers.", "ask": "What is double 3?", "look_for": {"right": "Double 3 is 6.", "mistake": "Shows 4 on the second hand."}},
   {"n": 8, "say": "Let's draw the same on a ten frame.", "ask": "What is double 4?", "look_for": {"right": "Draw 4. 4 + 4 = 8. Double 4 is 8.", "mistake": "Writes 44: puts the two 4s side by side."}},
@@ -22,6 +22,5 @@
   {"n": 20, "say": "Let's double 4 with dice.", "ask": "What is double 4?", "look_for": {"right": "Double 10 is 20.", "mistake": "Writes 44: puts the two 4s side by side."}},
   {"n": 21, "say": "Jo doubles some cookies.", "ask": "How many were there first?", "look_for": {"right": "5. Double 5 is 10.", "mistake": "Writes 10: gives the total, not the first number."}},
   {"n": 22, "say": "Let's draw double 5.", "ask": "What is double 5?", "look_for": {"right": "5 + 5 = 10. Double 5 is 10.", "mistake": "Writes 55: puts the two 5s side by side."}},
-  {"n": 23, "say": "Tiny says double 3 is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. Double 3 is 6.", "mistake": "Circles True: adds 1 more, not 3 more."}},
-  {"n": 24, "say": "Let's check if it is a double.", "ask": "Is it a double?", "look_for": {"right": "No. 4 and 3 are not the same.", "mistake": "Circles Yes: sees 2 plates, not 4 and 3 cookies."}}
+  {"n": 23, "say": "Tiny says double 3 is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. Double 3 is 6.", "mistake": "Circles True: adds 1 more, not 3 more."}}
  ]}

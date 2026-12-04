@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Use a times fact: 5 times what is 35.",
+   "say": "Use the 5 times table to share 35 into 5 equal groups.",
    "ask": "What is 1/5 of 35?",
    "look_for": {
     "right": "7",

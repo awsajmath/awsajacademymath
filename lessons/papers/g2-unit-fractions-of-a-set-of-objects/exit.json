@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Unit fractions of a set of objects",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Unit_fractions_of_a_set_of_objects-exit-1",
+   "n": 1,
+   "prompt": "Find 1 fifth of 20.",
+   "kind": "number",
+   "answer_line": "1/5 of 20 = ___",
+   "read_aloud": "Say: \"Find 1 fifth of 20.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Unit fractions of a set of objects",
+    "url": "lessons/g2-unit-fractions-of-a-set-of-objects/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"372\" height=\"126\" viewBox=\"0 -8 372 126\"><rect x=\"6.0\" y=\"48\" width=\"72.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"78.0\" y=\"48\" width=\"72.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"150.0\" y=\"48\" width=\"72.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"222.0\" y=\"48\" width=\"72.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"294.0\" y=\"48\" width=\"72.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M8,42 Q8,28 22,28 L174.0,28 Q186.0,28 186.0,16 Q186.0,28 198.0,28 L350,28 Q364,28 364,42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"186.0\" y=\"12\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">20</text></svg>",
+   "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span> of 20 = <span class=\"box sm\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find 1 fifth of 20.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud. Allow counters."
+   }
+  },
+  {
+   "id": "G2_Unit_fractions_of_a_set_of_objects-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "1/3 of ___ = 6",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "3.NF.A.1, 3.OA.A.2",
+   "source_lesson": {
+    "title": "Unit fractions of a set of objects",
+    "url": "lessons/g2-unit-fractions-of-a-set-of-objects/",
+    "problem": "Exit 2"
+   },
+   "answer": "18",
+   "answer_full": "18",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"342\" height=\"126\" viewBox=\"0 -8 342 126\"><rect x=\"6.0\" y=\"48\" width=\"110.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"61.0\" y=\"90.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#222\">6</text><rect x=\"116.0\" y=\"48\" width=\"110.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><rect x=\"226.0\" y=\"48\" width=\"110.0\" height=\"64\" fill=\"#fffdf2\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><path d=\"M8,42 Q8,28 22,28 L159.0,28 Q171.0,28 171.0,16 Q171.0,28 183.0,28 L320,28 Q334,28 334,42\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"171.0\" y=\"12\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d62828\">?</text></svg>",
+   "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span> of <span class=\"box sm\"></span> = 6</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem 1 third of a number is 6.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

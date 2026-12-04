@@ -298,7 +298,7 @@ from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 9 + 6 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 15', tool={'k': 'tenframe', 'count': 9, 'count2': 6}),
-        dict(mode='build', prompt='Share 10 into 2 equal groups, using counters in equal groups.', correct_when='Builds it: 5', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'total': 10}),
+        dict(mode='build', prompt='Share 10 into 2 equal groups, using counters in equal groups.', correct_when='Builds it: 5', tool={'k': 'equalgroups', 'groups': 2, 'each': '?', 'total': 10}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'equalgroups', 'groups': 2, 'each': 6, 'total': 12}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 40 + 30 with your number cards.', choices=[69, 70, 71], answer=70, correct_when='Shows 70 (the number cards): 70', tool={'k': 'bundles', 'tens': 7, 'ones': 0}),
     ],

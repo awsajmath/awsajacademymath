@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/warmup-core.json",
+    "support": "lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/homework-core.json",
+    "support": "lessons/papers/g2-subtract-a-2-digit-number-from-a-3-digit-number/homework-support.json"
+   }
+  }
+ ]
+}

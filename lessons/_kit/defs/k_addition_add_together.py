@@ -30,14 +30,19 @@ def TFT(a, b=0):
     return {"k": "tenframe", "count": a + b}
 
 
-def frame_pw(a, b, cell=40, r=34, fs=32):
-    """a two-color ten frame (a red, b yellow) and, beside it, a part-whole model with the whole left empty."""
+def frame_pw(a, b, cell=40, r=34, fs=32, stack=False):
+    """a two-color ten frame (a red, b yellow) and, beside it, a part-whole model with the whole left empty.
+    stack=True (picture fixes, 4 Dec): the part-whole model under the ten frame, so a half-width sheet box draws both big."""
     import re
     f = tfs(a, b, cell=cell); p = pw(None, [a, b], r=r, fs=fs)
     def inner(x):
         w = float(re.search(r'width="([\d.]+)"', x).group(1)); h = float(re.search(r'height="([\d.]+)"', x).group(1))
         return w, h, re.sub(r'^<svg[^>]*>|</svg>$', '', x)
     fw, fh, fb = inner(f); pw_, ph, pb = inner(p)
+    if stack:
+        Wd, gap = max(fw, pw_), 24
+        body = f'<g transform="translate({(Wd-fw)/2},0)">{fb}</g><g transform="translate({(Wd-pw_)/2},{fh+gap})">{pb}</g>'
+        return soft(svg._svg(Wd, fh + gap + ph, body).replace('<svg ', '<svg data-write="1" ', 1))
     H, gap = max(fh, ph), 28
     body = f'<g transform="translate(0,{(H-fh)/2})">{fb}</g><g transform="translate({fw+gap},{(H-ph)/2})">{pb}</g>'
     return soft(svg._svg(fw + gap + pw_, H, body).replace('<svg ', '<svg data-write="1" ', 1))
@@ -102,7 +107,7 @@ L = dict(
              a="4 white, 3 brown. 7 bears in all. 4 + 3 = 7"),
         dict(stars=1, prompt="How many balls in all?", svg=two("ball", 5, "ball", 5, YEL, BLU),
              work=add_sent(), a="10 balls. 5 + 5 = 10"),
-        dict(stars=1, prompt="Find the whole. Write it in the top circle.", svg=frame_pw(6, 2),
+        dict(stars=1, prompt="Find the whole. Write it in the top circle.", svg=frame_pw(6, 2, cell=50, r=44, fs=40, stack=True),
              work=f'<p class="frame">6 + 2 = {BOX}</p>', a="8. 6 + 2 = 8"),
         dict(stars=2, prompt="1 blue car. 8 red cars. Draw counters.", svg=tfs(0, write=True),
              work=add_sent(), a="9 cars. 1 + 8 = 9"),

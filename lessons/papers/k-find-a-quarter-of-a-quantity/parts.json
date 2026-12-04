@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-find-a-quarter-of-a-quantity",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/k-find-a-quarter-of-a-quantity/exit.json"
+   }
+  }
+ ]
+}
