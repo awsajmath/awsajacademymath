@@ -1,46 +1,38 @@
-# cpv-lesson-fixes: status (stopped 4 Dec by Tim's handoff)
+# cpv-lesson-fixes: status
 
-The helper was stopped mid-run, before it could write this file; the first account wrote it from the branch history. All work is committed and pushed. Nothing went to main.
+Owner from 4 Dec: the coordinator's sub-session (brief: `handoff/subsessions/cpv-lesson-fixes.md` on main). Recipe: `RECIPE.md` in this folder (Tim approved it on 4 Dec; `SPED_ELL_DECISIONS.md`, "CPV lesson-fix recipe"). Nothing goes to main from here; the coordinator merges.
 
-## Goal
-Fix the Counting and Place Value (CPV) lessons to Tim's decisions (`SPED_ELL_DECISIONS.md` 6 to 16, `DESIGN_RULES.md`):
-- plain-English word problems;
-- a partly worked "We do" (We Do 1 has the first step done);
-- at least 3 of one problem type in a row (marked ★);
-- picture options from the start;
-- teacher wording gaps filled;
-- "TA" changed to "instructional assistant".
+## Done
+1. **The 4 older slide problems, fixed in the generator** (`lessons/_kit/render_html.py`, `render_site.py`), for every lesson that is re-rendered:
+   - "&gt;" and "&lt;" no longer show as text (Let's learn words, You Do answers, exit answers, slide notes, the guide panel's key words);
+   - letter choices under a picture ("A" "B") are choice boxes, like the sheet;
+   - word choices ("is less than" "is greater than") are two separate word boxes to circle;
+   - number lists to circle ("489 498 849 839") have even gaps.
+   The choice CSS is inlined only on slides that use it, so `player.css` is unchanged.
+2. **The 15 Grade 2 lessons** (done before 4 Dec by the stopped helper) re-rendered with the fix. Only `index.html` changed; sheets did not change.
+   Before/after: `g2-compare-numbers-to-1000/slidefix-{before,after}-slide{6,7,12,20}.png` (6 Let's learn, 7 I Do A/B, 12 word boxes, 20 number gaps).
 
-## Done: 15 Grade 2 place value lessons
-Before and after screenshots of the slides and sheet are in `handoff/cpv-lesson-fixes/<lesson>/`:
-- g2-represent-numbers-to-100
-- g2-partition-numbers-to-100
-- g2-number-line-to-100
-- g2-hundreds
-- g2-hundreds-tens-and-ones
-- g2-count-in-50s
-- g2-represent-numbers-to-1000
-- g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form
-- g2-partition-numbers-to-1000
-- g2-flexible-partitioning-of-numbers-to-1000
-- g2-find-1-10-or-100-more-or-less
-- g2-compare-numbers-to-1000
-- g2-order-numbers-to-1000
-- g2-number-line-to-1000
-- g2-estimate-on-a-number-line-to-1000
+## Tests (4 Dec, step 1-2)
+- `menus_test.js`: 110 passed, 0 failed.
+- `pl1_player_test.js` on main's 6 lessons: 12 fails, all "tool feedback" (the known main failures).
+- `pl1_player_test.js` run on the 15 changed G2 lessons (a scratch copy with only the lesson list changed): 30 fails, all "tool feedback", exactly the same 30 as before the fix. **0 new failures.**
 
-**Also on the branch:**
-- `add_problem` and `move` keep the No-writing answer keys right.
-- The slide notes read the renamed "Tier 2-3 access" label again; it had been lost on re-render since 29 Nov.
-- A name was changed in one guide (Ron to Rami).
+## Rollout (step 3)
+The CPV intervention rungs use the grade lessons themselves (`lessons/intervention/intervention_units.json`: every rung step is a PK4 to G5 CPV lesson), so fixing the grades covers the rungs.
 
-The diff from main: 190 files changed.
+| Grade | Lessons | State |
+|---|---|---|
+| G2 | 15 | done |
+| PK4 | 49 | in progress |
+| K | 38 | in progress |
+| G1 | 17 | to do |
+| G3 | 6 | to do |
+| G4 | 15 | to do |
+| G5 | 7 | to do |
 
-## Not done
-1. **Tests were never run on the final state.** Serve the repo and run `menus_test.js` and `pl1_player_test.js` on the changed lessons. Main already has about 13 "tool feedback" failures in pl1; compare against main. Look at the after screenshots against DESIGN_RULES.
-2. **The other CPV lessons:** PK4, K, G1, G3, G4 and G5, plus the rung lessons. Use the same recipe as the G2 commits.
-3. **Coordinate with the audit findings** on `audit-reports-4dec` (`handoff/audits/`) and with the `warmup-audit` pilot, which will pull each lesson's exit-ticket items.
-4. **The answer boxes** in these lessons are still the old style until the "every number answer in a joined box" job lands.
+## Left
+- The answer boxes stay in the old style until the joined-box job lands (not this branch).
+- Warm-ups and homework are not touched here (branch `warmup-audit`).
 
 ## Questions for Tim
-- Look at 2 or 3 before/after pairs, for example g2-hundreds and g2-compare-numbers-to-1000, before rolling out.
+- None yet.
