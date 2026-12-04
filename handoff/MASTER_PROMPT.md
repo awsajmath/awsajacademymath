@@ -141,6 +141,22 @@ The first account (main session "Awsaj Math Website") ran helpers on the branche
 | `cpv-lesson-fixes` | CPV lessons: plain-English word problems, a partly worked "We do" step, at least 3 of one problem type in a row, picture options, teacher-wording gaps. | Finish per STATUS.md; coordinate with the audit fixes. |
 | `fix-answer-choices` | The 24 assessment questions with no right option on the Google Form. **Must be done before the Forms are built.** | Finish. It may overlap `audit-assessments` (both touch `lessons/tests/*/items.json`). |
 
+**Important: the site file limit.**
+- Cloudflare's deploy stops at 19,000 files.
+- `weekly-quiz-pilot` adds about 2,450 files (148 MB) for CPV alone, which brings the site to about 18,300.
+- The warm-up pilot adds more (about 31 MB).
+- **Plan this before merging both or rolling out to the other 6 strands.** Options: generate papers on demand in the player from JSON instead of committing every HTML, PDF and cut-out; keep cut-outs out of the deploy; or bundle quiz PDFs.
+- Ask Tim.
+
+**Questions waiting for Tim, from the stopped helpers:**
+- **Weekly quiz** (`handoff/weekly-quiz-pilot/STATUS.md`):
+  1. 1,219 of 1,512 quiz questions are the lesson's own problems, unchanged. Accept this, or wait for Regenerate?
+  2. Rung pace of 2 lessons a week?
+  3. Should the first week review the previous grade?
+  4. One Google Form per quiz, or per unit and pacing?
+- **Answer choices** (`handoff/fix-answer-choices/STATUS.md`): its 4 questions.
+- **Paper player** (`handoff/assessment-player/STATUS.md`): its 4 questions.
+
 **Jobs not started (from `handoff/ORCHESTRATOR_PROMPT.md`, which has the full details):**
 1. **Every number answer in a joined dashed box, at the grade size** (PK4 and K 2.0 cm, G1 and G2 1.5 cm, G3 to G5 1.2 cm), on slides and paper, in every grade. **Tim wants this. He saw single wide boxes still on the G4 place value pre-assessment.**
    - It overlaps `paper-pilot`, which changes the same `render_sheet2.py` functions. Do them together, or ask Tim which goes first.
