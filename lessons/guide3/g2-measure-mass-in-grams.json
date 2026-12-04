@@ -1,0 +1,176 @@
+{
+ "slug": "g2-measure-mass-in-grams",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read a scale and measure mass in grams.",
+   "ask": "What do we count on a scale, lines or gaps?",
+   "look_for": {
+    "right": "The gaps: the intervals.",
+    "mistake": "Counting the lines, not the gaps."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 30 ÷ 5?",
+   "look_for": {
+    "right": "1: 20 · 2: 300 mL · 3: 6 · 4: 92",
+    "mistake": "Writing 25: taking away 5."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 52 + 40?",
+   "look_for": {
+    "right": "1: 20 · 2: 300 mL · 3: 6 · 4: 92",
+    "mistake": "Writing 56: adding 4 ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What comes next: 100, 150, 200?",
+   "look_for": {
+    "right": "A: 60 · B: 250, 300 · C: 10",
+    "mistake": "Writing 210."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 50 ÷ 5?",
+   "look_for": {
+    "right": "A: 60 · B: 250, 300 · C: 10",
+    "mistake": "Writing 5."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find what 1 interval is worth, then count on to the arrow.",
+   "ask": "If 5 intervals make 50 g, what is 1 worth?",
+   "look_for": {
+    "right": "10 g",
+    "mistake": "Counting the lines, not the gaps."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The scale counts up in 100s.",
+   "ask": "What is the mass of the melon?",
+   "look_for": {
+    "right": "300 g",
+    "mistake": "Writing 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The arrow is halfway between 600 and 700.",
+   "ask": "What is the mass of the apples?",
+   "look_for": {
+    "right": "650 g",
+    "mistake": "Writing 700."
+   }
+  },
+  {
+   "n": 9,
+   "say": "50 ÷ 5 is 10, so each interval is 10 g.",
+   "ask": "What is the mass of the box?",
+   "look_for": {
+    "right": "10 g; 30 g",
+    "mistake": "Counting 6 lines."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find what each interval is worth first.",
+   "ask": "What is the mass of the rice?",
+   "look_for": {
+    "right": "800 g",
+    "mistake": "Writing 8."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Find what each interval is worth, then count on.",
+   "ask": "What is the mass of the book?",
+   "look_for": {
+    "right": "170 g",
+    "mistake": "Writing 152."
+   }
+  },
+  {
+   "n": 12,
+   "say": "650 g is halfway between 600 g and 700 g.",
+   "ask": "Where do you draw the arrow?",
+   "look_for": {
+    "right": "An arrow halfway between 600 g and 700 g",
+    "mistake": "Drawing it on 600."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Add the masses on the other side: 100 + 50 + 50 + 50.",
+   "ask": "What is the mass of the apple?",
+   "look_for": {
+    "right": "250 g (100 + 50 + 50 + 50)",
+    "mistake": "Writing 100: using one mass only."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the mass of the can?",
+   "look_for": {
+    "right": "1: 200 g · 2: 450 g · 3: 10 g; 60 g · 4: b) 200 g · 5: 68 g · 6: 150 g; 150 ÷ 3 = 50 g",
+    "mistake": "Writing 2."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "What is the mass of 1 box?",
+   "look_for": {
+    "right": "1: 200 g · 2: 450 g · 3: 10 g; 60 g · 4: b) 200 g · 5: 68 g · 6: 150 g; 150 ÷ 3 = 50 g",
+    "mistake": "Writing 150 g for 1 box."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 1 interval worth?",
+   "look_for": {
+    "right": "10 g; 40 g",
+    "mistake": "Writing 4 or 200."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The arrow is halfway between 600 g and 700 g.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. The arrow is halfway between 600 g and 700 g: 650 g.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Add 140 g, then take away 90 g.",
+   "ask": "How much rice is left?",
+   "look_for": {
+    "right": "390 g; 390 − 90 = 300 g",
+    "mistake": "Answering 390: stopping after the first step."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Halfway between 600 g and 700 g is 650 g.",
+   "ask": "What is the mass?",
+   "look_for": {
+    "right": "650 g",
+    "mistake": "Writing 700."
+   }
+  }
+ ]
+}

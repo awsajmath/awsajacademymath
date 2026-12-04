@@ -1,0 +1,203 @@
+{
+ "slug": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we multiply and exchange 10 ones for 1 ten.",
+   "ask": "What is 26 × 3?",
+   "look_for": {
+    "right": "78",
+    "mistake": "Writing 618: not exchanging."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 45 + 8?",
+   "look_for": {
+    "right": "1: 53 · 2: 406 · 3: 80 dirhams · 4: half past 2",
+    "mistake": "Writing 413 or 43."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How much money is there?",
+   "look_for": {
+    "right": "1: 53 · 2: 406 · 3: 80 dirhams · 4: half past 2",
+    "mistake": "Writing 3: counting the coins."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What is 4 × 30?",
+   "look_for": {
+    "right": "A: 12 · B: 120 · C: 46",
+    "mistake": "Writing 12."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 23 × 2?",
+   "look_for": {
+    "right": "A: 12 · B: 120 · C: 46",
+    "mistake": "Writing 43: doubling only the ones."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split into tens and ones, multiply both, then add.",
+   "ask": "What is 60 + 18?",
+   "look_for": {
+    "right": "78",
+    "mistake": "Writing 618: not exchanging."
+   }
+  },
+  {
+   "n": 7,
+   "say": "4 × 4 is 16, and 20 × 4 is 80.",
+   "ask": "How many rolls are there?",
+   "look_for": {
+    "right": "4 × 4 = 16, 20 × 4 = 80, 80 + 16 = 96 rolls",
+    "mistake": "Writing 84: multiplying only the ones."
+   }
+  },
+  {
+   "n": 8,
+   "say": "6 × 3 is 18, and 20 × 3 is 60.",
+   "ask": "What is 26 × 3?",
+   "look_for": {
+    "right": "6 × 3 = 18, 20 × 3 = 60, 60 + 18 = 78",
+    "mistake": "Writing 618."
+   }
+  },
+  {
+   "n": 9,
+   "say": "4 × 5 is 20, and 4 × 10 is 40.",
+   "ask": "What is 4 × 15?",
+   "look_for": {
+    "right": "4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60",
+    "mistake": "Writing 420."
+   }
+  },
+  {
+   "n": 10,
+   "say": "5 rows of 32.",
+   "ask": "What multiplication does the picture show?",
+   "look_for": {
+    "right": "32 × 5 = 160",
+    "mistake": "Writing 5 × 5."
+   }
+  },
+  {
+   "n": 11,
+   "say": "10 × 4 is 40, and 4 × 4 is 16.",
+   "ask": "What is 14 × 4?",
+   "look_for": {
+    "right": "40 · 16 · 56",
+    "mistake": "Writing 44: 40 + 4."
+   }
+  },
+  {
+   "n": 12,
+   "say": "15 ones must be exchanged: 60 + 15.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 15 ones must be exchanged: 60 + 15 = 75",
+    "mistake": "Agreeing with Tiny."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many marbles are there?",
+   "look_for": {
+    "right": "1: 5 × 3 = 15, 5 × 20 = 100, 100 + 15 = 115 marbles · 2: 51 · 3: 4",
+    "mistake": "Writing 1015."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many marbles are in 5 jars?",
+   "look_for": {
+    "right": "1: 5 × 3 = 15, 5 × 20 = 100, 100 + 15 = 115 marbles · 2: 51 · 3: 4",
+    "mistake": "Writing 1015."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 27 × 3?",
+   "look_for": {
+    "right": "1: 21 · 60 · 81 · 2: 135",
+    "mistake": "Writing 621."
+   }
+  },
+  {
+   "n": 16,
+   "say": "3 × 4 is 12, and 3 × 20 is 60.",
+   "ask": "What is 3 × 24?",
+   "look_for": {
+    "right": "12 · 60 · 72",
+    "mistake": "Writing 612."
+   }
+  },
+  {
+   "n": 17,
+   "say": "4 × 5 is 20, and 4 × 30 is 120.",
+   "ask": "What is 35 × 4?",
+   "look_for": {
+    "right": "20 · 120 · 140",
+    "mistake": "Writing 1220."
+   }
+  },
+  {
+   "n": 18,
+   "say": "4 × 4 is 16, and 30 × 4 is 120.",
+   "ask": "What is 34 × 4?",
+   "look_for": {
+    "right": "136",
+    "mistake": "Writing 1216."
+   }
+  },
+  {
+   "n": 19,
+   "say": "5 × 5 is 25, and 20 × 5 is 100.",
+   "ask": "What is 25 × 5?",
+   "look_for": {
+    "right": "125",
+    "mistake": "Writing 10025."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Use each card only once.",
+   "ask": "What multiplication did you make?",
+   "look_for": {
+    "right": "Many answers, e.g",
+    "mistake": "Using a card twice."
+   }
+  },
+  {
+   "n": 21,
+   "say": "15 ones must be exchanged: 60 + 15.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 15 ones must be exchanged: 60 + 15 = 75",
+    "mistake": "Agreeing with Tiny."
+   }
+  },
+  {
+   "n": 22,
+   "say": "10 × 4 is 40, and 4 × 4 is 16.",
+   "ask": "What is 14 × 4?",
+   "look_for": {
+    "right": "40 · 16 · 56",
+    "mistake": "Writing 44: 40 + 4."
+   }
+  }
+ ]
+}

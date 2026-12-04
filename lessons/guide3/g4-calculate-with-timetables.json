@@ -1,0 +1,203 @@
+{
+ "slug": "g4-calculate-with-timetables",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to read a timetable and find how long a journey takes.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to read a timetable and find how long a journey takes.",
+    "mistake": "Subtracts times like whole numbers: 920 − 840 = 80 minutes."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the missing number in 2 hours = ___ minutes?",
+   "look_for": {
+    "right": "1: 56 · 2: 3,000 · 3: 120 · 4: 329",
+    "mistake": "Writes 200: thinks 1 hour is 100 minutes."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is the missing number in 2 hours = ___ minutes?",
+   "look_for": {
+    "right": "1: 56 · 2: 3,000 · 3: 120 · 4: 329",
+    "mistake": "Writes 200: thinks 1 hour is 100 minutes."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 09:50 + 20 minutes?",
+   "look_for": {
+    "right": "A: 10:10 · B: 6 · C: a) 5 pm",
+    "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 09:50 + 20 minutes?",
+   "look_for": {
+    "right": "A: 10:10 · B: 6 · C: a) 5 pm",
+    "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find a duration?",
+   "look_for": {
+    "right": "Count on to the next o'clock, then add the extra minutes.",
+    "mistake": "Subtracts the times like whole numbers."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count on to the next o'clock, then add the extra minutes.",
+   "ask": "What is the duration from 09:54 to 11:12?",
+   "look_for": {
+    "right": "1 h 18 min",
+    "mistake": "Writes 1 h 58 min: subtracts 1112 − 954."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find the School row, then go across to Bus B.",
+   "ask": "When does Bus B get to the Park?",
+   "look_for": {
+    "right": "08:37",
+    "mistake": "Reads the time from the wrong row or column."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count on from 08:10 to 08:37.",
+   "ask": "How long does Bus B take?",
+   "look_for": {
+    "right": "27 minutes",
+    "mistake": "Reads the times for the wrong bus."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count on 4 minutes to 12:00, then 25 more.",
+   "ask": "What is the duration from 11:56 to 12:25?",
+   "look_for": {
+    "right": "4 + 25 = 29 minutes",
+    "mistake": "Writes 69 minutes: subtracts 1225 − 1156."
+   }
+  },
+  {
+   "n": 11,
+   "say": "A gray box means the bus does not stop there.",
+   "ask": "Why is the Souq box for Bus C gray?",
+   "look_for": {
+    "right": "Bus C does not stop at the Souq.",
+    "mistake": "Says Bus C is late."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the first bus after 08:00, then read its Library time.",
+   "ask": "When does the next bus get to the Library?",
+   "look_for": {
+    "right": "Bus B; 08:55",
+    "mistake": "Picks a bus that leaves before 08:00."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count on to 09:00, then add the extra minutes.",
+   "ask": "How long is it from 08:40 to 09:20?",
+   "look_for": {
+    "right": "False. 08:40 to 09:00 is 20 min, then 20 min: 40 minutes.",
+    "mistake": "Agrees with Omar: subtracts like whole numbers."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "mistake": "Subtracts the times like whole numbers."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 15 + 10 = 25 minutes · 2: 09:50 to 10:35: 10 + 35 = 45 minutes · 3: Train 2 (gets there at 11:05). 10:20 to 11:05 is 45 minutes.",
+    "mistake": "Subtracts the times like whole numbers."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How long is the journey from 10:48 to 12:05?",
+   "look_for": {
+    "right": "1: 1 h 17 min · 2: 08:23 (Bus B)",
+    "mistake": "Writes 1 h 57 min: subtracts 1205 − 1048 like whole numbers."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count on to 09:00, then add the extra minutes.",
+   "ask": "How long is it from 08:40 to 09:20?",
+   "look_for": {
+    "right": "False. 08:40 to 09:00 is 20 min, then 20 min: 40 minutes.",
+    "mistake": "Agrees with Omar: subtracts like whole numbers."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the row first, then the column.",
+   "ask": "When does Train 2 get to the Museum?",
+   "look_for": {
+    "right": "10:48",
+    "mistake": "Reads the time for the wrong train."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Write both the hours and the minutes.",
+   "ask": "What is the duration from 13:50 to 15:05?",
+   "look_for": {
+    "right": "10 min + 1 h + 5 min = 1 h 15 min",
+    "mistake": "Writes 1 h 55 min: subtracts 1505 − 1350."
+   }
+  },
+  {
+   "n": 20,
+   "say": "A gray box means the train does not stop.",
+   "ask": "Which train does not stop at the Airport?",
+   "look_for": {
+    "right": "c) Train 3",
+    "mistake": "Picks a train with a time in the Airport row."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Draw a time line and count on to 09:00.",
+   "ask": "How long is the lesson?",
+   "look_for": {
+    "right": "25 + 20 = 45 minutes",
+    "mistake": "Writes 85 minutes: subtracts 920 − 835."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Bridge the hour each time.",
+   "ask": "What are the next 3 bus times?",
+   "look_for": {
+    "right": "08:15, 08:40, 09:05",
+    "mistake": "Writes 07:75: does not change 60 minutes to 1 hour."
+   }
+  }
+ ]
+}

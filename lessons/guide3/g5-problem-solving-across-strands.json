@@ -1,0 +1,167 @@
+{
+ "slug": "g5-problem-solving-across-strands",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve problems with more than one step.",
+   "ask": "What do we do before we solve?",
+   "look_for": {
+    "right": "Underline the question and plan the steps.",
+    "mistake": "Starting to calculate before reading the whole problem."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is the volume of a 2 by 2 by 2 cube?",
+   "look_for": {
+    "right": "1: 56 · 2: 8 · 3: 50 · 4: 6,350",
+    "mistake": "Writing 6 by adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 3,600 + 2,750?",
+   "look_for": {
+    "right": "1: 56 · 2: 8 · 3: 50 · 4: 6,350",
+    "mistake": "Writing 5,350 by forgetting to carry."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many grams are in 1 kg?",
+   "look_for": {
+    "right": "A: 1,000 · B: 3.25 · C: 16",
+    "mistake": "Saying 100."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the perimeter of a 5 cm by 3 cm rectangle?",
+   "look_for": {
+    "right": "A: 1,000 · B: 3.25 · C: 16",
+    "mistake": "Writing 15 cm, the area."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Read, plan, solve, then check.",
+   "ask": "What is 50 − 37.50?",
+   "look_for": {
+    "right": "12.50",
+    "mistake": "Writing 13.50 by forgetting to exchange."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the cost of 3 books, then the change.",
+   "ask": "How much change does Sara get?",
+   "look_for": {
+    "right": "QR 12.50 (3 × 12.50 = 37.50; 50 − 37.50 = 12.50)",
+    "mistake": "Stopping at QR 37.50."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Area is length × width; perimeter adds all 4 sides.",
+   "ask": "What are the area and the perimeter?",
+   "look_for": {
+    "right": "40 m²; 26 m",
+    "mistake": "Writing 13 m for the perimeter."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Change 2 liters to ml first.",
+   "ask": "How many cups can be filled?",
+   "look_for": {
+    "right": "8 (2 liters = 2,000 ml; 2,000 ÷ 250 = 8)",
+    "mistake": "Dividing 2 by 250."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find 2/5 of 30, then subtract.",
+   "ask": "How many students do not walk?",
+   "look_for": {
+    "right": "18 ( 1/5 of 30 = 6; 2/5 = 12 walk; 30 − 12 = 18)",
+    "mistake": "Stopping at 12, the ones who walk."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Add 1 hour, then 25 minutes.",
+   "ask": "When does the bus arrive?",
+   "look_for": {
+    "right": "10:10 (8:45 + 1 hour = 9:45; + 25 minutes = 10:10)",
+    "mistake": "Writing 9:70."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Volume is length × width × height.",
+   "ask": "What is the volume of the box?",
+   "look_for": {
+    "right": "b) 60 cm³",
+    "mistake": "Choosing 12 cm³ by adding."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find half of 30 and 2/5 of 30.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "True. Half of 30 is 15. 2/5 of 30 is 12. 15 > 12.",
+    "mistake": "Saying false because 2/5 has bigger numbers."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How much does Ali have left?",
+   "look_for": {
+    "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
+    "mistake": "Writing QR 16.25."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How long is each piece in cm?",
+   "look_for": {
+    "right": "1: QR 15.25 · 2: 50 cm (3 m = 300 cm; 300 ÷ 6 = 50) · 3: 8 (24 ÷ 3) · 4: QR 12.50 · 5: 28 cm (width 48 ÷ 8 = 6; 8 + 6 + 8 + 6 = 28) · 6: 2.55 liters (3.5 − 1.75 = 1.75; 1.75 + 0.8 = 2.55)",
+    "mistake": "Writing 0.5 and not changing to cm."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is the total cost?",
+   "look_for": {
+    "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",
+    "mistake": "Writing QR 21.50."
+   }
+  },
+  {
+   "n": 17,
+   "say": "2 weeks is 14 days.",
+   "ask": "How many juices in 2 weeks?",
+   "look_for": {
+    "right": "1,750 (2 weeks = 14 days; 125 × 14 = 1,750)",
+    "mistake": "Multiplying by 2: 250."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find 1/4 of 240, then 1/3 of that.",
+   "ask": "How many play football?",
+   "look_for": {
+    "right": "20 ( 1/4 of 240 = 60; 1/3 of 60 = 20)",
+    "mistake": "Stopping at 60."
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "slug": "g5-add-or-multiply",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we link two numbers by adding and by multiplying.",
+   "ask": "How is 8 linked to 2?",
+   "look_for": {
+    "right": "8 is 6 more than 2, and 8 is 4 times the size of 2.",
+    "mistake": "Saying only \"add 6\"."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 12 × 6?",
+   "look_for": {
+    "right": "1: 72 · 2: 3 quarters · 3: 7,122 · 4: 5,000,000",
+    "mistake": "Rounding 4,567,890 down to 4,000,000."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Why does 4,567,890 round to 5,000,000?",
+   "look_for": {
+    "right": "1: 72 · 2: 3 quarters · 3: 7,122 · 4: 5,000,000",
+    "mistake": "Looking at the wrong digit and rounding down."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "30 is how many times the size of 5?",
+   "look_for": {
+    "right": "A: 6 · B: ÷ 4 · C: 16 (+ 4)",
+    "mistake": "Choosing 25 (30 − 5)."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is the inverse of × 4?",
+   "look_for": {
+    "right": "A: 6 · B: ÷ 4 · C: 16 (+ 4)",
+    "mistake": "Saying − 4."
+   }
+  },
+  {
+   "n": 6,
+   "say": "One pair has two links: how much more and how many times the size.",
+   "ask": "How many times the size of 2 is 8?",
+   "look_for": {
+    "right": "4 times",
+    "mistake": "Saying 6 times (8 − 2)."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the difference to link by adding.",
+   "ask": "8 is how many more than 2?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Saying 4."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Find how many 2s make 8.",
+   "ask": "8 is how many times the size of 2?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Saying 6, the difference."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The pattern 3, 6 can go on in two ways.",
+   "ask": "What comes next if we add 3, and if we multiply by 2?",
+   "look_for": {
+    "right": "9 (+ 3) or 12 (× 2)",
+    "mistake": "Thinking a pattern has only one right answer."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Link 4 and 12 in 2 ways.",
+   "ask": "12 is how many more than 4?",
+   "look_for": {
+    "right": "8 and 3",
+    "mistake": "Writing 3 for \"more than\"."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Tiny added the two numbers, not the step.",
+   "ask": "Do you agree with Tiny?",
+   "look_for": {
+    "right": "Disagree. + 8 gives 20; × 3 gives 36.",
+    "mistake": "Agreeing that 4 + 12 = 16 is the next number."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Every top number is 3 times the bottom number.",
+   "ask": "What is 6 × 3?",
+   "look_for": {
+    "right": "12, 18, 24",
+    "mistake": "Adding 3 each time: 9, 12, 15."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check each sentence about 10 and 100.",
+   "ask": "Is 100 10 more than 10?",
+   "look_for": {
+    "right": "No. The first 3 are true; 100 is 90 more than 10.",
+    "mistake": "Mixing up \"10 more\" and \"10 times the size\"."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How do you link 5 and 15 by adding?",
+   "look_for": {
+    "right": "1: + 10 and − 10 · 2: × 3 and ÷ 3 · 3: 15, 20 and 20, 40 · 4: True. False (20 is 16 more than 4; 5 times the size).",
+    "mistake": "Writing × 10 for the add link."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "20 is how many times the size of 4?",
+   "look_for": {
+    "right": "1: + 10 and − 10 · 2: × 3 and ÷ 3 · 3: 15, 20 and 20, 40 · 4: True. False (20 is 16 more than 4; 5 times the size).",
+    "mistake": "Saying 16 times."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "9 is how many more than 3?",
+   "look_for": {
+    "right": "6 and 3",
+    "mistake": "Swapping the two answers."
+   }
+  },
+  {
+   "n": 17,
+   "say": "B has 4 bars of 3, and A has 1.",
+   "ask": "How many times the size of A is B?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Saying 3, the size of one bar."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Every top number is 4 times the bottom number.",
+   "ask": "What is 12 × 4?",
+   "look_for": {
+    "right": "24, 36, 48",
+    "mistake": "Adding 3 each time: 15, 18, 21."
+   }
+  },
+  {
+   "n": 19,
+   "say": "6 × 4 = 24.",
+   "ask": "Which sentence is true?",
+   "look_for": {
+    "right": "a)",
+    "mistake": "Choosing b) \"4 more\"."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Both rules can make a pattern.",
+   "ask": "Who is right, Mo or Amir?",
+   "look_for": {
+    "right": "Both. Mo adds 4. Amir multiplies by 3.",
+    "mistake": "Thinking only one rule can be right."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use the same step again, not the sum of the two numbers.",
+   "ask": "What is 21 + 14?",
+   "look_for": {
+    "right": "35 and 63",
+    "mistake": "Writing 28 like Tiny."
+   }
+  }
+ ]
+}

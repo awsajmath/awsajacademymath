@@ -1,0 +1,185 @@
+{
+ "slug": "g4-mental-strategies",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to add and subtract in my head with facts I know, partitioning, and round and adjust.",
+    "mistake": "Adds 100 for + 99 and forgets to take 1 back."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is the 7 in 47,215 worth?",
+   "look_for": {
+    "right": "1: 72 · 2: 7,000 · 3: 1,000 · 4: 18 squares",
+    "mistake": "Picks 700: reads the wrong place."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is the 7 in 47,215 worth?",
+   "look_for": {
+    "right": "1: 72 · 2: 7,000 · 3: 1,000 · 4: 18 squares",
+    "mistake": "Picks 700: reads the wrong place."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the missing number in 8,030 = ___ + 30?",
+   "look_for": {
+    "right": "A: 16 · B: 999 · C: 8,000",
+    "mistake": "Picks 800: loses a 0."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the missing number in 8,030 = ___ + 30?",
+   "look_for": {
+    "right": "A: 16 · B: 999 · C: 8,000",
+    "mistake": "Picks 800: loses a 0."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we add 99 in our head?",
+   "look_for": {
+    "right": "Add 100, then take 1 back.",
+    "mistake": "Adds 100 and forgets to take 1 back."
+   }
+  },
+  {
+   "n": 7,
+   "say": "8 thousands and 4 thousands make 12 thousands.",
+   "ask": "What are 80 + 40, 800 + 400 and 8,000 + 4,000?",
+   "look_for": {
+    "right": "120. 1,200. 12,000.",
+    "mistake": "Writes 1,200 for 80 + 40: adds a 0 too many."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Add the hundreds, then the ones.",
+   "ask": "What is 502 + 305?",
+   "look_for": {
+    "right": "800. 7. 807.",
+    "mistake": "Writes 87: forgets the zeros."
+   }
+  },
+  {
+   "n": 9,
+   "say": "99 is close to 100, so add 100 and take 1 back.",
+   "ask": "What is 4,368 + 99?",
+   "look_for": {
+    "right": "4,468. 4,468 − 1 = 4,467.",
+    "mistake": "Writes 4,469: adds 1 instead of taking it back."
+   }
+  },
+  {
+   "n": 10,
+   "say": "7 hundreds take away 3 hundreds is 4 hundreds.",
+   "ask": "What are 700 − 300 and 70,000 − 30,000?",
+   "look_for": {
+    "right": "400. 40,000.",
+    "mistake": "Writes 4,000: adds a 0 too many."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Take the thousands, then the tens.",
+   "ask": "What is 9,070 − 3,060?",
+   "look_for": {
+    "right": "6,000. 10. 6,010.",
+    "mistake": "Writes 6,100: subtracts the tens wrong."
+   }
+  },
+  {
+   "n": 12,
+   "say": "We took away 1 too many, so add 1 back.",
+   "ask": "What is 3,241 − 999?",
+   "look_for": {
+    "right": "2,241. 2,241 + 1 = 2,242.",
+    "mistake": "Writes 2,240: takes 1 more away."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Mental works when there are no exchanges.",
+   "ask": "Mental or column for each one?",
+   "look_for": {
+    "right": "mental (5,000 + 9,000 and 20 + 60: 14,080). column (exchanges in the ones and tens: 3,834).",
+    "mistake": "Uses mental for 2,456 + 1,378 and makes an exchange mistake."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 5,741 · 2: 900, 9,000 · 3: a) 2,459 · 4: QR 6,301",
+    "mistake": "Adjusts the wrong way after rounding."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 5,741 · 2: 900, 9,000 · 3: a) 2,459 · 4: QR 6,301",
+    "mistake": "Adjusts the wrong way after rounding."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 3,724 − 999?",
+   "look_for": {
+    "right": "1: 100,000 · 2: 2,724. 2,725.",
+    "mistake": "Writes 2,723: takes 1 away instead of adding it back."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Only the hundreds digit changes.",
+   "ask": "What are 4,150 + 100 and 4,150 − 100?",
+   "look_for": {
+    "right": "4,250. 4,050.",
+    "mistake": "Changes the thousands digit."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check which digit changes.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "True. False (4,826 + 300 = 5,126). True.",
+    "mistake": "Says True for 4,826 + 300 = 41,126."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Top number minus bottom number in every column.",
+   "ask": "What is 6,254 − 2,138?",
+   "look_for": {
+    "right": "4,116",
+    "mistake": "Writes 4,124: takes the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 20,
+   "say": "1,000 takes away 1 too many, so add 1 back.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 1,000 takes away 1 too many, so add 1 back. 5,241 − 999 = 4,242.",
+    "mistake": "Agrees with Tiny: takes away 1 more."
+   }
+  }
+ ]
+}

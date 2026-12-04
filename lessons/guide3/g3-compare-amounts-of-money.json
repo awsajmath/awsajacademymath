@@ -1,0 +1,22 @@
+{"slug": "g3-compare-amounts-of-money",
+ "slides": [
+  {"n": 1, "say": "Today we compare and order amounts of money.", "ask": "What do we compare first, riyals or dirhams?", "look_for": {"right": "The riyals first, then the dirhams.", "mistake": "Compares the dirhams first because they are bigger numbers."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 9 × 6?", "look_for": {"right": "1: 54 · 2: 508 · 3: 16 cm · 4: 2,750", "mistake": "Writes 58 for QR 5 and 8 dh: forgets QR 5 is 500 dh."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How many sides does the rectangle have?", "look_for": {"right": "1: 54 · 2: 508 · 3: 16 cm · 4: 2,750", "mistake": "Writes 8 cm for the perimeter: adds only 2 sides."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Which place do we check first in 651 and 372?", "look_for": {"right": "A: > · B: 20 dh · C: 100", "mistake": "Writes 2 dh for B: forgets the 2 is in the tens."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "A: > · B: 20 dh · C: 100", "mistake": "Writes 10 for C: thinks 10 dirhams make QR 1."}},
+  {"n": 6, "say": "Look at the riyals first, and if they are the same, look at the dirhams.", "ask": "Which is greater, QR 6 and 19 dh or QR 6 and 75 dh?", "look_for": {"right": "QR 6 and 75 dh, because 75 dh is more than 19 dh.", "mistake": "Looks at the dirhams before the riyals."}},
+  {"n": 7, "say": "The same digit 3 can have a different value.", "ask": "Is the 3 in riyals or dirhams?", "look_for": {"right": "QR 3. QR 3. 30 dh", "mistake": "Writes QR 3 for all 3: does not check riyals or dirhams."}},
+  {"n": 8, "say": "I count the value in each box, then compare.", "ask": "How much money is in box A?", "look_for": {"right": "A < B", "mistake": "Says A is more because it has more coins."}},
+  {"n": 9, "say": "I find the value of the notes and the coins.", "ask": "How much are 10 coins of 25 dh?", "look_for": {"right": "A (QR 4 is more than QR 2 and 50 dh)", "mistake": "Circles B because it has more pieces."}},
+  {"n": 10, "say": "The riyals are the same, so look at the dirhams.", "ask": "Is it 40 dh or 4 dh?", "look_for": {"right": ">", "mistake": "Writes = : sees 4 in both and thinks they are equal."}},
+  {"n": 11, "say": "Find each amount on the number line.", "ask": "Where is QR 1 and 99 dh?", "look_for": {"right": "4 and 50 = B, 9 and 30 = D, 1 and 99 = A, 6 = C", "mistake": "Puts QR 1 and 99 dh near 1, not near 2."}},
+  {"n": 12, "say": "Order the 4 amounts, riyals first.", "ask": "Which amounts have QR 3?", "look_for": {"right": "B, D, C, A", "mistake": "Orders by the dirhams first."}},
+  {"n": 13, "say": "Class 3A saves QR 24 and 17 dh, and 3B saves QR 27 and 41 dh.", "ask": "Which class has more riyals?", "look_for": {"right": "3B", "mistake": "Looks only at the dirhams 17 and 41."}},
+  {"n": 14, "say": "Now do the problems on page 4.", "ask": "Is it 7 dh or 70 dh?", "look_for": {"right": "1: > · 2: < · 3: = · 4: b) QR 46 and 50 dh · 5: Noor 600 dh, Omar 550 dh. Noor has more.", "mistake": "Writes > for box 2: sees 7 in both and thinks 7 dh is more."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "How much money does Omar have?", "look_for": {"right": "1: > · 2: < · 3: = · 4: b) QR 46 and 50 dh · 5: Noor 600 dh, Omar 550 dh. Noor has more.", "mistake": "Says Omar for box 5: he has more pieces."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Which amount has the most riyals?", "look_for": {"right": "1: > · 2: B, A, D, C", "mistake": "Puts QR 20 and 7 dh last: thinks more digits means more."}},
+  {"n": 17, "say": "Order from greatest, riyals first.", "ask": "Which amount has the most riyals?", "look_for": {"right": "D, B, C, A", "mistake": "Starts with the smallest, not the greatest."}},
+  {"n": 18, "say": "Check QR 3 and 8 dh > QR 3 and 80 dh.", "ask": "Is the 8 a ten or a one?", "look_for": {"right": "False. 8 dh is less than 80 dh.", "mistake": "Circles True: 8 looks bigger than 80."}},
+  {"n": 19, "say": "Sara has more than QR 6 and 55 dh but less than QR 6 and 73 dh.", "ask": "Is QR 6 and 80 dh less than Ali's?", "look_for": {"right": "QR 6 and 60 dh and QR 6 and 70 dh", "mistake": "Circles only one amount and stops checking."}}
+ ]}
