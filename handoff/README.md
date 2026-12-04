@@ -48,6 +48,13 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
   - `hands/`: the hand set. **Tim must approve it before it's used anywhere.**
   - `audit/REPORT.md`: accuracy audit of lesson assessments and No-writing cards. Report only; nothing fixed yet.
 
+## Waiting on Tim (mockups done, recommendations)
+- **Choices** (`mockups/stacking/`): recommend option 3, the lettered list. If the choices are lettered A, B, C, the Check problems need numbers instead (continue from the Warm-up, e.g. 5, 6, 7). Choice markup: `choices()` in `lessons/_kit/lessons.py`; the CSS rule that makes boxes wrap is in `render_sheet2.py` around line 381. PK picture choices are one SVG each and need their own change.
+- **Hops** (`mockups/hops/`): recommend variant 1, hops on the first digit only plus "Every digit moves n places". Change `pv_shift` in `defs/_w07_g5.py`. It is used by 4 defs and 26 assessment items, plus FDP-G5-A3. Hop labels must not give away the answer in the `op="× ?"` items.
+- **Tool bar** (`mockups/toolbar/`): recommend option 1, a top-right strip plus a teacher-wording card. Question: once the side deck goes, should tool windows float, placed clear of the problem?
+- **Lesson list** (`mockups/lesson-list/`): recommend option 1, unit cards. The current "Strand 3/7" rows are units. Their weeks show the unit's whole-year span. "Review and support lessons" is a leftover bucket. The pacing tab counts are 2 too high (they include the domain exam entries). Built CCSS supplements say "lesson to build". Question: does the Four Operations post-assessment go after Order of operations in W11?
+- **Answer boxes and hands** (`mockups/answer-boxes/`, `mockups/hands/`): in progress.
+
 ## To do next (in order)
 1. Tim picks from the mockups and approves the hands.
 2. Build the shared parts once in `lessons/_kit`: digit boxes, hands, lettered choices, hops.
