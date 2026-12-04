@@ -11,6 +11,13 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
   const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
+  // when the controls stack (labels over them), "A tap" goes over its buttons too, so both controls share one row
+  if (!document.getElementById('tk-css-hundred')) {
+    const st = document.createElement('style'); st.id = 'tk-css-hundred';
+    st.textContent = `.wyt[data-tool="hundred"] .wy-vals.wy-stack .wy-c[data-ck="tap"] { flex-direction: column; align-items: center; gap: 2px; }
+.wyt[data-tool="hundred"] .wy-vals.wy-stack .wy-c[data-ck="tap"] .wy-cl { font-size: calc(16px * var(--z, 1)); line-height: 1.1; }`;
+    document.head.appendChild(st);
+  }
   const Q = 72, P = 12;
   const RANGES = [['1', '1 to 100'], ['0', '0 to 99'], ['120', '1 to 120']];
   const name = s => s.rows === 12 ? '120 chart' : s.start === 0 ? '0 to 99 chart' : '100 square';

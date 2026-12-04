@@ -80,15 +80,18 @@
     }
     return g + '</g>';
   }
-  // pulled-apart layout: cards in place order, in rows
+  // pulled-apart layout: cards in place order, in rows, each row centred
+  const cardW = (s, G, p) => { const b = cardBox(s, G, p); return b.r - b.l + (b.tabR ? TAB : 0); };
   function apartLayout(s, G, W) {
-    const out = [], rowH = CH + 46 + (blocksOn(s) ? 70 : 0); let x = 40, y = STY + CH + 70 + (blocksOn(s) ? 70 : 0);
-    places(s).forEach(p => {
-      const b = cardBox(s, G, p), w = b.r - b.l + TAB;
-      if (x + w > W - 30 && x > 40) { x = 40; y += rowH; }
-      out.push({ p, dx: x - b.l, x, y, w: b.tabR ? w : w - TAB }); x += w + 34;
+    const rowsA = [[]], rowH = CH + 46 + (blocksOn(s) ? 70 : 0); let x = 40;
+    places(s).forEach(p => { const w = cardW(s, G, p); if (x + w > W - 30 && x > 40) { rowsA.push([]); x = 40; } rowsA[rowsA.length - 1].push([p, w]); x += w + 34; });
+    const out = []; let y = STY + CH + 52 + (blocksOn(s) ? 70 : 0);
+    rowsA.forEach((r, i) => {
+      const tot = r.reduce((a, c) => a + c[1], 0) + 34 * (r.length - 1); let xx = Math.max(40, (W - tot) / 2);
+      if (i) y += rowH;
+      r.forEach(([p, w]) => { const b = cardBox(s, G, p); out.push({ p, dx: xx - b.l, x: xx, y, w }); xx += w + 34; });
     });
-    return { cards: out, bottom: (out.length ? out[out.length - 1].y : STY + CH + 70) + CH + 46 };
+    return { cards: out, bottom: (out.length ? out[out.length - 1].y : STY + CH + 52) + CH + 40 };
   }
   const blocksOn = s => !!s.blocks && s.hi <= 2 && !s.dp;
   function blocksSVG(p, d, x, y) {       // base-ten pictures over a card: hundreds, tens, ones (y = bottom)
@@ -201,10 +204,19 @@
       else if (s.ansB) { const b = JSON.parse(s.ansB); s.di = b.di; s.out = b.out; delete s.ansB; }
     },
     summary: ctx => { const s = ctx.s; return { n: numStr(s), digits: places(s).map(p => D(s, p)), out: places(s).filter(p => D(s, p) && s.out[p]), stacked: places(s).filter(p => D(s, p) && !s.out[p]), expanded: expanded(s), words: s.words ? wordsOf(s) : null, blocks: blocksOn(s), target: s.target, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    geo(ctx) { const s = ctx.s, G = grid(s), W = Math.max(W0, G.w + 2 * PAD + 2 * TAB + 120), sx = (W - G.w) / 2, A = apartLayout(s, G, W); return { s, G, W, sx, A }; },
+    // the drawing's width: wide enough for the stack, and for the pulled-apart cards in one row when that draws them
+    // bigger in the tool's room (else they wrap into rows)
+    geo(ctx) {
+      const s = ctx.s, G = grid(s), ps = places(s), apW = ps.reduce((a, p) => a + cardW(s, G, p), 0) + 34 * (ps.length - 1) + 80;
+      const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      const hOf = W => apartLayout(s, G, W).bottom + 4 + 110 + (s.words ? 90 : 0) + 10;
+      let W = hi;
+      if (rm.w > 60 && rm.h > 60) { let best = 0; for (let w = hi; w >= lo; w -= 20) { const k = Math.min(rm.w / w, rm.h / hOf(w)); if (k > best * 1.02) { best = k; W = w; } } }
+      const sx = (W - G.w) / 2, A = apartLayout(s, G, W); return { s, G, W, sx, A };
+    },
     draw(ctx) {
       const { s, G, W, sx, A } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
-      let y = A.bottom + 20;
+      let y = A.bottom + 4;
       let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
       const inS = places(s).filter(p => D(s, p) && !s.out[p]);
       if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Drag cards here to stack them</text>`;

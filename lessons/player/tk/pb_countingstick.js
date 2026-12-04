@@ -14,8 +14,15 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
   const { esc, clamp, fmt, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
+  // a narrow tab (the A+ deck): Jumps and Count in − / + fit side by side (a slimmer number between the buttons)
+  if (!document.getElementById('tk-css-countingstick')) {
+    const st = document.createElement('style'); st.id = 'tk-css-countingstick';
+    st.textContent = `.wyt.narrow[data-tool="countingstick"] .wy-sg { gap: 4px; }
+.wyt.narrow[data-tool="countingstick"] .wy-cv { min-width: 44px; padding: 0 2px; }`;
+    document.head.appendChild(st);
+  }
   // W / X1: the stick is laid out for its room so the numbers show at the kit's readable size (tool_read; draw sets them)
-  let W = 1100, X1 = 1010; const X0 = 90, SY = 190, SH = 58, FS = 36;
+  let W = 1100, X1 = 1010, X0 = 90; const SY = 140, SH = 58, FS = 36;
   // a number as a / b (b a power of 10 for decimals); null when it cannot be read
   function rat(v) {
     if (typeof v === 'number' && isFinite(v)) { const t = String(v), k = t.includes('.') ? t.split('.')[1].length : 0; return { a: Math.round(v * 10 ** k), b: 10 ** k, dec: k }; }
@@ -40,7 +47,7 @@
     const jt = '+' + stepText(s), jtwo = W1.fitSize(jt, sp - 4, FS) < FS - 2;
     return { two, w: two ? 2 * sp - 10 : sp - 6, jtwo, jw: jtwo ? 2 * sp - 12 : sp - 4 };
   }
-  const H = s => SY + SH + (layoutLabels(s).two ? 190 : 140) + (s.mid ? 70 : 0);
+  const H = s => SY + SH + (layoutLabels(s).two ? 150 : 96) + (s.mid ? 70 : 0);
   const labY = (s, i, L) => SY + SH + 46 + (L.two && i % 2 ? 56 : 0);
   // a mark's number shows: every mark (Show answer), a plain mark, or a ? that was tapped
   const shownM = (ctx, i) => { const s = ctx.s; return !!(s.all || s.m[i] === 'on' || (s.m[i] === 'q' && s.rev['m' + i])); };
@@ -104,6 +111,8 @@
     summary: ctx => { const s = ctx.s; return { step: stepText(s), from: valText(s, 0), N: s.N, cnt: s.cnt, shown: s.m.map((x, i) => x === 'on' ? i : -1).filter(i => i >= 0), ask: s.m.map((x, i) => x === 'q' ? i : -1).filter(i => i >= 0), vals: s.m.map((x, i) => valText(s, i)), mid: s.mid, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       // the numbers at the readable size (txtPx), bigger (up to 1.5 x) when the panel has the height for it
+      // the side margins: half the widest end number (the stick as long as it can be)
+      const est = t => String(t).replace(/ \d+\/\d+/, ' 00').length * 0.56 * FS; X0 = clamp(Math.max(est(valText(ctx.s, 0)), est(valText(ctx.s, ctx.s.N))) / 2 + 12, 40, 90);
       const rm = ctx.room(), T0 = ctx.txtPx(), lay = t => { W = rm.w > 60 ? clamp(Math.round(rm.w * FS / t), 640, 2600) : 1100; X1 = W - X0; };
       lay(T0); if (rm.w > 60 && rm.h > 60) lay(clamp(rm.h * FS / H(ctx.s), T0, T0 * 1.5));
       const s = ctx.s, L = layoutLabels(s), sp = (X1 - X0) / s.N, hh = H(s);
@@ -111,8 +120,8 @@
       let g = `<rect class="w2-hit" data-bg="1" x="0" y="0" width="${W}" height="${hh}"/>`;
       // jumps above the stick: the arrow head's tip is the mark it lands on
       for (let i = 0; i < s.cnt; i++) {
-        const a = xOf(s, i), b = xOf(s, i + 1), mid = W2.arrowMid(a, SY - 8, b, SY - 8, -sp * 0.8);
-        g += W2.arrow(a, SY - 8, b, SY - 8, { bend: -sp * 0.8, head: Math.min(22, sp * 0.26), w: 4, cls: 'cs-j', attrs: ` data-j="${i}"` });
+        const bd = -Math.min(sp * 0.8, 70), a = xOf(s, i), b = xOf(s, i + 1), mid = W2.arrowMid(a, SY - 8, b, SY - 8, bd);
+        g += W2.arrow(a, SY - 8, b, SY - 8, { bend: bd, head: Math.min(22, sp * 0.26), w: 4, cls: 'cs-j', attrs: ` data-j="${i}"` });
         const jf = W1.fitSize('+' + stepText(s), L.jw, FS); mf = Math.min(mf, jf);
         g += PB.textSVG(mid[0], mid[1] - (s.frac ? 34 : 24) - (L.jtwo && i % 2 ? FS + 6 : 0), '+' + stepText(s), jf, 'cs-jl');
       }
