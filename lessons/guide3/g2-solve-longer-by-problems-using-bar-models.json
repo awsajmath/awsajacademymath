@@ -106,7 +106,7 @@
    "ask": "How long is the yellow ribbon?",
    "look_for": {
     "right": "24 + 18 = ? · ? = 42 cm",
-    "mistake": "Writing 6: 24 − 18."
+    "mistake": "Writes 6: subtracts, but the yellow ribbon is the longer one."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How much longer is the table?",
    "look_for": {
     "right": "Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches",
-    "mistake": "Putting 60 in the short bar."
+    "mistake": "Puts 60 in the short bar: mixes up the table and the desk."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How long is the yellow ribbon?",
    "look_for": {
     "right": "24 + 18 = ? · ? = 42 cm",
-    "mistake": "Writing 6: 24 − 18."
+    "mistake": "Writes 6: subtracts, but the yellow ribbon is the longer one."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How much longer is the table?",
    "look_for": {
     "right": "Bars: desk 48, table 60 · 60 − 48 = ? · ? = 12 inches",
-    "mistake": "Putting 60 in the short bar."
+    "mistake": "Puts 60 in the short bar: mixes up the table and the desk."
    }
   },
   {

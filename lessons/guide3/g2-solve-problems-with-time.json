@@ -52,7 +52,7 @@
    "ask": "How long is it from 3:06 to 3:10?",
    "look_for": {
     "right": "4 minutes",
-    "mistake": "Writing an end time instead of a duration."
+    "mistake": "Says 10 minutes: reads the 10 in 3:10, not the jump."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How long does Eva walk?",
    "look_for": {
     "right": "39 minutes",
-    "mistake": "Writing 41: counting to 3:47."
+    "mistake": "Writes 34: adds 4 + 30 and forgets the last 5 minutes."
    }
   },
   {
@@ -70,12 +70,12 @@
    "ask": "When does the film end?",
    "look_for": {
     "right": "5:20",
-    "mistake": "Writing 4:80 or 4:70."
+    "mistake": "Writes 4:80: adds 70 to the minutes, not 1 hour 10 minutes."
    }
   },
   {
    "n": 9,
-   "say": "Seconds are shortest, then minutes, then hours.",
+   "say": "Let's think how long each one really lasts.",
    "ask": "Which time is the shortest?",
    "look_for": {
     "right": "45 seconds, 1 minute, quarter of an hour, 1 hour",
@@ -88,7 +88,7 @@
    "ask": "When does the lesson end?",
    "look_for": {
     "right": "12:50 p.m.",
-    "mistake": "Writing 12:45."
+    "mistake": "Writes 12:45: counts on 20, not 25."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Homework ends at 4:35; then count on to 5:15.",
+   "say": "Find when the homework ends, then count on to 5:15.",
    "ask": "How long does Sam watch TV?",
    "look_for": {
     "right": "40 minutes",
-    "mistake": "Answering 4:35."
+    "mistake": "Writes 4:35: finds when homework ends, not how long the TV is on."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How long does Annie's homework last?",
    "look_for": {
     "right": "1: a week. A week has 7 days of 24 hours each. · 2: Short hand between 10 and 11. Long hand on 8. · 3: 45 minutes; 8:15 p.m. · 4: 60 minutes",
-    "mistake": "Answering 5:00."
+    "mistake": "Writes 5:00 for 4: finds when the film ends, not the homework time."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "When does the lesson end?",
    "look_for": {
     "right": "1: 10:15 a.m. · 2: 75 minutes",
-    "mistake": "Writing 9:75."
+    "mistake": "Writes 9:75 for 1: adds 30 to 45 and does not pass the hour."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "When does the game end?",
    "look_for": {
     "right": "2:45",
-    "mistake": "Writing 2:30."
+    "mistake": "Writes 2:30: counts on 15 minutes, not 30."
    }
   },
   {
    "n": 18,
-   "say": "3 minutes is 180 seconds.",
+   "say": "Change 3 minutes into seconds, then compare.",
    "ask": "Which is longer?",
    "look_for": {
     "right": "a) 3 minutes (180 seconds)",
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "3 hours: 12 dh, then 4 half hours of 5 dh.",
+   "say": "Find how long Ali hires the bike, then find the cost of each part.",
    "ask": "How much does Ali pay?",
    "look_for": {
     "right": "32 dh",
-    "mistake": "Paying 5 dh for each extra hour."
+    "mistake": "Writes 22 dh: pays 5 dh for each extra hour, not each half hour."
    }
   }
  ]

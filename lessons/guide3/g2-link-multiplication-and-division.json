@@ -7,7 +7,7 @@
    "ask": "If 3 × 4 = 12, what is 12 ÷ 4?",
    "look_for": {
     "right": "3",
-    "mistake": "Thinking the division is a new fact to learn."
+    "mistake": "Says 8: takes 4 away from 12, not uses 3 × 4 = 12."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "If 3 × 4 = 12, what is 12 ÷ 3?",
    "look_for": {
     "right": "4",
-    "mistake": "Thinking the division is a new fact."
+    "mistake": "Says 3: mixes up 12 ÷ 3 and 12 ÷ 4."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 12 ÷ 4?",
    "look_for": {
     "right": "12; 12; 4; 3",
-    "mistake": "Writing 12 ÷ 3 = 12."
+    "mistake": "Writes 12 ÷ 4 = 4: mixes up the rows and the columns."
    }
   },
   {
@@ -79,12 +79,12 @@
    "ask": "What is 12 ÷ 6?",
    "look_for": {
     "right": "12; 12; 6; 2",
-    "mistake": "Mixing up 12 ÷ 2 and 12 ÷ 6."
+    "mistake": "Writes 12 ÷ 6 = 6: mixes up the rows and the columns."
    }
   },
   {
    "n": 10,
-   "say": "6 ÷ 3 = 2, so 6 tens ÷ 3 = 2 tens.",
+   "say": "Use 6 ÷ 3 = 2 to help with 6 tens ÷ 3.",
    "ask": "What is 60 ÷ 3?",
    "look_for": {
     "right": "2; 20",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "24 ÷ 8 = 3, so 24 tens ÷ 8 tens = 3.",
+   "say": "Use 24 ÷ 8 to check what Tiny says.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3.",
@@ -106,7 +106,7 @@
    "ask": "What is 20 ÷ 5?",
    "look_for": {
     "right": "1: 20; 20; 4; 5 · 2: 200; 200 · 3: 20; 3 · 4: 3; 30 pencils",
-    "mistake": "Writing 20 ÷ 5 = 20."
+    "mistake": "1: writes 20 ÷ 5 = 5: mixes up the rows and the columns."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many pencils are in 1 box?",
    "look_for": {
     "right": "1: 20; 20; 4; 5 · 2: 200; 200 · 3: 20; 3 · 4: 3; 30 pencils",
-    "mistake": "Writing 3, not 30 pencils."
+    "mistake": "4: writes 3: uses 15 ÷ 5 but forgets 150 is 15 tens."
    }
   },
   {
@@ -124,12 +124,12 @@
    "ask": "What is 80 ÷ 2?",
    "look_for": {
     "right": "1: 40; 20 · 2: False. 240 ÷ 80 = 3.",
-    "mistake": "Writing 4 and 2, not 40 and 20."
+    "mistake": "1: writes 4 and 2: forgets 80 is 8 tens."
    }
   },
   {
    "n": 15,
-   "say": "9 ÷ 3 = 3, so 9 tens ÷ 3 = 3 tens.",
+   "say": "Use 9 ÷ 3 = 3 to help with 90 ÷ 3.",
    "ask": "What is 90 ÷ 3?",
    "look_for": {
     "right": "30",
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "8 ÷ 4 = 2, so 8 tens ÷ 4 = 2 tens.",
+   "say": "Use 8 ÷ 4 = 2 to help with 80 ÷ 4.",
    "ask": "What is 80 ÷ 4?",
    "look_for": {
     "right": "b) 20",
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "When both numbers are 10 times bigger, the answer is 100 times bigger.",
+   "say": "Work out 40 × 3 first, then 40 × 30.",
    "ask": "Why is Amir wrong?",
    "look_for": {
     "right": "120; 1,200. Only 1 number may be 10 times bigger.",
-    "mistake": "Agreeing with Amir."
+    "mistake": "Says 40 × 30 = 120: adds one zero, not two."
    }
   }
  ]

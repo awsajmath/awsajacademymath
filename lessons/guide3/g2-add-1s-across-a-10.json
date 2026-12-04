@@ -7,7 +7,7 @@
    "ask": "What do we add to 27 to make 30?",
    "look_for": {
     "right": "3",
-    "mistake": "Counting on in 1s and losing count."
+    "mistake": "Says 4: counts 27 as the first jump."
    }
   },
   {
@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Show me what you already know.",
-   "ask": "What is 27 + ___ = 30?",
+   "ask": "What number goes in the box: 27 + ___ = 30?",
    "look_for": {
     "right": "A: 3 · B: 5 · C: 46",
-    "mistake": "Writing 13 for 27 + ___ = 30."
+    "mistake": "Writes 57 for A: adds 27 and 30."
    }
   },
   {
@@ -43,21 +43,21 @@
    "ask": "What is 40 + 6?",
    "look_for": {
     "right": "A: 3 · B: 5 · C: 46",
-    "mistake": "Writing 10 for 40 + 6."
+    "mistake": "Writes 406 for C: puts 40 and 6 side by side."
    }
   },
   {
    "n": 6,
    "say": "Add to get to the next 10 first, then add the rest.",
-   "ask": "What is the next 10 after 36?",
+   "ask": "How much do we add to get from 25 to 30?",
    "look_for": {
-    "right": "40",
-    "mistake": "Counting on in 1s."
+    "right": "5. I add 5 to get to 30. Then I add 2 more.",
+    "mistake": "Says 6: counts 25 as one of the jumps."
    }
   },
   {
    "n": 7,
-   "say": "I add 5 to fill the ten, then 2 more makes 32.",
+   "say": "I add 5 to fill the ten, then I add the rest.",
    "ask": "What is 25 + 7?",
    "look_for": {
     "right": "30; 32; 32",
@@ -66,16 +66,16 @@
   },
   {
    "n": 8,
-   "say": "I split 7 into 2 and 5: 418 + 2 = 420, then 420 + 5 = 425.",
+   "say": "I split 7 into 2 and 5, so I land on a ten.",
    "ask": "What is 418 + 7?",
    "look_for": {
     "right": "425",
-    "mistake": "Splitting 7 into 3 and 4."
+    "mistake": "Splits 7 into 3 and 4: the first jump goes past 420."
    }
   },
   {
    "n": 9,
-   "say": "Fill the ten first: 36 + 4 = 40.",
+   "say": "Fill the ten first, then add the rest.",
    "ask": "What is 36 + 8?",
    "look_for": {
     "right": "40; 44",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Jump +4 to 540, then +2.",
+   "say": "Jump to the next 10 first, then add the rest.",
    "ask": "What is 536 + 6?",
    "look_for": {
     "right": "+4 to 540, +2 to 542. 542.",
@@ -106,7 +106,7 @@
    "ask": "What is 47 + 6?",
    "look_for": {
     "right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 63; 63 + 5 = 68. 68 dh.",
-    "mistake": "Adding only the 6 dh in problem 3."
+    "mistake": "Writes 63 dh for 3: stops after adding the 6 dh."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 645 + 7?",
    "look_for": {
     "right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 63; 63 + 5 = 68. 68 dh.",
-    "mistake": "Writing 600 or 410 after a wrong jump."
+    "mistake": "Writes 6,412 for 2: writes 12 ones without making a new ten."
    }
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Fill the ten first: 58 + 2 = 60.",
+   "say": "Fill the ten first, then add the rest.",
    "ask": "What is 58 + 5?",
    "look_for": {
     "right": "60; 63",
@@ -160,7 +160,7 @@
    "ask": "What is 378 + 5?",
    "look_for": {
     "right": "b) 383",
-    "mistake": "Circling 373: the tens did not change."
+    "mistake": "Circles 3,713: writes 7 tens and 13 ones without making a new ten."
    }
   },
   {
@@ -169,16 +169,16 @@
    "ask": "Which ones cross a 10?",
    "look_for": {
     "right": "a), c) and d). 62 + 3 = 65 stays in the same ten.",
-    "mistake": "Circling only one problem."
+    "mistake": "Circles b) too: does not add the ones to see if they make 10."
    }
   },
   {
    "n": 20,
-   "say": "Fill the ten: 845 + 5 = 850, then 850 + 4.",
+   "say": "Fill the ten first, then look at which digits change.",
    "ask": "What is 845 + 9?",
    "look_for": {
     "right": "850; 854. The hundreds do not change. 845 + 9 = 854.",
-    "mistake": "Agreeing with Tiny's 954."
+    "mistake": "Agrees with Tiny's 954: thinks crossing a ten changes the hundreds."
    }
   },
   {
