@@ -4,6 +4,40 @@
 
 Start here. `PLAN.md` is the full history (newest at the top); this page is what you need to carry on.
 
+## Move to another account (4 Dec): START HERE
+Tim is moving this work to another Claude account. The paste-in prompt is `handoff/CONTINUE_PROMPT.md`. All look decisions are in `handoff/DESIGN.md`.
+
+**State of main:** the merges listed below are in. Everything else is on the branches in this table and is **not merged**. The "WIP" commits were saved mid-work when the usage limit stopped the agents. They are unreviewed and untested, so review and test them before merging.
+
+| Branch | What it is for | State |
+|---|---|---|
+| `tools-frame` | Shared tool frame in `lessons/player/tk/tk.js` and `tk.css`: bottom bar, Load this problem (whole problem, answer hidden), Show steps with an auto-loop, a settings gear, Feedback always visible, and the fraction bar showing two models (½ above tenths) as the first converted tool. Then the top 5 tools by use. | WIP. It had started the new fraction bar (`tk/fractionbar.js`). Not yet: the other tools, `tools_touch_test.js`, before and after screenshots. Must merge main. **Change from Tim: Feedback stays visible, not behind the gear.** |
+| `paper-pilot` | Shared paper parts: per-digit answer boxes (sizes in DESIGN.md), option 5 lettered choices, hops variant 1b in `pv_shift`. One pilot lesson per grade, output in `lessons/_pp/`. Test: `paper_pilot_test.py`. | WIP. It edited `render_sheet2.py`, `_w07_g5.py` and the PK defs, and had started the test. Tim reviews the pilot before rollout. Add the approved hands here too. |
+| `audit-assessments` | Fixes from `handoff/mockups/audit/REPORT.md` for lesson and unit assessments. A1 to A6 (Google Form keys) are done. | WIP: G3 fractions re-rendered (items.json, html, pdf, cut-outs). It was checking question 5's print layout. |
+| `checker-fixes` | Assessment checker fixes 2, 3, 6, 7, and 52 Review and support lessons mapped to their strand unit. | Mostly done: 19 unit assessments and the Geometry strand assessment re-rendered. Its test `checker_test.py` was just added. Run the tests, then merge. |
+| `lesson-colors` | A different color for each unit on the grade page lesson list (Tim: "not all that blue"). | WIP: `index.html` and `lessonlist_test.js` edited. Run `lessonlist_test.js`, show Tim a screenshot, then merge. |
+| `picture-audit-pk4`, `-k`, `-g1` to `-g5` | By-eye picture audit reports, `handoff/picture-audit/<GRADE>.md`, from 7 cloud sessions on the old account. | Partial: every grade has its assessment findings. Most are still going through the lessons. Finish the lessons, combine the reports, show Tim about 10 per grade, then fix grade by grade. |
+
+**Next steps (in order):**
+1. Finish and merge `checker-fixes` and `lesson-colors` (show Tim the unit colors).
+2. Finish `tools-frame`: Feedback always visible. Show Tim screenshots of the fraction bar and the top tools before converting the rest.
+3. Hands are **APPROVED** (Tim, 4 Dec).
+   - Put `handoff/mockups/hands/hands.js` into one shared module.
+   - Replace every hand drawer: `_pk_a.py hand()`, `_pk_b5.py`, `_yb01.py`, `_yb63.py`, `_yb26.py`, `g1_recognise_equal_groups.py` and their wrappers, and `lessons/player/tk/fingers.js`.
+   - Re-render.
+4. Finish `paper-pilot`, then show Tim the pilot pages.
+5. Finish `audit-assessments`, then do the site-wide wording pass ("test" → "assessment", US words) outside `lessons/tests/`. Leave file names and ids alone.
+6. Finish the picture audit reports, then fix grade by grade.
+7. Then: tool redesign phase 2 (all tools, with 2 to 5 best tools tagged per problem), and regenerate and worksheet (`REGENERATE_PLAN.md`).
+
+**Still blocked:** the assessment renderers (`render_strand_test.py`, `paper_cutouts.py`, `tests/strand_items.json`) are on no branch. Ask the old container's session to push `lessons/_kit/` to `kit-source`.
+
+**Still waiting on Tim:**
+- the tool bar option (option 1 is recommended);
+- the Measurement strand wording;
+- the 3 regenerate questions;
+- the open lesson-list questions.
+
 ## Where things are
 - **Live site:** https://awsaj-math.tjm-my-worker.workers.dev (Cloudflare Worker `awsaj-math`, version 2e37d8ef).
 - **GitHub `main`** (commit e9f5036b) holds exactly the files that are live. This branch (`handoff-4dec`) is `main` plus the unfinished work below plus this `handoff/` folder.
@@ -82,7 +116,7 @@ The hand redraw in progress is in `handoff/mockups/hands/`. Check each WIP befor
 
 ## New from Tim
 - **Lesson list:** give each unit its own color, so the page isn't all blue and teal.
-- **Tools:** put the less-used buttons behind a settings gear (see `TOOLS_PLAN.md`).
+- **Tools:** put the less-used buttons behind a settings gear (see `TOOLS_PLAN.md`). **Feedback stays visible on every tool, not behind the gear.**
 
 ## Waiting on Tim (mockups done, recommendations)
 - **Choices: DECIDED by Tim (4 Dec).**
@@ -95,7 +129,7 @@ The hand redraw in progress is in `handoff/mockups/hands/`. Check each WIP befor
 - **Tool bar** (`mockups/toolbar/`): recommend option 1, a top-right strip plus a teacher-wording card. Question: once the side deck goes, should tool windows float, placed clear of the problem?
 - **Lesson list: DECIDED by Tim (4 Dec).** Option 2, week by week. Units must never overlap: when a unit ends midweek, it stops and the next one begins. No side-by-side or interleaved units in the at-a-glance bar or the timeline. See `mockups/lesson-list/option-2b.png`; every place the data interleaves units is listed in `OVERLAPS.md`: 89 interleaving unit pairs in 45 of 138 domain blocks, needing at least 158 lessons moved. G5 D2 itself needs no moves. Earlier notes: recommend option 1, unit cards. The current "Strand 3/7" rows are units. Their weeks show the unit's whole-year span. "Review and support lessons" is a leftover bucket. The pacing tab counts are 2 too high (they include the domain exam entries). Built CCSS supplements say "lesson to build". Question: does the Four Operations post-assessment go after Order of operations in W11?
 - **Answer box sizes: DECIDED by Tim (4 Dec).** PK4 and K 2.0 cm; G1 and G2 1.5 cm; G3 to G5 1.2 cm. One box per digit, with commas and points printed between. Shrink only to stay on one line. Keys show red digits in the same boxes.
-- **Hands** (`mockups/hands/`): being redrawn closer to Tim's reference, at extra high effort. Waiting for his approval.
+- **Hands: APPROVED by Tim (4 Dec).** `mockups/hands/hands.png`. See DESIGN.md.
 
 ## To do next (in order)
 1. Tim picks from the mockups and approves the hands.

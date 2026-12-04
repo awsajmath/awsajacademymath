@@ -35,11 +35,10 @@ Teachers and students use the tools by hand on a large Promethean board. Every t
 
 ## Tim, 4 Dec (later): too many buttons
 Looking at the times chart (Row −, Column −, Product ?, 10 | 12, Undo, Again, Answer), Tim felt there were too many buttons at once. Put the less-used ones behind **one big settings gear per tool**.
-- **Always visible:** the picture, plus Load this problem, Show answer, Show steps and Start again.
+- **Always visible:** the picture, plus Load this problem, Show answer, Show steps, Start again and **Feedback** (Tim, 4 Dec: Feedback is visible on every tool, never behind the gear).
 - **Behind the gear:**
   - tool options such as 10 | 12 and Five frame | Ten frame;
-  - Undo, pen, A− / A+;
-  - Feedback.
+  - Undo, pen, A− / A+.
 - **The gear opens one large panel of big buttons on the tool,** not a small dropdown. It closes with one tap.
 
 
