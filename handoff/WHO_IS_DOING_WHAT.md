@@ -17,6 +17,9 @@ cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is 
   - picture-audit-* (all 7 grades, then picture-audit-all summary): session_013pHDnM4DJcYiH5ifWqzeCt
   - cpv-lesson-fixes (rollout of the approved recipe): session_013pHDnMav1wtUnoFcyYNhhK
 - Next wave (after one finishes): assessment-player, weekly-quiz-pilot, papers built in the player (file limit), Regenerate pilot.
+  - slide-size-audit (report only, Tim's new "fill the slide" rule): session_013pHDnQAAaM6g7DsJWWxuf7
+- FINAL JOB (Tim, 4 Dec, when everything is finished): save all the new resources and pathways to the school Google Drive "2sk234" in ordered folders (grade, strand/unit, part). The connected Drive did not find "2sk234" on 4 Dec; Tim to say what it is and which account. The Drive connector can upload PDFs one file per call.
+- Done 4 Dec: site works on GitHub Pages and Cloudflare (publish.py, _config.yml, .assetsignore). Tim to turn on Pages.
 - Tim answered 21 open questions on 4 Dec: all in SPED_ELL_DECISIONS.md. Still open: tool window placement (3 mockups from tools-frame).
 
 ## First account (helpers, GitHub branches only, no Cloudflare)
