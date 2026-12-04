@@ -231,4 +231,5 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Grade 4 and Grade 5 fluency sequences each cover ALL multiplication facts up to 12 × 12 during the year, after the addition and subtraction facts, with spaced review.
 - Grade 5 also covers ALL the matching division facts (from the 12 × 12 table), written three ways (÷ sign, fraction bar, long-division bracket).
 - The times-table facts start in Grade 3 (Tim): after addition and subtraction facts, G3 begins the multiplication facts and their matching division facts (within 100), working toward 12 × 12.
+- Grade 2 starts the 2, 5 and 10 times tables (equal groups and skip counting, then the facts), after its addition and subtraction facts (Tim).
 - A coverage check lists every fact per grade and fails if one is missing.
