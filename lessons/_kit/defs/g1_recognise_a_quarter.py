@@ -95,7 +95,7 @@ L["student_intro"] = "In this lesson we will find a quarter of a shape. A quarte
 finish_warm(L, WARM4, "Make the double with cubes; build 53 with tens and ones; count 4 hands of 5 fingers; count back in tens on a number line.")
 
 # ---------- Guide D (Y2 Sum B1 Step 5), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 5 · Recognise a quarter"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 5 · Recognize a quarter"
 L["guide_url"] = "https://drive.google.com/file/d/1NvQehzfU1OFC6lHhDDm2PdQQwkv0o1rb/view"
 L["guide"] = guide(
     one="A quarter is 1 of 4 equal parts of a whole: “The whole is split into 4 equal parts. 1 part is a quarter.”",

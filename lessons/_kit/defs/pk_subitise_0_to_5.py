@@ -11,7 +11,8 @@ L = dict(
     id="PK_Subitise_0_to_5", warm_h=30, check_h=46,
     tools=["dots", "tenframe", "counters"],
     grade="PK4",
-    title="Subitise 0 to 5",
+    title="Subitize 0 to 5",
+    slug="pk-subitise-0-to-5",  # old title "Subitise 0 to 5" (UK spelling): the slug keeps the live URL
     ican="I can see how many without counting.",
     ccss="K.CC.B.5",
     wrm="WRM Reception · Spring Block 1 · Step 3",
@@ -74,7 +75,7 @@ L["warm4"] = [
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]
 L["student_intro"] = "In this lesson we will see how many, from 0 to 5, without counting."
 
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 1 · Step 3 · Subitise 0 to 5"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 1 · Step 3 · Subitize 0 to 5"
 L["guide_url"] = "https://drive.google.com/file/d/1uZo-CcLY3Sk3v6XhmvoXTJxJM6KE73tu/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We can see how many are in a small group (0 to 5) without counting, including zero: “I can subitise ___.”</p>

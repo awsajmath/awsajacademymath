@@ -91,7 +91,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will find volume by counting cubes. 1 cube is 1 cubic centimeter."
 
-L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 6 · Step 1 · Cubic centimetres"
+L["guide_src"] = "Guide D · WRM Y5 · Summer · Block 6 · Step 1 · Cubic centimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1YioZIbqisvP1dHJzRl50EGpVXpp4oWTh/view"
 L["guide"] = guide(
     one="Volume is the space a 3D shape takes up, measured by counting unit cubes; a cube 1 cm on each edge is 1 cubic centimeter: “The volume of the shape is ___ cubes, ___ cm³.”",

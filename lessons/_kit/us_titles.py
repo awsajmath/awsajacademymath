@@ -130,5 +130,70 @@ def main(apply):
     if apply: open(p, 'w', encoding='utf-8', newline='').write(s)
 
 
-if __name__ == '__main__':
+
+
+# ---- every other file: the UK-spelled titles (and only them) to US spelling ---------------------------------------
+UK_TITLES = ['Conceptual subitising', 'Conceptual subitising to 10', 'Conceptual subitising to 5', 'Cubic centimetres',
+             'Equivalent capacities and volumes (litres and millilitres)', 'Equivalent lengths (centimetres and millimetres)',
+             'Equivalent lengths (kilometres and metres)', 'Equivalent lengths (metres and centimetres)', 'Kilograms and kilometres',
+             'Measure capacity and volume in litres and millilitres', 'Measure capacity and volume in millilitres',
+             'Measure in kilometres and metres', 'Measure in litres', 'Measure in millilitres', 'Measure length in centimetres',
+             'Miles and kilometres', 'Millimetres and millilitres', 'Recognise 2D and 3D shapes', 'Recognise a half',
+             'Recognise a half of a quantity', 'Recognise a half of an object or a shape', 'Recognise a quarter',
+             'Recognise a quarter of a quantity', 'Recognise a quarter of an object or a shape', 'Recognise a third',
+             'Recognise and describe 2-D shapes', 'Recognise and describe 2D shapes', 'Recognise and describe 3-D shapes',
+             'Recognise and describe 3D shapes', 'Recognise and name 2-D shapes', 'Recognise and name 2D shapes',
+             'Recognise and name 3-D shapes', 'Recognise and name 3D shapes', 'Recognise coins', 'Recognise coins (dirhams)',
+             'Recognise equal groups', 'Recognise equivalent fractions', 'Recognise notes', 'Recognise notes (QR riyals)',
+             'Recognise numbers as words', 'Recognise tens and ones', 'Recognise the equivalence of a half and two quarters',
+             'Recognise three quarters', 'Recognise three-quarters', 'Subitise 0 to 5', 'Subitise 1, 2 and 3', 'Subitise 4 and 5',
+             'Visualise from different positions', 'Visualise, build and map']
+_L, _R = r'(?<![\w/.$\-])', r'(?![\w/$\-]|\.(?:html|js|json|pdf|png|py|css)\b)'
+TITLE_RX = re.compile(_L + '(' + '|'.join(re.escape(t) for t in sorted(UK_TITLES, key=len, reverse=True)) + ')' + _R, re.I)
+# generator data (not site pages) that names lessons by title
+DATA = ['lessons/_kit/enrich_review.json', 'lessons/_kit/schedule.json', 'lessons/_kit/tests/strand_items.json',
+        'lessons/_kit/tests/strand_items_sheet.json', 'lessons/_kit/handoff/scripts/pacing.json',
+        'lessons/_kit/handoff/tools/assign.json', 'lessons/_kit/handoff/tools/lesson_tools.json',
+        'lessons/_kit/handoff/team/tests/unit_map.json', 'lessons/_kit/handoff/team/tests/coverage.json']
+# Python generators: only the lines that set a title or the guide source shown under Guide D (comments keep the old names)
+PY_LINE = re.compile(r'^\s*(?:title\s*=|L\["guide_src"\]|[A-Z]\w*\["guide_src"\]|dict\(id=)')
+
+
+def files():
+    import subprocess
+    ls = subprocess.run(['git', 'ls-files', 'lessons'], capture_output=True, text=True).stdout.split('\n')
+    site = [p for p in ls if p.endswith(('.html', '.js', '.json', '.mjs')) and not p.startswith(('lessons/_kit/', 'lessons/tests/strand-measurement/', 'lessons/player/vendor/'))
+            and p != 'lessons/index.json']
+    strands = [p for p in ls if p.startswith('lessons/_kit/strands/') and p.endswith('.json')]
+    py = [p for p in ls if p.endswith('.py') and (p.startswith('lessons/_kit/defs/') or p.startswith('lessons/_kit/tests/defs/') or p == 'lessons/_kit/lessons.py')]
+    return site + strands + DATA, py
+
+
+def files_pass(apply):
+    text, py = files()
+    n, changed = 0, []
+    for p in text + py:
+        try: s = open(p, encoding='utf-8', newline='').read()
+        except (FileNotFoundError, UnicodeDecodeError): continue
+        if p.endswith('.py'):
+            lines = s.split('\n')
+            for i, ln in enumerate(lines):
+                if PY_LINE.match(ln): lines[i] = TITLE_RX.sub(lambda m: us_title(m.group(0)), ln)
+            new = '\n'.join(lines)
+        else:
+            new = TITLE_RX.sub(lambda m: us_title(m.group(0)), s)
+        if new != s:
+            k = len(TITLE_RX.findall(s)) - len(TITLE_RX.findall(new)); n += k; changed.append((p, k))
+            if p.endswith('.json'): json.loads(new)
+            if apply: open(p, 'w', encoding='utf-8', newline='').write(new)
+    return n, changed
+
+
+if __name__ == '__main__' and '--files' in sys.argv:
+    n, ch = files_pass('--apply' in sys.argv)
+    print(n, 'titles in', len(ch), 'files')
+    for p, k in ch: print(f'  {k:4d}  {p}')
+
+
+if __name__ == '__main__' and '--files' not in sys.argv:
     main('--apply' in sys.argv)

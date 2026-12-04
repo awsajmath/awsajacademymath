@@ -89,7 +89,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find a third of a shape. A third is 1 of 3 equal parts."
 finish_warm(L, WARM4, "Make 9 and 6 with cubes; build 47 with tens and ones; count bundles of 10 straws; count back in tens on a number line.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 7 · Recognise a third"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 7 · Recognize a third"
 L["guide_url"] = "https://drive.google.com/file/d/1Xe06Ps57IXnWkj1Eli-McVf8mAUFPRSj/view"
 L["guide"] = guide(
     one="A third is 1 of 3 equal parts of a whole, written 1 over 3: “The whole is split into 3 equal parts. Each part is 1 third.”",

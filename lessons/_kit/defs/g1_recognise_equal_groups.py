@@ -215,7 +215,7 @@ L["warm4"] = [
     W(f'Count the sides.<div class="vis">{_poly(5, r=50)}</div>' + eq("{B} sides"), "5", "Count the sides of the shape.", "Shape", "last term"),
 ]
 
-L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 1 · Recognise equal groups"
+L["guide_src"] = "Guide D · WRM Y2 · Spring · Block 2 · Step 1 · Recognize equal groups"
 L["guide_url"] = "https://drive.google.com/file/d/1S0j2hBNdcNiylsgMfwYtinCyLFyeATrL/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equal groups have the same number in each group: “There are ___ equal groups. There are ___ in each group. There are ___ altogether.”</p>

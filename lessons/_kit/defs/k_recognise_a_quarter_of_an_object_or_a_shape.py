@@ -161,7 +161,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find out if a whole is cut into quarters. A quarter is 1 of 4 equal parts."
 
 # ---------- Guide D (Y1 Sum B2 Step 5), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 5 · Recognise a quarter of an object or a shape"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 5 · Recognize a quarter of an object or a shape"
 L["guide_url"] = "https://drive.google.com/file/d/1n2Sl-IyggVksHRF5CdwFyVI0zPQ7CV-k/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A quarter is 1 of 4 equal parts of a whole: “The whole is split into 4 equal parts. This is a quarter because the parts are equal.”</p>

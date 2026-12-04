@@ -309,7 +309,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find out if a whole is cut in half. A half is 1 of 2 equal parts."
 
 # ---------- Guide D (Y1 Sum B2 Step 1), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 1 · Recognise a half of an object or a shape"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 1 · Recognize a half of an object or a shape"
 L["guide_url"] = "https://drive.google.com/file/d/1fQJJ-JAS_4klF-CJZz3r-30wqsA2fU0N/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A half is 1 of 2 equal parts of a whole: “The whole is split into 2 equal parts. There are 2 halves in a whole.”</p>

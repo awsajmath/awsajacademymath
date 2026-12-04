@@ -3,7 +3,7 @@
  "lessons": {
   "G1_Recognise_tens_and_ones": {
    "grade": "Grade 1",
-   "title": "Recognise tens and ones",
+   "title": "Recognize tens and ones",
    "tools": [
     "bundles",
     "rod",
@@ -2699,7 +2699,7 @@
   },
   "G4_Recognise_equivalent_fractions": {
    "grade": "Grade 4",
-   "title": "Recognise equivalent fractions",
+   "title": "Recognize equivalent fractions",
    "tools": [
     "fractionstrips",
     "fractionbar",
@@ -4036,7 +4036,7 @@
   },
   "PK_Subitise_4_and_5": {
    "grade": "PK4",
-   "title": "Subitise 4 and 5",
+   "title": "Subitize 4 and 5",
    "tools": [
     "dotcards",
     "tenframe",

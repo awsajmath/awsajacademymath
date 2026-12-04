@@ -75,7 +75,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will measure long distances in kilometers. 1 kilometer is 1,000 meters."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a place value chart for box 2, shape cards for box 3 and base 10 blocks for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 1 · Measure in kilometres and metres"
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 2 · Step 1 · Measure in kilometers and meters"
 L["guide"] = guide(
     one="A kilometer is a unit for long distances and 1 km = 1,000 m, so a length like 4 km 800 m is 4 km and 800 m together: “1 kilometer is 1,000 meters. This distance is ___ km and ___ m.”",
     dnm="1 km = 1,000 m (not 100). Compare the km first, then the m: 2 km 50 m is longer than 1 km 750 m.",

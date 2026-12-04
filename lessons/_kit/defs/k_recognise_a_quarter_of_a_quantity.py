@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 7 · Recognise a quarter of a quantity"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 7 · Recognize a quarter of a quantity"
 L["guide_url"] = "https://drive.google.com/file/d/10VKG4hmTW2CNgzBLRfSSEdnvdF4UlOy7/view"
 L["guide"] = guide(
     one="When a whole group is split into 4 EQUAL groups, each group is a quarter: “There are 4 equal groups. Each group is a quarter of ___.”",

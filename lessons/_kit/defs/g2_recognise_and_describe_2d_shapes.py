@@ -85,7 +85,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 2D shapes. We count the straight sides."
 finish_warm(L, WARM4, "Make 6 groups of 2 with cubes; use a clock with hands; fold a paper strip in 2; subtract with base ten.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 7 · Recognise and describe 2-D shapes"
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 7 · Recognize and describe 2-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1caFLKQ3SKxGOLQBLm_RyC05p1AbrqLNm/view"
 L["guide"] = guide(
     one="A 2D shape is named by counting its straight sides; any closed shape with that many straight sides has that name, however it looks: “This shape is a ___ because it has ___ straight sides.”",

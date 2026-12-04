@@ -5,7 +5,7 @@ from tests.items import I, B, BS, frame, big, b10, ten_frames, cubes_rows, nline
 U = dict(
     unit="G1.NBT.1", name="Place Value",
     skills=[
-        dict(id="S1", name="Tens and ones (base ten)", steps=["Recognise tens and ones"], ccss="1.NBT.B.2", type="write 'tens / ones'",
+        dict(id="S1", name="Tens and ones (base ten)", steps=["Recognize tens and ones"], ccss="1.NBT.B.2", type="write 'tens / ones'",
              exam=["G1 NBT Q3"], anchor=True),
         dict(id="S2", name="Place value chart", steps=["Use a place value chart"], ccss="1.NBT.B.2", type="write numeral"),
         dict(id="S3", name="Partition (and flexibly)", steps=["Partition numbers to 100", "Flexibly partition numbers to 100",
@@ -20,7 +20,7 @@ U = dict(
              ccss="1.NBT.B.3", type="symbol in circle", exam=["G1 NBT Q5", "G1 NBT Q6"], anchor=True),
         dict(id="S8", name="Count in 2s, 5s and 10s", steps=["Count in 2s, 5s and 10s", "Count in 3s"], ccss="1.NBT.A.1",
              type="fill blanks", anchor=True),
-        dict(id="S9", name="Draw tens and ones", steps=["Recognise tens and ones"], ccss="1.NBT.B.2", type="draw rods+cubes",
+        dict(id="S9", name="Draw tens and ones", steps=["Recognize tens and ones"], ccss="1.NBT.B.2", type="draw rods+cubes",
              exam=["G1 NBT Q4"]),
     ],
     not_tested=[("Write numbers to 100 in words", "number names are not in 1.NBT (and add reading load)")],

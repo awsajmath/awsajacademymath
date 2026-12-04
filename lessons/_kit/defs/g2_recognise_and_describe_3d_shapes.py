@@ -83,7 +83,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 3D shapes. We count their faces, edges and vertices."
 finish_warm(L, WARM4, "Make 4 groups of 5 with cubes; count in 4s on a hundred square; trace a hexagon card; add with base ten.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 9 · Recognise and describe 3-D shapes"
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 9 · Recognize and describe 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1lW1FLaHIDGGy_o-hIzebT-3Y1AUoEPTV/view"
 L["guide"] = guide(
     one="We name 3D shapes and describe them by faces, edges and vertices: “A ___ has ___ faces, ___ edges and ___ vertices.”",

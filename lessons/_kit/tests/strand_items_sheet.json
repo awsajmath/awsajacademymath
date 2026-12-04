@@ -3825,10 +3825,10 @@
 "A bar split into 4 parts: 1,000 g, 1,000 g, 1,000 g and 450 g, with the whole labeled 3 kg 450 g",
 "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
 "Core of the grade's units: convert a mixed metric measure to the smaller unit",
-"g4-kilograms-and-kilometres (Kilograms and kilometres)",
+"g4-kilograms-and-kilometres (Kilograms and kilometers)",
 "I Do 3",
 "g4-kilograms-and-kilometres, I Do 3; defs/g4_kilograms_and_kilometres.py, bar_parts(\"2 kg 300 g\", [\"1,000 g\", \"1,000 g\", \"300 g\"]): bar with a part for each kilogram and one for the grams, whole on top. Item: bar_parts(\"3 kg 450 g\", [\"1,000 g\", \"1,000 g\", \"1,000 g\", \"450 g\"])",
-"New item: lesson double number lines show whole kg only, and 2.5 to 2,500 repeats 2.5 L = 2,500 mL (Millimetres and millilitres You Do 6)"
+"New item: lesson double number lines show whole kg only, and 2.5 to 2,500 repeats 2.5 L = 2,500 mL (Millimeters and milliliters You Do 6)"
 ],
 [
 "G4",
@@ -3882,7 +3882,7 @@
 "A bar split into 3 parts: 1,000 mL, 1,000 mL and 650 mL, with the whole labeled 2 L 650 mL",
 "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
 "Core of the grade's units: convert a mixed metric measure to the smaller unit",
-"g4-millimetres-and-millilitres (Millimetres and millilitres)",
+"g4-millimetres-and-millilitres (Millimeters and milliliters)",
 "I Do 3",
 "g4-millimetres-and-millilitres, I Do 3; defs/g4_millimetres_and_millilitres.py, bar_parts(\"2 L 400 mL\", [\"1,000 mL\", \"1,000 mL\", \"400 mL\"]): bar with a part for each liter and one for the milliliters, whole on top. Item: bar_parts(\"2 L 650 mL\", [\"1,000 mL\", \"1,000 mL\", \"650 mL\"])",
 "New item: no lesson converts meters with decimals on a double number line; rewritten as the lesson's bar model for mixed units"
@@ -4169,7 +4169,7 @@
 "The lesson picture with new shapes: mixrow([(\"cylinder\", \"blue\"), (\"flat\", \"circle\")], size=80): 2 shapes side by side, letters above: A a blue solid cylinder, B a flat circle",
 "Look at the 2 shapes. Which one is solid, A or B?",
 "Core of the grade's units: flat (2-D) and solid (3-D) shapes",
-"k-recognise-and-name-3d-shapes (Recognise and name 3D shapes)",
+"k-recognise-and-name-3d-shapes (Recognize and name 3D shapes)",
 "Prereq 2",
 "k-recognise-and-name-3d-shapes, Prereq 2; defs/k_recognise_and_name_3d_shapes.py, mixrow([(\"flat\", \"square\"), (\"cube\", \"blue\")], size=80): 2 shapes side by side with letters above, one drawn flat and one a blue solid in 3-D",
 "Picture now drawn lesson shapes in place of a photo of a number cube; Visual matched to lesson (source moved from We Do 4 to Prereq 2, a 1-flat, 1-solid pair; shapes changed: cylinder and circle in place of cube and square); CCSS was K.G.A.3"
@@ -4226,7 +4226,7 @@
 "The lesson picture with new shapes: mixrow([(\"cone\", \"blue\"), (\"flat\", \"triangle\")], size=80): 2 shapes side by side, letters above: A a blue solid cone, B a flat triangle",
 "Look at the 2 shapes. Which one is flat, A or B?",
 "Core of the grade's units: flat (2-D) and solid (3-D) shapes",
-"k-recognise-and-name-3d-shapes (Recognise and name 3D shapes)",
+"k-recognise-and-name-3d-shapes (Recognize and name 3D shapes)",
 "Prereq 2",
 "k-recognise-and-name-3d-shapes, Prereq 2; defs/k_recognise_and_name_3d_shapes.py, mixrow([(\"flat\", \"square\"), (\"cube\", \"blue\")], size=80): 2 shapes side by side with letters above, one drawn flat and one a blue solid in 3-D",
 "Picture now drawn lesson shapes in place of a photo of a paper triangle; Visual matched to lesson (source moved from We Do 4 to Prereq 2, a 1-flat, 1-solid pair; shapes changed: cone and triangle in place of cube and square); CCSS was K.G.A.3"
@@ -4378,7 +4378,7 @@
 "The lesson picture with a new shape: pshape(\"heptagon\", 110): one regular heptagon, pale fill and thick outline, no dots on the vertices",
 "Look at the shape. Count the vertices, the corners. How many vertices?",
 "Prerequisite step: counting vertices of a 2-D shape",
-"g2-recognise-and-describe-2d-shapes (Recognise and describe 2D shapes)",
+"g2-recognise-and-describe-2d-shapes (Recognize and describe 2D shapes)",
 "We Do 1",
 "g2-recognise-and-describe-2d-shapes, We Do 1; defs/g2_recognise_and_describe_2d_shapes.py, pshape(\"hex_irr\", 110): one flat polygon with a thick outline and a pale fill",
 "Shape now in the lesson's pshape style (no dots); Visual matched to lesson (same helper and size 110, only the polygon changed: 7 vertices in place of 6)"
@@ -4435,7 +4435,7 @@
 "The lesson picture with a new shape: pshape(\"oct_irr\", 110): one uneven 8-sided shape with a step cut into it, pale fill and thick outline, no dots on the vertices",
 "Look at the shape. Count the vertices, the corners. How many vertices?",
 "Prerequisite step: counting vertices of a 2-D shape",
-"g2-recognise-and-describe-2d-shapes (Recognise and describe 2D shapes)",
+"g2-recognise-and-describe-2d-shapes (Recognize and describe 2D shapes)",
 "We Do 1",
 "g2-recognise-and-describe-2d-shapes, We Do 1; defs/g2_recognise_and_describe_2d_shapes.py, pshape(\"hex_irr\", 110): one flat polygon with a thick outline and a pale fill",
 "Shape now the lesson's uneven octagon (oct_irr), no dots; Visual matched to lesson (same helper and size 110, only the polygon changed: 8 vertices in place of 6)"

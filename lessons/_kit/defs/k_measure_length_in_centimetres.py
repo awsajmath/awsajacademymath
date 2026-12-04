@@ -121,7 +121,7 @@ L = dict(
 )
 
 # ---------- Guide D (Y1 Spr B4 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 4 · Step 3 · Measure length in centimetres"
+L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 4 · Step 3 · Measure length in centimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1HizB1wVSdqk3Tf6uLB4DYlAs1gip8R49/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A centimeter (cm) is a standard unit of length; measure with a ruler by lining the start up with 0 and reading the end number: “The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.”</p>

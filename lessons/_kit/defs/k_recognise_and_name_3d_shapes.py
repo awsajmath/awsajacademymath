@@ -90,7 +90,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 3D shapes: sphere, cube, cuboid, cylinder, cone and pyramid."
 finish_warm(L, WARM4, "Read every box aloud. Help: fingers for 3 + 2; point to each shape and say “above”; real cups of water; 5 cubes, take 2 away.")
 
-L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 1 · Recognise and name 3-D shapes"
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 1 · Recognize and name 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1xvKGlXpujy1NHwjkBp-r5l6--DVTmAKQ/view"
 L["guide"] = guide(
     one="3D shapes are solids we can hold, and each has a name: “This is a ___ because it has ___.”",

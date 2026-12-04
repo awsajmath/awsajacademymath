@@ -80,7 +80,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 3 · Recognise a half of a quantity"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 3 · Recognize a half of a quantity"
 L["guide_url"] = "https://drive.google.com/file/d/1fxxK7G5ewyT4Aw0pwnRpO4QR92CXNSFP/view"
 L["guide"] = guide(
     one="When a whole group is split into 2 EQUAL groups, each group is half: “There are 2 equal groups. Each group is half of ___.”",

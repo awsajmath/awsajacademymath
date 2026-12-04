@@ -29,7 +29,8 @@ L = dict(
     id="PK_Conceptual_subitising", warm_h=30, check_h=46,
     tools=["partwhole", "tenframe", "counters"],
     grade="PK4",
-    title="Conceptual subitising",
+    title="Conceptual subitizing",
+    slug="pk-conceptual-subitising",  # old title "Conceptual subitising" (UK spelling): the slug keeps the live URL
     ican="I can see the parts in 6, 7 and 8.",
     ccss="K.CC.B.5, K.OA.A.3",
     wrm="WRM Reception · Spring Block 3 · Step 10",
@@ -86,7 +87,7 @@ L["student_intro"] = "In this lesson we will see the parts in 6, 7 and 8 without
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 
 # ---------- Guide D (Reception Spr B3 Step 10), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 10 · Conceptual subitising"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 3 · Step 10 · Conceptual subitizing"
 L["guide_url"] = "https://drive.google.com/file/d/1mUPwFVwNOX9KdUVHFCJviQoZS15Wt7vW/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We see 6, 7 and 8 as small groups we know without counting: “___ is a part and ___ is a part. The whole is ___.”</p>

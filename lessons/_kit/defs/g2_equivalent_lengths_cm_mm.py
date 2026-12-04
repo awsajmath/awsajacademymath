@@ -88,7 +88,7 @@ L = dict(
 )
 
 nobreak(L)
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 6 · Equivalent lengths (centimetres and millimetres)"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 6 · Equivalent lengths (centimeters and millimeters)"
 L["guide_url"] = "https://drive.google.com/file/d/1dr7JIVT6XQUfcMq9qizndH--M8tucL3y/view"
 L["guide"] = guide(
     one="1 cm is the same length as 10 mm, so a length can be written in cm or in mm: cm to mm × 10, mm to cm ÷ 10: “There are ___ mm in ___ cm.”",

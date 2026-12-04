@@ -312,7 +312,7 @@ FRESH = {
 
 # ---------- Guide D notes for the lesson player (📘 Guide D panel), one entry per slide section ----------
 # Written from each step's Guide D teaching guide (Curriculum Hub). Plain HTML: <h4>, <ul>, <p>, <div class="dnm">.
-G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognise tens and ones"
+G1["guide_src"] = "Guide D · WRM Y2 · Autumn · Block 1 · Step 3 · Recognize tens and ones"
 G1["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A “ten” can be one labeled unit worth ten ones, so a two-digit number is some tens and some ones: “There are ___ tens and ___ ones. The number is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> a box, pack or rod labeled “10” is worth 10. Do not count it as one.</div>

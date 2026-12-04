@@ -86,7 +86,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find one half: 1 of 2 equal parts. We write it 1 over 2."
 finish_warm(L, WARM4, "Give counters for box 1, a paper strip to fold for box 2 and a hundred square for boxes 3 and 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 3 · Recognise a half"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 3 · Recognize a half"
 L["guide_url"] = gurl("G1", 8, 3)
 L["guide"] = guide(
     one="One half is 1 of 2 equal parts of a whole, written 1 over 2 (the 2 is the equal parts, the 1 is the part shaded): “1 out of 2 equal parts is one half.”",

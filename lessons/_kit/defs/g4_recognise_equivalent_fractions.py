@@ -280,7 +280,7 @@ L = dict(
 )
 
 # ---------- Guide D (Y5 Aut B4 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 3 · Recognise equivalent fractions"
+L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 3 · Recognize equivalent fractions"
 L["guide_url"] = "https://drive.google.com/file/d/1Ft1K7wvokHHQWWjGl-vNPemBPtDcF8n1/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Two fractions are equivalent when the numerator AND the denominator are multiplied (or divided) by the same number: “They are equivalent because both are × ___.”</p>

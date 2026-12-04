@@ -130,7 +130,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 2D shapes. We will count the sides to know the name."
 
 # ---------- Guide D (Y1 Aut B3 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 3 · Recognise and name 2-D shapes"
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 3 · Recognize and name 2-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1QAwqEpPqCeH-7-Lz-IfhKIPw-96jGkP5/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Every 2D shape has a name. We name it by its sides, in any size, color or turn: “This is a ___. It has ___ straight sides.”</p>
