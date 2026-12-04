@@ -192,3 +192,12 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Simplify (Tim, 4 Dec; mockups in handoff/simplify/)
 - 1. Today card: home opens on Today + This week, for BOTH the grade-level pathway and the intervention pathway. Pacing is saved for each. The teacher's setup also saves which assessments are included or not: strand, unit, intervention, weekly quiz, CCSS domain assessments. Today/This week then shows only the included ones.
+- 2. Guide: SAY, ASK, LOOK FOR per slide, plus a "More" button. An options menu lets each teacher pin anything else to always show (e.g. Best tools), remembered on the device.
+- 3. Toolbar: 7 big labeled buttons (Back, Next, Pen, Eraser, Show answer, Tools, More). A teacher can pin any extra button from More onto the bar; remembered.
+- 4. Print: "Print today's pack" as one PDF; the parts in it are set once and can be changed right there. "Print this week's pack" uses the same setting.
+- 5. Assessments: a "This week" list by day (only the types the teacher included), plus a full-year assessment calendar page.
+- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim asked for 3 mockups of how it could look (pending).
+- 7. One problem per slide, large and centered, except fluency sets (quick facts) stay together on one slide, each big, in a grid.
+- 8. One look per manipulative everywhere (slides, sheets, assessments, tools): base-ten style A, counters, ten frames, place value counters, number lines, fraction bars. A shared style guide is made first.
+- 9. "I can" under the title and a "Say it" stem strip on every slide, same place and style in every grade; a teacher can hide it from More.
+- 10. Class setup (grade, pacing per pathway, assessments included) is saved on the device, with a "Copy my setup link" to restore it on another device. No logins, no student data.
