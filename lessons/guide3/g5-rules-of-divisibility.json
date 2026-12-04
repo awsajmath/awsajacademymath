@@ -123,21 +123,48 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "Which numbers end in 0 or 5?",
    "look_for": {
-    "right": "1: 35, 70, 125 · 2: 46, 108, 990 · 3: a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29) · 4: Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes. · 5: 84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗. · 6: 78 and 126 (even, and the digit sum is divisible by 3). · 7: No. 15 is divisible by 5 but not by 10.",
+    "right": "35, 70, 125",
     "mistake": "Circling 52 for 5: looks at the 5 at the front."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 15 divisible by 10?",
+   "say": "Even ones digit means divisible by 2.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 35, 70, 125 · 2: 46, 108, 990 · 3: a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29) · 4: Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes. · 5: 84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗. · 6: 78 and 126 (even, and the digit sum is divisible by 3). · 7: No. 15 is divisible by 5 but not by 10.",
-    "mistake": "Saying Yes to Dora."
+    "right": "46, 108, 990",
+    "mistake": "Circling 251 because 2 is even."
    }
   },
   {
    "n": 16,
+   "say": "Use a different rule for each divisor.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes.",
+    "mistake": "Using the digit sum for 5."
+   }
+  },
+  {
+   "n": 17,
+   "say": "One example that breaks the rule is enough.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "No. 15 is divisible by 5 but not by 10.",
+    "mistake": "Agreeing because 10 is ÷5."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 15 divisible by 10?",
+   "look_for": {
+    "right": "1: 35, 70, 125 · 2: 46, 108, 990 · 3: Digit sum 18: ÷3 yes, ÷9 yes. Ends in 5: ÷5 yes. · 4: No. 15 is divisible by 5 but not by 10.",
+    "mistake": "Saying Yes to Dora."
+   }
+  },
+  {
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "Is 14 divisible by 4?",
    "look_for": {
@@ -146,7 +173,52 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
+   "say": "Find an even number that is not divisible by 4.",
+   "ask": "Is 6 divisible by 4?",
+   "look_for": {
+    "right": "False. 6 is even, but 6 ÷ 4 = 1 r 2.",
+    "mistake": "Saying True: thinks every even number is divisible by 4."
+   }
+  },
+  {
+   "n": 21,
+   "say": "For 12, the number must pass the rule for 3 and the rule for 4.",
+   "ask": "Is 93 divisible by 4?",
+   "look_for": {
+    "right": "36: ÷3 ✓, ÷4 ✓, ÷12 ✓. 93: ÷3 ✓, ÷4 ✗, ÷12 ✗.",
+    "mistake": "Ticks 93 for 12 because it divides by 3."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Add the digits of 261.",
+   "ask": "What is 2 + 6 + 1?",
+   "look_for": {
+    "right": "a) Yes: 2 + 6 + 1 = 9 (261 = 9 × 29)",
+    "mistake": "Choosing c): thinks odd numbers cannot divide by 9."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Check each number with each rule.",
+   "ask": "Is 448 divisible by 3?",
+   "look_for": {
+    "right": "84: ✓ ✓ ✓. 156: ✓ ✓ ✓. 448: ✗ ✓ ✗.",
+    "mistake": "Ticks 448 for 3: does not add the digits."
+   }
+  },
+  {
+   "n": 24,
+   "say": "The number must be even and its digit sum divisible by 3.",
+   "ask": "Is 111 even?",
+   "look_for": {
+    "right": "78 and 126 (even, and the digit sum is divisible by 3).",
+    "mistake": "Circling 111: digit sum 3 but it is odd."
+   }
+  },
+  {
+   "n": 25,
    "say": "Use a rule for each box size.",
    "ask": "What is the digit sum of 315?",
    "look_for": {

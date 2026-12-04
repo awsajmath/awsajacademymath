@@ -13,10 +13,15 @@
   {"n": 11, "say": "Tiny says 52 ÷ 4 cannot be done.", "ask": "Can we share 10 ones?", "look_for": {"right": "Disagree: exchange the ten for 10 ones; 52 ÷ 4 = 13.", "mistake": "Agrees: stops when a ten is left over."}},
   {"n": 12, "say": "Teddy splits 57 into 30 and 27 to divide by 3.", "ask": "What is 30 ÷ 3 and 27 ÷ 3?", "look_for": {"right": "10 + 9 = 19, so 57 ÷ 3 = 19", "mistake": "Writes 109: joins the digits instead of adding."}},
   {"n": 13, "say": "Amir splits 68 into 60 and 8 to divide by 4.", "ask": "What is 60 ÷ 4?", "look_for": {"right": "15 + 2 = 17, so 68 ÷ 4 = 17", "mistake": "Writes 60 ÷ 4 = 14."}},
-  {"n": 14, "say": "Now divide on page 4.", "ask": "What is 86 ÷ 2?", "look_for": {"right": "1: 43 · 2: 12 · 3: 60 and 9; 20 + 3 = 23 · 4: 24 · 5: 23 · 6: 15 < 16, so 90 ÷ 6 < 64 ÷ 4", "mistake": "Writes 48 for 48 ÷ 4: reads all the rows."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why do we split 72 into 60 and 12?", "look_for": {"right": "1: 43 · 2: 12 · 3: 60 and 9; 20 + 3 = 23 · 4: 24 · 5: 23 · 6: 15 < 16, so 90 ÷ 6 < 64 ÷ 4", "mistake": "Writes 4 for 80 ÷ 2 in box 1: forgets it is 4 tens."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 60 ÷ 3?", "look_for": {"right": "60 and 3; 20 + 1 = 21", "mistake": "Writes 2 + 1 = 3: loses the tens."}},
-  {"n": 17, "say": "Kim shares 84 beads equally between 6 friends.", "ask": "Which parts of 84 are in the 6 times table?", "look_for": {"right": "14 beads", "mistake": "Splits 84 into 80 and 4, but 80 does not divide by 6."}},
-  {"n": 18, "say": "Pick the split where both parts divide by 6.", "ask": "Is 70 in the 6 times table?", "look_for": {"right": "60 and 18; 10 + 3 = 13", "mistake": "Circles 70 and 8."}},
-  {"n": 19, "say": "Split 54 into 30 and 24, then divide each part by 3.", "ask": "What is 24 ÷ 3?", "look_for": {"right": "10 + 8 = 18", "mistake": "Writes 108: joins the digits instead of adding."}}
+  {"n": 14, "say": "Now divide on page 4.", "ask": "What is 86 ÷ 2?", "look_for": {"right": "40 + 3 = 43", "mistake": "Writes 48 for 48 ÷ 4: reads all the rows."}},
+  {"n": 15, "say": "Read just one row.", "ask": "What is your answer?", "look_for": {"right": "1: 40 + 3 = 43 · 2: 12 · 3: 60 and 9. 20 + 3 = 23 · 4: 20 + 4 = 24 · 5: 23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones) · 6: 15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4.", "mistake": "Answers without counting or checking."}},
+  {"n": 16, "say": "Write the parts first: tens and ones.", "ask": "What is your answer?", "look_for": {"right": "60 and 9. 20 + 3 = 23", "mistake": "Writing 6 and 9."}},
+  {"n": 17, "say": "Look: 12 ones.", "ask": "What is your answer?", "look_for": {"right": "20 + 4 = 24", "mistake": "Partitioning 70 + 2."}},
+  {"n": 18, "say": "Look out: 1 ten is left.", "ask": "What is your answer?", "look_for": {"right": "23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones)", "mistake": "Answer 22 r 1 ten."}},
+  {"n": 19, "say": "Work out both sides first.", "ask": "What is your answer?", "look_for": {"right": "15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4.", "mistake": "Choosing > because 90 > 64."}},
+  {"n": 20, "say": "Let's check your answers.", "ask": "Why do we split 72 into 60 and 12?", "look_for": {"right": "1: 40 + 3 = 43 · 2: 12 · 3: 60 and 9. 20 + 3 = 23 · 4: 20 + 4 = 24 · 5: 23: 2 tens and 3 ones in each row (exchange 1 ten for 10 ones) · 6: 15 and 16. 15 < 16, so 90 ÷ 6 < 64 ÷ 4.", "mistake": "Writes 4 for 80 ÷ 2 in box 1: forgets it is 4 tens."}},
+  {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What is 60 ÷ 3?", "look_for": {"right": "60 and 3; 20 + 1 = 21", "mistake": "Writes 2 + 1 = 3: loses the tens."}},
+  {"n": 22, "say": "Kim shares 84 beads equally between 6 friends.", "ask": "Which parts of 84 are in the 6 times table?", "look_for": {"right": "14 beads", "mistake": "Splits 84 into 80 and 4, but 80 does not divide by 6."}},
+  {"n": 23, "say": "Pick the split where both parts divide by 6.", "ask": "Is 70 in the 6 times table?", "look_for": {"right": "60 and 18; 10 + 3 = 13", "mistake": "Circles 70 and 8."}},
+  {"n": 24, "say": "Split 54 into 30 and 24, then divide each part by 3.", "ask": "What is 24 ÷ 3?", "look_for": {"right": "10 + 8 = 18", "mistake": "Writes 108: joins the digits instead of adding."}}
  ]}
