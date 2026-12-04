@@ -62,6 +62,11 @@ There are 7 sessions, one per grade, titled "Picture audit PK4", "Picture audit 
   - `audit-cards`: F3 and F4, the PK position answers and "number cards".
 - **Next, after those two merge:** site-wide wording outside `lessons/tests/`. Change "test" to "assessment", fix the UK words and grammar, and leave file names and ids alone.
 
+- **Tool fixes** (`tool-fixes`, merged e5701c375): A+ now grows the tool's space; small text fixed in the protractor and equal groups; the times chart fits at A+ ×2; base-ten Start again clears the lit digit. Tests: tools_aplus 256/0, toolfb 247/0, menus 0 failed. **Still open:**
+  - about 17 tools that already fill the screen don't grow with A+;
+  - the line plot header has a stray "=";
+  - tap bubbles can cover Start again.
+
 ## Waiting on Tim (mockups done, recommendations)
 - **Choices: DECIDED by Tim (4 Dec).**
   - **Check problems:** option 3's blue letter circles, but no box around the numbers (as in option 4). Choices sit at the bottom of the card, leaving room in the middle to work the problem out. Always leave work room.
