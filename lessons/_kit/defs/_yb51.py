@@ -52,9 +52,12 @@ def protractor(deg=None, R=210, base="right", fs=17, arc=True, arms=True, mark=N
             xi, yi = _pt(cx, cy, ri - 6, v)
             xi2, yi2 = _pt(cx, cy, ri + 8, v)
             b += f'<line x1="{xi:.1f}" y1="{yi:.1f}" x2="{xi2:.1f}" y2="{yi2:.1f}" stroke="#7a8794" stroke-width="1.4"/>'
+    import math as _m
+    fo = min(fs, 0.86 * (R - 22 - fs * 0.5) * _m.pi / 18 / 1.68)        # assessment fix 7: 3-digit numbers fit a 10 degree step
+    fi = min(fs * 0.86, 0.86 * (ri + 14 + fs * 0.36) * _m.pi / 18 / 1.68)
     for v in range(0, 181, 10):
         rot = 90 - v
-        for r, val, f, col, wt in ((R - 22 - fs * 0.5, 180 - v, fs, INK, "700"), (ri + 10 + fs * 0.42, v, fs * 0.86, "#2f5d93", "700")):
+        for r, val, f, col, wt in ((R - 22 - fo * 0.5, 180 - v, fo, INK, "700"), (ri + 14 + fi * 0.5, v, fi, "#2f5d93", "700")):
             x, y = _pt(cx, cy, r, v)
             if v in (0, 180):
                 x, y = _pt(cx, cy, r, 4 if v == 0 else 176)

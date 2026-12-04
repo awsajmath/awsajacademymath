@@ -158,6 +158,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Find how many more children chose blue than red.",
        "form_prompt": "Find how many more children chose blue than red. ___ more children",
        "form": "as on paper",
@@ -194,6 +196,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Circle the winner of the 50 m run.",
        "form_prompt": "Circle the winner of the 50 m run.",
        "form": "as on paper",
@@ -236,6 +240,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
        "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -273,6 +279,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
        "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
        "form": "as on paper",
@@ -309,6 +317,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "How many boys go by bus?",
        "form_prompt": "How many boys go by bus? ___ boys",
        "form": "as on paper",
@@ -345,6 +355,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Find a and b.",
        "form_prompt": "Find a and b. a = (a) ___ b = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -382,6 +394,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 90 − 10 = ___",
        "form": "as on paper",
@@ -421,6 +435,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 170 − 90 = ___",
        "form": "as on paper",
@@ -469,6 +485,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Find the books on Tuesday.",
        "form_prompt": "Find the books on Tuesday. ___ books",
        "form": "as on paper",
@@ -505,6 +523,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "Circle the day with the most books.",
        "form_prompt": "Circle the day with the most books.",
        "form": "as on paper",
@@ -549,6 +569,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
        "form_prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
        "form": "as on paper",
@@ -592,6 +614,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "Find how long the 07:20 bus takes from Palm Street to School.",
        "form_prompt": "Find how long the 07:20 bus takes from Palm Street to School. ___ minutes",
        "form": "as on paper",
@@ -628,6 +652,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "How many children in Grade 4 like bananas?",
        "form_prompt": "How many children in Grade 4 like bananas?",
        "form": "as on paper",
@@ -664,6 +690,8 @@
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "How many children like apples altogether?",
        "form_prompt": "How many children like apples altogether?",
        "form": "as on paper",
@@ -700,6 +728,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 90 − 20 = ___",
        "form": "as on paper",
@@ -739,6 +769,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 160 − 90 = ___",
        "form": "as on paper",
@@ -844,6 +876,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
        "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -881,6 +915,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
        "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
        "form": "as on paper",
@@ -917,6 +953,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 90 − 10 = ___",
        "form": "as on paper",
@@ -956,6 +994,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 170 − 90 = ___",
        "form": "as on paper",
@@ -1004,6 +1044,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
        "form_prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
        "form": "as on paper",
@@ -1047,6 +1089,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "Find how long the 07:20 bus takes from Palm Street to School.",
        "form_prompt": "Find how long the 07:20 bus takes from Palm Street to School. ___ minutes",
        "form": "as on paper",
@@ -1083,6 +1127,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 90 − 20 = ___",
        "form": "as on paper",
@@ -1122,6 +1168,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 160 − 90 = ___",
        "form": "as on paper",
@@ -1227,6 +1275,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
        "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1264,6 +1314,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
        "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
        "form": "as on paper",
@@ -1300,6 +1352,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 90 − 10 = ___",
        "form": "as on paper",
@@ -1339,6 +1393,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 170 − 90 = ___",
        "form": "as on paper",
@@ -1387,6 +1443,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
        "form_prompt": "The 06:40 bus leaves Palm Street. Circle the time it is at the Market.",
        "form": "as on paper",
@@ -1430,6 +1488,8 @@
        "ccss": [
         "4.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
        "prompt": "Find how long the 07:20 bus takes from Palm Street to School.",
        "form_prompt": "Find how long the 07:20 bus takes from Palm Street to School. ___ minutes",
        "form": "as on paper",
@@ -1466,6 +1526,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 90 − 20 = ___",
        "form": "as on paper",
@@ -1505,6 +1567,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": false,
+       "ccss_label": "4.MD.C.7",
        "prompt": "Find the missing angle.",
        "form_prompt": "Find the missing angle. 160 − 90 = ___",
        "form": "as on paper",
