@@ -49,6 +49,7 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
   - Homework: the homework paper (Core; PDF adds Support for a Tier 2-3 class). Practice: Extra Practice (`#extra`, `extra.pdf`, printed in place). A part that is not there shows "coming".
   - The Today card also shows the day's assessments with Print and Key or Slides.
   - Screenshots: `5-today-teach-parts.png`, `5-parts-today.png` (pop-up on the Today card), `5-today-day-assessment.png`, `5-lesson-rows-teach-parts.png`, `5-parts-lesson-row.png` (pop-up on a lesson row).
+6. When a lesson has a warm-up paper, the pack and Parts use it in place of the sheet's warm-up page, so that page's "Check: what do I already know?" is not printed. Recommendation: fine, the warm-up paper replaces that page.
 
 ## Left
 - Nothing from the brief. When the warm-up and homework papers are published as `lessons/<slug>/warmup.pdf` and `homework.pdf`, the pack uses them with no code change. When weekly quizzes for other strands are built, add their list to `QUIZ_LISTS` in `home/home.js`.
