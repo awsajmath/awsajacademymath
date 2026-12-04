@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-equivalent-fractions-and-decimals-tenths",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-equivalent-fractions-and-decimals-tenths/warmup-core.json",
+    "support": "lessons/papers/g4-equivalent-fractions-and-decimals-tenths/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-equivalent-fractions-and-decimals-tenths/homework-core.json",
+    "support": "lessons/papers/g4-equivalent-fractions-and-decimals-tenths/homework-support.json"
+   }
+  }
+ ]
+}

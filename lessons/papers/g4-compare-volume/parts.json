@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-compare-volume",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-compare-volume/warmup-core.json",
+    "support": "lessons/papers/g4-compare-volume/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-compare-volume/homework-core.json",
+    "support": "lessons/papers/g4-compare-volume/homework-support.json"
+   }
+  }
+ ]
+}

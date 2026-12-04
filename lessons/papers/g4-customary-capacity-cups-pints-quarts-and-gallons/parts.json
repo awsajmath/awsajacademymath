@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-customary-capacity-cups-pints-quarts-and-gallons/warmup-core.json",
+    "support": "lessons/papers/g4-customary-capacity-cups-pints-quarts-and-gallons/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-customary-capacity-cups-pints-quarts-and-gallons/homework-core.json",
+    "support": "lessons/papers/g4-customary-capacity-cups-pints-quarts-and-gallons/homework-support.json"
+   }
+  }
+ ]
+}

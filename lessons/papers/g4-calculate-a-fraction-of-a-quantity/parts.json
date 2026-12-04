@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-calculate-a-fraction-of-a-quantity",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-calculate-a-fraction-of-a-quantity/warmup-core.json",
+    "support": "lessons/papers/g4-calculate-a-fraction-of-a-quantity/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-calculate-a-fraction-of-a-quantity/homework-core.json",
+    "support": "lessons/papers/g4-calculate-a-fraction-of-a-quantity/homework-support.json"
+   }
+  }
+ ]
+}

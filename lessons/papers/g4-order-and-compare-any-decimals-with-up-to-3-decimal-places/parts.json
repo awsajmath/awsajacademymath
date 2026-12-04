@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/warmup-core.json",
+    "support": "lessons/papers/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/homework-core.json",
+    "support": "lessons/papers/g4-order-and-compare-any-decimals-with-up-to-3-decimal-places/homework-support.json"
+   }
+  }
+ ]
+}

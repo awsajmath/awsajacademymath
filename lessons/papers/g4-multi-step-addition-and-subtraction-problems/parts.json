@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-multi-step-addition-and-subtraction-problems",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-multi-step-addition-and-subtraction-problems/warmup-core.json",
+    "support": "lessons/papers/g4-multi-step-addition-and-subtraction-problems/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-multi-step-addition-and-subtraction-problems/homework-core.json",
+    "support": "lessons/papers/g4-multi-step-addition-and-subtraction-problems/homework-support.json"
+   }
+  }
+ ]
+}

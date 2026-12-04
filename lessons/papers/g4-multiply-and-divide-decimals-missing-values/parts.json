@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-multiply-and-divide-decimals-missing-values",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-multiply-and-divide-decimals-missing-values/warmup-core.json",
+    "support": "lessons/papers/g4-multiply-and-divide-decimals-missing-values/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-multiply-and-divide-decimals-missing-values/homework-core.json",
+    "support": "lessons/papers/g4-multiply-and-divide-decimals-missing-values/homework-support.json"
+   }
+  }
+ ]
+}

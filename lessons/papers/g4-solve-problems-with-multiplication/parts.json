@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-solve-problems-with-multiplication",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-solve-problems-with-multiplication/warmup-core.json",
+    "support": "lessons/papers/g4-solve-problems-with-multiplication/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-solve-problems-with-multiplication/homework-core.json",
+    "support": "lessons/papers/g4-solve-problems-with-multiplication/homework-support.json"
+   }
+  }
+ ]
+}

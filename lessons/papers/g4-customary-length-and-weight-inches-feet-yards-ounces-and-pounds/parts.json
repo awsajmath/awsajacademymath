@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/warmup-core.json",
+    "support": "lessons/papers/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/homework-core.json",
+    "support": "lessons/papers/g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds/homework-support.json"
+   }
+  }
+ ]
+}
