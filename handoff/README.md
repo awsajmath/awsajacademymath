@@ -52,6 +52,9 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 ## Merged to main (this session)
 - **Tool feedback** (`tool-feedback`, merged c597fb352): every tool has a labeled Feedback pill. The form opened from a tool has tool-specific tags. The no-player path now really sends. Tests: `toolfb_test.js` 247/0, menus_test 0 failed.
 
+## Ready to merge once Tim OKs the audit fixes
+- `card-fixes` (0b10d76d2): the 3 wrong G1 No-writing card answers (audit F1, F2), fixed in the defs and the lesson pages.
+
 ## Waiting on Tim (mockups done, recommendations)
 - **Choices: DECIDED by Tim (4 Dec).**
   - **Check problems:** option 3's blue letter circles, but no box around the numbers (as in option 4). Choices sit at the bottom of the card, leaving room in the middle to work the problem out. Always leave work room.
