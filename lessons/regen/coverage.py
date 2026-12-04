@@ -66,7 +66,9 @@ def rows():
                 t = (p.get("prompt") or "") + " | " + (p.get("work") or p.get("q") or "")
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
-                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t))
+                ans = p.get("a")
+                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(str(ans)),
+                                pic=bool(p.get("svg")) or "[PIC]" in t))
     return out, skipped
 
 
