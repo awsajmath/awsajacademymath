@@ -12,14 +12,14 @@
   {"n": 10, "say": "Halve 12, then halve again.", "ask": "What is half of 6?", "look_for": {"right": "6, then 3. A quarter of 12 is 3.", "mistake": "Stops at 6, finding only half."}},
   {"n": 11, "say": "A quarter and a half are not the same.", "ask": "What is a quarter of 8?", "look_for": {"right": "False. A quarter of 8 is 2. Half of 8 is 4.", "mistake": "Says True, mixing up half and quarter."}},
   {"n": 12, "say": "Write the same number in each part.", "ask": "What is a quarter of 20?", "look_for": {"right": "5 (5 in each part)", "mistake": "Writes 10, finding half."}},
-  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is a quarter of 4?", "look_for": {"right": "1: 1 · 2: 2 · 3: 4 (4 in each part) · 4: 8", "mistake": "For a quarter is 2, writes 4, doubling once."}},
-  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is a quarter of 16?", "look_for": {"right": "1: 1 · 2: 2 · 3: 4 (4 in each part) · 4: 8", "mistake": "Writes 4 for a quarter is 2, not 8."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What is a quarter of 4?", "look_for": {"right": "1: 1 · 2: 2 · 3: 4 (4 in each part) · 4: 8", "mistake": "Box 4: writes 4 for a quarter is 2: doubles only once."}},
+  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "What is a quarter of 16?", "look_for": {"right": "1: 1 · 2: 2 · 3: 4 (4 in each part) · 4: 8", "mistake": "Box 3: writes 8 for a quarter of 16: finds half."}},
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "What is a quarter of 16?", "look_for": {"right": "4", "mistake": "Writes 8, finding half."}},
   {"n": 16, "say": "A quarter and a half are not the same.", "ask": "What is a quarter of 8?", "look_for": {"right": "False. A quarter of 8 is 2. Half of 8 is 4.", "mistake": "Says True, mixing up half and quarter."}},
   {"n": 17, "say": "Write the same number in each part.", "ask": "What is a quarter of 20?", "look_for": {"right": "5 (5 in each part)", "mistake": "Writes 10, finding half."}},
   {"n": 18, "say": "Count 1 row.", "ask": "What is a quarter of 12?", "look_for": {"right": "3", "mistake": "Writes 6, finding half."}},
   {"n": 19, "say": "Halve for half, then halve again for a quarter.", "ask": "What is half of 16?", "look_for": {"right": "8: half 4, quarter 2. 16: half 8, quarter 4.", "mistake": "Writes the same number for half and quarter."}},
-  {"n": 20, "say": "Count the parts first.", "ask": "How many parts are shaded?", "look_for": {"right": "A. one quarter", "mistake": "Circles one half."}},
+  {"n": 20, "say": "Count the parts first.", "ask": "How many parts are shaded?", "look_for": {"right": "A. one quarter", "mistake": "Circles one half: thinks any 1 shaded part is a half."}},
   {"n": 21, "say": "Check that the 4 groups make the whole.", "ask": "What is 5 + 5 + 5 + 5?", "look_for": {"right": "Mona. 5 + 5 + 5 + 5 = 20, so a quarter of 20 is 5.", "mistake": "Picks Ali because 4 sounds like quarter."}},
   {"n": 22, "say": "A quarter of the number is 3.", "ask": "What is 3 + 3 + 3 + 3?", "look_for": {"right": "12", "mistake": "Writes 6, doubling only once."}}
  ]}
