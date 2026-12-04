@@ -1,0 +1,37 @@
+# Who is doing what (both accounts, read before starting work)
+
+Updated 4 Dec by the first account. Edit this file when you take or finish something.
+
+## First account (helpers, GitHub branches only, no Cloudflare)
+| Work | Branch | Notes |
+|---|---|---|
+| Preskills pilot, Counting and Place Value (units + rungs) | preskills-pilot | New files only; report in handoff/PRESKILLS_PILOT_REPORT.md |
+| Weekly quiz pilot, Counting and Place Value (both pathways) | weekly-quiz-pilot | New folders only; report in handoff/WEEKLY_QUIZ_PILOT_REPORT.md |
+| Report-only audits for decisions 6, 7, 8, 12 and 15 | audit-reports-4dec | Reports in handoff/audits/; no lesson files changed |
+| Done 4 Dec: Measurement Form pictures re-cut; 1,329 missing build-kit files restored to main | main | |
+
+## Second account (in progress when it paused)
+- tools-frame (gear, Show steps)
+- paper-pilot (digit boxes)
+- audit-assessments (key PDFs still to rebuild)
+- checker-fixes
+- the hands swap
+- unit colors
+- picture audits for all 7 grades
+
+## Not yet owned (from SPED_ELL_DECISIONS.md)
+- Step strip (6)
+- Picture option from the start (8)
+- Decision points after checks (10)
+- Key word pictures (11)
+- Plain-English rewrites (12)
+- Layout fixes (13)
+- "Helps solve" rule and Show steps everywhere (14)
+- Answer-choice fixes (15)
+- Read-aloud play button, quality voice or off (16)
+- Regenerate and Practice pages
+
+Start the fixes for 6, 7, 8, 12 and 15 after the audit reports land.
+
+## Cloudflare
+Deploys happen only when Tim asks. `handoff/deploy_main.sh` deploys GitHub main to awsaj-math (never the tracker). Last deploy: main 2515c6e4, version adab7e1d, 4 Dec.
