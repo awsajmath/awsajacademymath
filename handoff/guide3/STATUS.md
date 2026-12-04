@@ -47,7 +47,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - `g3-represent-numbers-to-1000` (place value, 24 slides), `g3-round-to-the-nearest-10` (place value, 25), `g3-related-facts-multiplication-and-division` (multiplication and division, 19), `g3-subtract-two-fractions` (fractions, 22), `g3-what-is-area` (measurement, 22).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
-G3 part B: 35 of 70 done (next: g3-perimeter-on-a-grid)
+G3 part B: 39 of 70 done (next: g3-properties-of-multiplication-commutative-identity-and-distributive)
 G3 part A: 37 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-divide-a-1-digit-number-by-10)
 
 ## K
