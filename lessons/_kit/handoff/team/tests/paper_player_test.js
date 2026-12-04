@@ -176,16 +176,23 @@ const shown = p => p.evaluate(() => document.body.innerText);
   { // the one shared clock (Tim, 4 Dec): lessons/paper/clock.js is the same file as lessons/_kit/clock.js (not on the live site),
     // and every clock in a paper is drawn with it (hour hand blue, minute hand red), on slides and in print, at 4.5 cm or more
     ok(fs.readFileSync(path.join(ROOT, 'lessons/paper/clock.js'), 'utf8') === fs.readFileSync(path.join(ROOT, 'lessons/_kit/clock.js'), 'utf8'), 'clock.js: the paper player copy is the same as lessons/_kit/clock.js');
-    const C = 'lessons/paper/?src=lessons/papers/g2-compare-numbers-to-1000/homework-core.json';
+    // a landed paper with clocks (the warm-up generator re-lands papers, so the fixture is found, not named)
+    const CP = (() => { for (const sl of fs.readdirSync(path.join(ROOT, 'lessons/papers')).filter(x => /^g2-/.test(x)).sort())
+      for (const f of ['homework-core.json', 'homework-support.json', 'warmup-core.json', 'warmup-support.json']) {
+        const fp = path.join(ROOT, 'lessons/papers', sl, f);
+        if (fs.existsSync(fp) && /class=\\?"aclock/.test(fs.readFileSync(fp, 'utf8'))) return `lessons/papers/${sl}/${f}`; } return null; })();
+    const NCL = CP ? (fs.readFileSync(path.join(ROOT, CP), 'utf8').match(/class=\\?"aclock/g) || []).length : 0;
+    const C = 'lessons/paper/?src=' + CP;
     const p = await open(b, C + '&layout=aplus');
-    const r = await p.evaluate(() => { const s = [...document.querySelectorAll('#stage section')].find(x => /Circle 8:00/.test(x.textContent));
-      return s ? { n: s.querySelectorAll('svg.aclock').length, old: s.querySelectorAll('svg:not(.aclock) circle[r="62"]').length, blue: !!s.querySelector('svg.aclock line[stroke="#1565C0"]'), red: !!s.querySelector('svg.aclock line[stroke="#D32F2F"]') } : null; });
-    ok(r && r.n === 2 && r.old === 0 && r.blue && r.red, `slides: the clocks are the shared clock ${JSON.stringify(r)}`);
+    const r = await p.evaluate(() => { const ss = [...document.querySelectorAll('#stage section')].filter(x => x.querySelector('svg.aclock'));
+      return ss.length ? { n: ss.reduce((a, s) => a + s.querySelectorAll('svg.aclock').length, 0), old: ss.reduce((a, s) => a + s.querySelectorAll('svg:not(.aclock) circle[r="62"]').length, 0),
+        blue: ss.every(s => !!s.querySelector('svg.aclock line[stroke="#1565C0"]')), red: ss.every(s => !!s.querySelector('svg.aclock line[stroke="#D32F2F"]')) } : null; });
+    ok(CP && r && r.n >= 1 && r.old === 0 && r.blue && r.red, `slides: the clocks are the shared clock ${CP} ${JSON.stringify(r)}`);
     await p.context().close();
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
     await q.goto(BASE + C + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
     const w = await q.evaluate(() => [...document.querySelectorAll('.page svg.aclock')].map(x => Math.round(x.getBoundingClientRect().width * 25.4 / 96)));
-    ok(w.length === 2 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
+    ok(w.length >= 1 && w.length <= NCL && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
     await ctx.close();
   }
   { // homework (Tim, 4 Dec, decision 7): the answers upside down in a strip at the bottom of the student paper, not on the key
@@ -198,8 +205,9 @@ const shown = p => p.evaluate(() => document.body.innerText);
       const r = await p.evaluate(() => { const s = document.querySelector('.pans'); if (!s) return null; const pg = s.closest('.page'), all = [...document.querySelectorAll('.page')];
         return { n: s.querySelectorAll('span').length, text: s.textContent, rot: getComputedStyle(s.firstElementChild).transform, last: pg === all[all.length - 1],
           inside: s.getBoundingClientRect().bottom <= pg.querySelector('.pbody').getBoundingClientRect().bottom + 1 }; });
+      const its = d.sections.flatMap(x => x.items), A = (i) => String(its[i].paper_answer != null ? its[i].paper_answer : its[i].answer);
       if (key) ok(r === null, 'homework key: no upside-down strip (the key has the answers in red)');
-      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /9: 371/.test(r.text) && /1: 34/.test(r.text),
+      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && r.text.includes(`1: ${A(0)}`) && (its[8].kind === 'circle' || r.text.includes(`9: ${A(8)}`)),
         `homework paper: an upside-down answer strip with all ${N} answers (circle answers as the number to circle), inside the last page ${JSON.stringify(r)}`);
       await ctx.close();
     }

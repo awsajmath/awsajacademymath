@@ -16,6 +16,7 @@ from 3 or 2 different domains, none the warm-up's.
 Everything is seeded by the lesson slug, so the same lesson always gives the same paper.
 """
 import random
+import re
 
 from . import bank as B
 from . import catalog as C
@@ -26,6 +27,32 @@ from . import fluency as F
 from . import items as I
 
 G = I.G_ORDER
+
+
+import json as _json
+import os as _os
+
+_LEAN_FILE = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'fit_overrides.json')
+_LEAN = _json.load(open(_LEAN_FILE)) if _os.path.isfile(_LEAN_FILE) else {}
+
+
+def lean_of(slug, kind, level):
+    """How hard this paper prefers compact cards (0 none .. 3), from fitloop.py: set where the paper player's print
+    of the paper needed more than one page (fit_overrides.json, committed so every build is the same)."""
+    return _LEAN.get(f'{slug}|{kind}|{level}', 0)
+
+
+def cost(it, g, home=True):
+    """How much page a card takes in the paper player's print: its height, plus a full row for 3 or more picture
+    choices (each at least 2.5 cm) or a wide drawing."""
+    n = FIT.card_need(it, 58 if home else 88, g, home)
+    a = it['answer']
+    if a['type'] == 'circle' and sum(1 for o in a['options'] if str(o).lstrip().startswith('<svg')) >= 3: n += 40
+    if it.get('picture'):
+        m = re.search(r'viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"', it['picture'])
+        if m and float(m.group(1)) / float(m.group(2)) > 2.6: n += 25
+    if a['type'] == 'choice' and len(a['options']) > 3: n += 20
+    return n
 
 
 def gprev(g, k=1):
@@ -79,7 +106,7 @@ def _idx(slug):
     return sum(map(ord, slug))
 
 
-def review_items(slug, g, level, k, rng, avoid=()):
+def review_items(slug, g, level, k, rng, avoid=(), lean=0):
     """k long-term review questions from DIFFERENT banks and domains, on an earlier grade's content (PK: its own)."""
     out, used = [], set(avoid)
     bank = C.row(slug)['bank']
@@ -90,9 +117,20 @@ def review_items(slug, g, level, k, rng, avoid=()):
         doms = [(b, d) for b, d in B.review_domains(gg, exclude_banks={bank}) if b not in used and d not in used]
         if not doms: doms = [(b, d) for b, d in B.review_domains(gg) if b not in used and d not in used]
         if not doms: continue
-        b, d = doms[(i0 + 3 * len(out)) % len(doms)]
-        used.update({b, d})
-        it = B.review_item(b, d, gg, level, rng)
+        if lean:                                          # the most compact of several domains and draws
+            st = (i0 + 3 * len(out)) % len(doms)
+            cands = []
+            for j in range(min(len(doms), 3 + 2 * lean)):
+                bb, dd = doms[(st + j) % len(doms)]
+                for t in range(1 + lean):
+                    c = B.review_item(bb, dd, gg, level, random.Random(f'{slug}|lean|{len(out)}|{bb}|{dd}|{t}'))
+                    cands.append((cost(c, g), j, t, bb, dd, c))
+            _, _, _, b, d, it = min(cands, key=lambda x: x[:3])
+            used.update({b, d})
+        else:
+            b, d = doms[(i0 + 3 * len(out)) % len(doms)]
+            used.update({b, d})
+            it = B.review_item(b, d, gg, level, rng)
         name = B.domain_name(b, d)
         out.append(_tag(it, 'before', None, f'{name} ({gg})', gg, f'{gg} {name.lower()} lessons'))
         if len(out) == k: break
@@ -109,30 +147,63 @@ def check_card(slug, level, which, rng):
     return step_item(ps, level, rng, 'prereq') if ps else None
 
 
+def _step(step, level, rng, part, slug, lean, home):
+    """step_item, or (lean 2+) the most compact of several draws of it."""
+    if lean < 2: return step_item(step, level, rng, part)
+    cs = [step_item(step, level, random.Random(f'{slug}|lean|{part}|{k}'), part) for k in range(1 + 3 * lean)]
+    cs = [c for c in cs if c]
+    return min(cs, key=lambda c: cost(c, c['grade'], home)) if cs else None
+
+
+def _check(slug, level, which, rng, lean, home, avoid=()):
+    if lean < 2: return check_card(slug, level, which, rng)
+    cs = [c for c in (check_card(slug, level, j, rng) for j in range(3)) if c and c['prompt'] not in avoid]
+    return min(cs, key=lambda c: cost(c, C.row(slug)['grade'], home)) if cs else check_card(slug, level, which, rng)
+
+
+def _lean_facts(facts, g, level, slug, lean):
+    """lean 3: every mental fact as its most compact variant (one line)."""
+    if lean < 3: return facts
+    from . import mental as M
+    sup = level == 'Support'
+    for i, f0 in enumerate(facts):
+        if f0.get('form') != 'mental': continue
+        alts = [M.make(f0['skill'], g, random.Random(f'{slug}|lf|{i}|{k}'), sup) for k in range(12)]
+        alts = [a_ for a_ in alts if a_['expr'] not in [x['expr'] for x in facts]]
+        if not alts: continue
+        b_ = min(alts, key=lambda a_: len(a_['expr']))
+        if len(b_['expr']) < len(f0['expr']):
+            if not sup: b_['pic'] = None
+            for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'): b_[k_] = f0[k_]
+            b_['key'] = ('m', b_['expr']); facts[i] = b_
+    return facts
+
+
 def warmup(slug, level, week=None, day=None, fluency_level=None):
     r = C.row(slug); g = r['grade']
     week = week or r['week'] or 1
     rng = lambda part: random.Random(f'{slug}|warm|{level}|{part}')
     sup = level == 'Support'
-    facts = F.quick_facts(g, week, C.day_of(slug) if day is None else day, sup, level=fluency_level, paper='warm')
+    lean = lean_of(slug, 'warmup', level)
+    facts = _lean_facts(F.quick_facts(g, week, C.day_of(slug) if day is None else day, sup, level=fluency_level, paper='warm'), g, level, slug, lean)
     cards = []
     rs = recent_step(slug)
-    if rs: cards.append(step_item(rs, level, rng('recent'), 'recent'))
+    if rs: cards.append(_step(rs, level, rng('recent'), 'recent', slug, lean, False))
     es = earlier_this_year(slug, {rs})
     if es:
-        cards.append(step_item(es, level, rng('earlier'), 'earlier'))
+        cards.append(_step(es, level, rng('earlier'), 'earlier', slug, lean, False))
     used = {c['bank'] for c in cards if c}
     if not es:                                   # early in the year: last year's content
         pg = gprev(g) or g
-        it = review_items(slug, pg, level, 1, rng('earlier'), avoid=used)
+        it = review_items(slug, pg, level, 1, rng('earlier'), avoid=used, lean=lean)
         for x in it: x['part'] = 'earlier'; x['source_title'] = x['source_title'].replace(')', ', end of last year)')
         cards += it
     used |= {c.get('bank') for c in cards if c} | {c.get('domain') for c in cards if c and c.get('domain')}
     cards = [c for c in cards if c]
-    cards += review_items(slug, g, level, max(1, 3 - len(cards)), rng('before'), avoid=used)
+    cards += review_items(slug, g, level, max(1, 3 - len(cards)), rng('before'), avoid=used, lean=lean)
     if len(cards) < 3:
-        cards += review_items(slug, g, level, 3 - len(cards), rng('before2'), avoid={c.get('domain') for c in cards})
-    pc = check_card(slug, level, 0, rng('prereq'))
+        cards += review_items(slug, g, level, 3 - len(cards), rng('before2'), avoid={c.get('domain') for c in cards}, lean=lean)
+    pc = _check(slug, level, 0, rng('prereq'), lean, False)
     cards = cards[:3]
     if pc: cards.append(pc)
     W = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
@@ -157,11 +228,12 @@ def homework(slug, level, week=None):
     rng = lambda part: random.Random(f'{slug}|home|{level}|{part}')
     sup = level == 'Support'
     small = g in ('PK', 'K')
-    facts = F.quick_facts(g, week, C.day_of(slug), sup, paper='home')
-    this_year = [step_item(slug, level, rng('today'), 'today')]
+    lean = lean_of(slug, 'homework', level)
+    facts = _lean_facts(F.quick_facts(g, week, C.day_of(slug), sup, paper='home'), g, level, slug, lean)
+    this_year = [_step(slug, level, rng('today'), 'today', slug, lean, True)]
     rs = recent_step(slug)
-    if rs: this_year.append(step_item(rs, level, rng('recent'), 'recent'))
-    pc = check_card(slug, level, 1, rng('prereq'))
+    if rs: this_year.append(_step(rs, level, rng('recent'), 'recent', slug, lean, True))
+    pc = _check(slug, level, 1, rng('prereq'), lean, True)
     if pc: this_year.append(pc)
     if len([x for x in this_year if x]) < 3:
         es = earlier_this_year(slug, {rs})
@@ -172,9 +244,9 @@ def homework(slug, level, week=None):
     this_year = [x for x in this_year if x][:3]
     warm = warmup(slug, level, week)
     avoid = {c.get('bank') for c in warm['cards'] if c['part'] == 'before'} | {c.get('domain') for c in warm['cards'] if c.get('domain')}
-    before = review_items(slug, g, level, 2 if sup else 3, rng('before'), avoid=avoid)
+    before = review_items(slug, g, level, 2 if sup else 3, rng('before'), avoid=avoid, lean=lean)
     if len(before) < (2 if sup else 3):
-        before += review_items(slug, g, level, (2 if sup else 3) - len(before), rng('before2'), avoid={c.get('domain') for c in before})
+        before += review_items(slug, g, level, (2 if sup else 3) - len(before), rng('before2'), avoid={c.get('domain') for c in before}, lean=lean)
     H = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, this_year=this_year, before=before)
     return fit_home(H, rng("fit"))
 

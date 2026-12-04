@@ -1,6 +1,70 @@
 # Warm-ups and homework for every lesson: status (branch `warmups-all`, 4 Dec)
 
-Stopped at the coordinator's request (usage limit) after Grade 2. Nothing merged to main.
+## Grade 2: done (round 2, on top of origin/main with assessment-player)
+- 149 lessons, 596 papers (Core and Support warm-ups and homework) landed in `lessons/papers/<slug>/`, with parts.json.
+- Checks:
+  - verify: 0 failures (2,233 bank items, 3,576 facts recomputed);
+  - check_choice_agree --papers: 0 failures on G2 (one old pilot K paper fails; the K round replaces it);
+  - check_pages: overflow 0, cut 0;
+  - land_papers --landed: 0 problems;
+  - menus_test 106/0, lessonlist_test 2879/0, paper_player_test 112/0;
+  - publish.py --check OK.
+- paper_player_test: its clock and answer-strip checks were pinned to the old pilot paper. They now find a landed G2 paper with clocks and read the expected answers from the paper (the new paper is right).
+- One page in the player's print: `warmup/fitloop.py` measures every paper in the paper player and raises a per-paper "lean" level (more compact cards) until it fits; the levels are saved in `warmup/fit_overrides.json`. Mixed-skill facts now print as quick facts, 4 to a row. Over one page went from 343 to 159 to 49 of 596.
+- The papers_print_audit.js summary covers every landed paper, including the old pilot ones: over 0, missing 0, blank 0.
+- Drawing audit: `DRAWING_AUDIT.md` (problems first, per strand, with contact sheets).
+- Screenshots: `screens/G2/`.
+
+### G2 papers still on 2 pages in the player's print (49)
+- `g2-collect-and-represent-data/homework-core.json`
+- `g2-collect-and-represent-data/homework-support.json`
+- `g2-draw-bar-charts/homework-core.json`
+- `g2-draw-bar-charts/homework-support.json`
+- `g2-draw-pictograms/homework-core.json`
+- `g2-draw-pictograms/homework-support.json`
+- `g2-fractions-and-scales/homework-core.json`
+- `g2-fractions-and-scales/homework-support.json`
+- `g2-horizontal-and-vertical/homework-core.json`
+- `g2-horizontal-and-vertical/homework-support.json`
+- `g2-hours-and-minutes-use-durations/homework-support.json`
+- `g2-how-many-ways/homework-core.json`
+- `g2-interpret-bar-charts/homework-core.json`
+- `g2-interpret-bar-charts/homework-support.json`
+- `g2-interpret-pictograms/homework-core.json`
+- `g2-interpret-pictograms/homework-support.json`
+- `g2-inverse-operations/homework-core.json`
+- `g2-measure-in-centimetres-and-millimetres/homework-core.json`
+- `g2-measure-in-metres-and-centimetres/homework-core.json`
+- `g2-measure-in-millimetres/homework-core.json`
+- `g2-measure-in-millimetres/homework-support.json`
+- `g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/homework-core.json`
+- `g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/homework-support.json`
+- `g2-measure-mass-in-grams/homework-core.json`
+- `g2-measure-mass-in-grams/homework-support.json`
+- `g2-metres-centimetres-and-millimetres/homework-core.json`
+- `g2-parallel-and-perpendicular/homework-core.json`
+- `g2-parallel-and-perpendicular/homework-support.json`
+- `g2-partition-numbers-to-1000/homework-core.json`
+- `g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/homework-core.json`
+- `g2-read-time-on-a-digital-clock/homework-core.json`
+- `g2-read-time-on-a-digital-clock/homework-support.json`
+- `g2-recognise-and-describe-2d-shapes/homework-core.json`
+- `g2-record-the-measurement-data-in-a-table/homework-core.json`
+- `g2-record-the-measurement-data-in-a-table/homework-support.json`
+- `g2-represent-numbers-to-1000/homework-core.json`
+- `g2-pounds-and-pence-us-dollars-cents/homework-core.json`
+- `g2-pounds-and-pence-us-dollars-cents/homework-support.json`
+- `g2-show-measurement-data-on-a-line-plot/homework-core.json`
+- `g2-show-measurement-data-on-a-line-plot/homework-support.json`
+- `g2-solve-longer-by-problems-using-bar-models/homework-core.json`
+- `g2-solve-longer-by-problems-using-bar-models/homework-support.json`
+- `g2-solve-problems-with-time/homework-support.json`
+- `g2-spot-the-pattern/homework-core.json`
+- `g2-tell-the-time-to-the-minute/homework-support.json`
+- `g2-turns-and-angles/homework-core.json`
+- `g2-two-way-tables/homework-support.json`
+- `g2-use-am-and-pm/homework-core.json`
+- `g2-use-am-and-pm/homework-support.json`
 
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
@@ -42,7 +106,7 @@ Stopped at the coordinator's request (usage limit) after Grade 2. Nothing merged
 - **Merge origin/main:** main was merged in at f786fe467. A final merge is still to do.
 
 ## Next
-0. assessment-player is on main now. Merge origin/main first: paper_player_test then fails 3 (109/3), all on the shared clock and the homework answer strip in the re-landed g2-compare-numbers-to-1000 papers. Fix the papers, or update the test fixture if the new paper is right, until the test passes 112/0.
+0. Grade by grade, in this order (CONTINUE_GRADE_BY_GRADE.md): G3, G1, G4, G5, K, PK4. Each bank first needs its lessons of that grade (Phase 2).
 1. Phase 2, per bank: every lesson of every grade. Send each agent its Phase 2 (they keep their worktree branches `warmups-<bank>`).
 2. Move the two times-table lessons filed under measure to muldiv in `catalog.py`.
 3. Run the full audit with 30 papers per strand, then write `DRAWING_AUDIT.md`.

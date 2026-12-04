@@ -515,12 +515,12 @@ def _fact_item(n, f, slug, kind):
     elif form == 'count':
         prompt, display = 'How many?', 'picture'
     elif form == 'mental':
-        prompt, display = e.replace('□', '___'), 'sentence'
+        prompt, display = e.replace('□', '?'), 'sentence'
     else:
         prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'
     it = {'id': f'{slug}-{kind}-f{n}', 'n': n, 'prompt': prompt, 'kind': 'number', 'boxes': ndig(f['answer']),
           'display': display, 'read_aloud': f'Say: "{prompt.replace("=", "equals").replace("÷", "divided by").replace("×", "times")}"',
-          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': prompt if '___' in prompt else None,
+          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
     st = f['steps'] if f.get('steps') else STEPS.steps_fact(f)
