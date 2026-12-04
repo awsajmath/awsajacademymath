@@ -206,16 +206,25 @@
     summary: ctx => { const s = ctx.s; return { n: numStr(s), digits: places(s).map(p => D(s, p)), out: places(s).filter(p => D(s, p) && s.out[p]), stacked: places(s).filter(p => D(s, p) && !s.out[p]), expanded: expanded(s), words: s.words ? wordsOf(s) : null, blocks: blocksOn(s), target: s.target, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // the drawing's width: wide enough for the stack, and for the pulled-apart cards in one row when that draws them
     // bigger in the tool's room (else they wrap into rows)
+    // In a wide room the expanded form stands beside the pulled-apart cards (not under them), so the cards draw bigger
+    // (Tim, 4 Dec: the picture fills the tool area)
     geo(ctx) {
       const s = ctx.s, G = grid(s), ps = places(s), apW = ps.reduce((a, p) => a + cardW(s, G, p), 0) + 34 * (ps.length - 1) + 80;
       const lo = Math.max(560, G.w + 2 * PAD + 2 * TAB + 120), hi = Math.max(lo, Math.min(W0, apW)), rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
-      const hOf = W => apartLayout(s, G, W).bottom + 4 + 110 + (s.words ? 90 : 0) + 10;
-      let W = hi;
-      if (rm.w > 60 && rm.h > 60) { let best = 0; for (let w = hi; w >= lo; w -= 20) { const k = Math.min(rm.w / w, rm.h / hOf(w)); if (k > best * 1.02) { best = k; W = w; } } }
-      const sx = (W - G.w) / 2, A = apartLayout(s, G, W); return { s, G, W, sx, A };
+      const ex = expanded(s), exW = clamp(ex.length * 46 * 0.6 + 80, 260, 480);
+      const lay = (W, exB) => { const A = apartLayout(s, G, exB ? W - exW : W), y0 = A.cards.length ? A.cards[0].y : STY + CH + 52;
+        return { A, bottom: exB ? Math.max(A.bottom, y0 + CH / 2 + 14 + 38 + 20) : A.bottom + 4 + 110 }; };
+      const hOf = (W, exB) => lay(W, exB).bottom + (s.words ? 90 : 0) + 10;
+      let W = hi, exB = false;
+      if (rm.w > 60 && rm.h > 60) {
+        let best = 0;
+        const loB = Math.max(G.w + 2 * PAD + 2 * TAB + 60, Math.max(...ps.map(p => cardW(s, G, p))) + 80 + exW);
+        [false, true].forEach(b => { for (let w = (b ? hi + exW : hi); w >= (b ? loB : lo); w -= 10) { const k = Math.min(rm.w / w, rm.h / hOf(w, b)); if (k > best * 1.02) { best = k; W = w; exB = b; } } });
+      }
+      const sx = (W - G.w) / 2, L = lay(W, exB); return { s, G, W, sx, A: L.A, exB, exW, bot: L.bottom };
     },
     draw(ctx) {
-      const { s, G, W, sx, A } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
+      const { s, G, W, sx, A, exB, exW, bot } = this.geo(ctx), sel = ctx.sel && ctx.sel.p != null ? ctx.sel.p : null;
       let y = A.bottom + 4;
       let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
       const inS = places(s).filter(p => D(s, p) && !s.out[p]);
@@ -236,10 +245,18 @@
       });
       if (A.cards.every(c => D(s, c.p) && !s.out[c.p]) && A.cards.length) g += `<text class="w2-lab" x="${W / 2}" y="${A.cards[0].y + CH / 2}" font-size="26" text-anchor="middle" dominant-baseline="middle">Tap a card to pull it out</text>`;
       // the expanded form and the words, written from the cards ("?" until tapped)
-      const ex = expanded(s), exS = W1.fitSize(ex, W - 120, 46);
-      g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="22">Expanded form</text>`;
-      g += W2.qbox(W / 2, y + 56, Math.min(W - 60, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
-      y += 110;
+      const ex = expanded(s);
+      if (exB) {      // beside the cards: its label over it
+        const cx = W - exW / 2, cy = (A.cards.length ? A.cards[0].y : STY + CH + 52) + CH / 2 + 14, exS = W1.fitSize(ex, exW - 50, 46);
+        g += `<text class="w2-lab" x="${cx}" y="${cy - 50}" font-size="22" text-anchor="middle">Expanded form</text>`;
+        g += W2.qbox(cx, cy, Math.min(exW - 20, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
+        y = bot;
+      } else {
+        const exS = W1.fitSize(ex, W - 120, 46);
+        g += `<text class="w2-lab" x="40" y="${y + 6}" font-size="22">Expanded form</text>`;
+        g += W2.qbox(W / 2, y + 56, Math.min(W - 60, Math.max(140, ex.length * exS * 0.6 + 40)), 76, 'x', ctx.shown('x'), ex, exS);
+        y += 110;
+      }
       if (s.words) { const w = wordsOf(s), wS = W1.fitSize(w, W - 120, 36); g += W2.qbox(W / 2, y + 40, Math.min(W - 60, Math.max(140, w.length * wS * 0.6 + 40)), 64, 'w', ctx.shown('w'), w, wS); y += 90; }
       const H = y + 10;
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Arrow cards">${g}</svg>`;

@@ -9,17 +9,19 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
   const { clamp, int, num, NS, P2S, R2S, elC, HELPBTN, pt, size, fmt } = TK.util;
-  const S = 86, X0 = 20, TOP = 60, BOT = 52;
+  // the squares are S tall and SW wide (wider, up to 1.25 S, when that fills a wide room: Tim, 4 Dec), the marker above the
+  // top row (TOP), the hops under a row (BOT), RG between rows
+  const S = 86, X0 = 8, TOP = 60, BOT = 44, RG = 84;
   // squares to a row: one row up to 12, else rows of 10; drawn in rows of 10, half the track or 5 when that makes it much bigger in its
   // room (a narrow tab), kept on the state out of its JSON (s._per, not enumerable)
   const per0 = n => n <= 12 ? n : 10;
-  function geo(s, per) {
+  function geo(s, per, sw) {
     const n = Math.abs(s.z - s.a) + 1; per = Math.min(n, per || s._per || per0(n));
-    const rows = Math.ceil(n / per), RH = TOP + S + BOT;
-    const W = Math.max(per, 5) * S + 2 * X0, H = rows * RH;
-    const ox = (W - per * S) / 2;
-    const at = v => { const k = (v - s.a) * s.dir; return [ox + (k % per) * S, TOP + Math.floor(k / per) * RH, Math.floor(k / per)]; };
-    return { n, per, rows, RH, W, H, at };
+    const SW = sw || s._sw || S, rows = Math.ceil(n / per), RH = S + RG;
+    const W = Math.max(per, 5) * SW + 2 * X0, H = TOP + rows * S + (rows - 1) * RG + BOT;
+    const ox = (W - per * SW) / 2;
+    const at = v => { const k = (v - s.a) * s.dir; return [ox + (k % per) * SW, TOP + Math.floor(k / per) * RH, Math.floor(k / per)]; };
+    return { n, per, rows, RH, W, H, at, SW };
   }
   const val = (s, k) => s.a + s.dir * k;
   const inT = (s, v) => v >= Math.min(s.a, s.z) && v <= Math.max(s.a, s.z);
@@ -85,11 +87,15 @@
       const s = ctx.s, n = Math.abs(s.z - s.a) + 1, rm = ctx.room(), p0 = per0(n);
       let best = p0;
       if (rm.w > 0 && rm.h > 0) {
-        const k = p => { const G = geo(s, p); return Math.min(rm.w / G.W, rm.h / G.H); }, k0 = k(p0);
+        const k = p => { const G = geo(s, p, S); return Math.min(rm.w / G.W, rm.h / G.H); };
         // more rows when the squares come out about as big (within 3%) or bigger: the track then fills its room
         [10, Math.ceil(n / 2), 5].filter(p => p < n && p < p0).forEach(p => { if (k(p) >= k(best) * 0.97) best = p; });
       }
+      // then the squares widen into the spare width (the track as tall as before, its cells wider)
+      let sw = S;
+      if (rm.w > 0 && rm.h > 0) { const G = geo(s, best, S), kk = Math.min(rm.w / G.W, rm.h / G.H); sw = clamp(((rm.w / kk) - 2 * X0) / Math.max(best, 5), S, S * 1.25); }
       Object.defineProperty(s, '_per', { value: best, writable: true, configurable: true, enumerable: false });
+      Object.defineProperty(s, '_sw', { value: Math.floor(sw), writable: true, configurable: true, enumerable: false });
     },
     draw(ctx) {
       this.fit(ctx);
@@ -98,21 +104,21 @@
       for (let k = 0; k < G.n; k++) {
         const x = val(s, k), [bx, by] = G.at(x), hid = s.hid.includes(x) && !ctx.shown('q' + x), cc = s.col[x];
         const cls = 'nt-sq' + (x % 10 === 0 ? ' ten' : '') + (hid ? ' hid' : '') + (sel.v === x ? ' hi' : '') + (s.ring.includes(x) ? ' mk' : '');
-        g += `<g data-v="${x}"><rect class="${cls}" x="${bx}" y="${by}" width="${S}" height="${S}"${cc && !hid ? ` style="fill:${cc}"` : ''}/>` +
-          `<text x="${bx + S / 2}" y="${by + S / 2 + 1}" font-size="${Math.min(34, (S - 10) / (String(x).length * 0.6))}" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="${hid ? 'hs-q' : 'w2-ink'}">${hid ? '?' : fmt(x)}</text></g>`;
-        if (s.ring.includes(x)) g += `<circle cx="${bx + S / 2}" cy="${by + S / 2}" r="${S * 0.46}" fill="none" stroke="var(--mark)" stroke-width="5" pointer-events="none"/>`;
+        g += `<g data-v="${x}"><rect class="${cls}" x="${bx}" y="${by}" width="${G.SW}" height="${S}"${cc && !hid ? ` style="fill:${cc}"` : ''}/>` +
+          `<text x="${bx + G.SW / 2}" y="${by + S / 2 + 1}" font-size="${Math.min(42, (G.SW - 12) / (String(x).length * 0.6))}" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="${hid ? 'hs-q' : 'w2-ink'}">${hid ? '?' : fmt(x)}</text></g>`;
+        if (s.ring.includes(x)) g += `<circle cx="${bx + G.SW / 2}" cy="${by + S / 2}" r="${S * 0.46}" fill="none" stroke="var(--mark)" stroke-width="5" pointer-events="none"/>`;
       }
       // the hops from the start to the marker: one arrow per square, under the track (same row only)
       if (s.mk != null && s.m0 != null && s.mk !== s.m0 && Math.abs(s.mk - s.m0) <= 40) {
         const st = s.mk > s.m0 ? 1 : -1, neg = st * s.dir < 0;
         for (let x = s.m0; x !== s.mk; x += st) {
           const [ax, ay, ar] = G.at(x), [cx, , cr] = G.at(x + st); if (ar !== cr) continue;
-          const x1 = ax + S / 2, x2 = cx + S / 2, y = ay + S + 6, bend = (x2 > x1 ? 1 : -1) * 30;
+          const x1 = ax + G.SW / 2, x2 = cx + G.SW / 2, y = ay + S + 6, bend = (x2 > x1 ? 1 : -1) * 30;
           g += W2.arrow(x1 + (x2 > x1 ? 8 : -8), y, x2 - (x2 > x1 ? 8 : -8), y, { bend, head: 15, w: 4, cls: 'nt-hop' + (neg ? ' neg' : '') });
         }
       }
       if (s.mk != null) {
-        const [bx, by] = G.at(s.mk), cx = bx + S / 2;
+        const [bx, by] = G.at(s.mk), cx = bx + G.SW / 2;
         g += `<g class="nt-mk${sel.mk ? ' sel' : ''}" data-mk="1"><rect class="w2-hit" x="${cx - 30}" y="${by - 58}" width="60" height="58" rx="12"/>` +
           `<path d="M${cx} ${by - 4} l-15 -24 h30 z"/><circle cx="${cx}" cy="${by - 38}" r="13"/></g>`;
       }
@@ -142,7 +148,7 @@
       if (s.mode === 'ring') return ctx.act(() => { s.ring = s.ring.includes(x) ? s.ring.filter(y => y !== x) : s.ring.concat(x); });
       ctx.act(() => this.hop(ctx, x));
     },
-    sqAt(ctx, p) { const s = ctx.s, G = geo(s); for (let k = 0; k < G.n; k++) { const x = val(s, k), [bx, by] = G.at(x); if (p[0] >= bx && p[0] <= bx + S && p[1] >= by - TOP && p[1] <= by + S + BOT) return x; } return null; },
+    sqAt(ctx, p) { const s = ctx.s, G = geo(s); for (let k = 0; k < G.n; k++) { const x = val(s, k), [bx, by] = G.at(x); if (p[0] >= bx && p[0] <= bx + G.SW && p[1] >= by - TOP && p[1] <= by + S + BOT) return x; } return null; },
     mount(ctx) {
       const { v } = ctx;
       W1.gestures(ctx, {
@@ -152,8 +158,8 @@
         noRing: () => true,
       });
     },
-    sqC(ctx, x) { const G = geo(ctx.s), [bx, by] = G.at(clamp(x, Math.min(ctx.s.a, ctx.s.z), Math.max(ctx.s.a, ctx.s.z))); return P2S(ctx, bx + S / 2, by + S / 2); },
-    mkC(ctx) { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return P2S(ctx, bx + S / 2, by - 30); },
+    sqC(ctx, x) { const G = geo(ctx.s), [bx, by] = G.at(clamp(x, Math.min(ctx.s.a, ctx.s.z), Math.max(ctx.s.a, ctx.s.z))); return P2S(ctx, bx + G.SW / 2, by + S / 2); },
+    mkC(ctx) { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return P2S(ctx, bx + G.SW / 2, by - 30); },
     help: [
       { demo: 'drag', say: 'Drag the marker to a number. The hops show under the track.', show: ctx => { const s = ctx.s, m = s.mk == null ? s.a : s.mk; return { pts: [def.mkC(ctx), def.sqC(ctx, m + 2 * s.dir)] }; } },
       { demo: 'tap', say: 'Tap a number to hop there.', show: ctx => ({ tap: true, pts: [def.sqC(ctx, ctx.s.a + ctx.s.dir)] }) },
@@ -166,8 +172,8 @@
       '"Count hops from the marker" (in the gear) starts counting again from the marker.',
       'The gear changes where the track starts and ends: teen numbers, or counting back (from 20 to 10).'],
     coach: [
-      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return R2S(ctx, bx, by - TOP + 4, S, TOP + S); }, say: 'Drag the marker to hop along the track.', side: 'below' },
-      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.a); return R2S(ctx, bx, by, S, S); }, say: 'Tap a number to hop there.', side: 'below' },
+      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return R2S(ctx, bx, by - TOP + 4, G.SW, TOP + S); }, say: 'Drag the marker to hop along the track.', side: 'below' },
+      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.a); return R2S(ctx, bx, by, G.SW, S); }, say: 'Tap a number to hop there.', side: 'below' },
       HELPBTN],
     geo,
   };

@@ -37,15 +37,36 @@
     return fmt(I) + (dec ? '.' + String(F).padStart(3, '0').slice(0, dec) : '');
   }
   const range = (hi, lo) => { const o = []; for (let p = hi; p >= lo; p--) o.push(p); return o; };
-  function geo(s) {
-    const n = s.cols.length, hasPt = s.cols.includes(0) && s.cols.includes(-1), PT = hasPt ? 36 : 0, cw = n > 7 ? 136 : 150;
-    const per = 3, r = Math.min(23, cw / (2 * per) - 3), sp = 2 * r + 6;
+  // the chart laid out for its room (Tim, 4 Dec: the picture fills the tool area): counters per row (counters) or the
+  // column width (digits) chosen so the chart draws biggest in the room's shape; kept on s._fit (not saved)
+  const HB = 92;           // the heading boxes (the place letter, with the − / + steppers beside it, and its name)
+  function geo(s, f) {
+    f = f || s._fit || {};
+    const n = s.cols.length, hasPt = s.cols.includes(0) && s.cols.includes(-1), PT = hasPt ? 36 : 0, r = 23, sp = 2 * r + 6;
+    const per = f.per || 3, cw = Math.max(n > 7 ? 136 : 150, f.cw || 0, per * sp + 14);
     const maxN = Math.max(9, ...s.cols.map(p => cnt(s, p))), rows = Math.ceil(maxN / per);
-    const by = 92, bodyH = s.mode === 'digits' ? 170 : rows * sp + 22, dy = by + bodyH + 12;
-    const W = n * cw + PT + 20, H = s.mode === 'digits' ? by + bodyH + 12 : dy + 88;
-    const X = p => 10 + s.cols.indexOf(p) * cw + (p < 0 && hasPt ? PT : 0);
+    const by = HB + 12, bodyH = s.mode === 'digits' ? 170 : rows * sp + 22, dy = by + bodyH + 10;
+    const W = n * cw + PT + 8, H = s.mode === 'digits' ? by + bodyH + 4 : dy + 80;
+    const X = p => 4 + s.cols.indexOf(p) * cw + (p < 0 && hasPt ? PT : 0);
     const at = (p, k) => [X(p) + cw / 2 + ((k % per) - (per - 1) / 2) * sp, by + 12 + r + Math.floor(k / per) * sp];
     return { n, hasPt, PT, cw, per, r, sp, by, bodyH, dy, W, H, X, at };
+  }
+  // the − / + steppers fit beside a heading's letter (k: screen px per drawing unit)
+  const stepsFit = (G, k) => G.cw * k >= 124 + 40 * k && k >= 0.72;
+  function fitRoom(ctx) {
+    const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+    let best = {}, bk = 0;
+    if (rm.w > 40 && rm.h > 40) {
+      const tries = [];
+      if (s.mode === 'digits') [150, 180, 210, 240, 280, 330].forEach(cw => tries.push({ cw }));
+      else [3, 4, 5, 6, 7, 8, 10].forEach(per => [0, 20, 40, 60, 80].forEach(d => tries.push({ per, cw: per * 52 + 14 + d })));
+      // a layout with room for the − / + steppers on its headings first (so they stay put as the room changes), then the biggest
+      // (and of two about as big, the one that fills more of the room)
+      let bs = false, bf = 0;
+      tries.forEach(f => { const G = geo(s, f), k = Math.min(rm.w / G.W, rm.h / G.H), st = stepsFit(G, k), fl = G.W * G.H * k * k;
+        if ((st && !bs) || (st === bs && (k > bk * 1.03 || (k > bk * 0.97 && fl > bf)))) { bk = Math.max(k, st === bs ? bk : 0); best = f; bs = st; bf = fl; } });
+    }
+    Object.defineProperty(s, '_fit', { value: best, writable: true, configurable: true, enumerable: false });
   }
   // the column under a drawing point (or null outside the chart)
   function colAt(s, G, x, y) {
@@ -55,7 +76,7 @@
   }
 
   const def = {
-    key: 'pvchart', aliases: ['pv100', 'pv10', 'pv1'], title: 'Place value chart', icon: '▥', place: 'band', kit: 'Counting', headH: 70, winId: 'p-pvchart',
+    key: 'pvchart', aliases: ['pv100', 'pv10', 'pv1'], title: 'Place value chart', icon: '▥', place: 'band', kit: 'Counting', headH: 0, winId: 'p-pvchart', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW, 1400, ctx.s.cols.length * 170 + 120),
     init(cfg, ctx) {
       const key = ctx.key, piece = { pv100: 2, pv10: 1, pv1: 0 }[key] != null ? { pv100: 2, pv10: 1, pv1: 0 }[key] : (cfg.k && { pv100: 2, pv10: 1, pv1: 0 }[cfg.k]);
@@ -121,14 +142,14 @@
     answer(ctx, on) { void on; },
     summary: ctx => { const s = ctx.s; return { cols: s.cols.map(p => INFO(p)[1]), counts: s.cols.map(p => cnt(s, p)), number: valueTxt(s), mode: s.mode, coloured: Object.values(s.col.c).reduce((a, x) => a + x.filter(Boolean).length, 0) + Object.keys(s.col.d).length + Object.keys(s.col.k).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx; this.sync(s); ctx._inDraw = true;
+      const { s, v } = ctx; this.sync(s); ctx._inDraw = true; fitRoom(ctx);
       const G = geo(s), sel = ctx.sel || {}, selIds = new Set(sel.ids || []);
       let g = '';
       s.cols.forEach(p => {
         const [, sh, name, lab, col] = INFO(p), x = G.X(p), c = cnt(s, p), kc = s.col.k[p];
-        g += `<g class="pv-head" pointer-events="none"><rect class="pv-hbg" x="${x + 3}" y="4" width="${G.cw - 6}" height="80" rx="14" style="fill:${kc || col}"/>` +
-          `<text x="${x + G.cw / 2}" y="34" font-size="34" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink">${sh}</text>` +
-          `<text x="${x + G.cw / 2}" y="66" font-size="${Math.min(17, (G.cw - 12) / (name.length * 0.52))}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${name}</text></g>`;
+        g += `<g class="pv-head" pointer-events="none"><rect class="pv-hbg" x="${x + 3}" y="2" width="${G.cw - 6}" height="${HB}" rx="14" style="fill:${kc || col}"/>` +
+          `<text x="${x + G.cw / 2}" y="36" font-size="38" font-weight="700" text-anchor="middle" dominant-baseline="middle" class="t-ink">${sh}</text>` +
+          `<text x="${x + G.cw / 2}" y="76" font-size="${Math.min(19, (G.cw - 12) / (name.length * 0.52))}" text-anchor="middle" dominant-baseline="middle" class="t-muted">${name}</text></g>`;
         g += `<rect class="pv-col${sel.col === p ? ' hi' : ''}" data-col="${p}" x="${x + 3}" y="${G.by}" width="${G.cw - 6}" height="${G.bodyH}" rx="14"${kc ? ` style="fill:${kc};fill-opacity:.18"` : ''}/>`;
         if (s.mode === 'digits') {
           const on = ctx.shown('d' + p), dc = s.col.d[p];
@@ -150,16 +171,18 @@
       size(ctx, G.W, G.H);
       this.heads(ctx, G); ctx._inDraw = false;
     },
-    heads(ctx, G) {        // + / − on each heading (hidden when a column is too narrow for them: the column bubble has Add / Take)
+    // − / + on each heading, beside its letter (the heading band lies over the chart's heading boxes, so it takes no
+    // height of its own); hidden when a column is too small for them (the bar then has the column's stepper)
+    heads(ctx, G) {
       const { v, s } = ctx; G = G || geo(s);
-      const px = (v.pic.clientWidth || 800) * G.cw / G.W, steps = px >= 132, key = s.cols.join(',') + ':' + steps;
+      const k = (v.pic.clientWidth || 800) / G.W, steps = stepsFit(G, k), key = s.cols.join(',') + ':' + steps + ':' + G.W + 'x' + G.H;
       if (ctx._heads !== steps) { const was = ctx._heads; ctx._heads = steps; if (was != null && !ctx._inDraw) setTimeout(() => { if (ctx.root.isConnected) ctx.draw(); }, 0); }
       if (v.head.dataset.cols === key) return; v.head.dataset.cols = key;
-      v.head.innerHTML = s.cols.map(p => {
-        const x = G.X(p), [, sh, name] = INFO(p);
-        return `<div class="wy-colh w1-colh" style="left:${x / G.W * 100}%;width:${G.cw / G.W * 100}%">` + (steps ? `<button type="button" class="wy-step" data-c="${p}" data-d="-1" title="Take away 1 ${one(p, 1)}" aria-label="Take away 1 ${one(p, 1)}">${icon('minus')}</button>` +
-          `<button type="button" class="wy-step" data-c="${p}" data-d="1" title="Add 1 ${one(p, 1)}" aria-label="Add 1 ${one(p, 1)}">${icon('plus')}</button>` : `<span title="${name}">${sh}</span>`) + '</div>';
-      }).join('');
+      v.head.innerHTML = steps ? s.cols.map(p => {
+        const x = G.X(p);
+        return `<div class="wy-colh w1-colh" style="left:${(x + 3) / G.W * 100}%;width:${(G.cw - 6) / G.W * 100}%;top:${2 / G.H * 100}%;height:${72 / G.H * 100}%"><button type="button" class="wy-step" data-c="${p}" data-d="-1" title="Take away 1 ${one(p, 1)}" aria-label="Take away 1 ${one(p, 1)}">${icon('minus')}</button>` +
+          `<button type="button" class="wy-step" data-c="${p}" data-d="1" title="Add 1 ${one(p, 1)}" aria-label="Add 1 ${one(p, 1)}">${icon('plus')}</button></div>`;
+      }).join('') : '';
     },
     step(ctx, p, d) {
       const s = ctx.s, c = cnt(s, p) + d;

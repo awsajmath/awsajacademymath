@@ -13,7 +13,7 @@
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { clamp, num, NS, P2S, HELPBTN, elC, size } = TK.util;
   // tight round the arms and the protractor: the angle draws as big as its room allows
-  const W = 780, H = 420, CX = 390, CY = 380, RAY = 320, R1 = 300, D2R = Math.PI / 180;
+  const CX = 390, CY = 380, RAY = 320, R1 = 300, D2R = Math.PI / 180;
   const type = d => d === 90 ? 'right angle' : d < 90 ? 'acute angle' : d < 180 ? 'obtuse angle' : d === 180 ? 'straight angle' : d < 360 ? 'reflex angle' : 'full turn';
   const KIND = d => d === 90 ? 'It fits the square corner: a right angle' : d < 90 ? 'Smaller than a right angle: an acute angle' : d < 180 ? 'Bigger than a right angle: an obtuse angle' : d === 180 ? 'A straight line: a straight angle' : d < 360 ? 'More than a straight line: a reflex angle' : 'All the way round: a full turn';
   const HK = { deg: 'd', d: 'd', a: 'a', b: 'b', type: 't', t: 't' };
@@ -93,7 +93,7 @@
       if (s.pro) {
         // the scale's numbers are at least 17 px on screen at normal size and grow with A+ (tool audit: small text): in a small
         // room they are drawn bigger, and only every 20 or 30 degrees so they never touch
-        const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, kPx = rm.w > 0 ? Math.min(rm.w / W, rm.h > 40 ? rm.h / H : rm.w / W) : 0.8;
+        const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, B0 = ctx._frz || this.box(s, rm), kPx = rm.w > 0 ? Math.min(rm.w / B0.w, rm.h > 40 ? rm.h / B0.h : rm.w / B0.w) : 0.8;
         const want = 17 * (ctx.z || 1), fi = clamp(want / kPx, 16, 60), fo = clamp(fi * 1.15, 20, 66);
         const every = fi <= 21 ? 10 : fi <= 42 ? 20 : 30, ro = R1 - 28 - fo * 0.55, ri = R1 - 36 - fo * 1.1 - fi * 0.6;
         const [lx, ly] = this.pt(s, 180, R1 + 16), [rx, ry] = this.pt(s, 0, R1 + 16);
@@ -115,12 +115,30 @@
         return ctx.shown(k) ? T(x, y, txt, 30, 'an-lab') : `<g data-q="${k}"><rect class="qbox" x="${(x - 28).toFixed(1)}" y="${(y - 28).toFixed(1)}" width="56" height="56" rx="12"/>${T(x, y + 2, '?', 38, 'qtxt')}</g>`;
       };
       if (sp == null) g += lab(0, s.deg, s.pro ? 125 : s.deg < 40 ? 200 : 140, s.deg + '°', 'd'); else g += lab(0, sp, 62, sp + '°', 'a') + lab(sp, s.deg, 165, (s.deg - sp) + '°', 'b');
-      const ray = (a, k, cls) => { const [x, y] = this.pt(s, a, RAY), c = s.col['r' + k]; return `<line class="an-ray ${cls}" x1="${CX}" y1="${CY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"${c ? ` style="stroke:${c}"` : ''}/><g data-grip="${k}"><circle class="w3-hit" cx="${x}" cy="${y}" r="34"/><circle class="w3-grip${sel.grip === k ? ' hi' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22"/></g>`; };
+      const LB = (ctx._frz || this.box(s, ctx.room ? ctx.room() : null)).lb; ctx._lb = LB;
+      const ray = (a, k, cls) => { const [x, y] = this.pt(s, a, k === 'base' ? LB : RAY), c = s.col['r' + k]; return `<line class="an-ray ${cls}" x1="${CX}" y1="${CY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"${c ? ` style="stroke:${c}"` : ''}/><g data-grip="${k}"><circle class="w3-hit" cx="${x}" cy="${y}" r="34"/><circle class="w3-grip${sel.grip === k ? ' hi' : ''}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="22"/></g>`; };
       g += ray(0, 'base', '') + ray(s.deg, 'arm', '') + (sp != null ? ray(sp, 'split', 'sp') : '') + `<circle class="an-pin" cx="${CX}" cy="${CY}" r="9"/>`;
-      // the whole angle in view: room below the pin when an arm turns under the base (a reflex or turned angle)
-      const HH = s.deg > 180 || s.base ? CY + RAY + 40 : H;
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${HH}" xmlns="${NS}" role="img" aria-label="Angle ${ctx.shown('d') ? s.deg + ' degrees' : ''}">${g}</svg>`;
-      size(ctx, W, HH);
+      // the view: just the quarter turns the angle (and the protractor) cover, so the angle draws as big as its room allows
+      // (Tim, 4 Dec: the picture fills the tool area); kept still while an arm is dragged
+      const B = ctx._frz || this.box(s, ctx.room ? ctx.room() : null);
+      v.box.innerHTML = `<svg viewBox="${B.x} ${B.y} ${B.w} ${B.h}" xmlns="${NS}" role="img" aria-label="Angle ${ctx.shown('d') ? s.deg + ' degrees' : ''}">${g}</svg>`;
+      size(ctx, B.w, B.h);
+    },
+    // the box round the quarter turns (of radius RAY and its grips) that the angle, and the protractor, reach. In a room
+    // wider than that, a level base arm is drawn a little longer, at most 1.4 times (a much longer arm can read as a bigger angle; the angle is the same whatever its arms' length), so the angle
+    // fills the room's width; lb = the base arm's length
+    box(s, rm) {
+      const R = RAY + 30, q = new Set(), span = (a0, a1) => { for (let k = Math.floor(a0 / 90); k * 90 < a1; k++) q.add(((k % 4) + 4) % 4); };
+      span(s.base, s.base + s.deg); if (s.pro) span(s.base, s.base + 180);
+      let x0 = CX - 30, x1 = CX + 30, y0 = CY - 30, y1 = CY + 30;
+      q.forEach(k => { if (k === 0 || k === 3) x1 = CX + R; if (k === 1 || k === 2) x0 = CX - R; if (k === 0 || k === 1) y0 = CY - R; if (k === 2 || k === 3) y1 = CY + R; });
+      let lb = RAY;
+      const c = Math.cos(s.base * D2R);
+      if (rm && rm.w > 40 && rm.h > 40 && Math.abs(c) > 0.97) {
+        const want = rm.w / rm.h * (y1 - y0), grow = want - (x1 - x0);
+        if (grow > 0) { lb = Math.min(RAY * 1.4, RAY + grow); if (c > 0) x1 = Math.max(x1, CX + lb * c + 30); else x0 = Math.min(x0, CX + lb * c - 30); }
+      }
+      return { x: x0, y: y0, w: x1 - x0, h: y1 - y0, lb };
     },
     angAt(s, p) { let a = Math.atan2(CY - p[1], p[0] - CX) / D2R - s.base; while (a < 0) a += 360; while (a >= 360) a -= 360; return a; },
     turnTo(ctx, k, p) {
@@ -145,12 +163,12 @@
     },
     mount(ctx) {
       W3.live(ctx, {
-        grab: el => { const g = el.closest && el.closest('[data-grip]'); return g ? { k: g.dataset.grip } : null; },
-        move: (ref, p) => { if (ref.k === 'base' && ref.a0 == null) { ref.a0 = this.angAt(ctx.s, p); ref.b0 = ctx.s.base; } if (ref.k === 'base') { const d = Math.atan2(CY - p[1], p[0] - CX) / D2R - ref.a0 - ref.b0; ctx.s.base = ((Math.round(ref.b0 + d) % 360) + 360) % 360; } else this.turnTo(ctx, ref.k, p); ctx.sel = { grip: ref.k }; },
-        end: ref => { ctx.sel = { grip: ref.k }; },
+        grab: el => { const g = el.closest && el.closest('[data-grip]'); ctx._frz = null; return g ? { k: g.dataset.grip } : null; },
+        move: (ref, p) => { if (!ctx._frz) ctx._frz = this.box(ctx.s, ctx.room()); if (ref.k === 'base' && ref.a0 == null) { ref.a0 = this.angAt(ctx.s, p); ref.b0 = ctx.s.base; } if (ref.k === 'base') { const d = Math.atan2(CY - p[1], p[0] - CX) / D2R - ref.a0 - ref.b0; ctx.s.base = ((Math.round(ref.b0 + d) % 360) + 360) % 360; } else this.turnTo(ctx, ref.k, p); ctx.sel = { grip: ref.k }; },
+        end: ref => { ctx.sel = { grip: ref.k }; ctx._frz = null; },
       });
     },
-    gripC(ctx, k) { const s = ctx.s, a = k === 'arm' ? s.deg : k === 'split' ? s.split : 0; return P2S(ctx, ...this.pt(s, a, RAY)); },
+    gripC(ctx, k) { const s = ctx.s, a = k === 'arm' ? s.deg : k === 'split' ? s.split : 0; return P2S(ctx, ...this.pt(s, a, k === 'base' ? ctx._lb || RAY : RAY)); },
     help: [
       { demo: 'drag', say: 'Drag the white circle on the arm to open or close the angle.', show: ctx => { const s = ctx.s; return { pts: [def.gripC(ctx, 'arm'), P2S(ctx, ...def.pt(s, Math.min(170, s.deg + 40), RAY)), P2S(ctx, ...def.pt(s, Math.max(10, s.deg - 30), RAY))] }; } },
       { demo: 'step', say: 'Or use Angle − and + under the picture.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="deg"][data-cd="1"]')] }) },
