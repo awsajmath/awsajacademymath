@@ -96,3 +96,6 @@ Tim moved all work to the new session. The first account's helpers were told to 
 - `fix-answer-choices`
 
 Finished branches: `warmup-audit`, `preskills-pilot`, `regenerate-mockups`, `answer-boxes-joined`, `audit-reports-4dec`. **The new session owns all of these.** See `handoff/MASTER_PROMPT.md` section 7.
+
+- 4 Dec: us-titles-wording merged to main (6d97b6ed7). Follow-up branch wording-2 (UK words like "tick", assessment re-render wording) given to the same session. assessment-player blocked on dark-mode contrast (lessonlist 10 fails) and quiz slide size; fixes sent.
+- 4 Dec: Tim asked for before/after mockups of 10 simplification ideas (Today button, 3-line Guide, 6-button toolbar, print pack, assessment week list, lesson part bar, one problem per slide, same pictures, stems on slide, pacing as class setting). Coordinator agents are making them.
