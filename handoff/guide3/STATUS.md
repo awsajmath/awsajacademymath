@@ -90,6 +90,8 @@ Lesson answers that look wrong (the guide line gives the right math, so the chec
 - Not a key error, but a wording note: g4-measure-angles-up-to-180 slide 13 notes say "(test question)"; the house rule says "assessment".
 
 ## G5
-In progress: 45 / 135 lessons, 916 slides (alphabetical order; next: g5-equivalent-fractions-on-a-number-line). Checker: 0 failures.
+In progress: 99 / 135 lessons, 1972 slides (alphabetical order; next: g5-read-and-interpret-pie-charts). Checker: 0 failures.
 - Multi-problem slides (Warm-up, Check, You Do lists and answers, 2-card exits) list every badge answer exactly as the slide gives it.
-- Odd: several lessons use names that are not Qatar names (Dora, Tommy, Whitney, Rosie, Scott, Ron, Eva ...); the lines avoid names.
+- Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (found by matching the slide HTML).
+- Odd: several lessons use names that are not Qatar names (Dora, Tommy, Whitney, Rosie, Scott, Ron, Eva, Max, Sam, Jack, Huan ...); the lines avoid adding new ones.
+- Odd: some exit tickets have only 1 card (e.g. g5-number-line-to-10000000, g5-ratio-and-fractions, g5-primes-to-100).
