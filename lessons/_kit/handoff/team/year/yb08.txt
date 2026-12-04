@@ -1,0 +1,10 @@
+G3 | W12 | old | G3_Number_line_to_10000 | Number line to 10,000 | wrm B1 S9 | ccss 3.NBT.A.1 | kind intervention
+G3 | W12 | old | G3_Find_1_10_100_1000_more_or_less | Find 1, 10, 100, 1,000 more or less | wrm B1 S8 | ccss 2.NBT.B.8,4.NBT.A.1 | kind priority
+G3 | W12 | old | G3_Represent_numbers_to_10000 | Represent numbers to 10,000 | wrm B1 S5 | ccss 4.NBT.A.2 | kind standard
+G3 | W12 | old | G3_Thousands | Thousands | wrm B1 S4 | ccss 4.NBT.A.1,4.NBT.A.2 | kind standard
+G3 | W12 | none | - | Divide a 2-digit number by a 1-digit number (1) | wrm B5 S11 | ccss  | kind support_block
+G3 | W12 | none | - | Hundredths as decimals | wrm B8 S8 | ccss  | kind support_block
+G3 | W12 | none | - | Hundredths on a place value chart | wrm B8 S9 | ccss  | kind support_block
+G4 | W12 | none | - | Inverse operations (addition and subtraction) | wrm B2 S5 | ccss  | kind support_block
+G4 | W12 | old | G4_Compare_fractions_less_than_1 | Compare fractions less than 1 | wrm B4 S6 | ccss 4.NF.A.2 | kind priority
+G4 | W12 | old | G4_Convert_mixed_numbers_to_improper_fractions | Convert mixed numbers to improper fractions | wrm B4 S5 | ccss 4.NF.B.3 | kind standard

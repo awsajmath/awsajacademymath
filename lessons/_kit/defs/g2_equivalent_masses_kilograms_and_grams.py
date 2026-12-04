@@ -282,6 +282,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[500, 600, 700], answer=600, correct_when='Shows 600 (number cards, arrow cards or base ten): 600'),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [499, 500, 501], 'answer': 500, 'card': 'number'}, {'prompt': '500 and ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 500; 250'),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [499, 500, 501], 'answer': 500, 'card': 'number'}, {'prompt': '500 and ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 500; 250'),
     ],
 })

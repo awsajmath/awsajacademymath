@@ -1,0 +1,10 @@
+G3 | W17 | none | - | Related facts - multiplication and division | wrm B5 S7 | ccss 3.NBT.A.3,3.OA.B.6 | kind standard
+G4 | W17 | none | - | Decimals up to 2 decimal places | wrm B7 S1 | ccss 4.NF.C.6 | kind standard
+G4 | W17 | none | - | Equivalent fractions and decimals (tenths) | wrm B7 S2 | ccss 4.NF.C.6 | kind standard
+G4 | W17 | none | - | Find the whole | wrm B6 S6 | ccss 4.NF.B.4 | kind standard
+G4 | W17 | none | - | Fraction of an amount | wrm B6 S5 | ccss 4.NF.B.4 | kind standard
+G4 | W17 | none | - | Use fractions as operators | wrm B6 S7 | ccss 4.NF.B.4 | kind standard
+G5 | W17 | none | - | Divide a fraction by an integer | wrm B4 S3 | ccss 5.NF.B.7 | kind standard
+G5 | W17 | none | - | Divide any fraction by an integer | wrm B4 S4 | ccss 5.NF.B.7 | kind standard
+G5 | W17 | none | - | Mixed questions with fractions | wrm B4 S5 | ccss 5.NF.B.6 | kind standard
+K | W18 | none | - | Count within 20 | wrm B4 S1 | ccss  | kind support_block

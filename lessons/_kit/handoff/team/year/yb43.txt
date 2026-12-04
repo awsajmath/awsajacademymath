@@ -1,0 +1,10 @@
+K | W20 | none | - | Count objects | wrm B1 S2 | ccss  | kind support_block
+K | W20 | none | - | Partition into tens and ones | wrm B6 S5 | ccss K.NBT.A.1,1.NBT.B.2 | kind standard
+K | W20 | none | - | Tell the time to the half hour | wrm B14 S6 | ccss  | kind support_block
+K | W20 | none | - | Tell the time to the hour | wrm B14 S5 | ccss  | kind support_block
+G1 | W20 | none | - | Shape patterns with turns | wrm B11 S5 | ccss 1.G.A.1 | kind standard
+G1 | W20 | none | - | O'clock and half past | wrm B9 S1 | ccss  | kind support_block
+G1 | W20 | none | - | Make equal groups – sharing | wrm B5 S8 | ccss  | kind support_block
+G1 | W20 | none | - | Find a third | wrm B8 S8 | ccss  | kind support_block
+G1 | W20 | none | - | Quarter past and quarter to | wrm B9 S2 | ccss  | kind support_block
+G1 | W20 | none | - | Tell time past the hour | wrm B9 S3 | ccss  | kind support_block

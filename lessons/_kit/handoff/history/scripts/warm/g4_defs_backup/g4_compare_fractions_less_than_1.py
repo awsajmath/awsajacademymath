@@ -1,0 +1,224 @@
+"""G4 · Compare fractions less than 1.
+Sources: WRM Y5 Autumn Block 4 (Fractions A) Step 6 teaching slides, worksheet, TA pre-teach, answers, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg: aligned fraction bars of the same
+length, < > = circles, a 0 to 1 number line with one half marked."""
+import svg
+from lessons import SBOX, lines, choices, _gd
+from defs.g4_recognise_equivalent_fractions import bar
+from defs._g4_fractions_b import bubble, xeq, fbars, R, nline, says, row, col, C1, C2, C3, C4
+
+O = "o"
+
+
+def cmp(a, b, fs=40, sym=None):
+    """a ○ b to fill with < > =."""
+    return xeq([a, ("o", sym) if sym else O, b], fs=fs, write=sym is None)
+
+
+def pair(a, b, fill=(C1, C2), unit=330, h=48, write=False, fs=34):
+    """Two aligned bars: a = (n, d), b = (n, d)."""
+    rows = [R(a[1], 0 if write else a[0], fill=fill[0], lab=a), R(b[1], 0 if write else b[0], fill=fill[1], lab=b)]
+    return fbars(rows, unit=unit, h=h, gap=12, fs=fs, write=write)
+
+
+L = dict(
+    id="G4_Compare_fractions_less_than_1", warm_h=30, check_h=50,
+    tools=["grid", "numberline", "multchart", "counters"],
+    grade="Grade 4",
+    title="Compare fractions less than 1",
+    ican="I can compare two fractions and use <, > or =.",
+    ccss="4.NF.A.2",
+    wrm="WRM Year 5 · Autumn Block 4 · Step 6",
+    warm_domains=["Fractions", "Times", "Mixed numbers", "Compare"],
+    warm=[
+        dict(low=dict(q=f'What fraction is shaded? {bar(5, 2, w=200, h=40, label="box")}', a="2/5", slide="What fraction is shaded?"),
+             high=dict(q=f'Complete. {xeq([(1, 3), "=", (None, 12)], fs=26)}', a="4/12", slide="1/3 = ___/12")),
+        dict(low=dict(q=f'<p class="big">7 × 3 = {SBOX}</p>', a="21", slide="7 × 3 = ___"),
+             high=dict(q=f'<p class="big">8 × 7 = {SBOX}</p>', a="56", slide="8 × 7 = ___")),
+        dict(low=dict(q=f'Write as a mixed number. {xeq([(5, 4), "=", ("m", None, None, 4)], fs=26)}', a="1 1/4", slide="5/4 as a mixed number"),
+             high=dict(q=f'Write as a mixed number. {xeq([(17, 5), "=", ("m", None, None, 5)], fs=26)}', a="3 2/5", slide="17/5 as a mixed number")),
+        dict(low=dict(q='<p class="big">47 ◯ 74</p>', a="47 < 74", slide="Write <, > or =: 47 ○ 74"),
+             high=dict(q='<p class="big">3,082 ◯ 3,208</p>', a="3,082 < 3,208", slide="Write <, > or =: 3,082 ○ 3,208")),
+    ],
+    prereq=[
+        dict(q=f'Complete. {xeq([(2, 5), "=", (None, 20)], fs=26)}', a="8/20", slide="2/5 = ___/20"),
+        dict(q=f'Circle the numerator of 3/8.{choices(["3", "8"])}', a="3", slide="Which number is the numerator in 3/8?"),
+        dict(q=f'Is 3/8 less than 1/2?{choices(["Yes", "No"])}', a="Yes (half of 8 is 4, and 3 is less than 4)",
+             slide="Is 3/8 less than 1/2?"),
+    ],
+    intro=dict(
+        vocab=[("compare", "find which is greater or smaller"), ("< and >", "less than / greater than: the open side faces the greater"),
+               ("denominator", "the bottom number: the size of each part")],
+        svg=row(pair((2, 5), (4, 5), unit=300), cmp((2, 5), (4, 5), sym="&lt;", fs=44), gap=40),
+        rule="Same denominator: the greater numerator is the greater fraction. Same numerator: the greater denominator is the smaller fraction.",
+        stem="___ is greater than ___ because ___.",
+    ),
+    ido=[
+        dict(wide=True, prompt="Same denominator. Compare 2/5 and 4/5.",
+             svg=row(pair((2, 5), (4, 5), unit=340), cmp((2, 5), (4, 5), fs=46), gap=40),
+             work="", a="2/5 < 4/5",
+             notes="DO: Point to the two bars: 'Same length, same size parts: fifths.' Count the shaded parts: 2 and 4. SAY: 'The denominators are the same, so the greater numerator is the greater fraction. 4/5 is greater.' Write < with the open side facing 4/5."),
+        dict(prompt="Same numerator. Compare 1/3 and 1/7.", svg=col(pair((1, 3), (1, 7)), cmp((1, 3), (1, 7), fs=44), gap=12),
+             a="1/3 > 1/7",
+             notes="THINK ALOUD: 'Both have 1 part shaded. But the bar in 7 parts has smaller parts.' Trace one third, then one seventh. 'More parts means smaller parts. So 1/3 is greater.'"),
+        dict(prompt="Make the denominators the same. Compare 7/10 and 3/5.",
+             svg=col(pair((7, 10), (3, 5)), row(xeq([(3, 5), "=", (None, 10)], fs=40), cmp((7, 10), (3, 5), fs=40), gap=40), gap=12),
+             a="3/5 = 6/10, so 7/10 > 3/5",
+             notes="SAY: 'Tenths and fifths are different sizes. Let us make them the same.' 5 × 2 = 10, so 3 × 2 = 6: 3/5 = 6/10. 'Now the denominators are the same. 7 tenths is more than 6 tenths.'"),
+    ],
+    wedo=[
+        dict(prompt="Write &lt;, &gt; or =.", svg=col(pair((3, 8), (7, 8)), cmp((3, 8), (7, 8), fs=44), gap=12),
+             a="3/8 < 7/8",
+             notes="ASK: 'Are the denominators the same?' (Yes.) 'Which numerator is greater?' Partners say the stem: '7/8 is greater than 3/8 because the parts are the same size and 7 is more than 3.'"),
+        dict(prompt="Write &lt;, &gt; or =.", svg=col(pair((3, 10), (3, 4)), cmp((3, 10), (3, 4), fs=44), gap=12),
+             a="3/10 < 3/4",
+             notes="ASK: 'What is the same?' (The numerators.) 'Which bar has the bigger parts?' (Quarters.) 'So 3 quarters is more than 3 tenths.' Choral: 'Same numerator, the greater denominator is smaller.'"),
+        dict(prompt="Make the denominators the same. Then compare.",
+             svg=col(xeq([(2, 5), "=", (None, 15)], fs=36), cmp((2, 5), (7, 15), fs=38), gap=10),
+             a="2/5 = 6/15, so 2/5 < 7/15",
+             notes="ASK: '5 × what = 15?' (× 3.) 'So 2 × 3 = 6.' 2/5 = 6/15. 'Now compare 6/15 and 7/15.' Partner A finds the equivalent fraction, partner B writes the sign."),
+        dict(prompt="Tiny is comparing. Is Tiny right?",
+             svg=col(bubble("Tiny", [(2, 3), "&lt;", (2, 9)], fs=40), pair((2, 3), (2, 9)), gap=8),
+             work=f'<p class="choices"><span class="ch">Yes</span><span class="ch">No</span></p>', a="No. 2/3 > 2/9 (thirds are bigger than ninths).",
+             notes="Cold call: 'Tiny says 2/3 is less. Look at the bars. Which shaded part is longer?' 'Tiny looked at the 9 and thought bigger. More parts means smaller parts.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Shade the bars. Then write &lt;, &gt; or =.", svg=col(pair((1, 4), (3, 4), write=True), cmp((1, 4), (3, 4), fs=44), gap=12),
+             a="Shade 1 and 3 quarters: 1/4 < 3/4"),
+        dict(stars=1, prompt="Shade the bars. Then write &lt;, &gt; or =.", svg=col(pair((1, 4), (1, 3), write=True), cmp((1, 4), (1, 3), fs=44), gap=12),
+             a="Shade 1 quarter and 1 third: 1/4 < 1/3"),
+        dict(stars=1, prompt="Same denominator. Write &lt;, &gt; or =.", svg=col(cmp((7, 9), (4, 9)), cmp((5, 12), (7, 12)), gap=14),
+             a="7/9 > 4/9 and 5/12 < 7/12"),
+        dict(stars=2, prompt="Same numerator. Write &lt;, &gt; or =.", svg=col(cmp((4, 10), (4, 7)), cmp((5, 9), (5, 6)), gap=14),
+             a="4/10 < 4/7 and 5/9 < 5/6"),
+        dict(stars=2, prompt="Use the bars. Complete. Then compare 2/3 and 5/6.",
+             svg=col(pair((2, 3), (5, 6)), row(xeq([(2, 3), "=", (None, 6)], fs=40), cmp((2, 3), (5, 6), fs=40), gap=40), gap=12),
+             a="2/3 = 4/6, so 2/3 < 5/6"),
+        dict(stars=2, prompt="Make the denominators the same. Write &lt;, &gt; or =.", svg=col(cmp((2, 3), (7, 12)), cmp((7, 10), (4, 5)), gap=14),
+             a="2/3 = 8/12, so 2/3 > 7/12. 4/5 = 8/10, so 7/10 < 4/5"),
+        dict(stars=3, prompt="Esther takes 3/8 of the marbles. Scott takes 3/11 of the marbles. Who has more marbles?",
+             svg=cmp((3, 8), (3, 11), fs=40), work=f'<p class="frame">{SBOX} has more because {SBOX}</p>',
+             a="Esther. Same numerator: eighths are bigger than elevenths, so 3/8 > 3/11."),
+        dict(stars=3, prompt="Is each fraction more or less than 1/2? Then compare 3/18 and 7/10.",
+             svg=col(nline(2, w=360, fs=30), row(cmp((3, 18), (1, 2), fs=38), cmp((7, 10), (1, 2), fs=38), gap=40), cmp((3, 18), (7, 10), fs=40), gap=6),
+             a="3/18 < 1/2 and 7/10 > 1/2, so 3/18 < 7/10"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Compare 3/4 and 5/8. Make the denominators the same. Write &lt;, &gt; or =.", svg=row(xeq([(3, 4), "=", (None, 8)], fs=40), cmp((3, 4), (5, 8), fs=44), gap=60),
+             work="", a="3/4 = 6/8, so 3/4 > 5/8"),
+        dict(wide=True, prompt="Compare 3/10 and 3/23. Write &lt;, &gt; or =.", svg=cmp((3, 10), (3, 23), fs=44),
+             work="", a="3/10 > 3/23"),
+    ],
+)
+
+# ---------- Guide D (Y5 Aut B4 Step 6), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y5 · Autumn · Block 4 · Step 6 · Compare fractions less than 1"
+L["guide_url"] = "https://drive.google.com/file/d/1-xFZTlOjCHOnJCSTIRuU1mHVAKr9lHGM/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>To compare two fractions below 1, make them easy to compare (same denominator, same numerator, or against one half): “When the denominators are the same, the greater the numerator, the greater the fraction.”</p>
+<div class="dnm"><b>Do not miss:</b> only compare numerators when the denominators match. “Bigger denominator = bigger fraction” is the big error (Tiny: 2/3 &lt; 2/9).</div>
+<h4>Key model</h4><p>Two aligned fraction bars of the same length, then a common denominator by equivalence.</p>
+<h4>Avoid</h4><p>Cross-multiplying tricks. Adding or subtracting fractions (a later step).</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, times, mixed numbers, compare.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent fractions: 2/5 = 8/20.</li><li>Name the numerator.</li><li>Position against one half: 3/8 is less than 1/2.</li></ul>
+<div class="dnm"><b>Gate:</b> if equivalent fractions are shaky, students cannot find a common denominator. Run the TA pre-teach: 10 cubes, “3 cubes or 7 cubes?”, then each cube is a tenth: 3/10 and 7/10.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>compare</b> = find which is greater or smaller</li><li><b>&lt; and &gt;</b> = less than / greater than</li><li><b>denominator</b> = the size of each part</li></ul>
+<h4>Teacher words</h4><ul><li>“Are the denominators the same? Then just compare the numerators.”</li><li>“Same numerator: which has the smaller parts?”</li><li>“How can we make the denominators the same?”</li><li>“Is each fraction more or less than one half?”</li></ul>
+<h4>Routine</h4><p>Read it, model it on bars, say the structure, solve it, justify it.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Same denominator: 2/5 &lt; 4/5.</li><li>Same numerator: 1/3 &gt; 1/7, more parts means smaller parts.</li><li>Unlike: 3/5 = 6/10, so 7/10 &gt; 3/5.</li></ol>
+<h4>Watch for</h4><ul><li><b>Bigger denominator = bigger:</b> “Shade both bars. More parts, each part is smaller.”</li><li><b>Mixes up &lt; and &gt;:</b> read it both ways; the open side faces the greater fraction.</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A finds the equivalent fraction, partner B writes the sign and says the stem.</p>
+<h4>Watch for</h4><ul><li><b>Compares numerators of unlike fractions:</b> “Make the denominators the same first.”</li><li><b>Adds to make the denominators match:</b> “Multiply top and bottom by the same number.”</li></ul>
+<h4>If stuck</h4><p>Forced choice: “More or less than one half?” Then explain.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction walls and a times table square on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: same denominator and common denominator comparisons with &lt; &gt; =. Leave the one half benchmark (★★★) until common denominators are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/4 ○ 5/8: 3/4 = 6/8, so &gt;. Shows: common denominator by equivalence.</li><li>3/10 ○ 3/23: &gt;. Shows: same numerator, the greater denominator is smaller.</li></ul>
+<h4>Show call</h4><p>Show Tiny's 2/3 &lt; 2/9: “Is Tiny right? How do you know?” (No, 2/3 &gt; 2/9.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“___ is greater than ___ because ___.”</p><h4>Support</h4><p>Fraction strips, a fraction wall and a times table square.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a times table square.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Make an equivalent fraction: multiply top and bottom by the same number.", say="“5 × what = 20? So 2 × 4 = ?”",
+        ell="Point to the top, then the bottom: “times 4, times 4”.", tier2="Times table square; give the × 4 arrow.",
+        watch="Adding 15 to both. “We multiply, we never add.”", stuck="Gate: recap Steps 1 to 3 (equivalent fractions) before the lesson."),
+    _gd(point="The numerator is the top number: how many parts.", say="“Which number tells how many parts we have?”",
+        ell="Gesture: hand up high for numerator (top), low for denominator (bottom).", tier2="Forced choice: point to 3 or 8.",
+        watch="Circling 8. “The bottom tells the size of the parts. The top counts them.”"),
+    _gd(point="Compare to one half: half of 8 is 4.", say="“How many eighths make one half?”",
+        ell="Frame: “3/8 is less than 1/2 because ___.”", tier2="Fold a paper strip into 8, then in half.",
+        watch="Saying no because 8 is bigger than 2. “Look at the bar: is it less than half shaded?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Make the fractions easy to compare: same denominator, same numerator, or against one half.",
+                       ell="Pre-teach 3 words only: compare, &lt; / &gt;, denominator. Say each, students repeat, point to the bars.",
+                       student="“___ is greater than ___ because ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: two aligned fraction strips of the same length, never counters, so the wholes are equal.",
+                       watch="“Bigger denominator = bigger fraction.” Response: “More parts, each part is smaller.”")
+for p, g in zip(L["ido"], [
+    _gd(point="Same denominator: compare the numerators.", say="“Are the denominators the same? Then just compare the numerators.”",
+        student="“The denominators are the same, so the greater numerator is greater.”",
+        ell="Point to the greater bar first, then say the stem; students echo.", tier2="Lay two fifths strips on the picture.",
+        watch="Writing &gt; for &lt;. “The open side faces the greater fraction. Read it: 2/5 is less than 4/5.”"),
+    _gd(point="Same numerator: the greater denominator is the smaller fraction.", say="“Same numerator. Which has the smaller parts?”",
+        student="“Same numerator, so the greater denominator is smaller.”", ell="Gesture: many small parts (fingers close), few big parts (hands wide).",
+        tier2="Fold one strip in 3 and one in 7; hold them side by side.", watch="Saying 1/7 is bigger because 7 &gt; 3. “Look at the bars: which part is longer?”"),
+    _gd(point="Unlike fractions: make a common denominator, then compare.", say="“How can we make the denominators the same?”",
+        student="“I made a common denominator: 3/5 = 6/10.”", ell="Frame: “___ is the same as ___ tenths.”",
+        tier2="Give the × 2 arrows; times table square.", watch="Comparing 7 and 3 straight away. “Are the parts the same size yet?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Same denominator: 3/8 &lt; 7/8.", say="“Are the denominators the same?”", ell="Partners say the stem together, then alone.",
+        tier2="Count the shaded parts with a finger.", watch="Comparing the unshaded parts. “Count only the shaded parts.”"),
+    _gd(point="Same numerator: 3/10 &lt; 3/4.", say="“Which bar has the bigger parts?”", ell="Choral: “Same numerator, the greater denominator is smaller.”",
+        tier2="Lay a quarters strip over a tenths strip.", watch="Choosing 3/10 because 10 is bigger. “More parts, smaller parts.”"),
+    _gd(point="Make a common denominator: 2/5 = 6/15, then 6/15 &lt; 7/15.", say="“5 × what = 15?”", ell="Partner A says the multiplier, partner B the new numerator.",
+        tier2="Times table square: find 15 in the 5 row.", watch="Writing 2/5 = 12/15 (adding 10). “Multiply top and bottom by the same number.”",
+        stuck="Forced choice: “× 3 or + 10?”"),
+    _gd(point="Reject Tiny's rule: 2/3 &gt; 2/9.", say="“Tiny says 2/3 is less. Is Tiny right? How do you know?”",
+        student="“Tiny is wrong. Thirds are bigger than ninths.”", ell="Frame: “Tiny is wrong because ___.”",
+        tier2="Point to the two shaded lengths first, then decide.", watch="Agreeing with Tiny. “Which shaded part is longer?”",
+        reveals="Whether students reject “bigger denominator = bigger”."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Shade, then compare same denominators: 1/4 &lt; 3/4.", ell="Say: “I shade 1 quarter. I shade 3 quarters.”",
+        tier2="Shade one part at a time and count aloud.", watch="Shading the wrong bar. “Read the fraction beside the bar first.”",
+        steps="1. Read each fraction. 2. Shade that many parts. 3. Same denominator? Compare the numerators. 4. Write the sign.",
+        tell="“Shade only the number on top. Check: are the parts the same size?”"),
+    _gd(point="Shade, then compare same numerators: 1/4 &lt; 1/3.", ell="Frame: “1/3 is greater because the parts are bigger.”",
+        tier2="Shade, then put a finger at the end of each shaded part.", watch="Writing 1/4 &gt; 1/3. “Which shaded part is longer?”",
+        steps="1. Shade 1 quarter and 1 third. 2. Put a finger at the end of each shaded part. 3. The longer one is greater. 4. Write the sign.",
+        tell="“Look for the bigger parts. More parts means smaller parts.”"),
+    _gd(point="Same denominator: compare the numerators.", ell="Read each answer aloud: “7/9 is greater than 4/9.”",
+        tier2="Cover the denominators: compare 7 and 4.", watch="Mixing up the signs. “The open side faces the greater fraction.”",
+        steps="1. Check: same denominator? 2. Compare the numerators. 3. Write the sign: the open side faces the greater.",
+        tell="“Same bottom number? Just look at the top numbers.”"),
+    _gd(point="★★ Same numerator: the greater denominator is smaller.", ell="Choral the rule before writing.",
+        tier2="Draw two quick bars if unsure.", watch="Writing 4/10 &gt; 4/7. “Tenths are smaller than sevenths.”",
+        steps="1. Check: same numerator? 2. Find the smaller denominator: bigger parts. 3. That fraction is greater. 4. Write the sign.",
+        tell="“Look out: the bigger bottom number makes the parts smaller.”"),
+    _gd(point="★★ Use the bars to make sixths: 2/3 = 4/6 &lt; 5/6.", ell="Frame: “2/3 is the same as ___ sixths.”",
+        tier2="Count the sixths under the shaded thirds.", watch="Writing 2/3 = 2/6. “Line up the bars: how many sixths?”",
+        steps="1. Use the bars: how many sixths match 2 thirds? 2. Write 2/3 = ?/6. 3. Compare the sixths. 4. Write the sign.",
+        tell="“Line up the bars. Same length means the same amount.”"),
+    _gd(point="★★ Common denominator: 8/12 &gt; 7/12 and 8/10 &gt; 7/10.", ell="Say each step: “3 × 4 = 12, so 2 × 4 = 8.”",
+        tier2="Times table square; do one pair at a time.", watch="Changing only the denominator. “Whatever you do to the bottom, do to the top.”",
+        steps="1. Find the multiplier: 3 × ? = 12. 2. Multiply the top by the same number. 3. Compare the numerators. 4. Write the sign for the first fractions.",
+        tell="“Do the same to the top and the bottom. Then compare.”"),
+    _gd(point="★★★ Same numerator in a story: 3/8 &gt; 3/11.", student="“Esther has more because eighths are bigger than elevenths.”",
+        ell="Underline the two fractions; the frame gives the reason.", tier2="Draw two quick bars.",
+        watch="Choosing Scott because 11 is bigger. “More parts, smaller parts.”", reveals="Applies the same numerator rule. Skip if overloaded.",
+        steps="1. Find the two fractions. 2. Same numerator? 3. Smaller denominator = bigger parts. 4. Finish the sentence.",
+        tell="“Look out: 11 parts are smaller than 8 parts.”"),
+    _gd(point="★★★ Benchmark one half: 3/18 &lt; 1/2 &lt; 7/10.", say="“Is each fraction more or less than one half?”",
+        ell="Forced choice first: “more or less than one half?”", tier2="Halve each denominator: half of 18 is 9, half of 10 is 5.",
+        watch="Converting to a huge common denominator. “Is there a quicker way? Look at one half.”", reveals="Chooses an efficient method. Skip if overloaded.",
+        steps="1. Half of 18 is 9: is 3 more or less? 2. Half of 10 is 5: is 7 more or less? 3. The fraction above 1/2 is greater.",
+        tell="“Use one half to help. Halve the bottom number, then look at the top.”"),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="3/4 = 6/8, so 3/4 &gt; 5/8.", ell="Read the answer aloud with “greater than”.", tier2="Allow a fraction wall.",
+        watch="Writing &lt; because 5 &gt; 3. “Make the denominators the same first.”", reveals="Common denominator by equivalence."),
+    _gd(point="3/10 &gt; 3/23: same numerator.", ell="Frame: “Same numerator, the greater denominator is smaller.”", tier2="Draw two quick bars.",
+        watch="Writing &lt; because 23 is bigger.", reveals="Same numerator rule. Students who say 3/23 is greater need the bar pre-teach tomorrow."),
+]): p["guide"] = g

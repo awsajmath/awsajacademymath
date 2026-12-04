@@ -1,0 +1,10 @@
+G4 | W02 | none | - | 10 / 100 / 1,000 / 10,000 / 100,000 more or less | wrm B1 S7 | ccss 4.NBT.A.1 | kind standard
+G4 | W02 | none | - | Compare and order numbers to 100,000 | wrm B1 S10 | ccss 4.NBT.A.2 | kind standard
+G4 | W02 | none | - | Number line to 1,000,000 | wrm B1 S9 | ccss 4.NBT.A.2 | kind standard
+G4 | W02 | none | - | Partition numbers to 1,000,000 | wrm B1 S8 | ccss 4.NBT.A.2 | kind standard
+G5 | W02 | none | - | Add and subtract integers | wrm B2 S1 | ccss 4.NBT.B.4 | kind standard
+G5 | W02 | none | - | Compare and order any integers | wrm B1 S6 | ccss 4.NBT.A.2 | kind standard
+G5 | W02 | none | - | Number line to 10,000,000 | wrm B1 S5 | ccss 5.NBT.A.1 | kind standard
+G5 | W02 | none | - | Round any integer | wrm B1 S7 | ccss 4.NBT.A.3 | kind standard
+K | W01 | none | - | Count objects from a larger group | wrm B1 S3 | ccss K.CC.B.5 | kind standard
+G2 | W01 | none | - | Represent numbers to 100 | wrm B1 S1 | ccss 2.NBT.A.1 | kind standard

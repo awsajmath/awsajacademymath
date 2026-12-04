@@ -1,0 +1,10 @@
+G2 | W09 | old | G2_Add_up_to_four_two_digit_numbers | Add up to four two-digit numbers | wrm None | ccss 2.NBT.B.6 | kind ccss_build
+G2 | W09 | old | G2_One_step_word_problems_bar_models | Solve one-step word problems using bar models | wrm None | ccss 2.OA.A.1 | kind ccss_build
+G2 | W09 | old | G2_Two_step_word_problems | Solve two-step word problems identifying both operations | wrm None | ccss 2.OA.A.1 | kind ccss_build
+G3 | W09 | none | - | Divide a number by 1 and itself | wrm B4 S12 | ccss  | kind support_block
+G3 | W09 | none | - | Factor pairs | wrm B5 S1 | ccss  | kind support_block
+G3 | W09 | old | G3_Compare_and_order_mixed_numbers | Compare and order mixed numbers | wrm B7 S5 | ccss 3.NF.A.3,4.NF.A.2 | kind standard
+G3 | W09 | old | G3_Convert_mixed_numbers_to_improper_fractions | Convert mixed numbers to improper fractions | wrm B7 S7 | ccss 3.NF.A.1,4.NF.B.3.B | kind standard
+G3 | W09 | old | G3_Equivalent_fractions_on_a_number_line | Equivalent fractions on a number line | wrm B7 S9 | ccss 3.NF.A.2,3.NF.A.3.A | kind standard
+G3 | W09 | none | - | Subtract two 4-digit numbers - no exchange | wrm B2 S5 | ccss  | kind support_block
+G3 | W09 | none | - | Efficient subtraction | wrm B2 S8 | ccss  | kind support_block

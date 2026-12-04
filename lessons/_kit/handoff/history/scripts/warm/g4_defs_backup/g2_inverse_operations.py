@@ -1,0 +1,242 @@
+"""G2 · Inverse operations.
+Sources: WRM Y3 Autumn Block 2 Step 21 teaching slides, worksheet, TA pre-teach, answers, true or false and its
+Guide D teaching guide (Curriculum Hub). Simplified to 2-digit numbers for SPED/ELL; pictures redrawn as part-whole
+models, bar models, arrow chains and number lines."""
+import svg
+from lessons import BOX, SBOX, yes_no, _gd
+from defs._g2_mult import chain
+from defs._g2_w09 import fam_grid, bm, nl, cards, frame, eqn, vis, pick
+YN = lambda t='Correct?': frame(t + ' ' + pick('Yes', 'No'))
+
+PW = svg.part_whole
+SP = " &nbsp;&nbsp;&nbsp; "
+
+
+def fam(w):
+    """four fact-family lines, all boxes, 2 per line."""
+    return vis(fam_grid(rows=(("+",), ("+",), ("−",), ("−",))))
+
+
+L = dict(
+    id="G2_Inverse_operations", warm_h=30, check_h=46,
+    tools=["numberline", "pv10", "counters", "hundred"],
+    grade="Grade 2",
+    title="Inverse operations",
+    ican="I can use the inverse to check addition and subtraction.",
+    ccss="2.NBT.B.7, 3.NBT.A.2",
+    wrm="WRM Year 3 · Autumn Block 2 · Step 21",
+    warm_domains=["Time", "Shapes", "Multiply", "Money"],
+    warm=[
+        dict(low=dict(q=f'Half past 4 is 4:{SBOX}', a="30", slide="Half past 4 is 4:___"),
+             high=dict(q=f'Quarter to 6 is 5:{SBOX}', a="45", slide="Quarter to 6 is 5:___")),
+        dict(low=dict(q=f'A hexagon has {SBOX} sides.', a="6", slide="A hexagon has ___ sides."),
+             high=dict(q=f'A cube has {SBOX} vertices.', a="8", slide="A cube has ___ vertices.")),
+        dict(low=dict(q=f'<p class="big">2 × 7 = {SBOX}</p>', a="14", slide="2 × 7 = ___"),
+             high=dict(q=f'<p class="big">{SBOX} × 5 = 35</p>', a="7", slide="___ × 5 = 35")),
+        dict(low=dict(q=f'<p class="big">4 dimes = {SBOX}¢</p>', a="40¢", slide="4 dimes = ___¢"),
+             high=dict(q=f'<p class="big">$1 = {SBOX}¢</p>', a="100¢", slide="$1 = ___¢")),
+    ],
+    prereq=[
+        dict(q=f'Find the whole.<div class="vis">{PW(None, [50, 3], r=28)}</div>', a="53", slide="The parts are 50 and 3. What is the whole?"),
+        dict(q=f'<p class="big">5 + 8 = 13</p><p class="big">13 − 8 = {SBOX}</p>', a="5", slide="5 + 8 = 13, so 13 − 8 = ___"),
+        dict(q=f'<p class="big">45 + 10 = 55</p><p class="big">55 − 10 = {SBOX}</p>', a="45", slide="45 + 10 = 55, so 55 − 10 = ___"),
+    ],
+    intro=dict(
+        vocab=[("inverse", "the opposite: it undoes"), ("whole", "all of it"), ("part", "a piece of the whole")],
+        svg=svg.side_by_side(bm(13, [5, 8], W=300), chain([45, 55, 45], ["+10", "−10"]), gap=40),
+        rule="Subtraction undoes addition. Check an addition with a subtraction: whole − part = the other part.",
+        stem="___ is the whole. ___ and ___ are the parts. The inverse of add is subtract.",
+    ),
+    ido=[
+        dict(prompt="Write the fact family.", svg=svg.side_by_side(bm(13, [5, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22),
+             work="", a="5 + 8 = 13 · 8 + 5 = 13 · 13 − 5 = 8 · 13 − 8 = 5",
+             notes="SAY: '13 is the whole. 5 and 8 are the parts.' Two additions: part + part = whole, either order. Two subtractions: whole − part = the other part. ASK: 'Where does the whole go in a subtraction?' (first)."),
+        dict(prompt="39 + 43 = 82. Check it with subtraction.", svg=bm(82, [39, 43], W=340),
+             work=eqn("82 − 39 = {B}") + eqn("82 − 43 = {B}") + frame(f'Is 39 + 43 = 82 correct? {BOX}'),
+             a="43 · 39 · Yes, correct",
+             notes="SAY: 'Do not do the same sum again. Use the inverse.' Take a part from the whole: 82 − 39. If we get 43, the addition was right. ASK: 'Is there another subtraction that checks it?' (82 − 43 = 39)."),
+    ],
+    wedo=[
+        dict(prompt="Find the missing number. Use the inverse.", svg=bm(58, ["?", 25], W=320),
+             work=eqn("{B} + 25 = 58") + eqn("58 − 25 = {B}"), a="33 + 25 = 58 · 58 − 25 = 33",
+             notes="ASK: 'What do we know? The whole, 58, and a part, 25.' SAY: 'To find a part, take the other part from the whole: 58 − 25 = 33.' Check: 33 + 25 = 58."),
+        dict(prompt="Ali says 64 − 21 = 33. Check with addition.", svg=PW(64, [21, None], r=32),
+             work=frame("33 + 21 = " + BOX) + frame('Is Ali correct?' + " " + pick("Yes", "No")) + eqn("64 − 21 = {B}"),
+             a="33 + 21 = 54, not 64. No. 64 − 21 = 43",
+             notes="ASK: 'If 33 is right, what is 33 + 21?' (54.) 'Is that the whole?' (No.) SAY: 'So Ali made a mistake.' Work out 64 − 21 = 43. Check: 43 + 21 = 64."),
+        dict(prompt="Check 50 − 15 = 35 on the number line.", svg=nl(30, 50, 4, labels=[30, 35, 40, 45, 50], jumps=[(35, 50, "+15")], W=430),
+             work=frame("35 + 15 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")), a="35 + 15 = 50. Yes",
+             notes="Start at 35. Jump on 15: 40, 45, 50. SAY: 'We landed on the whole, 50. So 50 − 15 = 35 is correct.'"),
+        dict(prompt="Teddy says 75 + 35 = 100. Check with subtraction.", svg=bm(100, [75, 35], W=340),
+             work=frame("100 − 75 = " + BOX) + frame("Is Teddy correct?" + " " + pick("Yes", "No")) + eqn("75 + 35 = {B}"),
+             a="100 − 75 = 25, not 35. No. 75 + 35 = 110",
+             notes="SAY: 'If Teddy is right, 100 − 75 should be 35.' It is 25. ASK: 'Why does doing 75 + 35 again not help?' (He could make the same mistake.)"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the fact family.", svg=svg.side_by_side(bm(17, [9, 8], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22),
+             work="", a="9 + 8 = 17 · 8 + 9 = 17 · 17 − 9 = 8 · 17 − 8 = 9"),
+        dict(stars=1, prompt="30 + 40 = 70. Write the two subtractions.", svg=bm(70, [30, 40], W=300),
+             work=eqn("70 − {B} = {B}") + eqn("70 − {B} = {B}"), a="70 − 30 = 40 · 70 − 40 = 30"),
+        dict(stars=1, prompt="Use the inverse.", svg="",
+             work=eqn("26 + 10 = 36, so 36 − 10 = {B}") + eqn("48 − 20 = 28, so 28 + 20 = {B}"), a="26 · 48"),
+        dict(stars=2, prompt="56 − 23 = 33. Check with addition.", svg=bm(56, [23, 33], W=300),
+             work=frame("33 + 23 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")), a="56. Yes, correct"),
+        dict(stars=2, prompt="Sam says 85 − 32 = 63. Check it. Fix it.", svg=PW(85, [32, None], r=32),
+             work=frame("63 + 32 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")) + eqn("85 − 32 = {B}"), a="63 + 32 = 95, so No. 85 − 32 = 53"),
+        dict(stars=2, prompt="Use the 3 numbers. Write the fact family.", svg=svg.side_by_side(cards([24, 51, 75], w=64, h=50, per_row=1), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22),
+             work="", a="24 + 51 = 75 · 51 + 24 = 75 · 75 − 24 = 51 · 75 − 51 = 24"),
+        dict(stars=3, prompt="Teddy says 46 + 38 = 74. Check with subtraction. Fix it.", svg="",
+             work=frame("74 − 46 = " + BOX) + frame('Correct?' + " " + pick("Yes", "No")) + eqn("46 + 38 = {B}"), a="74 − 46 = 28, not 38. No. 46 + 38 = 84"),
+        dict(stars=3, prompt="Kim's book has 90 pages. She reads 35 pages, then 25 pages. How many pages are left? Check your answer.", svg="",
+             work=eqn("90 − 35 = {B}") + eqn("{B} − 25 = {B}") + eqn("Check: {B} + 25 + 35 = 90"), a="55 · 30 pages left · 30 + 25 + 35 = 90"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write the fact family.",
+             work=vis(svg.side_by_side(bm(45, [32, 13], W=150), fam_grid(rows=(("+",), ("+",), ("−",), ("−",))), gap=22)), a="32 + 13 = 45 · 13 + 32 = 45 · 45 − 32 = 13 · 45 − 13 = 32"),
+        dict(wide=True, prompt="Lee says 50 − 28 = 22. Write an addition to check.",
+             work=eqn("{B} + {B} = {B}") + frame("Is Lee correct?" + " " + pick("Yes", "No")), a="22 + 28 = 50. Yes"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 21 · Inverse operations"
+L["guide_url"] = "https://drive.google.com/file/d/1_bdxlarrXWPIYQ2KA-mOeo6HAnDhR8JI/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Addition and subtraction undo each other, so we check one with the other: “The inverse of add is subtract.”</p>
+<div class="dnm"><b>Do not miss:</b> a check uses the INVERSE, not the same sum again. Always take a part from the whole.</div>
+<h4>Key model</h4><p>Part-whole and bar models: whole on top, parts below; the fact family.</p>
+<h4>Avoid</h4><p>Subtracting a part from a part. Redoing the same calculation as a “check”.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, shapes, multiply, money.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Find a whole from parts.</li><li>A related fact (5 + 8 = 13, so 13 − 8).</li><li>+10 then −10.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot find a missing part or whole, run the TA pre-teach (50 and 3, then missing parts) before fact families.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the opposite, it undoes</li><li><b>whole</b> = all of it</li><li><b>part</b> = a piece of the whole</li></ul>
+<h4>Teacher words</h4><ul><li>“What are the parts? What is the whole?”</li><li>“What is the inverse of add?”</li><li>“How can you check without doing the same sum again?”</li></ul>
+<h4>Routine</h4><p>Read it, label the bar, say the parts and whole, write the facts, check.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>+10 then −10: back to the start.</li><li>Name the whole and parts.</li><li>Write 2 additions and 2 subtractions.</li><li>Check an addition with a subtraction.</li></ol>
+<h4>Watch for</h4><ul><li><b>Mixes whole and part:</b> “Point to the whole. Now the two parts.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A points to the whole, B to the parts; both say “whole − part = other part”.</p>
+<h4>Watch for</h4><ul><li><b>Checks by redoing the sum:</b> “Repeating can repeat the mistake. Use the inverse.”</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep bar model strips and counters out.</p>
+<h4>Skip if overloaded</h4><p>Protect: fact family from one model, check an addition with a subtraction. Leave the ★★★ problems until the check is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Fact family for 32, 13, 45. Shows: all four facts from one model.</li><li>22 + 28 = 50. Shows: checks with the inverse.</li></ul>
+<h4>Show call</h4><p>Show a wrong subtraction. “How can we check it? Which addition?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“If ___ is the whole and ___ is a part, then ___ is the other part.” “The inverse of add is subtract.”</p><h4>Support</h4><p>Bar model strips, part-whole mats and base 10.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, a cube and dimes on the table.")
+L["learn_guide"] = _gd(point="Add and subtract undo each other.",
+                       ell="Pre-teach: inverse, whole, part. Gesture: walk forward (add), walk back (subtract).",
+                       student="“The inverse of add is subtract.” Choral, partner, alone.",
+                       tier2="Keep one bar model visible all lesson: whole on top, parts below.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Parts make the whole.", say="“50 and 3. What is the whole?”",
+        ell="Frame: “The whole is ___.”",
+        tier2="Build 5 tens and 3 ones.",
+        watch="Writing 8 (5 + 3). Response: “50 is 5 tens. 50 and 3 is 53.”",
+        stuck="Gate: if parts and wholes are not secure, run the TA pre-teach first."),
+    _gd(point="One fact gives a related fact.", say="“5 + 8 = 13. So 13 − 8 = ?”",
+        ell="Frame: “13 take away 8 is ___.”",
+        tier2="13 counters: 5 red, 8 blue. Take the blue away.",
+        watch="Writing 21 (adding). Response: “It is take away. Start at 13.”"),
+    _gd(point="− 10 undoes + 10.", say="“We added 10. Now take 10 away.”",
+        ell="Frame: “We are back at ___.”",
+        tier2="Hop on a hundred square: down 1 row, up 1 row.",
+        watch="Writing 65. Response: “Take away 10. Go back.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="One model, four facts.", say="“Two additions. Two subtractions. Whole first.”",
+        student="“13 is the whole. 5 and 8 are the parts.”",
+        ell="Point to the whole, then each part, then speak.",
+        tier2="Cover a part to show each subtraction.",
+        steps="1. Name the whole. 2. Write part + part both ways. 3. Write whole − part both ways.",
+        watch="Writing 8 − 5 = 3. Response: “Subtract from the whole, not a part.”"),
+    _gd(point="Check with the inverse, not the same sum.", say="“Take a part from the whole. Do we get the other part?”",
+        student="“82 − 39 = 43, so 39 + 43 = 82 is correct.”",
+        ell="Frame: “It is correct because ___.”",
+        tier2="Use base 10 for 82 − 39.",
+        watch="Doing 39 + 43 again. Response: “That could repeat a mistake. Use a subtraction.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Find a missing part with the inverse.", say="“We know the whole and a part. Whole − part.”",
+        student="“58 − 25 = 33, so the missing part is 33.”",
+        ell="Frame: “The missing part is ___.” Point to the ? first.",
+        tier2="Build 58 with base 10; take 25 away.",
+        watch="Adding 58 + 25 = 83. Response: “58 is the whole. A part is smaller. Subtract.”"),
+    _gd(point="An addition shows a subtraction is wrong.", say="“If 33 is right, 33 + 21 must be 64.”",
+        student="“33 + 21 = 54, not 64. So it is wrong.”",
+        ell="Frame: “Ali is not correct because ___.”",
+        tier2="Build 33 and 21 with base 10 and count.",
+        watch="Saying correct because 33 looks close. Response: “Check: is 33 + 21 the whole?”"),
+    _gd(point="Jump on to check a subtraction.", say="“Start at 35. Jump 15. Where do we land?”",
+        ell="Frame: “We land on ___.”",
+        tier2="Jump in 5s with a finger: 40, 45, 50.",
+        watch="Starting at 30. Response: “Put your finger on 35 first.”"),
+    _gd(point="Spot a wrong addition with subtraction.", say="“100 − 75 should be 35. Is it?”",
+        student="“100 − 75 = 25, so Teddy is wrong.”",
+        ell="Frame: “Teddy is wrong. The answer is ___.”",
+        tier2="Count on from 75 to 100 on a number line.",
+        watch="Redoing 75 + 35 and getting 100. Response: “Use the inverse: 100 − 75.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Fact family from a part-whole model.",
+        steps="1. Find the whole: 17. 2. Write 2 additions. 3. Write 2 subtractions, 17 first.",
+        tell="“Every subtraction starts with 17.”",
+        ell="Frame: “17 − ___ = ___.”",
+        tier2="17 counters on a part-whole mat.",
+        watch="Writing 9 − 8 = 1. Response: “Start with the whole.”"),
+    _gd(point="Two subtractions check one addition.",
+        steps="1. Start with the whole: 70. 2. Take away 30. 3. Then take away 40.",
+        tell="“Both subtractions start with 70.”",
+        ell="Frame: “70 is the whole.”",
+        tier2="Cover a part with your finger for each subtraction.",
+        watch="Writing 40 − 30 = 10. Response: “Subtract from 70.”"),
+    _gd(point="The inverse gets you back to the start.",
+        steps="1. Read the first fact. 2. Undo it. 3. Write the start number.",
+        tell="“The answer is a number you can already see.”",
+        ell="Frame: “It undoes, so it is ___.”",
+        tier2="Hop on a hundred square.",
+        watch="Writing 46 for 36 − 10. Response: “Take away. Go back 10.”"),
+    _gd(point="Check a subtraction with addition.",
+        steps="1. Add the two parts. 2. Is it the whole? 3. Circle Yes or No.",
+        tell="“Add the answer and the part you took away.”",
+        ell="Frame: “It is correct because ___ + ___ = 56.”",
+        tier2="Base 10 for 33 + 23.",
+        watch="Adding 56 + 23. Response: “Add the two parts, not the whole.”"),
+    _gd(point="Find and fix a mistake.",
+        steps="1. Add 63 + 32. 2. Is it 85? 3. If not, work out 85 − 32.",
+        tell="“If the parts do not make 85, the answer is wrong.”",
+        ell="Frame: “Sam is not correct. 85 − 32 = ___.”",
+        tier2="Build 85 and take away 32 with base 10.",
+        watch="Fixing to 63 again. Response: “Take 3 tens and 2 ones from 85.”"),
+    _gd(point="Find the whole from 3 numbers.",
+        steps="1. Circle the biggest: the whole. 2. Write 2 additions. 3. Write 2 subtractions.",
+        tell="“The biggest number is the whole.”",
+        ell="Frame: “75 is the whole because it is the biggest.”",
+        tier2="Draw a bar first and label it.",
+        watch="Writing 24 + 75. Response: “Which number is the whole?”"),
+    _gd(point="Check an addition with a subtraction; fix it.",
+        steps="1. 74 − 46. 2. Is it 38? 3. If not, add 46 + 38 again carefully.",
+        tell="“Use the whole and a part: 74 − 46.”",
+        ell="Frame: “Teddy is wrong. 46 + 38 = ___.”",
+        tier2="Base 10 to add 46 + 38.",
+        watch="Writing 74 − 38 − 46. Response: “One subtraction: whole − part.”",
+        reveals="Whether the inverse can find an error."),
+    _gd(point="Two subtractions, then an addition check.",
+        steps="1. 90 − 35. 2. Then − 25. 3. Check: add the 3 parts back to 90.",
+        tell="“Read the question: how many are LEFT?”",
+        ell="Pre-teach “pages left”. Frame: “There are ___ pages left.”",
+        tier2="Draw a bar of 90 split into 35, 25 and ?.",
+        watch="Adding 35 + 25 = 60 and stopping. Response: “That is pages read. How many left?”",
+        reveals="Plans steps and checks with the inverse."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Four facts from one model.",
+        ell="Frame: “45 is the whole.”",
+        tier2="Allow a part-whole mat and counters.",
+        watch="Writing 32 − 13. Response: “Start with the whole.”",
+        reveals="Builds all four facts from one model."),
+    _gd(point="Check with the inverse.",
+        ell="Frame: “22 + 28 = ___, so Lee is ___.”",
+        tier2="Give the forced choice: “22 + 28 or 50 − 28 again?”",
+        watch="Writing 50 − 28 = 22 again. Response: “Use an addition: part + part.”",
+        reveals="Checks with the inverse, not a redo."),
+]): p["guide"] = g

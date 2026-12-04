@@ -12,7 +12,7 @@
   const W = 900, H = 470, CX = 450, CY = 430, RAY = 320, R1 = 300, D2R = Math.PI / 180;
   const type = d => d === 90 ? 'right angle' : d < 90 ? 'acute angle' : d < 180 ? 'obtuse angle' : d === 180 ? 'straight angle' : d < 360 ? 'reflex angle' : 'full turn';
   const def = {
-    key: 'angle', aliases: ['protractor'], title: 'Angle maker', icon: '∠', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-angle',
+    key: 'angle', aliases: ['protractor'], title: 'Angle maker', icon: '∠', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-angle', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.55, 760),
     init(cfg, ctx) {
       const deg = clamp(Math.round(num(cfg.deg)) || 60, 1, 360);
@@ -41,12 +41,17 @@
       const { s, v } = ctx, sel = ctx.sel || {}, T = (x, y, t, fs, cls) => `<text class="${cls}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" font-size="${fs}" text-anchor="middle" dominant-baseline="middle">${t}</text>`;
       let g = '';
       if (s.pro) {
+        // the scale's numbers are at least 17 px on screen at normal size and grow with A+ (tool audit: small text): in a small
+        // room they are drawn bigger, and only every 20 or 30 degrees so they never touch
+        const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, kPx = rm.w > 0 ? Math.min(rm.w / W, rm.h > 40 ? rm.h / H : rm.w / W) : 0.8;
+        const want = 17 * (ctx.z || 1), fi = clamp(want / kPx, 16, 60), fo = clamp(fi * 1.15, 20, 66);
+        const every = fi <= 21 ? 10 : fi <= 42 ? 20 : 30, ro = R1 - 28 - fo * 0.55, ri = R1 - 36 - fo * 1.1 - fi * 0.6;
         const [lx, ly] = this.pt(s, 180, R1 + 16), [rx, ry] = this.pt(s, 0, R1 + 16);
         g += `<path class="an-pro" d="M${lx} ${ly} A${R1 + 16} ${R1 + 16} 0 0 1 ${rx} ${ry} Z"/>`;
         for (let k = 0; k <= 180; k++) {
           const l = k % 10 === 0 ? 26 : k % 5 === 0 ? 18 : 10, [x1, y1] = this.pt(s, k, R1), [x2, y2] = this.pt(s, k, R1 - l);
           g += `<line class="an-tick" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke-width="${k % 10 ? 1.4 : 2.4}"/>`;
-          if (k % 10 === 0) { const ko = k === 0 ? -4 : k === 180 ? 184 : k, ki = k === 0 ? -4.9 : k === 180 ? 184.9 : k, [ox, oy] = this.pt(s, ko, R1 - 40), [ix, iy] = this.pt(s, ki, R1 - 90); g += T(ox, oy, k, 20, 'an-out') + T(ix, iy, 180 - k, 16, 'an-in'); }
+          if (k % every === 0) { const ko = k === 0 ? -4 : k === 180 ? 184 : k, ki = k === 0 ? -4.9 : k === 180 ? 184.9 : k, [ox, oy] = this.pt(s, ko, ro), [ix, iy] = this.pt(s, ki, ri); g += T(ox, oy, k, Math.round(fo), 'an-out') + T(ix, iy, 180 - k, Math.round(fi), 'an-in'); }
         }
       }
       const cA = s.col.arc, sp = s.split;

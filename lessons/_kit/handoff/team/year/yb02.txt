@@ -1,0 +1,10 @@
+G1 | W11 | none | - | Compare number sentences | wrm B2 S20 | ccss  | kind support_block
+G1 | W11 | none | - | Missing number problems | wrm B2 S21 | ccss  | kind support_block
+G1 | W11 | old | G1_Recognise_tens_and_ones | Recognise tens and ones | wrm B1 S3 | ccss  | kind support_block
+G1 | W11 | old | G1_Count_in_3s | Count in 3s | wrm B1 S16 | ccss  | kind support_block
+G1 | W11 | old | G1_Add_two_2digit_across_10 | Add two 2-digit numbers (across a 10) | wrm B2 S16 | ccss 1.NBT.C.4 | kind standard
+G1 | W11 | old | G1_Subtract_two_2digit_across_10 | Subtract two 2-digit numbers (across a 10) | wrm B2 S18 | ccss 1.NBT.C.6,2.NBT.B.5 | kind standard
+G1 | W11 | old | G1_Subtract_two_2digit_not_across_10 | Subtract two 2-digit numbers (not across a 10) | wrm B2 S17 | ccss 1.NBT.C.6,2.NBT.B.5 | kind standard
+G1 | W11 | none | - | Introduce the multiplication symbol | wrm B5 S4 | ccss  | kind support_block
+G1 | W11 | none | - | Multiplication sentences | wrm B5 S5 | ccss  | kind support_block
+G1 | W11 | none | - | The 2 times-table | wrm B5 S9 | ccss  | kind support_block
