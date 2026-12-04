@@ -7,7 +7,7 @@
    "ask": "If 3 × 4 = 12, what is 3 × 40?",
    "look_for": {
     "right": "120",
-    "mistake": "Writing 12 or 1,200."
+    "mistake": "Writes 1,200: adds 2 zeros, but 40 is only 10 times 4."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 2,436 ÷ 6?",
    "look_for": {
     "right": "1: 42 · 2: 406 · 3: 12,639 · 4: QR 3.25",
-    "mistake": "Writing 46 and missing the 0."
+    "mistake": "Writes 46 for 2: misses the 0 in the tens place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 30 × 4?",
    "look_for": {
     "right": "5: 12 · 6: 120 · 7: 3",
-    "mistake": "Writing 12 or 1,200."
+    "mistake": "Writes 12 for 6: forgets that 30 is 10 times 3."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 12 ÷ 4?",
    "look_for": {
     "right": "5: 12 · 6: 120 · 7: 3",
-    "mistake": "Writing 48 by multiplying."
+    "mistake": "Writes 48 for 7: multiplies 12 × 4 instead of dividing."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 45 × 6?",
    "look_for": {
     "right": "45; 270",
-    "mistake": "Adding 1: 226."
+    "mistake": "Writes 226: adds 1, not 1 more group of 45."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 64 × 4?",
    "look_for": {
     "right": "64; 256",
-    "mistake": "Taking away 1: 319."
+    "mistake": "Writes 319: takes away 1, not 1 group of 64."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 70 × 6?",
    "look_for": {
     "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
-    "mistake": "Writing 42 or 4,200."
+    "mistake": "Writes 42 for 70 × 6: forgets that 70 is 10 times 7."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How much does Omar pay for 8 pens?",
    "look_for": {
     "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
-    "mistake": "Writing QR 7.99 by taking away 1 cent."
+    "mistake": "Writes QR 7.99: takes away 1 cent, not 8 cents."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 12 × 16?",
    "look_for": {
     "right": "b) 192",
-    "mistake": "Choosing 181 by adding 1."
+    "mistake": "Circles a) 181: adds 1, not 1 more group of 12."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "Which are equal to 4,000?",
    "look_for": {
     "right": "a), b) and c). 6,000 − 1,999 = 4,001.",
-    "mistake": "Circling 6,000 − 1,999."
+    "mistake": "Circles d) 6,000 − 1,999: thinks 1,999 is close enough to 2,000."
    }
   },
   {
    "n": 17,
-   "say": "Take 9 from both numbers.",
+   "say": "Let's check what Tiny did to each number.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.",
-    "mistake": "Agreeing with 843 − 300."
+    "mistake": "Agrees with Tiny: thinks moving the 9 to the other number keeps the difference."
    }
   }
  ]

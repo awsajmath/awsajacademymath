@@ -43,16 +43,16 @@
    "ask": "What is 12 × 3?",
    "look_for": {
     "right": "5: 6 cubes · 6: 12 squares · 7: 36",
-    "mistake": "Writing 15 for problem 7: adds."
+    "mistake": "Writes 15 for 7: adds 12 + 3 instead of multiplying."
    }
   },
   {
    "n": 6,
    "say": "Count 1 layer, count the layers, and multiply.",
-   "ask": "What is the unit for 1 cube 1 cm on each edge?",
+   "ask": "How many cubes are in each layer, and what is the volume?",
    "look_for": {
-    "right": "1 cm³ (cubic centimeter)",
-    "mistake": "Writes cm² for volume."
+    "right": "6 cubes in each layer and 2 layers: 6 × 2 = 12 cm³.",
+    "mistake": "Says 6 cm³: counts only 1 layer."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Tiny added the layer and the layers.",
+   "say": "Let's check Tiny's volume, layer by layer.",
    "ask": "How many cubes are in each layer?",
    "look_for": {
     "right": "No. 9 cubes in each layer and 2 layers: 9 × 2 = 18 cm³.",
-    "mistake": "Saying Yes: 9 + 2 = 11."
+    "mistake": "Says Yes: adds 9 + 2 instead of multiplying."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 3 × 2 × 2?",
    "look_for": {
     "right": "1: 8 cm³ · 2: 4 × 3 = 12 cm³ · 3: A (3 × 2 × 2 = 12). B is 8, C is 6. · 4: 10 in each layer × 3 layers = 30 cubic inches · 5: 8 + 4 + 1 = 13 cubic units · 6: 1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
-    "mistake": "Missing hidden cubes in 5."
+    "mistake": "Writes less than 13 for 5: counts only the cubes we can see."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Do hidden cubes count?",
    "look_for": {
     "right": "True. False (hidden cubes fill space too). True.",
-    "mistake": "Saying True for hidden cubes do not count."
+    "mistake": "Circles True for \"Hidden cubes do not count\": thinks only seen cubes count."
    }
   },
   {
