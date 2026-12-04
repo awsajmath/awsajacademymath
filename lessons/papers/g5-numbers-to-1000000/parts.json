@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-numbers-to-1000000",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-numbers-to-1000000/warmup-core.json",
+    "support": "lessons/papers/g5-numbers-to-1000000/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-numbers-to-1000000/homework-core.json",
+    "support": "lessons/papers/g5-numbers-to-1000000/homework-support.json"
+   }
+  }
+ ]
+}

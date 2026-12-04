@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-count-on-to-120",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-count-on-to-120/warmup-core.json",
+    "support": "lessons/papers/g1-count-on-to-120/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-count-on-to-120/homework-core.json",
+    "support": "lessons/papers/g1-count-on-to-120/homework-support.json"
+   }
+  }
+ ]
+}
