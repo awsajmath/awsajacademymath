@@ -47,7 +47,13 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - `g3-represent-numbers-to-1000` (place value, 24 slides), `g3-round-to-the-nearest-10` (place value, 25), `g3-related-facts-multiplication-and-division` (multiplication and division, 19), `g3-subtract-two-fractions` (fractions, 22), `g3-what-is-area` (measurement, 22).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
-G3 part B: 66 of 70 done (next: g3-understand-the-whole)
+G3 part B: 70 of 70 done (all part B lessons; this session: g3-patterns-on-the-multiplication-table to g3-years-months-weeks-and-days, 40 lessons, 837 slides). Lesson notes (lessons not changed):
+- g3-patterns-on-the-multiplication-table slides 12 and 19: the charts are cut short (slide 12: rows 1 to 4, columns 1 to 8; slide 19: rows 3 to 6, columns 1 to 8), so "3 twelves" and "3 twenty-fours" are right for the chart shown; a full chart has 4 of each (6 × 2 and 2 × 6 are not both on slide 12; 8 × 3 and 3 × 8 are not both on slide 19). The lines follow the chart shown.
+- g3-understand-the-numerators-of-non-unit-fractions slides 8 and 12 ("Complete the sentence.") and slide 16 Exit card 2 ("Complete."): no sentence frame shows on the slide, only the bar. The notes give the frame ("3 quarters is 3 lots of 1 quarter"; "how many lots of 1 sixth").
+- g3-translate-on-a-grid slides 13 and 22: the answer text ends with a stray "3" ("False. The yellow shape is wider, not the same size. 3"), the fill for the "Every vertex must move __ squares" blank.
+- g3-two-step-word-problems-with-the-four-operations slide 3, Warm-up box 3: the answer is fraction markup, and the checker reads it as raw HTML (`<span class="sfrac">...`), so it cannot match "1/2"; the line says "1 half".
+- g3-subtract-two-4-digit-numbers-more-than-one-exchange and g3-subtract-two-4-digit-numbers-one-exchange: the slugs say 4-digit, but the titles and slides are 3-digit subtraction. The pounds and us-dollars slugs use riyals and dirhams on the slides; the lines do too.
+- Non-Qatar names on slides (Mo, Ron, Jack, Kim, Max, Sam, Eva, Teddy, Huan, Rosie, Whitney, Dexter, Jo, Filip): the lines use the slide's own names.
 G3 part A: 69 of 69 done (6s times-table to correspondence problems; then count beyond 1 to identify angles, 37 lessons, 741 slides; checker --grade g3: 0 failures). Lesson notes (lessons not changed): g3-hours-minutes-and-seconds slide 18, the guide's teaching point stops after "and 240" (the "<" in 240 < 250 seems to cut the text); several slides write hundredths as "100ths" ("36 100ths" g3-halves-and-quarters-as-decimals slides 2-3, "25 100ths" its slide 14, "7 100ths" and "30 100ths" g3-hundredths-as-fractions slides 14 and 19), the lines say "hundredths"; g3-estimate-with-money-us-dollars-cents uses QR and dh, the lines follow the slides; non-Qatar names on slides (Teddy, Dexter, Rosie, Whitney, Jack, Dora, Annie, Eva, Huan, Esther, Kim, Ron, Sam) kept as on the slides.
 
 ## K
