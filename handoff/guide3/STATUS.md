@@ -82,7 +82,7 @@ Notes:
 - g2-read-time-on-a-digital-clock slide 3, warm-up box 2: the answer is just "20" for "What time does the clock show?" (it means 20 minutes past). A time would be clearer.
 
 ## G4
-80 / 150 lessons done, 1598 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
+90 / 150 lessons done, 1799 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math, so the checker flags these on purpose):
