@@ -136,11 +136,15 @@
     }
     var y1 = 4 + hh + 44, y2 = y1 + 50;
     body += row(sa, y1, 'a') + row(sb, y2, 'b') + T(4 + cw / 2, y2, '×', fs);
-    var yl = y2 + 16;
-    body += '<line x1="4" y1="' + yl + '" x2="' + (x0 + n * cw) + '" y2="' + yl + '" stroke="#222" stroke-width="3"/>' +
-      '<line x1="4" y1="' + (yl + 62) + '" x2="' + (x0 + n * cw) + '" y2="' + (yl + 62) + '" stroke="#222" stroke-width="3"/>';
-    for (i = 0; i <= n; i++) body += '<line x1="' + (x0 + i * cw) + '" y1="' + (4 + hh) + '" x2="' + (x0 + i * cw) + '" y2="' + (yl + 62) + '" stroke="#ccc" stroke-width="1.2"/>';
-    return svgWrap(x0 + n * cw + 6, yl + 68, body, 'column multiplication');
+    var yl = y2 + 16, rh = 56, xr = x0 + n * cw;
+    // a 2-digit multiplier gets one empty row per partial product, a line, then the total row
+    var parts = sb.length > 1 ? sb.length : 0, yb = yl + rh * (parts + 1);
+    body += '<line x1="4" y1="' + yl + '" x2="' + xr + '" y2="' + yl + '" stroke="#222" stroke-width="3"/>';
+    for (i = 1; i < parts; i++) body += '<line x1="' + x0 + '" y1="' + (yl + rh * i) + '" x2="' + xr + '" y2="' + (yl + rh * i) + '" stroke="#ccc" stroke-width="1.2"/>';
+    if (parts) body += T(4 + cw / 2, yl + rh * parts - 14, '+', fs) + '<line x1="4" y1="' + (yl + rh * parts) + '" x2="' + xr + '" y2="' + (yl + rh * parts) + '" stroke="#222" stroke-width="3"/>';
+    body += '<line x1="4" y1="' + yb + '" x2="' + xr + '" y2="' + yb + '" stroke="#222" stroke-width="3"/>';
+    for (i = 0; i <= n; i++) body += '<line x1="' + (x0 + i * cw) + '" y1="' + (4 + hh) + '" x2="' + (x0 + i * cw) + '" y2="' + yb + '" stroke="#ccc" stroke-width="1.2"/>';
+    return svgWrap(xr + 6, yb + 6, body, 'column multiplication');
   }
   // short division (bus stop): divisor, bracket, dividend digits; empty cells for the answer above
   function busPic(dividend, divisor) {
@@ -275,7 +279,7 @@
           { text: 'Count one plate.', change: tot + ' ÷ ' + v.n + ' = ' + v.k, say: 'Each plate has ' + v.k + '.' }];
         return {
           prompt: 'Share ' + tot + ' counters onto ' + v.n + ' plates. How many on each plate?', frame: tot + ' ÷ ' + v.n + ' = []',
-          picture: sharePic(tot, v.n), ans: [String(v.k)], story: storyOn(P, r, '{name} shares counters with friends.'), steps: steps,
+          picture: sharePic(tot, v.n), ans: [String(v.k)], story: storyOn(P, r, '{name} shares counters onto plates.'), steps: steps,
           mistake: (tot - v.n) + ' = took away ' + v.n + ' instead of sharing.', meta: { n: v.n, k: v.k, total: tot, kind: 'share' }
         };
       }
