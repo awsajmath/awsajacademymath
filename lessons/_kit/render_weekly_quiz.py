@@ -629,8 +629,47 @@ def items_json(S, built):
 
 
 # ------------------------------------------------------------------ run
+def teacher_item(it, S):
+    """teacher wording for one question, for the player (the same words as the key's teacher page)."""
+    t = it['lesson_title']
+    if it['section'] == 'week':
+        few = f'Reteach {t} in a small group next week (Group view; the instructional assistant can lead it).'
+        most = f'Teach {t} again to the whole class (its I Do and We Do) before new lessons.'
+    else:
+        pre = (it.get('review_of') or {}).get('gap') == 'prior'
+        few = f'A short warm-up on {t} ({"preskill from the rung below" if pre else "taught earlier"}): 1 or 2 of its You Do problems.'
+        most = f'Put {t} in the warm-up every day next week.'
+    return dict(say=it['read_aloud'], access='The student may point, say or write the answer.', if_few_miss=few, if_most_miss=most,
+                lesson_url=f'/lessons/{it["lesson_slug"]}/', lesson_problem=it['source'])
+
+
+def add_structured(S_all):
+    """put each question's paper parts (HTML) and teacher wording into the built items.json, matched by id (answers checked)."""
+    bad = n = 0
+    for S in S_all:
+        p = os.path.join(OUT, RU.slug(S['qid']), 'items.json')
+        if not os.path.isfile(p): continue
+        d = json.load(open(p, encoding='utf-8'))
+        for tr, V in S['versions'].items():
+            for wk in sorted(V['weeks']):
+                its = {it['id']: it for it in build_quiz(S, tr, wk)}
+                f = d['versions'][tr]['forms'].get(f'w{wk:02d}')
+                if not f: continue
+                for x in f['items']:
+                    it = its.get(x['id'])
+                    if not it or it['answer'] != x['paper_answer']: bad += 1; continue
+                    x['paper'] = dict(prompt_html=it['prompt'], picture_svg=it.get('svg'), work_html=it.get('work'), answer_html=it.get('a'),
+                                      wide=it.get('wide'), calc=it.get('calc'))
+                    x['teacher'] = teacher_item(it, S); n += 1
+        json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'structured parts on {n} items, {bad} mismatches')
+    return 1 if bad else 0
+
+
 def main(argv):
     if '--page' in argv: return write_page()
+    if '--structured' in argv:
+        S_all = plans(); existing_items(); return add_structured(S_all)
     t0 = time.time()
     S_all = plans()
     if '--plan' in argv:
