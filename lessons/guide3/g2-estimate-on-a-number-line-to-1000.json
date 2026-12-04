@@ -43,21 +43,21 @@
    "ask": "What is 1,000 ÷ 2?",
    "look_for": {
     "right": "A: 5 · B: 50 · C: 500",
-    "mistake": "Writing 50 for 1,000 ÷ 2."
+    "mistake": "C: writes 50: halves 100, not 1,000."
    }
   },
   {
    "n": 6,
    "say": "Find halfway first, then see which end the number is closer to.",
-   "ask": "Is 30 more or less than halfway between 0 and 50?",
+   "ask": "Is 600 more or less than halfway between 0 and 1,000?",
    "look_for": {
-    "right": "More than halfway.",
-    "mistake": "Putting the arrow right on an end."
+    "right": "More than halfway, so 600 is closer to 1,000.",
+    "mistake": "Says less: does not find halfway, 500, first."
    }
   },
   {
    "n": 7,
-   "say": "Halfway between 400 and 500 is 450.",
+   "say": "I find the two hundreds that each arrow is between.",
    "ask": "What is halfway between 800 and 900?",
    "look_for": {
     "right": "450 · 850 (halfway between 400 and 500, and between 800 and 900)",
@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Halfway is 25, and 30 is just more than halfway.",
+   "say": "I find halfway between 0 and 50 first.",
    "ask": "Is 30 closer to 0 or 50?",
    "look_for": {
-    "right": "Halfway is 25",
-    "mistake": "Putting the arrow right at 50 or at 25."
+    "right": "Halfway is 25, so 30 is closer to 50.",
+    "mistake": "Puts the arrow on 25: thinks the arrow goes on halfway."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Is 289 closer to 275 or 300?",
    "look_for": {
     "right": "220: just before 225 · 251: just after 250 · 289: past 275, close to 300",
-    "mistake": "Putting 251 at 275."
+    "mistake": "Writes 275: misses that 289 is 11 from 300 but 14 from 275."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What number does the middle arrow point to?",
    "look_for": {
     "right": "about 50 · about 350 · about 750 (each is halfway between two hundreds)",
-    "mistake": "Writing 3 or 400: snapping to a mark."
+    "mistake": "Writes 400 for the middle arrow: reads the next mark, not halfway."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is 300 to the left or right of 500?",
    "look_for": {
     "right": "300 is to the left · 800 is to the right",
-    "mistake": "Mixing up left and right."
+    "mistake": "Says 800 is to the left: thinks big numbers go on the left."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What number does the first arrow point to?",
    "look_for": {
     "right": "about 315 · about 355 · about 385 (each interval is worth 10)",
-    "mistake": "Writing 3, 5, 8 or 500."
+    "mistake": "Writes 320 for the first arrow: reads the next mark, not halfway."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is each mark worth?",
    "look_for": {
     "right": "250",
-    "mistake": "Thinking the marks are 100, 200, 300."
+    "mistake": "Writes 100: thinks each mark is 100 without counting the jumps."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "109 is only 9 more than 100.",
+   "say": "Look at how far 109 is from 100 and from 200.",
    "ask": "Is Tiny right?",
    "look_for": {
-    "right": "No",
-    "mistake": "Agreeing because 9 looks big."
+    "right": "No: 109 goes just after 100.",
+    "mistake": "Circles Yes: sees the 9 and thinks 109 is close to 200."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Halfway between 0 and 500 is 250.",
+   "say": "Find halfway first, then place 250.",
    "ask": "Is 250 more or less than halfway to 1,000?",
    "look_for": {
     "right": "Less than halfway: halfway between 0 and 500",
-    "mistake": "Putting the arrow on 500."
+    "mistake": "Puts the arrow on the red mark: does not see that it is 500."
    }
   },
   {
@@ -223,7 +223,7 @@
    "ask": "Is 300 to the left or right of 500?",
    "look_for": {
     "right": "300 is to the left · 800 is to the right",
-    "mistake": "Mixing up left and right."
+    "mistake": "Says 800 is to the left: thinks big numbers go on the left."
    }
   },
   {
@@ -232,7 +232,7 @@
    "ask": "What number does the middle arrow point to?",
    "look_for": {
     "right": "about 50 · about 350 · about 750 (each is halfway between two hundreds)",
-    "mistake": "Writing 3 or 400: snapping to a mark."
+    "mistake": "Writes 400 for the middle arrow: reads the next mark, not halfway."
    }
   },
   {
@@ -241,7 +241,7 @@
    "ask": "Is 289 closer to 275 or 300?",
    "look_for": {
     "right": "220: just before 225 · 251: just after 250 · 289: past 275, close to 300",
-    "mistake": "Putting 251 at 275."
+    "mistake": "Writes 275: misses that 289 is 11 from 300 but 14 from 275."
    }
   }
  ]

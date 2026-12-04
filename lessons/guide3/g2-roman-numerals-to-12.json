@@ -7,7 +7,7 @@
    "ask": "What is X?",
    "look_for": {
     "right": "10",
-    "mistake": "Mixing up IV and VI."
+    "mistake": "Says 5: mixes up X and V."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 56 + 37?",
    "look_for": {
     "right": "1: 12 · 2: 85 dirhams · 3: 16 cm · 4: 93",
-    "mistake": "Writing 813: not exchanging."
+    "mistake": "Writes 813 for box 4: writes 13 ones without making a new ten."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is the perimeter of the 5 cm by 3 cm rectangle?",
    "look_for": {
     "right": "1: 12 · 2: 85 dirhams · 3: 16 cm · 4: 93",
-    "mistake": "Writing 8: only 2 sides."
+    "mistake": "Writes 8 cm for box 3: adds only 2 sides, 5 + 3."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "A: 4 o’clock · B: half past 2 · C: 9",
-    "mistake": "Reading the minute hand as the hour."
+    "mistake": "Says 12 o'clock for A: reads the minute hand as the hour."
    }
   },
   {
@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "I, II, III, then IV is 1 before 5.",
-   "ask": "What number is IV?",
+   "ask": "What numbers do I to VI show?",
    "look_for": {
     "right": "1, 2, 3, 4, 5, 6",
     "mistake": "Writing 6 for IV."
@@ -79,25 +79,25 @@
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "3 o’clock",
-    "mistake": "Reading XII o'clock."
+    "mistake": "Says 12 o'clock: reads the minute hand on XII as the hour."
    }
   },
   {
    "n": 10,
-   "say": "IX is 1 before 10, and XI is 1 after 10.",
-   "ask": "What number is IX?",
+   "say": "Look where the I is: before or after the X.",
+   "ask": "What numbers do VII to XII show?",
    "look_for": {
     "right": "7, 8, 9, 10, 11, 12",
-    "mistake": "Writing 11 for IX."
+    "mistake": "Writes 11 for IX: adds the I instead of taking it away."
    }
   },
   {
    "n": 11,
-   "say": "X is 10, so we do not need 10 I's.",
-   "ask": "How do you write 10?",
+   "say": "Use I, V and X to write each number.",
+   "ask": "How do we write 2, 3 and 10 in Roman numerals?",
    "look_for": {
     "right": "II, III, X",
-    "mistake": "Writing 10 I's."
+    "mistake": "Writes IIIIIIIIII for 10: does not use X."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "The minute hand points to VI.",
+   "say": "Look at the minute hand first, then the hour hand.",
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "half past 7",
-    "mistake": "Choosing 7 o'clock."
+    "mistake": "Circles 7 o'clock: looks only at the hour hand."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What numbers are in problem 1?",
    "look_for": {
     "right": "1: 2, 5, 10 · 2: 8 · 3: 9 o’clock · 4: IV, VI, XI · 5: False · 4 = IV",
-    "mistake": "Writing 11 for II."
+    "mistake": "Writes 11 for II: reads the 2 Is as 1 and 1 side by side."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is IX?",
    "look_for": {
     "right": "9 · 11",
-    "mistake": "Writing 11 for IX."
+    "mistake": "Writes 11 for IX: adds the I instead of taking it away."
    }
   },
   {
@@ -156,16 +156,16 @@
   },
   {
    "n": 18,
-   "say": "The hour hand is just past XI.",
+   "say": "Look at the minute hand first, then the hour hand.",
    "ask": "What time does the clock show?",
    "look_for": {
     "right": "half past 11",
-    "mistake": "Circling half past 12."
+    "mistake": "Circles half past 12: reads the hour the hand is going to."
    }
   },
   {
    "n": 19,
-   "say": "At half past 4 the hour hand is halfway to V.",
+   "say": "Draw the minute hand first, then the hour hand.",
    "ask": "Where does the hour hand go?",
    "look_for": {
     "right": "Minute hand to VI. Hour hand halfway between IV and V.",
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "4 is 1 before 5, and 6 is 1 after 5.",
+   "say": "Think about which numbers are 1 before and 1 after V.",
    "ask": "What is 4 in Roman numerals?",
    "look_for": {
     "right": "IV · VI",
-    "mistake": "Writing IIII for 4."
+    "mistake": "Writes IIII for 4: adds 4 Is, not 1 before V."
    }
   }
  ]

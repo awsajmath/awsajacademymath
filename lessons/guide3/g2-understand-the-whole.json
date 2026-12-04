@@ -7,7 +7,7 @@
    "ask": "How many quarters make 1 whole?",
    "look_for": {
     "right": "4 quarters make 1 whole.",
-    "mistake": "Says 1 whole when only 3 of 4 parts are shaded."
+    "mistake": "Says 2: mixes up quarters and halves."
    }
   },
   {
@@ -43,16 +43,16 @@
    "ask": "Is 1 of 2 equal parts a half or a third?",
    "look_for": {
     "right": "A: No · B: 4 · C: a half",
-    "mistake": "Circles a third for C."
+    "mistake": "Circles a third for C: mixes up the names half and third."
    }
   },
   {
    "n": 6,
    "say": "When all the equal parts are shaded, we have 1 whole.",
-   "ask": "How many thirds make 1 whole?",
+   "ask": "How many quarters make 1 whole?",
    "look_for": {
-    "right": "3 thirds make 1 whole.",
-    "mistake": "Says 1 whole when one part is still white."
+    "right": "4 quarters make 1 whole.",
+    "mistake": "Says 1: thinks only one part can be the whole."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Both squares are the same size, with 4 equal parts each.",
+   "say": "Compare the shaded part in each square.",
    "ask": "Are the shaded parts the same amount?",
    "look_for": {
     "right": "True. Each shows 1 quarter.",
-    "mistake": "Circles False: the parts look different."
+    "mistake": "Circles False: the shaded parts are different shapes."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "The squares are the same size, but the parts are not.",
+   "say": "Count the equal parts in each square, then compare.",
    "ask": "Are the shaded parts the same amount?",
    "look_for": {
     "right": "False. One is 1 quarter. One is 1 third.",

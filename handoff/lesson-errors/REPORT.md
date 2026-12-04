@@ -492,3 +492,24 @@ is the geometry word and is not listed. Rows marked (CPV) belong to the cpv-less
 | `pk_represent_4_and_5.py` (CPV) | Kipper (2) | Kipper → Yousef |
 
 Gender guesses (he/his vs she/her near the name, whole repo): Al m (0/0), Alex f (0/1), Amy f (0/0), Ana f (0/0), Ann f (0/0), Annie f (0/1), Bea f (0/0), Ben m (1/0), Brett m (0/0), Cal m (0/0), Dan m (0/0), Dani f (0/0), Dev m (0/0), Dexter m (0/0), Dora f (1/2), Ella f (0/2), Esther f (0/0), Eva f (0/7), Fay f (0/0), Filip m (0/0), Huan m (2/0), Jack m (10/0), Jo f (0/1), Joe m (0/0), Juan m (0/0), Kay f (WRM girl), Kim f (0/2), Kipper m (0/0), Lee f (Ms Lee, a teacher), Leo m (0/0), Lily f (0/0), Lin f (0/0), Max m (1/0), Mia f (0/0), Mo m (1/0), Moe m (0/0), Ned m (0/0), Nijah f (0/0), Pia f (0/0), Ray m (0/0), Ron m (8/0), Rosie f (0/7), Sam m (6/0), Scott m (0/0), Teddy m (WRM boy), Tom m (6/0), Tommy m (0/0), Ty m (0/0), Whitney f (0/0)
+
+## Batches 2 and 3 (branches lesson-errors-2 and lesson-errors-3)
+
+Fixed, one commit each, before/after shots in `handoff/lesson-errors/shots/` (10 to 40):
+- PK4: pk-explore-grouping and pk-sharing "in all" (stale pages); pk-sharing slide 14 "2 buttons for each teddy"; pk-talk-about-time "30 seconds" throughout.
+- "Write <, > or =." with the signs missing: a raw "<, >" in a prompt is dropped by the slide builder; the generators now write `&lt;, &gt;`. Fixed in 4 G2 lessons, then g3-hours-minutes-and-seconds (also the slide 18 guide text cut at "240") and 10 more G3 to G5 lessons. g4-compare-calculations also had 3 tool stories saved as "Write or =."
+- Sentence frames that were drawn pictures, which the slide drops when the problem also has a picture: g2- and g3-understand-the-numerators-of-non-unit-fractions now use text frames. In the G2 lesson both exit problems now fit on the sheet (deck 21 -> 19 slides; guide3 realigned).
+- g2-use-arrays slide 21 "5 rows of 2 is 10, 5 rows of 3 is 15".
+- Fractions in words: `defs/_yb20.py` wrote "{d}ths" past 12 ("36 100ths", "15 16ths"). New `den_word()` spells any denominator; 9 G3 and G5 lessons re-rendered.
+- g3-translate-on-a-grid: "Every vertex must move 3 squares." instead of a stray "3".
+- g5-rules-of-divisibility prompts say "Check"; with main's renderer the deck is 17 slides, not 22 (guide3 realigned). g4-subtract-two-mixed-numbers note: "in an assessment".
+- g1-measure-in-centimetres: the cm ruler is out of all 20 tool lists.
+- 9 stale K pages re-rendered for "in all".
+
+Not done:
+- 16 more stale PK4/K pages still say "altogether" because they have not been re-rendered: k-add-by-counting-on-within-20 k-add-equal-groups k-addition-add-more k-addition-add-together k-compare-lengths-and-heights k-fact-families-addition-facts k-fact-families-the-eight-facts k-find-a-quarter-of-a-quantity k-find-and-make-number-bonds-to-20 k-introduce-parts-and-wholes k-make-arrays k-make-doubles k-make-equal-groups-grouping k-number-bonds-within-10 k-part-whole-model k-subtraction-find-a-part . Their generators already say "in all", but re-rendering with main's renderer changes their slide counts, so each needs its guide3 lines realigned (new SAY / ASK / LOOK FOR lines) before the page can go in. That is guide3 work.
+- CPV, left alone: pk-verbal-counting-beyond-20 and k-estimate-on-a-number-line-to-20 k-estimate-on-a-number-line-to-50 k-groups-of-tens-and-ones k-the-number-line-to-20 .
+- k-measure-length-in-centimetres: "altogether" is in its warm-up, which Tim's 4 Dec note left to the warm-up audit.
+- Other pages still show "{n} {d}ths" from per-lesson code (for example "15 16ths", "15 24ths", "6 0ths"): `grep -ohE "[0-9]+ [0-9]+ths" lessons/*/index.html`.
+
+Checks on lesson-errors-3 after merging origin/main: check_guide3 935 lessons, 0 failures; menus_test 106/0; lessonlist_test 2879/0; unembed_fonts --only on the 34 re-rendered folders: 0 pages to change.

@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "The time is 10:40, so count in 5s to 40.",
+   "say": "Read the time on the card, then draw the minute hand first.",
    "ask": "Where does the minute hand go?",
    "look_for": {
     "right": "Minute hand on 8; hour hand between 10 and 11",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The time is 2:17, so count in 5s to 15, then 2 more.",
+   "say": "Count in 5s, then in 1s, to place the minute hand.",
    "ask": "Where does the minute hand go?",
    "look_for": {
     "right": "Minute hand 2 marks past 3; hour hand just past 2",

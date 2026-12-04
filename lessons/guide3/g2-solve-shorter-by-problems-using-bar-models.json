@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Draw a bar for each length; the gap is the difference.",
-   "ask": "What is the gap between the bars?",
+   "ask": "How much shorter is bar A than bar B?",
    "look_for": {
-    "right": "The difference.",
-    "mistake": "Subtracting every time we read \"shorter\"."
+    "right": "9: 30 − 21 = 9, so A is 9 shorter than B.",
+    "mistake": "Says 51: adds 21 and 30, not finds the gap."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Find the gap: 43 − 27.",
+   "say": "Draw the two bars and find the gap.",
    "ask": "How much shorter is Hamad's ribbon?",
    "look_for": {
     "right": "43 − 27 = ? · ? = 16 cm",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Find the gap: 7 − 3.",
+   "say": "Draw the two bars and find the gap.",
    "ask": "How much shorter is the eraser?",
    "look_for": {
     "right": "7 − 3 = ? · ? = 4 inches",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The straw is 35 take away 14.",
+   "say": "The straw is shorter than the 35 cm stick.",
    "ask": "How long is the straw?",
    "look_for": {
     "right": "35 − 14 = ? · ? = 21 cm",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Find the gap: 70 − 40.",
+   "say": "Draw the two bars and find the gap.",
    "ask": "How much shorter is the blue ribbon?",
    "look_for": {
     "right": "70 − 40 = ? · ? = 30 cm",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "The bench is 64 take away 25.",
+   "say": "The bench is shorter than the table, which is 64 inches.",
    "ask": "How long is the bench?",
    "look_for": {
     "right": "64 − 25 = ? · ? = 39 inches",
@@ -178,7 +178,7 @@
    "ask": "How much shorter is the crayon than the pencil?",
    "look_for": {
     "right": "Bars: crayon 9, pencil 19 · 19 − 9 = ? · ? = 10 cm (the marker is not needed)",
-    "mistake": "Using 14."
+    "mistake": "Writes 5: uses the marker, 19 − 14, not the crayon."
    }
   }
  ]

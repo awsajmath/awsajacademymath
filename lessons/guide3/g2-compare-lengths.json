@@ -52,7 +52,7 @@
    "ask": "How many cm are in 2 m?",
    "look_for": {
     "right": "200 cm",
-    "mistake": "Comparing the bare numbers."
+    "mistake": "Says 120 cm is longer: compares 120 with 2 without changing units."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "250 mm is 25 cm.",
+   "say": "Change 250 mm into cm first.",
    "ask": "Which is longer, 250 mm or 20 cm?",
    "look_for": {
     "right": "250 mm (25 cm)",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "3 m is 300 cm.",
+   "say": "Change 3 m into cm first.",
    "ask": "Which sign goes between 3 m and 300 cm?",
    "look_for": {
     "right": "=",
@@ -106,7 +106,7 @@
    "ask": "Which lengths are longer than 1 m?",
    "look_for": {
     "right": "1 m 10 cm and 150 cm",
-    "mistake": "Circling 99 cm."
+    "mistake": "Misses 1 m 10 cm: does not change it to 110 cm."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which is longer, 5 m or 50 cm?",
    "look_for": {
     "right": "1: 5 m (500 cm) · 2: = · 3: > · 4: 1 m, 1 m 5 cm, 130 cm · 5: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
-    "mistake": "Circling 50 cm."
+    "mistake": "1: circles 50 cm: thinks 50 is more than 5 without changing units."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Who is right, is 9 cm longer than 85 mm?",
    "look_for": {
     "right": "1: 5 m (500 cm) · 2: = · 3: > · 4: 1 m, 1 m 5 cm, 130 cm · 5: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
-    "mistake": "Putting 1 m 5 cm first."
+    "mistake": "4: puts 1 m 5 cm last: reads it as 150 cm."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "390 mm is 39 cm.",
+   "say": "Change 390 mm into cm, then compare with 1 m.",
    "ask": "Is 390 mm longer than 1 m?",
    "look_for": {
     "right": "False. 390 mm = 39 cm, less than 100 cm",

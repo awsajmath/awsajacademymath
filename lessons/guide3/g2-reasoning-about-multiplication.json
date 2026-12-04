@@ -7,7 +7,7 @@
    "ask": "Is 4 × 3 the same as 3 × 4?",
    "look_for": {
     "right": "Yes, both are 12.",
-    "mistake": "Judging by the shape of the array."
+    "mistake": "Says No: thinks 4 × 3 and 3 × 4 differ because the order changes."
    }
   },
   {
@@ -22,10 +22,10 @@
   {
    "n": 3,
    "say": "Let's check each warm-up box together.",
-   "ask": "What is 70 + what = 100?",
+   "ask": "What number goes in the box: 70 + ___ = 100?",
    "look_for": {
     "right": "1: 15 · 2: 65 dirhams · 3: 30 · 4: 45",
-    "mistake": "Writes 3 for box 3: counts 3 tens but writes 3."
+    "mistake": "Writes 3 for box 3: counts 3 tens but writes 3 ones."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What does 5 × 4 mean?",
    "look_for": {
     "right": "A: 5 groups of 4 · B: 2 × 5 · C: 20",
-    "mistake": "Choosing 5 + 4."
+    "mistake": "Chooses 5 + 4 for A: thinks × means add."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 4 × 5?",
    "look_for": {
     "right": "A: 5 groups of 4 · B: 2 × 5 · C: 20",
-    "mistake": "Writing 9: adding."
+    "mistake": "Writes 9 for C: adds 4 + 5 instead of multiplying."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Is 2 × 4 equal to 4 × 2?",
    "look_for": {
     "right": "Yes.",
-    "mistake": "Judging by the shape of the array."
+    "mistake": "Says No: thinks the arrays are different because they look different."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which sign goes between 2 × 6 and 7 × 2?",
    "look_for": {
     "right": "2 × 6 < 7 × 2 (12 < 14)",
-    "mistake": "Working out both sides every time."
+    "mistake": "Writes >: points the open side to the smaller number."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which sign goes between 5 × 6 and 4 × 6?",
    "look_for": {
     "right": "5 × 6 > 4 × 6 (30 > 24)",
-    "mistake": "Writing the sign the wrong way."
+    "mistake": "Writes <: points the open side to the smaller number."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What number can go in the box?",
    "look_for": {
     "right": "0, 1 or 2 (any number less than 3)",
-    "mistake": "Writes 4: thinks more groups make the right side smaller."
+    "mistake": "Writes 3: makes both sides equal, not greater."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which sign goes in problem 1?",
    "look_for": {
     "right": "1: = · 2: = · = · > · 3: No. The factors are swapped, so they are equal: 32 = 32",
-    "mistake": "Choosing the longer picture."
+    "mistake": "Writes > for 1: thinks the longer array has more."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is Tiny right that 8 × 4 is more?",
    "look_for": {
     "right": "1: = · 2: = · = · > · 3: No. The factors are swapped, so they are equal: 32 = 32",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Circles Yes: thinks the bigger number first makes more."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which sign goes between 3 × 4 and 3 × 5?",
    "look_for": {
     "right": "= · < · >",
-    "mistake": "Working out every fact in full."
+    "mistake": "Writes = for 3 × 4 and 3 × 5: sees the 3 on both sides."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "12 ÷ 4 is 3, and 12 ÷ 3 is 4.",
+   "say": "Share the 12 slices both ways, then compare.",
    "ask": "Which has more, a bowl or a plate?",
    "look_for": {
     "right": "3 · 4 · a plate (4 > 3)",
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Compare the groups of 3 on each side.",
-   "ask": "What number makes 7 × 3 more than the box × 3?",
+   "ask": "Which number fits: 7 × 3 > ___ × 3?",
    "look_for": {
     "right": "any number 0 to 6 · 6 · 10 or more",
     "mistake": "Writes 7: makes both sides equal, not greater."
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Same whole, fewer parts, so each part is bigger.",
+   "say": "The whole is the same, so look at the number of parts.",
    "ask": "Which sign goes between 20 ÷ 4 and 20 ÷ 5?",
    "look_for": {
     "right": "> (5 > 4). Same whole, fewer parts, so each part is bigger",
@@ -205,7 +205,7 @@
    "ask": "What number can go in the box?",
    "look_for": {
     "right": "0, 1 or 2 (any number less than 3)",
-    "mistake": "Writes 4: thinks more groups make the right side smaller."
+    "mistake": "Writes 3: makes both sides equal, not greater."
    }
   }
  ]

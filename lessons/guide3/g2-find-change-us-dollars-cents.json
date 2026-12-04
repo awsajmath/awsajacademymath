@@ -16,7 +16,7 @@
    "ask": "What is 100 − 40?",
    "look_for": {
     "right": "1: 60 · 2: 50 · 3: < · 4: 50",
-    "mistake": "Writing 6, not 60."
+    "mistake": "Writes 6: does 10 − 4 and drops the zero."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 100 − 65?",
    "look_for": {
     "right": "A: 35 · B: QR 6 · C: 90 dh",
-    "mistake": "Writing 45 for 100 − 65."
+    "mistake": "Writes 45: counts up 65 to 70, then 70 to 100 as 40."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is QR 10 − QR 4?",
    "look_for": {
     "right": "A: 35 · B: QR 6 · C: 90 dh",
-    "mistake": "Writing 4: counting the coins."
+    "mistake": "Writes QR 14: adds the QR 4 to the QR 10."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How much change does Hamad get?",
    "look_for": {
     "right": "40 dh, QR 2. Change: QR 2 and 40 dh.",
-    "mistake": "Writing QR 3 and 60 dh."
+    "mistake": "Writes QR 3 and 60 dh: takes QR 2 from QR 5, copies the 60 dh."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How much change do you get?",
    "look_for": {
     "right": "QR 1 and 50 dh",
-    "mistake": "Writing QR 2 and 50 dh."
+    "mistake": "Writes QR 2 and 50 dh: takes QR 8 from QR 10, copies the 50 dh."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Which breakfast does Ms Noor buy?",
    "look_for": {
     "right": "1: QR 6 · 2: 30 dh · 3: 65 dh · 4: QR 1 and 25 dh · 5: QR 1 and 40 dh · 6: Waffles (QR 9 − QR 4 and 25 dh = QR 4 and 75 dh)",
-    "mistake": "Writing 135 or 75 for 100 − 35."
+    "mistake": "Looks for a breakfast at QR 4 and 25 dh: uses the change as the cost."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the change for the pencil?",
    "look_for": {
     "right": "1: QR 4 · 2: QR 3 and 70 dh",
-    "mistake": "Writing QR 16 for the cap."
+    "mistake": "Writes QR 4 and 30 dh: takes QR 1 from QR 5, copies the 30 dh."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How much change does Mr Khan get?",
    "look_for": {
     "right": "Total QR 6 and 45 dh. Change QR 3 and 55 dh.",
-    "mistake": "Stopping at the total."
+    "mistake": "Writes QR 6 and 45 dh: stops at the total cost."
    }
   }
  ]

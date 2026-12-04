@@ -43,7 +43,7 @@
    "ask": "What is 50 + 50?",
    "look_for": {
     "right": "A: 25 · B: 100 · C: 500",
-    "mistake": "Writing 1,000 or 55."
+    "mistake": "Writes 55 for B: adds 5, not 50."
    }
   },
   {
@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "Add 50 each time.",
-   "ask": "What comes after 50 and 100?",
+   "ask": "What comes after 50?",
    "look_for": {
     "right": "100, 200, 250, 350",
-    "mistake": "Going back to 5s: 105."
+    "mistake": "Writes 55 after 50: adds 5, not 50."
    }
   },
   {
@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Take away 50 each time.",
-   "ask": "What comes before 750 when we count back?",
+   "ask": "What is 50 less than 850?",
    "look_for": {
     "right": "800, 700, 650",
-    "mistake": "Counting forwards: 850, 900."
+    "mistake": "Writes 900 after 850: counts on, not back."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What numbers do the arrows point to?",
    "look_for": {
     "right": "400 · 550",
-    "mistake": "Counting each mark as 1."
+    "mistake": "Writes 204: counts each mark as 1, not 50."
    }
   },
   {
@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Work alone, then tick how you feel.",
-   "ask": "What comes after 250 in 50s?",
+   "ask": "What comes after 200 in 50s?",
    "look_for": {
     "right": "100, 250, 300, 400",
-    "mistake": "Writing 210 after 200."
+    "mistake": "Writes 210 after 200: adds 10, not 50."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Take away 50 each time.",
-   "ask": "What comes before 700 when we count back in 50s?",
+   "ask": "What number comes before 600 on this track?",
    "look_for": {
     "right": "650, 500, 400, 350",
-    "mistake": "Writing 550 or 500 in the first box."
+    "mistake": "Writes 550 in the first box: counts on from 600, not back to it."
    }
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "50 more than 950 is a new thousand.",
+   "say": "Count on 50 from 950 with care.",
    "ask": "What is 50 more than 950?",
    "look_for": {
     "right": "150 · 1,000",
@@ -214,16 +214,16 @@
    "ask": "What numbers do the arrows point to?",
    "look_for": {
     "right": "400 · 550",
-    "mistake": "Counting each mark as 1."
+    "mistake": "Writes 204: counts each mark as 1, not 50."
    }
   },
   {
    "n": 25,
    "say": "Take away 50 each time.",
-   "ask": "What comes before 750 when we count back?",
+   "ask": "What is 50 less than 850?",
    "look_for": {
     "right": "800, 700, 650",
-    "mistake": "Counting forwards: 850, 900."
+    "mistake": "Writes 900 after 850: counts on, not back."
    }
   },
   {
@@ -237,7 +237,7 @@
   },
   {
    "n": 27,
-   "say": "After 950 comes 1,000.",
+   "say": "Let's count on 50 from 950 and check Tiny's last number.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. After 950 comes 1,000.",

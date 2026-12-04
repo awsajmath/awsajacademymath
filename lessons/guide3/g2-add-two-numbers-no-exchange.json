@@ -43,7 +43,7 @@
    "ask": "What is 43 + 23?",
    "look_for": {
     "right": "A: 4 tens · B: 5 · C: 66",
-    "mistake": "Writing 606: adding 6 and 6 apart."
+    "mistake": "B: writes 13: adds 4 + 9, not finds the missing part."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Tiny put 32 in the wrong columns.",
+   "say": "Let's check how Tiny lined up the digits.",
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. Tiny put 32 under the hundreds and tens. Ones under ones: 425 + 32 = 457",
@@ -97,7 +97,7 @@
    "ask": "What is the top brick?",
    "look_for": {
     "right": "314 + 121 = 435 · 121 + 420 = 541 · 435 + 541 = 976",
-    "mistake": "Adding 314 + 420."
+    "mistake": "Writes 734: adds 314 + 420, not 2 bricks side by side."
    }
   },
   {
@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Let's check your You Do answers.",
-   "ask": "What is the missing addition in problem 3?",
+   "ask": "What addition makes 819 in problem 3?",
    "look_for": {
     "right": "1: 87 · 851 · 2: 677 · 766 · 3: 6 · 4 · 615 + 204 = 819",
-    "mistake": "Writing 10 for the hundreds."
+    "mistake": "3: writes 10 for the hundreds: adds 8 + 2, not finds 8 − 2."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 345 + 432?",
    "look_for": {
     "right": "777",
-    "mistake": "Not lining up the digits."
+    "mistake": "Writes 776: counts on from 5 and says 5 + 2 = 6."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How far does the bus drive in all?",
    "look_for": {
     "right": "399 km",
-    "mistake": "Subtracting."
+    "mistake": "Writes 61 km: subtracts 230 − 169, not adds."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is the top brick?",
    "look_for": {
     "right": "314 + 121 = 435 · 121 + 420 = 541 · 435 + 541 = 976",
-    "mistake": "Adding 314 + 420."
+    "mistake": "Writes 734: adds 314 + 420, not 2 bricks side by side."
    }
   }
  ]

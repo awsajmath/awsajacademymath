@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make a whole with hundredths",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Make_a_whole_with_hundredths-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "0.34 + ___ = 1    ___ /100 + ___ /100 = 1",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Make a whole with hundredths",
+    "url": "lessons/g3-make-a-whole-with-hundredths/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.66 · 34 hundredths + 66 hundredths = 1",
+   "answer_full": "0.66 · 34 hundredths + 66 hundredths = 1",
+   "work": "<p class=\"frame\">0.34 + <span class=\"box\"></span> = 1 &nbsp;&nbsp; <span class=\"box\"></span>/100 + <span class=\"box\"></span>/100 = 1</p>",
+   "teacher": {
+    "introduce": "In this problem we write a bond to 1 two ways.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow a hundred grid."
+   }
+  },
+  {
+   "id": "G3_Make_a_whole_with_hundredths-exit-2",
+   "n": 2,
+   "prompt": "Tiny says, “0.8 + 0.92 = 1.” Is Tiny correct?",
+   "kind": "text",
+   "answer_line": "Yes No\n0.8 + ___ = 1",
+   "read_aloud": "Say: \"Tiny says, “0.8 + 0.92 = 1.” Is Tiny correct?\"",
+   "ccss": "3.NF.A.1, 4.NF.C.6",
+   "source_lesson": {
+    "title": "Make a whole with hundredths",
+    "url": "lessons/g3-make-a-whole-with-hundredths/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. 0.8 = 80 hundredths. 0.8 + 0.2 = 1.",
+   "answer_full": "No. 0.8 = 80 hundredths. 0.8 + 0.2 = 1.",
+   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"frame\">0.8 + <span class=\"box\"></span> = 1</p>",
+   "teacher": {
+    "introduce": "In this problem we check Tiny. Tiny says 0.8 + 0.92 = 1.",
+    "ell": "Frame: “Tiny is not correct because ___.”",
+    "tier2": "Allow a hundred grid."
+   }
+  }
+ ]
+}

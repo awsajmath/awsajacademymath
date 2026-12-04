@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand the numerators of non-unit fractions",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Understand_the_numerators_of_non_unit_fractions-exit-1",
+   "n": 1,
+   "prompt": "A shape has 7 equal parts. 5 parts are shaded. Write the fraction that is shaded.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"A shape has 7 equal parts. 5 parts are shaded. Write the fraction that is shaded.\" Point to the picture.",
+   "ccss": "2.G.A.3, 3.NF.A.1",
+   "source_lesson": {
+    "title": "Understand the numerators of non-unit fractions",
+    "url": "lessons/g3-understand-the-numerators-of-non-unit-fractions/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 sevenths",
+   "answer_full": "5 sevenths",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 140\" width=\"320\" height=\"140\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"52.9\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"95.7\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"138.6\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"181.4\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"224.3\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"267.1\" y=\"10\" width=\"42.9\" height=\"120\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "teacher": {
+    "introduce": "Write the fraction.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Picture on the sheet; no prompting."
+   }
+  },
+  {
+   "id": "G3_Understand_the_numerators_of_non_unit_fractions-exit-2",
+   "n": 2,
+   "prompt": "Complete.",
+   "kind": "number",
+   "answer_line": "5/6 is ___ lots of 1/6",
+   "read_aloud": "Say: \"Complete.\" Point to the picture.",
+   "ccss": "2.G.A.3, 3.NF.A.1",
+   "source_lesson": {
+    "title": "Understand the numerators of non-unit fractions",
+    "url": "lessons/g3-understand-the-numerators-of-non-unit-fractions/",
+    "problem": "Exit 2"
+   },
+   "answer": "5",
+   "answer_full": "5",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\" width=\"300\" height=\"130\"><rect data-cell=\"0\" x=\"10.0\" y=\"10\" width=\"46.7\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"56.7\" y=\"10\" width=\"46.7\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"103.3\" y=\"10\" width=\"46.7\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"150.0\" y=\"10\" width=\"46.7\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"196.7\" y=\"10\" width=\"46.7\" height=\"110\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2\"/><rect data-cell=\"0\" x=\"243.3\" y=\"10\" width=\"46.7\" height=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\"><span style=\"white-space:nowrap\">5/6 is <span class=\"box\"></span> lots of 1/6</span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "Write how many lots of 1 sixth.",
+    "ell": "Read the task aloud once.",
+    "tier2": "Bar on the sheet; no prompting."
+   }
+  }
+ ]
+}

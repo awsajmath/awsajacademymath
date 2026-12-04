@@ -16,7 +16,7 @@
    "ask": "What is 6 + 8?",
    "look_for": {
     "right": "1: 14 · 2: 9 o’clock · 3: 60 dirhams · 4: 33",
-    "mistake": "Writing 13 for 6 + 8."
+    "mistake": "Writes 13 for box 1: counts 6 as the first number when counting on."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 1 more than 49?",
    "look_for": {
     "right": "A: 50 · B: 60 · C: 241",
-    "mistake": "Writing 410 for 1 more than 49."
+    "mistake": "Writes 410 for A: writes 4 tens and 10 ones without exchanging."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "1 more changes the ones, 10 more the tens, 100 more the hundreds.",
-   "ask": "Which digit changes for 100 more?",
+   "ask": "Which digit changes when we find 10 more than 132?",
    "look_for": {
-    "right": "The hundreds digit.",
-    "mistake": "Changing the ones digit."
+    "right": "The tens digit: 132 becomes 142.",
+    "mistake": "Says the ones digit: thinks 10 more changes the ones, like 1 more."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 100 more than 132?",
    "look_for": {
     "right": "142 · 232",
-    "mistake": "Chaining: 142, then 242."
+    "mistake": "Writes 242 for 100 more: adds 100 to 142, not to 132."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 10 less than 354?",
    "look_for": {
     "right": "353 · 344",
-    "mistake": "Adding instead of taking away."
+    "mistake": "Writes 355 and 364: adds instead of taking away."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 1 more than 325?",
    "look_for": {
     "right": "1: 326 · 2: 537 · 3: 462",
-    "mistake": "Writing 335 for 1 more than 325."
+    "mistake": "Writes 335 for 1: adds 1 ten, not 1 one."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 100 more than 362?",
    "look_for": {
     "right": "1: 326 · 2: 537 · 3: 462",
-    "mistake": "Writing 372 for 100 more than 362."
+    "mistake": "Writes 372 for 3: adds 1 ten, not 1 hundred."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 10 less than 109?",
    "look_for": {
     "right": "1: 99 · 2: 698 · ones",
-    "mistake": "Writing 9 or 199 for 10 less than 109."
+    "mistake": "Writes 9 for 1: takes away 1 hundred, not 1 ten."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Add 1 to the hundreds digit.",
+   "say": "Add 100, then look at which digit changes.",
    "ask": "What is 100 more than 718?",
    "look_for": {
     "right": "818 · hundreds",
-    "mistake": "Circling ones as the digit that changes."
+    "mistake": "Writes 728: adds 1 ten, not 1 hundred."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "9 ones and 1 more make a new ten.",
+   "say": "Find 1 more than 459, then check Tiny's number.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No · 460",

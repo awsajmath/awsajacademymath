@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "5 dice with 4 dots each: 4 + 4 + 4 + 4 + 4.",
+   "say": "I count the dice, then the dots on each one.",
    "ask": "How many dots are there altogether?",
    "look_for": {
     "right": "5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20",
-    "mistake": "Writing 5 + 4 = 9."
+    "mistake": "Writes 5 + 4 = 9: adds the dice and the dots on one dice."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "4 bags with 3 in each: 3 + 3 + 3 + 3.",
+   "say": "Count the bags, then the counters in each bag.",
    "ask": "How many are there altogether?",
    "look_for": {
     "right": "4 equal groups of 3. 3 + 3 + 3 + 3 = 12",
@@ -115,7 +115,7 @@
    "ask": "How do you describe the groups in problem 1?",
    "look_for": {
     "right": "1: 4 equal groups of 3 · 2: 4 equal groups of 5 · 3: 2 coins in each group · 4: a) 0 (5 groups of 0 is 0)",
-    "mistake": "Writing 12 for equal groups of."
+    "mistake": "1: writes 12 in the first box: gives the total, not the groups."
    }
   },
   {
@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "4 bags with 3 in each: 3 + 3 + 3 + 3.",
+   "say": "Count the bags, then the counters in each bag.",
    "ask": "How many are there altogether?",
    "look_for": {
     "right": "4 equal groups of 3. 3 + 3 + 3 + 3 = 12",
@@ -169,12 +169,12 @@
    "ask": "What is 2 + 2 + 2 + 2?",
    "look_for": {
     "right": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
-    "mistake": "Circling rows of 4."
+    "mistake": "Circles 2 rows of 4: makes groups of 4, not groups of 2."
    }
   },
   {
    "n": 20,
-   "say": "Each group needs 1 more counter.",
+   "say": "Compare 3 in each group with 4 in each group.",
    "ask": "How many more counters did you draw?",
    "look_for": {
     "right": "1 more in each row: 5 more counters (15 to 20)",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Each group needs the same number.",
+   "say": "Count the counters in each group of A and B.",
    "ask": "Is B equal or not equal?",
    "look_for": {
     "right": "A equal. B not equal: each group needs the same number",

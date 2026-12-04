@@ -15,7 +15,6 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g2-use-arrays | 21 | Answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2", "5 rows of 3". |
 | g2-understand-the-numerators-of-non-unit-fractions | 12, 21 | "Complete the sentence." but the sentence frame is missing (only the bar). |
 | g3-understand-the-numerators-of-non-unit-fractions | 8, 12, 16 (Exit card 2) | Same missing sentence frame. |
-| g2-units-of-time (also g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange, g2-metres-centimetres-and-millimetres) | units-of-time 8, 11, 14, 15, 18 | "Compare. Write or =." with "<, >" missing (sign symbols dropped from the text). |
 | g3-translate-on-a-grid | 13, 22 | Answer text ends with a stray "3" (the fill for the "move __ squares" blank). |
 | g3-hours-minutes-and-seconds | 18 | Guide teaching point cut after "and 240": the "<" in "240 < 250" eats the rest. |
 | g3-patterns-on-the-multiplication-table | 12, 19 | Charts are cut short (rows 1 to 4 / 3 to 6, columns 1 to 8), so "circle every 12/24" finds 3, not 4. Answers are right for the chart shown; check the intent. |
@@ -52,7 +51,7 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | all PK4 | You Do answers, Warm-up answers | In screenshots the answers slides show no circled answers (may be revealed on click; check). |
 
 ### Added by the G1 full read (picture checks)
-**Build bug (likely many lessons):** a raw "<" and stacked fractions are lost when the page is built. The def for g1-the-5-and-10-times-tables has `choices(["<", ">", "="])` and "Circle <, > or =.", but slide 11 shows "Circle or =." and only "> =" (the right answer "<" is missing). Same pattern in g1_the_5_times_table.py and g4_customary_length_and_weight.py, and the G2 "Compare. Write or =." slides. Fractions lose their bar: "1 4" for 1/4 (g1-find-a-quarter 7 to 12, 15 to 18), "1 2 of 8" (g1-find-a-half 7 to 10, 16, 20), "1 3 of 9" (g1-find-a-third), "4 4 3 5 5 4" (g1-count-in-fractions-up-to-a-whole 17).
+**Build bug, checked in the built HTML (13 lessons):** a raw "<" in the prompt is lost when the page is built, so the slide says "Compare. Circle or =." (or "Write or =.") and the choices miss "<". Example: g1-the-5-and-10-times-tables slide 11 shows "&gt; =" only, though the answer is "<" (the def has `choices(["<", ">", "="])`). Lessons whose built page has "Write/Circle/Use or =": g1-the-5-and-10-times-tables, g1-the-5-times-table, g3-compare-amounts-of-money, g3-divide-a-2-digit-number-by-a-1-digit-number-1, g3-divide-a-number-by-1-and-itself, g3-flexible-partitioning-of-numbers-to-10000, g3-hours-minutes-and-seconds, g4-compare-calculations, g4-compare-volume, g4-cube-numbers, g4-percentages-as-decimals, g4-percentages-as-fractions, g5-convert-metric-measures. Fix: escape "<" as &lt; in those prompts and choices. (Not a bug: the G2 "Write or =." and fractions shown as "1 4" were only the guide checker's text extraction; those slides render "<" and stacked fractions correctly.)
 
 | lesson | slide(s) | problem |
 |---|---|---|
@@ -73,7 +72,22 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g1-non-unit-fractions | You Do item 3 | Opening quote mark on its own line. |
 | several G1 | answers | Answer stems cut off: "Both sides are the", "The dots do not", "When I fold it, the sides do not". |
 | many G1 | You Do | Slides show only instructions, no numbers or pictures (work is on the printed sheet). |
-| all grades | Check answers, Exit | Slides say "tick" (UK; US "check"). The guide's stock lines follow the slides ("Tick each answer ...", about 800 lines); change slides and guide together. |
+| all grades | Check answers, Exit | Slides and guide say "tick". Tim (4 Dec): keep "tick"; no change. |
+
+### Added by the G2 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g2-add-two-numbers-across-a-100 | 16 (Exit) | Answer says "13 tens: exchange" for 284 + 135; it is 11 tens. |
+| g2-understand-the-numerators-of-non-unit-fractions | 18 | One blank ("4/5 is [] lots of 1/5") but the answer reads "4 and 3". |
+| g2-scaling | 10 | The ribbons have no numbers, but the answer cites "16 = 4 × 4". |
+| g2-read-time-on-a-digital-clock | 9, 19 | The clock for 5:55 has the hour hand straight at 6, not just before it. |
+| g2-recognise-and-describe-2d-shapes | 18 | Choice words run together: "A triangle has 3 straight curved sides." |
+| g2-number-line-to-100 | 15, 16 | You Do problem 3 shows no number line. |
+| g2-make-3d-shapes | 10 | We Do 1 repeats the I Do answer (12 straws, 8 clay balls), but the picture is a rectangular prism. |
+| g2-find-change-us-dollars-cents | You Do 6 | Depends on a breakfast menu that is not on the slide. |
+| g2-solve-problems-with-time (Warm-up 3, Check B), g2-units-of-time (Warm-up 2) | | The answer is printed on the question slide ("(clock shows 4:35)"). |
+| g2-hundreds-tens-and-ones | 2, 4 | Answers show on the question slides. |
+| g2-understand-the-numerators-of-non-unit-fractions | 3 | Warm-up boxes 3 and 4 render very small. |
 
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
@@ -85,7 +99,7 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g5-divide-a-fraction-by-an-integer | 20 | Hands-on notes ("Pour 8 tenths") belong to another problem. |
 | g5-convert-customary-units | 7, 10, 11 | Notes say "Each feet is 12 inches", "36 36". |
 | g5-decimal-and-fraction-equivalents | 12, 15, Exit | Answer text "125/1 ,000" (stray space). |
-| g5-multiplication-as-scaling, g5-subtract-mixed-numbers | teaching points | Fractions lose their slash ("34 × 8" for 3/4 × 8). |
+| g5-multiplication-as-scaling, g5-subtract-mixed-numbers | teaching points | Guide-notes text shows fractions without a slash ("34 × 8" for 3/4 × 8); check whether this is the notes text or only extraction. |
 
 ## House-rule wording on slides
 | lesson | slide(s) | problem |

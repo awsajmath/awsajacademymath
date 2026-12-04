@@ -7,7 +7,7 @@
    "ask": "Is the morning a.m. or p.m.?",
    "look_for": {
     "right": "The morning is a.m., before 12 noon.",
-    "mistake": "Thinks a.m. means a bigger time."
+    "mistake": "Says p.m.: mixes up a.m. and p.m."
    }
   },
   {
@@ -52,12 +52,12 @@
    "ask": "Is 3:00 in the afternoon a.m. or p.m.?",
    "look_for": {
     "right": "p.m., because it is after noon.",
-    "mistake": "Thinks a.m. and p.m. are numbers."
+    "mistake": "Says a.m.: thinks 3 is a small number, so it is morning."
    }
   },
   {
    "n": 7,
-   "say": "The sun is up and it is morning.",
+   "say": "I look at the clock and the picture.",
    "ask": "Is 7:00 a.m. or p.m.?",
    "look_for": {
     "right": "a.m.",
@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "It is dark, so it is the night before morning.",
+   "say": "It is dark outside when Ali wakes up.",
    "ask": "Is it 1:45 a.m. or 1:45 p.m.?",
    "look_for": {
     "right": "1:45 a.m.",
-    "mistake": "Circles p.m.: 1:45 p.m. is light, after lunch."
+    "mistake": "Circles p.m.: thinks dark always means p.m."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "12:15 p.m. is just after noon.",
+   "say": "Think about where 12:15 p.m. comes in the day.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 12:15 p.m. is earlier than 4:00 p.m.",
@@ -124,7 +124,7 @@
    "ask": "Is lunch at 12:30 a.m. or p.m.?",
    "look_for": {
     "right": "1: p.m. · 2: 8:15 p.m. · 3: c) 10:11 p.m. · 4: 7:15 a.m., 12:10 p.m., 10:04 p.m.",
-    "mistake": "Circles a.m. for 12:30 lunch."
+    "mistake": "1: circles a.m.: thinks 12 means morning."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "School starts in the morning, before noon.",
+   "say": "School starts in the morning.",
    "ask": "Is 7:30 a.m. or p.m.?",
    "look_for": {
     "right": "a.m.",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "12:13 a.m. is just after midnight.",
+   "say": "Think about when 12 a.m. comes in the day.",
    "ask": "Which time is the earliest?",
    "look_for": {
     "right": "a) 12:13 a.m.",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "a.m. is the first half of the day.",
+   "say": "Think about when a.m. times happen.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "before; night (when it is dark)",

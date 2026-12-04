@@ -50,7 +50,7 @@ L = dict(
     prereq=[
         dict(q=wq("Count the cubes.", sh((0, 0, 0, 1, 1, 4)), "{B}"), a="4", slide="How many cubes in the tower?"),
         calc("4 × 3 =", "12", "Multiplication facts", "check"),
-        dict(q=wq("Write <, > or =.") + cmp("8", "12"), a="<", slide="8 ___ 12"),
+        dict(q=wq("Write &lt;, &gt; or =.") + cmp("8", "12"), a="<", slide="8 ___ 12"),
     ],
     intro=dict(
         vocab=[("volume", "the space a shape takes up"), ("cubic centimeter", "cm³: a cube 1 cm on each side"),
@@ -69,9 +69,9 @@ L = dict(
              notes="The top layer is 3 by 2: 6 cubes. There are 2 layers: 6 × 2 = 12."),
     ],
     wedo=[
-        dict(prompt="Write <, > or = to compare the volumes.", svg=PAIR(W6, S6), work=fr("A {B} B"), a="=",
+        dict(prompt="Write &lt;, &gt; or = to compare the volumes.", svg=PAIR(W6, S6), work=fr("A {B} B"), a="=",
              notes="A has 6 cubes. B has 6 cubes. The shapes look different, but the volumes are equal."),
-        dict(prompt="Write <, > or = to compare the volumes.", svg=PAIR(cuboid(4, 2, 1, s=36), cuboid(2, 2, 3, s=36)), work=fr("A {B} B"), a="<",
+        dict(prompt="Write &lt;, &gt; or = to compare the volumes.", svg=PAIR(cuboid(4, 2, 1, s=36), cuboid(2, 2, 3, s=36)), work=fr("A {B} B"), a="<",
              notes="A: 1 layer of 8 = 8 cm³. B: 3 layers of 4 = 12 cm³. 8 < 12."),
         dict(wide=True, prompt="Circle the shape with the greatest volume.", svg=raw_row([A4, L7, U6], gap=60, fs=40), work=mc(["A", "B", "C"]),
              a="b) B (7 cm³; A is 4 cm³, C is 6 cm³)"),
@@ -81,13 +81,13 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Each cube is 1 cm³. Find the volume.", svg=U6, work=fr(f"{{B}} {CM3}"), a="6 cm³"),
-        dict(stars=1, prompt="Write <, > or = to compare the volumes.", svg=PAIR(T5, F6), work=fr("A {B} B"), a="<"),
+        dict(stars=1, prompt="Write &lt;, &gt; or = to compare the volumes.", svg=PAIR(T5, F6), work=fr("A {B} B"), a="<"),
         dict(stars=1, prompt="Circle the shape with the greater volume.", svg=PAIR(Y7, Y9), work=choices(["A", "B"]), a="B (9 cm³; A is 7 cm³)"),
         dict(stars=2, wide=True, prompt="Find the volume. Count 1 layer. Then count the layers.", svg=cuboid(4, 2, 2, s=36),
              work=frs("1 layer = {B} cubes", f"Volume = {{B}} {CM3}"), a="8; 16 cm³"),
         dict(stars=2, wide=True, prompt="Each cube is 1 cubic inch. Find the volume.", svg=cuboid(4, 3, 2, s=34),
              work=fr("Volume = {B} cubic inches"), a="24 cubic inches (12 in a layer, 2 layers)"),
-        dict(stars=2, prompt="Write <, > or = to compare the volumes.", svg=PAIR(cuboid(3, 2, 2, s=34), cuboid(2, 2, 2, s=34)), work=fr("A {B} B"),
+        dict(stars=2, prompt="Write &lt;, &gt; or = to compare the volumes.", svg=PAIR(cuboid(3, 2, 2, s=34), cuboid(2, 2, 2, s=34)), work=fr("A {B} B"),
              a=">"),
         dict(stars=3, wide=True, prompt="A is 18 cm³. B is 12 cm³. Tom's shape is greater than B and less than A. Write a volume it could be.",
              svg=PAIR(cuboid(3, 3, 2, s=30), cuboid(3, 2, 2, s=30)), work=fr(f"Tom's shape could be {{B}} {CM3}."), a="13, 14, 15, 16 or 17 cm³"),
@@ -95,7 +95,7 @@ L = dict(
              a="for example 4 × 3 × 2, 6 × 2 × 2, 2 × 3 × 4 or 24 × 1 × 1", multistep=True),
     ],
     exit=[
-        dict(prompt="Write <, > or = to compare the volumes.", svg=PAIR(L5, W6), work=fr("A {B} B"), a="< (5 cm³ and 6 cm³)"),
+        dict(prompt="Write &lt;, &gt; or = to compare the volumes.", svg=PAIR(L5, W6), work=fr("A {B} B"), a="< (5 cm³ and 6 cm³)"),
         dict(prompt="4 cubes in each layer. 3 layers. Find the volume.", svg=cuboid(2, 2, 3, s=34), work=fr(f"{{B}} {CM3}"), a="12 cm³"),
     ],
 )

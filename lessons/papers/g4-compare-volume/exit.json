@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare volume",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Compare_volume-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or = to compare the volumes.",
+   "kind": "text",
+   "answer_line": "A ___ B",
+   "read_aloud": "Say: \"Write <, > or = to compare the volumes.\" Point to the picture.",
+   "ccss": "5.MD.C.4",
+   "source_lesson": {
+    "title": "Compare volume",
+    "url": "lessons/g4-compare-volume/",
+    "problem": "Exit 1"
+   },
+   "answer": "< (5 cm³ and 6 cm³)",
+   "answer_full": "< (5 cm³ and 6 cm³)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 406 229\" width=\"406\" height=\"229\"><svg x=\"0.0\" y=\"0.0\" width=\"168.0\" height=\"165.0\" viewBox=\"0 0 168.0 165.0\"><polygon points=\"14.0,150.8 54.0,150.8 54.0,110.8 14.0,110.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,110.8 54.0,110.8 74.0,94.0 34.0,94.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,150.8 74.0,134.0 74.0,94.0 54.0,110.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,150.8 94.0,150.8 94.0,110.8 54.0,110.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,110.8 94.0,110.8 114.0,94.0 74.0,94.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,150.8 114.0,134.0 114.0,94.0 94.0,110.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,150.8 134.0,150.8 134.0,110.8 94.0,110.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,110.8 134.0,110.8 154.0,94.0 114.0,94.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"134.0,150.8 154.0,134.0 154.0,94.0 134.0,110.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,110.8 54.0,110.8 54.0,70.8 14.0,70.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,70.8 54.0,70.8 74.0,54.0 34.0,54.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,110.8 74.0,94.0 74.0,54.0 54.0,70.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,70.8 54.0,70.8 54.0,30.8 14.0,30.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,30.8 54.0,30.8 74.0,14.0 34.0,14.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,70.8 74.0,54.0 74.0,14.0 54.0,30.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg><text x=\"84.0\" y=\"215.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><svg x=\"238.0\" y=\"40.0\" width=\"168.0\" height=\"125.0\" viewBox=\"0 0 168.0 125.0\"><polygon points=\"14.0,110.8 54.0,110.8 54.0,70.8 14.0,70.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,70.8 54.0,70.8 74.0,54.0 34.0,54.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,110.8 74.0,94.0 74.0,54.0 54.0,70.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,110.8 94.0,110.8 94.0,70.8 54.0,70.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,70.8 94.0,70.8 114.0,54.0 74.0,54.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,110.8 114.0,94.0 114.0,54.0 94.0,70.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,110.8 134.0,110.8 134.0,70.8 94.0,70.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,70.8 134.0,70.8 154.0,54.0 114.0,54.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"134.0,110.8 154.0,94.0 154.0,54.0 134.0,70.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,70.8 54.0,70.8 54.0,30.8 14.0,30.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,30.8 54.0,30.8 74.0,14.0 34.0,14.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,70.8 74.0,54.0 74.0,14.0 54.0,30.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,70.8 94.0,70.8 94.0,30.8 54.0,30.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"54.0,30.8 94.0,30.8 114.0,14.0 74.0,14.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,70.8 114.0,54.0 114.0,14.0 94.0,30.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,70.8 134.0,70.8 134.0,30.8 94.0,30.8\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"94.0,30.8 134.0,30.8 154.0,14.0 114.0,14.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"134.0,70.8 154.0,54.0 154.0,14.0 134.0,30.8\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg><text x=\"322.0\" y=\"215.4\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\">A <span class=\"box\"></span> B</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 shapes.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Compare_volume-exit-2",
+   "n": 2,
+   "prompt": "4 cubes in each layer. 3 layers. Find the volume.",
+   "kind": "number",
+   "answer_line": "___ cm³",
+   "read_aloud": "Say: \"4 cubes in each layer. 3 layers. Find the volume.\" Point to the picture.",
+   "ccss": "5.MD.C.4",
+   "source_lesson": {
+    "title": "Compare volume",
+    "url": "lessons/g4-compare-volume/",
+    "problem": "Exit 2"
+   },
+   "answer": "12 cm³",
+   "answer_full": "12 cm³",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 159\" width=\"130\" height=\"159\"><polygon points=\"31.0,130.3 65.0,130.3 65.0,96.3 31.0,96.3\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"31.0,96.3 65.0,96.3 82.0,82.0 48.0,82.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,130.3 82.0,116.0 82.0,82.0 65.0,96.3\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,130.3 99.0,130.3 99.0,96.3 65.0,96.3\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,96.3 99.0,96.3 116.0,82.0 82.0,82.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"99.0,130.3 116.0,116.0 116.0,82.0 99.0,96.3\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"31.0,96.3 65.0,96.3 65.0,62.3 31.0,62.3\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"31.0,62.3 65.0,62.3 82.0,48.0 48.0,48.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,96.3 82.0,82.0 82.0,48.0 65.0,62.3\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,96.3 99.0,96.3 99.0,62.3 65.0,62.3\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,62.3 99.0,62.3 116.0,48.0 82.0,48.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"99.0,96.3 116.0,82.0 116.0,48.0 99.0,62.3\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"31.0,62.3 65.0,62.3 65.0,28.3 31.0,28.3\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"31.0,28.3 65.0,28.3 82.0,14.0 48.0,14.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,62.3 82.0,48.0 82.0,14.0 65.0,28.3\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,62.3 99.0,62.3 99.0,28.3 65.0,28.3\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"65.0,28.3 99.0,28.3 116.0,14.0 82.0,14.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"99.0,62.3 116.0,48.0 116.0,14.0 99.0,28.3\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,144.6 48.0,144.6 48.0,110.6 14.0,110.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,110.6 48.0,110.6 65.0,96.3 31.0,96.3\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,144.6 65.0,130.3 65.0,96.3 48.0,110.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,144.6 82.0,144.6 82.0,110.6 48.0,110.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,110.6 82.0,110.6 99.0,96.3 65.0,96.3\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,144.6 99.0,130.3 99.0,96.3 82.0,110.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,110.6 48.0,110.6 48.0,76.6 14.0,76.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,76.6 48.0,76.6 65.0,62.3 31.0,62.3\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,110.6 65.0,96.3 65.0,62.3 48.0,76.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,110.6 82.0,110.6 82.0,76.6 48.0,76.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,76.6 82.0,76.6 99.0,62.3 65.0,62.3\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,110.6 99.0,96.3 99.0,62.3 82.0,76.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,76.6 48.0,76.6 48.0,42.6 14.0,42.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"14.0,42.6 48.0,42.6 65.0,28.3 31.0,28.3\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,76.6 65.0,62.3 65.0,28.3 48.0,42.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,76.6 82.0,76.6 82.0,42.6 48.0,42.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"48.0,42.6 82.0,42.6 99.0,28.3 65.0,28.3\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"82.0,76.6 99.0,62.3 99.0,28.3 82.0,42.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm³</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count by layers.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

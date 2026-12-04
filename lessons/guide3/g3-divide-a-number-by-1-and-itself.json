@@ -13,10 +13,14 @@
   {"n": 11, "say": "Find each division that gives 1.", "ask": "What is 9 ÷ 1?", "look_for": {"right": "5 ÷ 5 and 12 ÷ 12", "mistake": "Circles 9 ÷ 1: thinks dividing by 1 gives 1."}},
   {"n": 12, "say": "Work from the left, one step at a time.", "ask": "What is 9 ÷ 1 first?", "look_for": {"right": "True: 9 ÷ 1 = 9, then 9 ÷ 3 = 3.", "mistake": "Does 1 ÷ 3 first and says false."}},
   {"n": 13, "say": "Work out each side, then compare.", "ask": "What is 4 ÷ 1 and 4 ÷ 4?", "look_for": {"right": "> (4 is greater than 1)", "mistake": "Writes =: sees the same numbers on both sides."}},
-  {"n": 14, "say": "Now divide on page 4.", "ask": "How many plates do 5 cookies fill with 1 on each?", "look_for": {"right": "1: 5 plates · 2: 1 · 3: 13 · 4: = (both are 1) · 5: 5", "mistake": "Writes 1 for 13 ÷ 1: thinks dividing by 1 gives 1."}},
-  {"n": 15, "say": "Let's check your answers.", "ask": "Why is 8 ÷ 8 equal to 9 ÷ 9?", "look_for": {"right": "1: 5 plates · 2: 1 · 3: 13 · 4: = (both are 1) · 5: 5", "mistake": "Circles 11 or 0 for 11 ÷ 11."}},
-  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Is 1 ÷ 5 the same as 5 ÷ 1?", "look_for": {"right": "1: 20, 1 · 2: No: 5 ÷ 1 = 5, but 1 ÷ 5 is not 5.", "mistake": "Circles Yes: thinks order does not matter in division."}},
-  {"n": 17, "say": "Use the rules for 1 and for the number itself.", "ask": "What number divided by itself is 1?", "look_for": {"right": "18 and 15", "mistake": "Writes 1 in both boxes."}},
-  {"n": 18, "say": "Huda gives 1 card to each child.", "ask": "How many children get a card?", "look_for": {"right": "16 children (16 ÷ 1 = 16)", "mistake": "Writes 1 child: gives the size of the group."}},
-  {"n": 19, "say": "Noor writes 1 ÷ 14 = 14 for her 14 cards.", "ask": "Which number comes first in a division?", "look_for": {"right": "Wrong order: the whole comes first, 14 ÷ 1 = 14.", "mistake": "Says Noor is right: thinks order does not matter."}}
+  {"n": 14, "say": "Now divide on page 4.", "ask": "How many plates do 5 cookies fill with 1 on each?", "look_for": {"right": "5 plates (5 ÷ 1 = 5)", "mistake": "Writes 1 for 13 ÷ 1: thinks dividing by 1 gives 1."}},
+  {"n": 15, "say": "Divide a number by itself: the answer is 1.", "ask": "What is your answer?", "look_for": {"right": "1", "mistake": "Circling 0 or 11."}},
+  {"n": 16, "say": "Dividing by 1 keeps the number the same.", "ask": "What is your answer?", "look_for": {"right": "1: 5 plates (5 ÷ 1 = 5) · 2: 1 · 3: 13 · 4: = (both are 1) · 5: 5 (30 ÷ 1 = 30, then 30 ÷ 6 = 5)", "mistake": "Answers without counting or checking."}},
+  {"n": 17, "say": "Work out each side before you compare.", "ask": "What is your answer?", "look_for": {"right": "= (both are 1)", "mistake": "Writing < because 9 is greater."}},
+  {"n": 18, "say": "One step at a time, from the left.", "ask": "What is 30 ÷ 1 ÷ 6?", "look_for": {"right": "5 (30 ÷ 1 = 30, then 30 ÷ 6 = 5)", "mistake": "Writing 30 (stopping after step 1)."}},
+  {"n": 19, "say": "Let's check your answers.", "ask": "Why is 8 ÷ 8 equal to 9 ÷ 9?", "look_for": {"right": "1: 5 plates (5 ÷ 1 = 5) · 2: 1 · 3: 13 · 4: = (both are 1) · 5: 5 (30 ÷ 1 = 30, then 30 ÷ 6 = 5)", "mistake": "Circles 11 or 0 for 11 ÷ 11."}},
+  {"n": 20, "say": "Do the exit ticket on your own.", "ask": "Is 1 ÷ 5 the same as 5 ÷ 1?", "look_for": {"right": "1: 20 · 1 · 2: No. 5 ÷ 1 = 5, but 1 ÷ 5 is not 5. Order matters in division.", "mistake": "Circles Yes: thinks order does not matter in division."}},
+  {"n": 21, "say": "Use the rules for 1 and for the number itself.", "ask": "What number divided by itself is 1?", "look_for": {"right": "18 and 15", "mistake": "Writes 1 in both boxes."}},
+  {"n": 22, "say": "Huda gives 1 card to each child.", "ask": "How many children get a card?", "look_for": {"right": "16 children (16 ÷ 1 = 16)", "mistake": "Writes 1 child: gives the size of the group."}},
+  {"n": 23, "say": "Noor writes 1 ÷ 14 = 14 for her 14 cards.", "ask": "Which number comes first in a division?", "look_for": {"right": "Wrong order: the whole comes first, 14 ÷ 1 = 14.", "mistake": "Says Noor is right: thinks order does not matter."}}
  ]}

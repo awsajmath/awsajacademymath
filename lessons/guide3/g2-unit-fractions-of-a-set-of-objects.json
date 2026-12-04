@@ -61,7 +61,7 @@
    "ask": "What is 1 quarter of 12?",
    "look_for": {
     "right": "12 ÷ 4 = 3, so 1 quarter of 12 is 3.",
-    "mistake": "Writes 12 or 4, not one part."
+    "mistake": "Writes 4: gives the number of groups, not one part."
    }
   },
   {
@@ -93,16 +93,16 @@
   },
   {
    "n": 11,
-   "say": "1 quarter means 4 equal parts.",
+   "say": "Use the table to find 1 quarter of 8.",
    "ask": "What do we divide by to find 1 quarter of 8?",
    "look_for": {
     "right": "1 quarter of 8: divide by 4, answer 2",
-    "mistake": "Writes 2 in \"divide by\"."
+    "mistake": "Writes 2 in the divide by box: mixes up the answer and the divisor."
    }
   },
   {
    "n": 12,
-   "say": "Half means 2 equal parts.",
+   "say": "Dexter says to divide by 2 to find 1 half.",
    "ask": "Do you agree with Dexter?",
    "look_for": {
     "right": "Yes. Half means 2 equal parts, so divide by 2.",
@@ -169,7 +169,7 @@
    "ask": "What is 1 third of 36?",
    "look_for": {
     "right": "12",
-    "mistake": "Writes 3: shares only the tens."
+    "mistake": "Writes 10: shares the tens and forgets the 6 ones."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "6 is one third, so 3 groups of 6 make the whole.",
+   "say": "6 is one third, so find the whole.",
    "ask": "1 third of what number is 6?",
    "look_for": {
     "right": "18",

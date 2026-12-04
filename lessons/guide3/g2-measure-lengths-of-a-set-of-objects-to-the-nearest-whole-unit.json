@@ -7,7 +7,7 @@
    "ask": "What does nearest mean?",
    "look_for": {
     "right": "The closest whole number.",
-    "mistake": "Always reading the mark before the end."
+    "mistake": "Reads the mark before the end, even when the next mark is closer."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How long is the pencil?",
    "look_for": {
     "right": "A: 4 inches · B: 3 · C: 8 inches",
-    "mistake": "Reading 5: the last number."
+    "mistake": "A: writes 5: reads the last number on the ruler, not the end."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Find the end, then the closest whole number.",
-   "ask": "If the end is nearest 5, how long is it?",
+   "ask": "How long is the pencil to the nearest inch?",
    "look_for": {
-    "right": "About 5 inches.",
-    "mistake": "Always reading the mark before the end."
+    "right": "About 5 inches: the end is closest to 5.",
+    "mistake": "Says 6: thinks any bit past 5 makes it 6."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "How long is object A?",
    "look_for": {
     "right": "A: 3 in · B: 6 in · C: 2 in",
-    "mistake": "Reading another object's line."
+    "mistake": "B: writes 5: reads the mark before the end, not the closer 6."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "The end is closer to 5 than to 6.",
+   "say": "Look where the pencil ends on the ruler.",
    "ask": "Is Yusuf right?",
    "look_for": {
     "right": "No: the end is closer to 5, so it is about 5 inches.",
-    "mistake": "Agreeing because the end is past 5."
+    "mistake": "Circles Yes: thinks the end past 5 means about 6."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How long is the pencil that starts at 2?",
    "look_for": {
     "right": "1: about 3 inches · 2: A: 3 in · B: 5 in · C: 4 in · 3: about 4 inches (from 2 to about 6)",
-    "mistake": "Writing 6: the end number."
+    "mistake": "3: writes 6: reads the end number and does not count from 2."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "The end is closer to 5 than to 6.",
+   "say": "Look where the pencil ends on the ruler.",
    "ask": "Is Yusuf right?",
    "look_for": {
     "right": "No: the end is closer to 5, so it is about 5 inches.",
-    "mistake": "Agreeing because the end is past 5."
+    "mistake": "Circles Yes: thinks the end past 5 means about 6."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How long is the straw to the nearest inch?",
    "look_for": {
     "right": "about 5 inches",
-    "mistake": "Writing 4: the mark before."
+    "mistake": "Writes 4: reads the mark before the end, not the closer 5."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "How long is object C?",
    "look_for": {
     "right": "A: 3 cm · B: 9 cm · C: 7 cm",
-    "mistake": "Writing 6 for C."
+    "mistake": "C: writes 6: reads the mark before the end, not the closer 7."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Which object is the longest?",
    "look_for": {
     "right": "A: 4 in · B: 4 in · C: 5 in · C is the longest",
-    "mistake": "Writing 3 for B."
+    "mistake": "B: writes 3: reads the mark before the end, not the closer 4."
    }
   }
  ]
