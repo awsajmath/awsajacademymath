@@ -638,7 +638,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
       return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
     const first = pagesEl.querySelector('.page');
-    if (!best(first).ok) {
+    const r1 = best(first); window.__one = { need_mm: Math.round(r1.need), room_mm: Math.round(r1.room), narrow: r1.ok ? false : r1.need <= r1.room + 1 };
+    if (!r1.ok) {
       // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
       // repeats its bar; every later page has the title line and the footer
       const cards = [...first.querySelectorAll('.pp-card')];

@@ -14,7 +14,7 @@
     f.src = '../../lessons/paper/index.html?src=lessons/papers/' + job + '.json&print=sheet.html';
     let t0 = Date.now();
     const tick = () => { let w; try { w = f.contentWindow; } catch (e) {}
-      if (w && w.__done) { const p = w.__report.pages; if (p > 1) over.push(job + ' ' + p); f.remove(); res(); }
+      if (w && w.__done) { const p = w.__report.pages; if (p > 1) { const o = w.__one || {}; over.push(job + ' ' + p + ' over_mm ' + ((o.need_mm || 0) - (o.room_mm || 0)) + (o.narrow ? ' narrow' : '')); } f.remove(); res(); }
       else if (Date.now() - t0 > 20000) { fail.push(job); f.remove(); res(); }
       else setTimeout(tick, 250); };
     document.body.appendChild(f); setTimeout(tick, 500); }); }
