@@ -1,0 +1,194 @@
+{
+ "slug": "g2-equivalent-fractions-as-bar-models",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use bar models to find equivalent fractions.",
+   "ask": "What does equivalent mean?",
+   "look_for": {
+    "right": "The same amount.",
+    "mistake": "Thinking equivalent means the same numbers."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 4 × 5?",
+   "look_for": {
+    "right": "1: 20 · 2: 60 dirhams · 3: 36 · 4: 7 cm",
+    "mistake": "Writing 9 for 4 × 5: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "How long is the crayon?",
+   "look_for": {
+    "right": "1: 20 · 2: 60 dirhams · 3: 36 · 4: 7 cm",
+    "mistake": "Writing 8: counting the marks."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "What fraction is shaded?",
+   "look_for": {
+    "right": "A: 1/4 · B: 8 · C: bottom",
+    "mistake": "Writing 1 third: counting only the white parts."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "How many eighths are in 1 whole?",
+   "look_for": {
+    "right": "A: 1/4 · B: 8 · C: bottom",
+    "mistake": "Counting the lines and writing 9."
+   }
+  },
+  {
+   "n": 6,
+   "say": "If the same amount is shaded, the fractions are equivalent.",
+   "ask": "Are 1 half and 2 fourths the same amount?",
+   "look_for": {
+    "right": "Yes, the same amount is shaded.",
+    "mistake": "Thinking equivalent means the same numbers."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I compare the shaded parts on bars of the same length.",
+   "ask": "Is 1 half the same as 2 fourths?",
+   "look_for": {
+    "right": "1/2 = 2/4",
+    "mistake": "Saying 2 fourths is more because 2 is more than 1."
+   }
+  },
+  {
+   "n": 8,
+   "say": "I count the eighths under the shaded half.",
+   "ask": "How many eighths are equivalent to 1 half?",
+   "look_for": {
+    "right": "1/2 = 4/8",
+    "mistake": "Writing 1 eighth: copying the 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Split every third into 3 parts, not just the shaded one.",
+   "ask": "How many ninths are the same as 1 third?",
+   "look_for": {
+    "right": "1/3 = 3/9",
+    "mistake": "Splitting only the shaded third."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Shade 2 fourths and compare with 1 half.",
+   "ask": "Is it the same amount?",
+   "look_for": {
+    "right": "Yes. 1/2 = 2/4",
+    "mistake": "Shading 1 fourth: copying the 1."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Split each third into 2 equal parts.",
+   "ask": "How many sixths are the same as 2 thirds?",
+   "look_for": {
+    "right": "2/3 = 4/6",
+    "mistake": "Writing 2 sixths."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look straight down the fraction wall.",
+   "ask": "Is 1 half equivalent to 3 fifths?",
+   "look_for": {
+    "right": "is not ( 3/5 is more than 1/2 )",
+    "mistake": "Saying is because the marks are close."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Compare the shaded amounts, not the numbers.",
+   "ask": "Do you agree with Tiny?",
+   "look_for": {
+    "right": "I do not agree. The shaded amounts are different.",
+    "mistake": "Agreeing because both have 2."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What fraction shows the same amount in problem 1?",
+   "look_for": {
+    "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A ( 6/8 ) and C ( 9/12 ). B does not work: 6 parts cannot make 3/4 .",
+    "mistake": "Shading 1 fourth for 1 half."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which bars can show 3 fourths?",
+   "look_for": {
+    "right": "1: 2/4 · 2: 2/6 · 3: 6/9 · 4: A ( 6/8 ) and C ( 9/12 ). B does not work: 6 parts cannot make 3/4 .",
+    "mistake": "Circling B."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What fraction is the same as 1 fourth?",
+   "look_for": {
+    "right": "2/8",
+    "mistake": "Writing 1 eighth."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Shade the same amount as the top bar.",
+   "ask": "What fraction is shaded?",
+   "look_for": {
+    "right": "3/6",
+    "mistake": "Writing 2 sixths."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look straight down the fraction wall.",
+   "ask": "Is 1 fourth equivalent to 2 tenths?",
+   "look_for": {
+    "right": "is not ( 2/10 is less than 1/4 )",
+    "mistake": "Circling is because they look close."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look straight down the fraction wall.",
+   "ask": "What fraction is the same amount?",
+   "look_for": {
+    "right": "4/10",
+    "mistake": "Writing 2 tenths."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Each one is the same amount as 1 half.",
+   "ask": "How many fourths are the same as 1 half?",
+   "look_for": {
+    "right": "2/4 , 3/6 , 4/8",
+    "mistake": "Writing 2 sixths: counting on by 1."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Compare the shaded amounts.",
+   "ask": "Is 1 third equivalent to 2 sixths?",
+   "look_for": {
+    "right": "Yes. The same amount is shaded.",
+    "mistake": "Saying no because the numbers are different."
+   }
+  }
+ ]
+}
