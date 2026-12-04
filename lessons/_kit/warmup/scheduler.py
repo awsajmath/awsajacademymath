@@ -103,6 +103,8 @@ def check_card(slug, level, which, rng):
     it = K.first_usable(slug, which)
     if it:
         it['level'] = level
+        g = C.row(slug)['grade']
+        it = K.shared_clocks(it, key=level == 'Support' and g in ('PK', 'K', 'G1', 'G2'))
         return _tag(it, 'prereq', slug, f'{C.row(slug)["title"]}: Check', C.row(slug)['grade'],
                     reteach=C.row(prereq_step(slug))['title'] if prereq_step(slug) else C.row(slug)['title'])
     ps = prereq_step(slug)

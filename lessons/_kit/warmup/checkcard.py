@@ -143,3 +143,30 @@ if __name__ == '__main__':
         for x in ok:
             if x: c['kind ' + x['answer']['kind']] += 1
     print(dict(c))
+
+
+def _is_clock(svg):
+    return 'aclock' not in svg and '<circle' in svg and all(re.search(rf'>\s*{n}\s*<', svg) for n in ('12', '3', '6', '9'))
+
+
+def shared_clocks(it, key=False):
+    """A lesson's own Check clock is redrawn as THE shared clock (Tim, 4 Dec: clock_svg only, 4.5 cm, hour hand blue and
+    short, minute hand red and long): when the work has exactly one clock and the answer is one time h:mm."""
+    w = it['answer']['work']
+    svgs = [m for m in re.finditer(r'<svg\b.*?</svg>', w, re.S) if _is_clock(m.group(0))]
+    full = (it['answer']['full'] or '').replace('’', "'")
+    times = re.findall(r'\b(\d{1,2}):(\d{2})\b', full)
+    if not times:                                       # "4 o'clock", "half past 2", "quarter past 9", "quarter to 4"
+        for pat, f in ((r"\b(\d{1,2}) o'clock", lambda n: (n, 0)), (r'\bhalf past (\d{1,2})\b', lambda n: (n, 30)),
+                       (r'\bquarter past (\d{1,2})\b', lambda n: (n, 15)), (r'\bquarter to (\d{1,2})\b', lambda n: ((n - 2) % 12 + 1, 45))):
+            times += [tuple(f'{x:02d}' if i else str(x) for i, x in enumerate(f(int(g)))) for g in re.findall(pat, full)]
+    if len(svgs) != 1 or len(set(times)) != 1 or w.count('<svg') != 1: return it
+    h, m = int(times[0][0]), int(times[0][1])
+    if not (0 <= h <= 24 and 0 <= m < 60): return it
+    import os, sys
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from clock import clock_svg
+    g = svgs[0]
+    it['answer']['work'] = w[:g.start()] + clock_svg(h % 12 or 12, m, key=key) + w[g.end():]
+    it['min_h_mm'] = max(it.get('min_h_mm') or 0, 45)
+    return it
