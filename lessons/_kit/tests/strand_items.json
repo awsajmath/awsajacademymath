@@ -62,7 +62,7 @@
    "ccss": [
     "K.CC.B.5"
    ],
-   "prompt": "Share 6 cookies between 2 plates.",
+   "prompt": "Share 6 cookies between 2 teddies. How many does each teddy get?",
    "answer": "3",
    "accept": [
     "3",
@@ -71,7 +71,7 @@
    "kind": "number",
    "choices": [],
    "picture": "to_share(6, 2, 'cookie', s=54, ws=96, w=200): 6 cookies in a pile on top, 2 teddies with empty plates below to draw on",
-   "read_aloud": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+   "read_aloud": "Share 6 cookies between 2 teddies. How many cookies does each teddy get?",
    "role": "Core of the grade's units: sharing",
    "source_lesson": "pk-sharing",
    "source_title": "Sharing",
@@ -82,11 +82,12 @@
    "lesson_visual": "pk-sharing, You Do 1; defs/pk_sharing.py, to_share(4, 2, 'cookie', s=54, ws=96, w=200): cookies in a pile, teddies with empty plates below",
    "changed_in_rework": "Wording matched to the lesson (between); CCSS from the lesson; 6 cookies instead of 4; Visual matched to lesson",
    "render": {
-    "svg": "to_share(6, 2, 'cookie', s=54, ws=96, w=200)"
+    "svg": "to_share(6, 2, 'cookie', s=54, ws=96, w=200)",
+    "work": "frame('Each teddy gets ', B(A), '.')"
    },
    "gform": {
     "prompt": "There are 6 cookies and 2 plates. How many cookies go on each plate?",
-    "help": "Share 6 cookies between 2 plates. How many cookies are on each plate?",
+    "help": "Share 6 cookies between 2 teddies. How many cookies does each teddy get?",
     "rephrased": true
    }
   },
@@ -189,7 +190,7 @@
    "ccss": [
     "K.CC.B.5"
    ],
-   "prompt": "Share 4 strawberries between 2 children.",
+   "prompt": "Share 4 strawberries between 2 children. How many does each child get?",
    "answer": "2",
    "accept": [
     "2",
@@ -209,7 +210,8 @@
    "lesson_visual": "pk-explore-sharing, I Do 2; defs/pk_explore_sharing.py, to_share(6, 2, 'strawberry', who='child', s=50, ws=110, w=190): strawberries in a pile, children with empty plates below",
    "changed_in_rework": "Balls changed to the lesson's strawberries, 4 instead of 6; wording (between) and CCSS from the lesson; Visual matched to lesson",
    "render": {
-    "svg": "to_share(4, 2, 'strawberry', who='child', s=50, ws=110, w=190)"
+    "svg": "to_share(4, 2, 'strawberry', who='child', s=50, ws=110, w=190)",
+    "work": "frame('Each child gets ', B(A), '.')"
    },
    "gform": {
     "prompt": "There are 4 strawberries and 2 children. How many strawberries does each child get?",
@@ -3927,7 +3929,7 @@
    "lesson_visual": "pk-take-away, Exit 1; defs/pk_take_away.py, side(plate(7, \"bun\", per=4, cross=3), cards([3, 4, 7])): buns on a big plate in rows of 4, the last ones crossed out, 3 number cards beside it",
    "changed_in_rework": "Rewritten: apple plate with a core had no lesson picture; now the lesson's bun plate, 7 take away 2 not 7 take away 3; Visual matched to lesson",
    "render": {
-    "svg": "side(plate(7, 'bun', per=4, cross=2), cards([2, 5, 7]))",
+    "svg": "side(plate(7, 'bun', s=110, per=4, cross=2), cards([2, 5, 7]), gap=50)",
     "incircle": true
    },
    "gform": {
@@ -4062,7 +4064,7 @@
    "lesson_visual": "pk-take-away, Exit 1; defs/pk_take_away.py, side(plate(7, \"bun\", per=4, cross=3), cards([3, 4, 7])): buns on a big plate in rows of 4, the last ones crossed out, 3 number cards beside it",
    "changed_in_rework": "Rewritten: cookie plate with crumbs had no lesson picture; now the lesson's bun plate, 9 take away 3 not 7 take away 3; Visual matched to lesson",
    "render": {
-    "svg": "side(plate(9, 'bun', per=4, cross=3), cards([3, 6, 9]))",
+    "svg": "side(plate(9, 'bun', s=100, per=5, cross=3), cards([3, 6, 9]), gap=50)",
     "incircle": true
    },
    "gform": {
@@ -5728,7 +5730,7 @@
    "lesson_visual": "pk-sharing, I Do 2; defs/pk_sharing.py, to_share(10, 2, \"button\", s=46, ws=100, w=200, per=5): a pile of buttons above 2 teddies, each with an empty plate",
    "changed_in_rework": "New numbers: old 8 crackers between 2 copied pk-sharing Exit 1 (8 cookies between 2 teddies); now 12 shared between 2 teddies. Visual matched to lesson: buttons, as in the source problem (was cookies)",
    "render": {
-    "svg": "to_share(12, 2, 'button', s=46, ws=100, w=200, per=5)",
+    "svg": "side(pile(12, 'button', 58, per=4), share_row([0, 0], 'teddy', 'button', 58, 26, ws=120, w=210), gap=50)",
     "work": "frame('Each teddy gets ', B(A), '.')"
    },
    "gform": {
@@ -5857,7 +5859,7 @@
    "lesson_visual": "pk-sharing, We Do 4; defs/pk_sharing.py, to_share(9, 3, \"cookie\", s=46, ws=96, w=170, per=5): a pile of cookies above 3 teddies, each with an empty plate",
    "changed_in_rework": "New numbers: old 10 grapes between 2 copied pk-sharing I Do 2 (10 buttons between 2); now 12 shared between 3 teddies. Visual matched to lesson: cookies, as in the source problem (was dates)",
    "render": {
-    "svg": "to_share(12, 3, 'cookie', s=46, ws=96, w=170, per=5)",
+    "svg": "side(pile(12, 'cookie', 56, per=4), share_row([0, 0, 0], 'teddy', 'cookie', 56, 18, ws=110, w=170), gap=40)",
     "work": "frame('Each teddy gets ', B(A), '.')"
    },
    "gform": {
@@ -5903,7 +5905,7 @@
    "lesson_visual": "pk-explore-sharing, You Do 2; defs/pk_explore_sharing.py, PAIR(3, 1, \"apple\") + thumbs(80): 2 plates of apples side by side in a frame, thumbs up and thumbs down to circle",
    "changed_in_rework": "New item: old cut-the-sandwich item had no PK.CC.8 lesson source; now the lesson's fair-plates check, 4 and 4. Visual matched to lesson: apples, as in the source problem (was strawberries)",
    "render": {
-    "svg": "stack(PAIR(4, 4, 'apple'), thumbs(80), gap=24)",
+    "svg": "side(PAIR(4, 4, 'apple', s=64), thumbs(96), gap=60)",
     "incircle": true
    },
    "gform": {
@@ -9094,7 +9096,7 @@
    "lesson_id": "G4_Kilograms_and_kilometres",
    "lesson_url": "../../g4-kilograms-and-kilometres/",
    "lesson_visual": "g4-kilograms-and-kilometres, I Do 3; defs/g4_kilograms_and_kilometres.py, bar_parts(\"2 kg 300 g\", [\"1,000 g\", \"1,000 g\", \"300 g\"]): bar with a part for each kilogram and one for the grams, whole on top. Item: bar_parts(\"3 kg 450 g\", [\"1,000 g\", \"1,000 g\", \"1,000 g\", \"450 g\"])",
-   "changed_in_rework": "New item: lesson double number lines show whole kg only, and 2.5 to 2,500 repeats 2.5 L = 2,500 mL (Millimetres and millilitres You Do 6)",
+   "changed_in_rework": "New item: lesson double number lines show whole kg only, and 2.5 to 2,500 repeats 2.5 L = 2,500 mL (Millimeters and milliliters You Do 6)",
    "render": {
     "svg": "bar_parts('3 kg 450 g', ['1,000 g', '1,000 g', '1,000 g', '450 g'])",
     "work": "frame(B('3,450'), ' g')"
@@ -11547,7 +11549,7 @@
    "lesson_visual": "pk-match-objects, You Do 3; defs/pk_match_objects.py, find_row(\"apple\", [\"apple\", \"apple\", \"ball\"], s=90, ts=100, tcol=RED, cols=[\"#9ccc4a\", RED, RED]): one red apple on top, a row of 3 boxed pictures below (green apple, red apple, red ball)",
    "changed_in_rework": "Rewritten earlier: lesson match row. Visual matched to lesson: back to the lesson's apples and ball; a match row has no count to change, so only the order is new",
    "render": {
-    "svg": "find_row('apple', ['ball', 'apple', 'apple'], s=90, ts=100, tcol=RED, cols=[RED, RED, '#9ccc4a'])"
+    "svg": "side(target('apple', 120, RED), choose(['ball', 'apple', 'apple'], s=110, col=[RED, RED, '#9ccc4a'], write=False), gap=60)"
    },
    "gform": {
     "prompt": "Choose the one that matches.",
@@ -11649,7 +11651,7 @@
    "lesson_visual": "pk-compare-amounts, I Do 2; defs/pk_compare_amounts.py, lined((\"ball\", 4), (\"beanbag\", 6), s=76): a row of balls above a row of beanbags, lined up one to one",
    "changed_in_rework": "Visual matched to lesson: the lesson's balls and beanbags, 3 and 5 (old: red and blue cups)",
    "render": {
-    "svg": "lined(('ball', 3), ('beanbag', 5), s=76)"
+    "svg": "lined(('ball', 3), ('beanbag', 5), s=100)"
    },
    "gform": {
     "prompt": "Choose the set with more.",

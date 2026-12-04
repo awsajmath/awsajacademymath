@@ -127,7 +127,7 @@ L["guide"] = guide(
     avoid="Treating an estimate as exact. Reading the wrong line on a graph with 2 lines.",
     strands=["divide (fluency)", "statistics (last week)", "subtract (last month)", "patterns (last term)"],
     checks=["Count in 500s.", "2,500 − 1,000.", "Read a value from a graph: week 3."],
-    gate="if reading a single point is not secure, stay with 1-point readings (the TA pre-teach) before differences.",
+    gate="if reading a single point is not secure, stay with 1-point readings (the instructional assistant pre-teach) before differences.",
     vocab=[("read off", "go up to the line, then across to find a value"), ("estimate", "a careful guess between 2 lines"),
            ("difference", "how much more: read 2 values and subtract")],
     words=["“Go up from the axis to the line, then across.”", "“What is each line worth?”", "“Read both, then subtract.”",

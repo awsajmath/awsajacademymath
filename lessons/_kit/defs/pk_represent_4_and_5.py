@@ -46,19 +46,19 @@ L = dict(
         dict(q=f'Circle the number <b>4</b>.{V(numcards([2, 4, 5], w=70, h=84, fs=56, gap=40, write=False))}', a="4 (in the middle)", slide="Circle the number 4."),
     ],
     intro=dict(
-        vocab=[("altogether", "all of them"), ("the same", "the same how many"), ("full", "no gaps left")],
-        svg=side(caption(loop_around(grid_of("shell", 5, per=3, s=54, gap=12)), "altogether"),
+        vocab=[("in all", "all of them"), ("the same", "the same how many"), ("full", "no gaps left")],
+        svg=side(caption(loop_around(grid_of("shell", 5, per=3, s=54, gap=12)), "in all"),
                  caption(side(line_of("shell", 4, s=44, gap=8), grid_of("shell", 4, per=2, s=44, gap=8), gap=24), "the same"),
                  caption(fiveframe(5, s=52), "full"), gap=46),
         rule="4 and 5 can look different ways. Count to check: it is still the same number.",
-        stem="There are ___ altogether. I can see ___ and ___.",
+        stem="There are ___ in all. I can see ___ and ___.",
     ),
     ido=[
         dict(prompt="How many shells?", svg=line_of("shell", 4, s=120, gap=40),
-             a="4 shells. “There are 4 shells altogether.”",
-             notes="SAY: 'I found shells on the beach.' DO: Touch and count: 1, 2, 3, 4. SAY: 'There are 4 shells altogether.' Children show 4 fingers. "
+             a="4 shells. “There are 4 shells in all.”",
+             notes="SAY: 'I found shells on the beach.' DO: Touch and count: 1, 2, 3, 4. SAY: 'There are 4 shells in all.' Children show 4 fingers. "
                    "Put 4 real shells in a line on the visualizer."),
-        dict(prompt="I moved the shells. How many now?", svg=grid_of("shell", 4, per=2, s=120, gap=50),
+        dict(prompt="I move the shells. How many now?", svg=grid_of("shell", 4, per=2, s=120, gap=50),
              a="Still 4. “I can see 2 and 2.”",
              notes="DO: Move the 4 real shells into 2 rows of 2. ASK: 'How many now? Did I add any? Did I take any away?' "
                    "SAY: 'I can see 2 and 2. There are still 4 shells.' Count to check: 1, 2, 3, 4. SAY: 'Different way, same number.'"),
@@ -66,7 +66,7 @@ L = dict(
     wedo=[
         dict(prompt="How many dates? What can you see?", svg=side(loop_around(line_of("date", 1, s=100)), loop_around(line_of("date", 3, s=100, gap=30)), gap=50),
              a="4 dates. “I can see 1 and 3.”",
-             notes="ASK: 'How many dates altogether?' Count together: 4. ASK: 'What groups can you see?' Point to each loop. "
+             notes="ASK: 'How many dates in all?' Count together: 4. ASK: 'What groups can you see?' Point to each loop. "
                    "All say: 'I know there are 4 because I can see 1 and 3.' Then a child moves real dates (or counters) to show 2 and 2: still 4."),
         dict(prompt="Show 5 on your fingers. Can you show it another way?", svg=side(hand(5, 170), stack(side(hand(3, 150), hand(2, 150), gap=24), gap=0), gap=90),
              a="5 on one hand, or 3 and 2 on two hands",
@@ -102,15 +102,15 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-s
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 3 · Represent 4 and 5"
 L["guide_url"] = "https://drive.google.com/file/d/1oM9jFDR2J2nGZ9zijjVV609zGdPsAmi8/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Children show 4 and 5 in different ways (objects, fingers, five frames, drawings) and say: “There are ___ altogether. I can see ___ and ___.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Children show 4 and 5 in different ways (objects, fingers, five frames, drawings) and say: “There are ___ in all. I can see ___ and ___.”</p>
 <div class="dnm"><b>Do not miss:</b> moving objects does not change how many. A full five frame is 5; one gap is 4.</div>
 <h4>Key model</h4><p>The five frame and real shells moved into new arrangements, then counted to check.</p>
 <h4>Avoid</h4><p>The + sign and number sentences. Writing or tracing numerals: numerals are only matched. Numbers past 5.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, 4 minutes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. Read every box aloud; children point first, then circle. Rotate: position, size.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 5 shells.</li><li>Find the numeral 4.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 5 objects one to one, pause. Count real shells into a five frame, one in each box.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = all of them</li><li><b>the same</b> = the same how many</li><li><b>full</b> = no gaps left</li></ul>
-<h4>Teacher words</h4><ul><li>“How many altogether?”</li><li>“What can you see?”</li><li>“Can you show it a different way?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>in all</b> = all of them</li><li><b>the same</b> = the same how many</li><li><b>full</b> = no gaps left</li></ul>
+<h4>Teacher words</h4><ul><li>“How many in all?”</li><li>“What can you see?”</li><li>“Can you show it a different way?”</li></ul>
 <h4>Routine</h4><p>Make it, move it, count to check, say it: “I can see ___ and ___.”</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>4 shells in a line: count, 4.</li><li>Move them to 2 and 2: still 4.</li><li>Say: different way, same number.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks the new shape has more:</b> “Did I add any? Count to check.”</li></ul>""",
@@ -121,7 +121,7 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Point to the full five frame: “How many?” (5) “Show me 5 on your fingers. Can you show it a different way?” (one hand, or 3 and 2)</li><li>If time: move 4 shells into a new shape. “How many now?” (still 4)</li></ul>
 <h4>Show call</h4><p>Show 5 on one hand and 5 on two hands (3 and 2). “Is it the same number? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___ altogether.” “I can see ___ and ___.” “It is still ___.”</p><h4>Support</h4><p>Counters to place on the pictures; a five frame to check 4 or 5.</p>
+<h4>Sentence stems</h4><p>“There are ___ in all.” “I can see ___ and ___.” “It is still ___.”</p><h4>Support</h4><p>Counters to place on the pictures; a five frame to check 4 or 5.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 3 slides and adult-led ideas (Kipper's birthday dough cakes and cards, shells in patterns, fingers, tiles); sheet ideas from the MW4K Count and Color, Matching Objects and Numbers, and Coloring the Candies sheets, redrawn. Materials: shells or dates, five frames, counters, play dough, straws for candles, birthday cards 1 to 5, square tiles.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
@@ -142,15 +142,15 @@ for p, g in zip(L["prereq"], [
         watch="Circling 5. Response: “Show me 4 fingers. Now find the number that says 4.”",
         stuck="Gate: if a child cannot count 5 objects one to one, count real shells into a five frame first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: altogether, the same, full.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: in all, the same, full.",
                        point="4 and 5 can look different ways. Count to check: it is still the same number.",
-                       ell="Pre-teach 3 words: altogether (arms round the group), the same (two hands level), full (pat every box).",
-                       student="“There are ___ altogether. I can see ___ and ___.” Rehearse: choral, partner, on your own.",
+                       ell="Pre-teach 3 words: in all (arms round the group), the same (two hands level), full (pat every box).",
+                       student="“There are ___ in all. I can see ___ and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Make 4 with real shells, move them, count again.")
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem we count 4 shells in a line.", steps=["Touch each shell: 1, 2, 3, 4.", "Sweep over all.", "Say: “There are 4 shells altogether.”"],
+    _gd(intro="In this problem we count 4 shells in a line.", steps=["Touch each shell: 1, 2, 3, 4.", "Sweep over all.", "Say: “There are 4 shells in all.”"],
         tools=[TF5(4), FG(4)],
-        point="Touch and count. The last number we say, 4, tells how many altogether.", say="“Touch and count. How many altogether?”", student="“There are 4 shells altogether.”",
+        point="Touch and count. The last number we say, 4, tells how many in all.", say="“Touch and count. How many in all?”", student="“There are 4 shells in all.”",
         ell="Show 4 fingers as you count.", tier2="Count real shells moved one by one.",
         watch="Counting again when asked how many. Response: “You said 4. So there are 4.”"),
     _gd(intro="In this problem we move the shells and count again.", steps=["Move the 4 shells to 2 and 2.", "Ask: did I add any? Take any away?", "Count to check: 4.", "Say: “I can see 2 and 2.”"],
@@ -162,9 +162,9 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we see 4 dates as 2 groups.", steps=["Count all the dates: 4.", "Point to each loop: 1, then 3.", "Say: “I can see 1 and 3.”"],
         tools=[{"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}, TF5(4)],
-        point="See 4 as 1 and 3: 2 small groups that make 4 altogether.", say="“What groups can you see?”", student="“I can see 1 and 3. There are 4.”",
+        point="See 4 as 1 and 3: 2 small groups that make 4 in all.", say="“What groups can you see?”", student="“I can see 1 and 3. There are 4.”",
         ell="Frame: “I can see ___ and ___.”", tier2="Move real dates into the 2 groups.",
-        watch="Saying “1 and 3 is 13”. Response: “How many altogether? Count them: 4.”"),
+        watch="Saying “1 and 3 is 13”. Response: “How many in all? Count them: 4.”"),
     _gd(intro="In this problem we show 5 on our fingers 2 ways.", steps=["Show 5 on one hand.", "Show 3 on one hand and 2 on the other.", "Count both: 5."],
         tools=[FG(5), {"k": "dotcards", "n": 5, "parts": [3, 2]}],
         point="Show 5 on one hand or two hands: count, and both are 5.", say="“Can you show 5 another way?”", student="“3 and 2. It is still 5.”",
@@ -234,14 +234,14 @@ _add26(L, {
            "“This numeral says 4: as many as 4 fingers.”", [{"k": "numcards", "from": 1, "to": 5}, FG(4)]),
     ],
     "ido": [
-        _S(["Put 4 shells in a line.", "Touch each one: 1, 2, 3, 4.", "Sweep over all: 4 altogether."], ["Point to each shell in the picture.", "Draw a ring round all 4."],
+        _S(["Put 4 shells in a line.", "Touch each one: 1, 2, 3, 4.", "Sweep over all: 4 in all."], ["Point to each shell in the picture.", "Draw a ring round all 4."],
            "“The last number tells how many: 4.”", [OB("cube", 4, "orange"), TF5(4)]),
         _S(["Put 4 shells in a line.", "Move them into 2 rows of 2.", "Count again: still 4."], ["Point to 2 and 2.", "Count all: 4."],
            "“I moved them. I did not add or take away. Still 4.”", [{"k": "dotcards", "n": 4, "layout": "dice", "parts": [2, 2]}, TF5(4)]),
     ],
     "wedo": [
         _S(["Put 1 date on one plate and 3 on another.", "Count all: 4.", "Move them to 2 and 2: still 4."], ["Point to the loop of 1, then the loop of 3.", "Count all: 4."],
-           "“1 and 3 make 4 altogether.”", [{"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}, TF5(4)]),
+           "“1 and 3 make 4 in all.”", [{"k": "dotcards", "n": 4, "layout": "line", "parts": [1, 3]}, TF5(4)]),
         _S(["Show 5 on one hand.", "Fold some down: show 3 on one hand, 2 on the other.", "Count all: 5."], ["Point to each finger in the picture.", "Count each way: 5."],
            "“One hand or two hands: still 5.”", [FG(5), {"k": "dotcards", "n": 5, "parts": [3, 2]}]),
         _S(["Put 4 counters on a five frame.", "Point to the empty box: 1 gap.", "Put 1 more in: full, 5."], ["Point to each counter: 4.", "Point to the gap: 1."],
@@ -333,7 +333,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number 4.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4 (in the middle)', tool={'k': 'numcards', 'from': 1, 'to': 5}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many shells on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 shells. “There are 4 shells altogether.”', tool={'k': 'countmat', 'n': 4, 'kind': 'shell', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many shells on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 shells. “There are 4 shells in all.”', tool={'k': 'countmat', 'n': 4, 'kind': 'shell', 'layout': 'line'}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to Still 4. “I can see 2 and 2.”', tool={'k': 'dotcards', 'n': 4, 'layout': 'dice', 'parts': [2, 2]}),
     ],
     "wedo": [
@@ -352,3 +352,72 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many counters on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (the five frame is full); shows 5 fingers', tool={'k': 'tenframe', 'count': 5, 'five': True}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs import _pk_a as _A  # noqa: E402
+
+
+def _counted(kind, n, k, s=110, gap=40):
+    """n pictures in a line; the first k are already counted (1, 2 ... under them); the children count the rest."""
+    pts = [(6 + s / 2 + i * (s + gap), 6 + s / 2) for i in range(n)]
+    body = _A._pics(kind, pts, s)
+    body += "".join(f'<text x="{x}" y="{s + 50}" {_A._F} font-size="36" font-weight="700" fill="{_A.BLU}" text-anchor="middle">{i + 1}</text>'
+                    for i, (x, _) in enumerate(pts[:k]))
+    return svg._svg(12 + n * (s + gap) - gap, s + 62, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 3 shells are counted; children count on to 5 and say how many
+add_problem(L, "wedo", dict(prompt="How many shells?", svg=_counted("shell", 5, 3), a="5 shells. “There are 5 shells in all.”",
+                            notes="Partly worked: shells 1, 2 and 3 are counted (the numbers are under them). Children touch the last 2 shells: 4, 5, and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="1, 2, 3 are done. Count on: 4, 5. The last number we say is how many: 5 shells.",
+                 steps=["Point to 1, 2, 3 under the shells.", "A child touches the next shells: 4, 5.", "All say: “There are 5 shells in all.”"],
+                 say="“1, 2, 3 are counted. Touch the next shells. What numbers?”", student="“4, 5. There are 5 shells in all.”",
+                 ell="Show 5 fingers as you say 4, 5.", tier2="5 real shells; the child moves the last 2 as they count.",
+                 watch="Starting again at 1. Response: “1, 2, 3 are done. What comes after 3?”",
+                 stuck="Reteach the prerequisite: say the numbers to 5 in order. Count 5 fingers, then 5 cubes, one at a time.", tools=[TF5(5), FG(5)]),
+            dict(concrete=["Put 5 shells in a line.", "Touch 1, 2, 3 with the child.", "The child touches the last 2: 4, 5."], visual=["Point to 1, 2, 3 under the shells.", "Point to the next shells: 4, 5."],
+                 say="“1, 2, 3 ... 4, 5. The last number is how many.”", tools=[TF5(5), FG(5)]),
+            best=[CM(5, "shell", "line"), F5(5), FG(5)], tools=(CM(5, "shell", "line"), F5(5)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many shells on your fingers.', choices=[4, 5, 6], answer=5,
+                          correct_when='Shows 5 (fingers or the 5 card): 5 shells', tool={'k': 'countmat', 'n': 5, 'kind': 'shell', 'layout': 'line'}),
+            at=0)
+
+# decision 7: 3 ★ problems of one type in a row (how many? circle the number): the 4 camels, then a new 4 dates and a new 5 shells
+move(L, "youdo", 2, 0)
+set_stars(L["youdo"][0], 1)
+
+
+def _count_circle(kind, n, pic, at, wide=False):
+    cards_ = numcards([3, 4, 5], w=56, h=64, fs=46, gap=22, write=False)
+    add_problem(L, "youdo", dict(stars=1, wide=wide, prompt=f"How many {kind}s? Circle the number.",
+                                 svg=side(pic, cards_, gap=70) if wide else stack(pic, cards_, gap=18), a=f"{n} (the {n} circled)"),
+                dict(intro=f"In this problem we count {kind}s and find the number.", point=f"★ Touch each {kind} once. The last number tells how many: {n}. Find that numeral.",
+                     steps=[f"Touch and count the {kind}s.", f"Say {n}.", f"Find the card that says {n}.", "Circle it."], tell="“The last number tells how many.”",
+                     ell=f"Frame: “There are {n} {kind}s.”", tier2=f"Put a counter on each {kind}, then count the counters.",
+                     watch=f"Circling the wrong card (a {kind} counted twice). Response: “Touch each {kind} once. How many?”",
+                     stuck="Reteach the prerequisite: touch and count to 5. Move each object into a five frame box as you count.",
+                     tools=[{"k": "dotcards", "n": n, "layout": "dice"}, {"k": "numcards", "from": 3, "to": 5}]),
+                dict(concrete=[f"Put a counter on each {kind}.", f"Count the counters: {n}.", f"Find the {n} card."], visual=[f"Point to each {kind}.", f"Circle {n}."],
+                     say=f"“{n} {kind}s. The last number is {n}.”", tools=[TF5(n), {"k": "numcards", "from": 3, "to": 5}]),
+                best=[CM(n, kind, "line"), bt.NC(3, 5), F5(n)], tools=(CM(n, kind, "line"), bt.NC(3, 5)),
+                nopencil=dict(mode='tap', card='number', prompt=f'Point to the number that shows how many {kind}s.', choices=[3, 4, 5], answer=n,
+                              correct_when=f'Points to or taps {n}', tool={'k': 'countmat', 'n': n, 'kind': kind, 'layout': 'line'}),
+                at=at)
+
+
+_count_circle("date", 4, line_of("date", 4, s=52, gap=16), 1)
+_count_circle("shell", 5, dice_of("shell", 5, s=120, ps=38), 2, wide=True)
+_ST = "Reteach the prerequisite: touch and count to 5. Move each object into a five frame box as you count it."
+_FF = "Reteach the prerequisite: the five frame. Fill a real five frame with counters, one in each box: full is 5."
+fill_teacher(L, {
+    "prereq": [(None, _ST), (None, None)],
+    "ido": [(None, _ST), (None, "Reteach the prerequisite: count to check. Count 3 cubes, move them, count again: still 3.")],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: count 4 in a line, one touch for each. Then see 1 and 3 with 2 plates."),
+             (None, "Reteach the prerequisite: show 1 to 5 on one hand, one finger at a time."), (None, _FF), (None, _ST)],
+    "youdo": [(None, _ST), (None, None), (None, None), (None, "Reteach the prerequisite: count out 5. Push 5 straws into dough, one for each number."),
+              (None, _FF), (None, "Reteach the prerequisite: 4 in a line, then move the same 4 counters into a square. Count both.")],
+    "exit": [("“How many counters? Show me on your fingers.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many? Circle the number" problems

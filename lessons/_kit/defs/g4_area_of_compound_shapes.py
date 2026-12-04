@@ -106,7 +106,7 @@ L["guide"] = guide(
     avoid="Multiplying the 2 longest sides (8 × 8). Adding lengths instead of areas. Leaving off the square units.",
     strands=["multiplication (fluency)", "shape (last week)", "fractions (earlier grade)", "perimeter (last term)"],
     checks=["5 by 3 rectangle: 15 cm².", "6 × 7 = 42.", "9 m by 4 m: 36 m²."],
-    gate="if the area of a rectangle is not automatic, run the TA pre-teach (draw 3 by 5 on a cm grid, count, then 5 × 3) first.",
+    gate="if the area of a rectangle is not automatic, run the instructional assistant pre-teach (draw 3 by 5 on a cm grid, count, then 5 × 3) first.",
     vocab=[("area", "the space inside a shape, in square units"), ("compound shape", "a shape made of 2 or more rectangles"), ("split", "cut a shape into parts")],
     words=["“Where can we split it into rectangles?”", "“Which 2 lengths belong to rectangle A?”",
            "“Is a length missing? Use the opposite sides.”", "“Add the areas. What are the units?”"],
@@ -137,7 +137,7 @@ attach(L, {
           "Frame: “The area is 15 cm².”", "Count the squares.", "Writing 16 (perimeter). Response: “Count the squares inside.”", tools=[ARR(3, 5)]),
         N("In this problem we multiply.", "6 × 7 = 42.", ["6 × 7 = 42."], "Frame: “6 × 7 = 42.”", "Use the 7s.", "Writing 48. Response: “6 × 8 is 48. One less 6.”", tools=[ARR(6, 7)]),
         N("In this problem we multiply lengths.", "9 m by 4 m: 9 × 4 = 36 m².", ["9 × 4 = 36.", "36 m²."], "Frame: “The area is 36 m².”", "Draw a 9 by 4 array.",
-          "Writing 26 m (perimeter). Response: “Area: multiply.”", stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[ARR(4, 9)]),
+          "Writing 26 m (perimeter). Response: “Area: multiply.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[ARR(4, 9)]),
     ],
     "ido": [
         N("In this problem we split an L shape.", "The dashed line makes 2 rectangles. Each has its own length and width.",

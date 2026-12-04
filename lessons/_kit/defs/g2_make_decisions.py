@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Teaching a new method. This step chooses between methods already known.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, length, multiply, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>“Altogether” means add.</li><li>“Difference” means subtract.</li><li>A missing part: 52 + ___ = 60.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot add and subtract 2-digit numbers accurately, stop. Run the TA pre-teach (25 + 17; difference of 72 and 43) first.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot add and subtract 2-digit numbers accurately, stop. Run the instructional assistant pre-teach (25 + 17; difference of 72 and 43) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>altogether</b> = the whole: add</li><li><b>left / difference</b> = a part: subtract</li><li><b>efficient</b> = quick, few steps</li></ul>
 <h4>Teacher words</h4><ul><li>“Do you know the whole? Which parts do you know?”</li><li>“Which operation? How do you know?”</li><li>“Is there a quicker way?”</li></ul>
 <h4>Routine</h4><p>Read it, bar it, say the operation, choose the method, solve, check.</p>""",
@@ -135,7 +135,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “52 and ___ make 60.”",
         tier2="Count on from 52 on a number line.",
         watch="Writing 18 (from 2 + 8 = 10 confusion). Response: “Count on: 53, 54 … 60.”",
-        stuck="Gate: if calculations are not accurate, run the TA pre-teach first."),
+        stuck="Gate: if calculations are not accurate, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="Parts known: add.", say="“Do we know the whole or the parts?”",

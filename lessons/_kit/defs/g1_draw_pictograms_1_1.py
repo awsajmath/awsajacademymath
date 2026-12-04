@@ -48,8 +48,8 @@ L = dict(
     ),
     ido=[
         dict(prompt="Complete the pictogram. Use the numbers.", wide=True, svg=blank(["spotty", "stripy", "plain"], ("Sock", "Pictogram"), key="1 sock", given=[5, 4, 6]),
-             a="spotty 5, stripy 4, plain 6 circles",
-             notes="SAY: “The key shows 1 circle = 1 sock.” Spotty is 5: draw 5 circles in a line, same size. Then stripy 4, plain 6."),
+             a="spotted 5, striped 4, plain 6 circles",
+             notes="SAY: “The key shows 1 circle = 1 sock.” Spotted is 5: draw 5 circles in a line, same size. Then striped 4, plain 6."),
         dict(prompt="Count the animals. Complete the pictogram.", wide=True, svg=mixed([("cat", 4), ("dog", 6), ("bird", 3)], per=13, s=44, seed=6),
              work=vis(blank(["cat", "dog", "bird"], ("Animal", "Number of animals"), key="1 animal", slots=7)), a="cat 4, dog 6, bird 3 circles",
              notes="Count ONE kind at a time; cross each one off. Then draw 1 circle for each animal."),
@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="One symbol worth 2, 5 or 10 (the next lessons); hard-to-draw symbols.",
     strands=["addition (fluency)", "mass (last week)", "halves (last month)", "add 10s (last term)"],
     checks=["Count a tally of 9.", "Double 3.", "Count 7 apples."],
-    gate="if a child cannot match 1 to 1 (one counter on each object), stop: run the TA pre-teach with real objects and counters first.",
+    gate="if a child cannot match 1 to 1 (one counter on each object), stop: run the instructional assistant pre-teach with real objects and counters first.",
     vocab=[("pictogram", "a chart that uses symbols to show how many"), ("key", "tells what 1 symbol shows"),
            ("symbol", "the picture we draw again and again")],
     words=["“What does the key tell us? 1 symbol equals how many?”", "“How many chose ___? So how many symbols do we draw?”",
@@ -123,7 +123,7 @@ L["guide"] = guide(
 L["learn_guide"] = gd(intro="In this part we learn 3 words: pictogram, key, symbol.",
                       point="A pictogram uses 1 symbol for 1 thing, so counting the symbols tells how many. The key says what 1 symbol shows.",
                       ell="Point to the key and say “1 circle = 1 sock”. Students repeat. Then point to a row and count the circles together.",
-                      student="“The key shows 1 circle = 1 sock. There are 5 spotty socks, so I draw 5 circles.” Rehearse: choral, partner, on your own.",
+                      student="“The key shows 1 circle = 1 sock. There are 5 spotted socks, so I draw 5 circles.” Rehearse: choral, partner, on your own.",
                       tier2="Put 1 counter on each real sock, then draw 1 circle for each counter.",
                       watch="Students who forget the key. Response: “The key tells what 1 circle shows.”")
 
@@ -139,9 +139,9 @@ attach(L, {
     ],
     "ido": [
         N("In this problem we draw a pictogram from a table.", "1 circle = 1 sock, so we draw as many circles as the table says: 5, 4, 6.",
-          ["Read the key: 1 circle = 1 sock.", "Spotty is 5: draw 5 circles.", "Stripy 4, plain 6.", "Count each row to check."],
+          ["Read the key: 1 circle = 1 sock.", "Spotted is 5: draw 5 circles.", "Striped 4, plain 6.", "Count each row to check."],
           "Frame: “The key shows 1 circle = 1 sock. I draw 5 circles.”", "Give a frame with the first row done.", "Drawing different sizes. Response: “Same size, lined up.”",
-          say="“How many spotty socks? So how many circles?”", tools=[CT(6), GRID(10, 4)]),
+          say="“How many spotted socks? So how many circles?”", tools=[CT(6), GRID(10, 4)]),
         N("In this problem we count animals and draw them.", "Count each kind, then draw 1 circle for each animal.",
           ["Count the cats: 4.", "Count the dogs: 6.", "Count the birds: 3.", "Draw the circles."], "Frame: “There are 4 cats, so I draw 4 circles.”",
           "Cross off each animal as you count.", "Missing an animal. Response: “Cross it off when you count it.”", tools=[{"k": "objects", "items": [{"kind": "fish", "n": 4}]}]),
@@ -384,7 +384,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'pictogram', 'cats': ['marks'], 'vals': [9], 'key': 1}),
     ],
     "ido": [
-        dict(mode='build', prompt='Put picture cards in the rows to complete the pictogram.', correct_when='Builds it: spotty 5, stripy 4, plain 6 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['spotty', 'stripy', 'plain'], 'vals': [5, 4, 6], 'key': 1, 'unit': 'socks', 'icon': 'circle'}),
+        dict(mode='build', prompt='Put picture cards in the rows to complete the pictogram.', correct_when='Builds it: spotted 5, striped 4, plain 6 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['spotty', 'stripy', 'plain'], 'vals': [5, 4, 6], 'key': 1, 'unit': 'socks', 'icon': 'circle'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'cat ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'dog ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'bird ___ circles.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): cat 4, dog 6, bird 3 circles', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['cat', 'dog', 'bird'], 'vals': [4, 6, 3], 'key': 1, 'unit': 'animals', 'icon': 'circle'}),
     ],
     "wedo": [

@@ -88,7 +88,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Count on.<div class="vis">{trk([6, 7, None], cell=88, h=56, fs=30)}</div>', a="8", slide="Start at 6. Count on: 6, 7, ___"),
-        dict(q=f'How many altogether?<div class="vis">{tfs(4, 3)}</div><p class="big">{SBOX}</p>', a="7", slide="4 red and 3 yellow. How many altogether?"),
+        dict(q=f'How many in all?<div class="vis">{tfs(4, 3)}</div><p class="big">{SBOX}</p>', a="7", slide="4 red and 3 yellow. How many in all?"),
         dict(q=f'<b>1 more</b> than 5 is<p class="big">{SBOX}</p>', a="6", slide="1 more than 5 is ___"),
     ],
     intro=dict(
@@ -149,14 +149,14 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 2 · Step 9 · Addition - add more"
 L["guide_url"] = "https://drive.google.com/file/d/13DTPjpWjhM99SuIx1QgxxRTHOhIYnt1p/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Adding more means starting with a group and making it bigger: “First there were ___. Then ___ more were added. Now there are ___ altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Adding more means starting with a group and making it bigger: “First there were ___. Then ___ more were added. Now there are ___ in all.”</p>
 <div class="dnm"><b>Do not miss:</b> count on from the first number, do not start again at 1. On the number line, start on the first number, not on 0.</div>
 <h4>Key model</h4><p>Ten frame: the first group in red, the more in yellow. Then the number line: jumps from the start number.</p>
 <h4>Avoid</h4><p>Clearing the frame and recounting from 1. Jumps that start at 0. “Add together” (2 groups) was the last lesson: today one group grows.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, shape, money, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on from a number: 6, 7, 8.</li><li>Add 2 groups together (last lesson): 4 + 3 = 7.</li><li>1 more than a number: 1 more than 5 is 6.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child must recount a set from 1 to say how many, or cannot say 1 more, secure that first. Run the TA pre-teach: 3 red counters, then add 3 yellow.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = a bigger amount</li><li><b>add</b> = put more with it</li><li><b>now</b> = how many at the end (altogether)</li></ul>
+<div class="dnm"><b>Gate:</b> if a child must recount a set from 1 to say how many, or cannot say 1 more, secure that first. Run the instructional assistant pre-teach: 3 red counters, then add 3 yellow.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = a bigger amount</li><li><b>add</b> = put more with it</li><li><b>now</b> = how many at the end (in all)</li></ul>
 <h4>Teacher words</h4><ul><li>“How many were there first?”</li><li>“How many more are added?”</li><li>“Count on. Do not start again at 1.”</li><li>“How many are there now?”</li><li>“What is the addition sentence?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it (first, then, now), write it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Show the first group. Say how many.</li><li>Add more in a second color.</li><li>Count on the new ones: do not restart at 1.</li><li>Say the first, then, now story.</li><li>Write first + more = now.</li><li>Then the number line: start on the first number and jump.</li></ol>
@@ -186,8 +186,8 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we put 2 groups together.",
         steps=["Count the red: 4.", "Count on the yellow: 5, 6, 7.", "Write 7."],
         tools=[{"k": "tenframe", "count": 7}, {"k": "counters", "n": 4, "color": "red"}],
-        point="Add 2 groups together (last lesson): the whole is both colors.", say="“How many red? How many yellow? How many altogether?”", ell="Point and say “red”, “yellow”, “altogether” (sweep your hand round both). Frame: “There are ___ altogether.”",
-        tier2="Put real red and yellow counters on the frame and touch each one once.", watch="Saying only one part (4). Response: “That is the red part. Count the yellow too. How many altogether?”",
+        point="Add 2 groups together (last lesson): the whole is both colors.", say="“How many red? How many yellow? How many in all?”", ell="Point and say “red”, “yellow”, “in all” (sweep your hand round both). Frame: “There are ___ in all.”",
+        tier2="Put real red and yellow counters on the frame and touch each one once.", watch="Saying only one part (4). Response: “That is the red part. Count the yellow too. How many in all?”",
         stuck="Revisit the last lesson: combine 2 groups on a ten frame."),
     _gd(intro="In this problem we find 1 more than 5.",
         steps=["Show 5 fingers.", "Add 1 more finger.", "Say the next number: 6."],

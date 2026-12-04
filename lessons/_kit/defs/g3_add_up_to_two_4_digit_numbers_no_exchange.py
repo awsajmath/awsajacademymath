@@ -228,7 +228,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Any exchange (next lesson). Adding from the left as “the method”: it breaks once a place makes 10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: multiply, Roman numerals, subtract, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Column method with two 3-digit numbers: 327 + 251.</li><li>Name the place of a digit: the 5 in 2,532.</li><li>Facts within 10: 6 + 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if 3-digit column addition is not secure, run the TA pre-teach first: 327 + 251 with counters, then the column method.</div>""",
+<div class="dnm"><b>Gate:</b> if 3-digit column addition is not secure, run the instructional assistant pre-teach first: 327 + 251 with counters, then the column method.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column method</b> = line up ones under ones; start with the ones</li><li><b>exchange</b> = swap 10 ones for 1 ten (not needed today)</li><li><b>placeholder</b> = a 0 that holds an empty place</li></ul>
 <h4>Teacher words</h4><ul><li>“Which place do we start with?” (The ones.)</li><li>“7 ones add 1 one is equal to 8 ones. Where do we write it?”</li><li>“Do we have enough ones to make an exchange?” (No.)</li><li>“The numbers are different lengths. How do we line them up?”</li></ul>
 <h4>Routine</h4><p>Line it up, add the ones, say the stem, write the digit, move one place left.</p>""",
@@ -263,7 +263,7 @@ _NOTES = {
              steps=["Ones: 7 + 1 = 8.", "Tens: 2 + 5 = 7.", "Hundreds: 3 + 2 = 5."],
              ell="Frame: “___ ones add ___ ones is equal to ___ ones.”", tier2="Make 327 and 251 with counters first.",
              watch="Starting with the hundreds. Response: “Which place do we start with?”", tools=[COL(327, 251)],
-             stuck="Gate: run the TA pre-teach with counters before 4-digit numbers."),
+             stuck="Gate: run the instructional assistant pre-teach with counters before 4-digit numbers."),
         dict(intro="In this problem we find the place of the 5.", point="2,532: 2 thousands, 5 hundreds, 3 tens, 2 ones.",
              steps=["Say the places from the right: ones, tens, hundreds, thousands.", "The 5 is third from the right.", "Circle hundreds."],
              ell="Point and name: “ones, tens, hundreds, thousands.”", tier2="Write 2,532 in a place value chart.",

@@ -67,7 +67,7 @@ L = dict(
         dict(stars=2, prompt="Circle all the numbers greater than 2,500,000.", work=choices(["2,050,000", "2,500,001", "999,999", "3,000,000"]),
              a="2,500,001 and 3,000,000"),
         dict(stars=2, prompt="Which is the smallest? Circle it.", work=mc(["1,010,101", "1,001,110", "1,100,011"]), a="b) 1,001,110"),
-        dict(stars=3, wide=True, prompt="Eva orders: 45,000 · 405,000 · 450,000 · 4,500,000. Eva says it is descending. Circle True or False. Explain.", work=TF,
+        dict(stars=3, wide=True, prompt="Mona writes 45,000 · 405,000 · 450,000 · 4,500,000. Mona says: “It is descending.” Circle True or False. Explain.", work=TF,
              a="False. It is ascending: smallest to greatest."),
         dict(stars=3, prompt="Write a digit to make it true. Find all the digits.", work=big(f"5,{SBOX}48,000 &gt; 5,648,000"), a="7, 8 or 9"),
     ],
@@ -97,14 +97,14 @@ L["guide"] = guide(
     words=["“Which place value column do we look at first?”", "“If that column is equal, what do we do next?”", "“Which has more digits? So which is greater?”",
            "“Which way does the open side of &lt; face?”"],
     routine="Place in the chart, ring the greatest column, move right while equal, write &lt; &gt; =, say why.",
-    route=["Tiny's trap: 73,421 vs 132,812.", "Same length: 247,612 vs 247,162.", "Order 7-digit numbers descending.",
+    route=["Tiny's trap: 73,421 vs 132,812.", "Same length: 247,612 vs 247,162.", "Order 7-digit numbers descending.", "We Do 1, partly worked: 4,682,150 and 4,627,903 compared to the ten thousands; students write the sign.",
            "Different lengths: 3,218,000 vs 399,875.", "Missing digits.", "Real data: mountain heights."],
     ido_watch=["<b>Agrees with Tiny (7 &gt; 1):</b> “How many digits does each have? Line up the ones.”", "<b>Stops at the first equal column:</b> “Same? Move one column right.”"],
     talk="Partner A rings the first column that is different. Partner B says: “___ is greater than ___ because ___.” Swap.",
     wedo_watch=["<b>Writes 7 for the missing digit:</b> “Is 127,345 &gt; 127,345?”", "<b>Says False for 9,999,999 &lt; 10,000,000:</b> “Count the digits.”"],
     stuck="Forced choice: “Which has more digits?” before “Which is greater?” Use number cards in a chart.",
     indep="Check every child's first ★ problem within 2 minutes. Charts on tables. Say the stem before writing the symbol.",
-    skip="Protect: align, compare from the greatest place, write &lt; &gt; =. Leave Eva's list and missing digits (★★★) until secure.",
+    skip="Protect: align, compare from the greatest place, write &lt; &gt; =. Leave Mona's list and missing digits (★★★) until secure.",
     exits=["3,218,000 &lt; 3,281,000: compares to the hundred thousands.", "Orders 6- and 7-digit numbers by the greatest place."],
     show="Show “9,999,999 &lt; ten million.” “True or false? How do you know?” (True.)",
     stems="“The first place value column I need to look at is ___.” “___ is greater than / less than ___.” “They are equal here, so I look at the next column.”",
@@ -147,9 +147,9 @@ attach(L, {
           "Chart to TM.", "Circling False (9 &gt; 1). Response: “Count the digits.”", tools=[NL(9999990, 10000000, 1)]),
     ],
     "youdo": [
-        N("In this problem we compare 6-digit numbers. This is a test question.", "Thousands 6 &gt; 5.", ["Line up.", "Th: 6 and 5.", "Write &gt;."], "Frame: “726,189 is greater.”", "Chart.",
+        N("In this problem we compare 6-digit numbers. This is an assessment question.", "Thousands 6 &gt; 5.", ["Line up.", "Th: 6 and 5.", "Write &gt;."], "Frame: “726,189 is greater.”", "Chart.",
           "Writing =. Response: “Check every column.”", tell="“Check each column from the left.”", tools=[PV(726189, COLS6)]),
-        N("In this problem we compare 5-digit numbers. This is a test question.", "Hundreds 1 &lt; 2.", ["TTh, Th same.", "H: 1 and 2.", "Write &lt;."], "Frame: “96,121 is less.”", "Chart.",
+        N("In this problem we compare 5-digit numbers. This is an assessment question.", "Hundreds 1 &lt; 2.", ["TTh, Th same.", "H: 1 and 2.", "Write &lt;."], "Frame: “96,121 is less.”", "Chart.",
           "Writing &gt;. Response: “Open side to the greater number.”", tell="“Move right while equal.”", tools=[PV(96121, COLS6)]),
         N("In this problem the numbers are the same.", "Every column is equal: =.", ["Check every column.", "Write =."], "Frame: “The numbers are equal.”", "Chart.",
           "Writing &gt;. Response: “Is any column different?”", tell="“Equal numbers get =.”", tools=[PV(4597093)]),
@@ -161,7 +161,7 @@ attach(L, {
           tell="“There may be more than 1.”", tools=[NL(2000000, 3000000, 100000)]),
         N("In this problem we find the smallest.", "★★ M same; HTh: 0, 0, 1; TTh: 1 and 0: 1,001,110.", ["HTh: 0, 0, 1.", "TTh: 1 and 0.", "Circle b)."], "Frame: “b) is smallest because ___.”",
           "Chart.", "Circling a). Response: “Which column is different next?”", tell="“Compare column by column.”", tools=[PV(1001110)]),
-        N("In this problem we check Eva.", "★★★ Eva's numbers go from smallest to greatest: ascending, not descending.", ["Check each pair.", "They get greater.", "Circle False."],
+        N("In this problem we check Mona.", "★★★ Mona's numbers go from smallest to greatest: ascending, not descending.", ["Check each pair.", "They get greater.", "Circle False."],
           "Frame: “It is ascending because ___.”", "Staircase gesture.", "Circling True. Response: “Which comes first: the smallest or greatest?”", tell="“Ascending goes up.”",
           reveals="Knows ascending and descending. Skip if overloaded.", tools=[PV(4500000)]),
         N("In this problem we find all the digits.", "★★★ The hundred thousands decide: ? must be greater than 6: 7, 8, 9.", ["M same: 5.", "HTh: ? &gt; 6.", "Write 7, 8, 9."],
@@ -245,8 +245,8 @@ _add_support(L, {
            [NL(2000000, 3000000, 100000), PV(2050000)]),
         _S(["Put the 3 numbers in a chart with number cards.", "M: all 1. HTh: 0, 0, 1: cross out c).", "TTh: 1 and 0: b) is smallest."],
            ["Draw the chart. Ring the first different column for each pair."], "“Compare from the left, one column at a time.”", [PV(1010101), PV(1001110)]),
-        _S(["Write Eva's 4 numbers on cards.", "Make a staircase: each card one step higher.", "The steps go up: ascending."],
-           ["Draw a bar for each number: the bars get taller.", "Ascending goes up; descending goes down."], "“Eva's list goes from smallest to greatest: ascending.”",
+        _S(["Write Mona's 4 numbers on cards.", "Make a staircase: each card one step higher.", "The steps go up: ascending."],
+           ["Draw a bar for each number: the bars get taller.", "Ascending goes up; descending goes down."], "“Mona's list goes from smallest to greatest: ascending.”",
            [PV(45000, COLS7), PV(4500000)]),
         _S(["Build 5,648,000 with cards.", "Under it, build 5,?48,000. Try digit cards in the hundred thousands.", "Keep 7, 8, 9: they make it greater."],
            ["Draw both numbers in a chart. Ring the hundred thousands.", "List the digits greater than 6."], "“Equal is not greater, so 6 does not work.”", [PV(5648000), PV(5748000)]),
@@ -363,3 +363,36 @@ _sst(L, {
         ({"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": "3402110"}, {"k": "numberline", "from": 3000000, "to": 4000000, "step": 100000, "labels": "ends", "marks": [3402110]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do type): the columns are compared to the ten thousands; students write the sign
+add_problem(L, "wedo", dict(wide=True, prompt="Compare. Write &lt;, &gt; or =.", svg=pvchart([4682150, 4627903], cols=COLS7, hot="TTh"),
+                            work=fr("M and HTh: the same. TTh: 8 and 2. 8 is more.") + CMP("4,682,150", "4,627,903"),
+                            a="&gt;", notes="Partly worked: the columns are compared up to the ten thousands. Students write the sign."),
+            dict(intro="In this problem we finish the last step.", point="The millions and hundred thousands are the same. 8 ten thousands is more than 2, so 4,682,150 &gt; 4,627,903.",
+                 steps=["Read the line: the millions (M) and hundred thousands (HTh) are the same.", "Then the ten thousands (TTh): 8 and 2. 8 is more.", "Students write &gt;."],
+                 say="“The same, the same. Then 8 and 2. Which number is greater? Write the sign.”", student="“4,682,150 is greater than 4,627,903.”",
+                 ell="Frame: “___ is greater than ___.” Show &gt; with hands: the open side faces the greater number.", tier2="Put both numbers in a chart with number cards. Ring the ten thousands.",
+                 watch="Writing &lt; (looks at the hundreds: 1 and 9). Response: “Which column is different first? 8 or 2?”",
+                 stuck="Reteach the prerequisite: compare 6-digit numbers from the greatest column: 682,150 and 627,903 in a chart.", tools=[PV(4682150), PV(4627903)]),
+            CS("4,682,150", "4,627,903", "ten thousands", "“The same, the same. 8 ten thousands is more than 2 ten thousands.”"),
+            best=[PV(4682150), {"k": "numberline", "from": 4600000, "to": 4700000, "step": 10000, "labels": "ends", "marks": [4627903, 4682150]}, {"k": "arrowcards", "n": "4682150"}],
+            tools=(PV(4682150), {"k": "numberline", "from": 4600000, "to": 4700000, "step": 10000, "labels": "ends", "marks": [4627903, 4682150]}), at=0)
+# decision 7: the first 3 You Do problems are already ★ "Write &lt;, &gt; or =" (726,189 and 725,189; 96,121 and 96,211; 4,597,093 twice)
+_C = "Reteach the prerequisite: compare from the greatest column. Put 45,312 and 45,321 in a chart with number cards; move right while the cards match."
+_D = "Reteach the prerequisite: count the digits. Line up the ones in a chart: the number with more digits is greater."
+_O = "Reteach the prerequisite: compare 2 numbers first. Sort 2 cards, then add the next card in its place."
+_M = "Reteach the prerequisite: the millions column. Count 7 columns from the right on a chart: O, T, H, Th, TTh, HTh, M."
+fill_teacher(L, {
+    "prereq": [("“Start at the left. Which column is different first?”", _C), ("“Compare each column from the left.”", _C), ("“Count the digits. Which column is first?”", None)],
+    "ido": [(None, _D), ("“Same? Move one column right.”", _C), ("“Count the digits first. Then compare from the left.”", _O)],
+    "wedo": [(None, None), ("“How many digits does each number have?”", _D), ("“Which column decides? Is it true if they are equal?”", _C),
+             ("“Thousands first. Tallest first.”", _O), ("“Count the digits.”", _D)],
+    "youdo": [(None, _C), (None, _C), (None, _C), (None, _O), (None, _C), (None, _C),
+              (None, "Reteach the prerequisite: ascending and descending. Stand 4 number cards in a staircase: going up is ascending."), (None, _C)],
+    "exit": [("“Read it yourself. Line up the ones.”", _C), ("“Read it yourself. Count the digits first.”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write &lt;, &gt; or =" problems

@@ -474,7 +474,7 @@ def _report(doc, level):
     return {'map': out_map, 'pages': len(doc.pages), 'youdoPage': yd, 'level': level, 'overflow': over}
 
 
-PAGE_CAP = {'PK4': 2, 'Kindergarten': 4}          # Teacher: student sheet at most PK4 2 pages, K 4, Grade 1 to 5 5
+PAGE_CAP = {'PK4': 2}          # Teacher: student sheet at most PK4 2 pages, K to Grade 5 5 (K was 4; Tim, 4 Dec: allow a 5th page)
 
 
 def page_cap(L):
@@ -558,17 +558,30 @@ _FONT_URI = {}
 
 def _save_html(html, pdf_path):
     """Teacher: every PDF is also kept as HTML beside it (sheet.pdf -> sheet.html, extra.pdf -> extra.html), so it is
-    easy to update later. It opens in a normal browser: pictures are copied to img/ beside it, fonts are embedded,
-    and the A4 @page rules stay, so Print -> Save as PDF gives the same pages."""
+    easy to update later. It opens in a normal browser: pictures are copied to img/ beside it, fonts are linked, and
+    the A4 @page rules stay, so Print -> Save as PDF gives the same pages.
+    Fonts (Tim, 4 Dec, site size): a relative link to the site's own copy in lessons/player/fonts/ (the same bytes),
+    not base64 in every page (286 MB over 3,080 pages). Relative, so it works under a GitHub Pages subpath and when
+    the player copies the sheet's <style> into the Sheet view (it sets <base href> to the sheet's own URL). A font with
+    no matching site copy is still embedded. The PDF is built from the local files and is unchanged."""
     import base64, shutil
     d = os.path.dirname(os.path.abspath(pdf_path))
     if not os.path.isdir(d): return                  # check_layout lays sheets out without a folder to write to
+    site_fonts = os.path.join(os.path.dirname(B), 'player', 'fonts')
     def font(m):
         path = unquote(urlparse(m.group(1)).path) if m.group(1).startswith('file:') else m.group(1)
         if path not in _FONT_URI:
-            try: _FONT_URI[path] = 'data:font/woff;base64,' + base64.b64encode(open(path, 'rb').read()).decode()
+            try:
+                raw = open(path, 'rb').read(); same = os.path.join(site_fonts, os.path.basename(path))
+                _FONT_URI[path] = ('@site:' + same if os.path.isfile(same) and open(same, 'rb').read() == raw
+                                   else 'data:font/woff;base64,' + base64.b64encode(raw).decode())
             except OSError: _FONT_URI[path] = m.group(1)
-        return f"url('{_FONT_URI[path]}')"
+        u = _FONT_URI[path]
+        if u.startswith('@site:'):                   # a page saved outside the site (a test run) keeps the font in it
+            site = os.path.dirname(os.path.dirname(os.path.dirname(u[6:])))   # lessons/
+            u = (os.path.relpath(u[6:], d).replace(os.sep, '/') if os.path.commonpath([site, d]) == site
+                 else 'data:font/woff;base64,' + base64.b64encode(open(u[6:], 'rb').read()).decode())
+        return f"url('{u}')"
     html = re.sub(r"url\('?(file://[^')]+\.woff2?)'?\)", font, html)
     def img(m):
         src = m.group(1)

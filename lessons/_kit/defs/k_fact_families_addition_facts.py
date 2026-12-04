@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Subtraction facts, the − sign and the word “times”. Addition only in this step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), compare groups (last term), compare numbers (last month), number line to 100 (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name the whole in a part-whole model.</li><li>Complete a number sentence for a picture (last lesson): 3 + 1 = 4.</li><li>Read = as “is equal to”: 6 = 5 + 1 is true.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot point to the parts and the whole, stop. Run the TA pre-teach (bus story 3 + 2 = 5 on a part-whole model) before fact families.</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot point to the parts and the whole, stop. Run the instructional assistant pre-teach (bus story 3 + 2 = 5 on a part-whole model) before fact families.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>fact family</b> = all the facts with the same parts and whole</li></ul>
 <h4>Teacher words</h4><ul><li>“Which numbers are the parts? Which is the whole?”</li><li>“Can the parts change place? Can the whole change place? Why?”</li><li>“Swap the 2 parts. Is the whole still the same?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse: choral, partner, on your own.</p>""",
@@ -121,10 +121,10 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem the parts are 4 and 2. We find the whole.", steps=['Point to the parts: 4 and 2.', 'Count on from 4: 5, 6.', 'Write 6 in the whole.'], tools=[{"k": "partwhole", "whole": "?", "parts": [4, 2], "answer": 6}],
         point="The whole is all of it: the biggest number.", say="“Which are the parts? Which is the whole?”", tier2="Point to the top circle: the whole.",
         ell="Teach “whole” with a gesture: hands make a big circle. “Part”: one hand cupped. Frame: “The whole is ___.”", watch="Writing 4 or 2 in the whole. Response: “The whole is all of it. Put the parts together.”",
-        stuck="Gate: if the parts and whole are not secure, run the TA pre-teach (bus story on a part-whole model)."),
+        stuck="Gate: if the parts and whole are not secure, run the instructional assistant pre-teach (bus story on a part-whole model)."),
     _gd(intro="In this problem we write a sentence for 3 red and 1 yellow.", steps=['Count the red: 3.', 'Count on the yellow: 4.', 'Write 4.'], tools=[{"k": "counters", "n": 4}, {"k": "tenframe", "count": 4}],
-        point="Complete a number sentence from a picture.", say="“How many red? How many yellow? How many altogether?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
-        ell="Point to red, then yellow, then sweep both: “altogether.” Frame: “3 plus 1 is equal to ___.”", tier2="Put a finger on each counter as you count; give real counters to copy the row."),
+        point="Complete a number sentence from a picture.", say="“How many red? How many yellow? How many in all?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
+        ell="Point to red, then yellow, then sweep both: “in all.” Frame: “3 plus 1 is equal to ___.”", tier2="Put a finger on each counter as you count; give real counters to copy the row."),
     _gd(intro="In this problem we read 6 = 5 + 1. Is it true?", steps=['Read it: “6 is equal to 5 plus 1.”', '5 and 1 make 6.', 'Circle True.'], tools=[{"k": "partwhole", "whole": 6, "parts": [5, 1]}, {"k": "counters", "n": 6}],
         point="= means is equal to; the whole can go first.", say="“Read it: 6 is equal to 5 plus 1.”", watch="Saying false because the answer is not at the end. Response: “Read it: is equal to. Count 5 and 1.”",
         ell="Point to = and say “is equal to”, a flat hand like a balance. Students read the sentence chorally.", tier2="Build 6 cubes and 5 + 1 cubes side by side: are they the same?"),

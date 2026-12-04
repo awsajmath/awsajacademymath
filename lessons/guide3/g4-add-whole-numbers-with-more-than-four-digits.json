@@ -1,0 +1,158 @@
+{
+ "slug": "g4-add-whole-numbers-with-more-than-four-digits",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to add numbers with more than 4 digits in columns.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to add numbers with more than 4 digits in columns.",
+    "mistake": "Does not line up the digits by place value."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 46,382 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 56 · 2: 24,456 · 3: 46,000 · 4: 20 cm",
+    "mistake": "Writes 47,000: rounds up when the hundreds digit is 3."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 46,382 rounded to the nearest 1,000?",
+   "look_for": {
+    "right": "1: 56 · 2: 24,456 · 3: 46,000 · 4: 20 cm",
+    "mistake": "Writes 47,000: rounds up when the hundreds digit is 3."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 4,714 + 4,561?",
+   "look_for": {
+    "right": "A: 616 · B: 1 ten and 2 ones · C: 9,275",
+    "mistake": "Writes 8,275: forgets the exchanged 1 thousand."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 4,714 + 4,561?",
+   "look_for": {
+    "right": "A: 616 · B: 1 ten and 2 ones · C: 9,275",
+    "mistake": "Writes 8,275: forgets the exchanged 1 thousand."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Which column do we add first?",
+   "look_for": {
+    "right": "The ones, the column with the smallest value.",
+    "mistake": "Starts with the biggest column on the left."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start with the ones, the column with the smallest value.",
+   "ask": "What is 26,584 + 13,201?",
+   "look_for": {
+    "right": "39,785 (no exchange)",
+    "mistake": "Starts on the left and mixes up the columns."
+   }
+  },
+  {
+   "n": 8,
+   "say": "7 and 8 ones make 15, so we exchange 10 ones for 1 ten.",
+   "ask": "What is 25,367 + 14,448?",
+   "look_for": {
+    "right": "39,815",
+    "mistake": "Forgets the exchanged 1s: writes 39,705."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Line up the ones first, because the numbers have different lengths.",
+   "ask": "What is 324,846 + 12,475?",
+   "look_for": {
+    "right": "337,321",
+    "mistake": "Lines up the left digits, so 12,475 is added like 124,750."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Line up the digits and start with the ones.",
+   "ask": "What is 8,113 + 3,926?",
+   "look_for": {
+    "right": "12,039",
+    "mistake": "Writes 11,039: forgets the exchanged 1 thousand."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Line up the digits by place value.",
+   "ask": "What is 17,654 + 2,935?",
+   "look_for": {
+    "right": "False. Tiny did not line up the digits. 17,654 + 2,935 = 20,589.",
+    "mistake": "Agrees with Tiny: does not line up the digits."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count on from 5,368 to make 10,000.",
+   "ask": "Which number is missing?",
+   "look_for": {
+    "right": "a) 4,632",
+    "mistake": "Picks d) 5,742: makes 10 with every digit."
+   }
+  },
+  {
+   "n": 13,
+   "say": "In total means add.",
+   "ask": "How many fans are there in total?",
+   "look_for": {
+    "right": "66,570 fans",
+    "mistake": "Writes 65,570: forgets the exchanged 1 thousand."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600",
+    "mistake": "Forgets to add the exchanged 1 in the next column."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 68,647 · 2: 57,785 · 3: 61,113 · 4: 378,221 · 5: b) 51,050 and d) 51,100 · 6: QR 32,125 · 7: 110,600",
+    "mistake": "Forgets to add the exchanged 1 in the next column."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 54,937 + 23,592?",
+   "look_for": {
+    "right": "1: 36,813 · 2: 78,529",
+    "mistake": "Writes 77,529: forgets the exchanged 1 thousand."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check every exchange.",
+   "ask": "What is 46,375 + 28,519?",
+   "look_for": {
+    "right": "False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894.",
+    "mistake": "Agrees with Kim: forgets the exchanged 1 ten."
+   }
+  }
+ ]
+}

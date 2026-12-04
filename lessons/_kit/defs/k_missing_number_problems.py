@@ -46,7 +46,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Write 1 less than 6.{vis(crow(6, r=12, gap=28))}{big("{B}")}', a="5", slide="Find 1 less than 6."),
-        dict(q=f'Count them all.{vis(crow(4, 2, r=13, gap=30, split=True))}{big("{B}")}', a="6", slide="4 red and 2 yellow. How many altogether?"),
+        dict(q=f'Count them all.{vis(crow(4, 2, r=13, gap=30, split=True))}{big("{B}")}', a="6", slide="4 red and 2 yellow. How many in all?"),
         dict(q=f'The parts are 3 and 4. Circle the whole.{choices([3, 7, 4])}', a="7", slide="The parts are 3 and 4. Circle the whole: 3, 7 or 4."),
     ],
     intro=dict(
@@ -148,7 +148,7 @@ for p, g in zip(L["prereq"], [
         point="1 less is the number before.", ell="Frame: “1 less than 6 is 5.”", tier2="Count back on fingers.",
         watch="Writing 7. Response: “Less means before. Count back.”"),
     _gd(intro="In this problem we count 4 red and 2 yellow.", steps=["Count the red: 4.", "Count on the yellow: 5, 6.", "Write 6."], tools=[PW("?", 4, 2, 6), CT(6)],
-        point="Two parts together make the whole.", ell="Frame: “There are 6 altogether.”", tier2="Touch each counter once.",
+        point="Two parts together make the whole.", ell="Frame: “There are 6 in all.”", tier2="Touch each counter once.",
         watch="Writing 4. Response: “Count the yellow too.”"),
     _gd(intro="In this problem the parts are 3 and 4. We circle the whole.", steps=["The parts are 3 and 4.", "Count on from 4: 5, 6, 7.", "The whole is 7: the biggest. Circle 7."], tools=[PW("?", 3, 4, 7)],
         point="The whole is the 2 parts together.", ell="Big circle gesture for “whole”. Frame: “The whole is 7.”", tier2="Build 3 and 4 with counters; push them together.",
@@ -285,7 +285,7 @@ add_support(L, {
     "prereq": [
         S(["Build a tower of 6 cubes.", "Take 1 cube off.", "Count what is left: 5."], ["Draw a track 4 to 7.", "Ring 6. Hop back 1: 5."], "“1 less is the number before: 5.”",
           [{"k": "numbertrack", "from": 4, "to": 7, "marker": 6}, {"k": "tenframe", "count": 6}]),
-        S(["Put 4 red and 2 yellow counters in a row.", "Push them together.", "Count all: 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."], "“4 and 2 make 6 altogether.”",
+        S(["Put 4 red and 2 yellow counters in a row.", "Push them together.", "Count all: 6."], ["Draw 4 dots and 2 dots.", "Count all: 6."], "“4 and 2 make 6 in all.”",
           [PW("?", 4, 2, 6), CT(6)]),
         S(["Put 3 counters and 4 counters on the parts of a mat.", "Push them into the whole.", "Count: 7. 7 is the biggest."], ["Draw the model: 3 and 4 below.", "Write 7 in the whole."],
           "“The whole is all of it: 3 and 4 make 7.”", [PW("?", 3, 4, 7), CT(7)]),

@@ -1,0 +1,230 @@
+{
+ "slug": "g4-numbers-to-100000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to read, write and show numbers to 100,000 and say the value of each digit.",
+    "mistake": "Reads the digits one by one, not in 2 parts: reads 36,847 as three six eight four seven."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which unit do we use for the mass of an apple?",
+   "look_for": {
+    "right": "1: 48 · 2: 37 · 3: a) g · 4: 1/3",
+    "mistake": "Picks kg: does not picture the size."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which unit do we use for the mass of an apple?",
+   "look_for": {
+    "right": "1: 48 · 2: 37 · 3: a) g · 4: 1/3",
+    "mistake": "Picks kg: does not picture the size."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which place is empty in 2,050?",
+   "look_for": {
+    "right": "A: 2,571 · B: 5,000 · C: hundreds",
+    "mistake": "Says tens: reads the wrong place."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which place is empty in 2,050?",
+   "look_for": {
+    "right": "A: 2,571 · B: 5,000 · C: hundreds",
+    "mistake": "Says tens: reads the wrong place."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we read 36,847?",
+   "look_for": {
+    "right": "Read the part before the comma, say thousand, then read the rest.",
+    "mistake": "Reads the digits one by one."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Read the number in 2 parts.",
+   "ask": "What is the number in words?",
+   "look_for": {
+    "right": "36,847; thirty-six thousand, eight hundred forty-seven",
+    "mistake": "Reads the digits one by one."
+   }
+  },
+  {
+   "n": 8,
+   "say": "10 hundreds make 1 thousand.",
+   "ask": "What are 36,847 + 30 and 36,847 + 300?",
+   "look_for": {
+    "right": "36,877; 37,147",
+    "mistake": "Writes 36,1147: does not exchange."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The comma goes before the last 3 digits.",
+   "ask": "What number is shown?",
+   "look_for": {
+    "right": "21,314",
+    "mistake": "Writes 2,1314: puts the comma in the wrong place."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The 5 is in the thousands.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "5,000",
+    "mistake": "Writes 500: counts the places wrong."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Count 4 places from the right.",
+   "ask": "Which number has a 6 in the thousands?",
+   "look_for": {
+    "right": "16,520",
+    "mistake": "Circles 61,520: that 6 is in the ten thousands."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Each mark is worth 1,000.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "62,000",
+    "mistake": "Writes 60,002: counts in 1s."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The 4 is worth 40,000.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",
+    "mistake": "Circles True: leaves out a 0."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
+    "mistake": "Leaves out a 0 placeholder."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
+    "mistake": "Leaves out a 0 placeholder."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 58,036 in words?",
+   "look_for": {
+    "right": "1: fifty-eight thousand, thirty-six; 50,000 · 2: 70,000 + 300",
+    "mistake": "Writes fifty-eight thousand, three hundred six: puts the digits in the wrong places."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Each mark is worth 1,000.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "62,000",
+    "mistake": "Writes 60,002: counts in 1s."
+   }
+  },
+  {
+   "n": 18,
+   "say": "The 4 is worth 40,000.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",
+    "mistake": "Circles True: leaves out a 0."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the place first.",
+   "ask": "What is the value of the 3 in 83,145?",
+   "look_for": {
+    "right": "c) 3,000",
+    "mistake": "Circles d) 30,000: counts the places wrong."
+   }
+  },
+  {
+   "n": 20,
+   "say": "One part for each place.",
+   "ask": "What is the missing number?",
+   "look_for": {
+    "right": "300",
+    "mistake": "Writes 30: uses the wrong place."
+   }
+  },
+  {
+   "n": 21,
+   "say": "There may be more than 1.",
+   "ask": "Which numbers have a 7 in the ten thousands?",
+   "look_for": {
+    "right": "71,035 and 70,503",
+    "mistake": "Circles 7,350: it has only 4 digits."
+   }
+  },
+  {
+   "n": 22,
+   "say": "After the comma we need 3 digits.",
+   "ask": "What is the numeral?",
+   "look_for": {
+    "right": "41,206",
+    "mistake": "Writes 41,26: leaves out the 0."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find what each mark is worth.",
+   "ask": "What number does the arrow point to?",
+   "look_for": {
+    "right": "47,000",
+    "mistake": "Writes 40,007: counts in 1s."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Watch the 9 hundreds.",
+   "ask": "What is 28,950 + 300?",
+   "look_for": {
+    "right": "29,250",
+    "mistake": "Writes 28,1250: does not exchange."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Look at the place of the 3.",
+   "ask": "Why are 30,500 and 3,500 not the same?",
+   "look_for": {
+    "right": "30,000. In 3,500 the 3 is worth 3,000. The 0 holds the thousands place.",
+    "mistake": "Says they have the same digits."
+   }
+  }
+ ]
+}

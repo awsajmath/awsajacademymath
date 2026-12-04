@@ -135,7 +135,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Accepting color or size as the math goal. Naming a shape by look.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), count tens (last month), subtract (last week), length (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: pentagon.</li><li>Count sides: 4.</li><li>Count vertices: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not name common 2D shapes or say what a vertex is, they can not state or check a rule. Run the WR TA pre-teach first with real tiles.</div>""",
+<div class="dnm"><b>Gate:</b> if a student can not name common 2D shapes or say what a vertex is, they can not state or check a rule. Run the WR instructional assistant pre-teach first with real tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups</li><li><b>group</b> = shapes that are the same in one way</li><li><b>rule</b> (property) = what is the same in a group</li></ul>
 <h4>Teacher words</h4><ul><li>“How could we sort these shapes into groups?”</li><li>“What is the same about every shape in this group?”</li><li>“How many sides? Which group does it belong in?”</li><li>“How have these shapes been sorted?”</li></ul>
 <h4>Routine</h4><p>See it, touch (count the sides), place it, say the rule.</p>""",
@@ -156,7 +156,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we name a shape.", point="Name a pentagon.", say="“Name this shape. How do you know?”", ell="Forced choice: point to each word as you read it.",
         tier2="Count the sides first: 5 sides means pentagon.", watch="Guessing hexagon. Response: “Count the sides. 5 or 6?”",
-        stuck="Gate: if naming is not secure, run the TA pre-teach with real pentagon and triangle tiles."),
+        stuck="Gate: if naming is not secure, run the instructional assistant pre-teach with real pentagon and triangle tiles."),
     _gd(intro="In this problem we count the sides of a shape.", point="Count the sides of a kite: 4.", say="“How many straight sides?”", ell="Point and count aloud together.",
         tier2="Touch each side once; mark a start dot.", watch="Counting a side twice. Response: “Stop at your start dot.”"),
     _gd(intro="In this problem we count the vertices of a shape.", point="Count the vertices: 5.", say="“Point to each vertex.”", ell="Gesture: pinch each vertex and say “vertex”.",
@@ -209,7 +209,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we draw 2 different shapes with 4 sides.", point="★★ Different shapes can both have 4 sides.", steps="1. Draw one shape with 4 straight sides. 2. Draw a different one. 3. Count the vertices.", tell="“Make them really different: long, tall, or tilted.”",
         ell="Frame: “They both have 4 sides.”", tier2="Trace a square and a rectangle tile first.",
         watch="Drawing the same shape twice. Response: “Make one different.”"),
-    _gd(intro="In this problem we circle all the rectangles. Tests ask it this way.", point="★★★ A rectangle has 4 straight sides and 4 square corners. A square is a special rectangle, even when it is turned. C has 4 sides but no square corners.",
+    _gd(intro="In this problem we circle all the rectangles. Assessments ask it this way.", point="★★★ A rectangle has 4 straight sides and 4 square corners. A square is a special rectangle, even when it is turned. C has 4 sides but no square corners.",
         steps="1. Count the sides of each shape. 2. 4 sides? Check the corners with a paper corner. 3. Circle every shape that fits: A, B, E.", tell="“Circle ALL that fit. A turned shape is still the same shape.”",
         ell="Teach “square corner” with the corner of a sheet of paper.", tier2="Give tiles to turn and test with a paper corner.",
         watch="Leaving out the turned square or circling C. Response: “Check the corners with the paper corner.”", reveals="Names rectangles by their sides and corners, not by how they are turned. Skip if overloaded."),
@@ -220,7 +220,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we check if Kay is right.", point="Check a sort: triangles have 3 sides, hexagons have 6.", ell="Read the labels aloud.", tier2="Allow counting marks on the shapes.",
         watch="Saying no because the hexagons look different. Response tomorrow: count each one.", reveals="Reads a sort by counting sides, not by look."),
-    _gd(intro="In this problem we choose the word for a shape. Tests ask it this way.", point="3 straight sides make a triangle, even when it does not look like the usual one.", ell="Read the 3 words aloud and point.", tier2="Count the sides first: 3 sides is a triangle.",
+    _gd(intro="In this problem we choose the word for a shape. Assessments ask it this way.", point="3 straight sides make a triangle, even when it does not look like the usual one.", ell="Read the 3 words aloud and point.", tier2="Count the sides first: 3 sides is a triangle.",
         watch="Circling trapezoid or square. Response: “Count the sides: 3.”", reveals="Names a shape by counting its sides."),
 ]): p["guide"] = g
 

@@ -170,7 +170,7 @@ attach(L, {
         N("In this problem we design a fence.", "Half of 20 is 10, so length + width = 10. The nearer to a square, the greater the area: 5 by 5 = 25.",
           ["Length + width = 10.", "Try 9 by 1, 7 by 3, 5 by 5.", "Find each area.", "Greatest: 25."], "Frame: “___ + ___ = 10.”", "20 cm string bent into rectangles.",
           "Making length + width = 20. Response: “Check: add 4 sides.”", tell="“Make a table.”", reveals="Same perimeter, different areas. Skip if overloaded.", tools=[GR(10, 10)]),
-        N("In this problem there is no picture (test question).", "Area 9 × 8 = 72 square feet; perimeter 34 feet.", ["Sketch and label.", "9 × 8 = 72.", "9 + 8 + 9 + 8 = 34."],
+        N("In this problem there is no picture (assessment question).", "Area 9 × 8 = 72 square feet; perimeter 34 feet.", ["Sketch and label.", "9 × 8 = 72.", "9 + 8 + 9 + 8 = 34."],
           "Pre-teach “feet”.", "Sketch first.", "Giving one answer. Response: “2 questions: area and perimeter.”", tell="“Sketch it first.”", reveals="Area and perimeter from words. Skip if overloaded.", tools=[AR(8, 9)]),
     ],
     "exit": [

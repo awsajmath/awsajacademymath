@@ -1,9 +1,9 @@
 """Kindergarten · Count on from any number (within 10). K W02.
-Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 6 teaching slides, worksheet, answers, TA pre-teach and its
+Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 6 teaching slides, worksheet, answers, instructional assistant pre-teach and its
 Guide D teaching guide (Curriculum Hub). Counting can start at any number, not only 0 or 1: start at the number and
 keep going in ones to 10. A ten frame (add 1 counter = the number after) beside a number track. Pictures are our own:
 ten frames (new counters yellow), number tracks.
-Test formats practised: "Start at __ and count on __. Where do you end?" (CCSS test 1.OA.C.5 style, kept within 10),
+Test formats practiced: "Start at __ and count on __. Where do you end?" (CCSS test 1.OA.C.5 style, kept within 10),
 complete a number track, circle 1 of 3, True / False. K rules: at most 2 frame lines a problem, 4-page sheet.
 Year build yb76."""
 from defs._yb76_k import (N, attach, finish_warm, guide, gd, fr, TF, wq, Wm, nc, choices, TRK, NT, TF_T, tfn, wshapes, group, wcards)
@@ -50,7 +50,7 @@ L = dict(
         dict(wide=True, prompt="Complete the number track.", svg=TRK([3, 4, 5, None, None, None]), a="6, 7, 8"),
         dict(wide=True, prompt="Complete the number track.", svg=TRK([2, 3, None, None, None, 7, None, None]), a="4, 5, 6, 8, 9"),
         dict(prompt="Start at 6. Count on 3. Where do you end?", svg=T10(ring=(6,)), work=fr("I end at {B}."), a="9"),
-        dict(prompt="Max counts on from 3: “3, 4, 6, 7.” Circle True or False.", svg=TRK([3, 4, 6, 7]), work=TF, a="False. Max missed 5."),
+        dict(prompt="Khalid counts on from 3: “3, 4, 6, 7.” Circle True or False.", svg=TRK([3, 4, 6, 7]), work=TF, a="False. Khalid skips 5."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Complete the number track.", svg=TRK([6, None, None, None, None]), a="7, 8, 9, 10"),
@@ -78,15 +78,15 @@ L["guide"] = guide(
     avoid="The number line (later; use the track). Numbers over 10.",
     strands=["counting (fluency)", "shape (earlier grade)", "compare (earlier grade)", "number words (last week)"],
     checks=["Count 3 counters.", "1, 2, 3, then 4.", "Find the numeral 7."],
-    gate="if children cannot count 0 to 10 on the track, count from 0 to the start number first (TA pre-teach).",
+    gate="if children cannot count 0 to 10 on the track, count from 0 to the start number first (instructional assistant pre-teach).",
     vocab=[("count on", "keep counting in ones"), ("start", "the first number we say"), ("the number after", "the next number")],
     words=["“Start here, not at 0.”", "“Count on means keep going in ones.”", "“The number after 4 is 5.”", "“Which numbers did we not say?”"],
     routine="Finger on the start number, say it, hop 1 box and say the next number, keep going.",
     route=["Ten frame: 5 counters, add 1 at a time: 6, 7.", "Track: start at 5, count on to 10.", "Start at 3, count on 4: count the hops, end at 7.",
-           "Complete tracks from 3 and from 2.", "Spot Max's mistake."],
+           "Complete tracks from 3 and from 2.", "Spot Khalid's mistake."],
     ido_watch=["<b>Restarts at 1:</b> “We know there are 5. Start at 5.”", "<b>Counts the start as a hop:</b> “The first hop lands on 4.”"],
     talk="Partner A says a start number. Partner B counts on to 10. Swap.",
-    wedo_watch=["<b>Skips or repeats a number:</b> “Touch each box as you say it.”", "<b>Says Max is right:</b> “Count with me: 3, 4, ...?”"],
+    wedo_watch=["<b>Skips or repeats a number:</b> “Touch each box as you say it.”", "<b>Says Khalid is right:</b> “Count with me: 3, 4, ...?”"],
     stuck="Count from 0 up to the start number quietly, then say the rest out loud. Next time start at the number.",
     indep="Check every child's first ★ problem within 2 minutes. Number tracks and ten frames on every table. Read each question aloud.",
     skip="Protect: complete the tracks from any number. Leave “Count on from three” and “Start at 7, count on 3” (★★★) until counting on is secure.",
@@ -130,8 +130,8 @@ attach(L, {
           "Partners say each number aloud.", "Touch each box.", "Writing 7 again. Response: “7 is there. What comes after 7?”", tools=[NT(2, 9, hide=[4, 5, 6, 8, 9])]),
         N("In this problem we start at 6 and count on 3.", "3 hops from 6: 7, 8, 9. We end at 9.", ["Finger on 6.", "Hop 3 times.", "Land on 9."],
           "Frame: “I start at 6. I end at 9.”", "3 fingers up; put 1 down each hop.", "Ending at 8. Response: “The first hop lands on 7.”", tools=[NT(0, 10, marker=6)]),
-        N("In this problem we check Max.", "After 4 comes 5, but Max said 6. Max missed 5. False.", ["Count on from 3: 3, 4, 5.", "Max said 6.", "Circle False."],
-          "Frame: “Max missed 5.”", "Touch each box and say it.", "Circling True. Response: “Count with me: 3, 4, ...?”", tools=[NT(3, 7)]),
+        N("In this problem we check Khalid.", "After 4 comes 5, but Khalid says 6. Khalid skips 5. False.", ["Count on from 3: 3, 4, 5.", "Khalid says 6.", "Circle False."],
+          "Frame: “Khalid skips 5.”", "Touch each box and say it.", "Circling True. Response: “Count with me: 3, 4, ...?”", tools=[NT(3, 7)]),
     ],
     "youdo": [
         N("In this problem we complete a track from 6.", "6, 7, 8, 9, 10.", ["Say 6.", "Write 7, 8, 9, 10."], "Frame: “I start at 6.”", "Point to each box.",
@@ -198,7 +198,7 @@ add_support(L, {
         S(["Build cube towers of 3, 4, 5.", "Build the next towers: 6, 7, 8."], ["Draw the track 3 to 8.", "Hop 1 box each time."], "“Count on: each box is 1 more.”", [NT(3, 8, hide=[6, 7, 8])]),
         S(["Lay number cards 2 to 9; turn 4, 5, 6, 8, 9 face down.", "Say each number. Turn each card up."], ["Draw the track.", "Touch each box and say it. Write the gaps."], "“Say every number. Write the ones that are missing.”", [NT(2, 9, hide=[4, 5, 6, 8, 9]), {"k": "numcards", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}]),
         S(["Put a counter on 6. Hold up 3 fingers.", "Hop 1 box, put 1 finger down. Do it 3 times: 9."], ["Draw 3 hops from 6.", "Number the hops 1, 2, 3."], "“The first hop lands on 7. 3 hops from 6 is 9.”", [NT(0, 10, marker=6), {"k": "fingers", "n": 3}]),
-        S(["Build cube towers 3, 4, 5, 6, 7.", "Point to the towers Max said. Which is missing?"], ["Draw the track 3 to 7.", "Ring the numbers Max said. 5 has no ring."], "“After 4 comes 5. Max missed 5.”", [NT(3, 7)]),
+        S(["Build cube towers 3, 4, 5, 6, 7.", "Point to the towers Khalid says. Which is missing?"], ["Draw the track 3 to 7.", "Ring the numbers Khalid says. 5 has no ring."], "“After 4 comes 5. Khalid skips 5.”", [NT(3, 7)]),
     ],
     "youdo": [
         S(["Put a counter on 6 on a track.", "Move 1 box at a time to 10."], ["Draw the track 6 to 10.", "Hop and write each number."], "“Start at 6. Say each number after.”", [NT(6, 10, hide=[7, 8, 9, 10])]),
@@ -294,7 +294,7 @@ set_support_tools(L, {
     ],
     "wedo": [
         ({"k": "cube", "towers": [3, 4, 5]}, {"k": "numbertrack", "from": 3, "to": 8}),
-        ({"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, {"k": "numbertrack", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}),
+        ({"k": "numcards", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}, {"k": "numbertrack", "from": 2, "to": 9, "hide": [4, 5, 6, 8, 9]}),
         ({"k": "numbertrack", "from": 0, "to": 10, "hide": [9], "marker": 6}, {"k": "numbertrack", "from": 3, "to": 6}),
         ({"k": "cube", "towers": [3, 4, 5, 6, 7]}, {"k": "numbertrack", "from": 3, "to": 7}),
     ],
@@ -339,7 +339,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='6, 7, ___', correct_when='Says it (or points while the adult says it): 6, 7, 8', tool={'k': 'numbertrack', 'from': 3, 'to': 8}),
         dict(mode='say', prompt='Say the numbers.', frame='4, 5, 6, 8, ___', correct_when='Says it (or points while the adult says it): 4, 5, 6, 8, 9', tool={'k': 'numbertrack', 'from': 2, 'to': 9, 'hide': [4, 5, 6, 8, 9]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 (fingers or the 9 card): 9', tool={'k': 'numbertrack', 'from': 0, 'to': 10, 'hide': [9], 'marker': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Max missed 5.', tool={'k': 'numbertrack', 'from': 3, 'to': 7}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Khalid skips 5.', tool={'k': 'numbertrack', 'from': 3, 'to': 7}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say the numbers.', frame='7, 8, 9, ___', correct_when='Says it (or points while the adult says it): 7, 8, 9, 10', tool={'k': 'numbertrack', 'from': 6, 'to': 10}),
@@ -356,3 +356,51 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'numbertrack', 'from': 0, 'to': 10, 'hide': [7], 'marker': 4}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): start at 4, the first yellow counter (5) is said; students write 6 and 7
+add_problem(L, "wedo", dict(prompt="Start at 4. Count on 1 counter at a time.", svg=TEN(4, add=3, cell=58), work=fr("4, 5, {B}, {B}"), a="6, 7",
+                            notes="Partly worked: start at 4, and the first yellow counter (5) is written. Students count on the last 2 counters: 6, 7."),
+            dict(intro="In this problem we finish the last step.", point="4 red counters: we start at 4. The first yellow counter is 5. The next yellow counters are 6 and 7.",
+                 steps=["Say 4 (do not count the red ones).", "Read 5: the first yellow counter.", "Point to the next yellow counters: 6, 7.", "Write 6 and 7."],
+                 say="“We start at 4. 5 is done. Touch the next yellow counter. What number?”", student="“I start at 4. The number after 5 is 6.”",
+                 ell="Frame: “The number after ___ is ___.”", tier2="Put 4 counters out, add 3 one at a time and say each number.",
+                 watch="Counting the red counters from 1. Response: “We know there are 4. Start at 4.”",
+                 stuck="Reteach the prerequisite: the number after. Build towers of 4 and 5 cubes: 1 more cube is the next number."),
+            S(["Put 4 red counters on a ten frame. Say 4.", "Add 1 yellow: 5. Add 1 more: 6. Add 1 more: 7."], ["Draw 4 dots. Write 4 above them.", "Draw 1 dot at a time: 5, 6, 7."],
+              "“We know there are 4. Each new counter is the number after: 5, 6, 7.”", [TF_T(7)]),
+            best=[{"k": "numbertrack", "from": 0, "to": 10, "hide": [6, 7], "marker": 4}, {"k": "numberline", "from": 0, "to": 10, "labels": "all", "marks": [4], "jumps": [[4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"]]}, {"k": "cube", "towers": [4, 3]}],
+            tools=({"k": "tenframe", "count": 4}, {"k": "dotcards", "n": 4, "layout": "line"}),
+            nopencil=dict(mode='say', prompt='Count out loud.', frame='4, 5, ___, ___', correct_when='Says it (or points while the adult says it): 6, 7',
+                          tool={'k': 'numbertrack', 'from': 0, 'to': 10, 'hide': [6, 7], 'marker': 4}),
+            at=0)
+# decision 7: 3 ★ of one type in a row (complete a number track): from 6, from 7, and a new one from 3; the counter problem follows
+move(L, "youdo", 1, 2)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Complete the number track.", svg=TRK([3, None, None, None, None]), a="4, 5, 6, 7"),
+            dict(intro="In this problem we complete a track from 3.", point="★ Start at 3. Count on: 4, 5, 6, 7.", steps=["Say 3.", "Write 4, 5, 6, 7."],
+                 tell="“Start at 3. Do not go back to 0.”", ell="Frame: “I start at 3.”", tier2="Point to each box.",
+                 watch="Writing 0, 1, 2 (restarting). Response: “Start at 3. What comes after 3?”",
+                 stuck="Reteach the prerequisite: say 0 to 10 in order on a number track, finger on each box.", tools=[NT(3, 7, hide=[4, 5, 6, 7])]),
+            S(["Put a counter on 3 on a track.", "Move 1 box at a time: 4, 5, 6, 7."], ["Draw the track 3 to 7.", "Hop and write each number."], "“Start at 3. Say each number after.”",
+              [NT(3, 7, hide=[4, 5, 6, 7])]),
+            best=[{"k": "numbertrack", "from": 3, "to": 7, "hide": [4, 5, 6, 7]}, {"k": "numberline", "from": 3, "to": 7, "labels": "all"}, {"k": "cube", "towers": [3, 4, 5, 6, 7]}],
+            tools=({"k": "cube", "towers": [3, 4]}, {"k": "numbertrack", "from": 3, "to": 7}),
+            nopencil=dict(mode='say', prompt='Say the numbers.', frame='3, 4, 5, 6, ___', correct_when='Says it (or points while the adult says it): 4, 5, 6, 7',
+                          tool={'k': 'numbertrack', 'from': 3, 'to': 7}),
+            at=2)
+_A = "Reteach the prerequisite: the number after. Build towers of 4 and 5 cubes: 1 more cube is the next number."
+_O = "Reteach the prerequisite: say 0 to 10 in order on a number track, finger on each box."
+_H = "Reteach the prerequisite: hop on a floor number track. Stand on the start, hop and say each number you land on."
+fill_teacher(L, {
+    "prereq": [("“Touch each counter. Say the last number.”", "Reteach the prerequisite: one touch, one number. Count 3 counters, moving each one."),
+               ("“1, 2, 3. What comes next?”", None), ("“Find seven. Trace it with your finger.”", "Reteach the prerequisite: match numerals to counters 1 to 10.")],
+    "ido": [("“We know there are 5. Start at 5. What is the next counter?”", _A), ("“Finger on 5. Say each number after.”", _O), ("“Finger on 3. Hop 4 times. Count the hops.”", _H)],
+    "wedo": [(None, None), ("“Start at 3. Say each number.”", _O), ("“Say every number. Write the missing ones.”", _O), ("“Finger on 6. Hop 3 times.”", _H),
+             ("“Count with me: 3, 4 ... Is Khalid right?”", _A)],
+    "youdo": [(None, _O), (None, _O), (None, None), (None, _A), (None, _O), (None, _H), (None, _A), (None, "Reteach the prerequisite: read the number words one to ten with number cards."),
+              (None, _H)],
+    "exit": [("“Read it yourself. Start at 2.”", _O), ("“Read it yourself. Start at 4. Count the hops.”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Complete the number track" problems

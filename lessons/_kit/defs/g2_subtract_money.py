@@ -126,7 +126,7 @@ L["guide"] = guide(
     avoid="“Bigger minus smaller” in the dirhams (20 − 50 written as 30). Saying “borrow”: say “exchange”. Decimal points (QR 3.20 is for Grade 3).",
     strands=["subtraction (fluency)", "money (last week)", "number bonds (last month)", "multiplication (last term)"],
     checks=["100 − 40 = 60.", "QR 1 = 100 dh.", "QR 7 − QR 3 = QR 4."],
-    gate="if bonds to 100 or QR 1 = 100 dh are shaky, exchange fails: run the TA pre-teach (subtract riyals only, then dirhams only, with real coins).",
+    gate="if bonds to 100 or QR 1 = 100 dh are shaky, exchange fails: run the instructional assistant pre-teach (subtract riyals only, then dirhams only, with real coins).",
     vocab=[("subtract", "take away; find what is left"), ("exchange", "swap QR 1 for 100 dh"), ("difference", "how much more one amount is")],
     words=["“Subtract the riyals first. How many riyals are left?”", "“Now the dirhams. Are there enough dirhams?”",
            "“Not enough? Exchange QR 1 for 100 dh.”", "“Count on or count back: which is easier here? Why?”"],
@@ -165,7 +165,7 @@ attach(L, {
           tools=[C((1,), (50, 50))]),
         N("In this problem we subtract riyals.", "7 riyals take away 3 riyals leaves 4 riyals.", ["Start at 7.", "Count back 3.", "QR 4."],
           "Frame: “QR 7 − QR 3 = QR 4.”", "Take 3 notes away from 7.", "Writing QR 10 (adds). Response: “Take away: fewer.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
     ],
     "ido": [
         N("In this problem we subtract 2 amounts.", "Subtract riyals from riyals, dirhams from dirhams.", ["Riyals: 5 − 2 = 3.", "Dirhams: 50 − 10 = 40.", "QR 3 and 40 dh."],

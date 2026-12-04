@@ -82,7 +82,7 @@ L["guide"] = guide(
     avoid="Different numbers of decimal places (next step). Any “add a zero” trick without a reason.",
     strands=["multiply facts (fluency)", "mass (last week)", "rounding (last month)", "subtract (last term)"],
     checks=["1 one = 10 tenths.", "1 tenth = 10 hundredths.", "6.4 − 3.1 = 3.3 in columns."],
-    gate="if the value of each decimal digit is not secure, build the numbers on a place value chart with counters first (TA pre-teach).",
+    gate="if the value of each decimal digit is not secure, build the numbers on a place value chart with counters first (instructional assistant pre-teach).",
     vocab=[("decimal point", "the dot between the ones and the tenths"), ("exchange", "swap 1 for 10 of the next place"),
            ("column method", "line up the places; start with the smallest")],
     words=["“Line up the decimal points.”", "“Start with the smallest place.”", "“Can we subtract? If not, exchange 1 tenth for 10 hundredths.”",

@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Flexible partition (2 + 1.45): that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, tenths, rounding, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name the columns: ones, tenths, hundredths.</li><li>In 0.06 the 6 is 6 hundredths.</li><li>10 hundredths = 1 tenth.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot tell a tenth from a hundredth column, run the TA pre-teach: build 12, then 1.2, then 0.12 on the chart and ask what is the same and what is different.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot tell a tenth from a hundredth column, run the instructional assistant pre-teach: build 12, then 1.2, then 0.12 on the chart and ask what is the same and what is different.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts: 0.1</li><li><b>hundredth</b> = 1 of 100 equal parts: 0.01</li><li><b>partition</b> = split into parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many ones? How many tenths? How many hundredths?”</li><li>“Which column is it in? What is it worth?”</li><li>“Do we need a zero to hold that column?”</li></ul>
 <h4>Routine</h4><p>Build it, count each column, say the stem, write it, partition it.</p>""",
@@ -122,7 +122,7 @@ finish(L, {
         dict(intro="We find what the 6 is worth.", point="The 6 is in the hundredths column: 6 hundredths.",
              ell="Frame: “The 6 is in the ___ column.”", tier2="Write 0.06 in a chart and point to the 6.",
              watch="Saying 6 tenths. Response: “Count the places after the point: 1, 2. Hundredths.”", tools=[PV("0.06")],
-             stuck="Gate: if this fails, run the TA pre-teach (12, 1.2, 0.12 on the chart) first."),
+             stuck="Gate: if this fails, run the instructional assistant pre-teach (12, 1.2, 0.12 on the chart) first."),
         dict(intro="We change 1 tenth into hundredths.", point="1 column of a hundred grid is 10 small squares: 1 tenth = 10 hundredths.",
              ell="Frame: “1 tenth = ___ hundredths.”", tier2="Shade 1 column on a hundred grid and count the squares.",
              watch="Writing 100. Response: “Count the squares in 1 column only.”", tools=[DG(1)]),

@@ -1,0 +1,194 @@
+{
+ "slug": "g2-compare-angles",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we say if an angle is acute or obtuse.",
+   "ask": "What is an angle smaller than a right angle called?",
+   "look_for": {
+    "right": "An acute angle.",
+    "mistake": "Judging an angle by how long its lines are."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 7 × 2?",
+   "look_for": {
+    "right": "1: 14 · 2: Yes · 3: 90 · 4: 6",
+    "mistake": "Writing 9 for 7 × 2: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Is this a right angle?",
+   "look_for": {
+    "right": "1: 14 · 2: Yes · 3: 90 · 4: 6",
+    "mistake": "Saying no because the angle is turned."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Is this a right angle?",
+   "look_for": {
+    "right": "A: Yes · B: > · C: 43",
+    "mistake": "Saying no because it is turned."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Which is greater, 34 or 43?",
+   "look_for": {
+    "right": "A: Yes · B: > · C: 43",
+    "mistake": "Circling 34."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Hold the checker on the angle: smaller is acute, greater is obtuse.",
+   "ask": "What is an angle greater than a right angle called?",
+   "look_for": {
+    "right": "An obtuse angle.",
+    "mistake": "Judging by the line length."
+   }
+  },
+  {
+   "n": 7,
+   "say": "I hold the right-angle checker on the angle.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "acute",
+    "mistake": "Circling obtuse."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The angle opens wider than the checker.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "obtuse",
+    "mistake": "Circling acute."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The size of an angle is the turn, not the line length.",
+   "ask": "Which angle is greater?",
+   "look_for": {
+    "right": "c) They are the same. Longer lines do not make a bigger turn.",
+    "mistake": "Choosing A because its lines are longer."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Hold the checker on each angle.",
+   "ask": "Which angles are acute?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circling D."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Compare each angle with a right angle.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "B, C, A (acute, right, obtuse)",
+    "mistake": "Ordering by line length."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Look at the turn between the two hands.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "acute",
+    "mistake": "Saying obtuse."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Is the angle in problem 1 acute or obtuse?",
+   "look_for": {
+    "right": "1: acute · 2: A < B (acute is less than obtuse) · 3: Any angle smaller than a right angle",
+    "mistake": "Circling obtuse in problem 1."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Let's check your You Do answers.",
+   "ask": "Which is greater, an acute or an obtuse angle?",
+   "look_for": {
+    "right": "1: acute · 2: A < B (acute is less than obtuse) · 3: Any angle smaller than a right angle",
+    "mistake": "Writing > for A and B."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Is angle A greater or less than angle B?",
+   "look_for": {
+    "right": "1: acute · 2: A < B",
+    "mistake": "Writing >: thinking acute is bigger."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look at the turn between the two hands.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "acute",
+    "mistake": "Saying obtuse."
+   }
+  },
+  {
+   "n": 17,
+   "say": "The angle opens wider than the checker.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "obtuse",
+    "mistake": "Circling acute."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Hold the checker on each angle.",
+   "ask": "Which angles are obtuse?",
+   "look_for": {
+    "right": "A and C",
+    "mistake": "Circling only C."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look at the turn between the two hands.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "obtuse",
+    "mistake": "Saying acute."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Read each sentence and think about the turn.",
+   "ask": "Do longer lines make a greater angle?",
+   "look_for": {
+    "right": "True. False (the turn is the same). True.",
+    "mistake": "Calling sentence 2 true."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Compare each angle with a right angle.",
+   "ask": "What is the order from smallest to greatest?",
+   "look_for": {
+    "right": "B, D, A, C",
+    "mistake": "Putting D before B."
+   }
+  }
+ ]
+}

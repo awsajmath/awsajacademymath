@@ -34,7 +34,7 @@
     if (!P) P = Promise.all([
       fetch(root + T0 + 'index.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + 'lessons/intervention/intervention_units.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU]) => ({ T, IU }));
+    ]).then(([T, IU]) => { paperDirs(T); return { T, IU }; });
     return P;
   }
 
@@ -120,7 +120,26 @@
       o[w + (k ? 'Key' : '')] = l.href; });
     return o;
   }
-  const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` : '';
+  /* Slides (Tim, 4 Dec): every paper with a question list (items.json in its folder, as index.json says) also opens in
+     the lesson player, one question per slide (lessons/paper/). The paper's pill gets "Slides" (student view, no
+     answers) and its key's pill gets "Key slides" (Show answer, step by step). */
+  const DIRS = new Set();
+  function paperDirs(T) {
+    (function walk(o) {
+      if (Array.isArray(o)) { o.forEach(walk); return; }
+      if (!o || typeof o !== 'object') return;
+      for (const k of Object.keys(o)) { const v = o[k];
+        if (k === 'items' && typeof v === 'string' && /(^|\/)items\.json$/.test(v)) DIRS.add(v.replace(/^lessons\/tests\//, '').replace(/items\.json$/, ''));
+        else if (v && typeof v === 'object') walk(v); }
+    })(T);
+  }
+  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list)
+  function slidesHref(h) {
+    const m = /^lessons\/tests\/(.+\/)([^/]+\.pdf)$/i.exec(h || '');
+    return m && DIRS.has(m[1]) && !/^(pre|post)(-key)?\.pdf$/i.test(m[2]) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
+  }
+  const slidesBtn = (h, isKey) => { const s = slidesHref(h); return s ? `<a class="as-b as-sl" href="${esc(url(s))}" target="_blank" rel="noreferrer" title="${isKey ? 'Go over the key one question at a time (Show answer, step by step)' : 'Show the questions one at a time, with no answers'}">${isKey ? 'Key slides' : 'Slides'}</a>` : ''; };
+  const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` + slidesBtn(h, /as-key/.test(cls || '')) : '';
   // keys show right on the cell as outline pills (Tim, 30 Nov: the Keys menu was hidden behind the cell)
   const keys = list => list.filter(x => x[1]).map(([l, h]) => btn(l, h, 'as-key')).join('');
   function ckDone(key) { try { return JSON.parse(localStorage.getItem('awsajAssess:ck:' + key) || '[]'); } catch (e) { return []; } }
@@ -190,5 +209,5 @@
   })();
 
   window.AwsajAssess = { load, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, slidesHref, setPrefix: p => { PREFIX = p || ''; } };
 })();

@@ -36,20 +36,20 @@ L = dict(
         stem="There are ___ groups of ___.",
     ),
     ido=[
-        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(6, s=44, gap=18), biscuits(0, 0, s=150, gap=40, empty=2), gap=30),
+        dict(prompt="Show 3 raisins on each cookie. Count the cookies.", svg=stack(raisins(6, s=44, gap=18), biscuits(0, 0, s=150, gap=40, empty=2), gap=30),
              a="2. “There are 2 groups of 3.”",
-             notes="SAY: 'Each biscuit needs 3 raisins.' DO: Count 3 raisins onto the first biscuit: 1, 2, 3. Then 3 on the next. "
-                   "ASK: 'Any raisins left?' (no) Point to each biscuit: 1, 2. All say: 'There are 2 groups of 3.'"),
-        dict(prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(9, s=40, gap=14), biscuits(0, 0, s=140, gap=30, empty=3), gap=30),
+             notes="SAY: 'Each cookie needs 3 raisins.' DO: Count 3 raisins onto the first cookie: 1, 2, 3. Then 3 on the next. "
+                   "ASK: 'Any raisins left?' (no) Point to each cookie: 1, 2. All say: 'There are 2 groups of 3.'"),
+        dict(prompt="Show 3 raisins on each cookie. Count the cookies.", svg=stack(raisins(9, s=40, gap=14), biscuits(0, 0, s=140, gap=30, empty=3), gap=30),
              a="3. “There are 3 groups of 3.”",
-             notes="SAY: 'More raisins. Still 3 on each.' Put 3 on each biscuit, counting each group. "
-                   "Point to the biscuits: 1, 2, 3. All say: 'There are 3 groups of 3.'"),
+             notes="SAY: 'More raisins. Still 3 on each.' Put 3 on each cookie, counting each group. "
+                   "Point to the cookies: 1, 2, 3. All say: 'There are 3 groups of 3.'"),
     ],
     wedo=[
-        dict(prompt="Show 2 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(8, s=40, gap=14), biscuits(0, 0, s=120, gap=24, empty=4), gap=30),
+        dict(prompt="Show 2 raisins on each cookie. Count the cookies.", svg=stack(raisins(8, s=40, gap=14), biscuits(0, 0, s=120, gap=24, empty=4), gap=30),
              a="4. “There are 4 groups of 2.”",
-             notes="SAY: 'Now each biscuit needs 2 raisins.' A child puts 2 on each paper biscuit; the class counts 1, 2 each time. "
-                   "ASK: 'How many biscuits?' Point and count: 4. All say: 'There are 4 groups of 2.'"),
+             notes="SAY: 'Now each cookie needs 2 raisins.' A child puts 2 on each paper cookie; the class counts 1, 2 each time. "
+                   "ASK: 'How many cookies?' Point and count: 4. All say: 'There are 4 groups of 2.'"),
         dict(prompt="Show towers of 3 cubes. Count the towers.", svg=cubes(12, s=60, gap=16, per=6),
              a="4 towers of 3 (towers of 2 make 6 towers)",
              notes="Give a child 12 cubes. SAY: 'Make towers of 3.' Children check each tower: 3 cubes. Count the towers: 4. "
@@ -64,8 +64,8 @@ L = dict(
                    "Count the teams: 2. All say: 'There are 2 groups of 4.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Draw 2 raisins on each biscuit.", svg=_w(biscuits(0, 0, s=150, gap=36, empty=3)),
-             a="2 raisins on each of the 3 biscuits (6 raisins)"),
+        dict(stars=1, prompt="Draw 2 raisins on each cookie.", svg=_w(biscuits(0, 0, s=150, gap=36, empty=3)),
+             a="2 raisins on each of the 3 cookies (6 raisins)"),
         dict(stars=1, prompt="1. Circle groups of 2. 2. Circle the number of groups.",
              svg=_w(stack(counters(6, s=74, gap=24), numcards([2, 3, 4], **NC), gap=34)),
              a="3 loops of 2; circle 3"),
@@ -76,8 +76,8 @@ L = dict(
              a="3 loops of 4 children; circle 3"),
     ],
     exit=[
-        dict(wide=True, prompt="Show 3 raisins on each biscuit. Count the biscuits.", svg=stack(raisins(9, s=44, gap=18), biscuits(0, 0, s=130, gap=30, empty=4), gap=26), work="",
-             a="3 biscuits (3 groups of 3); 1 biscuit has none"),
+        dict(wide=True, prompt="Show 3 raisins on each cookie. Count the cookies.", svg=stack(raisins(9, s=44, gap=18), biscuits(0, 0, s=130, gap=30, empty=4), gap=26), work="",
+             a="3 cookies (3 groups of 3); 1 cookie has none"),
     ],
 )
 L["warm4"] = [
@@ -96,26 +96,26 @@ L["guide_url"] = "https://drive.google.com/file/d/1QdadB3aDWNVp18DKguPe1qAGOdWIJ
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Put the same number in each group, then count the groups: “There are ___ groups of ___.”</p>
 <div class="dnm"><b>Do not miss:</b> fix how many go in each group first. Then count the groups, not the objects.</div>
-<h4>Key model</h4><p>Real containers (biscuits, pots, towers, hoops): one container is one group.</p>
+<h4>Key model</h4><p>Real containers (cookies, pots, towers, hoops): one container is one group.</p>
 <h4>Avoid</h4><p>The ÷ sign, “divide”, number sentences or written recording. Do not push a left-over object into a group.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting dots (fluency), shapes (last term), length (last month), mass (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Touch and count 6 raisins.</li><li>Point to the equal groups.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot make groups of 2 (Step 3), stay there first: sheep into fields of 2.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>groups of</b> = the same number in each group</li><li><b>equal</b> = the same</li><li><b>left over</b> = not enough for a group</li></ul>
-<h4>Teacher words</h4><ul><li>“How many are there altogether?”</li><li>“Put ___ in each group. How many groups can you make?”</li><li>“Is there anything left over?”</li></ul>
+<h4>Teacher words</h4><ul><li>“How many are there in all?”</li><li>“Put ___ in each group. How many groups can you make?”</li><li>“Is there anything left over?”</li></ul>
 <h4>Routine</h4><p>Say the group size, fill one group, fill the next, count the groups, say the stem.</p>
-<h4>Resources</h4><p>Paper biscuits and raisins (or buttons), plant pots and seeds, multilink cubes, hoops, The Gingerbread Man book.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>6 raisins, 3 on each biscuit: 2 groups of 3.</li><li>9 raisins, 3 on each: 3 groups of 3.</li><li>Count the biscuits each time.</li></ol>
-<h4>Watch for</h4><ul><li><b>Deals one at a time (sharing):</b> “Grouping: put 3 on this biscuit first.”</li></ul>""",
+<h4>Resources</h4><p>Paper cookies and raisins (or buttons), plant pots and seeds, multilink cubes, hoops, The Gingerbread Man book.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>6 raisins, 3 on each cookie: 2 groups of 3.</li><li>9 raisins, 3 on each: 3 groups of 3.</li><li>Count the cookies each time.</li></ol>
+<h4>Watch for</h4><ul><li><b>Deals one at a time (sharing):</b> “Grouping: put 3 on this cookie first.”</li></ul>""",
     "We Do": """<h4>Whole-class activities</h4><p>8 raisins in 2s, 12 cubes in towers of 3 then 2, 7 seeds in pots of 3 (1 left over), relay teams of 4.</p>
-<h4>Watch for</h4><ul><li><b>Says the total, not the groups:</b> “Point to each pot. How many pots?”</li><li><b>Changes the group size:</b> “Every biscuit needs the same number. Check each has 3.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Says the total, not the groups:</b> “Point to each pot. How many pots?”</li><li><b>Changes the group size:</b> “Every cookie needs the same number. Check each has 3.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Real counters and paper plates on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: put the same number in each group and count the groups. Leave the left over (★★) and the teams of 4 (★★★) until groups of 2 and 3 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>9 raisins, 3 on each biscuit. The child puts them on and says: “There are 3 groups of 3.”</li><li>If time: 7 seeds, 3 in each pot: “2 pots, 1 left over.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>9 raisins, 3 on each cookie. The child puts them on and says: “There are 3 groups of 3.”</li><li>If time: 7 seeds, 3 in each pot: “2 pots, 1 left over.”</li></ul>
 <h4>Show call</h4><p>Show 12 cubes. “Make towers of 2. How many towers? Now towers of 3?” 6 towers, then 4 towers: same cubes, different groups.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“There are ___ altogether.” “There are ___ groups of ___.” “There is 1 left over.”</p>
-<h4>Resources</h4><p>WRM Reception Summer Block 4 Step 4 slides and adult-led ideas (biscuits and raisins, relay teams, seeds in pots, cube towers), redrawn.</p>""",
+<h4>Sentence stems</h4><p>“There are ___ in all.” “There are ___ groups of ___.” “There is 1 left over.”</p>
+<h4>Resources</h4><p>WRM Reception Summer Block 4 Step 4 slides and adult-led ideas (cookies and raisins, relay teams, seeds in pots, cube towers), redrawn.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Children do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -141,26 +141,26 @@ attach(L,
             stuck="Gate: if equal groups are not secure, match equal and unequal trays before the lesson."),
     ],
     ido=[
-        _gd(intro="In this problem we put 3 raisins on each biscuit.",
-            steps=["Say: “3 on each biscuit.”", "Put 3 on the first biscuit.", "Put 3 on the next biscuit.", "Count the biscuits: 2."],
+        _gd(intro="In this problem we put 3 raisins on each cookie.",
+            steps=["Say: “3 on each cookie.”", "Put 3 on the first cookie.", "Put 3 on the next cookie.", "Count the cookies: 2."],
             tools=[{"k": "equalgroups", "groups": 2, "each": 3, "total": 6, "item": "raisins"}, {"k": "counters", "n": 6, "color": "red", "rows": 3}],
-            point="Grouping: 3 on each biscuit first, then count the biscuits. 6 raisins make 2 groups of 3.", say="“Put 3 on each biscuit. How many biscuits? How do you know?”",
-            student="“There are 2 groups of 3.”", ell="Hold up 3 fingers: “3 on each.”", tier2="Real raisins on paper biscuits.",
-            watch="Dealing one to each biscuit. Response: “That is sharing. Grouping is 3 here first. Then the next biscuit.”"),
-        _gd(intro="In this problem we have 9 raisins. 3 go on each biscuit.",
-            steps=["Put 3 on a biscuit. Count: 1, 2, 3.", "Do it again.", "Do it again.", "Count the biscuits: 3."],
+            point="Grouping: 3 on each cookie first, then count the cookies. 6 raisins make 2 groups of 3.", say="“Put 3 on each cookie. How many cookies? How do you know?”",
+            student="“There are 2 groups of 3.”", ell="Hold up 3 fingers: “3 on each.”", tier2="Real raisins on paper cookies.",
+            watch="Dealing one to each cookie. Response: “That is sharing. Grouping is 3 here first. Then the next cookie.”"),
+        _gd(intro="In this problem we have 9 raisins. 3 go on each cookie.",
+            steps=["Put 3 on a cookie. Count: 1, 2, 3.", "Do it again.", "Do it again.", "Count the cookies: 3."],
             tools=[{"k": "equalgroups", "groups": 3, "each": 3, "total": 9, "item": "raisins"}, {"k": "counters", "n": 9, "color": "red", "rows": 3}],
-            point="More raisins, same group size, so we fill more biscuits: 3 groups of 3.", say="“How many biscuits now? Why more than before?”",
+            point="More raisins, same group size, so we fill more cookies: 3 groups of 3.", say="“How many cookies now? Why more than before?”",
             student="“There are 3 groups of 3.”", ell="Frame: “There are ___ groups of 3.”", tier2="Count each group of 3 aloud with the child.",
-            watch="Saying 9 (the total). Response: “9 is the raisins. Count the biscuits, the groups.”"),
+            watch="Saying 9 (the total). Response: “9 is the raisins. Count the cookies, the groups.”"),
     ],
     wedo=[
-        _gd(intro="In this problem we put 2 raisins on each biscuit.",
-            steps=["Say: “2 on each biscuit.”", "Put 2 on each biscuit.", "Count the biscuits: 4.", "Say the stem."],
+        _gd(intro="In this problem we put 2 raisins on each cookie.",
+            steps=["Say: “2 on each cookie.”", "Put 2 on each cookie.", "Count the cookies: 4.", "Say the stem."],
             tools=[{"k": "equalgroups", "groups": 4, "each": 2, "total": 8, "item": "raisins"}, {"k": "counters", "n": 8, "color": "red", "rows": 2}],
-            point="Smaller groups make more groups: 8 raisins in 2s fill 4 biscuits.", say="“How many biscuits can we decorate? Why more than with 3 on each?”",
-            student="“There are 4 groups of 2.”", ell="Frame: “There are ___ groups of 2.”", tier2="Two finger dots on each biscuit show where the raisins go.",
-            watch="Putting 3 on some biscuits. Response: “Every biscuit needs the same, so the groups are equal. Check: 2 on each.”"),
+            point="Smaller groups make more groups: 8 raisins in 2s fill 4 cookies.", say="“How many cookies can we decorate? Why more than with 3 on each?”",
+            student="“There are 4 groups of 2.”", ell="Frame: “There are ___ groups of 2.”", tier2="Two finger dots on each cookie show where the raisins go.",
+            watch="Putting 3 on some cookies. Response: “Every cookie needs the same, so the groups are equal. Check: 2 on each.”"),
         _gd(intro="In this problem we make towers of 3 with 12 cubes.",
             steps=["Make a tower of 3.", "Make more towers of 3.", "Count the towers: 4.", "Now try towers of 2: 6."],
             tools=[{"k": "equalgroups", "groups": 4, "each": 3, "total": 12, "item": "cubes"}, {"k": "cube", "towers": [3, 3, 3, 3]}],
@@ -181,12 +181,12 @@ attach(L,
             watch="Making teams of different sizes. Response: “Count each team. Does it have 4? Teams must be equal.”"),
     ],
     youdo=[
-        _gd(intro="In this problem we draw 2 raisins on each biscuit.",
-            steps=["Point to a biscuit.", "Draw 2 raisins on it.", "Do the same on each biscuit."],
+        _gd(intro="In this problem we draw 2 raisins on each cookie.",
+            steps=["Point to a cookie.", "Draw 2 raisins on it.", "Do the same on each cookie."],
             tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "raisins"}],
-            point="Put the same number in each group: 2 on each biscuit.", ell="Frame: “2 on each biscuit.”", tier2="Put 2 real raisins on each biscuit first, then draw.",
-            tell="“2 on each biscuit. The same every time.”",
-            watch="Drawing a different number on each. Response: “Count each biscuit. Is it 2? Equal groups.”"),
+            point="Put the same number in each group: 2 on each cookie.", ell="Frame: “2 on each cookie.”", tier2="Put 2 real raisins on each cookie first, then draw.",
+            tell="“2 on each cookie. The same every time.”",
+            watch="Drawing a different number on each. Response: “Count each cookie. Is it 2? Equal groups.”"),
         _gd(intro="In this problem we loop groups of 2.",
             steps=["Loop 2 counters.", "Loop the next 2.", "Count the loops: 3.", "Circle 3."],
             tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "counters"}, {"k": "counters", "n": 6, "color": "red", "rows": 2}],
@@ -208,12 +208,12 @@ attach(L,
             reveals="Groups a larger set by a fixed size. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we put 3 raisins on each biscuit. There are 9.",
-            steps=["Put 3 raisins on a biscuit.", "Do it again until no raisins are left.", "Count the biscuits: 3.", "Say: “3 groups of 3.”"],
+        _gd(intro="In this problem we put 3 raisins on each cookie. There are 9.",
+            steps=["Put 3 raisins on a cookie.", "Do it again until no raisins are left.", "Count the cookies: 3.", "Say: “3 groups of 3.”"],
             tools=[{"k": "equalgroups", "groups": 3, "each": 3, "total": 9, "item": "raisins"}, {"k": "counters", "n": 9, "color": "red", "rows": 3}],
-            point="Group a set by a fixed size and count the groups; say why a biscuit has none.", reveals="Says “There are 3 groups of 3.” Note who deals one at a time (sharing) instead.",
-            ell="Frame: “There are ___ groups of ___.”", tier2="Allow real raisins and paper biscuits.",
-            watch="Using all 4 biscuits. Note it; do not correct during the exit ticket."),
+            point="Group a set by a fixed size and count the groups; say why a cookie has none.", reveals="Says “There are 3 groups of 3.” Note who deals one at a time (sharing) instead.",
+            ell="Frame: “There are ___ groups of ___.”", tier2="Allow real raisins and paper cookies.",
+            watch="Using all 4 cookies. Note it; do not correct during the exit ticket."),
     ],
 )
 
@@ -241,14 +241,14 @@ _add26(L, {
            "“Equal means the same: 3 and 3.”", [{"k": "cube", "towers": [3, 3]}, {"k": "cube", "towers": [2, 4]}]),
     ],
     "ido": [
-        _S(["Give 6 counters and paper plates for biscuits.", "Put 3 on one plate. Put 3 on the next.", "Count the plates: 2."], ["Draw 2 circles. Draw 3 dots in each.", "Count the circles: 2."],
-           "“3 on each biscuit. We count the biscuits, not the raisins: 2 groups of 3.”", [_EG(2, 3, "raisins")]),
+        _S(["Give 6 counters and paper plates for cookies.", "Put 3 on one plate. Put 3 on the next.", "Count the plates: 2."], ["Draw 2 circles. Draw 3 dots in each.", "Count the circles: 2."],
+           "“3 on each cookie. We count the cookies, not the raisins: 2 groups of 3.”", [_EG(2, 3, "raisins")]),
         _S(["Give 9 counters and 3 plates.", "Put 3 on each plate.", "Count the plates: 3."], ["Draw 3 circles with 3 dots in each.", "Count the circles: 3."],
            "“3 groups of 3. Every group has 3.”", [_EG(3, 3, "raisins")]),
     ],
     "wedo": [
         _S(["Give 8 counters and 4 plates.", "Put 2 on each plate.", "Count the plates: 4."], ["Draw 4 circles with 2 dots in each.", "Count the circles: 4."],
-           "“2 on each biscuit: 4 groups of 2.”", [_EG(4, 2, "raisins")]),
+           "“2 on each cookie: 4 groups of 2.”", [_EG(4, 2, "raisins")]),
         _S(["Give 12 real cubes.", "Snap towers of 3 until none are left.", "Count the towers: 4."], ["Draw 12 dots. Loop them in 3s.", "Count the loops: 4."],
            "“3 in each tower. Count the towers: 4.”", [{"k": "cube", "towers": [3, 3, 3, 3]}, _EG(4, 3, "cubes")]),
         _S(["Give 7 seeds and 2 cups.", "Put 3 in each cup.", "1 seed is left: not enough for a cup."], ["Draw 7 dots. Loop 3, then 3.", "Point to the dot with no loop."],
@@ -257,8 +257,8 @@ _add26(L, {
            "“4 in each team: 2 teams of 4.”", [_EG(2, 4, "children")]),
     ],
     "youdo": [
-        _S(["Put 3 paper plates out.", "Put 2 counters on each plate.", "Then draw 2 raisins on each biscuit."], ["Point to a biscuit. Draw 2 dots.", "Do the next biscuit."],
-           "“2 on each biscuit. Every biscuit the same.”", [_EG(3, 2, "raisins")]),
+        _S(["Put 3 paper plates out.", "Put 2 counters on each plate.", "Then draw 2 raisins on each cookie."], ["Point to a cookie. Draw 2 dots.", "Do the next cookie."],
+           "“2 on each cookie. Every cookie the same.”", [_EG(3, 2, "raisins")]),
         _S(["Give 6 counters.", "Push them into pairs of 2.", "Count the pairs: 3."], ["Loop 2 counters, then the next 2.", "Count the loops: 3. Circle 3."],
            "“Groups of 2. We count the groups: 3.”", [_EG(3, 2, "counters"), {"k": "numcards", "from": 2, "to": 4}]),
         _S(["Give 7 seeds and 2 cups.", "Put 3 in each cup.", "Color the seed that is left."], ["Loop 3 seeds, then 3 more.", "Color the seed with no loop."],
@@ -267,8 +267,8 @@ _add26(L, {
            "“4 in each team: 3 teams of 4.”", [_EG(3, 4, "children"), {"k": "numcards", "from": 2, "to": 4}]),
     ],
     "exit": [
-        _S(["Give 9 counters and 4 plates.", "Put 3 on each plate until none are left.", "Count the plates with 3: 3."], ["Draw 3 dots on a biscuit, then the next.", "Count the biscuits with 3."],
-           "“3 groups of 3. The last biscuit has none.”", [_EG(3, 3, "raisins")]),
+        _S(["Give 9 counters and 4 plates.", "Put 3 on each plate until none are left.", "Count the plates with 3: 3."], ["Draw 3 dots on a cookie, then the next.", "Count the cookies with 3."],
+           "“3 groups of 3. The last cookie has none.”", [_EG(3, 3, "raisins")]),
     ],
 })
 
@@ -341,22 +341,22 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the equal groups.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first picture (3 and 3: the same)', tool={'k': 'counters', 'n': 6, 'color': 'red'}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many biscuits on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2. “There are 2 groups of 3.”', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'raisins'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many biscuits on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 groups of 3.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'raisins'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2. “There are 2 groups of 3.”', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'raisins'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 groups of 3.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'raisins'}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many biscuits on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. “There are 4 groups of 2.”', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'raisins'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. “There are 4 groups of 2.”', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'raisins'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many towers on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 towers of 3 (towers of 2 make 6 towers)', tool={'k': 'cube', 'towers': [3, 3, 3, 3]}),
         dict(mode='point', prompt='Point to what is left.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to 2 pots of 3. 1 seed is left over.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'seeds'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many teams on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 teams of 4', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'children'}),
     ],
     "youdo": [
-        dict(mode='build', prompt='Put 2 counters on each biscuit.', correct_when='Builds it: 2 raisins on each of the 3 biscuits (6 raisins)', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6, 'item': 'raisins'}),
+        dict(mode='build', prompt='Put 2 counters on each cookie.', correct_when='Builds it: 2 raisins on each of the 3 cookies (6 raisins)', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6, 'item': 'raisins'}),
         dict(mode='tap', card='number', prompt='Point to the number of groups.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 loops of 2; circle 3', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6, 'item': 'counters'}),
         dict(mode='build', prompt='Use counters to show the one left over.', correct_when='Builds it: 2 loops of 3 seeds; 1 seed left over, colored', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'seeds'}),
         dict(mode='tap', card='number', prompt='Point to the number of teams.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 loops of 4 children; circle 3', tool={'k': 'equalgroups', 'groups': 3, 'each': 4, 'total': 12, 'item': 'children'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many biscuits on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 biscuits (3 groups of 3); 1 biscuit has none', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'raisins'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 cookies (3 groups of 3); 1 cookie has none', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'raisins'}),
     ],
 })

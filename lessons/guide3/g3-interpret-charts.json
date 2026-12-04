@@ -1,0 +1,16 @@
+{"slug": "g3-interpret-charts",
+ "slides": [
+  {"n": 1, "say": "Today we read picture graphs and bar graphs.", "ask": "What do we read first on a graph?", "look_for": {"right": "The key on a picture graph, the scale on a bar graph.", "mistake": "Counts the symbols as 1 each and never reads the key."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 7 × 8?", "look_for": {"right": "1: 56 · 2: 15:00 · 3: 20 · 4: 624", "mistake": "Writes 15 for 7 × 8: adds instead of multiplies."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "How do you find the perimeter of the square?", "look_for": {"right": "1: 56 · 2: 15:00 · 3: 20 · 4: 624", "mistake": "Writes 25 for the perimeter: finds the area, not the edge."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What is half of 4?", "look_for": {"right": "A: 2 · B: 3 · C: 13", "mistake": "Counts every tally line in 1s and gets 14 or 12."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How do you count tally marks fast?", "look_for": {"right": "A: 2 · B: 3 · C: 13", "mistake": "Writes 8 for half of 4: doubles instead of halves."}},
+  {"n": 6, "say": "Read the key or the scale first, then count in that number.", "ask": "What does 1 circle stand for here?", "look_for": {"right": "The number in the key, for example 1 circle = 4.", "mistake": "Thinks every symbol stands for 1."}},
+  {"n": 7, "say": "The key says 1 circle stands for 4 T-shirts.", "ask": "How many T-shirts on Tuesday?", "look_for": {"right": "10 T-shirts", "mistake": "Says 2 and a half: counts circles, not T-shirts."}},
+  {"n": 8, "say": "The scale goes up in 2s, so I check between the lines.", "ask": "How many children chose music?", "look_for": {"right": "3 children", "mistake": "Says 2 or 4: reads the nearest gridline."}},
+  {"n": 9, "say": "Tiny says 1 circle stands for 1 child.", "ask": "Is Tiny right?", "look_for": {"right": "False: the key says 1 circle = 2 children.", "mistake": "Circles True: does not read the key."}},
+  {"n": 10, "say": "Let's draw each bar to its number on the scale.", "ask": "Where does the bar for 5 end?", "look_for": {"right": "Bars to 8, 5 (between 4 and 6), 13 (between 12 and 14) and 12.", "mistake": "Draws 5 to the 6 line: forgets the scale goes up in 2s."}},
+  {"n": 11, "say": "Now do the problems on page 3.", "ask": "What does the key say?", "look_for": {"right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: 29 children", "mistake": "Writes 4 for apples: counts the symbols, not what they stand for."}},
+  {"n": 12, "say": "Let's check your answers.", "ask": "How did you find the total in the table?", "look_for": {"right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: 29 children", "mistake": "Writes 1 for dates and pears: counts the extra symbol as 1."}},
+  {"n": 13, "say": "Do the exit ticket on your own.", "ask": "What does 1 circle stand for?", "look_for": {"right": "1: 8 · 2: False, 1 circle = 2 children.", "mistake": "Writes 4: counts the circles, not 2 children for each."}}
+ ]}

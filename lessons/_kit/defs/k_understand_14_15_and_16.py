@@ -313,3 +313,44 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'tenframe', 'count': 10, 'count2': 5, 'frames': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_CARD = lambda n, tool: dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[n - 1, n, n + 1], answer=n,
+                             correct_when=f'Shows the {n} card: {n}', tool=tool)
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the full ten is already named; students write the ones
+add_problem(L, "wedo", dict(prompt="Complete the sentence.", svg=teen(15, cell=58), work=fr("The red frame is full: 1 ten.") + MADE(15), a="5",
+                            notes="Partly worked: the full frame is named as 1 ten. Students count the ones and write 5."),
+            dict(intro="In this problem we finish the last step.", point="The full frame is 1 ten: it is done. 5 yellow counters are 5 ones. 15 is 1 ten and 5 ones.",
+                 steps=["Read the first line: the red frame is 1 ten.", "Count the yellow counters: 5.", "Students write 5."],
+                 say="“The ten is done. How many ones? Write it.”", student="“15 is made of 1 full ten and 5 ones.”",
+                 ell="Frame: “15 is made of 1 full ten and ___ ones.”", tier2="Build 15 on two real ten frames with cubes.",
+                 watch="Writing 15 (counts all). Response: “The ten is done. Count only the yellow ones.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with cubes and count to 10.", tools=[TF2(15)]),
+            teen_card(15, "ones"), best=PART(5), tools=SUP(5), nopencil=dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.',
+                                                                              choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool=T2(5)), at=0)
+# decision 7: 3 ★ problems of one type in a row ("Write the number"): 16 on ten frames, and a new 15 on ten frames and 14 as a rod and cubes
+for _at, _n, _pic, _how, _tool in ((1, 15, teen(15, cell=56), "Full frame: 1 ten.", T2(5)), (2, 14, rod_cubes(14, s=26), "The rod: 1 ten.", BU(4))):
+    _o = _n - 10
+    add_problem(L, "youdo", dict(stars=1, prompt="Write the number.", svg=_pic, work=big("{B}"), a=str(_n)),
+                dict(intro=f"In this problem we write {_n}.", point=f"★ 1 ten and {_o} ones is {_n}.", steps=[_how, f"{_o} ones.", f"Write {_n}."],
+                     tell="“Write the ten first.”", ell=f"Frame: “It is {_n}.”", tier2="Build it with cubes.", watch=f"Writing {_o}1. Response: “Ten first.”",
+                     stuck=f"Reteach the prerequisite: count on from 10. Point to the ten, say “10”, then touch each one: {', '.join(str(10 + i) for i in range(1, _o + 1))}.", tools=[_tool]),
+                teen_card(_n), best=TEEN(_o), tools=SUP(_o), nopencil=_CARD(_n, _tool), at=_at)
+set_stars(L["youdo"][3], 2)     # the ten rod (how many tens and ones) and "Circle the number for fifteen" follow as ★★
+set_stars(L["youdo"][4], 2)
+_F = "Reteach the prerequisite: a full ten frame is 10. Fill a frame with cubes and count to 10."
+_O = "Reteach the prerequisite: count on from 10. Point to the full frame, say “10”, then touch each extra cube: 11, 12, 13, 14."
+_D = "Reteach the prerequisite: write the teen numbers. Lay number card 10, put card 4 over the 0: 14, not 41."
+_P = "Reteach the prerequisite: parts and the whole. Put 10 red and 5 yellow cubes on a part-whole mat, then push them together: 15."
+fill_teacher(L, {
+    "prereq": [("“1 ten and 3 ones. What number?”", _D), ("“Is the ten frame full? How many?”", "Reteach the prerequisite: count to 10 with 1 touch for each counter."),
+               ("“Cover the ten. How many single cubes?”", "Reteach the prerequisite: count to 5 with 1 touch for each cube.")],
+    "ido": [(None, _F), (None, _O)],
+    "wedo": [(None, None), ("“10 is the full frame. How many more?”", _P), ("“Is it 14 or 41? Which is written first?”", _D),
+             ("“The whole is 16. One part is 10. What is the other part?”", _P)],
+    "youdo": [(None, _D), (None, None), (None, None), (None, _F), (None, _D), (None, _P), (None, _P), (None, _O), (None, _P), (None, _P)],
+    "exit": [("“Read it yourself. Write the ten first.”", _D), ("“Read it yourself. 15 is 10 and how many?”", _P)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the number" problems

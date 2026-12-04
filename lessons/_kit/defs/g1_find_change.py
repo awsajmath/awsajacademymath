@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Answering in riyals when the change is dirhams; swapping a QR 10 note when a bond works (10 − 6 = 4); decimal points.",
     strands=["subtract within 20 (fluency)", "time (last week)", "count in 10s (last term)", "halves (last month)"],
     checks=["QR 1 = 100 dh.", "60 + 40 = 100.", "100 − 60 = 40."],
-    gate="if QR 1 = 100 dh or bonds to 100 are not secure, stop: make QR 1 with coins, take the spent coins away, count what is left (TA pre-teach).",
+    gate="if QR 1 = 100 dh or bonds to 100 are not secure, stop: make QR 1 with coins, take the spent coins away, count what is left (instructional assistant pre-teach).",
     vocab=[("cost", "the price"), ("pay", "give money"), ("change", "the money we get back")],
     words=["“What does it cost? What do you pay?”", "“QR 1 is 100 dh.”", "“Count on to the next ten first.”", "“What is the change?”"],
     routine="Say the cost and the money paid, swap QR 1 for 100 dh, count on (or use a bond), say the stem.",
@@ -126,7 +126,7 @@ attach(L, {
           "Use base 10 tens.", "Writing 4. Response: “Count in tens.”", tools=[NL(0, 100, [[60, 100, "+40"]])]),
         N("In this problem we subtract from 100.", "60 and 40 make 100, so 100 − 60 = 40.", ["Use the bond.", "40."], "Frame: “100 take away 60 is 40.”",
           "Count back in 10s on a bead string.", "Writing 160. Response: “Take away gives less.”",
-          stuck="Gate: if bonds to 100 are not secure, run the TA pre-teach first.", tools=[NL(0, 100, [[100, 60, "−40"]])]),
+          stuck="Gate: if bonds to 100 are not secure, run the instructional assistant pre-teach first.", tools=[NL(0, 100, [[100, 60, "−40"]])]),
     ],
     "ido": [
         N("In this problem Ali spends some money.", "Change from money we have: take the cost away, 60 then 3.", ["Count: 70 dh.", "70 − 60 = 10.", "10 − 3 = 7.", "7 dh left."],

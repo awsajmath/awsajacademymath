@@ -127,7 +127,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “7 tens is ___.” Point to each counter.",
         tier2="Touch each counter as you say the ten.",
         watch="Writing 7. Response: “Each counter is 10. Count in tens.”",
-        stuck="Gate: if counting in 10s is not secure, run the TA pre-teach (3 ones vs 3 tens) first."),
+        stuck="Gate: if counting in 10s is not secure, run the instructional assistant pre-teach (3 ones vs 3 tens) first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="10, 20, 30 are multiples of 10: made of tens.", say="“10, 20, 30. What digit is at the end?”",

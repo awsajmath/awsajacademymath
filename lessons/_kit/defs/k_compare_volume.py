@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="Numbers, mL and L, measuring jugs.",
     strands=["add within 10 (fluency)", "full and empty (last week)", "compare mass (last week)", "difference (last term)"],
     checks=["Is the glass empty or full?", "Nearly empty or nearly full?", "Which is bigger, 4 or 7?"],
-    gate="if a child cannot describe one glass as empty, nearly empty, nearly full or full, stay there: run the TA pre-teach (2 identical glasses, fill one, “What do you notice?”).",
+    gate="if a child cannot describe one glass as empty, nearly empty, nearly full or full, stay there: run the instructional assistant pre-teach (2 identical glasses, fill one, “What do you notice?”).",
     vocab=[("more", "a bigger amount"), ("less", "a smaller amount"), ("half full", "water halfway up")],
     words=["“Which glass has more water? Which has less?”", "“Say it the other way.”", "“How much water could be in glass B?”",
            "“Same height of water, but look at the width.”"],

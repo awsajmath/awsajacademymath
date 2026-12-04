@@ -361,3 +361,55 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 30 + 40 = 70, not 74.', tool={'k': 'partwhole', 'whole': 74, 'parts': [70, 4]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 type): 47 = 40 + 7 is written and 1 ten is broken; students write the new ones part
+add_problem(L, "wedo", dict(prompt="1 ten is broken into 10 ones. Complete.", svg=tpw(3, 17, 47, [30, None]),
+                            work=fr("47 = 40 + 7. Break 1 ten: 3 tens and 17 ones.") + big("47 = 30 + {B}"), a="17",
+                            notes="Partly worked: 47 = 40 + 7 is written and 1 ten is broken into 10 ones. Students write the ones part."),
+            dict(intro="In this problem we finish the last step.", point="47 is 40 + 7. Break 1 ten: 3 tens and 17 ones. It is still 47: 47 = 30 + 17.",
+                 steps=["Read the first line: 47 = 40 + 7.", "1 ten is broken: 3 tens and 17 ones.", "Students write 17."],
+                 say="“1 ten is broken into 10 ones. How many ones now?”", student="“47 = 30 + 17.”",
+                 ell="Frame: “47 is 3 tens and ___ ones.”", tier2="Build 47 with real rods and cubes. Swap 1 rod for 10 cubes.",
+                 watch="Writing 7 (the old ones). Response: “The broken ten is 10 more ones. Count all the ones.”",
+                 stuck="Reteach the prerequisite: 10 ones make 1 ten. Lay 10 cubes next to a rod: the same. Then swap them.", tools=[BUN(3, 17), PWT(47, [30, 17])]),
+            dict(concrete=["Build 47 with 4 rods and 7 cubes.", "Swap 1 rod for 10 cubes: 3 rods and 17 cubes.", "Count: 30 and 17. Still 47."],
+                 visual=["Draw a part-whole model: 47 on top.", "Write 30 in one part, 17 in the other."], say="“1 ten less means 10 more ones.”",
+                 tools=[BUN(3, 17), PWT(47, [30, 17])]),
+            best=[PWT(47, [30, 17]), {"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}, BUN(3, 17)],
+            tools=({"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}, PWT(47, [30, 17])),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[7, 17, 27], answer=17,
+                          correct_when='Shows 17 (the number cards): 17', tool=PWT(47, [30, 17])), at=0)
+# decision 7: 3 ★ problems of one type in a row (a number = tens + ___ with a picture): 27 = 10 + ___, a new 36 = 20 + ___, 38 = 20 + ___
+add_problem(L, "youdo", dict(stars=1, prompt="Count. Complete.", svg=TO(2, 16, s=44), work=big("36 = 20 + {B}"), a="16"),
+            dict(intro="In this problem we count tens and ones.", point="2 tens and 16 ones: 20 + 16 = 36.", steps=["Count the tens: 20.", "Count the ones: 16.", "36 = 20 + 16."],
+                 tell="“More than 9 ones is OK. Count them all.”", ell="Frame: “36 is 2 tens and 16 ones.”", tier2="Base 10.",
+                 watch="Writing 6. Response: “Count all the ones.”",
+                 stuck="Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes and count them.", tools=[BUN(2, 16)]),
+            dict(concrete=["Build 36 with 3 rods and 6 cubes.", "Swap 1 rod for 10 cubes: 2 rods and 16 cubes.", "Count: 20 and 16. Still 36."],
+                 visual=["Draw a part-whole model: 36 on top.", "Write 20 in one part, 16 in the other."], say="“We did not add or take away any cubes. 36 = 20 + 16.”",
+                 tools=[BUN(2, 16), PWT(36, [20, 16])]),
+            best=[PWT(36, [20, 16]), {"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, BUN(2, 16)],
+            tools=({"k": "base10", "a": 36, "op": "show", "cols": ["T", "O"]}, PWT(36, [20, 16])),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[15, 16, 17], answer=16,
+                          correct_when='Shows 16 (the number cards): 16', tool=PWT(36, [20, 16])), at=1)
+set_stars(L["youdo"][3], 2)     # "Partition 45 in 2 ways" follows as ★★, next to "Partition 63 in 2 ways"
+_U = "Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes and count them all."
+_TO = "Reteach the prerequisite: read a number as tens and ones. Build it with rods and cubes: count the rods in 10s, then the cubes."
+_PW = "Reteach the prerequisite: a part-whole model. Put the cubes for each part on a mat, then push them together: the whole."
+fill_teacher(L, {
+    "prereq": [("“Count the rods in 10s. Then count the cubes.”", _TO), ("“45 is 4 tens and 5 ones. 40 and ___?”", _TO),
+               ("“Tens first, then ones. What number?”", "Reteach the prerequisite: count in 10s, then count on in 1s. 10, 20, 30, 31, 32.")],
+    "ido": [(None, _TO), ("“Break 1 ten. How many ones now? Is it still 35?”", _U), ("“46 has 4 tens. We use 3 tens. Where does the other ten go?”", _U)],
+    "wedo": [(None, None), ("“How many tens? How many ones? Count every cube.”", _U), ("“64 has 6 tens. We use 5 tens. Where is the 6th ten?”", _U),
+             ("“Build 40 and 6. Is it 56?”", _PW)],
+    "youdo": [(None, _U), (None, None), (None, _U), (None, _U), (None, _U), (None, _PW), (None, _U),
+              (None, "Reteach the prerequisite: count in 10s from 21 to 81: 31, 41, 51, 61, 71, 81. That is 6 tens."), (None, _U)],
+    "exit": [("“Read it yourself. Write 2 ways.”", _U), ("“Read it yourself. Add the tens.”", "Reteach the prerequisite: add tens. 3 rods and 4 rods is 7 rods: 70.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "a number = tens + ___" problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

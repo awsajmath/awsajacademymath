@@ -198,7 +198,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rulers and centimeters: that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count, shape, 1 more, add.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count cubes, touching each one once.</li><li>Longer: line up the start.</li><li>Taller: compare towers.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot count cubes one by one, touching each once, secure that first. A miscount makes every measurement wrong. Use the TA pre-teach towers (5, 3, 8, 4).</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot count cubes one by one, touching each once, secure that first. A miscount makes every measurement wrong. Use the instructional assistant pre-teach towers (5, 3, 8, 4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>measure</b> = find how long it is</li><li><b>length</b> = how long something is</li><li><b>unit</b> = the object we measure with: a cube</li></ul>
 <h4>Teacher words</h4><ul><li>“Start level. Where does the pencil begin?”</li><li>“Push them together. Any gaps?”</li><li>“How many cubes long is it?”</li></ul>
 <h4>Routine</h4><p>Line it up, no gaps, count, say “___ cubes long.” Choral, partner, alone.</p>""",

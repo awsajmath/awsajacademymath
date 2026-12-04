@@ -39,7 +39,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How many? Touch and count.{V(row(["ball", "ball", "ball"], s=90, gap=30))}', a="3", slide="How many? Touch and count."),
-        dict(q=f'Show me: put these into 2 groups.{V(row([("sock", RED), ("sock", YEL), ("sock", RED), ("sock", YEL)], s=86, gap=26))}', a="red socks and yellow socks", slide="Show me: put these into 2 groups."),
+        dict(q=f'Circle the <b>red</b> socks.{V(row([("sock", RED), ("sock", YEL), ("sock", RED), ("sock", YEL)], s=86, gap=26))}', a="the 2 red socks (1st and 3rd)", slide="Circle the red socks."),
     ],
     intro=dict(
         vocab=[("more", "the set with some left over"), ("fewer", "the set with not as many"), ("the same", "no more, no fewer")],
@@ -62,7 +62,7 @@ L = dict(
              a="more strawberries; fewer oranges",
              notes="ASK: 'Which set has more?' Children point. ASK: 'How do you know?' A child lines them up. All say: 'There are more strawberries. There are fewer oranges.' "
                    "Point out: the oranges are big, but there are fewer of them."),
-        dict(prompt="Which set has more?", svg=sets(("acorn", 4), ("leaf", 4), s=72, per=2),
+        dict(prompt="Which set has more, or are they the same?", svg=sets(("acorn", 4), ("leaf", 4), s=72, per=2),
              a="the same amount",
              notes="ASK: 'Which set has more?' Line them up: each acorn has a leaf. SAY: 'No more, no fewer. These sets have the same amount.'"),
         dict(prompt="Grab a handful. Who has more?", svg=side(frame(grid_of("cube", 5, per=3, s=60, gap=12, col=BLU), pad=12), frame(grid_of("cube", 2, per=3, s=60, gap=12, col=RED), pad=12), gap=50),
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
         tools=[{"k": "counters", "n": 3}], point="Count up to 5. One number for each ball. The last number tells how many.", say="“How many are in this set? How do you know?”", ell="Frame: “There are 3.”",
         tier2="Put a counter on each ball as you count.", watch="Touching one twice. Response: “One number for each. Put a counter on it as you count.”",
         stuck="Gate: if counting is not secure, compare by looking and lining up only."),
-    _gd(intro="Put the socks into 2 groups.", steps=["Look at the colors.", "Red socks here.", "Yellow socks there."],
+    _gd(intro="Find the red socks. (With real socks: put them into 2 groups.)", steps=["Look at the colors.", "Find each red sock.", "Circle the red socks: 2."],
         point="Sort into two sets: things that are the same go together.", say="“Put these into two groups. Why do these go together?”", ell="Frame: “These are red. These are yellow.”",
         tier2="Use real socks.", watch="Making pairs instead. Response: “What is the same about the red ones? Put all the red ones together.”"),
 ]): p["guide"] = g
@@ -336,7 +336,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'countmat', 'n': 3, 'kind': 'ball', 'layout': 'line'}),
-        dict(mode='build', prompt='Show me: put these into 2 groups.', correct_when='Builds it: red socks and yellow socks', tool={'k': 'objects', 'items': [{'kind': 'sock', 'n': 2, 'color': 'red'}, {'kind': 'sock', 'n': 2, 'color': 'yellow'}]}),
+        dict(mode='point', prompt='Point to the red socks.', choices=[1, 2, 3, 4], answers=[1, 3], at=[1, 3], correct_when='Points to the 2 red socks (1st and 3rd)', tool={'k': 'objects', 'items': [{'kind': 'sock', 'n': 2, 'color': 'red'}, {'kind': 'sock', 'n': 2, 'color': 'yellow'}]}),
     ],
     "ido": [
         dict(mode='say', prompt='Tell me what you see.', frame='The ___ is ___.', correct_when='Says it (or points while the adult says it): more red socks; fewer yellow socks', tool={'k': 'matchline', 'a': 6, 'b': 2, 'kind_a': 'sock', 'kind_b': 'sock'}),
@@ -344,7 +344,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the set that has more.', correct_when='Points to more strawberries; fewer oranges', tool={'k': 'matchline', 'a': 3, 'b': 5, 'kind_a': 'orange', 'kind_b': 'strawberry', 'spread': 'tricky'}),
-        dict(mode='point', prompt='Point to the set that has more.', correct_when='Points to the same amount', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'acorn', 'kind_b': 'leaf'}),
+        dict(mode='tap', card='word', prompt='Which set has more, or are they the same?', choices=['acorns', 'leaves', 'the same'], answer='the same', correct_when='Taps “the same”: 4 acorns and 4 leaves, the same amount', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'acorn', 'kind_b': 'leaf'}),
         dict(mode='say', prompt='Who has more?', frame='It is ___.', correct_when='Says it (or points while the adult says it): the blue set has more', tool={'k': 'matchline', 'a': 5, 'b': 2, 'kind_a': 'cube', 'kind_b': 'cube'}),
         dict(mode='build', prompt='Make the sets the same.', correct_when='Builds it: 1 more spoon makes them the same', tool={'k': 'matchline', 'a': 4, 'b': 3, 'kind_a': 'cup', 'kind_b': 'spoon'}),
     ],
@@ -352,9 +352,77 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the set with more.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the set of 6 apples (bottom)', tool={'k': 'matchline', 'a': 3, 'b': 6, 'kind_a': 'apple', 'kind_b': 'apple', 'spread': 'tricky'}),
         dict(mode='point', prompt='Point to the set with fewer.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the set with 1 fish (top)', tool={'k': 'matchline', 'a': 1, 'b': 4, 'kind_a': 'fish', 'kind_b': 'fish'}),
         dict(mode='point', prompt='Point to the set with more.', correct_when='Points to lines from 2 spoons to 2 mugs; 2 mugs have no spoon; circle the mugs (more)', tool={'k': 'matchline', 'a': 4, 'b': 2, 'kind_a': 'cup', 'kind_b': 'spoon'}),
-        dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 3 balls drawn', tool={'k': 'matchline', 'a': 3, 'b': 3, 'kind_a': 'ball', 'kind_b': 'ball'}),
+        dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 3 balls drawn', tool={'k': 'matchline', 'a': 3, 'b': 0, 'kind_a': 'ball', 'kind_b': 'ball'}),
     ],
     "exit": [
         dict(mode='build', prompt='Show the set with more, then show the set with fewer.', correct_when='Builds it: the 5 yellow ducks: more; the 2 blue ducks: fewer. “This set has more.”', tool={'k': 'matchline', 'a': 5, 'b': 2, 'kind_a': 'duck', 'kind_b': 'duck'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+import svg  # noqa: E402
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _lined_matched(a, b, s=72, gap=24):
+    """two sets lined up one under the other, with the matching already done: a dashed line joins each pair."""
+    pic = lined(a, b, s=s, gap=gap)
+    k = min(a[1], b[1])
+    lines = "".join(f'<line x1="{4+s/2+i*(s+gap)}" y1="{4+s}" x2="{4+s/2+i*(s+gap)}" y2="{4+s+30}" stroke="{BLU}" stroke-width="4" stroke-dasharray="6 4"/>'
+                    for i in range(k))
+    return pic.replace("</svg>", lines + "</svg>")
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 type): the cars and teddies are lined up and matched; children say which set has more
+add_problem(L, "wedo", dict(prompt="Line them up. Which set has more?", svg=_lined_matched(("car", 3), ("teddy", 5)),
+                            a="more teddies; fewer cars",
+                            notes="Partly worked: the sets are lined up and each car is matched to a teddy. Children look at the 2 teddies with no car and say which set has more. "
+                                  "ASK: 'Does every teddy have a car?' (no) All say: 'There are more teddies. There are fewer cars.'"),
+            dict(intro="In this problem we finish the last step.", point="Each car is matched to a teddy. 2 teddies have no car, so there are more teddies.",
+                 steps=["The sets are lined up, one under one.", "Each car has a line to a teddy.", "Children point to the teddies with no car and say: more teddies."],
+                 say="“Does every teddy have a car? Which set has some left over?”", student="“There are more teddies. There are fewer cars.”",
+                 ell="Frame: “There are more ___.” Hands wide for “more”.", tier2="Line up 3 toy cars and 5 teddies (or cubes), one under one.",
+                 watch="Choosing the cars (they look bigger). Response: “Look for the ones with no partner. Which set has some left over?”",
+                 stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
+                 tools=[CMP(3, 5), OB(("car", 3, None), ("teddy", 5, None))]),
+            _S(["Put 3 toy cars in a line.", "Put 5 teddies (or cubes) under them, one under one.", "2 teddies have no car."], ["Draw 3 dots, then 5 dots under them.", "Join them. Ring the 2 with no partner."],
+               "“The teddies have some left over, so there are more teddies.”", [OB(("car", 3, None), ("teddy", 5, None)), CMP(3, 5)]),
+            best=[b.ML(3, 5, "car", "teddy"), b.OBI(("car", 3), ("teddy", 5)), b.CMP(3, 5)], tools=(b.OBI(("car", 3), ("teddy", 5)), b.ML(3, 5, "dot", "dot")),
+            nopencil=dict(mode='point', prompt='Point to the set that has more.', choices=['top', 'bottom'], answer='bottom', at='bottom',
+                          correct_when='Points to the teddies (bottom): more teddies; fewer cars', tool={'k': 'matchline', 'a': 3, 'b': 5, 'kind_a': 'car', 'kind_b': 'teddy'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: circle the set with more (apples 3 and 6, then balls 5 and 2, cars 2 and 4 new)
+def _more(kind, plural, top, bot, col, at):
+    big, where = (top, "top") if top > bot else (bot, "bottom")
+    small = min(top, bot)
+    prob = dict(stars=1, prompt="Circle the set with more.", svg=_w(rows2((kind, top, col), (kind, bot, col))), a=f"the set of {big} {plural} ({where})")
+    note = dict(intro=f"In this problem we compare {top} {plural} and {bot} {plural}.", point=f"★ {big} {plural} is more than {small}. Line them up: the set with some left over has more.",
+                steps=["Look at the 2 sets.", "Match each one on top to one below.", "Some have no partner: that set has more.", f"Circle the {where} set."],
+                tell="“Which set has some left over?”", ell=f"Frame: “This set has more {plural}.”", tier2=f"Build the 2 sets with counters: {top} and {bot}. Line them up.",
+                watch="Circling the set with fewer. Response: “More means a lot. Match them. Which set has some left over?”",
+                stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
+                tools=[CMP(top, bot), OB((kind, top, None), (kind, bot, None))])
+    sup = _S([f"Build the 2 sets with counters: {top} and {bot}.", "Line them up, one under one.", f"{big - small} counters have no partner."],
+             [f"Join each {kind} on top to a {kind} below.", "Ring the set with some left over."], f"“{big} {plural} have some left over: more.”", [OB((kind, top, None), (kind, bot, None)), CMP(top, bot)])
+    add_problem(L, "youdo", prob, note, sup, best=[b.ML(top, bot, kind, kind), b.CT(top, bot), b.OBI((kind, top), (kind, bot))],
+                tools=(b.ML(top, bot, "counter", "counter"), b.ML(top, bot, kind, kind)),
+                nopencil=dict(mode='point', prompt='Point to the set with more.', choices=['top', 'bottom'], answer=where, at=where,
+                              correct_when=f'Points to the set of {big} {plural} ({where})', tool={'k': 'matchline', 'a': top, 'b': bot, 'kind_a': kind, 'kind_b': kind}),
+                at=at)
+
+
+_more("ball", "balls", 5, 2, BLU, 1)
+_more("car", "cars", 2, 4, None, 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_M1 = "Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”"
+_L1 = "Reteach the prerequisite: lots and not many: show a big pile and 2 cubes. Hands wide for “lots”, close for “not many”."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: the same: hold up a red sock. Find another red sock. “The same color.”")],
+    "ido": [(None, _L1), (None, _M1)],
+    "wedo": [(None, None), (None, _M1), (None, _M1), (None, _M1), (None, _M1)],
+    "youdo": [(None, _M1), (None, None), (None, None), (None, _M1), (None, _M1), (None, _M1)],
+    "exit": [("“Show me the set with more. Now show me the set with fewer.”", _L1)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Circle the set with more." (all that fit beside the exit ticket)

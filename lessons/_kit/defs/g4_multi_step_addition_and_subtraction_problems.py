@@ -136,7 +136,7 @@ L["guide"] = guide(
     avoid="Keyword rules (“more means add”). Calculating before the bar is drawn.",
     strands=["multiply", "fractions", "patterns", "measurement"],
     checks=["Column subtraction: 7,114 − 2,009 = 5,105.", "“How many more” is a difference: 45 − 30 = 15.", "Find the whole from two parts: 150 + 130 = 280."],
-    gate="if a student cannot solve a one-step problem from a bar model (the TA pre-teach eggs: 150 + 130), stay with one step first.",
+    gate="if a student cannot solve a one-step problem from a bar model (the instructional assistant pre-teach eggs: 150 + 130), stay with one step first.",
     vocab=[("total", "all the parts added together"), ("difference", "how many more or fewer"), ("bar model", "bars that show the parts and the whole")],
     words=["“What do you know? What are you asked to find?”", "“What is the hidden step? What must we find first?”",
            "“Is the missing amount a part or the whole?”", "“Have we answered the question?”"],
@@ -177,7 +177,7 @@ finish(L, {
         N("In this problem we find the whole.", "Two parts make the whole: 150 + 130 = 280.",
           ["Find the parts: 150 and 130.", "Add: 280."], "Frame: “The whole is ___.”", "Point to each part, then the bracket.",
           "Subtracting: 20. Response: “Missing whole: add.”", tools=[PW("?", [150, 130])],
-          stuck="Gate: if one-step bar problems are not secure, do the TA pre-teach first."),
+          stuck="Gate: if one-step bar problems are not secure, do the instructional assistant pre-teach first."),
     ],
     "ido": [
         N("In this problem we find the pages Eva reads altogether.", "Tuesday is hidden: 6 more than 38. The total needs Tuesday first.",

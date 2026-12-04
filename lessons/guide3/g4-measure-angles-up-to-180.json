@@ -1,0 +1,212 @@
+{
+ "slug": "g4-measure-angles-up-to-180",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to measure angles up to 180° with a protractor.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to measure angles up to 180° with a protractor.",
+    "mistake": "Reads the wrong scale: says 150° for a 30° angle."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is greater: 0.45 or 0.5?",
+   "look_for": {
+    "right": "1: 54 · 2: 5:15 · 3: 0.5 · 4: 275",
+    "mistake": "Picks 0.45: thinks more digits is bigger."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is greater: 0.45 or 0.5?",
+   "look_for": {
+    "right": "1: 54 · 2: 5:15 · 3: 0.5 · 4: 275",
+    "mistake": "Picks 0.45: thinks more digits is bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which angle is acute?",
+   "look_for": {
+    "right": "A: B · B: 90 · C: 140",
+    "mistake": "Picks the widest angle: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which angle is acute?",
+   "look_for": {
+    "right": "A: B · B: 90 · C: 140",
+    "mistake": "Picks the widest angle: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Where does the center of the protractor go?",
+   "look_for": {
+    "right": "On the vertex, with 0 along one arm.",
+    "mistake": "Puts the edge on the vertex."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the 0 on the arm and count up.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "70°",
+    "mistake": "Writes 110°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The arm is on the left 0.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "125°",
+    "mistake": "Writes 55°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The angle is wide, so it is obtuse.",
+   "ask": "Is Annie right?",
+   "look_for": {
+    "right": "No. It is obtuse (wide), so it is 150°. Annie read the other scale.",
+    "mistake": "Agrees with Annie: reads the other scale."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Find the 0 on the arm.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "45°",
+    "mistake": "Writes 135°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The angle is wide, so it is more than 90°.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "110°",
+    "mistake": "Writes 70°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The angle is wider than a right angle.",
+   "ask": "What is the best estimate?",
+   "look_for": {
+    "right": "c) 140°",
+    "mistake": "Picks a) 40°: does not see the angle is obtuse."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Count up in 5s from the 0 on the arm.",
+   "ask": "What is the angle to the nearest 5°?",
+   "look_for": {
+    "right": "135°",
+    "mistake": "Writes 45°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 60° · 2: 135° · 3: Estimate about 70° to 80°. Measure: 75°.",
+    "mistake": "Reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 60° · 2: 135° · 3: Estimate about 70° to 80°. Measure: 75°.",
+    "mistake": "Reads the wrong scale on the protractor."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "55°",
+    "mistake": "Writes 125°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count up in 5s from the 0 on the arm.",
+   "ask": "What is the angle to the nearest 5°?",
+   "look_for": {
+    "right": "135°",
+    "mistake": "Writes 45°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Find the 0 on the arm.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "30°",
+    "mistake": "Writes 150°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Use a square corner to check.",
+   "ask": "Is the angle acute or obtuse?",
+   "look_for": {
+    "right": "obtuse",
+    "mistake": "Says acute: does not compare with a square corner."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The angle is close to 90°, so check carefully.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "85°",
+    "mistake": "Writes 95°: reads the wrong scale."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Acute angles are less than 90°.",
+   "ask": "What mistake did Max make?",
+   "look_for": {
+    "right": "a) The angle is 35° (acute). Max read the other scale.",
+    "mistake": "Picks c): thinks Max measured the wrong arm."
+   }
+  },
+  {
+   "n": 22,
+   "say": "There can be more than 1 answer.",
+   "ask": "Which angles are bigger than 90°?",
+   "look_for": {
+    "right": "A (110°) and C (160°)",
+    "mistake": "Circles the 90° angle too."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use a real protractor and find the 0 on the arm.",
+   "ask": "What is the angle?",
+   "look_for": {
+    "right": "120°",
+    "mistake": "Writes 60: reads the wrong scale."
+   }
+  }
+ ]
+}

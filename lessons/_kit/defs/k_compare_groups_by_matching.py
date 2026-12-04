@@ -367,3 +367,36 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: can each frog have a cookie?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes', tool={'k': 'matchline', 'a': 3, 'b': 4, 'kind_a': 'fish', 'kind_b': 'cube', 'mode': 'objects'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_M11 = "Reteach the prerequisite: 1 to 1 matching with real things. Put 1 cup on each plate, then look for left over."
+_CNT = "Reteach the prerequisite: touch and count. Push a counter onto each picture as you count."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 4 cats and 4 balls, 3 lines are drawn; students draw the last line and circle Yes
+add_problem(L, "wedo", dict(prompt="3 lines are drawn. Draw the last line. Can each cat have a ball?", svg=match("cat", 4, "ball", 4, lines=3, write=True), work=YN, a="Yes",
+                            notes="Partly worked: 3 lines are drawn. Students draw 1 line from the last cat and circle Yes."),
+            dict(intro="In this problem we finish the last step.", point="3 cats already have a ball. The last cat gets the last ball: none left over, so there are enough.",
+                 steps=["Follow the 3 lines together.", "Students draw 1 line from the last cat to the last ball.", "No cat is left over: circle Yes."],
+                 say="“3 cats have a ball. Does the last cat have a ball?”", student="“Each cat can have a ball.”",
+                 ell="Frame: “Each cat can have a ball.”", tier2="Put a cube on each cat and a counter on each ball. Pair them.",
+                 watch="Drawing 2 lines to 1 ball. Response: “1 line, 1 each.”", stuck=_M11, tools=[OB(("teddy", 4), ("ball", 4))]),
+            M("cats", 4, "balls", 4, "teddy", "ball"),
+            best=[{"k": "matchline", "a": 4, "b": 4, "kind_a": "teddy", "kind_b": "ball", "mode": "objects"}, {"k": "objects", "items": [{"kind": "teddy", "n": 4}, {"kind": "ball", "n": 4}]}, {"k": "cube", "towers": [4, 4]}],
+            tools=({"k": "matchline", "a": 4, "b": 4, "kind_a": "cube", "kind_b": "counter", "mode": "objects"}, {"k": "objects", "items": [{"kind": "teddy", "n": 4}, {"kind": "ball", "n": 4}]}),
+            nopencil=dict(mode='hold_up', card='yesno', prompt='Show yes or no: can each cat have a ball?', choices=['yes', 'no'], answer='yes',
+                          correct_when='Shows yes (card or thumb up): Yes', tool={'k': 'matchline', 'a': 4, 'b': 4, 'kind_a': 'teddy', 'kind_b': 'ball', 'mode': 'objects'}),
+            at=0)
+# decision 7: the first 3 You Do problems are already ★ and one type (draw lines, can each ... have a ...?)
+fill_teacher(L, {
+    "prereq": [("“Touch each bird once. How many?”", _CNT), ("“Touch each apple once. How many?”", _CNT), ("“Touch each dog once. How many?”", _CNT)],
+    "ido": [(None, _M11), ("“Follow each line. Is a dog left over?”", _M11)],
+    "wedo": [(None, None), ("“Draw 1 line from each child. Is a child left over?”", _M11), ("“Draw 1 line from each cat. Does each cat have a ball?”", _M11),
+             ("“The worms are spread out. Match them first.”", "Reteach the prerequisite: spread out is not more. Line up 4 cubes and spread out 4 cubes; match them."),
+             ("“Draw 1 line from each child to a seat.”", "Reteach the prerequisite: 1 to 1 matching. Act it out with children and chairs.")],
+    "youdo": [(None, _M11), (None, _M11), (None, _M11), (None, "Reteach the prerequisite: 1 for each. Put 1 counter under each bird first."),
+              (None, "Reteach the prerequisite: spread out is not more. Move the cubes together to match."), (None, _M11),
+              (None, "Reteach the prerequisite: spread out is not more. Match with real cubes and look for left over."),
+              (None, "Reteach the prerequisite: 1 for each. Put 1 counter under each cat first.")],
+    "exit": [("“Read it yourself. Draw the lines.”", _M11), ("“Read it yourself. Draw the lines.”", _M11)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ “Draw lines” problems

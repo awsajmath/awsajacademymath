@@ -292,7 +292,7 @@ L["wedo"][3]["guide"] = _gd(intro="In this problem we add 36 + 27 in columns. Te
 L["youdo"][5]["guide"] = _gd(intro="In this problem we add in columns: 28 + 6 and 34 + 50.",
     steps=["1. Ones first: 8 + 6 = 14. Exchange: write 4, 1 new ten.", "2. Tens: 2 + 1 = 3. 28 + 6 = 34.", "3. 34 + 50: ones 4 + 0 = 4. Tens 3 + 5 = 8. 84."],
     tools=[{"k": "column", "op": "+", "a": 28, "b": 6}, {"k": "column", "op": "+", "a": 34, "b": 50}],
-    point="★★ Test format: column addition. Only the ones can make a new ten; 50 adds 5 tens and no ones.",
+    point="★★ Assessment format: column addition. Only the ones can make a new ten; 50 adds 5 tens and no ones.",
     tell="“Ones first. Exchange only if the ones make 10 or more.”", ell="Frame: “___ ones = 1 ten and ___ ones.”",
     tier2="Build each with base 10 before writing.", watch="34 + 50 = 39 (put the 5 in the ones). Response: “50 is 5 tens. Which column?”")
 

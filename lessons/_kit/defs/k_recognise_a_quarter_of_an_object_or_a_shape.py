@@ -161,7 +161,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find out if a whole is cut into quarters. A quarter is 1 of 4 equal parts."
 
 # ---------- Guide D (Y1 Sum B2 Step 5), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 5 · Recognise a quarter of an object or a shape"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 5 · Recognize a quarter of an object or a shape"
 L["guide_url"] = "https://drive.google.com/file/d/1n2Sl-IyggVksHRF5CdwFyVI0zPQ7CV-k/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A quarter is 1 of 4 equal parts of a whole: “The whole is split into 4 equal parts. This is a quarter because the parts are equal.”</p>
@@ -170,7 +170,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The fraction symbol, “divide by 4”, and calling 2 parts a quarter.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), count in 10s (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 4 parts.</li><li>Equal or not equal parts.</li><li>Recognize a half: 2 equal parts.</li></ul>
-<div class="dnm"><b>Gate:</b> if equal parts is not secure, stay here. Run the TA pre-teach: cut an apple into 4 equal parts and a doughnut into 4 parts that are not equal. “Which shows quarters? Why?”</div>""",
+<div class="dnm"><b>Gate:</b> if equal parts is not secure, stay here. Run the instructional assistant pre-teach: cut an apple into 4 equal parts and a doughnut into 4 parts that are not equal. “Which shows quarters? Why?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>equal parts</b> = parts that are the same size</li><li><b>quarter</b> = 1 of 4 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts is the whole split into?”</li><li>“Are all 4 parts equal? How do you know?”</li><li>“Fold it in half, then in half again.”</li></ul>
 <h4>Routine</h4><p>Fold it, check the parts are equal, count 4, say “a quarter”. Choral, partner, on your own.</p>""",
@@ -197,7 +197,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we check if the parts are equal.", steps=["Look at the 4 parts.", "Is one part bigger?", "Circle yes or no."], tools=[tool("square")],
         point="Equal means the same size.", say="“Are the parts the same size?”", ell="Show “same size” with 2 level hands.",
         tier2="Cut the parts out of paper and lay them on top of each other.", watch="Saying yes because there are 4 parts. Response: “Is one part bigger?”",
-        stuck="Gate: if equal parts is shaky, run the TA pre-teach (apple and doughnut) first."),
+        stuck="Gate: if equal parts is shaky, run the instructional assistant pre-teach (apple and doughnut) first."),
     _gd(intro="In this problem we check if the circle is cut in half.", steps=["Count the parts: 2.", "Are they equal? Yes.", "Circle yes."], tools=[tool("circle")],
         point="A half is 1 of 2 equal parts.", say="“2 equal parts: is it a half?”", ell="Frame: “It is cut in half.”",
         tier2="Fold a paper circle once.", watch="Saying no. Response: “Fold it. Do the parts match?”"),

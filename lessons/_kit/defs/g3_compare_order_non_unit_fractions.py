@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Bars of different sizes. Equivalent fractions. Fractions with different numerators AND denominators.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply facts, subtraction, place value, money in dirhams.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shaded fraction: 2/7.</li><li>Name the part not shaded: 5/7.</li><li>Find the numerator.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot name 2/7 from a bar, stay here. Run the TA pre-teach: count all the equal parts, then the shaded parts.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot name 2/7 from a bar, stay here. Run the instructional assistant pre-teach: count all the equal parts, then the shaded parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many equal parts we have</li><li><b>denominator</b> = how many equal parts in 1 whole</li><li><b>compare</b> = find which is greater or smaller</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the bars the same size?”</li><li>“Same denominator: which has more parts?”</li><li>“Same numerator: which parts are bigger?”</li></ul>
 <h4>Routine</h4><p>Check the bars, shade, line up, write the sign, say the rule.</p>""",

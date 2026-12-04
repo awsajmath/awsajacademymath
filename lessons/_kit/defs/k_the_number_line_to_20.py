@@ -1,7 +1,7 @@
 """Kindergarten · The number line to 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 8 teaching slides, worksheet, TA pre-teach, TA worksheet,
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: marked number lines in
-1s with write-in boxes under the missing marks (start given, end given, middle given), Ron's number and Tiny's
+1s with write-in boxes under the missing marks (start given, end given, middle given), Rami's number and Tiny's
 start/end mistake. Reading and labeling a marked line only: no estimating, no adding on the line (later steps)."""
 from lessons import SBOX, choices, _gd
 from defs._g2_numberline import nl
@@ -75,7 +75,7 @@ L = dict(
              a="13, 17",
              notes="Partners: A puts a finger on 11 and counts on mark by mark; B writes 13. Then from 15: 16, 17. "
                    "ASK: 'How did you work it out?' ('I counted on from 11.')"),
-        dict(prompt="Ron's number is after 13. Circle a number Ron could have.", svg=labels_only(nl(10, 20, 10, labels="all", red=[13], W=W, fs=26)),
+        dict(prompt="Rami's number is after 13. Circle a number Rami can have.", svg=labels_only(nl(10, 20, 10, labels="all", red=[13], W=W, fs=26)),
              work=choices([9, 12, 16]), a="16 (any number from 14 to 20 is after 13)",
              notes="ASK: 'Where is 13? After 13 means further along: to the right.' Test each card: 'Is 9 after 13? Is 12?' "
                    "16 is after 13. SAY: 'Many numbers can be right: 14 to 20.'"),
@@ -120,14 +120,14 @@ L["guide"] = {
 <h4>Avoid</h4><p>Estimating on an unmarked line, or adding and subtracting along the line: those are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: count (fluency), shape (last term), add together (last week), count in 10s (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 1s: 14, 15, 16.</li><li>1 less: 1 less than 13 is 12.</li><li>Write teen numbers: seventeen is 17.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting back in 1s is shaky, stay here: several lines are given end first. Run the TA pre-teach (0 to 10 line, sort digit cards), then chant 20 back to 10 along a big line.</div>""",
+<div class="dnm"><b>Gate:</b> if counting back in 1s is shaky, stay here: several lines are given end first. Run the instructional assistant pre-teach (0 to 10 line, sort digit cards), then chant 20 back to 10 along a big line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = a line with marks; each mark is one number</li><li><b>first number</b> = where the line starts</li><li><b>last number</b> = where the line ends</li></ul>
 <h4>Teacher words</h4><ul><li>“Where does the number line start? Where does it end?”</li><li>“Is it counting on in 1s, or back in 1s?”</li><li>“Which numbers can you already see? Point to them.”</li><li>“Write the number ON the mark, not in the gap.”</li></ul>
 <h4>Routine</h4><p>See it, touch the mark, say the number, write it on the mark. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the parts: marks, start, end.</li><li>Read the numbers you can see; check it goes up in 1s.</li><li>Start given: count on to fill the marks.</li><li>End given: count back in 1s.</li><li>Middle given: count both ways.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writes between the marks:</b> “Finger on the mark first, then write.”</li><li><b>Only counts on:</b> “Start at the first number you can see and count back.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to a mark. B says the number and how they know. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Thinks a teens line starts at 10:</b> “What numbers can you see? Count back from those.”</li><li><b>Ron: only one answer:</b> “Any number after 13 works: 14 to 20.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Thinks a teens line starts at 10:</b> “What numbers can you see? Count back from those.”</li><li><b>Rami: only one answer:</b> “Any number after 13 works: 14 to 20.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a big 0 to 20 line on the wall and small lines on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the numbers you can see, then count on in 1s on a 10 to 20 line. Leave the end-given and middle-given lines and Tiny's start and end (★★★) until counting on is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8, 9, 10, 11, 12, 13: counts on in 1s and writes on the mark.</li><li>18, 19 before 20: counts back from the end.</li></ul>
@@ -144,7 +144,7 @@ for p, g in zip(L["prereq"], [
         tier2="Count along a number track to 20.", watch="Circling 61. Response: “Sixteen is 1 ten and 6 ones: 16.”"),
     _gd(point="1 less is the number before.", say="“What is 1 less than 13?”", ell="Frame: “1 less than 13 is 12.” Point back for less.",
         tier2="Count back on a number track: 13, then 12.", watch="Writing 14 (1 more). Response: “Less goes back. Count back 1.”",
-        stuck="Gate: if counting back is shaky, run the TA pre-teach and chant 20 back to 10 first."),
+        stuck="Gate: if counting back is shaky, run the instructional assistant pre-teach and chant 20 back to 10 first."),
     _gd(point="Write teen numbers: seven-TEEN is 17.", say="“Seven-TEEN: 1 ten and 7. Write it.”", ell="Stretch the ending: seven-TEEN, seven-TY.",
         tier2="Show 1 ten frame and 7 counters for 17.", watch="Writing 71. Response: “Seventeen is 1 ten and 7: 17.”"),
 ]): p["guide"] = g
@@ -216,7 +216,7 @@ for p, g in zip(L["exit"], [
 add_intros(L,
     prereq=["In this problem we count on from 14.", "In this problem we find 1 less than 13.", "In this problem we write seventeen."],
     ido=["In this problem we count on from 10 to 20.", "In this problem we count back from 14.", "In this problem we count on and count back."],
-    wedo=["In this problem we find 2 hidden numbers.", "In this problem we find Ron's number.", "In this problem we count on from 5.",
+    wedo=["In this problem we find 2 hidden numbers.", "In this problem we find Rami's number.", "In this problem we count on from 5.",
           "In this problem we check Tiny's start."],
     youdo=["In this problem we count on from 0 to 10.", "In this problem we count on from 10 to 20.", "In this problem we count on to 20.",
            "In this problem we count back from 17.", "In this problem we count on and count back.", "In this problem we read the arrow.",
@@ -399,3 +399,44 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='18, ___', correct_when='Says it (or points while the adult says it): 18, 19', tool={'k': 'numberline', 'from': 17, 'to': 20, 'step': 1, 'labels': 'all', 'marks': [{'at': 18, 'show': '?', 'answer': 18}, {'at': 19, 'show': '?', 'answer': 19}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def done_line(a, b, filled, miss, W=W, fs=28):
+    """a 1s number line a..b: the `filled` boxes already have their number written in (blue, partly worked), `miss` boxes are empty."""
+    s = nl(a, b, b - a, labels=[v for v in range(a, b + 1) if v not in filled and v not in miss], boxes=tuple(filled) + tuple(miss), W=W, fs=fs)
+    lx = 34 + max(0, len(str(b)) - 3) * fs * 0.28
+    X = lambda v: lx + (v - a) / (b - a) * (W - 2 * lx)
+    t = ''.join(f'<text x="{X(v):.1f}" y="69" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="#1F5FA8" text-anchor="middle">{v}</text>'
+                for v in filled)
+    return s[:s.rindex('</svg>')] + t + '</svg>'
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type: start given, count on): 14 and 15 are already written; students finish 16, 17, 18
+add_problem(L, "wedo", dict(prompt="Complete the number line.", svg=done_line(8, 18, (14, 15), (16, 17, 18)), work=fr("The last number is {B}."),
+                            a="16, 17, 18. The last number is 18.", notes="Partly worked: 14 and 15 are written in blue. Students count on to the end: 16, 17, 18."),
+            dict(intro="In this problem we finish the last step.", point="The first number is 8. 14 and 15 are done. Count on 1 each mark: 16, 17, 18.",
+                 steps=["Read 8 to 15. 14 and 15 are done.", "Finger on the next mark: 16.", "Count on: 17, 18.", "Say: “The last number is 18.”"],
+                 say="“14, 15 are done. Finger on the next mark. What comes next?”", student="“The last number is 18.”",
+                 ell="Frame: “The last number is ___.”", tier2="Put a counter on each mark as you count.",
+                 watch="Writing 16 in the gap between marks. Response: “On the mark, not the gap.”",
+                 stuck="Reteach the prerequisite: count on in 1s from a number. Walk a floor number track from 13 and say each number.",
+                 tools=[NL(8, 18, [16, 17, 18])]),
+            LINE(8, 18, (16, 17, 18)), best=MISS(8, 18, 16, 17, 18), tools=(NC(8, 18, 16, 17, 18), SEG(8, 18, 16, 17, 18)),
+            nopencil=dict(mode='say', prompt='Say the numbers.', frame='15, ___, ___, ___', correct_when='Says it (or points while the adult says it): 16, 17, 18',
+                          tool=SEG(8, 18, 16, 17, 18)), at=0)
+# decision 7: the first 3 You Do problems are already 3 ★ "Complete the number line." (count on in 1s)
+_ON = "Reteach the prerequisite: count on in 1s from a number. Walk a floor number track and say each number."
+_BK = "Reteach the prerequisite: count back in 1s. Chant 20 back to 10 along a big number line, finger on each mark."
+_MK = "Reteach the prerequisite: 1 number for each mark. Put a counter on each mark of a 0 to 10 line and count."
+fill_teacher(L, {
+    "prereq": [(None, _ON), (None, None), (None, "Reteach the prerequisite: teen numbers. Show 1 full ten frame and 7 counters: 17.")],
+    "ido": [(None, _MK), (None, _BK), (None, _BK)],
+    "wedo": [(None, None), (None, _ON), (None, "Reteach the prerequisite: after means to the right. Stand on 13 on a floor line and step forward."), (None, _ON), (None, _BK)],
+    "youdo": [(None, _MK), (None, _ON), (None, _ON), (None, _BK), (None, _BK), (None, _MK), (None, _BK), (None, _BK)],
+    "exit": [("“Read it yourself. Touch each mark.”", _ON), ("“Read it yourself. Count back from 20.”", _BK)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Complete the number line" problems

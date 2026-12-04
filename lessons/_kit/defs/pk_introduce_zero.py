@@ -89,10 +89,10 @@ L["guide"] = {
 <h4>Resources</h4><p>2 plates and real dates or counters, five frames, numeral cards 0 to 5, zero and not zero picture cards, 2 hoops, Zero is the Leaves on the Tree (book).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>A bowl of 3 fish and an empty bowl: zero fish.</li><li>A tree of 4 apples and a bare tree: zero apples.</li><li>Show the 0 card each time.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says “nothing”:</b> “Yes, nothing. We call it zero.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Five Little Monkeys back to 0 on a five frame, an empty plate of dates, sort zero and not zero.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the first bowl is counted (2 fish); children count the second bowl, say “zero fish” and circle it. Then Five Little Monkeys back to 0 on a five frame, an empty plate of dates, sort zero and not zero.</p>
 <h4>Watch for</h4><ul><li><b>Thinks you need an object to count:</b> “There are none. That is zero.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ within 2 minutes.</p>
-<h4>Skip if overloaded</h4><p>Protect: find the empty bowl and tree. Leave the mixed pictures (★★★) for later.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (circle the one with zero: the bowl, the tree, the plate). Leave circling the 0 and the mixed pictures (Extra Practice) for later.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, on the carpet)</h4><ul><li>Child circles the empty plate and says why: “none”.</li><li>Child finishes: “There are zero ___.” (dates)</li></ul>
 <h4>Show call</h4><p>Hold up an empty box. “How many pencils? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
@@ -331,3 +331,50 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the picture that shows zero.', correct_when='Points to the empty plate; the child says “There are zero dates.”', tool={'k': 'tenframe', 'count': 0, 'five': True}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type, find zero): the first bowl is counted (2 fish); children count the second bowl and circle zero
+add_problem(L, "wedo", dict(prompt="Find zero. Count the fish.", svg=side(caption(fishbowl(2, 200), "2 fish", fs=34), caption(fishbowl(0, 200), "? fish", fs=34), gap=60),
+                            a="The empty bowl. “There are zero fish.”",
+                            notes="Partly worked: the first bowl is counted (2 fish). Children count the second bowl: none. They say “There are zero fish.” and circle it."),
+            dict(intro="In this problem we finish the last step.", point="The first bowl is counted: 2 fish. The second bowl has none: zero fish. We write 0.",
+                 steps=["Read the first bowl with me: 2 fish.", "Look in the second bowl. How many fish? None.", "Children say “zero fish” and circle the empty bowl."],
+                 say="“This bowl has 2 fish. How many fish in this bowl? None. What do we call none?”", student="“There are zero fish.”",
+                 ell="Frame: “There are zero ___.” Show empty hands for none.", tier2="2 real cups: put 2 counters in one, none in the other.",
+                 watch="Saying “nothing”. Response: “Yes, nothing. We call it zero.”",
+                 stuck="Reteach the prerequisite: none means not one. Eat or take away real snacks one by one: “All gone. None.”",
+                 tools=[_OB("fish", 2, "orange"), _TF(0)]),
+            _S(["Put 2 counters in one cup and none in the other.", "Count the first cup with the class: 2.", "Children look in the second cup: none. Put the 0 card there."],
+               ["Point to “2 fish”.", "Point to the empty bowl: zero fish. Circle it."], "“2 fish here. None here: zero fish.”", [_OB("fish", 2, "orange"), _TF(0)]),
+            best=[Z, CM0("fish"), bt.NC(0, 5)], tools=(CM0("fish"), Z),
+            nopencil=dict(mode='point', prompt='Point to the bowl with zero fish.', choices=['left', 'right'], answer='right', at='right',
+                          correct_when='Points to the empty bowl (on the right): “There are zero fish.”', tool={'k': 'tenframe', 'count': 0, 'five': True}),
+            at=0)
+# decision 7: 3 ★ problems of one type in a row (circle the one with zero): the bowl, the tree and a new plate of dates
+add_problem(L, "youdo", dict(stars=1, prompt="Circle the plate with zero dates.", svg=opts(dish(3, s=56, W=220, H=130), dish(0, W=220, H=130), gap=40),
+                             a="the empty plate (on the right)"),
+            dict(intro="In this problem we find the plate with zero dates.", steps=["Count the dates on each plate.", "Find the plate with none.", "Circle it."],
+                 point="★ Zero means none: the empty plate has zero dates.", ell="Frame: “There are zero dates.”", tier2="Use 2 real plates and counters.",
+                 tell="“Look for none.”", watch="Circling the plate with 3. Response: “How many dates on it? Is it none?”",
+                 stuck="Reteach the prerequisite: none means not one. Eat or take away real snacks one by one: “All gone. None.”",
+                 tools=[_OB("date", 3), _TF(0)]),
+            _S(["Put 3 counters on one plate, none on the other.", "Find the plate with none."], ["Count the dates on each plate.", "Circle the plate with none."],
+               "“There are zero dates on this plate.”", [_OB("date", 3), _TF(0)]),
+            best=[Z, CM0("date")], tools=(bt.CT(3), Z),
+            nopencil=dict(mode='point', prompt='Point to the plate with zero dates.', choices=['left', 'right'], answer='right', at='right',
+                          correct_when='Points to the empty plate (on the right)', tool={'k': 'tenframe', 'count': 0, 'five': True}),
+            at=2)
+_N = "Reteach the prerequisite: none means not one. Eat or take away real snacks one by one: “All gone. None.”"
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: one touch, one number. Move 5 counters onto a five frame, one at a time."), (None, None)],
+    "ido": [(None, _N), (None, _N)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: count back. Show 3 fingers, fold 1 at a time: 2, 1, 0."), (None, _N),
+             (None, "Reteach the prerequisite: zero or not zero. Hold up an empty cup, then a cup with 1 counter: “Any? None?”")],
+    "youdo": [(None, _N), (None, _N), (None, None), (None, "Reteach the prerequisite: the numeral 0. Put the 0 card on an empty plate, the 3 card on 3 counters."),
+              (None, "Reteach the prerequisite: zero fingers. Hold up a closed fist: “How many fingers? None. Zero.”")],
+    "exit": [("“Circle the picture that shows zero. How many dates?”", _N)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the one with zero" problems

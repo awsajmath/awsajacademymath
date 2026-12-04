@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Opposite” for inverse. Adding the whole and a part to “check”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, perimeter, time, factors.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Round 6,212 to the nearest 100: 6,200.</li><li>Estimate 5,993 + 4,011: about 10,000.</li><li>800 = 500 + 300.</li></ul>
-<div class="dnm"><b>Gate:</b> if column addition with exchange is not secure, a check will not catch errors. Run the TA pre-teach: part-whole facts with 3-digit numbers.</div>""",
+<div class="dnm"><b>Gate:</b> if column addition with exchange is not secure, a check will not catch errors. Run the instructional assistant pre-teach: part-whole facts with 3-digit numbers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>inverse</b> = the operation that undoes it</li><li><b>fact family</b> = 3 numbers, 2 add facts, 2 subtract facts</li><li><b>check</b> = use the inverse to see if an answer is right</li></ul>
 <h4>Teacher words</h4><ul><li>“Which number is the whole?”</li><li>“Whole − part = the other part.”</li><li>“Use the inverse to check.”</li></ul>
 <h4>Routine</h4><p>Find the whole, draw the bar, write the fact, use the inverse, check.</p>""",
@@ -130,7 +130,7 @@ for p, gg in zip(L["prereq"], [
         point="An estimate tells us if an answer is about right, before the exact check.", say="“What is 5,993 close to?”",
         ell="Frame: “5,993 is close to ___.”", tier2="Mark both numbers on number lines in 1,000s.",
         watch="Writing 9,000. Response: “5,993 rounds up to 6,000.”",
-        stuck="Gate: if column addition is not secure, run the TA pre-teach."),
+        stuck="Gate: if column addition is not secure, run the instructional assistant pre-teach."),
     _gd(intro="In this problem we find a missing part.",
         steps=["The whole is 800.", "One part is 500.", "800 − 500 = 300."],
         tools=[FF(800, [500, "?"]), BM(800, [500, "?"])], point="Whole − part = the other part.", say="“What is the whole? What is the part?”",

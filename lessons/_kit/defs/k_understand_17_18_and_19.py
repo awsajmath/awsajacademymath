@@ -355,3 +355,46 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[17, 18, 19], answer=18, correct_when='Shows the 18 card: 18', tool={'k': 'tenframe', 'count': 10, 'count2': 8, 'frames': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_ONES = lambda o: dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[o - 1, o, o + 1], answer=o,
+                       correct_when=f'Shows {o} (fingers or the {o} card): {o}', tool=T2(o))
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the full ten is already named; students write the ones
+add_problem(L, "wedo", dict(prompt="Complete the sentence.", svg=teen_v(19), work=fr("The red frame is full: 1 ten.") + fr("19 is 1 ten and {B} ones."), a="9",
+                            notes="Partly worked: the full frame is named as 1 ten. Students count the ones and write 9."),
+            dict(intro="In this problem we finish the last step.", point="The full frame is 1 ten: it is done. 9 yellow counters are 9 ones. 19 is 1 ten and 9 ones.",
+                 steps=["Read the first line: the red frame is 1 ten.", "Count the yellow counters: 9.", "Students write 9."],
+                 say="“The ten is done. How many ones? Write it.”", student="“19 is made up of 1 full ten and 9 ones.”",
+                 ell="Frame: “19 is 1 ten and ___ ones.”", tier2="Build 19 on two real ten frames with counters.",
+                 watch="Writing 1 (counts the empty space). Response: “Count the yellow counters, not the empty space.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters and count to 10.", tools=[TF_(19)]),
+            _teen(19), best=PART(9), tools=SUP(9), nopencil=_ONES(9), at=0)
+# decision 7: 3 ★ problems of one type in a row (the I Do 1 type: ___ is 1 ten and ___ ones): 18, and a new 19 and 17
+move(L, "youdo", 2, 0)
+for _at, _n in ((1, 19), (2, 17)):
+    _o = _n - 10
+    add_problem(L, "youdo", dict(stars=1, prompt="Complete the sentence.", svg=teen_v(_n), work=fr(f"{_n} is 1 ten and {{B}} ones."), a=str(_o)),
+                dict(intro=f"In this problem we say {_n} as 1 ten and ones.", point=f"★ {_n} is 1 full ten and {_o} ones.",
+                     steps=["Full frame: 1 ten.", f"Count the ones: {_o}.", f"Write {_o}."], tell="“Count the yellow ones.”",
+                     ell=f"Frame: “{_n} is made up of 1 full ten and {_o} ones.”", tier2="Use two ten frames and counters.",
+                     watch=f"Writing {_n}. Response: “How many ones?”",
+                     stuck="Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters and count to 10.", tools=[TF_(_n)]),
+                _teen(_n), best=PART(_o), tools=SUP(_o), nopencil=_ONES(_o), at=_at)
+set_stars(L["youdo"][3], 2)     # write the number 17 and count the empty spaces follow as ★★
+set_stars(L["youdo"][4], 2)
+_F = "Reteach the prerequisite: a full ten frame is 10. Fill a frame with counters and count to 10."
+_O = "Reteach the prerequisite: count on from 10. Point to the full frame, say “10”, then touch each yellow counter: 11, 12, 13 ..."
+_D = "Reteach the prerequisite: write the teen numbers. Lay number card 10, put card 8 over the 0: 18, not 108 or 81."
+_E = "Reteach the prerequisite: full and empty. Put a finger on each empty space of a ten frame and count them."
+fill_teacher(L, {
+    "prereq": [("“1 full ten and 6 ones. Write the ten first.”", None), ("“Is every space full?”", "Reteach the prerequisite: count to 10 with 1 touch for each counter."),
+               ("“10, 11, 12. What comes next?”", "Reteach the prerequisite: say the numbers 10 to 15 in order on a number track.")],
+    "ido": [(None, _F), ("“The full frame is 10. Count on. Write the ten first.”", _D)],
+    "wedo": [(None, None), ("“The full frame is 10. How many more? What is the total?”", _O), ("“10 red beads. Start at 10 and count on.”", _O),
+             ("“Is it 18 or 19? Count the yellow ones.”", _O), ("“Read the cards. Which number is missing?”", "Reteach the prerequisite: say the numbers 11 to 19 in order on a number track.")],
+    "youdo": [(None, _F), (None, None), (None, None), (None, _D), (None, _E), (None, _O), (None, _D), (None, _F), (None, _D), (None, _O)],
+    "exit": [("“Read it yourself. How many tens? How many ones?”", _F), ("“Read it yourself. Write the ten first.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "___ is 1 ten and ___ ones" problems

@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Counting only what the picture shows. Mixing up an edge (a line) and a vertex (a point).",
     strands=["multiplication (fluency)", "angles (last week)", "fractions (earlier grade)", "addition (last term)"],
     checks=["The shape is a cube.", "A pentagon has 5 sides.", "Each face of a cube is a square."],
-    gate="if the 3D shape names or 2D face names are not secure, run the TA pre-teach (name and handle the solids) first.",
+    gate="if the 3D shape names or 2D face names are not secure, run the instructional assistant pre-teach (name and handle the solids) first.",
     vocab=[("face", "a flat surface of a 3D shape"), ("edge", "where 2 faces meet"), ("vertex", "a corner where edges meet")],
     words=["“Touch a face. Run your finger along an edge. Press a vertex.”", "“What can't we see? Turn it over.”",
            "“How do you know you did not miss any?”", "“Count in an order: top, bottom, then around.”"],
@@ -121,7 +121,7 @@ attach(L, {
         N("In this problem we count sides.", "Penta means 5: a pentagon has 5 sides.", ["Draw a pentagon.", "Count: 5."], "Frame: “A pentagon has 5 sides.”",
           "Trace a pentagon.", "Writing 6. Response: “Count again, touching each side.”", tools=[{"k": "shapes2d", "shapes": ["pentagon"]}]),
         N("In this problem we name a face.", "Every face of a cube is a square.", ["Look at one face.", "4 equal sides.", "Square."], "Frame: “Each face is a square.”",
-          "Print a cube's face on paper.", "Saying cube. Response: “One face is flat: what 2D shape?”", stuck="Gate: if names are not secure, run the TA pre-teach first.", tools=[S3("cube")]),
+          "Print a cube's face on paper.", "Saying cube. Response: “One face is flat: what 2D shape?”", stuck="Gate: if names are not secure, run the instructional assistant pre-teach first.", tools=[S3("cube")]),
     ],
     "ido": [
         N("In this problem we count a cube.", "Count in an order so nothing is missed: faces top, bottom, around; edges top, bottom, up; vertices top, bottom.",
