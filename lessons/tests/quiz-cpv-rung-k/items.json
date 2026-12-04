@@ -1,0 +1,4903 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "rung",
+ "unit": "RUNG.counting-place-value.K",
+ "name": "Counting and Place Value, Kindergarten rung",
+ "grade": "K",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-rung-k",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention rung",
+   "lessons_per_week": 2,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz Week 1",
+     "week": 1,
+     "paper": "quiz-cpv-rung-k/rung-w01.json",
+     "key": "quiz-cpv-rung-k/rung-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Count_objects",
+       "title": "Count objects"
+      },
+      {
+       "id": "K_Count_objects_from_a_larger_group",
+       "title": "Count objects from a larger group"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the crayons.",
+       "form_prompt": "Count the crayons. The last number I said was (a) ___ . There are (b) ___ in total. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 7",
+       "accept": [
+        "7; 7",
+        "7, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7; 7",
+       "points": 1,
+       "help": "Say: \"Count the crayons.\" Point to the picture. Point to each box as you read: \"The last number I said was … There are … in total.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons.\" Point to the picture. Point to each box as you read: \"The last number I said was … There are … in total.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ . There are ___ in total.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "1 space is empty. How many counters?",
+       "form_prompt": "1 space is empty. How many counters? There are ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Say: \"1 space is empty. How many counters?\" Point to the picture. Point to each box as you read: \"There are … counters.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 space is empty. How many counters?\" Point to the picture. Point to each box as you read: \"There are … counters.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "problem": "Exit ticket 2",
+        "helper": "tf1"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle 2 balls. How many balls are not circled?",
+       "form_prompt": "Circle 2 balls. How many balls are not circled? ___ are not circled.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "2 circled; 6 not circled",
+       "answer_full": "2 circled; 6 not circled",
+       "points": 1,
+       "help": "Say: \"Circle 2 balls. How many balls are not circled?\" Point to the picture. Point to each box as you read: \"… are not circled.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 2 balls. How many balls are not circled?\" Point to the picture. Point to each box as you read: \"… are not circled.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ are not circled.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "problem": "Exit ticket 2",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "4": "2",
+        "9": "8",
+        "5": "6"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle 6 balls.",
+       "form_prompt": "Circle 6 balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "6 balls circled; 6",
+       "answer_full": "6 balls circled; 6",
+       "points": 1,
+       "help": "Say: \"Circle 6 balls.\" Point to the picture. Point to each box as you read: \"The last number I said was …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 6 balls.\" Point to the picture. Point to each box as you read: \"The last number I said was …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "problem": "You Do 4",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "4": "6"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 20,
+        "gap": "prior",
+        "lesson": "PK_Verbal_counting_patterns",
+        "from": "rung",
+        "grade": "PK"
+       },
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Circle the number that comes before 20.",
+       "form_prompt": "Circle the number that comes before 20. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19 (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes before 20.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Verbal_counting_patterns",
+        "title": "Verbal counting patterns",
+        "url": "/lessons/pk-verbal-counting-patterns/",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 19,
+        "gap": "prior",
+        "lesson": "PK_Verbal_counting_beyond_20",
+        "from": "rung",
+        "grade": "PK"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Circle what comes after 26.",
+       "form_prompt": "Circle what comes after 26. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "27",
+       "accept": [
+        "27"
+       ],
+       "paper_answer": "27",
+       "answer_full": "27",
+       "points": 1,
+       "help": "Say: \"Circle what comes after 26.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle what comes after 26.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Verbal_counting_beyond_20",
+        "title": "Verbal counting beyond 20",
+        "url": "/lessons/pk-verbal-counting-beyond-20/",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 19,
+        "gap": "prior",
+        "lesson": "PK_Continue_patterns_beyond_10_14_20",
+        "from": "rung",
+        "grade": "PK"
+       },
+       "ccss": [
+        "K.CC.A.2",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the number that comes after 19.",
+       "form_prompt": "Circle the number that comes after 19. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"Circle the number that comes after 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number that comes after 19.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "PK_Continue_patterns_beyond_10_14_20",
+        "title": "Continue patterns beyond 10 (14-20)",
+        "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz Week 2",
+     "week": 2,
+     "paper": "quiz-cpv-rung-k/rung-w02.json",
+     "key": "quiz-cpv-rung-k/rung-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Represent_objects",
+       "title": "Represent objects"
+      },
+      {
+       "id": "K_Count_on_from_any_number",
+       "title": "Count on from any number"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W02 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "There are 7 cars. Draw 7 counters.",
+       "form_prompt": "There are 7 cars. Draw 7 counters.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7 counters: 5 on top, 2 below",
+       "accept": [
+        "7 counters: 5 on top, 2 below"
+       ],
+       "paper_answer": "7 counters: 5 on top, 2 below",
+       "answer_full": "7 counters: 5 on top, 2 below",
+       "points": 1,
+       "help": "Say: \"There are 7 cars. Draw 7 counters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 7 cars. Draw 7 counters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "problem": "Exit ticket 1",
+        "helper": "EMPTY"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 counter for each star.",
+       "form_prompt": "Draw 1 counter for each star. I need ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 counters: the top row",
+       "answer_full": "5 counters: the top row",
+       "points": 1,
+       "help": "Say: \"Draw 1 counter for each star.\" Point to the picture. Point to each box as you read: \"I need … counters.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 counter for each star.\" Point to the picture. Point to each box as you read: \"I need … counters.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "I need ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "problem": "You Do 4",
+        "helper": "set_and_frame"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Circle the ten frame that shows 6.",
+       "form_prompt": "Circle the ten frame that shows 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Circle the ten frame that shows 6.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frame that shows 6.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "problem": "You Do 5",
+        "helper": "lettered"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3, 4, 5, 6",
+       "answer_full": "3, 4, 5, 6",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_on_from_any_number",
+        "title": "Count on from any number",
+        "url": "/lessons/k-count-on-from-any-number/",
+        "problem": "Exit ticket 1",
+        "helper": "TRK"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Start at 4. Count on 3. Where do you end?",
+       "form_prompt": "Start at 4. Count on 3. Where do you end? I end at ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Start at 4. Count on 3. Where do you end?\" Point to the picture. Point to each box as you read: \"I end at …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Start at 4. Count on 3. Where do you end?\" Point to the picture. Point to each box as you read: \"I end at …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "I end at ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_on_from_any_number",
+        "title": "Count on from any number",
+        "url": "/lessons/k-count-on-from-any-number/",
+        "problem": "Exit ticket 2",
+        "helper": "T10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "K_Count_objects_from_a_larger_group"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle 4 cars.",
+       "form_prompt": "Circle 4 cars. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4 cars circled; 4",
+       "answer_full": "4 cars circled; 4",
+       "points": 1,
+       "help": "Say: \"Circle 4 cars.\" Point to the picture. Point to each box as you read: \"The last number I said was …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 4 cars.\" Point to the picture. Point to each box as you read: \"The last number I said was …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "problem": "You Do 6",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "6": "4"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "K_Count_objects"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the balls. Write the number.",
+       "form_prompt": "Count the balls. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Count the balls. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the balls. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "problem": "You Do 1",
+        "helper": "line"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz Week 3",
+     "week": 3,
+     "paper": "quiz-cpv-rung-k/rung-w03.json",
+     "key": "quiz-cpv-rung-k/rung-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_1_more",
+       "title": "1 more"
+      },
+      {
+       "id": "K_Count_backwards_within_10",
+       "title": "Count backwards within 10"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 more counter. Write the number.",
+       "form_prompt": "Draw 1 more counter. Write the number. 1 more than 6 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Point to each box as you read: \"1 more than 6 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Point to each box as you read: \"1 more than 6 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 6 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more",
+        "title": "1 more",
+        "url": "/lessons/k-1-more/",
+        "problem": "Exit ticket 1",
+        "helper": "TEN"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 more counter.",
+       "form_prompt": "Draw 1 more counter. 1 more than 3 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "Draw 1 counter",
+       "answer_full": "Draw 1 counter. 4",
+       "points": 1,
+       "help": "Say: \"Draw 1 more counter.\" Point to the picture. Point to each box as you read: \"1 more than 3 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 more counter.\" Point to the picture. Point to each box as you read: \"1 more than 3 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 3 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more",
+        "title": "1 more",
+        "url": "/lessons/k-1-more/",
+        "problem": "You Do 4",
+        "helper": "TEN"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "What comes before 4?",
+       "form_prompt": "What comes before 4? Before 4 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"What comes before 4?\" Point to the picture. Point to each box as you read: \"Before 4 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What comes before 4?\" Point to the picture. Point to each box as you read: \"Before 4 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Before 4 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_backwards_within_10",
+        "title": "Count backwards within 10",
+        "url": "/lessons/k-count-backwards-within-10/",
+        "problem": "You Do 5",
+        "helper": "TRK"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count the cubes. Write the numbers.",
+       "form_prompt": "Count the cubes. Write the numbers. 4, 3, (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 1",
+       "accept": [
+        "2; 1",
+        "2, 1"
+       ],
+       "paper_answer": "2, 1",
+       "answer_full": "2, 1",
+       "points": 1,
+       "help": "Say: \"Count the cubes. Write the numbers.\" Point to the picture. Point to each box as you read: \"4, 3, …, …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes. Write the numbers.\" Point to the picture. Point to each box as you read: \"4, 3, …, …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4, 3, ___ , ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_backwards_within_10",
+        "title": "Count backwards within 10",
+        "url": "/lessons/k-count-backwards-within-10/",
+        "problem": "You Do 1",
+        "helper": "TOW"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "K_Represent_objects"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Count all the dots. Write the number.",
+       "form_prompt": "Count all the dots. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Say: \"Count all the dots. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count all the dots. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "problem": "You Do 6",
+        "helper": "dom"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "K_Count_objects_from_a_larger_group"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle 3 balls. How many balls are not circled?",
+       "form_prompt": "Circle 3 balls. How many balls are not circled? ___ are not circled.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "3 circled; 5 not circled",
+       "answer_full": "3 circled; 5 not circled",
+       "points": 1,
+       "help": "Say: \"Circle 3 balls. How many balls are not circled?\" Point to the picture. Point to each box as you read: \"… are not circled.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 3 balls. How many balls are not circled?\" Point to the picture. Point to each box as you read: \"… are not circled.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ are not circled.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "problem": "Exit ticket 2",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "9": "8"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "K_Count_objects"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the bears. Write the number.",
+       "form_prompt": "Count the bears. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Count the bears. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the bears. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "problem": "You Do 2",
+        "helper": "nc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w04": {
+     "name": "Weekly quiz Week 4",
+     "week": 4,
+     "paper": "quiz-cpv-rung-k/rung-w04.json",
+     "key": "quiz-cpv-rung-k/rung-w04.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w04.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_1_less",
+       "title": "1 less"
+      },
+      {
+       "id": "K_Compare_groups_by_matching",
+       "title": "Compare groups by matching"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W04 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Take 1 cube away.",
+       "form_prompt": "Take 1 cube away. 1 less than 6 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Take 1 cube away.\" Point to the picture. Point to each box as you read: \"1 less than 6 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Take 1 cube away.\" Point to the picture. Point to each box as you read: \"1 less than 6 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 6 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
+        "problem": "Exit ticket 1",
+        "helper": "tower_off"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Take 1 cube away.",
+       "form_prompt": "Take 1 cube away. 1 less than 5 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Take 1 cube away.\" Point to the picture. Point to each box as you read: \"1 less than 5 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Take 1 cube away.\" Point to the picture. Point to each box as you read: \"1 less than 5 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 5 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
+        "problem": "You Do 1",
+        "helper": "tower_off"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Draw lines. Can each bear have an apple?",
+       "form_prompt": "Draw lines. Can each bear have an apple? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No",
+       "points": 1,
+       "help": "Say: \"Draw lines. Can each bear have an apple?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw lines. Can each bear have an apple?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_groups_by_matching",
+        "title": "Compare groups by matching",
+        "url": "/lessons/k-compare-groups-by-matching/",
+        "problem": "Exit ticket 1",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Draw lines. Can each frog have a cookie?",
+       "form_prompt": "Draw lines. Can each frog have a cookie? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
+       "points": 1,
+       "help": "Say: \"Draw lines. Can each frog have a cookie?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw lines. Can each frog have a cookie?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_groups_by_matching",
+        "title": "Compare groups by matching",
+        "url": "/lessons/k-compare-groups-by-matching/",
+        "problem": "Exit ticket 2",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 1,
+        "lesson": "K_Count_backwards_within_10"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "What comes before 8?",
+       "form_prompt": "What comes before 8? Before 8 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"What comes before 8?\" Point to each box as you read: \"Before 8 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What comes before 8?\" Point to each box as you read: \"Before 8 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Before 8 is ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_backwards_within_10",
+        "title": "Count backwards within 10",
+        "url": "/lessons/k-count-backwards-within-10/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 2,
+        "lesson": "K_Represent_objects"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 counter for each ball.",
+       "form_prompt": "Draw 1 counter for each ball. I need ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "8 counters: 5 on top, 3 below",
+       "answer_full": "8 counters: 5 on top, 3 below",
+       "points": 1,
+       "help": "Say: \"Draw 1 counter for each ball.\" Point to the picture. Point to each box as you read: \"I need … counters.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 counter for each ball.\" Point to the picture. Point to each box as you read: \"I need … counters.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "I need ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "problem": "You Do 7",
+        "helper": "set_and_frame"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w04-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 3,
+        "lesson": "K_Count_objects"
+       },
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the counters. Write the number.",
+       "form_prompt": "Count the counters. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count the counters. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the counters. Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "problem": "You Do 3",
+        "helper": "tf1"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w05": {
+     "name": "Weekly quiz Week 5",
+     "week": 5,
+     "paper": "quiz-cpv-rung-k/rung-w05.json",
+     "key": "quiz-cpv-rung-k/rung-w05.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w05.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Less_than_greater_than_equal_to",
+       "title": "Less than, greater than, equal to"
+      },
+      {
+       "id": "K_Compare_numbers",
+       "title": "Compare numbers"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 2,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W05 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Tiny says: “5 > 3.” Circle True or False.",
+       "form_prompt": "Tiny says: “5 > 3.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 5 is greater than 3.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “5 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tiny says: “5 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "problem": "You Do 7",
+        "helper": "towers_sym"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "7": "5"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Tiny says: “6 > 3.” Circle True or False.",
+       "form_prompt": "Tiny says: “6 > 3.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 6 is greater than 3.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “6 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tiny says: “6 > 3.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Less_than_greater_than_equal_to",
+        "title": "Less than, greater than, equal to",
+        "url": "/lessons/k-less-than-greater-than-equal-to/",
+        "problem": "You Do 7",
+        "helper": "towers_sym"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "7": "6"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Count. Write <, > or =.",
+       "form_prompt": "Count. Write <, > or =. 6 ___ 7",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "6 < 7",
+       "answer_full": "6 < 7",
+       "points": 1,
+       "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Point to each box as you read: \"6 … 7.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Point to each box as you read: \"6 … 7.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "6 ___ 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "problem": "You Do 1",
+        "helper": "towers_sym"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "5": "6",
+        "9": "7"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5",
+       "answer_full": "4 < 7 · 5 = 5",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"4 … 7. 5 … 5.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"4 … 7. 5 … 5.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 ___ 7 5 ___ 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "7": "5",
+        "8": "7"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 1,
+        "lesson": "K_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Cross out 1 counter. Find 1 less.",
+       "form_prompt": "Cross out 1 counter. Find 1 less. 1 less than 4 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Cross out 1 counter. Find 1 less.\" Point to the picture. Point to each box as you read: \"1 less than 4 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Cross out 1 counter. Find 1 less.\" Point to the picture. Point to each box as you read: \"1 less than 4 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 4 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
+        "problem": "You Do 4",
+        "helper": "TF10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 2,
+        "lesson": "K_Count_backwards_within_10"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "7, 5, 4",
+       "accept": [
+        "7, 5, 4"
+       ],
+       "paper_answer": "7, 5, 4",
+       "answer_full": "7, 5, 4",
+       "points": 1,
+       "help": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_backwards_within_10",
+        "title": "Count backwards within 10",
+        "url": "/lessons/k-count-backwards-within-10/",
+        "problem": "You Do 6",
+        "helper": "TRK"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w05-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 4,
+        "lesson": "K_Count_objects_from_a_larger_group"
+       },
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle 2 balls.",
+       "form_prompt": "Circle 2 balls. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 balls circled; 2",
+       "answer_full": "2 balls circled; 2",
+       "points": 1,
+       "help": "Say: \"Circle 2 balls.\" Point to the picture. Point to each box as you read: \"The last number I said was …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle 2 balls.\" Point to the picture. Point to each box as you read: \"The last number I said was …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_objects_from_a_larger_group",
+        "title": "Count objects from a larger group",
+        "url": "/lessons/k-count-objects-from-a-larger-group/",
+        "problem": "You Do 4",
+        "helper": "row"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "4": "2"
+       }
+      }
+     ]
+    },
+    "w06": {
+     "name": "Weekly quiz Week 6",
+     "week": 6,
+     "paper": "quiz-cpv-rung-k/rung-w06.json",
+     "key": "quiz-cpv-rung-k/rung-w06.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w06.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_The_number_line",
+       "title": "The number line"
+      },
+      {
+       "id": "K_Count_within_20",
+       "title": "Count within 20"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W06 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W06 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W06 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "How many jumps from 3 to 6?",
+       "form_prompt": "How many jumps from 3 to 6? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"How many jumps from 3 to 6?\" Point to the picture. Point to each box as you read: \"… jumps.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many jumps from 3 to 6?\" Point to the picture. Point to each box as you read: \"… jumps.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ jumps",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line",
+        "title": "The number line",
+        "url": "/lessons/k-the-number-line/",
+        "problem": "Exit ticket 2",
+        "helper": "KL"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Circle a number greater than 8.",
+       "form_prompt": "Circle a number greater than 8. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "9 or 10",
+       "answer_full": "9 or 10",
+       "points": 1,
+       "help": "Say: \"Circle a number greater than 8.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle a number greater than 8.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line",
+        "title": "The number line",
+        "url": "/lessons/k-the-number-line/",
+        "problem": "You Do 4",
+        "helper": "KL"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13, 14",
+       "accept": [
+        "13, 14"
+       ],
+       "paper_answer": "13, 14",
+       "answer_full": "13, 14. 18, 17, 16.",
+       "points": 1,
+       "help": "Say: \"Count on. Then count back. Fill in the tracks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count on. Then count back. Fill in the tracks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "problem": "You Do 4",
+        "helper": "stack_svgs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count the frogs. Write how many.",
+       "form_prompt": "Count the frogs. Write how many. There are ___ frogs.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Count the frogs. Write how many.\" Point to the picture. Point to each box as you read: \"There are … frogs.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the frogs. Write how many.\" Point to the picture. Point to each box as you read: \"There are … frogs.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ frogs.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "problem": "You Do 5",
+        "helper": "scat_pics"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 1,
+        "lesson": "K_Compare_numbers"
+       },
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Count. Write <, > or =.",
+       "form_prompt": "Count. Write <, > or =. 4 ___ 8",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "4 < 8",
+       "answer_full": "4 < 8",
+       "points": 1,
+       "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Point to each box as you read: \"4 … 8.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Point to each box as you read: \"4 … 8.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 ___ 8",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "problem": "You Do 1",
+        "helper": "towers_sym"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "5": "4",
+        "9": "8"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 2,
+        "lesson": "K_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Find 1 less than 8 on the track.",
+       "form_prompt": "Find 1 less than 8 on the track. 1 less than 8 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Say: \"Find 1 less than 8 on the track.\" Point to the picture. Point to each box as you read: \"1 less than 8 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find 1 less than 8 on the track.\" Point to the picture. Point to each box as you read: \"1 less than 8 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 8 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
+        "problem": "You Do 5",
+        "helper": "TRK"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w06-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 4,
+        "lesson": "K_Represent_objects"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.CC.B.4"
+       ],
+       "prompt": "Draw 1 counter for each star.",
+       "form_prompt": "Draw 1 counter for each star. I need ___ counters.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 counters: the top row",
+       "answer_full": "5 counters: the top row",
+       "points": 1,
+       "help": "Say: \"Draw 1 counter for each star.\" Point to the picture. Point to each box as you read: \"I need … counters.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 1 counter for each star.\" Point to the picture. Point to each box as you read: \"I need … counters.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "I need ___ counters.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Represent_objects",
+        "title": "Represent objects",
+        "url": "/lessons/k-represent-objects/",
+        "problem": "You Do 4",
+        "helper": "set_and_frame"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w07": {
+     "name": "Weekly quiz Week 7",
+     "week": 7,
+     "paper": "quiz-cpv-rung-k/rung-w07.json",
+     "key": "quiz-cpv-rung-k/rung-w07.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w07.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_1_more_and_1_less",
+       "title": "1 more and 1 less"
+      },
+      {
+       "id": "K_The_number_line_to_20",
+       "title": "The number line to 20"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W07 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W07 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W07 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W07 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "13 children sit down. 1 more child sits down. How many children now?",
+       "form_prompt": "13 children sit down. 1 more child sits down. How many children now? 1 more than 13 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 more than 13 is 14",
+       "answer_full": "1 more than 13 is 14.",
+       "points": 1,
+       "help": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Point to each box as you read: \"1 more than 13 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"13 children sit down. 1 more child sits down. How many children now?\" Point to the picture. Point to each box as you read: \"1 more than 13 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more than 13 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "problem": "You Do 1",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "There are 15 cars. 1 car goes. How many cars are left?",
+       "form_prompt": "There are 15 cars. 1 car goes. How many cars are left? 1 less than 15 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "1 less than 15 is 14",
+       "answer_full": "1 less than 15 is 14.",
+       "points": 1,
+       "help": "Say: \"There are 15 cars. 1 car goes. How many cars are left?\" Point to the picture. Point to each box as you read: \"1 less than 15 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"There are 15 cars. 1 car goes. How many cars are left?\" Point to the picture. Point to each box as you read: \"1 less than 15 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 15 is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "problem": "You Do 4",
+        "helper": "objs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3, 6, 9",
+       "answer_full": "3, 6, 9",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "problem": "You Do 1",
+        "helper": "ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "12, 15, 18",
+       "answer_full": "12, 15, 18",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "problem": "You Do 2",
+        "helper": "ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 1,
+        "lesson": "K_The_number_line"
+       },
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3, 4, 5",
+       "accept": [
+        "3, 4, 5"
+       ],
+       "paper_answer": "3, 4, 5",
+       "answer_full": "3, 4, 5",
+       "points": 1,
+       "help": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line",
+        "title": "The number line",
+        "url": "/lessons/k-the-number-line/",
+        "problem": "You Do 5",
+        "helper": "KL"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 2,
+        "lesson": "K_Compare_numbers"
+       },
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5",
+       "answer_full": "4 < 6 · 5 = 5",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"4 … 6. 5 … 5.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"4 … 6. 5 … 5.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 ___ 6 5 ___ 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "7": "5",
+        "8": "6"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w07-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 4,
+        "lesson": "K_Count_backwards_within_10"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count back from 7 to 3.",
+       "form_prompt": "Count back from 7 to 3.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6, 5, 4",
+       "accept": [
+        "6, 5, 4"
+       ],
+       "paper_answer": "6, 5, 4",
+       "answer_full": "6, 5, 4",
+       "points": 1,
+       "help": "Say: \"Count back from 7 to 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count back from 7 to 3.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_backwards_within_10",
+        "title": "Count backwards within 10",
+        "url": "/lessons/k-count-backwards-within-10/",
+        "problem": "You Do 8",
+        "helper": "TRK"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w08": {
+     "name": "Weekly quiz Week 8",
+     "week": 8,
+     "paper": "quiz-cpv-rung-k/rung-w08.json",
+     "key": "quiz-cpv-rung-k/rung-w08.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w08.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Compare_numbers_to_20",
+       "title": "Compare numbers to 20"
+      },
+      {
+       "id": "K_Order_numbers_to_20",
+       "title": "Order numbers to 20"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W08 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the greater number. Use the number line.",
+       "form_prompt": "Circle the greater number. Use the number line.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "12",
+        "19"
+       ],
+       "answer": "19",
+       "accept": [
+        "19"
+       ],
+       "paper_answer": "19",
+       "answer_full": "19",
+       "points": 1,
+       "help": "Say: \"Circle the greater number. Use the number line.\" Point to the picture. Read the choices: \"12\", \"19\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the greater number. Use the number line.\" Point to the picture. Read the choices: \"12\", \"19\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "12 19",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "problem": "You Do 4",
+        "helper": "line20"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write < or >.",
+       "form_prompt": "Write < or >. 15 ___ 13",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "15 > 13",
+       "answer_full": "15 > 13",
+       "points": 1,
+       "help": "Say: \"Write < or >.\" Point to each box as you read: \"15 … 13.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write < or >.\" Point to each box as you read: \"15 … 13.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "15 ___ 13",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write the numbers in order. Start with the smallest.",
+       "form_prompt": "Write the numbers in order. Start with the smallest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8, 12, 15",
+       "accept": [
+        "8, 12, 15"
+       ],
+       "paper_answer": "8, 12, 15",
+       "answer_full": "8, 12, 15",
+       "points": 1,
+       "help": "Say: \"Write the numbers in order. Start with the smallest.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the numbers in order. Start with the smallest.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "problem": "You Do 1",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write the numbers in order. Start with the smallest.",
+       "form_prompt": "Write the numbers in order. Start with the smallest.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9, 13, 20",
+       "accept": [
+        "9, 13, 20"
+       ],
+       "paper_answer": "9, 13, 20",
+       "answer_full": "9, 13, 20",
+       "points": 1,
+       "help": "Say: \"Write the numbers in order. Start with the smallest.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the numbers in order. Start with the smallest.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Order_numbers_to_20",
+        "title": "Order numbers to 20",
+        "url": "/lessons/k-order-numbers-to-20/",
+        "problem": "You Do 2",
+        "helper": "cards"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 1,
+        "lesson": "K_The_number_line_to_20"
+       },
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "17, 18, 19, 20",
+       "answer_full": "17, 18, 19, 20",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "problem": "You Do 3",
+        "helper": "ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 2,
+        "lesson": "K_The_number_line"
+       },
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4, 5, 6",
+       "accept": [
+        "4, 5, 6"
+       ],
+       "paper_answer": "4, 5, 6",
+       "answer_full": "4, 5, 6",
+       "points": 1,
+       "help": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line",
+        "title": "The number line",
+        "url": "/lessons/k-the-number-line/",
+        "problem": "You Do 6",
+        "helper": "KL"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w08-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 4,
+        "lesson": "K_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "Find 1 less than 9.",
+       "form_prompt": "Find 1 less than 9. 1 less than 9 is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Say: \"Find 1 less than 9.\" Point to each box as you read: \"1 less than 9 is …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find 1 less than 9.\" Point to each box as you read: \"1 less than 9 is …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less than 9 is ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w09": {
+     "name": "Weekly quiz Week 9",
+     "week": 9,
+     "paper": "quiz-cpv-rung-k/rung-w09.json",
+     "key": "quiz-cpv-rung-k/rung-w09.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w09.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Count_from_20_to_50",
+       "title": "Count from 20 to 50"
+      },
+      {
+       "id": "K_20_30_40_and_50",
+       "title": "20, 30, 40 and 50"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W09 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "40, 41",
+       "accept": [
+        "40, 41"
+       ],
+       "paper_answer": "40, 41",
+       "answer_full": "40, 41",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "28, 29, 30, 31",
+       "accept": [
+        "28, 29, 30, 31"
+       ],
+       "paper_answer": "28, 29, 30, 31",
+       "answer_full": "28, 29, 30, 31",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "problem": "You Do 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ ones (b) ___ tens Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; · 2",
+       "accept": [
+        "20; · 2",
+        "20, · 2"
+       ],
+       "paper_answer": "2 tens",
+       "answer_full": "20 ones · 2 tens",
+       "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Point to each box as you read: \"… ones. … tens.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Point to each box as you read: \"… ones. … tens.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ones ___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "problem": "You Do 5",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many tens? What number?",
+       "form_prompt": "How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 50",
+       "accept": [
+        "5; 50",
+        "5, 50"
+       ],
+       "paper_answer": "There are 5 tens in 50",
+       "answer_full": "There are 5 tens in 50.",
+       "points": 1,
+       "help": "Say: \"How many tens? What number?\" Point to the picture. Point to each box as you read: \"… tens = …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? What number?\" Point to the picture. Point to each box as you read: \"… tens = …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "problem": "You Do 3",
+        "helper": "rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "K_Compare_numbers_to_20"
+       },
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "12 is less than 15",
+       "answer_full": "12 is less than 15.",
+       "points": 1,
+       "help": "Say: \"Circle the words that fit.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "12 is greater than less than 15.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 2,
+        "lesson": "K_The_number_line_to_20"
+       },
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line. Count back.",
+       "form_prompt": "Complete the number line. Count back. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "16, 15, 14, 13",
+       "answer_full": "16, 15, 14, 13",
+       "points": 1,
+       "help": "Say: \"Complete the number line. Count back.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line. Count back.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "problem": "You Do 4",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w09-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 4,
+        "lesson": "K_Compare_numbers"
+       },
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Count. Write <, > or =.",
+       "form_prompt": "Count. Write <, > or =. 7 ___ 7",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "7 = 7",
+       "answer_full": "7 = 7",
+       "points": 1,
+       "help": "Say: \"Count. Write <, > or =.\" Point to the picture. Point to each box as you read: \"7 … 7.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count. Write <, > or =.\" Point to the picture. Point to each box as you read: \"7 … 7.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "7 ___ 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "problem": "You Do 5",
+        "helper": "frames2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w10": {
+     "name": "Weekly quiz Week 10",
+     "week": 10,
+     "paper": "quiz-cpv-rung-k/rung-w10.json",
+     "key": "quiz-cpv-rung-k/rung-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w10.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_1_more_1_less",
+       "title": "1 more, 1 less"
+      },
+      {
+       "id": "K_Count_from_50_to_100",
+       "title": "Count from 50 to 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W10 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 less than 40? Use the track.",
+       "form_prompt": "What is 1 less than 40? Use the track. 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "39",
+       "accept": [
+        "39"
+       ],
+       "paper_answer": "39",
+       "answer_full": "39",
+       "points": 1,
+       "help": "Say: \"What is 1 less than 40? Use the track.\" Point to the picture. Point to each box as you read: \"1 less: …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 less than 40? Use the track.\" Point to the picture. Point to each box as you read: \"1 less: …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "17 counters. Add 1 more. How many now?",
+       "form_prompt": "17 counters. Add 1 more. How many now? 1 more: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "1 more than 17 is 18",
+       "answer_full": "1 more than 17 is 18.",
+       "points": 1,
+       "help": "Say: \"17 counters. Add 1 more. How many now?\" Point to the picture. Point to each box as you read: \"1 more: …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"17 counters. Add 1 more. How many now?\" Point to the picture. Point to each box as you read: \"1 more: …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "problem": "You Do 1",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "59, 60, 61, 62, 63",
+       "answer_full": "59, 60, 61, 62, 63",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
+       "form_prompt": "Noor says: “After 79 comes 90.” Circle True or False. True False After 79 comes ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. After 79 comes 80.",
+       "points": 1,
+       "help": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture. Point to each box as you read: \"After 79 comes …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture. Point to each box as you read: \"After 79 comes …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False After 79 comes ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 1,
+        "lesson": "K_20_30_40_and_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?",
+       "form_prompt": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number? Khalid: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50"
+       ],
+       "paper_answer": "50",
+       "answer_full": "50",
+       "points": 1,
+       "help": "Say: \"Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?\" Point to each box as you read: \"Khalid: …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?\" Point to each box as you read: \"Khalid: …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Khalid: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 2,
+        "lesson": "K_Compare_numbers_to_20"
+       },
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 ten and 3 ones",
+       "answer_full": "1 ten and 3 ones (13) is less than 14.",
+       "points": 1,
+       "help": "Say: \"Circle the words that fit.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 ten and 3 ones is greater than less than 14.",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w10-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 4,
+        "lesson": "K_The_number_line"
+       },
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "How many jumps from 1 to 5?",
+       "form_prompt": "How many jumps from 1 to 5? ___ jumps",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"How many jumps from 1 to 5?\" Point to the picture. Point to each box as you read: \"… jumps.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many jumps from 1 to 5?\" Point to the picture. Point to each box as you read: \"… jumps.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ jumps",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line",
+        "title": "The number line",
+        "url": "/lessons/k-the-number-line/",
+        "problem": "You Do 7",
+        "helper": "KL"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w11": {
+     "name": "Weekly quiz Week 11",
+     "week": 11,
+     "paper": "quiz-cpv-rung-k/rung-w11.json",
+     "key": "quiz-cpv-rung-k/rung-w11.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w11.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Tens_to_100",
+       "title": "Tens to 100"
+      },
+      {
+       "id": "K_Understand_10",
+       "title": "Understand 10"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W11 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "7 full ten frames. How many tens? What number?",
+       "form_prompt": "7 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 70",
+       "accept": [
+        "7; 70",
+        "7, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "7 tens. 70.",
+       "points": 1,
+       "help": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nowrite"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "1 ten is equal to 10 ones. True or false?",
+       "form_prompt": "1 ten is equal to 10 ones. True or false?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "rod_over_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Does the ten frame show 10? Circle yes or no.",
+       "form_prompt": "Does the ten frame show 10? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "yes",
+        "no"
+       ],
+       "answer": "yes",
+       "accept": [
+        "yes"
+       ],
+       "paper_answer": "yes",
+       "answer_full": "yes. 2 and 8 fill it.",
+       "points": 1,
+       "help": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "yes no",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "problem": "Exit ticket 1",
+        "helper": "tf1"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Draw counters to fill the ten frame.",
+       "form_prompt": "Draw counters to fill the ten frame. 1 and ___ make 10.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Say: \"Draw counters to fill the ten frame.\" Point to the picture. Point to each box as you read: \"1 and … make 10.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw counters to fill the ten frame.\" Point to the picture. Point to each box as you read: \"1 and … make 10.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 and ___ make 10.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "problem": "Exit ticket 2",
+        "helper": "tf1"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 1,
+        "lesson": "K_1_more_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "22 counters. Take 1 away. How many now?",
+       "form_prompt": "22 counters. Take 1 away. How many now? 1 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "21",
+       "accept": [
+        "21"
+       ],
+       "paper_answer": "1 less than 22 is 21",
+       "answer_full": "1 less than 22 is 21.",
+       "points": 1,
+       "help": "Say: \"22 counters. Take 1 away. How many now?\" Point to the picture. Point to each box as you read: \"1 less: …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"22 counters. Take 1 away. How many now?\" Point to the picture. Point to each box as you read: \"1 less: …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "problem": "You Do 4",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 2,
+        "lesson": "K_20_30_40_and_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count in tens. Complete the track.",
+       "form_prompt": "Count in tens. Complete the track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "20, 40",
+       "accept": [
+        "20, 40"
+       ],
+       "paper_answer": "20, 40",
+       "answer_full": "20, 40",
+       "points": 1,
+       "help": "Say: \"Count in tens. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count in tens. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "problem": "You Do 7",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w11-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 4,
+        "lesson": "K_The_number_line_to_20"
+       },
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10, 11",
+       "answer_full": "10, 11 · 14, 15, 16",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "problem": "You Do 5",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w12": {
+     "name": "Weekly quiz Week 12",
+     "week": 12,
+     "paper": "quiz-cpv-rung-k/rung-w12.json",
+     "key": "quiz-cpv-rung-k/rung-w12.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w12.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Understand_11_12_and_13",
+       "title": "Understand 11, 12 and 13"
+      },
+      {
+       "id": "K_Understand_14_15_and_16",
+       "title": "Understand 14, 15 and 16"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W12 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many beads?",
+       "form_prompt": "How many beads? 1 ten and (a) ___ ones. There are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 13",
+       "accept": [
+        "3; 13",
+        "3, 13"
+       ],
+       "paper_answer": "3 ones",
+       "answer_full": "3 ones. There are 13.",
+       "points": 1,
+       "help": "Say: \"How many beads?\" Point to the picture. Point to each box as you read: \"1 ten and … ones. There are …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many beads?\" Point to the picture. Point to each box as you read: \"1 ten and … ones. There are …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 ten and ___ ones. There are ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "problem": "Exit ticket 1",
+        "helper": "beadstring"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "problem": "You Do 4",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "problem": "Exit ticket 1",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "problem": "You Do 1",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 11,
+        "gap": 1,
+        "lesson": "K_Understand_10"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the apples.",
+       "form_prompt": "Count the apples.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Say: \"Count the apples.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the apples.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "problem": "You Do 4",
+        "helper": "group"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 2,
+        "lesson": "K_1_more_1_less"
+       },
+       "ccss": [
+        "K.CC.B.4"
+       ],
+       "prompt": "What is 1 more and 1 less than 14? Use the track.",
+       "form_prompt": "What is 1 more and 1 less than 14? Use the track. 1 more: (a) ___ · 1 less: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15; 13",
+       "accept": [
+        "15; 13",
+        "15, 13"
+       ],
+       "paper_answer": "15 and 13",
+       "answer_full": "15 and 13",
+       "points": 1,
+       "help": "Say: \"What is 1 more and 1 less than 14? Use the track.\" Point to the picture. Point to each box as you read: \"1 more: … · 1 less: …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What is 1 more and 1 less than 14? Use the track.\" Point to the picture. Point to each box as you read: \"1 more: … · 1 less: …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 more: ___ · 1 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "problem": "You Do 5",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w12-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 4,
+        "lesson": "K_Compare_numbers_to_20"
+       },
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Write < or >.",
+       "form_prompt": "Write < or >. 9 ___ 11",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "9 < 11",
+       "answer_full": "9 < 11",
+       "points": 1,
+       "help": "Say: \"Write < or >.\" Point to each box as you read: \"9 … 11.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write < or >.\" Point to each box as you read: \"9 … 11.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "9 ___ 11",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Compare_numbers_to_20",
+        "title": "Compare numbers to 20",
+        "url": "/lessons/k-compare-numbers-to-20/",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w13": {
+     "name": "Weekly quiz Week 13",
+     "week": 13,
+     "paper": "quiz-cpv-rung-k/rung-w13.json",
+     "key": "quiz-cpv-rung-k/rung-w13.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w13.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Understand_17_18_and_19",
+       "title": "Understand 17, 18 and 19"
+      },
+      {
+       "id": "K_Understand_20",
+       "title": "Understand 20"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W13 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 19 is (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 9",
+       "accept": [
+        "1; 9",
+        "1, 9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "1; 9",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Point to each box as you read: \"19 is … ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Point to each box as you read: \"19 is … ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "19 is ___ ten and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "problem": "Exit ticket 1",
+        "helper": "teen_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "problem": "Exit ticket 2",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 20 is (a) ___ tens and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0",
+       "accept": [
+        "2; 0",
+        "2, 0"
+       ],
+       "paper_answer": "0",
+       "answer_full": "2; 0",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Point to each box as you read: \"20 is … tens and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Point to each box as you read: \"20 is … tens and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "20 is ___ tens and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "problem": "Exit ticket 1",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle the ten frames that show 20.",
+       "form_prompt": "Circle the ten frames that show 20.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the ten frames that show 20.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "problem": "Exit ticket 2",
+        "helper": "labeled"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": 1,
+        "lesson": "K_Understand_11_12_and_13"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 12 has (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2",
+       "accept": [
+        "1; 2",
+        "1, 2"
+       ],
+       "paper_answer": "1 ten and 2 ones",
+       "answer_full": "1 ten and 2 ones",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Point to each box as you read: \"12 has … ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Point to each box as you read: \"12 has … ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "12 has ___ ten and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "problem": "You Do 1",
+        "helper": "teen"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 11,
+        "gap": 2,
+        "lesson": "K_Understand_10"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Is the ten frame full? Circle yes or no.",
+       "form_prompt": "Is the ten frame full? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "yes",
+        "no"
+       ],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no (8)",
+       "points": 1,
+       "help": "Say: \"Is the ten frame full? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Is the ten frame full? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "yes no",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "problem": "You Do 1",
+        "helper": "tf1"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w13-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 4,
+        "lesson": "K_20_30_40_and_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Which pictures show 40? Circle the letters.",
+       "form_prompt": "Which pictures show 40? Circle the letters.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A and C",
+       "accept": [
+        "A and C",
+        "a and c"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C. B is 4. D is 39.",
+       "points": 1,
+       "help": "Say: \"Which pictures show 40? Circle the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which pictures show 40? Circle the letters.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "problem": "You Do 8",
+        "helper": "options"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w14": {
+     "name": "Weekly quiz Week 14",
+     "week": 14,
+     "paper": "quiz-cpv-rung-k/rung-w14.json",
+     "key": "quiz-cpv-rung-k/rung-w14.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-k/rung-w14.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Count_by_making_groups_of_tens",
+       "title": "Count by making groups of tens"
+      },
+      {
+       "id": "K_Groups_of_tens_and_ones",
+       "title": "Groups of tens and ones"
+      },
+      {
+       "id": "K_Partition_into_tens_and_ones",
+       "title": "Partition into tens and ones"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 5",
+        "rule": "repeat",
+        "msg": "the same as an existing assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-k rung W14 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Circle groups of ten. Count.",
+       "form_prompt": "Circle groups of ten. Count. (a) ___ tens and (b) ___ ones (c) ___ in all Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 4; 34",
+       "accept": [
+        "3; 4; 34",
+        "3, 4, 34"
+       ],
+       "paper_answer": "34",
+       "answer_full": "3; 4; 34",
+       "points": 1,
+       "help": "Say: \"Circle groups of ten. Count.\" Point to the picture. Point to each box as you read: \"… tens and … ones. … in all.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle groups of ten. Count.\" Point to the picture. Point to each box as you read: \"… tens and … ones. … in all.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones ___ in all",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "problem": "Exit ticket 1",
+        "helper": "rows10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Tiny says: “2 tens and 4 more. That is 24.” Circle True or False.",
+       "form_prompt": "Tiny says: “2 tens and 4 more. That is 24.” Circle True or False. True False ___ in all",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "21",
+       "accept": [
+        "21"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. 21 in all.",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 tens and 4 more. That is 24.” Circle True or False.\" Point to the picture. Point to each box as you read: \"… in all.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tiny says: “2 tens and 4 more. That is 24.” Circle True or False.\" Point to the picture. Point to each box as you read: \"… in all.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False ___ in all",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "problem": "Exit ticket 2",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 6",
+       "accept": [
+        "1; 6",
+        "1, 6"
+       ],
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
+       "points": 1,
+       "help": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Point to each box as you read: \"… ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Point to each box as you read: \"… ten and … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "problem": "You Do 3",
+        "helper": "tens_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "Complete. The ones come first.",
+       "form_prompt": "Complete. The ones come first. 4 ones and 2 tens = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Say: \"Complete. The ones come first.\" Point to each box as you read: \"4 ones and 2 tens = …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete. The ones come first.\" Point to each box as you read: \"4 ones and 2 tens = …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "4 ones and 2 tens = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Point to each box as you read: \"… ten … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Point to each box as you read: \"… ten … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "problem": "You Do 4",
+        "helper": "TO"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "reused: the same question as an existing assessment",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 13,
+        "gap": 1,
+        "lesson": "K_Understand_20"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"…\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "problem": "You Do 4",
+        "helper": "frames_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-k-rung-w14-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": 2,
+        "lesson": "K_Understand_11_12_and_13"
+       },
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 3",
+       "accept": [
+        "1; 3",
+        "1, 3"
+       ],
+       "paper_answer": "1 ten 3 ones",
+       "answer_full": "1 ten 3 ones",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Point to each box as you read: \"… ten … ones.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Point to each box as you read: \"… ten … ones.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "problem": "You Do 5",
+        "helper": "rod_cubes"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}
