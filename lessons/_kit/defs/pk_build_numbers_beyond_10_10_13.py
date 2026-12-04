@@ -29,7 +29,7 @@ L = dict(
              a="9", slide="Count the apples. Circle how many."),
     ],
     intro=dict(
-        vocab=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("altogether", "the whole number")],
+        vocab=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("in all", "the whole number")],
         svg=side(eggs(13, s=56, gap=14), caption(numcard(13, w=110, h=130, fs=86), "13 has 10 and 3", fs=28), gap=50),
         rule="11, 12 and 13 are 10 and some more.",
         stem="___ has 10 and ___.",
@@ -95,7 +95,7 @@ L["guide"] = gdict(
     warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: red, blue pattern (patterns), the taller tower (height), the cube (3-D shapes), the empty boxes to 10 (bonds to 10).",
     check=["Count a full ten frame: 10.", "Count 9 apples, touching each one."],
     gate="if a child cannot say 11, 12, 13 in order, count on and back to 13 together before building.",
-    words=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("altogether", "the whole number")],
+    words=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("in all", "the whole number")],
     tw=["“Is the box full? How many is that?”", "“Count on: ten ... 11, 12, 13.”", "“What number have you built?”", "“What do you notice?”"],
     routine="See the ten, touch the extra ones, count on, say the stem, build it.",
     ido=["Full box and 3 more: count on to 13.", "Full box and 1 more: 11.", "Say “___ has 10 and ___.”"],
@@ -111,8 +111,8 @@ L["guide"] = gdict(
     resources="WRM Reception Summer Block 1 Step 1 slides and adult-led ideas (egg-box game, cubes, number shapes, staircases, counting books). Materials: 10-hole egg boxes, pom-poms, two ten frames, counters, cubes, a number track 1 to 13.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: say the colors in order; stand two real cube towers side by side.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: ten, and, altogether.", point="11, 12 and 13 are 10 and some more.",
-                       ell="Pre-teach: ten (show 10 fingers), and (push two groups together), altogether (sweep both hands round both).",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: ten, and, in all.", point="11, 12 and 13 are 10 and some more.",
+                       ell="Pre-teach: ten (show 10 fingers), and (push two groups together), in all (sweep both hands round both).",
                        student="“___ has 10 and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Use a real egg box: fill it, then add 1 pom-pom at a time.")
 attach(L,
@@ -159,7 +159,7 @@ attach(L,
         _gd(intro="In this problem we play the egg-box game.",
             steps=["Look at the full box: 10.", "Look at the other box.", "Count on: 11, 12.", "Say the number."],
             tools=[TF(12)],
-            point="See the full box as 10, then count on the rest. 10 and 2 is 12.", say="“How many altogether? How do you know the full box is 10?”", student="“12 has 10 and 2.”",
+            point="See the full box as 10, then count on the rest. 10 and 2 is 12.", say="“How many in all? How do you know the full box is 10?”", student="“12 has 10 and 2.”",
             ell="Frame: “I can see ___.”", tier2="Start with 1 pom-pom in the second box.",
             watch="Counting the full box. Response: “Is it full? A full box always has 10. Start at 10.”"),
         _gd(intro="In this problem we find 11, 12 and 13 on a number track.",

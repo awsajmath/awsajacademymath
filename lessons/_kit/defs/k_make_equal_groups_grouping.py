@@ -1,7 +1,7 @@
 """Kindergarten · Make equal groups - grouping.
 Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 8 teaching slides, worksheet, TA pre-teach, true or
 false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: start with a total, put it
-into equal groups of a set size, then count the GROUPS: “There are ___ equal groups of ___. There are ___ altogether.”
+into equal groups of a set size, then count the GROUPS: “There are ___ equal groups of ___. There are ___ in all.”
 No ÷ symbol, no word "divide" and no sharing language (that is the next step). Test formats practised: circle groups,
 Yes / No, circle 1 answer (a, b, c), True / False. Pictures are our own: objects in rows, red rings round each group.
 Year build yb57."""
@@ -40,15 +40,15 @@ L = dict(
     ],
     intro=dict(
         vocab=[("grouping", "putting things into equal groups"), ("equal groups", "groups with the same number"),
-               ("altogether", "all of them, the whole amount")],
+               ("in all", "all of them, the whole amount")],
         svg=ringed([2, 2, 2, 2], "ball", s=46),
         rule="Count them all. Put them in equal groups. Count the groups.",
-        stem="There are ___ equal groups of ___. There are ___ altogether.",
+        stem="There are ___ equal groups of ___. There are ___ in all.",
     ),
     ido=[
         dict(prompt="8 balls. Circle groups of 2.", svg=ring_grid(8, 2, 2, "ball", s=60, sep=40),
              work=GOF(2), a="4",
-             notes="8 altogether. Ring 2, then 2 more, until none are left. Count the rings: 4 groups of 2."),
+             notes="8 in all. Ring 2, then 2 more, until none are left. Count the rings: 4 groups of 2."),
     ],
     wedo=[
         dict(prompt="6 children. Circle groups of 3.", svg=rows_of(6, 3, "child", s=66, gap=20, write=True), work=GOF(3), a="2"),
@@ -83,7 +83,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 8 · Make equal groups - grouping"
 L["guide_url"] = "https://drive.google.com/file/d/1KjEIIQtvWSP6XiNp2XEXCQvHIOo1B4Da/view"
 L["guide"] = guide(
-    one="Grouping starts with a total, puts it into equal groups of a set size and counts how many groups: “There are ___ equal groups of ___. There are ___ altogether.”",
+    one="Grouping starts with a total, puts it into equal groups of a set size and counts how many groups: “There are ___ equal groups of ___. There are ___ in all.”",
     dnm="count the GROUPS, not the objects. Every group has the same number. Ring a group, then the next, until none are left.",
     model="Real counters and hoops (a grouping mat); objects in a row with red rings round each group; skip count to check.",
     avoid="The ÷ symbol and the word divide (later). Sharing language (“one for you, one for me”): this lesson is grouping.",
@@ -91,12 +91,12 @@ L["guide"] = guide(
     checks=["Count in 2s: 2, 4, 6, 8.", "Equal groups: 3 in each group.", "Count a set: 8 stars."],
     gate="if a child cannot tell equal from not equal, stay with sets already in groups: “Are the groups equal? How do you know?” Then group 20 real counters (instructional assistant pre-teach).",
     vocab=[("grouping", "putting things into equal groups"), ("equal groups", "groups with the same number"),
-           ("altogether", "all of them, the whole amount")],
-    words=["“How many altogether?”", "“Put them in equal groups of ___. Circle each group.”", "“How many groups did you make?”",
+           ("in all", "all of them, the whole amount")],
+    words=["“How many in all?”", "“Put them in equal groups of ___. Circle each group.”", "“How many groups did you make?”",
            "“Are the groups equal? How do you know?”"],
     routine="Count them all, circle a group of ___, circle the next, count the rings, say the stem. Choral, partner, on your own.",
-    route=["Count the total: “There are 8 altogether.”", "Choose the group size: groups of 2.", "Ring 2, then 2 more, until none are left.",
-           "Count the rings: 4 groups. Skip count to check: 2, 4, 6, 8.", "Say: “There are 4 equal groups of 2. There are 8 altogether.”"],
+    route=["Count the total: “There are 8 in all.”", "Choose the group size: groups of 2.", "Ring 2, then 2 more, until none are left.",
+           "Count the rings: 4 groups. Skip count to check: 2, 4, 6, 8.", "Say: “There are 4 equal groups of 2. There are 8 in all.”"],
     ido_watch=["<b>Counts the balls, says 8</b>: “Point to each ring. Count the groups.”",
                "<b>Rings 3 in one group</b>: “Every group has the same number. Count each ring.”"],
     talk="Partner A rings the groups; partner B counts the rings and says the stem. Swap for the next problem.",
@@ -107,7 +107,7 @@ L["guide"] = guide(
     skip="Protect: count all, ring groups of 2 or 5, count the rings. Leave groups of 10 and Tiny's claim until groups of 2 are secure.",
     exits=["15 in groups of 5: 3 groups. Shows: rings equal groups and counts the groups.", "30 in groups of 10: 3 groups. Shows: groups a bigger total."],
     show="Show 12 counters in 6 rings of 2. “True or False: 6 groups of 2?” (True.) Then: “Show me another way to group 12.” (2 groups of 6, 4 groups of 3.)",
-    stems="“There are ___ altogether.” “There are ___ equal groups of ___.” “The groups are equal because each has ___.”",
+    stems="“There are ___ in all.” “There are ___ equal groups of ___.” “The groups are equal because each has ___.”",
     support="Counters, hoops or a grouping mat, cubes, a number track to skip count, mini whiteboards.",
 )
 L["warm_guide"] = warm_guide(["counting", "shapes", "compare numbers", "count to 100"],
@@ -115,8 +115,8 @@ L["warm_guide"] = warm_guide(["counting", "shapes", "compare numbers", "count to
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will put things into equal groups and count the groups.",
     point="Grouping keeps the group size the same: 8 balls in groups of 2 make 4 groups, because 2, 4, 6, 8 uses up all 8.",
-    ell="Pre-teach grouping, equal groups, altogether. Draw a ring in the air round 2 counters: “a group of 2”. Chorus the stem.",
-    student="“There are ___ equal groups of ___. There are ___ altogether.” Rehearse: choral, partner, on your own.",
+    ell="Pre-teach grouping, equal groups, in all. Draw a ring in the air round 2 counters: “a group of 2”. Chorus the stem.",
+    student="“There are ___ equal groups of ___. There are ___ in all.” Rehearse: choral, partner, on your own.",
     tier2="Concrete first: real counters in hoops, then rings on the picture, then the stem.",
     watch="Students who count the objects, not the groups. Response: “Point to each ring. How many rings?”")
 
@@ -136,8 +136,8 @@ fin(L, {
         N("In this problem we circle groups of 2.", "We keep the group size the same (2) and count the rings: 8 balls make 4 groups.",
           ["Count all: 8.", "Ring 2 balls, then 2 more.", "Stop when none are left.", "Count the rings: 4."],
           "Draw a ring in the air: “a group of 2”. Chorus the stem.", "Real balls or counters into 4 hoops, 2 in each.",
-          "Saying 8. Response: “That is altogether. How many GROUPS?”",
-          say="“Put them in equal groups of 2. How many groups did you make?”", student="“There are 4 equal groups of 2. There are 8 altogether.”",
+          "Saying 8. Response: “That is in all. How many GROUPS?”",
+          say="“Put them in equal groups of 2. How many groups did you make?”", student="“There are 4 equal groups of 2. There are 8 in all.”",
           tools=[EQG(4, 2, "balls")]),
     ],
     "wedo": [
@@ -160,7 +160,7 @@ fin(L, {
           "Frame: “There are 3 groups.”", "6 real counters; push 2 together at a time.", "Writing 6. Response: “How many groups?”",
           tell="“Count the rings, not the cookies.”", tools=[EQG(3, 2, "cookies")]),
         N("In this problem we count the groups.", "The rings are drawn: 3 groups, each with 3.", ["Touch each ring.", "Count: 1, 2, 3.", "Write 3."],
-          "Frame: “There are 3 equal groups of 3.”", "Put a finger on each ring.", "Writing 9. Response: “9 is altogether. How many rings?”",
+          "Frame: “There are 3 equal groups of 3.”", "Put a finger on each ring.", "Writing 9. Response: “9 is in all. How many rings?”",
           tell="“Count the rings.”", tools=[EQG(3, 3, "apples")]),
         N("In this problem we circle groups of 5.", "10 stars in groups of 5 make 2 groups.", ["Count 5 stars. Ring them.", "Ring the next 5.", "Count the rings: 2."],
           "Show 5 fingers: “a group of 5”.", "Cover 5 with a hand first.", "Ringing 4 or 6. Response: “Count to 5 in each ring.”",
@@ -174,7 +174,7 @@ fin(L, {
           tell="“Do the top row, then the bottom row.”", tools=[EQG(4, 3, "sweets")]),
         N("In this problem we circle how many groups.", "★★ 10 counters in groups of 2 make 5 groups (an assessment format: circle 1 answer).",
           ["Ring groups of 2 on the picture.", "Count the rings: 5.", "Circle b) 5."], "Read the 3 choices aloud.",
-          "10 real counters; make pairs.", "Circling 10. Response: “10 is altogether. How many groups?”",
+          "10 real counters; make pairs.", "Circling 10. Response: “10 is in all. How many groups?”",
           tell="“Ring the groups first. Then circle the answer.”", tools=[EQG(5, 2)]),
         N("In this problem we circle groups of 10.", "★★★ 20 counters in groups of 10 make 2 groups: each row is 10.",
           ["Count 10 in the top row. Ring it.", "Ring the bottom row.", "Count the rings: 2."], "Frame: “There are 2 groups of 10.”",

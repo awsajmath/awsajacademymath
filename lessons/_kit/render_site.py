@@ -45,7 +45,7 @@ def render(L):
         o = R.outer_svg(p.get('q', ''))
         return f'<div class="{cls}">{o}</div>' if o else ''
     R.visual = visual
-    # student sheet first: it decides which You Do problems fit (at most 5 pages; PK4 2, K 4) and which go to
+    # student sheet first: it decides which You Do problems fit (at most 5 pages; PK4 2) and which go to
     # extra.pdf, the Extra Practice sheet, which the slides then show at the end
     import render_sheet2
     rep = render_sheet2.build_pdf(L, os.path.join(out, 'sheet.pdf'))

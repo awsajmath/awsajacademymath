@@ -52,7 +52,7 @@ L = dict(
     wedo=[
         dict(prompt="Show double 3. Double 3 is 6.", svg=hands(3, 3, s=170, gap=60),
              a="“I have found double 3. Double 3 is 6.”",
-             notes="Children show 3 on each hand and sing the line. ASK: 'How many on this hand? This hand? Altogether?' "
+             notes="Children show 3 on each hand and sing the line. ASK: 'How many on this hand? This hand? In all?' "
                    "Then double 2 is 4 and double 1 is 2 the same way."),
         dict(prompt="Find a double.", svg=ladybird(2, 2, s=230),
              a="2 spots and 2 spots. “Double 2 is 4.”",
@@ -99,7 +99,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> both parts must be the same. 3 and 4 is not a double.</div>
 <h4>Key model</h4><p>Fingers: the same on each hand; double and not double picture cards; number shapes.</p>
 <h4>Avoid</h4><p>The + and = signs. Making a new double (that is the next step): today we find them.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the longer ribbon), box 2 is harder (6 and 4 altogether). Read each one aloud; children point first, then circle.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (the longer ribbon), box 2 is harder (6 and 4 in all). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>How many fingers on one hand (4).</li><li>Double 2 is 4 (doubles to 8).</li></ul>
 <div class="dnm"><b>Gate:</b> if “double = the same amount twice” is not secure, stay on finger doubles: say and show double 1, 2 and 3 before sorting.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount twice (hold up both hands)</li><li><b>the same</b> = matching, equal</li><li><b>not a double</b> = the sides are different</li></ul>
@@ -142,7 +142,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we sing double 5 is 10.",
         steps=["Show 5 on this hand.", "Show 5 on that hand.", "The same on each hand: a double.", "Say: “Double 5 is 10.”"],
         tools=[{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [5, 5]}],
-        point="A double is the same amount twice: 5 and 5. Both hands are full, so 10.", say="“Show me the same on each hand: that is a double. How many altogether?”",
+        point="A double is the same amount twice: 5 and 5. Both hands are full, so 10.", say="“Show me the same on each hand: that is a double. How many in all?”",
         student="“I have found double 5. Double 5 is 10.”",
         ell="Sing the rhyme line with actions; repeat it 3 times.", tier2="Children copy your hands, then count all 10 fingers.",
         watch="Showing 5 and 4. Response: “Count each hand. The same? Make them the same.”"),
@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we sing double 3 is 6.",
         steps=["Show 3 on each hand.", "Count each hand: 3 and 3.", "Count all: 6.", "Say: “Double 3 is 6.”"],
         tools=[{"k": "tenframe", "count": 6}, {"k": "partwhole", "whole": 6, "parts": [3, 3]}],
-        point="Double 3 is 6: 3 on each hand. Then double 2 is 4, double 1 is 2.", say="“How many on this hand? This hand? Altogether?”",
+        point="Double 3 is 6: 3 on each hand. Then double 2 is 4, double 1 is 2.", say="“How many on this hand? This hand? In all?”",
         student="“I have found double 3. Double 3 is 6.”",
         ell="Choral, then partner: sing the line.", tier2="Count each hand with a partner's finger.",
         watch="Saying 4 (3 and 1 more). Response: “Double 3 is 3 and 3, not 3 and 1. Show it on your hands.”"),

@@ -32,15 +32,15 @@ L = dict(
              slide="Count the cars. Show me on your fingers."),
     ],
     intro=dict(
-        vocab=[("how many", "the number we count"), ("altogether", "all of them"), ("not", "a different number")],
+        vocab=[("how many", "the number we count"), ("in all", "all of them"), ("not", "a different number")],
         svg=side(C(dice(2, 90)), C(ROWS("chick", 2, 52)), C(H(2)), gap=24),
         rule="2 can look different. It is still 2.",
-        stem="There are ___ altogether.",
+        stem="There are ___ in all.",
     ),
     ido=[
         dict(prompt="Count the pencils.", svg=A.pot(3, s=80),
-             a="3. “There are 3 pencils altogether.”",
-             notes="SAY: 'How many pencils?' Touch each pencil and count: 1, 2, 3. Sweep your hand over all of them: 'There are 3 pencils altogether.' "
+             a="3. “There are 3 pencils in all.”",
+             notes="SAY: 'How many pencils?' Touch each pencil and count: 1, 2, 3. Sweep your hand over all of them: 'There are 3 pencils in all.' "
                    "The last number we say is how many. Children count with you, then say the stem."),
         dict(prompt="Find the cards that show 2.", svg=side(C(dice(2, 90)), C(ROWS("strawberry", 3, 40)), C(ROWS("chick", 2, 52)), C(one("apple", 80)), C(H(2)), gap=18),
              a="the dice (2), the 2 chicks and the hand with 2 fingers",
@@ -81,14 +81,14 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 3 · Step 1 · Find 1, 2 and 3"
 L["guide_url"] = "https://drive.google.com/file/d/19BNWfAM4L3M-Ia7E-t6weD70XX3uCAzj/view"
 L["guide"] = guide(
-    one_line="1, 2 and 3 can look many ways (dice dots, fingers, real objects, a picture) but the number is the same. Children say: “There are ___ altogether.”",
+    one_line="1, 2 and 3 can look many ways (dice dots, fingers, real objects, a picture) but the number is the same. Children say: “There are ___ in all.”",
     dnm="touch each object once; the last number we say is how many.",
     model="Picture cards (objects, dice, fingers) sorted into 2 hoops on the floor: “2” and “not 2”.",
     avoid="Numbers past 3. Asking children to make their own set (next lessons).",
     rotate="size, patterns",
     check=["Touch and count 3 balls.", "Count 2 cars and show 2 fingers."],
     gate="if a child cannot say one, two, three in order, chant 1, 2, 3 with fingers and objects before the lesson.",
-    words=["<b>how many</b> = the number we count", "<b>altogether</b> = all of them", "<b>not</b> = a different number"],
+    words=["<b>how many</b> = the number we count", "<b>in all</b> = all of them", "<b>not</b> = a different number"],
     tw=["“How many?”", "“Is it 2 or not 2?”", "“How do you know?”"],
     routine="See it, touch it, count it, say the last number, say the stem.",
     ido_route=["Count 3 pencils: the last number is how many.", "Sort cards into “2” and “not 2”."],
@@ -97,10 +97,10 @@ L["guide"] = guide(
     wedo_watch=["<b>Thinks a new picture is a new number:</b> “3 pears, 3 dots. Both 3.”"],
     youdo="Read each prompt aloud. Counters on the tables to put on each picture. Check every child's first ★ problem.",
     skip="Protect: the 3 ★ problems (count, then circle the number). Leave the cards and the matching (Extra Practice) until counting 1 to 3 is secure.",
-    exit_items=["Child circles all the cards that show 2.", "Child counts 3 objects: “There are 3 altogether.”"],
+    exit_items=["Child circles all the cards that show 2.", "Child counts 3 objects: “There are 3 in all.”"],
     showcall="Hold up a dice 2 and 2 chicks. “Are they the same number? How do you know?”",
     sheet="Page 1: warm-up and check. Page 2: You Do and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.",
-    stems="“There is 1 ___.” “There are 2 ___.” “There are ___ altogether.”",
+    stems="“There is 1 ___.” “There are 2 ___.” “There are ___ in all.”",
     support="Put a counter on each picture as you count. Start with “Is it 2 or not 2?”",
     resources="WRM Reception Autumn Block 3 Step 1 slides and adult-led ideas (picture cards to match and sort, a number hunt, number cards). "
               "Get ready: picture cards for 1, 2 and 3, 2 hoops, numeral cards 1 to 3, dice, five frames and counters, a pencil pot.",
@@ -108,8 +108,8 @@ L["guide"] = guide(
 L["warm_guide"] = WARM_GUIDE
 L["learn_guide"] = _gd(intro="In this lesson we will find 1, 2 and 3 in many ways.",
                        point="2 can look different. It is still 2.",
-                       ell="Pre-teach 3 words: how many (open hands), altogether (sweep over all), not (shake head).",
-                       student="“There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       ell="Pre-teach 3 words: how many (open hands), in all (sweep over all), not (shake head).",
+                       student="“There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Real objects to touch and move as you count.")
 N = lambda n: [{"k": "counters", "n": n, "color": "red"}, {"k": "tenframe", "count": n}]
 attach(L, {
@@ -123,9 +123,9 @@ attach(L, {
             stuck="Gate: if a child cannot say 1, 2, 3 in order, chant it with fingers before the lesson.", say="“How many cars? Show me. How do you know your fingers match?”"),
     ],
     "ido": [
-        _gd(intro="Here is a pencil pot. How many pencils?", steps=["Touch each pencil: 1, 2, 3.", "Sweep over all of them.", "Say: “There are 3 pencils altogether.”"],
-            tools=N(3), point="The last number we say is how many, because we gave each pencil one number.", say="“How many pencils altogether? How do you know?”", student="“There are 3 pencils altogether.”",
-            ell="Sweep your hand: “altogether.”", tier2="Take the pencils out and count them into a line.",
+        _gd(intro="Here is a pencil pot. How many pencils?", steps=["Touch each pencil: 1, 2, 3.", "Sweep over all of them.", "Say: “There are 3 pencils in all.”"],
+            tools=N(3), point="The last number we say is how many, because we gave each pencil one number.", say="“How many pencils in all? How do you know?”", student="“There are 3 pencils in all.”",
+            ell="Sweep your hand: “in all.”", tier2="Take the pencils out and count them into a line.",
             watch="Counting again when asked how many. Response: “You said 3 last. That tells how many. So there are 3.”"),
         _gd(intro="Look at the cards. Which ones show 2?", steps=["Point to a card.", "Count it: is it 2?", "Put it in “2” or “not 2”."],
             tools=[{"k": "dotcards", "n": 2}, {"k": "tenframe", "count": 2}], point="2 can look many ways: dots, chicks, fingers. If we count 2, it shows 2.", say="“Is it 2 or not 2? How do you know?”",
@@ -203,7 +203,7 @@ _add26(L, {
            "“1 finger for each car. 2 cars, 2 fingers.”", [_OB("car", 2), {"k": "fingers", "n": 2}]),
     ],
     "ido": [
-        _S(["Take the 3 pencils out of the pot.", "Lay them in a line and count: 1, 2, 3.", "Sweep over all: “3 altogether.”"], ["Put a counter on each pencil in the picture.", "Count the counters: 3."],
+        _S(["Take the 3 pencils out of the pot.", "Lay them in a line and count: 1, 2, 3.", "Sweep over all: “3 in all.”"], ["Put a counter on each pencil in the picture.", "Count the counters: 3."],
            "“We gave each pencil one number. The last number is 3, so there are 3.”", [{"k": "counters", "n": 3, "color": "red"}, {"k": "tenframe", "count": 3}]),
         _S(["Put a counter on each picture on a card.", "Count the counters. Is it 2?", "Put the card in the “2” hoop or the “not 2” hoop."], ["Show 2 dots, 2 chicks, 2 fingers side by side.", "Count each: 1, 2. All show 2."],
            "“They look different. We count 2 each time, so they all show 2.”", [_DC(2), {"k": "fingers", "n": 2}]),
@@ -306,7 +306,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many cars on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 (shows 2 fingers)', tool={'k': 'matchline', 'a': 2, 'b': 2, 'kind_a': 'car', 'kind_b': 'finger'}),
     ],
     "ido": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many pencils on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 pencils altogether.”', tool={'k': 'countmat', 'n': 3, 'kind': 'pencil', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many pencils on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. “There are 3 pencils in all.”', tool={'k': 'countmat', 'n': 3, 'kind': 'pencil', 'layout': 'line'}),
         dict(mode='point', prompt='Point to the cards that show 2.', correct_when='Points to the dice (2), the 2 chicks and the hand with 2 fingers', tool={'k': 'dotcards', 'n': 2, 'layout': 'dice'}),
     ],
     "wedo": [
@@ -359,11 +359,11 @@ def _count_circle(kind, n):
 # decision 7: a partly worked We Do 1 (the I Do 1 type, count how many): 2 ducks are counted, children count the last one and circle 3
 add_problem(L, "wedo", dict(prompt="Count the ducks. Circle the number.",
                             svg=stack(_counted("duck", 3, 2), numcards([1, 2, 3], w=70, h=80, fs=56, gap=20), gap=24),
-                            a="3. “There are 3 ducks altogether.”",
+                            a="3. “There are 3 ducks in all.”",
                             notes="Partly worked: the first 2 ducks are counted (1, 2). Children touch the last duck, say 3 and circle 3."),
             dict(intro="In this problem we finish the last step.", point="2 ducks are counted: 1, 2. The last duck gets the next number, 3. The last number we say is how many.",
                  steps=["Read the numbers with me: 1, 2.", "Touch the last duck: 3.", "Children circle 3."],
-                 say="“1, 2 are counted. Touch the last duck. What number? How many ducks?”", student="“There are 3 ducks altogether.”",
+                 say="“1, 2 are counted. Touch the last duck. What number? How many ducks?”", student="“There are 3 ducks in all.”",
                  ell="Frame: “There are ___ ducks.”", tier2="Put a counter on each duck. Count the counters.",
                  watch="Starting again at 1 on the last duck. Response: “We said 1, 2. What comes next?”",
                  stuck="Reteach the prerequisite: say 1, 2, 3 in order. Chant it with fingers, then touch 3 real objects.", tools=N(3)),

@@ -265,7 +265,7 @@ L["warm4_guides"] = [
     WG("In this box we add 5 and 3.", ["Show 5 fingers.", "Show 3 more.", "Count on from 5: 6, 7, 8."], "Add means put together: 5 and 3 make 8.",
        "Frame: “5 and 3 make 8.”", "Use 5 red and 3 yellow counters on a ten frame.", "Writing 53. Response: “Put them together and count.”",
        [{"k": "tenframe", "count": 8}, {"k": "fingers", "n": 8}],
-       S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count all: 8."], "“5 and 3 make 8 altogether.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),
+       S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count all: 8."], "“5 and 3 make 8 in all.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),
 ]
 
 # ---------- best tools (27 Nov, handoff/team/BESTTOOLS.md, PK/K wave): the lesson's own model first (pre-loaded with ----------

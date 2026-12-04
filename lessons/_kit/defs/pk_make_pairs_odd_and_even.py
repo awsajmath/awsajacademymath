@@ -1,5 +1,5 @@
 """PK4 · Make pairs-odd and even (Block 9).
-Sources: WRM Reception Spring Block 3 (6, 7, 8) Step 6: the teaching slides (how many children altogether? get into
+Sources: WRM Reception Spring Block 3 (6, 7, 8) Step 6: the teaching slides (how many children in all? get into
 pairs on a floor ten frame: 6 is even because everyone has a partner, 7 is odd because there are 3 pairs and one left
 over, 8 is even because we have made 4 pairs; your turn: chalk a big ten frame on the floor, groups of children get
 into pairs), the step page and its Guide D teaching guide. All pictures are redrawn."""

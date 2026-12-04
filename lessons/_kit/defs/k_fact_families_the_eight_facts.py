@@ -56,7 +56,7 @@ L = dict(
              high=dict(q=f'Circle the <b>2</b> pencils that are the same length.<div class="vis">{wpencils(180, 120, 180)}</div>', a="the top and bottom pencils", slide="Circle the 2 pencils that are the same length.")),
     ],
     prereq=[
-        dict(q=f'How many altogether?<div class="vis">{crow(7, 1, 0, r=12, gap=28)}</div><p class="big">{SBOX}</p>', a="8", slide="7 red and 1 yellow. How many altogether?"),
+        dict(q=f'How many in all?<div class="vis">{crow(7, 1, 0, r=12, gap=28)}</div><p class="big">{SBOX}</p>', a="8", slide="7 red and 1 yellow. How many in all?"),
         dict(q=f'10 = 8 + ? Circle the missing part.{choices([2, 18])}', a="2", slide="10 = 8 + ___"),
         dict(q=f'7 take away 1.<div class="vis">{crossed(7, 1, r=14, gap=36)}</div><p class="big">{SBOX} are left</p>', a="6", slide="7 counters. Take away 1. How many are left?"),
     ],

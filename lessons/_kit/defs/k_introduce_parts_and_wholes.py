@@ -90,7 +90,7 @@ L = dict(
         dict(q=f'5 is made of 2 and<div class="vis">{crow(2, 3, split=True)}</div><p class="big">{SBOX}</p>', a="3", slide="5 is made of 2 and ___"),
     ],
     intro=dict(
-        vocab=[("whole", "all of it"), ("part", "some of it"), ("altogether", "all of them together")],
+        vocab=[("whole", "all of it"), ("part", "some of it"), ("in all", "all of them together")],
         svg=svg.side_by_side(tower(3, 1, s=60), hoops(many("cube", 3, RED), many("cube", 1, YEL), labels=("part", "part"), s=54), gap=50),
         rule="4 cubes is the whole. Break it: 3 is a part, 1 is a part. The whole is all of it. A part is some of it. The 2 parts join to make the whole.",
         stem="___ is a part. ___ is a part. The whole is ___.",
@@ -101,21 +101,21 @@ L = dict(
              notes="DO: Show 2 red and 3 green. SAY: '2 is a part. 3 is a part. The whole is 5.' Swap them round. ASK: 'Is the whole the same?' Count again: 5. 'It does not matter which part we say first.'"),
         dict(prompt="Shake and drop 8 counters.", svg=crow(5, 3, split=True, r=24, gap=56),
              work=PF, a="5 is a part. 3 is a part. The whole is 8.",
-             notes="DO: Shake 8 two-color counters in a cup and drop them. Sort red and yellow. SAY: '5 red: 5 is a part. 3 yellow: 3 is a part. 8 altogether: the whole is 8.' ASK: 'Is the whole bigger than each part?'"),
+             notes="DO: Shake 8 two-color counters in a cup and drop them. Sort red and yellow. SAY: '5 red: 5 is a part. 3 yellow: 3 is a part. 8 in all: the whole is 8.' ASK: 'Is the whole bigger than each part?'"),
     ],
     wedo=[
         dict(prompt="Throw 7 bean bags. How many in the hoop?", svg=hoop_throw(3, 4),
              work=PF, a="3 is a part. 4 is a part. The whole is 7.",
-             notes="Act it out: a real hoop and 7 bean bags. ASK: 'How many in? How many out? How many altogether?' Partners say the stem."),
+             notes="Act it out: a real hoop and 7 bean bags. ASK: 'How many in? How many out? How many in all?' Partners say the stem."),
         dict(prompt="The children sort the fruit.", svg=hoops(many("apple", 5), many("pear", 2), labels=("apples", "pears")),
              work=PF, a="5 is a part. 2 is a part. The whole is 7.",
-             notes="ASK: 'Which part is the apples? Which part is the pears? How many fruit altogether?' Then sort a different way (red and green) and ask: 'Is the whole still 7?'"),
+             notes="ASK: 'Which part is the apples? Which part is the pears? How many fruit in all?' Then sort a different way (red and green) and ask: 'Is the whole still 7?'"),
         dict(prompt="Sort: fruit and not fruit.", svg=hoops(many("apple", 4) + many("pear", 4), [], labels=("fruit", "not fruit")),
              work=PF, a="8 is a part. 0 is a part. The whole is 8.",
              notes="ASK: 'How many are fruit? How many are not fruit?' Point to the empty hoop: 'Nothing. Zero. Zero is a part too.' SAY: '8 is a part. 0 is a part. The whole is 8.'"),
         dict(prompt="Do you have a pet?", svg=hoops(many("child", 1, BLU), many("child", 4, RED), labels=("Yes", "No"), s=46),
              work=PF, a="1 is a part. 4 is a part. The whole is 5.",
-             notes="Ask 5 students: 'Do you have a pet?' They stand in the Yes or No hoop. ASK: 'How many in Yes? In No? How many children altogether?'"),
+             notes="Ask 5 students: 'Do you have a pet?' They stand in the Yes or No hoop. ASK: 'How many in Yes? In No? How many children in all?'"),
     ],
     youdo=[
         dict(stars=1, prompt="Find the parts and the whole.", svg=hoops(many("counter", 6, RED), many("counter", 1, YEL)),
@@ -160,8 +160,8 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (earlier grade), compare (last week), count back (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10 reliably.</li><li>Count one color in a group.</li><li>Composition: 5 is made of 2 and 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if counting a small set is not reliable, stay here. Run the instructional assistant pre-teach first: 7 sheep into 2 fields, say the stem.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>altogether</b> = all of them together</li></ul>
-<h4>Teacher words</h4><ul><li>“Where is the whole? Where are the parts?”</li><li>“How many in this part? How many altogether?”</li><li>“If I swap the parts, is the whole the same?”</li><li>“Can zero be a part? Show me.”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>in all</b> = all of them together</li></ul>
+<h4>Teacher words</h4><ul><li>“Where is the whole? Where are the parts?”</li><li>“How many in this part? How many in all?”</li><li>“If I swap the parts, is the whole the same?”</li><li>“Can zero be a part? Show me.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Show the whole and count it.</li><li>Split it into 2 groups: the parts.</li><li>Count each part.</li><li>Say “___ is a part. ___ is a part. The whole is ___.”</li><li>Swap the parts: is the whole the same?</li></ol>
 <h4>Watch for</h4><ul><li><b>Mixes up part and whole:</b> “The whole holds both parts. Count them all.”</li><li><b>Thinks swapping changes the whole:</b> count again, same whole.</li></ul>""",
@@ -189,28 +189,28 @@ for p, g in zip(L["prereq"], [
         tier2="Break a tower of 5 cubes into 2 and 3, then join it back.", watch="Writing 5 or 7. Response: “2 are here. How many are in the other group?”",
         stuck="Gate: if counting a small set is not reliable, run the instructional assistant pre-teach (7 sheep into 2 fields) before the main lesson."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part, altogether.", point="The whole is all of it. A part is some of it. The parts join to make the whole.",
-                       ell="Pre-teach 3 words only: whole, part, altogether. Gesture: one big circle with your arms for “whole”, one hand for “part”.",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part, in all.", point="The whole is all of it. A part is some of it. The parts join to make the whole.",
+                       ell="Pre-teach 3 words only: whole, part, in all. Gesture: one big circle with your arms for “whole”, one hand for “part”.",
                        student="“___ is a part. ___ is a part. The whole is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: split real cubes into 2 hoops before saying any numbers. Keep the hoops on the desk.")
 for p, g in zip(L["ido"], [
     _gd(point="Swapping the parts does not change the whole.", say="“If I swap the parts, is the whole the same?”", student="“2 and 3, or 3 and 2. The whole is 5.”",
         ell="Teach “swap”: cross your arms. Frame: “The whole is the same.”", tier2="Students swap 2 real cube sticks and count again.",
         watch="Thinking 3 and 2 makes a different whole. Response: “Count again. Is it still 5?”"),
-    _gd(point="A random split still has 2 parts and 1 whole.", say="“How many red? How many yellow? How many altogether?”", student="“5 is a part. 3 is a part. The whole is 8.”",
+    _gd(point="A random split still has 2 parts and 1 whole.", say="“How many red? How many yellow? How many in all?”", student="“5 is a part. 3 is a part. The whole is 8.”",
         ell="Teach “shake” and “drop” with the action. Frame: “___ are red. ___ are yellow.”", tier2="Sort the dropped counters into 2 lines before counting.",
         watch="Saying a part is bigger than the whole. Response: “The whole holds both parts. It is the biggest.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Parts from a real action: in the hoop and out of the hoop.", say="“How many in? How many out? How many altogether?”", ell="Teach “in” and “out” with a real hoop. Frame: “___ are in. ___ are out.”",
+    _gd(point="Parts from a real action: in the hoop and out of the hoop.", say="“How many in? How many out? How many in all?”", ell="Teach “in” and “out” with a real hoop. Frame: “___ are in. ___ are out.”",
         tier2="Act it out with real bean bags.", watch="Counting only the bags in the hoop as the whole. Response: “The whole is all the bags: in and out.”"),
-    _gd(point="Sort into 2 groups: each group is a part.", say="“Which part is the apples? How many fruit altogether?”", ell="Point and name: apple, pear. Students repeat.",
+    _gd(point="Sort into 2 groups: each group is a part.", say="“Which part is the apples? How many fruit in all?”", ell="Point and name: apple, pear. Students repeat.",
         tier2="Give real or paper fruit to sort into 2 plates.", watch="Miscounting the apples. Response: “Point to each one and count.”",
         stuck="Count the apples, cover them, then count the pears."),
     _gd(point="Zero can be a part.", say="“How many are not fruit? Is that a part?”", student="“8 is a part. 0 is a part. The whole is 8.”",
         ell="Show an empty hand: “zero, none, nothing.” Students repeat “zero”.", tier2="Forced choice: “Is the hoop empty? Yes or no?” Then “How many? 0.”",
         watch="Saying 0 cannot be a part. Response: “This hoop has 0. 8 and 0 make the whole of 8.”"),
-    _gd(point="A question splits a group into 2 parts.", say="“How many said yes? How many said no? How many children altogether?”", ell="Teach “yes” and “no” with thumbs. Frame: “___ said yes.”",
+    _gd(point="A question splits a group into 2 parts.", say="“How many said yes? How many said no? How many children in all?”", ell="Teach “yes” and “no” with thumbs. Frame: “___ said yes.”",
         tier2="Real children stand in 2 real hoops.", watch="Counting a child twice. Response: “Each child is in one hoop only.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -223,9 +223,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Parts by place: on the log and in the pond.", steps=["Count the frogs on the log.", "Count the frogs in the pond.", "Count all the frogs.", "Write the stem."],
         tell="“Count each band. Then count all the frogs.”", ell="Teach “log” and “pond” with the picture. Frame: “___ frogs are on the log.”",
         tier2="Cover one band with a card while counting the other.", watch="Writing 6 for the whole. Response: “The whole is every frog, in both places.”"),
-    _gd(point="★★ Make your own 2 parts of 5.", steps=["Draw 5 counters, some in each circle.", "Count each circle.", "Check: are there 5 altogether?", "Write the stem."],
+    _gd(point="★★ Make your own 2 parts of 5.", steps=["Draw 5 counters, some in each circle.", "Count each circle.", "Check: are there 5 in all?", "Write the stem."],
         tell="“Draw 5 dots in all. Count them all before you write.”", ell="Frame: “___ is a part. ___ is a part. The whole is 5.”",
-        tier2="Place 5 real counters into the 2 circles first, then draw them.", watch="Drawing 5 in each circle. Response: “5 altogether. Count all your dots.”",
+        tier2="Place 5 real counters into the 2 circles first, then draw them.", watch="Drawing 5 in each circle. Response: “5 in all. Count all your dots.”",
         reveals="Can make a whole into 2 parts."),
     _gd(point="★★ The same whole splits different ways.", steps=["Count the red in row 1, then the yellow.", "Write the stem.", "Do the same for row 2.", "Is the whole the same?"],
         tell="“Both rows have 6. The parts are different.”", ell="Frame: “1 is a part. 5 is a part. The whole is 6.” Partners take a row each.",
@@ -325,7 +325,7 @@ add_support(L, {
     "youdo": [
         S(PS(6, 1), PV(6, 1), "“Each hoop is a part. All of them is the whole: 7.”", [PWT(7, 6, 1)]),
         S(PS(2, 1, "toy animals"), PV(2, 1), "“The dogs are a part. The cat is a part. All the animals are the whole: 3.”", [PWT(3, 2, 1)]),
-        S(["Put a strip of paper (the log) and a blue paper (the pond).", "Put 2 frogs (counters) on the log, 6 in the pond.", "Count all: 8."], PV(2, 6), "“2 on the log, 6 in the pond: 8 frogs altogether.”", [PWT(8, 2, 6)]),
+        S(["Put a strip of paper (the log) and a blue paper (the pond).", "Put 2 frogs (counters) on the log, 6 in the pond.", "Count all: 8."], PV(2, 6), "“2 on the log, 6 in the pond: 8 frogs in all.”", [PWT(8, 2, 6)]),
         S(["Take 5 counters.", "Put some in each of 2 hoops.", "Count all: still 5."], ["Draw 2 circles.", "Draw 5 dots in all, some in each.", "Count all the dots: 5."], "“Any split is fine. The whole is always 5.”", [CT(5), PWT(5, "?", "?")]),
         S(["Make 6 counters: 1 red and 5 yellow.", "Flip 2 yellow to red: 3 red and 3 yellow.", "Count all both times: 6."], ["Draw 1 dot and 5 dots.", "Draw 3 dots and 3 dots. Count both: 6."], "“Different parts, same whole: 6.”", [PWT(6, 1, 5), PWT(6, 3, 3)]),
         S(["Put 7 red and 2 yellow counters out.", "Count the red: 7. Count all: 9."], PV(7, 2), "“7 is only a part. The whole is all of them: 9.”", [PWT(9, 7, 2)]),

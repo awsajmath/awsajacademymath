@@ -1,6 +1,6 @@
 """PK4 · Conceptual subitising to 5 (WRM Reception Spring Block 1 Step 8).
 Sources: the teaching slides (a hand opens to show counters of 2 colors: “I can see ___ red and ___ yellow. There are
-___ altogether.”; double-sided counters dropped on the floor: describe the parts), the step page (notes and guidance,
+___ in all.”; double-sided counters dropped on the floor: describe the parts), the step page (notes and guidance,
 key questions, sentence stems, adult-led learning: shake and drop 5 double-sided counters, Five Crispy Pancakes with
 2-color card pancakes, two-color dot plates, find 2 plates with the same parts in a new arrangement, make dot plates
 with dabbers) and its Guide D teaching guide. All pictures are redrawn."""

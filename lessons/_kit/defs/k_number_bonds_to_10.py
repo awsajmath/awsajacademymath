@@ -200,7 +200,7 @@ L = dict(
     warm_domains=["Number", "Compare", "1 more", "Part-whole"],
     prereq=[
         dict(q=f'How many?<div class="vis">{_tf(10, cell=28)}</div><p class="big">{SBOX}</p>', a="10", slide="Count the ten frame. How many?"),
-        dict(q=f'How many <b>altogether</b>?<div class="vis">{_tf(3, 2, cell=28)}</div><p class="big">{SBOX}</p>', a="5", slide="3 red and 2 yellow. How many altogether?"),
+        dict(q=f'How many <b>in all</b>?<div class="vis">{_tf(3, 2, cell=28)}</div><p class="big">{SBOX}</p>', a="5", slide="3 red and 2 yellow. How many in all?"),
         dict(q=f'Find the part.<div class="vis">{svg.part_whole(8, [6, None], r=22)}</div>', a="2", slide="The whole is 8. One part is 6. Find the other part."),
     ],
     intro=dict(
@@ -213,13 +213,13 @@ L = dict(
         dict(wide=True, prompt="Count the red. Count the green. Write the bond.", svg=tower(4, 6, s=30),
              work=bond(),
              a="4 and 6 make 10. 4 + 6 = 10",
-             notes="DO: Build a tower of 10 cubes: 4 red, 6 green. Touch and count the red, then the green. SAY: '4 red. 6 green. 10 altogether. 4 and 6 are a number bond to 10.' Write 4 + 6 = 10."),
+             notes="DO: Build a tower of 10 cubes: 4 red, 6 green. Touch and count the red, then the green. SAY: '4 red. 6 green. 10 in all. 4 and 6 are a number bond to 10.' Write 4 + 6 = 10."),
         dict(wide=True, prompt="Write 2 facts.", svg=_tf(7, 3, write=True), work=bond() + bond(), a="7 + 3 = 10 and 3 + 7 = 10",
              notes="THINK ALOUD: '7 red and 3 yellow: 7 + 3 = 10.' Turn the frame round. 'Now 3 yellow first: 3 + 7 = 10. Same 2 parts. Same bond.'"),
     ],
     wedo=[
         dict(wide=True, prompt="Find the bond to 10.", svg=_tf(1, 9, write=True), work=bond(), a="1 + 9 = 10",
-             notes="ASK: 'How many red? How many yellow? How many altogether?' Partners say: '1 and 9 are a number bond to 10.'"),
+             notes="ASK: 'How many red? How many yellow? How many in all?' Partners say: '1 and 9 are a number bond to 10.'"),
         dict(wide=True, prompt="2 are red. How many more to make 10?", svg=_tf(2, cell=40),
              work=bond(2), a="8. 2 + 8 = 10",
              notes="ASK: 'The whole is 10. One part is 2. How many empty squares?' Count the empty squares: 8. Write 2 + 8 = 10."),
@@ -260,10 +260,10 @@ L["guide"] = {
 <h4>Key model</h4><p>Ten frame filled to 10 with two colors, then the part-whole model (whole 10), then the bar model.</p>
 <h4>Avoid</h4><p>Chanting the bonds without the ten frame. Bonds within 20 and subtraction facts are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: number (dots), compare, 1 more, shape.</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Count to 10: a full ten frame is 10.</li><li>Altogether: 3 red and 2 yellow is 5.</li><li>Bonds within 10: the whole is 8, one part is 6, the other part is 2.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Count to 10: a full ten frame is 10.</li><li>In all: 3 red and 2 yellow is 5.</li><li>Bonds within 10: the whole is 8, one part is 6, the other part is 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if bonds within 10 are not secure, stay there. Run the instructional assistant pre-teach first: shake 6 two-color counters, name the 2 parts, fill a part-whole model.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond to 10</b> = 2 parts that make 10</li></ul>
-<h4>Teacher words</h4><ul><li>“What bond to 10 can you see?”</li><li>“How many red? How many yellow? How many altogether?”</li><li>“The whole is 10. What is the missing part?”</li><li>“If 7 and 3 make 10, what else do we know?”</li></ul>
+<h4>Teacher words</h4><ul><li>“What bond to 10 can you see?”</li><li>“How many red? How many yellow? How many in all?”</li><li>“The whole is 10. What is the missing part?”</li><li>“If 7 and 3 make 10, what else do we know?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Build a tower of 10 with two colors.</li><li>Count each color.</li><li>Say “___ and ___ are a number bond to 10.”</li><li>Write ___ + ___ = 10, then swap the parts on a ten frame.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writes 4 + 6 with no “= 10”:</b> “Say the whole. 4 + 6 = 10.”</li><li><b>“7 + 3 and 3 + 7 are different”:</b> turn the frame round. “Same 2 parts. Same bond.”</li></ul>""",
@@ -290,10 +290,10 @@ for p, g in zip(L["prereq"], [
         point="A full ten frame is 10: every square has a counter.", say="“Touch and count. Is it full? How many?”", tier2="Touch each square as you count.",
         watch="Counting a square twice. Response: “Touch each square once. Is it full?”",
         ell="Teach “full”: hands show a full box. Frame: “It is full. It is 10.” Choral, then partner."),
-    _gd(intro="In this problem we count 2 colors altogether.",
+    _gd(intro="In this problem we count 2 colors in all.",
         steps=["Count the red: 3.", "Keep counting the yellow: 4, 5.", "Write 5."], tools=[TFR(3, 2), {"k": "partwhole", "whole": 5, "parts": [3, 2]}],
-        point="Altogether means both parts counted together.", say="“How many red? How many yellow? How many altogether?”",
-        ell="Gesture “altogether”: sweep both hands round both colors.", watch="Saying only one color (3). Response: “Count the red, then keep counting the yellow.”",
+        point="In all means both parts counted together.", say="“How many red? How many yellow? How many in all?”",
+        ell="Gesture “in all”: sweep both hands round both colors.", watch="Saying only one color (3). Response: “Count the red, then keep counting the yellow.”",
         tier2="Give real red and yellow counters to copy the frame and count all of them."),
     _gd(intro="In this problem we find a missing part. The whole is 8.",
         steps=["The whole is 8.", "One part is 6.", "Count on from 6 to 8: 2.", "Write 2."], tools=[{"k": "partwhole", "whole": 8, "parts": [6, "?"], "answer": 2}, CTR(8)],
@@ -312,7 +312,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: part, whole and num
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we count the 2 colors in a tower of 10.",
         steps=["Count the red: 4.", "Count the green: 6.", "Say: “4 and 6 make 10.”", "Write 4 + 6 = 10."], tools=[CTR(4, 6), PW(4, 6)],
-        point="A tower of 10 cubes in 2 colors shows 2 parts of 10.", say="“4 red. 6 green. 10 altogether. The tower is still 10 long, so 4 and 6 make 10.”",
+        point="A tower of 10 cubes in 2 colors shows 2 parts of 10.", say="“4 red. 6 green. 10 in all. The tower is still 10 long, so 4 and 6 make 10.”",
         student="“4 and 6 are a number bond to 10.”",
         ell="Point to each color before you say the number; students echo.", tier2="Students build the same tower with real cubes.",
         watch="Counting the whole tower and saying only 10. Response: “Yes, 10 is the whole. Now tell me the 2 parts.”"),
@@ -325,7 +325,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the bond to 10 on a ten frame.",
         steps=["Count the red: 1.", "Count the yellow: 9.", "The frame is full: 10.", "Write 1 + 9 = 10."], tools=[TFR(1, 9), PW(1, 9)],
-        point="Read the bond off the ten frame.", say="“How many red? How many yellow? How many altogether?”", ell="Partners say the stem together, then one alone.",
+        point="Read the bond off the ten frame.", say="“How many red? How many yellow? How many in all?”", ell="Partners say the stem together, then one alone.",
         watch="Counting 9 yellow as 8. Response: “Touch each counter once as you count.”",
         tier2="Use the full frame: “One red. The rest is yellow.” Touch and count the yellow to check."),
     _gd(intro="In this problem we find the missing part of 10.",
@@ -430,7 +430,7 @@ _cards = {
     "prereq": [_S(["Put 1 counter in each square of a ten frame.", "Count as you place them: 1 to 10."], ["Cross off each counter as you count."],
                   "“A full ten frame is 10.”", [TFR(10)]),
                _S(["Put 3 red and 2 yellow counters on a ten frame.", "Count them all: 5."], ["Draw 3 red dots and 2 yellow dots.", "Count all the dots: 5."],
-                  "“3 and 2 make 5 altogether.”", [TFR(3, 2), {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}]),
+                  "“3 and 2 make 5 in all.”", [TFR(3, 2), {"k": "partwhole", "whole": "?", "parts": [3, 2], "answer": 5}]),
                _S(["Put 8 counters on the whole circle of a part-whole mat.", "Move 6 to one part, the rest to the other part.", "Count the other part: 2."],
                   ["Draw 6 dots. Count on to 8, drawing 2 more.", "The 2 new dots are the other part."], "“6 and 2 make 8.”",
                   [{"k": "partwhole", "whole": 8, "parts": [6, "?"], "answer": 2}, {"k": "tenframe", "count": 6}])],

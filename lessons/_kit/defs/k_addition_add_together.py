@@ -68,7 +68,7 @@ L = dict(
         dict(q=f'Find the part.<div class="vis">{pw(7, [5, None], r=34, fs=32)}</div>', a="2", slide="The whole is 7. One part is 5. What is the other part?"),
     ],
     intro=dict(
-        vocab=[("part", "one group"), ("whole", "all of it together"), ("altogether", "how many in all")],
+        vocab=[("part", "one group"), ("whole", "all of it together"), ("in all", "how many in all")],
         svg=svg.side_by_side(tf2(5, 2, cell=72), pw(7, [5, 2]), gap=40),
         rule="Count each part. Put the 2 parts together. That is the whole.",
         stem="One part is ___. The other part is ___. The whole is ___.",
@@ -77,30 +77,30 @@ L = dict(
         dict(prompt="Make a tower with 2 colors.", svg=tower(5, 2, s=40),
              work=add_sent(), a="One part is 5. The other part is 2. The whole is 7. 5 + 2 = 7",
              notes="DO: Build a tower: 5 red cubes, 2 green cubes. Touch and count the red: 5. Touch and count the green: 2. Count the whole tower: 7. SAY: 'One part is 5. The other part is 2. The whole is 7. 5 plus 2 is equal to 7.' Write 5 + 2 = 7. Say 'is equal to', not 'makes'."),
-        dict(prompt="How many animals altogether?", svg=two("dog", 5, "cat", 1),
+        dict(prompt="How many animals in all?", svg=two("dog", 5, "cat", 1),
              work=add_sent(),
-             a="5 dogs, 1 cat. 6 animals altogether. 5 + 1 = 6",
-             notes="DO: Point to the dogs: 'One part is 5.' Point to the cat: 'The other part is 1.' Sweep your hand round both: 'Altogether there are 6. The whole is 6.' Write 5 + 1 = 6. The top row is full, so we know 5 with no counting."),
+             a="5 dogs, 1 cat. 6 animals in all. 5 + 1 = 6",
+             notes="DO: Point to the dogs: 'One part is 5.' Point to the cat: 'The other part is 1.' Sweep your hand round both: 'In all there are 6. The whole is 6.' Write 5 + 1 = 6. The top row is full, so we know 5 with no counting."),
     ],
     wedo=[
-        dict(prompt="How many candies altogether?", svg=two("sweet", 2, "sweet", 4, "#e85d9a", GRN),
+        dict(prompt="How many candies in all?", svg=two("sweet", 2, "sweet", 4, "#e85d9a", GRN),
              work=add_sent(), a="One part is 2. The other part is 4. The whole is 6. 2 + 4 = 6",
-             notes="ASK: 'How many pink? How many green? How many altogether?' Partners say the stem: 'One part is 2. The other part is 4. The whole is 6.' Then write 2 + 4 = 6."),
-        dict(prompt="3 red cars. 6 yellow cars. How many cars altogether?", svg=two("car", 3, "car", 6, RED, YEL),
+             notes="ASK: 'How many pink? How many green? How many in all?' Partners say the stem: 'One part is 2. The other part is 4. The whole is 6.' Then write 2 + 4 = 6."),
+        dict(prompt="3 red cars. 6 yellow cars. How many cars in all?", svg=two("car", 3, "car", 6, RED, YEL),
              work=add_sent(), a="9 cars. 3 + 6 = 9",
              notes="ASK: 'How many spaces are empty?' One space. 'A full frame is 10, so one space means 9.' Write 3 + 6 = 9. Count once to check, then trust it."),
         dict(prompt="6 yellow candies. 1 green sweet. Draw counters.", svg=tfs(0, write=True),
              work=add_sent(), a="7 candies. 6 + 1 = 7",
-             notes="DO: Draw 6 yellow counters first, then 1 green. Use real two-color counters on the frame first if needed. ASK: 'How many candies altogether?' 6 + 1 = 7."),
+             notes="DO: Draw 6 yellow counters first, then 1 green. Use real two-color counters on the frame first if needed. ASK: 'How many candies in all?' 6 + 1 = 7."),
         dict(prompt="Tiny says the whole is 10. Find the whole.", svg=pw(None, [2, 3], r=30, fs=30),
              work=f'<p class="frame">2 + 3 = {BOX}</p>', a="5. Tiny is wrong. The parts are 2 and 3. The whole is 5. 2 + 3 = 5",
              notes="ASK: 'Which are the parts? Which is the whole?' Tiny counted 2, 3 AND 5. SAY: 'The whole is made from the parts. Do not count it twice.' 2 + 3 = 5."),
     ],
     youdo=[
-        dict(stars=1, prompt="How many bears altogether?", svg=two("bear", 4, "bear", 3, WB, BRN),
+        dict(stars=1, prompt="How many bears in all?", svg=two("bear", 4, "bear", 3, WB, BRN),
              work=add_sent(),
-             a="4 white, 3 brown. 7 bears altogether. 4 + 3 = 7"),
-        dict(stars=1, prompt="How many balls altogether?", svg=two("ball", 5, "ball", 5, YEL, BLU),
+             a="4 white, 3 brown. 7 bears in all. 4 + 3 = 7"),
+        dict(stars=1, prompt="How many balls in all?", svg=two("ball", 5, "ball", 5, YEL, BLU),
              work=add_sent(), a="10 balls. 5 + 5 = 10"),
         dict(stars=1, prompt="Find the whole. Write it in the top circle.", svg=frame_pw(6, 2),
              work=f'<p class="frame">6 + 2 = {BOX}</p>', a="8. 6 + 2 = 8"),
@@ -134,8 +134,8 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, length, compare, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a ten frame: a full row is 5.</li><li>One space empty is 9: count once, then trust it.</li><li>Number bonds within 10: whole 7, part 5, the other part is 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if number bonds within 10 are not secure, stay there. Run the instructional assistant pre-teach first: fill a ten frame with 4 yellow and 6 red, find bonds to 10.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = one group</li><li><b>whole</b> = all of it together</li><li><b>altogether</b> = how many in all</li></ul>
-<h4>Teacher words</h4><ul><li>“What are the parts? What is the whole?”</li><li>“How many are there altogether?”</li><li>“What is the addition sentence?”</li><li>“Read it: 5 plus 2 is equal to 7.”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = one group</li><li><b>whole</b> = all of it together</li><li><b>in all</b> = how many in all</li></ul>
+<h4>Teacher words</h4><ul><li>“What are the parts? What is the whole?”</li><li>“How many are there in all?”</li><li>“What is the addition sentence?”</li><li>“Read it: 5 plus 2 is equal to 7.”</li></ul>
 <h4>Routine</h4><p>See it, touch each part, say the stem, write the sentence. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the 2 parts: count each color.</li><li>Bring them together: find the whole.</li><li>Say “One part is ___, the other part is ___, the whole is ___.”</li><li>Write ___ + ___ = ___ and read “is equal to”.</li><li>Show it on the ten frame: spot a full row or one space.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reads = as “makes”:</b> “= means is equal to. Both sides are the same.”</li><li><b>Counts all every time:</b> “A full row is 5. No need to count.”</li></ul>""",
@@ -177,7 +177,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will add together. We put 2 part
                        steps=["Point to the red part: 5.", "Point to the yellow part: 2.", "Sweep both: the whole is 7.", "Say the stem together."],
                        tools=[PW(7, [5, 2]), TFT(5, 2)],
                        point="Addition brings 2 parts together to make the whole. The ten frame and the part-whole model show the same 5, 2 and 7.",
-                       ell="Pre-teach 3 words only: part, whole, altogether. Hold up 2 groups: “part, part.” Push them together: “whole.”",
+                       ell="Pre-teach 3 words only: part, whole, in all. Hold up 2 groups: “part, part.” Push them together: “whole.”",
                        student="“One part is ___. The other part is ___. The whole is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: build 2 groups with two-color counters on a real ten frame before any writing.",
                        watch="Pointing to a part as the whole. Response: “The whole is all of them. Which is biggest?”")
@@ -188,29 +188,29 @@ for p, g in zip(L["ido"], [
         point="A tower in 2 colors shows 2 parts and a whole. The whole tower is both colors together.", say="“5 red. 2 green. The whole tower is 7.”", student="“One part is 5. The other part is 2. The whole is 7.”",
         ell="Point to each part before you say the number; students echo.", watch="Reading 5 + 2 = 7 as “5 and 2 makes 7”. Response: “Say: is equal to.”",
         tier2="Give each student 5 red and 2 green cubes to build the same tower and touch-count."),
-    _gd(intro="In this problem we have dogs and a cat. We find how many animals altogether.",
+    _gd(intro="In this problem we have dogs and a cat. We find how many animals in all.",
         steps=["Count the dogs: 5 (a full row).", "Count the cat: 1.", "Count on: 6.", "Write 5 + 1 = 6."],
         tools=[TFT(5, 1), PW(6, [5, 1])],
-        point="Combine 2 groups of animals: the whole is all of them. A full row is 5, so we count on.", say="“How many dogs? How many cats? How many altogether?”", student="“There are 6 animals altogether. 5 + 1 = 6.”",
+        point="Combine 2 groups of animals: the whole is all of them. A full row is 5, so we count on.", say="“How many dogs? How many cats? How many in all?”", student="“There are 6 animals in all. 5 + 1 = 6.”",
         ell="Name the pictures first: dog, cat. Students repeat.", tier2="Put real counters on the dogs (red) and the cat (yellow).",
-        watch="Answering 5 or 1 (one group only). Response: “That is the dogs. Altogether means dogs and the cat.”"),
+        watch="Answering 5 or 1 (one group only). Response: “That is the dogs. In all means dogs and the cat.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we find how many candies altogether.",
+    _gd(intro="In this problem we find how many candies in all.",
         steps=["Count the pink: 2.", "Count the green: 4.", "Say the stem with a partner.", "Write 2 + 4 = 6."],
         tools=[TFT(2, 4), PW(6, [2, 4])],
-        point="Name the 2 parts by color, then the whole. Each color is one part.", say="“How many pink? How many green? How many altogether?”", ell="Partners say the stem together, then one alone.", watch="Saying only one part (4). Response: “That is the green part. Count the pink part too.”",
+        point="Name the 2 parts by color, then the whole. Each color is one part.", say="“How many pink? How many green? How many in all?”", ell="Partners say the stem together, then one alone.", watch="Saying only one part (4). Response: “That is the green part. Count the pink part too.”",
         tier2="Put a pink counter and a green counter on matching candies, then count each color."),
-    _gd(intro="In this problem we find how many cars altogether.",
+    _gd(intro="In this problem we find how many cars in all.",
         steps=["Count the red cars: 3.", "Count the yellow cars: 6.", "One space is empty, so 9.", "Write 3 + 6 = 9."],
         tools=[TFT(3, 6), PW(9, [3, 6])],
         point="One space empty means 9: use the ten frame, because a full frame is 10.", say="“How many spaces are empty? So how many cars?”", student="“There is one space, so there are 9 cars.”",
-        tier2="Cover the frame and uncover it: “Full or one space?”", ell="Name “red cars” and “yellow cars”; point and students echo. Frame: “There are ___ cars altogether.”",
+        tier2="Cover the frame and uncover it: “Full or one space?”", ell="Name “red cars” and “yellow cars”; point and students echo. Frame: “There are ___ cars in all.”",
         watch="Answering 10 (seeing a nearly full frame as full). Response: “Find the empty space. Full is 10, so this is?”"),
     _gd(intro="In this problem we draw counters for the candies.",
         steps=["Draw 6 yellow counters.", "Draw 1 green counter.", "Count on from 6: 7.", "Write 6 + 1 = 7."],
         tools=[TFT(6, 1), {"k": "counters", "n": 6, "color": "yellow"}],
-        point="Draw counters to show a story, then add. Each counter is one sweet.", say="“Draw 6 yellow first. Now draw 1 green. How many altogether?”", tier2="Place real counters first, then draw them.",
+        point="Draw counters to show a story, then add. Each counter is one sweet.", say="“Draw 6 yellow first. Now draw 1 green. How many in all?”", tier2="Place real counters first, then draw them.",
         watch="Mixing the colors. Response: “Draw all the yellow first. Then draw the green.”", stuck="Read one sentence at a time and draw after each one.",
         ell="Hold up a yellow and a green crayon as you read each color. Students repeat the color words."),
     _gd(intro="In this problem Tiny says the whole is 10. We find the whole.",
@@ -221,12 +221,12 @@ for p, g in zip(L["wedo"], [
         ell="Teach “right” (thumbs up) and “wrong” (thumbs down). Frame: “Tiny is wrong. The whole is ___.”", tier2="Build 2 and 3 with cubes, push them together and count: 5, not 10."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(intro="In this problem we find how many bears altogether.",
-        point="Count each part, then altogether. The white bears and the brown bears are the 2 parts.", tier2="Put real counters on the bears.", steps="1. Count the white bears: 4. 2. Count the brown bears: 3. 3. Count on from 4: “5, 6, 7.” 4. Write 4 + 3 = 7.",
+    _gd(intro="In this problem we find how many bears in all.",
+        point="Count each part, then in all. The white bears and the brown bears are the 2 parts.", tier2="Put real counters on the bears.", steps="1. Count the white bears: 4. 2. Count the brown bears: 3. 3. Count on from 4: “5, 6, 7.” 4. Write 4 + 3 = 7.",
         tools=[TFT(4, 3), PW(7, [4, 3])],
-        tell="“Count one color, then the other. Altogether means all the bears.”", ell="Point and say “white bears”, “brown bears”, “altogether”. Frame: “There are ___ bears altogether.”",
-        watch="Answering 4 (one part). Response: “That is the white part. Now the brown part. How many altogether?”"),
-    _gd(intro="In this problem we find how many balls altogether.",
+        tell="“Count one color, then the other. In all means all the bears.”", ell="Point and say “white bears”, “brown bears”, “in all”. Frame: “There are ___ bears in all.”",
+        watch="Answering 4 (one part). Response: “That is the white part. Now the brown part. How many in all?”"),
+    _gd(intro="In this problem we find how many balls in all.",
         point="A full row is 5, so 2 full rows are 10.", watch="Counting all from 1. Response: “The yellow row is full: 5. The blue row is full too.”", steps="1. The yellow row is full: 5. 2. The blue row is full: 5. 3. Count on the blue: “6, 7, 8, 9, 10.” 4. Write 5 + 5 = 10.",
         tools=[TFT(5, 5), PW(10, [5, 5])],
         tell="“Look for the full rows first. A full row is 5.”", ell="Run your hand along the full row: “full row, 5.” Students echo.", tier2="Cover the yellow row with a card that says 5, then count on the blue."),
@@ -315,7 +315,7 @@ TFA = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a,
 
 
 def AT(a, b, what):
-    """support card for 'a and b altogether' with real objects and a part-whole drawing"""
+    """support card for 'a and b in all' with real objects and a part-whole drawing"""
     return S([f"Put {a} counters of one color and {b} of another on a ten frame.", "Count one part, then the other part.", f"Count them all: {a + b}."],
              [f"Draw a part-whole model: {a} and {b} in the parts.", f"Draw {a} dots and {b} dots. Count all: {a + b}."],
              f"“The parts are {a} and {b}. Together they make the whole: {a + b} {what}.”", [TFA(a, b), PW(a + b, [a, b])])
@@ -494,7 +494,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='build', prompt='Use counters on the part-whole model to make a tower with 2 colors.', correct_when='Builds it: One part is 5. The other part is 2. The whole is 7. 5 + 2 = 7', tool={'k': 'partwhole', 'whole': 7, 'parts': [5, 2]}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many animals with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 5 dogs, 1 cat. 6 animals altogether. 5 + 1 = 6', tool={'k': 'tenframe', 'count': 5, 'count2': 1}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many animals with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 5 dogs, 1 cat. 6 animals in all. 5 + 1 = 6', tool={'k': 'tenframe', 'count': 5, 'count2': 1}),
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many candies with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): One part is 2. The other part is 4. The whole is 6. 2 + 4 = 6', tool={'k': 'tenframe', 'count': 2, 'count2': 4}),
@@ -503,7 +503,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. Tiny is wrong. The parts are 2 and 3. The whole is 5. 2 + 3 = 5', tool={'k': 'partwhole', 'whole': '?', 'parts': [2, 3]}),
     ],
     "youdo": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many bears with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 4 white, 3 brown. 7 bears altogether. 4 + 3 = 7', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many bears with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 4 white, 3 brown. 7 bears in all. 4 + 3 = 7', tool={'k': 'tenframe', 'count': 4, 'count2': 3}),
         dict(mode='hold_up', card='fingers', prompt='Show how many balls with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10 balls. 5 + 5 = 10', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. 6 + 2 = 8', tool={'k': 'partwhole', 'whole': '?', 'parts': [6, 2]}),
         dict(mode='build', prompt='Put counters to show it.', correct_when='Builds it: 9 cars. 1 + 8 = 9', tool={'k': 'tenframe', 'count': 1, 'count2': 8}),

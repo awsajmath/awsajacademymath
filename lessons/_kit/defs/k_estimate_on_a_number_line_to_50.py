@@ -286,7 +286,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Give a square, triangle and circle block.", "Feel for corners.", "No corners: circle."], visual=["Dot each corner.", "The shape with no dots is the circle."],
                      say="“A circle is round. It has no corners.”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we put 4 apples and 3 apples together.", steps=["Count the first group: 4.", "Count on the second group: 5, 6, 7.", "Write 7."],
-        point="Altogether means both groups: 4 and 3 make 7.", ell="Frame: “4 and 3 make 7 altogether.”", tier2="Use 4 red and 3 yellow counters.",
+        point="In all means both groups: 4 and 3 make 7.", ell="Frame: “4 and 3 make 7 in all.”", tier2="Use 4 red and 3 yellow counters.",
         watch="Writing 4 or 3. Response: “Count both groups.”", tools=[{"k": "partwhole", "whole": 7, "parts": [4, 3]}],
         support=dict(concrete=["Put 4 red and 3 yellow counters on a ten frame.", "Count on from 4: 5, 6, 7."], visual=["Draw 4 dots and 3 dots.", "Count them all: 7."],
                      say="“4 and 3 more make 7.”", tools=[{"k": "tenframe", "count": 7}, {"k": "partwhole", "whole": 7, "parts": [4, 3]}])),

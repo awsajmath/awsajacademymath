@@ -102,21 +102,37 @@ def box_letters(v, letters):
 #  - a "Which ...?" with no way to answer gets one: "Which is greater: 46 or 64?" becomes "Which is greater? Circle."
 #    over the 2 numbers in boxes (or over the picture that shows them).
 _HOW = re.compile(r"\b(circle|write|tick|point|colou?r|underline|draw|show|say|explain|label|match|shade|fill|use|tell|put|choose|order|find)\b", re.I)
+def _opts(t):
+    """'10, 15 or 555' -> ['10', '15', '555'] (None if it does not look like a short list of choices)."""
+    o = [x.strip(" .") for x in re.split(r",\s*|\s+or\s+", t.strip()) if x.strip(" .")]
+    return o if 2 <= len(o) <= 5 and all(len(x) <= 14 for x in o) else None
+def _boxes(o): return "".join(f'<span class="sch">{esc(x)}</span>' for x in o)
 def slide_text(t, has_pic):
     """a Check / Warm-up slide line -> (instruction HTML, problem HTML or "")."""
     t = H.unescape(t or "")
     m = re.match(r"^(.*?_{3,}.*?)\s*:\s*((?:write|circle|fill|use|choose|tick|put)\b.*)$", t, re.I)
     if m:
-        ins = m.group(2).strip(); ins = ins[0].upper() + ins[1:]
-        return esc(ins if ins[-1] in ".?!" else ins + "."), esc(m.group(1).strip())
+        ins, pr = m.group(2).strip(), esc(m.group(1).strip())
+        c = re.match(r"(?:circle|choose)\s+(.+)$", ins, re.I)
+        o = _opts(c.group(1)) if c else None
+        if o: return "Circle.", pr + "<br>" + _boxes(o)          # "5 + 5 + 5 = ___: circle 10, 15 or 555."
+        ins = ins[0].upper() + ins[1:]
+        return esc(ins if ins[-1] in ".?!" else ins + "."), pr     # "38 ___ 83: write < or >"
     if re.match(r"which\b", t, re.I) and not _HOW.search(t) and "___" not in t:
-        m = re.match(r"^(Which\b[^:?]*?)\s*[:,]\s*(.+?)\s+or\s+(.+?)\?$", t)
+        m = re.match(r"^(Which\b[^:?]*?)\s*:\s*(.+?)\?$", t) or re.match(r"^(Which\b[^:?]*?),\s*(.+\bor\b.+?)\?$", t)
         if m:
-            q = esc(m.group(1)) + "? Circle."
-            if has_pic: return q, ""
-            return q, "".join(f'<span class="sch">{esc(x)}</span>' for x in (m.group(2), m.group(3)))
-        return esc(t) + (" Circle it." if has_pic else " Write it: ___"), ""
+            q, o = esc(m.group(1)) + "? Circle.", _opts(m.group(2))
+            if has_pic or not o: return (q if o or has_pic else esc(t) + " Write it: ___"), ""
+            return q, _boxes(o)
+        return esc(t) + (" Circle." if has_pic else " Write it: ___"), ""
     return esc(t), ""
+
+
+def which_prompt(prompt, has_pic, has_work):
+    """an I Do / We Do / exit prompt "Which ...?" with a picture and nothing to write: add "Circle." (Tim, 4 Dec)."""
+    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and prompt.rstrip().endswith("?"):
+        return prompt + " Circle."
+    return prompt
 
 def bar(label, title, sec):
     return f'<div class="bar" style="background:{SEC[sec]}"><span>{esc(label)}</span><small>{esc(title)}</small></div>'
@@ -329,14 +345,14 @@ def _wk(p):
 
 
 # slide choices (CPV fix, Tim, 4 Dec): word and letter boxes like the sheet's, and numbers to circle with even gaps
-CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.05em .55em;margin:.1em .4em;"
+CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.02em .4em;margin:.1em .22em;"
               "line-height:1.25;background:#fff;white-space:nowrap}"
-              ".sch{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.05em .45em;margin:.1em .6em;"
+              ".sch{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.02em .3em;margin:.1em .22em;"
               "line-height:1.25;background:#fff;white-space:nowrap}"
               ".frame:has(.sch),.frame:has(.spick){white-space:nowrap}")   # the choices stay on one line, side by side
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
-YD_CSS = ("<style>.ylist .yw{margin-left:.9em;color:#222;white-space:nowrap}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.9em;vertical-align:middle}"
-          ".ylist .ymini svg,.ylist .ymini img{height:2.4em;width:auto;max-width:14em}.ylist .yw .sbox{height:.9em}</style>")
+YD_CSS = ("<style>.ylist .yw{margin-left:.7em;color:#222;white-space:nowrap;font-size:1.45em}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.7em;vertical-align:middle}"
+          ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}</style>")
 
 
 def slide(sec, inner, notes="", answer=""):
@@ -448,7 +464,8 @@ def build(L, youdo=None, extra=None, exits=None):
     def prob(sec, n, p, stars=0):
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
-        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{body}',
+        pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
+        return slide(sec, bar(sec, T, sec) + f'<b class="badge pb">{n}</b><div class="prompt">{esc(st)}{pr}</div>{body}',
                      teacher_notes(p), p["a"])
     for i, p in enumerate(L["ido"]): S.append(prob("I Do", i + 1, p))
     for i, p in enumerate(L["wedo"]): S.append(prob("We Do", i + 1, p))
@@ -475,7 +492,7 @@ def build(L, youdo=None, extra=None, exits=None):
         return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
     for i, p in enumerate(xs):
-        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{plain(p["prompt"])}</div>{exit_body(p)}</div>'
+        ex += f'<div class="ecell"><b class="badge">{i+1}</b><div class="etxt">{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p)))))}</div>{exit_body(p)}</div>'
     S.append(slide("Exit", bar("Exit ticket", T, "Exit") + f'<div class="egrid">{ex}</div><div class="tick">Then tick: ☐ I can do this. &nbsp; ☐ I need more practice.</div>',
                    notes_text("Show me what you learned today.", do="Students work alone. ANSWERS: " + " | ".join(p["a"] for p in xs)),
                    " | ".join(p["a"] for p in xs)))
@@ -483,7 +500,7 @@ def build(L, youdo=None, extra=None, exits=None):
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
         p = L[kind][i]; st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
-        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{plain(p["prompt"])}</div>{pbody(p)}',
+        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b><div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>{pbody(p)}',
                        teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
     return S
 

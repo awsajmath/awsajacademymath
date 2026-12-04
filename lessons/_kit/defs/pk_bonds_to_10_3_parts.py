@@ -1,7 +1,7 @@
 """PK4 · Bonds to 10 (3 parts) (Spring Block 5, Step 10).
 Sources: WRM Reception Spring Block 5 (Building 9 and 10) Step 10: the teaching slides (10 ducks on a log, in a pond and
 on the grass: 4, 5 and 1; 2, 5 and 3; 3, 3 and 4; 0, 8 and 2; "There are ___ here, ___ there and ___ there. There are
-___ altogether."), the step page (notes and guidance, key questions, sentence stems, adult-led activities: beans in 3
+___ in all."), the step page (notes and guidance, key questions, sentence stems, adult-led activities: beans in 3
 colors, a ten frame or egg box in 3 colors, a 10-piece number shape, the duck pond, a dice-sticker train with 3
 carriages) and its Guide D teaching guide. All pictures are redrawn."""
 from lessons import _gd
@@ -100,7 +100,7 @@ L["guide"] = {
 <div class="dnm"><b>Do not miss:</b> count all 3 parts; a part can be 0.</div>
 <h4>Key model</h4><p>A small-world scene in 3 places (log, pond, grass) with 10 ducks; a ten frame or egg box in 3 colors.</p>
 <h4>Avoid</h4><p>The + and = signs. Only ever using 2 parts.</p>""",
-    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (under the table), box 2 is harder (5 and 5 altogether). Read each one aloud; children point first, then circle.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>2 boxes: box 1 is easier (under the table), box 2 is harder (5 and 5 in all). Read each one aloud; children point first, then circle.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>6 and how many make 10 (ten frame).</li><li>Touch and count 10 ducks.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot say “6 and 4 make 10” on a ten frame, go back to bonds to 10 in 2 parts before 3 parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of them (point to one place)</li><li><b>in all</b> = all of them (sweep all 3 places)</li><li><b>none</b> = not any: 0</li></ul>
@@ -225,7 +225,7 @@ for p, g in zip(L["exit"], [
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
 from defs import _pk_w4 as w
 _E = L["warm4"]
-# qw7: box 4 was "Count 5 and 5. Find how many altogether" (a bond to 10: today's area) -> an AB pattern (last month)
+# qw7: box 4 was "Count 5 and 5. Find how many in all" (a bond to 10: today's area) -> an AB pattern (last month)
 w.w4(L, [w.dots(4), _E[0], w.heavy("feather", "teddy", "right", when="last term"),
           w.pattern_next(["car", "ball", "car", "ball"], ["ball", "car", "star"], "car", when="last month")])
 

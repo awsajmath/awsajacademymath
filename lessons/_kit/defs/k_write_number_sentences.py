@@ -27,7 +27,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Find the other part.{vis(svg.part_whole(5, [2, None], r=26))}', a="3", slide="The whole is 5. One part is 2. Find the other part."),
-        dict(q=f'Count them all.{vis(crow(3, 2, r=14, gap=34))}{big("{B}")}', a="5", slide="3 red and 2 yellow. How many altogether?"),
+        dict(q=f'Count them all.{vis(crow(3, 2, r=14, gap=34))}{big("{B}")}', a="5", slide="3 red and 2 yellow. How many in all?"),
         dict(q=f'Count the counters.{vis(crow(4, r=14, gap=34))}{big("4 = {B}")}', a="4", slide="4 counters. 4 = ___"),
     ],
     intro=dict(
@@ -97,7 +97,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Part-whole model with double-sided counters, then the number sentence.</p>
 <h4>Avoid</h4><p>The − symbol and “take away” (not this step). Treating = as “the answer comes next”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), count in 10s (last month), tens (last week).</p>""",
-    "Check": """<h4>Prerequisite check</h4><ul><li>Part-whole: the whole is 5, one part is 2, the other part is 3.</li><li>Count 2 groups altogether: 3 and 2 is 5.</li><li>4 counters is equal to 4: = means the same as.</li></ul>
+    "Check": """<h4>Prerequisite check</h4><ul><li>Part-whole: the whole is 5, one part is 2, the other part is 3.</li><li>Count 2 groups in all: 3 and 2 is 5.</li><li>4 counters is equal to 4: = means the same as.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot name the whole and the 2 parts, stay there. Run the instructional assistant pre-teach “first, then, now” animal story before any symbols.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>plus (+)</b> = put the parts together</li><li><b>is equal to (=)</b> = the same as</li><li><b>whole</b> = all of it</li></ul>
 <h4>Teacher words</h4><ul><li>“What is one part? What is the other part? What is the whole?”</li><li>“Plus means we put the parts together.”</li><li>“= means is equal to: the same as.”</li><li>“Say it first, then write it.”</li></ul>
@@ -126,11 +126,11 @@ for p, g in zip(L["prereq"], [
         point="Name the parts and the whole. The parts fit together to make the whole.", say="“Which is the whole? Which are the parts?”", tier2="Build 5 with counters, cover 2.",
         ell="Big circle gesture for “whole”, cupped hand for “part”. Frame: “The other part is ___.”", watch="Writing 7 (adding 5 and 2). Response: “5 is all of it. 2 is one part. What is left?”",
         stuck="Gate: if the parts and the whole are not secure, run the instructional assistant pre-teach before any symbols."),
-    _gd(intro="In this problem we count 2 groups. We find how many altogether.",
+    _gd(intro="In this problem we count 2 groups. We find how many in all.",
         steps=["Count the red: 3.", "Keep counting the yellow: 4, 5.", "Write 5."],
         tools=[{"k": "counters", "n": 5}, {"k": "tenframe", "count": 5}],
-        point="Count 2 groups altogether: the last number we say is how many.", say="“How many red? How many yellow? How many altogether?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
-        ell="Sweep both hands round both colors for “altogether”. Frame: “There are ___ altogether.”", tier2="Touch each counter once; give real counters to copy the row."),
+        point="Count 2 groups in all: the last number we say is how many.", say="“How many red? How many yellow? How many in all?”", watch="Counting only one color. Response: “Count the red, then keep counting the yellow.”",
+        ell="Sweep both hands round both colors for “in all”. Frame: “There are ___ in all.”", tier2="Touch each counter once; give real counters to copy the row."),
     _gd(intro="In this problem we show that 4 counters is equal to the number 4.",
         steps=["Count the counters: 1, 2, 3, 4.", "Say: “4 counters is equal to 4.”", "Write 4."],
         tools=[{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}],
@@ -166,7 +166,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the whole, then write the sentence.",
         steps=["Count the red: 2.", "Count the yellow: 3.", "Count them all: 5. Write 5 in the whole.", "Write 2 + 3 = 5."],
         tools=[{"k": "partwhole", "whole": "?", "parts": [2, 3], "answer": 5}, {"k": "counters", "n": 5}],
-        point="Count each part, then all of them. The whole is all the counters together.", say="“How many red? How many yellow? How many altogether?”", ell="Partners say the stem together, then one alone.",
+        point="Count each part, then all of them. The whole is all the counters together.", say="“How many red? How many yellow? How many in all?”", ell="Partners say the stem together, then one alone.",
         tier2="Put real counters on the printed circles.", watch="Writing 2 or 3 in the whole circle. Response: “The whole is all of them. Count red and yellow.”"),
     _gd(intro="In this problem we check Tiny's sentence: 1 = 6 + 7.",
         steps=["Count the red: 1. Count the yellow: 6.", "Count them all: 7. The whole is 7.", "Circle no.", "Say the right sentence: 7 = 1 + 6."],
@@ -284,8 +284,8 @@ def _ns(a, b, whole_first=False, find=None):
 
 _SUP = {
     "prereq": [_ns(3, 2, find="part") | dict(say="“The whole is 5. 2 is one part. The other part is 3.”"),
-               dict(concrete=["Put 3 red and 2 yellow counters in a row.", "Count the red, then keep counting the yellow.", "Altogether: 5."],
-                    visual=["Cross each counter as you count: 1 to 5."], say="“3 and 2 more: 5 altogether.”", tools=[{"k": "tenframe", "count": 5}]),
+               dict(concrete=["Put 3 red and 2 yellow counters in a row.", "Count the red, then keep counting the yellow.", "In all: 5."],
+                    visual=["Cross each counter as you count: 1 to 5."], say="“3 and 2 more: 5 in all.”", tools=[{"k": "tenframe", "count": 5}]),
                dict(concrete=["Put 4 counters next to the number card 4.", "Match each counter to a finger: 4.", "The counters and the card are the same: equal."],
                     visual=["Draw 4 dots, then = 4.", "Both sides show 4."], say="“4 counters is equal to 4.”", tools=[{"k": "counters", "n": 4}, {"k": "fingers", "n": 4}])],
     "ido": [_ns(2, 1), _ns(5, 4, whole_first=True)],

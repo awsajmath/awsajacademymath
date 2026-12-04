@@ -53,9 +53,9 @@ L = dict(
         dict(q=f'How many apples? Touch each one.{V(line_of("apple", 3, s=70, gap=26))}', a="3", slide="How many apples? Touch each one and count."),
     ],
     intro=dict(
-        vocab=[("count", "touch each one, say a number"), ("altogether", "all of them"), ("same amount", "the same how many")],
+        vocab=[("count", "touch each one, say a number"), ("in all", "all of them"), ("same amount", "the same how many")],
         svg=side(caption(touch_count("button", 4, s=70, gap=16), "count"),
-                 caption(loop_around(dice_of("flower", 5, s=170, ps=58)), "altogether"),
+                 caption(loop_around(dice_of("flower", 5, s=170, ps=58)), "in all"),
                  caption(side(grid_of("fish", 4, per=2, s=62, gap=14), line_of("fish", 4, s=56, gap=10), gap=36), "same amount"), gap=56),
         rule="Touch each one and say a number. The last number tells how many.",
         stem="There are 4 ___. I counted 4.",
@@ -108,7 +108,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count the cookies out loud. How many?", svg=line_of("cookie", 5, s=92, gap=30), work="",
-             a="5 (touches each cookie once and says “5 altogether”)"),
+             a="5 (touches each cookie once and says “5 in all”)"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list (the same as the set {"learn", "ido", "wedo"}) so the lesson stays JSON-safe
@@ -124,8 +124,8 @@ L["guide"] = {
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud; children point first, then circle. Rotate: size, sorting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Say the number names 1 to 5 in order: touch 5 stones.</li><li>Touch and count 3 apples; the last number tells how many: 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if a child cannot count 4 objects touching each one once, pause. Count real objects one by one, moving each into a line, before any dice or pictures.</div>""",
-    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count</b> = touch each one and say a number</li><li><b>altogether</b> = all of them</li><li><b>same amount</b> = the same how many</li></ul>
-<h4>Teacher words</h4><ul><li>“How many are there altogether?”</li><li>“How many did you count?”</li><li>“Where can you see 4 or 5?”</li></ul>
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count</b> = touch each one and say a number</li><li><b>in all</b> = all of them</li><li><b>same amount</b> = the same how many</li></ul>
+<h4>Teacher words</h4><ul><li>“How many are there in all?”</li><li>“How many did you count?”</li><li>“Where can you see 4 or 5?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, check it. Chant 1 to 5 first, then touch and count; stress the last number.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Chant 1 to 5 together.</li><li>Touch and count each set: 4 chicks.</li><li>Say the last number: “There are 4 chicks.”</li><li>Count 5 strawberries, then see 5 on a dice: same amount.</li></ol>
 <h4>Watch for</h4><ul><li><b>Skips or touches one twice:</b> “Touch each one. One number for each.” Move the objects into a line.</li></ul>""",
@@ -133,10 +133,10 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts again when asked how many:</b> “You said 5, so there are 5.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the picture. Check every child's first ★ problem within 2 minutes. Counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count, then circle 4 or 5). Leave coloring 4, the spread-out stars and the dice drawing (Extra Practice) until counting 4 and 5 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 altogether”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Count 5 cookies aloud: touches each once and says “5 in all”.</li><li>If time: “Give me 4 counters. Now point to a card that also shows 4.”</li></ul>
 <h4>Show call</h4><p>Hold up two picture cards: 4 cups and 5 spoons. “Which shows 5? How do you know?” A child counts to prove it.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
-<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 or 5 ___.” “There are ___ altogether.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
+<h4>Sentence stems</h4><p>“I counted ___.” “There are 4 or 5 ___.” “There are ___ in all.” “I can see ___.”</p><h4>Support</h4><p>Counters, a five frame and fingers to count out 4 and 5.</p>
 <h4>Resources</h4><p>WRM Reception Autumn Block 5 Step 1 slides and adult-led ideas (hoop sort, picture cards, feely bag); sheet ideas from the MW4K Count the Pictures and Identifying Number 4s sheets, redrawn. Materials: 2 hoops, picture cards showing 4 and 5, multilink cubes, a feely bag, counters, a big dice.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
@@ -145,13 +145,13 @@ for p, g in zip(L["prereq"], [
     _gd(intro="Here are 5 stones. We say a number on each one.", steps=["Touch the first stone: 1.", "Touch the next stone: 2.", "Go on: 3, 4, 5."], tools=[{"k": "numbertrack", "from": 1, "to": 5, "marker": 1}], point="Say the number names 1 to 5 in order: each number is 1 more, one for each stone.", say="“Touch a stone, say a number. Next stone, next number.”", ell="Choral count 1 to 5 with a clap on each number, then alone.",
         tier2="Put 5 real mats on the floor; the child jumps from mat to mat and says each number.",
         watch="Saying numbers out of order (1, 2, 4). Response: chant 1 to 5 slowly together, pointing to each stone."),
-    _gd(intro="Here are some apples. How many?", steps=["Touch each apple once.", "Say 1, 2, 3.", "The last number is how many: 3."], tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3}]}, {"k": "tenframe", "count": 3}], point="Touch each one; the last number tells how many.", say="“How many apples altogether? How do you know?”", ell="Frame: “There are 3 apples.”",
+    _gd(intro="Here are some apples. How many?", steps=["Touch each apple once.", "Say 1, 2, 3.", "The last number is how many: 3."], tools=[{"k": "objects", "items": [{"kind": "apple", "n": 3}]}, {"k": "tenframe", "count": 3}], point="Touch each one; the last number tells how many.", say="“How many apples in all? How do you know?”", ell="Frame: “There are 3 apples.”",
         tier2="Give 3 real counters; the child moves each one as they count.",
         watch="Counting again from 1 when asked how many. Response: “You said 3 last. The last number tells how many. So there are 3.”",
         stuck="Gate: if a child cannot count 4 objects touching each once, count real objects in a line before the lesson."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Touch each one and say a number. The last number tells how many.",
-                       ell="Pre-teach 3 words: count (touch and say), altogether (arms round the group), same amount (two hands level).",
+                       ell="Pre-teach 3 words: count (touch and say), in all (arms round the group), same amount (two hands level).",
                        student="“There are 4 ___. I counted 4.” Rehearse: choral, partner, on your own.",
                        tier2="Model first with real objects on a five frame or in a line. Leave them out while the child says the total.")
 for p, g in zip(L["ido"], [
@@ -191,7 +191,7 @@ for p, g in zip(L["youdo"], [
         watch="Drawing 5 or more. Response: “Count your dots. Do you have 4? Cross one out.”", reveals="Can count out a set to match. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Here are some cookies. Count them out loud.", steps=["Touch each cookie once.", "Say 1, 2, 3, 4, 5.", "Say: “5 altogether.”"], tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "tenframe", "count": 5}], point="Count a set of 5 aloud; the last number tells how many.", reveals="Counts to 5 one to one and says “5 altogether”. Note who touches twice or counts again.",
+    _gd(intro="Here are some cookies. Count them out loud.", steps=["Touch each cookie once.", "Say 1, 2, 3, 4, 5.", "Say: “5 in all.”"], tools=[{"k": "counters", "n": 5, "color": "yellow"}, {"k": "tenframe", "count": 5}], point="Count a set of 5 aloud; the last number tells how many.", reveals="Counts to 5 one to one and says “5 in all”. Note who touches twice or counts again.",
         ell="Frame: “There are 5 cookies.”", tier2="Allow the child to move each cookie card as they count.",
         watch="Touching one cookie twice (says 6). Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -251,7 +251,7 @@ _add26(L, {
     ],
     "exit": [
         _S(["Give 5 real cookies or cookie cards.", "Move each one as you count it."], ["Touch each cookie once.", "Say the last number: 5."],
-           "“One touch, one number. 5 altogether.”", [_TF(5), {"k": "counters", "n": 5, "color": "yellow"}]),
+           "“One touch, one number. 5 in all.”", [_TF(5), {"k": "counters", "n": 5, "color": "yellow"}]),
     ],
 })
 
@@ -343,7 +343,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Make the same with counters.', correct_when='Builds it: 4 dots', tool={'k': 'dice', 'n': 1, 'value': 4}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (touches each cookie once and says “5 altogether”)', tool={'k': 'countmat', 'n': 5, 'kind': 'cookie', 'layout': 'line'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many cookies on your fingers.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5 (touches each cookie once and says “5 in all”)', tool={'k': 'countmat', 'n': 5, 'kind': 'cookie', 'layout': 'line'}),
     ],
 })
 

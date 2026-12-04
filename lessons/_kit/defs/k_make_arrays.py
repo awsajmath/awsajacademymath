@@ -31,37 +31,37 @@ L = dict(
     intro=dict(
         vocab=[("row", "goes across ↔"), ("column", "goes down ↕"), ("array", "equal rows and equal columns")],
         svg=svg.side_by_side(arr(2, 5, r=16, gap=42, ring="rows"), arr(2, 5, r=16, gap=42, ring="cols", color=BLUE), gap=50),
-        rule="An array has equal rows and equal columns. 2 rows of 5. 5 columns of 2. 10 altogether.",
-        stem="There are ___ rows of ___. There are ___ altogether.",
+        rule="An array has equal rows and equal columns. 2 rows of 5. 5 columns of 2. 10 in all.",
+        stem="There are ___ rows of ___. There are ___ in all.",
     ),
     ido=[
         dict(wide=True, prompt="Circle the rows. Complete the sentences.", svg=objarr(3, 5, "star", s=44, gap=12),
-             work=frs("There are {B} rows of {B}.", "There are {B} altogether."), a="3 rows of 5. 15 altogether.",
-             notes="DO: Loop each row with your finger, left to right. SAY: 'A row goes across. 1 row, 2 rows, 3 rows. Each row has 5.' Count in 5s: 5, 10, 15. 'There are 3 rows of 5. There are 15 altogether.'"),
+             work=frs("There are {B} rows of {B}.", "There are {B} in all."), a="3 rows of 5. 15 in all.",
+             notes="DO: Loop each row with your finger, left to right. SAY: 'A row goes across. 1 row, 2 rows, 3 rows. Each row has 5.' Count in 5s: 5, 10, 15. 'There are 3 rows of 5. There are 15 in all.'"),
         dict(wide=True, prompt="Circle the columns. Complete the sentences.", svg=arr(3, 5, r=15, gap=40, color=BLUE),
-             work=frs("There are {B} columns of {B}.", "There are {B} altogether."), a="5 columns of 3. 15 altogether.",
-             notes="DO: Loop each column, top to bottom. SAY: 'A column goes down. Each column has 3.' Count 3, 6, 9, 12, 15 or count in 1s. 'There are 5 columns of 3. There are 15 altogether.' ASK: 'Same counters as before?'"),
+             work=frs("There are {B} columns of {B}.", "There are {B} in all."), a="5 columns of 3. 15 in all.",
+             notes="DO: Loop each column, top to bottom. SAY: 'A column goes down. Each column has 3.' Count 3, 6, 9, 12, 15 or count in 1s. 'There are 5 columns of 3. There are 15 in all.' ASK: 'Same counters as before?'"),
     ],
     wedo=[
         dict(prompt="Circle each column of apples.", svg=objarr(3, 4, "apple", s=40, gap=12), work=fr("{B} columns"), a="4 columns (of 3)",
              notes="Partner A loops a column with a finger, B counts it. ASK: 'Does each column have the same number?' (3)."),
         dict(prompt="Is it an array?", svg=uarr(2, 5, r=13, gap=34, counts=[5, 4]), work=choices(["Yes", "No"]), a="No. The rows are not equal (5 and 4).",
              notes="ASK: 'Count the top row. Count the bottom row. Are the rows equal?' (No: 5 and 4.) 'An array has equal rows.'"),
-        dict(prompt="2 birds in each tree. 5 trees. Draw the array.", svg=blankbox(300, 150), work=fr("{B} altogether"), a="5 rows of 2 (or 2 rows of 5). 10 altogether.",
+        dict(prompt="2 birds in each tree. 5 trees. Draw the array.", svg=blankbox(300, 150), work=fr("{B} in all"), a="5 rows of 2 (or 2 rows of 5). 10 in all.",
              notes="SAY: 'Each tree is a row. Draw 2 birds in each row.' Draw 5 rows of 2 dots. Count in 2s: 2, 4, 6, 8, 10."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle each row of candies.", svg=objarr(3, 4, "sweet", s=44, gap=10), work=fr("{B} rows"), a="3 rows (of 4)"),
-        dict(stars=1, prompt="How many counters?", svg=arr(2, 5, r=14, gap=38), work=fr("{B} rows of {B}") + fr("{B} altogether"), a="2 rows of 5. 10 altogether."),
+        dict(stars=1, prompt="How many counters?", svg=arr(2, 5, r=14, gap=38), work=fr("{B} rows of {B}") + fr("{B} in all"), a="2 rows of 5. 10 in all."),
         dict(stars=2, prompt="Circle the array.", svg=svg.side_by_side(uarr(3, 3, r=12, gap=32, color=BLUE, counts=[3, 2, 3]), arr(3, 3, r=12, gap=32, color=BLUE), gap=40),
              work=choices(["left", "right"]), a="right (3 equal rows of 3)"),
-        dict(stars=2, prompt="Complete. Count in 10s.", svg=arr(4, 10, r=8, gap=22), work=fr("{B} rows of 10") + fr("{B} altogether"), a="4 rows of 10. 40 altogether."),
+        dict(stars=2, prompt="Complete. Count in 10s.", svg=arr(4, 10, r=8, gap=22), work=fr("{B} rows of 10") + fr("{B} in all"), a="4 rows of 10. 40 in all."),
         dict(stars=2, prompt="How many columns?", svg=objarr(2, 6, "cake", s=40, gap=10), work=fr("{B} columns of {B}"), a="6 columns of 2"),
-        dict(stars=3, prompt="Draw an array. 3 rows of 2.", svg=blankbox(300, 150), work=fr("{B} altogether"), a="3 rows of 2 dots. 6 altogether."),
+        dict(stars=3, prompt="Draw an array. 3 rows of 2.", svg=blankbox(300, 150), work=fr("{B} in all"), a="3 rows of 2 dots. 6 in all."),
     ],
     exit=[
         dict(wide=True, prompt="Complete the sentences.", svg=arr(2, 4, r=16, gap=44, color=RED),
-             work=frs("There are {B} rows of {B}.", "There are {B} altogether."), a="2 rows of 4. 8 altogether."),
+             work=frs("There are {B} rows of {B}.", "There are {B} in all."), a="2 rows of 4. 8 in all."),
     ],
 )
 
@@ -69,7 +69,7 @@ L = dict(
 L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 1 · Step 6 · Make arrays"
 L["guide_url"] = "https://drive.google.com/file/d/1VT1PJXt_sK-xVtunWd7iiFJoiY7WxlU3/view"
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>An array puts objects in equal rows and equal columns, so they are easy to count: “There are ___ rows of ___. There are ___ altogether.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>An array puts objects in equal rows and equal columns, so they are easy to count: “There are ___ rows of ___. There are ___ in all.”</p>
 <div class="dnm"><b>Do not miss:</b> a row goes across, a column goes down. Every row has the same number. If the rows are not equal, it is not an array.</div>
 <h4>Key model</h4><p>Counters in rows and columns. Loop each row (or column) with a finger, then count.</p>
 <h4>Avoid</h4><p>The × sign (later). Long counting in 1s when 2s, 5s or 10s work.</p>""",
@@ -78,16 +78,16 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>row</b> = goes across ↔ (sweep a hand across)</li><li><b>column</b> = goes down ↕ (sweep a hand down)</li><li><b>array</b> = equal rows and equal columns</li></ul>
 <h4>Teacher words</h4><ul><li>“Which counters are easier to count?”</li><li>“How many rows? How many in each row?”</li><li>“Are all the rows the same?”</li></ul>
 <h4>Routine</h4><p>See it, loop it, count it, say it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Scattered counters, then the same counters in rows: easier to count.</li><li>Loop the rows: 3 rows of 5.</li><li>Loop the columns: 5 columns of 3.</li><li>Count altogether in 5s or 1s.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Scattered counters, then the same counters in rows: easier to count.</li><li>Loop the rows: 3 rows of 5.</li><li>Loop the columns: 5 columns of 3.</li><li>Count in all in 5s or 1s.</li></ol>
 <h4>Watch for</h4><ul><li><b>Mixes rows and columns:</b> “Across is a row. Down is a column.” Sweep the hand.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A loops a row or a column with a finger, B counts it. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Says yes to unequal rows:</b> “Count each row. Are they the same?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: circle rows and columns, then count altogether. Leave the 4 rows of 10 and drawing your own until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 rows of 4. 8 altogether. Shows: reads an array in rows.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: circle rows and columns, then count in all. Leave the 4 rows of 10 and drawing your own until secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 3 minutes)</h4><ul><li>2 rows of 4. 8 in all. Shows: reads an array in rows.</li></ul>
 <h4>Show call</h4><p>Show 2 rows of 3 and 2 rows of 4 counters. “Is this an array? How do you know?” (No: the rows are not equal.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“There are ___ rows of ___.” “There are ___ columns of ___.” “There are ___ altogether.”</p><h4>Support</h4><p>Counters and an empty array mat (grid) on the tables.</p>""",
+<h4>Sentence stems</h4><p>“There are ___ rows of ___.” “There are ___ columns of ___.” “There are ___ in all.”</p><h4>Support</h4><p>Counters and an empty array mat (grid) on the tables.</p>""",
 }
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 2s.", steps=["Say 2, 4, 6.", "Count on 2 more: 7, 8.", "Circle 8."], tools=[{"k": "numbertrack", "from": 1, "to": 10, "hide": [8]}],
@@ -103,16 +103,16 @@ for p, g in zip(L["prereq"], [
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: row, column and array.", point="Equal rows and equal columns make objects easy to count.",
                        ell="Pre-teach row (sweep across), column (sweep down), array. Students copy the gesture.",
-                       student="“There are ___ rows of ___. There are ___ altogether.” Rehearse: choral, partner, on your own.",
+                       student="“There are ___ rows of ___. There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: scatter 10 counters, then move them into 2 rows of 5 and count again.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we loop the rows of stars.", steps=["Loop each row: across.", "Count the rows: 3.", "Count 1 row: 5.", "Count in 5s: 5, 10, 15."],
         tools=[A(3, 5)], point="Rows go across; each row has the same number.", say="“A row goes across. Each row has 5.”",
-        student="“There are 3 rows of 5. There are 15 altogether.”", ell="Sweep a hand across each row as you say “row”.",
+        student="“There are 3 rows of 5. There are 15 in all.”", ell="Sweep a hand across each row as you say “row”.",
         tier2="Build 3 rows of 5 counters on a mat.", watch="Saying 5 rows. Response: “Rows go across. Loop them.”"),
     _gd(intro="In this problem we loop the columns.", steps=["Loop each column: down.", "Count the columns: 5.", "Count 1 column: 3.", "Count all: 15."],
         tools=[A(3, 5)], point="Columns go down. The same array: 5 columns of 3 is also 15.", say="“A column goes down. Each column has 3.”",
-        student="“There are 5 columns of 3. There are 15 altogether.”", ell="Sweep a hand down each column.",
+        student="“There are 5 columns of 3. There are 15 in all.”", ell="Sweep a hand down each column.",
         tier2="Lay a pencil down each column.", watch="Counting rows again. Response: “Down, not across.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -124,7 +124,7 @@ for p, g in zip(L["wedo"], [
         ell="Teach “equal”: the same. Hands level.", tier2="Line up 2 rows of cubes side by side.", watch="Circling Yes. Response: “Count each row.”"),
     _gd(intro="In this problem we draw an array for the birds.", steps=["Each tree is a row.", "Draw 2 dots in each row.", "Draw 5 rows.", "Count in 2s: 10."],
         tools=[A(5, 2), {"k": "equalgroups", "groups": 5, "each": 2, "item": "birds"}], point="A story can make an array: 5 rows of 2.",
-        say="“2 birds in each tree. 5 trees.”", student="“There are 5 rows of 2. There are 10 altogether.”", ell="Act it out: 2 fingers for each tree.",
+        say="“2 birds in each tree. 5 trees.”", student="“There are 5 rows of 2. There are 10 in all.”", ell="Act it out: 2 fingers for each tree.",
         tier2="Give 10 counters to place first, then draw.", watch="Drawing 2 rows of 2. Response: “How many trees?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -132,8 +132,8 @@ for p, g in zip(L["youdo"], [
         point="★ Rows go across.", ell="Frame: “There are ___ rows.”", tier2="Lay a straw across each row.",
         tell="“Rows go across, like a line of children.”", watch="Writing 4 (the columns). Response: “Across, not down.”"),
     _gd(intro="In this problem we count the rows and the counters.", steps=["Count the rows: 2.", "Count 1 row: 5.", "Count in 5s: 5, 10."], tools=[A(2, 5)],
-        point="★ Rows, then altogether.", ell="Frame: “2 rows of 5.”", tier2="Count each row on fingers: a hand of 5.",
-        tell="“First the rows. Then all of them.”", watch="Writing 2 altogether. Response: “How many counters in all?”"),
+        point="★ Rows, then in all.", ell="Frame: “2 rows of 5.”", tier2="Count each row on fingers: a hand of 5.",
+        tell="“First the rows. Then all of them.”", watch="Writing 2 in all. Response: “How many counters in all?”"),
     _gd(intro="In this problem we find the array.", steps=["Count each row on the left.", "Count each row on the right.", "Circle the one with equal rows."],
         tools=[A(3, 3)], point="★★ Equal rows make an array.", ell="Frame: “The rows are equal.”", tier2="Count each row aloud.",
         tell="“Count every row. Are they the same?”", watch="Circling left. Response: “Count the middle row.”"),
@@ -149,7 +149,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we read an array in rows.", steps=["Count the rows: 2.", "Count 1 row: 4.", "Count all: 8."], tools=[A(2, 4)],
-        point="Read an array: rows, each row, altogether.", reveals="2 rows of 4, 8 altogether. Students who write 4 rows need tomorrow's pre-teach.",
+        point="Read an array: rows, each row, in all.", reveals="2 rows of 4, 8 in all. Students who write 4 rows need tomorrow's pre-teach.",
         ell="Read aloud.", tier2="Read aloud; allow counters.", watch="Rows and columns mixed. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
@@ -180,7 +180,7 @@ def ar(r, c, by="rows", what="counters"):     # read an r x c array by rows or b
         seq = ", ".join(str(r * i) for i in range(1, c + 1))
     line = "across" if by == "rows" else "down"
     return _S([f"Build it with {n} {what}: {r} rows of {c}.", f"Lay a straw {line} each {by[:-1]}: {k} straws.", f"Count 1 {by[:-1]}: {each}.",
-               f"Count {by[:-1]} by {by[:-1]}: {seq}. Say: “{lead}. {n} altogether.”"],
+               f"Count {by[:-1]} by {by[:-1]}: {seq}. Say: “{lead}. {n} in all.”"],
               [f"Draw {r} rows of {c} dots, lined up.", f"Loop each {by[:-1]} ({line}). Write the count under each loop: {seq}."],
               f"“Every {by[:-1]} has the same number, so we can count {by[:-1]} by {by[:-1]}: {lead} is {n}.”", [A(r, c), CT(n, c)])
 
@@ -309,23 +309,23 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'array', 'rows': 2, 'cols': 3}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 3 rows of 5. 15 altogether.', tool={'k': 'array', 'rows': 3, 'cols': 5, 'showTotal': True}),
-        dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 5 columns of 3. 15 altogether.', tool={'k': 'array', 'rows': 3, 'cols': 5, 'showTotal': True}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 3 rows of 5. 15 in all.', tool={'k': 'array', 'rows': 3, 'cols': 5, 'showTotal': True}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 5 columns of 3. 15 in all.', tool={'k': 'array', 'rows': 3, 'cols': 5, 'showTotal': True}),
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 columns (of 3)', tool={'k': 'array', 'rows': 3, 'cols': 4}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it an array?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The rows are not equal (5 and 4).', tool={'k': 'matchline', 'a': 5, 'b': 4, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
-        dict(mode='build', prompt='Use counters in rows to show the array.', correct_when='Builds it: 5 rows of 2 (or 2 rows of 5). 10 altogether.', tool={'k': 'array', 'rows': 5, 'cols': 2, 'showTotal': True}),
+        dict(mode='build', prompt='Use counters in rows to show the array.', correct_when='Builds it: 5 rows of 2 (or 2 rows of 5). 10 in all.', tool={'k': 'array', 'rows': 5, 'cols': 2, 'showTotal': True}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 rows (of 4)', tool={'k': 'array', 'rows': 3, 'cols': 4}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 2 rows of 5. 10 altogether.', tool={'k': 'array', 'rows': 2, 'cols': 5, 'showTotal': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 2 rows of 5. 10 in all.', tool={'k': 'array', 'rows': 2, 'cols': 5, 'showTotal': True}),
         dict(mode='point', prompt='Point to the array.', at='right', correct_when='Points to right (3 equal rows of 3)', tool={'k': 'array', 'rows': 3, 'cols': 3}),
-        dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[30, 40, 50], answer=40, correct_when='Shows the 40 card: 4 rows of 10. 40 altogether.', tool={'k': 'array', 'rows': 4, 'cols': 10, 'showTotal': True}),
+        dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[30, 40, 50], answer=40, correct_when='Shows the 40 card: 4 rows of 10. 40 in all.', tool={'k': 'array', 'rows': 4, 'cols': 10, 'showTotal': True}),
         dict(mode='say', prompt='Tell me how many columns.', frame='6 columns of ___', correct_when='Says it (or points while the adult says it): 6 columns of 2', tool={'k': 'array', 'rows': 2, 'cols': 6}),
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 3 rows of 2 dots. 6 altogether.', tool={'k': 'array', 'rows': 3, 'cols': 2, 'showTotal': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 3 rows of 2 dots. 6 in all.', tool={'k': 'array', 'rows': 3, 'cols': 2, 'showTotal': True}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 2 rows of 4. 8 altogether.', tool={'k': 'array', 'rows': 2, 'cols': 4, 'showTotal': True}),
+        dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 2 rows of 4. 8 in all.', tool={'k': 'array', 'rows': 2, 'cols': 4, 'showTotal': True}),
     ],
 })
