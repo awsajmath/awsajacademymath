@@ -1449,6 +1449,9 @@ def annotate_answers(p):
     # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
     # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
     if re.search(r'\bany (?:number|answer)\b|more than one answer', a + ' ' + str(p.get('prompt') or ''), re.I): return p
+    # a negative answer ("−2", "= −3 °C"): digit spaces cannot hold the sign, and the key would show "2" for −2 (G5 read,
+    # g5-negative-numbers): keep the plain box
+    if re.search(r'(?:^|[\s(=,:])[−-]\d', a): return p
     out = dict(p)
     for key in ('work', 'q'):
         w = p.get(key)
