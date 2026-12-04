@@ -8,7 +8,7 @@
   {"n": 6, "say": "Exchange 1 hundred for 10 tens; the parts change, the total stays.", "ask": "Is 2,000 + 100 + 130 + 9 still 2,239?", "look_for": {"right": "Yes, it is still the same number.", "mistake": "Says the number got bigger."}},
   {"n": 7, "say": "I exchange 1 hundred for 10 tens.", "ask": "How many tens are there now?", "look_for": {"right": "130", "mistake": "Writes 30: forgets the 10 new tens."}},
   {"n": 8, "say": "I exchange 1 thousand for 10 hundreds.", "ask": "How many hundreds are there now?", "look_for": {"right": "1,200", "mistake": "Writes 12: gives the number of hundreds, not the value."}},
-  {"n": 9, "say": "10 hundreds is 1,000.", "ask": "What are 20 hundreds worth?", "look_for": {"right": "2,000", "mistake": "Circles 200."}},
+  {"n": 9, "say": "10 hundreds is 1,000.", "ask": "What are 20 hundreds worth?", "look_for": {"right": "2,000", "mistake": "Circles 200: thinks 20 hundreds is the same as 20 tens."}},
   {"n": 10, "say": "Add the parts back to check the whole.", "ask": "What part goes with 9,000, 300 and 2 to make 9,572?", "look_for": {"right": "270", "mistake": "Writes 70: forgets 1 hundred moved into the tens."}},
   {"n": 11, "say": "2,000 moved from the thousands into the hundreds.", "ask": "What part goes with 4,000 and 5 to make 6,405?", "look_for": {"right": "2,400", "mistake": "Writes 400: forgets the 2,000 that moved."}},
   {"n": 12, "say": "Dani exchanges 1 hundred for 10 tens.", "ask": "How many tens does Dani have now?", "look_for": {"right": "200 and 110", "mistake": "Writes 300 and 10: does not show the exchange."}},

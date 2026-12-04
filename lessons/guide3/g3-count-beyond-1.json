@@ -20,5 +20,5 @@
   {"n": 18, "say": "Find 1 first, then count sixths to the arrow.", "ask": "How many sixths past 1 is the arrow?", "look_for": {"right": "1 5/6", "mistake": "Writes 5/6: forgets the whole."}},
   {"n": 19, "say": "Tiny counts on in quarters past 1.", "ask": "What comes after 1?", "look_for": {"right": "1 1/4", "mistake": "Circles 1/4: starts again and drops the 1."}},
   {"n": 20, "say": "Count back in eighths from 2 1/8.", "ask": "What comes just before 2?", "look_for": {"right": "1 7/8, 1 6/8", "mistake": "Writes 2 7/8: keeps the 2 when going back past it."}},
-  {"n": 21, "say": "Sam counts back in 2 fifths to 0.", "ask": "What is 1 1/5 take away 2/5?", "look_for": {"right": "4/5, 2/5, 0", "mistake": "Writes 1 4/5: counts on, not back."}}
+  {"n": 21, "say": "Sam counts back in 2 fifths from 2.", "ask": "What is 1 1/5 take away 2/5?", "look_for": {"right": "4/5, 2/5, 0", "mistake": "Writes 1 4/5: counts on, not back."}}
  ]}

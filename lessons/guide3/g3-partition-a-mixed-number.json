@@ -8,7 +8,7 @@
   {"n": 6, "say": "A mixed number is wholes and a fraction, and we can split the wholes too.", "ask": "What goes with 1 to make 2 3/4?", "look_for": {"right": "1 3/4", "mistake": "Writes 3/4: forgets the whole that is left."}},
   {"n": 7, "say": "I count the full bars, then the fifths.", "ask": "How many full bars?", "look_for": {"right": "2 3/5", "mistake": "Writes 3/5: forgets the full bars."}},
   {"n": 8, "say": "I split 3 1/4 into the wholes and the fraction.", "ask": "What is the fraction part?", "look_for": {"right": "3 and 1/4: 3 1/4 = 3 + 1/4", "mistake": "Writes 3 and 1: drops the quarter."}},
-  {"n": 9, "say": "I can take 3 of the 4 wholes and keep 1 2/5.", "ask": "What goes with 3 to make 4 2/5?", "look_for": {"right": "4 + 2/5 and 3 + 1 2/5", "mistake": "Writes 3 + 2/5: forgets the 1 whole left."}},
+  {"n": 9, "say": "I take 3 of the 4 wholes and see what is left.", "ask": "What goes with 3 to make 4 2/5?", "look_for": {"right": "4 + 2/5 and 3 + 1 2/5", "mistake": "Writes 3 + 2/5: forgets the 1 whole left."}},
   {"n": 10, "say": "Let's count the full bars, then the sixths.", "ask": "Is there a full bar?", "look_for": {"right": "1 5/6", "mistake": "Writes 5/6: misses the full bar."}},
   {"n": 11, "say": "Let's split the mixed number into wholes and a fraction.", "ask": "What is the fraction part?", "look_for": {"right": "5 and 6/7", "mistake": "Writes 56 and 7: reads the digits as one number."}},
   {"n": 12, "say": "Let's find the part that is missing.", "ask": "Which part is already there?", "look_for": {"right": "5/8 and 1/3", "mistake": "Writes 6 5/8 in the box: the 6 is already there."}},
