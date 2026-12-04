@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
    "look_for": {
-    "right": "A: 3 remainder 1 · B: True · C: 5",
+    "right": "5: 3 remainder 1 · 6: True · 7: 5",
     "mistake": "Writes 2 r 5: the remainder is bigger than 4."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 13 ÷ 4 = ___ r ___?",
    "look_for": {
-    "right": "A: 3 remainder 1 · B: True · C: 5",
+    "right": "5: 3 remainder 1 · 6: True · 7: 5",
     "mistake": "Writes 2 r 5: the remainder is bigger than 4."
    }
   },

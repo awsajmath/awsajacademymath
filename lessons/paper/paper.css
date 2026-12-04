@@ -74,3 +74,10 @@
 .pp-wline{flex:none;height:90px;border-bottom:4px solid #333;margin:10px 60px 14px}
 .pp-isvg{display:inline-block;vertical-align:middle}.pp-isvg svg{width:auto;height:120px}
 .pp-aline{flex-wrap:wrap;row-gap:8px}
+/* grids, graphs and charts (Tim, 4 Dec, mockup C, question left): the question and its boxes in a left column, the
+   drawing big on the right at the card's full height; x blue, y red, boxes to match with "x across" / "y up" */
+.pp-card.pp-side{max-width:none;display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:34px;align-items:start}
+.pp-side > *{grid-column:1}.pp-side > .pp-fig{grid-column:2;grid-row:1 / span 9;align-self:stretch;padding:0}
+.pp-side .pp-ch{align-items:flex-start;margin-top:20px}.pp-side .pp-aline{justify-content:flex-start;flex-wrap:wrap;margin-top:40px}.pp-side .pp-aline.pp-xyline{flex-wrap:nowrap;gap:10px}.pp-haskey .pp-side .pp-pr,.pp-haskey .pp-side .pp-aline{font-size:44px}.pp-haskey .pp-side .pp-box i{width:74px;height:88px;font-size:60px}
+.pp-xy{display:inline-flex;flex-direction:column;align-items:center;gap:4px}.pp-xy small{font:700 26px Lexend,sans-serif}
+.pp-x .pp-box{border-color:#1565C0}.pp-x small{color:#1565C0}.pp-y .pp-box{border-color:#D32F2F}.pp-y small{color:#D32F2F}

@@ -16,7 +16,7 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 ## Tests (all 4 steps, main merged in)
 - menus_test 110 passed, 0 failed.
 - lessonlist_test 2879 passed, 0 failed (it now sets the pacing through the chip and My class, and checks rows have Teach / Parts / Group).
-- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 126 passed, 0 failed.
+- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 144 passed, 0 failed.
 
 ## Screenshots (1366 x 768)
 - `handoff/simplify-home/1-home-no-setup.png`
@@ -58,6 +58,14 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 - This week (chips, print pack) is the week of Today's lesson; the chips tag it "next" and the calendar's lesson "calendar". The assessments list follows each pathway's week; behind the calendar, assessments the calendar has reached show "due".
 - Switching pacing keeps the mark (the same lesson, or the same place in its week). It does not always shrink the gap at once: in G3 Week 14, 2 behind on Standard is still 2 behind on Priority, because Priority's Weeks 13 and 14 hold the same lessons; Priority gains over the next weeks.
 - Screenshots: `6-on-track.png`, `6-two-behind-suggestions.png`, `6-after-switch-priority.png`.
+
+## Intervention group line (Tim, 4 Dec: B2, built)
+- My class: "I teach" (Grade level / Grade level with an intervention group / Intervention only). For the middle one, each strand gets a start level (Grade level, or a Grade N Intervention below the class grade, "from the pre-assessment") and "Include prerequisite lessons". Saved in `awsaj_class` (`teach`, `ivg`) and the setup link (`&teach=group&ivg=counting-place-value:G2:0`).
+- Today, above the grade level card, when Today's grade lesson is in a unit whose strand has a start level: one line, "Grade 2 Intervention: day 4 of 6. Assessment Tue 15 Dec. Back with the class Wed 16 Dec.", and a dot per day (done filled, today ringed, assessment day red, a gap between levels).
+- The plan: the unit's intervention days (`intervention_units.json` "days"), spread over the unit's lesson dates on the class's pacing, the last on the unit's last day. From the start level: each lesson takes `days_per_step` days (core, plus optional with prerequisites on), then the level's assessment, then the next level, until the days run out (the rest continues in the strand's next unit) or the group reaches the class's grade (back with the class). A level that would end on the last day gives a day to its assessment.
+- Behind ("Group lesson done" counts the group's days; nothing marked follows the calendar): "N days behind" opens one suggestion (leave out an optional lesson, else two lessons in one day) with Do that, Move up (or Back with the class now), and "We are on day N"; the levels on one small line.
+- The lesson's paperclip (the pacing guide's own clip, `ResBadge`, by the lesson's block and step, so it follows the lesson) sits after the title on Today.
+- Screenshots: `7-group-on-track.png`, `7-group-behind-tapped.png`, `7-group-assessment-day.png`, `7-my-class-group.png`.
 
 ## Left
 - Nothing from the brief. When the warm-up and homework papers are published as `lessons/<slug>/warmup.pdf` and `homework.pdf`, the pack uses them with no code change. When weekly quizzes for other strands are built, add their list to `QUIZ_LISTS` in `home/home.js`.

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Round to the nearest 1,000",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Round_to_the_nearest_1000-exit-1",
+   "n": 1,
+   "prompt": "Round 5,300 to the nearest 1,000.",
+   "kind": "text",
+   "answer_line": "5,000 and ___\nIt rounds to ___ .",
+   "read_aloud": "Say: \"Round 5,300 to the nearest 1,000.\"",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round to the nearest 1,000",
+    "url": "lessons/g3-round-to-the-nearest-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "Between 5,000 and 6,000. It rounds to 5,000.",
+   "answer_full": "Between 5,000 and 6,000. It rounds to 5,000.",
+   "work": "<p class=\"frame\">5,000 and <span class=\"box\"></span></p><p class=\"frame\">It rounds to <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we round 5,300.",
+    "ell": "Read the frames aloud once.",
+    "tier2": "Allow a number line; no adult prompting."
+   }
+  },
+  {
+   "id": "G3_Round_to_the_nearest_1000-exit-2",
+   "n": 2,
+   "prompt": "Round 2,904 to the nearest 10, 100 and 1,000.",
+   "kind": "text",
+   "answer_line": "10: ___\n100: ___\n1,000: ___",
+   "read_aloud": "Say: \"Round 2,904 to the nearest 10, 100 and 1,000.\"",
+   "ccss": "3.NBT.A.1, 4.NBT.A.3",
+   "source_lesson": {
+    "title": "Round to the nearest 1,000",
+    "url": "lessons/g3-round-to-the-nearest-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "2,900 · 2,900 · 3,000",
+   "answer_full": "2,900 · 2,900 · 3,000",
+   "work": "<p class=\"frame\">10: <span class=\"box\"></span></p><p class=\"frame\">100: <span class=\"box\"></span></p><p class=\"frame\">1,000: <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we round 2,904 three ways.",
+    "ell": "Point to 10, 100 and 1,000.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare size",
+  "grade": "PK",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "PK_Compare_size-exit-1",
+   "n": 1,
+   "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture.",
+   "ccss": "K.MD.A.2",
+   "source_lesson": {
+    "title": "Compare size",
+    "url": "lessons/pk-compare-size/",
+    "problem": "Exit 1"
+   },
+   "answer": "the left apple is bigger; the right apple is smaller",
+   "answer_full": "the left apple is bigger; the right apple is smaller",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 346.0 168.0\" width=\"346.0\" height=\"168.0\"><svg x=\"0\" y=\"0.0\" width=\"168.0\" height=\"168.0\" viewBox=\"0 0 168 168\"><circle cx=\"84.0\" cy=\"92.0\" r=\"62.400000000000006\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"84.0\" y1=\"36.0\" x2=\"92.0\" y2=\"8.0\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"109.6\" cy=\"18.400000000000006\" rx=\"20.0\" ry=\"9.6\" fill=\"#3f9b3a\"/></svg><svg x=\"268.0\" y=\"90.0\" width=\"78.0\" height=\"78.0\" viewBox=\"0 0 78 78\"><circle cx=\"39.0\" cy=\"42.5\" r=\"27.3\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><line x1=\"39.0\" y1=\"18.0\" x2=\"42.5\" y2=\"5.75\" stroke=\"#5a3b1a\" stroke-width=\"2.5\"/><ellipse cx=\"50.2\" cy=\"10.3\" rx=\"8.75\" ry=\"4.2\" fill=\"#3f9b3a\"/></svg></svg>",
+   "teacher": {
+    "introduce": "Look at the 2 apples.",
+    "ell": "Frame: “The ___ is bigger than the ___.”",
+    "tier2": "Allow real apples."
+   }
+  }
+ ]
+}

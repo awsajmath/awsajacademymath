@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1,003 ___ 978?",
    "look_for": {
-    "right": "A: > · B: 40,000 · C: 15,120",
+    "right": "5: > · 6: 40,000 · 7: 15,120",
     "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1,003 ___ 978?",
    "look_for": {
-    "right": "A: > · B: 40,000 · C: 15,120",
+    "right": "5: > · 6: 40,000 · 7: 15,120",
     "mistake": "Writes <: thinks 978 is greater because 9 is greater than 1."
    }
   },

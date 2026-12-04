@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How long is it from 8:15 to 8:50?",
    "look_for": {
-    "right": "A: 60 · B: 35 · C: Break",
+    "right": "5: 60 · 6: 35 · 7: Break",
     "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How long is it from 8:15 to 8:50?",
    "look_for": {
-    "right": "A: 60 · B: 35 · C: Break",
+    "right": "5: 60 · 6: 35 · 7: Break",
     "mistake": "Writes 100 in box A: thinks an hour is 100 minutes."
    }
   },
@@ -142,7 +142,7 @@
    "ask": "When does the 13:30 bus arrive at the Health center?",
    "look_for": {
     "right": "14:20",
-    "mistake": "Reads across the row: writes 13:20."
+    "mistake": "Writes 13:20: reads the 12:30 column, not the 13:30 column."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "How long is the trip from the Park?",
    "look_for": {
     "right": "31 minutes",
-    "mistake": "Writes 30: counts on wrong."
+    "mistake": "Writes 32: counts both 10:22 and 10:53 as minutes."
    }
   },
   {

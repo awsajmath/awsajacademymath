@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What number is at the arrow?",
    "look_for": {
-    "right": "A: 4.15 · B: Yes · C: 5",
+    "right": "5: 4.15 · 6: Yes · 7: 5",
     "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What number is at the arrow?",
    "look_for": {
-    "right": "A: 4.15 · B: Yes · C: 5",
+    "right": "5: 4.15 · 6: Yes · 7: 5",
     "mistake": "Writes 4.5 in box A: counts each mark as a tenth."
    }
   },

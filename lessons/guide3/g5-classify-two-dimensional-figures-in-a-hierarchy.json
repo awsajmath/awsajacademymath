@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which shape has 2 pairs of parallel sides?",
    "look_for": {
-    "right": "A: 4 · B: B · C: 4",
+    "right": "5: 4 · 6: B · 7: 4",
     "mistake": "Choosing the shape with only 1 pair."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many equal sides does a rhombus have?",
    "look_for": {
-    "right": "A: 4 · B: B · C: 4",
+    "right": "5: 4 · 6: B · 7: 4",
     "mistake": "Saying 2."
    }
   },

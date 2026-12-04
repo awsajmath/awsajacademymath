@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 30% as a decimal?",
    "look_for": {
-    "right": "A: 0.3 · B: 20/100 · C: 30%",
+    "right": "5: 0.3 · 6: 20/100 · 7: 30%",
     "mistake": "Writes 0.03: puts the 3 in the hundredths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 30% as a decimal?",
    "look_for": {
-    "right": "A: 0.3 · B: 20/100 · C: 30%",
+    "right": "5: 0.3 · 6: 20/100 · 7: 30%",
     "mistake": "Writes 0.03: puts the 3 in the hundredths."
    }
   },

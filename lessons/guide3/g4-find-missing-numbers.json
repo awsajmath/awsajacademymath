@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 120 − 80?",
    "look_for": {
-    "right": "A: 40 · B: 20 · C: 527",
+    "right": "5: 40 · 6: 20 · 7: 527",
     "mistake": "Writes 80: copies the number."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 120 − 80?",
    "look_for": {
-    "right": "A: 40 · B: 20 · C: 527",
+    "right": "5: 40 · 6: 20 · 7: 527",
     "mistake": "Writes 80: copies the number."
    }
   },

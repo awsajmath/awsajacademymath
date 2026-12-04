@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 147 × 6?",
    "look_for": {
-    "right": "A: 882 · B: 720 · C: 43,452",
+    "right": "5: 882 · 6: 720 · 7: 43,452",
     "mistake": "Writing 642 by forgetting to carry."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 12 × 60?",
    "look_for": {
-    "right": "A: 882 · B: 720 · C: 43,452",
+    "right": "5: 882 · 6: 720 · 7: 43,452",
     "mistake": "Writing 72."
    }
   },

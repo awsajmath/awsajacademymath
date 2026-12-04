@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many hundredths are in 0.3?",
    "look_for": {
-    "right": "A: < · B: 30 · C: 0.06",
+    "right": "5: < · 6: 30 · 7: 0.06",
     "mistake": "Writes 3: mixes up tenths and hundredths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "How many hundredths are in 0.3?",
    "look_for": {
-    "right": "A: < · B: 30 · C: 0.06",
+    "right": "5: < · 6: 30 · 7: 0.06",
     "mistake": "Writes 3: mixes up tenths and hundredths."
    }
   },
@@ -52,7 +52,7 @@
    "ask": "What do we do before we compare decimals?",
    "look_for": {
     "right": "Line up the points and write placeholder zeros.",
-    "mistake": "Compares the number of digits."
+    "mistake": "Says 0.302 > 0.32: thinks more digits means greater."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "1: >, = · 2: 0.5 · 3: =, < · 4: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg · 5: any number from 0.401 to 0.409",
-    "mistake": "Thinks more digits means greater."
+    "mistake": "Writes < for 4.8 and 4.75: thinks more digits means greater."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: >, = · 2: 0.5 · 3: =, < · 4: 3.02 kg, 3.022 kg, 3.2 kg, 3.202 kg · 5: any number from 0.401 to 0.409",
-    "mistake": "Thinks more digits means greater."
+    "mistake": "Writes < for 4.8 and 4.75: thinks more digits means greater."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Which number is less than 0.7?",
    "look_for": {
     "right": "b) 0.698",
-    "mistake": "Picks a) 0.71 or d) 0.70."
+    "mistake": "Picks d) 0.70: does not see that 0.70 = 0.7."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which statements are true?",
    "look_for": {
     "right": "False. True. False.",
-    "mistake": "Says True for 0.25 < 0.205."
+    "mistake": "Says True for 0.25 < 0.205: thinks more digits means greater."
    }
   },
   {

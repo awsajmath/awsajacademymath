@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 360 − 285?",
    "look_for": {
-    "right": "A: 180 · B: 60 · C: 75",
+    "right": "5: 180 · 6: 60 · 7: 75",
     "mistake": "Writing 85 or 125."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is x when the triangle has 70° and 50°?",
    "look_for": {
-    "right": "A: 180 · B: 60 · C: 75",
+    "right": "5: 180 · 6: 60 · 7: 75",
     "mistake": "Taking from 360: 240°."
    }
   },
