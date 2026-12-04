@@ -100,7 +100,7 @@ L = dict(
              a="turn the triangle so its square corner is at the bottom right",
              notes="Children hold a big triangle each. ASK: 'Does it fit? What could you do?' Children turn it until it fits. "
                    "ASK: 'How did you move it?' Frame: 'I turned it.'"),
-        dict(prompt="Which piece fits the space?", svg=side(pic(rect2(), u=100), opts(shp("square", 80), draw([P([(0, 0), (2, 0), (2, 1)], PINK, 180)], u=60), shp("circle", 80), write=False), gap=40),
+        dict(prompt="Which piece fits the space?", svg=side(pic(rect2(), u=90), opts(shp("square", 80), draw([P([(0, 0), (2, 0), (2, 1)], PINK, 180)], u=90), shp("circle", 80), write=False), gap=40),  # the triangle choice is the gap's size (picture fixes, 4 Dec)
              a="the triangle (turn it to fit)",
              notes="ASK: 'Which piece will fit?' Hold each one to the space. 'Same shape? Choose.' A child turns the triangle into the space. "
                    "All say: 'I need to turn my shape to make it fit.'"),
@@ -123,7 +123,7 @@ L = dict(
              a="the blue-green piece (flip it over)"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle the shape that fits the space.", svg=side(pic(rect2(PUR), u=110), opts(shp("square", 80), shp("circle", 80), draw([P([(0, 0), (2, 0), (2, 1)], PUR, 180)], u=70), write=False), gap=40, write=True), work="",
+        dict(wide=True, prompt="Circle the shape that fits the space.", svg=side(pic(rect2(PUR), u=90), opts(shp("square", 80), shp("circle", 80), draw([P([(0, 0), (2, 0), (2, 1)], PUR, 180)], u=90), write=False), gap=40, write=True),  # the triangle choice is the gap's size (picture fixes, 4 Dec) work="",
              a="the triangle; the child turns it to fit and says “I turned it.”"),
     ],
 )

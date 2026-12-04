@@ -1,0 +1,22 @@
+{"slug": "g3-draw-2-d-shapes-on-a-grid",
+ "slides": [
+  {"n": 1, "say": "Today we plot vertices, join them in order and name the shape.", "ask": "How can the vertices tell us the shape's name?", "look_for": {"right": "Count the vertices: 3 is a triangle, 4 is a quadrilateral.", "mistake": "Joins the points out of order, so the lines cross."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 8 × 4?", "look_for": {"right": "1: 32 · 2: 12:10 · 3: QR 3 and 50 dh · 4: 300", "mistake": "Writes 11:70 for box 2: forgets 60 minutes make 1 hour."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Is 260 closer to 200 or 300?", "look_for": {"right": "1: 32 · 2: 12:10 · 3: QR 3 and 50 dh · 4: 300", "mistake": "Writes QR 4 and 50 dh for box 3: forgets to take away the QR 1."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "Do we go across or up first?", "look_for": {"right": "A: P at (3, 5) · B: (5, 2) · C: 3", "mistake": "Plots (5, 3) for A: goes up first."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "How many corners does a triangle have?", "look_for": {"right": "A: P at (3, 5) · B: (5, 2) · C: 3", "mistake": "Writes (2, 5) for B: swaps the numbers."}},
+  {"n": 6, "say": "Plot every vertex, join them in order, then count the vertices.", "ask": "What do we call more than one vertex?", "look_for": {"right": "Vertices.", "mistake": "Calls a side a vertex: mixes up the lines and the corners."}},
+  {"n": 7, "say": "I plot A, B, C and D, then join them in order.", "ask": "How many vertices are there?", "look_for": {"right": "a rectangle (4 vertices)", "mistake": "Joins across the middle of the shape."}},
+  {"n": 8, "say": "I plot 3 vertices and join them in order.", "ask": "How many vertices does this shape have?", "look_for": {"right": "a triangle (3 vertices)", "mistake": "Plots (4, 5) as (5, 4): goes up first."}},
+  {"n": 9, "say": "A rectangle has square corners and equal opposite sides.", "ask": "Where is the 4th corner?", "look_for": {"right": "D (5, 1)", "mistake": "Writes (1, 5): swaps the numbers."}},
+  {"n": 10, "say": "Plot the 4 vertices and join them in order.", "ask": "Are all the sides equal?", "look_for": {"right": "a square (4 vertices)", "mistake": "Calls it only a rectangle."}},
+  {"n": 11, "say": "Count the vertices to name the shape.", "ask": "How many vertices are there?", "look_for": {"right": "quadrilateral (4 vertices)", "mistake": "Circles pentagon: counts a vertex twice."}},
+  {"n": 12, "say": "Each side of the square is 3 squares long.", "ask": "Which point is above A?", "look_for": {"right": "D (2, 4)", "mistake": "Writes (4, 2): swaps the numbers."}},
+  {"n": 13, "say": "Tiny joins 4 points out of order and calls it a rectangle.", "ask": "Do the lines cross?", "look_for": {"right": "False: joined in order, (1, 1), (4, 1), (4, 4), (1, 4) makes a square.", "mistake": "Circles True: does not join the vertices in order."}},
+  {"n": 14, "say": "Now plot and name shapes on page 4.", "ask": "How many vertices does the shape in box 3 have?", "look_for": {"right": "1: a rectangle · 2: a triangle · 3: 5 vertices; a pentagon · 4: D (6, 2) · 5: (1, 1) and (1, 3), or (5, 1) and (5, 3)", "mistake": "Plots (4, 3) for C (3, 4) in box 2."}},
+  {"n": 15, "say": "Let's check your shapes.", "ask": "How long is each side of the square in box 5?", "look_for": {"right": "1: a rectangle · 2: a triangle · 3: 5 vertices; a pentagon · 4: D (6, 2) · 5: (1, 1) and (1, 3), or (5, 1) and (5, 3)", "mistake": "Writes (2, 6) for D in box 4: swaps the numbers."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "How long is the side from (2, 3) to (4, 3)?", "look_for": {"right": "1: a triangle (3 vertices) · 2: (2, 5) and (4, 5), or (2, 1) and (4, 1)", "mistake": "Makes the new sides a different length, so it is not a square."}},
+  {"n": 17, "say": "Read across, then up, for each vertex.", "ask": "How far up is C?", "look_for": {"right": "A (1, 1), B (4, 1), C (1, 4)", "mistake": "Writes C (4, 1): swaps the numbers."}},
+  {"n": 18, "say": "Each side of this square is 2 squares long.", "ask": "Which point is above (1, 1)?", "look_for": {"right": "a) (1, 3)", "mistake": "Circles c) (2, 3): the sides are not equal."}},
+  {"n": 19, "say": "Tiny says a turned square is not a square.", "ask": "Does it have 4 equal sides and 4 right angles?", "look_for": {"right": "False: it is a square turned, with 4 equal sides and 4 right angles.", "mistake": "Circles True: thinks sides must follow the grid lines."}}
+ ]}

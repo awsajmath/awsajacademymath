@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Andika;src:url(andika-400.woff);font-weight:400}
+@font-face{font-family:Andika;src:url(andika-700.woff);font-weight:700}
+body{margin:0;background:#eef1f5;font-family:Andika,sans-serif;color:#1d2433}
+.wrap{display:flex;flex-direction:column;gap:12px;padding:14px 22px}
+.opt{display:flex;align-items:center;gap:24px;background:#fff;border-radius:14px;box-shadow:0 2px 8px #0002;padding:16px 18px}
+.hd{width:250px}h2{margin:0 0 4px;font-size:24px}.sub{margin:0;font-size:15px;color:#555}
+.row{display:flex;flex-direction:column;gap:6px;min-height:150px;justify-content:center;padding:0 18px;border-left:1px solid #ddd}
+.lab{font-size:14px;color:#555}
+.ex{display:flex;align-items:center;gap:16px;flex-wrap:nowrap}
+.jb{display:inline-flex;border:2.5px solid #1d2433;border-radius:6px;background:#fff}
+.jb span{width:42px;height:45px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:700;color:#d11}
+.jb span+span{border-left:2px dashed #888}
+.blank .jb span{color:transparent}
+.fa{display:inline-flex;flex-direction:column;align-items:center}
+.fa .bar{height:4px;background:#1d2433;border-radius:2px;margin:5px 0;align-self:stretch;min-width:54px}
+.fb{display:inline-flex;flex-direction:column;align-items:center;border:2.5px solid #1d2433;border-radius:8px;background:#fff;overflow:hidden}
+.fb .jb{border:none;border-radius:0}
+.fb .bar{height:4px;background:#1d2433;align-self:stretch}
+.fc{display:inline-flex;align-items:center;gap:4px}.fc .sl{font-size:44px;font-weight:700;color:#1d2433;line-height:1}
+.mixed{display:inline-flex;align-items:center;gap:8px}
+.cap{font-size:13px;color:#666;margin-top:4px}
+</style></head><body><div class="wrap" id="w"></div><div style="padding:0 24px;font-size:14px;color:#555">Examples: 3/4, 7/10 (2-digit denominator), 2 3/8 (mixed number: whole box beside the fraction). G3 to G5 size, 1.2 cm per digit. Key digits in red.</div>
+<script>
+const box=(s)=>'<span class="jb">'+[...s].map(c=>'<span>'+c+'</span>').join('')+'</span>';
+const A=(n,d)=>'<span class="fa">'+box(n)+'<span class="bar"></span>'+box(d)+'</span>';
+const B=(n,d)=>'<span class="fb">'+box(n)+'<span class="bar"></span>'+box(d)+'</span>';
+const C=(n,d)=>'<span class="fc">'+box(n)+'<span class="sl">/</span>'+box(d)+'</span>';
+const opts=[
+ ['1. Stacked boxes','A numerator box, a fraction bar, a denominator box, like a written fraction.',A],
+ ['2. One fraction frame','One frame around both; the fraction bar splits top and bottom.',B],
+ ['3. Inline','Numerator box, slash, denominator box on one line.',C]];
+const rows=[['Student page',true],['Key',false]];
+document.getElementById('w').innerHTML=opts.map(([t,s,f])=>{
+ const ex=(blank)=>'<div class="ex'+(blank?' blank':'')+'">'+f('3','4')+f('7','10')+'<span class="mixed">'+box('2')+f('3','8')+'</span></div>';
+ return '<div class="opt"><div class="hd"><h2>'+t+'</h2><p class="sub">'+s+'</p></div>'+
+  rows.map(([l,b])=>'<div class="row"><div class="lab">'+l+'</div>'+ex(b)+'</div>').join('')+
+  '</div>';
+}).join('');
+</script></body></html>

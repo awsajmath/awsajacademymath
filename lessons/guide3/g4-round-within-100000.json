@@ -1,0 +1,212 @@
+{
+ "slug": "g4-round-within-100000",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we round numbers within 100,000 to the nearest 10, 100, 1,000 or 10,000.",
+   "ask": "How do we round 84,000 to the nearest 10,000?",
+   "look_for": {
+    "right": "It is between 80,000 and 90,000 and closer to 80,000.",
+    "mistake": "Looks at the same digit for every place."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 1,000 more than 23,450?",
+   "look_for": {
+    "right": "1: 48 · 2: 24,450 · 3: 100 · 4: 834",
+    "mistake": "Writes 42 or 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 1,000 more than 23,450?",
+   "look_for": {
+    "right": "1: 48 · 2: 24,450 · 3: 100 · 4: 834",
+    "mistake": "Writes 42 or 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 470 to the nearest 100?",
+   "look_for": {
+    "right": "A: 500 · B: 4,000 and 5,000 · C: 50,000",
+    "mistake": "Writes 400 in box A: does not check the halfway point."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 470 to the nearest 100?",
+   "look_for": {
+    "right": "A: 500 · B: 4,000 and 5,000 · C: 50,000",
+    "mistake": "Writes 400 in box A: does not check the halfway point."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is halfway between 80,000 and 90,000?",
+   "look_for": {
+    "right": "85,000: halfway rounds to the next multiple.",
+    "mistake": "Says 90,000: gives the next multiple, not the middle."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the jumps to each end.",
+   "ask": "What does 84,000 round to?",
+   "look_for": {
+    "right": "80,000; 80,000",
+    "mistake": "Writes 90,000: always rounds up."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
+   "ask": "What does 65,124 round to?",
+   "look_for": {
+    "right": "5, so it rounds to 70,000",
+    "mistake": "Looks at the 1 or the 2 and writes 60,000."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Find 67,300 on the number line, then look at halfway.",
+   "ask": "What does 67,300 round to?",
+   "look_for": {
+    "right": "70,000; 70,000",
+    "mistake": "Writes 67,000: rounds to the nearest 1,000."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "What do 22,000, 28,000 and 25,000 round to?",
+   "look_for": {
+    "right": "20,000; 30,000; 30,000",
+    "mistake": "Rounds 25,000 down to 20,000."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
+   "ask": "Is it True or False?",
+   "look_for": {
+    "right": "False: 50,000",
+    "mistake": "Looks at the 5s: circles True."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "Which numbers round to 90,000?",
+   "look_for": {
+    "right": "85,000 and 91,500",
+    "mistake": "Circles 95,000: it rounds to 100,000."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What does 32,442 round to?",
+   "look_for": {
+    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000",
+    "mistake": "Writes 40,000 for 32,442: always rounds up."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What does 32,442 round to?",
+   "look_for": {
+    "right": "1: 30,000; 30,000 · 2: 10,000; 10,000 · 3: 60,000; 60,000",
+    "mistake": "Writes 40,000 for 32,442: always rounds up."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What does 46,830 round to?",
+   "look_for": {
+    "right": "50,000; 50,000",
+    "mistake": "Writes 47,000: rounds to the nearest 1,000."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
+   "ask": "Is it True or False?",
+   "look_for": {
+    "right": "False: 50,000",
+    "mistake": "Looks at the 5s: circles True."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "Which numbers round to 90,000?",
+   "look_for": {
+    "right": "85,000 and 91,500",
+    "mistake": "Circles 95,000: it rounds to 100,000."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Round to a multiple of 10,000.",
+   "ask": "What does 78,675 round to?",
+   "look_for": {
+    "right": "80,000",
+    "mistake": "Writes 78,000: rounds to the nearest 1,000."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Look at a different digit for each row.",
+   "ask": "What does each number round to?",
+   "look_for": {
+    "right": "72,320, 72,300, 72,000, 70,000 · 15,560, 15,600, 16,000, 20,000",
+    "mistake": "Writes 72,310 for 72,315 to the nearest 10: rounds the 5 down."
+   }
+  },
+  {
+   "n": 20,
+   "say": "45,000 is halfway to 50,000.",
+   "ask": "Which number rounds to 40,000?",
+   "look_for": {
+    "right": "b) 35,000",
+    "mistake": "Circles c) 45,000: it rounds to 50,000."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Look at the thousands digit.",
+   "ask": "What does 24,555 round to?",
+   "look_for": {
+    "right": "4; 20,000",
+    "mistake": "Agrees with Tiny: looks at the 5s."
+   }
+  },
+  {
+   "n": 22,
+   "say": "95,000 rounds to 100,000.",
+   "ask": "What are the smallest and greatest numbers?",
+   "look_for": {
+    "right": "85,000; 94,999",
+    "mistake": "Writes 95,000 as the greatest: forgets halfway rounds up to 100,000."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Look at a different digit for each place.",
+   "ask": "What is 38,472 to the nearest 100 and 1,000?",
+   "look_for": {
+    "right": "38,500; 38,000",
+    "mistake": "Writes 38,000 for both: rounds to the nearest 1,000 each time."
+   }
+  }
+ ]
+}

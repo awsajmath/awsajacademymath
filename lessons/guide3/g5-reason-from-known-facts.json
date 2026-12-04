@@ -1,0 +1,158 @@
+{
+ "slug": "g5-reason-from-known-facts",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we use facts we know to work out new facts.",
+   "ask": "If 3 × 4 = 12, what is 3 × 40?",
+   "look_for": {
+    "right": "120",
+    "mistake": "Writing 12 or 1,200."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 2,436 ÷ 6?",
+   "look_for": {
+    "right": "1: 42 · 2: 406 · 3: 12,639 · 4: QR 3.25",
+    "mistake": "Writing 46 and missing the 0."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is QR 5.00 − QR 1.75?",
+   "look_for": {
+    "right": "1: 42 · 2: 406 · 3: 12,639 · 4: QR 3.25",
+    "mistake": "Writing QR 4.75 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 30 × 4?",
+   "look_for": {
+    "right": "A: 12 · B: 120 · C: 3",
+    "mistake": "Writing 12 or 1,200."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 ÷ 4?",
+   "look_for": {
+    "right": "A: 12 · B: 120 · C: 3",
+    "mistake": "Writing 48 by multiplying."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Use a fact you know, then adjust.",
+   "ask": "If 85 × 5 = 425, what is 85 × 6?",
+   "look_for": {
+    "right": "510",
+    "mistake": "Adding 1 instead of 85: 426."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Make one number 10 times the size.",
+   "ask": "What are 3 × 40, 3 × 400 and 0.3 × 4?",
+   "look_for": {
+    "right": "120; 1,200; 1.2",
+    "mistake": "Writing 12 for 0.3 × 4."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Add 1 more group of 45.",
+   "ask": "What is 45 × 6?",
+   "look_for": {
+    "right": "45; 270",
+    "mistake": "Adding 1: 226."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Use the inverse: 480 ÷ 8 is 10 times 6.",
+   "ask": "What is 480 ÷ 8?",
+   "look_for": {
+    "right": "60; 80; 480",
+    "mistake": "Writing 6."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take away 1 group of 64.",
+   "ask": "What is 64 × 4?",
+   "look_for": {
+    "right": "64; 256",
+    "mistake": "Taking away 1: 319."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Both numbers are 1 less, so the difference stays the same.",
+   "ask": "Is 6,000 − 1,999 equal to 4,000?",
+   "look_for": {
+    "right": "True: both numbers are 1 less. False: 6,000 − 1,999 = 4,001.",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 70 × 6?",
+   "look_for": {
+    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
+    "mistake": "Writing 42 or 4,200."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much does Omar pay for 8 pens?",
+   "look_for": {
+    "right": "1: 420; 4,200; 4.2 · 2: 90; 40 · 3: 125 · 4: 48; 432. 48; 528. · 5: QR 8; QR 0.08; QR 7.92",
+    "mistake": "Writing QR 7.99 by taking away 1 cent."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 720 ÷ 9?",
+   "look_for": {
+    "right": "1: 80; 90 · 2: 510",
+    "mistake": "Writing 8."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Add 1 more group of 12.",
+   "ask": "What is 12 × 16?",
+   "look_for": {
+    "right": "b) 192",
+    "mistake": "Choosing 181 by adding 1."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Both numbers changing by the same amount keeps the difference.",
+   "ask": "Which are equal to 4,000?",
+   "look_for": {
+    "right": "a), b) and c). 6,000 − 1,999 = 4,001.",
+    "mistake": "Circling 6,000 − 1,999."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Take 9 from both numbers.",
+   "ask": "Why is Tiny wrong?",
+   "look_for": {
+    "right": "825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.",
+    "mistake": "Agreeing with 843 − 300."
+   }
+  }
+ ]
+}

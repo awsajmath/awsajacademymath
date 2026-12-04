@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-fewer-more-same",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-fewer-more-same/warmup-core.json",
+    "support": "lessons/papers/k-fewer-more-same/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-fewer-more-same/homework-core.json",
+    "support": "lessons/papers/k-fewer-more-same/homework-support.json"
+   }
+  }
+ ]
+}

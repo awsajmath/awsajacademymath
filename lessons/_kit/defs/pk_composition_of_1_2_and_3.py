@@ -57,7 +57,8 @@ L = dict(
              a="1 red and 2 yellow. “3 is made up of 1 and 2.”",
              notes="Each child shakes 3 double-sided counters in their hands and drops them. ASK: 'How many are red? How many are yellow?' "
                    "Count all: 'Still 3.' ASK: 'Can you get all red?' (3 and 0.)"),
-        dict(prompt="3 children. Give 1 apple to each child.", svg=row(["apple"] * 3, s=90, gap=60),
+        dict(prompt="3 children. Give 1 apple to each child.",
+             svg=stack(row(["childlight", "childdark", "childmedium"], s=110, gap=60), row(["apple"] * 3, s=80, gap=90), gap=40),
              a="3 is made up of 1 and 1 and 1",
              notes="Show 3 apples. Give 1 apple to each of 3 children. SAY: '1 and 1 and 1. 3 is made up of 1 and 1 and 1.' "
                    "Count all the apples: 'Still 3 in all.'"),
@@ -73,8 +74,8 @@ L = dict(
              a="a different split of 3 from the ★★ problem, e.g. 1 and 2"),
     ],
     exit=[
-        dict(wide=True, prompt="Put 3 cubes in the 2 hoops.", svg=side(train([RED, RED, RED], s=60), hoop(0, w=230, h=130), hoop(0, w=230, h=130), gap=40), work="",
-             a="any split, e.g. “3 is made up of 1 and 2.”"),
+        dict(wide=True, prompt="Draw 3 dots in the 2 hoops.", svg=side(hoop(0, w=250, h=140), hoop(0, w=250, h=140), gap=50), work="",
+             a="any split, e.g. 1 dot and 2 dots: “3 is made up of 1 and 2.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -167,7 +168,7 @@ attach(L, {
             reveals="Finds a second split of 3. Skip if overloaded."),
     ],
     "exit": [
-        _gd(intro="Here are 3 cubes and 2 hoops.", steps=["Put the cubes in the hoops.", "Say: “3 is made up of ___ and ___.”", "Make a new way. Still 3?"],
+        _gd(intro="Here are 2 hoops. Draw 3 dots in them.", steps=["Draw 3 dots in the hoops.", "Say: “3 is made up of ___ and ___.”", "With real cubes: make a new way. Still 3?"],
             tools=PW(3, 1, 2), point="Split 3 and say the stem; the whole stays 3 when the parts change.", reveals="Splits 3 and uses the stem; knows a new way is still 3. Note who recounts.",
             ell="Frame: “3 is made up of ___ and ___.”", tier2="Allow real cubes.",
             watch="Saying a part as the whole. Note it; do not correct during the exit ticket."),
@@ -341,7 +342,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='build', prompt='Put 3 counters in the 2 fields.', correct_when='Builds it: any split of 3: 1 and 2, 2 and 1, 3 and 0 or 0 and 3', tool={'k': 'partmat', 'whole': 3, 'parts': [2, 1], 'start': 'whole', 'kind': 'sheep'}),
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many apples.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),
+        dict(mode='point', prompt='Point to the number that shows how many apples.', correct_when='Points to the 3 card: 1 and 2 make 3', tool={'k': 'partwhole', 'whole': 3, 'parts': [1, 2]}),
         dict(mode='build', prompt='Show 3 counters as a red part and a yellow part.', correct_when='Builds it: any split of 3 into red and yellow, e.g. 2 red and 1 yellow', tool={'k': 'counters', 'n': 3}),
         dict(mode='build', prompt='Show 3 a different way.', correct_when='Builds it: a different split of 3 from the ★★ problem, e.g. 1 and 2', tool={'k': 'partmat', 'whole': 3, 'parts': [1, 2], 'start': 'whole'}),
     ],
@@ -403,8 +404,9 @@ def _apples(a, c, at):
              [f"Draw {a} dot{'s' if a > 1 else ''} and {c} dot{'s' if c > 1 else ''}.", f"Count all the dots: {w}."], f"“{a} and {c} make {w} in all.”", [PWT(w, a, c), DC(a, c)])
     add_problem(L, "youdo", prob, note, sup, best=[_P(w, [a, c]), b.FV(a, c), _M(w, [a, c], kind="apple", start="parts")],
                 tools=(_M(w, [a, c], kind="apple", start="parts"), _DL(w, [a, c])),
-                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many apples.', choices=[1, 2, 3], answer=w,
-                              correct_when=f'Points to or taps {w}: {w}', tool={'k': 'partwhole', 'whole': w, 'parts': [a, c]}),
+                # picture fixes (4 Dec): the child points to the number card in the picture (a second row of tiles under it was a second set of choices)
+                nopencil=dict(mode='point', prompt='Point to the number that shows how many apples.',
+                              correct_when=f'Points to the {w} card: {a} and {c} make {w}', tool={'k': 'partwhole', 'whole': w, 'parts': [a, c]}),
                 at=at)
 
 
@@ -419,6 +421,6 @@ fill_teacher(L, {
     "ido": [(None, _C), (None, _C)],
     "wedo": [(None, None), (None, _Z), (None, _C), (None, _C), (None, "Reteach the prerequisite: one for each: give 1 cube to each child. Count the cubes.")],
     "youdo": [(None, _C), (None, None), (None, None), (None, _C), (None, _C), (None, _C)],
-    "exit": [("“Put 3 cubes in the 2 hoops. How many here? How many there? What is 3 made up of?”", _C)],
+    "exit": [("“Draw 3 dots in the 2 hoops. How many here? How many there? What is 3 made up of?”", _C)],
 })
 for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Count all the apples. Circle the number." (all that fit beside the exit ticket)

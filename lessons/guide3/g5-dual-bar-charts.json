@@ -1,0 +1,212 @@
+{
+ "slug": "g5-dual-bar-charts",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and draw dual bar charts.",
+   "ask": "What does the key tell us?",
+   "look_for": {
+    "right": "Which color shows each group.",
+    "mistake": "Reading the wrong color bar."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 48 ÷ 6?",
+   "look_for": {
+    "right": "1: 8 · 2: 24 · 3: 48 · 4: 6,175",
+    "mistake": "Writing 7 or 9."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is the volume of a 6 by 4 by 2 cuboid?",
+   "look_for": {
+    "right": "1: 8 · 2: 24 · 3: 48 · 4: 6,175",
+    "mistake": "Adding: 12."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many children chose apples?",
+   "look_for": {
+    "right": "A: 8 · B: 8 · C: 5",
+    "mistake": "Counting the lines, not reading the scale."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "How many more is 13 than 8?",
+   "look_for": {
+    "right": "A: 8 · B: 8 · C: 5",
+    "mistake": "Writing 21 by adding."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Read the key, read the scale, then read across from the top of the bar.",
+   "ask": "What is each line worth?",
+   "look_for": {
+    "right": "Each line is worth 2.",
+    "mistake": "Thinking each line is worth 1."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find the school lunch bar for Tuesday.",
+   "ask": "How many children had school lunch on Tuesday?",
+   "look_for": {
+    "right": "13",
+    "mistake": "Reading the home lunch bar."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Look for the tallest home lunch bar.",
+   "ask": "Which day has the most home lunch?",
+   "look_for": {
+    "right": "Mon (11)",
+    "mistake": "Choosing the tallest bar of either color."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Subtract the two bars for Tuesday.",
+   "ask": "How many more had school lunch?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Adding the two bars."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The scale goes up in 200s.",
+   "ask": "How many children visited in February?",
+   "look_for": {
+    "right": "1,000",
+    "mistake": "Reading 10 or 100."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Read both bars for March and subtract.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "200 (700 − 500)",
+    "mistake": "Adding: 1,200."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Count how much each line is worth.",
+   "ask": "Is each line worth 1?",
+   "look_for": {
+    "right": "False. The labeled lines go up in 200s; the light lines are worth 100.",
+    "mistake": "Saying true."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Each line is worth 2.",
+   "ask": "Where does the bar for 9 end?",
+   "look_for": {
+    "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
+    "mistake": "Drawing the bar for 9 at the 9th line."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many Grade 4 students chose football?",
+   "look_for": {
+    "right": "1: 14 · 2: 4 (10 − 6) · 3: Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more.",
+    "mistake": "Reading the Grade 5 bar."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How many chose football in all?",
+   "look_for": {
+    "right": "1: 14 · 2: 4 (10 − 6) · 3: Football 14 + 10 = 24. Swimming 10 + 6 = 16. 24 − 16 = 8 more.",
+    "mistake": "Using only one grade."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "How many had school lunch on Thursday?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Reading 14 or 16 from the wrong line."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the Grade 5 bar for basketball.",
+   "ask": "How many students is that?",
+   "look_for": {
+    "right": "12",
+    "mistake": "Reading the Grade 4 bar."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Look for the tallest Grade 5 bar.",
+   "ask": "Which sport did most Grade 5 students choose?",
+   "look_for": {
+    "right": "Basketball",
+    "mistake": "Choosing the tallest bar of either color."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Subtract the two bars for each sport.",
+   "ask": "Which sport has a difference of 3?",
+   "look_for": {
+    "right": "d) Running (9 − 6)",
+    "mistake": "Choosing a sport with a difference of 4."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add both bars for running.",
+   "ask": "How many chose running in all?",
+   "look_for": {
+    "right": "15 (6 + 9)",
+    "mistake": "Subtracting: 3."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Read both swimming bars.",
+   "ask": "Which grade has more?",
+   "look_for": {
+    "right": "10; 6; 4",
+    "mistake": "Agreeing with Mo by mixing up the key."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Read both bars for April and subtract.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "300 (900 − 600)",
+    "mistake": "Adding: 1,500."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Each line is worth 2.",
+   "ask": "Where does the bar for 9 end?",
+   "look_for": {
+    "right": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8).",
+    "mistake": "Drawing the bar for 9 at the 9th line."
+   }
+  }
+ ]
+}

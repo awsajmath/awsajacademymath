@@ -101,8 +101,8 @@ L = dict(
              a="the hen: it is on top of the hay on top, in front of the hay on the bottom"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Explain where the sheep goes. 2. Show the hen on the hay.",
-             svg=side(farm([HAY], W=520, H=270, s=84), stack(one("sheep", 96), one("hen", 96), gap=16), gap=40), work="",
+        dict(wide=True, prompt="1. Say: “Put the sheep ___ the fence.” 2. Draw the hen on top of the hay.",
+             svg=side(FW(farm([HAY], W=520, H=270, s=84)), one("sheep", 96), gap=40), work="",
              a="a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places the hen on top of the hay"),
     ],
 )
@@ -161,13 +161,13 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: instruction, next t
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we tell the builder where the hay is.",
         steps=["Put up the screen.", "Put the hay next to the fence.", "Say: “I have put the hay next to the fence.”", "Lift the screen: same?"],
-        tools=[{"k": "position", "obj": "car", "hide": True, "label": "Position: next to (hay next to the fence)"}],
+        tools=[{"k": "position", "obj": "car", "hide": True, "label": "Position word: next to"}],
         point="An instruction says what and where. The builder cannot see, so the position word must tell them.", say="“I can't see your farm. Tell me what and where.”", student="“I have put the hay next to the fence.”",
         ell="Point to next to on the real set while you say it.", tier2="Sit beside the child so both see the same front.",
         watch="Builder puts the hay inside the fence. Response: “Inside is in the pen. Next to is at the side. Listen again.”"),
     _gd(intro="In this problem we tell the builder where the cow is.",
         steps=["Put the cow under the tree.", "Say: “Next, you need to put the cow under the tree.”", "Wait for the builder.", "Lift the screen: same?"],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: under (cow under the tree)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: under"}],
         point="One instruction at a time, then wait, so the builder can do each step.", say="“Next, you need to ___. Why do we wait?”", student="“The cow is under the tree.”",
         ell="Chorus: “under the tree.” Hand under the other hand.", tier2="Give the builder only the cow.",
         watch="Builder puts the cow next to the tree. Response: re-model with the real cow; chorus “under the tree: below the branches.”"),
@@ -175,19 +175,19 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem a child tells us where the sheep is.",
         steps=["A child is the leader.", "Leader puts the sheep inside the fence.", "Leader says the stem.", "Class places it. Lift the screen."],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: in (sheep inside the fence)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: in"}],
         point="Inside the fence means in the pen, with the fence all around.", say="“Say the position word. Why must you say it?”", student="“Next, you need to put the sheep inside the fence.”",
         ell="Frame: “Next, you need to put the ___ inside the ___.”", tier2="Forced choice: “Inside or next to the fence?”",
         watch="Leader points over the screen. Response: “I can't see your finger. The word tells me. Say it.”"),
     _gd(intro="In this problem we put the hen on top of the hay.",
         steps=["A new leader puts the hen on top of the hay.", "Leader says: “on top of the hay.”", "Builder places it.", "Lift the screen: same?"],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: on (hen on top of the hay)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: on"}],
         point="On top of: the hen is up on the hay, touching its top.", say="“Where is the hen? How do you know?”", student="“The hen is on top of the hay.”",
         ell="Gesture: one hand on top of the other.", tier2="Hand the builder the hen and the hay only.",
         watch="Saying “on the hay” then the builder puts it next to it. Response: “Say on top of. Show me with your hands.”"),
     _gd(intro="In this problem we look at 2 farms. Are they the same?",
         steps=["Lift the screen.", "Look at the cow on each farm.", "Say what is different.", "Say a clearer instruction."],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: under or next to (the cow)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: under or next to"}],
         point="An unclear word makes a different model: the builder heard “by the tree”, not “under the tree”.", say="“Which instruction was not clear? Why did the farm change?”", student="“They are different. The cow is next to the tree.”",
         ell="Frame: “They are different because ___.”", tier2="Cover all but the cows; compare one thing.",
         watch="Saying “the same” at a glance. Response: “Point to the cow on this farm. Now this farm. Same place?”"),
@@ -201,25 +201,25 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find the cow under the tree.",
         steps=["Look at the cow in each picture.", "Ask: “Is it under the tree?”", "Circle that picture."],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: under (cow under the tree)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: under"}],
         point="Match an instruction to a picture: find the tree, then check what is under it.", ell="Frame: “The cow is under the tree.”", tier2="Put a toy cow under a toy tree first.",
         tell="“Look for the tree. Find the cow under it.”",
         watch="Circling the bottom farm. Response: “Where is the tree? Is the cow below its branches?”"),
     _gd(intro="In this problem we draw a hen on top of the hay.",
         steps=["Find the hay.", "Put a finger on top of the hay.", "Draw the hen there."],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: on (hen on top of the hay)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: on"}],
         point="On top of means up on the hay, touching its top.", ell="Frame: “I have put the hen on top of the hay.”", tier2="Put a real counter on top of the hay first; draw a circle for the hen.",
         tell="“On top of means up on the hay.”",
         watch="Drawing the hen next to the hay. Response: “Next to is at the side. Is it on top? Show me with your hands.”"),
     _gd(intro="In this problem we find the dog in front of the hay.",
         steps=["Look at each dog.", "Ask: “Can I see all the dog?”", "In front of: the dog is at the front.", "Circle that picture."],
-        tools=[{"k": "position", "obj": "ball", "hide": True, "label": "Position: in front of (dog in front of the hay)"}],
+        tools=[{"k": "position", "obj": "ball", "hide": True, "label": "Position word: in front of"}],
         point="★★ In front of is at the front, nearer to us; behind is at the back.", ell="Frame: “The dog is in front of the hay.”", tier2="Hold a toy dog in front of a real box, then behind it.",
         tell="“Behind is at the back. In front is at the front.”",
         watch="Circling the dog behind (it looks higher). Response: “Is the dog at the back or the front? Which one hides part of the hay?”"),
     _gd(intro="In this problem we find what is different on 2 farms.",
         steps=["Look at the cow on both farms.", "Look at the sheep. Then the hen.", "Find what is not the same.", "Circle it."],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: on or in front of (the hen)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: on or in front of"}],
         point="★★★ Compare two models: the different one shows which instruction was not followed.", ell="Frame: “The hen is different. It is in front of the hay.”", tier2="Cover the farms and show one animal at a time.",
         tell="“Check one animal at a time.”",
         watch="Circling the cow. Response: “Is the cow under the tree on both? Then it is the same. Check the hen.”", reveals="Compares two models one object at a time. Skip if overloaded."),
@@ -227,7 +227,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem you tell me where to put the sheep. Then you put the hen.",
         steps=["Child gives 1 instruction for the sheep.", "Listen for a position word.", "Say: “Put the hen on top of the hay.”", "Child places the hen."],
-        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position: in and on (sheep in the fence, hen on the hay)"}],
+        tools=[{"k": "position", "obj": "teddy", "hide": True, "label": "Position word: in and on"}],
         point="Give and follow a clear position instruction: say what and where.", reveals="Gives one clear instruction with a position word; follows on top of. Note who points or says “there”.",
         ell="Frame: “Put the sheep ___ the ___.”", tier2="Allow real animals and a forced choice of 2 position words.",
         watch="Saying “there”. Note it; do not correct during the exit ticket."),
@@ -258,7 +258,7 @@ def _add26(L, cards):
             p["guide"] = str(p.get("guide", "")) + _gd(support=sup)
 
 
-_P = lambda obj, lab: {"k": "position", "obj": obj, "hide": True, "label": "Position: " + lab}
+_P = lambda obj, lab: {"k": "position", "obj": obj, "hide": True, "label": "Position word: " + lab}   # a teddy and a table, not the farm (picture fixes, Dec)
 _T = lambda cols, lab: {"k": "objects", "items": [{"kind": "cube", "n": 1, "color": c} for c in cols], "label": lab}
 _add26(L, {
     "prereq": [
@@ -369,22 +369,22 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the tower that is the same.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the tower on the right (blue, red, yellow)', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 1, 'color': 'blue'}, {'kind': 'cube', 'n': 1, 'color': 'red'}, {'kind': 'cube', 'n': 1, 'color': 'yellow'}], 'label': 'Cubes: blue, red, yellow'}),
     ],
     "ido": [
-        dict(mode='build', prompt='Show the hay next to the fence.', correct_when='Builds it: The builder puts the hay next to the fence. “I have put the hay next to the fence.”', tool={'k': 'position', 'obj': 'car', 'hide': True, 'label': 'Position: next to (hay next to the fence)'}),
-        dict(mode='build', prompt='Show the cow under the tree.', correct_when='Builds it: The builder puts the cow under the tree.', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: under (cow under the tree)'}),
+        dict(mode='build', prompt='Show the hay next to the fence.', correct_when='Builds it: The builder puts the hay next to the fence. “I have put the hay next to the fence.”'),
+        dict(mode='build', prompt='Show the cow under the tree.', correct_when='Builds it: The builder puts the cow under the tree.'),
     ],
     "wedo": [
-        dict(mode='build', prompt='Show the sheep inside the fence.', correct_when='Builds it: The sheep goes inside the fence. “Next, you need to put the sheep inside the fence.”', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: in (sheep inside the fence)'}),
-        dict(mode='build', prompt='Show the hen on top of the hay.', correct_when='Builds it: The hen goes on top of the hay.', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: on (hen on top of the hay)'}),
-        dict(mode='hold_up', card='samediff', prompt='Show the same card or the different card.', choices=['same', 'different'], answer='different', correct_when='Shows different: Different: the cow is next to the tree, not under the tree. Say it clearly ...', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: under or next to (the cow)'}),
+        dict(mode='build', prompt='Show the sheep inside the fence.', correct_when='Builds it: The sheep goes inside the fence. “Next, you need to put the sheep inside the fence.”'),
+        dict(mode='build', prompt='Show the hen on top of the hay.', correct_when='Builds it: The hen goes on top of the hay.'),
+        dict(mode='hold_up', card='samediff', prompt='Show the same card or the different card.', choices=['same', 'different'], answer='different', correct_when='Shows different: Different: the cow is next to the tree, not under the tree. Say it clearly ...'),
         dict(mode='build', prompt='Show my tower, then listen to each step.', correct_when='Builds it: blue at the bottom, red on top of the blue, yellow on top of the red', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 1, 'color': 'blue'}, {'kind': 'cube', 'n': 1, 'color': 'red'}, {'kind': 'cube', 'n': 1, 'color': 'yellow'}]}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the cow under the tree.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top picture (the cow is under the tree)', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: under (cow under the tree)'}),
-        dict(mode='build', prompt='Put a counter on top of the hay.', correct_when='Builds it: a hen drawn on top of the hay', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: on (hen on top of the hay)'}),
-        dict(mode='point', prompt='Point to the dog in front of the hay.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the bottom picture (the dog is in front of the hay)', tool={'k': 'position', 'obj': 'ball', 'hide': True, 'label': 'Position: in front of (dog in front of the hay)'}),
-        dict(mode='point', prompt='Point to what is different.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the hen: it is on top of the hay on top, in front of the hay on the bottom', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: on or in front of (the hen)'}),
+        dict(mode='point', prompt='Point to the cow under the tree.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top picture (the cow is under the tree)'),
+        dict(mode='build', prompt='Put a counter on top of the hay.', correct_when='Builds it: a hen drawn on top of the hay'),
+        dict(mode='point', prompt='Point to the dog in front of the hay.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the bottom picture (the dog is in front of the hay)'),
+        dict(mode='tap', card='word', prompt='Where is the hen on the bottom farm?', choices=['on top of the hay', 'in front of the hay'], answer='in front of the hay', correct_when='Points to in front of the hay: the hen is different (on top of the hay on the top farm)'),
     ],
     "exit": [
-        dict(mode='build', prompt='Show the hen on the hay.', correct_when='Builds it: a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); places ...', tool={'k': 'position', 'obj': 'teddy', 'hide': True, 'label': 'Position: in and on (sheep in the fence, hen on the hay)'}),
+        dict(mode='say', prompt='Say where to put the sheep.', frame='Put the sheep ___ the fence.', correct_when='Says a clear instruction with a position word (e.g. “Put the sheep inside the fence.”); then puts a toy hen on top of the hay'),
     ],
 })

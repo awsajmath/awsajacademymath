@@ -2,6 +2,40 @@
 
 Branch `assessment-player`, merged with origin/main (b76b0cf04) and origin/weekly-quiz-pilot. Not deployed. Nothing merged to main.
 
+## Latest (4 Dec, evening): stopped here at the coordinator's request
+**Done (all on assessment-player, merged with main):**
+- Print view (`lessons/paper/paper.js`, print mode `&print=sheet.html`), one-page fit for warm-ups, homework, exit tickets and quizzes:
+  - The page count is decided at minimum sizes, and drawings grow afterwards. Minimums: fact boxes 1.2 cm (PK4 and K 2 cm), clocks 4.5 cm, other drawings 15 mm, labels 3.5 mm, picture choices 2.5 cm (2 cm in a 2 x 2 block).
+  - Facts go 4 to a row (3 in PK4 and K), all one width. Each review block picks 2 or 3 to a row; a card takes a full row only when its drawing can't keep its minimum size in a column.
+  - Drawings share the room by need: one common height, at most half the card (two thirds when room is left). Spare room goes into the drawings, then into the last review block; never a blank band.
+  - Long thin picture choices sit one under the other from the same left edge. Four or more roundish ones go 2 x 2.
+  - Pages fill in order. The header is one line.
+- Homework answer strip: the answers upside down at the bottom of the student paper only.
+- Shared clock: every clock in a paper is redrawn with `AwsajClock.clockSVG` (hour hand blue, minute hand red), on slides and in print. The player loads `lessons/paper/clock.js`, an exact copy of `lessons/_kit/clock.js` (lessons/_kit is not on the live site); a test checks the two files are the same.
+- Part bar: `lessons/papers/<slug>/` holds the warm-up, homework and exit papers (147 lessons, 588 papers). `parts.json` (awsaj-parts/1) is agreed with simplify-player. `land_papers.py --parts-only` rebuilds the manifests after a render writes exit.json.
+- Font sweep (partial) and the font-link renderer change: merged earlier.
+
+**Results:**
+- Audit (`papers_print_audit.js`, 588 papers): 0 pictures over other content, 0 missing, 0 blank space, 0 pages but the last over 15% empty.
+- 151 papers still need 2 pages (147 homework). The list with mm over each, for warmups-all to trim: `papers-over-one-page.md`.
+- Tests: paper_player_test 112/0, papers_land_test 1216/0, menus_test 110/0.
+- Screenshots in this folder: `homework-answer-strip.png` (one page), `warmup-print-one-page.png`, `pk-warmup-one-page.png`, `homework-two-pages-filled.png`.
+
+**Not done / next:**
+1. Load simplify-player's `lessons/player/partbar.js` in paper decks once it is on main (paper decks already set `LESSON.partsNav`).
+2. The rest of the font sweep (about 163 MB) once the other branches merge: `python3 lessons/_kit/unembed_fonts.py --skip <list>`.
+3. When warmups-all trims the 151 papers: re-land them (`land_papers.py`), then re-run `papers_print_audit.js <port> --list`.
+4. A question's text is fixed at 15 pt; the fit never shrinks text. Rows of cards with very different heights could still be balanced better.
+
+## Part bar decks (coordinator, 4 Dec, after the merge to main 16f28128d)
+- **Warm-up and homework papers landed:** `lessons/_kit/land_papers.py` copies the warmup-audit pilot's papers (awsaj-paper/1, Core and Support) into `lessons/papers/<lesson-slug>/{warmup,homework}-{core,support}.json`: 147 lessons, 588 papers, 13 MB, JSON only (no HTML or PDF; the player prints on demand). Not inside the lesson folders, so no lesson or generator file changes.
+- **Manifest for the part bar:** `lessons/papers/<slug>/parts.json`, format `awsaj-parts/1`: `{lesson, parts: [{key, name, slides, levels: {core, support}}]}`. `slides` = questions + the title slide. Open a deck: `lessons/paper/?src=<level path>&back=lessons/<slug>/` (+ `&view=key`, `&print=sheet.html`). Proposed to simplify-player (it draws the bar); Practice stays with regen-engine; Assessment entries can be added to parts.json later.
+- **Agreed with simplify-player (4 Dec):** it reads `lessons/papers/<slug>/parts.json` in the lesson player and builds `LESSON.partsNav` the same way. Pills: Homework, Practice, Assessment (Assessment only with `today: true`, labelled "Today"); a pill with no entry shows "coming"; Practice comes later from regen-engine (`{"key": "practice", "url": ...}` in parts.json). The warm-up paper is a small "Paper warm-up" link on the Warm-up part of the lesson track, not a pill. Its bar is `lessons/player/partbar.js` (reads `LESSON.partsNav`, no fetch). **Left for this branch:** once partbar.js is on main, load it from paper.js so paper decks show the same bar.
+- **paper.js sets `LESSON.partsNav`** in a paper deck: `[{key, name, url, slides, level, levels, current}]`, the lesson first (`key: "lesson"`), this deck marked `current`.
+- **Print:** 1 to 4 pages as needed (more pages only when something would be cut off; small drawings alone move a paper onto 2 pages); a run of quick facts prints three to a row.
+- Tests: `papers_land_test.js` (new; every parts.json, 30 papers opened in both views, partsNav, print, no "test", no console errors): **1216 passed, 0 failed**. `paper_player_test.js` 107/0.
+- **Not built yet:** the Exit ticket paper (Tim: its own short paper from the lesson's exit items). It needs the lesson's exit problems from the lesson defs; suggest the warm-up builder (warmup-audit) or render_html's owner writes `lessons/papers/<slug>/exit.json` in the same format, and land_papers.py adds it to parts.json.
+
 ## Papers built in the player (brief `handoff/subsessions/papers-in-player.md`): done
 1. **Tim's paper player answers:** the read-aloud play button is gone (code and CSS). Cut-outs load from `RAW_BASE` (`https://raw.githubusercontent.com/timjmills/awsajacademymath/main/`, as in publish.py), with the site's own copy as a fallback while a cut-out is not on main yet. The two pills "Slides" and "Key slides" stay.
 2. **Print on demand:** `lessons/paper/?src=<file.json>[&view=key]&print=sheet.html` builds the printable paper or key from the JSON: 210 x 279 mm pages (fit A4 and Letter, `@page` margin 0), joined digit boxes at the grade size (DESIGN_RULES 1), choices and words circled in place, key answers in red plus an "Answer:" note per question. A paper with no PDF uses it as its Sheet view and Print (player and Print menu), so nothing is committed.

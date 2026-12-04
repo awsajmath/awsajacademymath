@@ -82,9 +82,12 @@ L = dict(
              a="10 dots in two groups, for example 5 and 5, 6 and 4, or 9 and 1"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Explain: “I see ___ and ___. There are ___.” 2. Show 10 in 2 parts.",
-             svg=side(dotgroups([6, 2], r=20, step=42, gap=60, plate=True), tenframe(0, s=60), gap=60), work="", multistep=False,
-             a="“I see 6 and 2. There are 8 in all.” Then 10 shown in two parts, for example 9 and 1 or 5 and 5."),
+        dict(prompt="Look at the plate. Say: “I see ___ and ___. There are ___.”",
+             svg=dotgroups([6, 2], r=16, step=34, gap=40, plate=True), work="", multistep=False,
+             a="“I see 6 and 2. There are 8 in all.”"),
+        dict(prompt="Color the ten frame. Show 10 in 2 parts.",
+             svg=tenframe(0, s=48), work="", multistep=False,
+             a="10 shown in two parts in two colors, for example 9 and 1 or 5 and 5"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -195,12 +198,18 @@ for p, g in zip(L["youdo"], [
         reveals="Can partition 10 into two parts. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Say the parts and the whole. Then show 10.",
-        steps=["See the parts: 6 and 2.", "Say: “There are 8 in all.”", "Show 10 on the ten frame in two parts.", "Say the parts."],
-        tools=[PW(8, 6, 2), TF(10)],
-        point="See parts to name the whole; show 10 a different way, still 10.", reveals="Names the parts and the whole without counting all. Note who counts each dot.",
+    _gd(intro="Say the parts and the whole.",
+        steps=["See the parts: 6 and 2.", "Say: “I see 6 and 2.”", "Say: “There are 8 in all.”"],
+        tools=[PW(8, 6, 2), TF(8)],
+        point="See parts to name the whole without counting every dot.", reveals="Names the parts and the whole without counting all. Note who counts each dot.",
         ell="Frame: “I see ___ and ___. There are ___ in all.”", tier2="Allow counters in two colors.",
         watch="Counting every dot. Note it; do not correct during the exit ticket."),
+    _gd(intro="Show 10 in 2 parts.",
+        steps=["Color some boxes in one color.", "Color the rest in another color.", "Say the parts: “I see ___ and ___.”"],
+        tools=[PW(10, 9, 1), TF(10)],
+        point="10 can be made from two parts in different ways: still 10.", reveals="Can show 10 in two parts. Note who colors fewer or more than 10.",
+        ell="Frame: “I see ___ and ___. There are 10.”", tier2="Allow counters in two colors.",
+        watch="Coloring all 10 in one color. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
@@ -255,10 +264,14 @@ _add26(L, {
                  ["Draw a ten frame. Color 5 boxes red and 5 blue.", "Say your 2 parts."],
                  "“I see 5 and 5. There are 10 in all.” Other parts make 10 too.",
                  [PW(10, 5, 5), {"k": "dotcards", "n": 10, "layout": "frame", "parts": [6, 4]}, TF(10)])],
-    "exit": [_S(["Make 6 and 2 with counters on a plate.", "Say: “I see 6 and 2. There are 8.”", "Take 10 counters. Put them in 2 groups on the ten frame."],
-                ["Draw a loop around 6 and around 2.", "Color 10 boxes in 2 colors."],
-                "“I see 6 and 2. There are 8 in all.” “I see 9 and 1. There are 10.”",
-                [{"k": "dotcards", "n": 8, "layout": "frame", "parts": [6, 2], "flash": 3}, PW(8, 6, 2), PW(10, 9, 1)])],
+    "exit": [_S(["Make 6 and 2 with counters on a plate.", "Say: “I see 6 and 2. There are 8.”"],
+                ["Draw a loop around 6 and around 2."],
+                "“I see 6 and 2. There are 8 in all.”",
+                [{"k": "dotcards", "n": 8, "layout": "frame", "parts": [6, 2], "flash": 3}, PW(8, 6, 2)]),
+             _S(["Take 10 counters. Put them in 2 groups on the ten frame."],
+                ["Color 10 boxes in 2 colors."],
+                "“I see 9 and 1. There are 10.”",
+                [TF(10), PW(10, 9, 1)])],
 })
 
 L["warm4_guides"] = [
@@ -307,7 +320,8 @@ set_best(L, {
     "youdo": [_SB(6, 3), [b.TF(5, 2), b.FD(7, "tenframe", 3, parts=[5, 2]), b.PW(7, [5, 2])],
               [b.DC(8, "frame", parts=[4, 4]), b.DC(8, "frame", parts=[5, 3]), b.PW(7, [6, 1])],
               [b.TF(5, 5), b.PW(10, [5, 5]), b.MAT(10, [6, 4])]],
-    "exit": [[b.FD(8, "random", 3, parts=[6, 2]), b.DC(8, "frame", parts=[6, 2], flash=3), b.TF(6, 4)]],
+    "exit": [[b.FD(8, "random", 3, parts=[6, 2]), b.DC(8, "frame", parts=[6, 2], flash=3), b.PW(8, [6, 2])],
+             [b.TF(6, 4), b.PW(10, [6, 4]), b.MAT(10, [6, 4])]],
 })
 set_support_tools(L, {
     "warm": [(b.TF(9), b.NT(1, 10, marker=9, hide=[10])), (b.PB(["square", "triangle"]), b.S2("circle", "square", "triangle", show=["sides"])),
@@ -316,7 +330,7 @@ set_support_tools(L, {
     "ido": [_SS(6, 4), _SS(8, 4)],
     "wedo": [_SS(9, 6), _SS(7, 5), _SS(10, 9), (b.TF(5, 3), b.PW(8, [5, 3]))],
     "youdo": [_SS(6, 3), (b.TF(5, 2), b.PW(7, [5, 2])), ([b.DC(8, "frame", parts=[4, 4]), b.DC(8, "frame", parts=[5, 3])], [b.PW(8, [4, 4]), b.PW(8, [5, 3])]), (b.TF(5, 5), b.DC(10, "frame", parts=[6, 4]))],
-    "exit": [(b.DC(8, "frame", parts=[6, 2], flash=3), [b.PW(8, [6, 2]), b.TF(9, 1)])],
+    "exit": [(b.DC(8, "frame", parts=[6, 2], flash=3), b.PW(8, [6, 2])), (b.TF(5, 5), [b.PW(10, [9, 1]), b.TF(9, 1)])],
 })
 
 
@@ -351,7 +365,8 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your 2 parts.', frame='It is ___.', correct_when='Says it (or points while the adult says it): 10 dots in two groups, for example 5 and 5, 6 and 4, or 9 and 1', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
     ],
     "exit": [
-        dict(mode='say', prompt='Tell me your answer.', frame='I see ___ and ___. There are ___.', correct_when='Says it (or points while the adult says it): “I see 6 and 2. There are 8 in all.” Then 10 shown in two parts, for example 9 and 1 ...', tool={'k': 'dotcards', 'n': 8, 'layout': 'frame', 'parts': [6, 2], 'flash': 3}),
+        dict(mode='say', prompt='Tell me your answer.', frame='I see ___ and ___. There are ___.', correct_when='Says it (or points while the adult says it): “I see 6 and 2. There are 8 in all.”', tool={'k': 'dotcards', 'n': 8, 'layout': 'frame', 'parts': [6, 2], 'flash': 3}),
+        dict(mode='build', prompt='Use counters on the ten frame to show 10 in 2 parts.', correct_when='Builds it: 10 counters in two colors, for example 9 and 1 or 5 and 5', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
     ],
 })
 
@@ -393,6 +408,7 @@ fill_teacher(L, {
              (None, "Reteach the prerequisite: a full row of a ten frame is 5. Fill the top row and count: 5.")],
     "youdo": [(None, _P2), (None, "Reteach the prerequisite: a full row of a ten frame is 5. Fill the top row and count: 5."), (None, _S5),
               (None, _P2), (None, "Reteach the prerequisite: 10 in 2 parts. Fill a ten frame with 2 colors: 5 and 5.")],
-    "exit": [("“What do you see? Say the 2 groups, then how many in all.”", _S5)],
+    "exit": [("“What do you see? Say the 2 groups, then how many in all.”", _S5),
+             (None, "Reteach the prerequisite: 10 in 2 parts. Fill a ten frame with 2 colors: 5 and 5.")],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count all ... Circle the number." problems

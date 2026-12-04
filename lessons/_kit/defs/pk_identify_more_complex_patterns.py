@@ -52,7 +52,7 @@ L = dict(
              a="clap, clap, jump, jump",
              notes="Children copy: 'clap, clap, jump, jump ...' ASK: 'Is the part that repeats clap, jump?' (no: clap, clap, jump, jump) "
                    "Say it slowly and count: 4 in the part that repeats."),
-        dict(prompt="Find the sound pattern: stomp, dinosaur, dinosaur, stomp.", svg=acts(["stamp", "clap", "clap", "stamp"] * 2, s=70, gap=10),
+        dict(prompt="Find the sound pattern: stamp, clap, clap, stamp.", svg=acts(["stamp", "clap", "clap", "stamp"] * 2, s=70, gap=10),
              a="stamp, clap, clap, stamp: it starts and ends the same",
              notes="Sing: 'Stomp, dinosaur, dinosaur, stomp.' Children stamp for 'stomp' and clap for 'dinosaur'. "
                    "SAY: 'Stamp, clap, clap, stamp: it starts and ends with a stamp. Then it starts again.'"),
@@ -73,8 +73,9 @@ L = dict(
              a="the flower in place 8 (it should be a star: star, star, flower)"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Show the same pattern. 2. Show the part that repeats.", svg=acts(["clap", "clap", "stamp"] * 2, s=70, gap=10, blanks=3), work="",
-             a="clap, clap, stamp; the part that repeats is clap, clap, stamp"),
+        # picture fixes (4 Dec): one paper task; no ? boxes (they read as "what comes next"). Copying the pattern is acted, in the teacher note.
+        dict(wide=True, prompt="Circle the part that repeats.", svg=acts(["clap", "clap", "stamp"] * 2, s=70, gap=10), work="",
+             a="clap, clap, stamp (the first 3 cards)"),
     ],
 )
 L["warm4"] = [
@@ -106,7 +107,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Copies only the last item:</b> point along the part that repeats: “Where does it start again?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and say the pattern together first. Objects or cubes on the tables. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: say the pattern, loop the part that repeats. Offer “Is the next one a ball or a car?” Leave the mistake (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, say it or act it)</h4><ul><li>“Copy my pattern: clap, clap, stamp ... then keep it going.”</li><li>“Show me the part that repeats.” (clap, clap, stamp)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, say it or act it)</h4><ul><li>On paper: circle the part that repeats (clap, clap, stamp).</li><li>Then act it: “Copy my pattern: clap, clap, stamp ... then keep it going.”</li></ul>
 <h4>Show call</h4><p>Lay out a pattern with one mistake. “Is this pattern right? How do you know? Fix it.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can see / hear a pattern.” “The part that repeats is ___.” “It is the same / different because ___.”</p>
@@ -208,8 +209,8 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we copy clap, clap, stamp and keep it going.",
-        steps=["Copy: clap, clap, stamp.", "Keep it going: clap, clap, stamp.", "Show the part that repeats."],
-        tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 2, "blanks": 3}],
+        steps=["Say it: clap, clap, stamp, clap, clap, stamp.", "Find the part that repeats: clap, clap, stamp.", "Circle the first 3 cards.", "Then act it and keep it going."],
+        tools=[{"k": "patternmaker", "pattern": "AAB", "items": "colors", "repeats": 2, "blanks": 0}],
         point="Copy and continue a 3-long pattern; say the part that repeats.",
         reveals="Continues clap, clap, stamp and shows the whole part that repeats. Note who only does clap, stamp.",
         ell="Frame: “The part that repeats is ___.”", tier2="Allow cards to point at.",
@@ -357,7 +358,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the part that repeats.', correct_when='Points to head, jump, stamp: every one is different', tool={'k': 'patternmaker', 'pattern': 'ABC', 'items': 'colors', 'repeats': 3, 'blanks': 0}),
         dict(mode='point', prompt='Point to the part that repeats.', correct_when='Points to clap, clap, jump, jump', tool={'k': 'patternmaker', 'pattern': 'AABB', 'items': 'colors', 'repeats': 2, 'blanks': 0}),
-        dict(mode='point', prompt='Point to the sound pattern: stomp, dinosaur, dinosaur, stomp.', correct_when='Points to stamp, clap, clap, stamp: it starts and ends the same', tool={'k': 'patternmaker', 'pattern': 'ABBA', 'items': 'colors', 'repeats': 2, 'blanks': 0}),
+        dict(mode='point', prompt='Point to the sound pattern: stamp, clap, clap, stamp.', correct_when='Points to stamp, clap, clap, stamp: it starts and ends the same', tool={'k': 'patternmaker', 'pattern': 'ABBA', 'items': 'colors', 'repeats': 2, 'blanks': 0}),
         dict(mode='point', prompt='Point to the part that repeats.', correct_when='Points to fish, star, flower, duck', tool={'k': 'patternmaker', 'pattern': 'ABCD', 'items': 'objects', 'repeats': 2, 'blanks': 0}),
     ],
     "youdo": [
@@ -367,6 +368,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the mistake.', correct_when='Points to the flower in place 8 (it should be a star: star, star, flower)', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'repeats': 3, 'blanks': 0, 'mistake': 8}),
     ],
     "exit": [
-        dict(mode='build', prompt='Show the same pattern, then show the part that repeats.', correct_when='Builds it: clap, clap, stamp; the part that repeats is clap, clap, stamp', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'repeats': 2, 'blanks': 3}),
+        dict(mode='point', prompt='Point to the part that repeats.', correct_when='Points to clap, clap, stamp (the first 3 cards)', tool={'k': 'patternmaker', 'pattern': 'AAB', 'items': 'colors', 'repeats': 2, 'blanks': 0}),
     ],
 })

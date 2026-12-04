@@ -62,8 +62,11 @@ L = dict(
              a="4 dots (any pattern)"),
     ],
     exit=[
-        dict(wide=True, prompt="Show how many dots.", svg=side(dplate(5, s=140), dplate(0, s=140), gap=70, write=True), work="",
-             a="5 (fingers or the 5 card), then 0 (a closed hand or the 0 card)"),
+        # picture fixes (4 Dec): number cards under each plate to circle, so the Exit ticket can be marked
+        dict(wide=True, prompt="Circle how many dots.",
+             svg=side(stack(dplate(5, s=140), numcards([4, 5, 6], w=64, h=76, fs=50, gap=20, write=False), gap=18),
+                      stack(dplate(0, s=140), numcards([0, 1, 2], w=64, h=76, fs=50, gap=20, write=False), gap=18), gap=70), work="",
+             a="5 (the middle card), then 0 (the first card). Then show it: 5 fingers, then a closed hand"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -94,7 +97,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Thinks a new pattern is a new number:</b> show 2 plates of 4: “Same amount? 4 and 4.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Children look, then circle; no touching the dots. Check every child's first ★ within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: how many candles, how many dots. Leave the drawing (★★★) for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, fingers or a card)</h4><ul><li>Flash the 5 plate: “I can subitize 5.”</li><li>Show the empty plate: “How many?” 0: a closed hand or the 0 card.</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, fingers or a card)</h4><ul><li>On paper: circle 5 under the 5 plate and 0 under the empty plate.</li><li>Then flash the 5 plate: “I can subitize 5.” Show the empty plate: “How many?” 0: a closed hand or the 0 card.</li></ul>
 <h4>Show call</h4><p>Flash 3 dots on a line and 3 dots in a triangle. “Same amount? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and check. Page 2: You Do and the exit ticket. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“I can subitize ___.” “There are ___.”</p><h4>Support</h4><p>Show fingers first, then circle.</p>""",
@@ -174,8 +177,8 @@ for p, g in zip(L["youdo"], [
         reveals="Makes a pattern that shows 4."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Show how many dots.",
-        steps=["Flash the plate of 5.", "Child shows 5 fingers.", "Show the empty plate.", "Child shows a closed hand: 0."],
+    _gd(intro="Circle how many dots.",
+        steps=["Look at the plate of 5: circle 5.", "Look at the empty plate: circle 0.", "Then flash the plates: 5 fingers, then a closed hand."],
         tools=[{"k": "dots", "n": 5}],
         point="Subitize 5 and represent 0.", reveals="Shows 5 without counting and shows zero with a fist or the 0 card.",
         ell="Frame: “I can subitize ___.”", tier2="Allow the 0 to 5 cards to point to.",
@@ -364,6 +367,6 @@ fill_teacher(L, {
     "ido": [(None, _S3), (None, _Z)],
     "wedo": [(None, None), (None, _S3), (None, _S3), (None, _Z)],
     "youdo": [(None, _S3), (None, _S3), (None, None), (None, _S3), (None, "Reteach the prerequisite: make 4 with counters as 2 and 2, then draw it.")],
-    "exit": [("“How many dots? Show me.”", None)],
+    "exit": [("“How many dots? Circle the number. Then show me.”", None)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle how many" problems

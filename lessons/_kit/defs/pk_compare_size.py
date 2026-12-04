@@ -81,7 +81,7 @@ L = dict(
              a="the small camel (right)"),
         dict(stars=2, prompt="Match each bear to its cup. Draw a line.", svg=match([one("teddy", 140), one("teddy", 70)], [one("mug", 40), one("mug", 90)], gap=50),
              a="the big bear to the big cup; the small bear to the small cup"),
-        dict(stars=3, prompt="Circle the tall tower.", svg=_w(side(tower(2, 44, GRN), tower(6, 44, YEL), tower(3, 44, RED), gap=60, valign="bottom")),
+        dict(stars=3, prompt="Circle the tallest tower.", svg=_w(side(tower(2, 44, GRN), tower(6, 44, YEL), tower(3, 44, RED), gap=60, valign="bottom")),
              a="the yellow tower (middle)"),
     ],
     exit=[
@@ -166,7 +166,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="Each bear needs a cup.", steps=["Find the big bear.", "Draw a line to the big cup.", "Do the small bear."],
         tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "cup", "n": 1, "color": "red", "size": "small"}, {"kind": "cup", "n": 1, "color": "red"}], "label": "Picture counters: bears and cups"}], point="★★ Match by size: a big bear needs a big cup; a small bear needs a small cup.", ell="Frame: “The big bear needs the big cup.”", tier2="Use real teddies and cups.",
         tell="“Big with big. Small with small.”", watch="Crossing the lines wrong. Response: “Is that cup big? Does it go with the big bear?”"),
-    _gd(intro="Look at the 3 towers. Find the tall tower.", steps=["Look at the tops.", "Find the highest one.", "Circle it."],
+    _gd(intro="Look at the 3 towers. Find the tallest tower.", steps=["Look at the tops.", "Find the highest one.", "Circle it."],
         tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "green tower", "len": 2, "color": "green"}, {"name": "yellow tower", "len": 6, "color": "yellow"}, {"name": "red tower", "len": 3, "color": "red"}]}], point="★★★ The tallest of 3 reaches up highest. Compare the tops.", ell="Frame: “This tower is tall.”", tier2="Build the 3 towers with cubes.",
         tell="“Tall goes up high.”", watch="Circling the middle-sized red tower. Response: “Look at the tops. Which goes highest?”",
         reveals="Compares height. Skip if overloaded."),
@@ -246,7 +246,7 @@ _add26(L, {
                   "“The small camel takes up less space.”", _tl("youdo", 1))),
         (None, _S(["Give a big and a small teddy a cup each.", "Big cup to the big bear, small cup to the small bear."], ["Draw a line big to big.", "Draw a line small to small."],
                   "“Big with big. Small with small.”", _tl("youdo", 2))),
-        (None, _S(["Build towers of 2, 6 and 3 cubes.", "Lay a book on each top. The highest book is the tall tower."], ["Draw a line across the highest top.", "Circle the tower that touches it."],
+        (None, _S(["Build towers of 2, 6 and 3 cubes.", "Lay a book on each top. The highest book is on the tallest tower."], ["Draw a line across the highest top.", "Circle the tower that touches it."],
                   "“6 cubes reaches highest. The yellow tower is tall.”", _tl("youdo", 3))),
     ],
     "exit": [
@@ -367,7 +367,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the big ball.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the big ball (right)', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red'}], 'label': 'Picture counters: small ball, big ball'}),
         dict(mode='point', prompt='Point to the small camel.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the small camel (right)', tool={'k': 'objects', 'items': [{'kind': 'teddy', 'n': 1, 'color': 'brown'}, {'kind': 'teddy', 'n': 1, 'color': 'brown', 'size': 'small'}], 'label': 'Picture counters: big and small (the camels)'}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['big bear', 'big cup'], ['small bear', 'small cup']], correct_when='Moves or points each one to its match: big bear to big cup; small bear to small cup', tool={'k': 'objects', 'items': [{'kind': 'teddy', 'n': 1, 'color': 'brown'}, {'kind': 'teddy', 'n': 1, 'color': 'brown', 'size': 'small'}, {'kind': 'cup', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'cup', 'n': 1, 'color': 'red'}], 'label': 'Picture counters: bears and cups'}),
-        dict(mode='point', prompt='Point to the tall tower.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the yellow tower (middle)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'green tower', 'len': 2, 'color': 'green'}, {'name': 'yellow tower', 'len': 6, 'color': 'yellow'}, {'name': 'red tower', 'len': 3, 'color': 'red'}], 'unit': 'cubes', 'units': True}),
+        dict(mode='point', prompt='Point to the tallest tower.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the yellow tower (middle)', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'green tower', 'len': 2, 'color': 'green'}, {'name': 'yellow tower', 'len': 6, 'color': 'yellow'}, {'name': 'red tower', 'len': 3, 'color': 'red'}], 'unit': 'cubes', 'units': True}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to show your answer.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the left apple is bigger; the right apple is smaller', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 1, 'color': 'red'}, {'kind': 'apple', 'n': 1, 'color': 'red', 'size': 'small'}], 'label': 'Picture counters: big apple, small apple'}),

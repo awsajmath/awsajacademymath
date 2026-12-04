@@ -1,0 +1,23 @@
+{"slug": "g1-o-clock-and-half-past",
+ "slides": [
+  {"n": 1, "say": "Today we read and draw o'clock and half past times.", "ask": "Where does the minute hand point at half past?", "look_for": {"right": "At 6.", "mistake": "Says the minute hand points at the half number."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 8 + 5?", "look_for": {"right": "1: 13 · 2: yes · 3: counterclockwise · 4: 80", "mistake": "Box 4: writes 8, adding only the tens."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 50 + 30?", "look_for": {"right": "1: 13 · 2: yes · 3: counterclockwise · 4: 80", "mistake": "Box 3: says clockwise, mixing up the ways."}},
+  {"n": 4, "say": "Show me what you already know about clocks.", "ask": "Which hand tells the hour?", "look_for": {"right": "A: 8 (8 o’clock) · B: short · C: 6", "mistake": "A: reads the long hand as the hour."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "Which number is at the bottom of the clock?", "look_for": {"right": "A: 8 (8 o’clock) · B: short · C: 6", "mistake": "B: says the hour hand is long."}},
+  {"n": 6, "say": "Minute hand on 12 is o'clock, and on 6 is half past.", "ask": "What time is it at 7:30?", "look_for": {"right": "Half past 7.", "mistake": "Says half past 8, reading the next number."}},
+  {"n": 7, "say": "Read the number the hour hand has passed.", "ask": "Where does the minute hand point?", "look_for": {"right": "half past 2 (the minute hand points at 6)", "mistake": "Says half past 3, reading the next number."}},
+  {"n": 8, "say": "The minute hand goes to 6.", "ask": "Where is the hour hand at 4:30?", "look_for": {"right": "minute hand to 6; hour hand halfway between 4 and 5", "mistake": "Puts the hour hand right on 4."}},
+  {"n": 9, "say": "Check both hands.", "ask": "Where is the minute hand at half past?", "look_for": {"right": "A", "mistake": "Circles a clock showing 7 o'clock."}},
+  {"n": 10, "say": "Read the number the hour hand has passed.", "ask": "What number has the hour hand passed?", "look_for": {"right": "half past 10; 10:30", "mistake": "Writes half past 11."}},
+  {"n": 11, "say": "Minute hand on 12 for o'clock.", "ask": "Where does the hour hand point?", "look_for": {"right": "minute hand to 12; hour hand to 11", "mistake": "Draws the minute hand on 11."}},
+  {"n": 12, "say": "At half past, the hour hand is between 2 numbers.", "ask": "Where should the hour hand be?", "look_for": {"right": "False. The hour hand must be halfway between 11 and 12.", "mistake": "Says True with the hour hand on 11."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "What time comes first?", "look_for": {"right": "1: 1 · 2: 4 · 3: minute hand to 6; hour hand halfway between 9 and 10 · 4: 2 o’clock, 3 o’clock, half past 3", "mistake": "Puts half past 3 before 3 o'clock."}},
+  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "Where is the hour hand at 9:30?", "look_for": {"right": "1: 1 · 2: 4 · 3: minute hand to 6; hour hand halfway between 9 and 10 · 4: 2 o’clock, 3 o’clock, half past 3", "mistake": "Draws the hour hand right on 9."}},
+  {"n": 15, "say": "Show me what you learned today on your own.", "ask": "Where is the minute hand at 6:30?", "look_for": {"right": "minute hand to 6; hour hand halfway between 6 and 7", "mistake": "Draws the hour hand right on 6."}},
+  {"n": 16, "say": "O'clock means 00 minutes.", "ask": "How many minutes is o'clock?", "look_for": {"right": "2:00", "mistake": "Writes 2:12, reading the minute hand number."}},
+  {"n": 17, "say": "There can be more than one answer.", "ask": "Where is the minute hand at half past?", "look_for": {"right": "A and C", "mistake": "Circles only one clock."}},
+  {"n": 18, "say": "Check both hands.", "ask": "Where is the minute hand?", "look_for": {"right": "b) half past 5", "mistake": "Circles half past 6, reading the next number."}},
+  {"n": 19, "say": "Use because in your answer.", "ask": "Which number has the hour hand passed?", "look_for": {"right": "half past 12; it has passed 12 (it is between 12 and 1)", "mistake": "Agrees with Mo that it is half past 1."}},
+  {"n": 20, "say": "Read the number the hour hand has passed.", "ask": "What number has the hour hand passed?", "look_for": {"right": "half past 8; 8:30", "mistake": "Writes half past 9."}}
+ ]}

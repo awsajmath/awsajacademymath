@@ -1,0 +1,194 @@
+{
+ "slug": "g4-fraction-of-an-amount",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Let us read our I can sentence together.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to find a fraction of an amount: divide by the denominator, then multiply by the numerator.",
+    "mistake": "Divides by the numerator, not the denominator: says 2/5 of 20 is 10."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which number is a multiple of 6: 26, 36 or 46?",
+   "look_for": {
+    "right": "1: 56 · 2: 20 · 3: 208 · 4: 36",
+    "mistake": "Picks 26 or 46: thinks numbers ending in 6 are multiples of 6."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which number is a multiple of 6: 26, 36 or 46?",
+   "look_for": {
+    "right": "1: 56 · 2: 20 · 3: 208 · 4: 36",
+    "mistake": "Picks 26 or 46: thinks numbers ending in 6 are multiples of 6."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which number is the denominator in 3/4?",
+   "look_for": {
+    "right": "A: 7 · B: 21 · C: 4",
+    "mistake": "Picks 3: mixes up the top and the bottom."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which number is the denominator in 3/4?",
+   "look_for": {
+    "right": "A: 7 · B: 21 · C: 4",
+    "mistake": "Picks 3: mixes up the top and the bottom."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we find 3/5 of 45?",
+   "look_for": {
+    "right": "Divide by 5, then multiply by 3: 45 ÷ 5 = 9, 9 × 3 = 27.",
+    "mistake": "Divides by 3 and multiplies by 5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Split 35 into 5 equal parts.",
+   "ask": "What is 1/5 of 35?",
+   "look_for": {
+    "right": "7. 7.",
+    "mistake": "Writes 175: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1 part is 7, and we want 3 parts.",
+   "ask": "What is 3/5 of 35?",
+   "look_for": {
+    "right": "21. 21.",
+    "mistake": "Writes 7: stops after 1 part."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Divide by 3, then multiply by 2.",
+   "ask": "What is 2/3 of 27?",
+   "look_for": {
+    "right": "9. 18.",
+    "mistake": "Writes 9: forgets to multiply by 2."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Divide by 4, then multiply by 3.",
+   "ask": "What is 3/4 of 48?",
+   "look_for": {
+    "right": "12. 36.",
+    "mistake": "Writes 16: divides by 3."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Divide by the denominator, not the numerator.",
+   "ask": "Is Huda right?",
+   "look_for": {
+    "right": "No. Divide by the denominator 5: 20 ÷ 5 = 4. Then × 2: 8.",
+    "mistake": "Agrees with Huda: divides by 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "The whole is 24 students.",
+   "ask": "How many students walk?",
+   "look_for": {
+    "right": "20 students (24 ÷ 6 = 4, 4 × 5 = 20)",
+    "mistake": "Writes 4: forgets to multiply by 5."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 7 · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater.",
+    "mistake": "Divides by the numerator, or forgets to multiply."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 7 · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater.",
+    "mistake": "Divides by the numerator, or forgets to multiply."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 4/5 of 40?",
+   "look_for": {
+    "right": "8. 32.",
+    "mistake": "Writes 8: forgets to multiply by 4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Find 1 part first.",
+   "ask": "What is 2/3 of 18?",
+   "look_for": {
+    "right": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
+    "mistake": "Writes 6: forgets to multiply by 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Divide, then multiply.",
+   "ask": "What is 3/8 of 40?",
+   "look_for": {
+    "right": "15 (40 ÷ 8 = 5, 5 × 3 = 15)",
+    "mistake": "Writes 5: forgets to multiply by 3."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Work out each one, then compare.",
+   "ask": "Which sentences are true?",
+   "look_for": {
+    "right": "True. False (10). True.",
+    "mistake": "Says True for 2/5 of 25 = 5: forgets to multiply."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The rest are adults, so take the students away.",
+   "ask": "How many adults go on the trip?",
+   "look_for": {
+    "right": "165 ÷ 3 = 55. Students: 55 × 2 = 110. Adults: 165 − 110 = 55.",
+    "mistake": "Writes 110: gives the students, not the adults."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The question asks what is left.",
+   "ask": "How much money does Omar have left?",
+   "look_for": {
+    "right": "240 ÷ 8 = 30. Books: 30 × 3 = QR 90. Left: 240 − 90 = QR 150.",
+    "mistake": "Writes QR 90: gives what he spent."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Work out both sides.",
+   "ask": "Is 2/3 of 60 equal to 1/3 of 120?",
+   "look_for": {
+    "right": "True: both are 40.",
+    "mistake": "Says False: thinks different fractions give different amounts."
+   }
+  }
+ ]
+}

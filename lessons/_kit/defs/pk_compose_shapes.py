@@ -119,8 +119,8 @@ L = dict(
         dict(stars=3, prompt="Draw 3 lines. Make 4 small triangles.", svg=dots_tri(150), a="3 lines join the dots: 4 small triangles"),
     ],
     exit=[
-        dict(wide=True, prompt="Show the triangle with shapes. Count the pieces.", svg=side(pic([OUT(BIG)], u=120), grid2([shp("trap", 150), shp("tri", 74), shp("rho", 110), shp("tri", 74)], per=2, write=False), gap=50, write=True), work="",
-             a="any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces"),
+        dict(wide=True, prompt="Circle the 2 shapes that make the big triangle.", svg=side(pic([OUT(BIG)], u=120), grid2([shp("trap", 150), shp("tri", 74), shp("rho", 110), shp("tri", 74)], per=2, write=False), gap=50, write=True), work="",
+             a="the red shape and a green triangle (2 pieces). With real blocks: any build with no gaps, and the child counts the pieces."),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -218,8 +218,8 @@ attach(L,
             reveals="Sees how 4 pieces make the triangle."),
     ],
     exit=[
-        _gd(intro="Make the triangle with shapes. How many pieces did you use?",
-            steps=["Fill the outline with real blocks.", "Check: no gaps.", "Count the pieces.", "Make it a different way."],
+        _gd(intro="Which 2 shapes make the big triangle? Then, with real blocks: how many pieces did you use?",
+            steps=["Try the red shape and a green triangle in the outline.", "Check: no gaps.", "Circle the 2 shapes.", "With real blocks: make it a different way and count the pieces."],
             tools=S(shapes=["trapezoid", "triangle", "rhombus"]),
             point="Compose a shape and say how many pieces; the same shape can be made another way.", reveals="Fills with no gaps; says “I used ___ shapes”; makes a second build.",
             ell="Frame: “I used ___ shapes to make a triangle.”", tier2="Give the 2-piece set first.",
@@ -401,6 +401,8 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 3 counters.', correct_when='Builds it: 3 lines join the dots: 4 small triangles', tool={'k': 'patternblocks', 'pieces': ['triangle', 'triangle', 'triangle', 'triangle'], 'outline': 'triangle', 'big': True}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the ...', tool={'k': 'patternblocks', 'pieces': ['trapezoid', 'triangle'], 'outline': 'triangle', 'big': True}),
+        dict(mode='tap', card='picture', prompt='Point to the 2 shapes that make the big triangle.', choices=['red shape', 'green triangle', 'blue shape'], answers=['red shape', 'green triangle'],
+             pics={'red shape': shp("trap", 150), 'green triangle': shp("tri", 74), 'blue shape': shp("rho", 110)},
+             correct_when='Taps the red shape and the green triangle (2 pieces)', tool={'k': 'patternblocks', 'pieces': ['trapezoid', 'triangle'], 'outline': 'triangle', 'big': True}),
     ],
 })

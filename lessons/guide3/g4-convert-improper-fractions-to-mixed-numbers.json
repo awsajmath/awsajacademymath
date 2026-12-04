@@ -1,0 +1,176 @@
+{
+ "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to change an improper fraction into a mixed number.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to change an improper fraction into a mixed number.",
+    "mistake": "Moves the digits across: writes 43/4 = 4 3/4."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Is 51 a prime number?",
+   "look_for": {
+    "right": "1: 48 · 2: 36 cm · 3: No: 3 × 17 = 51 · 4: 278",
+    "mistake": "Says yes: thinks every odd number is prime."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Is 51 a prime number?",
+   "look_for": {
+    "right": "1: 48 · 2: 36 cm · 3: No: 3 × 17 = 51 · 4: 278",
+    "mistake": "Says yes: thinks every odd number is prime."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which is the mixed number: 7/3 or 2 1/3?",
+   "look_for": {
+    "right": "A: 4 · B: 2 1/3 · C: 3 r 2",
+    "mistake": "Picks 7/3: mixes up mixed numbers and improper fractions."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Which is the mixed number: 7/3 or 2 1/3?",
+   "look_for": {
+    "right": "A: 4 · B: 2 1/3 · C: 3 r 2",
+    "mistake": "Picks 7/3: mixes up mixed numbers and improper fractions."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "How do we change 7/3 to a mixed number?",
+   "look_for": {
+    "right": "Make wholes from 3 thirds: 7/3 = 2 1/3.",
+    "mistake": "Writes 7 1/3 or 1 7/3."
+   }
+  },
+  {
+   "n": 7,
+   "say": "3 thirds make 1 whole, so circle groups of 3.",
+   "ask": "What is 7/3 as a mixed number?",
+   "look_for": {
+    "right": "2 1/3",
+    "mistake": "Writes 2 1/7: changes the denominator."
+   }
+  },
+  {
+   "n": 8,
+   "say": "6 sixths make 1 whole bar.",
+   "ask": "What is 23/6 as a mixed number?",
+   "look_for": {
+    "right": "3 5/6",
+    "mistake": "Writes 3 5/23: uses 23 as the denominator."
+   }
+  },
+  {
+   "n": 9,
+   "say": "32 ÷ 7 gives the wholes, and the remainder is the numerator.",
+   "ask": "What is 32/7 as a mixed number?",
+   "look_for": {
+    "right": "32 ÷ 7 = 4 r 4, so 32/7 = 4 4/7",
+    "mistake": "Writes 4 4/32: uses 32 as the denominator."
+   }
+  },
+  {
+   "n": 10,
+   "say": "2 halves make 1 whole.",
+   "ask": "What is 9/2 as a mixed number?",
+   "look_for": {
+    "right": "4 1/2",
+    "mistake": "Writes 9 1/2 or 4 1/9."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The denominator stays 4.",
+   "ask": "What is 11/4 as a mixed number?",
+   "look_for": {
+    "right": "2 3/4",
+    "mistake": "Writes 2 3/11: changes the denominator."
+   }
+  },
+  {
+   "n": 12,
+   "say": "22 ÷ 3 is 7 remainder 1.",
+   "ask": "What is 22/3 as a mixed number?",
+   "look_for": {
+    "right": "22 ÷ 3 = 7 r 1, so 22/3 = 7 1/3",
+    "mistake": "Writes 1 7/3: swaps the whole and the remainder."
+   }
+  },
+  {
+   "n": 13,
+   "say": "107 ÷ 10 is 10 remainder 7.",
+   "ask": "What is 107/10 as a mixed number?",
+   "look_for": {
+    "right": "107 ÷ 10 = 10 r 7, so 107/10 = 10 7/10",
+    "mistake": "Writes 1 07/10: splits the digits."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 1 3/4 · 2: 12/5 = 2 2/5 · 3: Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3 · 4: 10 ÷ 3 = 3 r 1, so 10/3 = 3 1/3 · 5: 27 ÷ 4 = 6 r 3, so 27/4 = 6 3/4 · 6: 43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dexter moved the digits across. 4 3/4 is only 19/4.",
+    "mistake": "Changes the denominator, or moves the digits across."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 1 3/4 · 2: 12/5 = 2 2/5 · 3: Shade 8 thirds: 2 full bars and 2 thirds. 8/3 = 2 2/3 · 4: 10 ÷ 3 = 3 r 1, so 10/3 = 3 1/3 · 5: 27 ÷ 4 = 6 r 3, so 27/4 = 6 3/4 · 6: 43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dexter moved the digits across. 4 3/4 is only 19/4.",
+    "mistake": "Changes the denominator, or moves the digits across."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 8/5 as a mixed number?",
+   "look_for": {
+    "right": "1 3/5",
+    "mistake": "Writes 1 3/8: changes the denominator."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Two half bottles make 1 liter.",
+   "ask": "How many liters are there in all?",
+   "look_for": {
+    "right": "7/2 = 3 1/2 liters",
+    "mistake": "Writes 7 1/2: thinks each bottle is 1 liter."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Try a number in every box and check it.",
+   "ask": "What is the number?",
+   "look_for": {
+    "right": "5. 27/5 = 5 2/5 (27 ÷ 5 = 5 r 2)",
+    "mistake": "Puts 25 or 2 in the box."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The denominator stays 8.",
+   "ask": "What is 31/8 as a mixed number?",
+   "look_for": {
+    "right": "31 ÷ 8 = 3 r 7, so 31/8 = 3 7/8. No, the denominator stays 8.",
+    "mistake": "Writes 3 7/7: changes the denominator to the remainder."
+   }
+  }
+ ]
+}

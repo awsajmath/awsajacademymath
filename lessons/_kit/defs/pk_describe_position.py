@@ -364,14 +364,14 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Where is teddy?', frame='Teddy is in the ___.', correct_when='Says it (or points while the adult says it): “Teddy is in the box.”', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
         dict(mode='say', prompt="Where's my teddy?", frame='Teddy is ___ the bush.', correct_when='Points to it and says it (or points while the adult says it): “Teddy is behind the bush.”', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
-        dict(mode='point', prompt='Point to the duck that is on the box.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to The duck on the right is on the box. The other duck is in the box.', tool={'k': 'position', 'obj': 'cup', 'hide': True}),
-        dict(mode='build', prompt='Listen and move teddy.', correct_when='Builds it: Children move teddy: in the box, behind the box, then on the box.', tool={'k': 'position', 'obj': 'teddy', 'hide': False}),
+        dict(mode='point', prompt='Point to the duck that is on the box.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the duck on the right: it is on the box. The other duck is in the box.'),
+        dict(mode='build', prompt='Listen and move teddy with a real box.', correct_when='Builds it: Children move teddy: in the box, behind the box, then on the box.'),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the cat on the table.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the bottom picture (the cat on the table)', tool={'k': 'position', 'obj': 'cup', 'hide': True}),
-        dict(mode='build', prompt='Use counters to show the duck under the chair.', correct_when='Builds it: the duck under the chair (bottom picture) colored', tool={'k': 'position', 'obj': 'ball', 'hide': True}),
+        dict(mode='point', prompt='Point to the duck under the chair.', choices=['top', 'bottom'], answer='bottom', at='bottom', correct_when='Points to the duck under the chair (bottom picture)'),
         dict(mode='build', prompt='Put a counter on the table.', correct_when='Builds it: a ball drawn on top of the table', tool={'k': 'position', 'obj': 'ball', 'hide': True}),
-        dict(mode='point', prompt='Point to the teddy behind the box.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the top right picture (the teddy behind the box)', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
+        dict(mode='point', prompt='Point to the teddy behind the box.', correct_when='Points to the top right picture (the teddy behind the box)'),
     ],
     "exit": [
         dict(mode='say', prompt='Show it with counters and say it.', frame='Teddy is ___ the ___.', correct_when='Shows it and says it: “Teddy is under the chair.” Then puts a real teddy behind a box when asked.', tool={'k': 'position', 'obj': 'teddy', 'hide': True}),
