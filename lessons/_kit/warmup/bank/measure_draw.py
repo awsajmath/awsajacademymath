@@ -89,14 +89,14 @@ def obj(kind, x0, x1, y, h):
 
 
 # ---------------------------------------------------------------- rulers
-def ruler_pic(n, length, kind='pencil', start=0, minor=None, unit_txt='cm', guides=False, label_every=1, W=480, mult=1):
+def ruler_pic(n, length, kind='pencil', start=0, minor=None, unit_txt='cm', guides=False, label_every=1, W=380, mult=1):
     """a ruler 0..n with the object from `start` to `start + length` above it (in ruler units). minor: ticks per unit
     (10 = millimeters, 2 = half units). mult: the label of mark v is v * mult (10: a mm ruler, or a tape in 10 cm)."""
     m = 30
     ppu = (W - 2 * m) / n
     X = lambda v: m + v * ppu
-    oy, oh = 34, 40
-    ry, rh = 66, 80
+    oy, oh = 36, 48
+    ry, rh = 70, 84
     b = obj(kind, X(start), X(start + length), oy, oh)
     b += f'<rect x="{X(0) - 16:.1f}" y="{ry}" width="{X(n) - X(0) + 32:.1f}" height="{rh}" rx="6" fill="#fdf3c4" stroke="{INK}" stroke-width="2"/>'
     sub = minor or 1
@@ -105,7 +105,7 @@ def ruler_pic(n, length, kind='pencil', start=0, minor=None, unit_txt='cm', guid
         L = 26 if i % sub == 0 else (17 if sub == 10 and i % 5 == 0 else 11)
         b += f'<line x1="{x:.1f}" y1="{ry}" x2="{x:.1f}" y2="{ry + L}" stroke="{INK}" stroke-width="{2.2 if i % sub == 0 else 1.2}"/>'
     for v in range(0, n + 1, label_every):
-        b += T(X(v), ry + 52, str(v * mult), 22, cls='rl')
+        b += T(X(v), ry + 54, str(v * mult), 24 if len(str(v * mult)) < 3 else 20, cls='rl')
     b += T(X(n) + 12, ry + rh - 6, unit_txt, 18, anchor='end', fill='#555')
     if guides:
         for v in (start, start + length):
@@ -113,12 +113,12 @@ def ruler_pic(n, length, kind='pencil', start=0, minor=None, unit_txt='cm', guid
     return svg(W, ry + rh + 4, b)
 
 
-def parcel(text, W=200, H=150):
+def parcel(text, W=170, H=120):
     """a parcel with a mass tag (all options the same size)."""
-    b = (f'<rect x="30" y="34" width="140" height="100" rx="6" fill="#d7a86e" stroke="{INK}" stroke-width="3"/>'
-         f'<line x1="100" y1="34" x2="100" y2="134" stroke="#8d5a2b" stroke-width="6"/>'
-         f'<rect x="44" y="64" width="112" height="42" rx="6" fill="white" stroke="{INK}" stroke-width="2"/>'
-         + T(100, 94, text, 26, bold=True))
+    b = (f'<rect x="6" y="8" width="158" height="106" rx="6" fill="#d7a86e" stroke="{INK}" stroke-width="3"/>'
+         f'<line x1="85" y1="8" x2="85" y2="114" stroke="#8d5a2b" stroke-width="6"/>'
+         f'<rect x="16" y="36" width="138" height="50" rx="6" fill="white" stroke="{INK}" stroke-width="2"/>'
+         + T(85, 72, text, 34, bold=True))
     return svg(W, H, b)
 
 
@@ -171,11 +171,11 @@ def digital(t, w=300, h=120, fs=64):
 
 
 # ---------------------------------------------------------------- scales (number lines on a measuring tool)
-def nscale(lo, hi, n, at, labels='ends', unit='', W=480, lab=None, fs=24, y=70):
+def nscale(lo, hi, n, at, labels='ends', unit='', W=380, lab=None, fs=28, y=70):
     """returns (body, height): a number-line scale lo..hi with n equal intervals; a red pointer at mark `at` (a
     number of intervals from lo). labels: 'ends', 'all', or a list of mark indexes."""
     lab = lab or (lambda v: fmt(v) + (f' {unit}' if unit else ''))
-    m = 50
+    m = 54
     step = (W - 2 * m) / n
     show = {0, n} if labels == 'ends' else set(range(n + 1)) if labels == 'all' else set(labels)
     b = f'<line x1="{m}" y1="{y}" x2="{W - m}" y2="{y}" stroke="{INK}" stroke-width="3.2"/>'
@@ -192,12 +192,12 @@ def nscale(lo, hi, n, at, labels='ends', unit='', W=480, lab=None, fs=24, y=70):
     return b, y + 30 + fs
 
 
-def scale_pic(lo, hi, n, at, labels='ends', unit='', lab=None, W=480):
+def scale_pic(lo, hi, n, at, labels='ends', unit='', lab=None, W=380):
     b, h = nscale(lo, hi, n, at, labels, unit, W, lab)
     return svg(W, h + 6, b)
 
 
-def weigh_pic(lo, hi, n, at, labels='ends', unit='g', thing='box', lab=None, W=480):
+def weigh_pic(lo, hi, n, at, labels='ends', unit='g', thing='box', lab=None, W=400):
     """a weighing scale: the thing on a tray on top, the scale window below with the red pointer."""
     b = ''
     ty = 96
@@ -231,15 +231,16 @@ def kg_lab(v):
 
 
 # ---------------------------------------------------------------- jugs and glasses
-def jug(value, maxv, n, labels, unit='mL', lab=None, w=200, h=250, fs=24):
+def jug(value, maxv, n, labels, unit='mL', lab=None, w=150, h=230, fs=32):
     """a wide measuring jug, scale on the left side: 0..maxv in n intervals; water up to value. labels: mark
     indexes to number."""
     lab = lab or (lambda v: f'{fmt(v)} {unit}')
-    x0, y0 = 132, 18
+    x0 = round(max(len(lab(maxv * k / n)) for k in labels) * fs * .56 + 18) if labels else 30
+    y0 = 18
     bot = y0 + h
     sh = h - 28
-    b = (f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 64} {y0 + 40} {x0 + w + 64} {y0 + h * .6} {x0 + w} {y0 + h * .66}" fill="none" stroke="{INK}" stroke-width="11"/>'
-         f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 64} {y0 + 40} {x0 + w + 64} {y0 + h * .6} {x0 + w} {y0 + h * .66}" fill="none" stroke="#eef3f8" stroke-width="5"/>')
+    b = (f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 50} {y0 + 40} {x0 + w + 50} {y0 + h * .6} {x0 + w} {y0 + h * .66}" fill="none" stroke="{INK}" stroke-width="11"/>'
+         f'<path d="M{x0 + w} {y0 + 40} C{x0 + w + 50} {y0 + 40} {x0 + w + 50} {y0 + h * .6} {x0 + w} {y0 + h * .66}" fill="none" stroke="#eef3f8" stroke-width="5"/>')
     if value:
         lv = bot - sh * value / maxv
         b += (f'<rect class="water" x="{x0}" y="{lv:.2f}" width="{w}" height="{bot - lv:.2f}" fill="{WATER}"/>'
@@ -251,7 +252,7 @@ def jug(value, maxv, n, labels, unit='mL', lab=None, w=200, h=250, fs=24):
         b += f'<line x1="{x0}" y1="{y:.2f}" x2="{x0 + (44 if big else 30)}" y2="{y:.2f}" stroke="{INK}" stroke-width="{3 if big else 2}"/>'
         if big:
             b += f'<text class="jl" data-y="{y:.2f}" x="{x0 - 10}" y="{y + fs * .36:.1f}" {F} font-size="{fs}" text-anchor="end">{lab(maxv * k / n)}</text>'
-    return svg(x0 + w + 74, bot + 10, b)
+    return svg(x0 + w + 58, bot + 10, b)
 
 
 def glass(level, w=110, h=150):
@@ -349,7 +350,7 @@ def coin(cx, cy, v):
     r = CR[v]
     return (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="#e0e0e0" stroke="#333" stroke-width="2.6"/>'
             f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r - 6}" fill="none" stroke="#9e9e9e" stroke-width="1.4"/>'
-            f'<text class="cn" x="{cx:.1f}" y="{cy + 7:.1f}" {F} font-size="{20 if v < 10 else 19}" font-weight="700" fill="{INK}" text-anchor="middle">{v} dh</text>')
+            f'<text class="cn" x="{cx:.1f}" y="{cy + 8:.1f}" {F} font-size="{24 if v < 10 else 22}" font-weight="700" fill="{INK}" text-anchor="middle">{v} dh</text>')
 
 
 def note(x, y, v, w=126, h=68):
@@ -417,7 +418,7 @@ def shop(item, price, paid_notes=(), paid_coins=()):
 
 
 # ---------------------------------------------------------------- bar models
-def bars(parts, whole, unit='', W=460, h=58, fs=26, top_label=True):
+def bars(parts, whole, unit='', W=340, h=58, fs=28, top_label=True):
     """a part-whole bar model: the whole bar on top, the parts under it sized by value. parts: list of (value, text)."""
     tot = sum(v for v, _ in parts)
     x0 = 8
@@ -433,17 +434,17 @@ def bars(parts, whole, unit='', W=460, h=58, fs=26, top_label=True):
     return svg(W, 2 * h + 26, b)
 
 
-def compare_bars(a, b_, la, lb, ta, tb, diff='?', W=460, h=54, fs=24):
+def compare_bars(a, b_, la, lb, ta, tb, diff='?', W=360, h=56, fs=28):
     """a comparison bar model: bar a (longer) over bar b, with the difference marked with a bracket. la/lb: names
     at the left; ta/tb: the text in each bar ('?' for unknown)."""
-    nm = 92
+    nm = 96
     L = W - nm - 16
     sc = L / max(a, b_)
     b = ''
     for i, (v, name, t) in enumerate(((a, la, ta), (b_, lb, tb))):
         y = 8 + i * (h + 14)
         q = t == '?'
-        b += T(nm - 8, y + h / 2 + 8, name, 22, anchor='end', bold=True)
+        b += T(nm - 8, y + h / 2 + 8, name, 22 if len(name) <= 6 else 19, anchor='end', bold=True)
         b += f'<rect x="{nm}" y="{y}" width="{v * sc:.1f}" height="{h}" fill="{"white" if q else ("#d6ecd0" if i == 0 else "#bbdefb")}" stroke="{INK}" stroke-width="2.6"/>'
         b += T(nm + v * sc / 2, y + h / 2 + fs * .36, t, fs + (6 if q else 0), fill=RED if q else INK, bold=True)
     x1, x2 = nm + b_ * sc, nm + a * sc
@@ -454,7 +455,7 @@ def compare_bars(a, b_, la, lb, ta, tb, diff='?', W=460, h=54, fs=24):
     return svg(W, yb + 48, b)
 
 
-def strips(n, each, W=460, fs=22, label='cm'):
+def strips(n, each, W=360, fs=26, label='cm'):
     """n equal strips end to end, each labeled (a times-table length picture)."""
     m = 8
     sw = (W - 2 * m) / n
@@ -468,7 +469,7 @@ def strips(n, each, W=460, fs=22, label='cm'):
 
 
 # ---------------------------------------------------------------- unit bars (1 m = 100 cm ...)
-def unit_bars(k, big, small, W=460):
+def unit_bars(k, big, small, W=380):
     """k bars, each labeled `big` inside and `small` under it (1 m / 100 cm)."""
     m = 8
     bw = min(200, (W - 2 * m - (k - 1) * 10) / k)
@@ -477,11 +478,11 @@ def unit_bars(k, big, small, W=460):
     for i in range(k):
         x = m + i * (bw + 10)
         b += (f'<rect x="{x:.1f}" y="10" width="{bw:.1f}" height="56" rx="4" fill="#fdeebd" stroke="{INK}" stroke-width="2.4"/>'
-              + T(x + bw / 2, 48, big, 26, bold=True) + T(x + bw / 2, 100, small, 24, fill=BLUE, bold=True))
+              + T(x + bw / 2, 50, big, 30, bold=True) + T(x + bw / 2, 102, small, 26 if len(small) < 7 else 22, fill=BLUE, bold=True))
     return svg(max(Wd, 220), 112, b)
 
 
-def mm_zoom(k, W=460):
+def mm_zoom(k, W=380):
     """k centimeters drawn big, each with its 10 millimeter ticks (1 cm = 10 mm)."""
     m = 24
     pc = (W - 2 * m) / k
@@ -493,15 +494,15 @@ def mm_zoom(k, W=460):
     for i in range(k + 1):
         b += T(m + i * pc, 70, f'{i} cm' if i else '0', 22, bold=True)
     for i in range(k):
-        b += T(m + i * pc + pc / 2, 112, '10 mm', 22, fill=BLUE, bold=True)
+        b += T(m + i * pc + pc / 2, 112, '10 mm', 24 if k <= 3 else 20, fill=BLUE, bold=True)
     return svg(W, 122, b)
 
 
 # ---------------------------------------------------------------- shapes with sides
-def poly_labeled(pts, labels, unit='cm', fs=24, fill='#e3effa'):
+def poly_labeled(pts, labels, unit='cm', fs=32, fill='#e3effa'):
     """a polygon (pts in drawing units, any size) with a label outside the middle of each side."""
     xs, ys = [p[0] for p in pts], [p[1] for p in pts]
-    mx, my = 96, 46
+    mx, my = 30 + fs * .56 * 5, fs + 22
     P = [(x - min(xs) + mx, y - min(ys) + my) for x, y in pts]
     W, H = max(xs) - min(xs) + 2 * mx, max(ys) - min(ys) + 2 * my
     b = f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in P)}" fill="{fill}" stroke="{INK}" stroke-width="3.5" stroke-linejoin="round"/>'
@@ -546,13 +547,13 @@ def grid_shape(cells, cell=40, W=None):
                 segs.append((c + 1 + x1, r + 1 + y1, c + 1 + x2, r + 1 + y2))
     for x1, y1, x2, y2 in segs:
         b += f'<line class="gp" x1="{m + x1 * cell}" y1="{m + y1 * cell}" x2="{m + x2 * cell}" y2="{m + y2 * cell}" stroke="{INK}" stroke-width="4" stroke-linecap="round" data-cell="{cell}"/>'
-    b += T(m + gc * cell - 4, m + gr * cell + 26, '= 1 cm', 20, anchor='end', fill='#555')
-    b += f'<rect x="{m + gc * cell - 112}" y="{m + gr * cell + 10}" width="20" height="20" fill="#bbdefb" stroke="#b0bec5"/>'
-    return svg(2 * m + gc * cell, m + gr * cell + 36, b)
+    b += T(m + gc * cell - 4, m + gr * cell + 28, '= 1 cm', 24, anchor='end', fill='#555')
+    b += f'<rect x="{m + gc * cell - 112}" y="{m + gr * cell + 8}" width="24" height="24" fill="#bbdefb" stroke="#b0bec5"/>'
+    return svg(2 * m + gc * cell, m + gr * cell + 40, b)
 
 
 # ---------------------------------------------------------------- tables, strips, lines
-def table(head, rows, colw=(190, 170), rh=46, fs=24):
+def table(head, rows, colw=(170, 140), rh=50, fs=28):
     W = sum(colw) + 8
     b = ''
     y = 4
@@ -581,7 +582,7 @@ def cells_strip(n, per_row, labels=None, fill='#fff3c4', cw=None, ch=46, W=460, 
     return svg(8 + per_row * cw, 4 + rows * (ch + 8), b)
 
 
-def time_line(h, start_m, W=480):
+def time_line(h, start_m, W=400):
     """a time line from h:00 to (h+1):00, a tick every 5 minutes, labeled every 15; a green dot at the start."""
     m = 40
     X = lambda mm: m + (W - 2 * m) * mm / 60
@@ -592,13 +593,13 @@ def time_line(h, start_m, W=480):
         b += f'<line x1="{X(mm):.1f}" y1="{y - (14 if big else 8)}" x2="{X(mm):.1f}" y2="{y + (14 if big else 8)}" stroke="{INK}" stroke-width="{2.6 if big else 1.6}"/>'
         if big:
             hh = h if mm < 60 else h % 12 + 1
-            b += T(X(mm), y + 42, f'{hh}:{mm % 60:02d}', 22, bold=True)
+            b += T(X(mm), y + 44, f'{hh}:{mm % 60:02d}', 24, bold=True)
     b += f'<circle cx="{X(start_m):.1f}" cy="{y}" r="9" fill="{GREEN}" stroke="{INK}" stroke-width="2"/>'
     b += T(X(start_m), y - 22, 'start', 20, fill=GREEN, bold=True)
     return svg(W, y + 54, b)
 
 
-def jumps_line(start, jumps, W=480):
+def jumps_line(start, jumps, W=400):
     """an open number line: start, then jumps (+10, +1, −10 ...) drawn as arcs, each labeled; the end is a box."""
     tot = sum(abs(j) for j in jumps)
     m = 34

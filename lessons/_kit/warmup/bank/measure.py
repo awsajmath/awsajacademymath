@@ -149,9 +149,9 @@ KINDS = ['pencil', 'crayon', 'ribbon', 'straw', 'marker', 'key']
 def ruler_cm(g, lv, rng, title='', n_max=None):
     s = sup(lv) or G.index(g) <= G.index('G1')
     kind = rng.choice(KINDS)
-    L = rng.randint(3, 7) if s else rng.randint(6, 12)
-    n = 10 if s else 14
-    pic = D.ruler_pic(n, L, kind, guides=sup(lv), W=440)
+    L = rng.randint(3, 7) if s else rng.randint(4, 9)
+    n = 8 if s else 10
+    pic = D.ruler_pic(n, L, kind, guides=sup(lv))
     return mk('ruler_cm', g, lv, f'How long is the {kind}?', dig(L, 'cm'), pic, calc=dict(mult=1),
               mistakes=f'{L + 1}: counted the marks, not the spaces. {L - 1}: started at 1, not 0.',
               say=f'The {kind} starts at 0. Where does it end?', stuck='Put a finger on 0 and count the spaces (the cm) to the end.',
@@ -163,14 +163,14 @@ def ruler_cm_mm(g, lv, rng, title=''):
     kind = rng.choice(KINDS)
     if sup(lv):
         L = rng.randint(3, 8)
-        pic = D.ruler_pic(10, L, kind, minor=10, guides=True, W=440)
+        pic = D.ruler_pic(10, L, kind, minor=10, guides=True)
         return mk('ruler_cm_mm', g, lv, f'How long is the {kind}?', dig(L, 'cm'), pic, calc=dict(mult=1, form='cm'),
                   mistakes=f'{L * 10}: counted the small mm marks. {L + 1}: counted the big marks.',
                   say='Read the big number at the end. The small marks are mm.', stuck='Find 0. Follow the end of the object down to the ruler.',
                   ell=f'Say: "It is {L} centimeters."', tier2='Use a big classroom ruler; put the object on it at 0.',
                   steps=[(f'The {kind} starts at 0.', '0'), ('The end is on a big mark.', str(L)), (f'It is {L} cm long.', f'{L} cm')], min_h=22)
     cm, mm = rng.randint(3, 8), rng.choice([2, 3, 4, 6, 7, 8])
-    pic = D.ruler_pic(10, cm + mm / 10, kind, minor=10, W=440)
+    pic = D.ruler_pic(10, cm + mm / 10, kind, minor=10)
     right = f'{cm} cm and {mm} mm'
     opts, r = shuffle_opts(rng, [right, f'{cm + 1} cm and {mm} mm', f'{cm} cm and {10 - mm} mm'], right)
     return mk('ruler_cm_mm', g, lv, f'How long is the {kind}?', {'type': 'choice', 'options': opts, 'right': r}, pic,
@@ -186,7 +186,7 @@ def ruler_mm(g, lv, rng, title=''):
     kind = rng.choice(KINDS)
     if sup(lv):
         L = rng.randint(3, 8) * 10
-        pic = D.ruler_pic(10, L / 10, kind, minor=10, guides=True, W=440, mult=10, unit_txt='mm')
+        pic = D.ruler_pic(10, L / 10, kind, minor=10, guides=True, mult=10, unit_txt='mm')
         return mk('ruler_mm', g, lv, f'How long is the {kind} in mm?', dig(L, 'mm'), pic, calc=dict(mult=10),
                   mistakes=f'{L // 10}: read the mark, not the mm. {L + 10}: counted the marks.',
                   say='This ruler counts in mm: 10, 20, 30.', stuck='Count in 10s along the big marks from 0.',
@@ -194,7 +194,7 @@ def ruler_mm(g, lv, rng, title=''):
                   steps=[(f'The {kind} starts at 0.', '0'), ('The ruler counts in 10s of mm.', '10, 20, 30 …'), (f'It ends at {L}.', f'{L} mm')], min_h=22)
     L = rng.randint(25, 95)
     if L % 10 == 0: L += 3
-    pic = D.ruler_pic(10, L / 10, kind, minor=10, W=440)
+    pic = D.ruler_pic(10, L / 10, kind, minor=10)
     return mk('ruler_mm', g, lv, f'How long is the {kind} in mm?', dig(L, 'mm'), pic, calc=dict(mult=10),
               mistakes=f'{L // 10}: wrote the cm. {L // 10 * 10 + 10 - L % 10}: counted the mm back from the next cm.',
               say='1 cm is 10 mm. Count the whole cm in 10s, then the small marks.', stuck=f'Count 10, 20, … to {L // 10 * 10}, then count on the mm.',
@@ -207,7 +207,7 @@ def ruler_in(g, lv, rng, title=''):
     kind = rng.choice(['key', 'spoon', 'crayon', 'pencil', 'marker'])
     L = rng.randint(2, 5) if sup(lv) else rng.randint(4, 9)
     n = 6 if sup(lv) else 10
-    pic = D.ruler_pic(n, L, kind, guides=sup(lv), W=440, unit_txt='in')
+    pic = D.ruler_pic(n, L, kind, guides=sup(lv), unit_txt='in')
     return mk('ruler_in', g, lv, f'How long is the {kind} in inches?', dig(L, 'inches'), pic, calc=dict(mult=1),
               mistakes=f'{L + 1}: counted the marks, not the spaces.', say='Start at 0. Count the inches to the end.',
               stuck='Point to 0 and count each inch space.', ell=f'Say: "It is {L} inches long."', tier2='Use an inch ruler and real objects.',
@@ -216,11 +216,11 @@ def ruler_in(g, lv, rng, title=''):
 
 def nearest(g, lv, rng, title=''):
     kind = rng.choice(KINDS)
-    w = rng.randint(3, 7) if sup(lv) else rng.randint(4, 10)
+    w = rng.randint(3, 7) if sup(lv) else rng.randint(4, 8)
     fr = rng.choice([.1, .2, .8, .9] if sup(lv) else [.2, .3, .7, .8])
     L = round(w + fr, 1)
-    n = 10 if sup(lv) else 12
-    pic = D.ruler_pic(n, L, kind, minor=2, W=440)
+    n = 10
+    pic = D.ruler_pic(n, L, kind, minor=2)
     r = round(L + 1e-9) if fr != .5 else w + 1
     other = w if r == w + 1 else w + 1
     return mk('nearest', g, lv, 'Length to the nearest cm?', dig(int(r), 'cm'), pic, calc=dict(mult=1), read=f'How long is the {kind}, to the nearest centimeter?',
@@ -234,10 +234,10 @@ def nearest(g, lv, rng, title=''):
 def tape_m_cm(g, lv, rng, title=''):
     if sup(lv):
         L = rng.randint(3, 9) * 10
-        pic = D.ruler_pic(10, L / 10, 'rope', W=440, mult=10, unit_txt='cm', guides=True)
+        pic = D.ruler_pic(10, L / 10, 'rope', mult=10, unit_txt='cm', guides=True)
     else:
         L = rng.choice([x for x in range(11, 20) if x != 15]) * 10
-        pic = D.ruler_pic(20, L / 10, 'rope', W=460, mult=10, unit_txt='cm', label_every=5, minor=1)
+        pic = D.ruler_pic(20, L / 10, 'rope', W=400, mult=10, unit_txt='cm', label_every=5, minor=1)
     m_, c_ = divmod(L, 100)
     return mk('tape_m_cm', g, lv, 'How long is the rope in cm?', dig(L, 'cm'), pic, calc=dict(mult=1),
               mistakes=f'{L // 10}: counted the marks as 1 cm each; each mark is 10 cm.',
@@ -259,7 +259,7 @@ def cmp_len(g, lv, rng, title=''):
         kind = rng.choice(['ribbon', 'pencil', 'straw'])
         a, b = rng.sample(range(4, 13), 2)
         while abs(a - b) < 2: a, b = rng.sample(range(4, 13), 2)
-        opts = [D.strip_opt(a, 14, 0, kind), D.strip_opt(b, 14, 0, kind)]
+        opts = [D.strip_opt(a, 14, 0, kind, W=360), D.strip_opt(b, 14, 0, kind, W=360)]
         r = [a, b].index(max(a, b) if want == 'longer' else min(a, b))
         return mk('cmp_len', g, lv, f'Circle the {want} {kind}.', circle(opts, r, stack=True), calc=dict(want=want, pic=True),
                   mistakes='Picked the top one, or the thicker one.', say='They start at the same line. Look at the ends.',
@@ -268,11 +268,11 @@ def cmp_len(g, lv, rng, title=''):
                   steps=[('Both start at the dashed line.', ''), ('Look at where each one ends.', ''), (f'Circle the {want} one.', '')], min_h=30)
     if rng.random() < .5:
         kind = 'ribbon'
-        lo = rng.randint(6, 9); sh = lo - rng.randint(1, 2)
+        lo = rng.randint(5, 7); sh = lo - rng.randint(1, 2)
         s0 = lo - sh + rng.randint(1, 3)
         pairs = [(lo, 0), (sh, s0)]
         rng.shuffle(pairs)
-        opts = [D.ruler_pic(14, L_, kind, start=st, W=440) for L_, st in pairs]
+        opts = [D.ruler_pic(10, L_, kind, start=st) for L_, st in pairs]
         lens = [L_ for L_, st in pairs]
         r = lens.index(max(lens) if want == 'longer' else min(lens))
         return mk('cmp_len', g, lv, f'Circle the {want} ribbon.', circle(opts, r, stack=True), calc=dict(want=want, pic=True),
@@ -357,7 +357,7 @@ def _conv(skill, g, lv, rng, big_u, small_u, k_, pic_fn, money=False):
     def q(x): return f'QR {x}' if money else f'{x:,} {big_u}'
     def s(x): return f'{x:,} {small_u}'
     if sup(lv):
-        k = rng.randint(2, 3) if k_ >= 1000 else rng.randint(2, 4)
+        k = rng.randint(2, 3)
         p = f'{q(k)} = ? {small_u}'
         return mk(skill, g, lv, p, dig(k * k_, small_u), pic_fn(k), calc=dict(k=k, kind='big', u=[big_u, small_u]),
                   read=p.replace('?', 'how many').replace('=', 'equals'),
