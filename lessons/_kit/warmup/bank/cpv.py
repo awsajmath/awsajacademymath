@@ -93,12 +93,43 @@ def make(skill, grade, level, rng, title=''):
         return I.item('words', grade, level, f'Circle {words(n)}.', {'type': 'circle', 'options': [I.big(f'{x:,}') for x in opts], 'right': opts.index(n)},
                       read=f'Circle {words(n)}.', mistakes=f'{swap:,}: the digits swapped.', say='Read the words. Which part is the tens?',
                       stuck='Build the number with base 10 as you read each word.', calc=dict(nums=opts, n=n))
-    return I.cpv(skill, grade, level, I.bound_of(title, grade), rng, title)
+    if skill == 'oddone': return _oddone(grade, level, rng)
+    return _distinct(I.cpv(skill, grade, level, I.bound_of(title, grade), rng, title), rng)
 
 
 def review(domain, grade, level, rng):
     sk = GRADE_REVIEW[grade] if rng.random() < .6 else rng.choice(['howmany', 'compare', 'numline'] if grade not in ('PK', 'K') else ['howmany', 'compare'])
-    return I.cpv(sk, grade, level, I.bound_of('', grade), rng, '')
+    if sk == 'oddone': return _oddone(grade, level, rng)
+    return _distinct(I.cpv(sk, grade, level, I.bound_of('', grade), rng, ''), rng)
+
+
+ODD_SIZES = (48, 58, 68)
+
+
+def _oddone(grade, level, rng):
+    """Three shapes: two of one kind and one of another. Each is drawn at its own size (three sizes), so no two options
+    are the same picture and no shape stands out by size: only the kind is different."""
+    kinds = rng.sample(['circ', 'tri', 'sq'] if level == 'Support' else ['circ', 'tri', 'sq', 'hex'], 2)
+    opts_k = [kinds[0], kinds[0], kinds[1]]; rng.shuffle(opts_k)
+    sizes = list(ODD_SIZES); rng.shuffle(sizes)
+    return I.item('oddone', grade, level, 'Circle the one that is different.',
+                  {'type': 'circle', 'options': [I.shape(k, s) for k, s in zip(opts_k, sizes)], 'right': opts_k.index(kinds[1])},
+                  mistakes='Looked at the size only.', say='Big or small, a shape keeps its name. Which shape does not match?',
+                  stuck='Point to each shape and say its name.', calc=dict(kinds=opts_k, sizes=sizes))
+
+
+def _distinct(it, rng):
+    """'Circle the smallest' draws its third number near the other two, so it can land on one of them. Draw that
+    number again. Only an item with a repeat changes (and only then is the rng used)."""
+    c = it.get('calc') or {}
+    if it.get('skill') != 'order' or len(set(c.get('nums', []))) == len(c.get('nums', [])): return it
+    nums = list(c['nums']); i = len(nums) - 1 - nums[::-1].index(next(x for x in nums if nums.count(x) > 1))
+    lo = min(nums)
+    while nums.count(nums[i]) > 1:
+        nums[i] = lo + rng.randint(1, 9) if lo >= 1 else rng.randint(1, 10)
+    it['calc'] = dict(c, nums=nums)
+    it['answer'] = dict(it['answer'], options=[I.big(f'{x:,}') for x in nums], right=nums.index(min(nums)))
+    return it
 
 
 def _num(v): return f'{v:,}' if v >= 1000 else str(v)
