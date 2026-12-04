@@ -300,6 +300,11 @@ body.popopen #pkBig{background:#FFC400;color:#111}
 .panel .ph button.x{background:#C0392B;border-radius:8px;font-size:18px;margin-left:8px;padding:0 8px}
 .panel .ph button.x:hover{background:#e04a3a}
 .panel .ph button.pfb{font-size:17px;border:1px solid #888;border-radius:6px;padding:0 4px}
+/* the tool window's Feedback pill: icon + word, outlined, 44 px (the curriculum lead: every tool needs a clear feedback button) */
+.panel .ph button.pfb{gap:6px;padding:0 12px 0 10px;border:2px solid #9cc3f0;border-radius:22px;font:700 15px Lexend,sans-serif;white-space:nowrap}
+.panel .ph button.pfb:hover{background:#1F5FA8;border-color:#1F5FA8}
+html.aplus .ap-host>.panel .ph{container-type:inline-size}
+@container (max-width:620px){.panel .ph button.pfb .pfbw{display:none}.panel .ph button.pfb{padding:0 8px}}
 .panel .pb2{flex:1 1 auto;overflow:auto;min-height:0;touch-action:auto}
 .panel.moving{opacity:.92;box-shadow:0 14px 40px rgba(0,0,0,.5)}
 /* feedback: what it is about, and quick tags */
@@ -450,7 +455,32 @@ body.inking .spage .sqfb{pointer-events:none;opacity:.2}
 #guide .gqfb .lu,.spage .sqfb .lu{width:15px;height:15px;vertical-align:middle}
 .piece>.pcchip button{display:inline-flex;align-items:center;justify-content:center}
 .piece>.pcchip button .lu{width:15px;height:15px}
+/* the chip's Feedback: a word as well as the icon, and a 44 px target around the small chip button */
+.piece>.pcchip .pcfb{gap:4px;padding:0 7px;font:700 12px Lexend,sans-serif;color:#1F5FA8;border-color:#1F5FA8}
+.piece>.pcchip button{position:relative}
+.piece>.pcchip button::after{content:"";position:absolute;inset:-11px -4px}
 #ydhead .ypn button{display:inline-flex;align-items:center;gap:6px}
 #ydhead .ypn button .lu{width:20px;height:20px}
 .gbfb .lu,.gw .lu,#mgFb .lu{width:18px;height:18px;margin-right:4px}
 #guide .gqfb,.spage .sqfb{color:#1F4E8C}
+/* feedback dialog: what goes with the note, the question over the tags, 44 px tags and scope buttons (tool feedback, Dec 2026) */
+#fbOnSent{font-size:13px;color:#2d5a2d;margin:4px 0 0}
+#fbm[data-scope="tool"] textarea{height:88px}
+#fbm[data-scope="tool"] .fbtags{gap:6px}#fbOnSent:empty{display:none}
+#fbm .fbask{font:600 14px Lexend,sans-serif;color:#333;margin:0 0 6px}#fbm .fbask:empty{display:none}
+#fbm .fbtags button{min-height:44px}
+#fbm .fbscope button{min-height:44px}
+#fbm .box{max-height:calc(100vh - 16px);overflow:auto;box-sizing:border-box}
+html.aplus[data-theme="dark"] #fbm .box{background:#1a2029;color:#e9eef4}
+html.aplus[data-theme="dark"] #fbm .where,html.aplus[data-theme="dark"] #fbOnTool,html.aplus[data-theme="dark"] #fbOnText,html.aplus[data-theme="dark"] #fbm .fbask,html.aplus[data-theme="dark"] #fbm label{color:#c9d3de}
+html.aplus[data-theme="dark"] #fbOnSent{color:#8fd1a8}
+html.aplus[data-theme="dark"] #fbOn{background:#1f3550;border-color:#5b9be6}html.aplus[data-theme="dark"] #fbOn b{color:#cfe2fb}
+html.aplus[data-theme="dark"] #fbm textarea,html.aplus[data-theme="dark"] #fbm input{background:#212833;color:#e9eef4;border-color:#4a5a6c}
+html.aplus[data-theme="dark"] #fbm textarea::placeholder,html.aplus[data-theme="dark"] #fbm input::placeholder{color:#9eabba}
+html.aplus[data-theme="dark"] #fbm .fbtags button{background:#212833;color:#e9eef4;border-color:#5d6d80}
+html.aplus[data-theme="dark"] #fbm .fbtags button.on{background:#5b9be6;border-color:#5b9be6;color:#0d1520}
+html.aplus[data-theme="dark"] #fbm .fbscope{border-color:#5b9be6}html.aplus[data-theme="dark"] #fbm .fbscope button{background:#212833;color:#9cc3f0;border-right-color:#3a4a5e}
+html.aplus[data-theme="dark"] #fbm .fbscope button.on{background:#5b9be6;color:#0d1520}
+html.aplus[data-theme="dark"] #fbm .row button{background:#2a3340;color:#e9eef4;border-color:#5d6d80}
+html.aplus[data-theme="dark"] #fbm .row button.go{background:#5b9be6;color:#0d1520;border-color:#5b9be6}
+html.aplus[data-theme="dark"] #fbm .msg.err{color:#ef8a7c}html.aplus[data-theme="dark"] #fbm .fbwait{color:#f2b36b}

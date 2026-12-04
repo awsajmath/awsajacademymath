@@ -49,7 +49,8 @@
   <h3>${LU('message-square')} Feedback</h3>
   <div class="fbscope" id="fbScope" role="tablist" aria-label="What is this feedback about?"><button type="button" data-s="problem">This problem</button><button type="button" data-s="tool">This tool</button><button type="button" data-s="slide">This slide</button><button type="button" data-s="general">General</button></div>
   <div class="where" id="fbWhere"></div>
-  <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div></div>
+  <div id="fbOn"><div class="fbon"><span>Feedback on: <b id="fbOnLabel"></b></span></div><div id="fbOnText"></div><div id="fbOnTool"></div><div id="fbOnSent"></div></div>
+  <div class="fbask" id="fbAsk"></div>
   <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"></div>
   <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
   <label id="fbNameRow">Teacher name (optional)<input id="fbName" placeholder="So we can ask you about it"></label>
@@ -657,7 +658,7 @@
     if (p) { p.remove(); return; }
     p = document.createElement('div'); p.className = 'panel'; p.id = id;
     p.style.left = ((x || 80) + 30 * (pz % 5)) + 'px'; p.style.top = ((y || 70) + 30 * (pz % 5)) + 'px'; p.style.zIndex = 45 + (++pz);
-    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool and problem">${LU('message-square')}</button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">${LU('chevron-down')}</button><button class="x" title="Close">${LU('x')}</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">${LU('move-diagonal-2')}</b>`;
+    p.innerHTML = `<div class="ph"><span class="pt">${title}</span><span class="pbtns"><button class="pfb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${LU('message-square')}<span class="pfbw">Feedback</span></button><button class="zm" title="Smaller">A−</button><button class="zp" title="Bigger">A+</button><button class="sm" title="Fold">${LU('chevron-down')}</button><button class="x" title="Close">${LU('x')}</button></span></div><div class="pb2"></div><b class="rz" title="Drag to make the tool bigger or smaller">${LU('move-diagonal-2')}</b>`;
     if (toolCtx) { p.dataset.tool = toolCtx.k; p._tool = toolCtx; }
     document.body.appendChild(p);
     const body = p.querySelector('.pb2');
@@ -1767,7 +1768,7 @@
   // the small 💬 ✕ chip on a piece: feedback on its tool, or take the whole set off the slide
   function pieceChip(pc) {
     const c = document.createElement('span'); c.className = 'pcchip';
-    c.innerHTML = `<button type="button" class="pcfb" title="Feedback on this tool">${LU('message-square')}</button><button type="button" class="pcr" title="Start again: put these back as they first appeared">${LU('rotate-ccw')}</button><button type="button" class="pcx" title="Take this tool off the slide">${LU('x')}</button>`;
+    c.innerHTML = `<button type="button" class="pcfb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${LU('message-square')}<span>Feedback</span></button><button type="button" class="pcr" title="Start again: put these back as they first appeared">${LU('rotate-ccw')}</button><button type="button" class="pcx" title="Take this tool off the slide">${LU('x')}</button>`;
     ['pointerdown', 'pointerup', 'dblclick'].forEach(t => c.addEventListener(t, e => e.stopPropagation()));
     c.querySelector('.pcfb').onclick = e => { e.stopPropagation(); const t = pieceTool(pc); openFb({ type: 'tool', tool: t, title: toolName(t.k) }); };
     c.querySelector('.pcr').onclick = e => { e.stopPropagation();
@@ -1784,16 +1785,24 @@
     const ps = [...document.querySelectorAll('.panel')].filter(p => p.isConnected && p.offsetParent !== null);
     ps.sort((a, b) => (+b.style.zIndex || 0) - (+a.style.zIndex || 0));
     const p = ps[0];
-    if (p) return { tool: p._tool || { k: p.dataset.tool || p.id.replace(/^p-/, '') }, title: (p.querySelector('.pt') || {}).textContent || '' };
+    if (p) { let t = p._tool || { k: p.dataset.tool || p.id.replace(/^p-/, '') };
+      if (p._tk && p._tk.summary) { try { t = Object.assign({}, t, { state: p._tk.summary() }); } catch (e) { /* keep what we have */ } }
+      return { tool: t, title: (p.querySelector('.pt') || {}).textContent || '' }; }
     const pl = mode === 'slides' && (pieces[cur] || []).slice(-1)[0];
     if (pl) { const t = pieceTool(pl); return { tool: t, title: toolName(t.k) }; }
     return null;
   }
   const FB_TAGS = {
     problem: ['Too hard', 'Too easy', 'Wrong answer', 'Confusing wording', 'Picture problem', 'Layout problem', 'Love it'],
-    tool: ['Tool problem', 'Wrong numbers', 'Hard to use', 'Too small / too big', 'Need a feature', 'Love it'],
+    // tool: keep the same as TOOL_FB_TAGS in tk/tk.js (the kit tools' own form when there is no player)
+    tool: ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
+      'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'],
     slide: ['Mistake/error', 'Confusing wording', 'Picture problem', 'Layout problem', 'Too much on it', 'Love it'],
     general: ['Bug', 'Idea', 'Hard to find', 'Slow', 'Love it', 'Other'] };
+  // the words over the tags and in the empty note, per scope
+  const FB_ASK = { tool: 'What is it about? Pick any that fit.', problem: 'What kind? Pick any that fit.', slide: 'What kind? Pick any that fit.', general: 'What kind? Pick any that fit.' };
+  const FB_HINT = { tool: 'What were you trying to do, and what happened?', problem: 'What should change? Be as specific as you can.',
+    slide: 'What should change? Be as specific as you can.', general: 'What should change? Be as specific as you can.' };
   let fb = null;                              // the open dialog: { where, prob, tool, scope, planned, title }
   function fbScope(s, pre) {
     if (!fb) return; fb.scope = s;
@@ -1803,11 +1812,15 @@
     if (s === 'problem') { lab = P ? P.label : ''; txt = P && P.text ? P.text : ''; }
     else if (s === 'tool') {
       lab = fb.title || (T ? toolName(T.k) : '');
-      tl = T ? 'Tool: ' + (TOOLS[T.k] ? toolName(T.k) : fb.title || T.k) + (T.cfg ? ' (' + cfgText(T.cfg) + ')' : '') : '';
+      tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
+    $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
+      ', the lesson, the ' + (w.view === 'sheet' ? 'page' : 'slide') + (T.q ? ', the problem' : '') + ' and your device.' : '';
+    $('fbAsk').textContent = FB_ASK[s] || ''; $('fbText').placeholder = FB_HINT[s] || FB_HINT.general;
+    $('fbm').dataset.scope = s;
     const keep = pre || [];
     $('fbTags').innerHTML = FB_TAGS[s].map(t => `<button type="button" data-t="${esc(t)}"${keep.includes(t) ? ' class="on"' : ''}>${esc(t === 'Mistake/error' ? 'Mistake / error' : t)}</button>`).join('');
   }
@@ -1826,7 +1839,7 @@
     });
     let type = opt.type || (opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
     if ((type === 'tool' && !fb.tool) || (type === 'problem' && !fb.prob)) type = 'slide';
-    fbScope(type, type === 'tool' ? [fb.planned ? 'Need a feature' : 'Tool problem'] : []);
+    fbScope(type, type === 'tool' && fb.planned ? ['Need a feature'] : []);
     $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
     const n = queue().length;
     $('fbWait').textContent = n ? `${n} note${n === 1 ? ' is' : 's are'} waiting on this device. They will be sent when the tracker can take them.` : '';

@@ -226,8 +226,7 @@ html.aplus .wyt.slim .wy-eye { padding: 0 16px; }
 .wy-sw button svg { width: 28px; height: 28px; }
 .wy-back { display: inline-flex; align-items: center; gap: 6px; min-height: 56px; padding: 0 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); }
 .wy-back svg { width: 22px; height: 22px; }
-.wy-fb { flex-direction: column; padding: 14px; }
-.wy-fb textarea { width: 300px; height: 110px; border-radius: 12px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); font: 16px var(--ui); padding: 10px; resize: none; }
+.wy-fb textarea { width: 100%; height: 110px; border-radius: 12px; border: 1px solid var(--line); background: var(--win2); color: var(--ink); font: 16px var(--ui); padding: 10px; resize: none; }
 
 /* keypad, digit picker, choice list */
 .wy-kp { flex-direction: column; gap: 0; padding: 14px; width: 292px; }
@@ -340,3 +339,33 @@ html.aplus .wyt .wy-head.tight .wy-step { width: 44px; height: 44px; }
 /* A+ sets button color to inherit for its own chrome; the kit's accent buttons keep their readable ink (tool audit A7) */
 html.aplus .wyt .wy-eye, html.aplus .wyt .wy-seg button[aria-pressed="true"], html.aplus body .panel.wyp .ph button.wyink[aria-pressed="true"],
 html.aplus body .panel.wyp .ph button.wyhelp:hover, html.aplus .wy-mbar button.wyink[aria-pressed="true"], html.aplus .wy-mbar button.wyhelp:hover { color: var(--accent-ink); }
+
+/* ---------- the Feedback pill on every tool (title bar, or the mounted tool's own row): icon + "Feedback", outlined so it
+   is easy to find; at least 44 px; in a narrow title bar (an A+ tab, a docked window) only the icon shows ---------- */
+.panel.wyp .ph { container-type: inline-size; container-name: wyph; }
+body .panel.wyp .ph button.wyfbp, .wy-mbar button.wyfb {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 56px; padding: 0 14px 0 12px;
+  border: 2px solid var(--accent); background: var(--win); color: var(--accent); font: 700 16px/1 var(--ui); white-space: nowrap; }
+body .panel.wyp .ph button.wyfbp:hover, .wy-mbar button.wyfb:hover { background: var(--accent); color: var(--accent-ink); }
+body .panel.wyp .ph button.wyfbp .ic, .wy-mbar button.wyfb .ic { width: 22px; height: 22px; }
+.wyfbw { font-size: calc(16px * min(var(--z, 1), 1.15)); }
+html.aplus body .panel.wyp .ph button.wyfbp { min-width: 44px; height: 44px; border: 2px solid var(--accent); border-radius: 22px; padding: 0 12px 0 10px; color: var(--accent); background: var(--win); font-size: 15px; }
+html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); color: var(--accent-ink); }
+@container wyph (max-width: 620px) {
+  .ph button.wyfbp .wyfbw { display: none; }
+  body .panel.wyp .ph button.wyfbp, html.aplus body .panel.wyp .ph button.wyfbp { padding: 0 8px; }
+}
+
+/* the tool's own feedback form (a page without the lesson player) */
+.wy-fb { flex-direction: column; gap: 8px; padding: 14px; width: min(420px, calc(100vw - 16px)); max-height: calc(100vh - 16px); overflow: auto; }
+.wy-fb .wy-fbh { display: flex; align-items: center; gap: 8px; font-size: 18px; }
+.wy-fb .wy-fbh span { color: var(--muted); font-size: 15px; margin-left: auto; }
+.wy-fb .wy-fbq { font-size: 15px; color: var(--muted); }
+.wy-fb .wy-fbtags { display: flex; flex-wrap: wrap; gap: 6px; }
+.wy-fb .wy-fbtags button { min-height: 44px; padding: 6px 12px; border-radius: 22px; border: 2px solid var(--line); background: var(--win2); color: var(--ink); font: 15px var(--ui); }
+.wy-fb .wy-fbtags button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.wy-fb .wy-fbctx { font-size: 13px; color: var(--muted); }
+.wy-fb .wy-fbmsg { font-size: 14px; color: var(--bad); }
+.wy-fb .wy-fbmsg:empty { display: none; }
+.wy-fb .wy-fbrow { display: flex; gap: 8px; justify-content: flex-end; }
+.wy-fb .wy-back.send { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }

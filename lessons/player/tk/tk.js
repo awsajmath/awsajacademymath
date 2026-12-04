@@ -175,7 +175,7 @@
     root.className = 'wy wyt' + (opts.win ? '' : ' mounted'); root.dataset.tool = def.key;
     root.innerHTML = (opts.chrome ? `<div class="wy-mbar"><button type="button" class="wyhelp" title="How to use this tool" aria-label="How to use this tool">${icon('help')}</button>` +
       `<button type="button" class="wyink" title="Draw on this tool" aria-label="Draw on this tool" aria-pressed="false">${icon('pencil')}</button>` +
-      `<button type="button" class="wyfb" title="Tell us about this tool" aria-label="Tell us about this tool">${icon('chat')}</button>` +
+      `<button type="button" class="wyfb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
       `<button type="button" class="wyzo" title="Smaller writing" aria-label="Smaller writing">A−</button><button type="button" class="wyzi" title="Bigger writing" aria-label="Bigger writing">A+</button></div>` : '') +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
@@ -423,15 +423,88 @@
       if (b.classList.contains('wyzi')) ctx.setZoom(ctx.z + 0.15);
     });
   }
+  /* ---------------- feedback on a tool (lessons/_kit/TRACKER_FEEDBACK.md)
+     With the lesson player: its dialog, scope "This tool", the tool tags below. Without it (a page that mounts a tool on its
+     own): a small form here that sends the same note the same way (POST TRACKER/api/feedback; a note that cannot be sent
+     waits in localStorage awsaj_feedback_queue, shared with player.js and sitefb.js, and goes on the next load, every
+     3 minutes and when the network comes back). Keep TOOL_FB_TAGS the same as FB_TAGS.tool in player.js. */
+  const TOOL_FB_TAGS = ["Doesn't do what I wanted", 'Looks wrong (picture or drawing)', "A button doesn't work", 'Too clunky / too many steps',
+    'Too small or too big', 'Wrong numbers', 'Need a feature', 'Love it'];
+  const TOOL_FB_ASK = 'What were you trying to do, and what happened?';
+  const FBPILL = () => `${icon('chat')}<span class="wyfbw">Feedback</span>`;
+  const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
+  const FBQ = 'awsaj_feedback_queue', FBQ_MAX = 500;
+  const fbQueue = () => { try { const q = JSON.parse(localStorage.getItem(FBQ) || '[]'); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
+  const fbSetQueue = q => { try { localStorage.setItem(FBQ, JSON.stringify(q.slice(-FBQ_MAX))); } catch (e) { /* private mode */ } };
+  const fbAuth = () => { try { return JSON.parse(localStorage.getItem('awsaj_trk') || 'null') || {}; } catch (e) { return {}; } };
+  function fbUa() {
+    const u = navigator.userAgent || '', b = u.match(/(Edg|OPR|Firefox|Chrome|Version)\/(\d+)/) || [];
+    const name = ({ Edg: 'Edge', OPR: 'Opera', Version: 'Safari' })[b[1]] || b[1] || 'browser';
+    const os = /Windows/.test(u) ? 'Windows' : /CrOS/.test(u) ? 'ChromeOS' : /Android/.test(u) ? 'Android' : /iPhone|iPad/.test(u) ? 'iOS' : /Mac/.test(u) ? 'Mac' : /Linux/.test(u) ? 'Linux' : '?';
+    const touch = (navigator.maxTouchPoints || 0) > 0, sw = screen.width, sh = screen.height, big = Math.max(sw, sh);
+    const device = touch && big >= 1800 ? 'board' : touch && big < 1100 ? 'tablet/phone' : touch ? 'touch laptop' : big >= 1800 ? 'desktop' : 'laptop';
+    return { ua: `${name} ${b[2] || ''} · ${os} · ${device} · screen ${sw}x${sh} · window ${innerWidth}x${innerHeight}`.replace(/\s+/g, ' '), device };
+  }
+  // the tracker refuses any field named student, name, id or score: tool values travel as JSON text
+  const fbWire = it => { const o = Object.assign({}, it); delete o.name;
+    ['toolCfg', 'toolState'].forEach(k => { if (o[k] != null && typeof o[k] !== 'string') o[k] = JSON.stringify(o[k]); }); return o; };
+  async function fbSend(item) {
+    const a = fbAuth(), h = { 'content-type': 'application/json' }; if (a.token) h.authorization = 'Bearer ' + a.token;
+    const r = await fetch(TRACKER + '/api/feedback', { method: 'POST', headers: h, body: JSON.stringify(fbWire(item)) });
+    if (!r.ok) { const e = new Error('tracker ' + r.status); e.status = r.status; throw e; }
+  }
+  let fbFlushing = false;
+  async function fbFlush() {
+    if (fbFlushing || (window.AwsajPlayer && window.AwsajPlayer.feedbackFlush) || window.AwsajSiteFb) return;   // they send the queue
+    const q = fbQueue(); if (!q.length) return;
+    fbFlushing = true; const left = []; let stop = false; const qid = x => x.cid || (x.at + '|' + x.note);
+    try { for (const it of q) { if (stop) { left.push(it); continue; }
+      try { await fbSend(it); } catch (e) { left.push(it); if (!(e.status === 400 || e.status === 413 || e.status === 422)) stop = true; } } }
+    finally { const was = new Set(q.map(qid)); fbSetQueue(left.concat(fbQueue().filter(x => !was.has(qid(x))))); fbFlushing = false; }
+  }
+  setTimeout(() => fbFlush().catch(() => { }), 4000);
+  setInterval(() => fbFlush().catch(() => { }), 3 * 60 * 1000);
+  window.addEventListener('online', () => fbFlush().catch(() => { }));
+  // one note about this tool, the same columns the player sends (TRACKER_FEEDBACK.md)
+  function fbToolItem(ctx, tool, note, tags) {
+    const a = fbAuth(), T = a.teacher || null, U = fbUa(), L = window.LESSON || {}, Q = tool.q || null;
+    const line = 'Tool: ' + tool.k + (tool.cfg ? ' · ' + JSON.stringify(tool.cfg) : '') + (tool.state ? ' · now ' + JSON.stringify(tool.state).slice(0, 600) : '');
+    return { type: 'tool', lesson: L.id || location.pathname, grade: L.grade || null, title: L.title || document.title || null,
+      view: 'tool', slide: null, section: Q ? Q.label : null, page: (Q && Q.page) || null,
+      kind: tags.join(', ') || 'Other', note: (note || '(no note)') + '\n\n' + (Q ? 'Problem: ' + Q.label + (Q.key ? ' [' + Q.key + ']' : '') + '\n' : '') + line + '\nTool feedback (' + ctx.def.title + ') · ' + location.href,
+      text: note, tags, teacher: T ? (T.name || T.email || null) : null, teacherId: T ? (T.id || null) : null,
+      problem: Q ? (Q.key || Q.label) : null, problemLabel: Q ? Q.label : null, problemText: Q ? Q.text || null : null,
+      tool: tool.k, toolCfg: tool.cfg || null, toolState: tool.state || null, planned: false,
+      at: new Date().toISOString(), url: location.pathname + location.search + location.hash, ua: U.ua, device: U.device, version: 'tk ' + (ME.split('?')[1] || 'kit'),
+      cid: Date.now().toString(36) + Math.random().toString(36).slice(2, 8) };
+  }
   function feedback(ctx, anchor) {
     dropCoach(); closePops();
     const AP = window.AwsajPlayer;
     const tool = Object.assign({ k: ctx.key, cfg: Object.keys(ctx.cfg).length ? Object.assign({ k: ctx.key }, ctx.cfg) : null, q: AP && AP.currentProblem ? AP.currentProblem() : null },
       ctx.win && ctx.win._tool ? ctx.win._tool : {}, { state: ctx.summary() });
     if (AP && AP.feedback) return AP.feedback({ type: 'tool', tool, title: ctx.def.title });
-    const p = popup(`<textarea aria-label="Feedback" placeholder="What should change in this tool?"></textarea><button type="button" class="wy-back send">Send to the team</button>`, anchor.getBoundingClientRect(), 'wy-fb');
+    const p = popup(`<div class="wy-fbh">${icon('chat')}<b>Feedback on this tool</b><span>${esc(ctx.def.title)}</span></div>` +
+      `<div class="wy-fbq">What is it about? Pick any that fit.</div>` +
+      `<div class="wy-fbtags" role="group" aria-label="What is it about?">${TOOL_FB_TAGS.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>` +
+      `<textarea aria-label="Your note" placeholder="${esc(TOOL_FB_ASK)}"></textarea>` +
+      `<div class="wy-fbctx">Sent with your note: this tool, its settings, what it shows now, the lesson and your device.</div>` +
+      `<div class="wy-fbmsg" role="status"></div><div class="wy-fbrow"><button type="button" class="wy-back cx">Cancel</button><button type="button" class="wy-back send">Send to the team</button></div>`,
+      anchor.getBoundingClientRect(), 'wy-fb');
+    p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'Feedback on this tool');
+    const msg = p.querySelector('.wy-fbmsg');
+    p.querySelector('.wy-fbtags').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); msg.textContent = ''; } });
+    p.querySelector('textarea').addEventListener('input', () => { msg.textContent = ''; });
     p.querySelector('textarea').focus();
-    p.querySelector('.send').onclick = () => { closePops(); ctx.toast('Thanks, your note is saved'); };
+    p.querySelector('.cx').onclick = () => closePops();
+    p.querySelector('.send').onclick = async () => {
+      const note = p.querySelector('textarea').value.trim(), tags = [...p.querySelectorAll('.wy-fbtags [aria-pressed="true"]')].map(b => b.dataset.t);
+      if (!note && !tags.length) { p.querySelector('.wy-fbmsg').textContent = 'Please pick what it is about, or write a note first.'; return; }
+      const item = fbToolItem(ctx, tool, note, tags);
+      closePops();
+      try { await fbSend(item); ctx.toast('Thank you. Your feedback was sent.'); fbFlush().catch(() => { }); }
+      catch (e) { fbSetQueue(fbQueue().concat([item])); ctx.toast('Saved on this device. It will be sent later.'); }
+    };
   }
 
   /* ---------------- ink on the tool (pen, highlighter, eraser, 🪄 colour parts) */
@@ -685,8 +758,12 @@
     extra.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.stopPropagation();
       if (b.classList.contains('wyhelp')) help(ctx, 0, 'use', b); if (b.classList.contains('wyink')) setInk(ctx, !ctx.ink.on); });
     const lab = (sel, t) => { const b = p.querySelector(sel); if (b) { b.title = t; b.setAttribute('aria-label', t); } return b; };
-    lab('.ph .pfb', 'Tell us about this tool').onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); };
-    [['.ph .pfb', 'chat'], ['.ph .sm', 'down']].forEach(([s, n]) => { const b = p.querySelector(s); if (b) b.innerHTML = icon(n); });   // A− / A+ stay text (the curriculum lead)
+    // the feedback button is a pill with its word ("Feedback"), so teachers find it (the curriculum lead, Dec 2026);
+    // in a narrow title bar (an A+ tab) only the icon shows, still a 44 px pill with an outline
+    const fbb = lab('.ph .pfb', 'Feedback on this tool');
+    if (fbb) { fbb.title = 'Feedback on this tool: tell us what is wrong or what you need'; fbb.classList.add('wyfbp'); fbb.innerHTML = FBPILL();
+      fbb.onclick = e => { e.stopPropagation(); feedback(ctx, e.currentTarget); }; }
+    [['.ph .sm', 'down']].forEach(([s, n]) => { const b = p.querySelector(s); if (b) b.innerHTML = icon(n); });   // A− / A+ stay text (the curriculum lead)
     lab('.ph .zm', 'Smaller writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z - 0.15); };
     lab('.ph .zp', 'Bigger writing').onclick = e => { e.stopPropagation(); ctx.setZoom(ctx.z + 0.15); };
     const x = lab('.ph .x', 'Close');
@@ -815,7 +892,7 @@
 
   window.AwsajTK = {
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
-    live: () => [...LIVE], closePops, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
+    live: () => [...LIVE], closePops, fbTags: TOOL_FB_TAGS, fbAsk: TOOL_FB_ASK, fbFlush, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
