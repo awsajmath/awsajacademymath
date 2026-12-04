@@ -106,7 +106,7 @@
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "6, 12, 18",
-    "mistake": "Writes 4, 5, 6: counts in 1s."
+    "mistake": "Writes 5, 7, 9: adds 3 instead of multiplying by 3."
    }
   },
   {
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Start at one star and go as far as you can.",
-   "ask": "What did you get for problem 1?",
+   "ask": "How many inches are in 2 feet?",
    "look_for": {
     "right": "24",
     "mistake": "Adds instead of multiplying: writes 14 for 2 feet."
@@ -130,46 +130,46 @@
   {
    "n": 15,
    "say": "Count the feet in both yards.",
-   "ask": "What is your answer?",
+   "ask": "How many feet are in 2 yards?",
    "look_for": {
     "right": "6",
-    "mistake": "Writing 5 (2 + 3)."
+    "mistake": "Writes 5: adds 2 + 3."
    }
   },
   {
    "n": 16,
    "say": "1 pound is 16 ounces.",
-   "ask": "What is your answer?",
+   "ask": "How many ounces are in 4 pounds?",
    "look_for": {
     "right": "64",
-    "mistake": "Writing 20 (4 + 16)."
+    "mistake": "Writes 20: adds 4 + 16."
    }
   },
   {
    "n": 17,
-   "say": "Find the first row.",
-   "ask": "What is your answer?",
+   "say": "Each foot is 12 inches, so multiply by 12.",
+   "ask": "How many inches are in 5, 6 and 7 feet?",
    "look_for": {
     "right": "60, 72, 84",
-    "mistake": "Writing 61, 62."
+    "mistake": "Writes 60, 61, 62: counts on in 1s after 60."
    }
   },
   {
    "n": 18,
    "say": "Start with 6 × 16.",
-   "ask": "What is your answer?",
+   "ask": "How many ounces are in 6 and 7 pounds?",
    "look_for": {
     "right": "96, 112",
-    "mistake": "Writing 22 (6 + 16)."
+    "mistake": "Writes 22 and 23: adds 16 instead of multiplying."
    }
   },
   {
    "n": 19,
    "say": "Pounds to ounces: multiply by 16.",
-   "ask": "What is your answer?",
+   "ask": "How many ounces are in 5 pounds?",
    "look_for": {
     "right": "80 ounces",
-    "mistake": "Answers without counting or checking."
+    "mistake": "Writes 21 ounces: adds 5 + 16."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "In this problem all 4 choices say 4.",
-   "ask": "What is your answer?",
+   "say": "All 4 choices use the number 4, so think about the unit.",
+   "ask": "Which is the best estimate for a laptop?",
    "look_for": {
     "right": "b) 4 pounds",
-    "mistake": "Circling a) 4 ounces."
+    "mistake": "Circles a) 4 ounces: does not picture how heavy an ounce is."
    }
   }
  ]
