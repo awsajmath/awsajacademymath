@@ -43,3 +43,23 @@ Start the fixes for 6, 7, 8, 12 and 15 after the audit reports land.
 
 ## Cloudflare
 Deploys happen only when Tim asks. `handoff/deploy_main.sh` deploys GitHub main to awsaj-math (never the tracker). Last deploy: main 2515c6e4, version adab7e1d, 4 Dec.
+
+
+## 4 Dec, later: coordinator session started
+Tim opened a **coordinator session** from `handoff/ORCHESTRATOR_PROMPT.md`. It runs sub-sessions for:
+1. the tool bar options;
+2. the PK4 hand card;
+3. the tool leftovers;
+4. the CPV audit fixes;
+5. the Regenerate pilot (after Tim picks);
+6. the strand rollouts.
+
+**The first account's main session starts no new jobs.** It only finishes and collects its running helpers:
+- `answer-boxes-joined`
+- `assessment-player`
+- `regenerate-mockups`
+- `weekly-quiz-pilot`
+- `cpv-lesson-fixes`
+- `fix-answer-choices`
+
+It shows Tim their screenshots, then hands each branch to the coordinator to merge.
