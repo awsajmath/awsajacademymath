@@ -19,6 +19,9 @@ TM60 = {"k": "timer", "label": "Timer: 1 minute"}
 RACE = lambda rows: {"k": "datatable", "cols": ["Name", "Seconds"], "rows": [r[0] for r in rows], "data": [[r[1]] for r in rows], "title": "Race times"}
 NT = lambda a, b: {"k": "numbertrack", "from": a, "to": b}
 
+# picture fixes (4 Dec, Tim): every clock is the ONE shared clock (clock.py), at least 3.5 cm on paper
+from defs._k_picfix import kclk as clk, kblank as blank, kclocks as clocks  # noqa: E402
+
 WARM4 = [
     calc("4 + 3 =", "7", "Addition", "fluency"),
     Wm(wq("What comes next?", trk([12, 13, 14, None], cell=64, h=60, fs=30)), "15", "12, 13, 14, ___", "Counting", "last week"),
@@ -26,13 +29,6 @@ WARM4 = [
     Wm(wq("Write the number.", nc(rods(1, 4, s=20))) + fr("{B}"), "14", "1 ten and 4 ones. Write the number.", "Place value", "last term"),
 ]
 
-# picture fixes (4 Dec, Tim: every clock at least 3.5 cm on paper): clocks are drawn at the large picture size
-from defs._k_picfix import bigpic as _bigpic  # noqa: E402
-_clk0 = clk
-
-
-def clk(*a, **k):
-    return _bigpic(_clk0(*a, **k))
 
 L = dict(
     id="K_Hours_minutes_and_seconds", warm_h=30, check_h=48,
@@ -46,8 +42,8 @@ L = dict(
         dict(q='Circle what comes first in a day.' + f'<p class="frame">{pick("lunch", "breakfast")}</p>', a="breakfast",
              slide="Which comes first: lunch or breakfast?"),
         dict(q=wq("What comes after 9?", trk([7, 8, 9, None], cell=64, h=60, fs=30)), a="10", slide="7, 8, 9, ___"),
-        dict(q=wq("Circle the short hand.", clk(3, 0, r=70)) + f'<p class="frame">{pick("blue hand", "black hand")}</p>', a="black hand",
-             slide="Which hand is shorter: the blue hand or the black hand?"),
+        dict(q=wq("Circle the short hand.", clk(3, 0, r=70)) + f'<p class="frame">{pick("red hand", "blue hand")}</p>', a="blue hand",
+             slide="Which hand is shorter: the red hand or the blue hand?"),
     ],
     intro=dict(
         vocab=[("second", "very short: 1 clap"), ("minute", "short: brush your teeth"), ("hour", "long: a school morning")],
@@ -97,7 +93,7 @@ L["guide"] = guide(
     model="A timer: feel 1 second (1 clap) and 1 minute (sit still). Activity cards sorted into 3 unit cards.",
     avoid="Changing minutes to seconds; reading clocks to the minute.",
     strands=["addition (fluency)", "counting (last week)", "time to the hour (last month)", "place value (last term)"],
-    checks=["Breakfast comes before lunch.", "10 comes after 9.", "The short hand is the black hand."],
+    checks=["Breakfast comes before lunch.", "10 comes after 9.", "The short hand is the blue hand."],
     gate="if students cannot order the events of a day, stay here: order 3 picture cards (wake up, school, sleep) first.",
     vocab=[("second", "very short: 1 clap"), ("minute", "short: brush your teeth"), ("hour", "long: a school morning")],
     words=["“Is it very short, short or long?”", "“Would you count a school day in seconds? Too many.”", "“Who took the least time?”"],
@@ -130,8 +126,8 @@ attach(L, {
           "Frame: “Breakfast comes first.”", "Show picture cards of a day.", "Circling lunch. Response: “What do we eat when we wake up?”", tools=[CK("7:00"), dict(CK("12:00"), label="Clock: lunch")]),
         N("In this problem we count on.", "After 9 comes 10.", ["Say 7, 8, 9.", "Say the next number.", "Write 10."],
           "Frame: “10 comes after 9.”", "Use a number track.", "Writing 8. Response: “After means next.”", tools=[NT(1, 10)]),
-        N("In this problem we find the short hand.", "The short hand is the hour hand.", ["Look at the 2 hands.", "Find the short one.", "Circle black hand."],
-          "Frame: “The short hand is black.”", "Show a real clock.", "Circling blue. Response: “Which is shorter?”", tools=[CK("3:00")]),
+        N("In this problem we find the short hand.", "The short hand is the hour hand.", ["Look at the 2 hands.", "Find the short one.", "Circle blue hand."],
+          "Frame: “The short hand is blue.”", "Show a real clock.", "Circling red. Response: “Which is shorter?”", tools=[CK("3:00")]),
     ],
     "ido": [
         N("In this problem we find the unit for a clap.", "A clap is very quick, so we use seconds.", ["Clap 1 time.", "Very short.", "Circle seconds."],
@@ -215,8 +211,8 @@ _support(L, {
     "prereq": [S(["Put 3 picture cards in order: wake up, breakfast, lunch.", "Which do we do first? Breakfast."], ["Draw a sun rising, then breakfast, then lunch.", "Point to the first one."],
                  "“In the morning we eat breakfast. Lunch is later.”", [CK("7:00"), dict(CK("12:00"), label="Clock: lunch")]),
                S(["Walk on a floor number track: 7, 8, 9.", "One more step: 10."], ["Point along 7, 8, 9 on the track.", "The next box is 10."], "“After 9 comes 10.”", [NT(1, 10)]),
-               S(["Hold a real clock. Feel the 2 hands.", "Put the hands side by side: which is shorter?"], ["Trace the short black hand with a finger.", "Trace the long blue hand."],
-                 "“The short hand is the black hand. It shows the hour.”", [CK("3:00")])],
+               S(["Hold a real clock. Feel the 2 hands.", "Put the hands side by side: which is shorter?"], ["Trace the short blue hand with a finger.", "Trace the long red hand."],
+                 "“The short hand is the blue hand. It shows the hour.”", [CK("3:00")])],
     "ido": [UNIT("a clap", "Clap 1 time together.", "seconds", [TM20]),
             S(["Sit still while a 1 minute timer runs.", "Show a picture of a whole school morning.", "Which felt longer? The morning: 1 hour."],
               ["Draw a short line for 1 minute and a very long line for 1 hour.", "Circle the long one."], "“1 hour is much longer than 1 minute.”",
@@ -237,7 +233,7 @@ _support(L, {
               S(["Act each card: clap, sleep, jump, school day.", "Sort the cards onto the seconds, minutes and hours cards."], ["Put a tick on each very short card.", "Clap and jump are ticked: seconds."],
                 "“Very short things take seconds.”", [TM20])],
     "exit": [UNIT("washing hands", "Wash your hands while we count: about 20.", "seconds", [TM20]),
-             S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long blue hand goes round once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
+             S(["Run a 1 minute timer.", "Count 60 claps slowly with the class while it runs."], ["Show a clock: the long red hand goes round once in 1 minute? No: the second hand does.", "60 seconds make 1 minute."],
                "“60 seconds make 1 minute.”", [TM60])],
 })
 L["exit"][1]["guide"] = gd(**{**L["exit"][1]["guide"].kw, "support": S(["Run a 1 minute timer.", "Count slowly with the class while it runs, 1 a second.", "The timer stops near 60."],
@@ -361,7 +357,7 @@ set_nopencil(L, {
     "prereq": [
         dict(mode='hold_up', card='word', prompt='Show the lunch card or the breakfast card.', choices=['lunch', 'breakfast'], answer='breakfast', correct_when='Shows breakfast: breakfast', tool={'k': 'clock', 'time': '7:00'}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[9, 10, 11], answer=10, correct_when='Points to or taps 10: 10', tool={'k': 'numbertrack', 'from': 1, 'to': 10}),
-        dict(mode='point', prompt='Point to the short hand.', correct_when='Points to black hand', tool={'k': 'clock', 'time': '3:00'}),
+        dict(mode='point', prompt='Point to the short hand.', correct_when='Points to blue hand', tool={'k': 'clock', 'time': '3:00'}),
     ],
     "ido": [
         dict(mode='hold_up', card='word', prompt='Show the seconds card, the minutes card or the hours card.', choices=['seconds', 'minutes', 'hours'], answer='seconds', correct_when='Shows seconds: seconds', tool={'k': 'sorter', 'items': ['clap', 'blink', 'brush teeth', 'eat lunch', 'sleep', 'school day'], 'groups': ['seconds', 'minutes', 'hours']}),

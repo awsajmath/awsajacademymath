@@ -203,6 +203,31 @@ def bigpic(s):
     return s[:i] + '<svg data-write="1"' + s[i + 4:]
 
 
+def kclk(h=None, m=0, r=92, hands=True, write=False, hdeg=None, **kw):
+    """the ONE shared clock (lessons/_kit/clock.py clock_svg) for the K time lessons, drawn at the large picture size
+    (Tim, 4 Dec: at least 3.5 cm on paper; hour hand blue, short, thick; minute hand red, long). Same call as
+    defs/_yb43.clk. hdeg (a WRONG hour hand to spot) keeps the old drawing, which can point the hour hand anywhere."""
+    if hdeg is not None or kw.get("shade") or kw.get("five") or kw.get("arc"):
+        from defs._yb43 import clk as _old
+        return bigpic(_old(h, m, r=r, hands=hands, write=write, hdeg=hdeg, **kw))
+    from clock import clock_svg
+    s = clock_svg(h if h is not None else 12, m, size=round(2 * r + 16), hands=bool(hands and h is not None),
+                  hour_hand=not kw.get("min_only"), minute_hand=not kw.get("hour_only"))
+    return bigpic(nc(s))
+
+
+def kblank(r=92):
+    """a blank face (no hands) to draw the hands on: the shared clock, large."""
+    return kclk(None, hands=False, r=r)
+
+
+def kclocks(times, r=70, gap=40, letters=True, **kw):
+    """a row of shared clocks with A, B, C under them (times = [(h, m), ...])."""
+    from defs._yb43 import labeled
+    pics = [kclk(h, m, r=r, **kw) for h, m in times]
+    return bigpic(labeled(pics, gap=gap) if letters else svg.side_by_side(*pics, gap=gap))
+
+
 def nc(s):
     """a picture with no write-in cells."""
     import re
