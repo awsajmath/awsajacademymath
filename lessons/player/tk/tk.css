@@ -503,3 +503,6 @@ html .wyt .wy-step, html.aplus .wyt .wy-step { width: 60px; height: 60px; }
 /* a narrow tool (a Guide-panel tab): each stepper's label sits over it when that saves a row (tk.js stackRow) */
 .wy-vals.wy-stack .wy-c.wy-cs { flex-direction: column; align-items: center; gap: 2px; }
 .wy-vals.wy-stack .wy-c.wy-cs .wy-cl { font-size: calc(16px * var(--z, 1)); line-height: 1.1; }
+/* a tool docked as a Guide-panel tab (A+): the tab itself is its title, ⤢ and ✕ (one set of buttons); the tool's own
+   title row goes, so the picture gets that height (coordinator review, 4 Dec) */
+html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }

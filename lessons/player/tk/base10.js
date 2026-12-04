@@ -159,7 +159,7 @@
   }
 
   /* ---------------- geometry (drawing units) */
-  const GUT = 64, HEAD = 64, DIG = 80, PAD = 14, CW = 50;
+  const GUT = 64, HEAD = 52, DIG = 66, PAD = 12, CW = 50;     // tight: the blocks fill the tool (Tim, 4 Dec)
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
     if (k <= 0) { const lines = Math.ceil(n / 5); return [24 + 5 * 36, 24 + lines * 36 + Math.floor((lines - 1) / 2) * 12]; }
@@ -178,7 +178,7 @@
   function geo(s) {
     const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [];
     E.forEach(e => { const n = Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1); cw[e] = Math.max(si(s, e) <= 0 ? 228 : 210, blockWH(si(s, e), n)[0] + 4); });
-    for (let r = 0; r < R; r++) rh.push(Math.max(150, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
+    for (let r = 0; r < R; r++) rh.push(Math.max(120, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
     let cx = GUT; E.forEach(e => { x[e] = cx; cx += cw[e]; });
     const ry = [HEAD]; for (let r = 1; r < R; r++) ry.push(ry[r - 1] + rh[r - 1] + PAD);
     const matW = cx, matH = ry[R - 1] + rh[R - 1];

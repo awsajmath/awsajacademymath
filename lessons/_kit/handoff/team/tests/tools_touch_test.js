@@ -59,7 +59,7 @@ async function open(b, o = {}) {
   p.on('console', m => { if (m.type() === 'error') p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
-  await p.goto(BASE + LESSON);
+  await p.goto(BASE + LESSON + (o.hash || ''));
   await p.waitForFunction(() => window.AwsajTK && window.AwsajPlayer && window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 30000 });
   await p.waitForTimeout(400);
   return { ctx, p };
@@ -266,7 +266,8 @@ async function shots(b) {
     barmodel: { k: 'barmodel', mode: 'partwhole', whole: 72, parts: [35, '?'], unit: 'marbles', answer: 37 }, tenframe: { k: 'tenframe', count: 8, count2: 7 }, base10: { k: 'base10', a: 27, b: 15, op: '+' } };
   Object.keys(PROB).forEach(k => { if (!probs[k]) probs[k] = PROB[k]; });
   for (const k of KEYS) for (const z of [0, 2]) {
-    const { ctx, p } = await open(b); await tool(p, k);
+    // a slide with a problem (slide 4: Check, three parts), so the slide and the tool show together
+    const { ctx, p } = await open(b, { hash: '#slide=4' }); await tool(p, k);
     await p.evaluate(async ([k, C, cfg]) => { const c = eval(C)(k); const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
       window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null; c.v.bar.querySelector('[data-t="load"]').click(); }, [k, C, probs[k]]);
     await p.waitForTimeout(2200);       // the "loaded" note has gone
