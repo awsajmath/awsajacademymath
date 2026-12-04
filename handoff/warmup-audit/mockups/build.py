@@ -336,7 +336,7 @@ def g2_homework(level, key):
            f'<span class="fold">{"  ".join(f"{i+1}: {x}" for i, x in enumerate([a for _, a in facts] + (["B", "517", "306", "A", "B", "6"] if core else ["B", "62", "47", "A", "4"])))}</span></div>')
     body = (look + sec('1', ORANGE, 'Facts') + p1 + sec('2', '#2E7D32', 'This year') + p2
             + sec('3', PURPLE, 'Before') + p3 + fam)
-    return page('Homework', 'Week 3 · Compare numbers to 1,000', level, body, key, 'Grade 2 · Week 3 · ' + level + (' · key' if key else ''))
+    return page('Homework', 'Compare numbers to 1,000', level, body, key, 'Grade 2 · Week 3 · ' + level + (' · key' if key else ''))
 
 
 # ---------------------------------------------------------------- Intervention rung warm-up (K rung of G2.NBT.1)
@@ -359,7 +359,7 @@ def rung_warmup(key):
               '<b>Earlier, another domain</b> (K Length: compare lengths). A = picked the first one.', key)
     rest = f'<div class="grid fill" style="margin-top:3mm">{c1}{c2}{c3}{c4}</div>'
     return page('Warm-up', 'Compare numbers to 20', 'Core', flu + rest, key,
-                'Intervention · Counting and Place Value · K rung, day 3 · no grade printed' + (' · key' if key else ''))
+                'Intervention · Counting and Place Value · K rung, day 3' + (' · key' if key else ''))
 
 
 # ---------------------------------------------------------------- teacher pages (same wording format as the lesson guides)
@@ -425,7 +425,7 @@ def g2_warm_teacher(notes_core, notes_sup):
 
 
 def g2_home_teacher(notes_core, notes_sup):
-    b1 = ('<h2>Send it home (Monday, 2 minutes)</h2>'
+    b1 = ('<h2>Send it home (end of the lesson, 2 minutes)</h2>'
           + line('SAY', '“Homework. Part 1 facts. Part 2 this year. Part 3 before.” Point to each colored number.')
           + line('DO', 'Do the Look strip together: point to the flats, then the rods. “2 hundreds, 2 hundreds. 4 tens, 5 tens. 245 is less.”')
           + line('DO', 'Choose Core or Support per student. Support has fewer facts, smaller numbers and more pictures.')
@@ -433,7 +433,7 @@ def g2_home_teacher(notes_core, notes_sup):
           + line('SEND', 'The picture strip at the bottom: 👀 look, ✏️ write, 👨‍👧 do it together. No English needed. '
                  'The answers are printed upside down; fold them under. The QR code opens the read-aloud page only if the high-quality voice is ready; otherwise leave it off.')
           + line('OPTION', 'A one-line family note in Arabic (decision for Tim; the Arabic glossary is on hold).')
-          + '<h2>When it comes back (Thursday, 3 minutes)</h2>'
+          + '<h2>When it comes back (next lesson, 3 minutes)</h2>'
           + line('DO', 'Students check Part 1 with the answer slide and count their ticks (“beat your own score”).')
           + line('WATCH FOR', 'A Part 2 prerequisite missed (box 11): reteach in the warm-up next day. A Part 3 miss: note the domain; it comes back in later warm-ups.')
           + line('RECORD', 'Nothing. Homework is optional practice; nothing core depends on it.'))

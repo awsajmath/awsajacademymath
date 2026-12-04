@@ -1,68 +1,77 @@
-# Warm-up and homework audit and design (4 Dec)
+# Warm-up and homework: audit and design (4 Dec)
 
-Report and mockups only. No lesson file was changed. Everything here follows `handoff/DESIGN_RULES.md`.
+Report and mockups only. No lesson file was changed. The mockups follow `handoff/DESIGN_RULES.md`.
 
-- **Mockups:** `mockups/` (HTML + PNG): a Grade 2 daily warm-up, a Grade 2 homework paper, and an Intervention rung warm-up.
-- **Evidence:** `current/` holds screenshots of today's sheets. `scripts/` holds the read-only scripts used for the numbers below:
-  - `warmstats.py`: warm-up rows, words and pictures per grade;
-  - `when.py`: spacing labels against the pacing weeks;
-  - `shoot.js`: screenshots.
+This version includes Tim's decisions from 4 Dec (now in `handoff/SPED_ELL_DECISIONS.md` on main):
+- Every **lesson** has a **Warm-up** button and a **Homework** button, on the lesson page and the lesson row. The paper is the same whatever the pacing.
+- Each paper has **two levels**:
+  - **Support:** more pictures, smaller numbers, fewer words;
+  - **Core.**
 
-**Sources and copyright (Tim, 4 Dec: the site is private).** We may use and adapt White Rose (WRM) and Corbett Maths Primary 5-a-day material: their question types, structure, levels and, where they fit, their questions, rewritten to DESIGN_RULES and to beginning English. We still commit **no** Corbett or WRM PDFs or slides; we point to them by Drive location (section 8). Every mockup question names its source (section 7).
+  The teacher chooses the level per student. Both levels have keys.
+- The content mixes recent learning, earlier this year, and the year or years before.
+- **Homework has 3 parts:**
+  1. Fluency;
+  2. Long-term recall across domains;
+  3. Shorter-term learning from this year (prerequisites and recent lessons).
+- **Warm-up layout:**
+  - a **fluency block of 4 to 8 quick problems in one row** across the top, following a fluency scope and sequence;
+  - then **3 or 4 larger review cards**.
+- **Fluency** is grounded in research and adapted for SPED students and beginning English learners.
+- **Teacher wording** uses the lessons' format.
+- **Every problem has the same option buttons as the lesson problems.** The lesson code is reused.
+
+**Folder contents:**
+- `mockups/`: HTML and PNG for each page, plus `build.py` and `shoot_pages.js`.
+- `current/`: screenshots of today's sheets.
+- `scripts/`: the read-only audit scripts.
+
+**Sources.** The site is private, so WRM and Corbett material may be used and adapted. No Corbett or WRM PDF or slide is committed; we point to them by Drive id (section 9).
 
 ---
 
 ## Summary
 
-1. **We already have a spaced warm-up on every lesson, but it isn't really spaced.**
-   - All 934 lessons have the same 4-box warm-up (`warm4`), and every box carries a `when` label: last week, last month, last term, or fluency.
-   - The labels were written by hand, lesson by lesson. They are not computed from the pacing.
-   - **164 boxes** carry a label the lesson's own pacing week makes impossible, for example "last term" in week 1. That count covers only the 632 lessons whose title matched the pacing; 302 lessons did not match, so the true number is higher.
-   - Priority and Essential pacing and the Intervention rungs all get the Standard-pacing warm-up, so "last week" is often wrong for them.
-2. **The automatic spacing engine (`lessons/_kit/spaced.py`) is switched off, broken and bypassed.**
-   - It is off by default (`SPACED=0`).
-   - `python3 spaced.py --report` crashes with a TypeError in `as_warm`.
-   - Even when switched on, `apply()` skips every lesson that has `warm4`, and all 934 do. So it changes nothing.
-   - It is a good base to revive: it already pools every lesson problem, filters wordy ones, and picks by week window and strand.
-3. **Little review of earlier grades.**
-   - Only 91 of 3,736 boxes (2.4%) are labeled "earlier grade" or "last year".
-   - Some boxes are below grade without saying so (for example `g5-area-of-a-right-angled-triangle` asks 3,748 + 2,563).
-   - Nothing links a box to the prerequisite chains (`strands/prereq.json`) or to the coming unit's Preskills.
-4. **Layout breaks several DESIGN_RULES:**
-   - one wide answer box instead of one box per digit;
-   - Check questions lettered A, B, C instead of continuing the numbers;
-   - PK picture choices without letter circles;
-   - mixed font sizes from box to box;
-   - dead space;
-   - an English strand tag on the student paper.
-5. **Language load is already low:** 2 to 4 words per prompt on average. The longest prompts (17 to 20 words) are the word problems and "Circle the best unit" items.
-6. **Recommendation: one daily "5-a-day" warm-up and one optional weekly homework page, chosen automatically.**
-   - The 5 slots are fixed: fluency fact, this week, last week, earlier this year, last year (from the prerequisite chain).
-   - The questions are drawn from the taught-lesson list of the student's own pacing or rung.
-   - Levels are set by the grade of the content, never by pacing.
-   - No separate daily mixed review: this warm-up *is* the daily mixed review. No separate weekly review paper: the Weekly quiz already has spaced review.
-   - Pilot on Counting and Place Value.
+1. **Every lesson already has a 4-box warm-up, but its spacing is hand-labeled, not scheduled.**
+   - 164 boxes carry a label that their lesson's pacing week makes impossible, for example "last term" in week 1.
+   - Only 2.4% of boxes review an earlier grade.
+   - The spacing engine `lessons/_kit/spaced.py` is off, crashes, and would skip every lesson even if it were on.
+   - The layout breaks several DESIGN_RULES:
+     - one wide answer box;
+     - Check lettered A, B, C;
+     - PK picture choices without letters;
+     - mixed font sizes.
+2. **The warm-up has no fluency plan.** Fluency lives in the Fluency Bee (WRM, a separate 10 to 15 minute routine). The warm-up's single "fluency" box is not tied to it. G4 and G5 have no fluency sequence of their own: they run the Year 4 Bee.
+3. **Recommendation: per-lesson papers, built automatically, on two levels.**
+   - **Warm-up:**
+     - a **fluency row** of 4 to 8 facts, taken from the Fluency Bee scope and sequence for the current school week (mostly this week's step, plus spaced review);
+     - then **4 review cards**: a recent lesson, today's prerequisite, earlier this year, and an earlier year in another domain.
+     - The Check ("what do I already know?") becomes the prerequisite card.
+   - **Homework:** the same 3 parts, fuller, in labeled sections:
+     - Core: 8 facts, 3 this-year problems and 3 long-term problems;
+     - Support: 6 facts, 3 this-year problems and 2 long-term problems.
+   - **On the site:** each problem has the lesson's option buttons and teacher wording.
+4. **No separate daily mixed review** (the warm-up is it), and **no separate weekly review paper** (the Weekly quiz has spaced review).
+5. **Size and pilot:** about 15 to 18 days for the Counting and Place Value pilot, then about 1 day per strand.
 
 ---
 
 ## (a) Our current warm-ups
 
 ### What a lesson has today
-Every lesson sheet, page 1 (see `current/g2-compare-numbers-to-1000.png`):
+Page 1 of every lesson sheet (`current/g2-compare-numbers-to-1000.png`) has:
 - an orange **Warm-up** band, "Do 1 and 2. Then try 3 and 4.";
-- 4 boxes in a 2 × 2 grid. Boxes 1 and 2 are easier; 3 and 4 are harder;
-- a small strand tag in the top-right corner;
+- 4 boxes in a 2 × 2 grid, each with a small strand tag;
 - calculation boxes on grid paper;
-- then a purple **Check: what do I already know?** band with 2 or 3 prerequisite problems lettered A, B, C.
+- then the purple **Check: what do I already know?** band with 2 or 3 prerequisite problems, lettered A, B, C.
 
-The slides show the same boxes, with a guide per box (steps, tools, No-writing cards).
+The slides show the same boxes, with a teacher guide per box.
 
 Where it comes from:
-- `warm4` in each `lessons/_kit/defs/*.py`, through `finish_warm(L, WARM4, ...)` (`defs/_yb19.py`);
-- `prereq` for the Check;
-- the older two-sided `warm` (★ Try this / ★★ Challenge) still exists in `lessons.py` (G1 and G4 samples) and as `warm_hand` in `spaced.py`. The renderer uses `warm4`.
+- `warm4` in each `lessons/_kit/defs/*.py`, through `finish_warm(L, WARM4, ...)`;
+- `prereq` for the Check.
 
-### Numbers (all 934 lessons, `scripts/warmstats.py`, `scripts/when.py`)
+### Numbers (all 934 lessons; `scripts/warmstats.py`, `scripts/when.py`)
 
 | Grade | Lessons | Words per prompt (avg) | Longest prompt (words) | Prompts with a picture | Most common box topics |
 |---|---|---|---|---|---|
@@ -74,106 +83,108 @@ Where it comes from:
 | G4 | 150 | 2.8 | 18 | 10% | Multiply, Rounding, Fractions |
 | G5 | 135 | 2.7 | 20 | 6% | Multiply, Fractions, Decimals |
 
-**Spacing labels on the 3,736 boxes:**
+- **Spacing labels on the 3,736 boxes:**
 
-| Label | Boxes |
-|---|---|
-| last term | 1,036 |
-| fluency | 911 |
-| last month | 902 |
-| last week | 791 |
-| earlier grade | 81 |
-| last year | 10 |
-| other | 5 |
+  | Label | Boxes |
+  |---|---|
+  | last term | 1,036 |
+  | fluency | 911 |
+  | last month | 902 |
+  | last week | 791 |
+  | earlier grade | 81 |
+  | last year | 10 |
 
-**Labels against the lesson's Standard pacing week** (632 lessons matched; 302 lesson titles not in the pacing data):
-- 134 "last term" boxes sit in weeks 1 to 5;
-- 17 "last month" boxes sit in weeks 1 and 2;
-- 13 "last week" boxes sit in week 1.
+- **Labels against the lesson's Standard pacing week** (632 lessons matched; 302 lesson titles are not in the pacing data, so the real count is higher):
+  - 134 "last term" boxes sit in weeks 1 to 5;
+  - 17 "last month" boxes sit in weeks 1 and 2;
+  - 13 "last week" boxes sit in week 1.
 
 ### Strengths
-- **The habit is in place on every lesson:** 4 boxes, the same spot on page 1, slides that match, per-box teaching guides, and No-writing cards.
-- **Short language:** command verbs ("Circle", "Count", "Write") and big numbers.
-- **Picture-led in PK and K** (75 to 100% of prompts), like WRM Flashback 4 for Year 1.
-- **A fluency box every day,** which keeps facts alive.
-- **Some real reach-back:** G5 boxes often review G3 and G4 work, for example `g5-area-of-a-right-angled-triangle` (½ of 18, 3,748 + 2,563).
+- **The routine is on every lesson:** 4 boxes in the same place, slides that match, teacher guides per box, and No-writing cards.
+- **Short language:** command verbs and big numbers. PK and K are picture-led (75 to 100%), like WRM Flashback 4 for Year 1.
+- **A fluency box every day.**
+- **Real reach-back in G5:** for example `g5-area-of-a-right-angled-triangle` asks ½ of 18 and 3,748 + 2,563.
 - **Mixed strands:** the 4 boxes rarely share a strand.
 
 ### Problems
-1. **Spacing is hand-labeled, not scheduled.**
-   - `g2-compare-numbers-to-1000` (G2 week 3) has "3 × 5" labeled *last week*, but G2 multiplication comes much later. It is really a G1 count-in-5s fact.
-   - `G1_Bonds_to_10` (week 1) has last week = Fractions, last month = Place value and last term = Number line, none of them taught yet.
+1. **Labels are not real spacing.**
+   - `g2-compare-numbers-to-1000` (week 3) labels "3 × 5" *last week*, but G2 multiplication comes in week 9.
+   - `G1_Bonds_to_10` (week 1) labels Fractions *last week*.
    - `G2_Partition_numbers_to_1000` labels 3 of its 4 boxes *last term* in the autumn.
-2. **Pacing and pathway blind.**
-   - A warm-up belongs to the lesson, not to the class's calendar. Priority and Essential classes reach a lesson in a different week, so "last week" points to something they did not do last week.
-   - Intervention rungs reuse lower-grade lessons. A G2 student on the PK rung of G2.NBT.1 (`pk-find-9-and-10`) gets the PK classroom's warm-up (capacity, mass, shapes), not a review of what *that* student learned last week.
-3. **Earlier grades are rare and unplanned.**
-   - Only 2.4% of boxes are labeled "earlier grade" or "last year".
-   - No box is chosen from `prereq.json` or from the coming unit's Preskills, so the warm-up does not "activate prior knowledge" for what is next.
-4. **Topic balance is off.** G2 has 70 Money boxes but only 42 Place value boxes, although Place value is the first and biggest G2 unit.
-5. **Many exact repeats inside a grade:** PK 284 boxes, K 331, G1 299. The same few items (count the fingers, circle the circle, count the money) come back again and again, while other strands never appear.
-6. **The Warm-up and Check are 7 problems plus a page header,** all in the 5-minute launch of a 45-minute lesson (HANDOFF_STREAMS section 1). That is long for SPED students. The Check is "what do I already know?" and the warm-up is "review", but students can't see the difference.
+2. **The spacing engine doesn't run.** `spaced.py` is:
+   - off (`SPACED=0`);
+   - broken (`--report` crashes with a TypeError in `as_warm`);
+   - bypassed (`apply()` skips any lesson with `warm4`, which is all 934);
+   - Standard-only (`build_schedule` reads only the Standard track).
+3. **Earlier grades are rare.** Only 2.4% of boxes are labeled "earlier grade" or "last year". No box comes from the prerequisite chains (`strands/prereq.json`) or from the coming unit's Preskills.
+4. **Topic balance is off.** G2 has 70 Money boxes but 42 Place value boxes. There are many exact repeats inside a grade (PK 284 boxes, K 331, G1 299).
+5. **Fluency is not planned.** The "fluency" box is one hand-picked fact, not tied to the Fluency Bee step the class is on, and there is no G4 or G5 fluency sequence.
+6. **Too much at once:** 4 warm-up boxes plus 3 Check problems in the 5-minute launch. The warm-up ("review") and the Check ("what do I know") look alike to students.
 7. **Layout against DESIGN_RULES** (screenshots in `current/`):
-   - Rule 1: one wide answer box, not one box per digit, and the box moves around (beside the sum in box 2, under the words in box 3, missing on the grid-paper calculation boxes).
+   - Rule 1: one wide answer box, not one per digit, and its place moves.
    - Rule 2:
-     - Check problems are lettered **A, B, C**, but should continue the numbers (5, 6, 7);
-     - `pk-compare-numbers-to-10` warm-up picture choices have no letter circles;
-     - some boxes use "a) g b) kg c) L" choices (`G4_Numbers_to_100000`).
-   - Rule 3:
-     - text size jumps between boxes ("10 more than 46" is about 3 times the size of "45 + 30");
-     - box 2 of the G2 page is mostly empty;
-     - "square cm" on the G5 Check is oversized.
-   - Rule 5: the English strand tag ("Multiplication", "Place value") is teacher information printed on the student paper. "Do 1 and 2. Then try 3 and 4." is too much reading for PK and K.
-8. **Language spots.** Most prompts are short, but some boxes carry full word problems with two sentences and a question (17 to 20 words):
-   - `G3_Round_to_the_nearest_100`: "A desk is 76 cm long. A mat is 48 cm long. Find how much longer the desk is.";
-   - `G2_Right_angles`: "quarter turn clockwise";
-   - `G5_Substitution`: "For every 1 red bead there are 4 blue beads."
-
-   Word problems belong in lessons and quizzes, where the teacher reads them aloud, not in a 1-minute warm-up box.
-9. **Consistency across grades.** PK has 1 or 2 hand rows (55 lessons) under the 4-box layout, and 58 lessons have no hand rows at all. G1 and G4 still carry the old ★/★★ two-sided warm-up in `lessons.py`. The look matches, but the logic behind each grade's boxes differs.
-10. **No homework exists anywhere.** `extra.html` (Extra Practice) is lesson practice, not review. HANDOFF_STREAMS says homework "is not guaranteed, so nothing core may depend on it".
-
-### The WRM warm-up slides in our lessons
-The lessons don't embed WRM warm-up slides. The WRM **Flashback 4** decks (and Fluency Boost decks) are linked from the home page (Power Up! and Fluency Up!) and sit in each block's Drive folder. The home page tells teachers to "open every review with Flashback 4". So a class may do **both** Flashback 4 and our 4-box warm-up: two warm-ups, about 8 review questions, not planned together. See (b).
+     - Check lettered A, B, C instead of continuing the numbers;
+     - PK picture choices with no letter circles (`pk-compare-numbers-to-10`);
+     - "a) g b) kg" choices (`G4_Numbers_to_100000`).
+   - Rule 3: text size jumps between boxes, and there is dead space (G2 box 2). "square cm" is oversized (G5).
+   - Rule 5: an English strand tag on the student paper. "Do 1 and 2. Then try 3 and 4." is too much reading for PK and K.
+8. **Language spots:** some boxes are 2-sentence word problems of 17 to 20 words (`G3_Round_to_the_nearest_100`, `G5_Substitution`).
+9. **The logic differs by grade:** PK has 1 or 2 hand rows; G1 and G4 still have the old ★/★★ warm-up in `lessons.py`.
+10. **No homework exists.** HANDOFF_STREAMS: homework "is not guaranteed, so nothing core may depend on it".
+11. **WRM slides overlap.** The lessons don't embed WRM warm-up slides, but the home page tells teachers to "open every review with Flashback 4". A class may do Flashback 4 *and* our warm-up: about 8 unplanned review questions.
 
 ---
 
-## (b) What WRM, our fluency curriculum and Corbett 5-a-day do well or badly for our students
+## (b) What WRM, our fluency curriculum and Corbett do well or badly for our students
 
-### WRM Flashback 4 (sampled: Year 1 and Year 6 "00 Flashback 4" decks, Drive ids `1tG7WBOHGL3Oe0jT291FXY3gI5aSfyTa3` and `1igcoupo4rhkFuKz_34fHAPOAgdSmfnF-`)
-- **Format:**
-  - 4 questions a day, labeled "Week n Day n";
-  - a question slide, then an answer slide;
-  - by design: last lesson, last week, last unit (block) and last term.
+### WRM Flashback 4
+Sampled: the Year 1 and Year 6 "00 Flashback 4" decks, Drive `1tG7WBOHGL3Oe0jT291FXY3gI5aSfyTa3` and `1igcoupo4rhkFuKz_34fHAPOAgdSmfnF-`.
+- **Format:** 4 questions a day (Week n, Day n), a question slide and then an answer slide. The 4 questions cover last lesson, last week, last unit and last term.
 - **Good:**
-  - fixed, short and quick;
-  - the Year 1 deck is almost all picture questions with the same verbs every day ("How many pears?", "Which is heavier?", "What comes next?"), ideal for beginning English learners;
-  - the spacing follows the WRM order, which matches our pacing because we teach WRM small steps.
+  - fixed and quick;
+  - Year 1 is picture-led with the same verbs every day ("How many pears?", "Which is heavier?").
 - **Bad for us:**
-  - **slides only:** no student paper, no digit boxes, no read-aloud lines, no keys in our format;
-  - from Year 3 up the language grows ("one-hundredth the size of half a million", "ascending order", "Write the number 8,520,650 in words"), and UK units and spelling appear (colour, rubber, £);
-  - it follows the WRM calendar, not our Priority or Essential pacing, and knows nothing of the Intervention rungs;
-  - it never reaches back to the year before;
-  - it adds Roman numerals as an extra.
+  - slides only: no paper, digit boxes, read-aloud or keys;
+  - Year 3+ wording grows ("one-hundredth the size of half a million", "ascending order"), with UK spelling and units;
+  - it follows the WRM calendar, not our pacings or rungs;
+  - it never reaches back a year.
 
 ### Our fluency curriculum: Fluency Up! (Fluency Bee + Fluency Boost)
+Calendars read: "Fluency Bee Calendar & Tracker" PDFs for KG, G1, G2 and G3, Drive folder `1WbKKIWXVWir9g29u11TSQKV_IeiKk2Ss`.
 - **Format:**
-  - **Fluency Bee:** daily, 10 to 15 minutes, built on WRM fluency for Years 1 to 4 (K to G3). It has slides, oral practice, a mini worksheet and pattern talk, one scheme step a day, then a revisit circuit. A class below level runs a lower year's Bee. It sits off the pacing calendar.
-  - **Fluency Boost** (WRM, July 2026): one deck per block, practicing the facts that block leans on. Autumn only so far, and none for Reception.
+  - daily, 10 to 15 minutes, **one step a day** in order (Stage, Block, Step). For example, G2 runs the Year 3 Bee, 147 steps;
+  - the routine is: step slides, 5 minutes oral or choral practice, a 5-minute worksheet, 2 minutes talking about the pattern;
+  - after the last step comes a **revisit circuit** ("re-run the steps pupils found trickiest"): G2 weeks 33 to 39, G3 weeks 28 to 39;
+  - a class below level runs a lower year's Bee.
+- **The levels run by grade:**
+
+  | Grade | Bee year | Steps |
+  |---|---|---|
+  | KG | Year 1 | 171 |
+  | G1 | Year 2 | 170 |
+  | G2 | Year 3 | 147 |
+  | G3, G4 and G5 | Year 4 | 125 (G4 and G5 have no sequence of their own) |
+  | PK4 | none | WRM has none for Reception |
+
+- **Fluency Boost:** a WRM deck per block, practicing the facts that block leans on. Autumn only so far.
 - **Good:**
-  - real number-fact automaticity, daily;
-  - "start where the class's facts break down" is exactly right for SPED;
-  - oral and gesture-friendly.
+  - a strategy-based order, very close to the research order (section C3);
+  - daily practice;
+  - oral and gesture-friendly;
+  - "start where facts break down".
 - **Bad for us:**
-  - it runs on its own spine, so a warm-up fluency box can clash with it or repeat it;
-  - there is no G4 or G5 Bee; those classes run a lower year;
-  - nothing records which Bee step a class is on, so the site can't pick a matching fact.
-- **Lesson for the design:** the warm-up's fluency slot should **retrieve facts the Bee has already taught** (a step or two behind the class's Bee step), not teach new facts. One teacher setting, "our Bee step", is enough.
+  - **spacing only at the end** (the revisit circuit). Within the year, a block is rarely revisited once it is done;
+  - no paper retrieval in our format;
+  - nothing tells the site which step a class is on;
+  - no PK, G4 or G5 sequence.
 
-### Corbett Maths Primary 5-a-day (sampled: Ruby, Diamond, Gold January 2026, `Math Practice` folder `1HyatuAjCsJoUATswZIBsUrAPp2uV1cnR`; Bronze September and answers, `Corbett Math Daily 5 Primary` `10HM9rROovl9BcNWGtZPVgnsNCkvM2yqP`)
-Layout was inferred from the PDF text (the PDFs are scanned images), not seen as pictures.
+### Corbett Maths Primary 5-a-day
+Sampled:
+- Ruby, Diamond and Gold January (the "Math Practice" folder `1HyatuAjCsJoUATswZIBsUrAPp2uV1cnR`);
+- Bronze September with answers (`10HM9rROovl9BcNWGtZPVgnsNCkvM2yqP`).
 
-- **Levels** (Tim's Drive labels):
+The layout was inferred from the PDF text.
+- **Levels:**
 
   | Level | Grades |
   |---|---|
@@ -184,252 +195,355 @@ Layout was inferred from the PDF text (the PDFs are scanned images), not seen as
   | Silver | 4 |
   | Gold | 5 |
 
-  Corbett also sells a Platinum level, not in the Drive.
+  Corbett also sells Platinum, which is not in the Drive.
 - **Format:**
-  - one page per calendar day (1 to 31 January), each with name, date and level;
-  - **5 questions:**
-    - the top row is 2 bare calculations (Diamond: "14 of 8", "53 − 17"; Gold: "35 × 21", "50% of 180");
-    - then 3 mixed problems: money, time, shape, measure, data, fractions or reasoning;
+  - one dated page per calendar day, **5 questions**: 2 bare calculations first, then 3 mixed problems;
   - Ruby packs 4 quick facts into the first boxes;
-  - a separate answer PDF has worked answers ("14 − 6 = 8, 8 − 2 = 6").
+  - a separate PDF has worked answers.
 - **Good:**
-  - the same 5-box shape every day: students know the routine;
-  - calculation first (a quick win), then mixed problems;
-  - a wide strand mix;
-  - levels that cross grades (so a G4 child can do Diamond without seeing "Grade 2");
+  - the same shape every day;
+  - calculation first (a quick win);
+  - a wide mix of domains;
+  - levels that cross grades;
   - worked answers.
 - **Bad for us:**
-  - **Not tied to any teaching order:** it is a calendar month, with no "this week" or "last week". It can't support our pacings or rungs.
-  - **Heavy English:** 2 to 4 sentence word problems with many names ("Lorcan has twice as many boxes as Imogen", "Five-sevenths of the crowd were male").
-  - UK money and contexts (p, £, football clubs, flapjacks).
-  - Gold reaches past US G5 (negative numbers, percentages, mean, Roman numerals).
-  - Few pictures above Ruby, single wide answer boxes, "Tick the box".
-  - No read-aloud.
+  - not tied to any teaching order (a calendar month);
+  - heavy English: 2 to 4 sentence word problems ("Lorcan has twice as many boxes as Imogen", "Five-sevenths of the crowd were male");
+  - UK money and contexts;
+  - Gold goes past US G5 (negatives, percentages, mean);
+  - few pictures above Ruby;
+  - "Tick the box".
 
-### What we take and what we leave
+### Take and leave
 
 | From | Take | Leave |
 |---|---|---|
-| Corbett | 5 questions a day, the same layout daily; calculation boxes first; neutral level names that cross grades; dated pages; worked-answer key; many question *types* (missing number, number line with a gap, "write the next number", order numbers, coins) | the calendar (it is not tied to teaching); multi-sentence word problems; UK money and contexts; Gold content past G5; "Tick" |
-| WRM Flashback 4 | the spacing windows (last lesson, last week, last unit, last term); the Year 1 style: picture plus one short question with a fixed verb; question-then-answer slides | Upper-year wording; Roman numerals; UK units; one calendar for every class |
-| Fluency Bee and Boost | daily fact retrieval at the class's real fact level | teaching new facts in the warm-up (that is the Bee's job) |
-| Our lessons | our pictures (ten frames, base-ten blocks, place value colors, hands, QR and dh money); read-aloud lines; slide guides; No-writing cards; exit tickets and You Do ★ as the item source | hand-written `when` labels |
+| Corbett | the same layout daily; facts first; a domain mix; worked keys; question types (missing number, number line gap, next number, order, coins, clocks) | the calendar; long word problems; UK contexts; content past G5 |
+| WRM Flashback 4 | the spacing windows; picture + one short question with a fixed verb (Year 1 style); answer slides | upper-year wording; one calendar for all |
+| Fluency Bee and Boost | the step order and the daily step; strategy talk; the revisit circuit | blocks that disappear until the circuit (we add spaced review in the warm-up) |
+| Our lessons | our pictures, read-aloud lines, guides, the option buttons, No-writing cards, exit tickets and You Do ★ as items | hand-written `when` labels |
 
 ---
 
 ## (c) Recommended design
 
-### C1. The daily warm-up ("5-a-day")
-**One paper a day, 5 numbered questions, the same 5 slots in the same places every day.** It takes about 4 minutes in the 5-minute launch.
+### C1. Buttons: where the papers live
+- **Lesson row** (home page unit list): the lesson picker that today shows *Presentation*, *Student sheet*, *Extra Practice* and *Print…* gets two more tiles:
+  - **Warm-up** (orange, "PDF: Core, Support, keys");
+  - **Homework** (green, "PDF: Core, Support, keys").
 
-| # | Slot | Chosen from | Why |
+  Each opens a small chooser:
+  - **Core** / **Support** / **Key (Core)** / **Key (Support)** / **Teacher wording**;
+  - a **Fluency week** dropdown (default: this school week), see C3;
+  - "Print for a class": Core and Support counts, for example 12 Core + 4 Support.
+- **Lesson page** (player):
+  - The Contents panel keeps **Warm-up** as the first part, as now. The slides become the new warm-up: one slide for the fluency row, then one slide per review card, each with an answer slide.
+  - The Print menu (Shift+P) adds **Warm-up (Core / Support / keys)** and **Homework (Core / Support / keys)**.
+  - A **Homework** item appears at the end of the Contents panel, after the Exit ticket.
+- **Same paper whatever the pacing:** the review cards come from the lesson. The fluency row comes from the school week (C3), which is the same for all pacings because the Bee runs off the pacing calendar.
+
+### C2. The daily warm-up (Tim's layout)
+
+| Part | What | Core | Support |
 |---|---|---|---|
-| 1 | **Fluency fact** | facts the class's Fluency Bee step has already passed (G4 and G5: the Bee year they run). A bare calculation, digit boxes, no words. | quick win; keeps facts automatic |
-| 2 | **This week** | a lesson taught 1 to 4 days ago in *this class's* pacing or rung | retrieval the next day is the strongest spacing |
-| 3 | **Last week or the week before** | a lesson taught 5 to 15 school days ago | the WRM "last week, last unit" window |
-| 4 | **Earlier this year** | a lesson taught 4 or more weeks ago, **from a different strand** to slots 2 and 3 | long-gap spacing; mixing strands |
-| 5 | **Last year or before** | an earlier-grade step from `prereq.json`: the chain of the **unit coming up next** (in the 2 weeks before it starts), otherwise the chain of the current unit | activates prior knowledge for what is next, and keeps the Preskills fresh |
+| **Fluency row** (top, one row) | quick fact cards with digit boxes, from the fluency scope and sequence (C3) | 5 cards in G2 (1.5 cm boxes, shrunk to 1.35 cm to stay on one line); 6 to 8 in G3 to G5 (1.2 cm boxes) | 4 cards with a small picture (rods, ten frame) |
+| **Review cards** (underneath, 2 × 2) | 1. **recent lesson** (1 to 3 lessons back in this unit); 2. **earlier this year** (a unit at least 4 weeks back); 3. **earlier years, another domain**; 4. **today's prerequisite** (from `prereq.json`) | numbers at grade level, option 5 choices with common-mistake distractors | the same skills with smaller numbers, picture models, picture choices (option 4), 2 choices instead of 3 |
 
-Rules:
-- **Early in the year** (no "last week" yet), slots 2 to 4 come from the end of the previous grade. In week 1, the warm-up is all review of last year.
-- **One question per box.** No ★/★★ sides: one paper for the class. Differentiate by **level** (C3), not inside the paper.
-- **Picture first where the step has one** (PK to G2 nearly always). Word problems never go in slots 1 to 3. Slot 4 or 5 may hold a one-sentence story with a picture that shows the numbers.
-- **Strand tag, source and spacing are printed only on the key and the slides,** never on the student paper.
-- **Check: what do I already know?** stays as today's prerequisite check, but **2 problems, numbered 6 and 7** (rule 2). The warm-up looks back; the Check looks at today. Together they still fit 5 minutes because the warm-up loses the 4th box's word problem and the instruction line.
-- **Instruction bar:** "Warm-up", then icons only (pencil = write, circle = circle). No sentence.
-- **Slides:** one slide per question with the read-aloud line, then an answer slide (WRM style), drawn in paper style. **Show steps** reuses the step engine.
-- **Friday:** it's Weekly quiz day, so **no warm-up**. The quiz's 2 or 3 spaced questions do that job (see (d)).
+- **Numbering** runs straight through: facts 1 to 5, cards 6 to 9 (rule 2).
+- **No strand tags or sources on the student paper.** They are on the key and the teacher page.
+- **The Check is merged into card 4** (today's prerequisite). This saves 2 to 3 problems in the 5-minute launch and removes the "two warm-ups" look.
+  - **Decision for Tim:** merge the Check, or keep it.
+- **Is this the same three-part mix as homework?** Yes, a **lighter version**: fluency (the row) + shorter-term (recent lesson and prerequisite) + long-term (earlier this year and earlier years). The homework has more of each and adds today's lesson.
+- **Timing:** fluency row 2 minutes (to "Pencils down"), cards 2 minutes, go over 1 minute.
+- **Early in the year,** when there is no "earlier this year" yet, card 2 comes from the previous grade's last units, so the warm-up is all review of last year. The mockup shows this: G2 week 3.
 
-### C2. Homework (optional; weekly)
-HANDOFF_STREAMS says homework is not guaranteed, so **nothing core depends on it.**
+### C3. The fluency block
 
-- **One page a week,** sent home Monday and back Thursday.
-- **6 questions:**
-  - 2 from this week;
-  - 1 from last week;
-  - 1 from earlier this year;
-  - 1 from last year;
-  - 1 fluency row of 4 quick facts.
-- The items are **sister items** (same type, new numbers) of things the student has already done **at least 2 days earlier** in class. Homework is practice the child can do alone, never new learning. Aim for 90% success.
+#### C3a. Research basis
 
-**Built for beginning English learners and families who may not read English:**
-- **Every question has a picture or model that can be counted** (ten frames, base-ten blocks, a number line, coins, hands). A parent can help by pointing and counting with the child, in any language.
-- **The same 4 command icons** as the warm-up (write, circle, count, draw). At most one short sentence per question, from the same verb list as the lessons ("How many?", "Write the number.", "Circle the bigger number.").
-- **A "Look" example strip at the top:** one worked example of this week's skill, all picture and numbers.
-- **A family box with no English:**
-  - a picture of a child and adult counting together;
-  - a QR code to the on-site version with read-aloud, shown **only if the high-quality voice exists** (rule 6);
-  - a fold-under answer strip, so a family can check without reading.
-  - **Decision for Tim:** an Arabic one-line family note. The Arabic glossary is "skip for now", so this design leaves Arabic out.
-- **Answer key:** the same paper, digits in red in the same boxes, plus the source and the common mistake per question.
+| Research | What it says | What we do |
+|---|---|---|
+| IES practice guide *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (WWC 2021006, Fuchs et al., 2021), Recommendation 6: Timed activities | Timed activities are brief (1 to 5 minutes) and on **previously learned content**. Start with easier items (n + 1, doubles), then harder. Students need an **efficient strategy** first. Students **chart their progress** and "meet or beat" their own score (a group goal reduces pressure). Give **immediate feedback** and correct with the strategy. Fluency is also for subtasks (place value, fraction benchmarks). Recommendation 1 asks for systematic instruction with **cumulative review**. | The fluency row only uses facts the Bee has **already taught** (this week's earlier days, or older steps). 2 minutes. Students tick and write their own score: "beat your own score", no ranking. Wrong facts are fixed with the strategy (teacher wording). Grades 4 and 5 include place value and fraction "subtask" facts. |
+| Strategy-based fact fluency (Baroody's three phases: counting, reasoning strategies, mastery; Van de Walle; Boaler, *Fluency Without Fear*, youcubed 2015) | Facts are learned through **reasoning strategies** in an order: subitizing and counting; bonds within 5 and 10; +1/−1, +2; doubles and near doubles; make 10; within 20; ×10, ×5, ×2; ×4 (double double), ×3, ×9; derived facts and the related ÷. Boaler warns that timed drills cause anxiety. | The Bee already follows this order (C3b). We keep its order. "Timed" means a short work window with a self-score, **never a ranked race**. Support never shows a clock. |
+| Incremental rehearsal and interspersal (Burns and colleagues; for example Burns, 2005, and the 2019 incremental rehearsal versus drill comparison) | Practice a **small set of new items mixed with many known items** (about 90% known). Set size should match how fast the student learns. Spacing helps retention. | Each row has **at most 2 to 3 new-step facts**; the rest are known (spaced review). Support has 1 to 2 new facts among 4. |
+| Common Core fluency targets | K: + and − within 5 (K.OA.A.5). G1: within 10 (1.OA.C.6). G2: within 20 from memory (2.OA.B.2) and within 100 (2.NBT.B.5). G3: × and ÷ within 100 (3.OA.C.7), ± within 1,000 (3.NBT.A.2). G4: multi-digit ± (4.NBT.B.4). G5: multi-digit × (5.NBT.B.5). | The year-end target of each grade is the scope's last stage, and the revisit circuit reviews it. G4 and G5 rows add the "subtask" facts their algorithms need. |
 
-### C3. Levels
-Pacing is **not** a level. Standard, Priority and Essential are the same grade-level content at different speeds (HANDOFF_STREAMS 4.6; Essential is never "reteach"). So:
-- **Level = the grade of the content**, one level per grade PK to G5 (7 levels).
-- **Pacing = which lessons count as taught.** It filters the item pool, so slots 2 to 4 always come from what *this* class has actually done.
-  - **Essential pacing** has fewer lessons (G2: 85 steps against 158 on Standard), so the same steps come back more often. That is good for SPED.
-- **Level names:** use **neutral names that don't print a grade** on the paper, so a G5 student working at G1 level is never shown "Grade 1". Corbett does this with gem names; we could use our own (for example "Level 1" to "Level 7", or the grade colors).
-  - **Decision for Tim:** the names. The mockups print "Level 3" for G2.
+**What is different for SPED students and beginning English learners:**
+- **fewer new facts at once:** 2 to 3 in Core, 1 to 2 in Support;
+- **accuracy before speed:** the score is correct answers, not time;
+- **pictures:** the Support level has rods, ten frames and number lines that show the numbers;
+- **no words** on the fluency row: only numbers and signs. The teacher says "Ready, go";
+- **self-graphing:** a small "my score" box on the paper and a chart in the student's folder;
+- **the same strategy language every time** (teacher wording): "Make 10", "Double", "Count on 2";
+- **No-writing access:** answer with fingers, number cards or pointing (the existing No-writing cards).
 
-| Who | Level printed | Pool (slots 2 to 4) | Slot 5 (last year) | Fluency (slot 1) |
+#### C3b. Scope and sequence by grade (school weeks W01 to W39)
+We use the **Fluency Bee calendars** for K to G3 as they are, and propose PK4, G4 and G5. After the last step, the revisit circuit continues.
+
+| Weeks | PK4 (proposed: WRM Reception style) | K (Bee Year 1) | G1 (Bee Year 2) | G2 (Bee Year 3) |
 |---|---|---|---|---|
-| Grade level, Standard | the student's grade | Standard steps taught so far | `prereq.json` chain of the next or current unit | the class's Bee step |
-| Grade level, Priority | the student's grade | Priority steps taught so far | same | the class's Bee step |
-| Grade level, Essential | the student's grade | Essential steps taught so far | same | the class's Bee step |
-| Intervention rung | **the rung's grade** (for example PK rung = Level 1) | the rung's steps taught so far, in rung order at 2 days a step (`intervention_units.json`), plus earlier rungs on that pathway | the rung below, or the rung's own prerequisite chain | the Bee year the group runs |
+| W01 to W04 | subitize 1, 2, 3; count to 5 | perceptual and conceptual subitizing; composition to 5 | 6 and 7; 8 and 9 | how many (tens and ones); 100 |
+| W05 to W08 | 1 more and 1 less within 5; fingers to 5 | comparison to 5; 1 more and 1 less within 5 | 10; comparison to 10; addition and subtraction | 100; comparison to 100; ± 1s |
+| W09 to W14 | composition of 4 and 5; count to 10 | composition of 6 to 10 | 10 and a bit; comparison to 20; 1 more and 1 less within 20 | ± 10s; add and subtract through 10s; bonds to 100 |
+| W15 to W20 | subitize to 5 on dice and frames; 1 more within 10 | comparison to 10; + and −; 1 more within 10 | make connections; odd and even; doubles to 20; near doubles; +2 | complements and doubles to 100; ×2; ×10 |
+| W21 to W27 | doubles to 10 (with pictures); 10 in a frame | 1 less; ±0; odd and even; doubles to 10; +2 | −2; add through 10 (make 10); subtract through 10 | ×5; 2s, 5s and 10s; ×3; ×4 |
+| W28 to W33 | bonds to 5 and to 10 | −2; final facts; 10 and a bit (11 to 20) | bonds to 20; how many (to 100); comparison to 100; intro × and ÷ | ×4; ×8; 3s, 4s and 8s |
+| W34 to W39 | revisit | comparison to 20; count in 10s, 5s, 2s; revisit | ×2, ×10, ×5; revisit | **revisit circuit** (from W33) |
 
-- **Intervention paper style:** the content is the rung's grade, but the student is older.
-  - Recommended: the rung's **pictures and numbers**, with **G3 to G5 answer-box size (1.2 cm) for students in G3 to G5**, and no baby art.
-  - **Decision for Tim:** box size by rung grade or by student grade.
-- **Within-level differentiation** is a teacher choice: give a student the level below. The selector can print any level for any day.
+| Weeks | G3 (Bee Year 4) | G4 (proposed) | G5 (proposed) |
+|---|---|---|---|
+| W01 to W06 | ×5, ×10; ×2, ×4, ×8; 2s to 8s games | **G3 tables, consolidated:** all tables mixed (the Bee Year 4 "Consolidate facts" and games) | **tables maintenance:** all ×/÷ facts mixed; square numbers |
+| W07 to W13 | ×3; ×6; ×9 | ×/÷ by 10 and 100; related facts (3 × 4 → 30 × 4, 300 × 4) | ×/÷ by 10, 100 and 1,000, including decimals |
+| W14 to W20 | 2s to 9s games; ×7; ×11; ×12 | ± multiples of 10, 100 and 1,000 (to support 4.NBT.B.4); bonds to 100 and to 1,000 | decimal bonds to 1 and to 10 (0.3 + 0.7; 6.4 + 3.6) |
+| W21 to W27 | all tables games; 1 and 0; make links (÷ from ×); consolidate | factor pairs; multiples; ×/÷ facts to 12 × 12 with ÷ | fraction, decimal and percent benchmarks (½ = 0.5, ¼ = 0.25); equivalent fractions |
+| W28 to W33 | **revisit circuit** | fraction benchmarks (½, ¼, equal to 1); rounding to estimate | mental ×: 2-digit × 1-digit by partitioning; doubling and halving (to support 5.NBT.B.5) |
+| W34 to W39 | revisit circuit | revisit circuit | revisit circuit |
 
-### C4. How the questions are chosen automatically
-Revive and extend `lessons/_kit/spaced.py`. It already builds a pool of every lesson problem, removes wordy or layout-bound ones (`BAD_WORDS`, `BAD_HTML`) and picks by week window and strand.
+- A class below level runs a lower grade's sequence (as with the Bee). The teacher sets **"our fluency level"** once per class or Intervention group.
+- **Decision for Tim:** the PK4, G4 and G5 columns are proposals. WRM Fluency Boost decks for the G4 and G5 blocks can supply the items.
 
-**Steps:**
-1. **Calendar per class type.** Build from `handoff/scripts/pacing.json` **for all 3 pacings** (today `build_schedule` reads Standard only), and from `strands/intervention_units.json` for each rung (2 days a step). Output: for each (grade or rung, pacing, school day), the list of steps taught so far, with dates.
-2. **Item bank per step.** Pull items from these sources, in this order:
-   1. that lesson's own exit ticket, You Do ★ and Check problems (our pictures and read-aloud already exist);
-   2. `lessons/_kit/tests/strand_items.json` and the strand question banks (`tests/banks/*_NBT_*.py`) for Counting and Place Value;
-   3. the **Regenerate** generators (decision 7) for number, picture and model types, so homework can use sister items;
-   4. WRM Flashback 4 or Corbett types adapted to our style, written into the bank once and checked by a person (12 to 15 versions per type, as Tim set for word problems).
+#### C3c. How the 4 to 8 problems are chosen each day
+For a fluency week W (the class's current week) and the class's level:
 
-   Each item is tagged: `step`, `ccss`, `strand`, `grade`, `slot_ok` (1 to 5), `has_picture`, `source` (WRM, Corbett, Fluency, our bank, new), `reserved` (true if used on a Weekly quiz, unit or rung assessment, or Preskills).
-3. **Selection:** for slot k, filter by its window, then:
-   - `reserved = false`;
-   - not a step used in the last 10 school days;
-   - a strand not already on the paper;
-   - a picture item preferred.
+| Share of the row | From | Rule |
+|---|---|---|
+| about half ("mostly the current step") | **this week's Bee steps already taught** (days before today; Monday uses last week's last step) | never today's new step: the Bee teaches it first |
+| about a quarter | **the last 1 to 2 weeks' steps** | interleaved, not blocked |
+| about a quarter | **spaced older steps**: 2, 4 and 8 weeks back, plus last year's year-end target facts | expanding gaps: each block comes back at about 2, 4 and 8 weeks |
 
-   The choice is seeded by (class type, date), so the same input always gives the same paper (as `spaced.py` does). Slot 5 walks `prereq.json` `requires` edges back from the next unit's first steps, preferring the steps named as that unit's **Preskills** (`preskills_cpv.json`).
-4. **Fit check.** Re-use `spaced.fit` and `est_height`. Add the DESIGN_RULES checks: digit boxes for the grade, choices in option 5, nothing clipped.
-5. **Output for each day:** paper, key, slides and the read-aloud lines. For each week: the homework paper and key. The key lists the source step, the slot reason ("From week 3: Partition numbers to 100") and the common mistake behind each wrong choice.
-6. **Teacher controls** (on the site, no student data):
-   - pick the pacing or rung;
-   - set "our Fluency Bee step";
-   - optionally pin a strand the class finds hard for slot 4. This is the only adaptive part, done by the teacher, never from records.
+- **Core G2:** 5 facts: 3 current step, 1 last week, 1 spaced. **Core G3 to G5:** 6 to 8 facts in the same proportions.
+- **Support:** 4 facts: 2 current step (smaller numbers, with a picture), 1 last week, 1 known spaced fact.
+- **New facts per row:** never more than 3 (Core) or 2 (Support), following incremental rehearsal.
+- **Revisit-circuit weeks:** all review, weighted toward the steps the teacher marked "tricky" (one tick box on the site, no student data).
+- **Generated:** facts are generated (not hand-written) from each step's fact family, so homework can use different facts of the same steps. The same input always gives the same row.
 
-Fix while reviving `spaced.py`:
-- the `as_warm` TypeError;
-- the `apply()` skip on `warm4`;
+#### C3d. Support and Core in the fluency block
+- **Core:** numbers only, 5 to 8 cards, grade box size.
+- **Support:** 4 cards; smaller numbers inside the same step (30 + 20 instead of 60 + 30); a picture that shows the numbers (rods, a ten frame, crossed-out counters for subtraction); boxes at full grade size; no time pressure ("finish the row").
+
+#### C3e. After the fluency block
+Four review cards (C2): recent lesson, earlier this year, earlier years in another domain, and today's prerequisite.
+
+### C4. Homework (three parts, labeled)
+One page per lesson (send it home any day; Tim's buttons make it per lesson). Three labeled sections: **1 Facts** (orange), **2 This year** (green), **3 Before** (purple). There is a "Look" worked example at the top and a family strip at the bottom.
+
+| Part | Core (G2) | Support (G2) | G3 to G5 Core | PK and K |
+|---|---|---|---|---|
+| **1 Facts** (fluency) | 8 facts | 6 facts | 8 to 10 | 4 facts with pictures |
+| **2 This year:** today's lesson, a recent lesson, a prerequisite | 3 (1 + 1 + 1) | 3 (with pictures) | 3 or 4 | 2 |
+| **3 Before** (long-term, different domains) | 3 (3 domains) | 2 | 3 or 4 | 2 |
+| **Total** | 14 | 11 | 14 to 18 | 8 |
+
+How the questions are chosen:
+- **Part 1:** the same rule as C3c, with **different facts** from the warm-up of that day (sister facts of the same steps).
+- **Part 2:**
+  - a sister item of **today's lesson**, of the exit-ticket type, so it is practice of what was just taught;
+  - a sister item of **one of the 1 to 3 lessons before** in the unit;
+  - a **direct prerequisite** of today's lesson (`prereq.json` `requires`).
+- **Part 3:**
+  - items from **domains other than the lesson's**, from units **at least 4 weeks earlier on Essential pacing** (the slowest), so every class has done them;
+  - and from **earlier grades**.
+  - Domains rotate through the unit's lessons, so every domain comes back about every 2 to 3 weeks of homework. Power standards are preferred.
+- **Never** an item reserved for the Weekly quiz, an assessment or Preskills.
+
+**For families who don't read English:**
+- every problem is countable from its picture;
+- the instructions are icons (👀 look, ✏️ write, 👨‍👧 together);
+- the answers are printed **upside down** at the bottom (fold under);
+- a QR code to the read-aloud page appears **only if the high-quality voice exists**.
+- **Decision for Tim:** an Arabic one-line note.
+
+Homework is optional; nothing core depends on it (HANDOFF_STREAMS).
+
+### C5. Levels, pacings and Intervention
+- **Two levels per paper (Tim): Support and Core.** The teacher picks per student. Both have keys. They test the **same skills**; Support has more pictures, smaller numbers, fewer words, fewer choices and fewer items.
+- **Pacing is not a level.** The paper belongs to the lesson, so every pacing gets the same paper when it reaches that lesson. To make "recent" and "earlier this year" true for every pacing, items are taken from lessons that come before this one **on Essential pacing** (the slowest). Every class that reaches this lesson has done them.
+- **Intervention rungs:** a rung lesson is a lesson, so it uses **its own** Warm-up and Homework buttons (the mockup is the K lesson *Compare numbers to 20* in the K rung of G2.NBT.1).
+  - The paper prints **no grade**, only the lesson title and the level.
+  - The fluency row follows the group's fluency level.
+  - **Decision for Tim:** answer-box size for older students on low rungs (the rung grade's size, or 1.2 cm for students in G3 to G5).
+
+### C6. How it is built automatically
+Revive `lessons/_kit/spaced.py` as `warmup.py`.
+
+**Inputs:**
+- the lesson order per pacing (`handoff/scripts/pacing.json`, all 3 tracks) and per rung (`strands/intervention_units.json`);
+- `strands/prereq.json`;
+- the **fluency scope and sequence** (a new `fluency_ss.json`: grade → week → Bee steps → a fact family per step);
+- items from:
+  1. the lesson's own exit ticket, You Do ★ and Check problems (pictures, read-aloud and guides already exist);
+  2. `tests/strand_items.json` and `tests/banks/`;
+  3. the Regenerate generators, for sister items;
+  4. new bank items, adapted from WRM Flashback 4 and Corbett types and checked by a person.
+
+**Tags:** `step`, `ccss`, `domain`, `grade`, `level_ok` (Support or Core), `has_picture`, `source`, `reserved`.
+
+**Fixes while reviving it:**
+- the `as_warm` crash;
+- the `warm4` skip;
 - the Standard-only schedule;
-- the 302 lesson titles that don't match the pacing (match by slug, not title).
+- match lessons by slug, not by title.
 
-### C5. How it links with the Weekly quiz and Preskills (no duplication)
+**Output per lesson** (Core, Support and keys for each): the warm-up, the homework, the slides and the teacher wording.
 
-| | Warm-up (daily) | Homework (weekly, optional) | Weekly quiz | Preskills (pre-assessment) and review lessons |
+**Checks:**
+- DESIGN_RULES (digit boxes per grade, option 5 choices, nothing clipped: the mockups use the same overflow check, `mockups/shoot_pages.js`);
+- no reserved items;
+- picture counts.
+
+### C7. The same options as the lesson problems
+On the site, every warm-up and homework problem shows the **same buttons as lesson problems**:
+- Additional supports;
+- ELL access;
+- Tier 2-3 access;
+- Concrete / visual access;
+- No-writing access;
+- Show steps;
+- Show answer.
+
+These come from the **existing lesson code**: `lessons/player/player.js` and `nopencil.js`, the guide fields `intro, steps, tools, point, ell, tier2, watch, support(concrete, visual, say)` built by `_gd(...)`, and the tool frames. No new versions.
+- Items taken from lesson problems keep their guides.
+- New bank items get guides written in the same `_gd` format.
+- Fluency facts share one guide per Bee step (strategy, tool, "say").
+
+### C8. Teacher wording
+In the lessons' format: labeled lines **STUDENTS / SAY / DO / WATCH FOR / ELL / TIER 2**, short sentences. Each mockup has a teacher page (`*-5.png`) and a "Sources and mistakes" page (`*-6.png`):
+- **Launch:** "Warm-up time. Pencils ready." / "Top row: fast facts. Then the big boxes."
+- **Fluency routine:**
+  - "Ready, go!", 2 minutes, "Pencils down";
+  - read the answers; students tick and write their score;
+  - "Beat your own score" (no ranking);
+  - fix errors with the strategy;
+  - note facts a student counts on fingers.
+- **Each review card:** a one-line SAY, then "If stuck, say or show …" with the prerequisite lesson to reteach.
+- **Go over:** answer slides, Show steps for anyone who missed it. If 3 or more miss the prerequisite card, reteach it before the new lesson. Nothing is recorded (the Weekly quiz is the assessment).
+- **Homework:** how to send it, the family strip (picture-based, no English), and how to check it on return.
+
+### C9. Links with the Weekly quiz and Preskills (no duplication)
+
+| | Warm-up | Homework | Weekly quiz | Preskills and review lessons |
 |---|---|---|---|---|
-| Job | retrieval practice | independent practice at home | **assessment** and review, recorded | find missing earlier-grade skills before a unit, and teach them |
-| Content | 5 slots (C1) | sister items of the week | 6 to 8: mostly this week, plus 2 or 3 spaced | 2 per preskill, earlier grades |
-| Recorded? | no | no | yes (TEST record) | yes |
-| Items | not `reserved` | not `reserved` | reserved | reserved |
+| Job | retrieval practice, daily | practice at home, optional | **assessment** and review | find and fix missing earlier skills before a unit |
+| Recorded | no | no | yes | yes |
+| Items | not reserved | not reserved | reserved | reserved |
 
-- **The warm-up never reuses a quiz, assessment or Preskills item.** It may use a sister item of the same type. So when a question shows up on the quiz it is still a real check, not a remembered answer.
-- **Preskills feed slot 5:**
-  - in the 2 weeks before a unit, slot 5 rotates through that unit's preskills, which warms them up before the pre-assessment;
-  - after the pre-assessment, slot 5 keeps the review lessons' skills alive for 2 more weeks.
-- **The Weekly quiz replaces Friday's warm-up,** so there are never two spaced reviews in one day.
-- **Flashback 4 becomes optional.** The 5-a-day does its job in our format. Teachers who like the WRM slides can still show them, but the home page should stop saying "open every review with Flashback 4" once the 5-a-day is live (decision for Tim).
+- The prerequisite card often hits a unit's **Preskills**. In the 2 weeks before a unit, the "earlier years" card rotates through the coming unit's preskills, which warms them up before the pre-assessment.
+- **Quiz day:** the fluency row still runs; the review cards are skipped, because the quiz has its own spaced items.
+  - **Decision for Tim:** skip the whole warm-up, or keep the fluency row.
+- **Flashback 4** becomes optional: the home page should stop saying "open every review with Flashback 4" (decision for Tim).
 
-### C6. Answer keys
-- The same paper with the answer digits in **red in the same boxes** (rule 1).
-- Under each question, in small teacher text:
-  - the source step and when it was taught;
-  - for choices, the mistake each wrong choice shows ("43 = tens and ones swapped");
-  - the "if missed" move: the prerequisite lesson to reteach, from `prereq.json`, as the Check decision points already do.
-- The note "Students may point, say or write" belongs on assessment keys. It is optional on warm-ups.
+### C10. Answer keys
+- The same paper with red digits in the same boxes. The right letter circle is red.
+- The teacher page lists, per problem:
+  - the source and when it was taught;
+  - the mistake behind each wrong choice;
+  - what to reteach.
 
 ---
 
 ## (d) Add a daily mixed review and a weekly review?
-
-- **Daily mixed review: yes, but it is the warm-up.** Don't add a second daily paper. Turn the 4-box warm-up into the 5-a-day above, for **both pathways**, with the calendar of the student's own pacing or rung. Time is the limit: the launch is 5 minutes of 45, and the Fluency Bee already takes 10 to 15 minutes a day. A second review would push out teaching.
-- **Weekly review: no new paper.** The Weekly quiz (Tim's decision 4 and 5) is already "assessment AND review", with 2 or 3 spaced items. What we add:
-  1. On quiz day the warm-up is skipped (C5).
-  2. The optional weekly homework page is the review that goes home.
-  3. The quiz key's spaced items say "if missed, pin this strand in slot 4 next week". That is the teacher's control in C4, which closes the loop without storing student data on the site.
-- **Intervention pathway:** the same papers, built from the rung calendar.
-  - The rung's Weekly quiz replaces Friday's warm-up there too.
-  - The instructional assistant can run the warm-up with the Group view in a small group.
+- **Daily mixed review: yes, and it is the new warm-up,** for both pathways. Adding another paper would cost teaching time: the launch is 5 minutes and the Bee already takes 10 to 15 minutes a day.
+  - **Suggestion:** on days the warm-up runs, the Bee's 5-minute worksheet can be skipped, because the fluency row does that retrieval (decision for Tim).
+- **Weekly review: no new paper.** The Weekly quiz (Tim's decisions 4 and 5) is already "assessment AND review", with 2 or 3 spaced items. The homework covers home review. The quiz key can say "if missed, mark this step tricky", which feeds the fluency revisit and the long-term cards.
+- **Intervention:** the same papers through the rung lessons, run by the instructional assistant in the Group view.
 
 ---
 
-## (e) Build size and pilot plan
+## (e) Build size and pilot
 
-### Size (one person, the Claude build sessions)
-
-| Piece | Work | Estimate |
-|---|---|---|
-| 1. Calendars | all 3 pacings plus rungs from `pacing.json` and `intervention_units.json`; match by slug | 1 day |
-| 2. Revive `spaced.py` as `warmup.py` | fix the crash and the `warm4` skip; add 5 slots, the `reserved` flag and the prereq walk for slot 5 | 2 days |
-| 3. Item tagging | `source` and `reserved` on lesson, bank and assessment items; CPV first | 1 to 2 days (CPV) |
-| 4. Renderer | warm-up paper, key and slides (one per question plus answer) in the sheet CSS, with digit boxes and option 5 choices | 2 to 3 days (shares the digit-box paper pilot) |
-| 5. Homework | weekly paper, key, "Look" strip and family box | 1 to 2 days |
-| 6. Site | a "Warm-ups" tab per unit and rung: pick the pacing, Bee step and date; print the day or the week | 1 to 2 days |
-| 7. Checks | DESIGN_RULES checks, layout check, menus_test, a no-reserved-items check | 1 day |
-| **Pilot total** | | **about 10 to 13 days** |
-| Rollout to the other 6 strands | mostly tagging and checking items | about 1 day per strand |
+| Piece | Estimate |
+|---|---|
+| Calendars for all 3 pacings and the rungs; match by slug | 1 day |
+| `warmup.py` (revive `spaced.py`): slots, Essential-safe "recent", the prerequisite walk, reserved flags | 2 days |
+| Fluency: `fluency_ss.json` for 7 grades (K to G3 from the Bee calendars, PK, G4 and G5 new), fact generators, the selection rule | 2 to 3 days |
+| Item tagging for Counting and Place Value, plus new bank items (Support versions) | 2 days |
+| Renderer: paper, keys, slides, Core and Support (digit boxes, option 5; shares the digit-box paper pilot) | 2 to 3 days |
+| Homework page (3 parts, Look strip, family strip) | 1 to 2 days |
+| Teacher wording and guides for new items (the `_gd` format) | 2 days |
+| Site buttons (lesson row tiles, the player Contents and Print menu, the fluency week and level setting) | 1 to 2 days |
+| Checks (DESIGN_RULES, overflow, no reserved items, menus_test) | 1 day |
+| **Pilot total** | **about 15 to 18 days** |
+| The other 6 strands | about 1 to 2 days each (tagging, Support items, guides) |
 
 ### Pilot: Counting and Place Value, both pathways
 **Scope:**
-- the 17 CPV grade-level units (149 school days on Standard: PK 49, K 38, G1 17, G2 15, G3 6, G4 17, G5 7) on all 3 pacings;
-- the 21 CPV rung sequences (248 rung days).
+- every lesson in the 17 CPV grade-level units (149 Standard days: PK 49, K 38, G1 17, G2 15, G3 6, G4 17, G5 7);
+- every lesson in the 21 CPV rung sequences (248 rung days).
 
-Slots 2 to 4 may still draw from other strands already taught; the pilot limits which *papers* we build, not the item mix.
+The review cards may still use other domains (that is the point of part 3).
 
 **Order:**
-1. **G2.NBT.1 Place Value** (weeks 1 to 3) on Standard and Essential, plus its PK, K and G1 rungs. Show Tim 1 week of papers per track, with the mockups as the target.
-2. Fix the issues Tim raises. Then the rest of CPV, together with the Weekly quiz and Preskills pilots (they share the `reserved` flag and the prereq walk).
-3. A 2-week classroom try in one G2 class and one Intervention group. Measure:
-   - how long the warm-up takes;
-   - success per slot (from the teacher's quick count, not stored);
+1. **G2.NBT.1** and its PK, K and G1 rungs. Show Tim one week of papers with keys and teacher pages, against these mockups.
+2. The rest of CPV, together with the Weekly quiz and Preskills pilots (shared reserved flags and the prerequisite walk).
+3. A 2-week classroom try (one G2 class, one Intervention group). Measure:
+   - the minutes taken;
+   - fluency self-scores over time (on paper, not stored);
    - whether families used the homework.
 4. Then the other strands.
 
 ---
 
-## 7. The mockups
-`mockups/`:
-- `g2-warmup.html` and `.png`;
-- `g2-homework.html` and `.png`;
-- `rung-warmup.html` and `.png`;
-- answer keys inside the same files.
+## 7. The mockups (`mockups/`)
 
-Built by `mockups/build.py`, with the sheet fonts, colors and drawing rules. Boxes are 1.5 cm for G2, one per digit; choices follow option 5.
+| File | Pages |
+|---|---|
+| `g2-warmup.html` | 1 Core, 2 Support, 3 Core key, 4 Support key, 5 teacher wording, 6 sources and mistakes |
+| `g2-homework.html` | 1 Core, 2 Support, 3 Core key, 4 Support key, 5 teacher wording and family note, 6 sources and mistakes |
+| `rung-warmup.html` | 1 Core (K lesson *Compare numbers to 20*, K rung of G2.NBT.1, no grade printed), 2 key, 3 teacher wording, 4 sources |
 
-### Where each mockup question comes from
-See the source table printed under each mockup's answer key (`mockups/*.html`, key section). In short:
+The PNGs are `<file>-<page>.png`. To rebuild: `python3 handoff/warmup-audit/mockups/build.py`, then `node shoot_pages.js <file>.html <file>` (it also reports any card that overflows). The pictures come from `lessons/_kit/svg.py`, so they match the lesson sheets.
 
-**G2 daily warm-up.** G2 Standard pacing, week 3, Tuesday (the class taught Partition numbers to 1,000 last week and is on Compare numbers to 1,000).
+### Where each G2 warm-up question comes from
+Lesson *Compare numbers to 1,000*, G2 week 3. The full table is on page 6 of each file.
 
-| # | Slot | Question | Taught | Source |
-|---|---|---|---|---|
-| 1 | Fluency | 8 + 7 = | Fluency Bee Year 2 (add within 20) | Fluency curriculum (fact type); numbers new |
-| 2 | This week | Find 10 more than 236 (picture: base-ten blocks) | week 3, Find 1, 10 or 100 more or less | our lesson bank (`g2-find-1-10-or-100-more-or-less` You Do type); numbers new |
-| 3 | Last week | How many? Write the number (base-ten picture of 342) | week 2, Represent numbers to 1,000 | our lesson bank, Flashback 4 "What number is shown?" style |
-| 4 | Earlier this year | Count in 10s: 40, 50, 60, __ (number track) | week 1, Partition numbers to 100 (G1 count in 10s, revisited) | WRM Flashback 4 Year 1 "What comes next?" type, adapted |
-| 5 | Last year | Circle the bigger number: 47 or 74 (choices A, B) | G1 Compare numbers within 100 (`prereq.json` chain of Compare numbers to 1,000) | Corbett Ruby "Circle the largest number" type, adapted to option 5 with common-mistake choices |
-| 6, 7 | Check | today's prerequisites (unchanged from the lesson's Check, renumbered) | | our lesson |
+| # (Core) | Part | Question | Source |
+|---|---|---|---|
+| 1, 2, 4 | fluency, current step | 60 + 30, 100 − 40, 90 − 50 | Fluency Bee Year 3 S1·B2 "100" (this week), our fluency curriculum |
+| 3 | fluency, last week | 50 + 7 | Bee Year 3 S1·B1 "How many" |
+| 5 | fluency, spaced | 8 + 7 | Bee Year 2 "Add through 10" (last year) |
+| 6 | recent lesson | Find 10 more than 352 (base 10) | our lesson bank (*Find 1, 10 or 100 more or less*), new numbers |
+| 7 | earlier this year | How many? (base-10 picture of 243) | our bank; WRM Flashback 4 "What number is shown?" type |
+| 8 | earlier years, another domain | What time is it? (7:30; A 7:30, B 8:30, C 7:00) | adapted from Corbett Ruby "What time does the clock show?"; G1 Time |
+| 9 | today's prerequisite | Circle the greater number (A 58, B 85) | Corbett Ruby "Circle the largest number" type; G1 *Compare numbers* (`prereq.json`) |
 
-**G2 homework (week 3).** Six questions: Compare (×2, this week), Find 10 more (last week), Count in 10s on a number line (earlier), Bonds to 10 with a ten frame (last year), and a fluency row. Sources are listed on the key in the file.
+**Support** uses the same parts with smaller numbers and pictures: 30 + 20 with rods, 10 − 4 with crossed-out counters, 10 more than 35, 124 in base 10, clocks as picture choices, and 26 against 62 with pictures.
 
-**Intervention rung warm-up.** A G2 student on the **K rung** of G2.NBT.1, day 6. Level 2, printed with 1.2 cm boxes for an older student, as an example; box size is a decision for Tim. The sources are in the key.
+### Homework sources (page 6 of `g2-homework.html`)
+- **Part 1:** Bee Year 3 S1·B1 to S1·B2, plus Year 2 facts to 20, spaced.
+- **Part 2:**
+  - today's lesson (532 ◯ 523, choose <, > or =);
+  - the recent lesson (100 more than 417);
+  - the prerequisite (*Hundreds, tens and ones*: write 306 from a chart).
+- **Part 3:**
+  - G1 Time (4:30);
+  - G1 Fractions (circle one half; WRM and Corbett type);
+  - G1 Length (cubes long; WRM Flashback 4 Year 1 type).
 
 ---
 
-## 8. Drive locations used (read-only)
-- **Corbett Primary 5-a-day, by level:**
-  - "Math Practice" folder `1HyatuAjCsJoUATswZIBsUrAPp2uV1cnR`, which holds Ruby, Emerald, Diamond, Bronze, Silver and Gold, January;
+## 8. Research sources
+- Fuchs, L. S., et al. (2021). *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (WWC 2021006). IES, What Works Clearinghouse. https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf. Summary, including Recommendation 6 (timed activities) and Recommendation 1 (systematic instruction, cumulative review): https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-PraxGuide-Elementary-Math-Summary-508c.pdf
+- Baroody, A. J. (2006). "Why children have difficulties mastering the basic number combinations and how to help them." *Teaching Children Mathematics* 13(1): the three phases (counting, reasoning strategies, mastery). Summarized in Manitoba Education, *Numeracy Counts*: https://www.edu.gov.mb.ca/k12/cur/math/numeracy_counts/pdf/may16.pdf, and in the Everyday Mathematics facts-strand review: https://www.mheducation.com/unitas/school/explore/research/em-review-literature-for-facts-strand.pdf
+- Van de Walle, J. A., Karp, K. S., and Bay-Williams, J. M. *Elementary and Middle School Mathematics: Teaching Developmentally*, the chapter on basic fact fluency (reasoning strategies: one more and one less, doubles, near doubles, make 10, derived facts).
+- Boaler, J. (2015). *Fluency Without Fear*. youcubed, Stanford: https://www.youcubed.org/evidence/fluency-without-fear/
+- Incremental rehearsal for math facts: Burns, M. K. (2005), and later studies (the 2019 comparison with traditional drill, PubMed 31045406: https://pubmed.ncbi.nlm.nih.gov/31045406/); Tucker and Burns, *Incremental Rehearsal*: https://nj.dyslexiaida.org/wp-content/uploads/sites/18/2025/10/Tucker-and-Burns-CQ_44_6.pdf
+- Common Core State Standards, fluency: K.OA.A.5, 1.OA.C.6, 2.OA.B.2, 2.NBT.B.5, 3.OA.C.7, 3.NBT.A.2, 4.NBT.B.4, 5.NBT.B.5.
+
+## 9. Drive locations used (read-only)
+- **Corbett Primary 5-a-day:**
+  - "Math Practice" `1HyatuAjCsJoUATswZIBsUrAPp2uV1cnR` (Ruby, Emerald, Diamond, Bronze, Silver, Gold, January);
   - "Corbett Math Daily 5 Primary" `10HM9rROovl9BcNWGtZPVgnsNCkvM2yqP`;
   - "Corbett Maths Primary Bronze" `1kOT_Ld9X0cq4IzSX0TDZoLQUW3rWS5Wr`.
-- **WRM Flashback 4 decks:** "00 Flashback 4.pptx" in each block folder of the shared WRM drive, for example Year 1 `1tG7WBOHGL3Oe0jT291FXY3gI5aSfyTa3` and Year 6 `1igcoupo4rhkFuKz_34fHAPOAgdSmfnF-`.
+- **WRM Flashback 4:** "00 Flashback 4.pptx" in each block folder, for example Year 1 `1tG7WBOHGL3Oe0jT291FXY3gI5aSfyTa3` and Year 6 `1igcoupo4rhkFuKz_34fHAPOAgdSmfnF-`.
+- **Fluency Bee Calendar & Tracker** PDFs: folder `1WbKKIWXVWir9g29u11TSQKV_IeiKk2Ss` (KG `1B3vIcMp6UQa3N5yTf3OXagSg-5aIgycO`, G1 `1DXWVRX5PHzGyP5A8NH5uLcqXpwHDp4LE`, G2 `1nreq4gI_o9vsYcUSGBS_oEr4xf141wjw`, G3 `1m0mQ5v8MsoUIgX4leHJeAR8Pa3OCD2k7`).
 
-## 9. Decisions for Tim
-1. The 5 slots (fluency, this week, last week, earlier this year, last year from the prerequisite chain), and **dropping ★/★★** for one paper per level.
-2. Check shrinks to 2 problems, numbered 6 and 7.
-3. **No warm-up on Weekly quiz day.**
-4. **Level names** (neutral, no grade printed?) and **answer-box size on rung papers** (by rung grade or by student grade).
-5. **Homework:** weekly one page (recommended) or daily; a fold-under answer strip; an Arabic family line or not.
-6. **Flashback 4:** keep it optional and stop telling teachers to use it daily, once the 5-a-day is live.
-7. **A "Fluency Bee step" setting per class,** so slot 1 matches the Bee.
-8. Pilot order: G2.NBT.1 and its rungs first.
+## 10. Decisions for Tim
+1. **Fluency row by school week** (the same for all pacings, matching the Bee), with a "fluency level" setting per class or group. The alternative is by the lesson's Standard week.
+2. **The PK4, G4 and G5 fluency sequences** proposed in C3b.
+3. **Merge the Check** ("what do I already know?") into the warm-up's prerequisite card.
+4. **Quiz day:** skip the whole warm-up, or keep the fluency row only.
+5. **Skip the Bee's 5-minute worksheet** on warm-up days (the fluency row does that retrieval).
+6. **Homework counts:** Core 8 + 3 + 3, Support 6 + 3 + 2. Answers upside down at the bottom; an Arabic family line or not.
+7. **Rung papers:** no grade printed (recommended); box size for older students.
+8. **Flashback 4:** optional; stop telling teachers to open every review with it.
+9. **Pilot order:** G2.NBT.1 and its rungs first.
