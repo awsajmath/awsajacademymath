@@ -79,7 +79,7 @@ Notes:
 - g2-number-line-to-100 slide 22 (also teacher notes): the answer says 27 is "a little before halfway between 20 and 30". 27 is a little PAST halfway (25). The guide says "past".
 
 ## G4
-60 / 150 lessons done, 1183 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
+70 / 150 lessons done, 1385 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math, so the checker flags these on purpose):
