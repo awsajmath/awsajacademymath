@@ -16,7 +16,7 @@
    "ask": "What comes after 2, 5, 8, 11?",
    "look_for": {
     "right": "1: 12 · 2: 17 · 3: 14 · 4: 0.36",
-    "mistake": "Writing 13."
+    "mistake": "Writes 13 for 3: adds 2, not 3, to 11."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 3 tenths and 6 hundredths as a decimal?",
    "look_for": {
     "right": "1: 12 · 2: 17 · 3: 14 · 4: 0.36",
-    "mistake": "Writing 3.6 or 0.306."
+    "mistake": "Writes 3.6 for 4: puts the 3 tenths in the ones place."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 3/7 in fourteenths?",
    "look_for": {
     "right": "A: 3/7 &lt; 5/7 · B: 6/14 · C: Yes ( 1/2 = 6/12 )",
-    "mistake": "Writing 3/14."
+    "mistake": "Writes 3/14 for B: changes the denominator but not the numerator."
    }
   },
   {

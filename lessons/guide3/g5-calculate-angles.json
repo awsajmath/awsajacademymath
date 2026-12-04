@@ -34,7 +34,7 @@
    "ask": "What is 180 − 98?",
    "look_for": {
     "right": "A: 82 · B: 85 · C: b) 180°",
-    "mistake": "Writing 92 or 118."
+    "mistake": "Writes 92 for A: counts on 2 to 100, then 90 (not 80) to 180."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What do angles on a straight line add to?",
    "look_for": {
     "right": "A: 82 · B: 85 · C: b) 180°",
-    "mistake": "Choosing 360°."
+    "mistake": "Circles 360° for C: mixes up a straight line and a full turn."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What do angles around a point add to?",
    "look_for": {
     "right": "They add to 360°.",
-    "mistake": "Saying 180°."
+    "mistake": "Says 180°: mixes up a full turn with a straight line."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which fact do we use?",
    "look_for": {
     "right": "360°",
-    "mistake": "Choosing 180°."
+    "mistake": "Circles 180°: uses the straight-line fact, but the angles go all the way around."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which fact do you use?",
    "look_for": {
     "right": "180° (a = 120°)",
-    "mistake": "Choosing 360°."
+    "mistake": "Circles 360°: uses the full-turn fact, but the angles sit on a straight line."
    }
   },
   {

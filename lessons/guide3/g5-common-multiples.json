@@ -34,7 +34,7 @@
    "ask": "Is 24 a multiple of 6?",
    "look_for": {
     "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
-    "mistake": "Saying no."
+    "mistake": "Says no for B: thinks 24 must be 6 × 6 to be a multiple of 6."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Is 12 a factor or a multiple of 3?",
    "look_for": {
     "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
-    "mistake": "Saying factor."
+    "mistake": "Says factor for C: mixes up the words because 3 goes into 12."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the first common multiple?",
    "look_for": {
     "right": "12 and 24. First: 12.",
-    "mistake": "Saying 24."
+    "mistake": "Says 24: multiplies 4 × 6 instead of finding the first match, 12."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Who is right?",
    "look_for": {
     "right": "Rosie. 12 and 36 are common multiples too.",
-    "mistake": "Choosing Jack."
+    "mistake": "Circles Jack: thinks 4 × 6 is the first common multiple, so misses 12 and 36."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which are common multiples of 6 and 9?",
    "look_for": {
     "right": "18, 36, 54",
-    "mistake": "Circling 27."
+    "mistake": "Circles 27: sees 27 in the 9 list, but 27 is not in the 6 list."
    }
   },
   {

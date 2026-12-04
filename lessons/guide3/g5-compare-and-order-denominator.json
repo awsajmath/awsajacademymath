@@ -34,7 +34,7 @@
    "ask": "What is 2/5 in twentieths?",
    "look_for": {
     "right": "A: 8/20 · B: 12 · C: 3/8 &lt; 5/8",
-    "mistake": "Writing 2/20."
+    "mistake": "Writes 2/20 for A: changes the denominator but not the numerator."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 2/3 in twelfths?",
    "look_for": {
     "right": "8/12",
-    "mistake": "Writing 2/12."
+    "mistake": "Writes 2/12: changes the denominator but not the numerator."
    }
   },
   {

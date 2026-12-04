@@ -16,7 +16,7 @@
    "ask": "What is 1 quarter as a decimal?",
    "look_for": {
     "right": "1: 84 · 2: 36 · 3: 0.25 · 4: 2,070",
-    "mistake": "Writing 0.4 or 1.4."
+    "mistake": "Writes 0.4 for 3: sees the 4 in 1/4 and writes it as 4 tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Is the distance around a shape the area or the perimeter?",
    "look_for": {
     "right": "A: 20 · B: 18 · C: perimeter",
-    "mistake": "Saying area."
+    "mistake": "Says area for C: mixes up inside (area) and around (perimeter)."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Do we need the area or the perimeter?",
    "look_for": {
     "right": "perimeter",
-    "mistake": "Choosing area."
+    "mistake": "Circles area: thinks the fence covers the grass inside the garden."
    }
   },
   {

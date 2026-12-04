@@ -25,7 +25,7 @@
    "ask": "What is half of 18?",
    "look_for": {
     "right": "1: 66 · 2: 6,500 · 3: 6,311 · 4: 9",
-    "mistake": "Writing 8 or 36."
+    "mistake": "Writes 36 for 4: doubles 18 instead of halving it."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 30 ÷ 2?",
    "look_for": {
     "right": "A: 24 · B: 12 · C: 15",
-    "mistake": "Writing 60 or 16."
+    "mistake": "Writes 60 for C: multiplies 30 by 2 instead of dividing."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 6 × 4 ÷ 2?",
    "look_for": {
     "right": "6 × 4 ÷ 2 = 12 square cm",
-    "mistake": "Writing 24."
+    "mistake": "Writes 24: multiplies 6 × 4 but forgets to divide by 2."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 5 × 4 ÷ 2?",
    "look_for": {
     "right": "5 × 4 ÷ 2 = 10 square cm",
-    "mistake": "Writing 20."
+    "mistake": "Writes 20: multiplies 5 × 4 but forgets to divide by 2."
    }
   }
  ]

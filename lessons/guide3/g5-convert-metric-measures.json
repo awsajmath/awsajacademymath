@@ -34,7 +34,7 @@
    "ask": "What is 3.4 × 1,000?",
    "look_for": {
     "right": "A: 3,400 · B: 25 · C: 1 m",
-    "mistake": "Choosing 340."
+    "mistake": "Circles 340 for A: moves the digits 2 places, not 3."
    }
   },
   {

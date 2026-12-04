@@ -25,7 +25,7 @@
    "ask": "What is 4.7 × 100?",
    "look_for": {
     "right": "1: 8 · 2: 6 fifths = 1 and 1 fifth · 3: 14 · 4: 470",
-    "mistake": "Writing 4.700."
+    "mistake": "Writes 4.700 for 4: adds 2 zeros instead of moving the digits 2 places."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "A: 2 · B: 3 sevenths · C: 3/5",
-    "mistake": "Writing 3/2."
+    "mistake": "Writes 3/2 for C: puts the shaded parts over the unshaded parts."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 6/7 ÷ 2?",
    "look_for": {
     "right": "3/7",
-    "mistake": "Writing 3/14."
+    "mistake": "Writes 3/14: divides the top by 2 and also multiplies the bottom by 2."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What is 9/10 ÷ 3?",
    "look_for": {
     "right": "3/10",
-    "mistake": "Writing 3/30."
+    "mistake": "Writes 3/30: divides the top by 3 and also multiplies the bottom by 3."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 1/4 ÷ 2?",
    "look_for": {
     "right": "1/8",
-    "mistake": "Writing 2/4 or 1/2."
+    "mistake": "Writes 1/2: divides the denominator 4 by 2 instead of splitting every part."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 6/7 ÷ 3?",
    "look_for": {
     "right": "1: 2/7 · 2: 1/27",
-    "mistake": "Writing 6/21."
+    "mistake": "Writes 6/21 for 1: multiplies the bottom by 3 and keeps the top."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 1/4 ÷ 2?",
    "look_for": {
     "right": "1/8",
-    "mistake": "Writing 2/4 or 1/2."
+    "mistake": "Writes 1/2: divides the denominator 4 by 2 instead of splitting every part."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 6/11 ÷ 3?",
    "look_for": {
     "right": "2/11",
-    "mistake": "Writing 2/33."
+    "mistake": "Writes 2/33: divides the top by 3 and also multiplies the bottom by 3."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What fraction is each piece?",
    "look_for": {
     "right": "5/27 ( 5/9 ÷ 3: split every ninth into 3)",
-    "mistake": "Writing 5/3."
+    "mistake": "Writes 5/3: divides the 9 by 3 instead of splitting every ninth."
    }
   }
  ]

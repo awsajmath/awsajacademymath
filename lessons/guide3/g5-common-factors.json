@@ -16,7 +16,7 @@
    "ask": "How many lines of symmetry does a square have?",
    "look_for": {
     "right": "1: 48 · 2: 7.5 · 3: 3,550 · 4: c) 4",
-    "mistake": "Saying 2."
+    "mistake": "Says 2 for 4: counts the up and across lines but not the diagonals."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 7.46 to 1 decimal place?",
    "look_for": {
     "right": "1: 48 · 2: 7.5 · 3: 3,550 · 4: c) 4",
-    "mistake": "Writing 7.4."
+    "mistake": "Writes 7.4 for 2: drops the 6 hundredths instead of rounding up."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is the greatest common factor of 24 and 36?",
    "look_for": {
     "right": "1: 1 and 3 · 2: 8 only: 4, 8. Both: 1, 2. 10 only: 5, 10. · 3: Common: 1, 2, 5, 10. · 4: Greatest common factor: 12.",
-    "mistake": "Choosing 6."
+    "mistake": "Says 6 for 4: stops at a common factor, not the greatest one, 12."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which number is not a common factor?",
    "look_for": {
     "right": "c) 6 (6 is not a factor of 20)",
-    "mistake": "Choosing 4."
+    "mistake": "Circles 4: thinks 4 does not go into 60, but 4 × 15 = 60."
    }
   },
   {
