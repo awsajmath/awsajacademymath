@@ -14,6 +14,11 @@ Branch: slide-size-audit. REPORT ONLY: no lesson or renderer was changed.
 - Worst kinds: You Do list and answers (26-32 px text, at the top), exit ticket (one problem high in a half-width cell), prompt-only and work-line problems (fixed 66 px line, sits high), check grid (problem in a band across 700 px cells).
 - Every slide comes from render_html.py build(); no hand-made slides. No slide has a marked room-to-work area today.
 
+## Content problems (coordinator pass, 4 Dec)
+- `lessons/_kit/handoff/team/tests/slide_content_audit.py` reads all 935 lessons' slide HTML; section "Content problems" in REPORT.md; every hit in `handoff/slide-size-audit/content.json`.
+- Slides: 1 answers hidden on arrival 2,805 (every answer slide; 0 answers actually missing from the files; questions keep an empty box beside the answer); 2 You Do rows with only the instruction 1,870; 3 choices run together as text 811; 4 stray "A B" letters 191; 5 broken "38 ☐ 83: write < or >" prompts 13; 6 "Which ...?" with no way to answer 455; 7 double-escaped "&lt;" shown as text 144.
+- NOT DONE: the 2 example screenshots per kind (list ready in `handoff/slide-size-audit/content_shots.json`; `--shots` mode now has `raw` = as the slide opens). Starting the local web server was refused by this session's permission check, so no screenshots could be taken. Run: `python3 -m http.server 8977` then `node lessons/_kit/handoff/team/tests/slide_fill_audit.js 8977 --shots=handoff/slide-size-audit/examples --list=handoff/slide-size-audit/content_shots.json`, then rerun slide_content_audit.py to link them.
+
 ## Tests
 - menus_test.js: 106 passed, 0 failed.
 

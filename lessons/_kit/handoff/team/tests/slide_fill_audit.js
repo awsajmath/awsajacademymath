@@ -189,7 +189,7 @@ async function run() {
       const open = await p.evaluate(() => { const g = document.querySelector('#guide, .guide, #gpanel'); return !!(g && g.offsetWidth && getComputedStyle(g).display !== 'none'); });
       if (open) { await p.keyboard.press('g'); await p.waitForTimeout(150); }
       await p.evaluate(m => {
-        document.querySelectorAll('#stage .stephide').forEach(e => e.classList.remove('stephide'));
+        if (!m.raw) document.querySelectorAll('#stage .stephide').forEach(e => e.classList.remove('stephide'));   // raw: as the slide opens
         const st = document.getElementById('stage');
         const add = (r, c, dash) => { const d = document.createElement('div'); d.className = 'sfa-ov';
           d.style.cssText = `position:absolute;left:${r.x}px;top:${r.y}px;width:${r.w}px;height:${r.h}px;border:4px ${dash ? 'dashed' : 'solid'} ${c};pointer-events:none;z-index:99;box-sizing:border-box`; st.appendChild(d); };

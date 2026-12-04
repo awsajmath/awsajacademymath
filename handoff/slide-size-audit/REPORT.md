@@ -195,6 +195,97 @@ Ranked by the smaller side of the content box (or of the median problem box on g
 
 None found: no slide has a blank work area today. Students work on the sheet. If Tim wants room on the slide for some problems (for example the column method), that is a new look: 3 mockups first.
 
+<!-- content-start -->
+## Content problems (report only)
+
+Found by `lessons/_kit/handoff/team/tests/slide_content_audit.py` (reads the slide HTML of all 935 lessons, 17853 slides). Counts are slides (a slide is counted once per problem kind). Every hit: `handoff/slide-size-audit/content.json`. Screenshots show the slide as it opens in the player (answers not revealed).
+
+| # | Problem | Slides | Lessons |
+|---|---|---|---|
+| 1 | Answer slides that show no answers | 2805 | 935 |
+| 2 | You Do rows with only the instruction | 1870 | 935 |
+| 3 | Inline choices run together as text | 811 | 404 |
+| 4 | Stray choice letters ("A B") with no box | 191 | 96 |
+| 5 | Broken prompts (box, then ": write ...") | 13 | 8 |
+| 6 | "Which ...?" with no way to answer | 455 | 208 |
+| 7 | HTML codes shown as text (&lt;) | 144 | 45 |
+
+### By grade
+
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| pk | 330 | 220 | 0 | 0 | 0 | 32 | 0 |
+| k | 357 | 238 | 61 | 63 | 0 | 136 | 35 |
+| g1 | 384 | 256 | 104 | 50 | 4 | 78 | 2 |
+| g2 | 447 | 298 | 146 | 20 | 5 | 59 | 10 |
+| g3 | 432 | 288 | 143 | 29 | 1 | 51 | 21 |
+| g4 | 450 | 300 | 168 | 18 | 2 | 55 | 41 |
+| g5 | 405 | 270 | 189 | 11 | 1 | 44 | 35 |
+
+### By part
+
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Warm-up | 935 | 0 | 0 | 0 | 3 | 89 | 19 |
+| Check | 935 | 0 | 0 | 0 | 10 | 334 | 10 |
+| Learn | 0 | 0 | 0 | 0 | 0 | 0 | 10 |
+| I Do | 0 | 0 | 17 | 21 | 0 | 8 | 21 |
+| We Do | 0 | 0 | 263 | 64 | 0 | 24 | 32 |
+| You Do | 935 | 1870 | 0 | 0 | 0 | 0 | 16 |
+| Exit | 0 | 0 | 78 | 12 | 0 | 0 | 12 |
+| Extra Practice | 0 | 0 | 453 | 94 | 0 | 0 | 24 |
+
+### 1. Answer slides that show no answers (2805 slides)
+
+Every answer slide (Warm-up answers, Check answers, You Do answers) opens with all answers hidden: the player hides `.aval` and the You Do `.a` (`player.js` STEP_SEL / stephide) until each is clicked or stepped with the arrows. That is by design (reveal one at a time), but it looks like answers are missing. On top of that the question keeps its empty answer box and the answer shows beside it ("45 + 30 = ☐ ... = 75"): render_html.py writes the question unchanged (`atxt`, `ctxt`, `q`) and adds the answer in `aval`. Proposed: write the answer into the box on answer slides (and keep step-reveal as an option).
+
+- g2-compare-numbers-to-1000 slide 3 (Warm-up): Warm-up answers: all 4 answers hidden until clicked; 4 questions keep an empty answer box beside the answer (screenshot not taken yet)
+- g4-roman-numerals-to-1000 slide 3 (Warm-up): Warm-up answers: all 4 answers hidden until clicked; 3 questions keep an empty answer box beside the answer (screenshot not taken yet)
+
+### 2. You Do rows with only the instruction (1870 slides)
+
+render_html.py `build()` writes each You Do row from the prompt only (`plain(p['prompt'])`); the numbers are in the problem's picture or work line, which only the pop-up (`template.ypop`, `pbody()`) shows. The You Do answers rows repeat the same instruction. Proposed: add the work line (or a small copy of the picture) to the row, e.g. "Write <, > or =.  295 ☐ 372".
+
+- g2-compare-numbers-to-1000 slide 13 (You Do): 6 of 6 rows, e.g. "1  Write <, > or =." (screenshot not taken yet)
+- g4-roman-numerals-to-1000 slide 13 (You Do): 6 of 6 rows, e.g. "1  Write the numbers." (screenshot not taken yet)
+
+### 3. Inline choices run together as text (811 slides)
+
+The def gives the choices as one text line in the work (`frame`), so the slide shows plain words or numbers with nothing to circle. Proposed: render choice lines as separate tappable chips (spaced, boxed), from a choices list in the def.
+
+- g2-compare-numbers-to-1000 slide 11 (We Do): Circle the missing words. / 328 is less than is greater than 344 (screenshot not taken yet)
+- g4-kilograms-and-kilometres slide 13 (We Do): Tiny says: “To change grams to kilograms, multiply by 1,000.” Circle True or False. / True False (screenshot not taken yet)
+
+### 4. Stray choice letters ("A B") with no box (191 slides)
+
+The def's work line is just the choice letters ("A B") under a picture with A and B in it. Proposed: drop the line (the letters are in the picture) or show them as large circle-able chips.
+
+- g2-compare-numbers-to-1000 slide 7 (I Do): Which number is greater? Circle A or B. / A B (under a picture) (screenshot not taken yet)
+- g4-compare-volume slide 19 (Extra Practice): ★★ Write or = to compare the volumes. / A B (under a picture) (screenshot not taken yet)
+
+### 5. Broken prompts (box, then ": write ...") (13 slides)
+
+The check/warm-up `slide` text puts the instruction after the problem ("38 ☐ 83: write < or >"), and the answer box lands before the colon. Proposed: split into a prompt ("Write < or >.") and the problem ("38 ☐ 83"), like the I Do / We Do slides.
+
+- g2-compare-numbers-to-1000 slide 4 (Check): 38 83: write < or > (screenshot not taken yet)
+- g3-divide-a-3-digit-number-by-a-1-digit-number slide 2 (Warm-up): 435 453: write > or < (screenshot not taken yet)
+
+### 6. "Which ...?" with no way to answer (455 slides)
+
+The question asks "Which ...?" but the slide gives no instruction (circle, write) and no answer box; on Check A the picture shows the two numbers with nothing to circle. Proposed: add "Circle the greater number." (or a box) in the def's slide text.
+
+- g2-compare-numbers-to-1000 slide 4 (Check): Which is greater: 46 or 64? (picture only) (screenshot not taken yet)
+- g5-divide-by-a-decimal slide 2 (Warm-up): Which is larger: 0.38 or 0.4? (screenshot not taken yet)
+
+### 7. HTML codes shown as text (&lt;) (144 slides)
+
+Answers with < or > are escaped twice (`esc()` on text that the def already escaped), so the slide shows "401 &lt; 426". Mostly in the hidden Answer and the You Do answers. Proposed: unescape before `esc()` in render_html.py (or stop pre-escaping in the defs).
+
+- g2-compare-numbers-to-1000 slide 6 (Learn): 2 x &gt; e.g. "" (screenshot not taken yet)
+- g5-compare-and-order-any-integers slide 8 (I Do): 1 x &gt; e.g. "Answer: &gt;" (screenshot not taken yet)
+
+<!-- content-end -->
+
 ## Questions for Tim
 
 1. Fix approach: one player-side scale-up (content grows to fill the usable area, capped at about 2x, centered) for every lesson at once, or per-kind CSS in render_html.py? **Recommendation: the player scale-up**, plus the You Do list and exit-ticket layout changes; it needs 3 mockups first (new look).
