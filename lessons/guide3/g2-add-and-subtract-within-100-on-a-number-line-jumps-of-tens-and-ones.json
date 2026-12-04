@@ -43,7 +43,7 @@
    "ask": "What is 20 + 3?",
    "look_for": {
     "right": "A: 54 · B: 23 · C: 38",
-    "mistake": "Writing 203 for 20 + 3."
+    "mistake": "B: writes 203: puts 20 and 3 side by side."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "I start at 34, jump 2 tens to 54, then 3 ones to 57.",
+   "say": "I start at 34 and jump the tens first, then the ones.",
    "ask": "What is 34 + 23?",
    "look_for": {
     "right": "57",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "I start at 68, jump back 2 tens, then 5 ones to 43.",
+   "say": "I start at 68 and jump back the tens first, then the ones.",
    "ask": "What is 68 − 25?",
    "look_for": {
     "right": "43",
@@ -88,7 +88,7 @@
    "ask": "What is 74 − 12?",
    "look_for": {
     "right": "62",
-    "mistake": "Starting at 12."
+    "mistake": "Writes 86: jumps forwards from 74, not back."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What number sentence do the jumps show?",
    "look_for": {
     "right": "57 − 22 = 35",
-    "mistake": "Writing 57 + 22."
+    "mistake": "Writes 57 + 22 = 79: misses that the jumps go back."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 14 + 20?",
    "look_for": {
     "right": "34",
-    "mistake": "Landing on 20 and 30."
+    "mistake": "Writes 30: jumps to the tens marks 20 and 30, not 24 and 34."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 38 + 25?",
    "look_for": {
     "right": "63",
-    "mistake": "Stopping at 60 or writing 513."
+    "mistake": "Writes 513: adds 3 + 2 tens and 8 + 5 ones side by side."
    }
   },
   {

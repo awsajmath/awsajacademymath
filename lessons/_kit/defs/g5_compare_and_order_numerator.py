@@ -3,6 +3,7 @@ Sources: the step's Guide D teaching guide, teaching slides (bars with the same 
 3/7 and 6/11 by a common numerator or a common denominator; 2 3/8 and 2 1/5; 5/7, 3/8, 2/9 against 1/2) and worksheet
 (strips and the rule, scores, mixed numbers, method choice). Pictures are our own: bars of the same length with the same
 number of parts shaded, so the smaller parts show."""
+from defs._yb20 import den_word
 from defs._yb17 import (WORK, BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2, C3,
                         scale, n_gen, tools_fb, tools_fl, stack, MC, markall, vis, pcmp, cmp_bars, cmp_work, order_row, seq, W)
 
@@ -144,7 +145,7 @@ def sn_(a, b, you=True, **kw):
     s = "&lt;" if a[1] > b[1] else "&gt;"
     small, big = (a, b) if a[1] > b[1] else (b, a)
     st = [f"The numerators are the same: {a[0]}.", f"Compare the denominators: {a[1]} and {b[1]}.",
-          f"{small[1]}ths are smaller parts, so {small[0]}/{small[1]} is less.", f"Write {a[0]}/{a[1]} {s} {b[0]}/{b[1]}."]
+          f"{den_word(small[1])} are smaller parts, so {small[0]}/{small[1]} is less.", f"Write {a[0]}/{a[1]} {s} {b[0]}/{b[1]}."]
     if you:
         st = [f"{i + 1}. {t}" for i, t in enumerate(st)]
     d = dict(intro=f"We compare {a[0]}/{a[1]} and {b[0]}/{b[1]}.",
@@ -254,7 +255,7 @@ def _sn(a, b):
     small = a if a[1] > b[1] else b
     s = "&lt;" if a[1] > b[1] else "&gt;"
     return _S([f"Take a strip cut into {a[1]} and a strip cut into {b[1]} (the same length).", f"Shade {a[0]} parts on each strip.",
-               f"Put the strips one under the other: {small[1]}ths are smaller, so {small[0]}/{small[1]} covers less."],
+               f"Put the strips one under the other: {den_word(small[1])} are smaller, so {small[0]}/{small[1]} covers less."],
               [f"Draw 2 bars the same length: one in {a[1]} parts, one in {b[1]} parts.", f"Shade {a[0]} on each. Write {a[0]}/{a[1]} {s} {b[0]}/{b[1]}."],
               "“Same number of parts shaded. More parts in the whole means smaller parts.”",
               [{"k": "fractionlines", "dens": sorted({a[1], b[1]}), "to": 1, "marks": [f"{a[0]}/{a[1]}", f"{b[0]}/{b[1]}"]}, _fb(*a), _fb(*b)])

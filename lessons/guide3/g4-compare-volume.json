@@ -129,6 +129,42 @@
   },
   {
    "n": 15,
+   "say": "Taller is not always greater.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "<",
+    "mistake": "Writing > (A is taller)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Write each volume first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "B (9 cm³; A is 7 cm³)",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count 1 layer, then the layers.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "1: 6 cm³ · 2: < · 3: B (9 cm³; A is 7 cm³) · 4: 8; 16 cm³ · 5: 13, 14, 15, 16 or 17 cm³",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Many answers are right.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "13, 14, 15, 16 or 17 cm³",
+    "mistake": "Writing 12 or 18."
+   }
+  },
+  {
+   "n": 19,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many cubes are in 3 layers of 4?",
    "look_for": {
@@ -146,7 +182,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
+   "say": "In this problem we find the greatest.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "b) B (7 cm³; A is 4 cm³, C is 6 cm³)",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 22,
    "say": "We can compare by counting only when the cubes are the same size.",
    "ask": "Is Jo right?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Some cubes are hidden, so count by layers.",
    "ask": "What is the volume?",
    "look_for": {
@@ -164,7 +209,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 24,
    "say": "Find both volumes first.",
    "ask": "Which sign goes between A and B?",
    "look_for": {
@@ -173,7 +218,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 25,
    "say": "Multiply the 3 lengths and check that you get 24.",
    "ask": "What 3 lengths make a volume of 24 cm³?",
    "look_for": {

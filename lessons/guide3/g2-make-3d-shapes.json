@@ -16,7 +16,7 @@
    "ask": "What is 6 + 9?",
    "look_for": {
     "right": "1: 15 · 2: 5 · 3: 30 dh · 4: 59",
-    "mistake": "Writing 14 for 6 + 9."
+    "mistake": "Writes 14: counts on 9 but says 6 as the first number."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is 50 dh − 20 dh?",
    "look_for": {
     "right": "1: 15 · 2: 5 · 3: 30 dh · 4: 59",
-    "mistake": "Writing 3 for 50 dh − 20 dh."
+    "mistake": "Writes 3 dh: takes 2 from 5 and drops the zero."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is the name of the shape?",
    "look_for": {
     "right": "A: cube · B: 6 · C: rectangular prism",
-    "mistake": "Circling sphere for the cube."
+    "mistake": "C: says cube: does not see that not all faces are squares."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What makes the vertices?",
    "look_for": {
     "right": "The clay balls.",
-    "mistake": "Calling a face a side."
+    "mistake": "Says the straws: mixes up edges and vertices."
    }
   },
   {
@@ -79,16 +79,16 @@
    "ask": "How many straws are there?",
    "look_for": {
     "right": "8 straws; 5 clay balls",
-    "mistake": "Writing 4 straws."
+    "mistake": "Writes 4 straws: counts only the edges around the base."
    }
   },
   {
    "n": 10,
-   "say": "I count every straw, at the front and the back.",
-   "ask": "How many straws make a cube?",
+   "say": "Let's count every straw, at the front and the back.",
+   "ask": "How many straws make this prism?",
    "look_for": {
     "right": "12 straws; 8 clay balls",
-    "mistake": "Counting 9 straws: only the front."
+    "mistake": "Writes 9 straws: counts only the edges at the front."
    }
   },
   {
@@ -97,12 +97,12 @@
    "ask": "How many cubes make this shape?",
    "look_for": {
     "right": "6",
-    "mistake": "Writes 5: misses the hidden cube under the top layer."
+    "mistake": "Writes 3: counts only the top row of cubes."
    }
   },
   {
    "n": 12,
-   "say": "Each edge is one straw.",
+   "say": "Look at the edges of the pyramid.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. Count the edges: straws = edges.",
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Cubes have flat faces, and a cone has a curved surface.",
+   "say": "Think about the faces of a cube and the surface of a cone.",
    "ask": "Can you make a cone from cubes?",
    "look_for": {
     "right": "False. Cubes make flat faces and straight edges. A cone has a curved surface.",
@@ -124,7 +124,7 @@
    "ask": "How many straws and clay balls are in problem 1?",
    "look_for": {
     "right": "1: 6 straws; 4 clay balls · 2: 9 straws; 6 clay balls · 3: Yes. It needs 8 straws and 5 clay balls.",
-    "mistake": "Counting a straw twice."
+    "mistake": "2: writes 6 straws: misses the 3 edges that join the 2 triangles."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many straws make a square-based pyramid?",
    "look_for": {
     "right": "8 straws; 5 clay balls",
-    "mistake": "Writing 4 straws."
+    "mistake": "Writes 4 straws: counts only the edges around the base."
    }
   },
   {
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Turning a shape does not change it.",
+   "say": "Look at the edges of shape A and shape B.",
    "ask": "Is it a new shape?",
    "look_for": {
     "right": "No. It is the same shape, turned: the edges are the same lengths.",
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "Each edge of the prism needs one straw.",
+   "say": "Think about what each straw makes on the prism.",
    "ask": "Does a rectangular prism need 12 straws?",
    "look_for": {
     "right": "True. It has 12 edges.",

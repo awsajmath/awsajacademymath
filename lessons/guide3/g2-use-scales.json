@@ -61,7 +61,7 @@
    "ask": "What is each interval worth?",
    "look_for": {
     "right": "10",
-    "mistake": "Counts 11 marks and gets stuck."
+    "mistake": "Does 100 ÷ 11: counts the 11 marks, not the 10 gaps."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What number does the arrow point to?",
    "look_for": {
     "right": "60",
-    "mistake": "Writes 3 or 30: counts the marks."
+    "mistake": "Writes 30: counts each gap as 10, not 20."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Each interval is worth 10.",
+   "say": "Find what each interval is worth first.",
    "ask": "What numbers do the arrows point to?",
    "look_for": {
     "right": "30 and 80",

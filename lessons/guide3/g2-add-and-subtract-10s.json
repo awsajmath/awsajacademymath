@@ -7,7 +7,7 @@
    "ask": "What is 4 tens plus 2 tens?",
    "look_for": {
     "right": "6 tens",
-    "mistake": "Adding ones instead of tens."
+    "mistake": "Says 6: forgets the answer is 6 tens, not 6 ones."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many tens are in 40?",
    "look_for": {
     "right": "A: 4 · B: 65 · C: 4",
-    "mistake": "Writing 47 for 45 + 20."
+    "mistake": "Writes 47 for 45 + 20: adds 2 ones, not 2 tens."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many tens does 342 have?",
    "look_for": {
     "right": "A: 4 · B: 65 · C: 4",
-    "mistake": "Writing 3 or 2 tens for 342."
+    "mistake": "Says 3 for 342: reads the hundreds digit, not the tens."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "5 tens take away 5 tens is 0 tens, and the hundred stays.",
+   "say": "Tiny says 153 − 50 = 13, so let's check the tens.",
    "ask": "What is 153 − 50?",
    "look_for": {
     "right": "No · 0 tens · 153 − 50 = 103",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "8 tens minus 6 tens is 2 tens.",
+   "say": "Take away 6 tens, then circle increase or decrease.",
    "ask": "What is 687 − 60?",
    "look_for": {
     "right": "627 · decrease (by 6 tens)",
@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "0 tens plus 9 tens is 9 tens.",
+   "say": "Add 9 tens, then circle increase or decrease.",
    "ask": "What is 504 + 90?",
    "look_for": {
     "right": "594 · increase (by 9 tens)",
-    "mistake": "Writing 1,404 or 5,094."
+    "mistake": "Writes 1,404: adds 9 hundreds, not 9 tens."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 742 + 30?",
    "look_for": {
     "right": "772 · 722",
-    "mistake": "Changing the 7 or the 2."
+    "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 487 − 50?",
    "look_for": {
     "right": "1: 176 · 2: No · 437 (50 is 5 tens, not 5 ones) · 3: 706 · 987",
-    "mistake": "Agreeing with Tiny's 482."
+    "mistake": "Agrees with Tiny's 482: takes 5 ones, not 5 tens."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 463 − 40?",
    "look_for": {
     "right": "463 · 463 − 40 = 423",
-    "mistake": "Taking 4 ones instead."
+    "mistake": "Writes 459: takes away 4 ones, not 4 tens."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How many dirhams does Mona have now?",
    "look_for": {
     "right": "277 · 277 − 40 = 237 dirhams",
-    "mistake": "Losing track of the two steps."
+    "mistake": "Writes 277 dirhams: stops after the first step."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is 742 + 30?",
    "look_for": {
     "right": "772 · 722",
-    "mistake": "Changing the 7 or the 2."
+    "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."
    }
   }
  ]

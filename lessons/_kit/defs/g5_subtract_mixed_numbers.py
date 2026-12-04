@@ -4,6 +4,7 @@ impossible; 4 7/20 − 2 7/10 breaks a whole; Alex, Amir and Kim's methods) and 
 potatoes). Denominators can be unrelated now. CCSS test items added: 4 1/3 − 1 5/9 (You Do and Exit type) and the word
 problem 4 1/8 in − 2 1/2 in. Pictures are our own: the first number as bars cut into the common denominator, the second
 crossed out. Year build yb33."""
+from defs._yb20 import den_word
 from defs._yb33 import (M, psub, n_sub, n_gen, take_bars, work_sub, xeq, col, tools_mx, tools_fb, tools_fl, gurl, WORK, explain)
 from defs._cc_b5 import guide, learn_guide, calc
 from defs._cc_b2 import finish, warm_guide
@@ -199,7 +200,7 @@ def _subS(a, b, unit=""):
     D = d1 * d2 // _gcd(d1, d2)
     p1, p2 = n1 * D // d1, n2 * D // d2
     u = f" {unit}" if unit else ""
-    nm = {4: "quarters", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths", 20: "twentieths"}.get(D, f"{D}ths")
+    nm = {4: "quarters", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths", 20: "twentieths"}.get(D) or den_word(D)
     wh = f"{w2} whole" + ("s" if w2 != 1 else "")
     same = "" if d1 == d2 == D else f"Change to {nm}: {_ms(w1, p1, D)} and {_ms(w2, p2, D)}."
     steps = [f"Build {_ms(w1, n1, d1)} with whole strips and fraction strips."] + ([same] if same else [])
