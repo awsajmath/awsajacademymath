@@ -1,0 +1,70 @@
+# tools-frame: status (4 Dec)
+
+Branch `tools-frame`, sub-session of the coordinator (third account). Brief: `handoff/subsessions/tools-frame.md`.
+Origin/main merged in at the start and again at the end.
+
+## Done
+- **Reviewed and fixed the WIP** left by the second account (frame in `tk/tk.js` + `tk/tk.css`, fraction bar). It was sound; fixes:
+  - the bottom bar keeps to one row: long words, then short words, then no icons on the left, then Feedback as its icon,
+    and only in a narrow tab does it wrap to two rows (it used to wrap and push pictures into scrolling);
+  - every target in a tool is at least 60 px (52 px on a laptop; never under 44);
+  - context bubbles, keypads and "loaded" notes never cover the tool's bottom bar (Start again, Show answer);
+  - the gear's panel covers the whole tool and shows Undo, pen, A− / A+, Help first, then the tool's options;
+  - the fraction bar's label box had no style (it drew black): now a soft box, the picked bar outlined.
+- **Fraction bar** (first in usage order): two models stacked (½ bar above a tenths bar), one row of controls (Parts,
+  Shaded); which bar, Add a bar, Cut in 2, labels and Take this bar away behind the gear.
+- **Top 5 tools on the touch frame** (number line, place value chart, bar model, ten frame, base-ten blocks):
+  - no pop-up menus, bubbles, keypads, digit pickers or choice lists: taps act at once, numbers change with big − / +
+    steppers (hold to go faster), choices are big button rows;
+  - always visible: the picture, the tool's main controls under it, and the bar (Load this problem, Show answer, Show
+    steps, Start again, Feedback); tool options, Undo, pen, A− / A+ behind the gear;
+  - each tool says what its model shows (`def.shows`), so a test checks that Load puts every given number on it;
+  - each has its own Show steps (number line: its jumps; place value chart: each column; bar model: how each "?" is
+    worked out; ten frame: count in fives, then how many more; base-ten blocks: the written column steps, ones first).
+  - Number line: plain marks now write their number (437 on a line from 400 to 500); the first jump's start is always
+    written; an answer that is a number on the line is a "?" until Show answer.
+- **Start again in the place value tools**: tools_aplus_test now presses the bar's Start again and the gear's Undo
+  (it still pressed the old header buttons and crashed).
+- The setting "Open tools with this problem's numbers" stays OFF; the test checks it.
+
+## Tests (all 0 failed, last run 4 Dec after the final merge)
+| Suite | Result |
+|---|---|
+| `tools_touch_test.js` (new) | 430 passed, 0 failed |
+| `menus_test.js` | 110 passed, 0 failed |
+| `toolfb_test.js` | 247 passed, 0 failed |
+| `tools_aplus_test.js` | 256 passed, 0 failed |
+
+`tools_touch_test.js` checks, for the 6 tools at 1920 × 1080 and 1366 × 768: no select elements and no pop-ups (every
+button and a tap on the picture's parts), targets ≥ 60 px (≥ 44 px), controls under the picture and the bar at the
+bottom, Feedback visible, Undo / pen / A± behind the gear; Load on the 63 sample problems of
+`tools-audit/sample_210.csv` that use these tools (plus the ½ = 5/10 two-model problem): every given number is on the
+tool, the answer is hidden until Show answer; Start again after moves goes back to the problem as loaded; Show steps
+(words under the picture, the last step is the answer, the loop with Pause / Play, no loop with reduced motion, Start
+again stops it).
+
+## Screenshots (1366 × 768, the A+ player, a sample problem loaded)
+`handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
+`<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
+
+## Left (stopped here for Tim's approval, as the brief says)
+- Converting the other tools (79) waits for Tim's OK on these screenshots.
+- `LESSON.best` (the per-problem best tools data) is not in any lesson yet; the test puts the sample configs there.
+
+## Files outside `lessons/player/tk/`
+- `lessons/player/vendor/lucide.js`: 3 icons added by the earlier WIP (download, list-ordered, pause). Nothing else in the
+  player was touched (the assessment-player branch also edits lessons/player/).
+
+## Questions for Tim (each with my recommendation)
+1. **The fraction bar in the A+ band at 1366 × 768.** The A+ layout gives a band at most 62% of the stage, so with two
+   bars plus the controls and the bar only the ½ bar fits at normal size (the tenths bar shows at A+, see
+   `fractionbar_normal.png` vs `fractionbar_aplus.png`). Recommendation: let a band holding a loaded tool take up to
+   75% of the stage (a change in `aplus.js`, outside this branch); else open the fraction bar as a split beside the slide.
+2. **Number line jumps are its steps.** Load shows the line, the start and the marks; the jumps come one at a time with
+   Show steps or Next jump. Recommendation: keep it (the jumps are how the answer is found); the other way is to load
+   every jump at once.
+3. **Narrow tabs:** in a tab about 450 px wide the bottom bar takes two rows (`tenframe_normal.png`) rather than shrinking
+   to icons. Recommendation: keep the words (a first grader reads "Again"; icons alone are guesses).
+4. **Dropped with the bubbles:** coloring one counter or one jump from a bubble (the pen's Color parts still colors any
+   part), hiding a single number on the number line, the base-ten "break it?" question (a dropped rod now breaks at once;
+   Undo brings it back). Recommendation: fine as is; say if any is missed.
