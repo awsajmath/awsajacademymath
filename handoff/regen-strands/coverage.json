@@ -3,66 +3,81 @@
   "strand": "addition-subtraction",
   "rules_file": "lessons/regen/strands/addsub_rules.json",
   "problems": 1493,
-  "covered": 522,
-  "percent": 35,
+  "covered": 586,
+  "percent": 39,
   "lessons": 81,
   "skipped_lessons": [],
   "by_type": {
-   "not yet": 971,
+   "not yet": 907,
    "addsub_tens": 147,
    "addsub_column": 141,
    "addsub_bond": 87,
-   "addsub_objects": 47,
+   "addsub_objects": 57,
    "addsub_numberline": 35,
    "addsub_missing": 35,
    "addsub_three": 15,
-   "addsub_compare": 15
+   "addsub_compare": 15,
+   "addsub_moreless": 13,
+   "addsub_balance": 13,
+   "addsub_estimate": 12,
+   "addsub_change": 9,
+   "addsub_factfamily": 7
   },
   "lessons_by_type": {
    "addsub_objects": 24,
+   "addsub_change": 2,
    "addsub_bond": 23,
+   "addsub_moreless": 7,
    "addsub_numberline": 10,
    "addsub_tens": 30,
+   "addsub_factfamily": 2,
    "addsub_missing": 20,
    "addsub_three": 2,
    "addsub_compare": 2,
-   "addsub_column": 23
+   "addsub_column": 23,
+   "addsub_estimate": 3,
+   "addsub_balance": 1
   },
   "share_by_grade": {
-   "PK": "4 of 52",
-   "K": "101 of 409",
-   "G1": "133 of 339",
-   "G2": "197 of 433",
+   "PK": "22 of 52",
+   "K": "106 of 409",
+   "G1": "147 of 339",
+   "G2": "204 of 433",
    "G3": "40 of 100",
-   "G4": "47 of 160"
+   "G4": "67 of 160"
   },
   "by_grade": {
    "PK": {
-    "not yet": 48,
-    "addsub_objects": 4
+    "not yet": 30,
+    "addsub_objects": 13,
+    "addsub_change": 9
    },
    "K": {
-    "not yet": 308,
+    "not yet": 303,
     "addsub_bond": 42,
-    "addsub_objects": 32,
+    "addsub_objects": 33,
+    "addsub_moreless": 4,
     "addsub_numberline": 27
    },
    "G1": {
-    "not yet": 206,
+    "not yet": 192,
     "addsub_bond": 27,
     "addsub_tens": 63,
+    "addsub_factfamily": 5,
     "addsub_objects": 11,
     "addsub_missing": 17,
+    "addsub_moreless": 9,
     "addsub_three": 7,
     "addsub_compare": 8
    },
    "G2": {
     "addsub_tens": 84,
-    "not yet": 236,
+    "not yet": 229,
     "addsub_column": 67,
     "addsub_missing": 12,
     "addsub_numberline": 8,
     "addsub_bond": 18,
+    "addsub_estimate": 7,
     "addsub_three": 8
    },
    "G3": {
@@ -70,10 +85,13 @@
     "addsub_column": 40
    },
    "G4": {
-    "not yet": 113,
+    "not yet": 93,
     "addsub_column": 34,
+    "addsub_estimate": 5,
+    "addsub_factfamily": 2,
     "addsub_missing": 6,
-    "addsub_compare": 7
+    "addsub_compare": 7,
+    "addsub_balance": 13
    }
   },
   "total_by_grade": {
@@ -87,21 +105,33 @@
   "samples": {
    "not yet": [
     "PK PK_Add_more prereq 1: | Count the counters. Circle how many. [PIC][PIC][PIC][PIC]",
-    "PK PK_Add_more prereq 2: | 4 counters and 1 more. Circle how many now. [PIC][PIC][PIC][PIC]",
     "PK PK_Add_more ido 1: Show 5 fingers. Show 2 more. How many now? |",
-    "PK PK_Add_more ido 2: First there were 6 counters. Then 3 more. How many now? |"
+    "PK PK_Add_more wedo 3: The bus: first 2 children. Then 2 more get on. How many now? |",
+    "PK PK_Add_more wedo 4: First 3 ducks in the pond. Then 2 more. How many now? |"
    ],
    "addsub_objects": [
-    "PK PK_Add_more youdo 3: 7 balls. Then 2 more. Circle how many now. |",
-    "PK PK_How_many_did_I_add prereq 1: | First 6. Then 3 more. Circle how many now. [PIC][PIC][PIC][PIC]",
-    "PK PK_Take_away wedo 3: First 9 counters. Take away 4. Find how many are left. |",
-    "PK PK_How_many_did_I_take_away prereq 1: | First 7. Take away 3. Circle how many are left. [PIC][PIC][PIC][PIC]"
+    "PK PK_Add_more prereq 2: | 4 counters and 1 more. Circle how many now. [PIC][PIC][PIC][PIC]",
+    "PK PK_Add_more ido 2: First there were 6 counters. Then 3 more. How many now? |",
+    "PK PK_Add_more wedo 1: First there were 4 counters. Then 4 more. How many now? |",
+    "PK PK_Add_more wedo 2: First there were 8 counters. Then 2 more. How many now? |"
+   ],
+   "addsub_change": [
+    "PK PK_How_many_did_I_add ido 1: First there was 1 marble. Now there are 4. How many were added? |",
+    "PK PK_How_many_did_I_add wedo 1: First there were 6. Now there are 9. How many were added? |",
+    "PK PK_How_many_did_I_add wedo 2: First there were 9. Now there are 10. How many were added? |",
+    "PK PK_How_many_did_I_add wedo 3: Hidden cubes: first 5. Now 8. How many did I add? |"
    ],
    "addsub_bond": [
     "K K_Part_whole_model exit 2: The whole is 6. 2 is a part. Find the other part. | The other part is .",
     "K K_Write_number_sentences prereq 1: | Find the other part. [PIC]",
     "K K_Number_bonds_within_10 wedo 2: Find the bond to 9. Write the sentence. | + =",
     "K K_Number_bonds_within_10 youdo 2: Find the bond. Write the sentence. | + ="
+   ],
+   "addsub_moreless": [
+    "K K_Addition_add_more prereq 3: | 1 more than 5 is",
+    "K K_Add_or_subtract_1_or_2 prereq 1: | What is 1 more than 6? 5 7",
+    "K K_Subtraction_counting_back prereq 2: | Find 1 less. 1 less than 5 is",
+    "K K_Missing_number_problems prereq 1: | Write 1 less than 6. [PIC]"
    ],
    "addsub_numberline": [
     "K K_Subtraction_on_a_number_line ido 1: Use the number line. Complete the subtraction. | 7 \u2212 3 = I land on .",
@@ -114,6 +144,12 @@
     "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 prereq 3: | Take away. 10 \u2212 7 =",
     "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 wedo 1: Complete the facts. | 13 + 7 = 20 \u2212 7 =",
     "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 youdo 1: Complete the facts. | 16 + 4 = 4 + 16 ="
+   ],
+   "addsub_factfamily": [
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 ido 1: Write the fact family. | 8 + 6 = 6 + 8 = 14 \u2212 6 = 14 \u2212 8 =",
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 wedo 3: Write the fact family. | 7 + = 12 5 + = 12 12 \u2212 7 = 12 \u2212 5 =",
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 youdo 3: Complete the fact family for 2, 15 and 17. | 2 + 15 = 17 \u2212 15 = 17 \u2212 2 =",
+    "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 youdo 8: Write the fact family for the bar model. | 11 + = 18 7 + = 18 18 \u2212 11 = 18 \u2212 7 ="
    ],
    "addsub_missing": [
     "G1 G1_Fact_families_addition_and_subtraction_bonds_within_20 exit 2: Find the missing numbers. | 13 + = 15 15 \u2212 = 13",
@@ -138,6 +174,18 @@
     "G2 G2_Add_and_subtract_1s youdo 3: Subtract. Use the column method. |",
     "G2 G2_Spot_the_pattern wedo 4: Subtract. Use the column method. |",
     "G2 G2_Spot_the_pattern youdo 3: Add. Use the column method. |"
+   ],
+   "addsub_estimate": [
+    "G2 G2_Estimate_answers ido 1: Estimate 119 + 486. | Estimate: + =",
+    "G2 G2_Estimate_answers wedo 1: Estimate 604 + 38. | Estimate: + =",
+    "G2 G2_Estimate_answers wedo 2: Estimate 296 + 48. Then work it out exactly. | Estimate: + =",
+    "G2 G2_Estimate_answers youdo 1: Estimate 195 + 308. | Estimate: + ="
+   ],
+   "addsub_balance": [
+    "G4 G4_Find_missing_numbers ido 2: 47 + 74 = 46 + \u25a1 | 47 + 74 = 46 +",
+    "G4 G4_Find_missing_numbers ido 3: 68 \u2212 54 = 67 \u2212 \u25a1 | 68 \u2212 54 = 67 \u2212",
+    "G4 G4_Find_missing_numbers wedo 1: 47 + 74 = 42 + \u25a1 | 47 + 74 = 42 +",
+    "G4 G4_Find_missing_numbers wedo 2: 98 + 72 = 100 + \u25a1 | 98 + 72 = 100 +"
    ]
   }
  },
@@ -145,39 +193,48 @@
   "strand": "fractions-decimals-percentages",
   "rules_file": "lessons/regen/strands/fractions_rules.json",
   "problems": 2274,
-  "covered": 985,
-  "percent": 43,
+  "covered": 1160,
+  "percent": 51,
   "lessons": 116,
   "skipped_lessons": [],
   "by_type": {
-   "not yet": 1289,
+   "not yet": 1114,
    "fractions_addsub": 175,
-   "fractions_dec_addsub": 99,
-   "fractions_of_amount": 59,
+   "fractions_dec_addsub": 100,
+   "fractions_of_amount": 57,
    "fractions_compare": 56,
    "fractions_dec_round": 55,
-   "fractions_dec_shift": 45,
    "fractions_whole": 41,
-   "fractions_dec_pv": 37,
+   "fractions_dec_units": 41,
+   "fractions_dec_shift": 40,
    "fractions_times_whole": 36,
    "fractions_shaded": 35,
+   "fractions_dec_pv": 35,
    "fractions_dec_muldiv": 35,
+   "fractions_equiv": 34,
    "fractions_improper_to_mixed": 32,
    "fractions_dec_shaded": 29,
    "fractions_dec_convert": 28,
-   "fractions_equiv": 24,
+   "fractions_dec_partwhole": 26,
+   "fractions_dec_digit": 26,
+   "fractions_times_fraction": 23,
    "fractions_simplify": 22,
    "fractions_order": 21,
    "fractions_dec_order": 21,
    "fractions_dec_compare": 21,
    "fractions_div_whole": 21,
-   "fractions_dec_complement": 20,
+   "fractions_dec_complement": 19,
+   "fractions_dec_sequence": 16,
+   "fractions_dec_missing": 15,
    "fractions_parts": 13,
    "fractions_mixed_to_improper": 13,
+   "fractions_make_whole": 12,
    "fractions_dec_numline": 12,
-   "fractions_times_fraction": 12,
+   "fractions_dec_partition": 11,
    "fractions_div_unit": 11,
-   "fractions_dec_partition": 8,
+   "fractions_dec_div_dec": 9,
+   "fractions_as_division": 9,
+   "fractions_decompose": 6,
    "fractions_numline": 4
   },
   "lessons_by_type": {
@@ -185,6 +242,8 @@
    "fractions_parts": 9,
    "fractions_shaded": 15,
    "fractions_of_amount": 12,
+   "fractions_make_whole": 4,
+   "fractions_dec_partwhole": 5,
    "fractions_improper_to_mixed": 13,
    "fractions_equiv": 11,
    "fractions_compare": 8,
@@ -195,27 +254,34 @@
    "fractions_dec_order": 6,
    "fractions_dec_convert": 14,
    "fractions_dec_pv": 9,
-   "fractions_dec_shift": 8,
-   "fractions_dec_partition": 4,
+   "fractions_dec_sequence": 2,
+   "fractions_dec_shift": 7,
+   "fractions_dec_units": 28,
+   "fractions_dec_missing": 4,
+   "fractions_dec_partition": 5,
    "fractions_dec_complement": 4,
    "fractions_dec_addsub": 15,
+   "fractions_dec_digit": 9,
    "fractions_dec_compare": 4,
    "fractions_dec_round": 8,
    "fractions_mixed_to_improper": 3,
+   "fractions_decompose": 1,
    "fractions_addsub": 17,
    "fractions_times_whole": 6,
+   "fractions_dec_div_dec": 1,
    "fractions_dec_muldiv": 4,
    "fractions_simplify": 4,
    "fractions_times_fraction": 4,
    "fractions_div_whole": 3,
-   "fractions_div_unit": 1
+   "fractions_div_unit": 1,
+   "fractions_as_division": 1
   },
   "share_by_grade": {
    "G1": "60 of 177",
-   "G2": "2 of 39",
-   "G3": "180 of 486",
-   "G4": "452 of 922",
-   "G5": "291 of 650"
+   "G2": "6 of 39",
+   "G3": "232 of 486",
+   "G4": "514 of 922",
+   "G5": "348 of 650"
   },
   "by_grade": {
    "G1": {
@@ -226,15 +292,18 @@
     "fractions_of_amount": 23
    },
    "G2": {
-    "not yet": 37,
-    "fractions_parts": 2
+    "not yet": 33,
+    "fractions_parts": 2,
+    "fractions_make_whole": 4
    },
    "G3": {
     "fractions_shaded": 18,
-    "not yet": 306,
+    "not yet": 254,
     "fractions_parts": 4,
+    "fractions_make_whole": 8,
+    "fractions_dec_partwhole": 24,
     "fractions_improper_to_mixed": 5,
-    "fractions_equiv": 8,
+    "fractions_equiv": 9,
     "fractions_compare": 9,
     "fractions_order": 4,
     "fractions_numline": 3,
@@ -243,48 +312,60 @@
     "fractions_dec_order": 9,
     "fractions_dec_convert": 14,
     "fractions_dec_pv": 17,
-    "fractions_dec_shift": 35,
+    "fractions_dec_sequence": 1,
+    "fractions_dec_shift": 32,
+    "fractions_dec_units": 15,
+    "fractions_dec_missing": 5,
     "fractions_dec_partition": 5,
-    "fractions_dec_complement": 8,
+    "fractions_dec_complement": 7,
     "fractions_dec_addsub": 2,
+    "fractions_dec_digit": 2,
     "fractions_dec_compare": 10,
     "fractions_dec_round": 11
    },
    "G4": {
-    "not yet": 470,
+    "not yet": 408,
     "fractions_shaded": 8,
-    "fractions_equiv": 14,
+    "fractions_equiv": 23,
     "fractions_improper_to_mixed": 21,
     "fractions_mixed_to_improper": 13,
-    "fractions_dec_pv": 13,
+    "fractions_dec_pv": 12,
     "fractions_compare": 22,
+    "fractions_decompose": 6,
     "fractions_order": 10,
     "fractions_dec_order": 12,
     "fractions_addsub": 121,
     "fractions_times_whole": 28,
     "fractions_of_amount": 20,
     "fractions_whole": 9,
+    "fractions_dec_units": 15,
     "fractions_dec_convert": 6,
     "fractions_dec_shaded": 14,
+    "fractions_dec_digit": 6,
     "fractions_dec_round": 29,
     "fractions_dec_numline": 3,
     "fractions_dec_partition": 1,
-    "fractions_dec_addsub": 84,
+    "fractions_dec_addsub": 85,
+    "fractions_dec_partwhole": 2,
     "fractions_dec_compare": 11,
     "fractions_dec_complement": 12,
-    "fractions_dec_shift": 1
+    "fractions_dec_sequence": 15,
+    "fractions_dec_missing": 10
    },
    "G5": {
-    "not yet": 359,
-    "fractions_dec_pv": 7,
-    "fractions_dec_partition": 2,
+    "fractions_dec_units": 11,
+    "not yet": 302,
+    "fractions_dec_pv": 6,
+    "fractions_dec_partition": 5,
+    "fractions_dec_digit": 18,
     "fractions_dec_round": 15,
-    "fractions_dec_shift": 9,
-    "fractions_of_amount": 16,
+    "fractions_dec_shift": 8,
+    "fractions_of_amount": 14,
     "fractions_dec_convert": 8,
     "fractions_dec_addsub": 13,
     "fractions_dec_numline": 1,
     "fractions_order": 7,
+    "fractions_dec_div_dec": 9,
     "fractions_dec_muldiv": 35,
     "fractions_simplify": 22,
     "fractions_numline": 1,
@@ -294,10 +375,11 @@
     "fractions_equiv": 2,
     "fractions_whole": 11,
     "fractions_times_whole": 8,
-    "fractions_times_fraction": 12,
+    "fractions_times_fraction": 23,
     "fractions_div_whole": 21,
     "fractions_div_unit": 11,
-    "fractions_dec_shaded": 5
+    "fractions_dec_shaded": 5,
+    "fractions_as_division": 9
    }
   },
   "total_by_grade": {
@@ -337,6 +419,18 @@
     "G1 G1_Find_a_half ido 1: Share 8 candies into 2 equal groups. Find half of 8. | altogether in each group 1 2 of 8 =",
     "G1 G1_Find_a_half ido 2: Find half of 10. Use the bar. | 1 2 of 10 =",
     "G1 G1_Find_a_half ido 3: Find half of 18. Use the array. | 1 2 of 18 ="
+   ],
+   "fractions_make_whole": [
+    "G2 G2_Understand_the_whole ido 1: All the parts are shaded. Complete. | thirds = 1 whole",
+    "G2 G2_Understand_the_whole youdo 1: All the parts are shaded. Complete. | halves = 1 whole",
+    "G2 G2_Understand_the_whole youdo 4: Complete to make 1 whole. | 3 quarters and quarter make 1 whole. 1 half and half make 1 whole.",
+    "G2 G2_Understand_the_whole exit 1: All 3 parts are shaded. Complete. | thirds = 1 whole"
+   ],
+   "fractions_dec_partwhole": [
+    "G3 G3_Understand_the_whole wedo 3: Complete the part-whole model. |",
+    "G3 G3_Understand_the_whole youdo 6: Complete the part-whole model. |",
+    "G3 G3_Hundredths_on_a_place_value_chart wedo 3: Complete the part-whole model. |",
+    "G3 G3_Hundredths_on_a_place_value_chart youdo 5: Complete the part-whole model. |"
    ],
    "fractions_improper_to_mixed": [
     "G3 G3_Understand_improper_fractions ido 1: Find how many wholes. |",
@@ -398,11 +492,29 @@
     "G3 G3_Tenths_on_a_place_value_chart wedo 4: The chart shows digits. Complete. | ones and tenths The number is .",
     "G3 G3_Tenths_on_a_place_value_chart youdo 1: Complete the sentences. | There are ones and tenths. The number is ."
    ],
+   "fractions_dec_sequence": [
+    "G3 G3_Tenths_on_a_place_value_chart wedo 2: Count in tenths. Complete the number track. |",
+    "G4 G4_Decimal_sequences prereq 1: | Find the next term. [PIC]",
+    "G4 G4_Decimal_sequences ido 1: Find the rule. Find the next term. | Rule: add",
+    "G4 G4_Decimal_sequences ido 2: The rule is add 0.4. Find the next term. |"
+   ],
    "fractions_dec_shift": [
     "G3 G3_Divide_a_1digit_number_by_10 prereq 1: | 30 \u00f7 10 =",
     "G3 G3_Divide_a_1digit_number_by_10 prereq 3: | 300 \u00f7 10 =",
     "G3 G3_Divide_a_1digit_number_by_10 ido 1: 1 one is 10 tenths. Find 1 \u00f7 10. | 1 \u00f7 10 =",
     "G3 G3_Divide_a_1digit_number_by_10 ido 2: Each row is 1 one. Find 5 \u00f7 10. | 5 \u00f7 10 ="
+   ],
+   "fractions_dec_units": [
+    "G3 G3_Divide_a_1digit_number_by_10 prereq 2: | How many tenths make 1 one? tenths",
+    "G3 G3_Divide_a_2digit_number_by_10 prereq 3: | How many tenths make 1 one? tenths",
+    "G3 G3_Hundredths_as_fractions prereq 1: | 10 tenths = whole",
+    "G3 G3_Hundredths_as_decimals prereq 1: | How many hundredths in 1 tenth? [PIC] hundredths"
+   ],
+   "fractions_dec_missing": [
+    "G3 G3_Divide_a_1digit_number_by_10 youdo 4: Find the missing numbers. | 7 \u00f7 10 = \u00f7 10 = 0.8",
+    "G3 G3_Divide_a_1digit_number_by_10 exit 1: Complete. | 7 \u00f7 10 = \u00f7 10 = 0.8",
+    "G3 G3_Divide_a_2digit_number_by_10 youdo 5: Find the missing numbers. | \u00f7 10 = 6.3 = 29 \u00f7 10",
+    "G3 G3_Divide_a_1_or_2digit_number_by_100 youdo 3: Find the missing numbers. | \u00f7 100 = 0.5 0.29 = \u00f7 100"
    ],
    "fractions_dec_partition": [
     "G3 G3_Hundredths_as_decimals wedo 4: Partition 0.48 into tenths and hundredths. | 0.4 and hundredths",
@@ -414,13 +526,19 @@
     "G3 G3_Make_a_whole_with_tenths youdo 1: Complete. | 0.8 + = 1",
     "G3 G3_Make_a_whole_with_tenths youdo 3: Complete. | 0.5 + = 1 0.9 + = 1",
     "G3 G3_Make_a_whole_with_tenths youdo 8: Complete. | 0.2 + 0.2 + = 1",
-    "G3 G3_Make_a_whole_with_tenths exit 1: Complete. | 0.1 + = 1 / 10 + / 10 = 1"
+    "G3 G3_Make_a_whole_with_hundredths prereq 2: | 0.7 + = 1"
    ],
    "fractions_dec_addsub": [
     "G3 G3_Make_a_whole_with_tenths youdo 4: Complete. | + 0.4 = 1 + 0.1 = 1",
     "G3 G3_Make_a_whole_with_hundredths youdo 4: Complete. | + 0.19 = 1 + 0.01 = 1",
     "G4 G4_Thousandths_as_decimals youdo 3: Complete. | 0.5 + 0.06 + 0.008 = 0.004 + 0.3 =",
     "G4 G4_Thousandths_on_a_place_value_chart wedo 2: Partition 0.016. Complete. | 0.016 = 0.01 + 0.016 = thousandths"
+   ],
+   "fractions_dec_digit": [
+    "G3 G3_Partition_decimals prereq 2: | What is the 6 worth in 0.06? 6 tenths 6 hundredths",
+    "G3 G3_Partition_decimals youdo 3: Write the value of the 3 in 6.31. |",
+    "G4 G4_Decimals_up_to_2_decimal_places youdo 5: Write the value of the 4 in each number. | 14.8: 8.04: 42.03:",
+    "G4 G4_Decimals_up_to_2_decimal_places exit 2: What is the value of the 7 in 3.07? | The value is"
    ],
    "fractions_dec_compare": [
     "G3 G3_Compare_decimals ido 1: Compare. Write < or >. | 2.35 1.62",
@@ -440,6 +558,12 @@
     "G4 G4_Convert_mixed_numbers_to_improper_fractions ido 3: Convert 4 1/6. Multiply, then add. |",
     "G4 G4_Convert_mixed_numbers_to_improper_fractions wedo 1: Convert 3 5/8 to an improper fraction. |"
    ],
+   "fractions_decompose": [
+    "G4 G4_Decompose_a_fraction ido 2: Use the hops. Write 5/6 as a sum. |",
+    "G4 G4_Decompose_a_fraction ido 3: Decompose 2 1/8 into wholes and eighths. |",
+    "G4 G4_Decompose_a_fraction wedo 3: Use the hops. Find the missing part. |",
+    "G4 G4_Decompose_a_fraction youdo 3: Use the hops. Write 6/10 as a sum. |"
+   ],
    "fractions_addsub": [
     "G4 G4_Add_subtract_fractions_same_denominator ido 3: Subtract. Cross out the parts you take away. |",
     "G4 G4_Add_subtract_fractions_same_denominator wedo 2: Subtract. Cross out 1 quarter. |",
@@ -451,6 +575,12 @@
     "G4 G4_Multiply_a_non_unit_fraction_by_an_integer ido 2: Jump 4 times. Each jump is 2/7. | 2/7 \u00d7 4 = =",
     "G4 G4_Multiply_a_non_unit_fraction_by_an_integer ido 3: Multiply. Then simplify to a whole number. | 5/6 \u00d7 6 = =",
     "G4 G4_Multiply_a_non_unit_fraction_by_an_integer wedo 1: Use the bar. Complete. | 3/8 \u00d7 2 ="
+   ],
+   "fractions_dec_div_dec": [
+    "G5 G5_Divide_by_a_decimal ido 1: How many 0.2s are in 1? 1 \u00f7 0.2 = ? | There are groups of 0.2 in 1. 1 \u00f7 0.2 =",
+    "G5 G5_Divide_by_a_decimal ido 2: How many 0.3s are in 1.2? 1.2 \u00f7 0.3 = ? | 12 tenths \u00f7 3 tenths = 1.2 \u00f7 0.3 =",
+    "G5 G5_Divide_by_a_decimal ido 3: Make the divisor a whole number: 3.6 \u00f7 0.4 | 3.6 \u00f7 0.4 = 36 \u00f7 4 =",
+    "G5 G5_Divide_by_a_decimal wedo 2: How many 0.5s are in 2? 2 \u00f7 0.5 = ? | 2 \u00f7 0.5 ="
    ],
    "fractions_dec_muldiv": [
     "G5 G5_Multiply_decimals_by_decimals prereq 3: | 0.3 \u00d7 4 =",
@@ -481,6 +611,12 @@
     "G5 G5_Divide_whole_by_unit_fraction ido 3: Count the hops of 1/5 from 0 to 2. | 2 \u00f7 1/5 =",
     "G5 G5_Divide_whole_by_unit_fraction wedo 1: Find how many halves are in 4. | 4 \u00f7 1/2 =",
     "G5 G5_Divide_whole_by_unit_fraction wedo 2: Find how many thirds are in 3. | 3 \u00f7 1/3 ="
+   ],
+   "fractions_as_division": [
+    "G5 G5_Fractions_as_division ido 1: Share 3 pizzas between 4 children. Each child gets 1 slice of each pizza. | 3 \u00f7 4 = of a pizza",
+    "G5 G5_Fractions_as_division ido 2: Find 1 \u00f7 2. Exchange 1 one for 10 tenths. | 1 2 = 1 \u00f7 2 =",
+    "G5 G5_Fractions_as_division ido 3: Find 3 \u00f7 4. Exchange. Then keep dividing. | 3 4 = 3 \u00f7 4 =",
+    "G5 G5_Fractions_as_division wedo 1: Complete. | 2 3 = \u00f7 4 7 = \u00f7 3 \u00f7 5 ="
    ]
   }
  },
@@ -488,8 +624,8 @@
   "strand": "multiplication-division-operations",
   "rules_file": "lessons/regen/strands/multdiv_rules.json",
   "problems": 1834,
-  "covered": 480,
-  "percent": 26,
+  "covered": 532,
+  "percent": 29,
   "lessons": 98,
   "skipped_lessons": [
    [
@@ -498,40 +634,46 @@
    ]
   ],
   "by_type": {
-   "not yet": 1354,
-   "multdiv_fact": 93,
-   "multdiv_divide": 75,
+   "not yet": 1302,
+   "multdiv_fact": 91,
+   "multdiv_divide": 65,
    "sequence": 50,
    "times10": 48,
    "multdiv_column": 37,
    "multdiv_double": 30,
+   "multdiv_factors": 29,
+   "multdiv_orderops": 27,
    "multdiv_groups": 24,
    "multdiv_tens": 23,
-   "multdiv_factors": 20,
+   "multdiv_remainder": 21,
+   "multdiv_machine": 18,
    "multdiv_area": 17,
    "multdiv_missing": 16,
-   "multdiv_machine": 16,
    "multdiv_compare": 13,
    "multdiv_share": 8,
    "multdiv_array": 6,
-   "multdiv_remainder": 4
+   "multdiv_three": 6,
+   "multdiv_primefactors": 3
   },
   "lessons_by_type": {
    "sequence": 17,
    "multdiv_double": 4,
    "multdiv_groups": 10,
-   "multdiv_fact": 34,
+   "multdiv_fact": 33,
    "multdiv_array": 5,
    "multdiv_share": 5,
    "multdiv_missing": 9,
    "multdiv_compare": 2,
    "multdiv_area": 6,
    "times10": 15,
-   "multdiv_divide": 12,
+   "multdiv_divide": 11,
+   "multdiv_three": 1,
    "multdiv_factors": 7,
    "multdiv_tens": 10,
    "multdiv_column": 8,
-   "multdiv_remainder": 3,
+   "multdiv_remainder": 5,
+   "multdiv_primefactors": 1,
+   "multdiv_orderops": 4,
    "multdiv_machine": 2
   },
   "share_by_grade": {
@@ -539,9 +681,9 @@
    "K": "15 of 35",
    "G1": "8 of 19",
    "G2": "101 of 267",
-   "G3": "143 of 466",
-   "G4": "112 of 395",
-   "G5": "101 of 550"
+   "G3": "153 of 466",
+   "G4": "121 of 395",
+   "G5": "134 of 550"
   },
   "by_grade": {
    "PK": {
@@ -571,37 +713,40 @@
     "sequence": 12,
     "multdiv_fact": 68,
     "multdiv_area": 8,
-    "not yet": 323,
+    "not yet": 313,
     "multdiv_groups": 4,
     "multdiv_share": 4,
     "multdiv_array": 3,
     "multdiv_missing": 13,
     "times10": 14,
     "multdiv_divide": 10,
-    "multdiv_factors": 3,
+    "multdiv_three": 6,
+    "multdiv_factors": 7,
     "multdiv_tens": 4
    },
    "G4": {
     "times10": 21,
-    "not yet": 283,
+    "not yet": 274,
     "multdiv_column": 23,
     "multdiv_tens": 11,
     "multdiv_area": 9,
-    "multdiv_fact": 11,
-    "multdiv_divide": 28,
-    "multdiv_remainder": 1,
-    "multdiv_factors": 7,
+    "multdiv_fact": 9,
+    "multdiv_divide": 25,
+    "multdiv_remainder": 11,
+    "multdiv_factors": 11,
     "sequence": 1
    },
    "G5": {
-    "not yet": 449,
+    "not yet": 416,
     "multdiv_column": 14,
     "multdiv_tens": 8,
     "times10": 13,
-    "multdiv_divide": 37,
-    "multdiv_remainder": 3,
-    "multdiv_factors": 10,
-    "multdiv_machine": 16
+    "multdiv_divide": 30,
+    "multdiv_remainder": 10,
+    "multdiv_factors": 11,
+    "multdiv_primefactors": 3,
+    "multdiv_orderops": 27,
+    "multdiv_machine": 18
    }
   },
   "total_by_grade": {
@@ -686,11 +831,17 @@
     "G3 G3_Divide_2digit_by_1digit_1 wedo 3: Teddy partitions 57 into 30 and 27 to divide by 3. Complete. |",
     "G3 G3_Divide_2digit_by_1digit_1 wedo 4: Amir partitions 68 into 60 and 8 to divide by 4. Complete. |"
    ],
+   "multdiv_three": [
+    "G3 G3_Multiply_three_numbers ido 3: Find the easiest pair first. Work out 2 \u00d7 9 \u00d7 5. | 2 \u00d7 5 = \u00d7 9 =",
+    "G3 G3_Multiply_three_numbers wedo 2: Find the easiest pair. Work out 2 \u00d7 4 \u00d7 5. | \u00d7 = \u00d7 =",
+    "G3 G3_Multiply_three_numbers youdo 2: | 2 \u00d7 3 \u00d7 6 =",
+    "G3 G3_Multiply_three_numbers youdo 3: Complete. Work out 2 \u00d7 5 \u00d7 7. | 2 \u00d7 5 = \u00d7 7 ="
+   ],
    "multdiv_factors": [
     "G3 G3_Factor_pairs ido 1: Find the factors of 6. Use the arrays. | The factors of 6 are , , and .",
-    "G3 G3_Factor_pairs wedo 1: Write the factor pairs of 10. | \u00d7 = 10 \u00d7 = 10",
-    "G3 G3_Factor_pairs youdo 5: Find all the factor pairs of 15. |",
-    "G4 G4_Factors ido 1: Make arrays with 21 counters. What are the factors of 21? | Factors of 21: , , ,"
+    "G3 G3_Factor_pairs ido 2: Find all the factor pairs of 24. Go in order. | 1 \u00d7 = 24 2 \u00d7 = 24 3 \u00d7 = 24 4 \u00d7 = 24",
+    "G3 G3_Factor_pairs ido 3: Look at the factor rainbow for 18. | Factor pairs: Factors:",
+    "G3 G3_Factor_pairs wedo 1: Write the factor pairs of 10. | \u00d7 = 10 \u00d7 = 10"
    ],
    "multdiv_tens": [
     "G3 G3_Multiply_by_10 youdo 2: Complete. Use a fact you know. | 80 \u00d7 2 = 30 \u00d7 9 =",
@@ -706,9 +857,20 @@
    ],
    "multdiv_remainder": [
     "G4 G4_Divide_with_remainders prereq 1: | 13 \u00f7 4 = r",
-    "G5 G5_Short_division ido 2: Find 5,291 \u00f7 4. Use short division. | 5,291 \u00f7 4 = r",
-    "G5 G5_Short_division wedo 2: Find 262 \u00f7 3. Write the remainder. |",
-    "G5 G5_Long_division_with_remainders prereq 2: | Put 13 counters in groups of 4. [PIC] 13 \u00f7 4 = r"
+    "G4 G4_Divide_with_remainders ido 2: 6,253 \u00f7 4 |",
+    "G4 G4_Divide_with_remainders wedo 1: 2,357 \u00f7 3 |",
+    "G4 G4_Divide_with_remainders wedo 2: 9,743 \u00f7 6 |"
+   ],
+   "multdiv_primefactors": [
+    "G5 G5_Primes_to_100 wedo 3: Complete the factor tree for 24. | 24 = \u00d7 \u00d7 \u00d7",
+    "G5 G5_Primes_to_100 youdo 6: Complete the factor tree for 45. | 45 = \u00d7 \u00d7",
+    "G5 G5_Primes_to_100 exit 2: Write the prime factors of 30. Use a factor tree. | 30 = \u00d7 \u00d7"
+   ],
+   "multdiv_orderops": [
+    "G5 G5_Order_of_operations prereq 3: | 8 \u2212 3 + 2 =",
+    "G5 G5_Order_of_operations wedo 1: Number the steps. Then work it out. |",
+    "G5 G5_Order_of_operations wedo 2: Number the steps. Then work it out. |",
+    "G5 G5_Order_of_operations youdo 1: Number the steps. Then work it out. |"
    ],
    "multdiv_machine": [
     "G5 G5_1_step_function_machines ido 2: Find the output. | 5 \u00d7 6 =",

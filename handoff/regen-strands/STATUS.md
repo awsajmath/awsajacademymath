@@ -3,6 +3,58 @@
 Branch `regen-strands`. Plug-in contract: `handoff/regen-strands/README.md`.
 Decided (Tim): story names and contexts are **Qatar names and Qatar settings**, with US spelling.
 
+## Round 3 (4 Dec, continued): what changed
+All of this is pushed to `regen-strands`, with origin/main merged in. Nothing is merged to main.
+- **Tests:** `node lessons/regen/strands_test.js 60` runs all three strands (68 types): 65,265 problems, 1,137,641 checks, **0 failed**. `menus_test.js`: 110 passed, 0 failed.
+- **Drawing audit (Tim: "make sure you audit the drawings"):** run with `node lessons/regen/drawing_audit.js PORT`.
+  - It draws 20 problems per type on demo-size cards, at 1x and 2x, and checks for: parts cut off at the card or picture edge, overlapping labels or card parts, digits outside their answer boxes, pictures that don't fill their area, and labels under 11 px.
+  - The first run found 32 problems: the `fractions_dec_shift` ×10 hop was cut off, and an `addsub_missing` label was clipped. All are fixed.
+  - The strand agents also checked every contact sheet by eye and fixed what they saw. Bars and number lines were thin or small. Ten frames and hundred squares were small side by side. Counters touched on plates. 2-step machines were a thin strip. The bus-stop and area-model keys had empty cells.
+  - Now: **0 problems in 68 types**. Report: `handoff/regen-strands/DRAWING_AUDIT.md`. Contact sheets: `handoff/regen-strands/audit/<type>.jpg`.
+  - Whether a picture matches its numbers (shaded parts = numerator, equal parts, the array is rows × columns, number-line marks, column digits) is checked by the solvers, which count the drawn parts.
+- **`regen.js` (coordinator decision):** `finish()` uses `meta.answerText` for `p.answer` and the key, so a mixed number reads "2 3/4". `canEasier()` (same code as `regen-engine-2`) and `canHarder()` now exist, as functions and as `p.canEasier`/`p.canHarder`. The runner checks all three.
+- **G5 factor pairs (multdiv):** I chose **optional empty rows**, not "write 0".
+  - "Find all the factor pairs of 36. Some rows may be empty." Each row is `[] × []`.
+  - Every number in a tier gets the same number of rows (3, 4, 4 and 6 across the tiers), so the row count does not show how many pairs there are.
+  - Why: writing "0 × 0" puts a false fact on the page and suggests 0 is a factor.
+  - An empty row is an answer part made of a space; the runner accepts it only when the type sets `meta.emptyOk`. The demo draws the rows with `meta.format: 'pairs'`. G3 and G4 are unchanged (one box per factor).
+- **Column key (multdiv):** `multdiv_column` gives `meta.keyPicture`: the finished column method, with both partial-product rows and the total in red. The demo draws it in the key view and in the last Example step. The solver reads its digits. Screenshot: `multdiv-column-key.png`.
+- **`addsub_compare` G1:** has a new lowest tier (totals within 5, cube trains), so G1 now has an Easier step.
+- **Demo:**
+  - "Order the fractions" answers are stacked fractions in a list, and practice pages fit them in their cell.
+  - Long decimal lines with no picture stay on the card: they shrink, and below 55% they wrap only between boxes.
+  - The key view shows a red "Answer: ..." line from `p.key.answer`.
+  - `[]/6` and `3/[]` in frames draw stacked.
+  - Problem text can have several lines (`\n`), as in fact families.
+- **New types:**
+  - addsub: `addsub_moreless`, `addsub_factfamily`, `addsub_estimate`, `addsub_change`, `addsub_balance`.
+  - multdiv: `multdiv_three`, `multdiv_primefactors`, a 3-layer order-of-operations tier; bare divisions with a remainder now match `multdiv_remainder`.
+  - fractions: `fractions_dec_digit`, `fractions_dec_units`, `fractions_dec_missing`, `fractions_dec_sequence`, `fractions_decompose`, `fractions_make_whole`, `fractions_dec_partwhole`, `fractions_as_division`, `fractions_dec_div_dec`.
+- **Coverage** (`coverage.json`):
+
+| Strand | Before | Now |
+|---|---|---|
+| Addition and Subtraction | 522 of 1,493 (35%) | 586 (39%) |
+| Multiplication and Division | 480 of 1,834 (26%) | 532 (29%) |
+| Fractions | 985 of 2,274 (43%) | 1,160 (51%) |
+
+- **Percentages:** there are no percentage problems in the strand's 2,274 lesson problems, so none were added.
+- **Screenshots (1366 x 768), all in `handoff/regen-strands/`:**
+  - New: `multdiv-factors.png`, `multdiv-factors-key.png`, `multdiv-column-key.png`, `multdiv-three.png`, `multdiv-primefactors.png`, `multdiv-orderops-layers.png`, `multdiv-area-key.png`, `multdiv-divide-key.png`, `addsub-moreless.png`, `addsub-factfamily.png`, `addsub-estimate.png`, `addsub-change.png`, `addsub-balance.png`, `addsub-compare-g1-easier.png`, `fractions-practice-order.png`, and `fractions-<type>.png` for the 9 new fraction types.
+  - Re-shot: the other `addsub-*` and `fractions-*` shots, plus `multdiv-groups.png`, `multdiv-machine.png` and `multdiv-remainder.png`.
+- **Known limits:**
+  - G5 factor-pair boxes still show how many digits each factor has.
+  - The `hopsChart` in `regen.js` uses fixed 64-unit columns, so 6- and 7-column charts (738 ÷ 1,000) draw small on a 4-card demo; they are fine on full slides. The fix belongs to the `regen-engine-2` owner.
+  - G4 estimate lines and long balance lines wrap between boxes on the narrow demo.
+  - The rest is mostly word problems, True or False, Tiny's mistakes and reasoning items.
+
+### Questions for Tim (round 3), each with a recommendation
+1. **G5 factor pairs:** blank rows with "Some rows may be empty." Is this the layout you want? Recommendation: yes.
+2. **Factor-pair boxes:** should every box also be the same width, so the digit counts are hidden too? Recommendation: not yet, since the row count already hides how many pairs there are.
+3. **PK "First 4 ducks. Now 1." problems:** should the counter version (`addsub_change`) stand in for them? Recommendation: yes (about 10 more PK problems).
+4. **Two-part problems** ("Find 10 less and 10 more than 32", "Find the rule. Find the next term."): Recommendation: one question per regenerated problem (DESIGN_RULES 3).
+5. **Long lines on the narrow demo:** should they wrap between boxes below 55%, or shrink further? Recommendation: wrap.
+
 ## Shared pieces (addsub helper)
 - Done: `lessons/regen/strands_test.js` (runner; loads every `strands/*.js` and `*_test.js`; skips the Easier/Harder order check only where the lesson tier has no step, and lists those), `lessons/regen/coverage_strands.py` (all strands, rules from `strands/<name>_rules.json`; its own copy of the lesson reader, so the `work: True` crash in `G2_Multiples_of_10` is handled here; `coverage.py` is not edited, as agreed), `lessons/regen/demo_strands.html` (lists every strand type; fits long equations and many boxes on the card by shrinking the whole line, wrapping only between boxes below 70%; bold commas at 1.7 times the digit font; stacked fraction answers as Tim picked, mixed numbers, and fraction lists (`meta.format: 'fractions'`); text fractions drawn stacked; generated versions never repeat the lesson problem), README contract.
 - Both shared fixes from the multdiv helper are done; `multdiv-tens/orderops/compare/factors.png` re-shot and checked by eye.
