@@ -43,7 +43,7 @@
    "ask": "Which is greater, 34 or 43?",
    "look_for": {
     "right": "A: Yes · B: > · C: 43",
-    "mistake": "Circling 34."
+    "mistake": "Circles 34 for C: compares the ones, 4 and 3, not the tens."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "acute",
-    "mistake": "Circling obtuse."
+    "mistake": "Circles obtuse: thinks longer arms make a bigger angle."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "obtuse",
-    "mistake": "Circling acute."
+    "mistake": "Circles acute: looks at the short arms, not the size of the turn."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "Which angles are acute?",
    "look_for": {
     "right": "A and C",
-    "mistake": "Circling D."
+    "mistake": "Circles D: D is close to a right angle but opens a little wider."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "acute",
-    "mistake": "Saying obtuse."
+    "mistake": "Says obtuse: looks at the big gap around the other side of the clock."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "acute",
-    "mistake": "Saying obtuse."
+    "mistake": "Says obtuse: looks at the big gap around the other side of the clock."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "obtuse",
-    "mistake": "Circling acute."
+    "mistake": "Circles acute: looks at the short arms, not the size of the turn."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "obtuse",
-    "mistake": "Saying acute."
+    "mistake": "Says acute: does not hold the checker; the gap is wider than a right angle."
    }
   },
   {

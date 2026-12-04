@@ -43,7 +43,7 @@
    "ask": "Which side of the balance went down?",
    "look_for": {
     "right": "A: melon · B: 1 kg · C: >",
-    "mistake": "Circling the apple."
+    "mistake": "Circles the apple for A: thinks the side that goes up is heavier."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Is the book heavier or lighter than the can?",
    "look_for": {
     "right": "heavier",
-    "mistake": "Circling lighter."
+    "mistake": "Circles lighter: thinks the side that goes down is lighter."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which sign goes between 3 kg and 6 kg?",
    "look_for": {
     "right": "3 kg < 6 kg",
-    "mistake": "Writing >."
+    "mistake": "Writes >: points the open side at 3 kg, the lighter mass."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Which is heavier, 12 kg 750 g or 12 kg 600 g?",
    "look_for": {
     "right": "12 kg 750 g > 12 kg 600 g",
-    "mistake": "Writing =."
+    "mistake": "Writes =: sees 12 kg on both sides and does not compare the grams."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: compares 900 and 1 without changing 1 kg to 1,000 g."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which is heavier, 12 kg 750 g or 12 kg 600 g?",
    "look_for": {
     "right": "12 kg 750 g > 12 kg 600 g",
-    "mistake": "Writing =."
+    "mistake": "Writes =: sees 12 kg on both sides and does not compare the grams."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: compares 900 and 1 without changing 1 kg to 1,000 g."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "Which parcel is heavier?",
    "look_for": {
     "right": "B (700 g)",
-    "mistake": "Circling A."
+    "mistake": "Circles A: reads only the labeled numbers, not the small marks between them."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which is heavier, 2 kg 400 g or 2 kg 900 g?",
    "look_for": {
     "right": "2 kg 400 g < 2 kg 900 g",
-    "mistake": "Writing =."
+    "mistake": "Writes =: sees 2 kg on both sides and does not compare the grams."
    }
   },
   {

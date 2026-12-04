@@ -7,7 +7,7 @@
    "ask": "What comes after 150 when we count in 50s?",
    "look_for": {
     "right": "200",
-    "mistake": "Writing 155 or 160."
+    "mistake": "Says 155: adds 5, not 50."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 50 more than 100?",
    "look_for": {
     "right": "150",
-    "mistake": "Writing 105."
+    "mistake": "Says 105: adds 5, not 50."
    }
   },
   {
@@ -79,7 +79,7 @@
    "ask": "What comes after 200?",
    "look_for": {
     "right": "250 pencils",
-    "mistake": "Writing 201 or 205."
+    "mistake": "Writes 201: counts the last box as 1 pencil, not 50."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is 50 more than 950?",
    "look_for": {
     "right": "150 · 1,000",
-    "mistake": "Writing 100 or 960."
+    "mistake": "Writes 960: adds 1 ten, not 5 tens, to 950."
    }
   },
   {

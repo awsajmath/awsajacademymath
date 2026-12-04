@@ -34,7 +34,7 @@
    "ask": "Which sign goes between 350 and 400?",
    "look_for": {
     "right": "A: < · B: 1,000 · C: 300 mL",
-    "mistake": "Writing >."
+    "mistake": "Writes > for A: sees 5 tens in 350 and 0 tens in 400."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "Which sign goes between 400 mL and 700 mL?",
    "look_for": {
     "right": "400 mL < 700 mL",
-    "mistake": "Writing >."
+    "mistake": "Writes >: points the open side at 400 mL, the smaller amount."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many mL are in the jug?",
    "look_for": {
     "right": "250 mL",
-    "mistake": "Writing 200 or 300."
+    "mistake": "Writes 200 mL: reads only the labeled lines, not the half mark."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 1 L = 1,000 mL, so 1 L is more.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: compares 500 and 1 without changing 1 L to 1,000 mL."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which sign goes between 200 mL and 500 mL?",
    "look_for": {
     "right": "200 mL < 500 mL",
-    "mistake": "Writing >."
+    "mistake": "Writes >: points the open side at 200 mL, the smaller amount."
    }
   },
   {

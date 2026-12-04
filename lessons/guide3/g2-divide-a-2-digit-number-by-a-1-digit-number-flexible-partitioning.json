@@ -34,7 +34,7 @@
    "ask": "Which numbers are multiples of 3?",
    "look_for": {
     "right": "A: 12, 18 and 30 · B: 4 · C: 21",
-    "mistake": "Circling 20."
+    "mistake": "Circles 20 for A: says 18, 20 by counting in 2s, not 3s."
    }
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Split 72 into 40 and 32, which are multiples of 4.",
+   "say": "Split 72 into 40 and another multiple of 4.",
    "ask": "What is 72 ÷ 4?",
    "look_for": {
     "right": "32; 10 + 8 = 18",
@@ -106,16 +106,16 @@
    "ask": "Which partition helps you find 54 ÷ 3?",
    "look_for": {
     "right": "b) 30 and 24 (both multiples of 3: 10 + 8 = 18)",
-    "mistake": "Circling 50 and 4."
+    "mistake": "Circles a): splits into tens and ones, but 50 and 4 are not multiples of 3."
    }
   },
   {
    "n": 13,
-   "say": "70 and 8 are not multiples of 3.",
+   "say": "Check if Tiny's two parts are multiples of 3.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 70 and 8 are not multiples of 3. 60 and 18: 20 + 6 = 26.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: does not check that 70 and 8 are multiples of 3."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Split 38 into 20 and 18.",
+   "say": "Split 38 into 20 and another even number.",
    "ask": "What is 38 ÷ 2?",
    "look_for": {
     "right": "18; 10 + 9 = 19",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8 for the missing part: 20 and 8 make only 28."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "How many crayons are in each box?",
    "look_for": {
     "right": "15 (50 ÷ 5 = 10, 25 ÷ 5 = 5)",
-    "mistake": "Writing 70."
+    "mistake": "Writes 70: takes 5 away from 75 instead of sharing into 5 boxes."
    }
   },
   {
    "n": 20,
-   "say": "Split 75 into 60 and 15, which are multiples of 3.",
+   "say": "Split 75 into two parts that are multiples of 3.",
    "ask": "What is 75 ÷ 3?",
    "look_for": {
     "right": "60 and 15 (both multiples of 3); 20 + 5 = 25",

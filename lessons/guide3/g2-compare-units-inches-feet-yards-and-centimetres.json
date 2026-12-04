@@ -43,7 +43,7 @@
    "ask": "Is 12 inches 1 foot or 1 yard?",
    "look_for": {
     "right": "A: 4 cm · B: 5 inches · C: 1 foot",
-    "mistake": "Circling yard."
+    "mistake": "Circles yard for C: does not know 12 inches make 1 foot."
    }
   },
   {
@@ -102,20 +102,20 @@
   },
   {
    "n": 12,
-   "say": "3 feet make 1 yard.",
+   "say": "Lay foot rulers along a yardstick and count them.",
    "ask": "How many feet are in 1 yard?",
    "look_for": {
     "right": "3",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12: mixes up inches in a foot with feet in a yard."
    }
   },
   {
    "n": 13,
-   "say": "Centimeters are smaller units, so we need more of them.",
+   "say": "Think about which unit is smaller, an inch or a centimeter.",
    "ask": "Is Sara's number bigger or smaller?",
    "look_for": {
     "right": "bigger (centimeters are smaller units, so there are more of them)",
-    "mistake": "Circling smaller."
+    "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."
    }
   },
   {
@@ -142,16 +142,16 @@
    "ask": "Which unit gives the bigger number?",
    "look_for": {
     "right": "1: 5 inches · about 13 cm · 2: centimeters",
-    "mistake": "Circling inches."
+    "mistake": "Circles inches for 2: thinks the bigger unit gives the bigger number."
    }
   },
   {
    "n": 17,
-   "say": "1 yard is 3 feet, so 2 yards is 6 feet.",
+   "say": "Think about how many feet fit in 1 yard.",
    "ask": "Is the number in feet bigger or smaller?",
    "look_for": {
     "right": "bigger (2 yards = 6 feet)",
-    "mistake": "Circling smaller."
+    "mistake": "Circles smaller: thinks a smaller unit gives a smaller number."
    }
   },
   {

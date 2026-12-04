@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Split 86 into 80 and 6.",
+   "say": "Split 86 into tens and ones, then divide each part.",
    "ask": "What is 86 ÷ 2?",
    "look_for": {
     "right": "80 and 6; 40 + 3 = 43",
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "We always divide the tens first.",
+   "say": "Think about which part of the number we share first.",
    "ask": "Do we divide the tens or the ones first?",
    "look_for": {
     "right": "a) the tens",
-    "mistake": "Circling the ones."
+    "mistake": "Circles the ones: starts with the ones, like in column addition."
    }
   }
  ]
