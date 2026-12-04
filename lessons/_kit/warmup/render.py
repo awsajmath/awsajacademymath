@@ -2,7 +2,7 @@
 
 python3 -m warmup.render [slug ...]      (run from lessons/_kit; default: every CPV lesson)
 Writes handoff/warmup-audit/pilot/papers/<slug>/warmup.html, homework.html (Core, Support, both keys, teacher wording,
-sources) and warmup.json, homework.json (the structured items for the lesson player), plus pilot/index.html (the
+sources) and warmup-core.json, warmup-support.json, homework-core.json, homework-support.json (awsaj-paper/1 items for the paper player), plus pilot/index.html (the
 Warm-up and Homework buttons as a mockup of the lesson row and the lesson page).
 
 DESIGN_RULES: joined digit box per number (thick border, gray dashed dividers, grade size; shrunk only to stay on one
@@ -355,6 +355,81 @@ def sources(kind, P):
     return page('Sources and mistakes', P['Core']['title'], None, f'<div class="tw">{out}</div>', False, 'teacher', tag='Teacher')
 
 
+def _fact_item(n, f, slug, kind):
+    e, form = f['expr'], f.get('form', '')
+    if form.startswith('div'):
+        a, b = e; prompt = f'{a} ÷ {b} ='
+        display = {'div-sign': 'sign', 'div-bar': 'fraction-bar', 'div-bracket': 'long-division-bracket'}[form]
+    elif form == 'count':
+        prompt, display = 'How many?', 'picture'
+    else:
+        prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'
+    it = {'id': f'{slug}-{kind}-f{n}', 'n': n, 'prompt': prompt, 'kind': 'number', 'boxes': ndig(f['answer']),
+          'display': display, 'read_aloud': f'Say: "{prompt.replace("=", "equals").replace("÷", "divided by").replace("×", "times")}"',
+          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'},
+          'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
+          'answer': f['answer'], 'paper_answer': f['answer']}
+    return it
+
+
+def _item(n, c, slug, kind):
+    a = c['answer']; t = a['type']
+    it = {'id': f'{slug}-{kind}-{n}', 'n': n, 'prompt': c['prompt'], 'read_aloud': f'Say: "{c["read_aloud"]}"',
+          'source_lesson': {'title': c['source_title'], 'url': f'lessons/{c["source_step"]}/' if c.get('source_step') else None, 'problem': PART[c['part']]},
+          'teacher': {'say': c['teacher']['say'], 'if_stuck': c['teacher']['stuck'] + f' Reteach: {c["reteach"]}.'},
+          'part': c['part']}
+    if c.get('picture'): it['svg'] = c['picture']
+    if t == 'digits':
+        it.update(kind='number', boxes=ndig(a['value']), answer=a['value'], paper_answer=a['value'])
+    elif t == 'choice':
+        it.update(kind='choice', choices=a['options'], answer=a['options'][a['right']], paper_answer='ABC'[a['right']],
+                  mistakes={o: c['mistakes'] for i, o in enumerate(a['options']) if i != a['right']})
+    elif t == 'circle':
+        it.update(kind='circle', choices=a['options'], answer=a['right'], paper_answer=['1st', '2nd', '3rd', '4th'][a['right']],
+                  layout='stack' if a.get('stack') else 'side-by-side', mistakes=c['mistakes'])
+    elif t == 'sign':
+        it.update(kind='text', answer_line=f'{a["left"]:,} ___ {a["right_n"]:,}', answer=a['value'], paper_answer=a['value'])
+    it['mistakes'] = it.get('mistakes') or c['mistakes']
+    return it
+
+
+def paper_json(kind, X, slug):
+    """The paper player's generic shape (handoff/assessment-player/PAPER_ITEM_FORMAT.md, awsaj-paper/1)."""
+    n = 0
+    facts = []
+    for f in X['facts']:
+        n += 1; facts.append(_fact_item(n, f, slug, kind))
+    if kind == 'warm-up':
+        groups = [('Quick facts', ORANGE, facts), ('Review', BLUE, X['cards'])]
+    else:
+        groups = [('Facts', ORANGE, facts), ('This year', GREEN, X['this_year']), ('Before', PURPLE, X['before'])]
+    sections = []
+    for title, col, items in groups:
+        out = []
+        for c in items:
+            if 'fluency' in c: out.append(c); continue
+            n += 1; out.append(_item(n, c, slug, kind))
+        sections.append({'title': title, 'color': col, 'items': out})
+    base = f'handoff/warmup-audit/pilot/papers/{slug}/{"warmup" if kind == "warm-up" else "homework"}.html'
+    teacher = ({'launch': ['Say: "Warm-up time. Pencils ready."', 'Say: "Top row: quick facts. Then the big boxes."'],
+                'routine': ['Quick facts: "Ready, go!" 2 minutes. Students tick and write their score: beat your own score.',
+                            'Then the review cards: 2 minutes.'],
+                'access': 'Point, say or write: every answer counts.',
+                'going_over': 'Show answer, one step at a time. The last card is today\'s prerequisite: if 3 or more miss it, reteach it first.',
+                'next': ['Note facts students count on fingers for the class tricky list.']}
+               if kind == 'warm-up' else
+               {'launch': ['Say: "Homework. 1 facts. 2 this year. 3 before."'],
+                'routine': ['Send it home at the end of the lesson; check part 1 together next lesson.'],
+                'access': 'Point, say or write: every answer counts.',
+                'going_over': 'Show answer for parts 2 and 3; reteach a missed prerequisite in the next warm-up.',
+                'next': ['Homework is optional: record nothing.']})
+    return {'format': 'awsaj-paper/1',
+            'paper': {'kind': kind, 'title': 'Warm-up' if kind == 'warm-up' else 'Homework', 'subtitle': f'{X["title"]} · {X["level"]}',
+                      'grade': X['grade'], 'level': X['level'], 'html': base, 'minutes': 5 if kind == 'warm-up' else 15,
+                      'fluency_week': X['week'], 'teacher': teacher},
+            'sections': sections}
+
+
 def strip_svg(it):
     """Item JSON for the player: pictures stay as SVG strings; nothing else is HTML."""
     return it
@@ -371,10 +446,11 @@ def build(slug, out=OUT):
     open(os.path.join(d, 'homework.html'), 'w', encoding='utf-8').write(doc(f'{t}: Homework', [
         home_page(Hp['Core'], False), home_page(Hp['Support'], False), home_page(Hp['Core'], True), home_page(Hp['Support'], True),
         teacher('home', Hp, slug), sources('home', Hp)]))
-    json.dump(dict(kind='warmup', format='draft; to be matched to handoff/assessment-player/PAPER_ITEM_FORMAT.md', **{lv: Wp[lv] for lv in Wp}),
-              open(os.path.join(d, 'warmup.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), default=str)
-    json.dump(dict(kind='homework', format='draft; to be matched to handoff/assessment-player/PAPER_ITEM_FORMAT.md', **{lv: Hp[lv] for lv in Hp}),
-              open(os.path.join(d, 'homework.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'), default=str)
+    for lv in ('Core', 'Support'):
+        for kind, X in (('warm-up', Wp[lv]), ('homework', Hp[lv])):
+            fn = f'{"warmup" if kind == "warm-up" else "homework"}-{lv.lower()}.json'
+            json.dump(paper_json(kind, X, slug), open(os.path.join(d, fn), 'w', encoding='utf-8'),
+                      ensure_ascii=False, separators=(',', ':'))
     return d
 
 

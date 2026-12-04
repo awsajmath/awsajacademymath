@@ -234,7 +234,7 @@ def cpv(skill, grade, level, bound, rng, title=''):
         word = 'more' if more else 'less'
         pic = b10(n, 7) if n < 1000 and n >= 10 and sup else (frames_row(n, 22) if n <= 20 else '')
         return item(skill, grade, level, f'Find {d:,} {word} than {n:,}.', _digits(v), pic, focus=bool(pic),
-                    mistakes=f'{n + (d * 10 if more else -d * 10):,} or {n + (1 if more else -1):,}: changed the wrong digit.',
+                    mistakes=(f'{n + (d * 10 if more else -d * 10):,}: changed the next digit.' if d == 1 else f'{n + (d * 10 if more else -d * 10):,} or {n + (1 if more else -1):,}: changed the wrong digit.'),
                     say=f'Which digit changes? The {"ones" if d == 1 else "tens" if d == 10 else "hundreds" if d == 100 else "thousands"} digit.',
                     stuck='Build it with base 10 (or a place value chart) and add or take one piece.')
     if skill in ('compare', 'order'):

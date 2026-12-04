@@ -594,7 +594,7 @@ Lesson *Compare numbers to 1,000*, G2 week 3. The full table is on page 6 of eac
   - Everything is seeded by slug, so the output is stable.
 - **`render.py`:** for each lesson, `handoff/warmup-audit/pilot/papers/<slug>/` gets:
   - `warmup.html` and `homework.html`, each with 6 pages: Core, Support, Core key, Support key, teacher wording, sources and mistakes;
-  - `warmup.json` and `homework.json` with the items for the lesson player.
+  - `warmup-core.json`, `warmup-support.json`, `homework-core.json` and `homework-support.json`: the items in the paper player's generic shape (`awsaj-paper/1`, `handoff/assessment-player/PAPER_ITEM_FORMAT.md`). Key-only fields: answer, paper_answer, mistakes.
   - It also writes `pilot/index.html`, the button mockup.
 - **`pilot/check_pages.js`:** an overflow check on every paper. The final run: **294 papers, 0 problems.**
 
@@ -629,7 +629,7 @@ For each sample, page 1 is Core, page 2 is Support and page 5 is the teacher pag
 - **Item variety:** each CPV skill is one generator with number ranges by grade and level. They are correct and stable, but plainer than the lesson problems.
   - **Next:** pull the lesson's own exit-ticket and You Do items in as sister items (the existing guides and pictures come with them).
 - **The `reserved` flag is not enforced yet,** because the Weekly quiz and Preskills items don't exist as data yet. Add it when they do.
-- **The item JSON is a draft.** `handoff/assessment-player/PAPER_ITEM_FORMAT.md` had not been pushed when this was built. Match it when it lands.
+- **The item JSON follows `PAPER_ITEM_FORMAT.md`** (awsaj-paper/1). Extra fields the player can ignore: `display` (fraction-bar or long-division-bracket for the G4 and G5 division facts), `fluency`, `part`, `layout`.
 - **Answer boxes are drawn locally** in `render.py`, Option 2 style. Swap in the shared component from `answer-boxes-joined` once it's merged.
 - **PK and K homework:** 6 (Core) or 4 (Support) facts in one row, not 8 or 6. With 2 cm boxes and pictures, 8 + 3 + 3 doesn't fit one page. **Tim to confirm.**
 - **Fluency week:** the static papers use the lesson's Standard week. Once wired to the site, the row follows the school week of the print date (decision 2).
