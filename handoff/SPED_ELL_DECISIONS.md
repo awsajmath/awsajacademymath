@@ -77,3 +77,10 @@ Homework also gets a short, picture-based note for families, with little English
 - every support option: Additional supports, ELL access, Tier 2-3 access, Concrete/visual access, No-writing access.
 
 Check which of these already have wording, and fill the gaps in the same format.
+
+## The same options everywhere (Tim, 4 Dec)
+Every new piece has **the same options and the same teacher wording format as the lesson problems**:
+- warm-ups, homework, weekly quizzes, preskills pre-assessments and review lessons;
+- Intervention rung lessons and tools.
+
+The options are Additional supports, ELL access, Tier 2-3 access, Concrete/visual access, No-writing access, Show steps, Show answer and teacher wording. Reuse the lesson code for them; don't make new versions.
