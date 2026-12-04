@@ -354,13 +354,31 @@
         else steps.push({ text: 'Count each one once.', change: 'no skips', say: 'Move each one as you count it.' });
       }
       steps.push({ text: 'The last number tells how many.', change: String(v.n), say: (v.n === 1 ? 'There is 1 ' : 'There are ' + v.n + ' ') + objNoun(v.obj, v.n) + '.' });
-      return {
+      var out = {
         prompt: 'How many ' + objNoun(v.obj, 2) + '?', picture: pic, ans: [String(v.n)],
         story: P.story ? storyName(r) + ' has some ' + objNoun(v.obj, 2) + '.' : '',
         steps: steps, mistake: 'Counting one twice gives ' + (v.n + 1) + '.', meta: { n: v.n, show: v.show, max: v.n, obj: v.obj }
       };
+      if (P.form === 'circle') {
+        // circle the number that tells how many: the count, a neighbor and a common miscount (DESIGN_RULES 2)
+        var c = countChoices(v);
+        out.prompt += ' Circle the number.';
+        out.choices = { style: 'circle', items: c.items, right: c.right, why: c.why };
+        steps[steps.length - 1] = { text: 'The last number tells how many. Circle it.', change: 'circle ' + v.n, say: (v.n === 1 ? 'There is 1 ' : 'There are ' + v.n + ' ') + objNoun(v.obj, v.n) + '. Circle ' + v.n + '.' };
+      }
+      return out;
     }
   };
+
+  // the 3 numbers for "Circle the number": the count, and two real miscounts, in an order set by the layout seed
+  function countChoices(v) {
+    var n = v.n, r = mulberry(((v.layout || 1) ^ 0x5bd1e995) >>> 0), wrong;
+    if (n === 1) wrong = [[2, 'counted one twice'], [3, 'kept counting past the last one']];
+    else if (n <= 20) wrong = [[n - 1, 'missed one'], [n + 1, 'counted one twice']];
+    else wrong = [r() < 0.5 ? [n - 1, 'missed one'] : [n + 1, 'counted one twice'], r() < 0.5 ? [n - 10, 'missed a row of 10'] : [n + 10, 'counted a row of 10 twice']];
+    var all = shuffle(r, [[n, '']].concat(wrong));
+    return { items: all.map(function (x) { return String(x[0]); }), why: all.map(function (x) { return x[1]; }), right: all.map(function (x) { return x[0]; }).indexOf(n) };
+  }
 
   // ---- 2. one more / less, ten more / less, ... (params.delta, params.dir)
   function crossOK(n, k, dir) { return dir === 'more' ? digitAt(n, k) === 9 : digitAt(n, k) === 0; }
@@ -562,6 +580,21 @@
         if (j > 0) steps.push({ text: 'The same ' + PLACE.slice(k + 1, Da).reverse().join(', ') + '.', change: 'look further', say: 'These are the same, so we look at the next place.' });
         steps.push({ text: 'Compare the ' + PLACE[k] + '.', change: sa[j] + ' and ' + sb[j], say: (sa[j] > sb[j] ? sa[j] + ' is greater than ' + sb[j] : sa[j] + ' is less than ' + sb[j]) + '.' });
       }
+      if (P.form === 'circle') {
+        // circle the greater (or smaller) number, in place: the two numbers are the choices (DESIGN_RULES 2)
+        var small = P.which === 'smaller', right = (v.a > v.b) !== small ? 0 : 1, nums = [v.a, v.b], other = nums[1 - right];
+        var word = small ? 'smaller' : 'greater';
+        steps.push({ text: 'Circle the ' + word + ' number.', change: 'circle ' + fmt(nums[right]), say: fmt(nums[right]) + ' is ' + word + ' than ' + fmt(other) + '.' });
+        var why = compareMistake(nums[right], other, small), whys = ['', ''];
+        whys[1 - right] = why;
+        return {
+          prompt: 'Circle the ' + word + ' number.', frame: '',
+          picture: v.pic ? (v.a <= 10 && v.b <= 10 && gi(P.grade) <= 1 ? sideBySide(tenFrames(v.a, 'counters', 30), tenFrames(v.b, 'counters', 30)) : sideBySide(blocks(v.a, { c: 9 }), blocks(v.b, { c: 9 }))) : '',
+          ans: [fmt(nums[right])], steps: steps, mistake: fmt(other) + ' = ' + why + '.',
+          choices: { style: 'circle', items: [fmt(v.a), fmt(v.b)], right: right, why: whys },
+          meta: { a: v.a, b: v.b, max: Math.max(v.a, v.b), pic: !!v.pic }
+        };
+      }
       steps.push({ text: 'Write the sign.', change: fmt(v.a) + ' ' + sym + ' ' + fmt(v.b), say: fmt(v.a) + (sym === '>' ? ' is greater than ' : ' is less than ') + fmt(v.b) + '.' });
       return {
         prompt: 'Write <, > or =.', frame: fmt(v.a) + ' [] ' + fmt(v.b),
@@ -571,6 +604,16 @@
       };
     }
   };
+  // the mistake behind circling the wrong one of two numbers (right = the one to circle)
+  function compareMistake(right, wrong, small) {
+    var sr = String(right), sw = String(wrong), word = small ? 'greater' : 'smaller';
+    if (sr.length !== sw.length) return (small ? sw[0] < sr[0] : sw[0] > sr[0]) ? 'looked at the first digit, not how many digits' : 'chose the ' + word + ' number';
+    var j = 0; while (sr[j] === sw[j]) j++;
+    var D = sr.length, k = D - 1 - j;
+    // the wrong number wins at a lower place: looked at that place first
+    for (var i = j + 1; i < D; i++) if (small ? sw[i] < sr[i] : sw[i] > sr[i]) return 'looked at the ' + PLACE[D - 1 - i] + ', not the ' + PLACE[k];
+    return 'chose the ' + word + ' number';
+  }
   function sideBySide(s1, s2) {
     var w1 = +/width="([\d.]+)"/.exec(s1)[1], w2 = +/width="([\d.]+)"/.exec(s2)[1];
     var h1 = +/height="([\d.]+)"/.exec(s1)[1], h2 = +/height="([\d.]+)"/.exec(s2)[1], g = 70, H = Math.max(h1, h2);
@@ -736,16 +779,31 @@
       }
       throw new Error('digitvalue');
     },
-    build: function (v) {
+    build: function (v, P) {
       var d = digitAt(v.n, v.k), val = d * Math.pow(10, v.k);
       var steps = [
         { text: 'Find the ' + d + '.', change: fmt(v.n), say: 'Point to the ' + d + '.' },
         { text: 'Name its place.', change: PLACE[v.k], say: 'The ' + d + ' is in the ' + PLACE[v.k] + ' place.' },
         { text: d + ' ' + unitWord(v.k, d) + ' is worth ' + fmt(val) + '.', change: fmt(val), say: 'The value of the ' + d + ' is ' + fmt(val) + '.' }];
-      return {
+      var out = {
         prompt: 'What is the value of the ' + d + ' in ' + fmt(v.n) + '?', picture: v.chart ? pvChart(v.n) : '', ans: [fmt(val)], focus: v.chart ? '' : fmt(v.n), steps: steps,
         mistake: d + ' = the digit, not its value.', meta: { n: v.n, k: v.k, max: v.n, pic: !!v.chart }
       };
+      if (P.form === 'circle') {
+        // circle the value (6, 60, 600): the digit itself and the values one place off (DESIGN_RULES 2)
+        var D = nd(v.n), js = [], whyOf = function (j) {
+          return j === 0 ? 'the digit, not its value' : j === v.k + 1 ? 'one place too far: one 0 too many' : j === v.k - 1 ? 'one place short: one 0 too few' : 'two places short: two 0s too few';
+        };
+        [v.k, 0, v.k + 1 <= D - 1 ? v.k + 1 : -1, v.k - 1, v.k - 2].forEach(function (j) { if (j >= 0 && js.indexOf(j) < 0 && js.length < 4) js.push(j); });
+        if (js.length < 3) js.push(v.k + 1);
+        js.sort(function (a, b) { return a - b; });
+        out.prompt = 'Circle the value of the ' + d + ' in ' + fmt(v.n) + '.';
+        out.focus = '';  // the number is in the prompt; the values are the focus
+        out.choices = { style: 'circle', items: js.map(function (j) { return fmt(d * Math.pow(10, j)); }), right: js.indexOf(v.k), why: js.map(function (j) { return j === v.k ? '' : whyOf(j); }) };
+        out.mistake = js.filter(function (j) { return j !== v.k; }).map(function (j) { return fmt(d * Math.pow(10, j)) + ' = ' + whyOf(j); }).join('; ') + '.';
+        steps[2] = { text: d + ' ' + unitWord(v.k, d) + ' is worth ' + fmt(val) + '. Circle it.', change: 'circle ' + fmt(val), say: 'The value of the ' + d + ' is ' + fmt(val) + '. Circle ' + fmt(val) + '.' };
+      }
+      return out;
     }
   };
 
@@ -943,6 +1001,8 @@
   }
   function tierFor(type, params, n) {
     var P = norm(params), list = tiersFor(type, P), want = band(n), best = -1, bestHits = 0, near = 0, nearGap = 1e9;
+    // the answer form (circle or write) does not change the numbers: size the tiers the same either way
+    P = Object.assign({}, P); delete P.form; delete P.which;
     for (var i = 0; i < list.length; i++) {
       var hits = 0, gap = 1e9;
       for (var sd = 1; sd <= 4; sd++) {
@@ -988,11 +1048,24 @@
   }
   // Lettered choices (DESIGN_RULES 2, option 5): blue letter circles A, B, C (D), one choice per line as a
   // list at the bottom of the card. core.choices = { items: [strings], right: index, why?: [the mistake each
-  // wrong choice shows] }. The answer is the letter; there are no digit boxes. Circle-in-place is not built yet.
+  // wrong choice shows] }. The answer is the letter; there are no digit boxes.
+  // style 'circle' (core.choices.style = 'circle', from params.form 'circle' on count, compare, digitvalue): the items
+  // sit big, side by side on one line, no letters, and the student circles one; the answer is the item itself and
+  // the key names the mistake behind each wrong item.
   var LETTERS = ['A', 'B', 'C', 'D'];
   function choiceAnswer(p, ch) {
     if (!ch.items || ch.items.length < 2 || ch.items.length > 4) throw new Error('choices need 2 to 4 items');
     if (!(ch.right >= 0 && ch.right < ch.items.length)) throw new Error('choices.right is out of range');
+    if (ch.style === 'circle') {
+      // circle in place (DESIGN_RULES 2: when the choices ARE the question): no letters; the answer is the circled item
+      var it = ch.items.map(String), right = it[ch.right], why = ch.why || [];
+      if (it.some(function (x, i) { return i !== ch.right && !why[i]; })) throw new Error('circle choices: every wrong item names its mistake');
+      p.choices = { style: 'circle', items: it, letters: [], right: ch.right, why: why };
+      p.answer = right; p.answerParts = [right]; p.answerDigits = []; p.boxes = [];
+      p.key = { answer: right + ' (circled)', parts: [right], mistake: it.map(function (x, i) { return i === ch.right ? '' : x + ' = ' + why[i]; }).filter(Boolean).join('; ') + '.' };
+      p.readAloud = [p.readAloud, it.join(', ') + '.'].join(' ');
+      return;
+    }
     var L = LETTERS[ch.right];
     p.choices = { style: 'list', items: ch.items.map(String), letters: LETTERS.slice(0, ch.items.length), right: ch.right, why: ch.why || [] };
     p.answer = L; p.answerParts = [L]; p.answerDigits = []; p.boxes = [];
@@ -1008,7 +1081,9 @@
     var P = norm(params), code = codeOf(seed == null ? 1 : seed);
     if (P.story == null) P.story = true;
     var lt = levelTier(type, P, level), t = lt.list[lt.index];
-    var r = makeRng([type, stable(P), level, code]);
+    // the circle form draws the same numbers as the written form (only how the student answers changes)
+    var rk = Object.assign({}, P); delete rk.form; delete rk.which;
+    var r = makeRng([type, stable(rk), level, code]);
     for (var tries = 0; tries < 60; tries++) {
       var v = T[type].pick(r, t, P), core = T[type].build(v, P);
       var p = finish(type, P, level, lt.index, code, core);

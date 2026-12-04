@@ -196,6 +196,14 @@ def key_number(t, text, answer):
     return max(n) if n else None
 
 
+# Lesson problems that ask to circle or point, on the types that have the circle form (params.form 'circle', Tim 4 Dec):
+# the student circles one of 2 to 4 numbers in place instead of writing in boxes. A circle that is only a step
+# ("Circle 13 and 19 on the line. Write <, > or =.") keeps the written answer.
+CIRCLE_TYPES = ("count", "compare", "digitvalue")
+CIRCLE = re.compile(r"\bCircle\b|\bPoint to\b", re.I)
+CIRCLE_NOT = re.compile(r"Write <|Write the sign|or =", re.I)
+
+
 def wording_params(t, text):
     """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first"""
     P = {}
@@ -242,6 +250,11 @@ def wording_params(t, text):
         P["step"] = int(m.group(1).replace(",", "")) if m else 1
     elif t == "order":
         P["dir"] = "down" if re.search(r"greatest to smallest|greatest first|most to least|heaviest|tallest", text, re.I) else "up"
+    if t in CIRCLE_TYPES and CIRCLE.search(text) and not CIRCLE_NOT.search(text):
+        # "Circle the number", "Circle the greater number", "Circle the value of the 6 in 462": circle in place (DESIGN_RULES 2)
+        P["form"] = "circle"
+        if t == "compare":
+            P["which"] = "smaller" if re.search(r"smaller|less|fewer", text, re.I) else "greater"
     return P
 
 
