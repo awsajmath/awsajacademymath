@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "The angle is wider than a right angle.",
+   "say": "Compare the angle with a right angle first.",
    "ask": "What is the best estimate?",
    "look_for": {
     "right": "c) 140°",
