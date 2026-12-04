@@ -15,7 +15,9 @@ cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is 
   - tools-frame: session_013pHDnPdFhyC1iDqyqTzWJi
   - audit-assessments (+ fix-answer-choices, wording pass): session_013pHDnPiTVTyVbhd9C7Xnvb
   - picture-audit-* (all 7 grades, then picture-audit-all summary): session_013pHDnM4DJcYiH5ifWqzeCt
-- Next wave (after one finishes): assessment-player, weekly-quiz-pilot, cpv-lesson-fixes, Regenerate pilot.
+  - cpv-lesson-fixes (rollout of the approved recipe): session_013pHDnMav1wtUnoFcyYNhhK
+- Next wave (after one finishes): assessment-player, weekly-quiz-pilot, papers built in the player (file limit), Regenerate pilot.
+- Tim answered 21 open questions on 4 Dec: all in SPED_ELL_DECISIONS.md. Still open: tool window placement (3 mockups from tools-frame).
 
 ## First account (helpers, GitHub branches only, no Cloudflare)
 | Work | Branch | Notes |
