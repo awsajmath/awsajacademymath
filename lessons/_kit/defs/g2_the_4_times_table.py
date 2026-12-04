@@ -183,7 +183,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rote chanting only. Counting in 4s from 0 as the only method. The 8 times-table and written methods are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, shapes, mass.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on in 4s: 4, 8, 12, 16.</li><li>Recall the 2 times-table: 6 × 2 = 12.</li><li>Read an array: 3 rows of 4 = 12.</li></ul>
-<div class="dnm"><b>Gate:</b> the doubling strategy fails without the 2 times-table. If the 2s are not secure, run the TA pre-teach first: build towers of 4 cubes and count on in 4s.</div>""",
+<div class="dnm"><b>Gate:</b> the doubling strategy fails without the 2 times-table. If the 2s are not secure, run the instructional assistant pre-teach first: build towers of 4 cubes and count on in 4s.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equal groups</b> = groups with the same number in each</li><li><b>array</b> = rows and columns</li><li><b>double</b> = 2 times as many</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups? How many in each group?”</li><li>“Where do you see 4 in this array: the rows or the columns?”</li><li>“4 is double 2. How can 6 × 2 help you find 6 × 4?”</li></ul>
 <h4>Routine</h4><p>Read it, model it, say the structure, solve it, justify it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -205,7 +205,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to each number as the class says it. Frame: “After 12 comes ___.”",
         tier2="Count along a number track, or say the numbers quietly and the 4s loudly: 1, 2, 3, <b>4</b>.",
         watch="Adding 2 or 3 instead of 4 (uneven steps). Response: “12 and 4 more. Count on 4 fingers.”",
-        stuck="Gate: if counting in 4s is not secure, run the TA pre-teach: build towers of 4 cubes and count the towers in 4s."),
+        stuck="Gate: if counting in 4s is not secure, run the instructional assistant pre-teach: build towers of 4 cubes and count the towers in 4s."),
     _gd(point="Recall a 2 times-table fact.", say="“6 × 2? How do you know?”",
         ell="Read “6 times 2” as “6 groups of 2”. Frame: “6 groups of 2 is ___.”",
         tier2="Count in 2s on fingers: 2, 4, 6, 8, 10, 12.",

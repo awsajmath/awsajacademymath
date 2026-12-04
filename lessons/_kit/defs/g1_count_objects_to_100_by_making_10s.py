@@ -51,7 +51,7 @@ L = dict(
     wedo=[
         dict(prompt="Count the stars.", svg=loops("star", 4, 5, s=40, gpr=2), work=frs(TO, NUM), a="4 groups of 10 and 5 more. 45."),
         dict(prompt="Count the cubes. Write how many.", svg=cube_rows(48), work=fr(CUBES), a="48"),
-        dict(prompt="Tiny says: “There are 24 straws.” Is Tiny correct? Explain.", svg=straws(4, 2, h=120), work=yes_no() + fr(LONG[1]),
+        dict(prompt="Tiny says: “There are 24 straws.” Is Tiny right? Circle Yes or No.", svg=straws(4, 2, h=120), work=yes_no() + fr(LONG[1]),
              a="No. 4 groups of 10 is 40, and 2 more: 42."),
     ],
     youdo=[
@@ -63,9 +63,9 @@ L = dict(
         dict(stars=2, prompt="How many cubes? Circle the answer.", svg=cube_rows(67, s=26), work=mc(["57", "67", "76", "607"]), a="b) 67"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("5 groups of 10 and 3 more is 53.", "8 groups of 10 is 18."),
              a="True. False: 8 groups of 10 is 80."),
-        dict(stars=3, prompt="There are 6 bags of 10 dates. There are 4 more dates. How many dates are there?",
+        dict(stars=3, prompt="Each bag has 10 dates. There are 6 bags. There are 4 more dates. How many dates are there in all?",
              work=frs(*LONG[:1], "There are {B} dates."), a="6 groups of 10 and 4 more. 64 dates."),
-        dict(stars=3, prompt="Ali has 9 groups of 10 and 10 more. Ali says: “That is 910.” Is Ali correct? Explain.",
+        dict(stars=3, prompt="Ali has 9 groups of 10. Ali has 10 more. Ali says: “That is 910.” Is Ali right? Circle Yes or No. Then write why.",
              work=yes_no() + fr(LONG[1]) + lines(1), a="No. 10 more is 1 more group of 10. 10 groups of 10 is 100."),
     ],
     exit=[
@@ -88,7 +88,7 @@ L["guide"] = guide(
     words=["“How many groups of 10?”", "“How many more?”", "“Which was easier to count? Why?”"],
     routine="Make groups of 10 → count the groups in tens → count on the ones → say the number.",
     route=["Loose apples vs groups of 10: which is easier to count?", "Straws: 3 bundles and 6 loose: 10, 20, 30, 31 ... 36.",
-           "Circle groups of 10 in a picture, then count.", "Rows of 10 cubes: count the full rows in tens, then the part row."],
+           "Circle groups of 10 in a picture, then count.", "We Do 1, partly worked: 4 groups of 10 and 7 more is written; students write 47.", "Rows of 10 cubes: count the full rows in tens, then the part row."],
     ido_watch=["<b>Counts every apple in ones:</b> “Circle 10 first. Then count the groups in tens.”", "<b>Says 3 for 3 bundles:</b> “Each bundle is 10. Count: 10, 20, 30.”"],
     talk="Partner A points to each group and counts in tens. Partner B counts on the ones. Swap.",
     wedo_watch=["<b>Agrees with Tiny:</b> “Count the bundles first. How many groups of 10?”", "<b>Counts the part row as 10:</b> “Is this row full? Count it in ones.”"],
@@ -341,7 +341,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ groups of 10, ___ in all', correct_when='Says 4, 10, 5 and 45 (or holds up the cards): 4 groups of 10 and 5 more. 45.', tool={'k': 'bundles', 'tens': 4, 'ones': 5}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[47, 48, 49], answer=48, correct_when='Shows 48 (the number cards): 48', tool={'k': 'bundles', 'tens': 4, 'ones': 8}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 groups of 10 is 40, and 2 more: 42.', tool={'k': 'bundles', 'tens': 4, 'ones': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 groups of 10 is 40, and 2 more: 42.', tool={'k': 'bundles', 'tens': 4, 'ones': 2}),
     ],
     "youdo": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ groups of 10, ___ in all', correct_when='Says 2, 10, 7 and 27 (or holds up the cards): 2 groups of 10 and 7 more. 27.', tool={'k': 'bundles', 'tens': 2, 'ones': 7}),
@@ -351,10 +351,61 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[57, 67, 76, 607], answer=67, correct_when='Points to or taps 67: b) 67', tool={'k': 'bundles', 'tens': 6, 'ones': 7}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. False: 8 groups of 10 is 80.', tool={'k': 'bundles', 'tens': 8, 'ones': 0}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ groups of 10 and ... more.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': '6 groups of 10 and ___ more.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'There are ___ dates.', 'choices': [63, 64, 65], 'answer': 64, 'card': 'number'}], correct_when='Says 6, 10, 4 and 64 (or holds up the cards): 6 groups of 10 and 4 more. 64 dates.', tool={'k': 'bundles', 'tens': 6, 'ones': 4}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ali correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 10 more is 1 more group of 10. 10 groups of 10 is 100.', tool={'k': 'bundles', 'tens': 9, 'ones': 10}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ali right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 10 more is 1 more group of 10. 10 groups of 10 is 100.', tool={'k': 'bundles', 'tens': 9, 'ones': 10}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ groups of 10 and ... more.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '5 groups of 10 and ___ more.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'The number is ___.', 'choices': [53, 54, 55], 'answer': 54, 'card': 'number'}], correct_when='Says 5, 10, 4 and 54 (or holds up the cards): 5 groups of 10 and 4 more. 54.', tool={'k': 'bundles', 'tens': 5, 'ones': 4}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[45, 46, 47], answer=46, correct_when='Shows 46 (the number cards): 46', tool={'k': 'bundles', 'tens': 4, 'ones': 6}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _str(t, o, first=False):
+    """t bundles of 10 straws and o more: best tools, support tools and No writing way."""
+    n = 10 * t + o
+    np = (dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[n - 1, n, n + 10], answer=n,
+               correct_when=f'Shows {n} (the number cards): {n}', tool=BU_T(t, o)) if first else
+          dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.',
+               steps=[{'prompt': '___ groups of 10.', 'choices': [t - 1, t, t + 1], 'answer': t, 'card': 'fingers'},
+                      {'prompt': f'The number is ___.', 'choices': [n - 1, n, n + 1], 'answer': n, 'card': 'number'}],
+               correct_when=f'Says {t} and {n} (or holds up the cards): {t} groups of 10 and {o} more. {n}.', tool=BU_T(t, o)))
+    return dict(best=[BU_T(t, o), {"k": "base10", "a": n, "op": "show", "cols": ["T", "O"]}, {"k": "hundred", "end": 100, "shade": [n]}],
+                tools=(BU_T(t, o), {"k": "pvchart", "cols": ["T", "O"], "digits": n}), nopencil=np)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the groups of 10 and the ones are counted; students write the number
+add_problem(L, "wedo", dict(wide=True, prompt="Count the straws.", svg=straws(4, 7), work=frs("4 groups of 10 and 7 more", LONG[1]), a="47",
+                            notes="Partly worked: the first line is done (4 groups of 10 and 7 more). Students write the number, 47."),
+            dict(intro="In this problem we finish the last step.", point="The first line is done: 4 groups of 10 and 7 more. Count the bundles in tens, then count on the loose ones: 47.",
+                 steps=["Read the first line together: 4 groups of 10 and 7 more.", "Touch the bundles: 10, 20, 30, 40.", "Count on the loose straws: 41 ... 47.", "Students write 47."],
+                 say="“The first line is done. 4 groups of 10 and 7 more. What is the number?”", student="“4 groups of 10 and 7 more. The number is 47.”",
+                 ell="Frame: “4 groups of 10 and 7 more. The number is ___.”", tier2="Real straws and bands: build 47 first.",
+                 watch="Writing 74 or 11. Response: “Count the bundles in tens first: 10, 20, 30, 40.”",
+                 stuck="Reteach the prerequisite: count in tens, then count on in ones. Point to each bundle: 10, 20, 30, 40, then 41, 42 ...",
+                 tools=[BU_T(4, 7)]),
+            G10(4, 7), at=0, **_str(4, 7, first=True))
+# decision 7: 3 ★ "Count the ..." group-of-10 problems in a row (straws 27, new straws 61, stars 51); the cubes problem follows
+add_problem(L, "youdo", dict(stars=1, prompt="Count the straws.", svg=straws(6, 1), work=frs(TO, NUM), a="6 groups of 10 and 1 more. 61."),
+            dict(intro="In this problem we count straws.", point="★ 6 bundles is 60; 1 more is 61.", steps=["10, 20, 30, 40, 50, 60.", "61.", "Write 6 and 61."],
+                 tell="“Count the bundles first.”", ell="Frame: “6 groups of 10 and 1 more.”", tier2="Real straws.",
+                 watch="Writing 7. Response: “Each bundle is 10.”", stuck="Reteach the prerequisite: count in tens to 60 on a hundred square, then 1 more.",
+                 tools=[BU_T(6, 1)]),
+            G10(6, 1), at=1, **_str(6, 1))
+_T = "Reteach the prerequisite: count in tens to 100. Point to each bundle and say 10, 20, 30."
+_O = "Reteach the prerequisite: count on in ones from a ten. Start at 40, touch each loose one: 41, 42, 43."
+_R = "Reteach the prerequisite: a full row is 10. Cover the part row, count the full rows in tens, then uncover it."
+_C = "Reteach the prerequisite: make exactly 10. Count 10 counters into a cup, then the next 10."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count in tens on a hundred square: 10, 20, 30, 40, 50."), (None, _O), (None, None)],
+    "ido": [(None, _T), (None, _C)],
+    "wedo": [(None, None), (None, _T), (None, _R), (None, _T)],
+    "youdo": [(None, _T), (None, None), (None, _T), (None, _R), (None, _C), (None, _R), (None, _T), (None, _T),
+              (None, "Reteach the prerequisite: 10 groups of 10 is 100. Count in tens down the last column of a hundred square.")],
+    "exit": [("“Read it yourself. Count the bundles in tens.”", _T), ("“Read it yourself. Is the last row full?”", _R)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ group-of-10 counting problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

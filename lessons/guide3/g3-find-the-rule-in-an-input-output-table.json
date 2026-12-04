@@ -1,0 +1,19 @@
+{"slug": "g3-find-the-rule-in-an-input-output-table",
+ "slides": [
+  {"n": 1, "say": "Today we find the rule in an input-output table and use it.", "ask": "What is a rule in an input-output table?", "look_for": {"right": "One change that works for every input.", "mistake": "Checks only one pair and stops."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 12 × 2?", "look_for": {"right": "1: 24 · 2: 396 · 3: 3:30 · 4: 45", "mistake": "Writes 387 for 10 more than 386: adds 1."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "Which digit changes when we add 10?", "look_for": {"right": "1: 24 · 2: 396 · 3: 3:30 · 4: 45", "mistake": "Writes 14 for 12 × 2: adds 2."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What do we add to 8 to make 12?", "look_for": {"right": "A: 4 · B: 12 · C: 12", "mistake": "Writes 20 for A: adds 8 + 12."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "What is 4 groups of 3?", "look_for": {"right": "A: 4 · B: 12 · C: 12", "mistake": "Writes 7 for 4 × 3: adds instead."}},
+  {"n": 6, "say": "Find what changes each input, then check every pair.", "ask": "Why do we check every pair?", "look_for": {"right": "One pair can fool us; the rule must work for all.", "mistake": "Reads along the output row, not from input to output."}},
+  {"n": 7, "say": "I go from each input to its output.", "ask": "What changes 2 into 6?", "look_for": {"right": "add 4", "mistake": "Says add 1: reads along the output row."}},
+  {"n": 8, "say": "Add 4 works for 1 to 5, so I check the next pair.", "ask": "Does add 4 change 2 into 10?", "look_for": {"right": "multiply by 5 (add 4 works for 1 → 5 only)", "mistake": "Stops at add 4 after one pair."}},
+  {"n": 9, "say": "The rule is subtract 3.", "ask": "What is each input take away 3?", "look_for": {"right": "12, 17", "mistake": "Adds 3 instead of subtracting."}},
+  {"n": 10, "say": "Find the rule, then use it on 9.", "ask": "How much more is each output than its input?", "look_for": {"right": "add 10; 19", "mistake": "Writes 18 or 20 for the missing output."}},
+  {"n": 11, "say": "Check add, then check multiply.", "ask": "What is 6 × 3?", "look_for": {"right": "multiply by 3; 18", "mistake": "Writes 15: adds 3 along the output row."}},
+  {"n": 12, "say": "Tiny says the rule is add 2.", "ask": "What is 3 + 2?", "look_for": {"right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.", "mistake": "Circles Yes after checking only 2 → 4."}},
+  {"n": 13, "say": "Each table has 4 chairs.", "ask": "How many chairs do 3 tables have?", "look_for": {"right": "12, 16 (multiply by 4)", "mistake": "Writes 9, 10: adds 1 each time."}},
+  {"n": 14, "say": "Now find and use rules on page 4.", "ask": "What changes 1 into 3?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Writes add 1 for box 1: reads along the output row."}},
+  {"n": 15, "say": "Let's check your rules.", "ask": "Why is Amal's add 6 wrong?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Adds 6 to the outputs in box 6 instead of taking 6 away."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "Does add 9 work for every pair?", "look_for": {"right": "1: add 7; 14 · 2: multiply by 10; 40", "mistake": "Writes add 9 for box 2: checks only 1 → 10."}}
+ ]}

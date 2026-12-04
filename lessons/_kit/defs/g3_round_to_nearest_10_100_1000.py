@@ -84,9 +84,9 @@ L = dict(
         dict(stars=2, wide=True, prompt="Round 8,962 to the nearest 100. Round 1,705 and 7,511 to the nearest 1,000.", work=f'<p class="frame">8,962 → {BOX} &nbsp; 1,705 → {BOX} &nbsp; 7,511 → {BOX}</p>', a="9,000 · 2,000 · 8,000"),
         dict(stars=2, prompt="Circle the numbers that round to 5,000 to the nearest 1,000.", work=choices(["4,499", "4,500", "4,950", "5,050", "5,499", "5,500"]),
              a="4,500 · 4,950 · 5,050 · 5,499"),
-        dict(stars=3, prompt="Eva rounds 4,549 to 4,550, then to 4,600. Is 4,549 to the nearest 100 really 4,600?",
+        dict(stars=3, prompt="Fatima rounds 4,549 to 4,550. Then she rounds 4,550 to 4,600. Does 4,549 round to 4,600 to the nearest 100?",
              work=yes_no() + RS(4549, 100), a="No. Always start from the number: 4,549 is closer to 4,500."),
-        dict(stars=3, prompt="A number rounds to 2,600 (nearest 100) and to 3,000 (nearest 1,000). What could it be?",
+        dict(stars=3, prompt="A number rounds to 2,600 to the nearest 100. It rounds to 3,000 to the nearest 1,000. What could the number be?",
              work=f'<p class="frame">It could be {BOX}</p>', a="Any number from 2,550 to 2,649, e.g. 2,600"),
     ],
     exit=[
@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Round up / round down”. A digit trick with no number line. Rounding an already rounded number.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, time, times, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The two thousands either side: 2,478 is between 2,000 and 3,000.</li><li>Round to the nearest 10: 628 → 630.</li><li>Name the columns: the hundreds digit of 3,851 is 8.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot find the two multiples a number lies between, stay here. Run the WR TA Pre-teach: 18 on a 10 to 20 line, then 230 on a 200 to 300 line.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot find the two multiples a number lies between, stay here. Run the instructional assistant pre-teach: 18 on a 10 to 20 line, then 230 on a 200 to 300 line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple</b> = a number in the count (10, 20 … or 1,000, 2,000 …)</li><li><b>nearest</b> = closest</li><li><b>round</b> = swap for the nearest multiple</li></ul>
 <h4>Teacher words</h4><ul><li>“Which two multiples does it lie between?”</li><li>“Where does it sit on the line? Nearer which end?”</li><li>“For the nearest 100, which column do we check?”</li><li>“Is it 5 or more? Then the next multiple.”</li></ul>
 <h4>Routine</h4><p>Read it, place it on the line, say which is closer, write it, justify it.</p>""",
@@ -125,7 +125,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 for p, g in zip(L["prereq"], [
     _gd(point="The two thousands either side of 2,478.", say="“Count in 1,000s: which thousand comes after 2,478?”", ell="Frame: “___ is between ___ and ___.”",
         tier2="Use thousand cubes: 2 cubes, then 3 cubes.", watch="Saying 2,500. Response: “A thousand ends in 000.”",
-        stuck="Gate: run the TA pre-teach (18 on 10 to 20, 230 on 200 to 300)."),
+        stuck="Gate: run the instructional assistant pre-teach (18 on 10 to 20, 230 on 200 to 300)."),
     _gd(point="Round to the nearest 10: 628 → 630.", say="“628 is between 620 and 630.”", ell="Frame: “___ rounds to ___.”", tier2="Draw a 620 to 630 line.",
         watch="Answering 600. Response: “Nearest 10: the tens either side.”"),
     _gd(point="Name the columns: the hundreds digit is 8.", say="“Thousands, hundreds, tens, ones.”", ell="Point and say each column name.", tier2="Write 3,851 in a place value chart.",
@@ -169,18 +169,18 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ The range that rounds to 5,000: 4,500 to 5,499.", steps="1. Halfway below 5,000 is 4,500. 2. Halfway above is 5,500 (goes to 6,000). 3. Circle numbers from 4,500 to 5,499.",
         tell="“Numbers below and above 5,000 can round to it.”", ell="Say: “___ rounds to ___.”", tier2="Draw 4,000 to 6,000 with both halfway marks.",
         watch="Circling 5,500. Response: “5,500 is halfway: it goes to 6,000.”"),
-    _gd(point="★★★ Always start from the original number.", steps="1. Ignore Eva's 4,550. 2. 4,549 is between 4,500 and 4,600. 3. Before 4,550: 4,500.", tell="“Round the number you were given, once.”",
-        student="“No. 4,549 is closer to 4,500.”", ell="Frame: “Eva is wrong because ___.”", tier2="Show 4,549 on the 4,500 to 4,600 line.",
-        watch="Agreeing with Eva. Response: “Is 4,549 before or after 4,550?”", reveals="Avoids double rounding."),
-    _gd(point="★★★ Two conditions: 2,550 to 2,649 also round to 3,000.", steps="1. Rounds to 2,600: 2,550 to 2,649. 2. Check each rounds to 3,000. 3. Pick one.", tell="“Test your number both ways.”",
-        ell="Frame: “It could be ___ because ___.”", tier2="Give a 2,500 to 2,700 line.", watch="Choosing 2,600 only, or 3,000. Response: “Many numbers work. Test yours.”",
+    _gd(point="★★★ Always start from the original number.", steps="1. Ignore Fatima's 4,550. 2. 4,549 is between 4,500 and 4,600. 3. Before 4,550: 4,500.", tell="“Round the number you were given, once.”",
+        student="“No. 4,549 is closer to 4,500.”", ell="Frame: “Fatima is wrong because ___.”", tier2="Show 4,549 on the 4,500 to 4,600 line.",
+        watch="Agreeing with Fatima. Response: “Is 4,549 before or after 4,550?”", reveals="Avoids double rounding."),
+    _gd(point="★★★ Two conditions: 2,550 to 2,649 also round to 3,000.", steps="1. Rounds to 2,600: 2,550 to 2,649. 2. Check each rounds to 3,000. 3. Pick one.", tell="“Check your number both ways.”",
+        ell="Frame: “It could be ___ because ___.”", tier2="Give a 2,500 to 2,700 line.", watch="Choosing 2,600 only, or 3,000. Response: “Many numbers work. Check yours.”",
         reveals="Reasons about ranges. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="7,126 to the nearest 10 is 7,130.", ell="Read the question aloud.", tier2="Allow a number line.", watch="7,100. Response: “Nearest 10: check the ones.”",
         reveals="Checks the ones column."),
     _gd(point="4,996 → 5,000; 2,006 → 2,000.", ell="Frame: “I look at the ___ column.”", tier2="Allow a place value chart.", watch="4,996 → 4,900. Response: “The tens digit is 9.”",
-        reveals="Picks the right column. Students who miss it need the TA pre-teach."),
+        reveals="Picks the right column. Students who miss it need the instructional assistant pre-teach."),
 ]): p["guide"] = g
 
 # ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
@@ -238,7 +238,7 @@ upgrade_all(L, "youdo", [
     ("In this problem we round 2,004 three ways.", None, [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 2004}] + _nl(2004, 2000, 2010)),
     ("In this problem we round 3 numbers.", None, _nl(8962, 8900, 9000) + _nl(1705, 1000, 2000) + _nl(7511, 7000, 8000)),
     ("In this problem we find the numbers that round to 5,000.", None, [{"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}]),
-    ("In this problem we check Eva. Eva rounds twice.", None, _nl(4549, 4500, 4600)),
+    ("In this problem we check Fatima. Fatima rounds twice.", None, _nl(4549, 4500, 4600)),
     ("In this problem we find a number that rounds to 2,600 and to 3,000.", None, [{"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all"}]),
 ])
 upgrade_all(L, "exit", [
@@ -321,15 +321,15 @@ _SUP = {
           [NL(8962, 8900, 9000), NL(1705, 1000, 2000), NL(7511, 7000, 8000)]),
         S(["Write the 6 numbers on cards.", "Put each card on a floor line from 4,000 to 6,000.", "Keep the cards between 4,500 and 5,499."],
           ["Draw 4,000 to 6,000 with halfway marks 4,500 and 5,500.", "Shade from 4,500 up to just before 5,500."],
-          "“Numbers on both sides of 5,000 round to 5,000. 4,500 is halfway, so it goes on to 5,000; 5,500 goes on to 6,000.”", "Test 4,499 and 4,500 first.",
+          "“Numbers on both sides of 5,000 round to 5,000. 4,500 is halfway, so it goes on to 5,000; 5,500 goes on to 6,000.”", "Check 4,499 and 4,500 first.",
           [{"k": "numberline", "from": 4000, "to": 6000, "step": 500, "labels": "all", "marks": [4499, 4500, 4950, 5050, 5499, 5500]}]),
         S(["Show 4,549 with counters.", "Look at the tens: 4. Less than 5: 4,500.", "Do not round 4,550 again."],
           ["Mark 4,549 on the 4,500 to 4,600 line.", "It is just before 4,550: 4,500."],
           "“We round the number we are given, one time.”", "Compare: 4,549 and 4,550. Which is before halfway?",
           [NL(4549, 4500, 4600), PV(4549)]),
-        S(["Write number cards 2,500 to 2,700 in 50s.", "Test a card: does it round to 2,600? To 3,000?"],
+        S(["Write number cards 2,500 to 2,700 in 50s.", "Check a card: does it round to 2,600? To 3,000?"],
           ["Draw 2,500 to 2,700. Shade 2,550 to 2,649.", "Pick any number in the shaded part."],
-          "“Many numbers work. Test your number both ways.”", "Start with 2,600: test it.",
+          "“Many numbers work. Check your number both ways.”", "Start with 2,600: check it.",
           [{"k": "numberline", "from": 2500, "to": 2700, "step": 50, "labels": "all", "marks": [2550, 2600]}]),
     ],
     "exit": [
@@ -473,6 +473,39 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 4900, "to": 5000, "step": 10, "labels": [4900, 4950, 5000], "marks": [4996]}, {"k": "zoomline", "n": 4996, "from": 4900, "to": 5000, "showHalf": True}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the two multiples of 10 and halfway are found; students write the rounded number
+add_problem(L, "wedo", dict(wide=True, prompt="Round 5,836 to the nearest 10.", svg=rline(5830, 5840, 10, value=5836, labels=[5830, 5835, 5840]),
+                            work=f'<p class="frame">5,836 is between 5,830 and 5,840. It is after halfway. 5,836 rounds to {BOX}</p>', a="5,840",
+                            notes="Partly worked: the two multiples of 10 and halfway are found. Students write the closer multiple."),
+            dict(intro="In this problem we finish the last step.", point="Nearest 10: check the ones. 5,836 is after the red halfway mark, 5,835, so it is closer to 5,840.",
+                 steps=["Read the line together: 5,836 is between 5,830 and 5,840.", "It is after halfway.", "Students write 5,840."],
+                 say="“5,836 is between 5,830 and 5,840. It is after halfway. Which multiple of 10 is closer?”", student="“5,836 rounded to the nearest 10 is 5,840.”",
+                 ell="Frame: “5,836 rounds to ___.”", tier2="Underline the ones digit, 6, in a place value chart.",
+                 watch="Writing 5,800 or 6,000 (wrong place). Response: “Nearest 10: which tens is it between?”",
+                 stuck="Reteach the prerequisite: round a 2-digit number to the nearest 10. Round 36 on a 30 to 40 line, then put 5,8 back in front.",
+                 tools=_nl(5836, 5830, 5840) + [PV(5836)]),
+            S(["Build 5,836 with place value counters.", "Look at the ones: 6. 5 or more: 5,840."], ["Mark 5,836 on the 5,830 to 5,840 line.", "It is after 5,835: 5,840."],
+              "“Nearest 10: check the ones. 6 ones is past halfway.”", "Count the jumps to each end: 6 and 4.", [NL(5836, 5830, 5840), PV(5836)]),
+            best=[{"k": "numberline", "from": 5830, "to": 5840, "step": 1, "labels": [5830, 5835, 5840], "marks": [5836]}, {"k": "zoomline", "n": 5836, "from": 5830, "to": 5840, "showHalf": True, "round": "10"},
+                  {"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5836}],
+            tools=({"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 5836}, {"k": "numberline", "from": 5830, "to": 5840, "step": 1, "labels": [5830, 5835, 5840], "marks": [5836]}), at=0)
+_B = "Reteach the prerequisite: the two multiples either side. Count on a line in 10s, 100s or 1,000s and stop before and after the number."
+_C = "Reteach the prerequisite: the column to check. Write the number in a Th | H | T | O chart and put a finger on the column after the place you round to."
+_H = "Reteach the prerequisite: halfway. On a 0 to 10 line, 5 is in the middle. Halfway goes to the next multiple."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: round a 2-digit number to the nearest 10. Round 28 on a 20 to 30 line."),
+               (None, "Reteach the prerequisite: the places. Write 3,851 in a Th | H | T | O chart and read each column name.")],
+    "ido": [(None, _B), (None, _C), (None, _C)],
+    "wedo": [(None, None), (None, _C), (None, _H), (None, _B), (None, _C)],
+    "youdo": [(None, _B), (None, _C), (None, _C), (None, _C), (None, _C), (None, _H),
+              (None, "Reteach the prerequisite: round once, from the number you are given. Mark 4,549 and 4,550 on a 4,500 to 4,600 line."), (None, _H)],
+    "exit": [("“Read it yourself. Nearest 10: check the ones.”", _C), ("“Read it yourself. Say the place, then check the column after it.”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Round on a number line" problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits (the wide 9,515 line takes half a page)
 
 # Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
 from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402

@@ -278,7 +278,7 @@ upgrade(L, {
         dict(intro="In this problem the bottom line has bigger parts.", tools=[FL([9, 3], ["1 3/9", "1 6/9"], 2)],
              steps=["Find 1 3/9 on top.", "Go straight down: 1 1/3.", "Find 1 6/9: down to 1 2/3."],
              point="3 ninths fill 1 third, so fewer, bigger parts can name the same point."),
-        dict(intro="In this problem we answer a test question: which fraction is equal to 1/4?", tools=[FL([4, 8], [{"at": "1/4", "show": "?"}])],
+        dict(intro="In this problem we answer an assessment question: which fraction is equal to 1/4?", tools=[FL([4, 8], [{"at": "1/4", "show": "?"}])],
              point="Equal fractions are at the same point. 1/4 lines up with 2/8 because each quarter is cut into 2 eighths.",
              steps=["Find 1/4 on the top line.", "Go straight down to the bottom line.", "Count the eighths from 0: 1, 2. It is 2/8.", "Circle 2/8."],
              say="“Where is 1 quarter? Go straight down. How many eighths from 0?”", student="“1/4 is equal to 2/8 because they are at the same point.”",

@@ -88,7 +88,7 @@ L["guide"] = guide(
     avoid="The × sign; scaled bar charts (later).",
     strands=["addition (fluency)", "mass (last week)", "halves (last month)", "place value (last term)"],
     checks=["Count in 2s: 6, 8, 10.", "Count in 5s: 10, 15, 20.", "7 − 4 = 3."],
-    gate="if students cannot read a row with the key, secure drawing with a key and skip counting first (TA pre-teach: one row, key 2, cubes alongside).",
+    gate="if students cannot read a row with the key, secure drawing with a key and skip counting first (instructional assistant pre-teach: one row, key 2, cubes alongside).",
     vocab=[("key", "tells what 1 symbol is worth"), ("represents", "stands for"), ("difference", "how many more or fewer")],
     words=["“What does the key show? What is 1 symbol worth?”", "“How many symbols? So how many altogether?”",
            "“Half a symbol: what is half of the key?”", "“Does the question want a total or a difference?”"],
@@ -123,7 +123,7 @@ attach(L, {
           "Writing 16. Response: “Count in 5s.”", tools=[SC(5, 25)]),
         N("In this problem we subtract 4 from 7.", "Count on from 4 to 7: 3.", ["Start at 4.", "Count on: 5, 6, 7.", "3."], "Frame: “7 take away 4 is 3.”",
           "Cube towers.", "Writing 11. Response: “It is minus.”", tools=[CMP(7, 4, "7", "4")],
-          stuck="Gate: if reading a row with the key is not secure, use the TA pre-teach with cubes."),
+          stuck="Gate: if reading a row with the key is not secure, use the instructional assistant pre-teach with cubes."),
     ],
     "ido": [
         N("In this problem we read Sam's row.", "1 circle = 2 goals, so 4 circles represent 8 goals.", ["Read the key: 2.", "Touch each circle.", "Count in 2s: 2, 4, 6, 8."],

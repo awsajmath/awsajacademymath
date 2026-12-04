@@ -96,7 +96,7 @@ L["guide"] = guide(
     avoid="“Odd and even” rules or only halving. Dividing top and bottom by different numbers. Saying “cancel”.",
     strands=["multiply facts", "coordinates", "prime numbers", "addition"],
     checks=["Equivalent fractions: 3/4 = 9/12.", "Factors of 12.", "A common factor of 6 and 9."],
-    gate="if students cannot find a common factor, list the factors of both numbers and ring the shared ones (TA pre-teach) before simplifying.",
+    gate="if students cannot find a common factor, list the factors of both numbers and ring the shared ones (instructional assistant pre-teach) before simplifying.",
     vocab=[("simplify", "divide the numerator and the denominator by the same number"), ("common factor", "a factor of both numbers"),
            ("equivalent fractions", "same value: 6 ninths = 2 thirds")],
     words=["“What is a common factor of the numerator and the denominator?”", "“Divide both numbers by the same factor.”",

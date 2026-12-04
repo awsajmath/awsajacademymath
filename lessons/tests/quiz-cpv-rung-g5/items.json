@@ -1,0 +1,1437 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "rung",
+ "unit": "RUNG.counting-place-value.G5",
+ "name": "Counting and Place Value, Grade 5 rung",
+ "grade": "G5",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-rung-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention rung",
+   "lessons_per_week": 2,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz Week 1",
+     "week": 1,
+     "paper": "quiz-cpv-rung-g5/rung-w01.json",
+     "key": "quiz-cpv-rung-g5/rung-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g5/rung-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G5_Numbers_to_1000000",
+       "title": "Numbers to 1,000,000"
+      },
+      {
+       "id": "G5_Numbers_to_10000000",
+       "title": "Numbers to 10,000,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the value of the 4 in 472,692.",
+       "form_prompt": "Write the value of the 4 in 472,692.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "400,000",
+       "accept": [
+        "400,000",
+        "400000"
+       ],
+       "paper_answer": "400,000",
+       "answer_full": "400,000",
+       "points": 1,
+       "help": "Say: \"Write the value of the 4 in 472,692.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 4 in 472,692.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 604,821 = 600,000 + (a) ___ + (b) ___ + 20 + 1 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4,000; 800",
+       "accept": [
+        "4,000; 800",
+        "4000; 800",
+        "4,000, 800"
+       ],
+       "paper_answer": "4,000 and 800",
+       "answer_full": "4,000 and 800",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to each box as you read: \"604,821 = 600,000 + … + … + 20 + 1.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to each box as you read: \"604,821 = 600,000 + … + … + 20 + 1.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "604,821 = 600,000 + ___ + ___ + 20 + 1",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the number with commas.",
+       "form_prompt": "Write the number with commas. 1360355 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,360,355",
+       "accept": [
+        "1,360,355",
+        "1360355"
+       ],
+       "paper_answer": "1,360,355",
+       "answer_full": "1,360,355",
+       "points": 1,
+       "help": "Say: \"Write the number with commas.\" Point to each box as you read: \"1360355 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number with commas.\" Point to each box as you read: \"1360355 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1360355 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "1360325": "1360355"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the number with commas.",
+       "form_prompt": "Write the number with commas. 1460325 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,460,325",
+       "accept": [
+        "1,460,325",
+        "1460325"
+       ],
+       "paper_answer": "1,460,325",
+       "answer_full": "1,460,325",
+       "points": 1,
+       "help": "Say: \"Write the number with commas.\" Point to each box as you read: \"1460325 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number with commas.\" Point to each box as you read: \"1460325 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1460325 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "1360325": "1460325"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": "prior",
+        "lesson": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "from": "rung",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "prompt": "Find 5,400 ÷ 90.",
+       "form_prompt": "Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60; 60",
+       "accept": [
+        "6; 60; 60",
+        "6, 60, 60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "6; 60; 60",
+       "points": 1,
+       "help": "Say: \"Find 5,400 ÷ 90.\" Point to each box as you read: \"54 ÷ 9 = … 540 tens ÷ 9 tens = … 5,400 ÷ 90 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 5,400 ÷ 90.\" Point to each box as you read: \"54 ÷ 9 = … 540 tens ÷ 9 tens = … 5,400 ÷ 90 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "54 ÷ 9 = ___ 540 tens ÷ 9 tens = ___ 5,400 ÷ 90 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": "prior",
+        "lesson": "G4_Place_value_10_times_and_one_tenth",
+        "from": "rung",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
+       "form_prompt": "Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "5,013",
+        "1,452",
+        "3,507"
+       ],
+       "answer": "3,507",
+       "accept": [
+        "3,507",
+        "3507"
+       ],
+       "paper_answer": "3,507",
+       "answer_full": "3,507 (its 5 is 500, one tenth of 5,000)",
+       "points": 1,
+       "help": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.\" Point to the picture. Read the choices: \"5,013\", \"1,452\", \"3,507\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5,013 1,452 3,507",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Place_value_10_times_and_one_tenth",
+        "title": "Place value: 10 times and one tenth of a digit's value",
+        "url": "/lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
+        "problem": "Exit ticket 2",
+        "helper": "pvchart"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": "prior",
+        "lesson": "G4_Round_within_1000000",
+        "from": "rung",
+        "grade": "G4"
+       },
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "prompt": "Round 865,210 to the nearest 1,000.",
+       "form_prompt": "Round 865,210 to the nearest 1,000. 865,210 rounds to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "865,000",
+       "accept": [
+        "865,000",
+        "865000"
+       ],
+       "paper_answer": "865,000",
+       "answer_full": "865,000",
+       "points": 1,
+       "help": "Say: \"Round 865,210 to the nearest 1,000.\" Point to each box as you read: \"865,210 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 865,210 to the nearest 1,000.\" Point to each box as you read: \"865,210 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "865,210 rounds to ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Round_within_1000000",
+        "title": "Round within 1,000,000",
+        "url": "/lessons/g4-round-within-1000000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "765210": "865210",
+        "765000": "865000"
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz Week 2",
+     "week": 2,
+     "paper": "quiz-cpv-rung-g5/rung-w02.json",
+     "key": "quiz-cpv-rung-g5/rung-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g5/rung-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G5_Read_and_write_numbers_to_10000000",
+       "title": "Read and write numbers to 10,000,000"
+      },
+      {
+       "id": "G5_Powers_of_10",
+       "title": "Powers of 10"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W02 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million.",
+       "form_prompt": "Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "500,000",
+       "accept": [
+        "500,000",
+        "500000"
+       ],
+       "paper_answer": "500,000",
+       "answer_full": "2,083,012; 500,000",
+       "points": 1,
+       "help": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Point to each box as you read: \"Digits: … Half a million: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits: two million, eighty-three thousand, twelve. Then write half a million.\" Point to each box as you read: \"Digits: … Half a million: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Digits: ___ Half a million: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write 4,505,604 in words.",
+       "form_prompt": "Write 4,505,604 in words.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "four million, five hundred five thousand, six hundred four",
+       "accept": [
+        "four million, five hundred five thousand, six hundred four"
+       ],
+       "paper_answer": "four million, five hundred five thousand, six hundred four",
+       "answer_full": "four million, five hundred five thousand, six hundred four",
+       "points": 1,
+       "help": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4,505,604 in words.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write in digits.",
+       "form_prompt": "Write in digits. four million, two hundred thousand, sixty ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4,200,060",
+       "accept": [
+        "4,200,060",
+        "4200060"
+       ],
+       "paper_answer": "4,200,060",
+       "answer_full": "4,200,060",
+       "points": 1,
+       "help": "Say: \"Write in digits.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write in digits.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "four million, two hundred thousand, sixty ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "prompt": "Find 27 × 1,000.",
+       "form_prompt": "Find 27 × 1,000.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27,000",
+       "accept": [
+        "27,000",
+        "27000"
+       ],
+       "paper_answer": "27,000",
+       "answer_full": "27,000",
+       "points": 1,
+       "help": "Say: \"Find 27 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 27 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "problem": "You Do 1",
+        "helper": "shift"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "47": "27",
+        "47000": "27000"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 412 × 10 = (a) ___ 412 × 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4,120; 41,200",
+       "accept": [
+        "4,120; 41,200",
+        "4120; 41200",
+        "4,120, 41,200"
+       ],
+       "paper_answer": "41,200",
+       "answer_full": "4,120; 41,200",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to each box as you read: \"412 × 10 = … 412 × 100 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to each box as you read: \"412 × 10 = … 412 × 100 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "412 × 10 = ___ 412 × 100 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "612": "412",
+        "6120": "4120",
+        "61200": "41200"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G5_Numbers_to_10000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
+       "form_prompt": "Write the numeral: three million, twenty thousand, five hundred three.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,020,503",
+       "accept": [
+        "3,020,503",
+        "3020503"
+       ],
+       "paper_answer": "3,020,503",
+       "answer_full": "3,020,503",
+       "points": 1,
+       "help": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral: three million, twenty thousand, five hundred three.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "problem": "Exit ticket 1",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G5_Numbers_to_1000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 1,000,000 = 900,000 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100,000",
+       "accept": [
+        "100,000",
+        "100000"
+       ],
+       "paper_answer": "100,000",
+       "answer_full": "100,000",
+       "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Point to each box as you read: \"1,000,000 = 900,000 + …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Point to each box as you read: \"1,000,000 = 900,000 + …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,000,000 = 900,000 + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "problem": "You Do 8",
+        "helper": "pwl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz Week 3",
+     "week": 3,
+     "paper": "quiz-cpv-rung-g5/rung-w03.json",
+     "key": "quiz-cpv-rung-g5/rung-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g5/rung-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G5_Number_line_to_10000000",
+       "title": "Number line to 10,000,000"
+      },
+      {
+       "id": "G5_Compare_and_order_any_integers",
+       "title": "Compare and order any integers"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the number at the arrow.",
+       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7,000,000",
+       "accept": [
+        "7,000,000",
+        "7000000"
+       ],
+       "paper_answer": "7,000,000",
+       "answer_full": "7,000,000",
+       "points": 1,
+       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Point to each box as you read: \"The arrow points to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Point to each box as you read: \"The arrow points to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Number_line_to_10000000",
+        "title": "Number line to 10,000,000",
+        "url": "/lessons/g5-number-line-to-10000000/",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "4000000": "7000000"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the number at the arrow.",
+       "form_prompt": "Write the number at the arrow. The arrow points to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,000,000",
+       "accept": [
+        "1,000,000",
+        "1000000"
+       ],
+       "paper_answer": "1,000,000",
+       "answer_full": "1,000,000",
+       "points": 1,
+       "help": "Say: \"Write the number at the arrow.\" Point to the picture. Point to each box as you read: \"The arrow points to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Point to each box as you read: \"The arrow points to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The arrow points to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Number_line_to_10000000",
+        "title": "Number line to 10,000,000",
+        "url": "/lessons/g5-number-line-to-10000000/",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "4000000": "1000000"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 3,218,000 ___ 3,281,000",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "<",
+       "answer_full": "<",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"3,218,000 … 3,281,000.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"3,218,000 … 3,281,000.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,218,000 ___ 3,281,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Order from smallest to greatest. Write the letters.",
+       "form_prompt": "Order from smallest to greatest. Write the letters.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B, D, A, C",
+       "accept": [
+        "B, D, A, C",
+        "b, d, a, c"
+       ],
+       "paper_answer": "B, D, A, C",
+       "answer_full": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest. Write the letters.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "problem": "You Do 4",
+        "helper": "order_pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G5_Read_and_write_numbers_to_10000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Which is six million, thirteen thousand, thirty? Circle.",
+       "form_prompt": "Which is six million, thirteen thousand, thirty? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 6,130,030",
+        "b) 6,013,030",
+        "c) 6,013,300",
+        "d) 6,300,013"
+       ],
+       "answer": "b) 6,013,030",
+       "accept": [
+        "b) 6,013,030",
+        "b) 6013030",
+        "b",
+        "6,013,030"
+       ],
+       "paper_answer": "b) 6,013,030",
+       "answer_full": "b) 6,013,030",
+       "points": 1,
+       "help": "Say: \"Which is six million, thirteen thousand, thirty? Circle.\" Read the choices: \"a) 6,130,030\", \"b) 6,013,030\", \"c) 6,013,300\", \"d) 6,300,013\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is six million, thirteen thousand, thirty? Circle.\" Read the choices: \"a) 6,130,030\", \"b) 6,013,030\", \"c) 6,013,300\", \"d) 6,300,013\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 6,130,030 b) 6,013,030 c) 6,013,300 d) 6,300,013",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G5_Numbers_to_10000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,125,406",
+       "accept": [
+        "3,125,406",
+        "3125406"
+       ],
+       "paper_answer": "3,125,406",
+       "answer_full": "3,125,406",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_10000000",
+        "title": "Numbers to 10,000,000",
+        "url": "/lessons/g5-numbers-to-10000000/",
+        "problem": "You Do 1",
+        "helper": "pvc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G5_Numbers_to_1000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write the value of the 9 in 591,036.",
+       "form_prompt": "Write the value of the 9 in 591,036.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90,000",
+       "accept": [
+        "90,000",
+        "90000"
+       ],
+       "paper_answer": "90,000",
+       "answer_full": "90,000",
+       "points": 1,
+       "help": "Say: \"Write the value of the 9 in 591,036.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the value of the 9 in 591,036.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w04": {
+     "name": "Weekly quiz Week 4",
+     "week": 4,
+     "paper": "quiz-cpv-rung-g5/rung-w04.json",
+     "key": "quiz-cpv-rung-g5/rung-w04.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g5/rung-w04.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G5_Round_any_integer",
+       "title": "Round any integer"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g5 rung W04 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Round 173,815 to the nearest 10,000.",
+       "form_prompt": "Round 173,815 to the nearest 10,000. Rounded to the nearest 10,000: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "170,000",
+       "accept": [
+        "170,000",
+        "170000"
+       ],
+       "paper_answer": "170,000",
+       "answer_full": "170,000",
+       "points": 1,
+       "help": "Say: \"Round 173,815 to the nearest 10,000.\" Point to the picture. Point to each box as you read: \"Rounded to the nearest 10,000: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 173,815 to the nearest 10,000.\" Point to the picture. Point to each box as you read: \"Rounded to the nearest 10,000: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Round_any_integer",
+        "title": "Round any integer",
+        "url": "/lessons/g5-round-any-integer/",
+        "problem": "You Do 2",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "273815": "173815",
+        "270000": "170000",
+        "280000": "180000"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Round 78,547 to the nearest:",
+       "form_prompt": "Round 78,547 to the nearest:",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "78,550; 78,500; 79,000; 80,000",
+       "accept": [
+        "78,550; 78,500; 79,000; 80,000",
+        "78550; 78500; 79000; 80000",
+        "78,550, 78,500, 79,000, 80,000"
+       ],
+       "paper_answer": "78,550; 78,500; 79,000; 80,000",
+       "answer_full": "78,550; 78,500; 79,000; 80,000",
+       "points": 1,
+       "help": "Say: \"Round 78,547 to the nearest:\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 78,547 to the nearest:\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Round_any_integer",
+        "title": "Round any integer",
+        "url": "/lessons/g5-round-any-integer/",
+        "problem": "You Do 4",
+        "helper": "ans_table"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "68547": "78547",
+        "68500": "78500",
+        "68550": "78550",
+        "69000": "79000",
+        "70000": "80000"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Round 253,815 to the nearest 10,000.",
+       "form_prompt": "Round 253,815 to the nearest 10,000. Rounded to the nearest 10,000: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "250,000",
+       "accept": [
+        "250,000",
+        "250000"
+       ],
+       "paper_answer": "250,000",
+       "answer_full": "250,000",
+       "points": 1,
+       "help": "Say: \"Round 253,815 to the nearest 10,000.\" Point to the picture. Point to each box as you read: \"Rounded to the nearest 10,000: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 253,815 to the nearest 10,000.\" Point to the picture. Point to each box as you read: \"Rounded to the nearest 10,000: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Rounded to the nearest 10,000: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Round_any_integer",
+        "title": "Round any integer",
+        "url": "/lessons/g5-round-any-integer/",
+        "problem": "You Do 2",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "273815": "253815",
+        "270000": "250000",
+        "280000": "260000"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Round 68,537 to the nearest:",
+       "form_prompt": "Round 68,537 to the nearest:",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "68,540; 68,500; 69,000; 70,000",
+       "accept": [
+        "68,540; 68,500; 69,000; 70,000",
+        "68540; 68500; 69000; 70000",
+        "68,540, 68,500, 69,000, 70,000"
+       ],
+       "paper_answer": "68,540; 68,500; 69,000; 70,000",
+       "answer_full": "68,540; 68,500; 69,000; 70,000",
+       "points": 1,
+       "help": "Say: \"Round 68,537 to the nearest:\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 68,537 to the nearest:\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Round_any_integer",
+        "title": "Round any integer",
+        "url": "/lessons/g5-round-any-integer/",
+        "problem": "You Do 4",
+        "helper": "ans_table"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "68547": "68537",
+        "68550": "68540"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 1,
+        "lesson": "G5_Compare_and_order_any_integers"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 726,189 ___ 725,189",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"726,189 … 725,189.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"726,189 … 725,189.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "726,189 ___ 725,189",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 2,
+        "lesson": "G5_Read_and_write_numbers_to_10000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Circle all the numbers that are greater than half a million.",
+       "form_prompt": "Circle all the numbers that are greater than half a million. Tick every right answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "50,000",
+        "1,500,000",
+        "550,000",
+        "499,000"
+       ],
+       "answer": "550,000 and 1,500,000",
+       "accept": [
+        "550,000",
+        "1,500,000"
+       ],
+       "paper_answer": "550,000 and 1,500,000",
+       "answer_full": "550,000 and 1,500,000",
+       "points": 1,
+       "help": "Say: \"Circle all the numbers that are greater than half a million.\" Read the choices: \"50,000\", \"1,500,000\", \"550,000\", \"499,000\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the numbers that are greater than half a million.\" Read the choices: \"50,000\", \"1,500,000\", \"550,000\", \"499,000\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50,000 1,500,000 550,000 499,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Read_and_write_numbers_to_10000000",
+        "title": "Read and write numbers to 10,000,000",
+        "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {},
+       "multi": true
+      },
+      {
+       "id": "quiz-cpv-rung-g5-rung-w04-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 3,
+        "lesson": "G5_Numbers_to_1000000"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Circle all the numbers with a 4 worth 40,000.",
+       "form_prompt": "Circle all the numbers with a 4 worth 40,000. Tick every right answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "324,001",
+        "41,230",
+        "142,300",
+        "400,123"
+       ],
+       "answer": "142,300 and 41,230",
+       "accept": [
+        "142,300",
+        "41,230"
+       ],
+       "paper_answer": "142,300 and 41,230",
+       "answer_full": "142,300 and 41,230",
+       "points": 1,
+       "help": "Say: \"Circle all the numbers with a 4 worth 40,000.\" Read the choices: \"324,001\", \"41,230\", \"142,300\", \"400,123\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the numbers with a 4 worth 40,000.\" Read the choices: \"324,001\", \"41,230\", \"142,300\", \"400,123\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "324,001 41,230 142,300 400,123",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G5_Numbers_to_1000000",
+        "title": "Numbers to 1,000,000",
+        "url": "/lessons/g5-numbers-to-1000000/",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {},
+       "multi": true
+      }
+     ]
+    }
+   }
+  }
+ }
+}

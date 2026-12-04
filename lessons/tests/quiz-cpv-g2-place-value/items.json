@@ -1,0 +1,4902 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "unit",
+ "unit": "G2.NBT.1",
+ "name": "Place Value",
+ "grade": "G2",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-g2-place-value",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz W01",
+     "week": 1,
+     "paper": "quiz-cpv-g2-place-value/standard-w01.json",
+     "key": "quiz-cpv-g2-place-value/standard-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Represent_numbers_to_100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "id": "G2_Partition_numbers_to_100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "id": "G2_Hundreds",
+       "title": "Hundreds"
+      },
+      {
+       "id": "G2_Represent_numbers_to_1000",
+       "title": "Represent numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Count the beads.",
+       "form_prompt": "Count the beads. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 7; 37",
+       "accept": [
+        "3; 7; 37",
+        "3, 7, 37"
+       ],
+       "paper_answer": "37",
+       "answer_full": "3 tens and 7 ones. 37.",
+       "points": 1,
+       "help": "Say: \"Count the beads.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the beads.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "You Do 2",
+        "helper": "beads"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "You Do 3",
+        "helper": "ld"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 50 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "54",
+       "accept": [
+        "54"
+       ],
+       "paper_answer": "54",
+       "answer_full": "54",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"50 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"50 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "70": "50",
+        "74": "54"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "There are 100 balloons in each bag. How many balloons?",
+       "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "500",
+       "accept": [
+        "500"
+       ],
+       "paper_answer": "500 balloons",
+       "answer_full": "500 balloons",
+       "points": 1,
+       "help": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ balloons",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "problem": "You Do 1",
+        "helper": "bags"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "6": "5",
+        "600": "500"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "736",
+       "accept": [
+        "736"
+       ],
+       "paper_answer": "736",
+       "answer_full": "736",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "7": "6",
+        "20": "30",
+        "500": "700",
+        "527": "736"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": "prior",
+        "lesson": "G1_Count_on_to_120",
+        "from": "grade",
+        "grade": "G1"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "113",
+       "accept": [
+        "113"
+       ],
+       "paper_answer": "113",
+       "answer_full": "113",
+       "points": 1,
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": "prior",
+        "lesson": "G1_Count_in_3s",
+        "from": "grade",
+        "grade": "G1"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the counters in 3s.",
+       "form_prompt": "Count the counters in 3s.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6, 9, 12, 15",
+       "accept": [
+        "6, 9, 12, 15"
+       ],
+       "paper_answer": "6, 9, 12, 15",
+       "answer_full": "6, 9, 12, 15",
+       "points": 1,
+       "help": "Say: \"Count the counters in 3s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the counters in 3s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_in_3s",
+        "title": "Count in 3s",
+        "url": "/lessons/g1-count-in-3s/",
+        "problem": "You Do 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz W02",
+     "week": 2,
+     "paper": "quiz-cpv-g2-place-value/standard-w02.json",
+     "key": "quiz-cpv-g2-place-value/standard-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Partition_numbers_to_1000",
+       "title": "Partition numbers to 1,000"
+      },
+      {
+       "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+       "title": "Flexible partitioning of numbers to 1,000"
+      },
+      {
+       "id": "G2_Read_write_numbers_to_1000",
+       "title": "Read and write numbers to 1,000 in words, numerals and expanded form"
+      },
+      {
+       "id": "G2_Hundreds_tens_and_ones",
+       "title": "Hundreds, tens and ones"
+      },
+      {
+       "id": "G2_Find_1_10_or_100_more_or_less",
+       "title": "Find 1, 10 or 100 more or less"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "What is the number? Complete the part-whole model.",
+       "form_prompt": "What is the number? Complete the part-whole model.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "315",
+       "accept": [
+        "315"
+       ],
+       "paper_answer": "315",
+       "answer_full": "315 · 300, 10 and 5",
+       "points": 1,
+       "help": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "You Do 2",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "140",
+       "accept": [
+        "140"
+       ],
+       "paper_answer": "140",
+       "answer_full": "140",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+        "title": "Flexible partitioning of numbers to 1,000",
+        "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the numeral for 10 + 8 + 600.",
+       "form_prompt": "Write the numeral for 10 + 8 + 600.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "618",
+       "accept": [
+        "618"
+       ],
+       "paper_answer": "618",
+       "answer_full": "618",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 10 + 8 + 600.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 10 + 8 + 600.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "7": "8",
+        "40": "10",
+        "900": "600",
+        "947": "618"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
+       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The number is 326",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "problem": "Exit ticket 2",
+        "helper": "speech"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 1 more than 325?",
+       "form_prompt": "What is 1 more than 325? 1 more: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "326",
+       "answer_full": "326",
+       "points": 1,
+       "help": "Say: \"What is 1 more than 325?\" Point to the picture. Point to each box as you read: \"1 more: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 1 more than 325?\" Point to the picture. Point to each box as you read: \"1 more: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 1",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Represent_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "649",
+       "accept": [
+        "649"
+       ],
+       "paper_answer": "649",
+       "answer_full": "649",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "7": "9",
+        "20": "40",
+        "500": "600",
+        "527": "649"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 90 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "94",
+       "accept": [
+        "94"
+       ],
+       "paper_answer": "94",
+       "answer_full": "94",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"90 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"90 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "70": "90",
+        "74": "94"
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz W03",
+     "week": 3,
+     "paper": "quiz-cpv-g2-place-value/standard-w03.json",
+     "key": "quiz-cpv-g2-place-value/standard-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Compare_numbers_to_1000",
+       "title": "Compare numbers to 1,000"
+      },
+      {
+       "id": "G2_Order_numbers_to_1000",
+       "title": "Order numbers to 1,000"
+      },
+      {
+       "id": "G2_Count_in_50s",
+       "title": "Count in 50s"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "285 < 362",
+       "accept": [
+        "285 < 362"
+       ],
+       "paper_answer": "285 < 362",
+       "answer_full": "285 < 362",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "295": "285",
+        "372": "362"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 528 ___ 593",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "528 < 593",
+       "answer_full": "528 < 593",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"528 … 593.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"528 … 593.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "528 ___ 593",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "538": "528",
+        "583": "593"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "325; 352; 415",
+       "accept": [
+        "325; 352; 415",
+        "325, 352, 415"
+       ],
+       "paper_answer": "325, 352, 415",
+       "answer_full": "325, 352, 415",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Order_numbers_to_1000",
+        "title": "Order numbers to 1,000",
+        "url": "/lessons/g2-order-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "chart"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "125": "325",
+        "152": "352",
+        "215": "415"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "325; 352; 515",
+       "accept": [
+        "325; 352; 515",
+        "325, 352, 515"
+       ],
+       "paper_answer": "325, 352, 515",
+       "answer_full": "325, 352, 515",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Order_numbers_to_1000",
+        "title": "Order numbers to 1,000",
+        "url": "/lessons/g2-order-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "chart"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "125": "325",
+        "152": "352",
+        "215": "515"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Each pack has 50 cards. How many cards?",
+       "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200 cards",
+       "answer_full": "200 cards",
+       "points": 1,
+       "help": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Point to each box as you read: \"… cards.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Point to each box as you read: \"… cards.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cards",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "You Do 1",
+        "helper": "packs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G2_Find_1_10_or_100_more_or_less"
+       },
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 10 less than 547?",
+       "form_prompt": "What is 10 less than 547? 10 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "537",
+       "accept": [
+        "537"
+       ],
+       "paper_answer": "537",
+       "answer_full": "537",
+       "points": 1,
+       "help": "Say: \"What is 10 less than 547?\" Point to the picture. Point to each box as you read: \"10 less: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 less than 547?\" Point to the picture. Point to each box as you read: \"10 less: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "40 and 6",
+       "answer_full": "40 and 6",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 1",
+        "helper": "BPW"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w13": {
+     "name": "Weekly quiz W13",
+     "week": 13,
+     "paper": "quiz-cpv-g2-place-value/standard-w13.json",
+     "key": "quiz-cpv-g2-place-value/standard-w13.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w13.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Number_line_to_100",
+       "title": "Number line to 100"
+      },
+      {
+       "id": "G2_Number_line_to_1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "id": "G2_Estimate_on_a_number_line_to_1000",
+       "title": "Estimate on a number line to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value standard W13 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+       "form_prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
+       "points": 1,
+       "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "Each interval is worth ___ It counts up in ___ s.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Draw an arrow to estimate where 75 belongs.",
+       "form_prompt": "Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 80",
+       "accept": [
+        "70; 80",
+        "70, 80"
+       ],
+       "paper_answer": "Halfway between 70 and 80",
+       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Point to each box as you read: \"75 is between … and …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Point to each box as you read: \"75 is between … and …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "75 is between ___ and ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "100",
+       "answer_full": "100",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Each interval is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Is 934 closer to 900 or 1,000?",
+       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "900",
+       "answer_full": "900 (halfway is 950; 934 is less than halfway)",
+       "points": 1,
+       "help": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "934 is closer to 900 / 1,000",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 10,
+        "lesson": "G2_Count_in_50s"
+       },
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Count in 50s. Fill in the track.",
+       "form_prompt": "Count in 50s. Fill in the track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "100, 250, 300, 400",
+       "accept": [
+        "100, 250, 300, 400"
+       ],
+       "paper_answer": "100, 250, 300, 400",
+       "answer_full": "100, 250, 300, 400",
+       "points": 1,
+       "help": "Say: \"Count in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-standard-w13-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 10,
+        "lesson": "G2_Order_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. 412, 718, 429, 405. Type them in order, with a comma between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "405, 412, 429, 718",
+       "accept": [
+        "405, 412, 429, 718"
+       ],
+       "paper_answer": "405, 412, 429, 718",
+       "answer_full": "405, 412, 429, 718",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to each box as you read: \"…, …, …, …\" Read the choices: \"412\", \"718\", \"429\", \"405\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to each box as you read: \"…, …, …, …\" Read the choices: \"412\", \"718\", \"429\", \"405\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "412 718 429 405 ___ , ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Order_numbers_to_1000",
+        "title": "Order numbers to 1,000",
+        "url": "/lessons/g2-order-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz W01",
+     "week": 1,
+     "paper": "quiz-cpv-g2-place-value/priority-w01.json",
+     "key": "quiz-cpv-g2-place-value/priority-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Represent_numbers_to_100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "id": "G2_Partition_numbers_to_100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "id": "G2_Hundreds",
+       "title": "Hundreds"
+      },
+      {
+       "id": "G2_Represent_numbers_to_1000",
+       "title": "Represent numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Count the beads.",
+       "form_prompt": "Count the beads. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 7; 37",
+       "accept": [
+        "3; 7; 37",
+        "3, 7, 37"
+       ],
+       "paper_answer": "37",
+       "answer_full": "3 tens and 7 ones. 37.",
+       "points": 1,
+       "help": "Say: \"Count the beads.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the beads.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "You Do 2",
+        "helper": "beads"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "You Do 3",
+        "helper": "ld"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 50 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "54",
+       "accept": [
+        "54"
+       ],
+       "paper_answer": "54",
+       "answer_full": "54",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"50 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"50 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "70": "50",
+        "74": "54"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "There are 100 balloons in each bag. How many balloons?",
+       "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "500",
+       "accept": [
+        "500"
+       ],
+       "paper_answer": "500 balloons",
+       "answer_full": "500 balloons",
+       "points": 1,
+       "help": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ balloons",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "problem": "You Do 1",
+        "helper": "bags"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "6": "5",
+        "600": "500"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "736",
+       "accept": [
+        "736"
+       ],
+       "paper_answer": "736",
+       "answer_full": "736",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "7": "6",
+        "20": "30",
+        "500": "700",
+        "527": "736"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 38,
+        "gap": "prior",
+        "lesson": "G1_Compare_objects",
+        "from": "grade",
+        "grade": "G1"
+       },
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 5 tens 3 ones ___ 4 tens 7 ones",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "17",
+       "accept": [
+        "17"
+       ],
+       "paper_answer": "83 > 17",
+       "answer_full": "83 > 17",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Point to each box as you read: \"5 tens 3 ones … 4 tens 7 ones.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Point to each box as you read: \"5 tens 3 ones … 4 tens 7 ones.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5 tens 3 ones ___ 4 tens 7 ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Compare_objects",
+        "title": "Compare objects",
+        "url": "/lessons/g1-compare-objects/",
+        "problem": "Exit ticket 1",
+        "helper": "row_lab"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "47": "17",
+        "53": "83"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": "prior",
+        "lesson": "G1_Count_on_to_120",
+        "from": "grade",
+        "grade": "G1"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "113",
+       "accept": [
+        "113"
+       ],
+       "paper_answer": "113",
+       "answer_full": "113",
+       "points": 1,
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz W02",
+     "week": 2,
+     "paper": "quiz-cpv-g2-place-value/priority-w02.json",
+     "key": "quiz-cpv-g2-place-value/priority-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Partition_numbers_to_1000",
+       "title": "Partition numbers to 1,000"
+      },
+      {
+       "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+       "title": "Flexible partitioning of numbers to 1,000"
+      },
+      {
+       "id": "G2_Read_write_numbers_to_1000",
+       "title": "Read and write numbers to 1,000 in words, numerals and expanded form"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "What is the number? Complete the part-whole model.",
+       "form_prompt": "What is the number? Complete the part-whole model.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "315",
+       "accept": [
+        "315"
+       ],
+       "paper_answer": "315",
+       "answer_full": "315 · 300, 10 and 5",
+       "points": 1,
+       "help": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "You Do 2",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 234. Complete the part-whole model.",
+       "form_prompt": "Partition 234. Complete the part-whole model.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "200, 30 and 4",
+       "accept": [
+        "200, 30 and 4"
+       ],
+       "paper_answer": "200, 30 and 4",
+       "answer_full": "200, 30 and 4",
+       "points": 1,
+       "help": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "You Do 3",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "140",
+       "accept": [
+        "140"
+       ],
+       "paper_answer": "140",
+       "answer_full": "140",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+        "title": "Flexible partitioning of numbers to 1,000",
+        "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "What is the number?",
+       "form_prompt": "What is the number?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "257",
+       "accept": [
+        "257"
+       ],
+       "paper_answer": "257",
+       "answer_full": "257",
+       "points": 1,
+       "help": "Say: \"What is the number?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the number?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+        "title": "Flexible partitioning of numbers to 1,000",
+        "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+        "problem": "You Do 5",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the numeral for 10 + 8 + 600.",
+       "form_prompt": "Write the numeral for 10 + 8 + 600.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "618",
+       "accept": [
+        "618"
+       ],
+       "paper_answer": "618",
+       "answer_full": "618",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 10 + 8 + 600.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 10 + 8 + 600.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "7": "8",
+        "40": "10",
+        "900": "600",
+        "947": "618"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Represent_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "649",
+       "accept": [
+        "649"
+       ],
+       "paper_answer": "649",
+       "answer_full": "649",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "7": "9",
+        "20": "40",
+        "500": "600",
+        "527": "649"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 90 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "94",
+       "accept": [
+        "94"
+       ],
+       "paper_answer": "94",
+       "answer_full": "94",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"90 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"90 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "70": "90",
+        "74": "94"
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz W03",
+     "week": 3,
+     "paper": "quiz-cpv-g2-place-value/priority-w03.json",
+     "key": "quiz-cpv-g2-place-value/priority-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Hundreds_tens_and_ones",
+       "title": "Hundreds, tens and ones"
+      },
+      {
+       "id": "G2_Find_1_10_or_100_more_or_less",
+       "title": "Find 1, 10 or 100 more or less"
+      },
+      {
+       "id": "G2_Compare_numbers_to_1000",
+       "title": "Compare numbers to 1,000"
+      },
+      {
+       "id": "G2_Order_numbers_to_1000",
+       "title": "Order numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
+       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The number is 326",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "problem": "Exit ticket 2",
+        "helper": "speech"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "268",
+       "accept": [
+        "268"
+       ],
+       "paper_answer": "268",
+       "answer_full": "268",
+       "points": 1,
+       "help": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "problem": "You Do 1",
+        "helper": "pv3"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 1 more than 325?",
+       "form_prompt": "What is 1 more than 325? 1 more: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "326",
+       "answer_full": "326",
+       "points": 1,
+       "help": "Say: \"What is 1 more than 325?\" Point to the picture. Point to each box as you read: \"1 more: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 1 more than 325?\" Point to the picture. Point to each box as you read: \"1 more: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 1",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "285 < 362",
+       "accept": [
+        "285 < 362"
+       ],
+       "paper_answer": "285 < 362",
+       "answer_full": "285 < 362",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "295": "285",
+        "372": "362"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "325; 352; 415",
+       "accept": [
+        "325; 352; 415",
+        "325, 352, 415"
+       ],
+       "paper_answer": "325, 352, 415",
+       "answer_full": "325, 352, 415",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Order_numbers_to_1000",
+        "title": "Order numbers to 1,000",
+        "url": "/lessons/g2-order-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "chart"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "125": "325",
+        "152": "352",
+        "215": "415"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G2_Flexible_partitioning_of_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 345 = 100 + ___ + 5",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "240",
+       "accept": [
+        "240"
+       ],
+       "paper_answer": "240",
+       "answer_full": "240",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to each box as you read: \"345 = 100 + … + 5.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to each box as you read: \"345 = 100 + … + 5.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "345 = 100 + ___ + 5",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+        "title": "Flexible partitioning of numbers to 1,000",
+        "url": "/lessons/g2-flexible-partitioning-of-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "40 and 6",
+       "answer_full": "40 and 6",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 1",
+        "helper": "BPW"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w04": {
+     "name": "Weekly quiz W04",
+     "week": 4,
+     "paper": "quiz-cpv-g2-place-value/priority-w04.json",
+     "key": "quiz-cpv-g2-place-value/priority-w04.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w04.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Count_in_50s",
+       "title": "Count in 50s"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W04 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Each pack has 50 cards. How many cards?",
+       "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200 cards",
+       "answer_full": "200 cards",
+       "points": 1,
+       "help": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Point to each box as you read: \"… cards.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Point to each box as you read: \"… cards.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cards",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "You Do 1",
+        "helper": "packs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Count in 50s. Fill in the track.",
+       "form_prompt": "Count in 50s. Fill in the track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "100, 250, 300, 400",
+       "accept": [
+        "100, 250, 300, 400"
+       ],
+       "paper_answer": "100, 250, 300, 400",
+       "answer_full": "100, 250, 300, 400",
+       "points": 1,
+       "help": "Say: \"Count in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 50 less than 200 is (a) ___ 50 more than 950 is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "150; 1,000",
+       "accept": [
+        "150; 1,000",
+        "150; 1000",
+        "150, 1,000"
+       ],
+       "paper_answer": "1,000",
+       "answer_full": "150 · 1,000",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to each box as you read: \"is … is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to each box as you read: \"is … is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50 less than 200 is ___ 50 more than 950 is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Count back in 50s. Fill in the track.",
+       "form_prompt": "Count back in 50s. Fill in the track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "650, 500, 400, 350",
+       "accept": [
+        "650, 500, 400, 350"
+       ],
+       "paper_answer": "650, 500, 400, 350",
+       "answer_full": "650, 500, 400, 350",
+       "points": 1,
+       "help": "Say: \"Count back in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back in 50s. Fill in the track.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "You Do 6",
+        "helper": "t50"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 1,
+        "lesson": "G2_Find_1_10_or_100_more_or_less"
+       },
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 10 less than 547?",
+       "form_prompt": "What is 10 less than 547? 10 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "537",
+       "accept": [
+        "537"
+       ],
+       "paper_answer": "537",
+       "answer_full": "537",
+       "points": 1,
+       "help": "Say: \"What is 10 less than 547?\" Point to the picture. Point to each box as you read: \"10 less: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 less than 547?\" Point to the picture. Point to each box as you read: \"10 less: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 2,
+        "lesson": "G2_Partition_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Circle the value of the 3 in 390.",
+       "form_prompt": "Circle the value of the 3 in 390.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3",
+        "30",
+        "300"
+       ],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 30 300",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w04-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 3,
+        "lesson": "G2_Represent_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "A bead string has 6 tens and 7 ones. Write the number.",
+       "form_prompt": "A bead string has 6 tens and 7 ones. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "67",
+       "accept": [
+        "67"
+       ],
+       "paper_answer": "67",
+       "answer_full": "67",
+       "points": 1,
+       "help": "Say: \"A bead string has 6 tens and 7 ones. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A bead string has 6 tens and 7 ones. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w13": {
+     "name": "Weekly quiz W13",
+     "week": 13,
+     "paper": "quiz-cpv-g2-place-value/priority-w13.json",
+     "key": "quiz-cpv-g2-place-value/priority-w13.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w13.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Number_line_to_100",
+       "title": "Number line to 100"
+      },
+      {
+       "id": "G2_Number_line_to_1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "id": "G2_Estimate_on_a_number_line_to_1000",
+       "title": "Estimate on a number line to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W13 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W13 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W13 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W13 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W13 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value priority W13 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+       "form_prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
+       "points": 1,
+       "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "Each interval is worth ___ It counts up in ___ s.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Draw an arrow to estimate where 75 belongs.",
+       "form_prompt": "Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 80",
+       "accept": [
+        "70; 80",
+        "70, 80"
+       ],
+       "paper_answer": "Halfway between 70 and 80",
+       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Point to each box as you read: \"75 is between … and …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Point to each box as you read: \"75 is between … and …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "75 is between ___ and ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "100",
+       "answer_full": "100",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Each interval is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Is 934 closer to 900 or 1,000?",
+       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "900",
+       "answer_full": "900 (halfway is 950; 934 is less than halfway)",
+       "points": 1,
+       "help": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "934 is closer to 900 / 1,000",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 9,
+        "lesson": "G2_Count_in_50s"
+       },
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "prompt": "Write the numbers the arrows point to.",
+       "form_prompt": "Write the numbers the arrows point to.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "700",
+       "accept": [
+        "700"
+       ],
+       "paper_answer": "700",
+       "answer_full": "700 · 850",
+       "points": 1,
+       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "problem": "You Do 8",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-priority-w13-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 10,
+        "lesson": "G2_Order_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Order from smallest to greatest.",
+       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "325; 352; 515",
+       "accept": [
+        "325; 352; 515",
+        "325, 352, 515"
+       ],
+       "paper_answer": "325, 352, 515",
+       "answer_full": "325, 352, 515",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Point to each box as you read: \"…, …, …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Order_numbers_to_1000",
+        "title": "Order numbers to 1,000",
+        "url": "/lessons/g2-order-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "chart"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "125": "325",
+        "152": "352",
+        "215": "515"
+       }
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz W01",
+     "week": 1,
+     "paper": "quiz-cpv-g2-place-value/essential-w01.json",
+     "key": "quiz-cpv-g2-place-value/essential-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Represent_numbers_to_100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "id": "G2_Partition_numbers_to_100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "id": "G2_Hundreds",
+       "title": "Hundreds"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Count the beads.",
+       "form_prompt": "Count the beads. (a) ___ tens and (b) ___ ones The number is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 7; 37",
+       "accept": [
+        "3; 7; 37",
+        "3, 7, 37"
+       ],
+       "paper_answer": "37",
+       "answer_full": "3 tens and 7 ones. 37.",
+       "points": 1,
+       "help": "Say: \"Count the beads.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the beads.\" Point to the picture. Point to each box as you read: \"… tens and … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "You Do 2",
+        "helper": "beads"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "You Do 3",
+        "helper": "ld"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 50 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "54",
+       "accept": [
+        "54"
+       ],
+       "paper_answer": "54",
+       "answer_full": "54",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"50 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"50 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "70": "50",
+        "74": "54"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 90 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "94",
+       "accept": [
+        "94"
+       ],
+       "paper_answer": "94",
+       "answer_full": "94",
+       "points": 1,
+       "help": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"90 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Point to each box as you read: \"90 + 4 = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "70": "90",
+        "74": "94"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "There are 100 balloons in each bag. How many balloons?",
+       "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "500",
+       "accept": [
+        "500"
+       ],
+       "paper_answer": "500 balloons",
+       "answer_full": "500 balloons",
+       "points": 1,
+       "help": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ balloons",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "problem": "You Do 1",
+        "helper": "bags"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "6": "5",
+        "600": "500"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": "prior",
+        "lesson": "G1_Count_on_to_120",
+        "from": "grade",
+        "grade": "G1"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "113",
+       "accept": [
+        "113"
+       ],
+       "paper_answer": "113",
+       "answer_full": "113",
+       "points": 1,
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": "prior",
+        "lesson": "G1_Count_in_2s_5s_and_10s",
+        "from": "grade",
+        "grade": "G1"
+       },
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "prompt": "Count in 5s. Fill in the missing numbers.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 60, 65, 70, (a) ___ , (b) ___ , 85 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "75; 80",
+       "accept": [
+        "75; 80",
+        "75, 80"
+       ],
+       "paper_answer": "75, 80",
+       "answer_full": "75, 80",
+       "points": 1,
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to each box as you read: \"60, 65, 70, …, …, 85.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Point to each box as you read: \"60, 65, 70, …, …, 85.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "60, 65, 70, ___ , ___ , 85",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz W02",
+     "week": 2,
+     "paper": "quiz-cpv-g2-place-value/essential-w02.json",
+     "key": "quiz-cpv-g2-place-value/essential-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Represent_numbers_to_1000",
+       "title": "Represent numbers to 1,000"
+      },
+      {
+       "id": "G2_Partition_numbers_to_1000",
+       "title": "Partition numbers to 1,000"
+      },
+      {
+       "id": "G2_Read_write_numbers_to_1000",
+       "title": "Read and write numbers to 1,000 in words, numerals and expanded form"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W02 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "736",
+       "accept": [
+        "736"
+       ],
+       "paper_answer": "736",
+       "answer_full": "736",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "7": "6",
+        "20": "30",
+        "500": "700",
+        "527": "736"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "649",
+       "accept": [
+        "649"
+       ],
+       "paper_answer": "649",
+       "answer_full": "649",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "7": "9",
+        "20": "40",
+        "500": "600",
+        "527": "649"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "What is the number? Complete the part-whole model.",
+       "form_prompt": "What is the number? Complete the part-whole model.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "315",
+       "accept": [
+        "315"
+       ],
+       "paper_answer": "315",
+       "answer_full": "315 · 300, 10 and 5",
+       "points": 1,
+       "help": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the number? Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "You Do 2",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 234. Complete the part-whole model.",
+       "form_prompt": "Partition 234. Complete the part-whole model.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "200, 30 and 4",
+       "accept": [
+        "200, 30 and 4"
+       ],
+       "paper_answer": "200, 30 and 4",
+       "answer_full": "200, 30 and 4",
+       "points": 1,
+       "help": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 234. Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "You Do 3",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the numeral for 10 + 8 + 600.",
+       "form_prompt": "Write the numeral for 10 + 8 + 600.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "618",
+       "accept": [
+        "618"
+       ],
+       "paper_answer": "618",
+       "answer_full": "618",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 10 + 8 + 600.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 10 + 8 + 600.\" Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "7": "8",
+        "40": "10",
+        "900": "600",
+        "947": "618"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Represent_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "A bead string has 6 tens and 7 ones. Write the number.",
+       "form_prompt": "A bead string has 6 tens and 7 ones. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "67",
+       "accept": [
+        "67"
+       ],
+       "paper_answer": "67",
+       "answer_full": "67",
+       "points": 1,
+       "help": "Say: \"A bead string has 6 tens and 7 ones. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A bead string has 6 tens and 7 ones. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "40 and 6",
+       "answer_full": "40 and 6",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 1",
+        "helper": "BPW"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz W03",
+     "week": 3,
+     "paper": "quiz-cpv-g2-place-value/essential-w03.json",
+     "key": "quiz-cpv-g2-place-value/essential-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Hundreds_tens_and_ones",
+       "title": "Hundreds, tens and ones"
+      },
+      {
+       "id": "G2_Find_1_10_or_100_more_or_less",
+       "title": "Find 1, 10 or 100 more or less"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
+       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The number is 326",
+       "points": 1,
+       "help": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "problem": "Exit ticket 2",
+        "helper": "speech"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "268",
+       "accept": [
+        "268"
+       ],
+       "paper_answer": "268",
+       "answer_full": "268",
+       "points": 1,
+       "help": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "problem": "You Do 1",
+        "helper": "pv3"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 1 more than 325?",
+       "form_prompt": "What is 1 more than 325? 1 more: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "326",
+       "answer_full": "326",
+       "points": 1,
+       "help": "Say: \"What is 1 more than 325?\" Point to the picture. Point to each box as you read: \"1 more: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 1 more than 325?\" Point to the picture. Point to each box as you read: \"1 more: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 1",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 10 less than 547?",
+       "form_prompt": "What is 10 less than 547? 10 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "537",
+       "accept": [
+        "537"
+       ],
+       "paper_answer": "537",
+       "answer_full": "537",
+       "points": 1,
+       "help": "Say: \"What is 10 less than 547?\" Point to the picture. Point to each box as you read: \"10 less: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 less than 547?\" Point to the picture. Point to each box as you read: \"10 less: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G2_Partition_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Circle the value of the 3 in 390.",
+       "form_prompt": "Circle the value of the 3 in 390.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3",
+        "30",
+        "300"
+       ],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the value of the 3 in 390.\" Read the choices: \"3\", \"30\", \"300\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 30 300",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G2_Hundreds"
+       },
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "There are 100 balloons in each bag. How many balloons?",
+       "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "400",
+       "accept": [
+        "400"
+       ],
+       "paper_answer": "400 balloons",
+       "answer_full": "400 balloons",
+       "points": 1,
+       "help": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Point to each box as you read: \"… balloons.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ balloons",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "problem": "You Do 1",
+        "helper": "bags"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "6": "4",
+        "600": "400"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G2_Partition_numbers_to_100"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Find the missing part.",
+       "form_prompt": "Find the missing part. 91 = 90 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"Find the missing part.\" Point to the picture. Point to each box as you read: \"91 = 90 + …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing part.\" Point to the picture. Point to each box as you read: \"91 = 90 + …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "91 = 90 + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "problem": "You Do 4",
+        "helper": "pwb"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w04": {
+     "name": "Weekly quiz W04",
+     "week": 4,
+     "paper": "quiz-cpv-g2-place-value/essential-w04.json",
+     "key": "quiz-cpv-g2-place-value/essential-w04.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w04.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Compare_numbers_to_1000",
+       "title": "Compare numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W04 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "285 < 362",
+       "accept": [
+        "285 < 362"
+       ],
+       "paper_answer": "285 < 362",
+       "answer_full": "285 < 362",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "295": "285",
+        "372": "362"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 528 ___ 593",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "528 < 593",
+       "answer_full": "528 < 593",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"528 … 593.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"528 … 593.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "528 ___ 593",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "538": "528",
+        "583": "593"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 767 ___ 737",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "767 > 737",
+       "answer_full": "767 > 737",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"767 … 737.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"767 … 737.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "767 ___ 737",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "747": "737",
+        "757": "767"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "=",
+       "answer_full": "= (100 + 60 + 4 = 164)",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to each box as you read: \"164 …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to each box as you read: \"164 …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "164 ___ 100 + 60 + 4",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "2": "4",
+        "90": "60",
+        "300": "100",
+        "392": "164"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 1,
+        "lesson": "G2_Find_1_10_or_100_more_or_less"
+       },
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 100 more than 362?",
+       "form_prompt": "What is 100 more than 362? 100 more: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "462",
+       "accept": [
+        "462"
+       ],
+       "paper_answer": "462",
+       "answer_full": "462",
+       "points": 1,
+       "help": "Say: \"What is 100 more than 362?\" Point to the picture. Point to each box as you read: \"100 more: …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 100 more than 362?\" Point to the picture. Point to each box as you read: \"100 more: …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "100 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "You Do 3",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 2,
+        "lesson": "G2_Represent_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 8; 258",
+       "accept": [
+        "2; 5; 8; 258",
+        "2, 5, 8, 258"
+       ],
+       "paper_answer": "2 hundreds 5 tens 8 ones",
+       "answer_full": "2 hundreds 5 tens 8 ones. The number is 258",
+       "points": 1,
+       "help": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"… hundreds … tens … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"… hundreds … tens … ones. The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ hundreds ___ tens ___ ones The number is ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w04-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 3,
+        "lesson": "G2_Hundreds"
+       },
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?",
+       "form_prompt": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred? 10 hundred is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,000",
+       "accept": [
+        "1,000",
+        "1000"
+       ],
+       "paper_answer": "1,000",
+       "answer_full": "1,000",
+       "points": 1,
+       "help": "Say: \"Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?\" Point to the picture. Point to each box as you read: \"10 hundred is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?\" Point to the picture. Point to each box as you read: \"10 hundred is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 hundred is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "problem": "Exit ticket 2",
+        "helper": "speech"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w13": {
+     "name": "Weekly quiz W13",
+     "week": 13,
+     "paper": "quiz-cpv-g2-place-value/essential-w13.json",
+     "key": "quiz-cpv-g2-place-value/essential-w13.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w13.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G2_Number_line_to_1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "id": "G2_Estimate_on_a_number_line_to_1000",
+       "title": "Estimate on a number line to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W13 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W13 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W13 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W13 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W13 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g2-place-value essential W13 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "100",
+       "answer_full": "100",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Each interval is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Is 934 closer to 900 or 1,000?",
+       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "900",
+       "answer_full": "900 (halfway is 950; 934 is less than halfway)",
+       "points": 1,
+       "help": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "934 is closer to 900 / 1,000",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Estimate where 250 belongs. Draw an arrow.",
+       "form_prompt": "Estimate where 250 belongs. Draw an arrow.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Less than halfway: halfway between 0 and 500",
+       "accept": [
+        "Less than halfway: halfway between 0 and 500",
+        "less than halfway: halfway between 0 and 500"
+       ],
+       "paper_answer": "Less than halfway: halfway between 0 and 500",
+       "answer_full": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",
+       "points": 1,
+       "help": "Say: \"Estimate where 250 belongs. Draw an arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate where 250 belongs. Draw an arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "250 is more / less than halfway.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 9,
+        "lesson": "G2_Compare_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "195 < 342",
+       "accept": [
+        "195 < 342"
+       ],
+       "paper_answer": "195 < 342",
+       "answer_full": "195 < 342",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "295": "195",
+        "372": "342"
+       }
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 10,
+        "lesson": "G2_Find_1_10_or_100_more_or_less"
+       },
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 10 less than 109 is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "99",
+       "accept": [
+        "99"
+       ],
+       "paper_answer": "99",
+       "answer_full": "99",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to each box as you read: \"10 less than 109 is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to each box as you read: \"10 less than 109 is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 less than 109 is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g2-place-value-essential-w13-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 3,
+        "gap": 10,
+        "lesson": "G2_Hundreds_tens_and_ones"
+       },
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "374",
+       "accept": [
+        "374"
+       ],
+       "paper_answer": "374",
+       "answer_full": "374",
+       "points": 1,
+       "help": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What number is shown?\" Point to the picture. Point to each box as you read: \"…\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "problem": "You Do 2",
+        "helper": "counters_loose"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

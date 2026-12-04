@@ -53,7 +53,7 @@ L = dict(
              a="13. 13 hundredths."),
         dict(prompt="Tiny says: “7 ones and 2 hundredths is 7.2.” Is Tiny right?", svg=svg.speech("Tiny", "7 ones and 2 hundredths is 7.2", 300),
              work=yes_no() + fr("The number is {B}"), a="No. There are 0 tenths: 7.02."),
-        dict(prompt="Which number has 5 in the tenths? Circle it.", work=mc(["53", "5.3", "0.53", "0.35"]), a="b) 5.3"),
+        dict(prompt="Which number has 5 in the tenths? Circle it.", work=mc(["53", "5.3", "0.53", "0.35"]), a="c) 0.53"),
     ],
     youdo=[
         dict(stars=1, prompt="Write the number on the chart.", svg=pvd([0, 2, 3], cw=110, r=15), work=fr("The number is {B}"), a="0.23"),
@@ -146,9 +146,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we check Tiny's number.", point="7 ones, 0 tenths, 2 hundredths is 7.02. 7.2 has 2 tenths.",
         say="“Where is the 2 in 7.2?”", student="“Tiny is not right. The number is 7.02.”", ell="Frame: “Tiny is not right because ___.”",
         tier2="Build 7.2 and 7.02 on 2 charts.", watch="Agreeing with Tiny. Response: “Read the columns: tenths first.”", tools=[PV("7.02")]),
-    _gd(intro="In this problem we find 5 in the tenths.", point="The tenths column is the first one after the point: 5.3.", say="“Find the point. Look one place right.”",
+    _gd(intro="In this problem we find 5 in the tenths.", point="The tenths column is the first one after the point: 0.53.", say="“Find the point. Look one place right.”",
         ell="Read each choice: “fifty-three, five point three ...”.", tier2="Write each number in a chart.",
-        watch="Circling 0.53 or 0.35. Response: “Which column is the 5 in? Tenths is first after the point.”", tools=[PV("5.3")]),
+        watch="Circling 5.3 or 0.35. Response: “Which column is the 5 in? Tenths is first after the point.”", tools=[PV("0.53")]),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we write the number on the chart.", point="★ 0 ones, 2 tenths, 3 hundredths = 0.23.",

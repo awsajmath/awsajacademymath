@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>One fixed rule. Drilling column exchanges. Changing the two numbers in opposite directions.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), length (last term), fractions (last month), time (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Near a round number: 105 − ___ = 100.</li><li>1 less than 2,000.</li><li>Column subtraction with exchanges: 700 − 348.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot see subtraction as a difference, run the TA pre-teach (65 − 9 on a number line) first.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot see subtraction as a difference, run the instructional assistant pre-teach (65 − 9 on a number line) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>difference</b> = the gap between two numbers</li><li><b>adjust</b> = change a number a little</li><li><b>efficient</b> = the quickest good way</li></ul>
 <h4>Teacher words</h4><ul><li>“Look at the numbers first. Which way is quickest?”</li><li>“The numbers are close. How far from one to the other?”</li><li>“If I subtract 1 from both, what happens to the difference?”</li></ul>
 <h4>Routine</h4><p>Read it, look at the numbers, choose: count on or adjust, solve, say why.</p>""",

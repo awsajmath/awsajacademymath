@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="A symbol worth more than 1 (next lessons); recounting every symbol instead of counting on.",
     strands=["subtraction (fluency)", "mass (last week)", "place value (last month)", "add 3 numbers (last term)"],
     checks=["Count 7 circles.", "Which is bigger, 9 or 6?", "9 − 6 = 3."],
-    gate="if children cannot read the key or count a row, reteach drawing pictograms first (TA pre-teach: count one row with cubes).",
+    gate="if children cannot read the key or count a row, reteach drawing pictograms first (instructional assistant pre-teach: count one row with cubes).",
     vocab=[("total", "how many in all"), ("more / fewer", "the difference between 2 rows"), ("most", "the longest row")],
     words=["“How many chose ___? Count the row.”", "“How many more chose ___ than ___? Where is the gap?”",
            "“Does more mean add here? Show me.”", "“Which is most popular? How can you tell without counting?”"],

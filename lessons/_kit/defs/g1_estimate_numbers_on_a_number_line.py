@@ -64,8 +64,8 @@ L = dict(
              notes="ASK: 'Which two 10s?' (50 and 60). 'Where is halfway?' (55). 'Is the arrow before or past halfway?' (past). SAY: 'It is closer to 60. It is about 58.' ASK: 'Could it be 57? Yes, a good estimate.'"),
     ],
     wedo=[
-        dict(prompt="Alex says the arrow is on 28. Dora says 22. Who is correct?", svg=nl(0, 100, 10, arrows=[(28, "")], **T),
-             work=choices(["Alex", "Dora"]) + eq("The arrow is closer to {S}."), a="Alex. The arrow is past halfway, closer to 30.",
+        dict(prompt="Amir says: “The arrow is on 28.” Noor says: “The arrow is on 22.” Who is right? Circle the name.", svg=nl(0, 100, 10, arrows=[(28, "")], **T),
+             work=choices(["Amir", "Noor"]) + eq("The arrow is closer to {S}."), a="Amir. The arrow is past halfway, closer to 30.",
              notes="ASK: 'Which two 10s? Is it before or past halfway?' Partners decide, then share: 'It is closer to 30, so 28 is a better estimate.'"),
         dict(prompt="Draw arrows to estimate 43, 97 and sixty-one.", svg=nl(0, 100, 10, room=58, draw=True, **T),
              a="43: just past 40. 97: close to 100. 61: just past 60.",
@@ -73,7 +73,7 @@ L = dict(
         dict(prompt="Estimate the number the arrow points to.", svg=nl(30, 40, 1, arrows=[(35, None)], **W), work=eq("It is about {B}."),
              a="About 35 (halfway between 30 and 40).",
              notes="SAY: 'This line is only 30 to 40.' ASK: 'Where is halfway between 30 and 40?' (35). 'The arrow is in the middle.' Watch for 50: 'Read the start and end first.'"),
-        dict(prompt="Mo says the arrow shows 35. True or false?", svg=nl(0, 100, 10, arrows=[(25, "")], **T),
+        dict(prompt="Hamad says: “The arrow shows 35.” Circle True or False.", svg=nl(0, 100, 10, arrows=[(25, "")], **T),
              work='<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + eq("It is about {B}."),
              a="False. It is halfway between 20 and 30, about 25.",
              notes="ASK: 'Which two 10s is the arrow between?' (20 and 30). 'Can it be 35?' (No: 35 is between 30 and 40.) Cold call one student to explain."),
@@ -91,10 +91,10 @@ L = dict(
              work=eq("36 is {S} &nbsp; 63 is {S} &nbsp; 84 is {S}"), a="36 is C · 63 is A · 84 is B"),
         dict(stars=2, prompt="Draw arrows to estimate 23, thirty-one and 98.", svg=nl(0, 100, 10, room=58, draw=True, **H),
              a="23: just past 20. 31: just past 30. 98: very close to 100."),
-        dict(stars=3, prompt="Kim spills paint on a number on the line. What could the number be?", svg=paint_line(),
+        dict(stars=3, prompt="Salma spills paint on the number line. The paint covers a number. What can the number be?", svg=paint_line(),
              work=eq("It could be {B} or {B}."), a="Any 2 numbers between 40 and 60, e.g. 45 and 52."),
-        dict(stars=3, prompt="Ron and Ben estimate where 57 goes. Can they both be correct?",
-             svg=svg.stack(nl(0, 100, 10, arrows=[(56, "Ron")], abw=64, **T), nl(0, 100, 10, arrows=[(58, "Ben")], abw=64, **T), gap=14),
+        dict(stars=3, prompt="Rami and Omar estimate where 57 goes. Are both arrows good estimates? Circle Yes or No. Then write why.",
+             svg=svg.stack(nl(0, 100, 10, arrows=[(56, "Rami")], abw=64, **T), nl(0, 100, 10, arrows=[(58, "Omar")], abw=64, **T), gap=14),
              work=yes_no() + lines(1), a="Yes. Both arrows are just past halfway between 50 and 60. Both are good estimates."),
     ],
     exit=[
@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>“My arrow is not the same as my partner's, so I am wrong”:</b> “You both estimated. Both can be close enough.”</li><li><b>Reads a 30 to 40 line as 0 to 100 (says 50):</b> “Read the start and the end first.”</li></ul>
 <h4>If stuck</h4><p>Give the two 10s; ask only “before or past halfway?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept any estimate in a small range. Keep a long 0 to 100 line on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: between two 10s, halfway, closer to. Leave Ron and Ben and the paint until placing is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: between two 10s, halfway, closer to. Leave Rami and Omar and the paint until placing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>65: halfway between 60 and 70. Shows: places using halfway.</li><li>The arrow is about 42. Shows: estimates a value; accept 41 to 43.</li></ul>
 <h4>Show call</h4><p>Show an arrow halfway between 70 and 80 on a 0 to 100 line. “Sam says it shows 85. True or false? How do you know?” (False, about 75.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -157,16 +157,16 @@ for p, g in zip(L["ido"], [
         watch="Saying 50 or 60 only. Response: “It is between the marks. About what number?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we choose the better estimate: 28 or 22.", point="Choose the better estimate.", say="“Is the arrow closer to 20 or to 30?”", student="“Alex is correct. The arrow is closer to 30.”",
+    _gd(intro="In this problem we choose the better estimate: 28 or 22.", point="Choose the better estimate.", say="“Is the arrow closer to 20 or to 30?”", student="“Amir is correct. The arrow is closer to 30.”",
         ell="Frame: “___ is correct because it is closer to ___.”", tier2="Mark halfway (25) in red.",
-        watch="Choosing Dora because 22 has a 2. Response: “Where is 22? Where is the arrow?”"),
+        watch="Choosing Noor because 22 has a 2. Response: “Where is 22? Where is the arrow?”"),
     _gd(intro="In this problem we draw arrows for 43, 97 and 61.", point="Place several numbers, words too.", say="“Which two 10s? Closer to which?”", student="“97 is very close to 100.”",
         ell="Read “sixty-one” and write 61 together.", tier2="Do one number at a time.",
         watch="All three arrows on marks. Response: “Is 43 a 10? Then it sits between the marks.”"),
     _gd(intro="In this problem we estimate on a line from 30 to 40.", point="A short line: read the start and end first.", say="“The line goes from 30 to 40. Where is halfway?”", student="“It is about 35.”",
         ell="Point to 30 and 40; say “start”, “end”.", tier2="Fold a paper strip to find halfway.",
         watch="Saying 50 (reads it as 0 to 100). Response: “Read the start and end.”"),
-    _gd(intro="In this problem we check Mo. Mo says the arrow shows 35.", point="Check a claim using the two 10s.", say="“Which two 10s is the arrow between? Can it be 35?”", student="“False. It is about 25.”",
+    _gd(intro="In this problem we check Hamad. Hamad says the arrow shows 35.", point="Check a claim using the two 10s.", say="“Which two 10s is the arrow between? Can it be 35?”", student="“False. It is about 25.”",
         ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Point to 20 and 30 first.",
         watch="Saying true. Response: “35 is between 30 and 40. Where is the arrow?”"),
 ]): p["guide"] = g
@@ -192,7 +192,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find numbers under the paint.", point="★★★ Reason about a hidden number.", steps="1. The paint starts after 40. 2. It ends before 60. 3. The number is between 40 and 60. 4. Write 2 numbers.",
         tell="“Any number under the paint works.”", ell="Frame: “It could be ___.”", tier2="Count in 10s to the paint first.",
         watch="Writing 40 or 70. Response: “Is 70 under the paint?”", reveals="Uses the 10s around a region. Skip if overloaded."),
-    _gd(intro="In this problem we check Ron and Ben. They estimate 57.", point="★★★ Two close estimates can both be correct.", steps="1. 57 is between 50 and 60. 2. It is past halfway. 3. Ron and Ben are both past halfway. 4. Both are good.",
+    _gd(intro="In this problem we check Rami and Omar. They estimate 57.", point="★★★ Two close estimates can both be correct.", steps="1. 57 is between 50 and 60. 2. It is past halfway. 3. Rami and Omar are both past halfway. 4. Both are good.",
         tell="“An estimate does not have to be exact.”", ell="Frame: “Yes, because both are between ___ and ___.”", tier2="Mark 55 in red on both lines.",
         watch="Saying only one can be right. Response: “Is either arrow far from 57?”", reveals="Accepts a range. Skip if overloaded."),
 ]): p["guide"] = g
@@ -415,7 +415,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'It is between ___ and ....', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': 'It is between 50 and ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'It is about ___.', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}], correct_when='Says Between 50 and 60. About 58 (57, 58 or 59). (or holds up the cards): Between 50 and 60. About 58 (57, 58 ...', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [{'at': 58, 'show': '?'}]}),
     ],
     "wedo": [
-        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Alex', 'Dora'], answer='Alex', correct_when='Points to or taps Alex: Alex. The arrow is past halfway, closer to 30.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [22, 28]}),
+        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Amir', 'Noor'], answer='Amir', correct_when='Points to or taps Amir: Amir. The arrow is past halfway, closer to 30.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [22, 28]}),
         dict(mode='build', prompt='Use a counter on the number line to show arrows to estimate 43, 97 and sixty-one.', correct_when='Builds it: 43: just past 40. 97: close to 100. 61: just past 60.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [43, 61, 97]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[34, 35, 36], answer=35, correct_when='Points to or taps 35: About 35 (halfway between 30 and 40).', tool={'k': 'numberline', 'from': 30, 'to': 40, 'step': 1, 'labels': 'all', 'marks': [{'at': 35, 'show': '?'}]}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. It is halfway between 20 and 30, about 25.', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [35, {'at': 25, 'show': '?'}]}),
@@ -435,3 +435,56 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[41, 42, 43], answer=42, correct_when='Points to or taps 42: About 42 (41 to 43).', tool={'k': 'numberline', 'from': 0, 'to': 100, 'step': 10, 'labels': 'all', 'marks': [{'at': 42, 'show': '?'}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _est(n):
+    """estimate the arrow at n on the 0 to 100 line: best tools, support tools and No writing way."""
+    lo = n // 10 * 10
+    t = NLT(0, 100, 10, q=n)
+    return dict(best=[{"k": "estimateline", "from": 0, "to": 100, "half": True, "ticks": "none", "n": n}, t, {"k": "hundred", "shade": [lo, n, lo + 10]}],
+                tools=(NLT(lo, lo + 10, 1, [lo + 5], q=n), {"k": "hundred", "shade": [lo, n, lo + 10]}),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the best estimate.', choices=[lo - 5, n, lo + 15], answer=n,
+                              correct_when=f'Points to or taps {n} (or a number next to it): about {n}', tool=t))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 type): the two 10s and the closer 10 are found; students write the estimate
+add_problem(L, "wedo", dict(wide=True, prompt="Estimate the number the arrow points to.", svg=nl(0, 100, 10, arrows=[(72, "")], **T),
+                            work=eq("It is between 70 and 80, closer to 70. It is about {B}."), a="About 72 (71 to 73).",
+                            notes="Partly worked: the two 10s and the closer 10 are found. Students write an estimate just past 70."),
+            dict(intro="In this problem we finish the last step.", point="The first steps are done: the arrow is between 70 and 80, before halfway, closer to 70. A good estimate is just past 70: about 72.",
+                 steps=["Read the done part together: between 70 and 80, closer to 70.", "Halfway is 75. The arrow is before 75.", "It is just past 70: about 72.", "Students write 72 (71, 72 or 73)."],
+                 say="“It is between 70 and 80. It is closer to 70. Is it about 72 or about 78?”", student="“It is about 72.”",
+                 ell="Frame: “It is about ___.”", tier2="Fold the gap from 70 to 80 in half: the fold is 75.",
+                 watch="Writing 78 (closer to 80). Response: “Where is halfway, 75? Is the arrow before it or after it?”",
+                 stuck="Reteach the prerequisite: halfway between two 10s. Fold a paper strip from 70 to 80 in half: the fold is 75.",
+                 tools=[NLT(0, 100, 10, q=72), NLT(70, 80, 1, [75], q=72)]),
+            EST(72, 70, 80, False), at=0, **_est(72))
+# decision 7: 3 ★ "Estimate the number the arrow points to." in a row (8 on 0 to 10, new 52, new 87); the arrows to draw follow
+for _n, _at in ((52, 1), (87, 2)):
+    _lo = _n // 10 * 10
+    _side = "before halfway, closer to " + str(_lo) if _n < _lo + 5 else "past halfway, closer to " + str(_lo + 10)
+    add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Estimate the number the arrow points to.", svg=nl(0, 100, 10, arrows=[(_n, "")], **T), work=eq(ABOUT),
+                                 a=f"Between {_lo} and {_lo + 10}. About {_n} ({_n - 1} to {_n + 1})."),
+                dict(intro=f"In this problem we estimate the arrow between {_lo} and {_lo + 10}.", point=f"★ The arrow is {_side}: about {_n}.",
+                     steps=[f"Find the two 10s: {_lo} and {_lo + 10}.", f"Halfway is {_lo + 5}.", f"The arrow is {_side}.", f"Write about {_n}."],
+                     tell="“Which two 10s? Where is halfway?”", ell="Frame: “It is between ___ and ___. It is about ___.”", tier2="Fold the gap in half to find halfway.",
+                     watch=f"Writing {_lo + 10 - (_n - _lo)} (the wrong side of halfway). Response: “Is the arrow before or past halfway?”",
+                     stuck=f"Reteach the prerequisite: halfway between two 10s. Fold a paper strip from {_lo} to {_lo + 10} in half: the fold is {_lo + 5}.",
+                     tools=[NLT(0, 100, 10, q=_n), NLT(_lo, _lo + 10, 1, [_lo + 5], q=_n)]),
+                EST(_n, _lo, _lo + 10, False), at=_at, **_est(_n))
+_H = "Reteach the prerequisite: halfway between two 10s. Fold a paper strip from one 10 to the next: the fold is the 5."
+_B = "Reteach the prerequisite: the tens digit tells which two 10s. 43 has 4 tens: it is between 40 and 50. Build it with rods."
+_C = "Reteach the prerequisite: closer to. Count the jumps to each 10 on a 0 to 10 line: fewer jumps is closer."
+fill_teacher(L, {
+    "prereq": [(None, _C), (None, _H), (None, "Reteach the prerequisite: count in 10s along a 0 to 100 line, a finger on each mark.")],
+    "ido": [(None, _B), (None, _H)],
+    "wedo": [(None, None), (None, _C), (None, _B), (None, _H), (None, _B)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, _B), (None, _C), (None, _H), (None, _B), (None, _B), (None, _B), (None, _H)],
+    "exit": [("“Read it yourself. Which two 10s?”", _B), ("“Read it yourself. Where is halfway?”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Estimate the number the arrow points to." problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

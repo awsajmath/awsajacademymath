@@ -1,0 +1,22 @@
+{"slug": "g3-use-factor-pairs",
+ "slides": [
+  {"n": 1, "say": "Today we use factor pairs to multiply.", "ask": "What is a factor pair?", "look_for": {"right": "2 numbers that multiply to make a number, like 3 × 2 = 6.", "mistake": "Splits a number into 2 numbers that add, like 10 + 8 = 18."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on your own.", "ask": "What is 4 × 9?", "look_for": {"right": "1: 36 · 2: 3 × 4 · 3: 24 · 4: 84", "mistake": "Writes 9 for 2 × 3 × 4: adds the numbers."}},
+  {"n": 3, "say": "Let's check the warm-up answers.", "ask": "What other factor pairs make 12?", "look_for": {"right": "1: 36 · 2: 3 × 4 · 3: 24 · 4: 84", "mistake": "Writes 74 for 46 + 38: forgets the new ten."}},
+  {"n": 4, "say": "Show me what you already know.", "ask": "What times 9 makes 18?", "look_for": {"right": "A: 2 × 9 · B: 7 · C: 27", "mistake": "Writes 9 + 9 for A: gives an addition."}},
+  {"n": 5, "say": "Let's check what we know.", "ask": "Why is 7 × 2 the same as 2 × 7?", "look_for": {"right": "A: 2 × 9 · B: 7 · C: 27", "mistake": "Writes 12 for C: adds 9 + 3."}},
+  {"n": 6, "say": "Split 1 factor into a factor pair, then multiply in any order.", "ask": "How can we split 6?", "look_for": {"right": "6 = 3 × 2, so 7 × 6 = 7 × 3 × 2.", "mistake": "Splits 6 into 3 + 3 and multiplies both."}},
+  {"n": 7, "say": "I split 6 into 3 × 2.", "ask": "What is 21 × 2?", "look_for": {"right": "7 × 3 × 2 = 21 × 2 = 42", "mistake": "Writes 21: forgets to × 2."}},
+  {"n": 8, "say": "I split 16 into 8 × 2.", "ask": "What is 8 × 6?", "look_for": {"right": "16 × 3 = 8 × 6 = 48", "mistake": "Writes 8 × 2 × 3 = 13: adds."}},
+  {"n": 9, "say": "I split 14 into 7 × 2, then change the order.", "ask": "What is 7 × 12?", "look_for": {"right": "14 × 6 = 7 × 12 = 84", "mistake": "Writes 42: forgets the × 2."}},
+  {"n": 10, "say": "Let's split 6 into 3 × 2.", "ask": "What is 12 × 2?", "look_for": {"right": "4 × 6 = 12 × 2 = 24", "mistake": "Writes 12: stops before × 2."}},
+  {"n": 11, "say": "Let's use 6 = 3 × 2.", "ask": "What is 39 × 2?", "look_for": {"right": "13 × 6 = 39 × 2 = 78", "mistake": "Writes 39: stops before × 2."}},
+  {"n": 12, "say": "Tiny says 18 × 7 = 10 × 8 × 7.", "ask": "Do 10 and 8 multiply to 18?", "look_for": {"right": "False: 10 and 8 add to 18; 18 = 9 × 2, so 18 × 7 = 126.", "mistake": "Says true: splits 18 by adding, not multiplying."}},
+  {"n": 13, "say": "The factors are the same, in a different order.", "ask": "What is 2 × 6 × 4?", "look_for": {"right": "b) 48 (the same factors in a different order)", "mistake": "Works it out again and picks a different answer."}},
+  {"n": 14, "say": "Turn to page 4 and start at one star.", "ask": "What is 21 × 3?", "look_for": {"right": "1: 63 · 2: 84 · 3: 6; 45 · 4: 80 · 5: 12 × 3 and 6 × 6, all 36", "mistake": "Writes 15 for 3 × ? = 18: subtracts 3."}},
+  {"n": 15, "say": "Let's check your answers.", "ask": "What is 8 × 10?", "look_for": {"right": "1: 63 · 2: 84 · 3: 6; 45 · 4: 80 · 5: 12 × 3 and 6 × 6, all 36", "mistake": "Writes 14 for ? ÷ 9 = 5: adds 9 + 5."}},
+  {"n": 16, "say": "Do the exit ticket on your own.", "ask": "What is 24 × 2?", "look_for": {"right": "1: 48 · 2: 7; 24", "mistake": "Writes 2 for ? ÷ 6 = 4: divides instead of multiplies."}},
+  {"n": 17, "say": "Find the missing numbers.", "ask": "What is 7 × 10?", "look_for": {"right": "70; 8", "mistake": "Writes 17 for ? ÷ 7 = 10: adds 7 + 10."}},
+  {"n": 18, "say": "Split 8 into 2 × 4.", "ask": "What is 30 × 4?", "look_for": {"right": "15 × 2 × 4 = 30 × 4 = 120 crayons", "mistake": "Writes 30 crayons: stops after × 2."}},
+  {"n": 19, "say": "The factors are the same in a different order.", "ask": "Which factor is missing on the right?", "look_for": {"right": "b = 3", "mistake": "Writes b = 18: works out 3 × 6."}}
+ ]}

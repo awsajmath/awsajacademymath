@@ -149,7 +149,7 @@ attach(L, {
           "Writing 10. Response: “How many sides?”", tell="“A square has 4 equal sides.”", tools=[GR(5, 5)]),
         N("In this problem we label and add.", "4 + 2 + 4 + 2 = 12 cm.", ["Label.", "Add.", "12 cm."], "Frame: “The sides are 4, 2, 4 and 2.”",
           "Tick each side.", "Writing 8 (4 × 2, area). Response: “Around means add.”", tell="“Around: add.”", tools=[GR(4, 2)]),
-        N("In this problem we find the perimeter (test question).", "9 + 3 + 9 + 3 = 24 cm.", ["Label 9 and 3.", "Add all 4.", "24 cm."],
+        N("In this problem we find the perimeter (assessment question).", "9 + 3 + 9 + 3 = 24 cm.", ["Label 9 and 3.", "Add all 4.", "24 cm."],
           "Frame: “The perimeter is 24 cm.”", "Tick each side.", "Writing 27 (area). Response: “Perimeter: around, add.”", tell="“Write cm, not square cm.”", tools=[GR(9, 3)]),
         N("In this problem the unit is m.", "15 + 4 + 15 + 4 = 38 m.", ["2 × 15 = 30.", "2 × 4 = 8.", "38 m."], "Frame: “2 long and 2 short sides.”",
           "Write the 4 sides.", "Writing 19. Response: “4 sides.”", tell="“Check the unit.”", tools=[GR(15, 4)]),

@@ -87,7 +87,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A says a fact, B says the property and shows it with counters.</p>
 <h4>Watch for</h4><ul><li><b>Forgets to add the two parts</b>: “You have 5 rows and 2 rows. Put them back together.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and the multiplication chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: commutative and identity, and one split array. Leave the ★★★ 7 × 8 and 9 × 6 for later. Keep the 3 × (4 + 5) problem: the test writes the distributive property with parentheses.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: commutative and identity, and one split array. Leave the ★★★ 7 × 8 and 9 × 6 for later. Keep the 3 × (4 + 5) problem: the assessment writes the distributive property with parentheses.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 × 4 = (5 × 4) + (2 × 4) = 20 + 8 = 28. Shows: uses the distributive property, written with parentheses.</li><li>7 × 6 = 42. Shows: uses the commutative property.</li></ul>
 <h4>Show call</h4><p>Show 8 × 6 split two ways: 5 × 6 + 3 × 6 and 4 × 6 + 4 × 6. “Do both give 48?”</p>""",
     "Sheet": sheet_guide("“I know ___ × ___ = ___, so ___ × ___ = ___.” “___ × 1 = ___.” “5 rows and ___ rows.”", "Counters, grid paper, the multiplication chart."),

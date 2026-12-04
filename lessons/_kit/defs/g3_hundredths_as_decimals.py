@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Place value chart headings (next step). Never “move the decimal point”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, place value, fractions, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>10 hundredths in 1 tenth.</li><li>3 tenths = 0.3.</li><li>7 squares of 100 = 7/100.</li></ul>
-<div class="dnm"><b>Gate:</b> if tenths as decimals (0.3) are not secure, stay with tenths. Run the TA pre-teach: show 4/10 and 4/100 with counters and a hundred square.</div>""",
+<div class="dnm"><b>Gate:</b> if tenths as decimals (0.3) are not secure, stay with tenths. Run the instructional assistant pre-teach: show 4/10 and 4/100 with counters and a hundred square.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundredth</b> = 1 of 100 equal parts: 0.01</li><li><b>tenth</b> = 1 of 10 equal parts: 0.1</li><li><b>decimal point</b> = it separates the ones from the tenths</li></ul>
 <h4>Teacher words</h4><ul><li>“One hundredth is 0.01.”</li><li>“How many tenths? How many hundredths?”</li><li>“Say the ths: hundred-THS.”</li></ul>
 <h4>Routine</h4><p>Read it, model it (counters or squares), say it, write the decimal, check.</p>""",
@@ -142,7 +142,7 @@ for p, gg in zip(L["prereq"], [
         tools=[PVC("0.3"), {"k": "fractionbar", "den": 10, "shaded": 3}], point="Tenths go just after the decimal point.", say="“3 tenths. Where does the 3 go?”",
         ell="Chorus: “3 tenths is 0.3.”", tier2="Show 3 tenths on a strip of 10.",
         watch="Writing 3.0 or 0.03. Response: “Tenths is the first place after the point.”",
-        stuck="Gate: if tenths are not secure, run the TA pre-teach first."),
+        stuck="Gate: if tenths are not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count the tenths in 1 whole.",
         steps=["Look at a whole split into 10 equal parts.", "Each part is 1 tenth.", "Count them: 10 tenths."],
         tools=[{"k": "fractionbar", "den": 10, "shaded": 10}, DG(100)], point="10 tenths make 1 whole, just as 10 hundredths make 1 tenth.", say="“How many tenths fill the whole?”",

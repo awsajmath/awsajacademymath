@@ -390,3 +390,48 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 and 3: “Double 3 is 6.” (If time: card 8 is 4 and 4.)', tool={'k': 'tenframe', 'count': 3, 'count2': 3}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_SAME = "Reteach the prerequisite: make the same: put 1 counter under each counter in the top row. Match them one to one: the same."
+_CNT = "Reteach the prerequisite: count all to 10: touch each counter once and say one number. The last number is how many."
+_BLD = lambda n: dict(mode='build', prompt='Make the same with counters.', correct_when=f'Builds it: {n} in the bottom row: double {n} is {2 * n}',
+                      tool={'k': 'tenframe', 'count': n, 'count2': n})
+# a partly worked We Do 1 (the I Do 1 type): the dice shows 4, the top row has 4 and the bottom row has 2; children put the last 2 and count all
+add_problem(L, "wedo", dict(prompt="Show double 4.", svg=roll(4, 4, 2), a="2 more in the bottom row: 4 and 4. “I have made double 4. Double 4 is 8.”",
+                            notes="Partly worked: the top row has 4 and the bottom row has 2. Children put 2 more in the bottom row, check the rows are the same, count all: 8."),
+            dict(intro="In this problem we finish the last step.", point="The top row has 4. The bottom row needs the same: 4. It has 2, so 2 more. 4 and 4 is 8.",
+                 steps=["Point to the dice: 4.", "Point to the top row: 4.", "Point to the bottom row: 2. Children put 2 more.", "Count all: 8. Say: “Double 4 is 8.”"],
+                 say="“The top row has 4. Make the bottom row the same. Count all.”", student="“I have made double 4. Double 4 is 8.”",
+                 ell="Point top, point bottom: “the same”.", tier2="Put a counter under each top counter, one at a time.",
+                 watch="Putting 4 more in the bottom row (6). Response: “One under each top counter. Is there an empty one?”", stuck=_SAME,
+                 tools=[{"k": "tenframe", "count": 4, "count2": 2}]),
+            dict(concrete=["Put 4 red counters in the top row.", "Put 1 blue counter under each red one.", "Count all: 8."],
+                 visual=["Draw 4 dots in the top row.", "Draw 1 dot under each one. Count all: 8."], say="“4 and 4: double 4 is 8.”", tools=[b.TF(4, 4), b.PW(8, [4, 4])]),
+            best=_MK(4), tools=(b.TF(4, 4), b.PW(8, [4, 4])), nopencil=_BLD(4), at=0)
+
+
+def _row(n):
+    return (dict(stars=1, prompt=f"Draw the same in the bottom row. Show double {n}.", svg=dframe(n, 0, s=60, cols=n + 1, write=True),
+                 a=f"{n} dots drawn in the bottom row: double {n} is {2 * n}"),
+            dict(intro=f"In this problem we make double {n}.", steps=[f"Count the top row: {n}.", "Draw 1 dot under each one.", f"Count all: {2 * n}."],
+                 point=f"★ Double {n}: the same in the bottom row. {n} and {n} is {2 * n}.", tell="“One under each counter.”", ell=f"Frame: “I have made double {n}.”",
+                 tier2="Put real counters under each one.", watch="Filling the whole bottom row. Response: “The same as the top. One under each.”",
+                 stuck=_SAME, tools=[{"k": "tenframe", "count": n}]),
+            dict(concrete=[f"Put {n} counters in the top row.", "Put 1 counter under each one.", f"Count all: {2 * n}."],
+                 visual=[f"Draw 1 dot under each counter: {n}.", f"Count all: {2 * n}."], say=f"“{n} and {n}: double {n} is {2 * n}.”", tools=[b.TF(n, n), b.PW(2 * n, [n, n])]))
+
+
+# 3 ★ of one type in a row (the I Do 1 type, draw the same in the bottom row): double 2, and new double 3 and double 4
+move(L, "youdo", 1, 0)          # double 2 comes first; the ladybug wings follow the 3 ★
+add_problem(L, "youdo", *_row(3), best=_MK(3), tools=(b.TF(3, 3), b.PW(6, [3, 3])), nopencil=_BLD(3), at=1)
+add_problem(L, "youdo", *_row(4), best=_MK(4), tools=(b.TF(4, 4), b.PW(8, [4, 4])), nopencil=_BLD(4), at=2)
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count to 5: touch each counter in the row once and say one number."), (None, None)],
+    "ido": [(None, _SAME), (None, _SAME)],
+    "wedo": [(None, None), (None, _SAME), (None, _SAME), (None, _CNT), (None, "Reteach the prerequisite: share fairly: give 1 to each row, then 1 to each row again, until none are left.")],
+    "youdo": [(None, _SAME), (None, None), (None, None), (None, _SAME), (None, _SAME), (None, "Reteach the prerequisite: share fairly: give 1 to each plate, then 1 to each plate again.")],
+    "exit": [("“Show double 3 on the ten frame. Count it.”", _SAME)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "draw the same in the bottom row" problems

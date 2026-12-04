@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Listing at random (factors get missed). Mixing up factor and multiple. Decimals as factors.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, fractions, measurement.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 × 8 = 24.</li><li>A factor pair of 12: 3 × 4.</li><li>20 shared into 5 groups: none left.</li></ul>
-<div class="dnm"><b>Gate:</b> if times tables for 2, 3, 4, 5, 6 and 10 are shaky, run the TA Pre-teach (10 counters → 1 × 10, 2 × 5) first.</div>""",
+<div class="dnm"><b>Gate:</b> if times tables for 2, 3, 4, 5, 6 and 10 are shaky, run the instructional assistant Pre-teach (10 counters → 1 × 10, 2 × 5) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>factor</b> = a whole number that divides exactly</li><li><b>factor pair</b> = two factors that make the number</li><li><b>product</b> = a multiplication answer</li></ul>
 <h4>Routine</h4><p>Read it → build the array → say the factor pair → record → justify with the stem.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Arrays of 6: 1 × 6 and 2 × 3, so 1, 2, 3, 6.</li><li>Factor bug for 18: 1, 2, 3 in order.</li><li>Rainbow for 24: stop when the pairs meet.</li></ol>
@@ -130,7 +130,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Recall a times table fact.", say="“What is 3 × 8?”",
         ell="Frame: “3 times 8 is 24.” Choral, then partner.", tier2="Build 3 rows of 8 on squared paper and count.",
         watch="Saying 21 or 32. “Build 3 rows of 8. How many?”",
-        stuck="Gate: if facts are slow, run the TA Pre-teach first."),
+        stuck="Gate: if facts are slow, run the instructional assistant Pre-teach first."),
     _gd(point="Name one factor pair.", say="“Which two numbers multiply to make 12?”",
         ell="Teach “factor pair”. Frame: “___ times ___ is 12.”", tier2="12 counters: make equal rows.",
         watch="Giving an add pair (6 + 6). “Times, not plus: 2 × 6.”"),

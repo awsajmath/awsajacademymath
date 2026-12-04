@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Plotting points (next step). Numbers in the spaces: we count the lines.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, subtract, fractions, perimeter.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Horizontal line.</li><li>Vertical line.</li><li>Read a number line.</li></ul>
-<div class="dnm"><b>Gate:</b> if horizontal and vertical are not secure, use the TA pre-teach: arms out flat (horizontal), arms up (vertical).</div>""",
+<div class="dnm"><b>Gate:</b> if horizontal and vertical are not secure, use the instructional assistant pre-teach: arms out flat (horizontal), arms up (vertical).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>coordinates</b> = 2 numbers that tell where a point is</li><li><b>x-axis</b> = the number line across the bottom</li><li><b>y-axis</b> = the number line up the side</li></ul>
 <h4>Teacher words</h4><ul><li>“Along the corridor, then up the stairs.”</li><li>“Across first. How many across? Then how many up?”</li></ul>
 <h4>Routine</h4><p>Finger on 0, move across, say the x number, move up, say the y number, write (x, y).</p>""",

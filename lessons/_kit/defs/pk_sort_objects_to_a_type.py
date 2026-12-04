@@ -63,9 +63,9 @@ L = dict(
              notes="ASK: 'How else can we sort?' Take children's ideas: stones and not stones, smooth and not smooth. SAY: 'We can sort the same things in a new way.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Circle all the acorns.", svg=_w(mixed(["acorn", "stone", ("leaf", BRN), "acorn", "stick", "acorn"], w=400, h=230, s=86, seed=3)),
+        dict(stars=1, prompt="Circle all the acorns.", svg=mixed(["acorn", "stone", ("leaf", BRN), "acorn", "stick", "acorn"], w=400, h=230, s=86, seed=3),
              a="the 3 acorns"),
-        dict(stars=1, prompt="Circle all the star buttons.", svg=_w(mixed([("btn_star4", BLU), ("btn_round4", BLU), ("btn_star2", BLU), ("btn_heart4", BLU), ("btn_star4", BLU)], w=400, h=220, s=86, seed=6)),
+        dict(stars=1, prompt="Circle all the star buttons.", svg=mixed([("btn_star4", BLU), ("btn_round4", BLU), ("btn_star2", BLU), ("btn_heart4", BLU), ("btn_star4", BLU)], w=400, h=220, s=86, seed=6),
              a="the 3 star buttons"),
         dict(stars=2, prompt="Match each one to its hoop. Draw a line.", svg=_w(stack(row(["stone", "leaf", "stone"], s=86, gap=70), two_hoops([], [], la="leaf", lb="stone", w=190, h=100), gap=50)),
              a="leaves to the leaf hoop, stones to the stone hoop"),
@@ -317,3 +317,50 @@ set_nopencil(L, {
         dict(mode='say', prompt='Sort them, then tell me your rule.', frame='I sorted by ___.', correct_when='Sorts by one rule and names it: cars and not cars (or any one clear rule)', tool={'k': 'objects', 'label': 'Picture counters: 3 cars, 3 not cars', 'items': [{'kind': 'car', 'n': 3}, {'kind': 'fish', 'n': 1, 'color': 'yellow'}, {'kind': 'ball', 'n': 1}, {'kind': 'teddy', 'n': 1}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_LV = {"k": "objects", "label": "Picture counters: leaves and not leaves", "items": [{"kind": "leaf", "n": 3, "color": "green"}, {"kind": "cube", "n": 3, "color": "brown"}]}
+
+# decision 7: a partly worked We Do 1 (the I Do type, leaves and not leaves): 4 things are already in the hoops; children sort the last 2
+add_problem(L, "wedo", dict(prompt="Sort: leaves and not leaves.", svg=stack(row(["leaf", "stick"], s=86, gap=80), two_hoops(["leaf", "leaf"], ["stone", "acorn"], la="leaf"), gap=30),
+                            a="the leaf goes in the leaf hoop; the stick goes in the other hoop. “These are leaves. These are not leaves.”",
+                            notes="Partly worked: 2 leaves are in the leaf hoop and a stone and an acorn are in the other hoop. Children sort the last 2 (a leaf and a stick) and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="The rule is leaves. 4 things are sorted. Ask “Is it a leaf?” for the last 2: yes, leaf hoop; no, the other hoop.",
+                 steps=["Point to the hoops: “These are leaves. These are not leaves.”", "A child picks the leaf: “Is it a leaf?” Yes: leaf hoop.",
+                        "A child picks the stick: “Is it a leaf?” No: the other hoop.", "All say: “These are leaves. These are not leaves.”"],
+                 say="“4 are sorted. Is it a leaf? Where does it go?”", student="“It is a leaf. It goes here.” “It is not a leaf.”",
+                 ell="Frame: “It is a ___. It goes here.”", tier2="Real objects and 2 hoops; a leaf card above the leaf hoop.",
+                 watch="Putting the stick with the leaves (both brown). Response: “Is it a leaf? Look at its shape.”",
+                 stuck="Reteach the prerequisite: same or different. Hold up a leaf and a stone: “Same? No, different.” Then 2 leaves: “Same.”", tools=[_LV]),
+            dict(concrete=["Put 2 hoops on the floor with a leaf card above one.", "Put 2 leaves and a stone and an acorn in.", "The child sorts a leaf and a stick."],
+                 visual=["Point to the leaf card on the hoop.", "Point to each loose picture: leaf or not a leaf?"], say="“Leaf: this hoop. Not a leaf: that hoop.”", tools=[_LV]),
+            best=[_LV, V(["leaf"], ["leaf", "leaf", "leaf", "stone", "acorn", "stick"])], tools=(_LV, V(["leaf"], ["leaf", "leaf", "leaf", "stone", "acorn", "stick"])),
+            nopencil=dict(mode='sort', prompt='Put each one in its group.', groups={'leaf': ['leaf'], 'Not leaf': ['stick']},
+                          correct_when='Moves or points each one to its group: leaf: the leaf; Not leaf: the stick', tool=_LV),
+            at=0)
+
+# decision 7: 3 ★ problems of one type in a row (circle all the ...): acorns, star buttons, and a new one: leaves of 3 colors
+_LF = {"k": "objects", "label": "Picture counters: 3 leaves, 3 not leaves", "items": [{"kind": "leaf", "n": 1, "color": "green"}, {"kind": "leaf", "n": 1, "color": "brown"}, {"kind": "leaf", "n": 1, "color": "red"}, {"kind": "cube", "n": 3, "color": "brown"}]}
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Circle all the leaves.", svg=mixed([("leaf", GRN), "stone", "acorn", ("leaf", "#d9412b"), "stick", ("leaf", BRN)], w=660, h=170, s=80, seed=8),
+                             a="the 3 leaves (green, red and brown)"),
+            dict(intro="In this problem we find all the leaves.", steps=["Look at each thing.", "Ask: “Is it a leaf?”", "Circle every leaf."],
+                 point="★ The rule is leaves. The leaves are green, red and brown: color is not the rule. Shape is.", ell="Frame: “It is a leaf.”", tier2="Put a counter on each leaf first.",
+                 tell="“Find every leaf.”", watch="Missing the red leaf. Response: “Is it a leaf? It is red, but it is still a leaf.”",
+                 stuck="Reteach the prerequisite: same or different. Put a real leaf next to each picture: same shape? It is a leaf.", tools=[_LF]),
+            dict(concrete=["Hold a real leaf.", "Check each picture: is it a leaf?"], visual=["Point to each picture.", "Circle every leaf: 3."], say="“Green, red or brown: a leaf is a leaf.”", tools=[_LF]),
+            best=[_LF, V(["leaf"], ["green leaf", "red leaf", "brown leaf", "stone", "acorn", "stick"])], tools=(_LF, V(["leaf"], ["green leaf", "red leaf", "brown leaf", "stone", "acorn", "stick"])),
+            nopencil=dict(mode='point', prompt='Point to all the leaves.', correct_when='Points to the 3 leaves (green, red and brown)', tool=_LF),
+            at=2)
+_SD = "Reteach the prerequisite: same or different. Hold up 2 objects: “Same? Different?” Then sort 2 kinds only, with 2 of each."
+_R = "Reteach the prerequisite: one rule, 2 groups. Sort 4 real things only: “Is it a ___? Yes: here. No: there.”"
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: color names. Match each leaf to a crayon of the same color.")],
+    "ido": [(None, _SD), (None, _R)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: the color brown. Hold a brown crayon next to each thing: brown or not brown?"),
+             (None, "Reteach the prerequisite: the color red. Hold a red card next to each button."), (None, _SD), (None, _R)],
+    "youdo": [(None, _SD), (None, _SD), (None, None), (None, _R), (None, "Reteach the prerequisite: fruit. Show real fruit: “We eat it. It grows on a plant.”")],
+    "exit": [("“Sort them. Tell me your rule.”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle all the ..." problems

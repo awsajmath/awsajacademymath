@@ -140,10 +140,10 @@ L["guide"] = {
 <h4>Avoid</h4><p>Non-unit fractions (numerator more than 1). Calling unequal parts a fraction. “Equal means the same shape.”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: place value (last month), subtract (last week), money in dirhams (last term), time (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 half shaded: A.</li><li>Equal parts? No.</li><li>Count the equal parts: 4.</li></ul>
-<div class="dnm"><b>Gate:</b> students must judge equal parts first. If not, fold paper strips into 2, 3 and 4 equal parts (TA pre-teach) before the I Do.</div>""",
+<div class="dnm"><b>Gate:</b> students must judge equal parts first. If not, fold paper strips into 2, 3 and 4 equal parts (instructional assistant pre-teach) before the I Do.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of the shape</li><li><b>equal parts</b> = parts that are the same size</li><li><b>denominator</b> = how many equal parts the whole is split into</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the whole split into equal parts? How do you know?”</li><li>“How many equal parts are there?”</li><li>“What is the denominator? How do you know?”</li></ul>
-<h4>US words</h4><p>2 equal parts: halves. 3: thirds. 4: fourths (WRM says quarters; the test says fourths).</p>""",
+<h4>US words</h4><p>2 equal parts: halves. 3: thirds. 4: fourths (WRM says quarters; the assessment says fourths).</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the whole.</li><li>Check the parts are equal.</li><li>Count ALL the equal parts: the denominator.</li><li>1 part shaded: the numerator is 1.</li><li>Say the stem, write the fraction.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts only the white parts:</b> “Count ALL the equal parts.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A checks the parts are equal, B counts them and says the denominator. Swap.</p>
@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Fold a paper strip into 2, then 3, then 4 equal parts.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and paper shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: equal parts, count them, denominator, write 1 over the denominator. Leave Tiny's triangle and the draw-your-own (★★★) until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (test item).</li><li>Hexagon in 6 equal parts: denominator 6, 1 sixth. Shows: reads the denominator.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a circle split into 4 equal parts. Shows: makes fourths (assessment item).</li><li>Hexagon in 6 equal parts: denominator 6, 1 sixth. Shows: reads the denominator.</li></ul>
 <h4>Show call</h4><p>A shape with 4 parts that are not equal. “Is it split into fourths?” (No: the parts are not equal.)</p>""",
     "Sheet": sheet_guide("“The whole is split into ___ equal parts.” “The denominator is ___.” “The parts must be equal.”",
                          "Fraction strips, paper circles and squares to fold, colored pencils."),
@@ -267,7 +267,7 @@ finish(L, {
         dict(intro="In this problem we draw a circle and split it into fourths.",
              point="Fourths are 4 equal parts: 2 lines through the middle make 4 equal parts.",
              ell="Read the task aloud once. Show 4 fingers: fourths.", tier2="No prompting. A round lid to draw round is fine.",
-             watch="4 parts that are not equal. Note it for tomorrow.", reveals="Makes 4 equal parts of a circle (test item).",
+             watch="4 parts that are not equal. Note it for tomorrow.", reveals="Makes 4 equal parts of a circle (assessment item).",
              tools=[{"k": "fractioncircles", "den": 4, "shaded": 0}]),
         dict(intro="In this problem we find the denominator of a hexagon.", point="6 equal parts: the denominator is 6, 1 sixth is shaded.",
              ell="Read the task aloud once.", tier2="No prompting.", watch="Writing 5 (white parts). Note it for tomorrow.",

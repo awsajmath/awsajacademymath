@@ -7,7 +7,7 @@ Test formats practised: 4-option multiple choice, "circle all", True / False, "E
 import svg
 from defs._yb75 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, tf_rows, vis, pwb, nc, W, trk,
                         B10_T, PW_T, PV_T)
-from lessons import coins_svg
+from lessons import coins_svg, yes_no
 
 B = lambda t, o, s=17: nc(svg.base10(t, o, s=s))
 BPW = lambda t, o, whole, parts, s=15, r=50: W(svg.side_by_side(B(t, o, s), pwb(whole, parts, r=r), gap=36))
@@ -48,7 +48,7 @@ L = dict(
         dict(prompt="Complete the part-whole model.", svg=BPW(6, 5, 65, [None, None]), a="60 and 5"),
         dict(prompt="Write it 2 ways.", work=frs("{B} + 8 = 78", "78 = 70 + {B}"), a="70; 8"),
         dict(prompt="Partition 34 a different way.", svg=BPW(2, 14, 34, [20, None]), work=fr("34 = 20 + {B}"), a="14"),
-        dict(prompt="Tiny says: “43 = 4 + 3.” Circle True or False.", work=TF, a="False. 43 = 40 + 3. The 4 is worth 40."),
+        dict(prompt="Tiny says: “43 = 4 + 3.” Is Tiny right? Circle Yes or No.", svg=B(4, 3, 15), work=yes_no(), a="No. 43 = 40 + 3. The 4 is worth 40."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the part-whole model.", svg=BPW(4, 6, 46, [None, None]), a="40 and 6"),
@@ -58,7 +58,7 @@ L = dict(
         dict(stars=2, prompt="Find the missing numbers.", work=frs("62 = 50 + {B}", "62 = {B} + 32"), a="12; 30"),
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("45 = 30 + 15", "45 = 20 + 15", "45 = 35 + 10"), a="True; False (35); True"),
         dict(stars=3, prompt="Find 3 ways to partition 45.", work=frs("45 = 40 + {B}", "45 = 30 + {B}", "45 = 20 + {B}"), a="5; 15; 25", multistep=True),
-        dict(stars=3, prompt="Explain why 26 = 10 + 16 is true.", svg=B(1, 16, 15), work=fr("1 ten and {B} ones make {B}."),
+        dict(stars=3, prompt="26 = 10 + 16. Look at the base 10. Complete.", svg=B(1, 16, 15), work=fr("1 ten and {B} ones make {B}."),
              a="1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones, so 10 + 16 = 2 tens 6 ones = 26.", multistep=True),
     ],
     exit=[
@@ -85,10 +85,10 @@ L["guide"] = guide(
            "Write it both ways: 50 + 3 = 53, 53 = 50 + 3.", "Break a ten for a new partition: 53 = 40 + 13.", "Find all ways (45 = 40 + 5 = 30 + 15 ...)."],
     ido_watch=["<b>Writes 3 and 2 for 32:</b> “3 and 2 make 5. What are 3 rods worth?”", "<b>Thinks 53 lost value:</b> “Count the cubes again: 13 ones.”"],
     talk="Partner A builds a number. Partner B breaks 1 ten into 10 ones and says the new parts. Swap.",
-    wedo_watch=["<b>Writes 34 = 20 + 4:</b> “Count the ones: 14.”", "<b>Agrees with Tiny:</b> “4 + 3 is 7, not 43.”"],
+    wedo_watch=["<b>Writes 34 = 20 + 4:</b> “Count the ones: 14.”", "<b>Says Yes to Tiny:</b> “4 + 3 is 7, not 43.”"],
     stuck="Give base 10 and a part-whole mat. Forced choice: “Is this part 40 or 4?”",
     indep="Check every student's first ★ problem within 2 minutes. Base 10 and part-whole mats on the tables.",
-    skip="Protect: standard partition with base 10 (★). Leave the Explain item until breaking a ten is secure.",
+    skip="Protect: standard partition with base 10 (★). Leave the 26 = 10 + 16 item until breaking a ten is secure.",
     exits=["6 tens 7 ones; 60 + 7. Shows: digit values.", "17. Shows: a non-standard partition."],
     show="Show 43 = 4 + 3. “What mistake is here? How do you know?”",
     stems="“There are ___ tens and ___ ones.” “The whole is ___, one part is ___.” “I broke 1 ten into 10 ones, so ___ = ___ + ___.”",
@@ -105,7 +105,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, whole and
 attach(L, {
     "prereq": [
         N("In this problem we read tens.", "4 rods: 4 tens (and 7 ones).", ["Count the rods.", "Count the cubes."], "Frame: “4 tens and 7 ones.”",
-          "Real base 10.", "Writing 7 tens. Response: “Rods are tens.”", stuck="Gate: if this is not secure, run the TA pre-teach.", tools=[B10_T(47)]),
+          "Real base 10.", "Writing 7 tens. Response: “Rods are tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[B10_T(47)]),
         N("In this problem we find a missing part.", "20 − 5 = 15.", ["The whole is 20.", "20 − 5 = 15."], "Frame: “The other part is 15.”",
           "Counters on a part-whole mat.", "Writing 25. Response: “A part is smaller than the whole.”", tools=[PW_T(20, ["?", 5])]),
         N("In this problem we find the value of tens.", "6 tens: 10, 20 ... 60.", ["Count 6 rods in 10s."], "Frame: “6 tens is worth 60.”",
@@ -126,8 +126,8 @@ attach(L, {
           "Frame: “78 = 70 + 8.”", "Place value chart.", "Writing 7. Response: “What is the 7 worth?”", tools=[PV_T(78, ["T", "O"])]),
         N("In this problem we partition 34 a new way.", "2 tens 14 ones: 34 = 20 + 14.", ["Count the rods: 20.", "Count the cubes: 14."], "Frame: “34 = 20 + 14.”",
           "Swap a rod for 10 cubes.", "Writing 4. Response: “Count every cube.”", tools=[B10_T(34)]),
-        N("In this problem we check Tiny.", "4 + 3 = 7, not 43. 43 = 40 + 3. False.", ["What is 4 worth? 40.", "Circle False."], "Frame: “The 4 is worth 40.”",
-          "Build 43.", "Circling True. Response: “Add 4 + 3. Is it 43?”", tools=[B10_T(43)]),
+        N("In this problem we check Tiny.", "4 + 3 = 7, not 43. 43 = 40 + 3. Tiny is not right.", ["What is 4 worth? 40.", "Circle No."], "Frame: “The 4 is worth 40.”",
+          "Build 43.", "Circling Yes. Response: “Add 4 + 3. Is it 43?”", tools=[B10_T(43)]),
     ],
     "youdo": [
         N("In this problem we complete a model.", "40 and 6.", ["Rods: 40.", "Cubes: 6."], "Frame: “The whole is 46.”", "Base 10.",
@@ -324,7 +324,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 60 and 5', tool={'k': 'partwhole', 'whole': 65, 'parts': [60, 5]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [69, 70, 71], 'answer': 70, 'card': 'number'}, {'prompt': '70 and ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 70; 8', tool={'k': 'bundles', 'tens': 7, 'ones': 8}),
         dict(mode='build', prompt='Use the part-whole model to partition 34 a different way.', correct_when='Builds it: 14', tool={'k': 'partwhole', 'whole': 34, 'parts': [20, 14]}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 43 = 40 + 3. The 4 is worth 40.', tool={'k': 'partwhole', 'whole': '?', 'parts': [4, 3], 'answer': 7}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 43 = 40 + 3. The 4 is worth 40.', tool={'k': 'partwhole', 'whole': '?', 'parts': [4, 3], 'answer': 7}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says them (or points while the adult says them): 40 and 6', tool={'k': 'partwhole', 'whole': 46, 'parts': [40, 6]}),
@@ -341,3 +341,53 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the part-whole model to partition 67 a different way.', correct_when='Builds it: 17', tool={'k': 'partwhole', 'whole': 67, 'parts': [50, 17]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _pw(n, at, wedo=False):
+    t, o = divmod(n, 10)
+    if wedo:   # partly worked: the tens part is done
+        prob = dict(prompt=f"Partition {n} into tens and ones.", svg=BPW(t, o, n, [t * 10, None]), work=fr(f"{n} = {t * 10} + {{B}}"), a=f"{o} ({n} = {t * 10} + {o})",
+                    notes=f"Partly worked: the tens part ({t * 10}) is done. Students finish the ones part.")
+        intro, say = "In this problem we finish the last step.", f"“The tens part is done: {t} tens is {t * 10}. How many ones? Write the ones part.”"
+    else:
+        prob = dict(stars=1, prompt="Complete the part-whole model.", svg=BPW(t, o, n, [None, None]), a=f"{t * 10} and {o}")
+        intro, say = f"In this problem we partition {n}.", f"“How many tens? What are they worth? How many ones?”"
+    note = dict(intro=intro, point=f"{t} rods are {t} tens, worth {t * 10}. {o} cubes are {o} ones. {n} = {t * 10} + {o}.",
+                steps=[f"Count the rods: {t} tens is {t * 10}.", f"Count the cubes: {o} ones.", f"Write {o}" + ("." if wedo else f" and {t * 10}.")],
+                say=say, ell=f"Frame: “The whole is {n}. One part is {t * 10}. The other part is {o}.”", tier2=f"Build {n} with real base 10 on a part-whole mat.",
+                watch=f"Writing {t} for the tens part. Response: “What are {t} rods worth?”",
+                stuck="Reteach the prerequisite: the value of the tens digit. Count rods in 10s and say what they are worth.", tools=[B10_T(n)])
+    sup = dict(concrete=[f"Build {n} with base 10: {t} rods, {o} cubes.", f"Move the rods to one part: {t * 10}.", f"Move the cubes to the other part: {o}."],
+               visual=[f"Draw a part-whole model: whole {n}.", f"Write {t * 10} and {o} in the parts."], say=f"“The {t} is worth {t * 10}.”",
+               tools=[PW_T(n, [t * 10, o]), B10_T(n)])
+    if wedo:
+        np = dict(mode='hold_up', card='fingers', prompt='Show the ones part on your fingers or a card.', choices=[o - 1, o, o + 1], answer=o, correct_when=f'Shows {o}: {n} = {t * 10} + {o}', tool={'k': 'partwhole', 'whole': n, 'parts': [t * 10, o]})
+    else:
+        np = dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [t * 10 - 1, t * 10, t * 10 + 1], 'answer': t * 10, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [o - 1, o, o + 1], 'answer': o, 'card': 'fingers'}], correct_when=f'Says them (or points while the adult says them): {t * 10} and {o}', tool={'k': 'partwhole', 'whole': n, 'parts': [t * 10, o]})
+    add_problem(L, "wedo" if wedo else "youdo", prob, note, sup,
+                best=[{"k": "partwhole", "whole": n, "parts": [t * 10, o]}, {"k": "bundles", "tens": t, "ones": o}, {"k": "arrowcards", "n": n, "split": True}],
+                tools=([{"k": "base10", "a": n, "op": "show"}, {"k": "bundles", "tens": t, "ones": o}], {"k": "partwhole", "whole": n, "parts": [t * 10, o]}),
+                nopencil=np, at=at)
+
+
+_pw(57, 0, wedo=True)          # decision 7: a partly worked We Do 1 (the I Do 1 type)
+_pw(72, 1); _pw(39, 2)         # decision 7: 3 ★ part-whole problems in a row before switching
+_TO = "Reteach the prerequisite: the value of the tens digit. Count rods in 10s and say what they are worth."
+_BR = "Reteach the prerequisite: 10 ones make 1 ten. Swap a real rod for 10 cubes and count the ones."
+fill_teacher(L, {
+    "prereq": [("“How many rods? Each rod is a ten.”", None), ("“The whole is 20. One part is 5. What is the other part?”", "Reteach the prerequisite: bonds to 20. Take 5 counters away from 20 and count the rest."),
+               ("“Count the rods in 10s. What are 6 tens worth?”", "Reteach the prerequisite: count in 10s to 100 on a hundred square.")],
+    "ido": [(None, _TO), (None, _BR)],
+    "wedo": [(None, None), ("“How many tens? What are they worth? How many ones?”", _TO), ("“Say it both ways: 70 + 8 = 78 and 78 = 70 + 8.”", _TO),
+             ("“Break 1 ten. How many tens now? How many ones now?”", _BR), ("“What is the 4 worth? Is Tiny right?”", _TO)],
+    "youdo": [(None, _TO), (None, None), (None, None), (None, "Reteach the prerequisite: whole take away a part. Take 90 away from 91 with base 10."),
+              (None, "Reteach the prerequisite: add tens and ones. Put 7 rods and 4 cubes together and count."), (None, _TO), (None, _BR),
+              (None, "Reteach the prerequisite: add the parts. Build each pair with base 10 and count."), (None, _BR), (None, _BR)],
+    "exit": [("“Read it yourself. Tens first, then ones.”", _TO), ("“Read it yourself. Break 1 ten.”", _BR)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ part-whole problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

@@ -14,7 +14,7 @@ def NLK(a, b, step, labels, hidden, jumps=None):
     return d
 
 
-NUMWORD = f'<p class="frame">{BOX} sweets</p><p class="frame">{BOX} thousand</p>'
+NUMWORD = f'<p class="frame">{BOX} candies</p><p class="frame">{BOX} thousand</p>'
 
 L = dict(
     id="G3_Thousands", warm_h=30, check_h=48,
@@ -47,8 +47,8 @@ L = dict(
         stem="1 thousand = 10 hundreds, so ___ thousands = ___ hundreds.",
     ),
     ido=[
-        dict(prompt="Each jar holds 1,000 sweets. How many sweets are there?", svg=jars(7, per_row=4), work=NUMWORD,
-             a="7,000 sweets · seven thousand",
+        dict(prompt="Each jar holds 1,000 candies. How many candies are there?", svg=jars(7, per_row=4), work=NUMWORD,
+             a="7,000 candies · seven thousand",
              notes="DO: Touch each jar. SAY: '1,000, 2,000, 3,000 … 7,000.' Write 7,000. SAY: 'The comma comes after the thousands.' Then the word: seven thousand. ASK: 'Are we counting in 1s or in 1,000s?'"),
         dict(prompt="Each cube is 1,000. What number is shown?", svg=thousands(5, per_row=3),
              work=f'<p class="frame">{BOX} = {BOX} thousand</p><p class="frame">The next multiple of 1,000 is {BOX}</p>',
@@ -104,7 +104,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Partitioning 4-digit or 5-digit numbers. They are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), money (last year), fractions (last month), time (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>10 tens = 1 hundred.</li><li>Count in 100s: 700, 800, 900.</li><li>Hundreds in 400: 4.</li></ul>
-<div class="dnm"><b>Gate:</b> if 10 tens = 1 hundred is not secure, stay here: hundreds cannot be bundled into thousands first. Run the TA pre-teach: “Make 400 using hundreds. How many hundreds are in 400?”</div>""",
+<div class="dnm"><b>Gate:</b> if 10 tens = 1 hundred is not secure, stay here: hundreds cannot be bundled into thousands first. Run the instructional assistant pre-teach: “Make 400 using hundreds. How many hundreds are in 400?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>thousand</b> = 10 hundreds</li><li><b>multiple</b> = 1,000, 2,000, 3,000 … are multiples of 1,000</li><li><b>comma</b> = it sits after the thousands: 1,000</li></ul>
 <h4>Teacher words</h4><ul><li>“How many thousands? Count them in 1,000s.”</li><li>“How many hundreds make one thousand?”</li><li>“So how many hundreds are in 4,000?”</li><li>“Are you counting in 1,000s or 100s? Check.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         ell="Choral count in 10s with a finger for each ten. Frame: “___ tens make 100.”",
         tier2="Fill a ten frame with real 10-counters.",
         watch="Writing 100 (the total, not the number of tens). Response: “How many counters? Each one is a ten.”",
-        stuck="Gate: if this is not secure, stay here. Run the TA pre-teach before the main lesson."),
+        stuck="Gate: if this is not secure, stay here. Run the instructional assistant pre-teach before the main lesson."),
     _gd(intro='In this problem we count on in 100s.', steps=['Read 700, 800.', 'Each jump is 100.', '800 + 100 = 900.'], tools=[NLK(0, 1000, 100, [700, 800], [900], jumps=[[700, 800, '+100'], [800, 900, '+100']])], point="Count in 100s.", say="“700, 800… keep going.”",
         ell="Choral count in 100s with a clap. Frame: “After 800 comes ___.”",
         tier2="Count along a 100s number track.",
@@ -140,7 +140,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 400 (the value, not the count of hundreds). Response: “Count the flats. How many?”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(intro='In this problem we count jars of 1,000 sweets.', steps=['Each jar is 1,000.', 'Count in 1,000s: 1,000 … 7,000.', 'Write 7,000.', 'Write the word: seven thousand.'], tools=[{'k': 'numberline', 'from': 0, 'to': 10000, 'step': 1000, 'labels': 'all', 'jumps': [[1000 * i, 1000 * i + 1000, '+1,000'] for i in range(7)]}, {'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 7000}], point="Count groups of 1,000; write the numeral and the word.", say="“1,000, 2,000 … 7,000. Seven thousand.”", student="“There are 7,000 sweets.”",
+    _gd(intro='In this problem we count jars of 1,000 candies.', steps=['Each jar is 1,000.', 'Count in 1,000s: 1,000 … 7,000.', 'Write 7,000.', 'Write the word: seven thousand.'], tools=[{'k': 'numberline', 'from': 0, 'to': 10000, 'step': 1000, 'labels': 'all', 'jumps': [[1000 * i, 1000 * i + 1000, '+1,000'] for i in range(7)]}, {'k': 'pvchart', 'cols': ['Th', 'H', 'T', 'O'], 'digits': 7000}], point="Count groups of 1,000; write the numeral and the word.", say="“1,000, 2,000 … 7,000. Seven thousand.”", student="“There are 7,000 candies.”",
         ell="Chorus “seven thousand = 7,000” while pointing to the comma.",
         tier2="Touch each jar as you count; hold up one finger per thousand.",
         watch="Writing 7000 with no comma, or 700. Response: “Three zeros after the 7, and a comma after the thousands.”"),

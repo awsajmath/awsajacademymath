@@ -122,7 +122,7 @@ L["guide"] = guide(
     avoid="Judging by the number of coins or digits. Adding the 2 amounts when the question only asks which is more. Saying the open side of the sign “eats”: say “the open side faces the greater amount”.",
     strands=["multiplication (fluency)", "money (last week)", "perimeter (last month)", "place value (last term)"],
     checks=["651 > 372.", "The 2 in QR 3 and 24 dh is worth 20 dh.", "QR 1 = 100 dh."],
-    gate="if students cannot compare 3-digit numbers (651 and 372), comparing money is unsafe: run the TA pre-teach with place value counters first.",
+    gate="if students cannot compare 3-digit numbers (651 and 372), comparing money is unsafe: run the instructional assistant pre-teach with place value counters first.",
     vocab=[("greater than", "more: 7 > 3"), ("less than", "fewer, smaller: 3 < 7"), ("ascending", "in order from smallest to greatest")],
     words=["“Riyals under riyals. Dirhams under dirhams.”", "“Compare the riyals first. Are they the same?”",
            "“Which is greater? How do you know?”", "“The open side faces the greater amount.”"],
@@ -160,7 +160,7 @@ attach(L, {
           tools=[COINS((1, 1, 1), (10, 10, 1, 1, 1, 1))]),
         N("In this problem we remember riyals and dirhams.", "100 dirhams make QR 1.", ["Say “QR 1 = 100 dh.”", "Write 100."], "Hold up a note and coins.",
           "Swap a QR 1 note for two 50 dh coins.", "Writing 10. Response: “How many 1 dh coins make QR 1?”",
-          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[COINS((1,), (50, 50))]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[COINS((1,), (50, 50))]),
     ],
     "ido": [
         N("In this problem the same digit has different values.", "The place gives the value: a 3 in the ones of the riyals is QR 3; a 3 in the tens of the dirhams is 30 dh.",

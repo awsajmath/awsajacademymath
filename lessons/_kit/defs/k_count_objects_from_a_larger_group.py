@@ -1,5 +1,5 @@
 """Kindergarten · Count objects from a larger group.
-Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 3 teaching slides, TA pre-teach and its Guide D teaching
+Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 3 teaching slides, instructional assistant pre-teach and its Guide D teaching
 guide (Curriculum Hub). Count out a given number of objects from a bigger group: touch each one once, stop at the
 number, and the last number said is how many. Count only the red cubes in a mixed row; circle 3 cars from 8; how many
 are not circled. Test format added (CCSS K Counting & Cardinality test Q3): count a picture set and WRITE the numeral.
@@ -63,7 +63,7 @@ L = dict(
              work=TF, a="False. Circle a group of 5 frogs.",
              notes="“Circle 5” means a group of 5, not the 5th frog. Count 1 to 5 inside the ring."),
         dict(prompt="Count the bears. Write the number.", svg=row("bear", 6, s=62, per=3), work=fr("{B}"), a="6",
-             notes="This is a test question. Touch each bear once. The last number is 6. Write 6."),
+             notes="This is an assessment question. Touch each bear once. The last number is 6. Write 6."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Circle 4 balls.", svg=row("ball", 7, s=72, per=7, gap=14), work=fr(LAST), a="4 balls circled; 4"),
@@ -73,8 +73,8 @@ L = dict(
         dict(stars=2, wide=True, prompt="Circle 6 cars.", svg=row("car", 9, s=68, per=9, gap=8), work=fr(LAST), a="6 cars circled; 6"),
         dict(stars=3, wide=True, prompt="Circle 2 frogs. How many frogs are not circled?", svg=row("frog", 6, s=72, per=6, gap=14),
              work=fr("{B} are not circled."), a="2 circled; 4 not circled"),
-        dict(stars=3, wide=True, prompt="Jo must count out 4 cubes. Jo takes all the cubes. Circle True or False.",
-             svg=mixcubes([B] * 7, s=62), work=TF + fr("Jo needs {B} cubes."), a="False. Jo needs only 4 cubes."),
+        dict(stars=3, wide=True, prompt="Noor must count out 4 cubes. Noor takes all the cubes. Circle True or False.",
+             svg=mixcubes([B] * 7, s=62), work=TF + fr("Noor needs {B} cubes."), a="False. Noor needs only 4 cubes."),
     ],
     exit=[
         dict(wide=True, prompt="Circle 5 apples.", svg=row("apple", 7, s=62, per=7, gap=10), work=fr(LAST), a="5 apples circled; 5"),
@@ -108,7 +108,7 @@ L["guide"] = guide(
                 "<b>Agrees with Tiny:</b> “Circle 5 means 5 frogs inside the ring. Count them.”"],
     stuck="Start with 3 from a group of 6. Slide each counted cube onto a mat so it cannot mix back in.",
     indep="Check every child's first ★ problem within 2 minutes. Read each question aloud. Cubes and a counting mat on every table.",
-    skip="Protect: count out a number from a group and say how many. Leave “how many are not circled” and Jo (★★★) until counting out is secure.",
+    skip="Protect: count out a number from a group and say how many. Leave “how many are not circled” and Noor (★★★) until counting out is secure.",
     exits=["Circles a group of 5 apples from 7 and says “The last number I said was 5.”", "Circles 4 of 9 balls; 5 are not circled."],
     show="Show a pile of counters. “Count out 4. How do you know you have 4? How many are left?”",
     stems="“I need to count ___.” “The last number I said was ___, so there are ___.” “There are ___ left.”",
@@ -134,7 +134,7 @@ attach(L, {
           "Frame: “After 5 comes 6.”", "Point along a number track.", "Writing 4. Response: “After means the next one.”", tools=[NT(1, 10)]),
         N("In this problem we count 4 cubes.", "Count from the first cube to the last: 4.", ["Start at the first cube.", "Touch each one.", "Write 4."],
           "Frame: “There are 4 cubes.”", "Line up real cubes.", "Saying 5. Response: “Stop at the last cube.”", tools=[OB("cube", 4)],
-          stuck="Gate: if a child recounts to answer “how many?”, practise: count, then say the last number."),
+          stuck="Gate: if a child recounts to answer “how many?”, practice: count, then say the last number."),
     ],
     "ido": [
         N("In this problem we count only the red cubes.", "We touch only the red cubes, one number each. The last number, 4, is how many red cubes. Yellow cubes are not counted.",
@@ -158,7 +158,7 @@ attach(L, {
         N("In this problem Tiny circles 1 frog.", "Circle 5 means a group of 5 frogs inside the ring, not the 5th frog.",
           ["Count 5 frogs: 1 to 5.", "A ring goes round all 5.", "Tiny is wrong: circle False."], "Frame: “Tiny is wrong. I circle 5 frogs.”",
           "Act it out: 5 children stand inside a hoop.", "Agreeing with Tiny. Response: “How many frogs are inside Tiny's ring? 1.”", tools=[CT(7)]),
-        N("In this problem we count bears and write the number. This is a test question.", "Touch each bear once; the last number is 6. We write 6.",
+        N("In this problem we count bears and write the number. This is an assessment question.", "Touch each bear once; the last number is 6. We write 6.",
           ["Count the top row: 1, 2, 3.", "Go on: 4, 5, 6.", "Write 6."], "Frame: “There are 6 bears.” Write 6.",
           "Cross each bear lightly as you count.", "Starting again on row 2. Response: “Keep going: 4, 5, 6.”", tools=[OB("teddy", 6)]),
     ],
@@ -168,7 +168,7 @@ attach(L, {
           tell="“Stop when you say 4.”", tools=[OB("ball", 7)]),
         N("In this problem we count only the red cubes.", "Touch only the red cubes: 5.", ["Touch each red cube.", "Skip the yellow.", "Write 5."],
           "Frame: “There are 5 red cubes.”", "Real cubes, red and yellow.", "Writing 8. Response: “Only red.”", tell="“Only the red cubes.”", tools=[CUBES(5, 3)]),
-        N("In this problem we count apples and write the number. This is a test question.", "Touch each apple once: 7. Write the numeral 7.",
+        N("In this problem we count apples and write the number. This is an assessment question.", "Touch each apple once: 7. Write the numeral 7.",
           ["Count the top row.", "Keep going on the next row.", "Write 7."], "Frame: “There are 7 apples.”", "Cross each apple as you count.",
           "Writing 4 (one row). Response: “Count both rows.”", tell="“Count both rows. Write the number.”", tools=[OB("apple", 7)]),
         N("In this problem we count only the yellow counters.", "The frame has red and yellow counters. Touch only yellow: 3.", ["Find the yellow counters.", "Touch each one: 1, 2, 3.", "Write 3."],
@@ -180,8 +180,8 @@ attach(L, {
         N("In this problem we circle 2 frogs and count the rest.", "★★★ 6 frogs: 2 in the ring, 4 left outside.", ["Circle 2 frogs.", "Count the frogs outside the ring.", "Write 4."],
           "Frame: “4 are not circled.”", "6 counters: move 2 away, count the rest.", "Writing 6. Response: “Only the ones outside the ring.”",
           tell="“Count the frogs outside the ring.”", reveals="Finds how many are left. Skip if overloaded.", tools=[CT(6)]),
-        N("In this problem Jo takes all the cubes.", "★★★ Count out 4 means take only 4, not the whole group.", ["Count 4 cubes.", "Jo took 7: circle False.", "Write 4."],
-          "Frame: “Jo needs 4 cubes.”", "Act it out with 7 real cubes.", "Circling True. Response: “How many does Jo need? Stop at 4.”",
+        N("In this problem Noor takes all the cubes.", "★★★ Count out 4 means take only 4, not the whole group.", ["Count 4 cubes.", "Noor takes 7: circle False.", "Write 4."],
+          "Frame: “Noor needs 4 cubes.”", "Act it out with 7 real cubes.", "Circling True. Response: “How many does Noor need? Stop at 4.”",
           tell="“Count out 4 means stop at 4.”", reveals="Knows to stop at the number. Skip if overloaded.", tools=[CT(7)]),
     ],
     "exit": [
@@ -246,7 +246,7 @@ _support(L, {
               S(["Fill a ten frame: 6 red and 3 yellow counters.", "Lift off only the yellow ones: 1, 2, 3."], ["Put a tick on each yellow counter.", "Count the ticks: 3."],
                 "“Only yellow. Skip the red.”", [{"k": "dotcards", "n": 9, "parts": [6, 3], "layout": "frame"}]),
               OUT(6, 9, "cars", OB("car", 9)), OUT(2, 6, "frogs", CT(6), left=True),
-              S(["Put 7 cubes on the table.", "Count out 4: 1, 2, 3, 4. Stop.", "Jo took 7: too many."], ["Draw a ring round 4 cubes.", "Cross out the 3 Jo did not need."],
+              S(["Put 7 cubes on the table.", "Count out 4: 1, 2, 3, 4. Stop.", "Noor takes 7: too many."], ["Draw a ring round 4 cubes.", "Cross out the 3 Noor did not need."],
                 "“Count out 4 means stop at 4.”", [CT(7), {"k": "numbertrack", "from": 1, "to": 7, "marker": 4}])],
     "exit": [OUT(5, 7, "apples", OB("apple", 7)), OUT(4, 9, "balls", OB("ball", 9), left=True)],
 })
@@ -388,10 +388,75 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'countmat', 'n': 9, 'kind': 'counter', 'layout': 'scatter', 'target': 3}),
         dict(mode='point', prompt='Point to 6 cars.', correct_when='Points to 6 cars circled; 6', tool={'k': 'countmat', 'n': 9, 'kind': 'car', 'layout': 'scatter', 'target': 6}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 2 circled; 4 not circled', tool={'k': 'countmat', 'n': 6, 'kind': 'frog', 'layout': 'scatter', 'target': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Jo needs only 4 cubes.', tool={'k': 'countmat', 'n': 7, 'kind': 'counter', 'layout': 'scatter', 'target': 4}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Noor needs only 4 cubes.', tool={'k': 'countmat', 'n': 7, 'kind': 'counter', 'layout': 'scatter', 'target': 4}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to 5 apples.', correct_when='Points to 5 apples circled; 5', tool={'k': 'countmat', 'n': 7, 'kind': 'apple', 'layout': 'scatter', 'target': 5}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[4, 5, 6], answer=5, correct_when='Points to or taps 5: 4 circled; 5 not circled', tool={'k': 'countmat', 'n': 9, 'kind': 'ball', 'layout': 'scatter', 'target': 4}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+import svg  # noqa: E402
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+
+
+
+def mixcubes_counted(cols, col, k, s=60, gap=6):
+    """a row of colored cubes (like mixcubes); the first k cubes of color `col` are already counted (blue numbers under them)."""
+    b, c = "", 0
+    for i, cc in enumerate(cols):
+        x = 4 + i * (s + gap)
+        b += f'<rect x="{x}" y="4" width="{s}" height="{s}" fill="{cc}" stroke="#222" stroke-width="2.6" data-cell="0"/>'
+        if cc == col:
+            c += 1
+            if c <= k:
+                b += f'<text x="{x + s / 2}" y="{s + 38}" font-family="Andika, sans-serif" font-size="28" font-weight="700" fill="#1f5fbf" text-anchor="middle">{c}</text>'
+    return nc(svg._svg(8 + len(cols) * (s + gap) - gap, s + 48, b))
+
+
+_CNT = lambda k, n, tool: dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[k - 1, k, k + 1], answer=k,
+                               correct_when=f'Shows {k} (fingers or the {k} card): {k}', tool=tool)
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the first 2 red cubes are counted; students count on to 5 and write it
+add_problem(L, "wedo", dict(wide=True, prompt="Count only the red cubes. 1 and 2 are counted.", svg=mixcubes_counted([R, Y, R, Y, R, R, Y, R], R, 2, s=58),
+                            work=fr("There are {B} red cubes."), a="5",
+                            notes="Partly worked: the first 2 red cubes are counted (1 and 2 under them). Students count on the red cubes: 3, 4, 5, and write 5."),
+            dict(intro="In this problem we finish the last step.", point="2 red cubes are counted. We touch only the next red cubes: 3, 4, 5. The last number, 5, is how many red cubes.",
+                 steps=["Read the blue numbers: 1, 2.", "Find the next red cube: 3.", "Skip the yellow. Go on: 4, 5.", "Write 5."],
+                 say="“1 and 2 are counted. Find the next red cube. What number? Keep going. Skip the yellow.”", student="“There are 5 red cubes.”",
+                 ell="Frame: “The last number I said was ___, so there are ___ red cubes.”", tier2="Real cubes: slide each red cube onto a mat as you count.",
+                 watch="Counting a yellow cube, or starting again at 1. Response: “Only red. 2 are done. The next red cube is 3.”",
+                 stuck="Reteach the prerequisite: one touch, one number. Count 5 cubes in a line, moving each one as you count.", tools=[CUBES(5, 3)]),
+            ONLY(5, "red", "yellow", 8, CUBES(5, 3)),
+            best=[{"k": "countmat", "n": 8, "kind": "cube", "layout": "scatter", "target": 5}, {"k": "objects", "items": [{"kind": "cube", "n": 5, "color": "red"}, {"kind": "cube", "n": 3, "color": "yellow"}]}, {"k": "tenframe", "count": 5}],
+            tools=({"k": "countmat", "n": 8, "kind": "cube", "layout": "line", "target": 5}, {"k": "tenframe", "count": 5}),
+            nopencil=_CNT(5, 8, {'k': 'countmat', 'n': 8, 'kind': 'cube', 'layout': 'scatter', 'target': 5}), at=0)
+# decision 7: 3 ★ of one type in a row (count only one color, the I Do 1 type): red cubes, a new yellow cubes row, the yellow counters
+move(L, "youdo", 1, 0)          # count only the red cubes
+move(L, "youdo", 3, 1)          # count only the yellow counters (★★ before)
+set_stars(L["youdo"][1], 1)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Count only the yellow cubes.", svg=mixcubes([Y, R, Y, R, R, Y, Y, R], s=64), work=fr("There are {B} yellow cubes."), a="4"),
+            dict(intro="In this problem we count only the yellow cubes.", point="★ Touch only the yellow cubes: 4. The red cubes are not counted.",
+                 steps=["Touch each yellow cube.", "Skip the red.", "Write 4."], tell="“Only the yellow cubes.”", ell="Frame: “There are 4 yellow cubes.”",
+                 tier2="Real cubes, red and yellow.", watch="Writing 8 (all the cubes). Response: “Only yellow.”",
+                 stuck="Reteach the prerequisite: sort by color. Put the red cubes in one pile and the yellow cubes in another, then count the yellow pile.",
+                 tools=[{"k": "objects", "items": [{"kind": "cube", "n": 4, "color": "red"}, {"kind": "cube", "n": 4, "color": "yellow"}]}]),
+            ONLY(4, "yellow", "red", 8, {"k": "objects", "items": [{"kind": "cube", "n": 4, "color": "red"}, {"kind": "cube", "n": 4, "color": "yellow"}]}),
+            best=[{"k": "countmat", "n": 8, "kind": "cube", "layout": "scatter", "target": 4}, {"k": "objects", "items": [{"kind": "cube", "n": 4, "color": "red"}, {"kind": "cube", "n": 4, "color": "yellow"}]}, {"k": "tenframe", "count": 4}],
+            tools=({"k": "countmat", "n": 8, "kind": "cube", "layout": "line", "target": 4}, {"k": "tenframe", "count": 4}),
+            nopencil=_CNT(4, 8, {'k': 'countmat', 'n': 8, 'kind': 'cube', 'layout': 'scatter', 'target': 4}), at=1)
+_1 = "Reteach the prerequisite: one touch, one number. Count 5 cubes in a line, moving each one as you count."
+_C = "Reteach the prerequisite: sort by color first. Put the red cubes in one pile and the yellow in another, then count one pile."
+_S = "Reteach the prerequisite: stop at the number. Count out 3 cubes from a pile onto a mat: 1, 2, 3, stop."
+_L = "Reteach the prerequisite: the last number is how many. Count 4 cubes, then ask “How many?” and answer with the last number."
+fill_teacher(L, {
+    "prereq": [("“Touch each ball. Say a number.”", _1), ("“3, 4, 5. What comes next?”", "Reteach the prerequisite: say 1 to 10 in order along a number track."),
+               ("“Start at the first cube. Touch each one.”", None)],
+    "ido": [(None, _C), ("“Count 1, 2, 3 as the ring goes round. Stop at 3.”", _S)],
+    "wedo": [(None, None), ("“Touch only the yellow cubes.”", _C), ("“Circle 3. Then count the apples outside the ring.”", _S),
+             ("“How many frogs are inside Tiny's ring?”", _S), ("“Touch each bear. Write the last number.”", _L)],
+    "youdo": [(None, _C), (None, None), (None, _C), (None, _S), (None, _L), (None, _S), (None, _S), (None, _S)],
+    "exit": [("“Read it yourself. Stop at 5.”", _S), ("“Read it yourself. Count the balls outside the ring.”", _S)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count only the ___" problems

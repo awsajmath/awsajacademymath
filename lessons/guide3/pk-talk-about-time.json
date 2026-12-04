@@ -1,0 +1,20 @@
+{"slug": "pk-talk-about-time",
+ "slides": [
+  {"n": 1, "say": "Today we talk about time.", "ask": "What is the day after today?", "look_for": {"right": "Tomorrow is the day after today.", "mistake": "Mixes up yesterday and tomorrow."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 8?", "look_for": {"right": "1: 9 · 2: the green pencil · 3: the banana · 4: 6", "mistake": "Says 5 for box 4: forgets the 1 more."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after apple?", "look_for": {"right": "1: 9 · 2: the green pencil · 3: the banana · 4: 6", "mistake": "Circles the apple after apple."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "How do you know it is night?", "look_for": {"right": "A: the picture with the moon · B: 5", "mistake": "Circles the picture with the sun."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many balls are there?", "look_for": {"right": "A: the picture with the moon · B: 5", "mistake": "Touches a ball twice and circles 6."}},
+  {"n": 6, "say": "Start the timer; stop when the sand runs out.", "ask": "What was yesterday?", "look_for": {"right": "Yesterday is the day before today.", "mistake": "Says tomorrow for a thing that already happened."}},
+  {"n": 7, "say": "I jump until the sand stops.", "ask": "How many jumps did I do?", "look_for": {"right": "For example: I did 15 jumps.", "mistake": "Keeps counting after the sand stops."}},
+  {"n": 8, "say": "Today is Wednesday.", "ask": "What did we do yesterday?", "look_for": {"right": "Yesterday (Tuesday) we played ball. Tomorrow (Thursday) we bake cookies.", "mistake": "Says Thursday for yesterday."}},
+  {"n": 9, "say": "Clap and count until the sand stops.", "ask": "How many claps did you do?", "look_for": {"right": "For example: I did 20 claps.", "mistake": "Stops counting before the sand runs out."}},
+  {"n": 10, "say": "Ali put pom poms in the box.", "ask": "How many pom poms?", "look_for": {"right": "8 pom poms.", "mistake": "Touches a pom pom twice and says 9."}},
+  {"n": 11, "say": "Look at the sand in each timer.", "ask": "Which timer is just starting?", "look_for": {"right": "The middle timer (all the sand at the top).", "mistake": "Picks the timer with all the sand at the bottom."}},
+  {"n": 12, "say": "A longer time makes a bigger change.", "ask": "Which toast was in for a short time?", "look_for": {"right": "The light toast: it was in for a short time.", "mistake": "Picks the dark toast."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which timer has finished?", "look_for": {"right": "1: the right timer (sand at the bottom) · 2: the dark toast", "mistake": "Circles the timer with sand at the top."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which toast was in the longest?", "look_for": {"right": "1: the right timer (sand at the bottom) · 2: the dark toast", "mistake": "Circles the light toast."}},
+  {"n": 15, "say": "Clap until the sand runs out.", "ask": "What did you do yesterday?", "look_for": {"right": "Counts claps in 30 seconds; says yesterday and tomorrow.", "mistake": "Says what they will do tomorrow for yesterday."}},
+  {"n": 16, "say": "Touch each marble once.", "ask": "How many marbles did Huda collect?", "look_for": {"right": "6 marbles.", "mistake": "Touches a marble twice and circles 7."}},
+  {"n": 17, "say": "Tomorrow is the day after today.", "ask": "What will you do tomorrow?", "look_for": {"right": "A drawing of a thing the child will do tomorrow.", "mistake": "Draws a thing from yesterday."}}
+ ]}

@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Short division before the counters make sense. Saying “move the point”: the point stays and lines up.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, measurement, geometry, number patterns.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>24 ÷ 2 = 12.</li><li>1 one = 10 tenths.</li><li>96 ÷ 3 = 32 by short division.</li></ul>
-<div class="dnm"><b>Gate:</b> students must know 1 one = 10 tenths and use short division with whole numbers. If not, run the TA Pre-teach with counters first.</div>""",
+<div class="dnm"><b>Gate:</b> students must know 1 one = 10 tenths and use short division with whole numbers. If not, run the instructional assistant Pre-teach with counters first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 0.1</li><li><b>hundredth</b> = 0.01</li><li><b>exchange</b> = swap 1 one for 10 tenths (or 1 tenth for 10 hundredths)</li></ul>
 <h4>Routine</h4><p>Make it with counters → share the biggest column → exchange leftovers → next column → read one group.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>24 ÷ 2 → 2.4 ÷ 2 → 0.24 ÷ 2: 10 times smaller.</li><li>3.96 ÷ 3: share each column, no exchange.</li><li>5.28 ÷ 4: exchange 1 one for 10 tenths.</li></ol>
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Divide a 2-digit number.", say="“Share 2 tens and 4 ones into 2 groups.”",
         ell="Frame: “24 shared into 2 groups is 12.”", tier2="Base 10 blocks into 2 rows.",
         watch="Writing 14. “Share the tens: 1 each. The ones: 2 each.”",
-        stuck="Gate: if sharing is weak, run the TA Pre-teach with counters first."),
+        stuck="Gate: if sharing is weak, run the instructional assistant Pre-teach with counters first."),
     _gd(point="1 one = 10 tenths.", say="“How many tenths make 1 whole?”",
         ell="Teach “tenth”: 1 whole cut into 10.", tier2="Show a 1 counter swapped for ten 0.1 counters.",
         watch="Writing 100. “Tenths: 10. Hundredths: 100.”"),

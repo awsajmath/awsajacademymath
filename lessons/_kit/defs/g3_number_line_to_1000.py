@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rounding and comparing numbers. They are later steps. Never read an arrow before finding the interval value.</p>""",
     "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>100 less than 700: 600.</li><li>Divide to share equally: 1,000 ÷ 10 = 100.</li><li>Each interval: 0 to 100 in 5 gaps is 20.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot divide the whole by the number of intervals, every later step stalls: the whole method is a division. Secure 1,000 ÷ 10 = 100 and a bar model 100 ÷ 5 = 20 first, then return to the number line. Run the TA pre-teach (0 to 100 line, count gaps, halve for midpoints).</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot divide the whole by the number of intervals, every later step stalls: the whole method is a division. Secure 1,000 ÷ 10 = 100 and a bar model 100 ÷ 5 = 20 first, then return to the number line. Run the instructional assistant pre-teach (0 to 100 line, count gaps, halve for midpoints).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>difference</b> = end − start</li><li><b>midpoint</b> = halfway</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the difference between the start and the end?”</li><li>“How many intervals? Count the gaps.”</li><li>“Whole ÷ intervals: what is each step worth?”</li><li>“Halfway between these two: what is the midpoint?”</li></ul>
 <h4>Routine</h4><p>Find the whole, count the gaps, divide, count on or halve. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -220,7 +220,7 @@ for p, g in zip(L["exit"], [
         ell="Read both questions aloud once. Point to “each interval”.",
         tier2="Allow a finger or pencil to hop; no adult prompting.",
         watch="Writing 8 or 80 for the arrow. Note it for tomorrow.",
-        reveals="Interval value + count on. Students who write 8 or 80 need the TA pre-teach tomorrow."),
+        reveals="Interval value + count on. Students who write 8 or 80 need the instructional assistant pre-teach tomorrow."),
     _gd(point="Midpoint of 800 and 900 is 850.",
         ell="Point to “midpoint” on the word wall before students start.",
         tier2="No adult prompting; the line is on the sheet.",
@@ -449,6 +449,52 @@ set_support_tools(L, {
         ({"k": "base10", "a": 850, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 800, "to": 900, "step": 50, "labels": "ends", "marks": [850]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_ML = lambda lo, hi, step, vals, **k: NL(lo, hi, step, marks=[{"at": v, "show": "?"} for v in vals], answers=[fmt_ for fmt_ in (f"{v:,}" for v in vals)], **k)
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the difference, the intervals and the division are done; students count on and fill the boxes
+add_problem(L, "wedo", dict(wide=True, prompt="Complete the number line.", svg=nline(500, 1000, 5, labels=[500, 1000], boxes=[600, 700, 800, 900]),
+                            work=fr("The difference is 500. There are 5 intervals. 500 ÷ 5 = 100 each."), a="600 · 700 · 800 · 900",
+                            notes="Partly worked: the difference, the intervals and 500 ÷ 5 = 100 are done. Students count on in 100s and fill the boxes."),
+            dict(intro="In this problem we finish the last step.", point="Each interval is 100, so we count on in 100s from 500: 600, 700, 800, 900.",
+                 steps=["Read the line together: the difference is 500. There are 5 intervals.", "500 ÷ 5 = 100 each.", "Students count on from 500 and write 600, 700, 800, 900."],
+                 say="“The first steps are done. Each interval is 100. Start at 500 and count on.”", student="“500, 600, 700, 800, 900.”",
+                 ell="Frame: “After 500 comes ___.” Choral count in 100s.", tier2="Touch each mark and count on in 100s out loud.",
+                 watch="Writing 501, 502 (counting in 1s) or 100, 200 (starting at 0). Response: “Where does the line start? Each jump is 100.”",
+                 stuck="Reteach the prerequisite: count on in 100s from any hundred. Count from 500 to 1,000 with 5 hundred flats.",
+                 tools=[_ML(500, 1000, 100, [600, 700, 800, 900], labels=[500, 1000])]),
+            S(["Put 5 hundred flats along a floor line from 500 to 1,000.", "Count on: 600, 700, 800, 900, 1,000."], ["Write 100 over each gap.", "Count on from 500."],
+              "“Start at 500. Each interval is 100.”", "Count in 100s from 500 aloud first.", [NL(500, 1000, 100, labels="all")]),
+            best=[_ML(500, 1000, 100, [600, 700, 800, 900], labels=[500, 1000]), {"k": "estimateline", "from": 500, "to": 1000, "half": True, "ticks": "none"}],
+            tools=({"k": "base10", "a": 500, "op": "show", "cols": ["H", "T", "O"]}, NL(500, 1000, 100, labels="all")), at=0)
+# decision 7: 3 ★ problems of one type in a row (write the numbers the arrows point to): 0 to 500, 500 to 1,000 and a new 0 to 1,000
+move(L, "youdo", 0, 2)          # "Complete the number line" (★) now follows the 3 arrow problems
+add_problem(L, "youdo", dict(stars=1, prompt="Write the numbers the arrows point to.", svg=nline(0, 1000, 10, labels=[0, 1000], arrows=[(400, None), (900, None)], W=380),
+                             work="", a="400 · 900 (each interval is 100)"),
+            dict(intro="In this problem we read 2 arrows on a 0 to 1,000 line.", point="★ 1,000 ÷ 10 = 100 each. Count on in 100s to each arrow.",
+                 steps=["Difference: 1,000.", "Count the gaps: 10.", "1,000 ÷ 10 = 100 each.", "Count on in 100s: 400 and 900."],
+                 tell="“Find the step first. Then count on.”", ell="Frame: “Each interval is ___. The arrows point to ___ and ___.”", tier2="Draw the jumps as arcs from 0.",
+                 watch="Writing 4 and 9 (counting the marks). Response: “What is one jump worth? 100.”",
+                 stuck="Reteach the prerequisite: 1,000 ÷ 10 = 100. Share 10 hundred flats along the 10 gaps.", tools=[NL(0, 1000, 100, labels="ends", marks=[400, 900])]),
+            S(["Lay 10 hundred flats along a floor line, 1 in each gap.", "Count on to each arrow: 400, 900."], ["Write 100 over each gap.", "Count on from 0."],
+              "“1,000 ÷ 10 = 100 each.”", GAP, [NL(0, 1000, 100, labels="all", marks=[400, 900])]),
+            best=[_ML(0, 1000, 100, [400, 900], labels="ends"), {"k": "compare", "a": 400, "b": 900, "towers": True}, {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 400}],
+            tools=({"k": "base10", "a": 400, "op": "show", "cols": ["H", "T", "O"]}, NL(0, 1000, 100, labels="all", marks=[400, 900])), at=2)
+_I = "Reteach the prerequisite: count the intervals, not the marks. Draw an arc over each gap of a 0 to 100 line and count the arcs."
+_D = "Reteach the prerequisite: divide the whole by the intervals. Share 10 hundred flats into 10 groups: 1,000 ÷ 10 = 100."
+_C = "Reteach the prerequisite: count on in equal steps. Count in 10s, 50s and 100s on a 0 to 1,000 floor line."
+_M = "Reteach the prerequisite: halfway. Fold a strip from 0 to 100 in half: the fold is 50."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count back in 100s. Take away 1 hundred flat at a time from 7 flats."), (None, None), (None, _I)],
+    "ido": [(None, _I), (None, _D), (None, _M)],
+    "wedo": [(None, None), (None, _D), (None, _C), (None, _M), (None, None)],
+    "youdo": [(None, _D), (None, "Reteach the prerequisite: start at the first label, not 0. Count on in 100s from 500 on a floor line."), (None, None),
+              (None, _C), (None, _M), (None, _D), (None, _C), (None, _M), (None, _D)],
+    "exit": [("“Read it yourself. Find each interval first.”", _D), ("“Read it yourself. Halve the difference.”", _M)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the numbers the arrows point to" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits
 
 # Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
 from defs._pic_size import enlarge as _enlarge  # noqa: E402

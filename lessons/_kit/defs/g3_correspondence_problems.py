@@ -103,7 +103,7 @@ L["guide_url"] = guide_url("G3", 5, 14)
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To count combinations from two (or three) sets, list them in order, then multiply the sizes of the sets: “For each ___, there are ___ choices of ___. There are ___ × ___ = ___ combinations.”</p>
 <div class="dnm"><b>Do not miss:</b> for each item in set A there are the same choices in set B, so we multiply (not add). List in order so none is missed. Cheese + white is the same as white + cheese.</div>
-<h4>Key model</h4><p>Two labelled sets, a list in order, then a table (one set down, one across): rows × columns.</p>
+<h4>Key model</h4><p>Two labeled sets, a list in order, then a table (one set down, one across): rows × columns.</p>
 <h4>Avoid</h4><p>Random listing. Jumping to × before a list shows why.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, time, money, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3 × 2.</li><li>5 × 4.</li><li>3 groups of 2 is 3 × 2.</li></ul>

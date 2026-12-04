@@ -158,8 +158,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -167,11 +167,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "“The book is heavier than the pencil.”",
-       "answer_full": "“The book is heavier than the pencil.”",
+       "paper_answer": "the book",
+       "answer_full": "the book (its side is down)",
        "points": 1,
-       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -338,8 +338,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -347,11 +347,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the bowl",
+       "answer_full": "the bowl",
        "points": 1,
-       "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -689,8 +689,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -698,11 +698,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "“The book is heavier than the pencil.”",
-       "answer_full": "“The book is heavier than the pencil.”",
+       "paper_answer": "the book",
+       "answer_full": "the book (its side is down)",
        "points": 1,
-       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -761,8 +761,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -770,11 +770,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the bowl",
+       "answer_full": "the bowl",
        "points": 1,
-       "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1076,8 +1076,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1085,11 +1085,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "“The book is heavier than the pencil.”",
-       "answer_full": "“The book is heavier than the pencil.”",
+       "paper_answer": "the book",
+       "answer_full": "the book (its side is down)",
        "points": 1,
-       "help": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Hold a book and a pencil. Say: “The ___ is heavier than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1148,8 +1148,8 @@
        "ccss": [
         "K.MD.A.1"
        ],
-       "prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill the cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the one that holds more.",
+       "form_prompt": "Circle the one that holds more.",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1157,11 +1157,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the bowl",
+       "answer_full": "the bowl",
        "points": 1,
-       "help": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill the cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
+       "read_aloud": "Say: \"Circle the one that holds more.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child fills a real cup with stones and counts them (about 3 or 4).",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

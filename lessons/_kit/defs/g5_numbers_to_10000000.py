@@ -1,7 +1,7 @@
 """Grade 5 · Numbers to 10,000,000 (G5 W01).
 Sources: WRM Year 6 Autumn Block 1 (Place value) Step 2 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). A million is a unit like a thousand: a 7-digit number is read in 3 groups (millions,
-thousands, ones) split by commas; commas go in groups of 3 from the right (Ron's odometer 367842 is 367,842, not
+thousands, ones) split by commas; commas go in groups of 3 from the right (Amir's meter 367842 is 367,842, not
 3,678,42); 0 placeholders (2,080,201); the value of a digit; partition with a part-whole model. Comparing and rounding
 come later. Simplified for Grade 5 (SPED / ELL). Test formats practised: 4-option multiple choice, circle all that
 apply, True / False, "Explain". Year build yb78."""
@@ -42,7 +42,7 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Write the number shown.", svg=pvc(2080201, C7, group=True), work=fr(bx("2,080,201")), a="2,080,201",
              notes="Millions: 2. Thousands group: 0 hundreds, 8 tens, 0 ones = 080 thousand. Ones group: 201. Every empty place needs a 0."),
-        dict(prompt="Ron reads 367842 on a meter. He writes 3,678,42. Put the commas in the right places.", svg=pvc(367842, ["HTh", "TTh", "Th", "H", "T", "O"], mode="digits"),
+        dict(prompt="Amir reads 367842 on a meter. He writes 3,678,42. Put the commas in the right places.", svg=pvc(367842, ["HTh", "TTh", "Th", "H", "T", "O"], mode="digits"),
              work=fr(bx("367,842")), a="367,842", notes="Group in 3s from the right: 842 is the ones group, 367 the thousands group. So 367,842."),
     ],
     wedo=[
@@ -81,14 +81,14 @@ L["guide"] = guide(
     one="A million is a unit like a thousand, so a 7-digit number is read in 3 groups (millions, thousands, ones): “There are ___ millions, ___ thousands and ___ ones. The number is ___.”",
     dnm="group digits in 3s from the right; a comma marks each group. Keep every 0 placeholder (2,080,201).",
     model="A grouped place value chart (Millions: O | Thousands: H T O | Ones: H T O) with counters; a part-whole model.",
-    avoid="Reading digit by digit; grouping from the left (Ron's 3,678,42); comparing and rounding (later steps).",
+    avoid="Reading digit by digit; grouping from the left (Amir's 3,678,42); comparing and rounding (later steps).",
     strands=["multiply (fluency)", "area (last term)", "fractions (last term)", "money (last term)"],
     checks=["The 4 in 415,208 is 400,000.", "Millions come after hundred thousands.", "The 0 in 302,530 holds the ten thousands."],
     gate="if students cannot read a 6-digit number and say each digit's value, reteach Numbers to 1,000,000 first.",
     vocab=[("million", "1,000 thousands"), ("group", "3 places"), ("placeholder", "a 0 that holds an empty place")],
     words=["“How many millions? How many thousands? How many ones?”", "“Group the digits in 3s from the right. Where do the commas go?”", "“What does this 0 do?”"],
     routine="Build it, group in 3s from the right, write the commas, read each group, say a digit's value.",
-    route=["Add the millions place.", "Read 2,080,201 in 3 groups.", "Ron's commas: group from the right.", "Value of the 4 in 1,432,310.",
+    route=["Add the millions place.", "Read 2,080,201 in 3 groups.", "We Do 1, partly worked: the 3 groups are read; students write 4,317,052.", "Amir's commas: group from the right.", "Value of the 4 in 1,432,310.",
            "Partition 4,260,800.", "52 hundred thousands in 5,200,000."],
     ido_watch=["<b>Writes 2,8,201:</b> “Each group has 3 places. Fill empty places with 0.”", "<b>Groups from the left:</b> “Start at the ones. Count 3.”"],
     talk="Partner A writes a 7-digit number without commas, partner B puts the commas in and reads it; then swap.",
@@ -122,7 +122,7 @@ attach(L, {
         N("In this problem we read a 7-digit number.", "Millions 2; thousands group 080; ones group 201: 2,080,201. Each group always has 3 places.",
           ["Count the millions: 2.", "Thousands group: 0, 8, 0.", "Ones group: 2, 0, 1.", "Write 2,080,201."], "Point to each group as you say it.",
           "Cover 2 groups.", "Writing 2,8,201. Response: “Each group has 3 digits.”", say="“How many millions?”", tools=[PVT(2080201, C7)]),
-        N("In this problem we fix Ron's commas.", "Commas go every 3 digits from the right: 842 ones, 367 thousands. 367,842.",
+        N("In this problem we fix Amir's commas.", "Commas go every 3 digits from the right: 842 ones, 367 thousands. 367,842.",
           ["Start at the ones.", "Count 3 digits: 842.", "Comma.", "367 is left: 367,842."], "Frame: “Group in 3s from the right.”",
           "Write the digits in a chart.", "Grouping from the left. Response: “Start at the ones.”", student="“The comma goes after the thousands group.”",
           tools=[PVT(367842, ["HTh", "TTh", "Th", "H", "T", "O"])]),
@@ -334,3 +334,58 @@ _sst(L, {
         ({"k": "pvchart", "digits": 2741906, "show": "hidden", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "numberline", "from": 2000000, "to": 3000000, "step": 100000, "labels": "ends", "marks": [2741906]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+
+
+def _bt(n):
+    """a 'Write the number shown' problem's best tools and support tools (the I Do 1 type)."""
+    lo = n // 1000000 * 1000000
+    pv = {"k": "pvchart", "digits": n, "show": "hidden", "cols": C7}
+    nl = {"k": "numberline", "from": lo, "to": lo + 1000000, "step": 100000, "labels": "ends", "marks": [n]}
+    return [pv, {"k": "arrowcards", "n": str(n)}, nl], (pv, nl)
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the 3 groups are read; students write the number
+_b, _t = _bt(4317052)
+add_problem(L, "wedo", dict(wide=True, prompt="Write the number shown.", svg=pvc(4317052, C7, group=True),
+                            work=fr("Millions: 4. Thousands group: 317. Ones group: 052.") + fr(bx("4,317,052")),
+                            a="4,317,052", notes="Partly worked: the 3 groups are read. Students write the number with commas."),
+            dict(intro="In this problem we finish the last step.", point="The groups are read: 4 millions, 317 thousands and 052 ones. The number is 4,317,052. A comma goes between the groups.",
+                 steps=["Read the groups together: 4, 317, 052.", "The tens of the ones group are empty: 0.", "Students write 4,317,052 in the box."],
+                 say="“The groups are read. 4 million, 317 thousand, 52. Write the number. Where do the commas go?”", student="“There are 4 millions, 317 thousands and 52 ones. The number is 4,317,052.”",
+                 ell="Frame: “There are ___ millions, ___ thousands and ___ ones. The number is ___.”", tier2="Build it with counters on a grouped chart. Cover 2 groups at a time.",
+                 watch="Writing 4,317,52 (no 0). Response: “Each group has 3 digits. The ones group is 052.”",
+                 stuck="Reteach the prerequisite: read a 6-digit number in 2 groups. Build 317,052 with counters: 317 thousand, 52.", tools=[PVT(4317052, C7)]),
+            _read(4317052), best=_b, tools=_t, at=0)
+# decision 7: 3 ★ problems of one type in a row (write the number shown from a grouped chart)
+for _i, _n in ((1, 5203617), (2, 8046390)):
+    _b, _t = _bt(_n)
+    _m, _r = divmod(_n, 1000000)
+    _th, _on = divmod(_r, 1000)
+    add_problem(L, "youdo", dict(stars=1, prompt="Write the number shown.", svg=pvc(_n, C7, group=True), work=fr(bx(f"{_n:,}")), a=f"{_n:,}"),
+                dict(intro="In this problem we read a 7-digit number.", point=f"★ {_m} millions, {_th:03d} thousands, {_on:03d} ones: {_n:,}. Every empty place needs a 0.",
+                     steps=["Count the millions.", "Read the thousands group, then the ones group.", "Write the number with commas."],
+                     tell="“3 digits in each group. Write 0 in an empty place.”", ell="Frame: “___ million, ___ thousand, ___.”", tier2="Cover 2 groups with cards.",
+                     watch="Dropping a 0. Response: “Count 7 digits. Is every place filled?”",
+                     stuck="Reteach the prerequisite: an empty place needs a 0. Build 403 with counters and write it.", tools=[PVT(_n, C7)]),
+                _read(_n), best=_b, tools=_t, at=_i)
+set_stars(L["youdo"][3], 2)     # the value of the 6 and the commas follow as ★★
+set_stars(L["youdo"][4], 2)
+_V = "Reteach the prerequisite: the value of a digit. Build 415,208 with counters: the 4 is in the hundred thousands, so it is 400,000."
+_G = "Reteach the prerequisite: read a 6-digit number in 2 groups. Build 367,842 with counters: 367 thousand, 842."
+_C = "Reteach the prerequisite: group in 3s from the right. Put digit cards in a chart and ring 3 cards from the ones."
+_P = "Reteach the prerequisite: partition a 6-digit number. Write 302,530 in a chart and write the value under each digit."
+fill_teacher(L, {
+    "prereq": [("“Find the 4. Which place is it in?”", None), ("“Say the places from the right. What comes next?”", "Reteach the prerequisite: 10 of one place make 1 of the next. Swap 10 hundred thousand counters for 1 million."),
+               ("“Write it in a chart. Which place is empty?”", "Reteach the prerequisite: an empty place needs a 0. Build 302 with base 10: no tens.")],
+    "ido": [(None, _G), (None, _C)],
+    "wedo": [(None, None), ("“Find the 4. Which group? Which place?”", _V), ("“Which place is the 2 in? What is it worth?”", _P), ("“Start at the ones. Count 3. Comma.”", _C),
+             ("“How many hundred thousands make 1 million?”", "Reteach the prerequisite: 10 hundred thousands make 1 million. Count in hundred thousands to 1,000,000 on a number line.")],
+    "youdo": [(None, _G), (None, _G), (None, _G), (None, _V), (None, _C), (None, _G), (None, _V), (None, _P), (None, _P),
+              (None, "Reteach the prerequisite: an empty place needs a 0. Build 502 with base 10, then take the 0 away: 52.")],
+    "exit": [("“Read it yourself. Write each group, then the commas.”", _G), ("“Read it yourself. Find the place first.”", _V)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the number shown" problems

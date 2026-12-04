@@ -97,7 +97,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will find three quarters. Three quarters is 3 of 4 equal parts."
 finish_warm(L, WARM4, "Give cubes for box 1, base ten for box 2, a cube to hold for box 3 and pairs of cubes for box 4.")
 
-L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 13 · Recognise three-quarters"
+L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 1 · Step 13 · Recognize three-quarters"
 L["guide_url"] = "https://drive.google.com/file/d/1YEgaCifadLVul74dO_T8TDFiqgWyp7H-/view"
 L["guide"] = guide(
     one="Three quarters is 3 of the 4 equal parts of a whole: “The whole has 4 equal parts. 3 parts are shaded. This is three quarters.”",

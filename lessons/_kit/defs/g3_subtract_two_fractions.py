@@ -127,7 +127,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Bars (or a folded paper strip); a number line for counting back.</p>
 <h4>Avoid</h4><p>Subtracting from whole or mixed numbers, or different denominators. They come later.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add fractions with the same denominator: 3 sevenths + 2 sevenths = 5 sevenths.</li><li>Take away: cross out 3 of 4 parts, 1 part is left.</li><li>The numerator tells how many parts.</li></ul>
-<div class="dnm"><b>Gate:</b> if students subtract the denominators too, stop and run the TA pre-teach: cross out parts on a bar and complete the “sixths subtract sixths” stem.</div>""",
+<div class="dnm"><b>Gate:</b> if students subtract the denominators too, stop and run the instructional assistant pre-teach: cross out parts on a bar and complete the “sixths subtract sixths” stem.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts (subtract these)</li><li><b>denominator</b> = the size of the parts (stays the same)</li><li><b>difference</b> = how much more one amount is than the other</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the denominators the same? Why does that matter?”</li><li>“What is the same when we add and when we subtract? What is different?”</li><li>“Show the subtraction on bars or a number line.”</li><li>“Is your answer greater or less than 1?”</li></ul>
 <h4>Routine</h4><p>Read, model (fold or cross out), say the structure, solve, explain. Say “seven eighths subtract three eighths”.</p>""",
@@ -137,7 +137,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Writing a whole number (5) for 5 ninths:</b> “5 what? 5 ninths.”</li><li><b>Adding instead of subtracting:</b> “Is the answer smaller than the first fraction?”</li></ul>
 <h4>If stuck</h4><p>Fold a paper strip into the parts and tear off the parts you take away.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips and colored pencils on the tables.</p>
-<h4>Test formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4 and We Do 4), multiple choice (★★ 5), a 2-step word problem with a working grid (★★★ 7).</p>
+<h4>Assessment formats practiced</h4><p>True or false equations (★ 2), “Explain why” (★★ 4 and We Do 4), multiple choice (★★ 5), a 2-step word problem with a working grid (★★★ 7).</p>
 <h4>Skip if overloaded</h4><p>Protect: take away on one bar. Leave counting back past 1, the word problem and missing numerators until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>11 sixths − 5 sixths = 6 sixths = 1. Shows: subtracts from an improper fraction and sees a whole.</li><li>7 ninths − 5 ninths = 2 ninths. Shows: subtracts the numerators, keeps the denominator.</li></ul>
 <h4>Show call</h4><p>Tiny: 5 eighths − 3 eighths = 2 over 0. “What has Tiny done?” (Tiny subtracted the denominators; the parts are still eighths: 2 eighths.)</p>""",

@@ -54,12 +54,24 @@ def _rocket(s=200):
 
 
 def _drive_away(n=4, s=80):
-    """n-1 cars parked in a row, and 1 car driving away (speed lines)."""
-    body = "".join(pkpic("car", 6 + s / 2 + i * (s + 14), 8 + s / 2, s) for i in range(n - 1))
-    x = 6 + s / 2 + (n - 1) * (s + 14) + 50
-    body += "".join(f'<line x1="{x-s*0.95}" y1="{8+s*0.32+k*s*0.16}" x2="{x-s*0.6}" y2="{8+s*0.32+k*s*0.16}" stroke="#9aa3ad" stroke-width="4" stroke-linecap="round"/>' for k in range(3))
-    body += pkpic("car", x, 8 + s / 2, s, "#2f6fd1")
-    return svg._svg(x + s / 2 + 8, s + 16, body)
+    """n parking spaces: n-1 cars stay, the last space shows a dashed ghost, and 1 blue car drives away out of the
+    car park (red arrow out over the top), the same look as the fish and apples that go away (_take1)."""
+    oy = 40                                     # room above the spaces for the arrow
+    bw = s * 1.18
+    body = ""
+    for i in range(n):
+        x = 4 + i * bw
+        body += f'<rect x="{x}" y="{oy}" width="{bw}" height="{s}" fill="white" stroke="{INK}" stroke-width="2.6"/>'
+        if i < n - 1:
+            body += pkpic("car", x + bw / 2, oy + s / 2, s * 0.86)
+        else:
+            body += f'<rect x="{x+bw*0.12}" y="{oy+s*0.22}" width="{bw*0.76}" height="{s*0.56}" rx="{s*0.14}" fill="none" stroke="#9aa3ad" stroke-width="3" stroke-dasharray="7 5"/>'
+    gx = 4 + (n - 1) * bw + bw / 2
+    out_x = 4 + n * bw + s * 1.1
+    body += (f'<path d="M{gx},{oy+s*0.12} Q{gx+20},4 {(gx+out_x)/2},6 Q{out_x-10},8 {out_x},{oy+s*0.1}" fill="none" stroke="{RED}" stroke-width="4"/>'
+             f'<polygon points="{out_x-9},{oy+s*0.04} {out_x+9},{oy+s*0.04} {out_x},{oy+s*0.2}" fill="{RED}"/>')
+    body += pkpic("car", out_x, oy + s * 0.62, s * 0.86, "#2f6fd1")
+    return svg._svg(out_x + s * 0.55, oy + s + 8, body)
 
 
 L = dict(
@@ -121,8 +133,8 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Cross out 1 balloon.", svg=_w(line_of("balloon", 3, s=120, gap=30)),
              a="1 balloon crossed out; 2 balloons left"),
-        dict(stars=1, prompt="Count the cars that stay. Color that number.", svg=_w(stack(_drive_away(4, s=78), track(1, 5, s=72), gap=24)),
-             a="3 colored on the track"),
+        dict(stars=1, prompt="1 car drives away. How many cars now? Circle the number.", svg=_w(stack(_drive_away(4, s=78), numcards([2, 3, 4], w=70, h=84, fs=54, gap=24), gap=24)),
+             a="3"),
         dict(stars=2, prompt="Match each group to 1 less.", svg=match([grid_of("frog", 5, per=3, s=62, gap=10), grid_of("frog", 3, per=3, s=62, gap=10)],
                                                                      [grid_of("frog", 2, per=2, s=62, gap=10), grid_of("frog", 4, per=2, s=62, gap=10)], gap=30),
              a="5 frogs to 4 frogs; 3 frogs to 2 frogs"),
@@ -204,7 +216,7 @@ for p, g in zip(L["youdo"], [
         steps=["Count the balloons: 3.", "Cross out 1.", "Count the rest: 2."], tell="“Cross out just one. One goes away.”",
         watch="Crossing out 2. Response: “1 less means just one goes. Count the ones left: are there 2?”"),
     _gd(point="4 cars, 1 drives away, so 1 less: 3 cars stay.", ell="Frame: “There are 3 cars left.”", tier2="Move 4 toy cars and drive 1 away.",
-        steps=["There were 4 cars.", "The blue car drives away.", "Count the cars left: 3.", "Color 3 on the track."], tell="“Count the cars that stay.”",
+        steps=["There were 4 cars.", "The blue car drives away.", "Count the cars left: 3.", "Circle 3."], tell="“Count the cars that stay.”",
         watch="Coloring 4. Response: “Did the blue car stay? It went away, so count back 1: 3.”"),
     _gd(point="★★ 1 less is the number before. Count a group, step back 1, find that group.", ell="Frame: “5 and 4. 4 is 1 less.”", tier2="Make each group with counters. Take 1 away. Count what is left. Find the same group.",
         steps=["Count the first group: 5.", "1 less is 4.", "Find the 4 and draw a line.", "Do the 3."], tell="“1 less is the number before.”",
@@ -288,7 +300,7 @@ _add26(L, {
          _S(["Put 3 counters in a line.", "Take 1 away.", "Count the rest: 2."], ["Draw 3 circles.", "Cross out 1. Count the circles left: 2."],
             "“Cross out 1: 1 went away. 3, then 2.”", [{"k": "counters", "n": 3, "color": "red"}, TF5(3)])),
         ("In this problem 4 cars are parked and 1 drives away.", [{"k": "objects", "kind": "car", "n": 4}, NT5(4)],
-         _S(["Line up 4 toy cars.", "Drive 1 car away.", "Count the cars that stay: 3."], ["Point to 4 on the track.", "Step back 1 box: 3. Color 3."],
+         _S(["Line up 4 toy cars.", "Drive 1 car away.", "Count the cars that stay: 3."], ["Point to 4 on the track.", "Step back 1 box: 3. Circle 3."],
             "“1 car went away, so 1 less: 3 cars stay.”", [{"k": "objects", "kind": "car", "n": 4}, NT5(4)])),
         ("In this problem we match each group to the group with 1 less.", [{"k": "dotcards", "n": 5}, {"k": "dotcards", "n": 3}, NT5(5)],
          _S(["Make 5 counters. Take 1 away: 4. Find the group of 4.", "Make 3 counters. Take 1 away: 2. Find the group of 2."],
@@ -410,12 +422,107 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[0, 1, 2], answer=0, correct_when='Shows 0 (the 0 card): 0. No buns left.', tool={'k': 'tenframe', 'count': 1, 'five': True}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to the one you would cross out 1 balloon.', correct_when='Points to 1 balloon crossed out; 2 balloons left', tool={'k': 'objects', 'kind': 'ball', 'n': 3, 'color': 'red'}),
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many cars.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 colored on the track', tool={'k': 'countmat', 'n': 3, 'kind': 'car', 'layout': 'line'}),
+        dict(mode='point', prompt='Point to 1 balloon to cross out.', correct_when='Points to 1 balloon crossed out; 2 balloons left', tool={'k': 'objects', 'kind': 'ball', 'n': 3, 'color': 'red'}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many cars.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 cars stay', tool={'k': 'countmat', 'n': 3, 'kind': 'car', 'layout': 'line'}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['5 frogs', '4 frogs'], ['3 frogs', '2 frogs']], correct_when='Moves or points each one to its match: 5 frogs to 4 frogs; 3 frogs to 2 frogs', tool={'k': 'tenframe', 'count': 5, 'five': True}),
         dict(mode='build', prompt='Put 1 less counter than this.', correct_when='Builds it: 2 dots drawn', tool={'k': 'dotcards', 'n': 3, 'layout': 'line'}),
     ],
     "exit": [
-        dict(mode='tap', card='number', prompt='Point to the number that comes before 3.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2', tool={'k': 'fingers', 'n': 5}),
+        dict(mode='tap', card='number', prompt='Point to the number that comes before 3.', choices=[1, 2, 3], answer=2, correct_when='Points to or taps 2: 2 is before 3, so 1 less than 3 is 2 (and 1 less than 5 is 4)', tool={'k': 'fingers', 'n': 5}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+from defs._w07_k import _place, _size  # noqa: E402
+
+
+def _counted(pic, xs, y, labels, fs=30):
+    """the picture with counting numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): 1 apple is taken away and the first 3 apples that stay are counted
+add_problem(L, "wedo", dict(prompt="5 apples. 1 is taken away. How many now?",
+                            svg=_counted(_take1(5, "apple"), [4 + 55 + i * 110 for i in range(4)], 0, ["1", "2", "3", None]),
+                            a="4. “1 less than 5 is 4.”",
+                            notes="Partly worked: 1 apple is taken away and the first 3 apples are counted (1, 2, 3). Children count the last apple and say how many now. "
+                                  "SAY: '5 apples. 1 is taken away. We counted 1, 2, 3. Touch the last apple. What number?' All say: '1 less than 5 is 4.'"),
+            dict(intro="In this problem we finish the last step.", point="1 apple went away, so there is 1 less. The first 3 are counted. The last one is 4: 1 less than 5 is 4.",
+                 steps=["1 apple is taken away.", "Point to the counted apples: 1, 2, 3.", "Children touch the last apple and say 4."],
+                 say="“1 apple went away. We counted 1, 2, 3. Touch the last apple. What number?”", student="“1 less than 5 is 4.”",
+                 ell="Frame: “Now there are ___.” Show 5 fingers, fold 1 down.", tier2="Put 5 counters on a five frame. Take 1 off. Count the rest.",
+                 watch="Saying 5 (counts the apple that went away). Response: “Did that apple stay? It went away. Count only the apples in the frame.”",
+                 stuck="Reteach the prerequisite: count a small group: touch each counter once and say one number for each. The last number is how many.",
+                 tools=[TF5(5), NT5(5)]),
+            _S(["Put 5 counters on a five frame.", "Take 1 off.", "Count the counters left: 1, 2, 3, 4."], ["Point to 5 on the track.", "Step back 1 box: 4."],
+               "“1 less than 5 is 4.”", [TF5(5), NT5(5)]),
+            best=[_LESS(5, "apple"), b.FV(5), _T5(5, hide=[4])], tools=(b.FV(5), _T5(5)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (fingers or the 4 card): 4. “1 less than 5 is 4.”', tool={'k': 'tenframe', 'count': 5, 'five': True}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: 1 goes away, how many now? circle the number (fish 5, cars 4, apples 3)
+def _stay(n, kind, plural, verb, at):
+    prob = dict(stars=1, prompt=f"1 {kind} {verb}. How many {plural} now? Circle the number.",
+                svg=_w(stack(_take1(n, kind, s=70).replace('fill="white"', 'data-cell="0" fill="white"'), numcards([n - 2, n - 1, n], w=70, h=84, fs=54, gap=24), gap=24)), a=f"{n - 1}")
+    note = dict(intro=f"In this problem {n} {plural} are in the frame and 1 {verb}.", point=f"★ 1 {kind} went away, so there is 1 less: {n - 1} {plural} stay.",
+                steps=[f"There were {n} {plural}.", f"1 {kind} {verb}.", f"Count the {plural} that stay: {n - 1}.", f"Circle {n - 1}."],
+                tell=f"“Count the {plural} that stay.”", ell=f"Frame: “There are {n - 1} {plural} left.”", tier2=f"Put {n} counters on a five frame. Take 1 away.",
+                watch=f"Coloring {n}. Response: “Did that {kind} stay? It went away. Count back 1: {n - 1}.”",
+                stuck="Reteach the prerequisite: count back 1 on a track: stand on a number on a floor track and step back 1.",
+                tools=[TF5(n), NT5(n)])
+    sup = _S([f"Put {n} counters on a five frame.", "Take 1 away.", f"Count the counters that stay: {n - 1}."], [f"Point to {n} on the track.", f"Step back 1 box: {n - 1}. Circle {n - 1}."],
+             f"“1 went away, so 1 less: {n - 1}.”", [TF5(n), NT5(n)])
+    add_problem(L, "youdo", prob, note, sup, best=[b.CM(n - 1, kind, "line"), b.OB(kind, n), _T5(n, hide=[n - 1])], tools=(b.FV(n), _T5(n)),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many stay.', choices=[n - 2, n - 1, n], answer=n - 1,
+                              correct_when=f'Points to or taps {n - 1}: {n - 1} {plural} stay', tool={'k': 'countmat', 'n': n - 1, 'kind': kind, 'layout': 'line'}),
+                at=at)
+
+
+_stay(5, "fish", "fish", "swims away", 0)
+_stay(3, "apple", "apples", "is taken away", 3)
+move(L, "youdo", 1, 3)                        # "Cross out 1 balloon" (★) follows the 3 of one type
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_B = "Reteach the prerequisite: count back from 5: walk back along a floor track 5, 4, 3, 2, 1 and fold a finger with each step."
+_C = "Reteach the prerequisite: count a small group: touch each counter once and say one number for each. The last number is how many."
+_N = "Reteach the prerequisite: zero: put 1 counter on a plate, take it off. “None left. That is 0.” Show a closed fist."
+fill_teacher(L, {
+    "prereq": [(None, _B), (None, None)],
+    "ido": [(None, _C), (None, _B)],
+    "wedo": [(None, None), (None, _B), (None, _B), (None, _C), (None, _N)],
+    "youdo": [(None, None), (None, _B), (None, None), (None, _C), (None, _B), (None, _C)],
+    "exit": [("“Show me 5 fingers. Fold 1 down. How many now? Now point to the number before 3.”", _B)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "how many now?" problems (all that fit beside the exit ticket)
+
+# ---------- picture fixes (4 Dec): the exit ticket asked 2 things with 1 picture and no place for "how many": now 2 items ----------
+from defs._hands import ahand  # noqa: E402
+_ex = L["exit"][0]
+_ex.update(prompt="Which number is before 3? Circle it.", svg=track(1, 5, s=72), a="2. 2 is before 3, so 1 less than 3 is 2.")
+_ex.pop("wide", None)
+add_problem(L, "exit", dict(prompt="Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
+                            svg=_w(stack(ahand(5, 150, tone="brown"), numcards([3, 4, 5], w=64, h=78, fs=50, gap=20), gap=18)), work="",
+                            a="4. “1 less than 5 is 4.”"),
+            dict(intro="In this problem you show 5 fingers and fold 1 down.", point="Fold 1 finger down: 1 less. 1 less than 5 is 4.",
+                 steps=["Show 5 fingers.", "Fold 1 finger down.", "Count the fingers up: 4.", "Circle 4."],
+                 say="“Show me 5 fingers. Fold 1 down. How many now?”", student="“1 less than 5 is 4.”",
+                 reveals="Says “1 less than 5 is 4”. Note who counts all 5 again.", ell="Frame: “1 less than 5 is ___.”",
+                 tier2="Fold the finger down with the child. Count the fingers up together.",
+                 watch="Circling 5 (counts the folded finger). Note it; do not correct during the exit ticket.", stuck=_B,
+                 tools=[FG(5), NT5(5)]),
+            _S(["Show 5 fingers.", "Fold 1 down.", "Count the fingers up: 4."], ["Point to 5 on the track.", "Step back 1 box: 4."],
+               "“1 less than 5 is 4.”", [FG(5), NT5(5)]),
+            best=[b.FG(5), _T5(5, hide=[4]), b.FV(5)], tools=(b.FG(5), _T5(5)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many fingers are up after you fold 1 down.', choices=[3, 4, 5], answer=4,
+                          correct_when='Shows 4 (fingers or the 4 card): “1 less than 5 is 4.”', tool={'k': 'fingers', 'n': 5}),
+            at=0)

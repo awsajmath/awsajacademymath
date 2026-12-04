@@ -262,7 +262,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Halving odd numbers (no equal whole parts yet). Teaching “half” as a fraction of a shape here.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, place value, money in dirhams, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A ÷ 2 fact: 16 ÷ 2.</li><li>Add a number to itself: 6 + 6.</li><li>Equal parts: “Are the two parts equal?”</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot recall × 2 / ÷ 2 facts or add a number to itself, doubling and halving have no anchor. Secure these first: rehearse on a 2s track and run the TA pre-teach.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot recall × 2 / ÷ 2 facts or add a number to itself, doubling and halving have no anchor. Secure these first: rehearse on a 2s track and run the instructional assistant pre-teach.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = the same amount again (× 2)</li><li><b>half</b> = one of 2 equal parts (÷ 2)</li><li><b>inverse</b> = it undoes</li></ul>
 <h4>Teacher words</h4><ul><li>“Does this show doubling? How do you know?”</li><li>“Doubling is the same amount again. Is that adding 2?”</li><li>“Are the two parts equal? Then it is halved.”</li><li>“You know double 4 is 8. So what is double 40?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -288,7 +288,7 @@ for p, g in zip(L["prereq"], [
         ell="Read “÷ 2” as “shared into 2”. Frame: “16 shared into 2 is ___.”",
         tier2="Count in 2s on fingers or along a 2s number track, or deal 16 counters into 2 cups.",
         watch="Writing 14 (16 take away 2). Response: “Share 16 into 2 equal groups. How many in one?”",
-        stuck="Gate: if × 2 and ÷ 2 facts are not secure, rehearse on a 2s track and run the TA pre-teach first."),
+        stuck="Gate: if × 2 and ÷ 2 facts are not secure, rehearse on a 2s track and run the instructional assistant pre-teach first."),
     _gd(point="Add a number to itself.", say="“6 + 6? How do you know?”",
         ell="Show 6 fingers and 6 fingers: “6 and 6 more.” Frame: “6 and 6 is ___.”",
         tier2="Build both numbers on ten frames and count all.",

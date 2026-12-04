@@ -83,7 +83,7 @@ L["guide"] = guide(
     avoid="The formal short division (bus stop) method; “add a zero”; dropping the 0 in 106.",
     strands=["multiply (fluency)", "compare numbers (last week)", "shape (last month)", "time (last term)"],
     checks=["80 ÷ 4 = 20 from 8 ÷ 4 = 2.", "600 ÷ 3 = 200 from 6 ÷ 3 = 2.", "844 = 800 + 40 + 4."],
-    gate="if 80 ÷ 4 = 20 is not secure (8 tens ÷ 4 = 2 tens), stay with 2-digit division first (TA pre-teach: 84 ÷ 3 = 28).",
+    gate="if 80 ÷ 4 = 20 is not secure (8 tens ÷ 4 = 2 tens), stay with 2-digit division first (instructional assistant pre-teach: 84 ÷ 3 = 28).",
     vocab=[("divide", "share into equal groups"), ("partition", "split a number into parts"), ("remainder", "the amount left over")],
     words=["“Can 4 divide this part?”", "“8 hundreds ÷ 4 = 2 hundreds.”", "“Add the answers.”"],
     routine="Partition, check every part divides, divide each part, add, check with ×.",
@@ -110,7 +110,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: divide, partition, r
 _NOTES = {
     "prereq": [
         N("In this problem we divide tens.", "8 tens ÷ 4 = 2 tens = 20.", ["8 ÷ 4 = 2.", "2 tens = 20."], "Frame: “8 tens ÷ 4 = ___ tens.”",
-          "Tens rods in 4 groups.", "Writing 2. Response: “2 tens.”", stuck="Gate: if this is not secure, run the TA pre-teach.", tools=[PV_T(20, PVH)]),
+          "Tens rods in 4 groups.", "Writing 2. Response: “2 tens.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[PV_T(20, PVH)]),
         N("In this problem we divide hundreds.", "6 hundreds ÷ 3 = 2 hundreds = 200.", ["6 ÷ 3 = 2.", "2 hundreds = 200."], "Frame: “6 hundreds ÷ 3 = ___ hundreds.”",
           "Hundreds counters.", "Writing 2. Response: “2 hundreds.”", tools=[PV_T(200, PVH)]),
         N("In this problem we partition 844.", "844 = 8 hundreds, 4 tens, 4 ones = 800 + 40 + 4.", ["Hundreds: 800.", "Tens: 40.", "Ones: 4."],

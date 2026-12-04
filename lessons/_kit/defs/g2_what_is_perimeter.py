@@ -133,7 +133,7 @@ attach(L, {
           "Put a dot on each side as you count.", "Counting corners and sides together (8). Response: “Sides are the straight edges.”", tools=[RC]),
         N("In this problem we count the sides of a pentagon.", "A pentagon has 5 sides.", "Frame: “A pentagon has ___ sides.”",
           "Dot each side, then count the dots.", "Counting a side twice. Response: “Start at a dot. Stop when you get back.”",
-          stuck="Gate: if students cannot find each side once, practise dotting sides before perimeter.", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}]),
+          stuck="Gate: if students cannot find each side once, practice dotting sides before perimeter.", tools=[{"k": "shapes2d", "shape": "pentagon", "show": ["sides"]}]),
     ],
     "ido": [
         N("In this problem we find which shape has a perimeter.", "Only a closed shape has a perimeter: we can go all the way around.", "Gesture: trace in the air. Frame: “It is closed, so it has a perimeter.”",

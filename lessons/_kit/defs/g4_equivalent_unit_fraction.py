@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Do not jump to the × rule before the strip shows the split. Do not use a different multiplier top and bottom.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, measure, shapes, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>A unit fraction has 1 as its numerator.</li><li>Read a fraction from a bar: 1/6.</li><li>1/2 and 2/4 are the same amount.</li></ul>
-<div class="dnm"><b>Gate:</b> if “equal parts” and “unit fraction” are not secure, stay concrete. Run the TA pre-teach: shade 1/2, fold again, count the parts.</div>""",
+<div class="dnm"><b>Gate:</b> if “equal parts” and “unit fraction” are not secure, stay concrete. Run the instructional assistant pre-teach: shade 1/2, fold again, count the parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unit fraction</b> = 1 on top</li><li><b>equivalent</b> = the same amount, different numbers</li><li><b>numerator / denominator</b> = top / bottom number</li></ul>
 <h4>Teacher words</h4><ul><li>“Is it still the same amount? How many parts now?”</li><li>“Split each part into ___ more equal parts.”</li><li>“Multiply the numerator and the denominator by the same number.”</li><li>“Do we multiply or add? Show me on the strip.”</li></ul>
 <h4>Routine</h4><p>Read it, split the strip, count the parts, say the stem, write it, then check with × arrows.</p>""",
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         ell="Point to “shaded” (colored). Frame: “1 out of 6 parts is shaded. It is 1/6.”",
         tier2="Touch and count every part once, then the shaded part.",
         watch="Writing 1/5 (counting unshaded parts). “Count all the parts.”",
-        stuck="Gate: if this fails, run the TA pre-teach (shade 1/2, fold again) first."),
+        stuck="Gate: if this fails, run the instructional assistant pre-teach (shade 1/2, fold again) first."),
     _gd(point="1/2 and 2/4 cover the same length.", say="“Line them up. Same amount?”",
         ell="Gesture: two flat hands level for “the same”. Frame: “Yes, 1/2 is the same as 2/4.”",
         tier2="Fold a paper strip in half, then in half again.",

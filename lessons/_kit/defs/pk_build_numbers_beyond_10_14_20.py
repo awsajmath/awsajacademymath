@@ -362,7 +362,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=[14, 15, 16], answer=15, correct_when='Points to or taps 15: 15', tool={'k': 'cube', 'towers': [10, 5]}),
-        dict(mode='build', prompt='Put a counter on 10 cubes yellow.', correct_when='Builds it: the first row of 10 yellow and 9 blue: 19', tool={'k': 'cube', 'towers': [10, 9]}),
+        dict(mode='build', prompt='Build 10 yellow cubes and 9 blue cubes.', correct_when='Builds it: the first row of 10 yellow and 9 blue: 19', tool={'k': 'cube', 'towers': [10, 9]}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['10 and 9', '19'], ['10 and 4', '14']], correct_when='Moves or points each one to its match: 10 and 9 to 19; 10 and 4 to 14', tool={'k': 'tenframe', 'count': 10, 'count2': 9, 'frames': 2}),
         dict(mode='build', prompt='Put counters to show 18.', correct_when='Builds it: 10 counters in the first frame and 8 in the second', tool={'k': 'tenframe', 'count': 10, 'count2': 8, 'frames': 2}),
     ],
@@ -370,3 +370,74 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say: “16 has 10 and ___.”?', frame='16 has 10 and ___.', correct_when='Says it (or points while the adult says it): 10 cubes and 6 more: “16 has 10 and 6.”', tool={'k': 'cube', 'towers': [10, 6]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._w07_k import _place, _size  # noqa: E402
+
+
+def _counted(pic, xs, labels, fs=26):
+    """the picture with numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-18}" y="{h+6}" width="36" height="40" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+36}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+36}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 52, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): the tower of 16 is built; the ten is 10 and the count on is done to 15; children say the last number
+_s = 48
+add_problem(L, "wedo", dict(prompt="A tower of 10 yellow and 6 blue. Count on. How many cubes?",
+                            svg=_counted(tower(16, s=_s, flat=True), [4 + 5 * _s] + [4 + (10 + i) * _s + _s / 2 for i in range(6)], ["10", "11", "12", "13", "14", "15", None]),
+                            a="16. “16 has 10 and 6.”",
+                            notes="Partly worked: the ten is 10 and the count on is done to 15. Children touch the last blue cube and say 16. "
+                                  "SAY: 'The yellow cubes are 10. Count on: 11, 12, 13, 14, 15 ...' (16) All say: '16 has 10 and 6.'"),
+            dict(intro="In this problem we finish the last step.", point="The yellow cubes are a ten: 10. Count on the blue cubes: 11 to 16. 16 has 10 and 6.",
+                 steps=["Point to the yellow ten: 10.", "Read the count on: 11, 12, 13, 14, 15.", "Children touch the last cube and say 16."],
+                 say="“The ten is 10. 11, 12, 13, 14, 15 ... What number comes next?”", student="“16 has 10 and 6.”",
+                 ell="Frame: “___ has 10 and ___.”", tier2="Build the tower with real cubes: 10 yellow, then add blue ones.",
+                 watch="Saying 6 (counts only the blue cubes). Response: “The yellow cubes count too: they are 10. 10 ... 11, 12, up to 16.”",
+                 stuck="Reteach the prerequisite: count on from 10: walk along a floor track from 10 to 20, saying each number.",
+                 tools=[TF(16), BU(16)]),
+            _ten(16),
+            best=[_TW(6), _TT(6), b.RK(16)], tools=(_TW(6), _N),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[15, 16, 17], answer=16,
+                          correct_when='Shows 16 (the 16 card): “16 has 10 and 6.”', tool={'k': 'cube', 'towers': [10, 6]}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: count the cubes, circle the number (15, then 17 and 14 new)
+def _cubes(n, cards_, at):
+    k = n - 10
+    prob = dict(stars=1, prompt="Count the cubes. Circle the number.", svg=stack(side(tower(n, s=20), gap=10), cards(cards_, w=84, h=96, fs=54, gap=26), gap=30, write=True), a=f"{n}")
+    note = dict(intro=f"In this problem we count a tower of 10 and {k} more.", point=f"★ The yellow cubes are 10. Count on the blue cubes: {n}. {n} has 10 and {k}.",
+                steps=["Point to the yellow ten: 10.", f"Count on the blue cubes to {n}.", f"Circle {n}."],
+                tell="“The yellow cubes are 10. Count on.”", ell=f"Frame: “{n} has 10 and {k}.”", tier2="Build the tower with real cubes first.",
+                watch=f"Circling a number that is 1 more or 1 less. Response: “Touch each blue cube as you count on from 10.”",
+                stuck="Reteach the prerequisite: count on from 10: walk along a floor track from 10 to 20, saying each number.",
+                tools=[TF(n), BU(n)])
+    add_problem(L, "youdo", prob, note, _ten(n), best=[_TW(k), _TT(k), _TR(k)], tools=(_TW(k), _N),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many cubes.', choices=cards_, answer=n,
+                              correct_when=f'Points to or taps {n}: {n}', tool={'k': 'cube', 'towers': [10, k]}),
+                at=at)
+
+
+_cubes(17, [16, 17, 18], 1)
+_cubes(14, [13, 14, 15], 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_O = "Reteach the prerequisite: count on from 10: walk along a floor track from 10 to 20, saying each number."
+_T = "Reteach the prerequisite: a ten: count 10 cubes and click them into a tower. Say: “This is 10.”"
+fill_teacher(L, {
+    "prereq": [(None, _T), (None, None)],
+    "ido": [(None, _T), (None, _O)],
+    "wedo": [(None, None), (None, _O), (None, _T), (None, "Reteach the prerequisite: the same number: match 5 counters to a 5 card, then 15 to a 15 card."), (None, _O)],
+    "youdo": [(None, _O), (None, None), (None, None), (None, _T), (None, _O), (None, _T)],
+    "exit": [("“Color 16 cubes. How many in the ten? How many more?”", _O)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Count the cubes. Circle the number." (all that fit beside the exit ticket)
+
+L["np_numbers"] = [17, 18, 19, 20]      # picture fixes (4 Dec): Check B, We Do 2 and 4 and Extra Practice use 17 to 20: the card list has them all

@@ -117,7 +117,7 @@ L["guide"] = guide(
 L["learn_guide"] = gd(intro="In this part we learn 3 words: heavier, lighter, balance scale.",
                       point="On a balance scale the heavier side goes down and the lighter side goes up, because the heavier object pulls more.",
                       ell="Act it out: arms as a scale, one hand drops (“heavier”), one hand rises (“lighter”). Students copy and say the word.",
-                      student="“The apple is heavier than the sweets.” Rehearse: choral, partner, on your own.",
+                      student="“The apple is heavier than the candies.” Rehearse: choral, partner, on your own.",
                       tier2="Students hold a heavy and a light object, one in each hand, and drop the heavy hand.",
                       watch="Students who think the higher side is heavier. Response: “Heavier goes down.”")
 
@@ -133,7 +133,7 @@ attach(L, {
     ],
     "ido": [
         N("In this problem the apple side went down.", "The side that goes down is heavier: the apple pulls more.", ["Find the lower side.", "Say “heavier”.", "Circle the apple."],
-          "Frame: “The apple is heavier than the sweets.”", "Use a real scale.", "Circling the sweets. Response: “Which side is lower?”",
+          "Frame: “The apple is heavier than the candies.”", "Use a real scale.", "Circling the candies. Response: “Which side is lower?”",
           say="“Which side went down? So which is heavier?”", tools=[SC(["apple"], ["cube"])]),
         N("In this problem the pencil side went up.", "The higher side is lighter.", ["Find the higher side.", "Say “lighter”.", "Circle the pencil."],
           "Frame: “The pencil is lighter than the book.”", "Point up for lighter.", "Circling the book. Response: “Lighter goes up.”", tools=[SC(["cube", "cube"], ["cube"])]),

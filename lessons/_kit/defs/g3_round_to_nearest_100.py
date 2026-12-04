@@ -84,7 +84,7 @@ L = dict(
              a="63. 63 rounds to 100."),   # off-grade audit 27 Nov: was a Roman numeral (not in the CCSS)
         dict(stars=3, prompt="What is the smallest and the greatest whole number that rounds to 400?",
              work=f'<p class="frame">smallest {BOX} &nbsp; greatest {BOX}</p>', a="350 and 449"),
-        dict(stars=3, prompt="Alex says 40 cannot be rounded to the nearest 100. Is Alex correct?", work=yes_no() + RS(40),
+        dict(stars=3, prompt="Omar says 40 cannot be rounded to the nearest 100. Is Omar right?", work=yes_no() + RS(40),
              a="No. 40 is between 0 and 100. It is closer to 0, so it rounds to 0."),
     ],
     exit=[
@@ -103,7 +103,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rounding to the nearest 10 by mistake (Tiny: 341 → 340); looking at the ones digit; “round up / round down”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: fractions, data, times, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The two hundreds either side: 270 is between 200 and 300.</li><li>Find the tens digit.</li><li>A multiple of 100 ends in 00.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot name the two hundreds a number lies between, stay here. Run the WR TA Pre-teach (counting stick, before and after 125) before the main task.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot name the two hundreds a number lies between, stay here. Run the instructional assistant pre-teach (counting stick, before and after 125) before the main task.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 100</b> = ends in 00</li><li><b>between</b> = the two either side</li><li><b>closer</b> = fewer jumps away</li></ul>
 <h4>Teacher words</h4><ul><li>“Which two hundreds does it lie between?”</li><li>“Mark the halfway point: 50 along.”</li><li>“Count the jumps. Which end is closer?”</li><li>“Did you round to the nearest 100 or the nearest 10?”</li></ul>
 <h4>Routine</h4><p>Read it, place it on the line, say the stem, decide, justify.</p>""",
@@ -123,7 +123,7 @@ L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choos
 for p, g in zip(L["prereq"], [
     _gd(point="The two hundreds either side: 200 and 300.", say="“Count in 100s. Which hundred comes after 270?”", ell="Frame: “___ is between ___ and ___.”",
         tier2="Count along a counting stick in 100s.", watch="Saying 280. Response: “A hundred ends in 00.”",
-        stuck="Gate: run the TA pre-teach before the lesson if this is not secure."),
+        stuck="Gate: run the instructional assistant pre-teach before the lesson if this is not secure."),
     _gd(point="Find the tens digit: it decides the rounding.", say="“Which digit is in the tens?”", ell="Point and say: “hundreds, tens, ones”.", tier2="Write 384 in a place value chart.",
         watch="Saying 4 (the ones). Response: “Tens is the middle digit.”"),
     _gd(point="A multiple of 100 ends in 00.", say="“100, 200, 300: what do they end in?”", ell="Teach “multiple of 100 = ends in 00”.", tier2="Show 3 hundred flats: 300.",
@@ -169,12 +169,12 @@ for p, g in zip(L["youdo"], [
         tell="“Numbers below and above 400 can round to it.”", ell="Frame: “The smallest is ___ and the greatest is ___.”", tier2="Draw 300 to 500 with both halfway marks.",
         watch="Saying 399 and 401. Response: “Is 420 closer to 400? Then it counts.”", reveals="Understands the range. Skip if overloaded."),
     _gd(point="★★★ 0 is a multiple of 100: 40 → 0.", steps="1. 40 is between 0 and 100. 2. Before halfway. 3. It rounds to 0.", tell="“0 counts as a hundred too.”",
-        student="“Alex is wrong. 40 rounds to 0.”", ell="Frame: “Alex is ___ because ___.”", tier2="Point to 0 on a 0 to 100 line.", watch="Agreeing with Alex. Response: “Which hundred is it closer to?”"),
+        student="“Omar is wrong. 40 rounds to 0.”", ell="Frame: “Omar is ___ because ___.”", tier2="Point to 0 on a 0 to 100 line.", watch="Agreeing with Omar. Response: “Which hundred is it closer to?”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="713 is between 700 and 800: 700.", ell="Read the stem aloud.", tier2="Allow a number line.", watch="710. Response: “Nearest 100.”", reveals="The full method and stem."),
     _gd(point="44 → 0, 250 → 300.", ell="Frame: “___ rounds to ___.”", tier2="Allow a 0 to 1,000 line.", watch="44 → 100 or 250 → 200. Response: “Before halfway, back; on halfway, next.”",
-        reveals="Rounding to 0 and the halfway rule. Students who miss these need the TA pre-teach."),
+        reveals="Rounding to 0 and the halfway rule. Students who miss these need the instructional assistant pre-teach."),
 ]): p["guide"] = g
 
 # ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /
@@ -230,7 +230,7 @@ upgrade_all(L, "youdo", [
     ("In this problem we round 95, 450 and 909.", None, _nl(95, 0, 100) + [{"k": "pvchart", "digits": 909}]),
     ("In this problem we write a number from tens and ones, then round it.", None, _nl(63, 0, 100)),
     ("In this problem we find the smallest and greatest numbers that round to 400.", None, [{"k": "numberline", "from": 300, "to": 500, "step": 50, "labels": "all", "marks": [350, 449]}]),
-    ("In this problem we check Alex. Alex says 40 cannot be rounded.", None, _nl(40, 0, 100)),
+    ("In this problem we check Omar. Omar says 40 cannot be rounded.", None, _nl(40, 0, 100)),
 ])
 upgrade_all(L, "exit", [
     ("In this problem we round 713 to the nearest 100.", S3, _nl(713, 700, 800)),
@@ -376,3 +376,33 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 200, "to": 300, "step": 10, "labels": [200, 250, 300], "marks": [250]}, {"k": "zoomline", "n": 250, "from": 200, "to": 300, "showHalf": True, "round": "100"}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the two hundreds and halfway are found; students write the rounded number
+add_problem(L, "wedo", dict(wide=True, prompt="Round 460 to the nearest 100.", svg=rline(400, 500, 10, value=460),
+                            work=f'<p class="frame">460 is between 400 and 500. It is after halfway. 460 rounds to {BOX}</p>', a="500",
+                            notes="Partly worked: the two hundreds and halfway are found. Students write the closer hundred."),
+            dict(intro="In this problem we finish the last step.", point="460 is after the red halfway mark, 450, so it is closer to 500.",
+                 steps=["Read the line together: 460 is between 400 and 500.", "It is after halfway.", "Students write 500."],
+                 say="“460 is between 400 and 500. It is after halfway. Which hundred is closer?”", student="“460 rounded to the nearest 100 is 500.”",
+                 ell="Frame: “460 rounds to ___.”", tier2="Count the jumps of 10: 6 back to 400, 4 on to 500.",
+                 watch="Writing 400 (reads the hundreds digit) or 460. Response: “After halfway: the next hundred. The answer ends in 00.”",
+                 stuck="Reteach the prerequisite: the hundred before and after. Count in 100s on a 0 to 1,000 line: 460 is between 400 and 500.", tools=_nl(460, 400, 500)),
+            r100(460), best=[{"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": [400, 450, 500], "marks": [460]}, {"k": "zoomline", "n": 460, "from": 400, "to": 500, "showHalf": True, "round": "100"},
+                             {"k": "pvchart", "digits": 460, "cols": ["H", "T", "O"]}],
+            tools=({"k": "base10", "a": 460, "op": "show", "cols": ["H", "T", "O"]}, {"k": "numberline", "from": 400, "to": 500, "step": 10, "labels": [400, 450, 500], "marks": [460]}), at=0)
+_B = "Reteach the prerequisite: the hundred before and after. Count in 100s on a 0 to 1,000 line and find the number between two hundreds."
+_H = "Reteach the prerequisite: halfway. On a 0 to 100 line, 50 is in the middle. Halfway goes to the next hundred."
+_T = "Reteach the prerequisite: the tens digit. Write the number in an H | T | O chart and ring the tens."
+_Z = "Reteach the prerequisite: 0 is a multiple of 100. Count back in 100s on a line: 300, 200, 100, 0."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: the places. Build 384 with base 10: 3 flats, 8 rods, 4 cubes. The rods are the tens."),
+               (None, "Reteach the prerequisite: count in 100s: 100, 200, 300. Each one ends in 00.")],
+    "ido": [(None, _B), (None, _B), (None, _T)],
+    "wedo": [(None, None), (None, _B), (None, _H), (None, _Z), (None, "Reteach the prerequisite: a multiple of 100 ends in 00. Count in 100s and look at the last 2 digits.")],
+    "youdo": [(None, _B), (None, _B), (None, _H), (None, _T), (None, _Z), (None, "Reteach the prerequisite: tens and ones. Build 63 with 6 rods and 3 cubes."), (None, _H), (None, _Z)],
+    "exit": [("“Read it yourself. Find the 2 hundreds first.”", _B), ("“Read it yourself. Check the tens digit.”", _Z)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Round to the nearest 100" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

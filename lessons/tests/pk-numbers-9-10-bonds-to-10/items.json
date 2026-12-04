@@ -79,7 +79,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W20",
      "codes": [
       "K.CC.B.5",
@@ -232,7 +232,7 @@
       "level": "WARN",
       "where": "PK.CC.6 Standard",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W20) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -786,7 +786,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W21",
      "codes": [
       "K.CC.B.5",
@@ -939,7 +939,7 @@
       "level": "WARN",
       "where": "PK.CC.6 Priority",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1493,7 +1493,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_10",
-     "title": "Conceptual subitising to 10",
+     "title": "Conceptual subitizing to 10",
      "week": "W21",
      "codes": [
       "K.CC.B.5",
@@ -1605,7 +1605,7 @@
       "level": "WARN",
       "where": "PK.CC.6 Essential",
       "rule": "sampled",
-      "msg": "\"Conceptual subitising to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Conceptual subitizing to 10\" (PK_Conceptual_subitising_to_10, W21) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1629,8 +1629,8 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
+       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1639,10 +1639,10 @@
         "4"
        ],
        "paper_answer": "4",
-       "answer_full": "4 (“1 less than 5 is 4”); 2 is before 3, so 1 less than 3 is 2",
+       "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many? Which number is before 3?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",

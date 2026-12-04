@@ -129,7 +129,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Decimals (0.1) and the word “point”: that is the next step. Say “1 tenth” and write 1/10.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, time, money, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Fraction shaded: 4/8.</li><li>Fraction not shaded: 2/5.</li><li>Parts make a whole: 8/8 = 4/8 + 1/8 + 3/8.</li></ul>
-<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, tenths will not make sense. Run the TA pre-teach: split 1 whole into 10 equal parts; count on and back in tenths on a number line.</div>""",
+<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, tenths will not make sense. Run the instructional assistant pre-teach: split 1 whole into 10 equal parts; count on and back in tenths on a number line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 1 of 10 equal parts of 1 whole</li><li><b>equal parts</b> = parts that are the same size</li><li><b>whole</b> = all 10 tenths together</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts is the whole split into?”</li><li>“Are all the parts equal? Then each part is 1 tenth.”</li><li>“How many tenths are shaded? Write it as a fraction.”</li><li>“What comes after 9/10?”</li></ul>
 <h4>Routine</h4><p>See it, touch each part, say “___ tenths”, write ___/10.</p>""",
@@ -175,7 +175,7 @@ for p, g in zip(L["prereq"], [
         say="“How many more eighths make 8/8?”",
         ell="Frame: “4 eighths and 3 eighths make ___ eighths.”", tier2="Count 8 counters: 4 and 3, how many more?",
         watch="Writing 1/1 or 7/8. Response: “The parts are eighths. What makes 8 eighths?”",
-        stuck="Gate: if equal parts are not secure, run the TA pre-teach first."),
+        stuck="Gate: if equal parts are not secure, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find the fraction of the flowers that are blue.",
@@ -299,7 +299,7 @@ for p, g in zip(L["exit"], [
         tools=[{"k": "numberline", "from": 0, "to": 1, "den": 10}],
         point="Count in tenths to 10/10 = 1 whole.", ell="Frame: “After 9 tenths comes ___ tenths.”",
         tier2="Allow a 0 to 1 line in tenths.", watch="Writing 10/11. Response: “The denominator stays 10.”",
-        reveals="Students who stop at 9/10 need the TA pre-teach tomorrow."),
+        reveals="Students who stop at 9/10 need the instructional assistant pre-teach tomorrow."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).

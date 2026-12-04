@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-count-in-3s",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-count-in-3s/warmup-core.json",
+    "support": "lessons/papers/g1-count-in-3s/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-count-in-3s/homework-core.json",
+    "support": "lessons/papers/g1-count-in-3s/homework-support.json"
+   }
+  }
+ ]
+}

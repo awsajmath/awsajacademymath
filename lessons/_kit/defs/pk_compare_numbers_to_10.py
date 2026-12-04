@@ -45,18 +45,18 @@ L = dict(
              notes="SAY: 'I line them up. One apple, one pear.' Draw a line for each pair. 'Two apples have no pear. The apples have more.' "
                    "Count each row: 'There are 10 apples and 8 pears. 10 is more than 8.' Then: 'The pears have fewer.'"),
         dict(prompt="Count the dots. Explain what you see.", svg=domino(6, 3, s=150),
-             a="“There are 6 here and 3 here. There are 9 dots altogether.”",
+             a="“There are 6 here and 3 here. There are 9 dots in all.”",
              notes="Show the domino. ASK: 'What do you see?' SAY: 'I see 6 here and 3 here.' Count all the dots together: 1 to 9. "
-                   "'There are 9 dots altogether.' Keep this domino for sorting next."),
+                   "'There are 9 dots in all.' Keep this domino for sorting next."),
     ],
     wedo=[
         dict(prompt="Order the dominoes: fewer than 9, 9, more than 9.",
-             svg=stack(side(domino(4, 5, s=64), domino(5, 5, s=64), domino(3, 3, s=64), domino(5, 4, s=64), gap=22),
+             svg=stack(side(domino(4, 5, s=64), domino(5, 5, s=64), domino(3, 3, s=64), gap=30),
                        side(caption(F(drawspace(150, 70)), "fewer than 9", fs=22), caption(F(drawspace(150, 70)), "9 spots", fs=22),
                             caption(F(drawspace(150, 70)), "more than 9", fs=22), gap=24), gap=30),
-             a="fewer than 9: 3 and 3 (6); 9 spots: 4 and 5, 5 and 4; more than 9: 5 and 5 (10)",
+             a="fewer than 9: 3 and 3 (6); 9 spots: 4 and 5; more than 9: 5 and 5 (10)",
              notes="Children count the spots on each domino. ASK: 'Is it 9? Fewer than 9? More than 9?' A child moves each domino into a box. "
-                   "SAY: '6 is fewer than 9. 10 is more than 9.' Point out that 4 and 5 and 5 and 4 both make 9."),
+                   "SAY: '6 is fewer than 9. 10 is more than 9. 4 and 5 is 9.'"),
         dict(prompt="Find the ten frame with more.", svg=side(F(tenframe(10, s=62)), F(tenframe(9, s=62)), gap=50),
              a="the full ten frame: 10 is more than 9",
              notes="ASK: 'Which has more? How do you know?' A child points to the empty box: 'This one has a gap. It has 9. The full one has 10.' "
@@ -66,10 +66,10 @@ L = dict(
              a="Book B: 8 votes is more than 6 votes",
              notes="Each child puts a cube on the book they like. Build a cube tower for each book and stand them side by side. "
                    "ASK: 'Which tower is taller? Which book has more votes?' Count each tower: 6 and 8. '8 is more than 6.'"),
-        dict(prompt="Find who has more buttons.", svg=stack(caption(F(tenframe(7, s=50, col=PUR)), "Sara", fs=26), caption(F(tenframe(7, s=50, col=GRN)), "Ali", fs=26), gap=20),
+        dict(prompt="Who has more buttons, or is it the same?", svg=stack(caption(F(tenframe(7, s=50, col=PUR)), "Mariam", fs=26), caption(F(tenframe(7, s=50, col=GRN)), "Hamad", fs=26), gap=20),
              a="They have the same: 7 and 7",
              notes="Grab a handful of buttons and put them on a ten frame; a partner does the same. ASK: 'Who has more?' "
-                   "Match the rows one to one: 'None left over. Sara and Ali have the same number.'"),
+                   "Match the rows one to one: 'None left over. Mariam and Hamad have the same number.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the group with more.", svg=_w(rows_match(9, 6, "ball", "car", s=56, gap=10)),
@@ -105,9 +105,9 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Which has more? Which has fewer?”</li><li>“How many did you count? How do you know?”</li></ul>
 <h4>Routine</h4><p>Line them up, match one to one, look for any left over, count to check, say the stem.</p>
 <h4>Resources</h4><p>Ten frames, counters, dominoes, buttons, multilink cubes, two picture books for the vote.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>10 apples and 8 pears lined up: the apples have more.</li><li>A domino: 6 here and 3 here, 9 altogether.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>10 apples and 8 pears lined up: the apples have more.</li><li>A domino: 6 here and 3 here, 9 in all.</li></ol>
 <h4>Watch for</h4><ul><li><b>Thinks a spread-out row has more:</b> “Line them up. Match one to one.”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Sort dominoes (fewer than 9, 9, more than 9), 10 and 9 on ten frames, a book vote with cube towers, then Sara's and Ali's buttons (the same).</p>
+    "We Do": """<h4>Whole-class activities</h4><p>Sort dominoes (fewer than 9, 9, more than 9), 10 and 9 on ten frames, a book vote with cube towers, then Mariam's and Hamad's buttons (the same).</p>
 <h4>Watch for</h4><ul><li><b>Says “less” for fewer:</b> “We say fewer for things we count.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: more and fewer of two groups. Leave same (★★) and drawing more (★★★) until more and fewer are secure.</p>""",
@@ -144,9 +144,9 @@ for p, g in zip(L["ido"], [
         point="Matching one apple to one pear shows which has more: 2 apples have no partner, so apples have more.", say="“One apple, one pear. Which ones have no partner? So which has more?”", student="“The apples have more. The pears have fewer.”",
         ell="Frame: “___ has more than ___.”", tier2="Real fruit or counters to match.", watch="Counting only one row. Response: “Count both rows. Or match them: who has no partner?”"),
     _gd(intro="Look at the domino. What do you see?",
-        steps=["Count this side: 6.", "Count that side: 3.", "Count all: 9.", "Say: “There are 9 dots altogether.”"],
+        steps=["Count this side: 6.", "Count that side: 3.", "Count all: 9.", "Say: “There are 9 dots in all.”"],
         tools=[TF(6, 3)],
-        point="The domino shows 2 parts: 6 and 3. Together they make 9.", say="“What do you see? How do you see it?”", student="“I see 6 and 3. There are 9 altogether.”",
+        point="The domino shows 2 parts: 6 and 3. Together they make 9.", say="“What do you see? How do you see it?”", student="“I see 6 and 3. There are 9 in all.”",
         ell="Frame: “There are ___ here and ___ here.”", tier2="Put a counter on each spot.", watch="Counting a spot twice. Response: “Touch each spot once. Count one side, then keep going.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -165,10 +165,10 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "unitmeasure", "mode": "height", "unit": "cubes", "units": True, "items": [{"name": "Book A", "len": 6, "color": "blue"}, {"name": "Book B", "len": 8, "color": "red"}]}],
         point="Cube towers compare two numbers. Each cube is one vote: the taller tower has more votes.", say="“Which book has more votes? How do you know?”", student="“Book B has more votes.”",
         ell="Frame: “Book ___ has more.”", tier2="Each child adds their own cube.", watch="Choosing by color. Response: “Color does not matter. Which tower is taller? Count them.”"),
-    _gd(intro="Sara and Ali took buttons. Who has more?",
-        steps=["Count Sara's: 7.", "Count Ali's: 7.", "Match them: none left over.", "Say: “They have the same.”"],
+    _gd(intro="Mariam and Hamad take buttons. Who has more?",
+        steps=["Count Mariam's: 7.", "Count Hamad's: 7.", "Match them: none left over.", "Say: “They have the same.”"],
         tools=[TF(7, 7)],
-        point="Equal groups match with none left over: 7 and 7 are the same.", say="“Who has more? How do you know?”", student="“Sara and Ali have the same number.”",
+        point="Equal groups match with none left over: 7 and 7 are the same.", say="“Who has more? How do you know?”", student="“Mariam and Hamad have the same number.”",
         ell="Two hands level: “the same”.", tier2="Match real buttons one to one.", watch="Saying one has more. Response: “Match them. Any left over? No. So they are the same.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -244,10 +244,10 @@ _add26(L, {
         (None, _S([MATCH(10, 8), "Match one apple to one pear.", "2 apples have no partner."], ["Draw a cube tower of 10 and a tower of 8.", "The taller tower shows more."],
                   "“10 apples, 8 pears. The apples have more. The pears have fewer.”", [CMP(10, 8), TOW(10, 8, "apples", "pears")])),
         (None, _S(["Put 6 red and 3 yellow counters on a ten frame.", "Count all: 9."], ["Draw the domino.", "Ring the 6, ring the 3. Count all: 9."],
-                  "“6 here and 3 here. 9 altogether.”", [TF(6, 3), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [6, 3]}])),
+                  "“6 here and 3 here. 9 in all.”", [TF(6, 3), {"k": "dotcards", "n": 9, "layout": "domino", "parts": [6, 3]}])),
     ],
     "wedo": [
-        (None, _S(["Make each domino with counters on a ten frame.", "Count: 9, 10, 6, 9.", "Put each on the floor track: before 9, on 9, or after 9."],
+        (None, _S(["Make each domino with counters on a ten frame.", "Count: 9, 10, 6.", "Put each on the floor track: before 9, on 9, or after 9."],
                   ["Point to 9 on the track.", "Before 9 is fewer. After 9 is more."], "“6 is fewer than 9. 10 is more than 9.”",
                   [{"k": "numbertrack", "from": 1, "to": 10, "marker": 9}, TF(9)])),
         (None, _S(["Fill one ten frame. Put 9 on the other.", "Match the rows: 1 box has no partner."], ["Draw both frames.", "Ring the empty box."],
@@ -255,7 +255,7 @@ _add26(L, {
         (None, _S(["Build 2 cube towers: 6 and 8.", "Stand them side by side."], ["Draw both towers.", "Count the cubes: 6 and 8."],
                   "“Each cube is one vote. Book B has more votes: 8.”", [TOW(6, 8, "Book A", "Book B"), CMP(6, 8)])),
         (None, _S(["Put 7 buttons on each ten frame.", "Match the rows one to one: none left over."], ["Draw 7 dots and 7 dots.", "Draw a line for each pair."],
-                  "“None left over. Sara and Ali have the same.”", [TF(7, 7), CMP(7, 7)])),
+                  "“None left over. Mariam and Hamad have the same.”", [TF(7, 7), CMP(7, 7)])),
     ],
     "youdo": [
         (None, _S([MATCH(9, 6), "Match one to one: 3 balls are left over."], ["Draw lines from each ball to a car.", "Circle the row with some left over."],
@@ -364,13 +364,15 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='point', prompt='Point to the group with more.', correct_when='Points to the apples: 10 apples is more than 8 pears', tool={'k': 'matchline', 'a': 10, 'b': 8, 'kind_a': 'apple', 'kind_b': 'pear'}),
-        dict(mode='say', prompt='Tell me what you see.', frame='There are 6 here and 3 here. There are ___ dots altogether.', correct_when='Says it (or points while the adult says it): “There are 6 here and 3 here. There are 9 dots altogether.”', tool={'k': 'tenframe', 'count': 6, 'count2': 3, 'frames': 2}),
+        dict(mode='say', prompt='Tell me what you see.', frame='There are 6 here and 3 here. There are ___ dots in all.', correct_when='Says it (or points while the adult says it): “There are 6 here and 3 here. There are 9 dots in all.”', tool={'k': 'tenframe', 'count': 6, 'count2': 3, 'frames': 2}),
     ],
     "wedo": [
-        dict(mode='build', prompt='Order the dominoes: fewer than 9, 9, more than 9.', correct_when='Builds it: fewer than 9: 3 and 3 (6); 9 spots: 4 and 5, 5 and 4; more than 9: 5 and 5 (10)', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 9}),
+        dict(mode='sort', prompt='Put each domino in its box.', groups={'fewer than 9': ['3 and 3'], '9 spots': ['4 and 5'], 'more than 9': ['5 and 5']},
+             pics={'3 and 3': domino(3, 3, s=64), '4 and 5': domino(4, 5, s=64), '5 and 5': domino(5, 5, s=64)},
+             correct_when='Sorts it: fewer than 9: 3 and 3 (6); 9 spots: 4 and 5; more than 9: 5 and 5 (10)', tool={'k': 'numbertrack', 'from': 1, 'to': 10, 'marker': 9}),
         dict(mode='point', prompt='Point to the ten frame with more.', correct_when='Points to the full ten frame: 10 is more than 9', tool={'k': 'tenframe', 'count': 10, 'count2': 9, 'frames': 2}),
         dict(mode='point', prompt='Point to the book with more votes.', correct_when='Points to Book B: 8 votes is more than 6 votes', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'Book A', 'len': 6, 'color': 'blue'}, {'name': 'Book B', 'len': 8, 'color': 'red'}], 'unit': 'cubes', 'units': True}),
-        dict(mode='point', prompt='Point to who has more buttons.', correct_when='Points to They have the same: 7 and 7', tool={'k': 'matchline', 'a': 7, 'b': 7, 'kind_a': 'button', 'kind_b': 'button'}),
+        dict(mode='tap', card='word', prompt='Who has more buttons, or is it the same?', choices=['Mariam', 'Hamad', 'the same'], answer='the same', correct_when='Taps “the same”: 7 and 7', tool={'k': 'matchline', 'a': 7, 'b': 7, 'kind_a': 'button', 'kind_b': 'button'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the group with more.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the balls (top row): 9 is more than 6', tool={'k': 'matchline', 'a': 9, 'b': 6, 'kind_a': 'ball', 'kind_b': 'car', 'spread': 'tricky'}),
@@ -379,6 +381,64 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use counters on the ten frame to show a group with more dots than this group.', correct_when='Builds it: 9 or 10 dots drawn (more than 8)', tool={'k': 'tenframe', 'count': 8}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the group with more.', choices=['same', 'different'], answer='same', at='left', correct_when='Points to 8 cookies is more than 6 strawberries; the two rows of stars are the same (5 and 5, none left over)', tool={'k': 'matchline', 'a': 8, 'b': 6, 'kind_a': 'cookie', 'kind_b': 'strawberry'}),
+        dict(mode='point', prompt='Are the 2 rows of stars the same or different?', choices=['same', 'different'], answer='same', at='left', correct_when='Points to 8 cookies is more than 6 strawberries; the two rows of stars are the same (5 and 5, none left over)', tool={'k': 'matchline', 'a': 8, 'b': 6, 'kind_a': 'cookie', 'kind_b': 'strawberry'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the fish and ducks are lined up and matched; children say which group has more
+add_problem(L, "wedo", dict(prompt="Find the group with more.", svg=rows_match(7, 9, "fish", "duck", s=60, lines=True),
+                            a="the ducks: 9 ducks is more than 7 fish",
+                            notes="Partly worked: the groups are lined up and each fish is matched to a duck. Children find the ducks with no fish and say which group has more. "
+                                  "ASK: 'Does every duck have a fish?' (no, 2 ducks have none) All say: 'The ducks have more. The fish have fewer.'"),
+            dict(intro="In this problem we finish the last step.", point="Each fish is matched to a duck. 2 ducks have no fish, so the ducks have more: 9 is more than 7.",
+                 steps=["The rows are lined up, one under one.", "Each fish has a line to a duck.", "Children point to the 2 ducks with no fish and say: the ducks have more."],
+                 say="“Which group has some left over? So which group has more?”", student="“The ducks have more. The fish have fewer.”",
+                 ell="Frame: “___ has more than ___.”", tier2="Make a row of 7 counters and a row of 9 under it.",
+                 watch="Choosing the fish. Response: “Look for the ones with no partner. Which row has some left over?”",
+                 stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
+                 tools=[CMP(7, 9), TOW(7, 9, "fish", "ducks")]),
+            _S([MATCH(7, 9), "Match one to one. 2 are left over in the bottom row."], ["Draw 7 dots and 9 dots under them.", "Draw a line for each pair."],
+               "“The ducks have some left over. 9 is more than 7.”", [CMP(7, 9), TOW(7, 9, "fish", "ducks")]),
+            best=[b.ML(7, 9, "fish", "duck"), b.CMP(7, 9), _TT(7, 9)], tools=(b.ML(7, 9, "counter", "counter"), b.ML(7, 9, "fish", "duck")),
+            nopencil=dict(mode='point', prompt='Point to the group with more.', choices=['top', 'bottom'], answer='bottom', at='bottom',
+                          correct_when='Points to the ducks (bottom row): 9 is more than 7', tool={'k': 'matchline', 'a': 7, 'b': 9, 'kind_a': 'fish', 'kind_b': 'duck'}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: circle the group with more (9 balls and 6 cars, then 5 apples and 8 pears, 10 ducks and 7 fish new)
+def _more(a, c, k1, k2, p1, p2, at):
+    big, where, kb, kl = (a, "top", p1, p2) if a > c else (c, "bottom", p2, p1)
+    small = min(a, c)
+    prob = dict(stars=1, prompt="Circle the group with more.", svg=_w(rows_match(a, c, k1, k2, s=56, gap=10)), a=f"the {kb} ({where} row): {big} is more than {small}")
+    note = dict(intro=f"In this problem we compare {a} {p1} and {c} {p2}.", point=f"★ Match one to one. {big - small} {kb} have no partner, so the {kb} have more: {big} is more than {small}.",
+                steps=["Look at the 2 rows.", "Match each one on top to one below.", "Find the ones left over.", f"Circle the {where} row."],
+                tell="“Which row has some left over?”", ell=f"Frame: “The {kb} have more.”", tier2=f"Make a row of {a} counters and a row of {c} under it.",
+                watch=f"Circling the {kl}. Response: “Match them. Which row has some left over? That row has more.”",
+                stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
+                tools=[CMP(a, c), TOW(a, c, p1, p2)])
+    sup = _S([MATCH(a, c), f"Match one to one: {big - small} {kb} are left over."], [f"Draw lines from each one on top to one below.", "Circle the row with some left over."],
+             f"“{a} {p1}, {c} {p2}. {big} is more than {small}.”", [CMP(a, c), TOW(a, c, p1, p2)])
+    add_problem(L, "youdo", prob, note, sup, best=[b.ML(a, c, k1, k2), b.CMP(a, c), _TT(a, c)], tools=(b.ML(a, c, "counter", "counter"), b.ML(a, c, k1, k2)),
+                nopencil=dict(mode='point', prompt='Point to the group with more.', choices=['top', 'bottom'], answer=where, at=where,
+                              correct_when=f'Points to the {kb} ({where} row): {big} is more than {small}', tool={'k': 'matchline', 'a': a, 'b': c, 'kind_a': k1, 'kind_b': k2}),
+                at=at)
+
+
+_more(5, 8, "apple", "pear", "apples", "pears", 1)
+_more(10, 7, "duck", "fish", "ducks", "fish", 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_M1 = "Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”"
+_C1 = "Reteach the prerequisite: count to 10: touch each counter once and say one number for each. The last number is how many."
+fill_teacher(L, {
+    "prereq": [(None, _M1), (None, None)],
+    "ido": [(None, _M1), (None, _C1)],
+    "wedo": [(None, None), (None, _C1), (None, "Reteach the prerequisite: a full ten frame is 10: fill one with counters and count to 10."),
+             (None, "Reteach the prerequisite: taller and shorter: stand 2 cube towers side by side. Which goes up higher?"), (None, _M1)],
+    "youdo": [(None, _M1), (None, None), (None, None), (None, "Reteach the prerequisite: a full ten frame is 10: fill one with counters and count to 10."), (None, _C1),
+              (None, "Reteach the prerequisite: 1 more: put 8 counters down, add 1, count again.")],
+    "exit": [("“Which group has more? How do you know? Are the stars the same or different?”", _M1)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Circle the group with more." (all that fit beside the exit ticket)

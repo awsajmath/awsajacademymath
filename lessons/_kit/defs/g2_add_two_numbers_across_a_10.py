@@ -93,7 +93,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Carry the 1” or “borrow”: say “exchange 10 ones for 1 ten”. Teaching the column steps with no chart. Exchanges in the tens (across a 100 is a later step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Fluency (bonds through 10), time, compare, add 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>7 + 6 = 13 (a bond through 10).</li><li>14 = 1 ten and 4 ones.</li><li>Column addition, no exchange: 23 + 14.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds within 20 are not fluent, exchanging is guesswork. TA pre-teach: 6 ones + 9 ones with base 10, then 34 + 27.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds within 20 are not fluent, exchanging is guesswork. instructional assistant pre-teach: 6 ones + 9 ones with base 10, then 34 + 27.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 ones for 1 ten</li><li><b>ten</b> = 10 ones together</li><li><b>column method</b> = line up ones under ones, then add</li></ul>
 <h4>Teacher words</h4><ul><li>“Start with the ones. How many ones altogether?”</li><li>“10 or more? Then we exchange 10 ones for 1 ten.”</li><li>“Where does the new ten go? Did you add it?”</li></ul>
 <h4>Routine</h4><p>Build it, add the ones, ring 10, swap for 1 ten, write the small 1 under the tens, add the tens with it, read it.</p>""",
@@ -140,7 +140,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “3 ones plus 4 ones is equal to ___ ones.”",
         tier2="Build 23 and 14 with base 10.",
         watch="Starting with the tens. Response: “Ones first, every time.”",
-        stuck="Gate: if bonds within 20 are not secure, run the TA pre-teach first."),
+        stuck="Gate: if bonds within 20 are not secure, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we add Ali's dirhams: 138 + 124.",

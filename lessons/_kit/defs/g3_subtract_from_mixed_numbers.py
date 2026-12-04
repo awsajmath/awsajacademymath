@@ -82,7 +82,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Changing the fraction when a whole is taken, or the whole when a fraction is taken.</p>""",
     "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>Read a mixed number: 3 2/6 = 3 and 2/6.</li><li>Mixed to improper: 2 2/3 = 8/3.</li><li>Subtract fractions: 5/6 − 4/6 = 1/6.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child cannot convert 2 2/3 = 8/3 or read a mixed number, stay here. Run the TA pre-teach (circle full bars; 13/4 = 3 1/4).</div>""",
+<div class="dnm"><b>Gate:</b> if a child cannot convert 2 2/3 = 8/3 or read a mixed number, stay here. Run the instructional assistant pre-teach (circle full bars; 13/4 = 3 1/4).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = wholes and a fraction</li><li><b>partition</b> = split into parts</li><li><b>exchange</b> = break one whole into parts</li></ul>
 <h4>Teacher words</h4><ul><li>“Are you subtracting a whole, or a fraction?”</li><li>“If a whole is taken, does the fraction change?” (No.)</li><li>“Are there enough parts? If not, break a whole into parts.”</li><li>“How can you partition the fraction to count back to the whole?”</li></ul>
 <h4>Routine</h4><p>Read it, model it with bars, say the case (whole or fraction?), solve, justify.</p>""",
@@ -106,7 +106,7 @@ for p, g in zip(L["prereq"], [
         ell="Point and say: “whole”, “fraction”.",
         tier2="Give 3 whole strips and 2 sixth pieces to split into two piles.",
         watch="Writing 3 and 6, or 32 and 6. Response: “The fraction keeps its top and bottom: 2/6.”",
-        stuck="Gate: run the TA pre-teach before the lesson."),
+        stuck="Gate: run the instructional assistant pre-teach before the lesson."),
     _gd(point="Mixed to improper: 2 2/3 = 8/3.", say="“How many thirds in 1 whole? In 2 wholes?”",
         ell="Frame: “2 wholes is ___ thirds. 2 more thirds makes ___ thirds.”",
         tier2="Count the thirds in 2 full bars and 2 more.",

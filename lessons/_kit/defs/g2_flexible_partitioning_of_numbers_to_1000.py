@@ -3,7 +3,7 @@ Sources: WRM Y3 Autumn Block 1 Step 7 teaching slides, worksheet, TA pre-teach a
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: base-10 blocks in hundreds,
 tens and ones order (an exchanged hundred drawn as 10 more rods), and part-whole models with the whole on top."""
 import svg
-from lessons import BOX, SBOX, _gd, coins_svg
+from lessons import BOX, SBOX, _gd, coins_svg, yes_no
 from defs._yb07 import (w4, fr, big, choices, vis, PV, warm_guide, guide_url, pw, TF)
 from defs._cc_b1 import outline, HEX
 
@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete.", work=ex(538, {0: 400, 2: 8}), a="130"),
         dict(stars=2, wide=True, prompt="Complete.", work=ex(427, {0: 400, 1: 10}), a="17"),
         dict(stars=2, prompt="Circle the value of 25 tens.", work=big("25 tens") + choices([25, 250, "2,500"]), a="250"),
-        dict(stars=3, wide=True, prompt="Circle True or False. Tiny says 180 is 18 ones.", work=TF + fr(f'180 = {BOX} tens'), a="False · 180 = 18 tens"),
+        dict(stars=3, wide=True, prompt="Tiny says: “180 is 18 ones.” Is Tiny right? Circle Yes or No.", work=yes_no() + fr(f'180 = {BOX} tens'), a="No · 180 = 18 tens"),
         dict(stars=3, wide=True, prompt="Partition 352 in 2 new ways.", work=fr(f'352 = {BOX} + {BOX} + {BOX}') + fr(f'352 = {BOX} + {BOX} + {BOX}'),
              a="For example 200 + 150 + 2 · 300 + 40 + 12"),
     ],
@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Column addition or exchange to calculate. Accepting only the standard partition.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, shapes, money, subtract tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>1 hundred = 10 tens.</li><li>Standard partition: 234 = 200 + 30 + 4.</li><li>1 ten = 10 ones.</li></ul>
-<div class="dnm"><b>Gate:</b> if the standard partition is not secure, stay there. TA pre-teach: make 28 with straws, unbundle 1 ten: 1 ten and 18 ones.</div>""",
+<div class="dnm"><b>Gate:</b> if the standard partition is not secure, stay there. Instructional assistant pre-teach: make 28 with straws, unbundle 1 ten: 1 ten and 18 ones.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>exchange</b> = swap for the same value: 1 hundred for 10 tens</li><li><b>whole</b> = all of it, the number</li></ul>
 <h4>Teacher words</h4><ul><li>“Can you partition this number in more than one way?”</li><li>“Exchange 1 hundred for 10 tens. Is it still the same number?”</li><li>“Add the parts. Do you get the whole?”</li></ul>
 <h4>Routine</h4><p>Build it, exchange it, say the parts, write the sentence, check the total.</p>""",
@@ -109,7 +109,7 @@ L["warm_guide"] = warm_guide("Read every box aloud. Help: make 10 (9 + 1 + 4); t
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find how many tens make 1 hundred.", steps=["Count in tens to 100.", "Count the tens: 10."], tools=[{"k": "hundred", "end": 100, "multiples": 10}],
         point="1 hundred = 10 tens.", say="“Lay 10 rods on a flat.”", ell="Choral count in tens.", tier2="Put 10 rods on top of a flat.",
-        watch="Writing 100. Response: “How many rods?”", stuck="Gate: if this is shaky, run the TA pre-teach with bundles of straws."),
+        watch="Writing 100. Response: “How many rods?”", stuck="Gate: if this is shaky, run the instructional assistant pre-teach with bundles of straws."),
     _gd(intro="In this problem we find what the 3 in 234 is worth.", steps=["The 3 is in the tens.", "Circle 30."], tools=[PV(234)],
         point="Value of a digit: the standard partition.", say="“What is the 3 worth?”", ell="Frame: “The 3 is worth 30.”", tier2="Build 234 with blocks.", watch="Writing 3. Response: “Count the rods in 10s.”"),
     _gd(intro="In this problem we find the same as 1 ten.", steps=["A rod is 1 ten.", "Count its cubes: 10.", "Circle 10 ones."], tools=[{"k": "bundles", "tens": 1, "ones": 0}],
@@ -161,9 +161,9 @@ for p, g in zip(L["youdo"], [
         watch="Writing 7. Response: “Add: 400 + 10 + 7 is 417.”"),
     _gd(intro="In this problem we find the value of 25 tens.", steps=["20 tens is 200.", "5 tens is 50.", "Circle 250."], tools=[{"k": "bundles", "tens": 25, "ones": 0}],
         point="★★ Tens are worth 10 each.", tell="“Count in 10s, not 1s.”", ell="Forced choice: “25 or 250?”", tier2="Count bundles in 10s.", watch="Circling 25. Response: “Each ten is 10.”"),
-    _gd(intro="In this problem Tiny says 180 is 18 ones.", steps=["180 is 18 tens.", "18 ones is only 18.", "Circle False. Write 18."], tools=[{"k": "bundles", "tens": 18, "ones": 0}],
+    _gd(intro="In this problem Tiny says 180 is 18 ones.", steps=["180 is 18 tens.", "18 ones is only 18.", "Circle No. Write 18."], tools=[{"k": "bundles", "tens": 18, "ones": 0}],
         point="★★★ Tens and ones are different.", tell="“Is it 18 tens or 18 ones?”", ell="Frame: “Tiny is wrong. 180 is 18 tens.”", tier2="Show 18 cubes and 18 rods side by side.",
-        watch="Circling True. Response: “18 ones is 18. Is 18 the same as 180?”", reveals="Keeps tens and ones apart. Skip if overloaded."),
+        watch="Circling Yes. Response: “18 ones is 18. Is 18 the same as 180?”", reveals="Keeps tens and ones apart. Skip if overloaded."),
     _gd(intro="In this problem we find 2 new ways to partition 352.", steps=["Start: 300 + 50 + 2.", "Exchange 1 hundred: 200 + 150 + 2.", "Exchange 1 ten: 300 + 40 + 12.", "Check each adds to 352."], tools=[PV(352)],
         point="★★★ Many partitions, one whole.", tell="“Exchange one thing at a time. Check the total.”", ell="Frame: “352 can be partitioned into ___, ___ and ___.”", tier2="Give blocks; record each swap.",
         watch="Parts that make 342 or 362. Response: “Add your parts. Do you get 352?”", reveals="Partitions flexibly. Skip if overloaded."),
@@ -347,7 +347,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[120, 130, 140], answer=130, correct_when='Shows 130 (number cards, arrow cards or base ten): 130', tool={'k': 'base10', 'a': 538, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[16, 17, 18], answer=17, correct_when='Shows 17 (the number cards): 17', tool={'k': 'base10', 'a': 427, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[240, 250, 260], answer=250, correct_when='Shows 250 (number cards, arrow cards or base ten): 250', tool={'k': 'base10', 'a': 250, 'op': 'show'}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False · 180 = 18 tens', tool={'k': 'base10', 'a': 180, 'op': 'show'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 180 = 18 tens', tool={'k': 'base10', 'a': 180, 'op': 'show'}),
         dict(mode='build', prompt='Use base ten blocks to partition 352 in 2 new ways.', correct_when='Builds it: For example 200 + 150 + 2 · 300 + 40 + 12', tool={'k': 'base10', 'a': 352, 'op': 'show'}),
     ],
     "exit": [
@@ -355,3 +355,39 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True. Both make 454.', tool={'k': 'base10', 'a': 454, 'op': 'show'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars as _stars  # noqa: E402
+# decision 7: the partly worked exchange (461 = 300 + ___ + 1, the I Do 1 type) is now We Do 1
+move(L, "wedo", 1, 0)
+
+
+
+# decision 7: 3 ★ problems of one type in a row (exchange 1 hundred: ___ = 100 + ___ + ___): 274, 538 and a new 365
+move(L, "youdo", 1, 0)          # 274
+move(L, "youdo", 3, 1)          # 538 (was ★★)
+_stars(L["youdo"][1], 1); _stars(L["youdo"][2], 2); _stars(L["youdo"][3], 2)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Complete.", work=ex(365, {0: 200, 2: 5}), a="160"),
+            dict(intro="In this problem the hundreds part is 200.", steps=["365 = 300 + 60 + 5.", "Move 100 into the tens.", "60 + 100 = 160. Write 160."],
+                 point="★ Exchange 1 hundred.", tell="“The 100 goes into the tens.”", ell="Frame: “1 hundred is 10 tens.”", tier2="Use blocks: swap 1 flat for 10 rods.",
+                 watch="Writing 60. Response: “Add the parts. Is it 365?”",
+                 stuck="Reteach the prerequisite: 1 hundred is 10 tens. Lay 10 rods on a flat, then swap.", tools=[PV(365)]),
+            dict(concrete=["Build 365: 3 flats, 6 rods, 5 cubes.", "Swap 1 flat for 10 rods: 2 flats, 16 rods, 5 cubes."], visual=["Write 200 + 160 + 5."],
+                 say="“16 tens is 160.”", tools=[{"k": "base10", "a": 365, "op": "show"}]),
+            best=[{"k": "base10", "a": 365, "op": "show"}, {"k": "pvchart", "digits": 365, "show": "hidden"}, {"k": "arrowcards", "n": 365, "split": True}],
+            tools=([{"k": "base10", "a": 365, "op": "show"}, {"k": "pvchart", "digits": 365}], {"k": "pvchart", "digits": 365, "show": "hidden"}),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[60, 160, 260], answer=160, correct_when='Shows 160 (number cards, arrow cards or base ten): 160', tool={'k': 'base10', 'a': 365, 'op': 'show'}),
+            at=2)
+_H = "Reteach the prerequisite: 1 hundred is 10 tens. Lay 10 rods on a flat, then swap."
+_T = "Reteach the prerequisite: 1 ten is 10 ones. Swap a rod for 10 cubes."
+_P = "Reteach the prerequisite: add the parts back. Build each part with base 10 and count the whole."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count in 100s with flats."), (None, "Reteach the prerequisite: the order of the places. Put digit cards on an H T O chart.")],
+    "ido": [(None, _H), (None, _T), (None, "Reteach the prerequisite: count rods in 10s past 100: 10 rods are 100, then 110, 120 ...")],
+    "wedo": [(None, _H), (None, _P), (None, "Reteach the prerequisite: count rods in 10s past 100."), (None, _P)],
+    "youdo": [(None, _H), (None, _H), (None, None), (None, _P), (None, "Reteach the prerequisite: 10 rods make a hundred. Swap 10 rods for a flat first."), (None, _T),
+              (None, "Reteach the prerequisite: count rods in 10s past 100."), (None, "Reteach the prerequisite: tens and ones are different. Show 18 rods and 18 cubes."), (None, _H)],
+    "exit": [("“Read it yourself. Move 100 into the tens.”", _H), ("“Read it yourself. Add each side.”", _P)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ exchange problems

@@ -94,10 +94,10 @@ L["guide"] = {
 <h4>Routine</h4><p>See it, touch it, say it, match it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the object: “I can see a cow.”</li><li>Hold it next to each object: “Same?”</li><li>Say the stem: “The cow matches the cow.”</li></ol>
 <h4>Watch for</h4><ul><li><b>Picks an object that is only a bit like it:</b> “Look again. Is it the same?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Match the button and the pencil, the feely bag game, then find the car that does not match.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>We Do 1 is partly worked: the cow and the frog are checked and crossed out (not the same); children check the duck and circle the match. Then match the button and the pencil, the feely bag game, then find the car that does not match.</p>
 <h4>Watch for</h4><ul><li><b>Points but cannot say why:</b> “Same color? Same shape?” Children echo the words.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Check every child's first ★ problem within 2 minutes. Real object pairs on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: find the match, say “They are the same.” Leave the ★★ apples and the ★★★ star until matching is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (circle the match), say “They are the same.” Leave the duck, the lines, the apples and the star (Extra Practice) until matching is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>Child finds the pencil that matches and says: “The pencil matches the pencil.”</li><li>If time: “Find one that does not match. Why?”</li></ul>
 <h4>Show call</h4><p>Hold up a real spoon. “Find the one that matches. How do you know?” A child puts the two spoons side by side.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
@@ -326,3 +326,79 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the match.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the pencil (middle). “The pencil matches the pencil.”', tool={'k': 'objects', 'label': 'Picture counters: find the match', 'items': [{'kind': 'teddy', 'n': 1, 'color': 'brown'}, {'kind': 'spoon', 'n': 2, 'color': 'green'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs._w07_k import _size  # noqa: E402
+
+
+def _crossed_one(kind, s):
+    """one picture with a red cross over it: checked, not the same."""
+    t = one(kind, s)
+    w, h = _size(t)
+    x = (f'<line x1="{w*0.1}" y1="{h*0.1}" x2="{w*0.9}" y2="{h*0.9}" stroke="#d33" stroke-width="7" stroke-linecap="round"/>'
+         f'<line x1="{w*0.9}" y1="{h*0.1}" x2="{w*0.1}" y2="{h*0.9}" stroke="#d33" stroke-width="7" stroke-linecap="round"/>')
+    return t[:t.rfind("</svg>")] + x + "</svg>"
+
+
+def _find_part(tkind, kinds, k, s=90, ts=120):
+    """the lesson's find_row picture (the target on its yellow card, the boxed row below), with the first k boxes already
+    checked and crossed out."""
+    return stack(target(tkind, ts), side(*[frame(_crossed_one(kd, s) if i < k else one(kd, s), pad=8) for i, kd in enumerate(kinds)], gap=26), gap=26)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type, find the match): the cow and the frog are checked and crossed out; children check the duck and circle it
+add_problem(L, "wedo", dict(prompt="Find the match for the duck.", svg=_find_part("duck", ["cow", "frog", "duck", "button"], 2),
+                            a="the duck (third). “The duck matches the duck.”",
+                            notes="Partly worked: the cow and the frog are checked. They are crossed out: not the same. Children check the duck: the same. They circle it."),
+            dict(intro="In this problem we finish the last step.", point="The cow and the frog are crossed out: not the same as the duck. The next one is a duck: the same. It matches.",
+                 steps=["Point to the cow: “Same? No.” It is crossed out.", "Point to the frog: “Same? No.” It is crossed out.", "Point to the duck: “Same? Yes!” Children circle it."],
+                 say="“The cow: no. The frog: no. Check the next one. Same?”", student="“The duck matches the duck. They are the same.”",
+                 ell="Frame: “The ___ matches the ___.”", tier2="Hold a toy duck next to each object in a real line.",
+                 watch="Circling the button (keeps going past the match). Response: “Stop and check: is the duck the same?”",
+                 stuck="Reteach the prerequisite: same or different. Hold up 2 cups (same), then a cup and a ball (different).",
+                 tools=[_M(("fish", 2, "yellow"), ("teddy", 1, "brown"), ("cube", 1, "yellow"))]),
+            _S(["Put a toy cow, frog, duck and button in a line.", "Hold a second duck next to the cow, then the frog: no.", "Children hold it next to the duck: yes."],
+               ["Point to the crossed-out cow and frog.", "Point to the duck in the line. Circle it."], "“Same? No. Same? No. Same? Yes! The duck matches the duck.”",
+               [_M(("fish", 2, "yellow"), ("teddy", 1, "brown"), ("cube", 1, "yellow"))]),
+            best=[M1("duck"), _M(("fish", 2, "yellow"), ("teddy", 1, "brown"), ("cube", 1, "yellow"))],
+            tools=(_M(("fish", 2, "yellow"), ("teddy", 1, "brown"), ("cube", 1, "yellow")), M1("duck")),
+            nopencil=dict(mode='point', prompt='Point to the match for the duck.', answer=3, at=3, correct_when='Points to the duck (third). “The duck matches the duck.”',
+                          tool=_M(("fish", 2, "yellow"), ("teddy", 1, "brown"), ("cube", 1, "yellow"))),
+            at=0)
+
+
+def _circle(tkind, kinds, where, items, at):
+    """a You Do ★ "Circle the match." (the target on top, 3 boxed choices) with its note, support card, best tools and No writing way."""
+    pos = ["left", "middle", "right"][kinds.index(tkind)]
+    add_problem(L, "youdo", dict(stars=1, prompt="Circle the match.", svg=stack(target(tkind, 100), choose(kinds, s=90, write=False), gap=26), a=f"the {tkind} ({where})"),
+                dict(intro=f"Here is a {tkind}. Find the one the same.", steps=[f"Look at the {tkind} on top.", "Check each picture: same?", f"Circle the {tkind}."],
+                     point="★ A match is the same thing: the same shape, the same color.", ell=f"Frame: “The {tkind} matches the {tkind}.”", tier2=f"Hold a real {tkind} or a picture card next to each one.",
+                     tell="“Find the one that is the same.”", watch=f"Circling a different picture. Response: “Is it a {tkind}? Look at the top.”",
+                     stuck="Reteach the prerequisite: same or different. Hold up 2 cups (same), then a cup and a ball (different).", tools=[_M(*items)]),
+                _S([f"Hold a toy {tkind} or a picture card.", "Hold it next to each picture.", "Which one is the same?"], [f"Look at the {tkind} on top.", "Point to the same one below. Circle it."],
+                   f"“The {tkind} matches the {tkind}.”", [_M(*items)]),
+                best=[_M(*items), M1(tkind)], tools=(_M(*items), M1(tkind)),
+                nopencil=dict(mode='point', prompt='Point to the match.', choices=['left', 'middle', 'right'], answer=pos, at=pos, correct_when=f'Points to the {tkind} ({where})', tool=_M(*items)),
+                at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (circle the match): 3 new ones (a car, a ball, a fish); the duck (★, taller on the sheet) follows
+_circle("car", ["car", "frog", "apple"], "left", [("car", 2, "red"), ("fish", 1, "green"), ("apple", 1, "red")], 0)
+_circle("ball", ["flower", "ball", "car"], "middle", [("flower", 1, "pink"), ("ball", 2, "blue"), ("car", 1, "red")], 1)
+_circle("fish", ["teddy", "apple", "fish"], "right", [("teddy", 1, "brown"), ("apple", 1, "red"), ("fish", 2, "orange")], 2)
+set_stars(L["youdo"][4], 2)          # "Match. Draw a line." (3 pairs) follows as ★★
+_SD = "Reteach the prerequisite: same or different. Hold up 2 cups (same), then a cup and a ball (different)."
+_NM = "Reteach the prerequisite: name the objects. Hold up each toy: “I can see a ___.”"
+fill_teacher(L, {
+    "prereq": [(None, _NM), (None, None)],
+    "ido": [(None, _SD), (None, _SD)],
+    "wedo": [(None, None), (None, _SD), (None, _SD), (None, _NM),
+             (None, "Reteach the prerequisite: the same color. Hold up 2 red cubes and a blue cube: “Which one is different?”")],
+    "youdo": [(None, None), (None, None), (None, None), (None, _SD), (None, _SD),
+              (None, "Reteach the prerequisite: the same color. Hold up 2 red cubes and a green cube: “Same color?”"),
+              (None, "Reteach the prerequisite: the same color. Hold up 2 yellow cubes and a blue cube: “Which one is different?”")],
+    "exit": [("“Find the match. Say: The ___ matches the ___.”", _SD)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the match" problems

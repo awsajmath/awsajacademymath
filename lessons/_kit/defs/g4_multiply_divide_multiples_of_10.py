@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Find 3,500 ÷ 7.", work=CF("35 ÷ 7 = {B}", "35 hundreds ÷ 7 = {B} hundreds", "3,500 ÷ 7 = {B}"), a="5; 5 hundreds; 500"),
         dict(stars=2, prompt="Find 50 × 60.", work=CF("5 × 6 = {B}") + TT(5, 6) + CF("50 × 60 = {B}"), a="30; 30 hundreds; 3,000"),
         dict(stars=3, prompt="Find 4,800 ÷ 80.", work=CF("48 ÷ 8 = {B}", "480 tens ÷ 8 tens = {B}", "4,800 ÷ 80 = {B}"), a="6; 60; 60"),
-        dict(stars=3, multistep=False, prompt="There are 30 boxes. Each box has 40 pens. Find how many pens.",
+        dict(stars=3, multistep=False, prompt="There are 30 boxes. Each box has 40 pens. How many pens in all?",
              work=CF("3 × 4 = {B}", "30 × 40 = {B} pens"), a="12; 1,200 pens"),
     ],
     exit=[
@@ -173,7 +173,7 @@ NOTES = {
         dict(intro="Find 4,800 ÷ 80.", point="4,800 is 480 tens and 80 is 8 tens. 480 ÷ 8 = 60, so 60 groups of 80 make 4,800.", steps=["1. Basic fact: 48 ÷ 8 = 6.", "2. 480 tens ÷ 8 tens = 60.", "3. Write 60."],
              tell="“Make both numbers tens.”", ell="Frame: “___ tens ÷ ___ tens = ___.”", tier2="Count in 80s: 80, 160 ... check 60 × 80.",
              watch="Writing 6 or 600. Response: “Check: 60 × 80 = 4,800.”", tools=[MC(8, 6)], reveals="Divides tens by tens."),
-        dict(intro="Find how many pens in 30 boxes of 40.", point="30 × 40 = 1,200 pens.", steps=["1. Multiply: 30 × 40.", "2. Basic fact: 3 × 4 = 12.", "3. 12 hundreds = 1,200."],
+        dict(intro="We find the pens in 30 boxes of 40.", point="30 × 40 = 1,200 pens.", steps=["1. Multiply: 30 × 40.", "2. Basic fact: 3 × 4 = 12.", "3. 12 hundreds = 1,200."],
              tell="“Each box has 40. There are 30 boxes.”", ell="Frame: “There are ___ pens.”", tier2="Draw 3 boxes of 4 first, then say tens.",
              watch="Adding: 70. Response: “Equal groups: multiply.”", tools=[{"k": "barmodel", "mode": "equal", "groups": 30, "each": 40, "total": "?"}],
              reveals="Uses the method in a word problem."),
@@ -365,3 +365,49 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the basic fact and the place are done; students write the number
+add_problem(L, "wedo", dict(prompt="Find 3 × 50.", svg=counters(3, 5, 10, r=22, cols=3),
+                            work=CF("3 × 5 = 15", "3 × 5 tens = 15 tens", "3 × 50 = {B}"), a="150",
+                            notes="Partly worked: the basic fact and the place are done (15 tens). Students write the number."),
+            dict(intro="In this problem we finish the last step.", point="The basic fact is done: 3 × 5 = 15. The place is done: 15 tens. Students write 15 tens as a number: 150.",
+                 steps=["Read the first 2 lines: 3 × 5 = 15. 3 × 5 tens = 15 tens.", "Count the ten counters in 10s: 10, 20 ... 150.", "Students write 150."],
+                 say="“The fact is done. 15 tens. What number is 15 tens?”", student="“3 × 50 = 150.”",
+                 ell="Frame: “15 tens is ___.”", tier2="Count real ten counters in 10s.",
+                 watch="Writing 15. Response: “15 what? 15 tens.”",
+                 stuck="Reteach the prerequisite: 10 times as much. 15 ones are 15; 15 tens are 150. Build both with counters.",
+                 tools=[{"k": "equalgroups", "groups": 3, "each": 50}]),
+            S(["Make 3 groups of 5 ten counters.", "Count the tens: 15 tens = 150."], ["Draw 3 circles with 5 tens in each.", "Write 15 tens = 150."],
+              "“3 × 5 = 15, so 3 × 5 tens = 15 tens.”", [EG(3, 50), CT(150, ("H", "T", "O"))]),
+            best=[{"k": "equalgroups", "groups": 3, "each": 50}, CT(150, ("H", "T", "O")), MC(3, 5)],
+            tools=(EG(3, 50), CT(150, ("H", "T", "O"))), at=0)
+# decision 7: 3 ★ problems of one type in a row (a multiple of 10 times 1 digit): 3 × 20, 60 × 4 and a new 4 × 70; 80 ÷ 4 follows
+add_problem(L, "youdo", dict(stars=1, prompt="Find 4 × 70.", work=CF("4 × 7 = {B}", "4 × 7 tens = {B} tens", "4 × 70 = {B}"), a="28; 28 tens; 280"),
+            dict(intro="Find 4 × 70.", point="4 × 7 = 28; 28 tens = 280.", steps=["1. Basic fact: 4 × 7 = 28.", "2. Say the place: 28 tens.", "3. Write 280."],
+                 tell="“Basic fact first, then the place.”", ell="Frame: “4 × 7 tens = ___ tens.”", tier2="Make 4 groups of 7 ten counters.",
+                 watch="Writing 28. Response: “28 what? 28 tens.”",
+                 stuck="Reteach the prerequisite: the basic fact 4 × 7. Count in 4s on the multiplication chart: 4, 8 ... 28.", tools=[MC(4, 7)]),
+            S(["Make 4 groups of 7 ten counters.", "Count: 28 tens = 280."], ["Draw 4 circles with 7 tens in each.", "Write 28 tens = 280."],
+              "“4 × 7 = 28, so 4 × 7 tens = 28 tens.”", [EG(4, 70), CT(280, ("H", "T", "O"))]),
+            best=[{"k": "equalgroups", "groups": 4, "each": 70}, MC(4, 7), CT(280, ("H", "T", "O"))],
+            tools=(EG(4, 70), CT(280, ("H", "T", "O"))), at=2)
+_F = "Reteach the prerequisite: the basic fact. Find it on the multiplication chart, then say the place."
+_P = "Reteach the prerequisite: tens × tens = hundreds. 1 ten × 1 ten is 1 hundred: show a 10 by 10 square."
+_T = "Reteach the prerequisite: 10 times as much. 12 ones are 12; 12 tens are 120. Build both with counters."
+_D = "Reteach the prerequisite: a division fact from a times fact. 4 × 2 = 8, so 8 ÷ 4 = 2. Share counters."
+fill_teacher(L, {
+    "prereq": [("“Find column 6. Go down to row 7.”", "Reteach the prerequisite: count in 6s on the chart: 6, 12, 18 ... 42."),
+               ("“Each digit moves one place to the left.”", "Reteach the prerequisite: × 10 with a 1-digit number. 10 × 4 = 40: 4 ones become 4 tens."),
+               ("“4 times what is 36?”", None)],
+    "ido": [(None, _T), (None, _P), (None, _D)],
+    "wedo": [(None, None), ("“Say the fact. Then say the place.”", _T), ("“7 × 8 is? Tens × tens is?”", _P),
+             ("“2,400 is how many hundreds?”", _D), (None, _P)],
+    "youdo": [(None, _T), (None, _T), (None, None), (None, _D), (None, _P), (None, _D), (None, _P), (None, _D),
+              (None, "Reteach the prerequisite: equal groups. 3 boxes of 4 pens: draw them, then say 3 × 4 = 12.")],
+    "exit": [("“Read it yourself. Say the fact, then the place.”", _P), ("“Read it yourself. Make both numbers tens.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "a multiple of 10 times 1 digit" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the 3 ★ block fits

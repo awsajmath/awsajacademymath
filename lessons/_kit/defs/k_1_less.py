@@ -374,3 +374,58 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'numbertrack', 'from': 5, 'to': 10, 'hide': [8], 'marker': 9}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _tower(n, stars=None, done=False):
+    """the I Do 1 type: a tower of n with its top cube lifted off; 1 less than n. done: the first step is written."""
+    work = (fr(f"{n} cubes. 1 cube is off.") if done else "") + fr(f"1 less than {n} is {{B}}.")
+    p = dict(prompt="Take 1 cube away. How many now?" if done else "Take 1 cube away.", svg=tower_off(n), work=work, a=str(n - 1))
+    if stars: p["stars"] = stars
+    sup = dict(concrete=[f"Build a tower of {n} cubes.", "Lift the top cube off.", f"Count what is left: {n - 1}."],
+               visual=[f"Draw {n} squares in a tower.", f"Cross out the top one. Count the rest: {n - 1}."],
+               say=f"“The tower is 1 cube shorter: {n - 1}.”", tools=[CUBE_T(n)])
+    best = [{"k": "cube", "n": n}, {"k": "numbertrack", "from": max(0, n - 4), "to": min(10, n + 3), "hide": [n - 1], "marker": n}]
+    tools = ({"k": "cube", "n": n}, {"k": "numbertrack", "from": max(0, n - 4), "to": min(10, n + 3), "hide": [n - 1], "marker": n})
+    np = dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[n - 2, n - 1, n], answer=n - 1,
+              correct_when=f'Shows {n - 1} (fingers or the {n - 1} card): {n - 1}', tool={'k': 'cube', 'n': n})
+    return p, sup, best, tools, np
+
+
+_ST = "Reteach the prerequisite: count back 1. Build a tower, lift 1 cube off, and count what is left."
+_TR = "Reteach the prerequisite: the number before. Chant back along a 0 to 10 track, pointing to each box."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 8 cubes, the top cube is already off; students count what is left
+p, sup, best, tools, np = _tower(8, done=True)
+p["notes"] = "Partly worked: the tower is 8 and the top cube is already off. Students count what is left and write 7."
+add_problem(L, "wedo", p,
+            dict(intro="In this problem we finish the last step.", point="The tower had 8 cubes. 1 cube is off, so the tower is 1 cube shorter: 7.",
+                 steps=["Read the first line together: 8 cubes. 1 cube is off.", "Touch and count the cubes left: 1 to 7.", "Students write 7 in the box."],
+                 say="“The tower had 8. 1 cube is off. How many now?”", student="“1 less than 8 is 7.”",
+                 ell="Frame: “1 less than 8 is ___.”", tier2="Build 8 real cubes and lift 1 off.", watch="Writing 9. Response: “The tower got shorter. Less is smaller.”",
+                 stuck=_ST, tools=[CUBE_T(8)]),
+            sup, best=best, tools=tools, nopencil=np, at=0)
+# decision 7: 3 ★ problems of one type in a row (take 1 cube off a tower): 5, and new 9 and 3
+for n, at in ((9, 1), (3, 2)):
+    p, sup, best, tools, np = _tower(n, stars=1)
+    add_problem(L, "youdo", p,
+                dict(intro="In this problem we take 1 cube away.", point=f"★ {n} cubes, lift 1 off: {n - 1}.", steps=[f"Count {n}.", "Lift 1 off.", f"Write {n - 1}."],
+                     tell="“Take 1 away. Count what is left.”", ell=f"Frame: “1 less than {n} is {n - 1}.”", tier2="Real cubes.",
+                     watch=f"Writing {n + 1}. Response: “Shorter tower, smaller number.”", stuck=_ST, tools=[CUBE_T(n)]),
+                sup, best=best, tools=tools, nopencil=np, at=at)
+fill_teacher(L, {
+    "prereq": [("“Say it with me: 5, 4. What comes next?”", _TR), ("“Find 3. Step on 1 box.”", "Reteach the prerequisite: 1 more. Add 1 cube to a tower of 3 and count."),
+               ("“Find 5. Step back 1 box.”", None)],
+    "ido": [(None, _ST), ("“9 counters. 1 is crossed out. Count the rest.”", "Reteach the prerequisite: count a set once. Touch each counter as you count; skip the crossed-out one."),
+            ("“Finger on 3. Step back 1 box. What number?”", _TR)],
+    "wedo": [(None, None), ("“5 dots. Cover 1 dot. How many now?”", "Reteach the prerequisite: count dots. Touch each dot once as you count."),
+             ("“Each tower is 1 cube less. What is 1 less than 4?”", _ST), ("“Read the number. Step back 1 box.”", _TR),
+             ("“Find 6. Step back 1. Is it 7?”", "Reteach the prerequisite: more and less. Build towers of 6 and 7: which is taller?")],
+    "youdo": [(None, _ST), (None, None), (None, None), (None, "Reteach the prerequisite: count a set once. Touch each counter; skip the crossed-out one."),
+              (None, _TR), (None, "Reteach the prerequisite: count back from 10. Put 10 fingers up and fold 1 down."), (None, _TR),
+              (None, "Reteach the prerequisite: count dots. Touch each dot once."), (None, "Reteach the prerequisite: 0 means none. Take the last cube off: none left."),
+              (None, _TR)],
+    "exit": [("“Read it yourself. Take 1 away.”", _ST), ("“Read it yourself. What comes before 9?”", _TR)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ tower problems

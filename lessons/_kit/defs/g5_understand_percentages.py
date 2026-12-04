@@ -112,7 +112,7 @@ L["guide"] = guide(
     avoid="Finding a percentage of an amount (a later step). Calling “out of 10” a percent without making it out of 100.",
     strands=["multiply facts (fluency)", "algebra (last week)", "fractions (last month)", "decimals (last term)"],
     checks=["200 ÷ 100 = 2.", "23 out of 100 shaded = 0.23.", "6 tenths = 60 hundredths."],
-    gate="if a hundred square is not read as 100 equal parts, shade 10 squares (“each square is 1%”), then complements to 100% (TA pre-teach).",
+    gate="if a hundred square is not read as 100 equal parts, shade 10 squares (“each square is 1%”), then complements to 100% (instructional assistant pre-teach).",
     vocab=[("percent", "parts out of 100; the sign is %"), ("whole", "all of it: 100%"), ("hundredths", "1 whole split into 100 equal parts")],
     words=["“Percent means out of how many?”", "“How many parts of 100 are shaded? So what percent?”", "“Is this out of 100? If not, make it out of 100 first.”",
            "“What percent is NOT shaded? How do you know?”"],

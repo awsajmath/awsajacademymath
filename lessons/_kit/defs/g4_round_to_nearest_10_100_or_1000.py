@@ -36,7 +36,7 @@ L = dict(
         dict(q=wq("Round 728 to the nearest 10.", rline(720, 730, 728, step=1)) + big("{B}"), a="730",
              slide="Round 728 to the nearest 10."),
         dict(q=wq("Count in 100s.") + big("600, 700, {B}"), a="800", slide="Count in 100s: 600, 700, ___."),
-        dict(q=wq("Find halfway.") + big("700, {B}, 800"), a="750", slide="Find halfway: 700, ___, 800."),
+        dict(q=wq("What is halfway?") + big("700, {B}, 800"), a="750", slide="What is halfway? 700, ___, 800."),
     ],
     intro=dict(
         vocab=[("round to the nearest", "find the closest multiple of 10, 100 or 1,000"), ("multiple", "a number in the count: 10, 20, 30 or 100, 200, 300"),
@@ -70,10 +70,10 @@ L = dict(
         dict(stars=2, prompt="Circle all the numbers that round to 5,400 (nearest 100).", work=pick("5,430", "5,450", "5,380", "5,340", "5,425", "5,325"),
              a="5,430, 5,380, 5,425"),
         dict(stars=2, prompt="Round 21,075 to the nearest 1,000. Circle the answer.", work=mc(["20,000", "21,000", "21,100", "22,000"]), a="b) 21,000"),
-        dict(stars=2, prompt="36,482 people come to a match. Round to the nearest 1,000.", work=fr("about {B} people"), a="about 36,000 people"),
-        dict(stars=3, prompt="Dexter says 37 rounds to 0 (nearest 100). Circle True or False. Explain.", work=TF + fr("37 is closer to {B}"),
+        dict(stars=2, prompt="36,482 people come to a match. Round the number of people to the nearest 1,000.", work=fr("about {B} people"), a="about 36,000 people"),
+        dict(stars=3, prompt="Omar says 37 rounds to 0 (nearest 100). Circle True or False. Explain.", work=TF + fr("37 is closer to {B}"),
              a="True. 37 is between 0 and 100 and closer to 0 (halfway is 50)."),
-        dict(stars=3, prompt="A number rounds to 370 (nearest 10). Find the smallest and the greatest whole number it can be.",
+        dict(stars=3, prompt="A number rounds to 370 (nearest 10). What are the smallest and the greatest whole numbers it can be?",
              work=frs("smallest: {B}", "greatest: {B}"), a="365 and 374"),
     ],
     exit=[
@@ -152,7 +152,7 @@ attach(L, {
         N("In this problem we circle all that round to 650.", "Numbers from 645 to 654 round to 650: 653, 645, 648. 655 rounds to 660.",
           ["Check each number.", "Is it between 645 and 654?", "Circle all of them."], "Frame: “___ rounds to 650.”",
           "Number line 640 to 660.", "Circling 655. Response: “655 is halfway: it goes to 660.”"),
-        N("In this problem we test Tiny.", "A multiple of 1,000 ends in 000. 4,725 is between 4,000 and 5,000, past 4,500: 5,000.",
+        N("In this problem we check Tiny.", "A multiple of 1,000 ends in 000. 4,725 is between 4,000 and 5,000, past 4,500: 5,000.",
           ["Is 5,025 a multiple of 1,000? No.", "4,000 or 5,000.", "5,000."], "Frame: “Tiny is wrong because ___.”",
           "Number line in 1,000s.", "Circling True. Response: “Count in 1,000s. Do we say 5,025?”", tools=[NLT(4000, 5000, 100, 4725)]),
         N("In this problem we round 1 big number 3 ways.", "547,639: tens digit 3, ones 9: 547,640. Hundreds: 547,600. Thousands: 548,000.",
@@ -178,12 +178,12 @@ attach(L, {
         N("In this problem we round a crowd.", "36,482 is between 36,000 and 37,000. Halfway 36,500. 36,482 is just before halfway: 36,000.",
           ["36,000 and 37,000.", "Halfway 36,500.", "36,000."], "Point to “about”. Frame: “About ___ people.”", "Number line 36,000 to 37,000.",
           "Writing 37,000. Response: “Is 36,482 past 36,500?”", tell="“Look at the hundreds digit.”"),
-        N("In this problem we test Dexter.", "37 is between 0 and 100. Halfway 50. 37 is closer to 0, so Dexter is right.", ["0 and 100.", "Halfway 50.", "Circle True."],
+        N("In this problem we check Omar.", "37 is between 0 and 100. Halfway 50. 37 is closer to 0, so Omar is right.", ["0 and 100.", "Halfway 50.", "Circle True."],
           "Frame: “37 is closer to ___ than ___.”", "Number line 0 to 100.", "Circling False. Response: “Can a number round to 0? Look at the line.”",
           tell="“0 is a multiple of 100 too.”", tools=[NLT(0, 100, 10, 37)]),
         N("In this problem we find the smallest and greatest.", "Numbers from 365 to 374 round to 370. Smallest 365 (halfway goes up). Greatest 374.",
           ["365 is halfway: it rounds to 370.", "375 rounds to 380.", "So 365 to 374."], "Frame: “It can be ___ to ___.”",
-          "Number line 360 to 380.", "Writing 375. Response: “375 is halfway to 380.”", tell="“Test the halfway numbers.”",
+          "Number line 360 to 380.", "Writing 375. Response: “375 is halfway to 380.”", tell="“Check the halfway numbers.”",
           tools=[NLT(360, 380, 1, 370)], reveals="Reasons about the edges of rounding."),
     ],
     "exit": [
@@ -397,3 +397,45 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+_NL = lambda lo, hi, v: NLT(lo, hi, (hi - lo) // 10, v) | {"labels": [lo, (lo + hi) // 2, hi]}
+_PC = lambda v: {"k": "pvchart", "cols": _cols(v), "digits": v}
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 86 to the nearest 10 is done; students round to the nearest 100 on the 0 to 100 line
+add_problem(L, "wedo", dict(prompt="Round 86 to the nearest 10. Then to the nearest 100.", svg=rline(0, 100, 86, step=10),
+                            work=frs("to the nearest 10: 90", "to the nearest 100: {B}"), a="100 (86 to the nearest 10 is 90: done)",
+                            notes="Partly worked: 86 to the nearest 10 is 90 (done). Students round 86 to the nearest 100 on the number line: 100."),
+            dict(intro="In this problem we finish the last step.", point="Nearest 10 is done: 86 is between 80 and 90, past 85, so 90. Nearest 100: 86 is between 0 and 100, past halfway 50, so 100.",
+                 steps=["Read the done step: 86 rounds to 90 (nearest 10).", "Nearest 100: the 2 multiples are 0 and 100.", "Halfway is 50. 86 is past 50.", "Students write 100."],
+                 say="“The nearest 10 is done. Now the nearest 100: which 2 multiples? Where is halfway?”", student="“86 is closer to 100, so it rounds to 100.”",
+                 ell="Frame: “86 is between ___ and ___. It is closer to ___.”", tier2="Walk the 0 to 100 line with a finger: 86 is near the 100 end.",
+                 watch="Writing 0 or 90. Response: “Nearest 100: is 86 before or after 50?”",
+                 stuck="Reteach the prerequisite: halfway. Fold a 0 to 100 strip in half: the fold is 50.", tools=[_NL(0, 100, 86), _NL(80, 90, 86)]),
+            dict(concrete=["Lay a strip from 0 to 100 with halfway 50 marked.", "Put a counter on 86. Which end is closer? 100."],
+                 visual=["Draw a number line 0 to 100. Mark 50.", "Mark 86. Write the closer multiple: 100."], say="“86 is past halfway, so it rounds to 100.”",
+                 tools=[_NL(0, 100, 86), _NL(80, 90, 86)]),
+            best=[_NL(0, 100, 86), _PC(86), _NL(80, 90, 86)], tools=(_PC(86), _NL(0, 100, 86)), at=0)
+# decision 7: 3 ★ problems of one type in a row (round on a number line to the nearest 10, 100 or 1,000): 74, 1,552 and a new 4,630; "Round 9,867" follows
+add_problem(L, "youdo", dict(stars=1, prompt="Round 4,630 to the nearest 1,000.", svg=rline(4000, 5000, 4630, step=100), work=big("{B}"), a="5,000"),
+            dict(intro="In this problem we round to the nearest 1,000.", point="★ 4,630 is between 4,000 and 5,000. Halfway 4,500. 4,630 is past halfway: 5,000.",
+                 steps=["4,000 and 5,000.", "Halfway 4,500.", "5,000."], tell="“Look at the hundreds digit.”", ell="Frame: “4,630 is closer to ___.”",
+                 tier2="Number line 4,000 to 5,000.", watch="Writing 4,000 or 4,600. Response: “Is 4,630 past 4,500? Nearest 1,000 ends in 000.”",
+                 stuck="Reteach the prerequisite: halfway. Halfway between 4,000 and 5,000 is 4,500: count 5 jumps of 100 from each end.", tools=[_NL(4000, 5000, 4630)]),
+            dict(concrete=["Make 4,630 with place value counters.", "Lay a strip from 4,000 to 5,000 with halfway 4,500 marked.", "Put a counter on 4,630. Which end is closer? 5,000."],
+                 visual=["Draw a number line from 4,000 to 5,000.", "Mark halfway: 4,500.", "Mark 4,630. Write the closer multiple: 5,000."],
+                 say="“4,630 is between 4,000 and 5,000. Halfway is 4,500. We choose the closer multiple.”", tools=[_NL(4000, 5000, 4630), _PC(4630)]),
+            best=[_NL(4000, 5000, 4630), _PC(4630), {"k": "arrowcards", "n": 4630, "split": True}], tools=(_PC(4630), _NL(4000, 5000, 4630)), at=2)
+_H = "Reteach the prerequisite: halfway. Fold a strip between the 2 multiples in half: the fold is halfway."
+_M = "Reteach the prerequisite: the 2 multiples. Count in 10s, 100s or 1,000s on a number line and say the one before and the one after."
+fill_teacher(L, {
+    "prereq": [("“Which 2 tens is 728 between?”", _M), ("“Count in 100s with me: 600, 700 ...”", "Reteach the prerequisite: count in 100s with hundred flats: 100, 200 ... 1,000."),
+               ("“Fold the strip. Where is the middle?”", "Reteach the prerequisite: half of 100 is 50. Fold a 100 strip in half.")],
+    "ido": [(None, _M), ("“Nearest 10, 100, 1,000: find the 2 multiples each time.”", _M), ("“Exactly halfway goes to the next multiple.”", _H)],
+    "wedo": [(None, None), ("“Which 2 multiples of 100? Where is halfway?”", _H), ("“Which 2 multiples of 10? Where is halfway?”", _H), ("“Is 5,025 a multiple of 1,000? Count in 1,000s.”", _M),
+             ("“Which digit do we look at for the nearest 10? 100? 1,000?”", "Reteach the prerequisite: a digit's value. Put 547,639 in a place value chart and say each digit's value.")],
+    "youdo": [(None, _H), (None, _H), (None, None), (None, _M), (None, _H), (None, _M), (None, _H), (None, _M), (None, _H)],
+    "exit": [("“Read it yourself. Find the 2 multiples each time.”", _M), ("“Read it yourself. Exactly halfway goes to the next multiple.”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "round on a number line" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

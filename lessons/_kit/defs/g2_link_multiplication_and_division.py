@@ -80,7 +80,7 @@ L["guide"] = guide(
     avoid="“Add a zero” (say “tens”); scaling both numbers (30 × 60 = 180); long division.",
     strands=["multiply (fluency)", "divide (last week)", "money (last term)", "add 2-digit numbers (last month)"],
     checks=["2 rows of 5: 2 × 5 = 10.", "3 × 4 = 12.", "12 ÷ 3 = 4."],
-    gate="if a student does not see × and ÷ in one array, run the TA pre-teach first: build 3 rows of 4 and write 4 facts.",
+    gate="if a student does not see × and ÷ in one array, run the instructional assistant pre-teach first: build 3 rows of 4 and write 4 facts.",
     vocab=[("array", "equal rows and columns"), ("related fact", "a fact I get from a fact I know"), ("inverse", "÷ undoes ×")],
     words=["“What 4 facts does this array show?”", "“What if the counters were tens?”", "“Which number is 10 times bigger: one, or both?”"],
     routine="Say the fact you know, change ones to tens, say the new fact, check only 1 number changed.",
@@ -112,7 +112,7 @@ attach(L, {
         N("In this problem we recall a fact.", "3 × 4 = 12.", ["Count in 4s: 4, 8, 12."], "Frame: “3 × 4 = ___.”", "Use the multiplication chart.",
           "Writing 7. Response: “× means groups of.”", tools=[MC_T(3)]),
         N("In this problem we divide.", "12 ÷ 3 = 4 because 3 × 4 = 12.", ["Think: 3 × ? = 12.", "Write 4."], "Frame: “12 ÷ 3 = ___.”",
-          "Share 12 counters into 3 groups.", "Writing 9. Response: “Share, do not subtract.”", stuck="Gate: if this is not secure, run the TA pre-teach.",
+          "Share 12 counters into 3 groups.", "Writing 9. Response: “Share, do not subtract.”", stuck="Gate: if this is not secure, run the instructional assistant pre-teach.",
           tools=[EQG_T(3, 4)]),
     ],
     "ido": [

@@ -49,10 +49,10 @@ L = dict(
         stem="___ is the smallest. ___ is the greatest. In order: ___, ___, ___.",
     ),
     ido=[
-        dict(prompt="Dora, Mo and Jo have bags of 10 balloons. Who has the most? Who has the fewest?",
-             svg=row_lab([(bag(3, 5), "Dora"), (bag(3, 2), "Mo"), (bag(4, 0), "Jo")], gap=46),
-             work=eqs("{S} has the most.", "{S} has the fewest."), a="Jo has the most (40). Mo has the fewest (32).",
-             notes="THINK ALOUD: 'Count the bags first. Jo has 4 tens, the others have 3 tens. Jo has the most.' SAY: 'Dora and Mo have the same tens, so I compare the ones: 2 is less than 5. Mo has the fewest.'"),
+        dict(prompt="Mona, Rami and Omar have bags of 10 balloons. Who has the most? Who has the fewest?",
+             svg=row_lab([(bag(3, 5), "Mona"), (bag(3, 2), "Rami"), (bag(4, 0), "Omar")], gap=46),
+             work=eqs("{S} has the most.", "{S} has the fewest."), a="Omar has the most (40). Rami has the fewest (32).",
+             notes="THINK ALOUD: 'Count the bags first. Omar has 4 tens, the others have 3 tens. Omar has the most.' SAY: 'Mona and Rami have the same tens, so I compare the ones: 2 is less than 5. Rami has the fewest.'"),
         dict(prompt="Find 64, 58 and 68 on the number line. Write them from smallest to greatest.", svg=nl(55, 70, 15, labels="all", dots=[64, 58, 68], **W),
              work=eq(ORDER3), a="58, 64, 68",
              notes="SAY: 'Smallest is furthest left.' Point left to right: 58, 64, 68. ASK: 'Is the order the same as the tens and ones say?' (Yes: 5 tens first.)"),
@@ -134,9 +134,9 @@ for p, g in zip(L["prereq"], [
         tier2="Touch and count each rod.", watch="Writing 8. Response: “Each rod is 10.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="Most and fewest in a story.", say="“Count the bags first.”", student="“Jo has the most. Mo has the fewest.”",
+    _gd(point="Most and fewest in a story.", say="“Count the bags first.”", student="“Omar has the most. Rami has the fewest.”",
         ell="Teach “most” and “fewest” with cube towers.", tier2="Write the number under each picture first.",
-        watch="Choosing Dora for the most because 5 ones. Response: “Who has more bags of 10?”"),
+        watch="Choosing Mona for the most because 5 ones. Response: “Who has more bags of 10?”"),
     _gd(point="Order on a number line.", say="“Smallest is furthest left.”", student="“58, 64, 68.”",
         ell="Point and say “left” and “right”.", tier2="Touch each dot from left to right.",
         watch="Writing 64 first. Response: “Which dot is furthest left?”"),
@@ -178,7 +178,7 @@ for p, g in zip(L["youdo"], [
         tell="“A number with no tens is the smallest.”", ell="Frame: “The next is ___.”", tier2="Slide number cards.",
         watch="Putting 9 last because 9 is a big digit. Response: “How many tens in 9?”"),
     _gd(point="★★★ Always, sometimes or never.", steps="1. Try 24 and 21: more ones is greater. 2. Try 19 and 31: more ones is smaller. 3. So it is sometimes. 4. Write your examples.",
-        tell="“Test it with numbers.”", ell="Frame: “Sometimes, because ___.”", tier2="Give two pairs to test.",
+        tell="“Try it with numbers.”", ell="Frame: “Sometimes, because ___.”", tier2="Give two pairs to try.",
         watch="Saying always. Response: “Try 19 and 31.”", reveals="Knows the tens decide first. Skip if overloaded."),
     _gd(point="★★★ Make numbers, then order them.", steps="1. Make a number from 2 cards. 2. Make 2 more. 3. Compare the tens. 4. Write them smallest first.",
         tell="“The first card is the tens.”", ell="Frame: “I made ___.”", tier2="Give real cards to move.",
@@ -215,7 +215,7 @@ _up(L, {
     "prereq": [dict(intro="In this problem we find the smaller number.", tools=[BU(45), BU(54)]),
                dict(intro="In this problem we find the greater number.", tools=[BU(38), BU(83)]),
                dict(intro="In this problem we count tens and ones.", tools=[BU(26)])],
-    "ido": [dict(intro="In this problem 3 children have bags of 10 balloons.", steps=["Count the bags: Jo has 4 tens.", "Dora and Mo have 3 tens.", "Compare the ones: 2 is less than 5.", "Jo has the most. Mo has the fewest."],
+    "ido": [dict(intro="In this problem 3 children have bags of 10 balloons.", steps=["Count the bags: Omar has 4 tens.", "Mona and Rami have 3 tens.", "Compare the ones: 2 is less than 5.", "Omar has the most. Rami has the fewest."],
                  tools=[BU(35), BU(32), BU(40)]),
             dict(intro="In this problem we find 3 numbers on a number line.", steps=["Find 58, 64, 68 on the line.", "Smallest is furthest left.", "Write 58, 64, 68."], tools=[NL(55, 70, 64, 58, 68)]),
             dict(intro="In this problem the tens are the same.", steps=["All have 4 tens.", "Compare the ones: 5, 7, 9.", "Write 45 &lt; 47 &lt; 49."], tools=[NL(40, 50, 49, 45, 47)])],
@@ -272,7 +272,7 @@ add_support(L, {
         S(["Build 2 rods and 6 cubes.", "Count in 10s, then on: 26."], ["Write 2 under T and 6 under O."], "“2 tens and 6 ones is 26.”", [BUN(26), PV(26)]),
     ],
     "ido": [
-        S(["Build Dora 35, Mo 32 and Jo 40 with rods and cubes.", "Jo has 4 rods: the most.", "Dora and Mo both have 3 rods. Mo has fewer cubes: the fewest."],
+        S(["Build Mona 35, Rami 32 and Omar 40 with rods and cubes.", "Omar has 4 rods: the most.", "Mona and Rami both have 3 rods. Rami has fewer cubes: the fewest."],
           ["Mark 32, 35 and 40 on a number line.", "Furthest right: most. Furthest left: fewest."], "“Compare the tens first. Then the ones.”",
           [BUN(35), BUN(32), BUN(40), NL(30, 40, marks=[32, 35, 40], labels="all")]),
         _ord([64, 58, 68]),
@@ -419,7 +419,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show how many with your number cards.', choices=[25, 26, 27], answer=26, correct_when='Shows 26 (the number cards): 26', tool={'k': 'base10', 'a': 26, 'op': 'show', 'cols': ['T', 'O']}),
     ],
     "ido": [
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ has the most., ___ has the fewest.', correct_when='Says 40 and 32 (or holds up the cards): Jo has the most (40). Mo has the fewest (32).', tool={'k': 'numberline', 'from': 30, 'to': 40, 'labels': 'all', 'marks': [32, 35, 40]}),
+        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ has the most., ___ has the fewest.', correct_when='Says 40 and 32 (or holds up the cards): Omar has the most (40). Rami has the fewest (32).', tool={'k': 'numberline', 'from': 30, 'to': 40, 'labels': 'all', 'marks': [32, 35, 40]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [63, 64, 65], 'answer': 64, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [67, 68, 69], 'answer': 68, 'card': 'number'}], correct_when='Says 58, 64 and 68 (or holds up the cards): 58, 64, 68', tool={'k': 'numberline', 'from': 55, 'to': 70, 'marks': [64, 58, 68]}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [44, 45, 46], 'answer': 45, 'card': 'number'}, {'prompt': '45 < ___ < ...', 'choices': [46, 47, 48], 'answer': 47, 'card': 'number'}, {'prompt': '45 < 47 < ___.', 'choices': [48, 49, 50], 'answer': 49, 'card': 'number'}], correct_when='Says 45 < 47 < 49 (greatest first: 49, 47, 45) (or holds up the cards): 45 < 47 < 49 (greatest first: 49, 47 ...', tool={'k': 'numberline', 'from': 40, 'to': 50, 'marks': [49, 45, 47]}),
     ],
@@ -444,3 +444,68 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [84, 85, 86], 'answer': 85, 'card': 'number'}], correct_when='Says 8, 58 and 85 (or holds up the cards): 8, 58, 85', tool={'k': 'base10', 'a': 58, 'op': 'show', 'cols': ['T', 'O']}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_B10 = lambda n: {"k": "base10", "a": n, "op": "show", "cols": ["T", "O"]}
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the most is found; students find the fewest (same tens, so the ones)
+add_problem(L, "wedo", dict(prompt="Aisha, Noor and Hamad have bags of 10 balloons. Who has the most? Who has the fewest?",
+                            svg=row_lab([(bag(3, 4), "Aisha"), (bag(4, 1), "Noor"), (bag(3, 8), "Hamad")], gap=46),
+                            work=eq("Noor has 4 tens. Noor has the most.") + eq("{S} has the fewest."), a="Aisha has the fewest (34). Noor has the most (41).",
+                            notes="Partly worked: the most is found (Noor, 4 tens). Students compare Aisha and Hamad: same tens, so the ones."),
+            dict(intro="In this problem we finish the last step.", point="Noor has 4 tens: the most. Aisha and Hamad both have 3 tens, so we compare the ones: 4 is less than 8. Aisha has the fewest.",
+                 steps=["Read the first line: Noor has the most.", "Aisha and Hamad have 3 tens each.", "Compare the ones: 4 and 8.", "Students write Aisha."],
+                 say="“Noor has the most. Aisha and Hamad have the same tens. Compare the ones. Who has the fewest?”", student="“Aisha has the fewest.”",
+                 ell="Frame: “___ has the fewest.”", tier2="Write the number under each picture first: 34, 41, 38.",
+                 watch="Writing Hamad (looks at the bags only). Response: “The same bags. Count the loose balloons.”",
+                 stuck="Reteach the prerequisite: compare 2 numbers with the same tens. Build 34 and 38 with rods and cubes. Same rods: count the cubes.",
+                 tools=[BU(34), BU(41), BU(38)]),
+            dict(concrete=["Build Aisha 34, Noor 41 and Hamad 38 with rods and cubes.", "Noor has 4 rods: the most.", "Aisha and Hamad both have 3 rods. Aisha has fewer cubes: the fewest."],
+                 visual=["Mark 34, 38 and 41 on a number line.", "Furthest left: fewest."], say="“Compare the tens first. Then the ones.”",
+                 tools=[BU(34), BU(38), NL(30, 45, marks=[34, 38, 41], labels="all")]),
+            best=[NL(30, 45, marks=[34, 38, 41], labels="all"), _B10(34), BU(34)],
+            tools=(_B10(34), NL(30, 45, marks=[34, 38, 41], labels="all")),
+            nopencil=dict(mode='tap', card='word', prompt='Point to the child with the fewest.', choices=['Aisha', 'Noor', 'Hamad'], answer='Aisha',
+                          correct_when='Points to or taps Aisha: Aisha has the fewest (34).', tool=NL(30, 45, marks=[34, 38, 41], labels="all")), at=0)
+
+
+def _bags(groups, at):
+    """decision 7: a ★ "count each group, then order" problem (the You Do 1 type)."""
+    nums = [10 * t + o for t, o in groups]
+    s = sorted(nums)
+    lo, hi = (min(nums) // 10) * 10, (max(nums) // 10 + 1) * 10
+    prob = dict(stars=1, prompt="Count each group. Write the numbers from smallest to greatest.",
+                svg=row_lab([(bag(t, o), "ABC"[i]) for i, (t, o) in enumerate(groups)], gap=40), work=eq(ORDER3),
+                a=f"A = {nums[0]}, B = {nums[1]}, C = {nums[2]}. {s[0]}, {s[1]}, {s[2]}")
+    note = dict(intro="In this problem we count bags of 10, then order.", point="Count each group. Fewer tens is smaller. Same tens? Compare the ones.",
+                steps=[f"Count A: {nums[0]}.", f"Count B: {nums[1]}.", f"Count C: {nums[2]}.", f"Write {s[0]}, {s[1]}, {s[2]}."],
+                tell="“Each bag is 10.”", ell="Frame: “___ is the smallest.”", tier2="Write each number under its picture first.",
+                watch="Ordering A, B, C as shown. Response: “Which is the smallest?”",
+                stuck="Reteach the prerequisite: count bags of 10 and loose ones. Count the bags in 10s, then count on the loose ones.",
+                tools=[BU(n) for n in nums])
+    sup = dict(concrete=[f"Count each group: {', '.join(map(str, nums))}.", "Build them with rods and cubes.", "Fewest rods is the smallest. Same rods? Compare the cubes."],
+               visual=[f"Mark {', '.join(map(str, s))} on a number line."], say=f"“{s[0]}, {s[1]}, {s[2]}.”",
+               tools=[BU(n) for n in nums] + [NL(lo, hi, marks=s, labels="all")])
+    add_problem(L, "youdo", prob, note, sup, best=[NL(lo, hi, marks=s, labels="all"), _B10(nums[0]), BU(nums[0])], tools=(_B10(nums[0]), NL(lo, hi, marks=s, labels="all")),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                              steps=[{'prompt': f'Show the {k} number.', 'choices': [v - 1, v, v + 1], 'answer': v, 'card': 'number'} for k, v in zip(["1st", "2nd", "3rd"], s)],
+                              correct_when=f'Shows {s[0]}, {s[1]}, {s[2]} (the number cards): {s[0]}, {s[1]}, {s[2]}', tool=NL(lo, hi, marks=s, labels="all")), at=at)
+
+
+# decision 7: 3 ★ problems of one type in a row (count bags of 10, then order): 22, 17, 26 and new 36, 29, 43 and 51, 47, 55
+_bags([(3, 6), (2, 9), (4, 3)], 1)
+_bags([(5, 1), (4, 7), (5, 5)], 2)
+_T = "Reteach the prerequisite: compare 2 numbers by the tens first. Build both with rods: fewer rods is smaller."
+_O = "Reteach the prerequisite: compare 2 numbers with the same tens. Build both with rods and cubes. Same rods: count the cubes."
+_L = "Reteach the prerequisite: on a number line, numbers get bigger to the right. Walk a floor number line from 0 to 20."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _T), (None, "Reteach the prerequisite: count rods in 10s, then count on the cubes: 10, 20, 21 ... 26.")],
+    "ido": [(None, _O), (None, _L), (None, _O)],
+    "wedo": [(None, None), (None, _O), (None, _T), (None, "Reteach the prerequisite: teen and tens words. Build fourteen and forty with rods: 1 ten or 4 tens."), (None, _T)],
+    "youdo": [(None, "Reteach the prerequisite: count bags of 10 and loose ones. Count the bags in 10s, then count on the loose ones."),
+              (None, None), (None, None), (None, _L), (None, _T), (None, _O), (None, _T), (None, _T), (None, _O),
+              (None, "Reteach the prerequisite: the first digit is the tens. Put 2 digit cards on a T | O chart and read the number.")],
+    "exit": [("“Read it yourself. Greatest first.”", _O), ("“Read it yourself. Smallest first.”", "Reteach the prerequisite: a 1-digit number has 0 tens. Build 8 with cubes only: no rods.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "count each group, then order" problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

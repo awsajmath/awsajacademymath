@@ -41,7 +41,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("double", "the same group again, then count them all"), ("same", "equal: not more, not fewer"),
-               ("altogether", "all of them counted")],
+               ("in all", "all of them counted")],
         svg=arrow_pair(ringed([3], "apple", s=50), ringed([3, 3], "apple", s=50)),
         rule="To make a double, make the same group again. Count them all. Double 3 is 6.",
         stem="Double ___ is ___.",
@@ -95,9 +95,9 @@ L["guide"] = guide(
     avoid="The × symbol and the word “times”. Doubles past 10 before doubles to 10 are secure.",
     strands=["counting (fluency)", "shapes (last term)", "compare numbers (last month)", "count to 100 (last week)"],
     checks=["Equal groups: 3 and 2 are not equal.", "Count 2 groups: 2 + 2 = 4.", "Count fingers on 2 hands: 7."],
-    gate="if a child cannot add a small number to itself by counting all, build 3 + 3 and 5 + 5 with two ten frames before naming them doubles (TA pre-teach: number piece snap).",
-    vocab=[("double", "the same group again, then count them all"), ("same", "equal: not more, not fewer"), ("altogether", "all of them counted")],
-    words=["“Make the same group again.”", "“How many altogether now?”", "“Double ___ is ___. Say it with me.”", "“Is this a double? How do you know?”"],
+    gate="if a child cannot add a small number to itself by counting all, build 3 + 3 and 5 + 5 with two ten frames before naming them doubles (instructional assistant pre-teach: number piece snap).",
+    vocab=[("double", "the same group again, then count them all"), ("same", "equal: not more, not fewer"), ("in all", "all of them counted")],
+    words=["“Make the same group again.”", "“How many in all now?”", "“Double ___ is ___. Say it with me.”", "“Is this a double? How do you know?”"],
     routine="Build it, copy it, count all, say “Double ___ is ___.” Choral, partner, on your own.",
     route=["Hands: 3 fingers, then the same again: double 3 is 6.", "Then (We Do) ten frames: fill one with 4, copy it on the other: double 4 is 8."],
     ido_watch=["<b>Adds 1 more</b> (double 3 is 4): “Double means the same again. Make another 3.”",
@@ -117,7 +117,7 @@ L["warm_guide"] = warm_guide(["counting", "shapes", "compare numbers", "count to
 L["learn_guide"] = learn_guide(
     intro="In this lesson we will make doubles: the same group again, then count them all.",
     point="A double is 2 equal groups: we make the same group again and count them all. 3 apples and the same again is 6, so double 3 is 6.",
-    ell="Pre-teach 3 words with hands: show 3 fingers, then 3 on the other hand: “the same: a double”. Sweep both hands: “altogether”.",
+    ell="Pre-teach 3 words with hands: show 3 fingers, then 3 on the other hand: “the same: a double”. Sweep both hands: “in all”.",
     student="“Double ___ is ___.” Rehearse: choral, partner, on your own.",
     tier2="Concrete first: build 3 cubes, copy them, join the towers and count. Then the picture, then the sentence.",
     watch="Students who say double 3 is 4. Response: “Is 4 the same group again? Make another 3.”")
@@ -141,7 +141,7 @@ fin(L, {
           ["Show 3 fingers.", "Show the same on the other hand: 3.", "Count them all: 6.", "Say “Double 3 is 6.”"],
           "Two hands side by side: “the same”.", "Students copy with their own hands, then count all.",
           "Showing 4 on the second hand. Response: “Is it the same as the first hand?”",
-          say="“Make the same group again. How many altogether?”", student="“Double 3 is 6.”", tools=[FING(6)]),
+          say="“Make the same group again. How many in all?”", student="“Double 3 is 6.”", tools=[FING(6)]),
     ],
     "wedo": [
         N("In this problem we draw the same on a ten frame.", "4 and the same again: 4 + 4 = 8, double 4 is 8.",
@@ -181,7 +181,7 @@ fin(L, {
           ["Count the frame: 7.", "Draw 7 on the empty frame.", "Count on from 7: 14. Write 14."], "Frame: “Double 7 is 14.”",
           "Count on with a number track.", "Losing count past 10. Response: “Start at 7. Touch each one.”",
           tell="“Fill the top row first, then 2 more.”", tools=[TF10(14)]),
-        N("In this problem we write the same number twice.", "★★ The same number in both boxes makes 8: 4 + 4 = 8 (a test format).",
+        N("In this problem we write the same number twice.", "★★ The same number in both boxes makes 8: 4 + 4 = 8 (an assessment format).",
           ["Share 8 counters into 2 rows the same.", "Each row has 4.", "Write 4 and 4."], "Frame: “4 + 4 = 8.”",
           "8 real counters: share them into 2 rows.", "Writing 5 + 3. Response: “Are 5 and 3 the same number?”",
           tell="“Both boxes have the same number.”", tools=[TF10(8)]),

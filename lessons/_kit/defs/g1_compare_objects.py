@@ -48,23 +48,23 @@ L = dict(
         stem="___ is greater than ___. ___ is less than ___.",
     ),
     ido=[
-        dict(prompt="Mo and Tiny have bags of 10 marbles. Circle who has more.", svg=row_lab([(bag(2, 3), "Mo"), (bag(1, 9), "Tiny")], gap=70),
-             work=eq("Mo has {S}. Tiny has {S}.") + choices(["Mo", "Tiny"]), a="Mo has 23. Tiny has 19. Mo has more.",
-             notes="THINK ALOUD: 'Count the bags of 10 first. Mo has 2 tens, Tiny has 1 ten.' SAY: '2 tens is more than 1 ten, so Mo has more, even though Tiny has 9 loose ones.' Write 23 > 19."),
+        dict(prompt="Omar and Aisha have marbles. Each bag has 10 marbles. Who has more? Circle the name.", svg=row_lab([(bag(2, 3), "Omar"), (bag(1, 9), "Aisha")], gap=70),
+             work=eq("Omar has {S}. Aisha has {S}.") + choices(["Omar", "Aisha"]), a="Omar has 23. Aisha has 19. Omar has more.",
+             notes="THINK ALOUD: 'Count the bags of 10 first. Omar has 2 tens, Aisha has 1 ten.' SAY: '2 tens is more than 1 ten, so Omar has more, even though Aisha has 9 loose ones.' Write 23 > 19."),
         dict(prompt=SYM, svg=row_lab([(b10(17), "A"), (b10(21), "B")], gap=70), work=eq("17 {S} 21"), a="17 < 21",
              notes="SAY: 'A has 1 ten, B has 2 tens. A has fewer.' Model: '17 is less than 21.' Write &lt;. SAY: 'The open side faces the greater number.'"),
         dict(prompt=SYM, svg=row_lab([(b10(32), "A"), (tfn(32, cell=18, per=2), "B")], gap=60), work=eq("32 {S} 32"), a="32 = 32",
              notes="ASK: 'Do they look the same?' (No.) Count each: both are 32. SAY: 'Different pictures, same number. 32 is equal to 32.' Write =."),
     ],
     wedo=[
-        dict(prompt="Rosie and Mo collect shells. Circle who has fewer.", svg=row_lab([(b10(40), "Rosie"), (b10(38), "Mo")], gap=70),
-             work=eq("{S} has fewer.") + choices(["Rosie", "Mo"]), a="Mo. Rosie has 40, Mo has 38. 38 is less than 40.",
+        dict(prompt="Mona and Omar have shells. Who has fewer shells? Circle the name.", svg=row_lab([(b10(40), "Mona"), (b10(38), "Omar")], gap=70),
+             work=eq("{S} has fewer.") + choices(["Mona", "Omar"]), a="Omar. Mona has 40, Omar has 38. 38 is less than 40.",
              notes="ASK: 'How many tens does each have?' (4 and 3). 'Who has fewer tens?' Partners decide, then say: '38 is less than 40.'"),
         dict(prompt=SYM, svg=row_lab([(b10(45), "A"), (b10(54), "B")], gap=70), work=eq("45 {S} 54"), a="45 < 54",
              notes="SAY: 'Same digits, different places.' ASK: 'Tens in A? Tens in B?' (4 and 5). Choral: '45 is less than 54.'"),
-        dict(prompt="Ron says: “I have more beads, because 9 is more than 2.” Circle True or False.", svg=row_lab([(bag(4, 2), "Dora"), (bag(3, 9), "Ron")], gap=70),
-             work='<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + eq("{S} has more."), a="False. Dora has 42, Ron has 39. Dora has more.",
-             notes="ASK: 'What did Ron compare first?' (the ones). 'What should we compare first?' (the tens). Cold call: 'Dora has 4 tens, so Dora has more.'"),
+        dict(prompt="Rami says: “I have more beads. 9 is more than 2.” Circle True or False.", svg=row_lab([(bag(4, 2), "Noor"), (bag(3, 9), "Rami")], gap=70),
+             work='<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + eq("{S} has more."), a="False. Noor has 42, Rami has 39. Noor has more.",
+             notes="ASK: 'What did Rami compare first?' (the ones). 'What should we compare first?' (the tens). Cold call: 'Noor has 4 tens, so Noor has more.'"),
         dict(prompt="Draw base 10 to show 16 &gt; 12.", svg=draw2(16, 12, '&gt;'), a="16: 1 ten and 6 ones. 12: 1 ten and 2 ones.",
              notes="Partner A draws 16, partner B draws 12. ASK: 'Same tens. Who has more ones?' Choral: '16 is greater than 12.'"),
     ],
@@ -74,16 +74,16 @@ L = dict(
         dict(stars=1, prompt=SYM, svg=row_lab([(tfn(15, cell=20, per=2), "A"), (b10(15), "B")], gap=70), work=eq("15 {S} 15"), a="15 = 15"),
         dict(stars=2, prompt="Write how many. Then write &lt;, &gt; or =.", svg=row_lab([(bag(4, 1), "A"), (bag(3, 7), "B")], gap=60),
              work=eq("{S} {S} {S}"), a="41 > 37"),
-        dict(stars=2, prompt="Ron and Jo have bags of 10 cookies. Circle who has fewer.", svg=row_lab([(bag(2, 4), "Ron"), (bag(1, 8), "Jo")], gap=70),
-             work=eq("{S} is less than {S}.") + choices(["Ron", "Jo"]), a="18 is less than 24. Jo has fewer."),
+        dict(stars=2, prompt="Rami and Salma have cookies. Each bag has 10 cookies. Who has fewer? Circle the name.", svg=row_lab([(bag(2, 4), "Rami"), (bag(1, 8), "Salma")], gap=70),
+             work=eq("{S} is less than {S}.") + choices(["Rami", "Salma"]), a="18 is less than 24. Salma has fewer."),
         dict(stars=2, prompt="Draw base 10 to show 11 &lt; 21.", svg=draw2(11, 21, '&lt;'), a="11: 1 ten and 1 one. 21: 2 tens and 1 one."),
-        dict(stars=3, prompt="Mo has 29 marbles. Kim has 30. Mo says: “I have more, because 9 is more than 0.” Circle Yes or No. Explain why.",
-             work=yes_no() + lines(1), a="No. Kim has 3 tens, Mo has 2 tens. 30 > 29, so Kim has more."),
+        dict(stars=3, prompt="Omar has 29 marbles. Khalid has 30 marbles. Omar says: “I have more. 9 is more than 0.” Is Omar right? Circle Yes or No. Then write why.",
+             work=yes_no() + lines(1), a="No. Khalid has 3 tens, Omar has 2 tens. 30 > 29, so Khalid has more."),
         dict(stars=3, prompt=SYM, work=eqs("2 tens 5 ones {S} 5 tens 2 ones", "4 tens {S} 40 ones"), a="25 < 52 · 40 = 40, so ="),
     ],
     exit=[
         dict(wide=True, prompt=SYM, svg=row_lab([(b10(53), "A"), (b10(47), "B")], gap=70), work=eq("5 tens 3 ones {S} 4 tens 7 ones"), a="53 > 47"),
-        dict(wide=True, prompt="Ali has 3 tens and 6 ones. Sara has 4 tens. Circle who has more stickers.", svg=row_lab([(bag(3, 6), "Ali"), (bag(4, 0), "Sara")], gap=70),
+        dict(wide=True, prompt="Ali has 3 tens and 6 ones. Sara has 4 tens. Who has more stickers? Circle the name.", svg=row_lab([(bag(3, 6), "Ali"), (bag(4, 0), "Sara")], gap=70),
              work=choices(["Ali", "Sara"]) + eq(STEM), a="Sara. 40 is greater than 36."),
     ],
 )
@@ -102,10 +102,11 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>greater than</b> = more</li><li><b>less than</b> = fewer</li><li><b>equal to</b> = the same</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens does each group have?”</li><li>“The tens are the same. Now what do we compare?”</li><li>“Say it in a sentence, then write the symbol.”</li></ul>
 <h4>Routine</h4><p>Count the tens, compare the tens, then the ones if needed. Say the sentence, then write &lt;, &gt; or =. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Mo and Tiny: 2 tens beats 1 ten, even with 9 loose ones.</li><li>17 and 21: fewer tens, so less than.</li><li>32 as base 10 and as ten frames: equal to.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Omar and Aisha: 2 tens beats 1 ten, even with 9 loose ones.</li><li>17 and 21: fewer tens, so less than.</li><li>32 as base 10 and as ten frames: equal to.</li></ol>
 <h4>Watch for</h4><ul><li><b>Compares the ones first:</b> “Tens first. Who has more tens?”</li><li><b>Mixes up &lt; and &gt;:</b> “The open side faces the greater number.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts the tens, partner B says the sentence. Swap for each problem.</p>
-<h4>Watch for</h4><ul><li><b>Agrees with Ron because 9 &gt; 2:</b> “What should we compare first?”</li><li><b>Draws 16 as 16 rods:</b> “How many tens in 16? How many ones?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agrees with Rami because 9 &gt; 2:</b> “What should we compare first?”</li><li><b>Draws 16 as 16 rods:</b> “How many tens in 16? How many ones?”</li></ul>
+<p>We Do 1 is partly worked: both numbers are written (Noor 34, Yousef 28). Students compare the tens and circle the name.</p>
 <h4>If stuck</h4><p>Cover the ones with a hand; compare the tens alone.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and ten frames on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count tens, compare tens, then ones, say the sentence. Leave the tens and ones words (★★★) until symbols are secure.</p>""",
@@ -129,9 +130,9 @@ for p, g in zip(L["prereq"], [
         tier2="Lay out 5 rods.", watch="Writing 50. Response: “How many tens, not how many ones.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(point="More tens means more, even with more ones.", say="“Count the bags first.”", student="“Mo has 23. Tiny has 19. Mo has more.”",
+    _gd(point="More tens means more, even with more ones.", say="“Count the bags first.”", student="“Omar has 23. Aisha has 19. Omar has more.”",
         ell="Frame: “___ has more.”", tier2="Cover the loose ones; compare the bags.",
-        watch="Choosing Tiny for 9 loose. Response: “Who has more bags of 10?”"),
+        watch="Choosing Aisha for 9 loose. Response: “Who has more bags of 10?”"),
     _gd(point="Less than with the symbol.", say="“1 ten is less than 2 tens.”", student="“17 is less than 21.”",
         ell="Say the sentence before writing.", tier2="Draw an open mouth facing 21.",
         watch="Writing &gt;. Response: “The open side faces the greater number.”"),
@@ -140,13 +141,13 @@ for p, g in zip(L["ido"], [
         watch="Saying B is more because it looks bigger. Response: “Count. How many in each?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Find the fewer group.", say="“Who has fewer tens?”", student="“Mo has fewer. 38 is less than 40.”",
+    _gd(point="Find the fewer group.", say="“Who has fewer tens?”", student="“Omar has fewer. 38 is less than 40.”",
         ell="Teach “fewer” with two piles of cubes.", tier2="Count each set of rods in 10s.",
-        watch="Choosing Rosie because 8 &gt; 0. Response: “Tens first.”"),
+        watch="Choosing Mona because 8 &gt; 0. Response: “Tens first.”"),
     _gd(point="Same digits, different places.", say="“Tens in A? Tens in B?”", student="“45 is less than 54.”",
         ell="Frame: “___ is less than ___.”", tier2="Point to the rods only.",
         watch="Saying they are equal. Response: “Count the rods. Are they the same?”"),
-    _gd(point="Spot the error: comparing the ones first.", say="“What did Ron compare? What should Ron compare?”", student="“False. Dora has 4 tens. Dora has more.”",
+    _gd(point="Spot the error: comparing the ones first.", say="“What did Rami compare? What should Rami compare?”", student="“False. Noor has 4 tens. Noor has more.”",
         ell="Teach “true” (thumbs up) and “false” (thumbs down).", tier2="Cover the loose beads.",
         watch="Saying true. Response: “Count the bags of 10 first.”"),
     _gd(point="Draw two numbers and compare.", say="“Same tens. Who has more ones?”", student="“16 is greater than 12.”",
@@ -166,15 +167,15 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Write the numbers, then compare.", steps="1. A: 4 bags and 1: 41. 2. B: 3 bags and 7: 37. 3. 4 tens is more. 4. Write 41 &gt; 37.",
         tell="“Each bag is 10.”", ell="Frame: “___ is greater than ___.”", tier2="Count the bags in 10s first.",
         watch="Writing 37 &gt; 41. Response: “Who has more bags of 10?”"),
-    _gd(point="★★ Fewer in a story.", steps="1. Ron: 24. 2. Jo: 18. 3. 1 ten is less than 2 tens. 4. Jo has fewer.",
+    _gd(point="★★ Fewer in a story.", steps="1. Rami: 24. 2. Salma: 18. 3. 1 ten is less than 2 tens. 4. Salma has fewer.",
         tell="“Fewer means less than.”", ell="Teach “fewer” with cubes.", tier2="Write each number under the picture first.",
-        watch="Choosing Ron because 4 &lt; 8. Response: “Tens first.”"),
+        watch="Choosing Rami because 4 &lt; 8. Response: “Tens first.”"),
     _gd(point="★★ Draw and compare.", steps="1. Draw 11: 1 rod, 1 one. 2. Draw 21: 2 rods, 1 one. 3. Compare the rods. 4. 11 is less than 21.",
         tell="“Draw a rod as a line, a one as a dot.”", ell="Frame: “11 is less than 21.”", tier2="Build with rods first.",
         watch="Drawing 11 as 11 rods. Response: “How many tens in 11?”"),
-    _gd(point="★★★ Reason: more ones does not mean more.", steps="1. Mo: 2 tens 9 ones. 2. Kim: 3 tens. 3. 3 tens is more. 4. No, Kim has more.",
+    _gd(point="★★★ Reason: more ones does not mean more.", steps="1. Omar: 2 tens 9 ones. 2. Khalid: 3 tens. 3. 3 tens is more. 4. No, Khalid has more.",
         tell="“Compare the tens before the ones.”", ell="Frame: “No, because ___ has more tens.”", tier2="Build 29 and 30 with rods.",
-        watch="Agreeing with Mo. Response: “Count the tens.”", reveals="Knows the tens decide. Skip if overloaded."),
+        watch="Agreeing with Omar. Response: “Count the tens.”", reveals="Knows the tens decide. Skip if overloaded."),
     _gd(point="★★★ Compare from tens and ones words.", steps="1. 2 tens 5 ones is 25. 2. 5 tens 2 ones is 52. 3. Write &lt;. 4. 4 tens and 40 ones are both 40: write =.",
         tell="“Write the number first.”", ell="Read each part aloud with the teacher.", tier2="Build with rods and cubes.",
         watch="Writing &gt; for 4 tens because 40 looks bigger. Response: “How many is 40 ones?”", reveals="Reads tens and ones words. Skip if overloaded."),
@@ -203,15 +204,15 @@ upgrade(L, {
         dict(intro="In this problem we find the tens in 50.", steps=["Count in tens to 50: 10, 20, 30, 40, 50.", "That is 5 tens.", "Write 5."], tools=[BU(50)]),
     ],
     "ido": [
-        dict(intro="In this problem Mo and Tiny have bags of 10 marbles.", steps=["Count Mo's tens and ones: 23.", "Count Tiny's: 19.", "Compare the tens: 2 tens is more than 1 ten.", "Circle Mo."],
+        dict(intro="In this problem Omar and Aisha have bags of 10 marbles.", steps=["Count Omar's tens and ones: 23.", "Count Aisha's: 19.", "Compare the tens: 2 tens is more than 1 ten.", "Circle Omar."],
              tools=[BU(23), BU(19), CMP(23, 19)], point="Tens are worth more than ones, so we compare the tens first: 2 tens is more than 1 ten and 9 ones."),
         dict(intro="In this problem we compare 17 and 21.", steps=["A has 1 ten. B has 2 tens.", "1 ten is less.", "Say: “17 is less than 21.”", "Write &lt;."], tools=[BU(17), BU(21), CMP(17, 21)]),
         dict(intro="In this problem two pictures look different.", steps=["Count A: 32.", "Count B: 32.", "Same number: write =."], tools=[BU(32), {"k": "tenframe", "count": 32, "frames": 4}]),
     ],
     "wedo": [
-        dict(intro="In this problem Rosie and Mo collect shells.", steps=["Count the tens: 4 and 3.", "3 tens is fewer.", "Mo has fewer: 38 is less than 40."], tools=[BU(40), BU(38), CMP(38, 40)]),
+        dict(intro="In this problem Mona and Omar have shells.", steps=["Count the tens: 4 and 3.", "3 tens is fewer.", "Omar has fewer: 38 is less than 40."], tools=[BU(40), BU(38), CMP(38, 40)]),
         dict(intro="In this problem the digits are the same, in different places.", steps=["A: 4 tens 5 ones. B: 5 tens 4 ones.", "Compare the tens: 4 is less than 5.", "Write &lt;."], tools=[BU(45), BU(54), CMP(45, 54)]),
-        dict(intro="In this problem we check Ron's idea.", steps=["Dora: 4 tens 2 ones, 42.", "Ron: 3 tens 9 ones, 39.", "Compare the tens first: Dora has more.", "Circle False."], tools=[BU(42), BU(39)]),
+        dict(intro="In this problem we check Rami's idea.", steps=["Noor: 4 tens 2 ones, 42.", "Rami: 3 tens 9 ones, 39.", "Compare the tens first: Noor has more.", "Circle False."], tools=[BU(42), BU(39)]),
         dict(intro="In this problem we draw base 10 for 16 and 12.", steps=["Draw 16: 1 ten, 6 ones.", "Draw 12: 1 ten, 2 ones.", "Same tens. 6 ones is more."], tools=[BU(16), BU(12)]),
     ],
     "youdo": [
@@ -219,9 +220,9 @@ upgrade(L, {
         dict(intro="In this problem we compare 26 and 31.", tools=[BU(26), BU(31), CMP(26, 31)]),
         dict(intro="In this problem we compare 15 and 15.", tools=[BU(15), CMP(15, 15)]),
         dict(intro="In this problem we write how many, then compare.", tools=[BU(41), BU(37), CMP(41, 37)]),
-        dict(intro="In this problem Ron and Jo have bags of 10 cookies.", tools=[BU(24), BU(18)]),
+        dict(intro="In this problem Rami and Salma have bags of 10 cookies.", tools=[BU(24), BU(18)]),
         dict(intro="In this problem we draw base 10 for 11 and 21.", tools=[BU(11), BU(21)]),
-        dict(intro="In this problem we check Mo's idea.", tools=[BU(29), BU(30), CMP(29, 30)]),
+        dict(intro="In this problem we check Omar's idea.", tools=[BU(29), BU(30), CMP(29, 30)]),
         dict(intro="In this problem we compare tens and ones words.", tools=[BU(25), BU(52), BU(40)]),
     ],
     "exit": [
@@ -269,20 +270,20 @@ _sup(L["prereq"][1], concrete=["Fill 2 ten frames with counters: 10, 20.", "Put 
      say="“A full frame is 10. 10, 20, then 21 to 28.”", tools=[{"k": "tenframe", "count": 28, "frames": 3}, BU(28)])
 _sup(L["prereq"][2], concrete=["Lay down rods while counting: 10, 20, 30, 40, 50.", "Count the rods: 5."], visual=["Draw a number line in 10s to 50.", "Count the jumps: 5."],
      say="“50 is 5 tens.”", tools=[BU(50), {"k": "numberline", "from": 0, "to": 50, "step": 10, "labels": "all", "jumps": [[10 * i, 10 * i + 10, "+10"] for i in range(5)]}])
-_sup(L["ido"][0], **_c(23, 19, "Mo", "Tiny"))
+_sup(L["ido"][0], **_c(23, 19, "Omar", "Aisha"))
 _sup(L["ido"][1], **_c(17, 21))
 _sup(L["ido"][2], **_c(32, 32) | dict(say="“Different pictures, same number: 32 is equal to 32.”", tools=[BU(32), {"k": "tenframe", "count": 32, "frames": 4}, CMP(32, 32)]))
-_sup(L["wedo"][0], **_c(40, 38, "Rosie", "Mo"))
+_sup(L["wedo"][0], **_c(40, 38, "Mona", "Omar"))
 _sup(L["wedo"][1], **_c(45, 54))
-_sup(L["wedo"][2], **_c(42, 39, "Dora", "Ron") | dict(say="“Ron compared the ones. Tens first: Dora has 4 tens, so Dora has more. False.”"))
+_sup(L["wedo"][2], **_c(42, 39, "Noor", "Rami") | dict(say="“Rami compared the ones. Tens first: Noor has 4 tens, so Noor has more. False.”"))
 _sup(L["wedo"][3], **_c(16, 12) | dict(visual=["Draw 16: 1 line (ten) and 6 dots.", "Draw 12: 1 line and 2 dots.", "Same tens: 6 dots is more."]))
 _sup(L["youdo"][0], **_c(10, 7))
 _sup(L["youdo"][1], **_c(26, 31))
 _sup(L["youdo"][2], **_c(15, 15))
 _sup(L["youdo"][3], **_c(41, 37))
-_sup(L["youdo"][4], **_c(24, 18, "Ron", "Jo"))
+_sup(L["youdo"][4], **_c(24, 18, "Rami", "Salma"))
 _sup(L["youdo"][5], **_c(11, 21) | dict(visual=["Draw 11: 1 line and 1 dot.", "Draw 21: 2 lines and 1 dot.", "Compare the lines."]))
-_sup(L["youdo"][6], **_c(29, 30, "Mo", "Kim") | dict(say="“Kim has 3 tens, Mo has 2 tens. 30 is greater than 29, so Mo is wrong.”"))
+_sup(L["youdo"][6], **_c(29, 30, "Omar", "Khalid") | dict(say="“Khalid has 3 tens, Omar has 2 tens. 30 is greater than 29, so Omar is wrong.”"))
 _sup(L["youdo"][7], concrete=["Build 2 tens 5 ones and 5 tens 2 ones with rods and cubes.", "Build 4 rods. Build 40 cubes and swap each 10 for a rod: 4 rods."], visual=["Write the number for each: 25, 52, 40, 40.", "Then compare."],
      say="“Write the number first. 40 ones is the same as 4 tens.”", tools=[BU(25), BU(52), {"k": "bundles", "tens": 0, "ones": 40}, CMP(25, 52)])
 _settools(L["exit"][0], [BU(53), BU(47), CMP(53, 47)])
@@ -411,14 +412,14 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'labels': 'all', 'jumps': [[0, 10, '+10'], [10, 20, '+10'], [20, 30, '+10'], [30, 40, '+10'], [40, 50, '+10']]}),
     ],
     "ido": [
-        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Mo', 'Tiny'], answer='Mo', correct_when='Points to or taps Mo: Mo has 23. Tiny has 19. Mo has more.', tool={'k': 'compare', 'a': 23, 'b': 19}),
+        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Omar', 'Aisha'], answer='Omar', correct_when='Points to or taps Omar: Omar has 23. Aisha has 19. Omar has more.', tool={'k': 'compare', 'a': 23, 'b': 19}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: 17 < 21', tool={'k': 'compare', 'a': 17, 'b': 21}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: 32 = 32', tool={'k': 'compare', 'a': 32, 'b': 32}),
     ],
     "wedo": [
-        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Rosie', 'Mo'], answer='Mo', correct_when='Points to or taps Mo: Mo. Rosie has 40, Mo has 38. 38 is less than 40.', tool={'k': 'compare', 'a': 38, 'b': 40}),
+        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Mona', 'Omar'], answer='Omar', correct_when='Points to or taps Omar: Omar. Mona has 40, Omar has 38. 38 is less than 40.', tool={'k': 'compare', 'a': 38, 'b': 40}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: 45 < 54', tool={'k': 'compare', 'a': 45, 'b': 54}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Dora has 42, Ron has 39. Dora has more.', tool={'k': 'compare', 'a': 42, 'b': 39}),
+        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Noor has 42, Rami has 39. Noor has more.', tool={'k': 'compare', 'a': 42, 'b': 39}),
         dict(mode='build', prompt='Use base ten blocks to show 16 > 12.', correct_when='Builds it: 16: 1 ten and 6 ones. 12: 1 ten and 2 ones.', tool={'k': 'base10', 'a': 16, 'op': 'show', 'cols': ['T', 'O']}),
     ],
     "youdo": [
@@ -426,9 +427,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='<', correct_when='Shows <: 26 < 31', tool={'k': 'compare', 'a': 26, 'b': 31}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: 15 = 15', tool={'k': 'compare', 'a': 15, 'b': 15}),
         dict(mode='say', prompt='Say greater than, less than or equal to for each one.', frame='___ is ___ ___.', correct_when='Says it (or shows the sign cards): 41 > 37', tool={'k': 'compare', 'a': 41, 'b': 37}),
-        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Ron', 'Jo'], answer='Jo', correct_when='Points to or taps Jo: 18 is less than 24. Jo has fewer.', tool={'k': 'compare', 'a': 24, 'b': 18}),
+        dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Rami', 'Salma'], answer='Salma', correct_when='Points to or taps Salma: 18 is less than 24. Salma has fewer.', tool={'k': 'compare', 'a': 24, 'b': 18}),
         dict(mode='build', prompt='Use base ten blocks to show 11 < 21.', correct_when='Builds it: 11: 1 ten and 1 one. 21: 2 tens and 1 one.', tool={'k': 'base10', 'a': 11, 'b': 21, 'op': 'show', 'cols': ['T', 'O']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Mo right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Kim has 3 tens, Mo has 2 tens. 30 > 29, so Kim has more.', tool={'k': 'compare', 'a': 29, 'b': 30}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Omar right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Khalid has 3 tens, Omar has 2 tens. 30 > 29, so Khalid has more.', tool={'k': 'compare', 'a': 29, 'b': 30}),
         dict(mode='say', prompt='Say greater than, less than or equal to for each one.', frame='2 tens 5 ones is ___ 5 tens 2 ones.', correct_when='Says it (or shows the sign cards): 25 < 52 · 40 = 40, so =', tool={'k': 'compare', 'a': 25, 'b': 52}),
     ],
     "exit": [
@@ -436,3 +437,41 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Ali', 'Sara'], answer='Sara', correct_when='Points to or taps Sara: Sara. 40 is greater than 36.', tool={'k': 'compare', 'a': 36, 'b': 40}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): both groups are counted; students compare the tens and circle the name
+add_problem(L, "wedo", dict(prompt="Noor and Yousef have stickers. Each bag has 10 stickers. Who has more? Circle the name.",
+                            svg=row_lab([(bag(3, 4), "Noor"), (bag(2, 8), "Yousef")], gap=70),
+                            work=eq("Noor has 34. Yousef has 28.") + choices(["Noor", "Yousef"]), a="Noor has more. 34 is greater than 28.",
+                            notes="Partly worked: both groups are counted (34 and 28). Students compare the tens and circle Noor."),
+            dict(intro="In this problem we finish the last step.", point="Both groups are counted: Noor has 34, Yousef has 28. 3 tens is more than 2 tens, so Noor has more, even with fewer loose ones.",
+                 steps=["Read the done line together: Noor has 34. Yousef has 28.", "Compare the tens: 3 bags and 2 bags.", "3 tens is more. Students circle Noor."],
+                 say="“Noor has 34. Yousef has 28. Who has more bags of 10? Circle the name.”", student="“Noor has more. 34 is greater than 28.”",
+                 ell="Frame: “___ has more.”", tier2="Cover the loose ones; compare the bags.",
+                 watch="Circling Yousef (8 loose is more than 4). Response: “Tens first. Who has more bags of 10?”",
+                 stuck="Reteach the prerequisite: a bag of 10 is worth more than loose ones. Build 34 and 28 with rods and cubes and line up the rods.",
+                 tools=[BU(34), BU(28), CMP(34, 28)]),
+            _c(34, 28, "Noor", "Yousef"),
+            best=[CMP(34, 28), {"k": "numberline", "from": 20, "to": 40, "marks": [34, 28]}, BU(34)],
+            tools=({"k": "base10", "a": 34, "b": 28, "op": "show", "cols": ["T", "O"]}, {"k": "numberline", "from": 20, "to": 40, "marks": [34, 28]}),
+            nopencil=dict(mode='tap', card='word', prompt='Point to the right name.', choices=['Noor', 'Yousef'], answer='Noor',
+                          correct_when='Points to or taps Noor: Noor has 34. Yousef has 28. Noor has more.', tool=CMP(34, 28)),
+            at=0)
+# the first 3 You Do problems are already 3 ★ "Write <, > or =." with pictures (10 and 7, 26 and 31, 15 and 15)
+_T = "Reteach the prerequisite: a ten is worth more than ones. Build both with rods and cubes and line up the rods first."
+_O = "Reteach the prerequisite: same tens, then compare the ones. Build both with rods and cubes and line up the cubes."
+_E = "Reteach the prerequisite: equal means the same number. Count both groups in 10s, then in 1s."
+_D = "Reteach the prerequisite: draw a ten as a line and a one as a dot. Build the number with rods and cubes first."
+_W = "Reteach the prerequisite: write the number first. 2 tens 5 ones is 25: build it with rods and cubes."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: a full ten frame is 10. Count full frames in 10s, then count on."),
+               (None, "Reteach the prerequisite: count in 10s to 50 with rods, one rod for each 10.")],
+    "ido": [(None, _T), (None, _T), (None, _E)],
+    "wedo": [(None, None), (None, _T), (None, _T), (None, _T), (None, _D)],
+    "youdo": [(None, _T), (None, _T), (None, _E), (None, _T), (None, _T), (None, _D), (None, _T), (None, _W)],
+    "exit": [("“Read it yourself. Tens first.”", _T), ("“Read it yourself. Count the tens.”", _T)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write <, > or =." problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

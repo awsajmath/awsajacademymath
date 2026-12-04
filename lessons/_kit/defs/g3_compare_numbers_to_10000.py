@@ -95,7 +95,7 @@ L["guide"] = guide(
     avoid="Ordering 3 or more numbers (next lesson). “The crocodile eats the bigger number” as a rule without the place value reason.",
     strands=["add", "place value", "rounding", "money"],
     checks=["509 has 5 hundreds.", "523 &gt; 352 (compare hundreds).", "145 &gt; 129 (same hundreds, compare tens)."],
-    gate="if 3-digit numbers cannot be compared by place value, run the TA pre-teach: build both numbers with counters and compare column by column.",
+    gate="if 3-digit numbers cannot be compared by place value, run the instructional assistant pre-teach: build both numbers with counters and compare column by column.",
     vocab=[("compare", "find which number is greater or less"), ("greater than (>)", "more"), ("less than (<)", "fewer")],
     words=["“Line up the digits.”", "“Start with the thousands. Are they the same?”", "“Move right to the next place.”",
            "“___ is greater than ___ because ___.”"],
@@ -134,7 +134,7 @@ finish(L, {
         N("In this problem we circle the sign to compare 145 and 129.", "The hundreds are the same, so the tens decide: 4 tens &gt; 2 tens.",
           ["Hundreds: 1 and 1, the same.", "Tens: 4 and 2.", "Circle &gt;."], "Say: “145 is greater than 129.”",
           "Give a card: &gt; greater than, &lt; less than.", "Writing &lt; because 9 &gt; 5. Response: “Look at the tens first.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach.", tools=[PV(145), PV(129)]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[PV(145), PV(129)]),
     ],
     "ido": [
         N("In this problem we compare 2,500 and 3,400 with counters.", "The thousands have the greatest value, so they decide first: 3 thousands &gt; 2 thousands.",

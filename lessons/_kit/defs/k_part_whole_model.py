@@ -67,7 +67,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete the model and the sentences.", svg=pwm(None, C(2), C(4)),
              work=pps(), a="2 is a part. 4 is a part. The whole is 6.",
-             notes="ASK: 'Which circles are the parts? How many in each? How many altogether?' Students draw 6 counters in the whole, then say the stem."),
+             notes="ASK: 'Which circles are the parts? How many in each? How many in all?' Students draw 6 counters in the whole, then say the stem."),
         dict(prompt="Tiny says the whole is always on top. Where is the whole?", svg=pwm(C(5), C(4), C(1), orient="left", hl=True, write=False),
              work=yes_no() + f'<p class="frame">The whole is {BOX}.</p>', a="No, Tiny is wrong. The whole is on the left: 5. 4 is a part. 1 is a part.",
              notes="ASK: 'Which circle holds all of them? That is the whole.' Point along the lines: both parts join to it. 'The whole can be on the side.'"),
@@ -79,7 +79,7 @@ L = dict(
              notes="Use 4 real counters. ASK: '3 is a part. How many in the other part?' Last one: '4 is a part. What is left?' (none, 0). SAY: 'Zero can be a part.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="There are 6 bugs altogether.", svg=pwm(None, many("bee", 5), many("ant", 1), r=58, write=False),
+        dict(stars=1, prompt="There are 6 bugs in all.", svg=pwm(None, many("bee", 5), many("ant", 1), r=58, write=False),
              work=there_are("There are {B} bees and {B} ant.") + f'<p class="frame">The whole is {BOX}.</p>', a="5 bees and 1 ant. The whole is 6."),
         dict(stars=1, prompt="Draw counters in the whole.", svg=pwm(None, C(1), C(2)),
              work=pps(), a="1 is a part. 2 is a part. The whole is 3."),
@@ -114,7 +114,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Any + or = sentence (Step 3). Do not always draw the whole on top.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: order, number words, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a group to 10.</li><li>Count one part of a group.</li><li>Parts and whole (Step 1): 4 and 3, the whole is 7.</li></ul>
-<div class="dnm"><b>Gate:</b> if “part” and “whole” are not secure, stay on Step 1. Run the TA pre-teach: place 2 number pieces on top of the whole to make 9.</div>""",
+<div class="dnm"><b>Gate:</b> if “part” and “whole” are not secure, stay on Step 1. Run the instructional assistant pre-teach: place 2 number pieces on top of the whole to make 9.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li><li><b>part-whole model</b> = a picture of the parts and the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“Which circle is the whole? Which are the parts?”</li><li>“Have you still got 7?”</li><li>“Where is the whole now?”</li><li>“How many different ways can you split it?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -138,7 +138,7 @@ for p, g in zip(L["prereq"], [
         tier2="Cover the red with a card.", watch="Counting all 7. Response: “Only the yellow. Touch the yellow.”"),
     _gd(point="Two parts join to make the whole (Step 1).", say="“4 is a part. 3 is a part. What is the whole?”", ell="Frame: “The whole is ___.” Sweep both hands round all the counters.",
         tier2="Count the red, then keep counting the yellow: 5, 6, 7.", watch="Writing 4 or 3. Response: “The whole is all of them. Count them all.”",
-        stuck="Gate: if part and whole are not secure, stay on Step 1 and run the TA pre-teach."),
+        stuck="Gate: if part and whole are not secure, stay on Step 1 and run the instructional assistant pre-teach."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="The part-whole model shows a whole and its 2 parts.",
                        ell="Pre-teach 3 words: whole, part, part-whole model. Point to each circle and name it; students echo.",
@@ -154,7 +154,7 @@ for p, g in zip(L["ido"], [
         watch="Thinking only one split is right. Response: “Show me a different way. Is it still 7?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Draw the whole from the parts.", say="“How many altogether?”", ell="Frame: “2 is a part. 4 is a part. The whole is 6.”",
+    _gd(point="Draw the whole from the parts.", say="“How many in all?”", ell="Frame: “2 is a part. 4 is a part. The whole is 6.”",
         tier2="Put 2 and 4 real counters in the parts, then slide them all up into the whole.", watch="Drawing 4 in the whole. Response: “The whole holds both parts. Count them all.”"),
     _gd(point="The whole is not always on top.", say="“Which circle holds all of them?”", student="“Tiny is wrong. The whole is 5.”",
         ell="Teach “on top” and “on the side” with gestures. Thumbs down for Tiny.", tier2="Forced choice: point to 2 circles: “Is this the whole or a part?”",
@@ -184,7 +184,7 @@ for p, g in zip(L["youdo"], [
         tier2="Show 5 and 4 with real counters, then join them.", watch="Writing 5 or 4 at the bottom. Response: “The whole is all of them: 5 and 4.”"),
     _gd(point="★★ Parts as numbers: find the whole.", steps=["The parts are 4 and 4.", "Count on from 4: 5, 6, 7, 8.", "Write 8 in the whole.", "Write the stem."],
         tell="“Start at one part and count on.”", ell="Frame: “The whole is ___.” Say it to a partner.",
-        tier2="Draw 4 and 4 dots, then count them all.", watch="Writing 44 or 0. Response: “Join the parts. How many altogether?”"),
+        tier2="Draw 4 and 4 dots, then count them all.", watch="Writing 44 or 0. Response: “Join the parts. How many in all?”"),
     _gd(point="★★★ One whole, 3 different splits.", steps=["Take 5 counters.", "Split them into 2 parts.", "Write the parts.", "Make a new split for the next model."],
         tell="“Each model must be different. Count: is it still 5?”", ell="Frame: “___ is a part. ___ is a part. The whole is 5.”",
         tier2="Move 5 real counters between the 2 part circles.", watch="Parts that do not make 5 (like 3 and 3). Response: “Count both parts. Is it 5?”",
@@ -311,7 +311,7 @@ add_support(L, {
         S(*MAT(8, 7, 1), "“The lines join at the bottom: that is the whole, 8.”", [PW(8, 7, 1)]),
     ],
     "youdo": [
-        S(*MAT(6, 5, 1, "bug pictures (or counters)"), "“5 bees and 1 ant: 6 bugs altogether.”", [PW(6, 5, 1), {"k": "counters", "n": 6}]),
+        S(*MAT(6, 5, 1, "bug pictures (or counters)"), "“5 bees and 1 ant: 6 bugs in all.”", [PW(6, 5, 1), {"k": "counters", "n": 6}]),
         S(*MAT(3, 1, 2), "“1 and 2 make 3.”", [PW(3, 1, 2)]),
         S(*MAT(8, 2, 6), "“The whole is on the side: 8.”", [PW(8, 2, 6)]),
         S(*MAT(9, 5, 4), "“5 and 4 make 9. The whole is at the bottom.”", [PW(9, 5, 4), {"k": "tenframe", "count": 9, "frames": 1}]),

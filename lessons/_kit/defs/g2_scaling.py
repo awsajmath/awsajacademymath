@@ -60,7 +60,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Complete the sentence.", svg=ribbons(4, 16, unit=22, la="spotty", lb="plain"), work=fr("The plain ribbon is {S} times as long."),
-             a="4 (16 = 4 × 4)", notes="Mark 4 lengths of the spotty ribbon along the plain ribbon: 4 times as long."),
+             a="4 (16 = 4 × 4)", notes="Mark 4 lengths of the spotted ribbon along the plain ribbon: 4 times as long."),
         dict(prompt="There are 3 purple balloons. There are 4 times as many pink. Find how many pink.", svg=cmp_bars([("purple", 1, "3"), ("pink", 4, "3")], whole=(1, "?")),
              work=fr("4 × 3 = {S}"), a="12 pink balloons", notes="One part for each time: 4 parts of 3. 4 × 3 = 12."),
         dict(prompt="Which bar model shows 3 times as many boys as girls? Circle.", wide=True,
@@ -103,7 +103,7 @@ L["guide"] = guide(
     avoid="Adding the scale number. Mixing “times as many” and “more than”. Skipping the counters before the bar model.",
     strands=["multiplication (fluency)", "doubles (last month)", "money (last week)", "subtraction (last term)"],
     checks=["2 × 5 = 10.", "3 × 10 = 30.", "A bar in 3 equal parts."],
-    gate="if “twice as many” is unclear, run the TA pre-teach: 2 red and 4 yellow counters, “twice as many”; add more for “3 times as many”.",
+    gate="if “twice as many” is unclear, run the instructional assistant pre-teach: 2 red and 4 yellow counters, “twice as many”; add more for “3 times as many”.",
     vocab=[("times as many", "multiply: equal copies"), ("multiply", "add equal groups"), ("bar model", "bars that show the numbers")],
     words=["“Twice as many means how many groups? Show me.”", "“How many equal parts should the longer bar have?”",
            "“What else can the bar tell us: how many more? the total?”", "“Times as many is multiplying, not adding.”"],
@@ -156,8 +156,8 @@ attach(L, {
           "Real counters; ring groups of 3.", "Writing 6 (9 − 3). Response: “Times as many: how many groups of 3?”", tools=[CT(12), EG(3, 3)]),
     ],
     "wedo": [
-        N("In this problem we compare 2 ribbons.", "4 spotty ribbons fit along the plain ribbon: 4 times as long.", ["Spotty: 4.", "Plain: 16.", "4 × 4 = 16: 4 times."],
-          "Partners mark the spotty length along the plain ribbon.", "Use paper strips.", "Writing 12 (16 − 4). Response: “How many spotty ribbons fit?”",
+        N("In this problem we compare 2 ribbons.", "4 spotted ribbons fit along the plain ribbon: 4 times as long.", ["Spotted: 4.", "Plain: 16.", "4 × 4 = 16: 4 times."],
+          "Partners mark the spotted length along the plain ribbon.", "Use paper strips.", "Writing 12 (16 − 4). Response: “How many spotted ribbons fit?”",
           tools=[BM(4, 4, "spotty", "plain")]),
         N("In this problem pink is 4 times as many as purple.", "4 equal parts of 3: 4 × 3 = 12.", ["Purple: 1 part of 3.", "Pink: 4 parts of 3.", "4 × 3 = 12."],
           "Frame: “There are 12 pink balloons.”", "4 groups of 3 counters.", "Writing 7. Response: “4 copies of 3.”", tools=[BM(3, 4, "purple", "pink")]),

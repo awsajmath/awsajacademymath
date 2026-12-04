@@ -119,7 +119,7 @@ L["guide"] = guide(
     avoid="Judging by the first digit alone. Not teaching what “ascending” and “descending” mean.",
     strands=["subtract", "rounding", "place value", "money"],
     checks=["2,600 &gt; 2,540.", "178 &gt; 175.", "625 is the smallest of 625, 1,400, 4,000."],
-    gate="if comparing two numbers is not secure, run the TA pre-teach: compare two numbers with counters, column by column.",
+    gate="if comparing two numbers is not secure, run the instructional assistant pre-teach: compare two numbers with counters, column by column.",
     vocab=[("order", "put numbers in a line by size"), ("ascending", "smallest first"), ("descending", "greatest first")],
     words=["“Smallest first or greatest first?”", "“Line up the digits. Thousands first.”", "“Same thousands? Look at the hundreds.”",
            "“___ is the smallest because ___.”"],
@@ -157,7 +157,7 @@ finish(L, {
         N("In this problem we circle the smallest number.", "625 has 0 thousands, so it is the smallest.",
           ["Line up the ones.", "625 has no thousands.", "Circle 625."], "Frame: “625 is the smallest because ___.”",
           "Number line 0 to 5,000.", "Circling 4,000 (it has zeros). Response: “Zeros are not small: count the thousands.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach.", tools=[NL(0, 5000, 625, 1400, 4000)]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach.", tools=[NL(0, 5000, 625, 1400, 4000)]),
     ],
     "ido": [
         N("In this problem we order 3 numbers from smallest to greatest with counters.", "Thousands decide first: 2 thousands is the smallest. Then 3,105 and 3,150: the tens decide.",

@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>The fraction symbol ½. Half of a group of objects (a later step). “The biggest piece.”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, length, counting, compare.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Recognize a half (yesterday).</li><li>Equal or not equal parts.</li><li>Pick the shape that shows a half.</li></ul>
-<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, stay here. Run the TA pre-teach: fold and cut paper shapes and lay the parts on top of each other.</div>""",
+<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, stay here. Run the instructional assistant pre-teach: fold and cut paper shapes and lay the parts on top of each other.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>half</b> = 1 of 2 equal parts</li><li><b>equal parts</b> = parts that are the same size</li><li><b>fold</b> = bend it so one part is on top of the other</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? Now split it into 2 equal parts.”</li><li>“Fold it. Do the parts sit on top of each other?”</li><li>“Can you split it in half a different way?”</li></ul>
 <h4>Routine</h4><p>Fold it, open it, say it (“2 equal parts”), draw the line. Choral, partner, on your own.</p>""",
@@ -129,7 +129,7 @@ for p, g in zip(L["prereq"], [
         steps=["Look at the big part.", "Look at the small part.", "Are they the same size? No."], tools=[tool("rectangle")],
         point="Equal means the same size.", say="“Is one part bigger?”", ell="Show “equal” with level hands.", tier2="Lay the 2 paper parts on top of each other.",
         watch="Saying yes because there are 2 parts. Response: “Is one part bigger?”",
-        stuck="Gate: if equal parts is shaky, run the TA pre-teach (fold and cut paper shapes) first."),
+        stuck="Gate: if equal parts is shaky, run the instructional assistant pre-teach (fold and cut paper shapes) first."),
     _gd(intro="In this problem we find the square that shows a half.",
         steps=["Look at square A.", "Look at square B.", "Circle the square with equal parts."], tools=[tool("square")],
         point="The shaded part and the white part must be equal.", say="“Is the shaded part the same size as the white part?”",

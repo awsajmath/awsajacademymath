@@ -55,14 +55,14 @@ L = dict(
         dict(stars=2, prompt="Write the number shown.", svg=svg.base10_hto(3, 1, 0, s=9), work=NUM, a="3 hundreds, 1 ten, 0 ones. 310."),
         dict(stars=2, prompt="The counters are mixed up. Write the number shown.", svg=svg.pv_counters(5, 0, 8, r=19, jumble=True), work=NUM, a="508"),
         dict(stars=2, prompt="Draw counters to show 606.", svg=pv3_blank(), work="", a="6 hundred-counters, 0 ten-counters, 6 one-counters"),
-        dict(stars=3, prompt="Dora says 64. Whitney says 406. Tommy says 460. Who is correct?", svg=svg.pv_counters(4, 0, 6, r=19),
-             work=f'{choices(["Dora", "Whitney", "Tommy"])}', a="Whitney. 4 hundreds, 0 tens, 6 ones = 406."),
-        dict(stars=3, multistep=False, prompt="Kim wants to make 452. Find the missing counters.", svg=svg.pv_counters(2, 5, 1, r=19),
+        dict(stars=3, prompt="Mona says 64. Amir says 406. Noor says 460. Who is right?", svg=svg.pv_counters(4, 0, 6, r=19),
+             work=f'{choices(["Mona", "Amir", "Noor"])}', a="Amir. 4 hundreds, 0 tens, 6 ones = 406."),
+        dict(stars=3, multistep=False, prompt="Aisha wants to make 452. She has these counters. What counters are missing?", svg=svg.pv_counters(2, 5, 1, r=19),
              work=eqs("[] hundreds [] tens [] ones", fs=30, bw=60, bh=46, split=False), a="2 hundreds, 0 tens, 1 one are missing."),
     ],
     exit=[
         dict(wide=True, prompt="3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.", work=NUM, a="306"),
-        dict(wide=True, multistep=False, prompt="Dani wants to make 634. Dani has 3 hundreds, 1 ten and 3 ones. Find the missing counters.",
+        dict(wide=True, multistep=False, prompt="Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
              work=eqs("[] hundreds [] tens [] one", fs=30, bw=60, bh=46, split=False), a="3 hundreds, 2 tens, 1 one"),
     ],
 )
@@ -77,7 +77,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Comparing, ordering and the number line. They are later steps.</p>""",
     "Warm-up": "",  # set by upgrade() below
     "Check": """<h4>Prerequisite check</h4><ul><li>Value of a base 10 piece: a flat is 100.</li><li>Count in 100s: 100 + 100 + 100 + 100 = 400.</li><li>Read counters: 3 tens and 5 ones = 35.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say what a flat, rod and cube are worth (100, 10, 1) or cannot count on in 10s and 100s, stop: they cannot count the columns. Run the TA pre-teach first (name each piece, then build 427 and 305).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say what a flat, rod and cube are worth (100, 10, 1) or cannot count on in 10s and 100s, stop: they cannot count the columns. Run the instructional assistant pre-teach first (name each piece, then build 427 and 305).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>value</b> = how much it is worth</li><li><b>place value</b> = the column tells the value</li><li><b>place holder</b> = a 0 for an empty column</li></ul>
 <h4>Teacher words</h4><ul><li>“What is each part worth? Count the hundreds first.”</li><li>“How many hundreds? How many tens? How many ones?”</li><li>“There are no tens. What do we write to hold the place?”</li><li>“Is it the value or the number of counters that matters?”</li></ul>
 <h4>Routine</h4><p>Read the value, sort into columns, say the stem, write it, check. Rehearse: choral, partner, on your own.</p>""",
@@ -88,8 +88,8 @@ L["guide"] = {
 <h4>If stuck</h4><p>Start with ordered pieces before jumbled ones, or a smaller number, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10, counters and an H | T | O chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read, say the stem and write from base 10 and counters, with the place holder 0. Leave the ★★★ reasoning until the first models are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 hundreds, 0 tens, 6 ones = 306. Shows: reading value and the place holder 0.</li><li>Dani's 634: missing 3 hundreds, 2 tens, 1 one. Shows: combining columns into the whole number.</li></ul>
-<h4>Show call</h4><p>Dexter's base 10 and Annie's counters both make 434. “Same number? How do you know?”</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 hundreds, 0 tens, 6 ones = 306. Shows: reading value and the place holder 0.</li><li>Rami's 634: missing 3 hundreds, 2 tens, 1 one. Shows: combining columns into the whole number.</li></ul>
+<h4>Show call</h4><p>Hamad's base 10 and Salma's counters both make 434. “Same number? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ hundreds, ___ tens and ___ ones. The number is ___.”</p><h4>Support</h4><p>Base 10, place value counters and an H | T | O chart on the tables.</p>""",
 }
@@ -101,7 +101,7 @@ for p, g in zip(L["prereq"], [
         ell="Forced choice: “10 or 100?”",
         tier2="Lay 10 rods on top of a flat so students see it covers 100.",
         watch="Choosing 10 (confusing flat and rod). Response: “A rod is a line of 10. A flat is 10 rods.”",
-        stuck="Gate: if students cannot name flat, rod and cube values, run the TA pre-teach first."),
+        stuck="Gate: if students cannot name flat, rod and cube values, run the instructional assistant pre-teach first."),
     _gd(point="Count in 100s.", say="“100, 200, 300, 400.”",
         ell="Choral count in 100s with one clap per hundred. Frame: “4 hundreds is ___.”",
         tier2="Touch a flat for each hundred.",
@@ -180,19 +180,19 @@ for p, g in zip(L["youdo"], [
         ell="Frame: “The first 6 is worth ___. The last 6 is worth ___.”",
         tier2="Build 606 with real counters on the chart first, then copy the drawing.",
         watch="Drawing 6 tens instead of 6 ones. Response: “Which column has the 0?”"),
-    _gd(point="★★★ Dora counts digits, Tommy puts ones as tens. Whitney is right.", student="“Whitney is correct. It is 406. The value of the counters is what counts.”",
+    _gd(point="★★★ Mona counts digits, Noor puts ones as tens. Amir is right.", student="“Amir is right. It is 406. The value of the counters is what counts.”",
         steps="1. Count the 100s: 4. 2. Count the 10s: 0. 3. Count the 1s: 6. 4. Compare 406 with each child's answer.",
         tell="“Work out the number yourself first. Then check who matches.”",
         ell="Frame: “___ is correct because there are ___ hundreds, ___ tens and ___ ones.”",
-        tier2="Forced choice between Whitney and Tommy only: “406 or 460?”",
-        watch="Choosing Tommy (460). Response: “Are there any tens counters?”",
+        tier2="Forced choice between Amir and Noor only: “406 or 460?”",
+        watch="Choosing Noor (460). Response: “Are there any tens counters?”",
         reveals="Value versus number of counters."),
     _gd(point="★★★ Find the missing counters.",
-        steps="1. 452 needs 4 hundreds, 5 tens, 2 ones. 2. Kim has 2 hundreds, 5 tens, 1 one. 3. Subtract each column. 4. Missing: 2 hundreds, 0 tens, 1 one.",
-        tell="“Compare one column at a time: what Kim needs and what Kim has.”",
-        ell="Pre-teach “missing” = not there yet. Frame: “Kim needs ___ more hundreds.”",
-        tier2="Build 452 next to what Kim has; compare each column.",
-        watch="Writing 452 or 251 (the numbers, not the gap). Response: “How many more does Kim need?”",
+        steps="1. 452 needs 4 hundreds, 5 tens, 2 ones. 2. Aisha has 2 hundreds, 5 tens, 1 one. 3. Subtract each column. 4. Missing: 2 hundreds, 0 tens, 1 one.",
+        tell="“Compare one column at a time: what Aisha needs and what Aisha has.”",
+        ell="Pre-teach “missing” = not there yet. Frame: “Aisha needs ___ more hundreds.”",
+        tier2="Build 452 next to what Aisha has; compare each column.",
+        watch="Writing 452 or 251 (the numbers, not the gap). Response: “How many more does Aisha need?”",
         reveals="Compares column by column. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -245,11 +245,11 @@ upgrade(L, warm4=[
         dict(intro="In this problem we read mixed-up counters with no tens.", tools=[PV(508)]),
         dict(intro="In this problem we draw counters for 606.", tools=[PV(606)]),
         dict(intro="In this problem we check who is correct: 64, 406 or 460.", tools=[PV(406)]),
-        dict(intro="In this problem we find the counters Kim still needs for 452.", tools=[PV(251), PV(452)]),
+        dict(intro="In this problem we find the counters Aisha still needs for 452.", tools=[PV(251), PV(452)]),
     ],
     "exit": [
         dict(intro="In this problem we write the number from counters.", steps=["3 hundreds, 0 tens, 6 ones.", "Write 306."], tools=[PV(306)]),
-        dict(intro="In this problem we find the counters Dani still needs.", steps=["634 is 6 hundreds, 3 tens, 4 ones.", "Dani has 3, 1, 3.", "Missing: 3 hundreds, 2 tens, 1 one."], tools=[PV(313), PV(634)]),
+        dict(intro="In this problem we find the counters Rami still needs.", steps=["634 is 6 hundreds, 3 tens, 4 ones.", "Rami has 3, 1, 3.", "Missing: 3 hundreds, 2 tens, 1 one."], tools=[PV(313), PV(634)]),
     ],
 })
 
@@ -389,6 +389,43 @@ set_support_tools(L, {
         ({"k": "pvchart", "digits": 313}, {"k": "pvchart", "digits": 313}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_B = lambda n: [{"k": "pvchart", "digits": n}, {"k": "base10", "a": n, "op": "show", "cols": ["H", "T", "O"]}, {"k": "arrowcards", "n": n, "split": True}]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the jars are counted; students write the number
+add_problem(L, "wedo", dict(prompt="Count the candies.", svg=objects_hto(4, 2, 5), work=fr(f"4 hundreds, 2 tens, 5 ones. The number is {BOX}"), a="425",
+                            notes="Partly worked: the hundreds, tens and ones are counted. Students write the number."),
+            dict(intro="In this problem we finish the last step.", point="4 hundreds, 2 tens and 5 ones make 425. One digit in each place.",
+                 steps=["Read the first line together: 4 hundreds, 2 tens, 5 ones.", "Touch the jars: 100, 200, 300, 400, 410, 420, then 421 to 425.", "Students write 425."],
+                 say="“The counting is done. 4 hundreds, 2 tens, 5 ones. What is the number?”", student="“There are 4 hundreds, 2 tens and 5 ones. The number is 425.”",
+                 ell="Frame: “The number is ___.”", tier2="Write 4, 2, 5 in an H | T | O chart first.",
+                 watch="Writing 400205 (each value in full). Response: “One digit in each place: H, T, O.”",
+                 stuck="Reteach the prerequisite: count in 100s, then 10s, then 1s. Count 4 flats, 2 rods and 5 cubes aloud.", tools=[PV(425)]),
+            REP(425, "jars of candies or base 10"), best=_B(425), tools=({"k": "pvchart", "digits": 425}, {"k": "pvchart", "digits": 425}), at=0)
+# decision 7: 3 ★ problems of one type in a row (count the candies, the I Do 1 type): 243 and new 152 and 327
+for _n, _at in ((152, 1), (327, 2)):
+    _h, _t, _o = _n // 100, _n // 10 % 10, _n % 10
+    add_problem(L, "youdo", dict(stars=1, prompt="Count the candies.", svg=objects_hto(_h, _t, _o), work=NUM, a=str(_n)),
+                dict(intro="In this problem we count the candies.", point="★ Count grouped objects: jars of 100, jars of 10, then loose ones.",
+                     steps=[f"Count the jars of 100: {_h * 100}.", f"Count on the jars of 10: {_h * 100 + _t * 10}.", f"Count on the loose candies: {_n}.", f"Write {_n}."],
+                     tell="“Look at what is written on each jar. Count the big jars first.”", ell="Frame: “There are ___ hundreds, ___ tens and ___ ones.”",
+                     tier2="Count the 100 jars first, then the 10 jars.", watch=f"Counting each jar as 1 (writing {_h + _t + _o}). Response: “What does the jar say?”",
+                     stuck="Reteach the prerequisite: count in 100s and 10s. Count a jar of 100 as 100: 100, 200, 300.", tools=[PV(_n)]),
+                REP(_n, "jars of candies or base 10"), best=_B(_n), tools=({"k": "pvchart", "digits": _n}, {"k": "pvchart", "digits": _n}), at=_at)
+_C = "Reteach the prerequisite: count in 100s, then 10s, then 1s. Touch each jar or piece and count on aloud."
+_V = "Reteach the prerequisite: the value of a piece. A flat is 100, a rod is 10, a cube is 1. Lay 10 rods on a flat."
+_K = "Reteach the prerequisite: read the value on a counter. Sort real counters into 100s, 10s and 1s before counting."
+_Z = "Reteach the prerequisite: 0 holds a place. Put a 0 card in the empty column of an H | T | O chart."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: count in 100s. Touch a flat for each hundred: 100, 200, 300, 400."), (None, _K)],
+    "ido": [(None, _C), (None, _V), (None, _Z)],
+    "wedo": [(None, None), (None, _V), (None, _Z), (None, _K), (None, _V)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, _V), (None, _K), (None, _Z), (None, _Z), (None, _Z), (None, _K),
+              (None, "Reteach the prerequisite: compare one column at a time. Build 452 and 251 side by side and count the gap in each column.")],
+    "exit": [("“Read it yourself. Look for an empty column.”", _Z), ("“Read it yourself. Compare one column at a time.”", "Reteach the prerequisite: compare one column at a time. Build 634 and 313 side by side.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count the candies" problems
 
 # Picture fixes G3 (Tim, 4 Dec: clocks): every analog clock prints at least 3.5 cm across (defs/_pic_size.py).
 from defs._pic_size import clocks_on_paper as _clocks  # noqa: E402

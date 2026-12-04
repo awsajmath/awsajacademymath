@@ -79,7 +79,7 @@ L["guide"] = {
 <h4>Key model</h4><p>Hands of 5 fingers, rows of 5, a number line in jumps of 5, 5 dh coins.</p>
 <h4>Avoid</h4><p>Reciting the table with no picture. Counting every finger in 1s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 5s to 20.</li><li>2 groups of 5 = 10.</li><li>5 + 5 + 5 = 15.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 5s is shaky, run the TA pre-teach: hands of 5, count in 5s to 50 and back.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 5s is shaky, run the instructional assistant pre-teach: hands of 5, count in 5s to 50 and back.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>times-table</b> = count in equal groups</li><li><b>multiply ×</b> = groups of</li><li><b>equal groups</b> = the same in each group</li></ul>
 <h4>Teacher words</h4><ul><li>“How many groups? How many in each group?”</li><li>“What do you notice about the last digit?”</li><li>“How do you know?”</li></ul>
 <h4>Routine</h4><p>Count in 5s with hands, then say the fact: “4 groups of 5 is 20. 4 × 5 = 20.”</p>""",
@@ -97,7 +97,7 @@ L["guide"] = {
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 5s.", steps=["Say 5, 10, 15.", "5 more is 20.", "Circle 20."], tools=[NL(4)],
         point="Count in 5s.", say="“5, 10, 15, ___.”", ell="Show a hand for each 5.", tier2="Count hands.", watch="Circling 16. Response: “5 more, not 1 more.”",
-        stuck="Gate: if counting in 5s is shaky, run the TA pre-teach first."),
+        stuck="Gate: if counting in 5s is shaky, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we count 2 groups of 5.", steps=["Each plate has 5.", "5, 10."], tools=[EG(2)],
         point="Equal groups of 5.", say="“2 groups of 5.”", ell="Frame: “2 groups of 5 is ___.”", tier2="Counters on 2 plates.", watch="Writing 7. Response: “2 groups OF 5.”"),
     _gd(intro="In this problem we add 5 three times.", steps=["5 + 5 = 10.", "10 + 5 = 15."], tools=[NL(3)],
@@ -141,7 +141,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find missing numbers.", steps=["11 × 5 = 55.", "35 is 7 fives.", "5 × 0 = 0.", "10 is 2 fives."], tools=[MC5],
         point="★★ Facts in any order; 0 groups is 0.", ell="Read = as “is the same as”.", tier2="Use the multiplication chart: read down the 5 column.",
         tell="“Look out: 5 × 0 means 5 groups of nothing.”", watch="Writing 5 for 5 × 0. Response: “0 groups of 5 is 0.”"),
-    _gd(intro="In this problem we choose the times-table. Tests ask it this way.", steps=["Look at the jumps: 0, 5, 10, 15.", "Each jump is 5.", "Circle c)."], tools=[NL(3)],
+    _gd(intro="In this problem we choose the times-table. Assessments ask it this way.", steps=["Look at the jumps: 0, 5, 10, 15.", "Each jump is 5.", "Circle c)."], tools=[NL(3)],
         point="★★ The size of the jump tells the table.", ell="Read each choice aloud.", tier2="Count each jump.", tell="“How big is each jump?”",
         watch="Circling 1 (one table?). Response: “Each jump is 5.”"),
     _gd(intro="In this problem we compare. Find each side.", steps=["4 × 5 + 2 × 5 = 20 + 10 = 30.", "6 × 5 = 30.", "Both are 30: circle =."], tools=[MC5],

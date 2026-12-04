@@ -109,7 +109,7 @@ L["guide"] = guide(
 
 for p, g in zip(L["prereq"], [
     dict(intro="In this problem we divide with no remainder.", point="72 ÷ 3: 6 tens share 2 each, 12 ones share 4 each: 24.", ell="Frame: “72 ÷ 3 = ___.”",
-         tier2="Share counters on a chart.", watch="Circling 69 (72 − 3). Response: “÷ means share equally.”", stuck="Gate: re-run the TA pre-teach with 72 ÷ 3.",
+         tier2="Share counters on a chart.", watch="Circling 69 (72 − 3). Response: “÷ means share equally.”", stuck="Gate: re-run the instructional assistant pre-teach with 72 ÷ 3.",
          tools=[PV_T(72, HT), EQG_T(3, 24)]),
     dict(intro="In this problem we exchange 1 ten.", point="1 ten = 10 ones: this is the exchange we use today.", ell="Gesture: swap one hand for ten fingers.",
          tier2="Swap a ten counter for 10 ones.", watch="Writing 1. Response: “Count the ones in a ten.”", tools=[PV_T(10, HT)]),

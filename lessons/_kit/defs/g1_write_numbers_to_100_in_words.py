@@ -178,7 +178,7 @@ attach(L, {
         N("In this problem we count cubes in rows of 10.", "4 full rows of 10 is 40, and 8 more: 48.", ["Count the full rows in 10s.", "Count on the last row.", "Write 48."],
           "Frame: “___ rows of 10 and ___ more is ___.”", "Cover the last row. Count in 10s.", "Counting 1 by 1 and losing count. Response: “Each row is 10.”",
           tools=[BUN(4, 8)]),
-        N("In this problem we test Tiny.", "After 29 comes 30. 30 is thirty, not twenty-ten.", ["Count on from 29.", "Write 30 in words.", "Circle False."],
+        N("In this problem we check Tiny.", "After 29 comes 30. 30 is thirty, not twenty-ten.", ["Count on from 29.", "Write 30 in words.", "Circle False."],
           "Frame: “The number after 29 is ___.”", "Hundred square: find 29, then the next number.", "Agreeing with Tiny. Response: “10 ones make a new ten.”"),
     ],
     "youdo": [
@@ -199,7 +199,7 @@ attach(L, {
         N("In this problem we check spelling.", "forty has no u. twenty, not twoty. These words are special.", ["Read each word.", "Check the word bank.", "Circle all the right ones."],
           "Frame: “___ is spelled the right way.”", "Word bank.", "Circling fourty. Response: “Look at the word bank: forty.”",
           tell="“There can be more than 1 answer.”"),
-        N("In this problem we test Tiny.", "57 is 5 tens and 7 ones: fifty-seven, not five-seven.", ["5 tens: fifty.", "7 ones: seven.", "Circle False."],
+        N("In this problem we check Tiny.", "57 is 5 tens and 7 ones: fifty-seven, not five-seven.", ["5 tens: fifty.", "7 ones: seven.", "Circle False."],
           "Frame: “5 tens is ___.”", "Rods and cubes.", "Circling True. Response: “What are 5 tens?”", tell="“Say the tens word.”",
           tools=[BUN(5, 7)], reveals="Words follow place value."),
     ],
@@ -402,3 +402,44 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[90, 91, 92], answer=91, correct_when='Shows 91 (the number cards): 91', tool={'k': 'bundles', 'tens': 9, 'ones': 1}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# (the support helper _w is reused as a loop name above, so the 2 new support cards are written out)
+_WB = "Reteach the prerequisite: the tens words. Point to each rod and read the word bank: 10 ten, 20 twenty, 30 thirty."
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the tens word and the ones word are found; students join them with a hyphen
+add_problem(L, "wedo", dict(wide=True, prompt="Write 54 in words. Use the word bank.", svg=bank(rh=78, fs=26),
+                            work=fr("5 tens is fifty. 4 ones is four.") + WL, a="fifty-four",
+                            notes="Partly worked: the tens word (fifty) and the ones word (four) are found. Students join them with a hyphen: fifty-four."),
+            dict(intro="In this problem we finish the last step.", point="5 tens is fifty. 4 ones is four. Join them with a hyphen: fifty-four.",
+                 steps=["Read the first line: fifty, four.", "Join the 2 words with a hyphen.", "Students write fifty-four."],
+                 say="“The tens word is fifty. The ones word is four. Join them with a hyphen.”", student="“54 is fifty-four.”",
+                 ell="Frame: “5 tens is ___. 4 ones is ___. The number is ___.”", tier2="Two word cards, fifty and four, slide together.",
+                 watch="Writing “five-four”. Response: “5 tens is fifty. Find it in the word bank.”", stuck=_WB, tools=[BUN(5, 4), PWT(54, [50, 4])]),
+            _s(["Build 54: 5 rods and 4 cubes.", "Put the word card “fifty” on the rods.", "Put the word card “four” on the cubes.", "Slide the cards together with a hyphen: fifty-four."], ["Draw a part-whole model: 54, 50 and 4.", "Write the word under each part: fifty, four.", "Check each word in the word bank."], "“5 tens is fifty. 4 ones is four. The number is fifty-four.”", [BUN(5, 4), PWT(54, [50, 4]), {"k": "hundred", "shade": [54]}], "Make number word cards for 1 to 9 and 10 to 90 to build any number."),
+            best=[BUN(5, 4), PWT(54, [50, 4]), PV(54)], tools=(BUN(5, 4), PWT(54, [50, 4])),
+            nopencil=dict(mode='tap', card='word', prompt='Point to the right word.', choices=['five-four', 'fifty-four', 'forty-five'], answer='fifty-four',
+                          correct_when='Points to or taps fifty-four: fifty-four', tool=BUN(5, 4)), at=0)
+# decision 7: 3 ★ problems of one type in a row (write a number in words): 70, 21 and a new 62
+add_problem(L, "youdo", dict(stars=1, prompt="Write 62 in words.", svg=TO(6, 2), work=WL, a="sixty-two"),
+            dict(intro="In this problem we write 62 in words.", point="6 tens is sixty, 2 ones is two: sixty-two.", steps=["Tens word.", "Ones word.", "Hyphen."],
+                 tell="“Use the word bank.”", ell="Frame: “62 is ___.”", tier2="Word bank.", watch="Writing “six-two”. Response: “6 tens is sixty.”",
+                 stuck=_WB, tools=[BUN(6, 2)]),
+            _s(["Build 62: 6 rods and 2 cubes.", "Put the word card “sixty” on the rods.", "Put the word card “two” on the cubes.", "Slide the cards together with a hyphen: sixty-two."], ["Draw a part-whole model: 62, 60 and 2.", "Write the word under each part: sixty, two.", "Check each word in the word bank."], "“6 tens is sixty. 2 ones is two. The number is sixty-two.”", [BUN(6, 2), PWT(62, [60, 2]), {"k": "hundred", "shade": [62]}], "Make number word cards for 1 to 9 and 10 to 90 to build any number."),
+            best=[BUN(6, 2), PWT(62, [60, 2]), PV(62)], tools=(BUN(6, 2), PWT(62, [60, 2])),
+            nopencil=dict(mode='tap', card='word', prompt='Point to the right word.', choices=['six-two', 'sixty-two', 'twenty-six'], answer='sixty-two',
+                          correct_when='Points to or taps sixty-two: sixty-two', tool=BUN(6, 2)), at=2)
+_NM = "Reteach the prerequisite: a 2-digit number has 2 digits. Build it with rods and cubes, then put a digit card on the rods and one on the cubes."
+_R10 = "Reteach the prerequisite: count in 10s. Put a rod next to each full row and count the rods: 10, 20, 30."
+fill_teacher(L, {
+    "prereq": [("“Find 9 in the word bank. Copy the word.”", "Reteach the prerequisite: number words to 10. Match word cards to dot cards."),
+               ("“Teens are one word. Say it with me: seventeen.”", "Reteach the prerequisite: teen words. Build 17 with 1 rod and 7 cubes and say “seventeen”."),
+               ("“Count the rods in tens. Then the cubes.”", "Reteach the prerequisite: a rod is 10 cubes. Lay 10 cubes next to a rod.")],
+    "ido": [(None, _WB), ("“Read the tens part. Read the ones part. Join them.”", _WB), ("“fifty is how many tens? eight is how many ones?”", _NM)],
+    "wedo": [(None, None), ("“Write the number. Now write the tens word and the ones word.”", _WB), ("“30 is thirty. 9 is nine. Join them.”", _WB),
+             ("“Count the full rows in 10s. Then count on.”", _R10), ("“What comes after 29? Is it twenty-ten?”", "Reteach the prerequisite: 10 ones make a new ten. Build 29, add 1 cube, swap 10 cubes for a rod: 30.")],
+    "youdo": [(None, _WB), (None, _WB), (None, None), (None, _NM), (None, _R10), (None, _WB), (None, _NM), (None, _WB), (None, _WB)],
+    "exit": [("“Read it yourself. Count the rows in 10s.”", _R10), ("“Read it yourself. Tens digit, then ones digit.”", _NM)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "write a number in words" problems
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; off the main sheet, so the ★ block fits

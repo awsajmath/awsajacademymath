@@ -138,7 +138,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A bare × or ÷ rule with no picture. Implying parts can only be split in two. Going beyond 1 before within 1 is secure.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: divide facts, time, subtract 3-digit numbers, place value.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Equivalent: 1/2 and 2/4 are the same amount.</li><li>Read a bar: parts and shaded parts.</li><li>Numerator and denominator.</li></ul>
-<div class="dnm"><b>Gate:</b> if equivalent is not secure, stay here. Run the TA pre-teach: shade 1/2 on a strip, split each part into 2 (2/4), then into 3 (3/6). Same shaded amount, more parts.</div>""",
+<div class="dnm"><b>Gate:</b> if equivalent is not secure, stay here. Run the instructional assistant pre-teach: shade 1/2 on a strip, split each part into 2 (2/4), then into 3 (3/6). Same shaded amount, more parts.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same amount</li><li><b>split equally</b> = into same-size parts</li><li><b>fraction family</b> = all the fractions equal to one amount</li></ul>
 <h4>Teacher words</h4><ul><li>“Split each part into the same number of equal smaller parts.”</li><li>“How many other ways could you split each part?”</li><li>“Why must you split ALL the parts, and split them equally?”</li><li>“Is the shaded amount still the same?”</li></ul>
 <h4>Routine</h4><p>Shade it, split each part, count the new parts, say it, write it.</p>""",
@@ -170,7 +170,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “1/2 and 2/4 are the same amount.” Run a finger along both bars.",
         tier2="Lay one paper strip on top of the other to compare.",
         watch="Saying no because 2/4 has more parts. Response: “More parts, but is the shaded amount the same?”",
-        stuck="Gate: if equivalent is not secure, run the TA pre-teach (1/2 to 2/4 to 3/6) before the lesson."),
+        stuck="Gate: if equivalent is not secure, run the instructional assistant pre-teach (1/2 to 2/4 to 3/6) before the lesson."),
     _gd(intro="In this problem we count the equal parts and the shaded parts.",
         point="Count all the equal parts, then the shaded parts.", say="“How many equal parts? How many shaded?”",
         ell="Frame: “There are ___ equal parts. ___ are shaded.”",
@@ -302,7 +302,7 @@ for p, g in zip(L["exit"], [
         ell="Frame: “4/6 is equivalent to ___.”",
         tier2="Allow the fraction wall.",
         watch="Writing 5/7 (adding 1 to both). Response: “Split each part equally. How many parts now? How many shaded?”",
-        reveals="Writes any equivalent fraction (test format: list one equivalent fraction)."),
+        reveals="Writes any equivalent fraction (assessment format: list one equivalent fraction)."),
 ]): p["guide"] = g
 
 finish(L, {})

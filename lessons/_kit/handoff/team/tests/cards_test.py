@@ -25,7 +25,7 @@ FIXED = {
     ('pk-grouping', 'wedo-2'): dict(choices=LR, answer='right', at='right'),                 # the seed left over, right
     ('pk-explore-capacity', 'exit-0'): dict(choices=LR, answer='right', at='right'),         # cup, stones, bowl: the bowl
     ('pk-select-shapes-for-a-purpose', 'wedo-3'): dict(choices=[1, 2, 3, 4], answers=[2, 3], at=[2, 3]),  # boat, trapezoid, triangle, circle
-    ('pk-1-less', 'youdo-0'): TEACHER,
+    ('pk-1-less', 'youdo-3'): TEACHER,                                                       # cross out 1 balloon (moved from youdo-0 by the CPV reorder)
     ('pk-explore-grouping', 'wedo-1'): TEACHER,
     ('pk-explore-grouping', 'youdo-3'): TEACHER,
     ('pk-even-and-odd-sharing', 'exit-0'): TEACHER,

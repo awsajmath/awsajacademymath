@@ -217,7 +217,7 @@ L["guide"] = guide(
     avoid="Counting the squares inside or along the edge. Adding only 1 length and 1 width. Multiplying (that is area). Leaving off cm.",
     strands=["multiplication (fluency)", "money (last year)", "fractions (last month)", "addition (last term)"],
     checks=["A line along 5 squares is 5 cm.", "8 + 2 + 8 + 2 = 20.", "Perimeter is the distance around."],
-    gate="if a student cannot read a side length from the grid, stop: run the TA pre-teach (a labeled rectangle, then the same rectangle with no labels).",
+    gate="if a student cannot read a side length from the grid, stop: run the instructional assistant pre-teach (a labeled rectangle, then the same rectangle with no labels).",
     vocab=[("perimeter", "the distance all the way around a shape"), ("side length", "how long one side is"),
            ("rectilinear shape", "a shape with only square corners")],
     words=["“Trace all the way around.”", "“Each square is 1 cm. How long is this side?”", "“Mark each side as you count it.”",
@@ -252,7 +252,7 @@ attach(L, {
     "prereq": [
         N("In this problem we read a length on a grid.", "Each square is 1 cm, so a line along 5 squares is 5 cm.", ["Put a finger at the start.", "Count the squares: 5.", "5 cm."],
           "Frame: “The line is ___ cm.”", "Count with a finger, square by square.", "Counting the lines (6). Response: “Count the squares, not the lines.”",
-          stuck="Gate: if reading a length on the grid is not secure, run the TA pre-teach first.", tools=[GRID(5, 1), RUL(5)],
+          stuck="Gate: if reading a length on the grid is not secure, run the instructional assistant pre-teach first.", tools=[GRID(5, 1), RUL(5)],
           support=SP(["Line up 5 cubes of 1 cm along the strip.", "Count the cubes: 5.", "Check with a ruler from 0: 5 cm."],
                      ["Draw the strip.", "Write 1, 2, 3, 4, 5 in the squares.", "The last number is the length: 5 cm."],
                      "“Each square is 1 cm long, so 5 squares in a line are 5 cm.”", "Start with a strip of 2 squares.", [RUL(5), GRID(5, 1)])),

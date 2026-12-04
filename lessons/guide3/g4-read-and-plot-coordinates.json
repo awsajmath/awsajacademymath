@@ -1,0 +1,167 @@
+{
+ "slug": "g4-read-and-plot-coordinates",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we read and plot coordinates on a grid.",
+   "ask": "Which number in a coordinate comes first?",
+   "look_for": {
+    "right": "The x-coordinate: how far across.",
+    "mistake": "Writes (y, x): goes up first."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 8 × 7?",
+   "look_for": {
+    "right": "1: 56 · 2: 8 · 3: QR 75 · 4: 600",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 8 × 7?",
+   "look_for": {
+    "right": "1: 56 · 2: 8 · 3: QR 75 · 4: 600",
+    "mistake": "Writes 54 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is the y-coordinate of (5, 7)?",
+   "look_for": {
+    "right": "A: (0, 0) · B: 7 · C: (6, 8)",
+    "mistake": "Writes 5 in box B: reads x, not y."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is the y-coordinate of (5, 7)?",
+   "look_for": {
+    "right": "A: (0, 0) · B: 7 · C: (6, 8)",
+    "mistake": "Writes 5 in box B: reads x, not y."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "(2, 4): 2 across, then 4 up.",
+    "mistake": "Writes (4, 2): goes up first."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Start at the origin, go across, then up.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "(2, 4)",
+    "mistake": "Writes (4, 2): goes up first."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Go across 4, then up 9.",
+   "ask": "Which point is at (4, 9), and where is B?",
+   "look_for": {
+    "right": "(4, 9) is A. B is (9, 4).",
+    "mistake": "Says A and B are the same point."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Go across first, then up, for each point.",
+   "ask": "Where do (0, 6) and (9, 0) go?",
+   "look_for": {
+    "right": "(0, 6) on the y-axis, (9, 0) on the x-axis.",
+    "mistake": "Plots (0, 6) at (6, 0)."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Every point on this line has the same y-coordinate.",
+   "ask": "What are 2 more points on the line?",
+   "look_for": {
+    "right": "Any (x, 4), for example (7, 4) and (9, 4).",
+    "mistake": "Writes (4, 7): swaps x and y."
+   }
+  },
+  {
+   "n": 11,
+   "say": "A and B are both 2 across.",
+   "ask": "What are the coordinates of A and B?",
+   "look_for": {
+    "right": "A (2, 4), B (2, 8)",
+    "mistake": "Writes B (8, 2): swaps x and y."
+   }
+  },
+  {
+   "n": 12,
+   "say": "D is above A and level with C.",
+   "ask": "What are the coordinates of D?",
+   "look_for": {
+    "right": "D (2, 7)",
+    "mistake": "Writes (7, 2): swaps x and y."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Read across first, then up.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. P is (5, 4).",
+    "mistake": "Says Yes: reads up first."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What are the coordinates of A, B and C?",
+   "look_for": {
+    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
+    "mistake": "Swaps the order: writes (y, x)."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the coordinates of A, B and C?",
+   "look_for": {
+    "right": "1: A (1, 7), B (6, 9), C (8, 2) · 2: D (3, 8), E (6, 2), F (0, 4) on the y-axis. · 3: Q · 4: Any (x, 5), for example (6, 5) and (9, 5). · 5: A straight line. Next: (7, 8). · 6: D (1, 5) · 7: (2, 6)",
+    "mistake": "Swaps the order: writes (y, x)."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What are the coordinates of A?",
+   "look_for": {
+    "right": "(6, 3)",
+    "mistake": "Writes (3, 6): goes up first."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Pick points where the 2 numbers match.",
+   "ask": "What do you notice?",
+   "look_for": {
+    "right": "For example (1, 1), (2, 2), (3, 3), (4, 4): a straight diagonal line.",
+    "mistake": "Plots (1, 2): the numbers do not match."
+   }
+  },
+  {
+   "n": 18,
+   "say": "0 across means we stay on the y-axis.",
+   "ask": "Where is B?",
+   "look_for": {
+    "right": "B on the y-axis at 7.",
+    "mistake": "Plots (7, 0) on the x-axis."
+   }
+  }
+ ]
+}
