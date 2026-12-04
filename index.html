@@ -22,6 +22,108 @@ li[data-open="1"] > .ma-rh .ma-chev{transform:rotate(180deg)}
 .ma-lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
 /* phone: the unit list and the lessons stack, no sideways scroll */
 @media (max-width:700px){.ma-toppw{flex:1 1 100%;order:5}.ma-toppw button{font-size:14px !important;padding:0 6px !important}#maUnits{grid-template-columns:1fr !important;padding:14px 12px 30px !important}#maLessonList [data-lesson-row]{padding:8px !important}}
+/* a grade's lessons, week by week (Tim, 4 Dec: option 2b). Units never overlap: one unit ends before the next begins.
+   Strand violet, unit teal; the unit cards use the assessment colors (lessons/tests/assess.css) so they follow its dark theme. */
+:root{--ll-strand:#6B4FBB;--ll-unit:#0F7C7A;--ll-unit-bg:var(--as-t-bg,#E6F4F3);--ll-unit-line:#BFE0DD;--ll-card-ink:var(--as-ink,#1A1614);--ll-card-ink2:var(--as-ink2,#4F473F);--ll-other-bg:#FDFBF7}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ll-unit-line:#24605D;--ll-unit:#5CC8C4}}
+#maUnits.ll{display:grid;gap:14px;max-width:1240px;margin:0 auto;padding:18px 40px 40px;min-width:0}
+.ll-doms{display:flex;gap:8px;flex-wrap:wrap}
+.ll-doms button{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:15.5px;font-weight:600;cursor:pointer;text-align:left}
+.ll-doms button[aria-pressed="true"]{border:2px solid var(--ink)}
+.ll-doms .ll-code{border-radius:7px;padding:2px 7px;font-size:13px;font-weight:700}
+.ll-doms .ll-nowdot{font-size:12.5px;font-weight:700;background:var(--yellow);color:#1A1614;border-radius:7px;padding:2px 7px}
+.ll-dh{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;border-radius:14px;padding:12px 16px;color:#1A1614}
+.ll-dh .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#4A2A22;width:100%}
+.ll-dh h1{margin:0;font-size:23px;line-height:1.15}
+.ll-dh .s{font-size:15.5px}
+.ll-strands{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.ll-strandchip{display:inline-flex;align-items:center;border-radius:999px;padding:5px 14px;font-size:15px;font-weight:700;color:#fff;background:var(--ll-strand)}
+.ll-pace{display:flex;gap:4px;flex-wrap:wrap;border-bottom:3px solid #0F7C7A}
+.ll-pace button{font:inherit;font-size:16px;font-weight:700;border:2px solid #0F7C7A;border-bottom:0;border-radius:12px 12px 0 0;min-height:50px;padding:0 18px;background:var(--paper);color:#0F7C7A;cursor:pointer}
+.ll-pace button[aria-selected="true"]{background:#0F7C7A;color:#fff}
+.ll-pace button span{font-weight:400;font-size:14px}
+.ll-pace button i{font-style:normal}
+.ll-help{font-size:14.5px;color:var(--ink-2);margin:6px 0 0}
+.ll-map{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px 14px;min-width:0}
+.ll-map h2{margin:0 0 8px;font-size:15px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.ll-map h2 span{text-transform:none;letter-spacing:0;font-weight:500}
+.ll-grid{display:grid;gap:6px 4px;align-items:center;min-width:0}
+.ll-grid .wh{font-weight:700;text-align:center;font-size:14px;color:var(--ink-2);overflow:hidden;white-space:nowrap;text-overflow:clip;border-radius:8px}
+.ll-grid .wh.now{background:var(--yellow);color:#1A1614}
+.ll-grid .wh.t2{font-size:0}
+.ll-grid .lab{grid-column:1;font-size:13px;font-weight:700;color:var(--ink-3)}
+.ll-tick{height:8px;border-radius:3px;background:var(--line-2)}
+.ll-tick.u{background:#9FCFCB}
+.ll-bar{background:#0F7C7A;color:#fff;border-radius:10px;padding:6px 10px;font-size:17px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;align-self:stretch;display:flex;align-items:center}
+.ll-bar small{font-weight:500;font-size:14px;opacity:.9;margin-left:6px}
+.ll-dot{display:block;justify-self:center;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:1px 8px;color:var(--ink-2);background:var(--bg);white-space:nowrap}
+.ll-dot.sq{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+.ll-key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--ink-2);margin-top:10px}
+.ll-key span{display:inline-flex;align-items:center;gap:6px}
+.ll-sw{width:22px;height:14px;border-radius:4px;display:inline-block;flex:none}
+.ll-tl{display:grid}
+.ll-wk{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px}
+.ll-wk .rail{position:relative;text-align:center;padding-top:10px}
+.ll-wk .rail::after{content:'';position:absolute;top:96px;bottom:0;left:50%;width:3px;background:var(--line-2)}
+.ll-wk .rail b{display:inline-block;font-size:22px;font-weight:800;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:12px;padding:4px 10px}
+.ll-wk.now .rail b{background:var(--yellow);color:#1A1614}
+.ll-wk .rail small{display:block;position:relative;z-index:1;font-size:12.5px;font-weight:700;color:var(--ink-3);margin-top:4px;background:var(--bg);padding-bottom:4px}
+.ll-items{display:grid;gap:8px;padding:8px 0 18px;min-width:0}
+.ll-ub{position:relative;border-radius:14px;padding:12px 14px 6px;background:var(--ll-unit-bg);border:1px solid var(--ll-unit-line);color:var(--ll-card-ink)}
+.ll-ub .k{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ll-unit);display:flex;gap:10px;align-items:center;flex-wrap:wrap;min-height:44px}
+.ll-ub .k .as-ck{margin-left:auto;letter-spacing:0;text-transform:none;min-height:50px}
+#maUnits.ll .as-b{min-height:50px}
+.ll-ub h2{margin:0 0 2px;font-size:30px;line-height:1.1;color:var(--ll-card-ink)}
+.ll-ub h2 span{color:var(--ll-unit)}
+.ll-ub .s{font-size:15.5px;color:var(--ll-card-ink2);margin-bottom:6px}
+.ll-ub .s b{color:var(--ll-card-ink)}
+.ll-ub .n{font-size:14.5px;color:var(--ll-card-ink2);margin:0 0 8px}
+.ll-ub .as-strip{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ll-ue .as-strip{margin:0}
+.ll-ue .as-step{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.ll-ue .as-when,.ll-ue .as-what{margin:0}
+.ll-ue .as-btns{margin-left:auto}
+.ll-note{border:1px dashed var(--ll-unit);border-radius:12px;padding:8px 12px;font-size:15px;color:var(--ink-2);background:var(--paper)}
+.ll-ls{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;padding:8px 12px;border:1px solid var(--line);border-left:6px solid #0F7C7A;border-radius:12px;background:var(--paper);color:var(--ink);min-height:60px}
+.ll-ls.o{border-left:6px dashed var(--ink-3);background:var(--ll-other-bg)}
+.ll-ls .t{flex:1 1 260px;min-width:0}
+.ll-ls .t b{display:block;font-size:17px;font-weight:600;overflow-wrap:anywhere}
+.ll-ls .t small{font-size:13.5px;color:var(--ink-2)}
+.ll-ls .t small i{font-style:normal;font-weight:700;color:#0F7C7A}
+.ll-why{display:inline-block;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:0 9px;color:var(--ink-2);margin-right:6px}
+.ll-lb{display:flex;gap:8px;flex-wrap:nowrap}
+.ll-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font-size:17px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.15}
+.ll-b.pri{background:var(--ink);color:#FBF7EF;border-color:var(--ink)}
+.ll-b:hover{filter:brightness(.96)}
+.ll-none{font-size:14px;color:var(--ink-2)}
+@media (max-width:760px){
+  #maUnits.ll{padding:14px 16px 30px !important;gap:12px}
+  .ll-doms button{font-size:14px;padding:0 10px}
+  .ll-doms button .nm{display:none}
+  .ll-doms button[aria-pressed="true"] .nm{display:inline}
+  .ll-strands{margin-left:0}
+  .ll-strandchip{white-space:normal}
+  .ll-pace button{flex:1 1 0;min-width:0;padding:0 6px;font-size:14.5px;min-height:54px;line-height:1.1}
+  .ll-pace button i{display:none}
+  .ll-pace button span{display:block;font-size:12.5px}
+  .ll-map{padding:10px 10px 12px}
+  .ll-grid{gap:6px 1px;--ll-lab:0px}
+  .ll-grid .lab{display:none}
+  .ll-grid .wh{font-size:11px}
+  .ll-grid .wh.t1{font-size:0}
+  .ll-dot{width:100%;height:14px;padding:0;border-radius:4px;font-size:0}
+  .ll-bar{font-size:14px;padding:5px 6px;white-space:normal;display:block;line-height:1.15}
+  .ll-bar small{display:block;margin:0;font-size:12px}
+  .ll-wk{grid-template-columns:1fr;gap:4px}
+  .ll-wk .rail{text-align:left;padding-top:6px}
+  .ll-wk .rail::after{display:none}
+  .ll-wk .rail small{display:inline;margin-left:8px}
+  .ll-ub h2{font-size:26px}
+  .ll-ub .as-strip{grid-template-columns:1fr}
+  .ll-ue .as-btns{margin-left:0}
+  .ll-lb{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100%}
+  .ll-lb .ll-b{flex-direction:column;gap:2px;min-height:54px;padding:4px 2px;font-size:13.5px}
+}
 </style>
 </head>
 <body><div id="pvbar" style="position:sticky;top:0;z-index:9990;background:#5B2A86;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:7px 14px;text-align:center">UPDATED · Kindergarten to Grade 5 resequenced to CCSS Domains · Now with MW4K resources too · <a href="old/" style="color:#FFD84D;margin-left:10px">view the old site</a></div>
@@ -804,101 +906,238 @@ function MaGroupPlanner({ grade }) {
     React.createElement("button", { "data-act": "copyplan", onClick: () => { try { navigator.clipboard.writeText(lines.join("\n")); } catch (e) { } setCopied(true); }, style: Object.assign({}, MA_B, { minHeight: 44, fontSize: 15 }) }, copied ? "Copied" : "Copy the lines"));
 }
 
-// ---------- a grade: units and their lessons side by side
-function maStepsOf(pg, b, track) {        // track: standard (default), priority or essential pacing
-  const wn = x => parseInt(String(x).slice(1), 10), u = pg.units[b], out = [];
-  for (const w of pg.weeks || []) for (const st of ((w.t || {})[track || "standard"] || {}).st || [])
-    if (u && u.kind ? wn(u.a) <= wn(w.wk) && wn(w.wk) <= wn(u.z) && (u.kind === "enrich") === (st.e != null) : String(st.b) === String(b)) out.push(Object.assign({}, st, { wk: w.wk }));
-  return out;
-}
+// ---------- a grade: its lessons week by week (Tim, 4 Dec: option 2b "Week by week")
 // strandlib.norm (build_intervention_units.py): a lesson title -> its Strand Map unit (intervention_units.json lesson_unit)
 const maNorm = t => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim().replace(/([a-z])i[sz](e|es|ed|ing|ation)\b/g, "$1is$2").replace(/\b(centi|milli|kilo|)met(er|re)(s?)\b/g, "$1metre$3").replace(/colour/g, "color");
-// Tim, 30 Nov (option 2): a colored domain bar on top, strand headings, and a strand pill on every lesson
-const MA_DOM_COL = { CC: "#F6C96A", OA: "#F2A99F", NBT: "#B9D2AE", NF: "#DDB9D6", MD: "#AFC4E0", G: "#C4BCE6" };
+/*LL_PLAN_START*/
+const maWn = x => parseInt(String(x).slice(1), 10);
+const maIsExam = st => st.f === "exam" || st.f === "map" || /^domain exam/i.test(st.n || "");
+// the grade's blocks in teaching order (the domains, then the enrichment lessons)
+const maBlocks = pg => Object.entries((pg && pg.units) || {}).sort((x, y) => maWn(x[1].a) - maWn(y[1].a) || (x[1].kind === "enrich") - (y[1].kind === "enrich"));
+// one block's lessons on one pacing (track: standard, priority or essential), domain exams and MAP left out. A week shared
+// by two domains is split at the domain exam, so each lesson shows in one block only. si: its place in the week's list.
+function maBlockSteps(pg, b, track) {
+  const u = pg.units[b], out = [];
+  if (!u) return out;
+  const dl = maBlocks(pg).filter(([, x]) => x.kind === "domain"), k = dl.findIndex(([c]) => c === b);
+  const prev = u.kind === "domain" && k > 0 ? dl[k - 1][1] : null, next = u.kind === "domain" && k >= 0 && k < dl.length - 1 ? dl[k + 1][1] : null;
+  const exam = st => st.f === "exam" || /^domain exam/i.test(st.n || "");
+  for (const w of pg.weeks || []) {
+    let list = (((w.t || {})[track || "standard"] || {}).st || []).map((st, si) => [st, si]);
+    if (!u.kind) list = list.filter(([st]) => String(st.b) === String(b));
+    else {
+      if (!(maWn(u.a) <= maWn(w.wk) && maWn(w.wk) <= maWn(u.z))) continue;
+      // the enrichment weeks also take the regular lessons of any week no domain covers (late-year review lessons)
+      const free = u.kind === "enrich" && !dl.some(([, x]) => maWn(x.a) <= maWn(w.wk) && maWn(w.wk) <= maWn(x.z));
+      list = list.filter(([st]) => (u.kind === "enrich") === (st.e != null) || free);
+      if (u.kind === "domain") {
+        const exAt = d => { const i = list.findIndex(([st]) => exam(st) && st.d === d); return i >= 0 ? i : list.findIndex(([st]) => exam(st)); };
+        if (prev && prev.z === w.wk) { const i = exAt(prev.dom); list = i < 0 ? [] : list.slice(i + 1); }
+        if (next && next.a === w.wk) { const i = exAt(u.dom); if (i >= 0) list = list.slice(0, i); }
+      }
+    }
+    for (const [st, si] of list) if (!maIsExam(st)) out.push(Object.assign({}, st, { wk: w.wk, si }));
+  }
+  return out;
+}
+const maBlockName = B => (B.u.kind === "enrich" ? "the enrichment lessons" : (B.u.kind === "domain" ? "Domain " : "Block ") + (B.bi + 1));
+// the whole grade on one pacing, block by block. Units never overlap (Tim, 4 Dec): inside a block every lesson of one unit
+// comes before the next unit's lessons, each unit keeping its own order, and a moved lesson takes the week of the slot it
+// moves into. Other lessons (a review, the end of an earlier unit, an early start on a later one) stay where they are.
+// A unit is at home in a block where it has 3 or more lessons (or, spread thinner, where most of its lessons are).
+const MA_PLAN_CACHE = new WeakMap();
+function maGradePlan(pg, track, LU, UN) {
+  const tr = track || "standard", ck = tr + "|" + Object.keys(LU || {}).length + "|" + Object.keys(UN || {}).length;
+  let memo = MA_PLAN_CACHE.get(pg); if (!memo) { memo = {}; MA_PLAN_CACHE.set(pg, memo); }
+  if (memo[ck]) return memo[ck];
+  LU = LU || {}; UN = UN || {};
+  const blocks = {}, order = [], homes = {}, seenIn = {}, unitInfo = {};
+  maBlocks(pg).forEach(([b, x], bi) => {
+    const raw = maBlockSteps(pg, b, tr).map((st, i) => ({ st, i, id: x.kind === "enrich" ? "" : (LU[maNorm(st.n)] || "") }));
+    const cnt = {}; raw.forEach(r => { if (r.id) cnt[r.id] = (cnt[r.id] || 0) + 1; });
+    blocks[b] = { b, bi, u: x, raw, cnt }; order.push(b);
+  });
+  order.forEach(b => Object.keys(blocks[b].cnt).forEach(id => { (seenIn[id] = seenIn[id] || []).push(b); if (blocks[b].cnt[id] >= 3) (homes[id] = homes[id] || []).push(b); }));
+  Object.keys(seenIn).forEach(id => { if (homes[id]) return; const n = seenIn[id].map(b => blocks[b].cnt[id]);
+    if (n.reduce((s, x) => s + x, 0) >= 3) homes[id] = [seenIn[id][n.indexOf(Math.max(...n))]]; });
+  order.forEach(b => {
+    const B = blocks[b], main = [];
+    B.raw.forEach(r => { if (r.id && (homes[r.id] || []).includes(b) && !main.includes(r.id)) main.push(r.id); });
+    const queue = main.flatMap(id => B.raw.filter(r => r.id === id));
+    let q = 0;
+    B.rows = B.raw.map((r, i) => { const wk = r.st.wk;
+      if (!(r.id && main.includes(r.id))) return Object.assign({}, r, { wk, other: true });
+      const m = queue[q++]; return Object.assign({}, m, { wk, moved: m.i !== i }); });
+    B.main = main;
+    B.rows.forEach((r, j) => { if (r.other) return; const I = unitInfo[r.id] = unitInfo[r.id] || { id: r.id, blocks: [] };
+      if (!I.first) I.first = { b, j, wk: r.wk }; I.last = { b, j, wk: r.wk }; if (!I.blocks.includes(b)) I.blocks.push(b); });
+  });
+  // the other lessons, labeled plainly
+  order.forEach(b => { const B = blocks[b]; if (B.u.kind === "enrich") { B.rows.forEach(r => { if (r.st.e == null) { r.why = "Review"; r.whyText = "A review lesson in the enrichment weeks" + ((r.st.c || []).length ? " · " + r.st.c.join(" · ") : ""); } }); return; }
+    B.rows.forEach(r => { if (!r.other) return;
+      const I = r.id ? unitInfo[r.id] : null, nm = r.id ? ((UN[r.id] || {}).name || r.id) : "";
+      if (!r.id) { r.why = "Not in a unit yet"; r.whyText = "This lesson is not matched to a unit yet"; return; }
+      if (!I) { const n = (seenIn[r.id] || []).reduce((s, x) => s + blocks[x].cnt[r.id], 0);
+        r.why = "Extra lesson"; r.whyText = "From Unit: " + nm + " (" + n + (n === 1 ? " lesson" : " lessons") + " on this pacing, no unit assessments)"; return; }
+      const fb = blocks[I.first.b], lb = blocks[I.last.b];
+      if (fb.bi > B.bi) { r.why = "Early start"; r.whyText = "From Unit: " + nm + " (" + maBlockName(fb) + "), taught early here"; return; }
+      if (lb.bi === B.bi - 1 && !r.st.rv) { r.why = "Finishes a unit"; r.whyText = "Last lesson of Unit: " + nm + ", from " + maBlockName(lb); r.finish = true; return; }
+      r.why = "Review"; r.whyText = "Review of Unit: " + nm + ", taught in " + I.first.wk; }); });
+  // a unit's last day: after its last lesson, or after the lesson that finishes it in the next block
+  Object.values(unitInfo).forEach(I => { I.end = I.last; });
+  order.forEach(b => blocks[b].rows.forEach((r, j) => { if (r.finish) unitInfo[r.id].end = { b, j, wk: r.wk }; }));
+  return (memo[ck] = { blocks, order, unitInfo });
+}
+/*LL_PLAN_END*/
 // [color, short name, strand number of 7] (Tim: always say "strand", e.g. "Strand 1/7 · Place Value")
+const MA_DOM_COL = { CC: "#F6C96A", OA: "#F2A99F", NBT: "#B9D2AE", NF: "#DDB9D6", MD: "#AFC4E0", G: "#C4BCE6" };
 const MA_STR = { "counting-place-value": ["#1F6FB2", "Place Value", 1], "addition-subtraction": ["#C25A0C", "Add & Subtract", 2], "multiplication-division-operations": ["#7D3C98", "Mult & Div", 3],
   "fractions-decimals-percentages": ["#9A7D0A", "Fractions", 4], "measurement": ["#1E8449", "Measurement", 5], "geometry": ["#2C3E50", "Geometry", 6], "statistics-data": ["#117A65", "Statistics", 7] };
+const maEsc = x => String(x == null ? "" : x).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// the unit's Checklist button (the pop-up is lessons/tests/assess.js; ticks are kept on this device only)
+function maCkBtn(key, items) {
+  items = items.filter(x => x.href || x.note); if (!items.length) return "";
+  let d = []; try { d = JSON.parse(localStorage.getItem("awsajAssess:ck:" + key) || "[]"); } catch (e) { }
+  return '<button type="button" class="as-ck" data-ck="' + maEsc(key) + '" data-ck-items="' + maEsc(JSON.stringify(items)) + '" aria-haspopup="dialog" aria-expanded="false">Checklist <b>' + items.filter(x => d.includes(x.label)).length + "/" + items.length + "</b></button>";
+}
+const maStep = (num, kind, when, what, html) => '<div class="as-step as-' + kind + '"><div class="as-when"><span class="as-num">' + num + "</span>" + maEsc(when) + "</div>" +
+  (what ? '<div class="as-what">' + maEsc(what) + "</div>" : "") + '<div class="as-btns">' + (html || '<span class="as-none">coming</span>') + "</div></div>";
 function MaGradeLessons({ grade }) {
-  const pg = PAC.grades[grade.id];
-  const units = pg ? Object.entries(pg.units || {}).sort((x, y) => parseInt(x[1].a.slice(1), 10) - parseInt(y[1].a.slice(1), 10)) : [];
-  const wk = typeof trkCurrentWeek === "function" ? trkCurrentWeek() : "W01", wn = x => parseInt(String(x).slice(1), 10);
-  const cur = (units.find(([b, u]) => u.kind !== "enrich" && wn(u.a) <= wn(wk) && wn(wk) <= wn(u.z)) || units[0] || [null])[0];
+  const h = React.createElement, pg = PAC.grades[grade.id];
+  const units = pg ? maBlocks(pg) : [];
+  const wkNow = typeof trkCurrentWeek === "function" ? trkCurrentWeek() : "W01";
+  const cur = (units.find(([b, u]) => u.kind !== "enrich" && maWn(u.a) <= maWn(wkNow) && maWn(wkNow) <= maWn(u.z)) || units[0] || [null])[0];
   const [sel, setSel] = React.useState(() => { const v = maGet("awsaj_unit_" + grade.id, null); return v && pg && pg.units[v] ? v : cur; });
-  const choose = b => { setSel(b); maSet("awsaj_unit_" + grade.id, b); };
-  if (!pg || !units.length) return React.createElement("p", { style: { padding: "28px 40px", fontSize: 16 } }, "No units planned for this grade yet.");
   const [pace, setPace] = React.useState(() => maGet("awsajAssess:pace", "Standard"));
+  const asA = maUseAssess();
+  if (!pg || !units.length) return h("p", { style: { padding: "28px 40px", fontSize: 16 } }, "No units planned for this grade yet.");
+  const choose = b => { setSel(b); maSet("awsaj_unit_" + grade.id, b); };
   const setP = v => { setPace(v); maSet("awsajAssess:pace", v); };
-  const trk = pace.toLowerCase();
-  const u = pg.units[sel] || units[0][1], steps = maStepsOf(pg, sel, trk);
-  // Tim, 30 Nov: the domain blocks stay in teaching order; inside a block the lessons are grouped by math strand, each
-  // group with its assessment strip (strand, pre, post), one pacing switch, and the CCSS assessment as the block's STOP
-  const asA = maUseAssess(), A = window.AwsajAssess, T = asA ? asA.T : {}, IU = asA ? asA.IU : {};
-  const LU = ((IU && IU.lesson_unit) || {})[grade.id] || {}, UN = (IU && IU.units) || {};
-  const maGroups = list => { const gs = [];
-    list.forEach((st, i) => { if (st.f === "exam" || st.f === "map" || /^domain exam/i.test(st.n || "")) return; const id = LU[maNorm(st.n)] || "", key = id || "other";
-      let gp = gs.find(x => x.key === key); if (!gp) { gp = { key, id, u: UN[id] || null, rows: [] }; gs.push(gp); } gp.rows.push([st, i]); });
-    const main = gs.filter(g => g.id && g.rows.length >= 3), rest = gs.filter(g => !(g.id && g.rows.length >= 3));
-    if (rest.length) main.push({ key: "other", id: "", u: null, rows: rest.flatMap(g => g.rows).sort((x, y) => x[1] - y[1]) });
-    return main; };
-  const groups = maGroups(steps);
-  const wnum = x => parseInt(String(x).slice(1), 10), wkNow = typeof trkCurrentWeek === "function" ? trkCurrentWeek() : "W01";
-  const exW = (pg.weeks || []).filter(w => w.exam && w.exam.t && wnum(w.wk) >= wnum(u.a) && wnum(w.wk) <= wnum(u.z) + 1);
+  const trk = pace.toLowerCase(), A = window.AwsajAssess, T = asA ? asA.T || {} : {}, IU = asA ? asA.IU || {} : {};
+  const LU = ((IU.lesson_unit) || {})[grade.id] || {}, UN = IU.units || {};
+  const plan = maGradePlan(pg, trk, LU, UN);
+  const b = plan.blocks[sel] ? sel : units[0][0], B = plan.blocks[b], u = B.u, rows = B.rows, N = rows.length;
+  const nDom = units.filter(([, x]) => x.kind !== "enrich").length;
+  const code = (c, x) => (x.kind === "enrich" ? "E" : "D" + (plan.blocks[c].bi + 1));
+  const UNm = id => (UN[id] || {}).name || id;
+  // the domain's CCSS assessment (domain exam)
+  const exW = (pg.weeks || []).filter(w => w.exam && w.exam.t && maWn(w.wk) >= maWn(u.a) && maWn(w.wk) <= maWn(u.z) + 1);
   const ex = exW.find(w => (DOMAINS[u.dom] || {}).name && String(w.exam.n).indexOf((DOMAINS[u.dom] || {}).name) >= 0) || exW[exW.length - 1];
   const exHref = ex ? "https://drive.google.com/file/d/" + ex.exam.t[1] + "/view" : "";
-  const code = (b, x) => (x.kind === "enrich" ? "E" : "D" + (units.filter(([, y]) => y.kind !== "enrich").findIndex(([c]) => c === b) + 1));
-  return React.createElement("div", { id: "maUnits", style: { display: "grid", gridTemplateColumns: "minmax(260px, 360px) minmax(0, 1fr)", gap: 20, padding: "22px 40px 40px", alignItems: "start" } },
-    React.createElement("div", { style: { display: "grid", gap: 8 } },
-      React.createElement("p", { style: { fontSize: 15, fontWeight: 700, color: "var(--ink-2)", margin: "0 0 2px" } }, "Units in teaching order"),
-      units.map(([b, x]) => { const on = b === sel, now = b === cur;
-        return React.createElement("button", { key: b, "data-unit": b, "aria-pressed": on, onClick: () => choose(b),
-          style: { display: "flex", alignItems: "center", gap: 10, minHeight: 60, padding: "8px 12px", borderRadius: 14, cursor: "pointer", fontFamily: "inherit", textAlign: "left", color: "var(--ink)",
-            border: on ? "2px solid var(--ink)" : "1px solid var(--line)", background: on ? "var(--bg)" : "var(--paper)" } },
-          React.createElement("span", { className: "mono", style: { minWidth: 34, height: 30, borderRadius: 8, display: "grid", placeItems: "center", background: grade.color, color: grade.tone, fontSize: 13, fontWeight: 700 } }, code(b, x)),
-          React.createElement("span", { style: { flex: 1, minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16, lineHeight: 1.2 } }, x.n),
-            React.createElement("span", { style: { fontSize: 13.5, color: "var(--ink-2)" } }, x.a, "–", x.z, " · ", maStepsOf(pg, b, trk).length, " lessons"),
-            x.kind !== "enrich" && (() => { const sn = [...new Set(maGroups(maStepsOf(pg, b, trk)).filter(g => g.u).map(g => g.u.strand))];
-              return sn.length ? React.createElement("span", { "data-block-strands": b, style: { display: "block", fontSize: 13, color: "#0F7C7A", fontWeight: 600, marginTop: 2 } }, (sn.length > 1 ? "Strands: " : "Strand: ") + sn.join(" · ")) : null; })()),
-          now && React.createElement("span", { style: { fontSize: 13, fontWeight: 700, background: "var(--yellow)", color: "#1A1614", borderRadius: 8, padding: "3px 8px" } }, "This week"),
-          on && React.createElement(MaIc, { n: "right", s: 18 })); })),
-    React.createElement("div", { id: "maLessonList", style: { display: "grid", gap: 8, minWidth: 0 } },
-      React.createElement("div", { "data-domain-bar": u.dom || "", style: { background: MA_DOM_COL[u.dom] || grade.tint || "var(--bg)", color: "#1A1614", borderRadius: 12, padding: "10px 14px", fontSize: 17, fontWeight: 800, margin: "0 0 4px" } }, code(sel, u), " · ", u.n, " · ", u.a, "–", u.z),
-      (() => {
-      let nRow = 0;
-      const row = (st, i, num, pill) => { const cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : sel, st.s, st.wk) : null;
-        return React.createElement("div", { key: i, "data-lesson-row": i, style: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12, minHeight: 60, padding: "8px 12px", border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)" } },
-          React.createElement("span", { className: "mono", style: { minWidth: 28, fontSize: 15, fontWeight: 700, color: "var(--ink-2)", textAlign: "right" } }, num || i + 1), pill || null,
-          React.createElement("span", { style: { flex: "1 1 200px", minWidth: 0 } }, React.createElement("b", { style: { display: "block", fontSize: 16.5, fontWeight: 600 } }, st.n),
-            React.createElement("span", { style: { fontSize: 13.5, color: "var(--ink-2)" } }, st.wk, (st.c || []).length ? " · " + st.c.join(" · ") : "", st.f === "committee" ? " · Common Core lesson to build" : "")),
-          cl ? React.createElement(React.Fragment, null,
-            cl.sheet && React.createElement("a", { href: cl.path + "#sheet", target: "_blank", rel: "noreferrer", title: "The student sheet, in the lesson (Sheet view)", style: MA_B }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Sheet"),
-            React.createElement("a", { href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "The lesson slides, with pens, tools and teacher notes", style: MA_PRI }, React.createElement(MaIc, { n: "play", s: 18 }), "Slides"),
-            React.createElement("a", { href: cl.path + "#print", target: "_blank", rel: "noreferrer", "data-print-lesson": cl.path, title: "Print: tick the parts you want, then print or save as PDF", style: MA_B }, React.createElement(MaIc, { n: "print", s: 18 }), "Print"),
-            React.createElement("a", { href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group", style: MA_B }, React.createElement(MaIc, { n: "group", s: 18 }), "Group"))
-            : React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, "Not built yet")); };
-      if (u.kind === "enrich" || !A || !A.strip) return steps.map(row);
-      return React.createElement(React.Fragment, null,
-        React.createElement("div", { role: "tablist", "aria-label": "Pacing", "data-pace": pace, style: { display: "flex", gap: 4, borderBottom: "3px solid #0F7C7A", margin: "2px 0 6px", flexWrap: "wrap" } },
-          ["Standard", "Priority", "Essential"].map(v => React.createElement("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v),
-            style: { font: "inherit", fontSize: 16, fontWeight: 700, border: "2px solid #0F7C7A", borderBottom: 0, borderRadius: "12px 12px 0 0", minHeight: 48, padding: "0 18px", cursor: "pointer",
-              background: pace === v ? "#0F7C7A" : "var(--paper)", color: pace === v ? "#fff" : "#0F7C7A" } }, v, " pacing ", React.createElement("span", { style: { fontWeight: 400, fontSize: 14 } }, "· ", maStepsOf(pg, sel, v.toLowerCase()).length, " lessons")))),
-        (() => { nRow = 0; return null; })(),
-        groups.map(gp => { const uu = gp.u, sl = uu ? uu.strand_slug : "", ut = gp.id ? A.unitTests(T, gp.id, pace)[0] : null, f = A.pick(ut ? ut.links : []), sfm = sl ? A.pick(A.strandTest(T, sl)) : {};
-          const now = gp.rows.some(([st]) => st.wk === wkNow);
-          const steps3 = sl ? [A.strandStep(T, sl), ...A.prePostSteps(ut ? ut.links : [], "Unit")] : [];
-          const ck = { key: "unit:" + grade.id + ":" + (gp.id || sel) + ":" + pace, items: [{ label: "Strand assessment", when: "Before the unit (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" },
-            { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
-            { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }] };
-          return React.createElement("details", { key: gp.key, "data-strand-group": sl || "other", open: now || groups.length === 1 || undefined, style: { border: "1px solid var(--line)", borderRadius: 14, background: "var(--paper)", padding: "8px 12px" } },
-            React.createElement("summary", { style: { cursor: "pointer", display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", minHeight: 48, listStyle: "none" } },
-              React.createElement("b", { style: { fontSize: 17.5, color: uu ? (MA_STR[sl] || ["var(--ink)"])[0] : "var(--ink)" } }, uu ? "● " + (MA_STR[sl] ? "Strand " + MA_STR[sl][2] + "/7: " : "") + uu.strand + " strand" : "Review and support lessons"),
-              uu && React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)" } }, gp.id, " · ", uu.name, " · ", uu.weeks),
-              React.createElement("span", { style: { fontSize: 14, color: "var(--ink-2)", marginLeft: "auto" } }, gp.rows.length, gp.rows.length === 1 ? " lesson" : " lessons", now ? " · this week" : "")),
-            steps3.length ? React.createElement("div", { dangerouslySetInnerHTML: { __html: A.strip(steps3, ck, ' data-unit-assess="' + gp.id + '"') } }) : null,
-            React.createElement("div", { style: { display: "grid", gap: 8 } }, gp.rows.map(([st, i]) => row(st, i, ++nRow, uu ? React.createElement("span", { "data-strand-pill": sl, style: { display: "inline-flex", alignItems: "center", borderRadius: 999, padding: "2px 10px", fontSize: 12.5, fontWeight: 700, color: "#fff", background: (MA_STR[sl] || ["#4F473F"])[0], whiteSpace: "nowrap" } }, MA_STR[sl] ? "Strand " + MA_STR[sl][2] + "/7 · " + MA_STR[sl][1] : uu.strand + " strand") : React.createElement("span", { "data-strand-pill": "review", style: { display: "inline-flex", borderRadius: 999, padding: "2px 10px", fontSize: 12.5, fontWeight: 700, border: "1px solid var(--line-2)", color: "var(--ink-2)", whiteSpace: "nowrap" } }, "Review"))))); }),
-        React.createElement("div", { className: "as-stopline", "data-block-stop": sel, dangerouslySetInnerHTML: { __html: "■ STOP: before the next domain, give the unit post-assessments and the CCSS assessment." + (exHref ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }));
-      })(),
-      // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
-      React.createElement(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id })));
+  const nextB = plan.order.map(c => plan.blocks[c]).find(x => x.bi === B.bi + 1 && x.u.kind === "domain");
+  const strands = [...new Set(B.main.map(id => (UN[id] || {}).strand_slug).filter(Boolean))];
+  const strandName = sl => { const id = B.main.find(x => (UN[x] || {}).strand_slug === sl); return (UN[id] || {}).strand || sl; };
+  const strandLabel = sl => (MA_STR[sl] ? "Strand " + MA_STR[sl][2] + "/7 · " : "") + strandName(sl);
+  const wkRange = list => (list.length ? (list[0].wk === list[list.length - 1].wk ? list[0].wk : list[0].wk + " to " + list[list.length - 1].wk) : u.a + " to " + u.z);
+  const plural = (n, w) => n + " " + w + (n === 1 ? "" : "s");
+  const kicker = u.kind === "enrich" ? "Enrichment lessons" : u.kind === "domain" ? "Domain " + (B.bi + 1) + " of " + nDom + " · Common Core domain" : "Block " + (B.bi + 1) + " of " + nDom;
+  // ---- one lesson
+  const row = (r, j) => { const st = r.st, cl = typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null;
+    const meta = [];
+    if (r.other && r.why) meta.push(h("span", { key: "w", className: "ll-why" }, r.why), r.whyText);
+    else {
+      const bits = [];
+      if (r.id) bits.push(h("i", { key: "u" }, "Unit: " + UNm(r.id)));
+      (st.c || []).forEach(c => bits.push(c));
+      if (st.g && st.g !== grade.id) bits.push((A && A.gname ? A.gname(st.g) : st.g) + " lesson");
+      if (st.f === "committee") bits.push("Common Core lesson");
+      if (st.rv) bits.push("Review");
+      bits.forEach((x, i) => { if (i) meta.push(" · "); meta.push(x); });
+    }
+    return h("div", { key: "r" + j, className: "ll-ls" + (r.other ? " o" : ""), "data-lesson-row": j, "data-lesson-unit": r.other ? "" : r.id, "data-other": r.other ? (r.why || "") : undefined,
+        "data-week": r.wk, "data-src": st.wk + ":" + st.si, "data-moved": r.moved ? st.wk : undefined },
+      h("div", { className: "t" }, h("b", null, st.n), h("small", null, ...meta)),
+      cl ? h("div", { className: "ll-lb" },
+        cl.sheet ? h("a", { className: "ll-b", href: cl.path + "#sheet", target: "_blank", rel: "noreferrer", "data-sheet-lesson": cl.path, title: "The student sheet, in the lesson (Sheet view)" }, h(MaIc, { n: "sheet", s: 18 }), "Sheet") : null,
+        h("a", { className: "ll-b pri", href: cl.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": cl.path, title: "The lesson slides, with pens, tools and teacher notes" }, h(MaIc, { n: "play", s: 18 }), "Slides"),
+        h("a", { className: "ll-b", href: cl.path + "#print", target: "_blank", rel: "noreferrer", "data-print-lesson": cl.path, title: "Print: tick the parts you want, then print or save as PDF" }, h(MaIc, { n: "print", s: 18 }), "Print"),
+        h("a", { className: "ll-b", href: cl.path + "group.html", target: "_blank", rel: "noreferrer", "data-group-view": cl.path, title: "Group view: one page for the adult leading one group" }, h(MaIc, { n: "group", s: 18 }), "Group"))
+        : h("span", { className: "ll-none" }, "Not built yet")); };
+  // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
+  const unitRows = id => rows.filter(r => !r.other && r.id === id);
+  const ckOf = id => { const sl = (UN[id] || {}).strand_slug, ut = A ? A.unitTests(T, id, pace)[0] : null, L = ut ? ut.links : [], f = A ? A.pick(L) : {}, sfm = A && sl ? A.pick(A.strandTest(T, sl)) : {};
+    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [{ label: "Strand assessment", when: "Before the unit (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" },
+      { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
+      { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }]) }; };
+  const unitCard = id => { const I = plan.unitInfo[id], here = unitRows(id), k = B.main.indexOf(id) + 1, starts = I.first.b === b, c = ckOf(id);
+    const endB = plan.blocks[I.end.b], endsHere = I.end.b === b;
+    const endNote = endsHere ? "" : " This unit goes on in " + maBlockName(endB) + "; its post-assessment is on its last day there, " + I.end.wk + ".";
+    const k2 = "Unit " + k + " of " + B.main.length + (starts ? " starts" : " continues");
+    let body;
+    if (starts) {
+      const pre = A ? A.prePostSteps(c.L, "Unit")[0].html : "";
+      const strandHtml = A && c.sl ? A.strandStep(T, c.sl).html : "";
+      body = [h("div", { key: "s", className: "s" }, h("b", null, plural(here.length, "lesson") + (endsHere ? "" : " here")), " · ", wkRange(here)),
+        endNote ? h("p", { key: "n", className: "n" }, endNote.trim()) : null,
+        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + maStep(1, "strand", "Before the unit", "Strand assessment" + (strands.length > 1 && c.sl ? ": " + strandName(c.sl) : ""), strandHtml) +
+          maStep(2, "unit", "First day · " + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
+    } else {
+      const fromB = plan.blocks[I.first.b];
+      body = [h("div", { key: "s", className: "s" }, h("b", null, "Continues"), " from " + maBlockName(fromB) + " (began in " + I.first.wk + ") · ", h("b", null, plural(here.length, "lesson") + " here"), ", " + wkRange(here)),
+        h("p", { key: "n", className: "n" }, "Strand assessment and unit pre-assessment were given in " + I.first.wk + ", when this unit began." + (endsHere ? " Its post-assessment is on its last day, " + I.end.wk + "." : endNote))];
+    }
+    return h("div", { key: "ub" + id, className: "ll-ub", "data-unit-card": id, "data-unit-start": starts ? "1" : "0" },
+      h("div", { className: "k" }, k2, h("span", { style: { marginLeft: "auto" }, dangerouslySetInnerHTML: { __html: c.html } })),
+      h("h2", null, h("span", null, "Unit: "), UNm(id)), ...body); };
+  const stopCard = id => { const c = ckOf(id), post = A ? A.prePostSteps(c.L, "Unit")[1].html : "";
+    return h("div", { key: "ue" + id, className: "ll-ue", "data-unit-stop": id, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep(3, "stop", "Last day · STOP", "End of Unit: " + UNm(id) + ". Unit post-assessment", post) + "</div>" } }); };
+  const goesOn = id => { const I = plan.unitInfo[id]; return h("div", { key: "go" + id, className: "ll-note", "data-unit-goes-on": id }, "Unit: " + UNm(id) + " goes on in " + maBlockName(plan.blocks[I.end.b]) + ". Its post-assessment is on its last day there, " + I.end.wk + "."); };
+  // ---- the timeline: weeks, each with its lessons and the unit cards in place
+  const weeks = [];
+  rows.forEach((r, j) => {
+    let W = weeks[weeks.length - 1]; if (!W || W.wk !== r.wk) { W = { wk: r.wk, items: [], n: 0, notes: [] }; weeks.push(W); }
+    const unitHere = !r.other && r.id && u.kind !== "enrich";
+    if (unitHere && unitRows(r.id)[0] === r) { W.items.push(unitCard(r.id)); W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + (plan.unitInfo[r.id].first.b === b ? " begins" : " continues")); }
+    W.items.push(row(r, j)); W.n++;
+    const I = r.id && u.kind !== "enrich" ? plan.unitInfo[r.id] : null;
+    if (I && I.end.b === b && I.end.j === j) { W.items.push(stopCard(r.id)); if (!r.other) W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + " ends"); }
+    else if (unitHere && I && I.end.b !== b) { const ur = unitRows(r.id); if (ur[ur.length - 1] === r) W.items.push(goesOn(r.id)); }
+  });
+  // ---- at a glance: one square per lesson, the unit bars one after another on a single row, the other lessons below
+  const glance = () => { const cells = [], wkRuns = [], col = j => j + 2;
+    rows.forEach((r, j) => { const L = wkRuns[wkRuns.length - 1]; if (L && L.wk === r.wk) L.n++; else wkRuns.push({ wk: r.wk, j, n: 1 }); });
+    wkRuns.forEach(W => cells.push(h("span", { key: "w" + W.j, className: "wh mono" + (W.wk === wkNow ? " now" : "") + (W.n / N * 330 < 28 ? " t1" : "") + (W.n / N * 880 < 30 ? " t2" : ""), title: W.wk + " · " + plural(W.n, "lesson"), style: { gridRow: 1, gridColumn: col(W.j) + " / " + (col(W.j) + W.n) } }, W.wk)));
+    cells.push(h("span", { key: "l1", className: "lab", style: { gridRow: 2 } }, "Lessons"));
+    rows.forEach((r, j) => cells.push(h("span", { key: "t" + j, className: "ll-tick" + (r.other ? "" : " u"), title: r.st.n, style: { gridRow: 2, gridColumn: col(j) } })));
+    if (B.main.length) {
+      cells.push(h("span", { key: "l2", className: "lab", style: { gridRow: 3 } }, "Units"));
+      B.main.forEach(id => { const js = rows.map((r, j) => (!r.other && r.id === id ? j : -1)).filter(j => j >= 0), n = js.length;
+        cells.push(h("div", { key: "b" + id, className: "ll-bar", "data-glance-unit": id, "data-from": js[0], "data-to": js[n - 1], title: "Unit: " + UNm(id) + " · " + plural(n, "lesson"), style: { gridRow: 3, gridColumn: col(js[0]) + " / " + (col(js[n - 1]) + 1) } }, "Unit: " + UNm(id), h("small", null, "· " + plural(n, "lesson")))); });
+    }
+    const oth = rows.map((r, j) => (r.other && r.why ? j : -1)).filter(j => j >= 0);
+    if (oth.length) {
+      cells.push(h("span", { key: "l3", className: "lab", style: { gridRow: 4 } }, "Other lessons"));
+      oth.forEach(j => { const roomy = N <= 24 && !oth.some(x => x !== j && Math.abs(x - j) <= 2);
+        cells.push(h("span", { key: "o" + j, className: "ll-dot" + (roomy ? "" : " sq"), "data-glance-other": j, title: rows[j].why + ": " + rows[j].st.n, style: { gridRow: 4, gridColumn: col(j) } }, rows[j].why)); });
+    }
+    return h("section", { className: "ll-map", "data-glance": b },
+      h("h2", null, "This domain at a glance ", h("span", null, "· one square per lesson" + (B.main.length > 1 ? "; one unit ends before the next begins" : ""))),
+      h("div", { className: "ll-grid", style: { gridTemplateColumns: "var(--ll-lab, 110px) repeat(" + N + ", minmax(0, 1fr))" } }, ...cells),
+      B.main.length ? h("div", { className: "ll-key" },
+        strands.map(sl => h("span", { key: sl }, h("i", { className: "ll-sw", style: { background: "var(--ll-strand)" } }), strandLabel(sl) + ": the math strand " + (strands.length > 1 ? "of " + B.main.filter(id => (UN[id] || {}).strand_slug === sl).map(id => "Unit: " + UNm(id)).join(", ") : B.main.length > 1 ? "these units belong to" : "this unit belongs to") + " (one of 7, PK4 to Grade 5)")),
+        h("span", null, h("i", { className: "ll-sw", style: { background: "#0F7C7A" } }), "Unit: a set of lessons with its own pre-assessment and post-assessment"),
+        oth.length ? h("span", null, h("i", { className: "ll-sw", style: { border: "2px dashed var(--ink-3)" } }), "Other lesson: a review, the end of an earlier unit, an early start on a later one, or a lesson not in a unit yet") : null) : null); };
+  const timeline = h("div", { className: "ll-tl" }, weeks.map(W => h("section", { key: W.wk, className: "ll-wk" + (W.wk === wkNow ? " now" : ""), "data-week-block": W.wk },
+    h("div", { className: "rail" }, h("b", { className: "mono" }, W.wk), h("small", null, (W.wk === wkNow ? "This week · " : "") + plural(W.n, "lesson"), W.notes.length > 1 ? [h("br", { key: "br" }), W.notes.join(", ")] : null)),
+    h("div", { className: "ll-items" }, ...W.items))));
+  const enrich = u.kind === "enrich", hasUnits = !enrich && !!asA;
+  return h("div", { id: "maUnits", className: "ll", "data-grade-lessons": grade.id },
+    h("nav", { className: "ll-doms", "aria-label": "Domains" }, units.map(([c, x]) => h("button", { key: c, type: "button", "data-unit": c, "aria-pressed": c === b, onClick: () => choose(c), title: x.n + " · " + x.a + " to " + x.z },
+      h("b", { className: "ll-code mono", style: { background: grade.color, color: grade.tone } }, code(c, x)), h("span", { className: "nm" }, x.n), c === cur ? h("span", { className: "ll-nowdot" }, "This week") : null))),
+    h("div", { id: "maLessonList", style: { display: "grid", gap: 14, minWidth: 0 } },
+      h("header", { className: "ll-dh", "data-domain-bar": u.dom || "", style: { background: MA_DOM_COL[u.dom] || grade.tint || "var(--yellow)" } },
+        h("div", { className: "k" }, kicker), h("h1", null, u.n),
+        h("span", { className: "s", "data-block-summary": b }, wkRange(rows) + (hasUnits ? " · " + plural(B.main.length, "unit") : "") + " · " + plural(N, "lesson")),
+        strands.length && hasUnits ? h("span", { className: "ll-strands" }, strands.map(sl => h("span", { key: sl, className: "ll-strandchip", "data-strand-chip": sl }, strandLabel(sl)))) : null),
+      enrich ? null : h("div", null,
+        h("div", { className: "ll-pace", role: "tablist", "aria-label": "Pacing", "data-pace": pace }, ["Standard", "Priority", "Essential"].map(v => h("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v) },
+          v, h("i", null, " pacing"), " ", h("span", { "data-pace-count": v }, "· " + plural(maGradePlan(pg, v.toLowerCase(), LU, UN).blocks[b].rows.length, "lesson"))))),
+        h("p", { className: "ll-help" }, "Pacing: pick the path for this class or group. Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish the domain together.")),
+      !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, glance(), timeline) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
+      !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
+        (exHref && A ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment: " + (ex.exam.n || "")) + "</span>" : "") } }) : null),
+    // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
+    h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }));
 }
 
 // ---------- My Teaching: "My settings" (the rare actions in one place)
