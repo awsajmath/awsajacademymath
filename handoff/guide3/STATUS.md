@@ -47,7 +47,7 @@ Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
 - `g3-represent-numbers-to-1000` (place value, 24 slides), `g3-round-to-the-nearest-10` (place value, 25), `g3-related-facts-multiplication-and-division` (multiplication and division, 19), `g3-subtract-two-fractions` (fractions, 22), `g3-what-is-area` (measurement, 22).
 - Left: 139 G3 lessons (after Tim checks the pilot).
 
-G3 part B: 47 of 70 done (next: g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models)
+G3 part B: 51 of 70 done (next: g3-subtract-two-4-digit-numbers-more-than-one-exchange)
 G3 part A: 52 of 69 done (6s times-table to correspondence problems, then count beyond 1 onward; next: g3-equivalent-lengths-kilometres-and-metres)
 
 ## K
