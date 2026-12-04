@@ -114,3 +114,9 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - **Retake output matches the Practice page** (Tim, 4 Dec). The Retake panel's buttons are "PDF + show on board" and "Print retake + key". The key is never shown on the board.
 - **Quick facts review mix: half and half** (Tim, 4 Dec). With spaced review on, 3 of the 6 facts are from the class level and 3 from earlier steps, so the menu's "3 of the 6" text is true. The mockup row (only 1 Step 6 fact) must be fixed to 3 + 3. Pilot checker: count facts by step on every row it makes.
 - **Pilot check:** in `pdf-corner.png` the bottom bar says "Page 1 of 5" but the side bar says "p. 4/5". Check whether the real Sheet view has this mismatch and fix it if so.
+- **Opening a Practice page in the player** (Tim, 4 Dec). Pressing "PDF + show on board" does four things:
+  1. A temporary 5th part, **Practice**, appears in the part switch after Homework (Warm-up | Lesson | Exit ticket | Homework | Practice) and is selected. One problem per slide; the usual tools work. The teacher can switch back to the Lesson and return at any time. No tabs inside the player.
+  2. The student page **PDF also opens in a new browser tab** (from the same click, so browsers allow it), so the teacher can save or print it and keep it after leaving the player.
+  3. **Recent practice pages** are saved in that browser on that computer (last 10 per lesson), listed under the Practice part with date and version code. A new page is added to the list; it does not delete older ones.
+  4. The **version code** (e.g. v7) remakes the same page and key on any computer. The saved list does not follow the teacher to other computers (that would need teacher accounts).
+  Mockup still to make: the part switch with Practice selected, and the Recent practice pages list.
