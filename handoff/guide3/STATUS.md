@@ -75,7 +75,7 @@ G3 part A: 37 of 69 done (6s times-table to correspondence problems, then count 
 
 ## G2
 
-Lessons done: 138 / 149. Slides written: 2926. Checker (`--grade g2`): 0 failures.
+Lessons done: 141 / 149. Slides written: 2989. Checker (`--grade g2`): 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
@@ -87,6 +87,9 @@ Notes:
 - Left (15): g2-the-3-times-table, g2-the-4-times-table, g2-the-8-times-table, g2-turns-and-angles, g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
 - g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
 - Left (11): g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
+- g2-tell-the-time-to-the-minute slide 3, warm-up box 2: the same short answer "20" for "What time does the clock show?".
+- g2-understand-the-numerators-of-non-unit-fractions slides 12 and 21 ("Complete the sentence." / "Complete."): the slide shows only the bar; the sentence ("3/4 is ___ lots of 1/4", "5/6 is ___ lots of 1/6") is missing. Slide 19 shows it.
+- Left (8): g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
 
 ## G4
 116 / 150 lessons done, 2358 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
