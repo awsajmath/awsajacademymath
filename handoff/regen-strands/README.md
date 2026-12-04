@@ -1,6 +1,6 @@
 # Regenerate strands: plug-in contract
 
-Branch `regen-strands`. The CPV engine (`lessons/regen/regen.js`) is NOT edited here (another branch owns it).
+Branch `regen-strands`. The CPV engine (`lessons/regen/regen.js`) is owned by `regen-engine-2`; the only edit here (coordinator decision, 4 Dec) is `finish()` using `meta.answerText` for `p.answer` and the key, plus `canEasier()` (same code as `regen-engine-2`) and `canHarder()`.
 Each strand adds its own files; the shared runner, coverage script and demo pick them up automatically.
 
 | File | Owner | What |

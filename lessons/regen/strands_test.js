@@ -132,10 +132,16 @@ for (const type of strandTypes) {
       try { s = R.generate(type, P, 'same', 1); } catch (e) { ok(false, what + ': generates (' + e.message + ')'); continue; }
       const lvE = R.levelTier(type, P, 'easier'), lvH = R.levelTier(type, P, 'harder');
       const canE = lvE.index < lvE.same, canH = lvH.index > lvH.same;
+      ok(R.canEasier(type, P) === (lvE.same > 0), what + ': canEasier(type, params) matches the tiers');
+      ok(R.canHarder(type, P) === (lvH.same < R.tiers(type, P).length - 1), what + ': canHarder(type, params) matches the tiers');
       if (!canE || !canH) noStep.push(what + (canE ? '' : ' (no Easier)') + (canH ? '' : ' (no Harder)'));
       for (let seed = 1; seed <= RUNS; seed++) {
         const e = R.generate(type, P, 'easier', seed), sm = R.generate(type, P, 'same', seed), h = R.generate(type, P, 'harder', seed);
         problems += 3;
+        for (const q of [e, sm, h]) {
+          ok(R.canEasier(q) === (q.tier > 0) && R.canHarder(q) === (q.tier < R.tiers(type, P).length - 1), what + ': canEasier and canHarder on the problem');
+          if (q.meta && q.meta.answerText) ok(q.answer === String(q.meta.answerText) && q.key.answer === q.answer, what + ': answer and key use meta.answerText');
+        }
         const se = checkProblem(mod, e, what), ss = checkProblem(mod, sm, what), sh = checkProblem(mod, h, what);
         if (seed <= 5) ok(JSON.stringify(R.generate(type, P, 'same', 'v' + seed)) === JSON.stringify(sm), what + ': same code, same problem');
         // at the lowest (highest) tier there is no Easier (Harder) step: the player hides that button
