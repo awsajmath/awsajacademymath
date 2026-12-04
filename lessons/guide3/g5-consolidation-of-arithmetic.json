@@ -1,0 +1,158 @@
+{
+ "slug": "g5-consolidation-of-arithmetic",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we practice the 4 operations and the order of operations.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "The parentheses, then × and ÷, then + and −.",
+    "mistake": "Working left to right every time."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "Which is greater, 0.45 or 0.405?",
+   "look_for": {
+    "right": "1: 48 · 2: 10 · 3: 0.45 (0.450 > 0.405) · 4: 3/4",
+    "mistake": "Choosing 0.405 because it has more digits."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 1/4 + 2/4?",
+   "look_for": {
+    "right": "1: 48 · 2: 10 · 3: 0.45 (0.450 > 0.405) · 4: 3/4",
+    "mistake": "Writing 3/8."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Which part of 3 + 4 × 2 do we do first?",
+   "look_for": {
+    "right": "A: 42 · B: 275 · C: 4 × 2",
+    "mistake": "Saying 3 + 4."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 400 − 125?",
+   "look_for": {
+    "right": "A: 42 · B: 275 · C: 4 × 2",
+    "mistake": "Writing 325."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Parentheses first, then × and ÷, then + and −.",
+   "ask": "Why do we estimate first?",
+   "look_for": {
+    "right": "So we can check the answer is about right.",
+    "mistake": "Skipping the estimate."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Do the parentheses first.",
+   "ask": "What is 8 + 4?",
+   "look_for": {
+    "right": "36",
+    "mistake": "Doing 4 × 3 first: 20."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Line up the columns and add.",
+   "ask": "What is 2,345 + 1,786?",
+   "look_for": {
+    "right": "4,131",
+    "mistake": "Forgetting to carry: 3,021."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Multiply by 4, then by 20, and add.",
+   "ask": "What is 56 × 24?",
+   "look_for": {
+    "right": "1,344",
+    "mistake": "Forgetting the zero in 56 × 20."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Parentheses, then ×, then −.",
+   "ask": "What is 20 − (3 + 5) × 2?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Working left to right: 34."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Write 7.5 as 7.50.",
+   "ask": "What is 7.5 − 2.38?",
+   "look_for": {
+    "right": "5.12",
+    "mistake": "Writing 5.28 by taking the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Multiply before you add.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Multiply first: 4 × 5 = 20, then 6 + 20 = 26.",
+    "mistake": "Agreeing with 50."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Round each number.",
+   "ask": "What is 50 × 30?",
+   "look_for": {
+    "right": "b) 1,500 (50 × 30)",
+    "mistake": "Choosing 15,000."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 3, start at ★, and go as far as you can.",
+   "ask": "Which part do you do first?",
+   "look_for": {
+    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
+    "mistake": "Working left to right."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Which expressions make 24?",
+   "look_for": {
+    "right": "1: 21 · 2: 2,325 · 3: 2,052 · 4: 216 · 5: 3/5 · 6: (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18) · 7: 9.15 · 8: 216 · 9: 558 (28 × 36 = 1,008; 1,008 − 450 = 558) · 10: (5 + 3) × 4 = 32. Without parentheses it is 17.",
+    "mistake": "Circling 2 + 4 × 4."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is (6 + 9) ÷ 3?",
+   "look_for": {
+    "right": "1: 5 · 2: 1,081",
+    "mistake": "Doing 9 ÷ 3 first: 9."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the total cans, then subtract.",
+   "ask": "How many cans are left?",
+   "look_for": {
+    "right": "164 (15 × 24 = 360; 360 − 196 = 164)",
+    "mistake": "Forgetting to multiply: 24 − 196."
+   }
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "g2-metres-centimetres-and-millimetres",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose mm, cm or m, and compare lengths.",
+   "ask": "Which unit is the smallest: mm, cm or m?",
+   "look_for": {
+    "right": "mm",
+    "mistake": "Comparing the numbers only."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 16 − 9?",
+   "look_for": {
+    "right": "1: 7 · 2: 60 dirhams · 3: 17 · 4: 35",
+    "mistake": "Writing 25: adding."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 5 × 7?",
+   "look_for": {
+    "right": "1: 7 · 2: 60 dirhams · 3: 17 · 4: 35",
+    "mistake": "Writing 12: adding 5 + 7."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "A: 10 mm · B: 100 cm · C: 1 m",
+    "mistake": "Writing 10."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Which is longer, 1 m or 1 mm?",
+   "look_for": {
+    "right": "A: 10 mm · B: 100 cm · C: 1 m",
+    "mistake": "Circling 1 mm."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Choose the unit that fits, and use the same unit to compare.",
+   "ask": "Which unit fits a door?",
+   "look_for": {
+    "right": "m",
+    "mistake": "Comparing the numbers only."
+   }
+  },
+  {
+   "n": 7,
+   "say": "A crayon is small but not tiny, so we use cm.",
+   "ask": "What is the best unit for the crayon?",
+   "look_for": {
+    "right": "cm",
+    "mistake": "Circling mm because it is small."
+   }
+  },
+  {
+   "n": 8,
+   "say": "1 m is 100 cm, so it is longer.",
+   "ask": "Which sign goes between 1 m and 1 cm?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Writing = because the number is the same."
+   }
+  },
+  {
+   "n": 9,
+   "say": "7 cm is 70 mm, and 70 is more than 65.",
+   "ask": "Which length is longer?",
+   "look_for": {
+    "right": "70 mm, so 7 cm is longer",
+    "mistake": "Circling 65 mm because 65 > 7."
+   }
+  },
+  {
+   "n": 10,
+   "say": "A football field is very long.",
+   "ask": "What is the best unit for the field?",
+   "look_for": {
+    "right": "m",
+    "mistake": "Circling cm."
+   }
+  },
+  {
+   "n": 11,
+   "say": "An ant is tiny.",
+   "ask": "What is the best unit for the ant?",
+   "look_for": {
+    "right": "mm",
+    "mistake": "Circling cm."
+   }
+  },
+  {
+   "n": 12,
+   "say": "10 mm make 1 cm.",
+   "ask": "How many cm is 10 mm?",
+   "look_for": {
+    "right": "1",
+    "mistake": "Writing 10 or 100."
+   }
+  },
+  {
+   "n": 13,
+   "say": "4 cm is 40 mm, and 40 is more than 6.",
+   "ask": "Which animal is longer?",
+   "look_for": {
+    "right": "40 mm, so the worm is longer",
+    "mistake": "Circling the beetle because 6 > 4."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is the best unit for the door?",
+   "look_for": {
+    "right": "1: m · 2: cm · 3: > · 4: 100 · 5: 1 m = 100 cm, so Omar is taller",
+    "mistake": "Circling cm."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Who is taller, Mariam or Omar?",
+   "look_for": {
+    "right": "1: m · 2: cm · 3: > · 4: 100 · 5: 1 m = 100 cm, so Omar is taller",
+    "mistake": "Circling Mariam: thinking 1 m is more."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which sign goes between 50 cm and 1 m?",
+   "look_for": {
+    "right": "1: < (1 m = 100 cm) · 2: 80 mm, so 94 mm is longer",
+    "mistake": "Writing > because 50 is more than 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change to the same unit, then order.",
+   "ask": "What is the shortest length?",
+   "look_for": {
+    "right": "2 cm, 98 cm, 3 m",
+    "mistake": "Putting 3 m first: the smallest number."
+   }
+  },
+  {
+   "n": 18,
+   "say": "6 cm is 60 mm, and 60 is more than 50.",
+   "ask": "Which length is longer?",
+   "look_for": {
+    "right": "60 mm, so 6 cm is longer",
+    "mistake": "Circling 50 mm because 50 > 6."
+   }
+  },
+  {
+   "n": 19,
+   "say": "You can, but m is the best unit for a door.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. You can, but the number is very big. The best unit is m.",
+    "mistake": "Agreeing with Tiny."
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "g5-volume-counting-cubes",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find volume by counting cubes in layers.",
+   "ask": "How do we count the cubes in a cuboid quickly?",
+   "look_for": {
+    "right": "Count 1 layer, count the layers, then multiply.",
+    "mistake": "Counts only the cubes we can see."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many seconds are in 3 minutes?",
+   "look_for": {
+    "right": "1: 63 · 2: 180 · 3: 9 · 4: 3,337",
+    "mistake": "Writing 300 for box 2: uses 100 seconds a minute."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 5,204 − 1,867?",
+   "look_for": {
+    "right": "1: 63 · 2: 180 · 3: 9 · 4: 3,337",
+    "mistake": "Writing 4,663: takes the smaller digit from the bigger."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many squares are in 3 rows of 4?",
+   "look_for": {
+    "right": "A: 6 cubes · B: 12 squares · C: 36",
+    "mistake": "Writing 7 squares for B: adds 4 + 3."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What is 12 × 3?",
+   "look_for": {
+    "right": "A: 6 cubes · B: 12 squares · C: 36",
+    "mistake": "Writing 15 for C: adds."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Count 1 layer, count the layers, and multiply.",
+   "ask": "What is the unit for 1 cube 1 cm on each edge?",
+   "look_for": {
+    "right": "1 cm³ (cubic centimeter)",
+    "mistake": "Writes cm² for volume."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count 1 layer first.",
+   "ask": "How many cubes are in each layer?",
+   "look_for": {
+    "right": "6 × 3 = 18 cm³",
+    "mistake": "Writing 9: adds 6 + 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Count each layer, even the hidden cubes.",
+   "ask": "How many cubes are in the bottom layer?",
+   "look_for": {
+    "right": "Bottom 6 + middle 4 + top 2 = 12 cm³",
+    "mistake": "Counting only the cubes we can see."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Count 1 layer, then the layers.",
+   "ask": "How many layers are there?",
+   "look_for": {
+    "right": "12 × 2 = 24 cubic inches",
+    "mistake": "Writing 12: counts 1 layer only."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Count 1 layer, then the layers.",
+   "ask": "How many cubes are in 1 layer?",
+   "look_for": {
+    "right": "10 × 2 = 20 cm³",
+    "mistake": "Writing 12: adds 10 + 2."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Some cubes are hidden under the top.",
+   "ask": "How many cubes are in each full layer?",
+   "look_for": {
+    "right": "2 layers of 6 = 12, and 2 on top: 14 cubic units",
+    "mistake": "Counting only the faces we can see."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Tiny added the layer and the layers.",
+   "ask": "How many cubes are in each layer?",
+   "look_for": {
+    "right": "No. 9 cubes in each layer and 2 layers: 9 × 2 = 18 cm³.",
+    "mistake": "Saying Yes: 9 + 2 = 11."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "How many cubes are in 1 layer of the box?",
+   "look_for": {
+    "right": "1: 8 cm³ · 2: 4 × 3 = 12 cm³ · 3: A (3 × 2 × 2 = 12). B is 8, C is 6. · 4: 10 in each layer × 3 layers = 30 cubic inches · 5: 8 + 4 + 1 = 13 cubic units · 6: 1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
+    "mistake": "Writing 12 for 6: adds 3 + 4 + 5."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 3 × 2 × 2?",
+   "look_for": {
+    "right": "1: 8 cm³ · 2: 4 × 3 = 12 cm³ · 3: A (3 × 2 × 2 = 12). B is 8, C is 6. · 4: 10 in each layer × 3 layers = 30 cubic inches · 5: 8 + 4 + 1 = 13 cubic units · 6: 1 layer: 4 × 5 = 20. 3 layers: 20 × 3 = 60 cubes.",
+    "mistake": "Missing hidden cubes in 5."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 9 × 2?",
+   "look_for": {
+    "right": "1: 9 × 2 = 18 cm³ · 2: 7 cm³",
+    "mistake": "Writing 11 for 1: adds 9 + 2."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each sentence.",
+   "ask": "Do hidden cubes count?",
+   "look_for": {
+    "right": "True. False (hidden cubes fill space too). True.",
+    "mistake": "Saying True for hidden cubes do not count."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find 3 numbers that multiply to 24.",
+   "ask": "What is 4 × 3 × 2?",
+   "look_for": {
+    "right": "Any, e.g. 4 × 3 × 2 or 6 × 2 × 2.",
+    "mistake": "Writing 8 × 8 × 8: adds to 24."
+   }
+  }
+ ]
+}
