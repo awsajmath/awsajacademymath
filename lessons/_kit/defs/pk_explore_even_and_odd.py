@@ -366,3 +366,48 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 4 is even (everyone has a partner); 5 is odd (one left over)', tool={'k': 'sharemat', 'n': 4, 'groups': 2, 'kind': 'counter', 'pairs': True}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+_PAIR = "Reteach the prerequisite: make pairs: 2 children hold hands. Then put cubes 2 by 2, side by side. Is anyone left with no partner?"
+_CNT = "Reteach the prerequisite: count to 10: touch each one once and say one number. The last number is how many."
+# a partly worked We Do 1 (the I Do 1 type): 5 spots are counted and 4 are already in pairs in the frame; children put the last one and say odd or even
+add_problem(L, "wedo", dict(prompt="Count the spots. Find: odd or even.", svg=show(alien(eyes=2, spots=5, s=220, col=BLUE), 4),
+                            a="5 spots. One is left over: “5 is odd.”",
+                            notes="Partly worked: the spots are counted (5) and 4 are already in the frame in pairs. Children put the last counter: it has no partner. All say: “5 is odd.”"),
+            dict(intro="In this problem we finish the last step.", point="4 spots are in pairs. The last spot has no partner, so 5 is odd.",
+                 steps=["Count the spots together: 5.", "Point to the frame: 4 are in pairs.", "Children put the last counter: no partner.", "Say: “5 is odd. One is left over.”"],
+                 say="“4 are in pairs. Put the last one. Does it have a partner?”", student="“5 is odd because one is left over.”",
+                 ell="Frame: “___ is odd because one is left over.”", tier2="Put real cubes 2 by 2 on the table.",
+                 watch="Saying even because there are many. Response: “Look at the last one. Does it have a partner?”", stuck=_PAIR,
+                 tools=[{"k": "tenframe", "count": 5}]),
+            _odd(5, "spot"), best=_PR(5), tools=_PS(5),
+            nopencil=dict(mode='hold_up', card='word', prompt='Show the odd card or the even card.', choices=['odd', 'even'], answer='odd',
+                          correct_when='Shows odd: 5 spots, one is left over', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'cube', 'pairs': True}), at=0)
+
+
+def _alone(n, kind, word):
+    return (dict(stars=1, prompt=f"Circle the {word} with no partner.", svg=F(pairs(n, kind, s=64 if n < 7 else 56, gap=18)), a=f"the {word} on its own (top right): {n} is odd"),
+            dict(intro=f"In this problem we find the {word} with no partner.", steps=["Look at the pairs: 2 and 2.", "Find the one on its own.", "Circle it."],
+                 point=f"★ {n} is odd: the {word}s make pairs and one is left over.", tell="“Find the one on its own.”", ell=f"Frame: “This {word} has no partner.”",
+                 tier2=f"Put a cube on each {word}. Move the cubes into pairs.", watch=f"Circling a {word} in a pair. Response: “Does this one have a partner? Find the one on its own.”",
+                 stuck=_PAIR, tools=[{"k": "tenframe", "count": n}]),
+            _odd(n, word))
+
+
+# 3 ★ of one type in a row (circle the one with no partner): 7 apples, and new 5 strawberries and 9 cars; "everyone has a partner" follows
+add_problem(L, "youdo", *_alone(5, "strawberry", "strawberry"), best=_PR(5, "strawberry"), tools=_PS(5, "strawberry"),
+            nopencil=dict(mode='point', prompt='Point to the strawberry with no partner.', choices=['top', 'bottom'], answer='top', at='top',
+                          correct_when='Points to the strawberry on its own (top right): 5 is odd', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'strawberry', 'pairs': True}), at=1)
+add_problem(L, "youdo", *_alone(9, "car", "car"), best=_PR(9, "car"), tools=_PS(9, "car"),
+            nopencil=dict(mode='point', prompt='Point to the car with no partner.', choices=['top', 'bottom'], answer='top', at='top',
+                          correct_when='Points to the car on its own (top right): 9 is odd', tool={'k': 'sharemat', 'n': 9, 'groups': 2, 'kind': 'car', 'pairs': True}), at=2)
+fill_teacher(L, {
+    "prereq": [(None, _CNT), (None, None)],
+    "ido": [(None, _PAIR), (None, _PAIR)],
+    "wedo": [(None, None), (None, _PAIR), (None, _PAIR), (None, _PAIR), (None, _PAIR)],
+    "youdo": [(None, _PAIR), (None, None), (None, None), (None, _PAIR), (None, _PAIR), (None, _PAIR)],
+    "exit": [("“Put the counters in pairs. Is one left over? Odd or even?”", _PAIR)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the ___ with no partner" problems
