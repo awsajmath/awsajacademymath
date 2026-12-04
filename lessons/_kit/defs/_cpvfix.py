@@ -70,3 +70,12 @@ def add_problem(L, sec, prob, note, support, best=None, tools=None, nopencil=Non
     L[sec].append(prob)
     if 'nopencil' in L: L['nopencil'].setdefault(sec, [None] * (len(L[sec]) - 1)).append(None)
     move(L, sec, len(L[sec]) - 1, len(L[sec]) - 1 if at is None else at)
+
+
+def set_stars(p, n):
+    """change a You Do problem's star level, and the stars at the start of its note's teaching point"""
+    p["stars"] = n
+    g = p["guide"]; s = re.sub(r"(<h4>Teaching point</h4><p>)★+", r"\g<1>" + "★" * n, str(g))
+    if hasattr(g, "kw"):
+        s2 = type(g)(s); s2.kw = dict(g.kw); s = s2
+    p["guide"] = s
