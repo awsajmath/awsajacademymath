@@ -16,7 +16,7 @@ Updated 4 Dec by the first account. Edit this file when you take or finish somet
 ## Strand rollout (new sessions Tim starts)
 One session per strand, from `handoff/STRAND_ROLLOUT_PROMPTS.md`, on branch `strand-<slug>`.
 
-## Second account (in progress when it paused)
+## Second account (active again on 4 Dec: the picture audits and the hands swap, among others)
 - tools-frame (gear, Show steps)
 - paper-pilot (digit boxes)
 - audit-assessments (key PDFs still to rebuild)
