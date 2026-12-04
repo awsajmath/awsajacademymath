@@ -350,6 +350,19 @@ CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radiu
               ".sch{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.02em .3em;margin:.1em .22em;"
               "line-height:1.25;background:#fff;white-space:nowrap}"
               ".frame:has(.sch),.frame:has(.spick){white-space:nowrap}")   # the choices stay on one line, side by side
+# one joined answer box (Tim, 4 Dec, Simplify item 7 and DESIGN_RULES 1): when a problem's whole work line is one blank and
+# its answer is a number, the slide shows a joined box with a space per digit (light dashed dividers), centered
+JBOX_CSS = (".jbox{font-size:1.6em;display:inline-flex;border:4px solid #111;border-radius:12px;background:#fff;vertical-align:middle;margin:.1em 0}"
+            ".jbox i{display:block;width:.95em;height:1.25em}.jbox i+i{border-left:2px dashed #888}.jbox b{display:block;width:.3em;"
+            "height:1.25em;border-left:2px dashed #888;position:relative}.jbox b::after{content:',';position:absolute;left:-.12em;bottom:-.1em}")
+def jbox(answer):
+    """the joined answer box for a number answer ("268", "1,000"), or None."""
+    m = re.match(r"\s*(\d{1,3}(?:,\d{3})+|\d+)\b(?!\s*[/.:]\d|,\s*\d|\s+(?:and|or)\b|\s*[-+×÷=<>])", H.unescape(answer or ""))
+    if not m: return None
+    cells = "".join("<b></b>" if ch == "," else "<i></i>" for ch in m.group(1)).replace("<i></i><b></b>", "<i></i><b></b>")
+    return f'<span class="jbox">{cells}</span>'
+
+
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
 YD_CSS = ("<style>.ylist .yw{margin-left:.7em;color:#222;white-space:nowrap;font-size:1.45em}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.7em;vertical-align:middle}"
           ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}"
@@ -378,6 +391,7 @@ def slide(sec, inner, notes="", answer=""):
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
     if 'class="sch"' in inner or 'class="spick"' in inner: inner = f"<style>{CHOICE_CSS}</style>" + inner
+    if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
     notes = stack_fracs(H.escape(H.unescape(notes or ""), quote=False))          # notes are HTML now: fractions stacked there too
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
@@ -465,11 +479,14 @@ def build(L, youdo=None, extra=None, exits=None):
         if lt:
             bv = box_letters(v, lt)
             if bv: v, work = bv, ""
+        if work.strip() == "___" and jbox(p.get("a")):
+            work = "\x05"                       # replaced by the joined box below (after escaping)
         if p.get("big"):
             return f'<div class="bignum">{esc(p["big"])}</div>'
+        jb = lambda t: t.replace("\x05", jbox(p.get("a")) or "___")
         if v:
-            return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
-        return f'<div class="frame huge">{lines_html(work)}</div>' if work else ""
+            return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
+        return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
     def prob(sec, n, p, stars=0):
         st = "★" * stars + " " if stars else ""
         body = pbody(p)
@@ -494,8 +511,14 @@ def build(L, youdo=None, extra=None, exits=None):
     # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
                    for i, p in enumerate(ys))
-    S.append(slide("You Do", bar("You Do", T, "You Do") + YD_CSS + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
-                   notes_text("Now you try. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.")))
+    # one You Do problem per slide, large and centered with its picture (Tim, 4 Dec, Simplify item 7); the first one's notes
+    # carry the start line ("Turn to page 3 ..."; render_site writes the real page)
+    for i, p in enumerate(ys):
+        st = "★" * p.get("stars", 0) + " " if p.get("stars") else ""
+        pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
+        nt = teacher_notes(p)
+        if i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
+        S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{i + 1}</b><div class="prompt">{esc(st)}{pr}</div>{pbody(p)}', nt, p["a"]))
     items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines

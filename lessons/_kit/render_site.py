@@ -72,12 +72,12 @@ def render(L):
     else:
         wslide = L.get('warm_guide', '')
     per = ['', wslide, wslide, pre, pre, L.get('learn_guide', '')]
-    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [yd, yd, ex] + [L[k][i].get('guide', '') for k, i in xk]
+    per += [p.get('guide', '') for p in L['ido']] + [p.get('guide', '') for p in L['wedo']] + [L['youdo'][i].get('guide', '') for i in yk] + [yd, ex] + [L[k][i].get('guide', '') for k, i in xk]   # one slide per You Do problem (Tim, 4 Dec), then the answers
     assert len(per) == len(S), (len(per), len(S))
     # the student-facing line for each slide's guide (lesson line on the title and Learn slides, the problem's own line on
     # I Do, We Do and Extra Practice slides), shown first in the guide panel (Tim, Q9)
     si = L.get('student_intro', '')
-    intros = [si, '', '', '', '', si] + [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + ['', '', '']
+    intros = [si, '', '', '', '', si] + [R.student_line(p) for p in L['ido']] + [R.student_line(p) for p in L['wedo']] + [R.student_line(L['youdo'][i]) for i in yk] + ['', '']
     intros += [R.student_line(L[k][i]) for k, i in xk]
     per = [R.stack_fracs(x) for x in per]; intros = [R.stack_fracs(x) for x in intros]
     lesson = {'id': L['id'], 'grade': gid, 'gradeName': L['grade'], 'title': L['title'], 'wrm': L.get('wrm', ''),
