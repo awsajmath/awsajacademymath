@@ -7,7 +7,8 @@ generator, make one regenerated problem and compare it with the original:
            then by number of digits)?
 - picture: does one have a picture and the other not?
 - wording: does the original ask to choose (circle, point, a b c) or ask two things, where the regenerated
-           problem asks one thing and is written in boxes?
+           problem asks one thing and is written in boxes? (A problem coverage.py gives params.form 'circle'
+           is circled in place too, so it does not count as "choose".)
 
     python3 lessons/regen/audit.py [--json OUT.json] [--md OUT.md] [--section before|after]
 """
@@ -245,7 +246,8 @@ def audit():
                 row["issues"].append(("picture", "original has a picture, regenerated has none" if r["pic"] else "regenerated has a picture, original has none"))
             if TWO.search(r["text"]) or re.search(r";| · ", r["answer"]):
                 row["issues"].append(("two asks", "the original asks for more than one answer; regenerated asks one"))
-            elif CHOOSE.search(r["text"]) or re.match(r"\s*[a-d]\)", r["answer"]):
+            elif (CHOOSE.search(r["text"]) or re.match(r"\s*[a-d]\)", r["answer"])) and q["params"].get("form") != "circle":
+                # a problem given the circle form (coverage.py: params.form 'circle') is circled in place, so it is not "choose"
                 row["issues"].append(("choose", "the original asks to circle or point; regenerated asks to write in boxes"))
             if t == "count":
                 m = re.search(r"(?:Count the|How many|Touch and count the) ([a-z-]+)", r["text"], re.I)

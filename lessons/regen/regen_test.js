@@ -119,6 +119,8 @@ function readRoundLine(p, n, place, a) {
   ok(+box[1] >= 0 && +box[1] + +box[3] <= VW && ax > +box[1] && ax < +box[1] + +box[3], what + 'the number box is inside the picture, above the arrow');
   ok(wid(nT[0]) + 8 <= +box[3], what + 'the number fits in its box');
 }
+// circle problems: the indexes of the circle items that are right, by the solver's own test (null otherwise)
+function circled(p, isRight) { return p.choices ? p.choices.items.map((x, i) => (isRight(x) ? i : -1)).filter((i) => i >= 0) : undefined; }
 
 // ---------------------------------------------------------- independent solvers
 // Each returns { answer: [strings], score: [difficulty tuple] }
@@ -130,7 +132,7 @@ const solve = {
       const kinds = new Set(lo.map((o) => o.kind)), kind = lo[0].kind;
       ok(lo.every((o) => o.real), 'count: every object is the checked lesson drawing');
       ok(kinds.size === 1, 'count: one kind of object in a picture');
-      ok(p.prompt === 'How many ' + OBJ[kind].many + '?', 'count: the question names the object drawn');
+      ok(p.prompt === 'How many ' + OBJ[kind].many + '?' + (p.choices ? ' Circle the number.' : ''), 'count: the question names the object drawn');
       ok(lo.every((o) => Math.max(o.w, o.h) >= 24), 'count: each object is big enough to see');
       const vb = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p.picture), W = +vb[1], H = +vb[2];
       ok(lo.every((o) => o.x >= -0.5 && o.y >= -0.5 && o.x + o.w <= W + 0.5 && o.y + o.h <= H + 0.5), 'count: no object is cut off');
@@ -144,7 +146,7 @@ const solve = {
     }
     const scatter = /aria-label="objects"/.test(p.picture) ? 1 : 0;
     const bucket = [3, 5, 10, 20, 50, 99].findIndex((x) => n <= x);
-    return { answer: [String(n)], score: [bucket, scatter] };
+    return { answer: [String(n)], score: [bucket, scatter], correct: circled(p, (x) => num(x) === n) };
   },
   moreless(p) {
     const m = /^Find ([\d,]+) (more|less) than ([\d,]+)\.$/.exec(p.prompt);
@@ -165,10 +167,18 @@ const solve = {
     return { answer: parts, score: [digits(n), innerZero(n) ? 1 : 0, n] };
   },
   compare(p) {
-    const m = /^([\d,]+) \[\] ([\d,]+)$/.exec(p.frame), a = num(m[1]), b = num(m[2]);
+    let a, b, correct;
+    if (p.choices) {  // circle the greater (smaller) number: the two numbers are the circle items
+      const w = /^Circle the (greater|smaller) number\.$/.exec(p.prompt);
+      ok(!!w && p.choices.items.length === 2, 'compare circle: the prompt says greater or smaller; two numbers');
+      [a, b] = p.choices.items.map(num);
+      const want = w && w[1] === 'smaller' ? Math.min(a, b) : Math.max(a, b);
+      correct = circled(p, (x) => num(x) === want);
+      if (p.picture) ok(countObjects(p.picture) === a + b || readBlocks(p.picture) === a + b, 'compare circle: the picture shows the two numbers');
+    } else { const m = /^([\d,]+) \[\] ([\d,]+)$/.exec(p.frame); a = num(m[1]); b = num(m[2]); }
     const sa = String(a), sb = String(b);
     let pre = 0; if (sa.length === sb.length) while (sa[pre] === sb[pre]) pre++;
-    return { answer: [a > b ? '>' : a < b ? '<' : '='], score: [Math.max(digits(a), digits(b)), Math.max(a, b) > 5 ? 1 : 0, sa.length === sb.length ? 1 : 0, pre, -Math.abs(a - b) / Math.pow(10, Math.max(sa.length, sb.length) - 1)] };
+    return { correct, answer: [a > b ? '>' : a < b ? '<' : '='], score: [Math.max(digits(a), digits(b)), Math.max(a, b) > 5 ? 1 : 0, sa.length === sb.length ? 1 : 0, pre, -Math.abs(a - b) / Math.pow(10, Math.max(sa.length, sb.length) - 1)] };
   },
   order(p) {
     const nums = p.frame.split(/\s{2,}/).map(num), up = /smallest to greatest/.test(p.prompt);
@@ -196,10 +206,11 @@ const solve = {
     return { answer: [fmt(a)], score: [digits(n), kind] };
   },
   digitvalue(p) {
-    const m = /^What is the value of the (\d) in ([\d,]+)\?$/.exec(p.prompt), d = m[1], s = m[2].replace(/,/g, '');
+    const m = /^(?:What is the value of the (\d) in ([\d,]+)\?|Circle the value of the (\d) in ([\d,]+)\.)$/.exec(p.prompt), d = m[1] || m[3], s = (m[2] || m[4]).replace(/,/g, '');
     ok(s.split(d).length === 2, 'digitvalue: the digit appears once');
     const k = s.length - 1 - s.indexOf(d);
-    return { answer: [fmt(Number(d) * Math.pow(10, k))], score: [s.length, p.picture ? 0 : 1] };
+    const val = Number(d) * Math.pow(10, k);
+    return { answer: [fmt(val)], score: [s.length, p.picture ? 0 : 1], correct: circled(p, (x) => num(x) === val) };
   },
   times10(p) {
     const m = /^Find ([\d,.]+) (×|÷) ([\d,]+)\.$/.exec(p.prompt), pw = Math.log10(num(m[3]));
@@ -257,7 +268,8 @@ function lt(a, b) { for (let i = 0; i < Math.max(a.length, b.length); i++) { if 
 
 // ---------------------------------------------------------- what to sweep
 const PARAMS = {
-  count: [{}], tensones: [{}], partition: [{}], compare: [{}], numberline: [{}], digitvalue: [{}], numwords: [{}],
+  count: [{}, { form: 'circle' }], tensones: [{}], partition: [{}], numberline: [{}], digitvalue: [{}, { form: 'circle' }], numwords: [{}],
+  compare: [{}, { form: 'circle' }, { form: 'circle', which: 'greater' }, { form: 'circle', which: 'smaller' }],
   moreless: [{ delta: 1, dir: 'more' }, { delta: 1, dir: 'less' }, { delta: 10, dir: 'more' }, { delta: 10, dir: 'less' }, { delta: 100, dir: 'more' },
     { delta: 100, dir: 'less' }, { delta: 1000, dir: 'more' }, { delta: 10000, dir: 'less' }, { delta: 100000, dir: 'more' }],
   order: [{ dir: 'up' }, { dir: 'down' }],
@@ -273,6 +285,7 @@ const BANNED = /\btest\b|\bTA\b|—|colour|favourite|centre|metre|litre|grey|beh
 // lettered choices (DESIGN_RULES 2, option 5): 2 to 4 different items, exactly one right, the answer is its letter
 function checkChoices(p, s, what) {
   const c = p.choices;
+  if (c.style === 'circle') return checkCircle(p, s, what);
   ok(c.style === 'list' && c.items.length >= 2 && c.items.length <= 4, what + ': 2 to 4 lettered choices');
   ok(JSON.stringify(c.letters) === JSON.stringify(['A', 'B', 'C', 'D'].slice(0, c.items.length)), what + ': choices lettered A, B, C');
   ok(new Set(c.items).size === c.items.length, what + ': the choices are all different');
@@ -280,6 +293,22 @@ function checkChoices(p, s, what) {
   ok(s.correct && s.correct[0] === c.right && p.answer === c.letters[c.right], what + ': answer is correct');
   ok(p.boxes.length === 0 && p.answerParts.length === 1, what + ': a choice problem has no digit boxes');
   ok(c.items.every((x) => !/<svg/.test(x)), what + ': choices are plain text');
+}
+// circle in place (DESIGN_RULES 2, "when the choices ARE the question"): 2 to 4 different items, no letters,
+// exactly one right (worked out by the solver), the answer is that item, and the key names every wrong item's mistake.
+// Same size, one line and centered is a matter for the demo (looked at with Playwright).
+function checkCircle(p, s, what) {
+  const c = p.choices;
+  ok(c.items.length >= 2 && c.items.length <= 4, what + ': 2 to 4 circle items');
+  ok(c.letters.length === 0, what + ': circle items have no letters');
+  ok(new Set(c.items).size === c.items.length, what + ': the circle items are all different');
+  ok(Array.isArray(s.correct) && s.correct.length === 1, what + ': exactly one circle item is right');
+  ok(s.correct && s.correct[0] === c.right && p.answer === c.items[c.right], what + ': answer is correct');
+  ok(p.boxes.length === 0 && p.answerParts.length === 1 && p.answerParts[0] === p.answer, what + ': a circle problem has no digit boxes');
+  ok(c.items.every((x) => /^[\d,]+$/.test(x)), what + ': circle items are plain numbers');
+  ok(c.items.every((x, i) => i === c.right || (c.why[i] && p.key.mistake.indexOf(x + ' = ' + c.why[i]) >= 0)), what + ': the key names the mistake behind each wrong item');
+  ok(!c.items.some((x) => /^0$/.test(x)) || c.items[c.right] === '0', what + ': no 0 as a wrong item');
+  ok(/Circle/.test(p.prompt), what + ': the prompt says Circle');
 }
 function checkProblem(p, what) {
   const s = solve[p.type](p);
