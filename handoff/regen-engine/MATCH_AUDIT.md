@@ -522,3 +522,162 @@ Grouped by the rule that matched it. Each line: grade, lesson, part and number, 
 Counting objects the lessons use that are not in the picture set: dots (8), pom-poms (8), beads (7), straws (5), bears (3), red (3), cups (2), can (2), starfish (2), bowls (1), spoons (1), candles (1), beanbags (1), bean (1), children (1), top (1), crabs (1), dogs (1), single (1), in (1).
 
 <!-- end before -->
+
+<!-- after -->
+## After the fix
+
+992 matched problems of 2,833 CPV lesson problems. **Wrong type: 0**. Right type with nothing to fix: 511. Right type but: range off 51, picture differs 244, asks to choose 120, asks more than one thing 159, object not in the picture set 51, engine could not make it 0.
+
+| Type | Matched | Wrong type | Right, nothing to fix | Range off | Picture differs | Choose (circle) | Two or more asks |
+|---|---|---|---|---|---|---|---|
+| count | 198 | 0 | 128 | 1 | 0 | 63 | 6 |
+| sequence | 175 | 0 | 115 | 16 | 12 | 15 | 23 |
+| round | 96 | 0 | 7 | 2 | 64 | 4 | 33 |
+| compare | 95 | 0 | 41 | 13 | 40 | 15 | 16 |
+| moreless | 92 | 0 | 54 | 0 | 27 | 9 | 8 |
+| tensones | 90 | 0 | 67 | 1 | 6 | 2 | 15 |
+| partition | 66 | 0 | 36 | 0 | 20 | 0 | 15 |
+| numberline | 60 | 0 | 31 | 1 | 0 | 1 | 27 |
+| order | 52 | 0 | 17 | 1 | 33 | 0 | 2 |
+| times10 | 32 | 0 | 9 | 12 | 17 | 2 | 6 |
+| digitvalue | 28 | 0 | 5 | 0 | 23 | 8 | 4 |
+| numwords | 8 | 0 | 1 | 4 | 2 | 1 | 4 |
+
+### Every wrong match
+
+Grouped by the rule that matched it. Each line: grade, lesson, part and number, the problem, what it really is.
+
+### Right type, but different (examples, 3 per kind and type)
+
+- choose, compare: K K_Fewer_more_same, Check 3: "Which number is bigger? Circle it. 2 5": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, compare: K K_Less_than_greater_than_equal_to, Check 3: "Which number is smaller? Circle it. 4 7": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, compare: K K_Order_objects_and_numbers, Check 1: "Which number is greater? Circle it. 4 6": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, count: PK PK_Find_1_2_and_3, We Do 1: "Count the ducks. Circle the number.": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, count: PK PK_Find_1_2_and_3, You Do 1: "Count the fish. Circle the number.": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, count: PK PK_Find_1_2_and_3, You Do 2: "Count the cars. Circle the number.": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, digitvalue: G2 G2_Partition_numbers_to_1000, We Do 3: "Circle the value of the 6 in 462. | 462 6 60 600": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, digitvalue: G2 G2_Partition_numbers_to_1000, Exit ticket 2: "Circle the value of the 3 in 390. | 3 30 300": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, digitvalue: G2 G2_Flexible_partitioning_of_numbers_to_1000, Check 2: "Circle the value of the 3 in 234. 3 30 300": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, moreless: K K_1_more, We Do 3: "Circle 1 more than 6.": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, moreless: K K_1_more, You Do 5: "Circle 1 more than 1.": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, moreless: K K_1_more, You Do 7: "Which is 1 more than 7? Circle it. | 6 8 9": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, numberline: G1 G1_10s_on_the_number_line_to_100, Exit ticket 2: "The line starts at 20. Circle the number the arrow is on. | 50 60": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, numwords: G2 G2_Read_write_numbers_to_1000, We Do 5: "Circle the numeral for six hundred fifty. | 615 650 6050": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, round: G4 G4_Round_to_nearest_10_100_or_1000, You Do 6: "Round 21,075 to the nearest 1,000. Circle the answer. | a) 20,000 b) 21,000 c) 2": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, round: G4 G4_Round_to_nearest_10_100_or_1000, Exit ticket 2: "Round 8,500 to the nearest 1,000. Circle the answer. | a) 8,000 b) 8,500 c) 9,00": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, round: G4 G4_Round_within_1000000, We Do 4: "Round 82,519 to the nearest 1,000. Circle the answer. | a) 82,000 b) 83,000 c) 8": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, sequence: PK PK_Represent_9_and_10, We Do 5: "Find the missing number card.": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, sequence: PK PK_Continue_patterns_beyond_10_10_13, Check 1: "Count on. Circle what comes next. [PIC][PIC][PIC]": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, sequence: PK PK_Continue_patterns_beyond_10_10_13, I Do 1: "The children count around the circle. What comes after 10?": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, tensones: G1 G1_Count_objects_to_100_by_making_10s, I Do 2: "Circle groups of 10. Count. | groups of 10 and more The number is .": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, tensones: G2 G2_Represent_numbers_to_100, You Do 6: "Which number is 8 tens and 5 ones? Circle it. | a) 58 b) 85 c) 805": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, times10: G4 G4_Powers_of_10, You Do 6: "Which number is 100 times the size of 35? Circle. | a) 350 b) 3,500 c) 35,000 d)": the original asks to circle or point; regenerated asks to write in boxes.
+- choose, times10: G5 G5_Powers_of_10, You Do 5: "Circle the number that is 1,000 times the size of 85. | a) 850 b) 8,500 c) 85,00": the original asks to circle or point; regenerated asks to write in boxes.
+- picture, compare: K K_Fewer_more_same, Check 3: "Which number is bigger? Circle it. 2 5": regenerated has a picture, original has none.
+- picture, compare: K K_Less_than_greater_than_equal_to, Check 3: "Which number is smaller? Circle it. 4 7": regenerated has a picture, original has none.
+- picture, compare: K K_Less_than_greater_than_equal_to, You Do 5: "Write <, > or =. | five 5 8 2": regenerated has a picture, original has none.
+- picture, digitvalue: G2 G2_Partition_numbers_to_1000, We Do 3: "Circle the value of the 6 in 462. | 462 6 60 600": regenerated has a picture, original has none.
+- picture, digitvalue: G2 G2_Partition_numbers_to_1000, You Do 6: "Write the value of the 3. | 137: 390:": regenerated has a picture, original has none.
+- picture, digitvalue: G2 G2_Partition_numbers_to_1000, Exit ticket 2: "Circle the value of the 3 in 390. | 3 30 300": regenerated has a picture, original has none.
+- picture, moreless: K K_1_less, You Do 6: "Circle 1 less than 10. | 11 9 8": regenerated has a picture, original has none.
+- picture, moreless: K K_1_less, Exit ticket 2: "Find 1 less than 9. | 1 less than 9 is .": regenerated has a picture, original has none.
+- picture, moreless: K K_The_number_line, Check 2: "1 more than 8 is": regenerated has a picture, original has none.
+- picture, numwords: G2 G2_Read_write_numbers_to_1000, We Do 2: "Write the numeral for four hundred twenty-three.": original has a picture, regenerated has none.
+- picture, numwords: G4 G4_Numbers_to_1000000, Exit ticket 2: "Write the numeral for three hundred thousand, forty-two.": original has a picture, regenerated has none.
+- picture, order: K K_Recognise_numbers_as_words, You Do 10: "Write the numerals in order. | , ,": original has a picture, regenerated has none.
+- picture, order: K K_Order_objects_and_numbers, I Do 2: "Order the cube trains from greatest to smallest. | , ,": original has a picture, regenerated has none.
+- picture, order: K K_Order_objects_and_numbers, We Do 3: "Order from smallest to greatest. | , ,": original has a picture, regenerated has none.
+- picture, partition: G1 G1_Partition_numbers_to_100, Exit ticket 1: "Partition 74. | 74 has tens and ones. 74 = +": regenerated has a picture, original has none.
+- picture, partition: G1 G1_Write_numbers_to_100_in_expanded_form, You Do 5: "Write 52 in expanded form. | 52 = +": regenerated has a picture, original has none.
+- picture, partition: G1 G1_Write_numbers_to_100_in_expanded_form, Exit ticket 1: "Write 68 in expanded form. | 68 = +": regenerated has a picture, original has none.
+- picture, round: G3 G3_Round_to_the_nearest_10, I Do 1: "Round 73 to the nearest 10. | 73 rounds to": original has a picture, regenerated has none.
+- picture, round: G3 G3_Round_to_the_nearest_10, I Do 2: "Round 75 to the nearest 10. | 75 rounds to": original has a picture, regenerated has none.
+- picture, round: G3 G3_Round_to_the_nearest_10, I Do 3: "Round 144 to the nearest 10. | 144 rounds to": original has a picture, regenerated has none.
+- picture, sequence: K K_Count_backwards_within_10, You Do 7: "What comes before 9? Circle it. | 10 8 7": regenerated has a picture, original has none.
+- picture, sequence: K K_Count_backwards_within_10, Exit ticket 2: "What comes before 8? | Before 8 is .": regenerated has a picture, original has none.
+- picture, sequence: K K_Count_from_20_to_50, Check 2: "What comes after 19?": regenerated has a picture, original has none.
+- picture, tensones: K K_Groups_of_tens_and_ones, You Do 5: "Complete. | = 3 tens and 9 ones": regenerated has a picture, original has none.
+- picture, tensones: G1 G1_Use_a_place_value_chart, Check 1: "2 tens and 6 ones is": regenerated has a picture, original has none.
+- picture, tensones: G1 G1_Partition_numbers_to_100, Exit ticket 2: "Find the number. | has 5 tens and 8 ones.": regenerated has a picture, original has none.
+- picture, times10: G3 G3_Number_line_to_1000, Check 2: "1,000 ÷ 10 =": regenerated has a picture, original has none.
+- picture, times10: G4 G4_Powers_of_10, Check 2: "Complete. 6 × 10 =": regenerated has a picture, original has none.
+- picture, times10: G4 G4_Powers_of_10, You Do 5: "What is one-tenth the size of 7,200? | one-tenth of 7,200 =": regenerated has a picture, original has none.
+- range, compare: K K_Fewer_more_same, Check 3: "Which number is bigger? Circle it. 2 5": original 5, regenerated 9.
+- range, compare: K K_Less_than_greater_than_equal_to, I Do 2: "Count. Write <, > or =. | 4 4": original 4, regenerated 9.
+- range, compare: K K_Less_than_greater_than_equal_to, You Do 1: "Count. Write <, > or =. | 5 3": original 5, regenerated 9.
+- range, count: G1 G1_Count_on_to_120, Check 3: "Count the straws. [PIC]": original 100, regenerated 30.
+- range, numberline: K K_Use_a_number_line_to_20, You Do 1: "What number is the arrow pointing to? | The arrow points to .": original 3, regenerated 6.
+- range, numwords: K K_Recognise_numbers_as_words, You Do 1: "Write the numeral for each word. | one ten": original 10, regenerated 16.
+- range, numwords: K K_Recognise_numbers_as_words, You Do 2: "Write the numeral for each word. | four six": original 6, regenerated 16.
+- range, numwords: K K_Recognise_numbers_as_words, You Do 3: "Write the numeral for each word. | two nine": original 9, regenerated 16.
+- range, order: K K_Recognise_numbers_as_words, You Do 10: "Write the numerals in order. | , ,": original 3, regenerated 9.
+- range, round: G3 G3_Round_to_the_nearest_100, We Do 4: "Round 31 to the nearest 100. | 31 rounds to": original 31, regenerated 422.
+- range, round: G3 G3_Round_to_the_nearest_100, Exit ticket 2: "Round 44 and 250 to the nearest 100. | 44 rounds to 250 rounds to": original 44, regenerated 422.
+- range, sequence: PK PK_1_more, Check 2: "Which number comes next? [PIC][PIC][PIC] [PIC]": original 4, regenerated 6.
+- range, sequence: PK PK_1_less, Check 1: "Count back. Which number is next? [PIC][PIC][PIC] [PIC]": original 2, regenerated 6.
+- range, sequence: PK PK_1_less, We Do 3: "Count back: 5, 4, 3, 2, 1, blast off! What number is before 3?": original 5, regenerated 6.
+- range, tensones: G1 G1_Use_a_place_value_chart, You Do 5: "Complete the sentences. | tens and ones The number is .": original 9, regenerated 13.
+- range, times10: G4 G4_Powers_of_10, I Do 1: "What is 10 times the size of 513? What is 100 times the size? | 513 × 10 = 513 ×": original 51,300, regenerated 1,830.
+- range, times10: G4 G4_Powers_of_10, We Do 1: "What is 100 times the size of 361? | 361 × 10 = 3,610. 361 × 100 =": original 36,100, regenerated 1,830.
+- range, times10: G4 G4_Powers_of_10, You Do 3: "What is 10 times the size of 1,306?": original 13,060, regenerated 1,830.
+- two asks, compare: K K_Less_than_greater_than_equal_to, You Do 5: "Write <, > or =. | five 5 8 2": the original asks for more than one answer; regenerated asks one.
+- two asks, compare: K K_Less_than_greater_than_equal_to, You Do 6: "Write <, > or =. | 0 3 9 10": the original asks for more than one answer; regenerated asks one.
+- two asks, compare: K K_Less_than_greater_than_equal_to, Exit ticket 1: "Write <, > or =. | 4 4 3 7": the original asks for more than one answer; regenerated asks one.
+- two asks, count: PK PK_Composition_of_1_2_and_3, We Do 4: "Shake and drop 3 counters. How many red? How many yellow?": the original asks for more than one answer; regenerated asks one.
+- two asks, count: PK PK_Find_6_7_and_8, Exit ticket 1: "Count the dots. Point to the number.": the original asks for more than one answer; regenerated asks one.
+- two asks, count: K K_Count_objects, I Do 1: "Count the cubes. Touch each one. | The last number I said was . There are in tot": the original asks for more than one answer; regenerated asks one.
+- two asks, digitvalue: G2 G2_Partition_numbers_to_1000, You Do 6: "Write the value of the 3. | 137: 390:": the original asks for more than one answer; regenerated asks one.
+- two asks, digitvalue: G4 G4_Numbers_to_10000, We Do 2: "What is the value of the 7 in each number? | 7,692: 1,074: 1,711:": the original asks for more than one answer; regenerated asks one.
+- two asks, digitvalue: G4 G4_Numbers_to_100000, Exit ticket 1: "Write 58,036 in words. Write the value of the 5. | The 5 is worth .": the original asks for more than one answer; regenerated asks one.
+- two asks, moreless: K K_1_more_and_1_less, You Do 8: "Write 1 less and 1 more than 15.": the original asks for more than one answer; regenerated asks one.
+- two asks, moreless: K K_1_more_1_less, You Do 5: "What is 1 more and 1 less than 14? Use the track. | 1 more: · 1 less:": the original asks for more than one answer; regenerated asks one.
+- two asks, moreless: K K_1_more_1_less, You Do 7: "Write 1 less and 1 more.": the original asks for more than one answer; regenerated asks one.
+- two asks, numberline: K K_The_number_line_to_50, You Do 6: "Write the numbers at the arrows.": the original asks for more than one answer; regenerated asks one.
+- two asks, numberline: K K_The_number_line_to_100, We Do 2: "Write the number at each arrow.": the original asks for more than one answer; regenerated asks one.
+- two asks, numberline: K K_The_number_line_to_100, You Do 6: "Write the number at each arrow.": the original asks for more than one answer; regenerated asks one.
+- two asks, numwords: K K_Recognise_numbers_as_words, You Do 1: "Write the numeral for each word. | one ten": the original asks for more than one answer; regenerated asks one.
+- two asks, numwords: K K_Recognise_numbers_as_words, You Do 2: "Write the numeral for each word. | four six": the original asks for more than one answer; regenerated asks one.
+- two asks, numwords: K K_Recognise_numbers_as_words, You Do 3: "Write the numeral for each word. | two nine": the original asks for more than one answer; regenerated asks one.
+- two asks, order: G1 G1_Order_objects_and_numbers, We Do 4: "Write as numbers, then from smallest to greatest. | forty-eight fourteen eighty-": the original asks for more than one answer; regenerated asks one.
+- two asks, order: G2 G2_Order_numbers_to_1000, You Do 8: "Order from smallest to greatest. | 909 99 990 900 , , ,": the original asks for more than one answer; regenerated asks one.
+- two asks, partition: K K_Partition_into_tens_and_ones, Exit ticket 1: "Partition 35 into tens and ones. | tens and ones": the original asks for more than one answer; regenerated asks one.
+- two asks, partition: G1 G1_Partition_numbers_to_100, Exit ticket 1: "Partition 74. | 74 has tens and ones. 74 = +": the original asks for more than one answer; regenerated asks one.
+- two asks, partition: G1 G1_Write_numbers_to_100_in_expanded_form, I Do 1: "How many tens? How many ones? Complete. | 53 = tens + ones 53 = +": the original asks for more than one answer; regenerated asks one.
+- two asks, round: G3 G3_Round_to_the_nearest_10, You Do 4: "Round each number to the nearest 10. | 41 rounds to 79 rounds to 99 rounds to": the original asks for more than one answer; regenerated asks one.
+- two asks, round: G3 G3_Round_to_the_nearest_10, You Do 5: "Round each number to the nearest 10. | 712 rounds to 125 rounds to 697 rounds to": the original asks for more than one answer; regenerated asks one.
+- two asks, round: G3 G3_Round_to_the_nearest_10, Exit ticket 1: "Round each number to the nearest 10. Write it in the box. | 34 → 145 → 898 →": the original asks for more than one answer; regenerated asks one.
+- two asks, sequence: K K_Count_within_20, You Do 4: "Count on. Then count back. Fill in the tracks.": the original asks for more than one answer; regenerated asks one.
+- two asks, sequence: K K_The_number_line_to_20, I Do 3: "Complete the number line. Count on and back.": the original asks for more than one answer; regenerated asks one.
+- two asks, sequence: K K_The_number_line_to_20, We Do 4: "Complete the number line.": the original asks for more than one answer; regenerated asks one.
+- two asks, tensones: G1 G1_Recognise_tens_and_ones, I Do 1: "Write the number. | The number is .": the original asks for more than one answer; regenerated asks one.
+- two asks, tensones: G1 G1_Recognise_tens_and_ones, I Do 2: "Write the number. | The number is .": the original asks for more than one answer; regenerated asks one.
+- two asks, tensones: G1 G1_Recognise_tens_and_ones, We Do 1: "Write the number. | 2 full ten frames: 10, 20. The number is .": the original asks for more than one answer; regenerated asks one.
+- two asks, times10: G4 G4_Powers_of_10, I Do 1: "What is 10 times the size of 513? What is 100 times the size? | 513 × 10 = 513 ×": the original asks for more than one answer; regenerated asks one.
+- two asks, times10: G5 G5_Powers_of_10, I Do 1: "Find 256 × 100. Then 256 × 1,000. | 256 × 100 = 256 × 1,000 =": the original asks for more than one answer; regenerated asks one.
+- two asks, times10: G5 G5_Powers_of_10, We Do 1: "Find 314 × 100. Then 314 × 1,000. | 314 × 100 = 31,400. 314 × 1,000 =": the original asks for more than one answer; regenerated asks one.
+
+Counting objects the lessons use that are not in the picture set: dots (8), pom-poms (8), beads (7), straws (5), bears (3), red (3), cups (2), can (2), starfish (2), bowls (1), spoons (1), candles (1), beanbags (1), bean (1), children (1), top (1), crabs (1), dogs (1), single (1), in (1).
+
+<!-- end after -->
+
+## What changed, and what the after numbers say
+- **The rules (`coverage.py`).** Two rules were too loose: `Count (on|back|in \d)` now needs whole words (it no longer matches "Count only"), and "Fill in the number line" / "Fill the gaps" now go to **sequence**, not numberline. Each type got an `EXCLUDE` list: the wording of the wrong matches above (part-whole, number bonds, subitizing, take-away stories, place value, halfway, estimating, inverse and reasoning problems). A problem that matches it stays "not yet": no corner button. That moves **318 problems** out (1,310 to 992 matched). They are the work for the new types in Job 2 (true or false, Tiny's mistakes, estimating) and later types (part-whole, number bonds).
+- **The level.** Each matched problem now carries its own tier (`params.tier`). `coverage.py` reads the problem's own number (the count, the start number, the number to round, "4 tens and 5 ones" is 45). Then `Regen.tierFor(type, params, n)` picks the lowest tier whose problems are the same size. **Range off went from 509 to 51.**
+- **The engine (`regen.js`), only additions.** Three tiers fill gaps the audit found:
+  - **1 more / 1 less in the teens** (11 to 19, then 20 to 99).
+  - **K count on to 10.**
+  - **K count to 100, and PK past 20.**
+
+  All the regen assessments still pass.
+- **Wrong type 0 is partly circular.** The `EXCLUDE` lists were written from the same wrong matches. So I read the problems that changed type by hand ("Fill in the number line", "Fill the gaps") and a sample of 6 per type from the after list. All were the right skill. New lessons can still bring new wrong matches: run `audit.py` again after a big lesson push.
+- **Still different, kept on purpose:**
+  - **Range (51).**
+    - K compare with 1 to 5 against 1 to 9: same tier, a band apart.
+    - K compare of two teens: there is no teen tier. Adding one would break the easier-to-harder order the assessment checks, because two teens compare like 2-digit numbers with the same tens.
+    - PK counting past 30.
+    - G1 counting in 2s from 10.
+    - × 10 then × 100 two-part problems: the second number is bigger.
+    - K "numeral for each word" pairs.
+  - **Picture (244).** Rounding lessons draw a number line and the round generator does not. Bare "1 more than" checks get blocks. Higher tiers of place value drop the place chart. **Question for Tim:** give round a number line picture? Recommended yes, the lessons always use one.
+  - **Choose (120) and two asks (159).** Same skill, so they stay matched. The corner menu makes one problem with write-in boxes. A "choose" form (circle the answer) would match the 63 PK and K count checks better. It is a player look, so it needs mockups first.
+  - **Objects (51).** The pictures have no pom-poms, beads, straws, dots, cups, bowls or spoons yet. These regenerate with other lesson objects.

@@ -167,12 +167,17 @@ def wording_params(t, text):
     return P
 
 
-def params_for(t, r):
-    if hasattr(C, "params_for"):
-        return C.params_for(t, r["text"], r["grade"], r["answer"])
-    P = dict(grade=r["grade"])
-    P.update(wording_params(t, r["text"]))
-    return P
+def all_params(items):
+    """before the fix: only the grade and the wording's parameters; after it: coverage.py's params_for and
+    tiers_for (the tier from the problem's own number)"""
+    if hasattr(C, "tiers_for"):
+        return C.tiers_for([(t, C.params_for(t, r["text"], r["grade"], r["answer"])) for t, r in items])
+    out = []
+    for t, r in items:
+        P = dict(grade=r["grade"])
+        P.update(wording_params(t, r["text"]))
+        out.append(P)
+    return out
 
 
 def key_number(t, r):
@@ -189,6 +194,9 @@ def key_number(t, r):
         m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
     if m:
         return int(m.group(1).replace(",", ""))
+    m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", a)
+    if m:  # "4 tens and 5 ones" is 45
+        return 100 * int(m.group(1) or 0) + 10 * int(m.group(2)) + int(m.group(3))
     if t in ("count", "tensones", "numwords", "numberline"):
         n = ints(a)
         if t == "count" and n:
@@ -213,7 +221,7 @@ def audit():
         t = C.classify(r["text"], r["grade"])
         if t:
             items.append((t, r))
-    req = [{"type": t, "params": params_for(t, r)} for t, r in items]
+    req = [{"type": t, "params": P} for (t, r), P in zip(items, all_params(items))]
     gen = json.loads(subprocess.run(["node", str(HERE / "audit_gen.js")], input=json.dumps(req), capture_output=True, text=True, check=True).stdout)
     res = []
     for (t, r), q, g in zip(items, req, gen):

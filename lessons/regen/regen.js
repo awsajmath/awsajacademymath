@@ -373,8 +373,11 @@
         var lo = Math.pow(10, D - 1), hi = Math.pow(10, D) - 1;
         if (dir === 'less' && D === k + 1) lo = Math.max(lo, 2 * Math.pow(10, k));
         if (D === 1) { list.push({ D: 1, lo: dir === 'less' ? 2 : 1, hi: 4, cross: false, simple: 1 }); list.push({ D: 1, lo: dir === 'less' ? 6 : 5, hi: dir === 'less' ? 9 : 8, cross: false, simple: 1 }); }
-        else if (D === k + 1) { list.push({ D: D, lo: lo, hi: Math.floor((lo + hi) / 2), cross: false, simple: 1 }); list.push({ D: D, lo: Math.floor((lo + hi) / 2) + 1, hi: hi, cross: false, simple: 1 }); }
-        else list.push({ D: D, lo: lo, hi: hi, cross: false, simple: 1 });
+        else if (D === k + 1) {
+          list.push({ D: D, lo: lo, hi: Math.floor((lo + hi) / 2), cross: false, simple: 1 }); list.push({ D: D, lo: Math.floor((lo + hi) / 2) + 1, hi: hi, cross: false, simple: 1 }); }
+        else if (D === 2 && k === 0) {  // 1 more / 1 less: the teens first, then 20 to 99
+          list.push({ D: 2, lo: dir === 'less' ? 11 : 10, hi: 19, cross: false, simple: 1 }); list.push({ D: 2, lo: 20, hi: 99, cross: false, simple: 1 });
+        } else list.push({ D: D, lo: lo, hi: hi, cross: false, simple: 1 });
         if (dir === 'more' || D >= k + 2) list.push({ D: D, lo: lo, hi: hi, cross: true });
       }
       return list;
@@ -794,7 +797,7 @@
     defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
     tiers: function (P) {
       var all = [{ from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
-        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }];
+        { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }, { back: false, upto: 10, grades: 'K' }, { back: false, upto: 100, grades: 'K PK' }];
       // only the tiers that can be made for this step and grade (an offset needs a step of 10 or more,
       // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
       var key = P.grade + '|' + (P.step || 1);
@@ -803,6 +806,7 @@
     },
     pick: function (r, t, P) {
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = 6;
+      if (t.upto) { if (t.grades.split(' ').indexOf(P.grade) < 0) throw new Error('sequence'); cap = P.grade === 'PK' ? 40 : t.upto; }  // K works to 10 and counts to 100; PK counts past 20
       var unit = s < 10 ? (cap <= 20 ? 10 : 100) : s < 100 ? 1000 : s < 1000 ? 10000 : 100000;
       for (var tries = 0; tries < 600; tries++) {
         var first = t.from0 ? ri(r, 0, 2) * s : ri(r, t.cross ? 1 : 3, Math.floor(cap / s) - len) * s;
@@ -897,6 +901,34 @@
     if (a && typeof a === 'object') return a.tier != null ? a.tier > 0 : !!a.canEasier;
     return levelTier(a, norm(params), 'same').same > 0;
   }
+  // The tier whose numbers fit a lesson problem's own number n (for tagging lesson problems: params.tier).
+  // The size of a problem is compared in bands: 1 to 5, 6 to 10, 11 to 20, 21 to 99, then by number of digits.
+  // Among the tiers that fit, the lowest one wins (the plainest problem of that size).
+  function band(n) { n = Math.abs(n); return n <= 5 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : n <= 99 ? 3 : 2 + String(Math.floor(n)).length; }
+  function sizeOf(p) {
+    if (['count', 'tensones', 'numwords', 'numberline'].indexOf(p.type) >= 0) {
+      var ns = (p.answer.match(/\d[\d,]*/g) || []).map(function (x) { return Number(x.replace(/,/g, '')); });
+      return Math.max.apply(null, ns);
+    }
+    return p.meta.max;
+  }
+  function tierFor(type, params, n) {
+    var P = norm(params), list = tiersFor(type, P), want = band(n), best = -1, bestHits = 0, near = 0, nearGap = 1e9;
+    for (var i = 0; i < list.length; i++) {
+      var hits = 0, gap = 1e9;
+      for (var sd = 1; sd <= 4; sd++) {
+        try {
+          var b = band(sizeOf(generate(type, Object.assign({}, P, { tier: i }), 'same', sd)));
+          if (b === want) hits++;
+          gap = Math.min(gap, Math.abs(b - want));
+        } catch (e) { /* this tier cannot be made for these params */ }
+      }
+      if (hits > bestHits) { best = i; bestHits = hits; }
+      if (gap < nearGap) { near = i; nearGap = gap; }
+      if (hits === 4) break;
+    }
+    return best >= 0 ? best : near;
+  }
   function studentText(p) {
     var pic = (p.picture || '').replace(/<[^>]+>/g, ' ');
     return [p.story, p.prompt, (p.frame || '').replace(/\[\]/g, ' '), pic].join(' ');
@@ -987,7 +1019,7 @@
     list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
     tiers: function (type, params) { return tiersFor(type, norm(params)); },
     levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
-    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier,
+    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, tierFor: tierFor, sizeOf: sizeOf,
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };

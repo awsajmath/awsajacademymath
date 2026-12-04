@@ -24,18 +24,53 @@ RULES = [  # first match wins
     ("times10", r"(×|÷) ?(10|100|1,000)\b|one-tenth|10 times (the size|greater)|times the size"),
     ("round", r"\bRound [\d,]+|rounds to|nearest (10|100|1,000)"),
     ("digitvalue", r"value of the \d|what is the \d worth"),
-    ("sequence", r"Complete the number line"),
+    ("sequence", r"Complete the number line|Fill in the number line|Fill the gaps"),
     ("numberline", r"arrow|number line|halfway"),
     ("order", r"smallest to greatest|greatest to smallest|in order|\bOrder\b"),
     ("compare", r"[<>]|or =|Which (number )?is (greater|less|bigger|smaller)|Circle the (bigger|greater|smaller)"),
     ("moreless", r"\b(1|10|100|1,000|10,000|100,000) (more|less)\b"),
     ("partition", r"\bPartition\b|expanded form|= \s*\+|Find the whole"),
     ("numwords", r"numeral for"),
-    ("sequence", r"Count (on|back|in \d)|number track|What comes (after|before)|missing number|Keep counting|comes next"),
+    ("sequence", r"\bCount (on|back|in \d)\b|number track|What comes (after|before)|missing number|Keep counting|comes next"),
     ("tensones", r"Write the number shown|tens and .*ones|Write the number\.? \| \[PIC\]|How many .*(blocks|counters)\?|The number is"),
     ("count", r"How many|Count the|\bCount\.|Touch and count"),
 ]
 RULES = [(t, re.compile(p, re.I)) for t, p in RULES]
+
+# Matched by a rule above but not the generator's skill (handoff/regen-engine/MATCH_AUDIT.md, 4 Dec): these stay
+# "not yet" (no corner button). The comment on each line says what the problems really are.
+EXCLUDE = {
+    "count": [
+        r"each field|inside|outside|on the log|in the pool|other field|could each|hiding|The whole is|Count the whole|Circle the whole",  # part-whole
+        r"Count each part|each tray|Count 5 and 5|other wing|in and out|\d+ here, \d+ there|How many blue make",                        # number bonds
+        r"Do not count|Show how many|Circle how many (dots|candles)",                                                                 # subitizing
+        r" gets \d+|now\?|swims away|drives away|taken away|take 1 out|not circled",                                                   # + and - stories
+        r"Find zero|empty spaces|Count the gaps",                                                                                     # zero, bonds to 10
+        r"tens\?|full tens|groups of ten|Count the tens|in the ten\b|ones in|how many tens|ones make|tens and \d+ is",                 # place value
+        r"jumps|intervals|in (2|3|5|10)s\b|on each plate|points for each|\d+ = (10|20) \+|greatest first",                            # other skills
+        r"Circle the words?\b|Write the numbers\.|could \w+ have|Jar B|more than \d+ cubes",                                          # words, sequences, reasoning
+        r"How many \w+\? How many dots|1\. Count .* 2\. Find|Count the cars\. Count the counters",                                    # two counts to match
+    ],
+    "sequence": [
+        r"Count on \d+\.|How many (cubes|crabs|pencils)|10 \+ = \d+|What number is shown|\d+ hundreds =",                             # count on n, count, place value
+        r"Find .* on the number track|Circle the number \d|does not belong|in both counts|What do you see|interval|÷",                # find, reasoning, intervals
+        r"What comes after ten thousands|Find the missing numbers\. \| \[PIC\]|^\| Count in (10|100)s\. \[PIC\]$|How many\? Count in", # names, parts, how many
+    ],
+    "numberline": [
+        r"^(?!.*arrow).*halfway|Which arrow|Circle the arrow|Where does \d+ go|could it be|could each arrow|can the number be|closer|left or right|close to",  # halfway, estimating
+        r"Compare them|Circle the greater|smallest to greatest|Count in \d+s|missing numbers|1 more and 1 less|where do the numbers go|Is the arrow at",      # other skills
+    ],
+    "order": [r"Circle all the numbers that fit|ascending order\? Circle|missing digit|Use two cards|Make 3 different|Count each group"],
+    "compare": [r"make (it|each one) true|Make \d+ > ___ true|Circle the sign|\d \+ \d|\+ \d"],
+    "moreless": [r"(more|less) than is \d|digit (that )?changes?|digit changed|1 less each time|1 more each time|more ten than"],
+    "partition": [r"in \d ways|\d ways to|new ways?|Break 1 ten|Exchange 1 hundred|= \+ \d[1-9]\b|Find the whole|^\| *= \d|\| \d+ \+ \d+ =|Use (2|all 3) cards"],
+    "tensones": [r"in words|Exchange|broken into|Break|hidden|Use the cards|\d{2} tens|\d tens and 1\d ones|\d{2} ones",
+                 r"\d+ is tens|\d+ has tens|is tens and|tens and ones in \d+|How many counters\? Write the number|space is empty"],
+    "times10": [r"arrow|is times the size|Circle all|Is .* the same as|\| *[×÷] \d"],
+    "round": [r"smallest and|greatest whole|What could the number be|digits that work|round to \d|rounds to [\d,]+ \(|rounds to [\d,]+ to the|Which (number )?rounds|Does \d"],
+    "numwords": [r"numeral for [\d, +]+\."],
+}
+EXCLUDE = {t: re.compile("|".join("(?:%s)" % p for p in v), re.I) for t, v in EXCLUDE.items()}
 
 
 def cpv_lessons():
@@ -82,8 +117,91 @@ def classify(text, grade):
         return None
     for t, rx in RULES:
         if rx.search(text):
+            if t in EXCLUDE and EXCLUDE[t].search(text):
+                return None
             return t if grade in GRADES[t].split() else None
     return None
+
+
+def _ints(s):
+    return [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*\d|\d", s)]
+
+
+def key_number(t, text, answer):
+    """the lesson problem's own number, to pick its tier (the count, the start number, the number to round ...)"""
+    m = None
+    if t == "moreless":
+        m = re.search(r"than ([\d,]+)", text)
+    elif t == "round":
+        m = re.search(r"Round ([\d,]+)", text)
+    elif t == "digitvalue":
+        m = re.search(r" in ([\d,]+)", text)
+    elif t == "partition":
+        m = re.search(r"(?:Partition|Write) ([\d,]+)", text)
+    if m:
+        return int(m.group(1).replace(",", ""))
+    m = t == "tensones" and re.search(r"(?:(\d+) hundreds?\W+)?(\d+) tens?\W+(?:and )?(\d+) ones?", answer)
+    if m:  # "4 tens and 5 ones" is 45
+        return 100 * int(m.group(1) or 0) + 10 * int(m.group(2)) + int(m.group(3))
+    if t in ("count", "tensones", "numwords", "numberline"):
+        n = _ints(answer)
+        if n:
+            return n[0] if t == "count" else max(n)
+    n = _ints(text + " " + answer)
+    return max(n) if n else None
+
+
+def wording_params(t, text):
+    """the parameters the wording gives: 10 more, nearest 100, × 1,000, count in 5s, greatest first"""
+    P = {}
+    if t == "moreless":
+        m = re.search(r"\b(1|10|100|1,000|10,000|100,000) (more|less)\b", text)
+        if m:
+            P.update(delta=int(m.group(1).replace(",", "")), dir=m.group(2))
+    elif t == "round":
+        m = re.search(r"nearest (10|100|1,000|10,000|100,000)\b", text)
+        P["place"] = int(m.group(1).replace(",", "")) if m else 10
+    elif t == "times10":
+        m = re.search(r"(×|÷) ?(10|100|1,000)\b", text)
+        if m:
+            P.update(op=m.group(1), power=len(m.group(2).replace(",", "")) - 1)
+        elif re.search(r"one-?tenth|one tenth", text, re.I):
+            P.update(op="÷", power=1)
+        elif re.search(r"one-hundredth", text, re.I):
+            P.update(op="÷", power=2)
+        else:
+            m = re.search(r"(10|100|1,000) times", text)
+            P.update(op="×", power=len(m.group(1).replace(",", "")) - 1 if m else 1)
+    elif t == "sequence":
+        m = re.search(r"in ([\d,]+)s\b", text)
+        P["step"] = int(m.group(1).replace(",", "")) if m else 1
+    elif t == "order":
+        P["dir"] = "down" if re.search(r"greatest to smallest|greatest first|most to least|heaviest|tallest", text, re.I) else "up"
+    return P
+
+
+def params_for(t, text, grade, answer):
+    """the regen params for one lesson problem: grade, the wording's parameters and n, its own number
+    (tiers_for() turns n into params.tier)"""
+    P = dict(grade=grade)
+    P.update(wording_params(t, text))
+    P["n"] = key_number(t, text, answer)
+    return P
+
+
+def tiers_for(items):
+    """items: [(type, params with n)] -> the same params with tier set from n (one node call for all)"""
+    import subprocess
+    req = [dict(type=t, params={k: v for k, v in P.items() if k != "n"}, n=P.get("n")) for t, P in items]
+    out = json.loads(subprocess.run(["node", str(Path(__file__).resolve().parent / "tier_for.js")], input=json.dumps(req),
+                                    capture_output=True, text=True, check=True).stdout)
+    res = []
+    for (t, P), tier in zip(items, out):
+        Q = {k: v for k, v in P.items() if k != "n"}
+        if tier is not None:
+            Q["tier"] = tier
+        res.append(Q)
+    return res
 
 
 def main():
