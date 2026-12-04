@@ -1418,6 +1418,9 @@ def annotate_answers(p):
         if isinstance(p.get(key), str) and 'class="box' in p[key]:
             p[key] = re.sub(r'<span class="box( sm)?" style="[^"]*"></span>', lambda m: f'<span class="box{m.group(1) or ""}"></span>', p[key])
     a = str(p.get('a') or '')
+    if is_strip(a.strip()):                       # a bare number answer: a word-width hint (data-aw) does not apply
+        for key in ('work', 'q'):
+            if isinstance(p.get(key), str): p[key] = re.sub(r'(<span class="box(?: sm)?") data-aw="\d+"', r'\1', p[key])
     if not a or '/' in a or re.search(r'\d\s*[a-z]\b(?!\w)', a) and not re.search(r'\d\s*(?:cm|mm|km|kg|g|m|ml|l|h|r|s|a\.m|p\.m)\b', a): return p
     # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
     # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
@@ -1431,7 +1434,8 @@ def annotate_answers(p):
         # a box between two numbers ("47 [ ] 91", "81 [ ] 18") is for <, > or =, never a number: leave the line alone
         flat = _text(re.sub(r'<svg\b.*?</svg>', ' ', re.sub(r'<span class="box( sm)?"></span>', '\x00', w), flags=re.S)).replace('&nbsp;', ' ')
         if re.search(r'\d\s*\x00\s*\d', flat): continue
-        if 'class="sfrac' in w or 'frac' in w and 'fbox' in w: continue
+        # a box that is a fraction's numerator or denominator is not a number answer; a box after a fraction sum is
+        if re.search(r'class="f[nd]">\s*<span class="box', w) or 'frac' in w and 'fbox' in w: continue
         seen = _an_tokens(' '.join(str(p.get(k) or '') for k in ('prompt', 'q', 'work')))
         toks = _an_tokens(a)
         new = list(toks)

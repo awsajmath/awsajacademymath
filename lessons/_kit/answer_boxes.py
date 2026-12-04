@@ -88,8 +88,8 @@ def digits(html, grade=None, key=False):
     return wording(restyle(head + body))
 
 
-CELL_RE = re.compile(r'<div data-q="([^"]+)" class="cell[^"]*"')
-PLAIN_BOX = re.compile(r'<span class="box(?! dstrip)(?![^"]*\bwbx\b)[^"]*"(?![^>]*data-an)[^>]*>(?:<span class="kan">[^<]*</span>)?</span>')
+CELL_RE = re.compile(r'<div data-q="([^"]+)"[^>]*\bclass="[^"]*\bcell\b[^"]*"')
+PLAIN_BOX = re.compile(r'<span class="box(?! dstrip)[^"]*"(?![^>]*data-an)[^>]*>(?:<span class="kan">[^<]*</span>)?</span>')
 
 
 def _cells(body):

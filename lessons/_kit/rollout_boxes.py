@@ -137,6 +137,43 @@ def one(sl):
     return sl, rep
 
 
+def fill_from_defs(sl):
+    """a published sheet / Extra Practice (converted in place): each cell's plain boxes get their answers from the
+    lesson's defs (render_sheet2.annotate_answers), when the cell has exactly the def's boxes, then the joined digit
+    boxes; the PDF is printed again. Returns the number of boxes converted."""
+    with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+        import render_site as RS, render_html as RH, render_sheet2 as R2, answer_boxes as AB
+        from lessons import LESSONS
+    L = next((L for L in LESSONS if RS.slug(L) == sl), None)
+    if L is None: return sl, 0
+    items = {f'warm-{i}': w for i, w in enumerate(RH.warm4(L))}
+    for k in ('prereq', 'ido', 'wedo', 'youdo', 'exit'):
+        for i, p in enumerate(L[k]): items[f'{"pre" if k == "prereq" else k}-{i}'] = p
+    ans = {}
+    for q, p in items.items():
+        a = R2.annotate_answers(p)
+        w = ''.join(str(a.get(k) or '') for k in ('q', 'work') if isinstance(a.get(k), str))
+        boxes = re.findall(r'<span class="box[^"]*"(?: data-an="([^"]*)")?', re.sub(r'<svg\b.*?</svg>', '', w, flags=re.S))
+        if any(R2.is_strip(x) for x in boxes): ans[q] = [x if R2.is_strip(x) else '' for x in boxes]
+    n = 0
+    for f in ('sheet.html', 'extra.html'):
+        fp = os.path.join(SITE, sl, f)
+        if not os.path.exists(fp): continue
+        h = open(fp, encoding='utf-8').read()
+        h2 = AB.digits(AB.fill_answers(h, ans))
+        if h2 != h:
+            n += h2.count('class="box dstrip"') - h.count('class="box dstrip"')
+            open(fp, 'w', encoding='utf-8').write(h2)
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+                AB.reprint(fp)
+    return sl, n
+
+
+if __name__ == '__main__' and sys.argv[1:2] == ['--fill']:
+    want = sys.argv[2:]
+    for sl, n in mp.Pool(4).imap_unordered(fill_from_defs, want): print(sl, n, flush=True)
+    sys.exit(0)
+
 if __name__ == '__main__':
     a = sys.argv[1:]; j = 1
     if '-j' in a: k = a.index('-j'); j = int(a[k + 1]); del a[k:k + 2]
