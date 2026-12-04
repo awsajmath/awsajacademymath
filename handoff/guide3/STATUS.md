@@ -92,24 +92,14 @@ Notes:
 - Left (8): g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
 
 ## G4
-116 / 150 lessons done, 2358 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
+126 / 150 lessons done, 2554 slides. Checker (`--grade g4`): 1 failure, on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math; lessons not changed):
 - g4-decimals-up-to-2-decimal-places slide 12 (We Do 3): "Which number has 5 in the tenths? a) 53 b) 5.3 c) 0.53 d) 0.35". The key says b) 5.3, but in 5.3 the 5 is in the ones; the right choice is c) 0.53. The def (lessons/_kit/defs/g4_decimals_up_to_2_decimal_places.py line 56) and its teacher notes need the fix. Guide line: right "c) 0.53".
 - Not a key error, but a wording note: g4-measure-angles-up-to-180 slide 13 notes say "(test question)"; the house rule says "assessment".
 
-Still to do (34 lessons):
-- g4-read-and-plot-coordinates
-- g4-read-and-write-numbers-to-1000000
-- g4-recognise-equivalent-fractions
-- g4-reflection-in-horizontal-and-vertical-lines
-- g4-regular-and-irregular-polygons
-- g4-roman-numerals-to-1000
-- g4-round-to-1-decimal-place
-- g4-round-to-check-answers
-- g4-round-to-the-nearest-10-100-or-1000
-- g4-round-to-the-nearest-whole-number
+Still to do (24 lessons):
 - g4-round-within-100000
 - g4-round-within-1000000
 - g4-short-division
