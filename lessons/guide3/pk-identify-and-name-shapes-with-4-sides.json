@@ -15,6 +15,6 @@
   {"n": 13, "say": "Do the problems on page 2.", "ask": "Which shape is the square?", "look_for": {"right": "1: the square (in the middle) · 2: the tall rectangle (on the right)", "mistake": "Circles the circle for the square."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "Which shape is the rectangle?", "look_for": {"right": "1: the square (in the middle) · 2: the tall rectangle (on the right)", "mistake": "Circles the square: all its sides are the same."}},
   {"n": 15, "say": "Find the shapes with 4 sides.", "ask": "Which shapes have 4 sides?", "look_for": {"right": "The square and the rectangle.", "mistake": "Circles only the square."}},
-  {"n": 16, "say": "Color the shapes with 4 sides.", "ask": "How many sides does the rectangle have?", "look_for": {"right": "The rectangle and the square.", "mistake": "Colors only the square."}},
+  {"n": 16, "say": "Color the shapes with 4 sides.", "ask": "Which shapes have 4 sides?", "look_for": {"right": "The rectangle and the square.", "mistake": "Colors only the square."}},
   {"n": 17, "say": "Draw a shape with 4 sides.", "ask": "What shape did you draw?", "look_for": {"right": "A square or a rectangle (4 straight sides).", "mistake": "Draws a circle, with no sides."}}
  ]}

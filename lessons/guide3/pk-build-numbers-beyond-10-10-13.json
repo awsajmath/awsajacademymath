@@ -1,6 +1,6 @@
 {"slug": "pk-build-numbers-beyond-10-10-13",
  "slides": [
-  {"n": 1, "say": "Today we build 11, 12 and 13.", "ask": "What is 10 and 1 more?", "look_for": {"right": "11. 11 has 10 and 1.", "mistake": "Says 101: writes 10 and then 1."}},
+  {"n": 1, "say": "Today we build 11, 12 and 13.", "ask": "What is 10 and 1 more?", "look_for": {"right": "11. 11 has 10 and 1.", "mistake": "Says 10: forgets the 1 more."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes next in the pattern?", "look_for": {"right": "1: the blue circle · 2: the green tower · 3: the cube · 4: 3", "mistake": "Circles red: repeats the last color."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many boxes are empty?", "look_for": {"right": "1: the blue circle · 2: the green tower · 3: the cube · 4: 3", "mistake": "Circles 7: counts the full boxes."}},
   {"n": 4, "say": "Show me what you know.", "ask": "Is the ten frame full?", "look_for": {"right": "A: 10 · B: 9", "mistake": "Says 9: misses one counter."}},
@@ -12,12 +12,12 @@
   {"n": 10, "say": "Rami fills a box with 10, then 2 more.", "ask": "How many pom-poms?", "look_for": {"right": "12. 12 has 10 and 2.", "mistake": "Says 2: counts only the second box."}},
   {"n": 11, "say": "Let's build a staircase: 10, 11, 12, 13.", "ask": "How many more is each tower?", "look_for": {"right": "10, 11, 12, 13: each tower is 1 more.", "mistake": "Puts the towers out of order."}},
   {"n": 12, "say": "Let's play the egg-box game.", "ask": "How many pom-poms?", "look_for": {"right": "12 (10 and 2).", "mistake": "Counts the full box one by one and loses track."}},
-  {"n": 13, "say": "Find 11, 12 and 13 on the track.", "ask": "What comes after 10?", "look_for": {"right": "11, 12, 13 come after 10.", "mistake": "Skips 12."}},
+  {"n": 13, "say": "Find 11, 12 and 13 on the track.", "ask": "What comes after 10?", "look_for": {"right": "11, 12, 13 come after 10.", "mistake": "Skips 12: says 10, 11, 13."}},
   {"n": 14, "say": "Turn to page 2 and start at the star.", "ask": "How many pom-poms?", "look_for": {"right": "1: 11 · 2: 13", "mistake": "Circles 10: misses the 1 more."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "What does 13 have?", "look_for": {"right": "1: 11 · 2: 13", "mistake": "Circles 3: counts only the second box."}},
   {"n": 16, "say": "Build 13 and say it.", "ask": "13 has 10 and how many?", "look_for": {"right": "10 and 3: 13 has 10 and 3.", "mistake": "Builds 13 loose counters, not 10 and 3."}},
   {"n": 17, "say": "Count the pom-poms.", "ask": "How many pom-poms?", "look_for": {"right": "12 (10 and 2).", "mistake": "Circles 2 or 10: counts one box."}},
   {"n": 18, "say": "Draw 2 pom-poms to make 12.", "ask": "How many do you draw?", "look_for": {"right": "2 pom-poms drawn: 12 (10 and 2).", "mistake": "Draws 12 pom-poms."}},
-  {"n": 19, "say": "Match each picture to its number.", "ask": "Which picture shows 13?", "look_for": {"right": "10 and 3 to 13; 10 and 1 to 11.", "mistake": "Matches by the blue counters only."}},
-  {"n": 20, "say": "Draw counters to show 11.", "ask": "How many go in the first frame?", "look_for": {"right": "10 counters in the first frame and 1 in the second.", "mistake": "Spreads the counters over both frames."}}
+  {"n": 19, "say": "Match each picture to its number.", "ask": "Which picture shows 13?", "look_for": {"right": "10 and 3 to 13; 10 and 1 to 11.", "mistake": "Matches the top picture to 11: draws straight across."}},
+  {"n": 20, "say": "Draw counters to show 11.", "ask": "How many go in the first frame?", "look_for": {"right": "10 counters in the first frame and 1 in the second.", "mistake": "Draws 10 and stops: forgets the 1 more."}}
  ]}

@@ -11,7 +11,7 @@
   {"n": 9, "say": "The top row is 5, so we count on.", "ask": "How many counters?", "look_for": {"right": "10. There are 10 in all.", "mistake": "Starts again at 1 on the bottom row."}},
   {"n": 10, "say": "Some cards show 9 and some do not.", "ask": "Which cards show 9?", "look_for": {"right": "9: the ten frame, the apples and the domino.", "mistake": "Calls 8 fingers 9."}},
   {"n": 11, "say": "Some cards show 10 and some do not.", "ask": "Which cards show 10?", "look_for": {"right": "10: the hands, the cars and the domino.", "mistake": "Calls the frame with 9 a 10."}},
-  {"n": 12, "say": "Put a counter on each duck as you count.", "ask": "How many ducks in all?", "look_for": {"right": "10 ducks.", "mistake": "Counts a mixed-up duck twice."}},
+  {"n": 12, "say": "Put a counter on each duck as you count.", "ask": "How many ducks in all?", "look_for": {"right": "10 ducks.", "mistake": "Counts a duck twice: the ducks are not in rows."}},
   {"n": 13, "say": "Count only the beads on the left.", "ask": "How many beads on the left?", "look_for": {"right": "9 beads: 5 red and 4 blue.", "mistake": "Counts the gray bead too and says 10."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 10: does not see the empty box."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "How many apples?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 9 apples: misses one."}},
