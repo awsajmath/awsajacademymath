@@ -9,7 +9,13 @@ from defs._yb35 import (vis, big, fr, choices, TF, w4, wshape, wcmp, wtrack, rin
                         learn_guide, warm_guide, CNT, EQG, wide3)
 from defs._k_w09 import tfn, trk, hwin
 from defs._yb57 import ring_rows
-from defs._yb63 import hands
+from defs._k_picfix import hands_row
+
+
+def hands(n, s=0.62, gap=14, per=None, nums=None, fs=26):
+    """picture fixes (4 Dec): n open hands (5 fingers each) from the approved hand set, the thumb clearly out to
+    the side, light, brown and dark brown mixed."""
+    return hands_row([5] * n, s=150 * s, gap=gap, nums=nums, fs=fs)
 
 TRK = lambda vals: trk(vals, cell=70, h=62, fs=30)
 HS = lambda a, b: {"k": "hundred", "window": [a, b], "multiples": 5}

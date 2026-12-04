@@ -12,14 +12,15 @@
   {"n": 10, "say": "Let's find the front of the bus.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 3rd square", "mistake": "Draws the dot to the right: thinks forwards is right."}},
   {"n": 11, "say": "The car moves backwards.", "ask": "Where does the car stop?", "look_for": {"right": "a dot in the 2nd square", "mistake": "Draws the dot to the right: goes the way the car faces."}},
   {"n": 12, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}},
-  {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Is it forwards or backwards?", "look_for": {"right": "1: forwards · 2: backwards · 3: 3 · 4: a dot in the 4th square", "mistake": "1: circles backwards: does not look at the front."}},
-  {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: forwards · 2: backwards · 3: 3 · 4: a dot in the 4th square", "mistake": "1: circles backwards: does not look at the front."}},
+  {"n": 13, "say": "Let's find the square number.", "ask": "Which square does it stop on?", "look_for": {"right": "1: forwards · 2: backwards · 3: a dot in the 4th square", "mistake": "Circles c) 3: counts the start square as 1."}},
+  {"n": 14, "say": "The bus moves forwards.", "ask": "Where does the bus stop?", "look_for": {"right": "1: forwards · 2: backwards · 3: a dot in the 4th square", "mistake": "Draws the dot to the right: thinks forwards is right."}},
   {"n": 15, "say": "Show me what you learned today.", "ask": "Is it forwards or backwards?", "look_for": {"right": "forwards", "mistake": "Circles backwards: does not look where the car faces."}},
-  {"n": 16, "say": "The car moves backwards.", "ask": "Where does the car stop?", "look_for": {"right": "a dot in the 2nd square", "mistake": "Draws the dot to the right: goes the way the car faces."}},
+  {"n": 16, "say": "Let's find the front of the car and the bus.", "ask": "Do they go the same way?", "look_for": {"right": "3", "mistake": "Circles Yes: thinks forwards is always the same way."}},
   {"n": 17, "say": "The bus moves 3 squares backwards.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 6th square", "mistake": "Draws the dot to the left: goes the way the bus faces."}},
   {"n": 18, "say": "Let's find the square number.", "ask": "Which square does it stop on?", "look_for": {"right": "b) 2", "mistake": "Circles c) 3: counts the start square as 1."}},
   {"n": 19, "say": "The car makes 2 moves.", "ask": "Where does the car stop?", "look_for": {"right": "A dot in the 4th square, 3 squares from the start.", "mistake": "Draws the dot in the 5th square: does only the first move."}},
   {"n": 20, "say": "Let's find the front of the car and the bus.", "ask": "Do they go the same way?", "look_for": {"right": "No. They face different ways.", "mistake": "Circles Yes: thinks forwards is always the same way."}},
   {"n": 21, "say": "The bus moves forwards.", "ask": "Where does the bus stop?", "look_for": {"right": "a dot in the 3rd square", "mistake": "Draws the dot to the right: thinks forwards is right."}},
-  {"n": 22, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}}
+  {"n": 22, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. The bus faces left, so forwards is to the left.", "mistake": "Thinks forwards is always to the right."}},
+  {"n": 23, "say": "The car moves backwards.", "ask": "Where does the car stop?", "look_for": {"right": "a dot in the 2nd square", "mistake": "Draws the dot to the right: goes the way the car faces."}}
  ]}

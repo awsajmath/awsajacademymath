@@ -293,3 +293,24 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - The fluency progression must have **at least 15 levels** per grade, and each level is a **mix** of facts and skills (interleaved, as decided), not one fact family.
 - Only the fluency row changes; the rest of the page stays. The choice is remembered for that class.
 - The same buttons work in the player too (the warm-up or homework shown on the board), not only before printing.
+
+## Step by step (Tim, 4 Dec)
+- **In the tools:** Show steps highlights one part at a time and says the running result (money: first coin "25", then "+10, 35", ...). All tools work this way.
+- **On the problem itself (slide card and PDF):** picked **C** (mockups `handoff/mockups/step-by-step/`): each Next highlights the next part on the card and a number line under it grows hop by hop, with the spoken/written line ("10 more. 35 and 10 is 45.") and Back / Step N of M / Next. Use the number line where the problem is about counting on, adding or money; other problems highlight their parts with the running result.
+- **Tools follow the problem:** with a tool open, choosing a new problem switches the tool to that problem's first best tool and loads it; a small "next tool" button cycles through that problem's best tools.
+- **Tap a picture to see it big** (lightbox, pen still works); tap the problem card to make the problem big.
+- **No sound button:** written notes for each step only.
+- **All problems (Tim, 4 Dec, later):** "step by step demonstration (atomisation of steps) done with visuals and explanation for all problems". Each step is one small idea with a visual (hop, highlighted digit or box, column step, bar model, circled group, clock hand, coin total) and a written note. Owner: simplify-player (`lessons/player/probsteps.js`).
+- **Fast facts and small problems:** step by step works there too; when the problem area is too small, Steps opens that problem full screen to play the steps, and closing returns to the same spot.
+- **Fit rule:** steps play on the problem if they fit, otherwise in a full screen pop-up; if they are still too tall, the view scrolls, and each Next auto-scrolls the current step into view.
+- **Always visual and color-coded:** every step has a visual (no text-only steps). Colors keep the same meaning everywhere (current part, running result, regrouping, given numbers), match between the problem, the visual and the note, and show the central idea (rods, groups, shaded parts, labeled hops). Earlier steps stay muted. AA contrast, never color alone.
+- **On the student sheet:** Steps on a sheet problem opens its matching slide in a pop-up to play the steps; closing returns to the sheet in the same spot (one engine, the sheet keeps its look). Printed steps key: not decided.
+- **Pen on the steps:** the full pen toolbar (pen, highlighter, colors, Magic color, eraser, Clear) works on the steps view and pop-up; ink is kept per step through Next/Back.
+
+## Help pages (Tim, 4 Dec, later)
+- Build a help page for each tool and for each page of the site, once things are close to final. Not started.
+
+## Station rotation (Tim, 4 Dec, idea, not built)
+- Mixed classes rotate three groups (15 to 20 minutes each): teacher, instructional assistant, on their own.
+- **New learning only at the teacher table.** The instructional assistant station practices what the teacher taught most recently (yesterday's lesson, guided, using the guide SAY lines). The on-their-own station is spaced review and fluency on older lessons (review-last, fluency ladders). No group meets new content without the teacher.
+- Next: 3 mockups of a lesson "Stations" view for Tim to pick.

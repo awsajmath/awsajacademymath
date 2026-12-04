@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's compare towers.", "ask": "Which tower is taller?", "look_for": {"right": "B", "mistake": "Circles A: mixes up taller and shorter."}},
   {"n": 11, "say": "The ribbons are not lined up.", "ask": "Is Tiny correct?", "look_for": {"right": "No.", "mistake": "Says Yes: A ends further, but it starts later."}},
   {"n": 12, "say": "Let's say it both ways.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is longer than B. (B is shorter than A.)", "mistake": "Circles shorter: mixes up longer and shorter."}},
-  {"n": 13, "say": "Turn to your page and start at 1 star.", "ask": "Which flower is taller?", "look_for": {"right": "B", "mistake": "Circles A for 1: mixes up taller and shorter."}},
+  {"n": 13, "say": "Shorter means not as high.", "ask": "What is your answer?", "look_for": {"right": "B", "mistake": "Circling the taller tree."}},
   {"n": 14, "say": "Shorter means not as high.", "ask": "What is your answer?", "look_for": {"right": "B", "mistake": "Circling the taller tree."}},
   {"n": 15, "say": "Circle all the words that fit, not just one.", "ask": "What is your answer?", "look_for": {"right": "heavy, large, long", "mistake": "Circling only one word."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B · 2: B · 3: heavy, large, long", "mistake": "Circles A for 1: mixes up taller and shorter."}},

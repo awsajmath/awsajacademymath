@@ -7,6 +7,36 @@ import svg
 from defs._yb40 import (N, attach, finish_warm, guide, gd, fr, frs, pick, TF, wq, Wm, nc, calc, mc, track, frames_v, car,
                         arrow, svgw, rows10, group)
 from defs._w07_k import ribbons
+from defs._yb40 import track as _track, W as _W40, INK as _INK
+
+
+def track(n=8, items=(), cell=64, labels=False, lr=False, write=False, marks=(), start_arrow=None, fs=24):
+    """picture fixes (4 Dec): a car or bus shows which way it faces by its front (headlight), with no arrow on it
+    (the old green arrow read as the way it moves). When there is a dot, a dashed line under the squares shows the move
+    from the vehicle to the dot. Other tracks are drawn as before."""
+    veh = [it for it in items if str(it[1]).startswith(("car", "bus"))]
+    if not veh:
+        return _track(n, items, cell, labels, lr, write, marks, start_arrow, fs)
+    import re
+    out = _track(n, [it for it in items if it not in veh], cell, labels, lr, write, marks, start_arrow, fs)
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', out)
+    Wd, H = float(m.group(1)), float(m.group(2))
+    inner = out[out.index('>', out.index('<svg')) + 1:out.rindex('</svg>')]
+    add = ""
+    for it in veh:
+        i, k = it[0], it[1]
+        kind, face = k.split("-")
+        cx = 4 + i * cell + cell / 2
+        add += car(cx, 4 + cell - 6, s=cell * (0.84 if kind == "car" else 0.6), face="right" if face == "r" else "left", kind=kind)
+        for j in marks:
+            tx = 4 + j * cell + cell / 2
+            y = H + 12
+            d = 1 if tx > cx else -1
+            add += (f'<line x1="{cx}" y1="{y}" x2="{tx - d * 12}" y2="{y}" stroke="#555" stroke-width="3" stroke-dasharray="8 6"/>'
+                    f'<polygon points="{tx},{y} {tx - d * 14},{y - 8} {tx - d * 14},{y + 8}" fill="#555"/>'
+                    f'<circle cx="{cx}" cy="{y}" r="5" fill="#555" data-cell="0"/>')
+    new = svgw(Wd, H + 26, inner + add)
+    return _W40(new) if write else nc(new)
 
 FB = pick("forwards", "backwards")
 LR = pick("left", "right")

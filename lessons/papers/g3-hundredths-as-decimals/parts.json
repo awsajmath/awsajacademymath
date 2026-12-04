@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-hundredths-as-decimals",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-hundredths-as-decimals/warmup-core.json",
+    "support": "lessons/papers/g3-hundredths-as-decimals/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-hundredths-as-decimals/homework-core.json",
+    "support": "lessons/papers/g3-hundredths-as-decimals/homework-support.json"
+   }
+  }
+ ]
+}

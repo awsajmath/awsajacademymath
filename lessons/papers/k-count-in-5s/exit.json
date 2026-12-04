@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count in 5s",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Count_in_5s-exit-1",
+   "n": 1,
+   "prompt": "Write the missing numbers.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write the missing numbers.\" Point to the picture.",
+   "ccss": "2.NBT.A.2",
+   "source_lesson": {
+    "title": "Count in 5s",
+    "url": "lessons/k-count-in-5s/",
+    "problem": "Exit 1"
+   },
+   "answer": "20, 30",
+   "answer_full": "20, 30",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 70\" width=\"358\" height=\"70\"><rect x=\"4\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"39.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">10</text><rect x=\"74\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"109.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">15</text><rect x=\"144\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"214\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"249.0\" y=\"45.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">25</text><rect x=\"284\" y=\"4\" width=\"70\" height=\"62\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "teacher": {
+    "introduce": "In this problem we fill a track.",
+    "ell": "Read the problem aloud.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "K_Count_in_5s-exit-2",
+   "n": 2,
+   "prompt": "Count the stars in 5s.",
+   "kind": "number",
+   "answer_line": "___ in all",
+   "read_aloud": "Say: \"Count the stars in 5s.\" Point to the picture.",
+   "ccss": "2.NBT.A.2",
+   "source_lesson": {
+    "title": "Count in 5s",
+    "url": "lessons/k-count-in-5s/",
+    "problem": "Exit 2"
+   },
+   "answer": "20",
+   "answer_full": "20",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 342 296\" width=\"342\" height=\"296\"><polygon points=\"47.0,19.9 53.0,34.7 69.0,35.9 56.7,46.2 60.6,61.7 47.0,53.2 33.4,61.7 37.3,46.2 25.0,35.9 41.0,34.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"109.0,19.9 115.0,34.7 131.0,35.9 118.7,46.2 122.6,61.7 109.0,53.2 95.4,61.7 99.3,46.2 87.0,35.9 103.0,34.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"171.0,19.9 177.0,34.7 193.0,35.9 180.7,46.2 184.6,61.7 171.0,53.2 157.4,61.7 161.3,46.2 149.0,35.9 165.0,34.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"233.0,19.9 239.0,34.7 255.0,35.9 242.7,46.2 246.6,61.7 233.0,53.2 219.4,61.7 223.3,46.2 211.0,35.9 227.0,34.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"295.0,19.9 301.0,34.7 317.0,35.9 304.7,46.2 308.6,61.7 295.0,53.2 281.4,61.7 285.3,46.2 273.0,35.9 289.0,34.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"12.0\" y=\"9.0\" width=\"318.0\" height=\"68\" rx=\"34.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><polygon points=\"47.0,89.9 53.0,104.7 69.0,105.9 56.7,116.2 60.6,131.7 47.0,123.2 33.4,131.7 37.3,116.2 25.0,105.9 41.0,104.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"109.0,89.9 115.0,104.7 131.0,105.9 118.7,116.2 122.6,131.7 109.0,123.2 95.4,131.7 99.3,116.2 87.0,105.9 103.0,104.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"171.0,89.9 177.0,104.7 193.0,105.9 180.7,116.2 184.6,131.7 171.0,123.2 157.4,131.7 161.3,116.2 149.0,105.9 165.0,104.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"233.0,89.9 239.0,104.7 255.0,105.9 242.7,116.2 246.6,131.7 233.0,123.2 219.4,131.7 223.3,116.2 211.0,105.9 227.0,104.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"295.0,89.9 301.0,104.7 317.0,105.9 304.7,116.2 308.6,131.7 295.0,123.2 281.4,131.7 285.3,116.2 273.0,105.9 289.0,104.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"12.0\" y=\"79.0\" width=\"318.0\" height=\"68\" rx=\"34.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><polygon points=\"47.0,159.9 53.0,174.7 69.0,175.9 56.7,186.2 60.6,201.7 47.0,193.2 33.4,201.7 37.3,186.2 25.0,175.9 41.0,174.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"109.0,159.9 115.0,174.7 131.0,175.9 118.7,186.2 122.6,201.7 109.0,193.2 95.4,201.7 99.3,186.2 87.0,175.9 103.0,174.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"171.0,159.9 177.0,174.7 193.0,175.9 180.7,186.2 184.6,201.7 171.0,193.2 157.4,201.7 161.3,186.2 149.0,175.9 165.0,174.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"233.0,159.9 239.0,174.7 255.0,175.9 242.7,186.2 246.6,201.7 233.0,193.2 219.4,201.7 223.3,186.2 211.0,175.9 227.0,174.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"295.0,159.9 301.0,174.7 317.0,175.9 304.7,186.2 308.6,201.7 295.0,193.2 281.4,201.7 285.3,186.2 273.0,175.9 289.0,174.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"12.0\" y=\"149.0\" width=\"318.0\" height=\"68\" rx=\"34.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/><polygon points=\"47.0,229.9 53.0,244.7 69.0,245.9 56.7,256.2 60.6,271.7 47.0,263.2 33.4,271.7 37.3,256.2 25.0,245.9 41.0,244.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"109.0,229.9 115.0,244.7 131.0,245.9 118.7,256.2 122.6,271.7 109.0,263.2 95.4,271.7 99.3,256.2 87.0,245.9 103.0,244.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"171.0,229.9 177.0,244.7 193.0,245.9 180.7,256.2 184.6,271.7 171.0,263.2 157.4,271.7 161.3,256.2 149.0,245.9 165.0,244.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"233.0,229.9 239.0,244.7 255.0,245.9 242.7,256.2 246.6,271.7 233.0,263.2 219.4,271.7 223.3,256.2 211.0,245.9 227.0,244.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><polygon points=\"295.0,229.9 301.0,244.7 317.0,245.9 304.7,256.2 308.6,271.7 295.0,263.2 281.4,271.7 285.3,256.2 273.0,245.9 289.0,244.7\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"12.0\" y=\"219.0\" width=\"318.0\" height=\"68\" rx=\"34.0\" fill=\"none\" stroke=\"#d12f2f\" stroke-width=\"3.4\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> in all</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count groups of 5.",
+    "ell": "Read the problem aloud.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

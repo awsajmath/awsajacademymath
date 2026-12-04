@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-checking-strategies",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-checking-strategies/warmup-core.json",
+    "support": "lessons/papers/g3-checking-strategies/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-checking-strategies/homework-core.json",
+    "support": "lessons/papers/g3-checking-strategies/homework-support.json"
+   }
+  }
+ ]
+}

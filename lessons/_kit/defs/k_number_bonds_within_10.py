@@ -17,6 +17,8 @@ def bond(n):
     return f'<p class="frame">{SBOX} and {SBOX} are a bond to {n}.</p>'
 
 
+from defs._k_picfix import parts_boxes  # noqa: E402
+
 L = dict(
     id="K_Number_bonds_within_10", warm_h=30, check_h=48,
     tools=["counters", "tenframe", "cube", "dots"],
@@ -54,9 +56,9 @@ L = dict(
         dict(prompt="Write the number sentence.", svg=tower(3, 1, s=60, c2=YEL),
              work=add_sent(), a="3 + 1 = 4. Say: 3 and 1 are a number bond to 4",
              notes="DO: Build a tower: 3 red cubes, 1 yellow cube. SAY: '3 plus 1 is equal to 4. 3 and 1 are a number bond to 4.' Number bond means the 2 parts that make the whole."),
-        dict(prompt="Write the number sentence.", svg=tf(8, 0),
+        dict(prompt="Write the number sentence.", svg=parts_boxes([8, 0]),
              work=add_sent(), a="8 + 0 = 8",
-             notes="ASK: 'How many red? How many yellow?' None. SAY: 'Nothing in one part. 0 is a part too. 8 plus 0 is equal to 8.' 8 and 0 are a bond to 8."),
+             notes="ASK: 'How many dots in this box? And in this box?' None. SAY: 'Nothing in one part. 0 is a part too. 8 plus 0 is equal to 8.' 8 and 0 are a bond to 8."),
     ],
     wedo=[
         dict(prompt="Count the dots. Write the number sentence.", svg=dots_split(4, 5),
@@ -153,7 +155,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we read a cube tower: 3 red, 1 yellow.", steps=['Count the red: 3.', 'Count the yellow: 1.', 'Write 3 + 1 = 4.', 'Say: “3 and 1 are a number bond to 4.”'], tools=[{"k": "partwhole", "whole": 4, "parts": [3, 1]}],
         point="Name the pair of parts: a number bond.", say="“3 and 1 are a number bond to 4.”", student="“3 and 1 are a number bond to 4.”", tier2="Build the tower with real cubes and snap it into 2 parts.",
         ell="Snap the tower apart as you say “part, part”, join it as you say “whole”. Students copy the gesture.", watch="Saying “3 and 1 are a number bond to 3”. Response: “The bond is to the whole. How many cubes in the whole tower?”"),
-    _gd(intro="In this problem one part is 0.", steps=['Count the red: 8.', 'Count the yellow: 0.', 'Write 8 + 0 = 8.'], tools=[{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 8, "parts": [8, 0]}],
+    _gd(intro="In this problem one part is 0.", steps=['Count the dots in the first box: 8.', 'The second box is empty: 0.', 'Write 8 + 0 = 8.'], tools=[{"k": "tenframe", "count": 8}, {"k": "partwhole", "whole": 8, "parts": [8, 0]}],
         point="0 can be a part: nothing is added, so the whole is still 8.", say="“Nothing in one part. 8 plus 0 is equal to 8.”", watch="Saying 8 + 0 is not a bond. Response: “0 is a part too. 8 and 0 make 8.”",
         ell="Show an empty hand: “zero, nothing.” Frame: “8 and 0 are a number bond to 8.”", tier2="Hold 8 cubes in one hand and nothing in the other: “Part 8, part 0.”"),
 ]): p["guide"] = g

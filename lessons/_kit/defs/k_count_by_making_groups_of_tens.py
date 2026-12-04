@@ -20,6 +20,8 @@ WARM4 = [
     calc("5 − 2 =", "3", "Subtraction", "last month"),
 ]
 
+import defs._k_picfix as _pf  # noqa: E402
+
 L = dict(
     id="K_Count_by_making_groups_of_tens", warm_h=30, check_h=48,
     tools=["bundles", "tenframe", "counters", "hundred"],
@@ -42,13 +44,13 @@ L = dict(
     ido=[
         dict(wide=True, prompt="Count the groups of ten. Count the ones.", svg=loops("apple", 4, 2, s=30, gpr=2), work=frs(GT, TOT), a="4; 2; 42",
              notes="4 groups of ten: 10, 20, 30, 40. Then the ones: 41, 42. 42 in all."),
-        dict(prompt="Circle groups of ten. Count.", svg=rows10("frog", 23, s=36), work=fr(TOT), a="23",
+        dict(prompt="Circle groups of ten. Count.", svg=_pf.tenblocks("frog", 23, s=44), work=fr(TOT), a="23",
              notes="Circle each row of 10: 2 groups of ten. 3 more. Count: 10, 20, 21, 22, 23."),
     ],
     wedo=[
         dict(prompt="Each pack has 10 pencils. Count the pencils.", svg=pencil_packs(3, 4, s=1.2), work=fr(TOT), a="34",
              notes="3 packs of ten: 10, 20, 30. 4 loose pencils: 31, 32, 33, 34."),
-        dict(prompt="Circle groups of ten. Count.", svg=rows10("ball", 41, s=32), work=fr(TOT), a="41",
+        dict(wide=True, prompt="Circle groups of ten. Count.", svg=_pf.tenblocks("ball", 41, s=40, per_row=5), work=fr(TOT), a="41",
              notes="4 rows of 10: 10, 20, 30, 40. 1 more: 41."),
         dict(prompt="Fatima has packs. Hamad has loose pencils. Who has more?",
              svg=named([pencil_packs(2, 4, s=1.0), pencil_packs(0, 24, s=0.8)], ["Fatima", "Hamad"], gap=50),
@@ -70,7 +72,7 @@ L = dict(
         dict(stars=3, prompt="Circle the number for 4 groups of ten and 5 more.", work=mc(["405", "45", "54"]), a="b) 45"),
     ],
     exit=[
-        dict(wide=True, prompt="Circle groups of ten. Count.", svg=rows10("crayon", 34, s=34), work=frs(GT, TOT), a="3; 4; 34"),
+        dict(wide=True, prompt="Circle groups of ten. Count.", svg=_pf.tenblocks("crayon", 34, s=40, gap=18, per_row=4, zoom=1.45), work=frs(GT, TOT), a="3; 4; 34"),
         dict(wide=True, prompt="Tiny says: “2 tens and 4 more. That is 24.” Circle True or False.", svg=frames([8, 9, 4], cell=40),
              work=TF + fr(TOT), a="False. 21 in all."),
     ],
@@ -195,6 +197,7 @@ attach(L, {
 
 # ---------- Visual / concrete support cards + warm-up wording and tools (QA qw1, 26 Nov additions) ----------
 from lessons import _gd
+
 
 
 def S(concrete, visual, say, tools, ideas=None):

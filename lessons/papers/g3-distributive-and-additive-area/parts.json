@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-distributive-and-additive-area",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-distributive-and-additive-area/warmup-core.json",
+    "support": "lessons/papers/g3-distributive-and-additive-area/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-distributive-and-additive-area/homework-core.json",
+    "support": "lessons/papers/g3-distributive-and-additive-area/homework-support.json"
+   }
+  }
+ ]
+}

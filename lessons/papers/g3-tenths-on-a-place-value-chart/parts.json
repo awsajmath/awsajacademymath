@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g3-tenths-on-a-place-value-chart",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g3-tenths-on-a-place-value-chart/warmup-core.json",
+    "support": "lessons/papers/g3-tenths-on-a-place-value-chart/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g3-tenths-on-a-place-value-chart/homework-core.json",
+    "support": "lessons/papers/g3-tenths-on-a-place-value-chart/homework-support.json"
+   }
+  }
+ ]
+}

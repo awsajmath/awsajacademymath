@@ -7,7 +7,7 @@ from lessons import yes_no, _gd
 from defs._cc_b1 import w4, big, choices, vis, fr, row
 from defs._yb14_b import row3, hoops3, vstack, hstack, _sol
 
-CURVED, FLAT = "curved surface", "flat faces"
+CURVED, FLAT = "curved surface", "only flat faces"   # picture fixes (4 Dec): a cylinder has flat faces too, as in the 3-D twin lesson
 LET = "Write the letters in the hoops."
 
 
