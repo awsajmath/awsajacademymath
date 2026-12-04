@@ -25,7 +25,7 @@
    "ask": "What type of angle is 120°?",
    "look_for": {
     "right": "1: 63 · 2: 24 · 3: 8 · 4: obtuse",
-    "mistake": "Saying acute."
+    "mistake": "Says acute: does not check that 120° is more than a right angle."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What percent is the whole circle?",
    "look_for": {
     "right": "A: 100 · B: 20 · C: 20",
-    "mistake": "Saying 360."
+    "mistake": "Says 360: gives the degrees in a circle, not the percent."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "If 150 children chose, what is 10%?",
    "look_for": {
     "right": "15",
-    "mistake": "Writing 1.5."
+    "mistake": "Writes 1.5: divides 150 by 100, not 10, so finds 1%."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many chose apple and banana?",
    "look_for": {
     "right": "20; 10 (orange is also 10)",
-    "mistake": "Writing 50 and 25."
+    "mistake": "Writes 50 and 25: gives the percents, not the number of children."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "90 (10 × 9)",
-    "mistake": "Writing 0.9."
+    "mistake": "Writes 0.9: divides 9 by 10 instead of multiplying by 10."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many chose red?",
    "look_for": {
     "right": "b) 60",
-    "mistake": "Choosing 20."
+    "mistake": "Chooses 20: thinks 20% means 20 people, not 20% of 300."
    }
   },
   {

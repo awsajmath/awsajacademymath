@@ -34,7 +34,7 @@
    "ask": "What is 10% of 620?",
    "look_for": {
     "right": "A: 310 · B: 62 · C: 100",
-    "mistake": "Writing 6.2."
+    "mistake": "Writes 6.2: divides by 10 twice, so finds 1%, not 10%."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is 55% of 1,000?",
    "look_for": {
     "right": "b) 550",
-    "mistake": "Choosing 55."
+    "mistake": "Chooses 55: thinks 55% of 1,000 is just 55, as if the whole were 100."
    }
   },
   {

@@ -16,7 +16,7 @@
    "ask": "What is 3,120 ÷ 4?",
    "look_for": {
     "right": "1: 54 · 2: 780 · 3: 6,450,000 · 4: QR 3.75",
-    "mistake": "Writing 78 or 708."
+    "mistake": "Writes 78: forgets the 0 in the ones, since 0 ÷ 4 = 0."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many hundredths are in 0.6?",
    "look_for": {
     "right": "A: 60 · B: 0.007 · C: 40",
-    "mistake": "Saying 6."
+    "mistake": "Says 6: counts tenths, not hundredths; 6 tenths is 60 hundredths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the 7 worth in 0.307?",
    "look_for": {
     "right": "A: 60 · B: 0.007 · C: 40",
-    "mistake": "Saying 0.7 or 7."
+    "mistake": "Says 0.7: puts the 7 in the tenths, but it is the third place after the point."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is the 2 worth in 43.027?",
    "look_for": {
     "right": "2 hundredths: 0.02.",
-    "mistake": "Saying 0.2."
+    "mistake": "Says 0.2: skips the 0 tenths, so puts the 2 in the tenths."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the 2 worth?",
    "look_for": {
     "right": "40; 3; 0.02; 0.007",
-    "mistake": "Saying 0.2."
+    "mistake": "Says 0.2: skips the 0 tenths, so puts the 2 in the tenths."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is the 5 worth in 0.512?",
    "look_for": {
     "right": "5; 0.5; 50",
-    "mistake": "Saying 0.05."
+    "mistake": "Says 0.05: puts the 5 in the hundredths, but it is in the tenths."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the 3 worth in 70.36?",
    "look_for": {
     "right": "1: 3; 0.3; 0.003 · 2: 61.059",
-    "mistake": "Saying 3 or 30."
+    "mistake": "Says 3: reads the digit, not its value; the 3 is in the tenths."
    }
   },
   {
@@ -133,16 +133,16 @@
    "ask": "What is the number?",
    "look_for": {
     "right": "50.38",
-    "mistake": "Writing 5.38."
+    "mistake": "Writes 5.38: puts the 5 in the ones and leaves out the 0 ones."
    }
   },
   {
    "n": 16,
-   "say": "The 8 is in the hundredths.",
+   "say": "Count the places after the decimal point.",
    "ask": "What is the 8 worth?",
    "look_for": {
     "right": "0.08",
-    "mistake": "Saying 0.8."
+    "mistake": "Says 0.8: puts the 8 in the tenths, but it is the second place after the point."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which number has 6 thousandths?",
    "look_for": {
     "right": "c) 1.256",
-    "mistake": "Choosing 6.215."
+    "mistake": "Chooses 6.215: sees a 6, but it is in the ones, not the thousandths."
    }
   },
   {
@@ -160,16 +160,16 @@
    "ask": "Which are equal to 4.3?",
    "look_for": {
     "right": "a) and c).",
-    "mistake": "Circling 4.03."
+    "mistake": "Circles 4.03: thinks a 0 adds nothing, but here it moves the 3 to hundredths."
    }
   },
   {
    "n": 19,
-   "say": "13 hundredths is 1 tenth and 3 hundredths.",
+   "say": "Remember that only 1 digit fits in each column.",
    "ask": "What is the number?",
    "look_for": {
     "right": "1; 3. 20.73.",
-    "mistake": "Writing 20.613."
+    "mistake": "Writes 20.613: puts 13 in one place instead of exchanging 10 hundredths for 1 tenth."
    }
   }
  ]

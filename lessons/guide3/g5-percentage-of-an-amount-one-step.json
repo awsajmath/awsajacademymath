@@ -43,7 +43,7 @@
    "ask": "What is 10% as a fraction?",
    "look_for": {
     "right": "A: 312 · B: 5 · C: 1 tenth (1 over 10)",
-    "mistake": "Writing 1/100."
+    "mistake": "Writes 1/100: mixes up 10% with 1%."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is 10% of 120?",
    "look_for": {
     "right": "12",
-    "mistake": "Writing 1.2."
+    "mistake": "Writes 1.2: divides 120 by 100, not 10, so finds 1%."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 1% of 4,000?",
    "look_for": {
     "right": "40",
-    "mistake": "Writing 400."
+    "mistake": "Writes 400: divides 4,000 by 10, not 100, so finds 10%."
    }
   },
   {

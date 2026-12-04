@@ -43,7 +43,7 @@
    "ask": "What is 20 ÷ 4?",
    "look_for": {
     "right": "A: 3 · B: 5 · C: 35",
-    "mistake": "Writing 4 or 80."
+    "mistake": "Writes 16: subtracts 20 − 4 instead of finding how many groups of 4."
    }
   },
   {

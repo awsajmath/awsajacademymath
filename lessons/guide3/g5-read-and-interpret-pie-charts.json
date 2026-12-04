@@ -25,7 +25,7 @@
    "ask": "What is 130° + what = 180°?",
    "look_for": {
     "right": "1: 9 · 2: 25 · 3: 50 · 4: 24",
-    "mistake": "Writing 60."
+    "mistake": "Writes 60: counts on to 140, then adds 50, not 40."
    }
   },
   {
@@ -88,16 +88,16 @@
    "ask": "How many trees are there altogether?",
    "look_for": {
     "right": "30",
-    "mistake": "Writing 5 or 10."
+    "mistake": "Writes 5: gives the palm part, not all 6 parts (6 × 5)."
    }
   },
   {
    "n": 11,
-   "say": "Lemon is 1/8, so the rest is 7/8.",
+   "say": "Count the parts that are not lemon.",
    "ask": "What fraction did not choose lemon?",
    "look_for": {
     "right": "7/8",
-    "mistake": "Writing 1/8."
+    "mistake": "Writes 1/8: gives the lemon part, not the parts that did not choose lemon."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What fraction chose grapes?",
    "look_for": {
     "right": "1: a) banana · 2: 2/8 = 1/4 · 3: less than a quarter ( 1/8 ) · 4: 360 · 5: School A 10, School B 20. No: the totals are different, so 1/4 is a different number.",
-    "mistake": "Writing 2/6."
+    "mistake": "Writes 2: counts the grape parts but does not write them out of 8 parts."
    }
   },
   {

@@ -34,7 +34,7 @@
    "ask": "How many grams are in 1 kg?",
    "look_for": {
     "right": "A: 1,000 · B: 3.25 · C: 16",
-    "mistake": "Saying 100."
+    "mistake": "Says 100: mixes up kilo (1,000) with centi (100)."
    }
   },
   {

@@ -16,7 +16,7 @@
    "ask": "What is 8 × 12?",
    "look_for": {
     "right": "1: 96 · 2: 180 · 3: 6 · 4: 4",
-    "mistake": "Writing 86 or 108."
+    "mistake": "Writes 86: adds 80 + 16 but drops the ten from 16."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many tens are in 300?",
    "look_for": {
     "right": "A: 340 · B: 50 · C: 30",
-    "mistake": "Saying 3."
+    "mistake": "Says 3: counts hundreds, not tens; each hundred is 10 tens."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What times 63 makes 6,300?",
    "look_for": {
     "right": "100; 1,000",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10: sees zeros added but does not count the 2 places the digits move."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What times 63 makes 6,300?",
    "look_for": {
     "right": "100; 1,000",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10: sees zeros added but does not count the 2 places the digits move."
    }
   },
   {
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Each × 10 moves the digit 1 more place.",
+   "say": "Look at where the 6 is in each answer.",
    "ask": "How many more places does the 6 move each time?",
    "look_for": {
     "right": "1. × 10 again makes it 10 times the size: the digit moves 1 more place, and a 0 holds each empty place.",
-    "mistake": "Saying 10."
+    "mistake": "Says 10: mixes up × 10 with the number of places the 6 moves."
    }
   },
   {

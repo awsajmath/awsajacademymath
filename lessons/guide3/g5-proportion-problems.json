@@ -16,7 +16,7 @@
    "ask": "How many meters are in 3 km?",
    "look_for": {
     "right": "1: 54 · 2: 3,000 · 3: 45 · 4: 3 fifths",
-    "mistake": "Writing 300."
+    "mistake": "Writes 300: thinks 1 km is 100 m, not 1,000 m."
    }
   },
   {
