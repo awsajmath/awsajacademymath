@@ -81,11 +81,11 @@ L["guide"] = guide(
     avoid="Number words (Step 3); 7-digit numbers (Step 2).",
     strands=["multiply (fluency)", "fractions (last term)", "angles (last term)", "decimals (last term)"],
     checks=["31,043 from a chart.", "42,305 = 40,000 + 2,000 + 300 + 5.", "The 3 in 42,305 is 300."],
-    gate="if students cannot draw or read 31,043 and partition 42,305, reteach 5-digit place value first (TA pre-teach).",
+    gate="if students cannot draw or read 31,043 and partition 42,305, reteach 5-digit place value first (instructional assistant pre-teach).",
     vocab=[("place value", "what a digit is worth in its place"), ("placeholder", "a 0 that holds an empty place"), ("partition", "split into parts")],
     words=["“Which place is this? What is each counter worth here?”", "“Read it from the biggest place.”", "“The place is empty: what do we write?”"],
     routine="Build it, read it in groups, say a digit's value, partition, check the 0s.",
-    route=["Read 512,407 from the grouped chart.", "Partition 503,962.", "Tiny forgets the 0.", "Add 2 thousands.",
+    route=["Read 512,407 from the grouped chart.", "Partition 503,962.", "We Do 1, partly worked: the 2 groups are read; students write 326,158.", "Tiny forgets the 0.", "Add 2 thousands.",
            "Parts out of order: 762,508.", "Value of the 6."],
     ido_watch=["<b>Reads 51,247:</b> “Count every place, even empty ones.”", "<b>Writes 40,000 for the 4:</b> “Which place is the 4 in?”"],
     talk="Partner A builds a number, partner B partitions it; then swap.",
@@ -329,3 +329,60 @@ _sst(L, {
         ({"k": "pvchart", "digits": 604821, "cols": ["HTh", "TTh", "Th", "H", "T", "O"]}, {"k": "partwhole", "whole": 604821, "parts": [600000, 4000, 800, 21]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+
+
+def _rd(n):
+    """a 'Write the number shown' problem's support card, best tools and tools (the I Do 1 type)."""
+    s = f"{n:06d}"
+    parts = [int(c) * 10 ** (5 - i) for i, c in enumerate(s) if c != "0"]
+    sup = dict(concrete=[f"Build {n:,} with place value counters: " + ", ".join(f"{c} {NAMES[i]}" for i, c in enumerate(s) if c != "0") + ".",
+                         "Cover the ones group. Read the thousands group. Then read the ones group."],
+               visual=[f"Write the digits under the column labels, one per column. Write 0 in an empty column: {n:,}."],
+               say="“Read the thousands group, say “thousand”, then read the ones group.”", tools=[PVC(n), {"k": "partwhole", "whole": n, "parts": _pw(parts)}])
+    best = [{"k": "pvchart", "digits": n, "show": "hidden", "cols": C6}, {"k": "arrowcards", "n": str(n)}, {"k": "partwhole", "whole": n, "parts": _pw(parts)}]
+    return sup, best, (PVC(n), {"k": "partwhole", "whole": n, "parts": _pw(parts)})
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the 2 groups are read; students write the number
+_s, _b, _t = _rd(326158)
+add_problem(L, "wedo", dict(prompt="Write the number shown.", svg=pvc(326158, C6, group=True), work=fr("Thousands group: 326. Ones group: 158.") + fr(bx("326,158")),
+                            a="326,158", notes="Partly worked: the thousands group and the ones group are read. Students write the number."),
+            dict(intro="In this problem we finish the last step.", point="The thousands group is 326 and the ones group is 158, so the number is 326,158. The comma goes between the groups.",
+                 steps=["Read the first part together: thousands group 326.", "Read the second part: ones group 158.", "Students write 326,158 in the box."],
+                 say="“The groups are read. 326 thousand and 158. Write the number. Where does the comma go?”", student="“326 thousand, 158. The number is 326,158.”",
+                 ell="Frame: “The thousands group is ___. The ones group is ___. The number is ___.”", tier2="Build it with counters on a grouped chart. Cover one group at a time.",
+                 watch="Writing 326158 with no comma, or 32,6158. Response: “The comma goes between the thousands group and the ones group.”",
+                 stuck="Reteach the prerequisite: read a 3-digit group. Cover the thousands group and read 158 with counters.", tools=[PVT(326158, C6)]),
+            _s, best=_b, tools=_t, at=0)
+# decision 7: 3 ★ problems of one type in a row (write the number shown from a grouped chart)
+for _i, _n in ((1, 274031), (2, 605280)):
+    _s, _b, _t = _rd(_n)
+    _th, _on = divmod(_n, 1000)
+    add_problem(L, "youdo", dict(stars=1, prompt="Write the number shown.", svg=pvc(_n, C6, group=True), work=fr(bx(f"{_n:,}")), a=f"{_n:,}"),
+                dict(intro="In this problem we read a number from counters.", point=f"★ Thousands group {_th}, ones group {_on:03d}: {_n:,}. An empty place still needs a 0.",
+                     steps=["Count each place in the thousands group.", "Count each place in the ones group.", "Write the number with a comma."],
+                     tell="“Count every place. Write 0 if it is empty.”", ell="Frame: “___ thousand, ___.”", tier2="Cover one group with a card.",
+                     watch=f"Dropping a 0. Response: “Is every place filled? Count 6 digits.”",
+                     stuck="Reteach the prerequisite: an empty place needs a 0. Build 305 with counters and write it.", tools=[PVT(_n, C6)]),
+                _s, best=_b, tools=_t, at=_i)
+set_stars(L["youdo"][3], 2)     # the value of the 9 and the partition follow as ★★
+set_stars(L["youdo"][4], 2)
+_V = "Reteach the prerequisite: the value of a digit. Build 42,305 with counters and point to each column: “The 3 is in the hundreds, so it is 300.”"
+_R = "Reteach the prerequisite: read a 5-digit number in 2 groups. Build 31,043 with counters: 31 thousand, 43."
+_P = "Reteach the prerequisite: partition a 5-digit number. Write 42,305 in a chart and write the value under each digit."
+_Z = "Reteach the prerequisite: an empty place needs a 0. Build 308 with counters: no tens, so write 0."
+fill_teacher(L, {
+    "prereq": [("“Count each place. What do we write for an empty place?”", None), ("“Which place is the 2 in? What is it worth?”", _V), ("“Which place is the 3 in?”", "Reteach the prerequisite: the places O, T, H. Build 305 with base 10 and name each place.")],
+    "ido": [(None, _R), (None, _P)],
+    "wedo": [(None, None), ("“Count every place. Is any place empty?”", _Z), ("“Which place gets 2 more counters?”", "Reteach the prerequisite: add 1 or 2 to one place. Build 3,412 and add 2 counters to the hundreds."),
+             ("“Put each part in its place. Fill the empty places with 0.”", _P), ("“Find the 6. Count its place from the right.”", _V)],
+    "youdo": [(None, _R), (None, _R), (None, _R), (None, _V), (None, _P), (None, _V),
+              (None, "Reteach the prerequisite: compare from the greatest place. Build 409 and 410 with base 10 and compare the tens."),
+              (None, "Reteach the prerequisite: count in 100,000s to 1,000,000 on a number line."), (None, _P), (None, _V)],
+    "exit": [("“Read it yourself. Find the place first.”", _V), ("“Read it yourself. Write the value of each digit.”", _P)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the number shown" problems

@@ -40,7 +40,7 @@ L = dict(
     prereq=[
         dict(q=f'Write the value of the 4.<div class="vis">{pvchart([3482], hot={(0, 1)}, cw=70, rh=60, fs=34)}</div><p class="frame">{BOX}</p>',
              a="400", slide="Write the value of the 4 in 3,482."),
-        dict(q=f'Find how many tens make 1 hundred.<div class="vis">{counters(1, 10, 10, r=22)}</div><p class="frame">{BOX} tens</p>',
+        dict(q=f'How many tens make 1 hundred?<div class="vis">{counters(1, 10, 10, r=22)}</div><p class="frame">{BOX} tens</p>',
              a="10 tens", slide="How many tens make 1 hundred?"),
         dict(q=f'<p class="big">7 × 10 = {SBOX}</p>', a="70", slide="7 × 10 = ___", calc=False),
     ],
@@ -54,42 +54,42 @@ L = dict(
     ido=[
         dict(prompt="Compare the 5 in 500 and the 5 in 50.", svg=pvchart([500, 50], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
              work=frame(f'500 is {BOX} times 50.'), a="10 (500 = 10 × 50)"),
-        dict(prompt="Find one tenth of 7,000.", svg=pvchart([7000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
+        dict(prompt="What is one tenth of 7,000?", svg=pvchart([7000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
              work=frame(f'7,000 ÷ 10 = {BOX}'), a="700"),
-        dict(prompt="Find 700 ÷ 70.", svg=pvchart([700, 70], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+        dict(prompt="What is 700 ÷ 70?", svg=pvchart([700, 70], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
              work=frame(f'700 ÷ 70 = {BOX}'), a="10 (700 is 10 times 70)"),
     ],
     wedo=[
         dict(prompt="Compare the two 4s in 44.", svg=pvchart([44], hot={(0, 1), (0, 2)}, heads=("H", "T", "O")),
              work=frame(f'4 tens = {BOX}') + frame(f'40 is {BOX} times 4.'), a="40; 10 times"),
-        dict(prompt="Find 10 times 600.", svg=pvchart([600, "?"], hot={(0, 1)}, arrows=[UP(0, 1, 1, 0)]),
+        dict(prompt="What is 10 times 600?", svg=pvchart([600, "?"], hot={(0, 1)}, arrows=[UP(0, 1, 1, 0)]),
              work=frame(f'10 × 600 = {BOX}'), a="6,000"),
-        dict(prompt="Find one tenth of 2,000.", svg=pvchart([2000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
+        dict(prompt="What is one tenth of 2,000?", svg=pvchart([2000, "?"], hot={(0, 0)}, arrows=[DN(0, 1, 0, 1)]),
              work=frame(f'2,000 ÷ 10 = {BOX}'), a="200"),
         dict(prompt="Tiny says the 3 in 3,000 is 100 times the 3 in 300. Circle Yes or No.",
              svg=pvchart([3000, 300], hot={(0, 0), (1, 1)}), work=choices(["Yes", "No"]) + frame(f'3,000 is {BOX} times 300.'),
              a="No. 3,000 is 10 times 300."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find 10 times 80.", svg=pvchart([80, "?"], hot={(0, 2)}, arrows=[UP(0, 1, 2, 1)]),
+        dict(stars=1, prompt="What is 10 times 80?", svg=pvchart([80, "?"], hot={(0, 2)}, arrows=[UP(0, 1, 2, 1)]),
              work=frame(f'10 × 80 = {BOX}'), a="800"),
-        dict(stars=1, prompt="Find one tenth of 900.", svg=pvchart([900, "?"], hot={(0, 1)}, arrows=[DN(0, 1, 1, 2)]),
+        dict(stars=1, prompt="What is one tenth of 900?", svg=pvchart([900, "?"], hot={(0, 1)}, arrows=[DN(0, 1, 1, 2)]),
              work=frame(f'900 ÷ 10 = {BOX}'), a="90"),
         dict(stars=1, prompt="Write the value of each 6 in 6,600.", svg=pvchart([6600], hot={(0, 0), (0, 1)}),
              work=frame(f'{BOX} and {BOX}'), a="6,000 and 600"),
-        dict(stars=2, prompt="Find the number with a 4 worth 10 times the 4 in 8,240. Circle it.", svg=pvchart([8240], hot={(0, 2)}),
+        dict(stars=2, prompt="Which number has a 4 worth 10 times the 4 in 8,240? Circle it.", svg=pvchart([8240], hot={(0, 2)}),
              work=choices(["6,412", "4,179", "1,354"]), a="6,412 (its 4 is 400, 10 times 40)", multistep=False),
-        dict(stars=2, prompt="Find 4,000 ÷ 400.", svg=pvchart([4000, 400], hot={(0, 0), (1, 1)}),
+        dict(stars=2, prompt="What is 4,000 ÷ 400?", svg=pvchart([4000, 400], hot={(0, 0), (1, 1)}),
              work=frame(f'4,000 ÷ 400 = {BOX}'), a="10"),
         dict(stars=2, prompt="Complete the chain.", svg=chain([30, None, None], ["× 10", "× 10"]), a="300, 3,000"),
         dict(stars=3, prompt="Compare the 7 in the thousands place and the 7 in the hundreds place.",
              svg=pvchart([77777], heads=("TTh", "Th", "H", "T", "O"), hot={(0, 1), (0, 2)}, cw=82),
              work=frame(f'7,000 is {BOX} times 700.'), a="10"),
-        dict(stars=3, prompt="Yusuf says 800 ÷ 80 = 8. Circle Yes or No.", svg=pvchart([800, 80], hot={(0, 1), (1, 2)}),
+        dict(stars=3, prompt="Yousef says 800 ÷ 80 = 8. Circle Yes or No.", svg=pvchart([800, 80], hot={(0, 1), (1, 2)}),
              work=choices(["Yes", "No"]) + frame(f'800 ÷ 80 = {BOX}'), a="No. 800 ÷ 80 = 10."),
     ],
     exit=[
-        dict(wide=True, prompt="Find the number with a 5 worth one tenth of the 5 in 5,280. Circle it.", svg=pvchart([5280], hot={(0, 0)}, cw=70, rh=56, fs=34),
+        dict(wide=True, prompt="Which number has a 5 worth one tenth of the 5 in 5,280? Circle it.", svg=pvchart([5280], hot={(0, 0)}, cw=70, rh=56, fs=34),
              work=choices(["3,507", "1,452", "5,013"]), a="3,507 (its 5 is 500, one tenth of 5,000)", multistep=False),
         dict(wide=True, prompt="Compare the 2 in 200 and the 2 in 20.", svg=pvchart([200, 20], hot={(0, 1), (1, 2)}, cw=70, rh=56, fs=34),
              work=frame(f'200 is {BOX} times 20.'), a="10"),
@@ -114,8 +114,8 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A points to the digit and names the place, B says the value; then swap.</p>
 <h4>Watch for</h4><ul><li><b>Reading the digit, not the value</b> (says 4 for the 4 tens): “What is it worth? 4 tens is 40.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: one × 10 and one ÷ 10 problem, and the ★★ circle-the-number problem (test format). Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The 2 in 200 is 10 times the 2 in 20. Shows: one place left = × 10.</li><li>3,507: its 5 is 500, one tenth of the 5 in 5,280. Shows: one place right = ÷ 10, in the test's multiple choice format.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: one × 10 and one ÷ 10 problem, and the ★★ circle-the-number problem (assessment format). Leave the ★★★ problems for later.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The 2 in 200 is 10 times the 2 in 20. Shows: one place left = × 10.</li><li>3,507: its 5 is 500, one tenth of the 5 in 5,280. Shows: one place right = ÷ 10, in the assessment's multiple choice format.</li></ul>
 <h4>Show call</h4><p>Show 9,000 and 900. “How many times? How do you know?”</p>""",
     "Sheet": sheet_guide("“The ___ is in the ___ place. Its value is ___.” “___ is 10 times ___.” “One tenth of ___ is ___.”", "Place value charts (Th H T O), place value counters 1, 10, 100, 1,000."),
 }
@@ -210,7 +210,7 @@ NOTES = {
              tell="“Look only at the two red 7s.”", ell="Frame: “7,000 is ___ times 700.”",
              tier2="Cover the other digits.", watch="Mixing up the places. Response: “Read the column head.”",
              tools=[PV(77777, ("TTh", "Th", "H", "T", "O"))], reveals="Uses place value in a big number."),
-        dict(intro="Check what Yusuf says: 800 ÷ 80 = 8.", point="800 is 10 times 80, so 800 ÷ 80 = 10, not 8.",
+        dict(intro="Check what Yousef says: 800 ÷ 80 = 8.", point="800 is 10 times 80, so 800 ÷ 80 = 10, not 8.",
              steps=["1. Compare the 8s.", "2. 800 is 10 times 80.", "3. Circle No. Write 10."],
              tell="“How many 80s make 800?”", ell="Frame: “I do not agree because ___.”",
              tier2="Count in 80s on a number line.", watch="Agreeing because of the digit 8. Response: “Look at the values, not the digits.”",
@@ -219,7 +219,7 @@ NOTES = {
     "exit": [
         dict(intro="Find the number with a 5 worth one tenth of the 5 in 5,280.", point="The 5 in 5,280 is 5,000. One tenth is one place to the right: 500. 3,507 has a 5 in the hundreds.",
              ell="Frame: “The 5 in ___ is worth ___.”", tier2="Write each choice in a place value chart. Color the 5 red.",
-             watch="Circling 1,452 (50 is one hundredth). Response: “One place right, not two.”", reveals="Picks the digit worth one tenth (test format, multiple choice).", tools=[PV(5280), PV(3507)]),
+             watch="Circling 1,452 (50 is one hundredth). Response: “One place right, not two.”", reveals="Picks the digit worth one tenth (assessment format, multiple choice).", tools=[PV(5280), PV(3507)]),
         dict(intro="Compare the 2 in 200 and the 2 in 20.", point="The 2 moved one place to the left, from tens to hundreds, so it is worth 10 times as much.",
              ell="Read aloud. Frame: “___ is 10 times ___.”", tier2="Allow counters.",
              watch="Writing 100. Response: “Count the places.”", reveals="One place left = × 10.", tools=[PV(200)]),
@@ -440,3 +440,48 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+_PVB = lambda d: [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": d}, {"k": "numberline", "from": 0, "to": d, "step": d // 10, "labels": "all"},
+                  {"k": "arrowcards", "n": d, "split": True}]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the value of each 4 is written; students write how many times
+add_problem(L, "wedo", dict(prompt="Compare the 4 in 400 and the 4 in 40.", svg=pvchart([400, 40], hot={(0, 1), (1, 2)}, arrows=[UP(1, 0, 2, 1)]),
+                            work=frame(f'4 tens = 40. 4 hundreds = 400. 400 is {BOX} times 40.'), a="10 (400 = 10 × 40)",
+                            notes="Partly worked: the value of each 4 is written. Students write how many times."),
+            dict(intro="In this problem we finish the last step.", point="The 4 in 40 is 4 tens. The 4 in 400 is 4 hundreds. One place to the left, so 400 is 10 times 40.",
+                 steps=["Read the first part: 4 tens = 40.", "Read the next part: 4 hundreds = 400.", "The 4 moved one place to the left.", "Students write 10."],
+                 say="“4 tens. 4 hundreds. One place to the left. How many times as much?”", student="“The 4 in 400 is 10 times the 4 in 40.”",
+                 ell="Gesture left for × 10. Frame: “___ is 10 times ___.”", tier2="Build 40 and 400 with place value counters.",
+                 watch="Writing 100. Response: “How many places did the 4 move? One place is 10 times.”",
+                 stuck="Reteach the prerequisite: 10 tens make 1 hundred. Count 10 ten counters in tens and exchange them for 1 hundred counter.", tools=[PV(400)]),
+            S(["Build 40 with 4 ten counters.", "Make it 10 times: each ten counter becomes a hundred counter.", "4 hundreds = 400."],
+              ["Chart: 40 on one row, 400 above.", "The arrow: the 4 moves 1 place left."], "“One place left: 10 times as much.”", [PV(40), PV(400)]),
+            best=_PVB(400), tools=(PV(40), PV(400)), at=0)
+# decision 7: 3 ★ problems of one type in a row (compare the same digit in two places, the I Do 1 type); the old ★ problems follow
+for _i, (_a, _b, _d, _r0, _c0) in enumerate([(600, 60, 6, 2, 1), (8000, 800, 8, 1, 0), (70, 7, 7, 3, 2)]):
+    _ta, _tb = f"{_a:,}", f"{_b:,}"
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Compare the {_d} in {_ta} and the {_d} in {_tb}.",
+                                 svg=pvchart([_a, _b], hot={(0, _c0), (1, _r0)}, arrows=[UP(1, 0, _r0, _c0)]), work=frame(f'{_ta} is {BOX} times {_tb}.'), a=f"10 ({_ta} = 10 × {_tb})"),
+                dict(intro=f"In this problem we compare the {_d} in {_ta} and the {_d} in {_tb}.", point=f"★ The {_d} moved one place to the left, so {_ta} is 10 times {_tb}.",
+                     steps=[f"1. Find the {_d} in {_tb}.", f"2. Find the {_d} in {_ta}: one place to the left.", "3. Write 10."],
+                     tell="“How many places did the digit move? One place is 10 times.”", ell="Frame: “___ is 10 times ___.”",
+                     tier2=f"Build {_tb} and {_ta} with place value counters.", watch="Writing 100. Response: “Count the places: one.”",
+                     stuck="Reteach the prerequisite: 10 tens make 1 hundred. Exchange 10 ten counters for 1 hundred counter.", tools=[PV(_a), PV(_b)]),
+                S([f"Build {_tb} with counters.", f"Make it 10 times: each counter becomes the next place: {_ta}."], [f"Chart: {_tb} under {_ta}. Arrow 1 place left."],
+                  "“One place left: 10 times.”", [PV(_b), PV(_a)]),
+                best=_PVB(_a), tools=(PV(_b), PV(_a)), at=_i)
+_T = "Reteach the prerequisite: 10 tens make 1 hundred. Count 10 ten counters in tens and exchange them for 1 hundred counter."
+_V = "Reteach the prerequisite: a digit's value. Put the number in a place value chart and say what the digit is worth."
+_D = "Reteach the prerequisite: one tenth is ÷ 10. Exchange 1 hundred counter for 10 tens and share them into 10 groups."
+fill_teacher(L, {
+    "prereq": [("“Which column is the 4 in? What is it worth?”", "Reteach the prerequisite: the place names. Point to each column head and say it: thousands, hundreds, tens, ones."),
+               ("“Count the tens: 10, 20, 30 ... 100.”", "Reteach the prerequisite: count in 10s to 100 on a number line."),
+               ("“7 groups of 10. Count in 10s.”", "Reteach the prerequisite: count in 10s. Show 7 rods and count 10, 20 ... 70.")],
+    "ido": [(None, _T), (None, _D), (None, _T)],
+    "wedo": [(None, None), ("“Same digit, different place. What is each 4 worth?”", _V), ("“10 times: one place to the left.”", _T),
+             ("“One tenth: one place to the right.”", _D), (None, _T)],
+    "youdo": [(None, None)] * 3 + [(None, _T), (None, _D), (None, _V), (None, _V), (None, _V), (None, _T), (None, _T), (None, _T), (None, _V), (None, _T)],
+    "exit": [("“Read it yourself. Find the 4 in 32,427 first.”", _D), ("“Read it yourself. One place to the right.”", _D)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Compare the digit" problems

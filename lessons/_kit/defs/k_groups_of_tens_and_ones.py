@@ -1,5 +1,5 @@
 """Kindergarten · Groups of tens and ones.
-Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 4 teaching slides, worksheet, TA pre-teach, true or false,
+Sources: WRM Y1 Spring Block 3 (Place value within 50) Step 4 teaching slides, worksheet, instructional assistant pre-teach, true or false,
 answers and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: numbers to 50.
 Pictures are our own: full ten frames and loose counters, packs of 10 pencils, tens rods and ones cubes, and drawing
 boxes for base 10. Year build yb01."""
@@ -64,10 +64,10 @@ L = dict(
         dict(prompt="Count the counters. Complete.", svg=tfn(35, cell=24, per=2),
              work=TO, a="3 tens and 5 ones (35)",
              notes="Count the full frames in 10s: 10, 20, 30. Count on: 31 … 35."),
-        dict(prompt="Kim has these tens. Ron has these ones. Find the number they make.",
+        dict(prompt="Aisha has these tens. Amir has these ones. What number do they make?",
              svg=svg.side_by_side(tfn(20, cell=24, per=1), group("counter", 3, s=40, per=3), gap=40),
              work=TOT, a="23 (2 tens and 3 ones)",
-             notes="Kim: 2 tens, 20. Ron: 3 ones. 20 and 3 make 23."),
+             notes="Aisha: 2 tens, 20. Amir: 3 ones. 20 and 3 make 23."),
         dict(prompt="Count the tens and ones. Write how many.", svg=tens_ones(1, 8),
              work=TO1, a="1 ten and 8 ones (18)",
              notes="1 rod is 1 ten. Count the cubes: 8 ones. 1 ten is 10. Count on 8 ones: 11 … 18."),
@@ -90,7 +90,7 @@ L = dict(
              work=TO, a="4 tens (rods) and 1 one (cube)."),
         dict(stars=3, prompt="Complete. Use the picture to help.", svg=tens_ones(2, 10),
              work=BG("2 tens and 10 ones = {B}"), a="30. 10 ones make 1 more ten: 3 tens."),
-        dict(stars=3, prompt="Fay has these tens. Ben has 9 ones. Find the number they make.", svg=rods(2, s=18, gap=8),
+        dict(stars=3, prompt="Fatima has these tens. Rami has 9 ones. What number do they make?", svg=rods(2, s=18, gap=8),
              work=TOT, a="29 (2 tens and 9 ones)"),
     ],
     exit=[
@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Partitioning with a part-whole model (next step). Numbers above 50.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), compare (last month), part-whole (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count 14 counters on 2 ten frames.</li><li>Count on past a ten: 37, 38, 39, 40.</li><li>Count in 10s: 5 tens is 50.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 10s to 50 is not secure, practice it with rods first (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 10s to 50 is not secure, practice it with rods first (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tens</b> = groups of 10</li><li><b>ones</b> = single ones, not in a 10</li><li><b>total</b> = how many altogether</li></ul>
 <h4>Teacher words</h4><ul><li>“How many tens? Count them in 10s.”</li><li>“How many ones? Count on.”</li><li>“How many in total?”</li></ul>
 <h4>Routine</h4><p>Count the tens, count on the ones, say the stem, write the number.</p>""",
@@ -119,9 +119,9 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>Partner A makes a number with rods and cubes. Partner B says “There are ___ tens and ___ ones. There are ___ in total.” Swap.</p>
 <h4>Watch for</h4><ul><li><b>Writes the digits in the order given (4 ones and 2 tens = 42):</b> “Tens first: 2 tens is 20, then 4 ones: 24.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep rods, cubes and ten frames on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: count tens, count on ones, write the number. Leave 10 ones exchanged for a ten and the Fay problem until the stem is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count tens, count on ones, write the number. Leave 10 ones exchanged for a ten and the Fatima problem until the stem is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 ones and 2 tens = 24. Shows: counts tens first even when the ones are written first.</li><li>Draw 32: 3 rods and 2 cubes. Shows: builds tens and ones from a number.</li></ul>
-<h4>Show call</h4><p>“Jo says 3 tens and 6 ones is 63. Do you agree?” (No: 3 tens is 30, and 6 more is 36.)</p>""",
+<h4>Show call</h4><p>“Noor says 3 tens and 6 ones is 63. Do you agree?” (No: 3 tens is 30, and 6 more is 36.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ tens and ___ ones. There are ___ in total.”</p><h4>Support</h4><p>Rods and cubes, ten frames and bundles of 10 straws.</p>""",
 }
@@ -176,13 +176,13 @@ for p, g in zip(L["wedo"], [
         point="Tens first, then ones: each full frame is 10, so 3 frames are 30, and the 5 extra counters make 35.", say="“How many tens? How many ones?”",
         ell="Partners say the stem together.", tier2="Real ten frames and counters.",
         watch="Writing 8 (3 + 5). Response: “Each frame is 10, not 1.”"),
-    _gd(intro="In this problem Kim has 2 tens. Ron has 3 ones.",
-        steps=["Kim's tens: 2 full frames, 20.", "Ron's ones: 3.", "20 and 3 make 23.", "Write 23."],
+    _gd(intro="In this problem Aisha has 2 tens. Amir has 3 ones.",
+        steps=["Aisha's tens: 2 full frames, 20.", "Amir's ones: 3.", "20 and 3 make 23.", "Write 23."],
         tools=[BU(2, 3), PV(23)],
-        point="Tens and ones together make one number: 2 tens are 20, and 3 ones more make 23.", say="“What do Kim's tens make? Add Ron's ones.”",
+        point="Tens and ones together make one number: 2 tens are 20, and 3 ones more make 23.", say="“What do Aisha's tens make? Add Amir's ones.”",
         ell="Frame: “The number is 23.”", tier2="Put 2 rods and 3 cubes together.",
-        watch="Writing 5. Response: “Kim has 2 tens: 20, not 2.”"),
-    _gd(intro="In this problem we see 1 ten rod and 8 cubes. This is a test question.",
+        watch="Writing 5. Response: “Aisha has 2 tens: 20, not 2.”"),
+    _gd(intro="In this problem we see 1 ten rod and 8 cubes. This is an assessment question.",
         steps=["Count the rods: 1 ten.", "Count the cubes: 8 ones.", "Write 1 and 8.", "Say: “1 ten and 8 ones is 18.”"],
         tools=[BU(1, 8), PV(18)],
         point="A teen number is 1 ten and some ones. The rod is 10 cubes stuck together, so it counts as 1 ten.",
@@ -227,10 +227,10 @@ for p, g in zip(L["youdo"], [
         steps=["Count the rods: 10, 20.", "10 cubes make 1 more ten: 30.", "Write 30."], tools=[BU(2, 10), PV(30)],
         tell="“Can you make another ten from the ones?”", ell="Frame: “10 ones make 1 ten.”", tier2="Line up 10 cubes next to a rod.",
         watch="Writing 210. Response: “10 ones is another ten. Count in 10s.”"),
-    _gd(intro="In this problem Fay has 2 tens and Ben has 9 ones.", point="★★★ Join tens and ones into one number.", reveals="Combines tens and ones. Skip if overloaded.",
-        steps=["Fay's tens: 2 rods, 20.", "Ben's ones: 9.", "20 and 9 make 29.", "Write 29."], tools=[BU(2, 9), PV(29)],
-        tell="“Count Fay's tens first. Then count on Ben's ones.”", ell="Frame: “The number is 29.”", tier2="2 rods and 9 cubes.",
-        watch="Writing 11. Response: “Fay has 2 tens: 20.”"),
+    _gd(intro="In this problem Fatima has 2 tens and Rami has 9 ones.", point="★★★ Join tens and ones into one number.", reveals="Combines tens and ones. Skip if overloaded.",
+        steps=["Fatima's tens: 2 rods, 20.", "Rami's ones: 9.", "20 and 9 make 29.", "Write 29."], tools=[BU(2, 9), PV(29)],
+        tell="“Count Fatima's tens first. Then count on Rami's ones.”", ell="Frame: “The number is 29.”", tier2="2 rods and 9 cubes.",
+        watch="Writing 11. Response: “Fatima has 2 tens: 20.”"),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem 4 ones and 2 tens.", steps=["Find the tens: 2 tens, 20.", "Find the ones: 4.", "Write 24."], tools=[BU(2, 4)],
@@ -379,29 +379,29 @@ set_support_tools(L, {
     ],
     "prereq": [
         ({"k": "tenframe", "count": 10}, {"k": "tenframe", "count": 4}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "hundred", "shade": [39, 40], "window": [31, 50]}),
+        ({"k": "bundles", "tens": 3, "ones": 9}, {"k": "hundred", "shade": [39, 40], "window": [31, 50]}),
         ({"k": "bundles", "tens": 5, "ones": 0}, {"k": "base10", "a": 50, "op": "show", "cols": ["T", "O"]}),
     ],
     "ido": [
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 8}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 4, "ones": 7}),
+        ({"k": "bundles", "tens": 2, "ones": 8}, {"k": "base10", "a": 28, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 4, "ones": 7}, {"k": "base10", "a": 47, "op": "show", "cols": ["T", "O"]}),
     ],
     "wedo": [
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 3, "ones": 5}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 3}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 1, "ones": 8}),
+        ({"k": "bundles", "tens": 3, "ones": 5}, {"k": "base10", "a": 35, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 1, "ones": 8}, {"k": "base10", "a": 18, "op": "show", "cols": ["T", "O"]}),
         ({"k": "bundles", "tens": 2, "ones": 3}, {"k": "base10", "a": 23, "op": "show", "cols": ["T", "O"]}),
     ],
     "youdo": [
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 5}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 1, "ones": 6}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 4, "ones": 3}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 3, "ones": 9}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 10}),
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 9}),
+        ({"k": "bundles", "tens": 2, "ones": 5}, {"k": "base10", "a": 25, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 1, "ones": 6}, {"k": "base10", "a": 16, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 4, "ones": 3}, {"k": "base10", "a": 43, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 3, "ones": 9}, {"k": "base10", "a": 39, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 2, "ones": 10}, {"k": "base10", "a": 30, "op": "show", "cols": ["T", "O"]}),
+        ({"k": "bundles", "tens": 2, "ones": 9}, {"k": "base10", "a": 29, "op": "show", "cols": ["T", "O"]}),
     ],
     "exit": [
-        ({"k": "geoboard", "size": 5, "shapes": [[[0, 0], [3, 0], [3, 3], [0, 3]]], "show": ["sides", "vertices"]}, {"k": "bundles", "tens": 2, "ones": 4}),
+        ({"k": "bundles", "tens": 2, "ones": 4}, {"k": "base10", "a": 24, "op": "show", "cols": ["T", "O"]}),
         ({"k": "bundles", "tens": 3, "ones": 2}, {"k": "base10", "a": 32, "op": "show", "cols": ["T", "O"]}),
     ],
 })
@@ -445,3 +445,46 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use straw bundles to show 32.', correct_when='Builds it: 3 tens (rods) and 2 ones (cubes).', tool={'k': 'bundles', 'tens': 3, 'ones': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._kcap import nocell as _nocell  # noqa: E402
+_B3 = lambda t, o: [{"k": "bundles", "tens": t, "ones": o}, {"k": "base10", "a": 10 * t + o, "op": "show", "cols": ["T", "O"]}, {"k": "tenframe", "count": 10 * t + o, "frames": t + 1}]
+_ST = lambda t, o: ({"k": "bundles", "tens": t, "ones": o}, {"k": "base10", "a": 10 * t + o, "op": "show", "cols": ["T", "O"]})
+# decision 7: a partly worked We Do 1 (the I Do 1 type, packs of 10 pencils): the tens are counted (3 tens); students count the ones
+add_problem(L, "wedo", dict(prompt="Count the pencils. Complete.", svg=_nocell(pencil_packs(3, 7)), work=fr("10, 20, 30: 3 tens.") + fr("3 tens and {B} ones"),
+                            a="3 tens and 7 ones (37)",
+                            notes="Partly worked: the packs are counted in 10s (3 tens). Students count the single pencils: 7 ones."),
+            dict(intro="In this problem we finish the last step.", point="The packs are counted: 10, 20, 30, so 3 tens. Now we count the single pencils: 7 ones. 37 in total.",
+                 steps=["Read the first line: 10, 20, 30: 3 tens.", "Count the single pencils: 1 to 7.", "Write 7.", "Say: “3 tens and 7 ones. 37 in total.”"],
+                 say="“The tens are done. How many single pencils? Count them.”", student="“There are 3 tens and 7 ones. There are 37 in total.”",
+                 ell="Frame: “There are ___ tens and ___ ones.”", tier2="Bundle real pencils or straws in 10s and lay them on the picture.",
+                 watch="Writing 37 in the ones box. Response: “How many single pencils? Count only those.”",
+                 stuck="Reteach the prerequisite: count in 10s. Touch each pack and say 10, 20, 30, then count the single ones from 1.", tools=[BU(3, 7), PV(37)]),
+            TOC(3, 7), best=_B3(3, 7), tools=_ST(3, 7),
+            nopencil=dict(mode='say', prompt='Say the answer.', frame='3 tens and ___ ones', correct_when='Says it (or points while the adult says it): 3 tens and 7 ones (37)',
+                          tool={'k': 'bundles', 'tens': 3, 'ones': 7}),
+            at=0)
+# decision 7: 3 ★ of one type in a row ("Count the tens and ones. Complete."): 25, a new 36, then 16
+add_problem(L, "youdo", dict(stars=1, prompt="Count the tens and ones. Complete.", svg=_nocell(tens_ones(3, 6)), work=TO, a="3 tens and 6 ones (36)"),
+            dict(intro="In this problem 3 rods and 6 cubes.", point="★ Count tens, then ones.", steps=["Count the rods: 10, 20, 30.", "Count on the cubes: 31 … 36.", "Write 3 and 6."],
+                 tell="“A rod is 10. Say 10.”", ell="Frame: “There are 3 tens and 6 ones.”", tier2="Real rods and cubes.",
+                 watch="Writing 9 (3 + 6). Response: “Each rod is 10.”",
+                 stuck="Reteach the prerequisite: count in 10s. Touch each rod and say 10, 20, 30.", tools=[BU(3, 6), PV(36)]),
+            TOC(3, 6), best=_B3(3, 6), tools=_ST(3, 6),
+            nopencil=dict(mode='say', prompt='Say the answer.', frame='3 tens and ___ ones', correct_when='Says it (or points while the adult says it): 3 tens and 6 ones (36)',
+                          tool={'k': 'bundles', 'tens': 3, 'ones': 6}),
+            at=1)
+_T = "Reteach the prerequisite: count in 10s. Touch each rod or pack and say 10, 20, 30."
+_N = "Reteach the prerequisite: count on from 10. Say 10 for a full frame, then 11, 12, 13."
+_P = "Reteach the prerequisite: tens first. Build the number with rods and cubes, then write the rods' number first."
+fill_teacher(L, {
+    "prereq": [("“The full frame is 10. Count on.”", _N), ("“38, 39. What comes next?”", "Reteach the prerequisite: count 30 to 40 on a hundred square."),
+               ("“Each rod is 10. Count in 10s.”", None)],
+    "ido": [(None, _T), (None, _T)],
+    "wedo": [(None, None), (None, _T), (None, _T), (None, _N), (None, _P)],
+    "youdo": [(None, _T), (None, None), (None, _N), (None, _P), (None, _T), (None, _T), (None, _T)],
+    "exit": [("“Read it yourself. Find the tens first.”", _P), ("“Read it yourself. A rod for each ten.”", _P)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count the tens and ones. Complete." problems

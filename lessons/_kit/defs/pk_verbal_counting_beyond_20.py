@@ -33,17 +33,17 @@ L = dict(
         stem="___ comes after ___.",
     ),
     ido=[
-        dict(prompt="Catch, catch, catch a fish! Count the fish we caught.", svg=rows5("fish", 27, s=60),
+        dict(prompt="Catch, catch, catch a fish! Count the fish.", svg=rows5("fish", 27, s=60),
              a="27. “... 20, 21, 22, 23, 24, 25, 26, 27.”",
              notes="Sing the rhyme: 'Catch, catch, catch a fish, hook it on your line. Reel it, reel it, reel it in, this one will be mine.' "
                    "Count the fish together, touching each row: '1, 2, 3 ...' Slow down at 20: 'twenty ... twenty-one, twenty-two.' SAY: 'It keeps going!' (27)"),
-        dict(prompt="Count the crabs we caught.", svg=rows5("crab", 18, s=60),
+        dict(prompt="Count the crabs.", svg=rows5("crab", 18, s=60),
              a="18",
              notes="Sing again with crabs. Count each crab once, one row at a time. ASK: 'Did we get past 20?' (no: 18) "
-                   "Frame: 'We caught ___ crabs.'"),
+                   "Frame: 'There are ___ crabs.'"),
     ],
     wedo=[
-        dict(prompt="Count the starfish we caught.", svg=rows5("starfish", 21, s=60),
+        dict(prompt="Count the starfish.", svg=rows5("starfish", 21, s=60),
              a="21. “21 comes after 20.”",
              notes="Count the starfish together. Stop at 20. ASK: 'What comes after 20?' (21) "
                    "SAY the full name: 'twenty-one', not 'twenty, one'."),
@@ -61,11 +61,11 @@ L = dict(
                    "Frame: '___ comes before ___.'"),
     ],
     youdo=[
-        dict(stars=1, prompt="Count the fish. Circle how many.", svg=stack(rows5("fish", 22, s=56), cards([20, 22, 12], w=80, h=92, fs=52, gap=26), gap=30, write=True),
+        dict(stars=1, prompt="Count the fish. Circle how many.", svg=side(rows5("fish", 22, s=40, gap=10), cards([20, 22, 12], w=64, h=74, fs=44, gap=14), gap=30),
              a="22 (in the middle)"),
         dict(stars=1, prompt="Circle what comes after 26.", svg=stack(ntrack(23, 27, s=72, hide=(27,)), cards([27, 72], w=90, h=104, fs=62, gap=70), gap=36, write=True),
              a="27"),
-        dict(stars=2, prompt="Count the shells. Circle how many.", svg=stack(rows5("shell", 25, s=52), cards([24, 25, 52], w=80, h=92, fs=52, gap=26), gap=30, write=True),
+        dict(stars=2, prompt="Count the shells. Circle how many.", svg=side(rows5("shell", 25, s=40, gap=10), cards([24, 25, 52], w=64, h=74, fs=44, gap=14), gap=30),
              a="25 (in the middle)"),
         dict(stars=3, prompt="Find the missing number. Circle it.", svg=stack(ntrack(22, 27, s=70, hide=(25,)), cards([52, 25], w=90, h=104, fs=62, gap=70), gap=36, write=True),
              a="25 (on the right)"),
@@ -128,17 +128,17 @@ attach(L,
             stuck="Gate: if a child cannot count to 20, count to 20 every day before going past it."),
     ],
     ido=[
-        _gd(intro="In this problem we count the fish we caught.",
+        _gd(intro="In this problem we count the fish.",
             steps=["Touch each fish once.", "Count along each row of 5.", "Slow down at 20.", "Say: 21, 22 ... 27."],
             tools=[CT(27), NT(1, 30)],
-            point="Counting keeps going past 20: twenty-one, twenty-two. The ones come again: 1, 2, 3.", say="“It keeps going! After twenty comes twenty-one. How do you know?”", student="“We caught 27 fish.”",
+            point="Counting keeps going past 20: twenty-one, twenty-two. The ones come again: 1, 2, 3.", say="“It keeps going! After twenty comes twenty-one. How do you know?”", student="“There are 27 fish.”",
             ell="Choral count with you, touching each row.", tier2="Move each fish aside as it is counted.",
             watch="Stopping at 20. Response: “Keep going: twenty-one ...”"),
         _gd(intro="In this problem we count the crabs.",
             steps=["Touch each crab once.", "Count along each row.", "Say the last number: 18."],
             tools=[CT(18)],
-            point="Count a new set and stop at the last crab. The last number tells how many.", say="“How many crabs?”", student="“We caught 18 crabs.”",
-            ell="Frame: “We caught ___ crabs.”", tier2="Count one row at a time.",
+            point="Count a new set and stop at the last crab. The last number tells how many.", say="“How many crabs?”", student="“There are 18 crabs.”",
+            ell="Frame: “There are ___ crabs.”", tier2="Count one row at a time.",
             watch="Counting past 18. Response: “Stop when the crabs stop.”"),
     ],
     wedo=[
@@ -340,3 +340,55 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that comes after 24.', choices=[17, 18, 19], answer=18, correct_when='Points to or taps 18: 18, 19, 20, 21, 22, 23, 24, 25; 25 comes after 24', tool={'k': 'numbertrack', 'from': 18, 'to': 30, 'hide': [25], 'marker': 18}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+from defs._pk_a import frame as _frame  # noqa: E402
+
+# decision 7: a partly worked We Do 1 (the I Do type): the first 20 crabs are counted (a box and 20); children count on: 21, 22, 23
+add_problem(L, "wedo", dict(prompt="20 crabs are counted. Count on. How many crabs?",
+                            svg=side(caption(_frame(rows5("crab", 20, s=52), pad=12, stroke="#2f6fd1"), "20", fs=44), rows5("crab", 3, s=52, per=1), gap=40),
+                            a="23. “... 20, 21, 22, 23.”",
+                            notes="Partly worked: the first 20 crabs are counted (in the box). Children touch the last 3 crabs and count on: 21, 22, 23."),
+            dict(intro="In this problem we finish the last step.", point="20 are counted. Count on past 20: twenty-one, twenty-two, twenty-three. The last number is how many: 23.",
+                 steps=["Point to the box: “20 crabs.”", "A child touches each crab outside the box: 21, 22, 23.", "All say: “There are 23 crabs.”"],
+                 say="“20 are in the box. Count on: 21 ...”", student="“There are 23 crabs.”",
+                 ell="Choral count on from 20, touching each crab.", tier2="Count on with fingers: hold 20 in your head, then 1 finger for each crab.",
+                 watch="Starting again at 1. Response: “The box is 20. What comes after 20?”",
+                 stuck="Reteach the prerequisite: count to 20. Count to 20 together every day, then say what comes after 20.", tools=[CT(23), NT(1, 30)]),
+            _S(["Put 20 counters in a ten frame pair (2 full ten frames).", "Say “20.”", "Add 3 more, one at a time: 21, 22, 23."],
+               ["Point to the box: 20.", "Touch each crab outside the box: 21, 22, 23."], "“20, then count on: 21, 22, 23.”", [TFS(23), NT(1, 30, marker=23)]),
+            best=C(23, "crab"), tools=(TFS(23), NT(1, 30, marker=23)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many crabs.', choices=[21, 23, 32], answer=23,
+                          correct_when='Points to or taps 23', tool={'k': 'numbertrack', 'from': 15, 'to': 30, 'marker': 20}),
+            at=0)
+
+# decision 7: 3 ★ problems of one type in a row (count, circle how many): fish 22, shells 25, and a new 24 starfish
+move(L, "youdo", 2, 1)
+set_stars(L["youdo"][1], 1)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Count the starfish. Circle how many.",
+                             svg=side(rows5("starfish", 24, s=44, gap=10), cards([14, 24, 42], w=80, h=92, fs=52, gap=26), gap=60), a="24 (in the middle)"),
+            dict(intro="In this problem we count 24 starfish.", steps=["Touch each starfish once.", "Count along each row.", "Keep going past 20.", "Circle 24."],
+                 point="★ Say one number for each starfish and keep going past 20: 21, 22, 23, 24.", ell="Frame: “There are 24 starfish.”", tier2="Put a counter on each starfish.",
+                 tell="“One number for each starfish.”", watch="Circling 42. Response: “Twenty-four: the 2 comes first.”",
+                 stuck="Reteach the prerequisite: count to 20, then say what comes after 20. Count on with a number track.", tools=[CT(24), NT(1, 30)]),
+            _S(["Put a counter on each starfish.", "Move the counters into ten frames: 10, 20, then 4 more."], ["Touch each starfish.", "Point along a number track to 24."],
+               "“20, then 21, 22, 23, 24.”", [TFS(24), NT(1, 30, marker=24)]),
+            best=C(24, "starfish"), tools=(TFS(24), NT(1, 30, marker=24)),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many starfish.', choices=[14, 24, 42], answer=24,
+                          correct_when='Points to or taps 24: 24 (in the middle)', tool={'k': 'numbertrack', 'from': 15, 'to': 30, 'marker': 24}),
+            at=2)
+_C20 = "Reteach the prerequisite: count to 20. Count to 20 together every day, then say what comes after 20."
+_ONE = "Reteach the prerequisite: one number for each object. Move each counter as you count it."
+fill_teacher(L, {
+    "prereq": [(None, _ONE), (None, None)],
+    "ido": [(None, _C20), (None, _ONE)],
+    "wedo": [(None, None), (None, _C20), (None, "Reteach the prerequisite: the next number. Play I say, you say with 1 to 10 first."),
+             (None, "Reteach the prerequisite: count on from a number. Point to it on a track and say the next one."),
+             (None, "Reteach the prerequisite: count back from 10. Walk back along a floor track.")],
+    "youdo": [(None, _ONE), (None, _ONE), (None, None), (None, "Reteach the prerequisite: the next number. Say 21 to 26 along the track, then step forward."),
+              (None, "Reteach the prerequisite: count along a full track first, then cover one number.")],
+    "exit": [("“Start at 18. Count on. What comes after 24?”", None)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count ... Circle how many" problems

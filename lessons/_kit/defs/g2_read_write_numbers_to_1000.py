@@ -4,7 +4,7 @@ form). No White Rose step exists. Sources: the CCSS standard and its Essential E
 EE.2.NBT.3 (identify numerals 1 to 30), used for the Tier 2 access notes. Pictures are our own: base-ten blocks and a
 hundreds / tens / ones chart; word lines for number names."""
 import svg
-from lessons import _gd, lines, coins_svg
+from lessons import _gd, lines, coins_svg, yes_no
 from defs._cc_b1 import w4, pv_table, b10, tiles, rect, fr, frs, choices, vis, big, words, expanded
 
 TF = '<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>'
@@ -39,7 +39,7 @@ L = dict(
     warm4=W4, warm=WARM,
     prereq=[
         dict(q=f'Count. How many?{vis(svg.base10(3, 6, s=10))}{big("{B}")}', a="36", slide="3 tens and 6 ones. How many?"),
-        dict(q=f'<p>Write how many tens are in 100.</p>{fr("{B} tens")}', a="10 tens", slide="100 = ___ tens"),
+        dict(q=f'<p>How many tens are in 100?</p>{fr("{B} tens")}', a="10 tens", slide="100 = ___ tens"),
         dict(q=f'Write the number.{vis(pv_table(3, 4, 2, cw=80, hh=50, fs=30))}{big("{B}")}', a="342", slide="3 hundreds, 4 tens, 2 ones. Write the number."),
     ],
     intro=dict(
@@ -57,7 +57,7 @@ L = dict(
              notes="ASK: “How many tens?” (0.) SAY: “0 holds the tens place. In expanded form we skip it: 500 + 8.” Read it: five hundred eight."),
     ],
     wedo=[
-        dict(prompt="Write the numeral for four hundred twenty-three.", work=NUM, a="423",
+        dict(prompt="Write the numeral for four hundred twenty-three.", svg=pv_table("four hundred", "twenty", "three", cw=190, hh=60, fs=28), work=NUM, a="423",   # picture option: each word in its place
              notes="Partners: A reads the words, B builds it with blocks. ASK: “How many hundreds? Tens? Ones?”"),
         dict(prompt="Write 762 in expanded form.", svg=b10(7, 6, 2, s=6), work=EXP, a="700 + 60 + 2",
              notes="ASK: “What is the 7 worth?” (700.) “The 6?” (60.) Point to each digit."),
@@ -73,13 +73,13 @@ L = dict(
         dict(stars=2, prompt="Write 560 in words.", work=WORDS, a="five hundred sixty"),
         dict(stars=2, prompt="Write the numeral for 40 + 7 + 900.", work=NUM, a="947"),
         dict(stars=2, prompt="Write 805 in expanded form.", work=EXP2, a="800 + 5"),
-        dict(stars=3, prompt="Circle True or False. Tiny writes three hundred four as 3004.", work=TF + fr("three hundred four = {B}"), a="False. Three hundred four is 304."),
+        dict(stars=3, prompt="Tiny writes three hundred four as 3004. Is Tiny right? Circle Yes or No.", work=yes_no() + fr("three hundred four = {B}"), a="No. Three hundred four is 304."),
         dict(stars=3, prompt="Circle the 2 that are the same as 470.", work=choices(["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"]),
              a="400 + 70 and four hundred seventy"),
     ],
     exit=[
         dict(prompt="1. Write 359 in expanded form. 2. Write it in words.", work=EXP + WORDS, a="300 + 50 + 9 · three hundred fifty-nine"),
-        dict(prompt="Explain why 325 = 300 + 20 + 5. Complete.", work='<p class="frame">325 has</p>' + frs("{S} hundreds", "{S} tens", "{S} ones"),
+        dict(prompt="325 = 300 + 20 + 5. Complete.", work='<p class="frame">325 has</p>' + frs("{S} hundreds", "{S} tens", "{S} ones"),
              a="325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number."),
     ],
 )
@@ -166,9 +166,9 @@ for p, g in zip(L["youdo"], [
         watch="Writing 479. Response: “Which part is hundreds?”"),
     _gd(intro="In this problem we write 805 in expanded form.", steps=["8 is worth 800.", "0 tens: skip.", "Write 800 + 5."], tools=[PV(805)],
         point="★★ 805 has 0 tens, so there is no tens part: 800 + 5.", tell="“We do not write + 0.”", ell="Frame: “There are 0 tens.”", tier2="Use arrow cards.", watch="Writing 800 + 50. Response: “The 5 is in the ones.”"),
-    _gd(intro="In this problem Tiny writes 3004 for three hundred four.", steps=["Three hundred: 3 in the hundreds.", "No tens: 0.", "Four: 4 ones. 304.", "Circle False."], tools=[PV(304)],
+    _gd(intro="In this problem Tiny writes 3004 for three hundred four.", steps=["Three hundred: 3 in the hundreds.", "No tens: 0.", "Four: 4 ones. 304.", "Circle No."], tools=[PV(304)],
         point="★★★ Three hundred four has 3 hundreds, 0 tens, 4 ones: 3 places, so 304, not 3004.", tell="“How many places does a hundreds number have?”", ell="Frame: “Tiny is wrong. It is 304.”", tier2="Build it with blocks.",
-        watch="Circling True. Response: “3004 has 4 places. Too big.”", reveals="Writes numerals with 0 correctly. Skip if overloaded."),
+        watch="Circling Yes. Response: “3004 has 4 places. Too big.”", reveals="Writes numerals with 0 correctly. Skip if overloaded."),
     _gd(intro="In this problem we find 2 ways to show 470.", steps=["470 = 400 + 70.", "Say it: four hundred seventy.", "Circle those 2."], tools=[PV(470)],
         point="★★★ The same number can be written in different forms: 470 = 400 + 70 = four hundred seventy.", tell="“Check what each digit is worth.”", ell="Read each choice aloud.", tier2="Build 470 with blocks.",
         watch="Circling four hundred seven. Response: “Seventy is 7 tens.”", reveals="Links all three forms. Skip if overloaded."),
@@ -182,7 +182,7 @@ for p, g in zip(L["exit"], [
 
 # ---------- CCSS test gap (G2 NBT test Q12): Explain why 325 = 300 + 20 + 5, with a sentence frame (branch tgaps) ----------
 from defs._tgaps import exit_swap
-exit_swap(L, dict(wide=True, prompt="Explain why 325 = 300 + 20 + 5. Complete the sentences.",
+exit_swap(L, dict(wide=True, prompt="325 = 300 + 20 + 5. Complete the sentences.",
     work=frs("325 has {S} hundreds, {S} tens and {S} ones.", "3 hundreds = {S}. 2 tens = {S}. 5 ones = {S}."),
     a="325 has 3 hundreds, 2 tens and 5 ones. 3 hundreds = 300. 2 tens = 20. 5 ones = 5.",
     guide=_gd(intro="In this problem we explain expanded form in words: 325 = 300 + 20 + 5.",
@@ -400,7 +400,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 40 + 7 + 900 with your number cards.', choices=[946, 947, 948], answer=947, correct_when='Shows 947 (number cards, arrow cards or base ten): 947', tool={'k': 'base10', 'a': 947, 'op': 'show'}),
         dict(mode='say', prompt='Tell me your answer.', frame='800 + ___.', correct_when='Says it (or points while the adult says it): 800 + 5', tool={'k': 'base10', 'a': 805, 'op': 'show'}),
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number.', tool={'k': 'base10', 'a': 325, 'op': 'show'}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Three hundred four is 304.', tool={'k': 'base10', 'a': 304, 'op': 'show'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Three hundred four is 304.', tool={'k': 'base10', 'a': 304, 'op': 'show'}),
         dict(mode='point', prompt='Point to the 2 that are the same as 470.', correct_when='Points to 400 + 70 and four hundred seventy', tool={'k': 'base10', 'a': 470, 'op': 'show'}),
     ],
     "exit": [
@@ -408,3 +408,47 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the number in words.', frame='It is ___.', correct_when='Says it: 300 + 50 + 9 · three hundred fifty-nine', tool={'k': 'base10', 'a': 359, 'op': 'show'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type, one question): the hundreds and tens parts are written; students finish the ones
+add_problem(L, "wedo", dict(prompt="Write 351 in expanded form.", svg=b10(3, 5, 1, s=7), work=fr("351 = 300 + 50 + {S}"), a="300 + 50 + 1",
+                            notes="Partly worked: the hundreds and tens parts are done. Students finish the ones part."),
+            dict(intro="In this problem we finish the last step.", point="351 = 300 + 50 + 1. The hundreds and tens parts are done; the 1 is worth 1.",
+                 steps=["Read the parts that are done: 300 and 50.", "Point to the cube: 1 one.", "Students write 1."],
+                 say="“300 and 50 are done. What is the 1 worth? Write the last part.”", student="“351 = 300 + 50 + 1.”",
+                 ell="Frame: “The 1 is worth ___.”", tier2="Build 351 with blocks first.", watch="Writing 100 or 10. Response: “Which place is the 1 in?”",
+                 stuck="Reteach the prerequisite: the value of each digit. Put 351 on a place value chart and say each value.", tools=[PV(351)]),
+            dict(concrete=["Build 351 with blocks: 3 flats, 5 rods, 1 cube.", "Say each value: 300, 50, 1."], visual=["Draw H T O. Write 3, 5, 1.", "Write 300 + 50 + 1."],
+                 say="“Each digit has a value.”", tools=[PV(351, "digits")]),
+            best=[{"k": "base10", "a": 351, "op": "show"}, PV(351, "digits")],
+            tools=({"k": "base10", "a": 351, "op": "show"}, PV(351, "digits")),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show the last part on your fingers or a card.', choices=[0, 1, 10], answer=1, correct_when='Shows 1: 351 = 300 + 50 + 1', tool={'k': 'base10', 'a': 351, 'op': 'show'}),
+            at=0)
+# decision 7: 3 ★ problems of one type (write the numeral from the chart) before switching
+for _n, _at in ((406, 1), (271, 2)):
+    _h, _t, _o = _n // 100, _n // 10 % 10, _n % 10
+    add_problem(L, "youdo", dict(stars=1, prompt="Write the numeral.", svg=pv_table(_h, _t, _o, cw=90, hh=56, fs=34), work=NUM, a=str(_n)),
+                dict(intro="In this problem we write the numeral from the chart.", steps=[f"Hundreds: {_h}.", f"Tens: {_t}.", f"Ones: {_o}.", f"Write {_n}."],
+                     point="Write the digits in order: hundreds, tens, ones." + (" 0 holds the tens place." if _t == 0 else ""),
+                     tell="“Hundreds first, then tens, then ones.”", ell=f"Frame: “The numeral is ___.”", tier2="Build it with blocks.",
+                     watch=f"Writing {_h}{_o}." if _t == 0 else f"Writing {_o}{_t}{_h}. Response: “Hundreds first.”",
+                     stuck="Reteach the prerequisite: the order of the places. Put digit cards on an H T O chart and read them.", tools=[PV(_n)]),
+                dict(concrete=[f"Build {_n} with blocks: {_h} flats, {_t} rods, {_o} cubes."], visual=["Read the chart: hundreds, tens, ones."], say="“Hundreds, tens, ones.”", tools=[PV(_n, "digits")]),
+                best=[PV(_n, "digits"), {"k": "base10", "a": _n, "op": "show"}],
+                tools=({"k": "base10", "a": _n, "op": "show"}, PV(_n, "digits")),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the right number.', choices=sorted({_n, _o * 100 + _t * 10 + _h, _h * 10 + _o if _t == 0 else _t * 100 + _h * 10 + _o}), answer=_n, correct_when=f'Points to or taps {_n}: {_n}', tool={'k': 'base10', 'a': _n, 'op': 'show'}),
+                at=_at)
+_V = "Reteach the prerequisite: the value of each digit. Build the number with blocks and say each value."
+_W = "Reteach the prerequisite: number words. Read word cards: one to nineteen, twenty to ninety, hundred."
+_Z = "Reteach the prerequisite: 0 holds a place. Build the number: an empty column is 0."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: 10 tens make 100. Lay 10 rods on a flat."), (None, "Reteach the prerequisite: the order of the places. Put digit cards on an H T O chart.")],
+    "ido": [(None, _V), (None, _W), (None, _Z)],
+    "wedo": [(None, None), (None, _W), (None, _V), (None, _Z), (None, _W)],
+    "youdo": [(None, _V), (None, _Z), (None, _V), (None, _V), (None, _W), (None, _W), (None, _V), (None, _Z), (None, _V), (None, _Z), (None, _V)],
+    "exit": [("“Read it yourself. Say each value.”", _V), ("“Read it yourself.”", _V)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the numeral" problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

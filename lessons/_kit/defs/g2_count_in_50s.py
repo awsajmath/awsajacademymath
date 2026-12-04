@@ -192,7 +192,7 @@ L = dict(
              svg=nl(500, 1000, 10, labels=[500, 550, 1000], arrows=[(700, None), (850, None)], **ARROWS),
              work="", a="700 · 850"),
         dict(stars=3, prompt="How much money?", svg=coins50(11, per_row=6), work=frame(f'{BOX} dirhams'), a="550 dirhams"),
-        dict(stars=3, prompt="Tiny counts in 50s: “850, 900, 950, 100.” Is Tiny correct?", svg=t50([850, 900, 950, None], arcs="+50"),
+        dict(stars=3, prompt="Tiny counts in 50s: “850, 900, 950, 100.” Is Tiny right? Circle Yes or No.", svg=t50([850, 900, 950, None], arcs="+50"),
              work=yes_no() + frame(f'After 950 comes {BOX}.'), a="No. After 950 comes 1,000."),
     ],
     exit=[
@@ -213,7 +213,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A written × 50 method. Counting past 1,000. Sliding back into 5s (100, 105).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, place value, 10 more.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 5s.</li><li>Count in 100s.</li><li>50 + 50 = 100.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 5s is shaky, stay there first (TA pre-teach: 5s on fingers and a 5s track). Counting in 50s is the 5s pattern ten times bigger.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 5s is shaky, stay there first (instructional assistant pre-teach: 5s on fingers and a 5s track). Counting in 50s is the 5s pattern ten times bigger.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count in 50s</b> = add 50 each time</li><li><b>multiple of 50</b> = a number we say in the 50s count</li><li><b>50 more / 50 less</b> = the next number / the one before</li></ul>
 <h4>Teacher words</h4><ul><li>“Add another 50. What do we say next?”</li><li>“How many fifties make 100?”</li><li>“50 more than 250 is …? 50 less than 300 is …?”</li></ul>
 <h4>Routine</h4><p>Point to the box, jump +50, say it, write it. Choral, partner, on your own.</p>""",
@@ -249,7 +249,7 @@ for p, g in zip(L["prereq"], [
         ell="Count with hands: show 5 fingers for each number. Frame: “After 20 comes ___.”",
         tier2="Count 5 fingers at a time with a partner's hands.",
         watch="21 (adding 1). Response: “We count in 5s. 20 and 5 more.”",
-        stuck="Gate: if counting in 5s is shaky, run the TA pre-teach (5s on fingers and a track) first."),
+        stuck="Gate: if counting in 5s is shaky, run the instructional assistant pre-teach (5s on fingers and a track) first."),
     _gd(intro="In this problem we add 50 and 50.",
         steps=["Show 50 dh and 50 dh.", "2 fifties make 100.", "Write 100."],
         tools=[{"k": "coins", "coins": [50, 50], "total": False}, NL50(0, 100, jumps=[[0, 50, "+50"], [50, 100, "+50"]])],
@@ -601,3 +601,53 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me each answer.', frame='___ and ___.', correct_when='Says them (or holds up the number cards): 150 · 1,000', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 50, 'labels': [0, 500, 1000]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the first 4 counts are written; students write the last one
+add_problem(L, "wedo", dict(prompt="Each box has 50 pencils. Count in 50s. How many pencils?", wide=True, svg=boxes50(5, write=False),
+                            work=frame(f'50, 100, 150, 200, {BOX}'), a="250 pencils",
+                            notes="Partly worked: the first 4 counts are done. Students say and write the last one."),
+            dict(intro="In this problem we finish the count.", point="The first 4 counts are done: 50, 100, 150, 200. One more box is 50 more: 250.",
+                 steps=["Touch each box and read the counts together: 50, 100, 150, 200.", "Touch the last box: 50 more.", "Students write 250."],
+                 say="“The first 4 boxes are done. Touch the last box. 50 more than 200 is ___?”",
+                 student="“There are 250 pencils.”", ell="Frame: “50 more than 200 is ___.”", tier2="Put out 5 coins of 50 dh and count them.",
+                 watch="Writing 201 or 205. Response: “Each box is 50, not 1 or 5. Say fifty.”",
+                 stuck="Reteach the prerequisite: count in 5s, then in 50s. 2 fifties make 100: put coins of 50 dh in pairs.",
+                 tools=[NL50(0, 250, jumps=hops(0, [50] * 5))]),
+            S([COINS + " Put out 5.", "Count: 50, 100, 150, 200, 250."], ["Draw 5 boxes. Write 50, 100, 150, 200 under them. Write the last one."], "“One more box is 50 more.”", [_c50(5), _l(0, 250, jumps=_up(0, 5))]),
+            best=[_l(0, 250, jumps=_up(0, 5)), _c50(5)],
+            tools=(_c50(5), _l(0, 250, jumps=_up(0, 5))),
+            nopencil=dict(mode='hold_up', card='number', prompt='Show how many pencils with your number cards.', choices=[205, 250, 300], answer=250, correct_when='Shows 250 (number cards or arrow cards): 250 pencils', tool=_l(0, 250, jumps=_up(0, 5))),
+            at=0)
+# decision 7: 3 ★ problems of one type (packs of 50) before switching
+for _n, _at in ((6, 1), (3, 2)):
+    add_problem(L, "youdo", dict(stars=1, prompt="Each pack has 50 cards. How many cards?", svg=packs(_n), work=frame(f'{BOX} cards'), a=f"{50 * _n} cards"),
+                dict(intro="In this problem we count packs of 50 cards.", steps=["Touch each pack.", "Count in 50s: " + ", ".join(str(50 * (i + 1)) for i in range(_n)) + ".", f"Write {50 * _n} cards."],
+                     point="Count equal packs of 50: 2 packs make 100.", tell="“Each pack is 50 cards. Count in 50s, not in 1s.”",
+                     ell="Frame: “___ cards.” Point to each pack.", tier2="Pair the packs: each pair is 100.",
+                     watch=f"Writing {_n} (the number of packs). Response: “Each pack is 50 cards. Count in 50s.”",
+                     stuck="Reteach the prerequisite: 2 fifties make 100. Put coins of 50 dh in pairs and count in 100s.",
+                     tools=[NL50(0, 50 * _n, jumps=hops(0, [50] * _n)), _c50(_n)]),
+                S([f"Use {_n} packs (or {_n} coins of 50).", "Count: " + ", ".join(str(50 * (i + 1)) for i in range(_n)) + "."], [f"Draw {_n} packs. Write the running total."], f"“{_n} fifties is {50 * _n}.”", [_c50(_n), _l(0, 50 * _n, jumps=_up(0, _n))]),
+                best=[_l(0, 50 * _n, jumps=_up(0, _n)), _c50(_n)],
+                tools=(_c50(_n), _l(0, 50 * _n, jumps=_up(0, _n))),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show how many cards with your number cards.', choices=[50 * _n - 50, 50 * _n, 50 * _n + 50], answer=50 * _n, correct_when=f'Shows {50 * _n} (number cards or arrow cards): {50 * _n} cards', tool=_l(0, 50 * _n, jumps=_up(0, _n))),
+                at=_at)
+# teacher wording: an "If stuck" line naming the prerequisite on every problem (final order)
+_S5 = "Reteach the prerequisite: count in 5s, then in 50s. 2 fifties make 100: put coins of 50 dh in pairs."
+_NL = "Reteach the prerequisite: find the size of one step. Read 2 labels next to each other, then count on in 50s."
+_BK = "Reteach the prerequisite: 50 less is one jump back. Count back in 50s on a line marked in 50s."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, "Reteach the prerequisite: 5 + 5 = 10, so 50 + 50 = 100. Show 2 coins of 50 dh."),
+               (None, "Reteach the prerequisite: count in 100s with flats: 100, 200, 300, 400, 500.")],
+    "ido": [(None, _S5), (None, "Reteach the prerequisite: count in 5s to 30 on fingers, then say the 50s under them.")],
+    "wedo": [(None, None), (None, _S5), (None, _S5), (None, _BK), (None, _NL)],
+    "youdo": [(None, _S5), (None, None), (None, None), (None, _S5), (None, "Reteach the prerequisite: 50 more is one jump. Count on in 50s on a line marked in 50s."),
+              (None, _BK), (None, "Reteach the prerequisite: the 50s count ends in 50 or 00. Say the 50s to 1,000 together."), (None, _NL), (None, _S5),
+              (None, "Reteach the prerequisite: 10 hundreds make 1,000. Count in 100s from 800 to 1,000.")],
+    "exit": [("“Read it yourself. Count in 50s.”", _S5), ("“Read it yourself. More: forward. Less: back.”", "Reteach the prerequisite: 50 more and 50 less on a line marked in 50s.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ pack problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

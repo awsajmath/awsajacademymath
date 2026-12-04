@@ -135,8 +135,8 @@ for p, g in zip(L["prereq"], [
     _gd(intro="Count the dots on both plates.",
         steps=["Count the first plate: 4.", "Count on: 5, 6, 7.", "Circle 7."],
         tools=[TF(4, 3), PW(7, 4, 3)],
-        point="Count two groups together: both plates are the whole.", say="“Count the dots on both plates. How many altogether?”", ell="Frame: “There are 7 altogether.”",
-        tier2="Put a counter on each dot.", watch="Counting one plate only. Response: “That is one part. Altogether means both plates.”",
+        point="Count two groups together: both plates are the whole.", say="“Count the dots on both plates. How many in all?”", ell="Frame: “There are 7 in all.”",
+        tier2="Put a counter on each dot.", watch="Counting one plate only. Response: “That is one part. “In all” means both plates.”",
         stuck="Gate: if a child cannot read a dot plate to 6, flash and count plates 1 to 6 first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts of a number.",
@@ -197,7 +197,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="Make 8 on the domino.",
         steps=["Draw some dots on one side.", "Count on to 8 on the other side.", "Count all to check: 8."],
         tools=[PW(8, 5, 3), TF(8)],
-        point="★★★ Compose 8 your own way: any 2 parts that are 8 altogether.", ell="Frame: “___ and ___ make 8.”", tier2="Use 8 counters, split them onto the two sides.",
+        point="★★★ Compose 8 your own way: any 2 parts that are 8 in all.", ell="Frame: “___ and ___ make 8.”", tier2="Use 8 counters, split them onto the two sides.",
         tell="“Count all your dots: 8.”", watch="Drawing 8 on each side. Response: “8 is the whole, both sides together, not each part.”",
         reveals="Can compose 8 from two parts. Skip if overloaded."),
 ]): p["guide"] = g
@@ -360,3 +360,45 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say: “The whole is 8?', frame='The whole is 8. I see ___ and ___.', correct_when='Says it (or points while the adult says it): 3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, 5]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_fr = lambda t: f'<p class="frame">{t}</p>'
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the whole is 7 and the 5 plate is picked; students find the other plate
+add_problem(L, "wedo", dict(prompt="Find 2 plates that make 7.", svg=side(NC(7), plates(5, 1, 2, r=18, step=40), gap=50),
+                            work=_fr("One plate: 5. The other plate: ___"), a="5 and 2: “The whole is 7. 5 and 2 make 7.”",
+                            notes="Partly worked: the whole (7) and the first plate (5) are already found. Students count on from 5 to 7 (6, 7), find the 2 plate and say the stem."),
+            dict(intro="In this problem we finish the last step.", point="7 is made of 5 and 2. We have the 5 plate. Count on from 5 to 7: 2 more.",
+                 steps=["Read the first line: one plate, 5.", "Count on from 5 to 7: 6, 7. That is 2.", "Find the 2 plate. Say the stem."],
+                 say="“We have 5. The whole is 7. Count on: 6, 7. Which plate do we need?”", student="“The whole is 7. 5 and 2 make 7.”",
+                 ell="Frame: “If 5 is a part, the other part is ___.”", tier2="Real paper plates with counters; count all to check.",
+                 watch="Picking the 1 plate. Response: “Count all the dots: 5 and 1 is 6. We need 7. Count on from 5: 6, 7.”",
+                 stuck="Reteach the prerequisite: count on from 5. Hold up 5 fingers and say 6, 7.", tools=[PW(7, 5, 2), TF(5, 2)]),
+            _plates(7, 5, 2, [5, 1, 2]), best=b.PWB(7, 5), tools=b.PWS(7, 5),
+            nopencil=dict(mode='point', prompt='Point to the other plate that makes 7.', correct_when='Points to the 2 plate: “The whole is 7. 5 and 2 make 7.”',
+                          tool={'k': 'partmat', 'whole': 7, 'parts': [5, 2], 'start': 'whole'}), at=0)
+# decision 7: 3 ★ problems of one type in a row (circle 2 plates that make the whole): 5, a new 6, a new 7
+for _w0, _a, _c, _ns, _at in ((6, 2, 4, (2, 5, 4), 1), (7, 3, 4, (3, 6, 4), 2)):
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Circle 2 plates that make {_w0}.", svg=_w(stack(NC(_w0, .7), plates(*_ns, r=13, step=30), gap=18)), a=f"{_a} and {_c}"),
+                dict(intro=f"In this problem we find 2 plates that make {_w0}.", steps=[f"Say the whole: {_w0}.", f"Try 2 plates. Count all the dots: {_a} and {_c} make {_w0}.", "Circle the 2 plates."],
+                     tools=[PW(_w0, _a, _c), TF(_a, _c)],
+                     point=f"★ The 2 plates are the parts. {_a} and {_c} make {_w0}.", ell=f"Frame: “The whole is {_w0}. {_a} and {_c} make {_w0}.”", tier2="Put a counter on each dot.",
+                     tell=f"“Count all the dots on the 2 plates. Is it {_w0}?”", watch=f"Circling only 1 plate. Response: “We need 2 plates. Together they make {_w0}.”",
+                     stuck="Reteach the prerequisite: count the dots on 2 plates. Touch each dot once and say 1 number."),
+                _plates(_w0, _a, _c, list(_ns)), best=b.PWB(_w0, _a), tools=b.PWS(_w0, _a),
+                nopencil=dict(mode='point', prompt=f'Point to 2 plates that make {_w0}.', correct_when=f'Points to {_a} and {_c}', tool={'k': 'partmat', 'whole': _w0, 'parts': [_a, _c], 'start': 'whole'}), at=_at)
+set_stars(L["youdo"][3], 2)     # "Draw the other part. The whole is 6." (a missing part) follows as ★★
+finish(L)                       # flatten the new pictures like the rest
+_C = "Reteach the prerequisite: count the dots on 2 plates. Touch each dot once and say 1 number."
+_O = "Reteach the prerequisite: count on from a part. Hold up 6 fingers and count on to 10: 7, 8, 9, 10."
+_D = "Reteach the prerequisite: read a dot plate to 6. Flash plates 1 to 6 and count to check."
+fill_teacher(L, {
+    "prereq": [(None, _D), (None, None)],
+    "ido": [(None, _C), (None, _O)],
+    "wedo": [(None, None), (None, _C), (None, _O), (None, _C), (None, "Reteach the prerequisite: count on from 4 to 7 with fingers: 5, 6, 7.")],
+    "youdo": [(None, _C), (None, _C), (None, _C), (None, "Reteach the prerequisite: count on from 4 to 6 with fingers: 5, 6."), (None, _O),
+              (None, "Reteach the prerequisite: 2 parts make 8. Put 8 counters on a paper domino, some on each side.")],
+    "exit": [("“Say the whole first. Which 2 plates make 8?”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the ★ "Circle 2 plates that make ..." problems

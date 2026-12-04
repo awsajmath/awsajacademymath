@@ -63,7 +63,7 @@ L = dict(
              notes="ASK: 'Where is 23? Less than 23 is to the left.' Partners circle 20, 21, 22. 'Is 23 less than 23?' (no, it is equal)."),
         dict(prompt="Circle all the numbers that are <b>greater than</b> 45.", svg=_w(nl(40, 50, 10, labels="all", W=600, fs=26)), a="46, 47, 48, 49, 50",
              notes="ASK: 'Greater than 45 is to the right of 45.' Partners circle 46 to 50. Remind: do not circle 45."),
-        dict(prompt="Ben draws an arrow on the number line. What is Ben's number?", svg=nl(30, 40, 10, labels=[30, 40], arrows=[(37, None)], W=600, fs=26),
+        dict(prompt="Omar draws an arrow on the number line. What is Omar's number?", svg=nl(30, 40, 10, labels=[30, 40], arrows=[(37, None)], W=600, fs=26),
              a="37",
              notes="ASK: 'First number? Last number? Each jump?' Count on from 30, touching each mark: 31, 32 ... 37."),
         dict(prompt="Sam says: “The arrows point to the same number.” Mo says: “They point to different numbers.” Who is right?",
@@ -79,8 +79,8 @@ L = dict(
         dict(stars=2, prompt="Complete the number line.", svg=nl(25, 32, 7, labels=[28, 29, 30], boxes=(25, 26, 27, 31, 32), W=560, fs=26), a="25, 26, 27 · 31, 32"),
         dict(stars=2, prompt="What number is at the arrow?", svg=nl(20, 30, 10, labels=[20, 30], arrows=[(26, None)], W=560, fs=26), a="26"),
         dict(stars=2, prompt="Write the numbers at the arrows.", svg=nl(0, 50, 5, labels=[0, 50], arrows=[(10, None), (40, None)], W=560, fs=26), a="10, 40"),
-        dict(stars=3, prompt="Mo's number is 43. Kim's number is 46. Max's number is greater than Mo's and less than Kim's. What could Max's number be?",
-             svg=nl(40, 50, 10, labels=[40, 50], arrows=[(43, "Mo"), (46, "Kim")], W=600, fs=26), work=fr("Max's number could be {B}."), a="44 or 45"),
+        dict(stars=3, prompt="Noor's number is 43. Amir's number is 46. Salma's number is greater than 43. It is less than 46. What can Salma's number be?",
+             svg=nl(40, 50, 10, labels=[40, 50], arrows=[(43, "Noor"), (46, "Amir")], W=600, fs=26), work=fr("Salma's number can be {B}."), a="44 or 45"),
         dict(stars=3, prompt="Tiny says: “This line goes up in 1s.” Is Tiny right?", svg=nl(0, 50, 5, labels=[0, 10, 50], W=560, fs=26),
              work=yes_no() + fr("It goes up in {S}."), a="No. 10 is on the next mark, so it goes up in 10s."),
     ],
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Treating the line like a track (numbers in boxes). Only ever showing lines that start at 0 and go up in 1s.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: count, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on: 36, 37, 38, 39.</li><li>Count in 10s: 0, 10, 20, 30.</li><li>1 more than 27 is 28.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot count on from a number or count in 10s to 50, they cannot label a line. Run the TA pre-teach: order 11 to 19 cards and place them ON the marks of a 10 to 20 line.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot count on from a number or count in 10s to 50, they cannot label a line. Run the instructional assistant pre-teach: order 11 to 19 cards and place them ON the marks of a 10 to 20 line.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number line</b> = numbers in order on a line</li><li><b>first number</b> = where the line starts</li><li><b>last number</b> = where the line ends</li></ul>
 <h4>Teacher words</h4><ul><li>“Where does the line start? Where does it end?”</li><li>“How much is each jump: 1s or 10s?”</li><li>“Do the numbers go on the marks or between them?”</li></ul>
 <h4>Routine</h4><p>Find the start, find the step, count on, write on the mark.</p>""",
@@ -111,7 +111,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A reads the first number, last number and step. B counts on to the arrow or box. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Circles 23 as less than 23:</b> “Is 23 less than itself?”</li><li><b>Says the arrows differ:</b> “Read each line. Which number is each arrow on?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 50 number line on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: label lines in 1s and in 10s on the marks. Leave Max's number and Tiny (★★★) until labeling is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: label lines in 1s and in 10s on the marks. Leave Salma's number and Tiny (★★★) until labeling is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>32, 33, 34: labels a 1s line on the marks.</li><li>20, 30 and 10s: reads a 10s step.</li></ul>
 <h4>Show call</h4><p>Show a 20 to 30 line with an arrow on the middle mark. “What number is it? How do you know?” (25: count on from 20.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -122,7 +122,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count on past 30.", say="“Count on from 36.”", ell="Choral count with a finger on each box.", tier2="Use a 1 to 50 grid; move a counter.",
         watch="Writing 310 or 40. Response: “After 38 comes 39. Then a new ten.”"),
     _gd(point="Count in 10s from 0.", say="“0, 10, 20 ... what comes next?”", ell="Clap on each ten.", tier2="Lay a ten rod down for each count.",
-        watch="Writing 21. Response: “We count in 10s: 20, then 30.”", stuck="Gate: if counting in 10s breaks, run the TA pre-teach first."),
+        watch="Writing 21. Response: “We count in 10s: 20, then 30.”", stuck="Gate: if counting in 10s breaks, run the instructional assistant pre-teach first."),
     _gd(point="1 more is the next number.", say="“1 more than 27?”", ell="Frame: “1 more than 27 is 28.”", tier2="Step one box on the grid.",
         watch="Writing 26. Response: “More means the next number, not the one before.”"),
 ]): p["guide"] = g
@@ -142,7 +142,7 @@ for p, g in zip(L["wedo"], [
         tier2="Cover 23 and everything to its right.", watch="Circling 23 too. Response: “Is 23 less than 23?”"),
     _gd(point="Greater than is to the right on the line.", say="“Greater than 45 is to the right.”", student="“46 is greater than 45.”", ell="Point right for greater.",
         tier2="Cover 45 and everything to its left.", watch="Circling 40 to 44. Response: “Greater means further along.”"),
-    _gd(point="Read an arrow by counting on from the start.", say="“Start at 30. Count on.”", student="“Ben's number is 37.”", ell="Frame: “The arrow is at ___.”",
+    _gd(point="Read an arrow by counting on from the start.", say="“Start at 30. Count on.”", student="“Omar's number is 37.”", ell="Frame: “The arrow is at ___.”",
         tier2="Put a finger on 30 and touch each mark.", watch="Writing 36 or 38. Response: “Touch every mark from 30.”"),
     _gd(point="Different lines, same number: read the step.", say="“First number? Each jump?”", student="“All the arrows point to 30.”", ell="Frame: “Sam is right because ___.”",
         tier2="Read one line at a time; cover the others.", watch="Choosing Mo (the arrows look different). Response: “Read the number under each arrow.”"),
@@ -160,8 +160,8 @@ for p, g in zip(L["youdo"], [
         steps="1. Start at 20. 2. Count each mark to the arrow. 3. Write 26.", tell="“Count the marks, not the gaps.”", watch="Writing 25 or 27. Response: “Touch each mark from 20.”"),
     _gd(point="★★ Read arrows on a 10s line.", ell="Choral count in 10s.", tier2="Lay ten rods along the line.",
         steps="1. Each jump is 10. 2. First arrow: 10. 3. Count on: 20, 30, 40. 4. Write 40.", tell="“Each mark is 10 more.”", watch="Writing 1 and 4. Response: “Count in 10s, not 1s.”"),
-    _gd(point="★★★ A number between two numbers.", ell="Frame: “Max's number could be 44.”", tier2="Put counters on 43 and 46; look between.",
-        steps="1. Mo is 43. 2. Kim is 46. 3. Between them: 44, 45. 4. Write one.", tell="“Greater than 43 and less than 46.”",
+    _gd(point="★★★ A number between two numbers.", ell="Frame: “Salma's number can be 44.”", tier2="Put counters on 43 and 46; look between.",
+        steps="1. Noor is 43. 2. Amir is 46. 3. Between them: 44, 45. 4. Write one.", tell="“Greater than 43 and less than 46.”",
         watch="Writing 43 or 46. Response: “Is it more than 43? Less than 46?”", reveals="Uses the line to compare. Skip if overloaded."),
     _gd(point="★★★ Read the step from the labels.", ell="Frame: “No. It goes up in 10s.”", tier2="Forced choice: “1s or 10s?”",
         steps="1. First number: 0. 2. Next mark: 10. 3. Each jump is 10. 4. Circle No.", tell="“Look at the first two numbers.”",
@@ -195,11 +195,11 @@ add_intros(L,
     prereq=["In this problem we count on from 36.", "In this problem we count in 10s.", "In this problem we find 1 more than 27."],
     ido=["In this problem we compare a number track and a number line.", "In this problem we fill a number line in 1s.", "In this problem we fill a number line in 10s."],
     wedo=["In this problem we circle all the numbers less than 23.", "In this problem we circle all the numbers greater than 45.",
-          "In this problem we find Ben's number.", "In this problem we check who is right: Sam or Mo."],
+          "In this problem we find Omar's number.", "In this problem we check who is right: Sam or Mo."],
     youdo=["In this problem we fill a number line from 20 to 30.", "In this problem we fill a number line from 40 to 50.",
            "In this problem we fill a number line from 10 to 20.", "In this problem we fill a number line from 25 to 32.",
            "In this problem we find the number at the arrow.", "In this problem we write the numbers at the arrows.",
-           "In this problem we find Max's number.", "In this problem we check Tiny's idea."],
+           "In this problem we find Salma's number.", "In this problem we check Tiny's idea."],
     exit=["In this problem we fill a number line from 30 to 35.", "In this problem we fill a number line in 10s."])
 def NL(a, b, step=1, marks=(), labels="all"):
     return {"k": "numberline", "from": a, "to": b, "step": step, "labels": labels, "marks": list(marks)}
@@ -401,7 +401,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the numbers.', frame='25, 26, 27 · 31, ___', correct_when='Says it (or points while the adult says it): 25, 26, 27 · 31, 32', tool={'k': 'numberline', 'from': 25, 'to': 32, 'step': 1, 'labels': [28, 29, 30], 'marks': [{'at': 25, 'show': '?', 'answer': 25}, {'at': 26, 'show': '?', 'answer': 26}, {'at': 27, 'show': '?', 'answer': 27}, {'at': 31, 'show': '?', 'answer': 31}, {'at': 32, 'show': '?', 'answer': 32}]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[25, 26, 27], answer=26, correct_when='Points to or taps 26: 26', tool={'k': 'numberline', 'from': 20, 'to': 30, 'step': 1, 'labels': [20, 30], 'marks': [{'at': 26, 'show': '?', 'answer': 26}]}),
         dict(mode='say', prompt='Say the numbers.', frame='10, ___', correct_when='Says it (or points while the adult says it): 10, 40', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'labels': [0, 20, 30, 50], 'marks': [{'at': 10, 'show': '?', 'answer': 10}, {'at': 40, 'show': '?', 'answer': 40}]}),
-        dict(mode='say', prompt="Tell me: what could Max's number be?", frame='44 or ___', correct_when='Says it (or points while the adult says it): 44 or 45', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'labels': 'all', 'marks': [43, 46, {'at': 44, 'show': '?', 'answer': '44 or 45'}]}),
+        dict(mode='say', prompt="Tell me: what can Salma's number be?", frame='44 or ___', correct_when='Says it (or points while the adult says it): 44 or 45', tool={'k': 'numberline', 'from': 40, 'to': 50, 'step': 1, 'labels': 'all', 'marks': [43, 46, {'at': 44, 'show': '?', 'answer': '44 or 45'}]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 10 is on the next mark, so it goes up in 10s.', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'labels': [0, 10, 50], 'marks': [{'at': 20, 'show': '?', 'answer': 20}, {'at': 30, 'show': '?', 'answer': 30}, {'at': 40, 'show': '?', 'answer': 40}]}),
     ],
     "exit": [
@@ -409,3 +409,45 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 20, 30. It goes up in 10s.', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'labels': [0, 10, 40, 50], 'marks': [{'at': 20, 'show': '?', 'answer': 20}, {'at': 30, 'show': '?', 'answer': 30}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def done_line(a, b, filled, miss, W=560, fs=26):
+    """a 1s number line a..b: the `filled` boxes already have their number written in (blue, partly worked), `miss` boxes are empty."""
+    s = nl(a, b, b - a, labels=[v for v in range(a, b + 1) if v not in filled and v not in miss], boxes=tuple(filled) + tuple(miss), W=W, fs=fs)
+    lx = 34 + max(0, len(str(b)) - 3) * fs * 0.28
+    X = lambda v: lx + (v - a) / (b - a) * (W - 2 * lx)
+    t = ''.join(f'<text x="{X(v):.1f}" y="69" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="#1F5FA8" text-anchor="middle">{v}</text>'
+                for v in filled)
+    return s[:s.rindex('</svg>')] + t + '</svg>'
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 type: complete the number line in 1s): 37 and 40 are already written; students write 43
+add_problem(L, "wedo", dict(wide=True, prompt="Complete the number line.", svg=done_line(35, 45, (37, 40), (43,)), a="37, 40, 43",
+                            notes="Partly worked: 37 and 40 are written in blue. Students count on from 42 and write 43."),
+            dict(intro="In this problem we finish the last step.", point="The first number is 35. Each mark is 1 more. 37 and 40 are done. After 42 comes 43.",
+                 steps=["Read 35 to 42. 37 and 40 are done.", "Finger on 42. The next mark is 1 more.", "Students write 43."],
+                 say="“37 and 40 are done. Finger on 42. What comes next?”", student="“After 42 comes 43.”",
+                 ell="Frame: “After ___ comes ___.”", tier2="Touch every mark and say its number.",
+                 watch="Writing 44 (skips a mark). Response: “Touch 42, then the next mark: 43.”",
+                 stuck="Reteach the prerequisite: count on in 1s past 40. Build 42 with 4 ten rods and 2 cubes, add 1 cube: 43.",
+                 tools=[NL(35, 45, marks=[{"at": 43, "show": "?"}])]),
+            FILL(35, 45, [43], "“After 42 comes 43.”"), best=MISS(35, 45, 43), tools=(NC(35, 45, 43), SEG(35, 45, 43)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[42, 43, 44], answer=43,
+                          correct_when='Shows the 43 card: 43', tool=SEG(35, 45, 43)), at=0)
+# decision 7: the first 3 You Do problems are already 3 ★ "Complete the number line." (1s lines from 20, 40 and 10)
+_ON = "Reteach the prerequisite: count on in 1s from a number. Walk a floor number line and say each number."
+_TN = "Reteach the prerequisite: count in 10s to 50. Lay down ten rods 1 at a time: 10, 20, 30, 40, 50."
+_LR = "Reteach the prerequisite: before and after. Stand on a number on a floor line: left is less, right is greater."
+_MK = "Reteach the prerequisite: 1 number for each mark. Put a counter on each mark and count on from the first number."
+fill_teacher(L, {
+    "prereq": [(None, _ON), (None, None), (None, "Reteach the prerequisite: 1 more. Build 27 with rods and cubes and add 1 cube.")],
+    "ido": [(None, "Reteach the prerequisite: a number track. Put number cards in the boxes of a floor track and say each one."), (None, _MK)],
+    "wedo": [(None, None), (None, _LR), (None, _LR), (None, _MK)],
+    "youdo": [(None, _MK), (None, _ON), (None, _ON), (None, _ON), (None, _MK), (None, _TN), (None, _LR), (None, _TN)],
+    "exit": [("“Read it yourself. Touch every mark.”", _ON), ("“Read it yourself. Look at the first two numbers.”", _TN)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Complete the number line" problems

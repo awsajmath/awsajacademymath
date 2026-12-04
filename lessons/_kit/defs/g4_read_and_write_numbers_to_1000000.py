@@ -351,3 +351,45 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+_RB = lambda n, a, b: [PS(f"{n:,}"), PW(n, [a, b]), {"k": "arrowcards", "n": n, "split": True}]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the thousands part is written in words; students write the part after the comma
+add_problem(L, "wedo", dict(prompt="Write 352,619 in words.", svg=pwl("352,619", ["352,000", "619"], fs=40),
+                            work=fr("three hundred fifty-two thousand,") + WRD, a="three hundred fifty-two thousand, six hundred nineteen",
+                            notes="Partly worked: the part before the comma is written (three hundred fifty-two thousand). Students write the part after the comma."),
+            dict(intro="In this problem we finish the last step.", point="The part before the comma is done: three hundred fifty-two thousand. The part after the comma is 619: six hundred nineteen.",
+                 steps=["Read the part that is done: 352 thousand.", "Point to the part after the comma: 619.", "Say it: six hundred nineteen.", "Students write it."],
+                 say="“The thousands part is done. Read the part after the comma.”", student="“three hundred fifty-two thousand, six hundred nineteen.”",
+                 ell="Word card: six, nineteen. Frame: “After the comma is ___.”", tier2="Cover the thousands part with a card. Read 619 like a 3-digit number.",
+                 watch="Writing “six hundred ninety” (nineteen or ninety). Response: “Thir-teen or thir-ty? Say 19 slowly: 1 ten and 9.”",
+                 stuck="Reteach the prerequisite: write 3-digit numbers in words. Build 619 with base 10 and say each part: six hundred, nineteen.", tools=[PW(352619, [352000, 619])]),
+            S(["Build 352,619 with counters. Cover the H T O part: 352 thousand is done.", "Uncover. Read 619."], ["Part-whole: 352,000 and 619. Write the words under 619."],
+              "“Stop at the comma. Then read the ones part.”", [PW(352619, [352000, 619]), PS("352,619")]),
+            best=_RB(352619, 352000, 619), tools=(PS("352,619"), PW(352619, [352000, 619])), at=0)
+# decision 7: 3 ★ problems of one type in a row (write a 6-digit number in words, the I Do 1 type): 426,281, then 2 new
+for _i, (_n, _w) in enumerate([(735148, "seven hundred thirty-five thousand, one hundred forty-eight"), (219563, "two hundred nineteen thousand, five hundred sixty-three")], 1):
+    _a, _b = _n // 1000 * 1000, _n % 1000
+    add_problem(L, "youdo", dict(stars=1, prompt=f"Write {_n:,} in words.", svg=pwl(f"{_n:,}", [f"{_a:,}", f"{_b}"], fs=40), work=WRD, a=_w),
+                dict(intro="In this problem we write a number in words.", point=f"★ {_n // 1000} thousand, {_b}: {_w}.",
+                     steps=[f"Read {_n // 1000}, say “thousand”.", f"Read {_b}.", "Write it."], tell="“Stop at the comma.”", ell="Frame: “___ thousand, ___.”",
+                     tier2="Word card.", watch="Missing “thousand”. Response: “Say it at the comma.”",
+                     stuck="Reteach the prerequisite: write 3-digit numbers in words. Build the ones part with base 10 and say each part.", tools=[PW(_n, [_a, _b])]),
+                S([f"Build {_n:,}. Cover the ones part.", f"Read {_n // 1000}, say thousand. Uncover. Read {_b}."], [f"Part-whole: {_a:,} and {_b}. Words under each part."],
+                  "“Stop at the comma. Say thousand.”", [PW(_n, [_a, _b])]),
+                best=_RB(_n, _a, _b), tools=(PS(f"{_n:,}"), PW(_n, [_a, _b])), at=_i)
+_W = "Reteach the prerequisite: write 3-digit numbers in words. Build 384 with base 10 and say each part: three hundred, eighty-four."
+_V = "Reteach the prerequisite: a digit's value. Put the number in a grouped place value chart and say what each digit is worth."
+_Z = "Reteach the prerequisite: 0 holds a place. Build the number with counters and write 0 in each empty column."
+fill_teacher(L, {
+    "prereq": [("“Say it first. Then write it.”", None), ("“Count the places from the right. What is the 2 worth?”", "Reteach the prerequisite: the place names. Point to each column head of a grouped chart and say it."),
+               ("“4 thousands and 1 ten. Which places are empty?”", _Z)],
+    "ido": [(None, _W), ("“Which places hold 0? We do not say them.”", _Z)],
+    "wedo": [(None, None), ("“Write the value of each digit. Join them with +.”", _V), ("“Put each part in its place. Read the number.”", _Z),
+             ("“Seven-teen or seven-ty?”", "Reteach the prerequisite: teen and -ty numbers. Build 17 and 70 with rods and cubes and compare them."),
+             ("“Write the thousands part. Then the comma. Then the ones part.”", "Reteach the prerequisite: teen and -ty numbers. Build 13 and 30 with rods and cubes and compare them.")],
+    "youdo": [(None, _W), (None, None), (None, None), (None, _Z), (None, _V), (None, _Z), (None, _V), (None, _Z), (None, _Z), (None, _W)],
+    "exit": [("“Read it yourself. Skip the empty places.”", _Z), ("“Read it yourself. Thousands part first.”", _W)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "write in words" problems

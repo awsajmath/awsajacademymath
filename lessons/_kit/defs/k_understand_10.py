@@ -369,3 +369,53 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put counters to fill the ten frame.', correct_when='Builds it: 9', tool={'k': 'tenframe', 'count': 1, 'frames': 1}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_FULL = lambda a, b=0, ans=None: dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the ten frame full?', choices=['yes', 'no'],
+                                       answer='yes' if a + b == 10 else 'no', correct_when=f'Shows {"yes" if a + b == 10 else "no"} (card or thumb): {ans or a + b}',
+                                       tool=TF(a, b) if b else TF(a))
+# decision 7: a partly worked We Do 1 (the I Do 1 type): "yes, it is full" is already written; students write how many
+add_problem(L, "wedo", dict(prompt="Is the ten frame full? How many?", svg=tf1(7, cell=64, col2=YEL, n2=3),
+                            work=fr("Yes. The ten frame is full.") + fr("There are {B}."), a="10",
+                            notes="Partly worked: yes, the ten frame is full. Students write how many: 10."),
+            dict(intro="In this problem we finish the last step.", point="7 red and 3 yellow: no empty spaces. A full ten frame is 10.",
+                 steps=["Read the first line: yes, the ten frame is full.", "Full means 10.", "Students write 10."],
+                 say="“The ten frame is full. So how many are there? Write it.”", student="“The ten frame is full, so I have made 10.”",
+                 ell="Frame: “The ten frame is full. There are 10.”", tier2="Put 7 red and 3 yellow cubes on a real ten frame.",
+                 watch="Writing 7 or 3 (counts 1 color). Response: “Count all the counters. Full is 10.”",
+                 stuck="Reteach the prerequisite: count to 10 with 1 touch for each counter. Put 1 cube in each space and count 1 to 10.", tools=[TF(7, 3)]),
+            dict(concrete=FILLC(7), visual=FILLV(7), say="“Two colors, still full: 10.”", tools=[TF(7, 3)]),
+            best=[TF(7, 3), TEN, FG], tools=(TF(7), TF(7, 3)),
+            nopencil=dict(mode='hold_up', card='fingers', prompt='Show how many counters with your fingers or a card.', choices=[9, 10, 11], answer=10,
+                          correct_when='Shows 10 (fingers or the 10 card): 10', tool=TF(7, 3)), at=0)
+# decision 7: 3 ★ problems of one type in a row (the I Do 1 type: is the ten frame full?): 8, and a new 10 and a new 4 and 5
+move(L, "youdo", 1, 0)
+for _n, _a, _b, _ans, _say in ((1, 10, 0, "yes (10)", "No empty spaces: full. 10."), (2, 4, 5, "no (9)", "1 space is empty: not full. 9.")):
+    _pic = tf1(_a, cell=60) if not _b else tf1(_a, cell=60, col2=YEL, n2=_b)
+    add_problem(L, "youdo", dict(stars=1, prompt="Is the ten frame full? Circle yes or no.", svg=_pic, work=YN, a=_ans),
+                dict(intro=f"In this problem the frame has {_a + _b}.", point=f"★ {_say}", steps=["Look for empty spaces.", f"Circle {_ans.split()[0]}."],
+                     tell="“Look for empty spaces.”", ell=f"Frame: “It is {'full' if _a + _b == 10 else 'not full'}.”", tier2="Put a finger on each space.",
+                     watch=f"Circling {'no' if _a + _b == 10 else 'yes'}. Response: “Are any spaces empty?”",
+                     stuck="Reteach the prerequisite: full and empty. Fill a real ten frame with cubes, then take 1 out: “Now it is not full.”", tools=[TF(_a, _b) if _b else TF(_a)]),
+                dict(concrete=[f"Put {_a + _b} cubes on a ten frame.", "Put a finger on each empty space."], visual=["Draw the frame.", "Cross each empty space."],
+                     say="“Empty spaces mean not full.”", tools=[TF(_a, _b) if _b else TF(_a)]),
+                best=FILL(_a + _b) if _a + _b < 10 else [TF(10), TEN, FG], tools=(TF(_a + _b), TF(_a, _b) if _b else TF(_a)),
+                nopencil=_FULL(_a, _b, _ans), at=_n)
+set_stars(L["youdo"][3], 2)     # count the apples, then circle the ten frame that shows 10, follow as ★★
+set_stars(L["youdo"][4], 2)
+_C = "Reteach the prerequisite: count to 10 with 1 touch for each object. Put 1 cube in each space of a ten frame and count 1 to 10."
+_E = "Reteach the prerequisite: full and empty. Fill a real ten frame with cubes, then take 1 out: “Now it is not full.”"
+_M = "Reteach the prerequisite: make 10 on a ten frame. Put 6 red cubes on it, fill the gaps with yellow and count all: 10."
+_T = "Reteach the prerequisite: 10 ones make 1 ten. Snap 10 cubes into 1 rod and count the cubes: 10."
+fill_teacher(L, {
+    "prereq": [("“How many dots? Say it without counting.”", "Reteach the prerequisite: dice patterns to 5. Show 1 to 5 on a dice and say each one."),
+               ("“Count the counters. Touch each one.”", _C), ("“Touch each star once. How many?”", _C)],
+    "ido": [(None, _E), ("“4 red and 6 yellow. Is the frame full? How many?”", _M), (None, _C)],
+    "wedo": [(None, None), ("“Is every space full? How many more make 10?”", _E), ("“5 on top, 5 below. How many?”", _M),
+             ("“Is each counter a one or a ten?”", _T), ("“How many spaces are empty? Draw 1 in each.”", _M)],
+    "youdo": [(None, _E), (None, None), (None, None), (None, _C), (None, _E), (None, _M), (None, _M), (None, _T), (None, _C), (None, _M)],
+    "exit": [("“Read it yourself. Is every space full?”", _E), ("“Read it yourself. Draw 1 in each empty space.”", _M)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Is the ten frame full?" problems

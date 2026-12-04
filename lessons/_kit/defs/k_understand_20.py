@@ -72,8 +72,8 @@ L = dict(
         dict(stars=3, prompt="Circle all the pictures that show 20.",
              svg=labeled([frames_v([10, 10], cell=24), rods(2, s=17), frames_v([10, 9], cell=24)], gap=50),
              work=choices(["A", "B", "C"]), a="A and B"),
-        dict(stars=3, prompt="Sam has 20 ones. Ron has 2 tens. Who made 20?",
-             svg=named([cubes(20, s=24, per=5), rods(2, s=24)], ["Sam", "Ron"], gap=70), work=mc(["Sam", "Ron", "both"]),
+        dict(stars=3, prompt="Amir has 20 ones. Noor has 2 tens. Who has 20?",
+             svg=named([cubes(20, s=24, per=5), rods(2, s=24)], ["Amir", "Noor"], gap=70), work=mc(["Amir", "Noor", "both"]),
              a="c) both"),
     ],
     exit=[
@@ -182,9 +182,9 @@ attach(L, {
           "Build each picture with cubes.", "Circling only A. Response: “Count the rods in tens.”",
           tell="“Circle all the pictures that show 20. There can be more than 1.”", reveals="Knows 20 in 2 forms. Skip if overloaded.",
           tools=[TF_(20), BU(2)]),
-        N("In this problem we compare Sam and Ron.", "20 ones and 2 tens are the same amount: both make 20.",
-          ["Count Sam's cubes: 20.", "Count Ron's rods: 10, 20.", "Circle both."], "Frame: “Both made 20.”",
-          "Lay Sam's cubes along Ron's rods.", "Circling Sam (more pieces). Response: “Count Ron's rods in tens.”",
+        N("In this problem we compare Amir and Noor.", "20 ones and 2 tens are the same amount: both make 20.",
+          ["Count Amir's cubes: 20.", "Count Noor's rods: 10, 20.", "Circle both."], "Frame: “Both made 20.”",
+          "Lay Amir's cubes along Noor's rods.", "Circling Amir (more pieces). Response: “Count Noor's rods in tens.”",
           tell="“Count each one. Can both be right?”", reveals="Sees 20 ones = 2 tens. Skip if overloaded.", tools=[BU(2)]),
     ],
     "exit": [
@@ -260,7 +260,7 @@ add_support(L, {
           [TF2(20), {"k": "partwhole", "whole": 20, "parts": [10, "?"]}]),
         S(["Build A, B and C with frames and rods.", "Count each: 20, 20, 19.", "A and B show 20."], ["Write the number under each picture.", "Circle each 20."], "“20 can look different.”",
           [TF2(20), BU(2), TF2(19)]),
-        S(["Make 20 single cubes (Sam) and 2 ten rods (Ron).", "Lay the cubes along the rods: the same length.", "Both made 20."], ["Draw 20 dots in rows of 5; draw 2 sticks.", "Count both: 20 and 20."],
+        S(["Make 20 single cubes (Amir) and 2 ten rods (Noor).", "Lay the cubes along the rods: the same length.", "Both made 20."], ["Draw 20 dots in rows of 5; draw 2 sticks.", "Count both: 20 and 20."],
           "“20 ones and 2 tens are the same amount.”", [BU(2), {"k": "counters", "n": 20, "rows": 5}]),
     ],
     "exit": [
@@ -381,3 +381,47 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the ten frames that show 20.', at=2, correct_when='Points to B', tool={'k': 'tenframe', 'count': 10, 'count2': 10, 'frames': 2}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_TENS = lambda tool: dict(mode='hold_up', card='fingers', prompt='Show how many tens with your fingers or a card.', choices=[1, 2, 3], answer=2,
+                          correct_when='Shows 2 (fingers or the 2 card): 2', tool=tool)
+# decision 7: a partly worked We Do 1 (the I Do 2 type): "20 is 2 tens" is already written; students write the ones
+add_problem(L, "wedo", dict(prompt="Complete the sentences.", svg=frames([10, 10], cell=44), work=fr("20 is 2 tens.") + fr("20 is {B} ones."), a="20",
+                            notes="Partly worked: 20 is 2 tens is written. Students count the ones: 20."),
+            dict(intro="In this problem we finish the last step.", point="2 full frames are 2 tens: it is written. Every counter is 1 one: 20 ones. Same 20.",
+                 steps=["Read the first line: 20 is 2 tens.", "Count every counter: 10, then 11 to 20.", "Students write 20."],
+                 say="“2 full frames: 2 tens. Now count every counter. How many ones?”", student="“There are 20 ones in 20.”",
+                 ell="Frame: “20 is ___ ones.”", tier2="Fill 2 real ten frames with counters and count them all.",
+                 watch="Writing 2 (copies the tens). Response: “Count every counter. Each one is 1 one.”",
+                 stuck="Reteach the prerequisite: a full ten frame is 10. Fill one frame with counters, count to 10, then count on with the second frame.", tools=[TF2(20)]),
+            S(FILL, DRAWF, "“2 tens. Count every counter: 20 ones.”", [TF2(20), BU(0, 2)]),
+            best=[T20, B20, {"k": "counters", "n": 20, "rows": 10}], tools=(T20, T20),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card for how many ones.', choices=[2, 10, 20], answer=20,
+                          correct_when='Shows the 20 card: 20', tool=T20), at=0)
+# decision 7: 3 ★ problems of one type in a row ("How many tens?"): 2 packs of 10 pencils, and a new 2 ten rods and 2 full ten frames
+move(L, "youdo", 2, 0)
+for _at, _pic, _what, _tool in ((1, rods(2, s=26), "Each rod is 1 ten.", B20), (2, frames([10, 10], cell=40), "Each full frame is 1 ten.", T20)):
+    add_problem(L, "youdo", dict(stars=1, prompt="How many tens?", svg=_pic, work=fr("{B} tens"), a="2"),
+                dict(intro="In this problem we count the tens.", point=f"★ {_what} 2 tens make 20.", steps=["Touch each ten: 10, 20.", "Write 2."],
+                     tell="“Count the tens: 1 ten, 2 tens.”", ell="Frame: “There are 2 tens.”", tier2="Lay 2 ten rods on the table.",
+                     watch="Writing 20 (the number, not the tens). Response: “How many tens? Count them: 1, 2.”",
+                     stuck="Reteach the prerequisite: 10 ones make 1 ten. Snap 10 cubes into 1 rod, then make a second rod.", tools=[_tool]),
+                S(FILL, DRAWF, "“1 ten, 2 tens. 20 is 2 tens.”", [T20, B20]), best=[B20, {"k": "rod", "n": 2}, T20], tools=(B20, T20),
+                nopencil=_TENS(_tool), at=_at)
+set_stars(L["youdo"][3], 2)     # write the number (2 full frames) and count the beads follow as ★★
+set_stars(L["youdo"][4], 2)
+_F = "Reteach the prerequisite: a full ten frame is 10. Fill one frame with counters and count to 10."
+_T = "Reteach the prerequisite: 10 ones make 1 ten. Snap 10 cubes into 1 rod, then make a second rod: 2 tens."
+_N = "Reteach the prerequisite: count to 20 on a number track. Touch each box: 16, 17, 18, 19, 20."
+_Z = "Reteach the prerequisite: write 20. 2 tens and 0 ones: lay number card 20 and point to the 2 and the 0."
+fill_teacher(L, {
+    "prereq": [("“How many counters fill a ten frame?”", None), ("“16, 17, 18. What comes next?”", _N), ("“1 full ten and 4 ones. Write the ten first.”", "Reteach the prerequisite: write the teen numbers. Lay card 10, put card 4 over the 0: 14.")],
+    "ido": [(None, _N), ("“How many full frames? How many counters in all?”", _F)],
+    "wedo": [(None, None), ("“Each rod is 1 ten. Count in tens: 10, 20.”", _T), ("“Are both frames full?”", _F), ("“What comes after 19?”", _N),
+             ("“2 tens and 0 ones. Which number?”", _Z)],
+    "youdo": [(None, _T), (None, None), (None, None), (None, _F), (None, _N), (None, _F), (None, _F), (None, _F), (None, _T), (None, _T)],
+    "exit": [("“Read it yourself. How many tens? How many ones?”", _Z), ("“Read it yourself. Are both frames full?”", _F)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many tens?" problems

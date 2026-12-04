@@ -98,7 +98,8 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count on across 100 on a track.</li><li>Show the 120 chart: 101 starts a new row.</li><li>Cross 110 slowly.</li><li>Count bundles in tens, then count on the ones; write the numeral.</li></ol>
 <h4>Watch for</h4><ul><li><b>After 109 says 200:</b> “109, then a new ten: one hundred ten.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A chooses a start under 120, B counts on 5. Swap.</p>
-<h4>Watch for</h4><ul><li><b>Writes 1007 for one hundred seven:</b> “100 has 3 digits. The 7 goes in the ones: 107.”</li><li><b>Counts the start number:</b> “We start at 89. The first count is 90.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Writes 1007 for one hundred seven:</b> “100 has 3 digits. The 7 goes in the ones: 107.”</li><li><b>Counts the start number:</b> “We start at 89. The first count is 90.”</li></ul>
+<p>We Do 1 is partly worked: 98, 99, 100, 101 are on the track. Students count on and write 102 and 103.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 120 chart and bundles on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: count on across 100 and 110 on tracks, and write the number. Leave Tiny and “count on 10” until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>96, 97, 98, 99, 100, 101. Shows: counts on across 100.</li><li>11 bundles and 3: 113. Shows: writes the number for a set of objects.</li></ul>
@@ -467,3 +468,60 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[112, 113, 114], answer=113, correct_when='Shows 113 (the number cards): 113', tool={'k': 'hundred', 'end': 120, 'window': [101, 120], 'hide': [113]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _on(a, b, hide):
+    """count on along a track from a to b with the numbers in hide missing: best tools, support tools and No writing way."""
+    h = _hw(a // 10 * 10 + 1, max(a // 10 * 10 + 20, (b + 9) // 10 * 10), hide)
+    return dict(best=[h, {"k": "numberline", "from": a, "to": b, "labels": [x for x in range(a, b + 1) if x not in hide]}, {"k": "bundles", "tens": a // 10, "ones": a % 10}],
+                tools=(_trk(a, b, list(hide)), h),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                              steps=[{'prompt': f'Show the {["1st", "2nd", "3rd"][i]} missing number.', 'choices': [x - 1, x, x + 1], 'answer': x, 'card': 'number'} for i, x in enumerate(hide)],
+                              correct_when=f'Says {", ".join(map(str, hide))} (or holds up the cards): {", ".join(map(str, hide))}', tool=h))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the count across 100 is done (98, 99, 100, 101); students write the last 2
+add_problem(L, "wedo", dict(prompt="Count on from 98.", svg=trk([98, 99, 100, 101, None, None], **T), a="102, 103",
+                            notes="Partly worked: 98, 99, 100, 101 are on the track. Students count on and write 102 and 103."),
+            dict(intro="In this problem we finish the last step.", point="The count across 100 is done: 98, 99, 100, 101. Each box is still 1 more: 102, 103.",
+                 steps=["Read the done boxes together, a finger on each: 98, 99, 100, 101.", "Count on 1 more: one hundred two.", "Then one hundred three.", "Students write 102 and 103."],
+                 say="“98, 99, 100, 101 are done. What comes next? Say it, then write it.”", student="“After 101 comes 102, then 103.”",
+                 ell="Choral: “one hundred one, one hundred two.”", tier2="Move a counter along a printed track.",
+                 watch="Writing 1002 or 200. Response: “101, then 1 more: one hundred two, 102.”",
+                 stuck="Reteach the prerequisite: after 100 the ones go 1, 2, 3 again. Show 10 bundles and add 1 straw at a time: 101, 102, 103.",
+                 tools=[_trk(98, 103, [102, 103]), _hw(91, 110, [102, 103])]),
+            dict(concrete=["Show 10 bundles and 1 straw: 101.", "Add 1 straw at a time: 102, 103."], visual=["Draw a track 98 to 103.", "Jump 1 each box and write 102, 103."],
+                 say="“After 100 the ones go 1, 2, 3 again.”", tools=[{"k": "bundles", "tens": 10, "ones": 1}, _trk(98, 103, [102, 103])]),
+            at=0, **_on(98, 103, [102, 103]))
+# decision 7: 3 ★ "Count on." tracks in a row (102 to 107, 115 to 120 and a new 108 to 113); writing number words follows
+add_problem(L, "youdo", dict(stars=1, prompt="Count on. Fill the track.", svg=trk([108, 109, None, None, None, 113], **T), a="110, 111, 112"),
+            dict(intro="In this problem we count on from 109, past 110.", point="★ After 109 comes a new ten: 110. Then 111, 112.",
+                 steps=["Read 108, 109.", "Say: “After 109 comes 110.”", "Count on: 111, 112.", "Check: after 112 comes 113."],
+                 tell="“109, then a new ten: one hundred ten.”", ell="Stretch “one hundred TEN”.", tier2="Show the 120 chart: 110 ends the row.",
+                 watch="Writing 200 or 1010. Response: “1 more than 109 is 110.”",
+                 stuck="Reteach the prerequisite: 9 ones and 1 more make a new ten. Show 10 bundles and 9 straws, add 1 straw and bundle: 110.",
+                 tools=[_trk(108, 113, [110, 111, 112]), _hw(101, 120, [110, 111, 112])]),
+            dict(concrete=["Show 10 bundles and 8 straws: 108.", "Add 1 straw: 109. Add 1 more and bundle the 10 loose: 110.", "Add 1, then 1 more: 111, 112."],
+                 visual=["Draw a track 108 to 113.", "Shade 110: a new ten."], say="“109 and 1 more is a new ten: 110.”",
+                 tools=[{"k": "bundles", "tens": 10, "ones": 8}, _trk(108, 113, [110, 111, 112])]),
+            at=2, **_on(108, 113, [110, 111, 112]))
+_C = "Reteach the prerequisite: count on in 1s across a ten (58, 59, 60). Use a number track and a finger on each box."
+_H = "Reteach the prerequisite: after 100 the ones go 1, 2, 3 again. Read 101 to 110 on the 120 chart together."
+_W = "Reteach the prerequisite: read and write 3-digit numbers. Build 107 with 10 bundles and 7 straws, then put digit cards 1, 0, 7 under them."
+_T = "Reteach the prerequisite: count bundles in tens past 100: 10, 20 ... 100, 110. Then count on the loose straws."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _C), (None, "Reteach the prerequisite: count in tens to 100 with bundles: 10, 20, 30.")],
+    "ido": [(None, _C), (None, _C), (None, _T)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: down a column on the 120 chart is 10 more. Count 103, 113 with bundles."), (None, _H), (None, _W),
+             (None, "Reteach the prerequisite: count on from a number, not from 1. Finger on 89; the first count is 90.")],
+    "youdo": [(None, _H), (None, _C), (None, None), (None, _W), (None, "Reteach the prerequisite: count back in 1s on a track: 1 less each time."), (None, _T),
+              (None, "Reteach the prerequisite: across a row is 1 more, down a column is 10 more. Use a full 120 chart."), (None, _C),
+              (None, "Reteach the prerequisite: count on a set number. Raise 1 finger for each count from 101 to 110.")],
+    "exit": [("“Read it yourself. Count on, past 100.”", _C), ("“Read it yourself. Tens first, then ones.”", _T)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count on." tracks
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits
