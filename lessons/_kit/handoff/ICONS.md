@@ -174,7 +174,7 @@ typographic arrows inside link text ("OPEN ↗", "↓ HANDBOOK"); the old (beta-
 | Lesson list: Open / Sheet | play / sheet | `play` / `file-text` |
 | Pathway switch: Grade level / Intervention | grade / path | `layout-grid` / `route` |
 | My settings, Sign out, inbox, calendar, info, home | gear / out / inbox / cal / info / home | `settings` / `log-out` / `inbox` / `calendar` / `info` / `house` |
-| Strand / tool icons | list / dots / grid / plusminus / times / bars / ruler / chart / shape | `list` / `grip` / `grid-3x3` / `diff` / `x` / `rows-3` / `ruler` / `chart-column` / `shapes` |
+| Strand / tool icons | list / dots / grid / plusminus / times / algebra / bars / ruler / chart / shape | `list` / `grip` / `grid-3x3` / `diff` / `x` / `variable` (inlined: not in lucide.js) / `rows-3` / `ruler` / `chart-column` / `shapes` |
 | READY menu: Presentation / Student sheet / Extra Practice / Print | 🖥 / 📄 / ➕ / 🖨 | `presentation` / `file-text` / `plus` / `printer` |
 | READY menu and panels: close | ✕ | `x` |
 | READY menu: Write on the student sheet | ✏️ | `pen-line` |

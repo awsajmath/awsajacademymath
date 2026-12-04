@@ -2,13 +2,13 @@
  "about": "Weekly quizzes (pilot, Counting and Place Value). Not read by assess.js yet: see handoff/WEEKLY_QUIZ_PILOT_REPORT.md.",
  "generated": "2026-12-04",
  "counts": {
-  "quizzes": 228,
-  "questions": 1512,
-  "week": 991,
+  "quizzes": 227,
+  "questions": 1506,
+  "week": 985,
   "review": 521,
-  "reused": 326,
-  "new": 1186,
-  "as_is": 1221
+  "reused": 374,
+  "new": 1132,
+  "as_is": 1210
  },
  "quizzes": [
   {
@@ -164,7 +164,6 @@
    "path": "versions.standard.forms.w11.items",
    "questions": 6,
    "lessons": [
-    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -183,8 +182,7 @@
    "path": "versions.standard.forms.w12.items",
    "questions": 6,
    "lessons": [
-    "Composition",
-    "Conceptual subitizing to 5"
+    "Composition"
    ]
   },
   {
@@ -221,7 +219,6 @@
    "path": "versions.priority.forms.w11.items",
    "questions": 6,
    "lessons": [
-    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -240,8 +237,7 @@
    "path": "versions.priority.forms.w12.items",
    "questions": 6,
    "lessons": [
-    "Composition",
-    "Conceptual subitizing to 5"
+    "Composition"
    ]
   },
   {
@@ -278,7 +274,6 @@
    "path": "versions.essential.forms.w11.items",
    "questions": 6,
    "lessons": [
-    "Subitize 0 to 5",
     "Represent 0 to 5"
    ]
   },
@@ -297,8 +292,7 @@
    "path": "versions.essential.forms.w12.items",
    "questions": 6,
    "lessons": [
-    "Composition",
-    "Conceptual subitizing to 5"
+    "Composition"
    ]
   },
   {
@@ -502,7 +496,6 @@
    "path": "versions.standard.forms.w08.items",
    "questions": 6,
    "lessons": [
-    "Subitize 4 and 5",
     "Represent 4 and 5"
    ]
   },
@@ -558,7 +551,6 @@
    "path": "versions.priority.forms.w08.items",
    "questions": 6,
    "lessons": [
-    "Subitize 4 and 5",
     "Represent 4 and 5"
    ]
   },
@@ -596,8 +588,7 @@
    "path": "versions.essential.forms.w07.items",
    "questions": 6,
    "lessons": [
-    "Find 4 and 5",
-    "Subitize 4 and 5"
+    "Find 4 and 5"
    ]
   },
   {
@@ -709,8 +700,7 @@
    "path": "versions.standard.forms.w18.items",
    "questions": 6,
    "lessons": [
-    "Combine 2 groups",
-    "Conceptual subitizing"
+    "Combine 2 groups"
    ]
   },
   {
@@ -785,8 +775,7 @@
    "path": "versions.priority.forms.w18.items",
    "questions": 6,
    "lessons": [
-    "Combine 2 groups",
-    "Conceptual subitizing"
+    "Combine 2 groups"
    ]
   },
   {
@@ -880,8 +869,7 @@
    "lessons": [
     "Find 9 and 10",
     "Compare numbers to 10",
-    "Represent 9 and 10",
-    "Conceptual subitizing to 10"
+    "Represent 9 and 10"
    ]
   },
   {
@@ -960,24 +948,6 @@
     "Find 9 and 10",
     "Compare numbers to 10",
     "Represent 9 and 10"
-   ]
-  },
-  {
-   "kind": "quiz",
-   "quiz_of": "unit",
-   "unit": "PK.CC.6",
-   "grade": "PK",
-   "strand": "counting-place-value",
-   "version": "priority",
-   "week": 21,
-   "label": "Weekly quiz W21",
-   "paper": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w21.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/priority-w21.json",
-   "items_json": "lessons/tests/quiz-cpv-pk-numbers-9-10-bonds-to-10/items.json",
-   "path": "versions.priority.forms.w21.items",
-   "questions": 6,
-   "lessons": [
-    "Conceptual subitizing to 10"
    ]
   },
   {
@@ -1072,8 +1042,7 @@
    "path": "versions.essential.forms.w21.items",
    "questions": 6,
    "lessons": [
-    "Represent 9 and 10",
-    "Conceptual subitizing to 10"
+    "Represent 9 and 10"
    ]
   },
   {
@@ -1268,7 +1237,6 @@
    "path": "versions.standard.forms.w02.items",
    "questions": 7,
    "lessons": [
-    "Recognize numbers as words",
     "Count on from any number",
     "1 more"
    ]
@@ -1367,7 +1335,6 @@
    "path": "versions.priority.forms.w02.items",
    "questions": 7,
    "lessons": [
-    "Recognize numbers as words",
     "Count on from any number",
     "1 more"
    ]
@@ -2052,7 +2019,6 @@
    "path": "versions.standard.forms.w05.items",
    "questions": 7,
    "lessons": [
-    "Recognize tens and ones",
     "Use a place value chart",
     "Partition numbers to 100"
    ]
@@ -2153,8 +2119,7 @@
    "questions": 7,
    "lessons": [
     "Numbers to 20",
-    "Count objects to 100 by making 10s",
-    "Recognize tens and ones"
+    "Count objects to 100 by making 10s"
    ]
   },
   {
@@ -2307,7 +2272,6 @@
    "path": "versions.essential.forms.w05.items",
    "questions": 7,
    "lessons": [
-    "Recognize tens and ones",
     "Use a place value chart"
    ]
   },
@@ -2440,12 +2404,12 @@
    "grade": "G2",
    "strand": "counting-place-value",
    "version": "standard",
-   "week": 13,
-   "label": "Weekly quiz W13",
-   "paper": "lessons/tests/quiz-cpv-g2-place-value/standard-w13.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w13.json",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/standard-w12.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w12.json",
    "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
-   "path": "versions.standard.forms.w13.items",
+   "path": "versions.standard.forms.w12.items",
    "questions": 7,
    "lessons": [
     "Number line to 100",
@@ -2540,12 +2504,12 @@
    "grade": "G2",
    "strand": "counting-place-value",
    "version": "priority",
-   "week": 13,
-   "label": "Weekly quiz W13",
-   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w13.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w13.json",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/priority-w12.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/priority-w12.json",
    "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
-   "path": "versions.priority.forms.w13.items",
+   "path": "versions.priority.forms.w12.items",
    "questions": 7,
    "lessons": [
     "Number line to 100",
@@ -2637,16 +2601,34 @@
    "grade": "G2",
    "strand": "counting-place-value",
    "version": "essential",
-   "week": 13,
-   "label": "Weekly quiz W13",
-   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w13.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w13.json",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-g2-place-value/essential-w12.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/essential-w12.json",
    "items_json": "lessons/tests/quiz-cpv-g2-place-value/items.json",
-   "path": "versions.essential.forms.w13.items",
+   "path": "versions.essential.forms.w12.items",
    "questions": 7,
    "lessons": [
     "Number line to 1,000",
     "Estimate on a number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "standard",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w10.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w10.json",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.standard.forms.w10.items",
+   "questions": 7,
+   "lessons": [
+    "Represent numbers to 1,000"
    ]
   },
   {
@@ -2664,24 +2646,6 @@
    "path": "versions.standard.forms.w11.items",
    "questions": 7,
    "lessons": [
-    "Represent numbers to 1,000"
-   ]
-  },
-  {
-   "kind": "quiz",
-   "quiz_of": "unit",
-   "unit": "G3.NBT.1",
-   "grade": "G3",
-   "strand": "counting-place-value",
-   "version": "standard",
-   "week": 12,
-   "label": "Weekly quiz W12",
-   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w12.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w12.json",
-   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
-   "path": "versions.standard.forms.w12.items",
-   "questions": 7,
-   "lessons": [
     "Partition numbers to 1,000",
     "Number line to 1,000"
    ]
@@ -2693,12 +2657,12 @@
    "grade": "G3",
    "strand": "counting-place-value",
    "version": "standard",
-   "week": 14,
-   "label": "Weekly quiz W14",
-   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w14.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w14.json",
+   "week": 13,
+   "label": "Weekly quiz W13",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/standard-w13.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w13.json",
    "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
-   "path": "versions.standard.forms.w14.items",
+   "path": "versions.standard.forms.w13.items",
    "questions": 7,
    "lessons": [
     "Round to the nearest 10",
@@ -2713,17 +2677,36 @@
    "grade": "G3",
    "strand": "counting-place-value",
    "version": "priority",
-   "week": 11,
-   "label": "Weekly quiz W11",
-   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w11.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w11.json",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w10.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w10.json",
    "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
-   "path": "versions.priority.forms.w11.items",
+   "path": "versions.priority.forms.w10.items",
    "questions": 7,
    "lessons": [
     "Represent numbers to 1,000",
     "Partition numbers to 1,000",
     "Number line to 1,000"
+   ]
+  },
+  {
+   "kind": "quiz",
+   "quiz_of": "unit",
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "counting-place-value",
+   "version": "priority",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w12.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w12.json",
+   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
+   "path": "versions.priority.forms.w12.items",
+   "questions": 7,
+   "lessons": [
+    "Round to the nearest 10",
+    "Round to the nearest 100"
    ]
   },
   {
@@ -2741,25 +2724,6 @@
    "path": "versions.priority.forms.w13.items",
    "questions": 7,
    "lessons": [
-    "Round to the nearest 10",
-    "Round to the nearest 100"
-   ]
-  },
-  {
-   "kind": "quiz",
-   "quiz_of": "unit",
-   "unit": "G3.NBT.1",
-   "grade": "G3",
-   "strand": "counting-place-value",
-   "version": "priority",
-   "week": 14,
-   "label": "Weekly quiz W14",
-   "paper": "lessons/tests/quiz-cpv-g3-place-value/priority-w14.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w14.json",
-   "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
-   "path": "versions.priority.forms.w14.items",
-   "questions": 7,
-   "lessons": [
     "Round to the nearest 10, 100 or 1,000"
    ]
   },
@@ -2770,12 +2734,12 @@
    "grade": "G3",
    "strand": "counting-place-value",
    "version": "essential",
-   "week": 11,
-   "label": "Weekly quiz W11",
-   "paper": "lessons/tests/quiz-cpv-g3-place-value/essential-w11.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w11.json",
+   "week": 10,
+   "label": "Weekly quiz W10",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/essential-w10.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w10.json",
    "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
-   "path": "versions.essential.forms.w11.items",
+   "path": "versions.essential.forms.w10.items",
    "questions": 7,
    "lessons": [
     "Represent numbers to 1,000",
@@ -2789,12 +2753,12 @@
    "grade": "G3",
    "strand": "counting-place-value",
    "version": "essential",
-   "week": 13,
-   "label": "Weekly quiz W13",
-   "paper": "lessons/tests/quiz-cpv-g3-place-value/essential-w13.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w13.json",
+   "week": 12,
+   "label": "Weekly quiz W12",
+   "paper": "lessons/tests/quiz-cpv-g3-place-value/essential-w12.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w12.json",
    "items_json": "lessons/tests/quiz-cpv-g3-place-value/items.json",
-   "path": "versions.essential.forms.w13.items",
+   "path": "versions.essential.forms.w12.items",
    "questions": 7,
    "lessons": [
     "Round to the nearest 10",
@@ -3123,12 +3087,12 @@
    "grade": "G4",
    "strand": "counting-place-value",
    "version": "essential",
-   "week": 32,
-   "label": "Weekly quiz W32",
-   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w32.json",
-   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g4-place-value/essential-w32.json",
+   "week": 31,
+   "label": "Weekly quiz W31",
+   "paper": "lessons/tests/quiz-cpv-g4-place-value/essential-w31.json",
+   "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g4-place-value/essential-w31.json",
    "items_json": "lessons/tests/quiz-cpv-g4-place-value/items.json",
-   "path": "versions.essential.forms.w32.items",
+   "path": "versions.essential.forms.w31.items",
    "questions": 7,
    "lessons": [
     "Read and write numbers to 1,000,000"
