@@ -28,7 +28,8 @@ const LESSON = 'lessons/g3-6-times-table-and-division-facts/index.html';
 const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', 'base10',
   'array', 'column', 'partwhole', 'equalgroups', 'multchart',
   'numbertrack', 'areatiles', 'cube', 'shapes2d', 'bundles', 'counters',
-  'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards'];
+  'fractionstrips', 'dotcards', 'hundred', 'decimalgrid', 'countingstick', 'arrowcards',
+  'geoboard', 'clock', 'paperfold', 'coins', 'barbuilder', 'convert'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -40,6 +41,10 @@ const PROB = {
   fractionstrips: { k: 'fractionstrips', dens: [1, 4, 8], shade: { 4: 3 }, line: '3/4', answer: 6 }, dotcards: { k: 'dotcards', n: 5, layout: 'dice', parts: [3, 2], answer: 5 },
   hundred: { k: 'hundred', window: [1, 40], hide: [20], answer: 20 }, decimalgrid: { k: 'decimalgrid', grid: 100, shaded: 75, show: 'hidden', answer: 0.75 },
   countingstick: { k: 'countingstick', step: 11, ask: [2, 4], answer: 44 }, arrowcards: { k: 'arrowcards', n: '?', answer: 67, split: true },
+  geoboard: { k: 'geoboard', size: 5, shapes: [[[0, 0], [4, 0], [2, 3]]], show: ['sides'], answer: 3 }, clock: { k: 'clock', time: '8:45', to: '?', answer: '10:10' },
+  paperfold: { k: 'paperfold', shape: 'strip', parts: 4, shade: 3, answer: '3/4' }, coins: { k: 'coins', coins: [50, 25, 10], answer: 85 },
+  barbuilder: { k: 'barbuilder', story: 'Ali has 386 marbles. Sam has 125 fewer marbles than Ali. How many marbles does Sam have?', target: { mode: 'compare', bars: [{ label: 'Ali', value: 386 }, { label: 'Sam', value: '?' }], diff: 125 }, answer: 261 },
+  convert: { k: 'convert', pair: 'wk-d', rows: [1, 2, 3], answer: 14 },
   cube: { k: 'cube', towers: [6, 4], answer: 2 }, shapes2d: { k: 'shapes2d', shapes: ['equilateral', 'pentagon', 'hexagon'], show: ['symmetry'], answer: 6 },
 };
 // TOOLS=key,key tests those tools (a tool being converted); PROB='{"key": {cfg}}' gives their problems

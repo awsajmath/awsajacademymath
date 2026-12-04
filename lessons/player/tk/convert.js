@@ -104,7 +104,7 @@
       if (q) {
         const k = q.dataset.q, on = ctx.shown(k), i = +k.slice(1);
         ctx.act(() => { s.rev[k] = !on; if (on) s.all = false; });
-        if (!on) ctx.toast(k === 'f' ? `1 ${one(s.big)} = ${W3.nice(s.f)} ${s.small}` : `${W3.nice(num(s.rows[i]))} ${s.big} = ${W3.nice(out(s, i))} ${s.small}`);
+        if (!on) ctx.toast(k === 'f' ? `1 ${one(s.big)} = ${W3.nice(s.f)} ${s.small}` : `${W3.nice(num(s.rows[i]))} ${num(s.rows[i]) === 1 ? one(s.big) : s.big} = ${W3.nice(out(s, i))} ${out(s, i) === 1 ? one(s.small) : s.small}`);
         return;
       }
       const c = el.closest && el.closest('[data-cell]'); if (!c) return;

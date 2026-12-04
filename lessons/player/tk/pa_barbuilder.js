@@ -304,11 +304,11 @@
       let g = bars2svg(s, L, { sel, col: s.col, lit: ctx.lit || null });
       let y = L.end + (s.bars.length ? 4 : 0);
       // no bars yet: the empty workspace (a tap = a new bar)
-      if (!s.bars.length) { g += `<g data-tray="bar"><rect class="pa-ti" x="6" y="${y}" width="${W - 12}" height="180" rx="18" style="stroke:var(--line)"/><text x="${W / 2}" y="${y + 90}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="pa-empty" pointer-events="none">Tap New bar${s.story ? ', or a name in the story' : ''}</text></g>`; y += 184; }
+      if (!s.bars.length) { const h0 = s.story ? 180 : 280; g += `<g data-tray="bar"><rect class="pa-ti" x="6" y="${y}" width="${W - 12}" height="${h0}" rx="18" style="stroke:var(--line)"/><text x="${W / 2}" y="${y + h0 / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="pa-empty" pointer-events="none">Tap New bar${s.story ? ', or a name in the story' : ''}</text></g>`; y += h0 + 4; }
       // the tray: a tap acts (a new bar, a brace for the picked bar, a ? on the picked part); a drag puts it where it drops
       const ty = y + 6, TH = 88;
       g += `<rect class="pa-trayb" x="6" y="${ty}" width="${W - 12}" height="${TH}" rx="16"/>`;
-      const qx = s.T ? 512 : 700, qw = s.T ? 120 : W - 720;
+      const qx = 512, qw = s.T ? 120 : W - 532;
       g += `<g data-tray="bar"><rect class="pa-ti" x="20" y="${ty + 10}" width="230" height="${TH - 20}" rx="12"/>` + PA.label(135, ty + TH / 2, '＋ New bar', 34, 'pa-tt', 210) + '</g>';
       g += `<g data-tray="brace"><rect class="pa-ti" x="266" y="${ty + 10}" width="230" height="${TH - 20}" rx="12"/><path class="pa-brace" d="M284 ${ty + 32} v8 Q284 ${ty + 46} 294 ${ty + 46} H322 Q332 ${ty + 46} 332 ${ty + 58} Q332 ${ty + 46} 342 ${ty + 46} H370 Q380 ${ty + 46} 380 ${ty + 40} v-8"/>` + PA.label(436, ty + TH / 2, 'Total', 34, 'pa-tt') + '</g>';
       g += `<g data-tray="q"><rect class="qbox" x="${qx}" y="${ty + 10}" width="${qw}" height="${TH - 20}" rx="12"/>` + PA.label(qx + qw / 2, ty + TH / 2, '?', 50, 'qtxt') + '</g>';
@@ -386,9 +386,11 @@
       if (d > 0 && n === 1) return def.split(s, b, 0, 2);
       if (d > 0 && !b.eq) return def.split(s, b, i, 2);
       if (b.eq) {
-        const m = n + d, vs = b.segs.map(sg => sg.v), same = vs.every(x => x !== '' && !isQ(x) && fin(num(x)) && key(x) === key(vs[0]));
-        const T = total(b), q = vs.some(isQ);
-        b.segs = Array.from({ length: m }, (_, k) => same ? { v: vs[0], w: b.segs[0].w } : { v: q && k === 0 ? '?' : '', w: T / m });
+        // the numbers in it all the same (4 groups of 25): each part keeps its size and number, the bar grows or shrinks;
+        // else the bar keeps its length and its parts lose their numbers (a "?" stays)
+        const m = n + d, vs = b.segs.map(sg => sg.v), ns = vs.filter(x => x !== '' && !isQ(x) && fin(num(x))), same = ns.length && ns.every(x => key(x) === key(ns[0]));
+        const T = total(b), w0 = b.segs[0].w;
+        b.segs = Array.from({ length: m }, (_, k) => { const x = k < n ? vs[k] : ''; return same ? { v: x, w: w0 } : { v: isQ(x) ? '?' : '', w: T / m }; });
         b.eq = m > 1; Object.keys(s.col).forEach(k => { if (k.startsWith(pre)) delete s.col[k]; }); def.fitGaps(s); return;
       }
       const j = i < n - 1 ? i : i - 1, a = b.segs[j], c = b.segs[j + 1], ok = x => x !== '' && !isQ(x) && fin(num(x));
