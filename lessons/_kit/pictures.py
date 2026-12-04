@@ -21,6 +21,7 @@ INK = '#222'
 KINDS = {
     'cow': 'cow', 'sheep': 'sheep', 'camel': 'camel', 'ant': 'ant', 'banana': 'banana', 'giraffe': 'giraffe',
     'wolf': 'wolf', 'cakeslice': 'shortcake', 'date': 'date', 'sandwich': 'sandwich',
+    'mapschool': 'school', 'mapslide': 'playground_slide',   # the school map icons (Explore mapping, picture fixes Dec)
 }
 
 _cache = {}

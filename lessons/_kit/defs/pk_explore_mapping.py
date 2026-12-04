@@ -58,7 +58,7 @@ L = dict(
              a="“I can see a playground.”",
              notes="SAY: 'This is a map of a school. A bird looks down from the sky.' Point to the playground. SAY: 'I can see a playground.' "
                    "Touch the slide and the round climbing frame. Children say it with you."),
-        dict(prompt="Find the playground next to the school.", svg=M(hand="school"),
+        dict(prompt="Find the playground next to the school.", svg=M(hand="playground"),
              a="“The playground is next to the school.”",
              notes="Point to the school, then the playground. SAY: 'The playground is next to the school. They are side by side.' "
                    "Children put 2 hands side by side: next to. All say the sentence."),
@@ -84,7 +84,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Circle the playground.", svg=M(), a="the playground (the orange place with the slide), below the road"),
         dict(stars=1, prompt="Circle the parking lot.", svg=M(), a="the parking lot (the gray place with the cars), at the top"),
-        dict(stars=2, prompt="Circle the place next to the parking lot.", svg=M(), a="the garden with the palm trees (top right)"),
+        dict(stars=2, prompt="Circle the place next to the parking lot, at its side.", svg=M(), a="the garden with the palm trees (top right)"),
         dict(stars=3, prompt="Draw a line from the school to the soccer field.", svg=M(), a="a line out of the school door, along the path, down to the soccer field (at the bottom)"),
     ],
     exit=[
@@ -383,7 +383,7 @@ set_nopencil(L, {
     "youdo": [
         dict(mode='point', prompt='Point to the playground.', correct_when='Points to the playground (the orange place with the slide), below the road', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
         dict(mode='point', prompt='Point to the parking lot.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the parking lot (the gray place with the cars), at the top', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
-        dict(mode='point', prompt='Point to the place next to the parking lot.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the garden with the palm trees (top right)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
+        dict(mode='point', prompt='Point to the place next to the parking lot, at its side.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the garden with the palm trees (top right)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']]}),
         dict(mode='point', prompt='Trace the way from the school to the soccer field with your finger.', correct_when='Points to or traces a line out of the school door, along the path, down to the soccer field (at the bottom)', tool={'k': 'gridmap', 'cols': 4, 'rows': 5, 'mode': 'arrows', 'start': [1, 2], 'items': [[1, 4, 'parking lot'], [3, 4, 'garden'], [0, 3, 'road'], [3, 3, 'road'], [1, 2, 'school'], [2, 2, 'playground'], [2, 0, 'soccer field']], 'route': '1 up, 2 right, 3 down, 1 left', 'showRoute': False}),
     ],
     "exit": [

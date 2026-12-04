@@ -7,6 +7,8 @@ clearly in black and white.
 ## Microsoft Fluent Emoji (Flat style), MIT License
 
 Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`).
+Added Dec 2026 (picture fixes): `school.svg` (kind `mapschool`) and `playground_slide.svg` (kind `mapslide`), the icons on the
+Explore mapping school map.
 
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 

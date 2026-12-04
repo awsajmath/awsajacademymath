@@ -5,6 +5,7 @@ scene (tree, fence pen, hay, animals placed by position words), two matching sce
 hay scenes, cube towers, and a top-down school map (car park, road, school, playground, pitch, garden) with rings,
 routes and a pointing marker."""
 import svg
+import pictures
 from defs._pk_a import pkpic, MORE, _tree, side, stack, frame, INK, BLU, _F
 from defs._k_addition import RED, YEL, GRN, K
 
@@ -169,17 +170,12 @@ def school_map(rings=(), route=None, hand=None, blank=None, cars=5, write=False,
     if blank != "school":
         b += (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#f6efe0" stroke="{INK}" stroke-width="3"/>'
               f'<rect x="{x+12}" y="{y+12}" width="{w-24}" height="{h-24}" fill="none" stroke="#c9b48a" stroke-width="2"/>'
-              f'<rect x="{x+30}" y="{y+40}" width="26" height="20" fill="#c9ccd1" stroke="{INK}" stroke-width="1.5"/>'
-              f'<rect x="{x+120}" y="{y+90}" width="26" height="20" fill="#c9ccd1" stroke="{INK}" stroke-width="1.5"/>'
+              + (pictures.draw("mapschool", x + w / 2, y + h / 2 + 4, 104) or "") +   # a school building icon, so the school reads as a school
               f'<rect x="{x+w/2-20}" y="{y-10}" width="40" height="14" fill="{BRN}" stroke="{INK}" stroke-width="1.5"/>')   # the door
     x, y, w, h = AREAS["playground"]
     if blank != "playground":
         b += (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#f28c6b" stroke="{INK}" stroke-width="2.5"/>'
-              f'<circle cx="{x+46}" cy="{y+46}" r="30" fill="#ffd84a" stroke="{INK}" stroke-width="2.5"/>'
-              f'<circle cx="{x+46}" cy="{y+46}" r="12" fill="#f28c6b" stroke="{INK}" stroke-width="2"/>'
-              f'<rect x="{x+98}" y="{y+16}" width="30" height="108" rx="6" fill="#5b8def" stroke="{INK}" stroke-width="2.5"/>'
-              f'<rect x="{x+98}" y="{y+16}" width="30" height="28" fill="#2f4f9f" stroke="{INK}" stroke-width="2"/>'
-              f'<rect x="{x+14}" y="{y+90}" width="64" height="38" fill="#e8d7a8" stroke="{INK}" stroke-width="2"/>')
+              + (pictures.draw("mapslide", x + w / 2, y + h / 2, 112) or ""))   # a playground slide icon (picture fixes, Dec)
     x, y, w, h = AREAS["pitch"]
     if blank != "pitch":
         b += (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#5fb85a" stroke="{INK}" stroke-width="2.5"/>'

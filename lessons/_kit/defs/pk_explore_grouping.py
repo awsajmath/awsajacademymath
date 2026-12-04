@@ -67,7 +67,7 @@ L = dict(
              a="2 groups of 3; 1 apple left over"),
     ],
     exit=[
-        dict(wide=True, prompt="Draw 2 sheep in each field. Count the fields you use.", svg=stack(pile(6, "sheep", 54, per=6), fields([0, 0, 0, 0], "sheep", 54, w=180, per=4, gap=14), gap=16, write=True), work="",
+        dict(wide=True, prompt="Put the 6 sheep 2 in a field. How many fields do you use? Circle.", svg=stack(pile(6, "sheep", 54, per=6), fields([0, 0, 0, 0], "sheep", 54, w=180, per=4, gap=14), numcards([2, 3, 4], write=False), gap=16, write=True), work="",
              a="3 fields (3 groups of 2; 6 sheep in all); then 7 pencils, 3 in each pot: 2 pots, 1 left over"),
     ],
 )
@@ -316,7 +316,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many fields on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 groups of 4; 8 cows in all', tool={'k': 'sharemat', 'n': 8, 'groups': 2, 'kind': 'cows', 'mode': 'groups', 'size': 4}),
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to 3 groups of 3, 1 chick left over (10 in all)', tool={'k': 'sharemat', 'n': 10, 'groups': 2, 'kind': 'chicks', 'mode': 'groups', 'size': 3}),
+        dict(mode='tap', card='number', prompt='Point to how many chicks are left over.', choices=[0, 1, 2], answer=1, correct_when='Points to or taps 1: 3 groups of 3, 1 chick left over (10 in all)', tool={'k': 'sharemat', 'n': 10, 'groups': 2, 'kind': 'chicks', 'mode': 'groups', 'size': 3}),
         dict(mode='hold_up', card='fingers', prompt='Show how many plates on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 plates (2 groups of 3; 6 cakes in all)', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'cakes', 'mode': 'groups', 'size': 3}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to groups of 2 make more groups (3 groups); groups of 3 make 2 groups', tool={'k': 'sharemat', 'n': 6, 'groups': 2, 'kind': 'ball', 'mode': 'groups', 'size': 2}),
     ],
