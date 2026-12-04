@@ -55,6 +55,26 @@ All of this is pushed to `regen-strands`, with origin/main merged in. Nothing is
 4. **Two-part problems** ("Find 10 less and 10 more than 32", "Find the rule. Find the next term."): Recommendation: one question per regenerated problem (DESIGN_RULES 3).
 5. **Long lines on the narrow demo:** should they wrap between boxes below 55%, or shrink further? Recommendation: wrap.
 
+## Round 4 (4 Dec): Tim's answers to the round 3 questions (SPED_ELL_DECISIONS.md, "Practice engine")
+1. **G5 factor pairs:** keep the fixed rows with "Some rows may be empty." No change was needed.
+2. **PK change problems regenerate with counters:**
+   - `addsub_rules.json`: "not yet" now starts with an exception for PK "First 4 ducks. Now 1. How many ...?" problems, and `addsub_change` also matches "First Ali had 10 shells. Now there are 5."
+   - PK coverage: 31 of 52 (was 22). "First 6. Now 8. Color ..." and "Draw an X ..." still count as "not yet" (they ask for drawing).
+   - Lesson error found: PK "The train: first 8 children at the station. Now 5. How many got on?" (the number goes down, so children got off).
+3. **Two-part problems:** one card with one number line. New type `addsub_lessmore` (K to G2): 1, 10 or 100 less and more.
+   - The start number is in the middle, with a red minus hop and a green plus hop, and the answer boxes sit where each hop lands (mockup `handoff/mockups/coord-grid/two-part-problems.png`, choice C).
+   - The boxes are in the picture: `<foreignObject data-slot="i">` with `meta.slots`. The demo fills each slot with answer box i, sized to fit, and skips the answer row.
+   - The solver checks: the start number in the middle; both hops start there, are the same length and go one each way, red minus and green plus; each box is where its hop lands.
+   - The drawing audit now also checks that a box fits its place in the picture.
+   - "Find 10 less and 10 more than 32" (5 G1 lesson problems) now matches this type.
+   - Screenshots: `addsub-lessmore.png` (key) and `addsub-lessmore-practice.png` (practice page and key).
+   - The same idea for other two-part problems is not built yet. The next one would be the sequence "Find the rule. Find the next term." in `fractions_dec_sequence`: a box on the hop for the rule and a box where it lands for the next term.
+4. **Long lines wrap** between boxes, never inside a number. The demo already does this.
+5. **Coordinate grids** (big grid, blue x axis, red y axis, matching boxes): none of the three strands draws a coordinate grid. The rule belongs to whoever owns geometry and position, and to the lesson generators.
+- **Tests:**
+  - `strands_test.js 60`: 65,895 problems, 1,152,684 checks, 0 failed.
+  - Drawing audit: 0 problems in 69 types. `DRAWING_AUDIT.md` and `audit/addsub_lessmore.jpg` are refreshed.
+
 ## Shared pieces (addsub helper)
 - Done: `lessons/regen/strands_test.js` (runner; loads every `strands/*.js` and `*_test.js`; skips the Easier/Harder order check only where the lesson tier has no step, and lists those), `lessons/regen/coverage_strands.py` (all strands, rules from `strands/<name>_rules.json`; its own copy of the lesson reader, so the `work: True` crash in `G2_Multiples_of_10` is handled here; `coverage.py` is not edited, as agreed), `lessons/regen/demo_strands.html` (lists every strand type; fits long equations and many boxes on the card by shrinking the whole line, wrapping only between boxes below 70%; bold commas at 1.7 times the digit font; stacked fraction answers as Tim picked, mixed numbers, and fraction lists (`meta.format: 'fractions'`); text fractions drawn stacked; generated versions never repeat the lesson problem), README contract.
 - Both shared fixes from the multdiv helper are done; `multdiv-tens/orderops/compare/factors.png` re-shot and checked by eye.
