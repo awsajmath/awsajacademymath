@@ -29,11 +29,14 @@ Branch `picture-audit-g4`. Report: `handoff/picture-audit/G4.md`. Report only: n
 
 ## Screenshots and examples
 
-- Example crops: `handoff/picture-audit/examples/g4/` (4 files, listed in its README.md).
+- Example crops: `handoff/picture-audit/examples/g4/` (12 files, listed in its README.md).
 - Earlier evidence screenshots: `handoff/picture-audit/g4/` (2 files).
 - Capture PNGs stay outside the repo (scratch only).
 
 ## Questions for Tim
 
-- The green answer banner on slides often covers the last prompt line or the bottom of the picture (logged once as a pass 2 global row with the slide list). Should the fix move the banner into its own band below the content on every slide? Recommendation: yes, one change in the slide generator.
-- Slide choices are often printed as one plain line ("True False", "2 4 5 7") while the sheet has boxes. Recommendation: use the lettered choice boxes from the stacking mockups on slides too.
+- Slide fractions lose their bars in some lessons ("3 10 = [ ]", "1 5 = [ ]%", "[ ] [ ] [ ]" for a mixed number), while the sheets are right. Should the fix go into the slide renderer once (same fraction component as the sheet)? Recommendation: yes; it makes two exit tickets unanswerable (logged as wrong).
+- "Write <, > or =" prompts lose "<, >" on slides in several lessons ("Write or =.", "Write ."). Same root as the "&lt;" answer bug logged earlier? Recommendation: fix the escaping once in the slide generator and re-check all G4 compare prompts.
+- The green answer banner on slides often covers the last prompt line, answer boxes or the bottom of the picture (one pass 2 global row with the slide list). Recommendation: give the banner its own band below the content on every slide, one change in the slide generator.
+- Slide choices are often printed as one plain line ("True False", "2 4 5 7", "3 kg 2,800 g") while the sheet has boxes. Recommendation: use the lettered choice boxes from the stacking mockups on slides too; the cases where it changes the meaning are logged as misleading rows.
+- Digit-box answer slots for ordering and "Is it prime?" items give the answer away by their shape or count. Recommendation: same number of boxes in every slot (some stay empty), as part of the digit box component.
