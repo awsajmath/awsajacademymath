@@ -441,8 +441,8 @@
   /* ---------------- the bottom bar: the same buttons on every tool, in the same place, big enough for a child at the board */
   const hasAnswer = ctx => !!(ctx.s.all || ctx._hid || ctx.stp || (ctx.def.hasAnswer ? ctx.def.hasAnswer(ctx) : ctx.def.answer));
   // Tim, 4 Dec (after the times chart): few buttons at once. Always in the bar: Load this problem, Show answer, Show steps,
-  // Start again (and Pause / Play while the steps play), and ONE big gear. Behind the gear, in one large panel over the
-  // tool (never a small drop-down): the tool's options (controls with opt: true), Undo, pen, A− / A+, help and Feedback.
+  // Start again (and Pause / Play while the steps play), Feedback (always visible, Tim 4 Dec) and ONE big gear. Behind the
+  // gear, in one large panel over the tool (never a small drop-down): the tool's options (opt: true), Undo, pen, A− / A+, help.
   function paintBar(ctx) {
     const { s, v } = ctx, all = !!s.all, ans = hasAnswer(ctx), st = ctx.stp, n = st ? st.list.length : 0;
     const can = canLoad(ctx), playing = !!(st && st.play);
@@ -453,7 +453,8 @@
       BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
       BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' }) +
       BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' }) +
-      '</div>' + BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help, feedback' });
+      '</div>' + `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
+      BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help' });
     // the words of the step on show, big, under the picture
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
     v.say.hidden = !say;
@@ -474,7 +475,6 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
       `</div></div></div>`;
   }
   function gear(ctx, on) {

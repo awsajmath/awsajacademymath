@@ -418,7 +418,8 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-bar .wy-eye svg { width: 28px; height: 28px; }
 .wy-b.wy-play { background: var(--accent-soft); border-color: var(--accent); }
 .wy-b.wy-play[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
-.wy-b.wy-gearb { margin-left: auto; }
+.wy-bar > .wyfb { margin-left: auto; border-color: var(--accent); color: var(--accent); }
+.wy-bar > .wyfb .wyfbw { font-size: inherit; }
 .wy-b.wy-gearb[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .wy-bar .ws, .wy-gear .ws { display: none; }
 .wyt.compact .wy-bar .wy-eye .wl { display: inline; }
@@ -429,7 +430,7 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
   .wy-bl .wy-b:not(:has(.ws)) .wl { display: inline; }
   .wy-b { padding: 0 12px; }
 }
-@container wybar (max-width: 560px) { .wy-b .ic { display: none; } .wy-b.wy-gearb .ic { display: block; } .wy-gearb .wl { display: none; } }
+@container wybar (max-width: 560px) { .wy-b .ic { display: none; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
 
 /* the gear's panel: over the tool, above the bar, big buttons in groups, a big Close */
 .wy-gear { position: absolute; left: 0; right: 0; top: 0; z-index: 8; display: flex; align-items: flex-end; justify-content: center; padding: 12px;
@@ -444,8 +445,6 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 .wy-gr { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .wy-gr .wy-b { min-width: 110px; flex-direction: row; }
 .wy-gs { font-size: 15px; color: var(--muted); font-weight: 400; }
-.wy-gear .wyfb { border-color: var(--accent); color: var(--accent); }
-.wy-gear .wyfb .wyfbw { font-size: inherit; }
 .wy-gear .wyhelp { color: var(--accent); }
 
 /* the tool's own controls: big − / + steppers, choice rows and buttons (no keypad, no pop-up) */
