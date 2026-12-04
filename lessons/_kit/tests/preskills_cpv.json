@@ -1,0 +1,4583 @@
+{
+ "about": "Preskills pilot, Counting and Place Value (handoff/PRESKILLS_PLAN.md). Built by lessons/_kit/preskills/build_preskills_cpv.py: do not hand-edit. preskills = the library (2 questions each, section \"preskills\"); targets = every Counting and Place Value unit and Intervention rung with its 2 to 4 preskills, in pathway order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys only: no student data.",
+ "strand": "counting-place-value",
+ "miss_rule": {
+  "review_if_wrong_at_least": 1,
+  "of": 2,
+  "note": "Ask Tim: 1 miss (any miss) or 2 misses. Change review_if_wrong_at_least to 2 for \"both wrong\"."
+ },
+ "key_line": "Missed {missed} of 2: teach review lesson \"{title}\" before the unit.",
+ "choice_rule": "Critical path first (critical = power standard, or connection) in lessons/intervention/pathways.json; earlier grades (PK4: earlier units); ordered earliest needed to latest.",
+ "preskills": [
+  {
+   "id": "match",
+   "title": "Match objects",
+   "grade": "PK",
+   "unit": "PK.CC.1",
+   "steps": [
+    {
+     "step": "pk-match-objects",
+     "title": "Match objects",
+     "unit": "PK.CC.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 0,
+   "why": "Matching one object to the same object is the first step of counting and comparing.",
+   "review_lesson": "review-cpv-match-objects",
+   "questions": [
+    {
+     "id": "PS-CPV-match-1",
+     "preskill": "match",
+     "preskill_title": "Match objects",
+     "review_lesson": "review-cpv-match-objects",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Find the match. Circle it.",
+     "form_prompt": "Find the match. Circle it.",
+     "help": "Look at the ball at the top. Find the same ball. Circle it.",
+     "read_aloud": "Look at the ball at the top. Find the same ball. Circle it.",
+     "kind": "choice",
+     "choices": [
+      "teddy",
+      "pencil",
+      "ball"
+     ],
+     "answer": "ball",
+     "accept": [
+      "ball",
+      "3",
+      "the ball"
+     ],
+     "ccss": [
+      "K.MD.B.3"
+     ],
+     "picture": "A ball in a yellow box at the top; a teddy, a pencil and a ball in a row under it",
+     "render": {
+      "svg": "find_row('ball', ['teddy', 'pencil', 'ball'], s=96, ts=110)",
+      "incircle": true
+     },
+     "def_module": "pk_match_objects",
+     "source_lesson": {
+      "id": "PK_Match_objects",
+      "title": "Match objects",
+      "url": "/lessons/pk-match-objects/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-match-2",
+     "preskill": "match",
+     "preskill_title": "Match objects",
+     "review_lesson": "review-cpv-match-objects",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Find the match. Circle it.",
+     "form_prompt": "Find the match. Circle it.",
+     "help": "Look at the teddy at the top. Find the same teddy. Circle it.",
+     "read_aloud": "Look at the teddy at the top. Find the same teddy. Circle it.",
+     "kind": "choice",
+     "choices": [
+      "ball",
+      "teddy",
+      "pencil"
+     ],
+     "answer": "teddy",
+     "accept": [
+      "teddy",
+      "2",
+      "the teddy"
+     ],
+     "ccss": [
+      "K.MD.B.3"
+     ],
+     "picture": "A teddy in a yellow box at the top; a ball, a teddy and a pencil in a row under it",
+     "render": {
+      "svg": "find_row('teddy', ['ball', 'teddy', 'pencil'], s=96, ts=110)",
+      "incircle": true
+     },
+     "def_module": "pk_match_objects",
+     "source_lesson": {
+      "id": "PK_Match_objects",
+      "title": "Match objects",
+      "url": "/lessons/pk-match-objects/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "title": "Find the group with more",
+   "grade": "PK",
+   "unit": "PK.CC.1",
+   "steps": [
+    {
+     "step": "pk-compare-amounts",
+     "title": "Compare amounts",
+     "unit": "PK.CC.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 6,
+   "why": "Saying which group has more comes before counting and comparing numbers.",
+   "review_lesson": "review-cpv-more",
+   "questions": [
+    {
+     "id": "PS-CPV-more-1",
+     "preskill": "more",
+     "preskill_title": "Find the group with more",
+     "review_lesson": "review-cpv-more",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Circle the set with more.",
+     "form_prompt": "Choose the set with more.",
+     "help": "Look at the two sets of apples. Circle the set with more.",
+     "read_aloud": "Look at the two sets of apples. Circle the set with more.",
+     "kind": "choice",
+     "choices": [
+      "top",
+      "bottom"
+     ],
+     "answer": "bottom",
+     "accept": [
+      "bottom",
+      "the bottom set",
+      "the bottom row",
+      "the 5 apples",
+      "5"
+     ],
+     "ccss": [
+      "K.CC.C.6"
+     ],
+     "picture": "Two boxed rows of apples, one above the other, lined up on the left: 2 apples in the top row, 5 in the bottom row; all apples the same size",
+     "render": {
+      "svg": "_w(rows2(('apple', 2), ('apple', 5)))"
+     },
+     "def_module": "pk_compare_amounts",
+     "source_lesson": {
+      "id": "PK_Compare_amounts",
+      "title": "Compare amounts",
+      "url": "/lessons/pk-compare-amounts/",
+      "problem": "You Do 1"
+     },
+     "how": "reused: strand item CPV-PK-A1 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-PK-A1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A1.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-more-2",
+     "preskill": "more",
+     "preskill_title": "Find the group with more",
+     "review_lesson": "review-cpv-more",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Circle the set with more.",
+     "form_prompt": "Choose the set with more.",
+     "help": "Look at the two sets of apples. Circle the set with more.",
+     "read_aloud": "Look at the two sets of apples. Circle the set with more.",
+     "kind": "choice",
+     "choices": [
+      "top",
+      "bottom"
+     ],
+     "answer": "top",
+     "accept": [
+      "top",
+      "the top set",
+      "the top row",
+      "the 5 apples",
+      "5"
+     ],
+     "ccss": [
+      "K.CC.C.6"
+     ],
+     "picture": "Two boxed rows of apples, one above the other, lined up on the left: 5 apples in the top row, 1 in the bottom row; all apples the same size",
+     "render": {
+      "svg": "_w(rows2(('apple', 5), ('apple', 1)))"
+     },
+     "def_module": "pk_compare_amounts",
+     "source_lesson": {
+      "id": "PK_Compare_amounts",
+      "title": "Compare amounts",
+      "url": "/lessons/pk-compare-amounts/",
+      "problem": "You Do 1"
+     },
+     "how": "reused: strand item CPV-PK-B1 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-PK-B1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B1.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "1-more",
+   "title": "1 more (to 5)",
+   "grade": "PK",
+   "unit": "PK.CC.2",
+   "steps": [
+    {
+     "step": "pk-1-more",
+     "title": "1 more",
+     "unit": "PK.CC.2",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 10,
+   "why": "Knowing the next number is 1 more is how every new number is built.",
+   "review_lesson": "review-cpv-1-more",
+   "questions": [
+    {
+     "id": "PS-CPV-1-more-1",
+     "preskill": "1-more",
+     "preskill_title": "1 more (to 5)",
+     "review_lesson": "review-cpv-1-more",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Circle how many balls in all.",
+     "form_prompt": "Choose how many balls in all.",
+     "help": "Here are 4 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
+     "read_aloud": "Here are 4 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
+     "kind": "choice",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "5",
+     "accept": [
+      "5",
+      "five"
+     ],
+     "ccss": [
+      "K.CC.B.4"
+     ],
+     "picture": "4 balls in a straight line and 1 green ball beside them; a big number track 1 to 5 under them to circle the answer",
+     "render": {
+      "svg": "_w(stack(side(line_of('ball', 4, s=78, gap=20), one('ball', 78, '#3f9b3a'), gap=40), track(1, 5, s=72), gap=24))",
+      "incircle": true
+     },
+     "def_module": "pk_1_more",
+     "source_lesson": {
+      "id": "PK_1_more",
+      "title": "1 more",
+      "url": "/lessons/pk-1-more/",
+      "problem": "You Do 2"
+     },
+     "how": "reused: strand item CPV-PK-A3 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-PK-A3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A3.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-1-more-2",
+     "preskill": "1-more",
+     "preskill_title": "1 more (to 5)",
+     "review_lesson": "review-cpv-1-more",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Circle how many balls in all.",
+     "form_prompt": "Choose how many balls in all.",
+     "help": "Here are 3 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
+     "read_aloud": "Here are 3 balls. Here is 1 more ball. How many balls now? Circle the number on the track.",
+     "kind": "choice",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "accept": [
+      "4",
+      "four"
+     ],
+     "ccss": [
+      "K.CC.B.4"
+     ],
+     "picture": "3 balls in a straight line and 1 green ball beside them; a big number track 1 to 5 under them to circle the answer",
+     "render": {
+      "svg": "_w(stack(side(line_of('ball', 3, s=78, gap=20), one('ball', 78, '#3f9b3a'), gap=40), track(1, 5, s=72), gap=24))",
+      "incircle": true
+     },
+     "def_module": "pk_1_more",
+     "source_lesson": {
+      "id": "PK_1_more",
+      "title": "1 more",
+      "url": "/lessons/pk-1-more/",
+      "problem": "You Do 2"
+     },
+     "how": "reused: strand item CPV-PK-B3 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-PK-B3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B3.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "1-less",
+   "title": "1 less (to 10)",
+   "grade": "PK",
+   "unit": "PK.CC.2",
+   "steps": [
+    {
+     "step": "pk-1-less",
+     "title": "1 less",
+     "unit": "PK.CC.2",
+     "critical": true,
+     "connection": false
+    },
+    {
+     "step": "k-1-less",
+     "title": "1 less",
+     "unit": "K.CC.1",
+     "critical": true,
+     "connection": false
+    },
+    {
+     "step": "k-count-backwards-within-10",
+     "title": "Count backwards within 10",
+     "unit": "K.CC.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 11,
+   "why": "Counting back by 1 is needed to find 1 less and to count below a number.",
+   "review_lesson": "review-cpv-1-less",
+   "questions": [
+    {
+     "id": "PS-CPV-1-less-1",
+     "preskill": "1-less",
+     "preskill_title": "1 less (to 10)",
+     "review_lesson": "review-cpv-1-less",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Find 1 less than 7 on the track.",
+     "form_prompt": "Find 1 less than 7 on the track.",
+     "help": "Look at the number track. Find 7. What number is 1 less than 7?",
+     "read_aloud": "Look at the number track. Find 7. What number is 1 less than 7?",
+     "kind": "number",
+     "choices": [],
+     "answer": "6",
+     "accept": [
+      "6",
+      "six"
+     ],
+     "ccss": [
+      "K.CC.B.4"
+     ],
+     "picture": "A big number track of 6 boxes, 4 to 9, with 7 circled in blue",
+     "render": {
+      "svg": "TRK([4, 5, 6, 7, 8, 9], ring=(7,))"
+     },
+     "def_module": "k_1_less",
+     "source_lesson": {
+      "id": "K_1_less",
+      "title": "1 less",
+      "url": "/lessons/k-1-less/",
+      "problem": "You Do 3"
+     },
+     "how": "reused: strand item CPV-K-A1 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-K-A1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A1.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-1-less-2",
+     "preskill": "1-less",
+     "preskill_title": "1 less (to 10)",
+     "review_lesson": "review-cpv-1-less",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Find 1 less than 6 on the track.",
+     "form_prompt": "Find 1 less than 6 on the track.",
+     "help": "Look at the number track. Find 6. What number is 1 less than 6?",
+     "read_aloud": "Look at the number track. Find 6. What number is 1 less than 6?",
+     "kind": "number",
+     "choices": [],
+     "answer": "5",
+     "accept": [
+      "5",
+      "five"
+     ],
+     "ccss": [
+      "K.CC.B.4"
+     ],
+     "picture": "A big number track of 6 boxes, 3 to 8, with 6 circled in blue",
+     "render": {
+      "svg": "TRK([3, 4, 5, 6, 7, 8], ring=(6,))"
+     },
+     "def_module": "k_1_less",
+     "source_lesson": {
+      "id": "K_1_less",
+      "title": "1 less",
+      "url": "/lessons/k-1-less/",
+      "problem": "You Do 3"
+     },
+     "how": "reused: strand item CPV-K-B1 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-K-B1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B1.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "count-5",
+   "title": "Count to 5",
+   "grade": "PK",
+   "unit": "PK.CC.3",
+   "steps": [
+    {
+     "step": "pk-represent-4-and-5",
+     "title": "Represent 4 and 5",
+     "unit": "PK.CC.3",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 15,
+   "why": "Counting a set to 5, one number for each object, with the last number telling how many.",
+   "review_lesson": "review-cpv-count-to-5",
+   "questions": [
+    {
+     "id": "PS-CPV-count-5-1",
+     "preskill": "count-5",
+     "preskill_title": "Count to 5",
+     "review_lesson": "review-cpv-count-to-5",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "How many counters? Circle the number.",
+     "form_prompt": "How many counters? Circle the number.",
+     "help": "Count the counters. How many counters? Circle the number.",
+     "read_aloud": "Count the counters. How many counters? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "accept": [
+      "4",
+      "four"
+     ],
+     "ccss": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "picture": "A five frame with 4 red counters and 1 empty box",
+     "render": {
+      "svg": "fiveframe(4, s=100)"
+     },
+     "def_module": "pk_represent_4_and_5",
+     "source_lesson": {
+      "id": "PK_Represent_4_and_5",
+      "title": "Represent 4 and 5",
+      "url": "/lessons/pk-represent-4-and-5/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-count-5-2",
+     "preskill": "count-5",
+     "preskill_title": "Count to 5",
+     "review_lesson": "review-cpv-count-to-5",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "How many stars? Circle the number.",
+     "form_prompt": "How many stars? Circle the number.",
+     "help": "Count the stars. Touch each star. How many stars? Circle the number.",
+     "read_aloud": "Count the stars. Touch each star. How many stars? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "5",
+     "accept": [
+      "5",
+      "five"
+     ],
+     "ccss": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "picture": "5 yellow stars in one straight row",
+     "render": {
+      "svg": "line_of('star', 5, s=64, gap=16)"
+     },
+     "def_module": "pk_represent_4_and_5",
+     "source_lesson": {
+      "id": "PK_Represent_4_and_5",
+      "title": "Represent 4 and 5",
+      "url": "/lessons/pk-represent-4-and-5/",
+      "problem": "You Do 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "count-8",
+   "title": "Count 6, 7 and 8",
+   "grade": "PK",
+   "unit": "PK.CC.5",
+   "steps": [
+    {
+     "step": "pk-represent-6-7-and-8",
+     "title": "Represent 6, 7 and 8",
+     "unit": "PK.CC.5",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 25,
+   "why": "Counting to 8 on a ten frame comes right before 9 and 10.",
+   "review_lesson": "review-cpv-count-6-7-8",
+   "questions": [
+    {
+     "id": "PS-CPV-count-8-1",
+     "preskill": "count-8",
+     "preskill_title": "Count 6, 7 and 8",
+     "review_lesson": "review-cpv-count-6-7-8",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Circle the number of counters.",
+     "form_prompt": "Choose the number of counters.",
+     "help": "Look at the ten frame. How many counters? Circle the number.",
+     "read_aloud": "Look at the ten frame. How many counters? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": "7",
+     "accept": [
+      "7",
+      "seven"
+     ],
+     "ccss": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "picture": "A ten frame with 7 counters (top row of 5 filled first, then 2 in the bottom row); number cards 6, 7, 8 stacked beside it",
+     "render": {
+      "svg": "_w(side(tenframe(7, s=56), _nums(6, 7, 8), gap=40))",
+      "incircle": true
+     },
+     "def_module": "pk_represent_6_7_and_8",
+     "source_lesson": {
+      "id": "PK_Represent_6_7_and_8",
+      "title": "Represent 6, 7 and 8",
+      "url": "/lessons/pk-represent-6-7-and-8/",
+      "problem": "You Do 1"
+     },
+     "how": "reused: strand item CPV-PK-A2 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-PK-A2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-A2.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-count-8-2",
+     "preskill": "count-8",
+     "preskill_title": "Count 6, 7 and 8",
+     "review_lesson": "review-cpv-count-6-7-8",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Circle the number of counters.",
+     "form_prompt": "Choose the number of counters.",
+     "help": "Look at the ten frame. How many counters? Circle the number.",
+     "read_aloud": "Look at the ten frame. How many counters? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "6",
+      "7",
+      "8"
+     ],
+     "answer": "8",
+     "accept": [
+      "8",
+      "eight"
+     ],
+     "ccss": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "picture": "A ten frame with 8 counters (top row of 5 filled first, then 3 in the bottom row); number cards 6, 7, 8 stacked beside it",
+     "render": {
+      "svg": "_w(side(tenframe(8, s=56), _nums(6, 7, 8), gap=40))",
+      "incircle": true
+     },
+     "def_module": "pk_represent_6_7_and_8",
+     "source_lesson": {
+      "id": "PK_Represent_6_7_and_8",
+      "title": "Represent 6, 7 and 8",
+      "url": "/lessons/pk-represent-6-7-and-8/",
+      "problem": "You Do 1"
+     },
+     "how": "reused: strand item CPV-PK-B2 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-PK-B2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-PK-B2.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "count-10",
+   "title": "Count to 10",
+   "grade": "PK",
+   "unit": "PK.CC.6",
+   "steps": [
+    {
+     "step": "pk-represent-9-and-10",
+     "title": "Represent 9 and 10",
+     "unit": "PK.CC.6",
+     "critical": true,
+     "connection": false
+    },
+    {
+     "step": "pk-find-9-and-10",
+     "title": "Find 9 and 10",
+     "unit": "PK.CC.6",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 32,
+   "why": "A full ten frame is 10: every number past 10 is built on it.",
+   "review_lesson": "review-cpv-count-to-10",
+   "questions": [
+    {
+     "id": "PS-CPV-count-10-1",
+     "preskill": "count-10",
+     "preskill_title": "Count to 10",
+     "review_lesson": "review-cpv-count-to-10",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "How many counters? Circle the number.",
+     "form_prompt": "How many counters? Circle the number.",
+     "help": "Count the counters on the ten frame. How many? Circle the number.",
+     "read_aloud": "Count the counters on the ten frame. How many? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "9",
+     "accept": [
+      "9",
+      "nine"
+     ],
+     "ccss": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "picture": "A ten frame with 9 red counters and 1 empty box",
+     "render": {
+      "svg": "tenframe(9, s=62)"
+     },
+     "def_module": "pk_represent_9_and_10",
+     "source_lesson": {
+      "id": "PK_Represent_9_and_10",
+      "title": "Represent 9 and 10",
+      "url": "/lessons/pk-represent-9-and-10/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-count-10-2",
+     "preskill": "count-10",
+     "preskill_title": "Count to 10",
+     "review_lesson": "review-cpv-count-to-10",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "How many balls? Circle the number.",
+     "form_prompt": "How many balls? Circle the number.",
+     "help": "Count the balls. Touch each ball. How many balls? Circle the number.",
+     "read_aloud": "Count the balls. Touch each ball. How many balls? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "10",
+     "accept": [
+      "10",
+      "ten"
+     ],
+     "ccss": [
+      "K.CC.A.3",
+      "K.CC.B.5"
+     ],
+     "picture": "10 yellow balls in one straight row",
+     "render": {
+      "svg": "line_of('ball', 10, s=48, gap=10)"
+     },
+     "def_module": "pk_represent_9_and_10",
+     "source_lesson": {
+      "id": "PK_Represent_9_and_10",
+      "title": "Represent 9 and 10",
+      "url": "/lessons/pk-represent-9-and-10/",
+      "problem": "You Do 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "compare-10",
+   "title": "Compare numbers to 10",
+   "grade": "PK",
+   "unit": "PK.CC.6",
+   "steps": [
+    {
+     "step": "pk-compare-numbers-to-10",
+     "title": "Compare numbers to 10",
+     "unit": "PK.CC.6",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 33,
+   "why": "Comparing to 10 is the base for comparing to 20, 100 and beyond.",
+   "review_lesson": "review-cpv-compare-to-10",
+   "questions": [
+    {
+     "id": "PS-CPV-compare-10-1",
+     "preskill": "compare-10",
+     "preskill_title": "Compare numbers to 10",
+     "review_lesson": "review-cpv-compare-to-10",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Circle the row with more.",
+     "form_prompt": "Circle the row with more.",
+     "help": "Look at the 2 rows of apples. Which row has more? Circle it.",
+     "read_aloud": "Look at the 2 rows of apples. Which row has more? Circle it.",
+     "kind": "choice",
+     "choices": [
+      "top",
+      "bottom"
+     ],
+     "answer": "bottom",
+     "accept": [
+      "bottom",
+      "the bottom row",
+      "9"
+     ],
+     "ccss": [
+      "K.CC.C.6",
+      "K.CC.C.7"
+     ],
+     "picture": "2 rows of apples lined up one to one: 7 on top, 9 below",
+     "render": {
+      "svg": "rows_match(7, 9, 'apple', 'apple', s=40, gap=10)"
+     },
+     "def_module": "pk_compare_numbers_to_10",
+     "source_lesson": {
+      "id": "PK_Compare_numbers_to_10",
+      "title": "Compare numbers to 10",
+      "url": "/lessons/pk-compare-numbers-to-10/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-compare-10-2",
+     "preskill": "compare-10",
+     "preskill_title": "Compare numbers to 10",
+     "review_lesson": "review-cpv-compare-to-10",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Circle the bigger number.",
+     "form_prompt": "Circle the bigger number.",
+     "help": "Look at 6 and 9. Which number is bigger? Circle it.",
+     "read_aloud": "Look at 6 and 9. Which number is bigger? Circle it.",
+     "kind": "choice",
+     "choices": [
+      "6",
+      "9"
+     ],
+     "answer": "9",
+     "accept": [
+      "9",
+      "nine"
+     ],
+     "ccss": [
+      "K.CC.C.6",
+      "K.CC.C.7"
+     ],
+     "picture": "No picture: the number cards 6 and 9",
+     "render": {
+      "svg": null
+     },
+     "def_module": "pk_compare_numbers_to_10",
+     "source_lesson": {
+      "id": "PK_Compare_numbers_to_10",
+      "title": "Compare numbers to 10",
+      "url": "/lessons/pk-compare-numbers-to-10/",
+      "problem": "You Do 3"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "count-20",
+   "title": "Count to 20",
+   "grade": "PK",
+   "unit": "PK.CC.7",
+   "steps": [
+    {
+     "step": "pk-build-numbers-beyond-10-14-20",
+     "title": "Build numbers beyond 10 (14-20)",
+     "unit": "PK.CC.7",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 45,
+   "why": "Teen numbers are 10 and some more: count on from a full ten frame.",
+   "review_lesson": "review-cpv-count-to-20",
+   "questions": [
+    {
+     "id": "PS-CPV-count-20-1",
+     "preskill": "count-20",
+     "preskill_title": "Count to 20",
+     "review_lesson": "review-cpv-count-to-20",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "How many counters? Circle the number.",
+     "form_prompt": "How many counters? Circle the number.",
+     "help": "One ten frame is full. That is 10. Count on. How many counters? Circle the number.",
+     "read_aloud": "One ten frame is full. That is 10. Count on. How many counters? Circle the number.",
+     "kind": "choice",
+     "choices": [
+      "13",
+      "14",
+      "15"
+     ],
+     "answer": "14",
+     "accept": [
+      "14",
+      "fourteen"
+     ],
+     "ccss": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "picture": "2 ten frames: a full frame of 10 red counters and a frame with 4 blue counters",
+     "render": {
+      "svg": "frames(14, s=50)"
+     },
+     "def_module": "pk_build_numbers_beyond_10_14_20",
+     "source_lesson": {
+      "id": "PK_Build_numbers_beyond_10_14_20",
+      "title": "Build numbers beyond 10 (14-20)",
+      "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+      "problem": "You Do 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-count-20-2",
+     "preskill": "count-20",
+     "preskill_title": "Count to 20",
+     "review_lesson": "review-cpv-count-to-20",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the missing number.",
+     "form_prompt": "Write the missing number.",
+     "help": "Count with me: 15, 16, 17 ... What number is missing? Write it.",
+     "read_aloud": "Count with me: 15, 16, 17 ... What number is missing? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "18",
+     "accept": [
+      "18",
+      "eighteen"
+     ],
+     "ccss": [
+      "K.CC.B.5",
+      "K.NBT.A.1"
+     ],
+     "picture": "A number track 15 to 20 with 18 hidden by a ? box",
+     "render": {
+      "svg": "ntrack(15, 20, s=80, hide=(18,))"
+     },
+     "def_module": "pk_verbal_counting_beyond_20",
+     "source_lesson": {
+      "id": "PK_Build_numbers_beyond_10_14_20",
+      "title": "Build numbers beyond 10 (14-20)",
+      "url": "/lessons/pk-build-numbers-beyond-10-14-20/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "past-20",
+   "title": "Count past 20",
+   "grade": "PK",
+   "unit": "PK.CC.7",
+   "steps": [
+    {
+     "step": "pk-verbal-counting-beyond-20",
+     "title": "Verbal counting beyond 20",
+     "unit": "PK.CC.7",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 47,
+   "why": "Counting keeps the same pattern past 20 (21, 22 ... 29, 30).",
+   "review_lesson": "review-cpv-count-past-20",
+   "questions": [
+    {
+     "id": "PS-CPV-past-20-1",
+     "preskill": "past-20",
+     "preskill_title": "Count past 20",
+     "review_lesson": "review-cpv-count-past-20",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the missing number.",
+     "form_prompt": "Write the missing number.",
+     "help": "Count with me: 20, 21, 22, 23 ... What number is missing? Write it.",
+     "read_aloud": "Count with me: 20, 21, 22, 23 ... What number is missing? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "24",
+     "accept": [
+      "24",
+      "twenty-four",
+      "twenty four"
+     ],
+     "ccss": [
+      "K.CC.A.1"
+     ],
+     "picture": "A number track 20 to 26 with 24 hidden by a ? box",
+     "render": {
+      "svg": "ntrack(20, 26, s=80, hide=(24,))"
+     },
+     "def_module": "pk_verbal_counting_beyond_20",
+     "source_lesson": {
+      "id": "PK_Verbal_counting_beyond_20",
+      "title": "Verbal counting beyond 20",
+      "url": "/lessons/pk-verbal-counting-beyond-20/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-past-20-2",
+     "preskill": "past-20",
+     "preskill_title": "Count past 20",
+     "review_lesson": "review-cpv-count-past-20",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "What comes after 29? Write the number.",
+     "form_prompt": "What comes after 29? Write the number.",
+     "help": "Count with me: 26, 27, 28, 29 ... What number comes after 29? Write it.",
+     "read_aloud": "Count with me: 26, 27, 28, 29 ... What number comes after 29? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "30",
+     "accept": [
+      "30",
+      "thirty"
+     ],
+     "ccss": [
+      "K.CC.A.1"
+     ],
+     "picture": "A number track 26 to 30 with 30 hidden by a ? box",
+     "render": {
+      "svg": "ntrack(26, 30, s=80, hide=(30,))"
+     },
+     "def_module": "pk_verbal_counting_beyond_20",
+     "source_lesson": {
+      "id": "PK_Verbal_counting_beyond_20",
+      "title": "Verbal counting beyond 20",
+      "url": "/lessons/pk-verbal-counting-beyond-20/",
+      "problem": "You Do 2"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "compare-20",
+   "title": "Compare numbers to 20",
+   "grade": "K",
+   "unit": "K.CC.2",
+   "steps": [
+    {
+     "step": "k-compare-numbers-to-20",
+     "title": "Compare numbers to 20",
+     "unit": "K.CC.2",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 68,
+   "why": "Comparing teen numbers by their ones comes before comparing tens and ones.",
+   "review_lesson": "review-cpv-compare-to-20",
+   "questions": [
+    {
+     "id": "PS-CPV-compare-20-1",
+     "preskill": "compare-20",
+     "preskill_title": "Compare numbers to 20",
+     "review_lesson": "review-cpv-compare-to-20",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Circle the smaller number.",
+     "form_prompt": "Choose the smaller number.",
+     "help": "Look at 14 and 19. Which number is smaller? Circle it.",
+     "read_aloud": "Look at 14 and 19. Which number is smaller? Circle it.",
+     "kind": "choice",
+     "choices": [
+      "14",
+      "19"
+     ],
+     "answer": "14",
+     "accept": [
+      "14",
+      "fourteen"
+     ],
+     "ccss": [
+      "K.CC.C.7"
+     ],
+     "picture": "Two panels side by side: a header card '14' with its ten frames below, and a header card '19' with its ten frames below",
+     "render": {
+      "svg": "nc(named([('14', 14), ('19', 19)], cell=22))"
+     },
+     "def_module": "k_compare_numbers_to_20",
+     "source_lesson": {
+      "id": "K_Compare_numbers_to_20",
+      "title": "Compare numbers to 20",
+      "url": "/lessons/k-compare-numbers-to-20/",
+      "problem": "You Do 3"
+     },
+     "how": "reused: strand item CPV-K-A3 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-K-A3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A3.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-compare-20-2",
+     "preskill": "compare-20",
+     "preskill_title": "Compare numbers to 20",
+     "review_lesson": "review-cpv-compare-to-20",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Circle the smaller number.",
+     "form_prompt": "Choose the smaller number.",
+     "help": "Look at 17 and 12. Which number is smaller? Circle it.",
+     "read_aloud": "Look at 17 and 12. Which number is smaller? Circle it.",
+     "kind": "choice",
+     "choices": [
+      "17",
+      "12"
+     ],
+     "answer": "12",
+     "accept": [
+      "12",
+      "twelve"
+     ],
+     "ccss": [
+      "K.CC.C.7"
+     ],
+     "picture": "Two panels side by side: a header card '17' with its ten frames below, and a header card '12' with its ten frames below",
+     "render": {
+      "svg": "nc(named([('17', 17), ('12', 12)], cell=22))"
+     },
+     "def_module": "k_compare_numbers_to_20",
+     "source_lesson": {
+      "id": "K_Compare_numbers_to_20",
+      "title": "Compare numbers to 20",
+      "url": "/lessons/k-compare-numbers-to-20/",
+      "problem": "You Do 3"
+     },
+     "how": "reused: strand item CPV-K-B3 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-K-B3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B3.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "tens-100",
+   "title": "Count in 10s to 100",
+   "grade": "K",
+   "unit": "K.NBT.2",
+   "steps": [
+    {
+     "step": "k-tens-to-100",
+     "title": "Tens to 100",
+     "unit": "K.NBT.2",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 76,
+   "why": "Counting in 10s (10, 20, 30) is needed to read tens, number lines and 100.",
+   "review_lesson": "review-cpv-count-in-10s",
+   "questions": [
+    {
+     "id": "PS-CPV-tens-100-1",
+     "preskill": "tens-100",
+     "preskill_title": "Count in 10s to 100",
+     "review_lesson": "review-cpv-count-in-10s",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Count in 10s. How many counters?",
+     "form_prompt": "Count in 10s. How many counters?",
+     "help": "Each ten frame is full. Each frame is 10. Count in 10s. How many counters? Write the number.",
+     "read_aloud": "Each ten frame is full. Each frame is 10. Count in 10s. How many counters? Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "60",
+     "accept": [
+      "60",
+      "sixty",
+      "6 tens"
+     ],
+     "ccss": [
+      "K.CC.A.1",
+      "1.NBT.B.2"
+     ],
+     "picture": "6 full ten frames of red counters",
+     "render": {
+      "svg": "tfn(60, cell=26, per=4)"
+     },
+     "def_module": "k_tens_to_100",
+     "source_lesson": {
+      "id": "K_Tens_to_100",
+      "title": "Tens to 100",
+      "url": "/lessons/k-tens-to-100/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-tens-100-2",
+     "preskill": "tens-100",
+     "preskill_title": "Count in 10s to 100",
+     "review_lesson": "review-cpv-count-in-10s",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Count in 10s. Write the missing number.",
+     "form_prompt": "Count in 10s. Write the missing number.",
+     "help": "Count in 10s with me: 40, 50, 60 ... What number is missing? Write it.",
+     "read_aloud": "Count in 10s with me: 40, 50, 60 ... What number is missing? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "70",
+     "accept": [
+      "70",
+      "seventy"
+     ],
+     "ccss": [
+      "K.CC.A.1",
+      "1.NBT.B.2"
+     ],
+     "picture": "A track 40, 50, 60, empty box, 80",
+     "render": {
+      "svg": "trk([40, 50, 60, None, 80], cell=64, h=64, fs=30)"
+     },
+     "def_module": "k_tens_to_100",
+     "source_lesson": {
+      "id": "K_Tens_to_100",
+      "title": "Tens to 100",
+      "url": "/lessons/k-tens-to-100/",
+      "problem": "You Do 2"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "teens",
+   "title": "Teen numbers: 10 and some more",
+   "grade": "K",
+   "unit": "K.CC.2",
+   "steps": [
+    {
+     "step": "k-understand-14-15-and-16",
+     "title": "Understand 14, 15 and 16",
+     "unit": "K.CC.2",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 80,
+   "why": "Seeing 15 as 1 ten and 5 ones is the first place value idea.",
+   "review_lesson": "review-cpv-teen-numbers",
+   "questions": [
+    {
+     "id": "PS-CPV-teens-1",
+     "preskill": "teens",
+     "preskill_title": "Teen numbers: 10 and some more",
+     "review_lesson": "review-cpv-teen-numbers",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the number.",
+     "form_prompt": "Write the number.",
+     "help": "One ten frame is full. That is 10. The other has 5. Write the number.",
+     "read_aloud": "One ten frame is full. That is 10. The other has 5. Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "15",
+     "accept": [
+      "15",
+      "fifteen"
+     ],
+     "ccss": [
+      "K.NBT.A.1"
+     ],
+     "picture": "Two ten frames side by side: the first full of 10 red counters, the second with 5 yellow counters",
+     "render": {
+      "svg": "teen(15, cell=56)"
+     },
+     "def_module": "k_understand_14_15_and_16",
+     "source_lesson": {
+      "id": "K_Understand_14_15_and_16",
+      "title": "Understand 14, 15 and 16",
+      "url": "/lessons/k-understand-14-15-and-16/",
+      "problem": "You Do 1"
+     },
+     "how": "reused: strand item CPV-K-A2 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-K-A2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A2.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-teens-2",
+     "preskill": "teens",
+     "preskill_title": "Teen numbers: 10 and some more",
+     "review_lesson": "review-cpv-teen-numbers",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the number.",
+     "form_prompt": "Write the number.",
+     "help": "One ten frame is full. That is 10. The other has 3. Write the number.",
+     "read_aloud": "One ten frame is full. That is 10. The other has 3. Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "13",
+     "accept": [
+      "13",
+      "thirteen"
+     ],
+     "ccss": [
+      "K.NBT.A.1"
+     ],
+     "picture": "Two ten frames side by side: the first full of 10 red counters, the second with 3 yellow counters",
+     "render": {
+      "svg": "teen(13, cell=56)"
+     },
+     "def_module": "k_understand_14_15_and_16",
+     "source_lesson": {
+      "id": "K_Understand_14_15_and_16",
+      "title": "Understand 14, 15 and 16",
+      "url": "/lessons/k-understand-14-15-and-16/",
+      "problem": "You Do 1"
+     },
+     "how": "reused: strand item CPV-K-B2 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-K-B2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B2.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "tens-ones",
+   "title": "Tens and ones",
+   "grade": "K",
+   "unit": "K.NBT.1",
+   "steps": [
+    {
+     "step": "k-groups-of-tens-and-ones",
+     "title": "Groups of tens and ones",
+     "unit": "K.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 84,
+   "why": "Counting the tens first, then the ones, is how every 2-digit number is read.",
+   "review_lesson": "review-cpv-tens-and-ones",
+   "questions": [
+    {
+     "id": "PS-CPV-tens-ones-1",
+     "preskill": "tens-ones",
+     "preskill_title": "Tens and ones",
+     "review_lesson": "review-cpv-tens-and-ones",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Count the tens and ones. Write the number.",
+     "form_prompt": "Count the tens and ones. Write the number.",
+     "help": "Count the tens: 10, 20, 30. Now count on the ones. What is the number? Write it.",
+     "read_aloud": "Count the tens: 10, 20, 30. Now count on the ones. What is the number? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "34",
+     "accept": [
+      "34",
+      "thirty-four",
+      "thirty four"
+     ],
+     "ccss": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "picture": "3 ten rods and 4 one cubes",
+     "render": {
+      "svg": "tens_ones(3, 4)"
+     },
+     "def_module": "k_groups_of_tens_and_ones",
+     "source_lesson": {
+      "id": "K_Groups_of_tens_and_ones",
+      "title": "Groups of tens and ones",
+      "url": "/lessons/k-groups-of-tens-and-ones/",
+      "problem": "You Do 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-tens-ones-2",
+     "preskill": "tens-ones",
+     "preskill_title": "Tens and ones",
+     "review_lesson": "review-cpv-tens-and-ones",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Count the tens and ones. Write the number.",
+     "form_prompt": "Count the tens and ones. Write the number.",
+     "help": "Count the tens first. Then count on the ones. What is the number? Write it.",
+     "read_aloud": "Count the tens first. Then count on the ones. What is the number? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "26",
+     "accept": [
+      "26",
+      "twenty-six",
+      "twenty six"
+     ],
+     "ccss": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "picture": "2 ten rods and 6 one cubes",
+     "render": {
+      "svg": "tens_ones(2, 6)"
+     },
+     "def_module": "k_groups_of_tens_and_ones",
+     "source_lesson": {
+      "id": "K_Groups_of_tens_and_ones",
+      "title": "Groups of tens and ones",
+      "url": "/lessons/k-groups-of-tens-and-ones/",
+      "problem": "Exit ticket 2"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "partition-100",
+   "title": "Split a number into tens and ones",
+   "grade": "G1",
+   "unit": "G1.NBT.1",
+   "steps": [
+    {
+     "step": "g1-flexibly-partition-numbers-to-100",
+     "title": "Flexibly partition numbers to 100",
+     "unit": "G1.NBT.1",
+     "critical": false,
+     "connection": true
+    }
+   ],
+   "pathway_position": 93,
+   "why": "47 is 40 and 7: splitting into parts is the base for hundreds, tens and ones.",
+   "review_lesson": "review-cpv-split-tens-ones",
+   "questions": [
+    {
+     "id": "PS-CPV-partition-100-1",
+     "preskill": "partition-100",
+     "preskill_title": "Split a number into tens and ones",
+     "review_lesson": "review-cpv-split-tens-ones",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Find the missing part.",
+     "form_prompt": "Find the missing part.",
+     "help": "47 is the whole. 40 is one part. What is the other part? Write it.",
+     "read_aloud": "47 is the whole. 40 is one part. What is the other part? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "7",
+     "accept": [
+      "7",
+      "seven"
+     ],
+     "ccss": [
+      "1.NBT.B.2",
+      "2.NBT.A.1"
+     ],
+     "picture": "4 ten rods and 7 cubes; a part-whole model: whole 47, parts 40 and an empty circle",
+     "render": {
+      "svg": "tpw(4, 7, 47, [40, None])"
+     },
+     "def_module": "g1_flexibly_partition_numbers_to_100",
+     "source_lesson": {
+      "id": "G1_Flexibly_partition_numbers_to_100",
+      "title": "Flexibly partition numbers to 100",
+      "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+      "problem": "You Do 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-partition-100-2",
+     "preskill": "partition-100",
+     "preskill_title": "Split a number into tens and ones",
+     "review_lesson": "review-cpv-split-tens-ones",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Find the missing part.",
+     "form_prompt": "Find the missing part.",
+     "help": "65 is the whole. 60 is one part. What is the other part? Write it.",
+     "read_aloud": "65 is the whole. 60 is one part. What is the other part? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "5",
+     "accept": [
+      "5",
+      "five"
+     ],
+     "ccss": [
+      "1.NBT.B.2",
+      "2.NBT.A.1"
+     ],
+     "picture": "A part-whole model: whole 65, parts 60 and an empty circle",
+     "render": {
+      "svg": "PW(65, [60, None], r=50)"
+     },
+     "def_module": "g1_flexibly_partition_numbers_to_100",
+     "source_lesson": {
+      "id": "G1_Flexibly_partition_numbers_to_100",
+      "title": "Flexibly partition numbers to 100",
+      "url": "/lessons/g1-flexibly-partition-numbers-to-100/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "nl-100",
+   "title": "Number line to 100",
+   "grade": "G1",
+   "unit": "G1.NBT.1",
+   "steps": [
+    {
+     "step": "g1-10s-and-1s-on-the-number-line-to-100",
+     "title": "10s and 1s on the number line to 100",
+     "unit": "G1.NBT.1",
+     "critical": false,
+     "connection": true
+    },
+    {
+     "step": "g1-10s-on-the-number-line-to-100",
+     "title": "10s on the number line to 100",
+     "unit": "G1.NBT.1",
+     "critical": false,
+     "connection": true
+    }
+   ],
+   "pathway_position": 95,
+   "why": "Reading marks in 1s and 10s on a line is needed for number lines to 1,000 and rounding.",
+   "review_lesson": "review-cpv-number-line-100",
+   "questions": [
+    {
+     "id": "PS-CPV-nl-100-1",
+     "preskill": "nl-100",
+     "preskill_title": "Number line to 100",
+     "review_lesson": "review-cpv-number-line-100",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the number the arrow points to.",
+     "form_prompt": "Write the number the arrow points to.",
+     "help": "The line goes from 50 to 60. Each mark is 1 more. Where is the arrow? Write the number.",
+     "read_aloud": "The line goes from 50 to 60. Each mark is 1 more. Where is the arrow? Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "57",
+     "accept": [
+      "57",
+      "fifty-seven",
+      "fifty seven"
+     ],
+     "ccss": [
+      "1.NBT.A.1",
+      "2.MD.B.6"
+     ],
+     "picture": "A number line 50 to 60 with 10 marks; an arrow on 57",
+     "render": {
+      "svg": "nl(50, 60, 10, arrows=[(57, '')], W=700, fs=24)"
+     },
+     "def_module": "g1_10s_and_1s_on_the_number_line_to_100",
+     "source_lesson": {
+      "id": "G1_10s_and_1s_on_the_number_line_to_100",
+      "title": "10s and 1s on the number line to 100",
+      "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-nl-100-2",
+     "preskill": "nl-100",
+     "preskill_title": "Number line to 100",
+     "review_lesson": "review-cpv-number-line-100",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the number the arrow points to.",
+     "form_prompt": "Write the number the arrow points to.",
+     "help": "The line goes from 0 to 100. Each mark is 10 more. Where is the arrow? Write the number.",
+     "read_aloud": "The line goes from 0 to 100. Each mark is 10 more. Where is the arrow? Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "70",
+     "accept": [
+      "70",
+      "seventy"
+     ],
+     "ccss": [
+      "1.NBT.A.1",
+      "2.MD.B.6"
+     ],
+     "picture": "A number line 0 to 100 with 10 marks; an arrow on 70",
+     "render": {
+      "svg": "nl(0, 100, 10, arrows=[(70, '')], W=700, fs=22)"
+     },
+     "def_module": "g1_10s_and_1s_on_the_number_line_to_100",
+     "source_lesson": {
+      "id": "G1_10s_and_1s_on_the_number_line_to_100",
+      "title": "10s and 1s on the number line to 100",
+      "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
+      "problem": "You Do 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "compare-100",
+   "title": "Compare numbers to 100",
+   "grade": "G1",
+   "unit": "G1.NBT.1",
+   "steps": [
+    {
+     "step": "g1-compare-numbers",
+     "title": "Compare numbers",
+     "unit": "G1.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 99,
+   "why": "Comparing by the tens first, then the ones, is the same idea for bigger numbers.",
+   "review_lesson": "review-cpv-compare-to-100",
+   "questions": [
+    {
+     "id": "PS-CPV-compare-100-1",
+     "preskill": "compare-100",
+     "preskill_title": "Compare numbers to 100",
+     "review_lesson": "review-cpv-compare-to-100",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write <, > or = for 63 □ 36.",
+     "form_prompt": "Write <, > or = for 63 □ 36.",
+     "help": "Is 63 less than, greater than, or equal to 36? Choose the sign.",
+     "read_aloud": "Is 63 less than, greater than, or equal to 36? Choose the sign.",
+     "kind": "choice",
+     "choices": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "accept": [
+      ">",
+      "greater than",
+      "greater",
+      "more than"
+     ],
+     "ccss": [
+      "1.NBT.B.3"
+     ],
+     "picture": "Two small Tens | Ones tables side by side, one showing 63 and one showing 36, each labeled with its number; '63 □ 36' written below",
+     "render": {
+      "svg": "tabs(63, 36)",
+      "work": "big('63 ', BS(A), ' 36')"
+     },
+     "def_module": "g1_compare_numbers",
+     "source_lesson": {
+      "id": "G1_Compare_numbers",
+      "title": "Compare numbers",
+      "url": "/lessons/g1-compare-numbers/",
+      "problem": "I Do 1"
+     },
+     "how": "reused: strand item CPV-G1-A3 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-G1-A3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-A3.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-compare-100-2",
+     "preskill": "compare-100",
+     "preskill_title": "Compare numbers to 100",
+     "review_lesson": "review-cpv-compare-to-100",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write <, > or = for 29 □ 41.",
+     "form_prompt": "Write <, > or = for 29 □ 41.",
+     "help": "Is 29 less than, greater than, or equal to 41? Choose the sign.",
+     "read_aloud": "Is 29 less than, greater than, or equal to 41? Choose the sign.",
+     "kind": "choice",
+     "choices": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "accept": [
+      "<",
+      "less than",
+      "less",
+      "fewer than"
+     ],
+     "ccss": [
+      "1.NBT.B.3"
+     ],
+     "picture": "Two small Tens | Ones tables side by side, one showing 29 and one showing 41, each labeled with its number; '29 □ 41' written below",
+     "render": {
+      "svg": "tabs(29, 41)",
+      "work": "big('29 ', BS(A), ' 41')"
+     },
+     "def_module": "g1_compare_numbers",
+     "source_lesson": {
+      "id": "G1_Compare_numbers",
+      "title": "Compare numbers",
+      "url": "/lessons/g1-compare-numbers/",
+      "problem": "I Do 1"
+     },
+     "how": "reused: strand item CPV-G1-B3 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-G1-B3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G1-B3.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "hto",
+   "title": "Hundreds, tens and ones",
+   "grade": "G2",
+   "unit": "G2.NBT.1",
+   "steps": [
+    {
+     "step": "g2-hundreds-tens-and-ones",
+     "title": "Hundreds, tens and ones",
+     "unit": "G2.NBT.1",
+     "critical": true,
+     "connection": false
+    },
+    {
+     "step": "g2-represent-numbers-to-1000",
+     "title": "Represent numbers to 1,000",
+     "unit": "G2.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 107,
+   "why": "Reading a 3-digit number from blocks (including a 0 in a place) is the base for rounding and big numbers.",
+   "review_lesson": "review-cpv-hundreds-tens-ones",
+   "questions": [
+    {
+     "id": "PS-CPV-hto-1",
+     "preskill": "hto",
+     "preskill_title": "Hundreds, tens and ones",
+     "review_lesson": "review-cpv-hundreds-tens-ones",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the number shown.",
+     "form_prompt": "Write the number shown.",
+     "help": "Look at the place value chart. 7 hundreds, 0 tens and 4 ones. Write the number.",
+     "read_aloud": "Look at the place value chart. 7 hundreds, 0 tens and 4 ones. Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "704",
+     "accept": [
+      "704",
+      "seven hundred four",
+      "seven hundred and four"
+     ],
+     "ccss": [
+      "2.NBT.A.1"
+     ],
+     "picture": "A Hundreds | Tens | Ones chart with place value counters: 7 hundred counters (100), 0 ten counters (10), 4 one counters (1)",
+     "render": {
+      "svg": "pv3(7, 0, 4)"
+     },
+     "def_module": "g2_hundreds_tens_and_ones",
+     "source_lesson": {
+      "id": "G2_Hundreds_tens_and_ones",
+      "title": "Hundreds, tens and ones",
+      "url": "/lessons/g2-hundreds-tens-and-ones/",
+      "problem": "We Do 2"
+     },
+     "how": "reused: strand item CPV-G2-A2 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-G2-A2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-A2.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-hto-2",
+     "preskill": "hto",
+     "preskill_title": "Hundreds, tens and ones",
+     "review_lesson": "review-cpv-hundreds-tens-ones",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the number shown.",
+     "form_prompt": "Write the number shown.",
+     "help": "Look at the place value chart. 6 hundreds, 4 tens and 0 ones. Write the number.",
+     "read_aloud": "Look at the place value chart. 6 hundreds, 4 tens and 0 ones. Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "640",
+     "accept": [
+      "640",
+      "six hundred forty",
+      "six hundred and forty"
+     ],
+     "ccss": [
+      "2.NBT.A.1"
+     ],
+     "picture": "A Hundreds | Tens | Ones chart with place value counters: 6 hundred counters (100), 4 ten counters (10), 0 one counters (1)",
+     "render": {
+      "svg": "pv3(6, 4, 0)"
+     },
+     "def_module": "g2_hundreds_tens_and_ones",
+     "source_lesson": {
+      "id": "G2_Hundreds_tens_and_ones",
+      "title": "Hundreds, tens and ones",
+      "url": "/lessons/g2-hundreds-tens-and-ones/",
+      "problem": "We Do 2"
+     },
+     "how": "reused: strand item CPV-G2-B2 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-G2-B2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G2-B2.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "nl-1000",
+   "title": "Number line to 1,000",
+   "grade": "G2",
+   "unit": "G2.NBT.1",
+   "steps": [
+    {
+     "step": "g2-number-line-to-1000",
+     "title": "Number line to 1,000",
+     "unit": "G2.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 117,
+   "why": "Reading a number line in 100s is needed for rounding and for numbers below 0.",
+   "review_lesson": "review-cpv-number-line-1000",
+   "questions": [
+    {
+     "id": "PS-CPV-nl-1000-1",
+     "preskill": "nl-1000",
+     "preskill_title": "Number line to 1,000",
+     "review_lesson": "review-cpv-number-line-1000",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the number the arrow points to.",
+     "form_prompt": "Write the number the arrow points to.",
+     "help": "The line goes from 0 to 1,000. Each mark is 100 more. Where is the arrow? Write the number.",
+     "read_aloud": "The line goes from 0 to 1,000. Each mark is 100 more. Where is the arrow? Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "600",
+     "accept": [
+      "600",
+      "six hundred"
+     ],
+     "ccss": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "picture": "A number line 0 to 1,000 with 10 marks; an arrow on 600",
+     "render": {
+      "svg": "nl(0, 1000, 10, labels='ends', arrows=[(600, '')], W=640, fs=22)"
+     },
+     "def_module": "g2_number_line_to_1000",
+     "source_lesson": {
+      "id": "G2_Number_line_to_1000",
+      "title": "Number line to 1,000",
+      "url": "/lessons/g2-number-line-to-1000/",
+      "problem": "Exit ticket 2"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-nl-1000-2",
+     "preskill": "nl-1000",
+     "preskill_title": "Number line to 1,000",
+     "review_lesson": "review-cpv-number-line-1000",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the number the arrow points to.",
+     "form_prompt": "Write the number the arrow points to.",
+     "help": "The line goes from 400 to 600. The arrow is in the middle. Write the number.",
+     "read_aloud": "The line goes from 400 to 600. The arrow is in the middle. Write the number.",
+     "kind": "number",
+     "choices": [],
+     "answer": "500",
+     "accept": [
+      "500",
+      "five hundred"
+     ],
+     "ccss": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "picture": "A number line 400 to 600 with 2 parts; an arrow on the middle mark (500)",
+     "render": {
+      "svg": "nl(400, 600, 2, labels='ends', arrows=[(500, '')], W=520, fs=24)"
+     },
+     "def_module": "g2_number_line_to_1000",
+     "source_lesson": {
+      "id": "G2_Number_line_to_1000",
+      "title": "Number line to 1,000",
+      "url": "/lessons/g2-number-line-to-1000/",
+      "problem": "Exit ticket 2"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "read-1000",
+   "title": "Read 3-digit numbers",
+   "grade": "G3",
+   "unit": "G3.NBT.1",
+   "steps": [
+    {
+     "step": "g3-represent-numbers-to-1000",
+     "title": "Represent numbers to 1,000",
+     "unit": "G3.NBT.1",
+     "critical": false,
+     "connection": true
+    }
+   ],
+   "pathway_position": 119,
+   "why": "Numbers to 10,000 and 1,000,000 repeat the hundreds, tens and ones pattern.",
+   "review_lesson": "review-cpv-read-3-digit",
+   "questions": [
+    {
+     "id": "PS-CPV-read-1000-1",
+     "preskill": "read-1000",
+     "preskill_title": "Read 3-digit numbers",
+     "review_lesson": "review-cpv-read-3-digit",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the number shown.",
+     "form_prompt": "Write the number shown.",
+     "help": "Look at the counters. Write the number shown.",
+     "read_aloud": "Look at the counters. Write the number shown.",
+     "kind": "number",
+     "choices": [],
+     "answer": "352",
+     "accept": [
+      "352",
+      "three hundred fifty-two",
+      "three hundred fifty two",
+      "three hundred and fifty-two"
+     ],
+     "ccss": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "picture": "Place value counters grouped by value: 3 counters labeled 100, 5 labeled 10, 2 labeled 1",
+     "render": {
+      "svg": "svg.pv_counters(3, 5, 2, r=19)"
+     },
+     "def_module": "g3_represent_numbers_to_1000",
+     "source_lesson": {
+      "id": "G3_Represent_numbers_to_1000",
+      "title": "Represent numbers to 1,000",
+      "url": "/lessons/g3-represent-numbers-to-1000/",
+      "problem": "You Do 3"
+     },
+     "how": "reused: strand item CPV-G3-A1 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-G3-A1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A1.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-read-1000-2",
+     "preskill": "read-1000",
+     "preskill_title": "Read 3-digit numbers",
+     "review_lesson": "review-cpv-read-3-digit",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the number shown.",
+     "form_prompt": "Write the number shown.",
+     "help": "Look at the counters. Write the number shown.",
+     "read_aloud": "Look at the counters. Write the number shown.",
+     "kind": "number",
+     "choices": [],
+     "answer": "628",
+     "accept": [
+      "628",
+      "six hundred twenty-eight",
+      "six hundred twenty eight",
+      "six hundred and twenty-eight"
+     ],
+     "ccss": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "picture": "Place value counters grouped by value: 6 counters labeled 100, 2 labeled 10, 8 labeled 1",
+     "render": {
+      "svg": "svg.pv_counters(6, 2, 8, r=19)"
+     },
+     "def_module": "g3_represent_numbers_to_1000",
+     "source_lesson": {
+      "id": "G3_Represent_numbers_to_1000",
+      "title": "Represent numbers to 1,000",
+      "url": "/lessons/g3-represent-numbers-to-1000/",
+      "problem": "You Do 3"
+     },
+     "how": "reused: strand item CPV-G3-B1 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-G3-B1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B1.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "round-100",
+   "title": "Round to the nearest 100",
+   "grade": "G3",
+   "unit": "G3.NBT.1",
+   "steps": [
+    {
+     "step": "g3-round-to-the-nearest-100",
+     "title": "Round to the nearest 100",
+     "unit": "G3.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 123,
+   "why": "Rounding to 100 on a number line comes before rounding to 1,000 and 10,000.",
+   "review_lesson": "review-cpv-round-to-100",
+   "questions": [
+    {
+     "id": "PS-CPV-round-100-1",
+     "preskill": "round-100",
+     "preskill_title": "Round to the nearest 100",
+     "review_lesson": "review-cpv-round-to-100",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Round 640 to the nearest 100.",
+     "form_prompt": "Round 640 to the nearest 100.",
+     "help": "Round 640 to the nearest 100. Is it closer to 600 or 700?",
+     "read_aloud": "Round 640 to the nearest 100. Is it closer to 600 or 700?",
+     "kind": "number",
+     "choices": [],
+     "answer": "600",
+     "accept": [
+      "600",
+      "six hundred"
+     ],
+     "ccss": [
+      "3.NBT.A.1"
+     ],
+     "picture": "A rounding number line from 600 to 700 with 10 intervals, 600, 650 and 700 labeled, the halfway mark a tall red line labeled 'halfway', and 640 marked",
+     "render": {
+      "svg": "half(600, 700, 640)"
+     },
+     "def_module": "g3_round_to_nearest_100",
+     "source_lesson": {
+      "id": "G3_Round_to_the_nearest_100",
+      "title": "Round to the nearest 100",
+      "url": "/lessons/g3-round-to-the-nearest-100/",
+      "problem": "You Do 2"
+     },
+     "how": "reused: strand item CPV-G3-A2 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-G3-A2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-A2.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-round-100-2",
+     "preskill": "round-100",
+     "preskill_title": "Round to the nearest 100",
+     "review_lesson": "review-cpv-round-to-100",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Round 370 to the nearest 100.",
+     "form_prompt": "Round 370 to the nearest 100.",
+     "help": "Round 370 to the nearest 100. Is it closer to 300 or 400?",
+     "read_aloud": "Round 370 to the nearest 100. Is it closer to 300 or 400?",
+     "kind": "number",
+     "choices": [],
+     "answer": "400",
+     "accept": [
+      "400",
+      "four hundred"
+     ],
+     "ccss": [
+      "3.NBT.A.1"
+     ],
+     "picture": "A rounding number line from 300 to 400 with 10 intervals, 300, 350 and 400 labeled, the halfway mark a tall red line labeled 'halfway', and 370 marked",
+     "render": {
+      "svg": "half(300, 400, 370)"
+     },
+     "def_module": "g3_round_to_nearest_100",
+     "source_lesson": {
+      "id": "G3_Round_to_the_nearest_100",
+      "title": "Round to the nearest 100",
+      "url": "/lessons/g3-round-to-the-nearest-100/",
+      "problem": "You Do 2"
+     },
+     "how": "reused: strand item CPV-G3-B2 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-G3-B2",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G3-B2.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "value-1000000",
+   "title": "Value of a digit to 1,000,000",
+   "grade": "G4",
+   "unit": "G4.NBT.1",
+   "steps": [
+    {
+     "step": "g4-numbers-to-1000000",
+     "title": "Numbers to 1,000,000",
+     "unit": "G4.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 127,
+   "why": "Knowing what each digit is worth in a 6-digit number is the base for 7-digit numbers and powers of 10.",
+   "review_lesson": "review-cpv-digit-value",
+   "questions": [
+    {
+     "id": "PS-CPV-value-1000000-1",
+     "preskill": "value-1000000",
+     "preskill_title": "Value of a digit to 1,000,000",
+     "review_lesson": "review-cpv-digit-value",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "What is the value of the 7 in 372,519?",
+     "form_prompt": "What is the value of the 7 in 372,519?",
+     "help": "Look at the place value chart. Find the 7. What is the value of the 7 in 372,519? Write it.",
+     "read_aloud": "Look at the place value chart. Find the 7. What is the value of the 7 in 372,519? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "70000",
+     "accept": [
+      "70000",
+      "70,000",
+      "70 thousand",
+      "seventy thousand"
+     ],
+     "ccss": [
+      "4.NBT.A.2"
+     ],
+     "picture": "A place value chart (HTh TTh Th | H T O) with the digits of 372,519",
+     "render": {
+      "svg": "pvc(372519, C6, mode='digits')"
+     },
+     "def_module": "g4_numbers_to_1000000",
+     "source_lesson": {
+      "id": "G4_Numbers_to_1000000",
+      "title": "Numbers to 1,000,000",
+      "url": "/lessons/g4-numbers-to-1000000/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-value-1000000-2",
+     "preskill": "value-1000000",
+     "preskill_title": "Value of a digit to 1,000,000",
+     "review_lesson": "review-cpv-digit-value",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "What is the value of the 3 in 438,206?",
+     "form_prompt": "What is the value of the 3 in 438,206?",
+     "help": "Look at the place value chart. Find the 3. What is the value of the 3 in 438,206? Write it.",
+     "read_aloud": "Look at the place value chart. Find the 3. What is the value of the 3 in 438,206? Write it.",
+     "kind": "number",
+     "choices": [],
+     "answer": "30000",
+     "accept": [
+      "30000",
+      "30,000",
+      "30 thousand",
+      "thirty thousand"
+     ],
+     "ccss": [
+      "4.NBT.A.2"
+     ],
+     "picture": "A place value chart (HTh TTh Th | H T O) with the digits of 438,206",
+     "render": {
+      "svg": "pvc(438206, C6, mode='digits')"
+     },
+     "def_module": "g4_numbers_to_1000000",
+     "source_lesson": {
+      "id": "G4_Numbers_to_1000000",
+      "title": "Numbers to 1,000,000",
+      "url": "/lessons/g4-numbers-to-1000000/",
+      "problem": "Exit ticket 1"
+     },
+     "how": "new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed",
+     "reuse_of": null,
+     "image": null,
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "more-10000",
+   "title": "Find 10,000 more",
+   "grade": "G4",
+   "unit": "G4.NBT.1",
+   "steps": [
+    {
+     "step": "g4-10-100-1000-10000-100000-more-or-less",
+     "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+     "unit": "G4.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 130,
+   "why": "Changing one place by 10, 100, 1,000 or 10,000 is the base for powers of 10.",
+   "review_lesson": "review-cpv-10000-more",
+   "questions": [
+    {
+     "id": "PS-CPV-more-10000-1",
+     "preskill": "more-10000",
+     "preskill_title": "Find 10,000 more",
+     "review_lesson": "review-cpv-10000-more",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Find 10,000 more than 53,742.",
+     "form_prompt": "Find 10,000 more than 53,742.",
+     "help": "Look at the place value chart. Find 10,000 more than 53,742.",
+     "read_aloud": "Look at the place value chart. Find 10,000 more than 53,742.",
+     "kind": "number",
+     "choices": [],
+     "answer": "63742",
+     "accept": [
+      "63742",
+      "63,742",
+      "63 742",
+      "sixty-three thousand, seven hundred forty-two",
+      "sixty-three thousand seven hundred forty-two"
+     ],
+     "ccss": [
+      "4.NBT.A.1"
+     ],
+     "picture": "A place value chart (TTh, Th, H, T, O) with the digits of 53,742 and the ten thousands column highlighted in yellow",
+     "render": {
+      "svg": "pvchart([53742], cols=COLS5, hot='TTh')"
+     },
+     "def_module": "g4_10_100_1000_10000_100000_more_or_less",
+     "source_lesson": {
+      "id": "G4_10_100_1000_10000_100000_more_or_less",
+      "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+      "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
+      "problem": "You Do 4"
+     },
+     "how": "reused: strand item CPV-G4-A3 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-G4-A3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A3.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-more-10000-2",
+     "preskill": "more-10000",
+     "preskill_title": "Find 10,000 more",
+     "review_lesson": "review-cpv-10000-more",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Find 10,000 more than 46,219.",
+     "form_prompt": "Find 10,000 more than 46,219.",
+     "help": "Look at the place value chart. Find 10,000 more than 46,219.",
+     "read_aloud": "Look at the place value chart. Find 10,000 more than 46,219.",
+     "kind": "number",
+     "choices": [],
+     "answer": "56219",
+     "accept": [
+      "56219",
+      "56,219",
+      "56 219",
+      "fifty-six thousand, two hundred nineteen",
+      "fifty-six thousand two hundred nineteen"
+     ],
+     "ccss": [
+      "4.NBT.A.1"
+     ],
+     "picture": "A place value chart (TTh, Th, H, T, O) with the digits of 46,219 and the ten thousands column highlighted in yellow",
+     "render": {
+      "svg": "pvchart([46219], cols=COLS5, hot='TTh')"
+     },
+     "def_module": "g4_10_100_1000_10000_100000_more_or_less",
+     "source_lesson": {
+      "id": "G4_10_100_1000_10000_100000_more_or_less",
+      "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+      "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
+      "problem": "You Do 4"
+     },
+     "how": "reused: strand item CPV-G4-B3 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-G4-B3",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B3.png",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "nl-1000000",
+   "title": "Number line to 1,000,000",
+   "grade": "G4",
+   "unit": "G4.NBT.1",
+   "steps": [
+    {
+     "step": "g4-number-line-to-1000000",
+     "title": "Number line to 1,000,000",
+     "unit": "G4.NBT.1",
+     "critical": true,
+     "connection": false
+    }
+   ],
+   "pathway_position": 132,
+   "why": "Reading big numbers on a line is needed for number lines to 10,000,000.",
+   "review_lesson": "review-cpv-number-line-big",
+   "questions": [
+    {
+     "id": "PS-CPV-nl-1000000-1",
+     "preskill": "nl-1000000",
+     "preskill_title": "Number line to 1,000,000",
+     "review_lesson": "review-cpv-number-line-big",
+     "section": "preskills",
+     "n": 1,
+     "prompt": "Write the number the arrow points to.",
+     "form_prompt": "Write the number the arrow points to.",
+     "help": "Look at the number line from 70,000 to 80,000. What number is the arrow pointing to?",
+     "read_aloud": "Look at the number line from 70,000 to 80,000. What number is the arrow pointing to?",
+     "kind": "number",
+     "choices": [],
+     "answer": "73000",
+     "accept": [
+      "73000",
+      "73,000",
+      "73 000",
+      "seventy-three thousand",
+      "seventy three thousand"
+     ],
+     "ccss": [
+      "4.NBT.A.2"
+     ],
+     "picture": "A number line from 70,000 to 80,000 with a mark every 1,000 (only the ends labeled) and an arrow above 73,000",
+     "render": {
+      "svg": "nline(70000, 80000, 1000, at=73000)"
+     },
+     "def_module": "g4_numbers_to_100000",
+     "source_lesson": {
+      "id": "G4_Numbers_to_100000",
+      "title": "Numbers to 100,000",
+      "url": "/lessons/g4-numbers-to-100000/",
+      "problem": "You Do 6"
+     },
+     "how": "reused: strand item CPV-G4-A1 (the same question as the strand assessment, Form A)",
+     "reuse_of": "CPV-G4-A1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-A1.png",
+     "points": 1
+    },
+    {
+     "id": "PS-CPV-nl-1000000-2",
+     "preskill": "nl-1000000",
+     "preskill_title": "Number line to 1,000,000",
+     "review_lesson": "review-cpv-number-line-big",
+     "section": "preskills",
+     "n": 2,
+     "prompt": "Write the number the arrow points to.",
+     "form_prompt": "Write the number the arrow points to.",
+     "help": "Look at the number line from 20,000 to 30,000. What number is the arrow pointing to?",
+     "read_aloud": "Look at the number line from 20,000 to 30,000. What number is the arrow pointing to?",
+     "kind": "number",
+     "choices": [],
+     "answer": "26000",
+     "accept": [
+      "26000",
+      "26,000",
+      "26 000",
+      "twenty-six thousand",
+      "twenty six thousand"
+     ],
+     "ccss": [
+      "4.NBT.A.2"
+     ],
+     "picture": "A number line from 20,000 to 30,000 with a mark every 1,000 (only the ends labeled) and an arrow above 26,000",
+     "render": {
+      "svg": "nline(20000, 30000, 1000, at=26000)"
+     },
+     "def_module": "g4_numbers_to_100000",
+     "source_lesson": {
+      "id": "G4_Numbers_to_100000",
+      "title": "Numbers to 100,000",
+      "url": "/lessons/g4-numbers-to-100000/",
+      "problem": "You Do 6"
+     },
+     "how": "reused: strand item CPV-G4-B1 (the same question as the strand assessment, Form B)",
+     "reuse_of": "CPV-G4-B1",
+     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-G4-B1.png",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "targets": [
+  {
+   "target": "PK.CC.1",
+   "kind": "unit",
+   "name": "Match, Sort & Compare",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 0,
+   "preskills": [],
+   "flags": [
+    "First unit of the strand: nothing comes before it. Suggest no Preskills section (Tim to decide)."
+   ]
+  },
+  {
+   "target": "PK.CC.2",
+   "kind": "unit",
+   "name": "Numbers 1, 2 & 3",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 4,
+   "preskills": [
+    {
+     "preskill": "match",
+     "title": "Match objects",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.1",
+     "needed_by": [],
+     "review_lesson": "review-cpv-match-objects"
+    },
+    {
+     "preskill": "more",
+     "title": "Find the group with more",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.1",
+     "needed_by": [],
+     "review_lesson": "review-cpv-more"
+    }
+   ],
+   "flags": [
+    "hand-chosen: PK4 has no earlier grade, and the pathway data has no \"requires\" links between PK4 units, so these are chosen by hand from earlier PK4 units (critical steps), earliest first."
+   ]
+  },
+  {
+   "target": "PK.CC.3",
+   "kind": "unit",
+   "name": "Numbers 4 & 5",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 4,
+   "preskills": [
+    {
+     "preskill": "more",
+     "title": "Find the group with more",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.1",
+     "needed_by": [],
+     "review_lesson": "review-cpv-more"
+    },
+    {
+     "preskill": "1-more",
+     "title": "1 more (to 5)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [],
+     "review_lesson": "review-cpv-1-more"
+    }
+   ],
+   "flags": [
+    "hand-chosen: PK4 has no earlier grade, and the pathway data has no \"requires\" links between PK4 units, so these are chosen by hand from earlier PK4 units (critical steps), earliest first."
+   ]
+  },
+  {
+   "target": "PK.CC.4",
+   "kind": "unit",
+   "name": "Numbers 0 to 5",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 4,
+   "preskills": [
+    {
+     "preskill": "1-more",
+     "title": "1 more (to 5)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [],
+     "review_lesson": "review-cpv-1-more"
+    },
+    {
+     "preskill": "count-5",
+     "title": "Count to 5",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.3",
+     "needed_by": [],
+     "review_lesson": "review-cpv-count-to-5"
+    }
+   ],
+   "flags": [
+    "hand-chosen: PK4 has no earlier grade, and the pathway data has no \"requires\" links between PK4 units, so these are chosen by hand from earlier PK4 units (critical steps), earliest first."
+   ]
+  },
+  {
+   "target": "PK.CC.5",
+   "kind": "unit",
+   "name": "Numbers 6, 7 & 8; Doubles",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 4,
+   "preskills": [
+    {
+     "preskill": "1-more",
+     "title": "1 more (to 5)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [],
+     "review_lesson": "review-cpv-1-more"
+    },
+    {
+     "preskill": "count-5",
+     "title": "Count to 5",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.3",
+     "needed_by": [],
+     "review_lesson": "review-cpv-count-to-5"
+    }
+   ],
+   "flags": [
+    "hand-chosen: PK4 has no earlier grade, and the pathway data has no \"requires\" links between PK4 units, so these are chosen by hand from earlier PK4 units (critical steps), earliest first."
+   ]
+  },
+  {
+   "target": "PK.CC.6",
+   "kind": "unit",
+   "name": "Numbers 9 & 10; Bonds to 10",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "1-more",
+     "title": "1 more (to 5)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [],
+     "review_lesson": "review-cpv-1-more"
+    },
+    {
+     "preskill": "count-5",
+     "title": "Count to 5",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.3",
+     "needed_by": [],
+     "review_lesson": "review-cpv-count-to-5"
+    },
+    {
+     "preskill": "count-8",
+     "title": "Count 6, 7 and 8",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.5",
+     "needed_by": [],
+     "review_lesson": "review-cpv-count-6-7-8"
+    }
+   ],
+   "flags": [
+    "hand-chosen: PK4 has no earlier grade, and the pathway data has no \"requires\" links between PK4 units, so these are chosen by hand from earlier PK4 units (critical steps), earliest first."
+   ]
+  },
+  {
+   "target": "PK.CC.7",
+   "kind": "unit",
+   "name": "Numbers Beyond 10 (to 20 & Beyond)",
+   "grade": "PK",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "count-8",
+     "title": "Count 6, 7 and 8",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.5",
+     "needed_by": [],
+     "review_lesson": "review-cpv-count-6-7-8"
+    },
+    {
+     "preskill": "count-10",
+     "title": "Count to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [],
+     "review_lesson": "review-cpv-count-to-10"
+    },
+    {
+     "preskill": "compare-10",
+     "title": "Compare numbers to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [],
+     "review_lesson": "review-cpv-compare-to-10"
+    }
+   ],
+   "flags": [
+    "hand-chosen: PK4 has no earlier grade, and the pathway data has no \"requires\" links between PK4 units, so these are chosen by hand from earlier PK4 units (critical steps), earliest first."
+   ]
+  },
+  {
+   "target": "K.CC.1",
+   "kind": "unit",
+   "name": "Place Value within 10",
+   "grade": "K",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "1-more",
+     "title": "1 more (to 5)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [
+      {
+       "step": "k-1-more",
+       "title": "1 more"
+      }
+     ],
+     "review_lesson": "review-cpv-1-more"
+    },
+    {
+     "preskill": "count-10",
+     "title": "Count to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [
+      {
+       "step": "k-count-objects",
+       "title": "Count objects"
+      }
+     ],
+     "review_lesson": "review-cpv-count-to-10"
+    },
+    {
+     "preskill": "compare-10",
+     "title": "Compare numbers to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [
+      {
+       "step": "k-fewer-more-same",
+       "title": "Fewer, more, same"
+      },
+      {
+       "step": "k-less-than-greater-than-equal-to",
+       "title": "Less than, greater than, equal to"
+      },
+      {
+       "step": "k-compare-numbers",
+       "title": "Compare numbers"
+      }
+     ],
+     "review_lesson": "review-cpv-compare-to-10"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "K.CC.2",
+   "kind": "unit",
+   "name": "Place Value within 20",
+   "grade": "K",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "1-less",
+     "title": "1 less (to 10)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [
+      {
+       "step": "k-1-more-and-1-less",
+       "title": "1 more and 1 less"
+      }
+     ],
+     "review_lesson": "review-cpv-1-less"
+    },
+    {
+     "preskill": "compare-10",
+     "title": "Compare numbers to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [
+      {
+       "step": "k-compare-numbers-to-20",
+       "title": "Compare numbers to 20"
+      },
+      {
+       "step": "k-order-numbers-to-20",
+       "title": "Order numbers to 20"
+      }
+     ],
+     "review_lesson": "review-cpv-compare-to-10"
+    },
+    {
+     "preskill": "count-20",
+     "title": "Count to 20",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.7",
+     "needed_by": [
+      {
+       "step": "k-understand-14-15-and-16",
+       "title": "Understand 14, 15 and 16"
+      },
+      {
+       "step": "k-understand-17-18-and-19",
+       "title": "Understand 17, 18 and 19"
+      },
+      {
+       "step": "k-understand-20",
+       "title": "Understand 20"
+      }
+     ],
+     "review_lesson": "review-cpv-count-to-20"
+    }
+   ],
+   "flags": [
+    "The 2 \"1 less\" questions come from the K.CC.1 lesson \"1 less\" (same grade, the unit before)."
+   ]
+  },
+  {
+   "target": "K.NBT.1",
+   "kind": "unit",
+   "name": "Place Value within 50",
+   "grade": "K",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "1-less",
+     "title": "1 less (to 10)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [
+      {
+       "step": "k-1-more-1-less",
+       "title": "1 more, 1 less"
+      }
+     ],
+     "review_lesson": "review-cpv-1-less"
+    },
+    {
+     "preskill": "count-20",
+     "title": "Count to 20",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.7",
+     "needed_by": [
+      {
+       "step": "k-count-by-making-groups-of-tens",
+       "title": "Count by making groups of tens"
+      },
+      {
+       "step": "k-groups-of-tens-and-ones",
+       "title": "Groups of tens and ones"
+      },
+      {
+       "step": "k-partition-into-tens-and-ones",
+       "title": "Partition into tens and ones"
+      }
+     ],
+     "review_lesson": "review-cpv-count-to-20"
+    },
+    {
+     "preskill": "past-20",
+     "title": "Count past 20",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.7",
+     "needed_by": [
+      {
+       "step": "k-count-from-20-to-50",
+       "title": "Count from 20 to 50"
+      },
+      {
+       "step": "k-20-30-40-and-50",
+       "title": "20, 30, 40 and 50"
+      }
+     ],
+     "review_lesson": "review-cpv-count-past-20"
+    }
+   ],
+   "flags": [
+    "The 2 \"1 less\" questions come from the K.CC.1 lesson \"1 less\" (same grade, earlier unit)."
+   ]
+  },
+  {
+   "target": "K.NBT.2",
+   "kind": "unit",
+   "name": "Place Value within 100",
+   "grade": "K",
+   "pre_assessment": null,
+   "questions": 4,
+   "preskills": [
+    {
+     "preskill": "count-20",
+     "title": "Count to 20",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.7",
+     "needed_by": [
+      {
+       "step": "k-count-from-50-to-100",
+       "title": "Count from 50 to 100"
+      },
+      {
+       "step": "k-tens-to-100",
+       "title": "Tens to 100"
+      }
+     ],
+     "review_lesson": "review-cpv-count-to-20"
+    },
+    {
+     "preskill": "past-20",
+     "title": "Count past 20",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.7",
+     "needed_by": [
+      {
+       "step": "k-count-from-50-to-100",
+       "title": "Count from 50 to 100"
+      },
+      {
+       "step": "k-tens-to-100",
+       "title": "Tens to 100"
+      }
+     ],
+     "review_lesson": "review-cpv-count-past-20"
+    }
+   ],
+   "flags": [
+    "K.NBT.2 is 1 week long and its critical steps need only the PK4 counting chain; 2 preskills."
+   ]
+  },
+  {
+   "target": "G1.NBT.1",
+   "kind": "unit",
+   "name": "Place Value",
+   "grade": "G1",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "compare-20",
+     "title": "Compare numbers to 20",
+     "from_grade": "K",
+     "from_unit": "K.CC.2",
+     "needed_by": [
+      {
+       "step": "g1-compare-objects",
+       "title": "Compare objects"
+      },
+      {
+       "step": "g1-compare-numbers",
+       "title": "Compare numbers"
+      }
+     ],
+     "review_lesson": "review-cpv-compare-to-20"
+    },
+    {
+     "preskill": "tens-100",
+     "title": "Count in 10s to 100",
+     "from_grade": "K",
+     "from_unit": "K.NBT.2",
+     "needed_by": [
+      {
+       "step": "g1-flexibly-partition-numbers-to-100",
+       "title": "Flexibly partition numbers to 100"
+      },
+      {
+       "step": "g1-write-numbers-to-100-in-expanded-form",
+       "title": "Write numbers to 100 in expanded form"
+      }
+     ],
+     "review_lesson": "review-cpv-count-in-10s"
+    },
+    {
+     "preskill": "tens-ones",
+     "title": "Tens and ones",
+     "from_grade": "K",
+     "from_unit": "K.NBT.1",
+     "needed_by": [
+      {
+       "step": "g1-recognise-tens-and-ones",
+       "title": "Recognize tens and ones"
+      }
+     ],
+     "review_lesson": "review-cpv-tens-and-ones"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "G2.NBT.1",
+   "kind": "unit",
+   "name": "Place Value",
+   "grade": "G2",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "tens-ones",
+     "title": "Tens and ones",
+     "from_grade": "K",
+     "from_unit": "K.NBT.1",
+     "needed_by": [
+      {
+       "step": "g2-represent-numbers-to-100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "step": "g2-partition-numbers-to-100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "step": "g2-hundreds",
+       "title": "Hundreds"
+      }
+     ],
+     "review_lesson": "review-cpv-tens-and-ones"
+    },
+    {
+     "preskill": "partition-100",
+     "title": "Split a number into tens and ones",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [
+      {
+       "step": "g2-represent-numbers-to-100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "step": "g2-partition-numbers-to-100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "step": "g2-hundreds",
+       "title": "Hundreds"
+      }
+     ],
+     "review_lesson": "review-cpv-split-tens-ones"
+    },
+    {
+     "preskill": "nl-100",
+     "title": "Number line to 100",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [
+      {
+       "step": "g2-number-line-to-100",
+       "title": "Number line to 100"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-100"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "G3.NBT.1",
+   "kind": "unit",
+   "name": "Place Value",
+   "grade": "G3",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "nl-100",
+     "title": "Number line to 100",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [
+      {
+       "step": "g3-number-line-to-1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "step": "g3-round-to-the-nearest-10",
+       "title": "Round to the nearest 10"
+      },
+      {
+       "step": "g3-round-to-the-nearest-100",
+       "title": "Round to the nearest 100"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-100"
+    },
+    {
+     "preskill": "hto",
+     "title": "Hundreds, tens and ones",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [
+      {
+       "step": "g3-represent-numbers-to-1000",
+       "title": "Represent numbers to 1,000"
+      }
+     ],
+     "review_lesson": "review-cpv-hundreds-tens-ones"
+    },
+    {
+     "preskill": "nl-1000",
+     "title": "Number line to 1,000",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [
+      {
+       "step": "g3-number-line-to-1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "step": "g3-round-to-the-nearest-100",
+       "title": "Round to the nearest 100"
+      },
+      {
+       "step": "g3-round-to-the-nearest-10-100-or-1000",
+       "title": "Round to the nearest 10, 100 or 1,000"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-1000"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "G4.NBT.1",
+   "kind": "unit",
+   "name": "Place Value",
+   "grade": "G4",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "nl-1000",
+     "title": "Number line to 1,000",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [
+      {
+       "step": "g4-number-line-to-1000000",
+       "title": "Number line to 1,000,000"
+      },
+      {
+       "step": "g4-compare-and-order-numbers-to-100000",
+       "title": "Compare and order numbers to 100,000"
+      },
+      {
+       "step": "g4-compare-and-order-numbers-to-1000000",
+       "title": "Compare and order numbers to 1,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-1000"
+    },
+    {
+     "preskill": "read-1000",
+     "title": "Read 3-digit numbers",
+     "from_grade": "G3",
+     "from_unit": "G3.NBT.1",
+     "needed_by": [
+      {
+       "step": "g4-numbers-to-10000",
+       "title": "Numbers to 10,000"
+      },
+      {
+       "step": "g4-numbers-to-100000",
+       "title": "Numbers to 100,000"
+      },
+      {
+       "step": "g4-numbers-to-1000000",
+       "title": "Numbers to 1,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-read-3-digit"
+    },
+    {
+     "preskill": "round-100",
+     "title": "Round to the nearest 100",
+     "from_grade": "G3",
+     "from_unit": "G3.NBT.1",
+     "needed_by": [
+      {
+       "step": "g4-round-to-the-nearest-10-100-or-1000",
+       "title": "Round to the nearest 10, 100 or 1,000"
+      },
+      {
+       "step": "g4-round-within-100000",
+       "title": "Round within 100,000"
+      },
+      {
+       "step": "g4-round-within-1000000",
+       "title": "Round within 1,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-round-to-100"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "G4.NBT.5",
+   "kind": "unit",
+   "name": "Negative Numbers",
+   "grade": "G4",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "1-less",
+     "title": "1 less (to 10)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [],
+     "review_lesson": "review-cpv-1-less"
+    },
+    {
+     "preskill": "compare-100",
+     "title": "Compare numbers to 100",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [],
+     "review_lesson": "review-cpv-compare-to-100"
+    },
+    {
+     "preskill": "nl-1000",
+     "title": "Number line to 1,000",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [],
+     "review_lesson": "review-cpv-number-line-1000"
+    }
+   ],
+   "flags": [
+    "hand-chosen: Negative Numbers has no small steps on the Intervention pathway and no unit assessment yet, so \"needed_by\" cannot be computed. Chosen by hand: counting back, comparing and number lines are what negative numbers use."
+   ]
+  },
+  {
+   "target": "G5.NBT.1",
+   "kind": "unit",
+   "name": "Place Value",
+   "grade": "G5",
+   "pre_assessment": null,
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "value-1000000",
+     "title": "Value of a digit to 1,000,000",
+     "from_grade": "G4",
+     "from_unit": "G4.NBT.1",
+     "needed_by": [
+      {
+       "step": "g5-numbers-to-1000000",
+       "title": "Numbers to 1,000,000"
+      },
+      {
+       "step": "g5-numbers-to-10000000",
+       "title": "Numbers to 10,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-digit-value"
+    },
+    {
+     "preskill": "more-10000",
+     "title": "Find 10,000 more",
+     "from_grade": "G4",
+     "from_unit": "G4.NBT.1",
+     "needed_by": [
+      {
+       "step": "g5-number-line-to-10000000",
+       "title": "Number line to 10,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-10000-more"
+    },
+    {
+     "preskill": "nl-1000000",
+     "title": "Number line to 1,000,000",
+     "from_grade": "G4",
+     "from_unit": "G4.NBT.1",
+     "needed_by": [
+      {
+       "step": "g5-number-line-to-10000000",
+       "title": "Number line to 10,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-big"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "RUNG.counting-place-value.PK",
+   "kind": "rung",
+   "name": "Counting and Place Value, PK4 rung",
+   "grade": "PK",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-pk/",
+   "questions": 0,
+   "preskills": [],
+   "flags": [
+    "Bottom rung: nothing comes before it. Suggest no Preskills section (Tim to decide)."
+   ]
+  },
+  {
+   "target": "RUNG.counting-place-value.K",
+   "kind": "rung",
+   "name": "Counting and Place Value, Kindergarten rung",
+   "grade": "K",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-k/",
+   "questions": 8,
+   "preskills": [
+    {
+     "preskill": "1-more",
+     "title": "1 more (to 5)",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.2",
+     "needed_by": [
+      {
+       "step": "k-1-more",
+       "title": "1 more"
+      }
+     ],
+     "review_lesson": "review-cpv-1-more"
+    },
+    {
+     "preskill": "count-10",
+     "title": "Count to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [
+      {
+       "step": "k-count-objects",
+       "title": "Count objects"
+      }
+     ],
+     "review_lesson": "review-cpv-count-to-10"
+    },
+    {
+     "preskill": "compare-10",
+     "title": "Compare numbers to 10",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.6",
+     "needed_by": [
+      {
+       "step": "k-fewer-more-same",
+       "title": "Fewer, more, same"
+      },
+      {
+       "step": "k-less-than-greater-than-equal-to",
+       "title": "Less than, greater than, equal to"
+      },
+      {
+       "step": "k-compare-numbers",
+       "title": "Compare numbers"
+      }
+     ],
+     "review_lesson": "review-cpv-compare-to-10"
+    },
+    {
+     "preskill": "count-20",
+     "title": "Count to 20",
+     "from_grade": "PK",
+     "from_unit": "PK.CC.7",
+     "needed_by": [
+      {
+       "step": "k-count-objects-from-a-larger-group",
+       "title": "Count objects from a larger group"
+      },
+      {
+       "step": "k-understand-14-15-and-16",
+       "title": "Understand 14, 15 and 16"
+      },
+      {
+       "step": "k-understand-17-18-and-19",
+       "title": "Understand 17, 18 and 19"
+      }
+     ],
+     "review_lesson": "review-cpv-count-to-20"
+    }
+   ],
+   "flags": []
+  },
+  {
+   "target": "RUNG.counting-place-value.G1",
+   "kind": "rung",
+   "name": "Counting and Place Value, Grade 1 rung",
+   "grade": "G1",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-g1/",
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "compare-20",
+     "title": "Compare numbers to 20",
+     "from_grade": "K",
+     "from_unit": "K.CC.2",
+     "needed_by": [
+      {
+       "step": "g1-compare-objects",
+       "title": "Compare objects"
+      },
+      {
+       "step": "g1-compare-numbers",
+       "title": "Compare numbers"
+      }
+     ],
+     "review_lesson": "review-cpv-compare-to-20"
+    },
+    {
+     "preskill": "tens-100",
+     "title": "Count in 10s to 100",
+     "from_grade": "K",
+     "from_unit": "K.NBT.2",
+     "needed_by": [
+      {
+       "step": "g1-flexibly-partition-numbers-to-100",
+       "title": "Flexibly partition numbers to 100"
+      },
+      {
+       "step": "g1-write-numbers-to-100-in-expanded-form",
+       "title": "Write numbers to 100 in expanded form"
+      }
+     ],
+     "review_lesson": "review-cpv-count-in-10s"
+    },
+    {
+     "preskill": "tens-ones",
+     "title": "Tens and ones",
+     "from_grade": "K",
+     "from_unit": "K.NBT.1",
+     "needed_by": [
+      {
+       "step": "g1-recognise-tens-and-ones",
+       "title": "Recognize tens and ones"
+      }
+     ],
+     "review_lesson": "review-cpv-tens-and-ones"
+    }
+   ],
+   "flags": [
+    "Same preskills as G1.NBT.1 (Grade 1 has one unit in this strand)."
+   ]
+  },
+  {
+   "target": "RUNG.counting-place-value.G2",
+   "kind": "rung",
+   "name": "Counting and Place Value, Grade 2 rung",
+   "grade": "G2",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-g2/",
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "tens-ones",
+     "title": "Tens and ones",
+     "from_grade": "K",
+     "from_unit": "K.NBT.1",
+     "needed_by": [
+      {
+       "step": "g2-represent-numbers-to-100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "step": "g2-partition-numbers-to-100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "step": "g2-hundreds",
+       "title": "Hundreds"
+      }
+     ],
+     "review_lesson": "review-cpv-tens-and-ones"
+    },
+    {
+     "preskill": "partition-100",
+     "title": "Split a number into tens and ones",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [
+      {
+       "step": "g2-represent-numbers-to-100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "step": "g2-partition-numbers-to-100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "step": "g2-hundreds",
+       "title": "Hundreds"
+      }
+     ],
+     "review_lesson": "review-cpv-split-tens-ones"
+    },
+    {
+     "preskill": "nl-100",
+     "title": "Number line to 100",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [
+      {
+       "step": "g2-number-line-to-100",
+       "title": "Number line to 100"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-100"
+    }
+   ],
+   "flags": [
+    "Same preskills as G2.NBT.1 (one unit in this strand)."
+   ]
+  },
+  {
+   "target": "RUNG.counting-place-value.G3",
+   "kind": "rung",
+   "name": "Counting and Place Value, Grade 3 rung",
+   "grade": "G3",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-g3/",
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "nl-100",
+     "title": "Number line to 100",
+     "from_grade": "G1",
+     "from_unit": "G1.NBT.1",
+     "needed_by": [
+      {
+       "step": "g3-number-line-to-1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "step": "g3-round-to-the-nearest-10",
+       "title": "Round to the nearest 10"
+      },
+      {
+       "step": "g3-round-to-the-nearest-100",
+       "title": "Round to the nearest 100"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-100"
+    },
+    {
+     "preskill": "hto",
+     "title": "Hundreds, tens and ones",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [
+      {
+       "step": "g3-represent-numbers-to-1000",
+       "title": "Represent numbers to 1,000"
+      }
+     ],
+     "review_lesson": "review-cpv-hundreds-tens-ones"
+    },
+    {
+     "preskill": "nl-1000",
+     "title": "Number line to 1,000",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [
+      {
+       "step": "g3-number-line-to-1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "step": "g3-round-to-the-nearest-100",
+       "title": "Round to the nearest 100"
+      },
+      {
+       "step": "g3-round-to-the-nearest-10-100-or-1000",
+       "title": "Round to the nearest 10, 100 or 1,000"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-1000"
+    }
+   ],
+   "flags": [
+    "Same preskills as G3.NBT.1 (one unit in this strand)."
+   ]
+  },
+  {
+   "target": "RUNG.counting-place-value.G4",
+   "kind": "rung",
+   "name": "Counting and Place Value, Grade 4 rung",
+   "grade": "G4",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-g4/",
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "nl-1000",
+     "title": "Number line to 1,000",
+     "from_grade": "G2",
+     "from_unit": "G2.NBT.1",
+     "needed_by": [
+      {
+       "step": "g4-number-line-to-1000000",
+       "title": "Number line to 1,000,000"
+      },
+      {
+       "step": "g4-compare-and-order-numbers-to-100000",
+       "title": "Compare and order numbers to 100,000"
+      },
+      {
+       "step": "g4-compare-and-order-numbers-to-1000000",
+       "title": "Compare and order numbers to 1,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-1000"
+    },
+    {
+     "preskill": "read-1000",
+     "title": "Read 3-digit numbers",
+     "from_grade": "G3",
+     "from_unit": "G3.NBT.1",
+     "needed_by": [
+      {
+       "step": "g4-numbers-to-10000",
+       "title": "Numbers to 10,000"
+      },
+      {
+       "step": "g4-numbers-to-100000",
+       "title": "Numbers to 100,000"
+      },
+      {
+       "step": "g4-numbers-to-1000000",
+       "title": "Numbers to 1,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-read-3-digit"
+    },
+    {
+     "preskill": "round-100",
+     "title": "Round to the nearest 100",
+     "from_grade": "G3",
+     "from_unit": "G3.NBT.1",
+     "needed_by": [
+      {
+       "step": "g4-round-to-the-nearest-10-100-or-1000",
+       "title": "Round to the nearest 10, 100 or 1,000"
+      },
+      {
+       "step": "g4-round-within-100000",
+       "title": "Round within 100,000"
+      },
+      {
+       "step": "g4-round-within-1000000",
+       "title": "Round within 1,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-round-to-100"
+    }
+   ],
+   "flags": [
+    "Same preskills as G4.NBT.1."
+   ]
+  },
+  {
+   "target": "RUNG.counting-place-value.G5",
+   "kind": "rung",
+   "name": "Counting and Place Value, Grade 5 rung",
+   "grade": "G5",
+   "pre_assessment": "lessons/tests/rung-counting-place-value-g5/",
+   "questions": 6,
+   "preskills": [
+    {
+     "preskill": "value-1000000",
+     "title": "Value of a digit to 1,000,000",
+     "from_grade": "G4",
+     "from_unit": "G4.NBT.1",
+     "needed_by": [
+      {
+       "step": "g5-numbers-to-1000000",
+       "title": "Numbers to 1,000,000"
+      },
+      {
+       "step": "g5-numbers-to-10000000",
+       "title": "Numbers to 10,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-digit-value"
+    },
+    {
+     "preskill": "more-10000",
+     "title": "Find 10,000 more",
+     "from_grade": "G4",
+     "from_unit": "G4.NBT.1",
+     "needed_by": [
+      {
+       "step": "g5-number-line-to-10000000",
+       "title": "Number line to 10,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-10000-more"
+    },
+    {
+     "preskill": "nl-1000000",
+     "title": "Number line to 1,000,000",
+     "from_grade": "G4",
+     "from_unit": "G4.NBT.1",
+     "needed_by": [
+      {
+       "step": "g5-number-line-to-10000000",
+       "title": "Number line to 10,000,000"
+      }
+     ],
+     "review_lesson": "review-cpv-number-line-big"
+    }
+   ],
+   "flags": [
+    "Same preskills as G5.NBT.1 (one unit in this strand)."
+   ]
+  }
+ ],
+ "review_lessons": [
+  {
+   "slug": "review-cpv-match-objects",
+   "title": "Match objects",
+   "minutes": 15,
+   "goal": "I can find the one that is the same.",
+   "words": [
+    "same",
+    "match"
+   ],
+   "objects": [
+    "pairs of real things: 2 spoons, 2 cups, 2 toy cars, 2 balls",
+    "a bag"
+   ],
+   "picture_only": "Picture cards in pairs (print 2 copies of a picture card page and cut them out).",
+   "concrete": [
+    "Show a spoon. Take the other spoon out of the bag. Say: \"Same. They match.\"",
+    "Put 3 things on the table. Hold up a cup. Child finds the cup and says: \"Same.\""
+   ],
+   "pictures": [
+    "Picture cards face up: 3 cards. Show 1 card. Child points to the same card.",
+    "Play memory with 4 pairs of cards, face up first, then face down."
+   ],
+   "numbers": [
+    "Match the number cards 1, 2, 3 to the same number cards."
+   ],
+   "check": [
+    "Find the match: a ball, a cup and a car; which is the same as the car?",
+    "Find the match: 1, 3, 2; which is the same as 3?"
+   ],
+   "still_stuck": "Use 2 very different things only (a spoon and a ball). Add a third thing when the child is right 3 times.",
+   "built": false,
+   "preskill": "match",
+   "preskill_title": "Match objects",
+   "used_by": [
+    "PK.CC.2"
+   ]
+  },
+  {
+   "slug": "review-cpv-more",
+   "title": "Find the group with more",
+   "minutes": 15,
+   "goal": "I can find the group with more.",
+   "words": [
+    "more",
+    "fewer",
+    "same"
+   ],
+   "objects": [
+    "counters or cubes",
+    "2 paper plates"
+   ],
+   "picture_only": "The \"Find the group with more\" picture page: 2 rows of apples to line up with a finger.",
+   "concrete": [
+    "Put 2 counters on one plate and 5 on the other. Line them up one to one. Say: \"This group has more.\"",
+    "Child makes 2 groups and points to the group with more."
+   ],
+   "pictures": [
+    "Two rows of pictures lined up. Child points to the row with more and says: \"This row has more.\""
+   ],
+   "numbers": [
+    "Number cards 2 and 5 under the rows. Say: \"5 is more than 2.\""
+   ],
+   "check": [
+    "Which group has more: 3 apples or 6 apples?",
+    "Which group has more: 4 balls or 1 ball?"
+   ],
+   "still_stuck": "Use groups that are very different (1 and 5) first. Line them up so the extra ones stick out.",
+   "built": false,
+   "preskill": "more",
+   "preskill_title": "Find the group with more",
+   "used_by": [
+    "PK.CC.2",
+    "PK.CC.3"
+   ]
+  },
+  {
+   "slug": "review-cpv-1-more",
+   "title": "1 more",
+   "minutes": 15,
+   "goal": "I can find 1 more.",
+   "words": [
+    "1 more",
+    "now"
+   ],
+   "objects": [
+    "5 cubes",
+    "a number track 1 to 5"
+   ],
+   "picture_only": "A picture of 4 balls and 1 green ball, with a number track 1 to 5.",
+   "concrete": [
+    "Put 3 cubes in a line. Count them. Add 1 more. Say: \"3 and 1 more is 4.\"",
+    "Child adds 1 more cube and counts again."
+   ],
+   "pictures": [
+    "Picture of 4 balls and 1 more. Child counts all and points to the number on the track."
+   ],
+   "numbers": [
+    "Finger on 3 on the track. Move 1 box. Say: \"1 more than 3 is 4.\""
+   ],
+   "check": [
+    "2 cubes and 1 more. How many now?",
+    "What is 1 more than 4? Point on the track."
+   ],
+   "still_stuck": "Stay with 1, 2 and 3. Child adds the cube with their own hand.",
+   "built": false,
+   "preskill": "1-more",
+   "preskill_title": "1 more (to 5)",
+   "used_by": [
+    "PK.CC.3",
+    "PK.CC.4",
+    "PK.CC.5",
+    "PK.CC.6",
+    "K.CC.1",
+    "RUNG.counting-place-value.K"
+   ]
+  },
+  {
+   "slug": "review-cpv-1-less",
+   "title": "1 less",
+   "minutes": 15,
+   "goal": "I can find 1 less. I can count back.",
+   "words": [
+    "1 less",
+    "count back",
+    "before"
+   ],
+   "objects": [
+    "10 cubes",
+    "a number track 1 to 10"
+   ],
+   "picture_only": "The number track picture page with a circled number.",
+   "concrete": [
+    "Make a tower of 7. Take 1 off. Say: \"1 less than 7 is 6.\"",
+    "Child takes 1 off a tower of 5 and counts."
+   ],
+   "pictures": [
+    "Track picture: finger on the circled number, move 1 box back."
+   ],
+   "numbers": [
+    "Child writes 1 less: 8 to 7, 4 to 3."
+   ],
+   "check": [
+    "What is 1 less than 6?",
+    "Count back: 9, 8, 7, ?"
+   ],
+   "still_stuck": "Walk back on a floor number track: one step back is 1 less.",
+   "built": false,
+   "preskill": "1-less",
+   "preskill_title": "1 less (to 10)",
+   "used_by": [
+    "K.CC.2",
+    "K.NBT.1",
+    "G4.NBT.5"
+   ]
+  },
+  {
+   "slug": "review-cpv-count-to-5",
+   "title": "Count to 5",
+   "minutes": 15,
+   "goal": "I can count to 5. The last number tells how many.",
+   "words": [
+    "count",
+    "how many"
+   ],
+   "objects": [
+    "5 counters",
+    "a five frame (or an egg box cut to 5)"
+   ],
+   "picture_only": "The five frame picture page and picture counters to point at.",
+   "concrete": [
+    "Put counters in the five frame one at a time. Touch and say: \"1, 2, 3, 4.\" Say: \"4. There are 4.\"",
+    "Child counts 5 counters, touching each one once."
+   ],
+   "pictures": [
+    "Child points to each star in a row and says one number for each."
+   ],
+   "numbers": [
+    "Child matches the number card 1 to 5 to each picture."
+   ],
+   "check": [
+    "How many counters? (3 on a five frame)",
+    "How many stars? (5 in a row)"
+   ],
+   "still_stuck": "Move each counter as you count it, from one plate to another.",
+   "built": false,
+   "preskill": "count-5",
+   "preskill_title": "Count to 5",
+   "used_by": [
+    "PK.CC.4",
+    "PK.CC.5",
+    "PK.CC.6"
+   ]
+  },
+  {
+   "slug": "review-cpv-count-6-7-8",
+   "title": "Count 6, 7 and 8",
+   "minutes": 15,
+   "goal": "I can count 6, 7 and 8 on a ten frame.",
+   "words": [
+    "count",
+    "ten frame",
+    "5 and some more"
+   ],
+   "objects": [
+    "8 counters",
+    "a ten frame"
+   ],
+   "picture_only": "The ten frame picture page with 6, 7 and 8 counters drawn.",
+   "concrete": [
+    "Fill the top row: \"5.\" Add one at a time: \"6, 7.\" Say: \"There are 7.\"",
+    "Child makes 6, then 8, on the ten frame."
+   ],
+   "pictures": [
+    "Ten frame pictures: child sees 5 on top and counts on."
+   ],
+   "numbers": [
+    "Number cards 6, 7, 8: child puts the card under the right ten frame."
+   ],
+   "check": [
+    "How many counters? (6 on a ten frame)",
+    "How many counters? (8 on a ten frame)"
+   ],
+   "still_stuck": "Count the full row of 5 first, then count on: \"5 ... 6, 7.\"",
+   "built": false,
+   "preskill": "count-8",
+   "preskill_title": "Count 6, 7 and 8",
+   "used_by": [
+    "PK.CC.6",
+    "PK.CC.7"
+   ]
+  },
+  {
+   "slug": "review-cpv-count-to-10",
+   "title": "Count to 10",
+   "minutes": 15,
+   "goal": "I can count to 10. A full ten frame is 10.",
+   "words": [
+    "count",
+    "full",
+    "ten"
+   ],
+   "objects": [
+    "10 counters",
+    "a ten frame",
+    "10 fingers"
+   ],
+   "picture_only": "The ten frame picture page and a row of 10 balls to point at.",
+   "concrete": [
+    "Fill the ten frame one counter at a time. Say: \"Full. 10.\" Take 1 off: \"9.\"",
+    "Child shows 10 fingers, then 9 fingers."
+   ],
+   "pictures": [
+    "Child points to each ball in a row of 10 and says one number for each."
+   ],
+   "numbers": [
+    "Number cards 9 and 10: child puts each card under the right picture."
+   ],
+   "check": [
+    "How many counters? (10 on a ten frame)",
+    "How many balls? (9 in a row)"
+   ],
+   "still_stuck": "Use the ten frame every time: a full frame is always 10.",
+   "built": false,
+   "preskill": "count-10",
+   "preskill_title": "Count to 10",
+   "used_by": [
+    "PK.CC.7",
+    "K.CC.1",
+    "RUNG.counting-place-value.K"
+   ]
+  },
+  {
+   "slug": "review-cpv-compare-to-10",
+   "title": "Compare numbers to 10",
+   "minutes": 15,
+   "goal": "I can say which number is bigger.",
+   "words": [
+    "more",
+    "bigger",
+    "fewer"
+   ],
+   "objects": [
+    "2 colors of cubes",
+    "number cards 1 to 10"
+   ],
+   "picture_only": "The 2-rows picture page (rows of apples lined up one to one).",
+   "concrete": [
+    "Make a tower of 7 and a tower of 9. Stand them side by side. Say: \"9 is more. 9 is bigger.\"",
+    "Child makes 2 towers and says which is more."
+   ],
+   "pictures": [
+    "Two rows of pictures lined up. Child points to the row with more."
+   ],
+   "numbers": [
+    "Number cards: child holds up the bigger number."
+   ],
+   "check": [
+    "Which row has more: 6 or 8?",
+    "Which number is bigger: 4 or 7?"
+   ],
+   "still_stuck": "Use towers next to each other: the taller tower is more.",
+   "built": false,
+   "preskill": "compare-10",
+   "preskill_title": "Compare numbers to 10",
+   "used_by": [
+    "PK.CC.7",
+    "K.CC.1",
+    "K.CC.2",
+    "RUNG.counting-place-value.K"
+   ]
+  },
+  {
+   "slug": "review-cpv-count-to-20",
+   "title": "Count to 20",
+   "minutes": 20,
+   "goal": "I can count to 20. A full ten frame is 10, then I count on.",
+   "words": [
+    "ten",
+    "count on",
+    "teen"
+   ],
+   "objects": [
+    "20 counters in 2 colors",
+    "2 ten frames",
+    "a number track 1 to 20"
+   ],
+   "picture_only": "The 2 ten frames picture page and a number track 1 to 20 to point at.",
+   "concrete": [
+    "Fill one ten frame: \"10.\" Put 4 more in the second frame: \"11, 12, 13, 14.\" Say: \"10 and 4 more is 14.\"",
+    "Child makes 16 the same way."
+   ],
+   "pictures": [
+    "Ten frame pictures: child points to the full frame, says \"10\", then counts on."
+   ],
+   "numbers": [
+    "Number track: child finds the missing number (15, 16, 17, ?, 19, 20)."
+   ],
+   "check": [
+    "How many counters? (10 and 3)",
+    "Write the missing number: 11, 12, ?, 14"
+   ],
+   "still_stuck": "Say \"10\" for the full frame. Do not count it again from 1.",
+   "built": true,
+   "preskill": "count-20",
+   "preskill_title": "Count to 20",
+   "used_by": [
+    "K.CC.2",
+    "K.NBT.1",
+    "K.NBT.2",
+    "RUNG.counting-place-value.K"
+   ]
+  },
+  {
+   "slug": "review-cpv-count-past-20",
+   "title": "Count past 20",
+   "minutes": 15,
+   "goal": "I can count past 20. I can say what comes after.",
+   "words": [
+    "after",
+    "count on"
+   ],
+   "objects": [
+    "a number track 1 to 30",
+    "a counter to move"
+   ],
+   "picture_only": "The number track page 20 to 30.",
+   "concrete": [
+    "Move a counter on the track while the group counts out loud: 18, 19, 20, 21 ... 30.",
+    "Stop at 24. Ask: \"What comes after?\""
+   ],
+   "pictures": [
+    "Track pictures with a hidden number. Child points and says the missing number."
+   ],
+   "numbers": [
+    "Child writes the missing number: 26, 27, 28, 29, ?"
+   ],
+   "check": [
+    "What comes after 22?",
+    "Write the missing number: 25, 26, ?, 28"
+   ],
+   "still_stuck": "Count to 20 first, then go on: \"twenty, twenty-one\". Clap on each number.",
+   "built": false,
+   "preskill": "past-20",
+   "preskill_title": "Count past 20",
+   "used_by": [
+    "K.NBT.1",
+    "K.NBT.2"
+   ]
+  },
+  {
+   "slug": "review-cpv-compare-to-20",
+   "title": "Compare numbers to 20",
+   "minutes": 15,
+   "goal": "I can find the smaller number to 20.",
+   "words": [
+    "smaller",
+    "bigger",
+    "ten"
+   ],
+   "objects": [
+    "2 sets of 2 ten frames and counters",
+    "number cards 11 to 20"
+   ],
+   "picture_only": "The ten frames picture page for 2 numbers side by side.",
+   "concrete": [
+    "Build 14 and 19 on ten frames. Both have 10. Compare the ones: \"4 is smaller than 9. 14 is smaller.\"",
+    "Child builds 2 teen numbers and points to the smaller one."
+   ],
+   "pictures": [
+    "Ten frame pictures: child covers the full tens and compares the rest."
+   ],
+   "numbers": [
+    "Number cards: child circles the smaller number."
+   ],
+   "check": [
+    "Circle the smaller number: 16 or 12",
+    "Circle the smaller number: 18 or 11"
+   ],
+   "still_stuck": "Cover the 2 full ten frames with paper. Only the ones are left to compare.",
+   "built": false,
+   "preskill": "compare-20",
+   "preskill_title": "Compare numbers to 20",
+   "used_by": [
+    "G1.NBT.1",
+    "RUNG.counting-place-value.G1"
+   ]
+  },
+  {
+   "slug": "review-cpv-count-in-10s",
+   "title": "Count in 10s to 100",
+   "minutes": 15,
+   "goal": "I can count in 10s to 100.",
+   "words": [
+    "tens",
+    "count in 10s"
+   ],
+   "objects": [
+    "10 full ten frames or 10 bundles of 10 straws"
+   ],
+   "picture_only": "The full ten frames picture page and a 10s track (10 to 100).",
+   "concrete": [
+    "Put down full ten frames one at a time. Count: \"10, 20, 30 ...\"",
+    "Child counts 6 bundles in 10s."
+   ],
+   "pictures": [
+    "Ten frame pictures: child counts the frames in 10s."
+   ],
+   "numbers": [
+    "Child writes the missing 10s: 40, 50, 60, ?, 80."
+   ],
+   "check": [
+    "How many? (4 full ten frames)",
+    "Write the missing number: 20, 30, ?, 50"
+   ],
+   "still_stuck": "Show 10 fingers for each ten frame. Say the tens in a chant every day.",
+   "built": false,
+   "preskill": "tens-100",
+   "preskill_title": "Count in 10s to 100",
+   "used_by": [
+    "G1.NBT.1",
+    "RUNG.counting-place-value.G1"
+   ]
+  },
+  {
+   "slug": "review-cpv-teen-numbers",
+   "title": "Teen numbers: 10 and some more",
+   "minutes": 15,
+   "goal": "I can show a teen number as 10 and some more.",
+   "words": [
+    "ten",
+    "ones",
+    "teen"
+   ],
+   "objects": [
+    "20 counters",
+    "2 ten frames",
+    "number cards 11 to 19"
+   ],
+   "picture_only": "The 2 ten frames picture page.",
+   "concrete": [
+    "Fill a ten frame: \"10.\" Put 5 more: \"10 and 5 is 15.\"",
+    "Child builds 13 and 17."
+   ],
+   "pictures": [
+    "Ten frame pictures: child says \"10 and ___ is ___.\""
+   ],
+   "numbers": [
+    "Child writes the number: 1 ten and 6 ones is 16. Write the 1 first."
+   ],
+   "check": [
+    "Write the number: 10 and 2",
+    "Write the number: 10 and 8"
+   ],
+   "still_stuck": "Say \"10 and 5 more\" before the teen name. Watch for 51 instead of 15.",
+   "built": false,
+   "preskill": "teens",
+   "preskill_title": "Teen numbers: 10 and some more",
+   "used_by": []
+  },
+  {
+   "slug": "review-cpv-tens-and-ones",
+   "title": "Tens and ones",
+   "minutes": 20,
+   "goal": "I can count the tens, then the ones.",
+   "words": [
+    "tens",
+    "ones",
+    "number"
+   ],
+   "objects": [
+    "base 10 rods and cubes (or bundles of 10 straws and single straws)"
+   ],
+   "picture_only": "The base 10 picture page (rods and cubes drawn) to point at and cross off.",
+   "concrete": [
+    "Show 3 rods. Count: \"10, 20, 30.\" Show 4 cubes. Count on: \"31, 32, 33, 34.\" Say: \"3 tens and 4 ones is 34.\"",
+    "Child builds 26 with rods and cubes and counts the tens first."
+   ],
+   "pictures": [
+    "Base 10 pictures: child points to each rod (\"10, 20\") then each cube."
+   ],
+   "numbers": [
+    "Child writes the number: 4 tens and 2 ones is 42. The tens digit comes first."
+   ],
+   "check": [
+    "Write the number: 2 tens and 5 ones",
+    "Write the number: 5 tens and 3 ones"
+   ],
+   "still_stuck": "Count rods in 10s with fingers up: 10, 20, 30. Then switch to 1s for the cubes.",
+   "built": true,
+   "preskill": "tens-ones",
+   "preskill_title": "Tens and ones",
+   "used_by": [
+    "G1.NBT.1",
+    "G2.NBT.1",
+    "RUNG.counting-place-value.G1",
+    "RUNG.counting-place-value.G2"
+   ]
+  },
+  {
+   "slug": "review-cpv-split-tens-ones",
+   "title": "Split a number into tens and ones",
+   "minutes": 20,
+   "goal": "I can split a number into tens and ones.",
+   "words": [
+    "whole",
+    "part",
+    "tens",
+    "ones"
+   ],
+   "objects": [
+    "base 10 rods and cubes",
+    "a part-whole mat (2 circles and 1 big circle)"
+   ],
+   "picture_only": "The part-whole picture page with base 10 drawn.",
+   "concrete": [
+    "Build 47. Move the rods to one part: \"40.\" Move the cubes to the other part: \"7.\" Say: \"47 is 40 and 7.\"",
+    "Child splits 35 on the mat."
+   ],
+   "pictures": [
+    "Part-whole pictures: child writes the missing part."
+   ],
+   "numbers": [
+    "Child writes 58 = 50 + ___."
+   ],
+   "check": [
+    "Find the missing part: whole 63, part 60",
+    "Find the missing part: whole 29, part 20"
+   ],
+   "still_stuck": "Keep the rods and cubes on the mat while writing. Point: tens part, ones part.",
+   "built": false,
+   "preskill": "partition-100",
+   "preskill_title": "Split a number into tens and ones",
+   "used_by": [
+    "G2.NBT.1",
+    "RUNG.counting-place-value.G2"
+   ]
+  },
+  {
+   "slug": "review-cpv-number-line-100",
+   "title": "Number line to 100",
+   "minutes": 15,
+   "goal": "I can read a number on a number line.",
+   "words": [
+    "number line",
+    "mark",
+    "between"
+   ],
+   "objects": [
+    "a floor number line 50 to 60 (tape and cards)",
+    "a beanbag"
+   ],
+   "picture_only": "The number line picture page (50 to 60, and 0 to 100).",
+   "concrete": [
+    "Walk the floor line from 50, one step for each mark: \"51, 52 ...\" Stop at the beanbag: \"57.\"",
+    "Child walks to 54 and says the number."
+   ],
+   "pictures": [
+    "Line pictures: child counts the marks from the start to the arrow."
+   ],
+   "numbers": [
+    "Child writes the number at the arrow (0 to 100 in 10s)."
+   ],
+   "check": [
+    "Write the number at the arrow: 30 to 40, arrow on 33",
+    "Write the number at the arrow: 0 to 100, arrow on 80"
+   ],
+   "still_stuck": "Say the start number first. Count the jumps, not the marks.",
+   "built": false,
+   "preskill": "nl-100",
+   "preskill_title": "Number line to 100",
+   "used_by": [
+    "G2.NBT.1",
+    "G3.NBT.1",
+    "RUNG.counting-place-value.G2",
+    "RUNG.counting-place-value.G3"
+   ]
+  },
+  {
+   "slug": "review-cpv-compare-to-100",
+   "title": "Compare numbers to 100",
+   "minutes": 20,
+   "goal": "I can compare 2 numbers. I look at the tens first.",
+   "words": [
+    "greater than",
+    "less than",
+    "tens"
+   ],
+   "objects": [
+    "base 10 rods and cubes",
+    "< and > cards"
+   ],
+   "picture_only": "The Tens | Ones table picture page.",
+   "concrete": [
+    "Build 63 and 36. Compare the rods: \"6 tens is more than 3 tens. 63 is greater than 36.\"",
+    "Child builds 2 numbers and puts the < or > card between them."
+   ],
+   "pictures": [
+    "Tens | Ones table pictures: child circles the bigger tens digit."
+   ],
+   "numbers": [
+    "Child writes <, > or = between 2 numbers."
+   ],
+   "check": [
+    "Write <, > or =: 45 ___ 54",
+    "Write <, > or =: 72 ___ 27"
+   ],
+   "still_stuck": "Say the sentence each time: \"___ is greater than ___.\" The open side faces the bigger number.",
+   "built": false,
+   "preskill": "compare-100",
+   "preskill_title": "Compare numbers to 100",
+   "used_by": [
+    "G4.NBT.5"
+   ]
+  },
+  {
+   "slug": "review-cpv-hundreds-tens-ones",
+   "title": "Hundreds, tens and ones",
+   "minutes": 20,
+   "goal": "I can read a number from hundreds, tens and ones.",
+   "words": [
+    "hundreds",
+    "tens",
+    "ones",
+    "zero"
+   ],
+   "objects": [
+    "base 10 flats, rods and cubes",
+    "a place value mat"
+   ],
+   "picture_only": "The base 10 picture page (flats, rods and cubes drawn).",
+   "concrete": [
+    "Build 704 on the mat. No rods: \"0 tens. We write 0.\" Say: \"7 hundreds, 0 tens and 4 ones is 704.\"",
+    "Child builds 640 and writes it."
+   ],
+   "pictures": [
+    "Base 10 pictures: child counts hundreds, tens and ones and writes each digit."
+   ],
+   "numbers": [
+    "Child writes the number: 3 hundreds, 5 tens and 2 ones."
+   ],
+   "check": [
+    "Write the number: 5 hundreds, 0 tens, 6 ones",
+    "Write the number: 2 hundreds, 8 tens, 0 ones"
+   ],
+   "still_stuck": "Use a mat with 3 columns. An empty column gets a 0.",
+   "built": false,
+   "preskill": "hto",
+   "preskill_title": "Hundreds, tens and ones",
+   "used_by": [
+    "G3.NBT.1",
+    "RUNG.counting-place-value.G3"
+   ]
+  },
+  {
+   "slug": "review-cpv-number-line-1000",
+   "title": "Number line to 1,000",
+   "minutes": 15,
+   "goal": "I can read a number line in 100s.",
+   "words": [
+    "number line",
+    "hundreds",
+    "middle"
+   ],
+   "objects": [
+    "a long paper strip number line 0 to 1,000",
+    "a peg"
+   ],
+   "picture_only": "The number line picture page (0 to 1,000 in 100s).",
+   "concrete": [
+    "Count the jumps in 100s on the strip: \"100, 200, 300 ...\" Put the peg on 600.",
+    "Child puts the peg on 300."
+   ],
+   "pictures": [
+    "Line pictures: child counts in 100s from 0 to the arrow."
+   ],
+   "numbers": [
+    "Child writes the number at the arrow; then the middle of 400 and 600."
+   ],
+   "check": [
+    "Write the number at the arrow: 0 to 1,000, arrow on 800",
+    "What number is in the middle of 200 and 400?"
+   ],
+   "still_stuck": "Write the missing numbers under every mark first. Then read the arrow.",
+   "built": false,
+   "preskill": "nl-1000",
+   "preskill_title": "Number line to 1,000",
+   "used_by": [
+    "G3.NBT.1",
+    "G4.NBT.1",
+    "G4.NBT.5",
+    "RUNG.counting-place-value.G3",
+    "RUNG.counting-place-value.G4"
+   ]
+  },
+  {
+   "slug": "review-cpv-read-3-digit",
+   "title": "Read 3-digit numbers",
+   "minutes": 15,
+   "goal": "I can read and write 3-digit numbers.",
+   "words": [
+    "hundreds",
+    "tens",
+    "ones"
+   ],
+   "objects": [
+    "place value counters (100, 10, 1)",
+    "a place value chart"
+   ],
+   "picture_only": "The place value counters picture page.",
+   "concrete": [
+    "Put 3 hundreds, 5 tens and 2 ones counters on the chart. Say: \"352.\"",
+    "Child makes 628 with counters."
+   ],
+   "pictures": [
+    "Counter pictures: child counts each column and writes the digit."
+   ],
+   "numbers": [
+    "Child reads 3-digit numbers out loud: 407, 790, 316."
+   ],
+   "check": [
+    "Write the number: 4 hundreds, 1 ten, 7 ones",
+    "Write the number: 6 hundreds, 0 tens, 5 ones"
+   ],
+   "still_stuck": "One column at a time, left to right. Write each digit before moving on.",
+   "built": false,
+   "preskill": "read-1000",
+   "preskill_title": "Read 3-digit numbers",
+   "used_by": [
+    "G4.NBT.1",
+    "RUNG.counting-place-value.G4"
+   ]
+  },
+  {
+   "slug": "review-cpv-round-to-100",
+   "title": "Round to the nearest 100",
+   "minutes": 20,
+   "goal": "I can round to the nearest 100.",
+   "words": [
+    "round",
+    "nearest",
+    "halfway"
+   ],
+   "objects": [
+    "a floor number line 600 to 700 with a halfway card (650)"
+   ],
+   "picture_only": "The half number line picture page (600 to 700, 650 marked).",
+   "concrete": [
+    "Stand on 640. Is 600 or 700 closer? Walk to the closer end. Say: \"640 rounds to 600.\"",
+    "Child stands on 680 and walks to the nearest 100."
+   ],
+   "pictures": [
+    "Line pictures: child marks the number and circles the nearest 100."
+   ],
+   "numbers": [
+    "Child rounds 370, 420 and 750 (halfway goes up)."
+   ],
+   "check": [
+    "Round 330 to the nearest 100",
+    "Round 860 to the nearest 100"
+   ],
+   "still_stuck": "Always mark the halfway number first. Before halfway: down. Halfway or after: up.",
+   "built": false,
+   "preskill": "round-100",
+   "preskill_title": "Round to the nearest 100",
+   "used_by": [
+    "G4.NBT.1",
+    "RUNG.counting-place-value.G4"
+   ]
+  },
+  {
+   "slug": "review-cpv-digit-value",
+   "title": "Value of a digit to 1,000,000",
+   "minutes": 15,
+   "goal": "I can say what a digit is worth.",
+   "words": [
+    "value",
+    "digit",
+    "thousands"
+   ],
+   "objects": [
+    "place value counters",
+    "a place value chart to hundred thousands"
+   ],
+   "picture_only": "The place value chart picture page (HTh TTh Th | H T O).",
+   "concrete": [
+    "Make 372,519 with counters. Point to the 7: it is in the ten thousands. Say: \"The 7 is worth 70,000.\"",
+    "Child makes 245,812 and says what the 4 is worth."
+   ],
+   "pictures": [
+    "Chart pictures: child points to a digit and reads its column name."
+   ],
+   "numbers": [
+    "Child writes the value of each digit of 503,146 (500,000; 0; 3,000; 100; 40; 6)."
+   ],
+   "check": [
+    "What is the value of the 6 in 164,302?",
+    "What is the value of the 9 in 829,415?"
+   ],
+   "still_stuck": "Read the number in 2 parts at the comma: \"372 thousand, 519.\" The digits before the comma are thousands.",
+   "built": false,
+   "preskill": "value-1000000",
+   "preskill_title": "Value of a digit to 1,000,000",
+   "used_by": [
+    "G5.NBT.1",
+    "RUNG.counting-place-value.G5"
+   ]
+  },
+  {
+   "slug": "review-cpv-10000-more",
+   "title": "Find 10,000 more",
+   "minutes": 15,
+   "goal": "I can find 10, 100, 1,000 or 10,000 more.",
+   "words": [
+    "more",
+    "place",
+    "ten thousands"
+   ],
+   "objects": [
+    "place value counters",
+    "a place value chart to 100,000"
+   ],
+   "picture_only": "The place value chart picture page.",
+   "concrete": [
+    "Make 53,742 on the chart. Add one 10,000 counter. Only that column changes: \"63,742.\"",
+    "Child adds 1,000 to 24,516."
+   ],
+   "pictures": [
+    "Chart pictures: child circles the column that changes."
+   ],
+   "numbers": [
+    "Child writes 10 more, 100 more, 1,000 more and 10,000 more than 32,415."
+   ],
+   "check": [
+    "Find 10,000 more than 41,208",
+    "Find 1,000 more than 6,350"
+   ],
+   "still_stuck": "Point to the column first. Say: \"Only this digit changes.\"",
+   "built": false,
+   "preskill": "more-10000",
+   "preskill_title": "Find 10,000 more",
+   "used_by": [
+    "G5.NBT.1",
+    "RUNG.counting-place-value.G5"
+   ]
+  },
+  {
+   "slug": "review-cpv-number-line-big",
+   "title": "Number line to 1,000,000",
+   "minutes": 15,
+   "goal": "I can read big numbers on a number line.",
+   "words": [
+    "number line",
+    "interval",
+    "thousands"
+   ],
+   "objects": [
+    "a paper strip number line 70,000 to 80,000"
+   ],
+   "picture_only": "The number line picture page (70,000 to 80,000 in 1,000s).",
+   "concrete": [
+    "Count the marks in 1,000s on the strip: \"71,000, 72,000 ...\" Find the arrow.",
+    "Child finds 76,000 on the strip."
+   ],
+   "pictures": [
+    "Line pictures: child works out the jump size (end minus start, divided by the number of jumps)."
+   ],
+   "numbers": [
+    "Child writes the number at the arrow on 2 lines."
+   ],
+   "check": [
+    "Write the number at the arrow: 20,000 to 30,000, arrow on 24,000",
+    "What is each jump? 0 to 100,000 in 10 jumps"
+   ],
+   "still_stuck": "Find the jump size first and write it above the line.",
+   "built": false,
+   "preskill": "nl-1000000",
+   "preskill_title": "Number line to 1,000,000",
+   "used_by": [
+    "G5.NBT.1",
+    "RUNG.counting-place-value.G5"
+   ]
+  }
+ ]
+}
