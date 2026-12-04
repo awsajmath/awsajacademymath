@@ -38,8 +38,23 @@ JOINED_CSS = (
     " margin: 0 calc(var(--dsq) * -.2 - 1px) 0 calc(var(--dsq) * -.2 + 1px); height: calc(var(--dsq) - 5px);"
     " font-size: calc(var(--dsq) * .7); line-height: calc(var(--dsq) * 1.06); color: #111; }"
     " .box.dstrip .dc .kd { line-height: calc(var(--dsq) - 5px); }")
+# Keys (Tim, 4 Dec): the red "Answer: ..." note never sits over the answer box. It was pinned to the card's bottom
+# right corner, over the work and the boxes; now it shares the CCSS chip's line under the question (that line is
+# already there, so the card's layout does not move), to the left of the chip.
+KEY_CSS = (" /* key note on the ccss line */ .ccssl.kline { display: flex; justify-content: flex-end; align-items: center;"
+           " gap: 2mm; line-height: 1.15; } .ccssl.kline .knote { position: static !important; flex: 0 1 auto; max-width: none;"
+           " margin: 0 auto 0 0; font-size: 8.5pt; padding: 0.1mm 1.4mm; line-height: 1.15; }")
+KEY_MARK = '/* key note on the ccss line */'
 MARK = '/* joined answer box (Option 2'
 ANCHOR = '.cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }'      # the end of render_sheet2.FRAC_SHEET_CSS
+
+
+def key_note(html):
+    """a key with its Answer notes in the card's flow (KEY_CSS); unchanged when it has none or already has it."""
+    if 'class="knote' not in html or KEY_MARK in html: return html
+    html = re.sub(r'(<div class="knote(?: kn5)?">(?:(?!</div>).)*</div>)(<div class="ccssl">)',
+                  lambda m: '<div class="ccssl kline">' + m.group(1), html, flags=re.S)
+    return html.replace('</head>', f'<style>{KEY_CSS}</style></head>', 1)
 
 
 def restyle(html):
@@ -93,7 +108,7 @@ def digits(html, grade=None, key=False):
     nw = len(set(re.findall(r'data-q="warm-(\d+)"', body)))
     if nw: body = re.sub(r'(data-q="pre-(\d+)"[^>]*>(?:<div class="cband[^"]*">)?<span class="num">)([A-F])(?=</span>)',
                          lambda m: m.group(1) + str(nw + 1 + int(m.group(2))), body)
-    return wording(restyle(head + body))
+    return wording(key_note(restyle(head + body)))
 
 
 CELL_RE = re.compile(r'<div data-q="([^"]+)"[^>]*\bclass="[^"]*\bcell\b[^"]*"')
