@@ -27,7 +27,8 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 1. Step by step on every problem (probsteps): visuals and colors every step, fit in place / full screen pop-up / auto-scroll, sheet opens its slide, pen on steps, guide panel SAY/ASK/LOOK follows steps with its own arrows and bubbles (linked by default), multi-part = B with A's tabs.
 2. Corner buttons (regenerate Easier/Same/Harder, Practice, Feedback) on slides and PDF.
 3. Calc grid fix on lesson sheets (render_sheet2.py `.cgrid`: whole cells, centered, no line on divider, scan test, re-render ~800 PDFs). Sent to lesson-errors.
-4. Stations / group rotation view for every lesson (pick a mockup first).
+4. Restore the OLD domain page look (Tim prefers it; simplify-home).
+5. Stations / group rotation view for every lesson (pick a mockup first).
 5. Help pages for each tool and page (later, when things are final).
 6. Printed steps key: not decided.
 7. Tim: enable GitHub Pages (Settings > Pages > main, root) -> https://timjmills.github.io/awsajacademymath/ ; review the ops-algebra items PDF; Record Sheet changes (SHEET_CHANGES.md); Forms; PD "7 strands" wording; G4 Multiplication and Division post-assessment item 3 runs off the page; Drive upload at the end; Cloudflare deploy needs a token (Tim declined for now).

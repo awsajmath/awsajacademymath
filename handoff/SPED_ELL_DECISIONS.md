@@ -315,3 +315,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Mixed classes rotate three groups (15 to 20 minutes each): teacher, instructional assistant, on their own.
 - **New learning only at the teacher table.** The instructional assistant station practices what the teacher taught most recently (yesterday's lesson, guided, using the guide SAY lines). The on-their-own station is spaced review and fluency on older lessons (review-last, fluency ladders). No group meets new content without the teacher.
 - Next: 3 mockups of a lesson "Stations" view for Tim to pick.
+
+## Domain page look (Tim, 4 Dec, end)
+- Tim prefers the OLD domain pacing page look (header card with strand pill, Standard/Priority/Essential tabs, "This domain at a glance" week strip, week timeline, unit cards with Checklist, lesson rows with Sheet/Slides/Print/Group, red Last day post-assessment row). Restore it, keeping newer features inside it. Owner: simplify-home.
