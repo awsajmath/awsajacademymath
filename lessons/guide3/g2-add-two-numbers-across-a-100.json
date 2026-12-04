@@ -16,7 +16,7 @@
    "ask": "What is 90 + 40?",
    "look_for": {
     "right": "1: 130 · 2: 30 · 3: 3 · 4: 40 dh",
-    "mistake": "Writing 13 or 1,030 for 90 + 40."
+    "mistake": "Writes 13 for 90 + 40: adds 9 + 4 and drops the 0."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 7 tens + 6 tens?",
    "look_for": {
     "right": "A: 13 tens · B: 1 hundred 3 tens · C: 284",
-    "mistake": "Writing 130 or 76 for 7 tens + 6 tens."
+    "mistake": "Writes 76 for A: puts the 7 and 6 side by side, not adding."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "How many tens make 1 hundred?",
    "look_for": {
     "right": "10 tens make 1 hundred.",
-    "mistake": "Writing 13 tens in the tens column."
+    "mistake": "Writes 11 tens in the tens column: does not exchange 10 tens for 1 hundred."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. 5 tens + 6 tens = 11 tens: exchange. 2 + 1 + 1 = 4 hundreds. 257 + 161 = 418",
-    "mistake": "Agreeing with Tiny's 318."
+    "mistake": "Says Yes: forgets the new hundred from 11 tens, like Tiny."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many stickers altogether?",
    "look_for": {
     "right": "1: 717 · 2: 15 tens: exchange · 658 · 3: 638 stickers · 4: 466 + 253 = 719 (6, 5, 7)",
-    "mistake": "Writing 538 stickers."
+    "mistake": "Writes 538 stickers for 3: forgets the new hundred from 13 tens."
    }
   },
   {
@@ -141,7 +141,7 @@
    "say": "Work alone, then tick how you feel.",
    "ask": "What is 284 + 135?",
    "look_for": {
-    "right": "13 tens: exchange · 419",
+    "right": "419",
     "mistake": "Writing 319: forgetting the new hundred."
    }
   },
@@ -160,7 +160,7 @@
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. 13 ones and 10 tens: 2 exchanges. 603",
-    "mistake": "Agreeing with Tiny and forgetting the new ten."
+    "mistake": "Says Yes and writes 503: misses that 4 + 5 + 1 = 10 tens."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How many points in total?",
    "look_for": {
     "right": "Second turn 391 · 277 + 391 = 668 points",
-    "mistake": "Stopping at 391."
+    "mistake": "Writes 391: finds turn 2 but does not add turn 1."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. 5 tens + 6 tens = 11 tens: exchange. 2 + 1 + 1 = 4 hundreds. 257 + 161 = 418",
-    "mistake": "Agreeing with Tiny's 318."
+    "mistake": "Says Yes: forgets the new hundred from 11 tens, like Tiny."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "Which additions cross a 100?",
    "look_for": {
     "right": "Across a 10: 134 + 209, 375 + 215 · Across a 100: 482 + 283, 794 + 114",
-    "mistake": "Putting 794 + 114 across a 10."
+    "mistake": "Puts 794 + 114 across a 10: misses that 9 tens + 1 ten = 10 tens."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "Is it true or false?",
    "look_for": {
     "right": "False. 11 ones: exchange. 4 + 5 + 1 = 10 tens: exchange. 601",
-    "mistake": "Circling True: 4 + 5 = 9 only."
+    "mistake": "Circles True: adds 4 + 5 = 9 tens and forgets the new ten."
    }
   }
  ]
