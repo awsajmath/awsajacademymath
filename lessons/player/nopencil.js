@@ -2,7 +2,9 @@
    writing: point, tap, hold up fingers or a card, build, sort, match or say. Loaded by player.js (classic and A+).
    - Data: each problem's note carries <div class="gnopencil" data-np='{mode, prompt, choices, answer, answers, steps, at,
      pairs, groups, frame, correct_when, tool, card, pics, key}'> ("answers": several right tiles, all to find; "steps": one
-     tile row per blank, in turn, each {prompt, choices, answer, card}) (lessons.set_nopencil). Nothing else is read; nothing is stored or sent.
+     tile row per blank, in turn, each {prompt, choices, answer, card}; "at": one place on the picture, or a list of places
+     when 2 or more are right, all to find, with "answers" the same list) (lessons.set_nopencil). A point with no choices
+     and no "at" is teacher-observed: no key, the adult taps Right or Try again. Nothing else is read; nothing is stored or sent.
    - Guide: each note's div becomes a "✋ No-pencil way" strip, placed just before the Visual / concrete support card:
      mode, the child's prompt, "Correct when" for the adult, Open (the tool, pre-loaded), On the board, Answer cards.
    - Board: ✋ in the bar (classic) or the header (A+) on every slide with a No-pencil way. It shows the problem as
@@ -267,17 +269,21 @@
     return { list: out.filter(c => c[1] - c[0] > Lx * 0.04), len: Lx };
   }
   function zones(e, wrap, v) {
-    const axis = e.at === 'top' || e.at === 'bottom' ? 'y' : 'x';
+    // "at" is one place, or a list of places when 2 or more parts of the picture are right (all to find, like "answers")
+    const ats = Array.isArray(e.at) ? e.at : [e.at], many = ats.length > 1;
+    const axis = ats.some(a => a === 'top' || a === 'bottom') ? 'y' : 'x';
     let { list, len } = clusters(v, axis);
-    const want = c => e.at === 'left' || e.at === 'top' ? 0 : e.at === 'right' || e.at === 'bottom' ? c - 1 : e.at === 'middle' ? (c % 2 ? (c - 1) / 2 : -1) : (typeof e.at === 'number' && e.at <= c ? e.at - 1 : -1);
+    const want1 = (a, c) => a === 'left' || a === 'top' ? 0 : a === 'right' || a === 'bottom' ? c - 1 : a === 'middle' ? (c % 2 ? (c - 1) / 2 : -1) : (typeof a === 'number' && a <= c ? a - 1 : -1);
+    const want = c => ats.map(a => want1(a, c));
     // "left" / "right" / "top" / "bottom" over a picture of two groups of objects: one zone per group, split at the widest gap
-    if (/^(left|right|top|bottom)$/.test(e.at) && list.length > 2) {
+    if (!many && /^(left|right|top|bottom)$/.test(e.at) && list.length > 2) {
       const gaps = list.slice(1).map((c, i) => c[0] - list[i][1]), g = Math.max(...gaps), gi = gaps.indexOf(g), med = gaps.slice().sort((p, q) => p - q)[gaps.length >> 1];
       if (g >= 2 * med && g > 8) list = [[list[0][0], list[gi][1]], [list[gi + 1][0], list[list.length - 1][1]]];
     }
     let t = want(list.length);
-    if (list.length < 2 || t < 0) {                 // equal parts when the picture's own pieces cannot be found
-      const n = e.at === 'middle' ? 3 : typeof e.at === 'number' ? Math.max(e.at, 3) : 2;
+    if (list.length < 2 || t.some(x => x < 0) || new Set(t).size < t.length) {   // equal parts when the picture's own pieces cannot be found
+      const nums = ats.filter(a => typeof a === 'number');
+      const n = Math.max(ats.includes('middle') || many ? 3 : 2, ...nums);
       list = Array.from({ length: n }, (_, i) => [i * len / n, (i + 1) * len / n]); t = want(n);
     }
     // zones may not overlap: each one stops halfway to its neighbour; too close for a 90 px tap each, the adult checks instead
@@ -285,8 +291,11 @@
     if (mids.some((m, i) => i && m - mids[i - 1] < 90)) return adultCheck(wrap.parentNode, 'points to the answer');
     const W = wrap.getBoundingClientRect(), R = v.getBoundingClientRect();
     const off = axis === 'x' ? R.left - W.left : R.top - W.top;
+    const cnt = document.createElement('div'); cnt.className = 'np-cnt';
+    if (many) { cnt.textContent = `Find ${t.length}.`; wrap.parentNode.appendChild(cnt); }
+    const found = new Set();
     list.forEach((c, i) => {
-      const z = document.createElement('button'); z.type = 'button'; z.className = 'np-zone'; z.dataset.i = i; z.dataset.ok = i === t ? '1' : '0';
+      const z = document.createElement('button'); z.type = 'button'; z.className = 'np-zone'; z.dataset.i = i; z.dataset.ok = t.includes(i) ? '1' : '0';
       z.setAttribute('aria-label', 'Picture ' + (i + 1));
       let lo = c[0] - 8, hi = c[1] + 8;
       if (hi - lo < 96) { lo = (c[0] + c[1]) / 2 - 48; hi = lo + 96; }
@@ -295,7 +304,13 @@
       const mid = (lo + hi) / 2, w = hi - lo;
       if (axis === 'x') Object.assign(z.style, { left: (off + mid - w / 2) + 'px', width: w + 'px', top: (R.top - W.top) + 'px', height: Math.max(96, R.height) + 'px' });
       else Object.assign(z.style, { top: (off + mid - w / 2) + 'px', height: w + 'px', left: (R.left - W.left) + 'px', width: Math.max(96, R.width) + 'px' });
-      z.onclick = () => i === t ? good(z) : nope(z);
+      z.onclick = () => {
+        if (!t.includes(i)) return nope(z);
+        if (!many) return good(z);
+        z.classList.add('np-right'); found.add(i);
+        cnt.textContent = `${found.size} of ${t.length} found`;
+        if (found.size >= t.length) good();
+      };
       wrap.appendChild(z);
     });
   }

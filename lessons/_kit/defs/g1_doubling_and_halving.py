@@ -451,7 +451,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Double ___ = 14.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': 'Half of ___ = 5.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}], correct_when='Says 7 and 10 (or holds up the cards): 7 · 10', tool={'k': 'tenframe', 'count': 14}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '9 + 9 = ___ Double 9 = ...', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': '9 + 9 = 18 Double 9 = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 9, 9, 18, 9 and 18 (or holds up the cards): 9 + 9 = 18, double 9 = 18', tool={'k': 'tenframe', 'count': 9, 'count2': 9, 'frames': 2}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '9 + 9 = ___ Double 9 = ...', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': '9 + 9 = 18 Double 9 = ___.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}], correct_when='Says 9, 9, 18, 9 and 18 (or holds up the cards): 9 + 9 = 18, double 9 = 18', tool={'k': 'tenframe', 'count': 9, 'count2': 9, 'frames': 2}),
         dict(mode='build', prompt='Put counters to show half of 14.', correct_when='Builds it: 7 in each box. Half of 14 = 7', tool={'k': 'tenframe', 'count': 14, 'frames': 2}),
     ],
 })
