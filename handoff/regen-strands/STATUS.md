@@ -4,11 +4,25 @@ Branch `regen-strands`. Plug-in contract: `handoff/regen-strands/README.md`.
 Decided (Tim): story names and contexts are **Qatar names and Qatar settings**, with US spelling.
 
 ## Shared pieces (addsub helper)
-- Done: `lessons/regen/strands_test.js` (runner), `lessons/regen/coverage_strands.py`, `lessons/regen/demo_strands.html`, README contract.
-- Left: final screenshots and coverage numbers once all strands are in.
+- Done: `lessons/regen/strands_test.js` (runner; loads every `strands/*.js` and `*_test.js`; skips the Easier/Harder order check only where the lesson tier has no step, and lists those), `lessons/regen/coverage_strands.py` (all strands, rules from `strands/<name>_rules.json`; its own copy of the lesson reader, so the `work: True` crash in `G2_Multiples_of_10` is handled here; `coverage.py` is not edited, as agreed), `lessons/regen/demo_strands.html` (lists every strand type; fits long equations and many boxes on the card by shrinking the whole line, wrapping only between boxes below 70%; bold commas at 1.7 times the digit font; stacked fraction answers as Tim picked, mixed numbers, and fraction lists (`meta.format: 'fractions'`); text fractions drawn stacked; generated versions never repeat the lesson problem), README contract.
+- Both shared fixes from the multdiv helper are done; `multdiv-tens/orderops/compare/factors.png` re-shot and checked by eye.
+- Tests: `node lessons/regen/strands_test.js 60` with all three strands: 56,475 problems, 886,651 checks, 0 failed. `menus_test.js`: 110 passed, 0 failed.
+- Coverage (`handoff/regen-strands/coverage.json`): Addition and Subtraction 522 of 1,493 (35%); Multiplication and Division 480 of 1,834 (26%; `G4_Multiples` has no lesson file); Fractions 985 of 2,274 (43%).
+- Half-done: the fraction-list rendering (`meta.format: 'fractions'`) is in the demo but not yet screenshotted; no `fractions-*.png` screenshots yet (fractions helper's list).
+- Next steps: screenshot `demo_strands.html?type=fractions_order` and the other fraction types; ask the coordinator to let `finish()` use `meta.answerText` and to add `canHarder()` next to `canEasier()` in `regen.js`.
 
 ## Addition and Subtraction (`addsub`)
-- In progress.
+- Done. Files: `lessons/regen/strands/addsub.js`, `addsub_test.js`, `addsub_rules.json`. 9 types (number, picture and model problems; no word problems):
+  - `addsub_objects` add or take away, two-color counters in ten frames, crossed out for take away (PK to G1), `addsub_bond` part-whole model, missing part (K to G2: within 5, 10, bonds to 10, 20, 100 in tens, complements to 100 and 1,000), `addsub_numberline` hops of 1 on a number line (K to G2, across a 10, up to 4 digits), `addsub_tens` add or subtract 1s, 10s or 100s with base-ten blocks (G1, G2), `addsub_column` column method with place value headers, 0, 1 or 2+ exchanges, 2 to 6 digits (G2 to G4), `addsub_missing` missing number with a proportional bar model (G1 to G4), `addsub_compare` compare number sentences, cube trains at the easiest level (G1, G2, G4), `addsub_three` three or four numbers, bond to 10 first (G1, G2), `addsub_double` doubles with two equal ten frames (K to G2).
+  - Each type: tiers per grade, Easier and Harder steps, 2 to 4 short steps with Say lines, a common mistake, Qatar names in story lines, the lesson's own problems as demo Originals.
+- Tests: `node lessons/regen/strands_test.js 60 addsub`: 9,585 problems, 151,297 checks, 0 failed. The solvers read the frame and count the picture (counters, crosses, part-whole circles, bar widths, hops from the start dot, column digits, cube trains, blocks); a mutation run with broken pictures was caught.
+- Coverage: 522 of 1,493 (35%). By grade: PK 4/52, K 101/409, G1 133/339, G2 197/433, G3 40/100, G4 47/160. A spot check of 40 matches found about 32 right, so read these as estimates. The rest: word problems (from checked banks later), true or false, Tiny's mistakes, fact families, drawing.
+- Screenshots (1366 x 768): `handoff/regen-strands/addsub-objects.png`, `addsub-bond.png`, `addsub-numberline.png`, `addsub-numberline-g2.png`, `addsub-tens.png`, `addsub-column-key.png`, `addsub-missing.png`, `addsub-compare.png`, `addsub-three.png`, `addsub-double.png`, `addsub-example.png`, `addsub-practice-key.png`.
+- Known limits: on the narrow 4-card demo the number line is small (full slides are wider); G2 Harder in `addsub_missing` can reach 4 digits; `addsub_compare` G1 at the lowest tier has no Easier step.
+
+### Questions for Tim (addsub)
+1. Column problems show the column picture with an empty answer row AND the joined answer box. Keep both? Recommendation: keep the joined box as the one answer place (DESIGN_RULES 1) and treat the dashed row as work room.
+2. When a lesson problem is already at the hardest tier, should Harder be hidden (like Easier)? Recommendation: yes, add `canHarder()` beside `canEasier()`.
 
 ## Multiplication and Division (`multdiv`)
 - Done. Files: `lessons/regen/strands/multdiv.js`, `multdiv_test.js`, `multdiv_rules.json`. Screenshots: `handoff/regen-strands/multdiv-*.png` (1366 x 768).
@@ -24,9 +38,11 @@ Decided (Tim): story names and contexts are **Qatar names and Qatar settings**, 
   - Bare "divide with remainders" items in G4/G5 long division lessons match `multdiv_divide`, which makes problems with no remainder.
   - A few 2-digit ÷ 1-digit prereqs with a quotient over 12 (80 ÷ 4) match `multdiv_fact`.
   - Half practice pages in G1 can hold at most 4 problems on Easier (few small even numbers).
-- For the shared-pieces owner (not my files):
-  - `coverage_strands.py` stops on this strand: `coverage.py` `rows()` does `prompt + " | " + work`, and lesson `G2_Multiples_of_10` has a work field that is `True`. Fix: use `w if isinstance(w, str) else ""`. I ran coverage with that patch outside the repo.
+- For the shared-pieces owner (both DONE by the addsub helper, see Shared pieces):
+  - `coverage_strands.py` stops on this strand: `coverage.py` `rows()` does `prompt + " | " + work`, and lesson `G2_Multiples_of_10` has a work field that is `True`. Done in `coverage_strands.py`'s own reader.
   - `demo_strands.html`: problems with no picture draw the frame at 1.6 times size, so long equations run out of the card (`multdiv-tens.png`, `multdiv-orderops.png`, `multdiv-compare.png` Harder). Many answer boxes outside a frame also run past the card edge (`multdiv-factors.png`). Fix: scale `--fs` down with the frame length, and let `.ans` wrap.
+
+#
 
 ### Questions for Tim (multdiv)
 1. Factors: the number of boxes shows how many factors there are. Keep it, or ask for factor pairs instead? Recommendation: keep it for G3-G4 (it is a helpful check), and use factor pairs for G5.
@@ -46,14 +62,3 @@ Files: `lessons/regen/strands/fractions.js` (28 types), `fractions_test.js` (sol
 - Tests: `node lessons/regen/strands/fractions_test.js 60`: 20,865 problems, 360,639 checks, **0 failed**. The shared runner (`node lessons/regen/strands_test.js 60`) with all three strands: 0 failed.
 - Coverage (`coverage_strands.py`): **985 of 2,274 lesson problems (43%)**: G1 60 of 177, G2 2 of 39, G3 180 of 486, G4 452 of 922, G5 291 of 650. Not yet: True or False, Tiny's mistakes, circle/shade/draw, word problems with measures or money, fraction families and walls, decompose in two ways, sequences, missing-value × and ÷, value of a digit in a decimal.
 - Left: screenshots of each type from `demo_strands.html` (`handoff/regen-strands/fractions-*.png`).
-
-## Questions for Tim (multdiv)
-1. Factors: the number of boxes shows how many factors there are. Keep it, or ask for factor pairs instead? Recommendation: keep it for G3-G4 (it is a helpful check), and use factor pairs for G5.
-2. Division with remainders in G5: write the answer as `6 r 3` only, or also as a fraction or decimal? Recommendation: `6 r 3` only for now; fractions and decimals belong to the Fractions strand.
-3. Column multiplication by a 2-digit number: should the key show the partial products? Recommendation: yes; the steps already list them, so the key can show them too.
-
-## Fractions (`fractions`)
-- (teammate)
-
-## Questions for Tim
-- (none yet)

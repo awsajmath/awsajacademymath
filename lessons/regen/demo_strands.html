@@ -152,7 +152,8 @@ function boxHTML(b, fill, cm, key) {
 }
 // answer format: meta.format 'fraction' = [numerator, denominator]; 'mixed' = [whole, numerator, denominator]
 function fmtOf(p) { return (p.meta && p.meta.format) || 'number'; }
-function slotsOf(p) { const f = fmtOf(p); return f === 'fraction' || f === 'mixed' ? 1 : p.boxes.length; }
+function slotsOf(p) { const f = fmtOf(p); return f === 'fraction' || f === 'mixed' || f === 'fractions' ? 1 : p.boxes.length; }
+function answerText(p) { return (p.meta && p.meta.answerText) || p.answer; }
 function fracHTML(p, i, cm, key) {
   return '<span class="fr">' + boxHTML(p.boxes[i], p.answerParts[i], cm, key) + '<span class="bar2"></span>' + boxHTML(p.boxes[i + 1], p.answerParts[i + 1], cm, key) + '</span>';
 }
@@ -163,6 +164,10 @@ function answerHTML(p, key, scale, avail) {
     const wide = Math.max(p.boxes[p.boxes.length - 1].n, p.boxes[p.boxes.length - 2].n) + (f === 'mixed' ? p.boxes[0].n + 0.4 : 0);
     if (avail) cm = Math.min(cm, avail / wide / 37.8);
     return f === 'fraction' ? fracHTML(p, 0, cm, key) : '<span class="mixed">' + boxHTML(p.boxes[0], p.answerParts[0], cm, key) + fracHTML(p, 1, cm, key) + '</span>';
+  }
+  if (f === 'fractions') { // a list of fractions: meta.groups = [[numerator index, denominator index], ...]
+    const groups = p.meta.groups || p.boxes.map((b, i) => [2 * i, 2 * i + 1]).slice(0, p.boxes.length / 2);
+    return groups.map((g) => fracHTML(p, g[0], cm, key)).join('<span class="plus">,</span>');
   }
   const total = p.boxes.reduce((a, b) => a + b.n, 0) + (p.boxes.length - 1) * 0.8;
   if (avail) cm = Math.min(cm, avail / total / 37.8);
@@ -214,7 +219,7 @@ function renderTypes() {
     return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
       (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +
       '<div class="body">' + problemHTML(p, { key: st.key, scale: 0.85, avail: 290 }) +
-      '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src || '') : '<b>Answer:</b> ' + esc(p.answer) + ' · <b>boxes:</b> ' + p.answerDigits.join(' + ') + ' · tier ' + p.tier) + '</div></div></div>';
+      '<div class="src">' + (lv === 'original' ? '<b>Source:</b> ' + esc(o.src || '') : '<b>Answer:</b> ' + esc(answerText(p)) + ' · <b>boxes:</b> ' + p.answerDigits.join(' + ') + ' · tier ' + p.tier) + '</div></div></div>';
   }).join('') + '</div>';
 }
 function renderExample() {
