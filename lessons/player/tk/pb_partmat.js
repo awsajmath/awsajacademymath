@@ -7,17 +7,23 @@
    The lessons use { whole, parts, start }, { whole, parts, start, hide: "part" }, { whole, parts, hide } and
    { whole, parts, kind: "ten", start } (whole 1 to 28).
    The counters stay on the mat: they only land in a circle (a drop anywhere else puts them back), and the whole's count is
-   fixed (move, never add). Gestures: drag a counter into another circle; ring counters -> move them together; tap a counter
-   -> bubble (move to a part / back, colour); tap a part -> bubble (move one or 5 here, back to the whole, cup); tap the whole
-   -> bubble (make the problem's parts, slide back, colour). The header holds the parts and the whole ("?" until tapped);
-   the sentence frame under it fills in. */
+   fixed (move, never add). Tens rods and ones keep the base-ten colors (pm-rod, pm-rod one; Tim, 4 Dec, style A).
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Drag a counter into another circle; tap a counter = it moves
+   (from the whole into the picked part, else the first part; from a part back to the whole); tap a circle = pick it; tap
+   a "?" box = show it (again: hide it); tap the cup = lift it; tap a fact = light the circles. Under the picture: for a
+   picked part its count − / + (moves counters from or back to the whole) and Cup / Lift the cup; else Make the parts and
+   Slide back. Behind the gear: No facts | + − Facts. Show steps: the whole, then
+   one part moved out, then the other part. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PB = window.AwsajPB; if (!TK || !W1 || !W2 || !PB) return;
-  const { esc, clamp, fmt, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
-  const W = 1000, BASEH = 900, FACTH = 100;
+  const { esc, fmt, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
+  const FACTH = 100;
+  // the mat fills its room (Tim, 4 Dec): with the whole on top (the lessons' default) the mat is wide, the whole's number
+  // box beside its circle, so the circles are as big as the room allows
+  const DIM = { top: [1100, 845], bottom: [1000, 910], left: [1000, 910], right: [1000, 910] };
   const GEO = {
-    top: [[500, 215, 200], [240, 640, 165], [760, 640, 165]],
+    top: [[550, 205, 195], [250, 545, 200], [850, 545, 200]],
     bottom: [[500, 630, 180], [240, 200, 165], [760, 200, 165]],
     left: [[290, 440, 215], [760, 215, 160], [760, 650, 160]],
     right: [[710, 440, 215], [240, 215, 160], [240, 650, 160]],
@@ -25,7 +31,9 @@
   const PNAME = { top: ['left part', 'right part'], bottom: ['left part', 'right part'], left: ['top part', 'bottom part'], right: ['top part', 'bottom part'] };
   const cname = (s, c) => c ? PNAME[s.side][c - 1] : 'whole';
   const sumAt = (s, c) => s.pc.filter(p => p.loc === c).reduce((a, p) => a + p.v, 0);
-  const H = s => BASEH + (s.facts ? FACTH : 0);
+  const MW = s => DIM[s.side][0], BASEH = s => DIM[s.side][1], H = s => BASEH(s) + (s.facts ? FACTH : 0);
+  // the centre of a circle's number box: under its circle (the whole on top: beside it)
+  const boxAt = (s, c) => { const [cx, cy, R] = GEO[s.side][c]; return s.side === 'top' && !c ? [cx + R + 105, cy] : [cx, cy + R + 50]; };
   const noun = (s, n) => s.kind === 'ten' ? (n === 1 ? 'piece' : 'pieces') : s.kind === 'counter' ? (n === 1 ? 'counter' : 'counters') : (n === 1 ? s.kind : s.kind + 's');
   // where each piece sits: tens rods first, then ones / counters in rows of five, centred in its circle
   function place(s) {
@@ -39,7 +47,7 @@
         tens.forEach((p, i) => { pos[p.id] = { x: x0 + (i * 30 + 13) * k, y: y0 + 60 * k, k, ten: true }; });
         ones.forEach((p, i) => { pos[p.id] = { x: x0 + (tens.length * 30 + (tens.length ? 16 : 0) + (i % 5) * 26 + 12) * k, y: y0 + (Math.floor(i / 5) * 26 + 12) * k, k }; });
       } else {
-        const n = ones.length, cols = Math.min(5, Math.max(1, n)), rows = Math.ceil(n / 5) || 1, cell = Math.min(72, R * 0.94 / Math.hypot(cols / 2, rows / 2), R * 1.6 / Math.max(cols, rows));
+        const n = ones.length, cols = Math.min(5, Math.max(1, n)), rows = Math.ceil(n / 5) || 1, cell = Math.min(84, R * 1.0 / Math.hypot(cols / 2, rows / 2), R * 1.8 / Math.max(cols, rows));
         ones.forEach((p, i) => { pos[p.id] = { x: cx + ((i % 5) - (cols - 1) / 2) * cell, y: cy + (Math.floor(i / 5) - (rows - 1) / 2) * cell, z: cell * 0.86 }; });
       }
     });
@@ -71,16 +79,54 @@
       return s;
     },
     fix(ctx) { const s = ctx.s; s.pc = s.pc || []; },
-    read(ctx) {
-      const s = ctx.s, P = PNAME[s.side];
-      return [{ k: 'a', label: 'Part', val: fmt(sumAt(s, 1)) }, { k: 'b', label: 'Part', val: fmt(sumAt(s, 2)) }, { k: 'w', label: 'Whole', val: fmt(s.w), big: true }].map((f, i) => i < 2 ? Object.assign(f, { label: 'Part (' + P[i].replace(' part', '') + ')' }) : f);
+    // the mat shows the whole and each part in its box (a "?" until shown): no readings row, so the picture keeps its room
+    read: () => [],
+    // the sentence frame ("5 is a part ...") is gone: the boxes on the mat show the same numbers, and the mat gets the room
+    note: ctx => ctx.s.note ? `<span>${esc(ctx.s.note)}</span>` : '',
+    pickC(ctx) { const c = ctx.sel && ctx.sel.c; return c === 1 || c === 2 ? c : null; },
+    controls(ctx) {
+      const s = ctx.s, c = this.pickC(ctx), inW = sumAt(s, 0), keep = () => { ctx.sel = { c }; };
+      if (c) {
+        const n = sumAt(s, c), k = c === 1 ? 'a' : 'b', nm = cname(s, c), Nm = nm[0].toUpperCase() + nm.slice(1);
+        return [
+          { t: 'step', k: 'n', label: Nm, val: n, html: s.cup === c ? '?' : fmt(n), min: 0, max: n + inW,
+            inc: () => { keep(); if (!inW) { ctx.toast('The whole is empty: slide back first'); return false; } this.move(ctx, this.take(s, 0, 1), c); },
+            dec: () => { keep(); if (!n) return false; this.move(ctx, this.take(s, c, 1), 0); } },
+          s.cup === c ? { t: 'btn', k: 'cup', label: 'Lift the cup', ic: 'eye', pri: true, run: () => { keep(); s.cup = null; s.rev[k] = true; } }
+            : { t: 'btn', k: 'cup', label: 'Hide it under a cup', html: 'Cup', ic: 'eyeoff', run: () => { keep(); s.cup = c; s.rev[k] = false; s.all = false; } },
+          { t: 'seg', k: 'facts', label: 'Facts', val: s.facts ? 1 : 0, opt: true, opts: [[0, 'No facts'], [1, '+ − Facts']], pick: v => { s.facts = !!+v; } },
+        ];
+      }
+      return [
+        { t: 'btn', k: 'make', label: `Make the parts ${s.a} and ${s.b}`, html: 'Make the parts', ic: 'split', pri: !sumAt(s, 1) && !sumAt(s, 2),
+          dis: s.pc.every(p => p.loc === p.t) && s.cup == null, why: 'The parts are made', run: () => { s.pc.forEach(p => { p.loc = p.t; }); } },
+        { t: 'btn', k: 'slide', label: 'Slide back', ic: 'join', dis: !sumAt(s, 1) && !sumAt(s, 2), why: 'They are all in the whole', run: () => { s.pc.forEach(p => { p.loc = 0; }); s.cup = null; } },
+        { t: 'seg', k: 'facts', label: 'Facts', val: s.facts ? 1 : 0, opt: true, opts: [[0, 'No facts'], [1, '+ − Facts']], pick: v => { s.facts = !!+v; } },
+      ];
     },
-    note(ctx) {
-      const s = ctx.s, v = k => ctx.shown(k) ? `<b>${fmt(k === 'w' ? s.w : sumAt(s, k === 'a' ? 1 : 2))}</b>` : '<b>?</b>';
-      return (s.note ? `<span>${esc(s.note)}</span> ` : '') + `<span class="pb-words">${v('a')} is a part. ${v('b')} is a part. The whole is ${v('w')}.</span>`;
+    // what the model shows (tools_touch_test): the whole and the parts on show (not under the cup), the facts
+    shows(ctx) {
+      const s = ctx.s, out = [], on = (k, c) => ctx.shown(k) && s.cup !== c;
+      if (on('w', 0)) out.push(fmt(s.w)); if (on('a', 1)) out.push(fmt(sumAt(s, 1))); if (on('b', 2)) out.push(fmt(sumAt(s, 2)));
+      if (s.facts) { const a = on('a', 1) ? sumAt(s, 1) : '?', b = on('b', 2) ? sumAt(s, 2) : '?', w = on('w', 0) ? s.w : '?'; out.push(`${a} + ${b} = ${w}`, `${w} − ${a} = ${b}`); }
+      return out;
     },
-    extras(ctx) { return `<div class="wy-seg" role="group" aria-label="Facts"><button type="button" data-facts="1" aria-pressed="${!!ctx.s.facts}" title="Write the facts" aria-label="Write the facts">+ − Facts</button></div>`; },
-    headClick(ctx, b) { if (b.dataset.facts) ctx.act(() => { ctx.s.facts = !ctx.s.facts; }); },
+    // a number that is the problem's answer (not one it gives) becomes a "?": the whole (hide: whole) or a part
+    hideAnswer(cfg, A) {
+      const q = v => v != null && !W1.isQ(v) && A.hit(W1.num(v));
+      if (q(cfg.whole)) cfg.hide = 'whole';
+      else if (Array.isArray(cfg.parts)) { const i = cfg.parts.findIndex(q); if (i >= 0) { if (cfg.whole == null) cfg.whole = cfg.parts.reduce((t, x) => t + W1.num(x), 0); cfg.answer = cfg.parts[i]; cfg.parts = cfg.parts.map((x, j) => j === i ? '?' : x); } }
+      return cfg;
+    },
+    // Show steps: the whole, then each part moved out of it (the last shows every number)
+    steps(ctx) {
+      const s = ctx.s;
+      return [
+        { say: `The whole is ${fmt(s.w)}`, run: S => { S.rev.w = true; } },
+        { say: `Move ${fmt(s.a)} into one part`, run: S => { S.cup = null; S.pc.forEach(p => { if (p.t === 1) p.loc = 1; }); S.rev.a = true; } },
+        { say: `${fmt(s.b)} ${s.b === 1 ? 'is' : 'are'} left for the other part: ${fmt(s.a)} + ${fmt(s.b)} = ${fmt(s.w)}`, run: S => { S.pc.forEach(p => { p.loc = p.t; }); S.rev.b = true; } },
+      ];
+    },
     answer(ctx, on) {
       const s = ctx.s;
       if (on) { s.ansB = JSON.stringify({ loc: s.pc.map(p => p.loc), cup: s.cup }); s.pc.forEach(p => { p.loc = p.t; }); s.cup = null; }
@@ -88,7 +134,7 @@
     },
     summary: ctx => { const s = ctx.s; return { whole: s.w, a: sumAt(s, 1), b: sumAt(s, 2), inWhole: sumAt(s, 0), pieces: s.pc.length, kind: s.kind, side: s.side, cup: s.cup, facts: s.facts, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const s = ctx.s, G = GEO[s.side], pos = place(s), sel = ctx.sel || {}, hh = H(s), ids = new Set(sel.ids || []);
+      const s = ctx.s, G = GEO[s.side], pos = place(s), sel = ctx.sel || {}, hh = H(s), ids = new Set(sel.ids || []), W = MW(s), BH = BASEH(s);
       const lit = sel.fact != null ? [0, 1, 2] : sel.c != null ? [sel.c] : [];
       let g = `<rect class="w2-hit" x="0" y="0" width="${W}" height="${hh}"/>`;
       [1, 2].forEach(c => { g += `<line class="pm-ln" x1="${G[0][0]}" y1="${G[0][1]}" x2="${G[c][0]}" y2="${G[c][1]}"/>`; });
@@ -103,10 +149,10 @@
       });
       if (s.cup) { const [cx, cy, R] = G[s.cup]; g += `<g data-cup="1"><path class="pm-cup" d="M${cx - R * 0.95} ${cy + R * 0.55}Q${cx - R * 0.9} ${cy - R * 0.95} ${cx} ${cy - R * 0.98}Q${cx + R * 0.9} ${cy - R * 0.95} ${cx + R * 0.95} ${cy + R * 0.55}Z"/>` +
         `<text class="pm-cup-t" x="${cx}" y="${cy - R * 0.2}" font-size="60" text-anchor="middle" dominant-baseline="middle">?</text><text class="pm-cup-t" x="${cx}" y="${cy + R * 0.3}" font-size="24" text-anchor="middle">Tap to lift</text></g>`; }
-      [['w', 0], ['a', 1], ['b', 2]].forEach(([k, c]) => { const [cx, cy, R] = G[c], v = c ? sumAt(s, c) : s.w; g += W2.qbox(cx, cy + R + 44, 150, 70, k, ctx.shown(k) && s.cup !== c, fmt(v), 48); });
+      [['w', 0], ['a', 1], ['b', 2]].forEach(([k, c]) => { const [bx, by] = boxAt(s, c), v = c ? sumAt(s, c) : s.w; g += W2.qbox(bx, by, 170, 84, k, ctx.shown(k) && s.cup !== c, fmt(v), 60); });
       if (s.facts) {
         const sh = k => ctx.shown(k) && !(s.cup && (k === 'a' ? 1 : k === 'b' ? 2 : 0) === s.cup), a = sh('a') ? sumAt(s, 1) : '?', b = sh('b') ? sumAt(s, 2) : '?', w = sh('w') ? s.w : '?', F = [`${a} + ${b} = ${w}`, `${b} + ${a} = ${w}`, `${w} − ${a} = ${b}`, `${w} − ${b} = ${a}`];
-        F.forEach((t, i) => { const x = 125 + i * 250; g += `<g data-fact="${i}"><rect class="w2-hit${sel.fact === i ? ' sel' : ''}" x="${x - 118}" y="${BASEH + 8}" width="236" height="76" rx="14"/><text class="pm-fact${sel.fact === i ? ' sel' : ''}" x="${x}" y="${BASEH + 48}" font-size="${W1.fitSize(t, 230, 40)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text></g>`; });
+        F.forEach((t, i) => { const x = W / 8 + i * W / 4; g += `<g data-fact="${i}"><rect class="w2-hit${sel.fact === i ? ' sel' : ''}" x="${x - 118}" y="${BH + 8}" width="236" height="76" rx="14"/><text class="pm-fact${sel.fact === i ? ' sel' : ''}" x="${x}" y="${BH + 48}" font-size="${W1.fitSize(t, 230, 40)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text></g>`; });
       }
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${hh}" xmlns="${NS}" role="img" aria-label="Part-whole mat: the whole is ${s.w}">${g}</svg>`;
       size(ctx, W, hh);
@@ -123,76 +169,48 @@
     part(ctx, el) { const p = el.closest && el.closest('.wyt [data-pc]'); if (p) return 'p' + p.dataset.pc; const c = el.closest && el.closest('.wyt [data-c]'); return c ? 'c' + c.dataset.c : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    pcActs(ctx, i) {
-      const s = ctx.s, p = s.pc.find(x => x.id === i); if (!p) return null; ctx.sel = { ids: [i] };
-      const nm = p.v === 10 ? 'A ten' : s.kind === 'counter' || s.kind === 'ten' ? (p.v === 1 && s.kind === 'ten' ? 'A one' : 'A counter') : 'A ' + s.kind;
-      const to = c => ({ id: 'to' + c, ic: c ? 'split' : 'join', label: c ? 'Move it to the ' + cname(s, c) : 'Move it back to the whole', hint: 'Or drag it there', run: () => { this.move(ctx, [i], c); } });
-      const acts = p.loc === 0 ? [Object.assign(to(1), { pri: true }), to(2)] : [Object.assign(to(0), { pri: true }), to(3 - p.loc)];
-      acts.push(W2.colAct(() => s.col['p' + i] || null, c => this.setCol(ctx, 'p' + i, c), 'Color this one'));
-      return { title: nm, acts };
-    },
-    groupActs(ctx, ref) {
-      const s = ctx.s; ref.ids = ref.ids.filter(i => s.pc.some(p => p.id === i)); if (!ref.ids.length) return null; ctx.sel = { ids: ref.ids };
-      const n = ref.ids.reduce((a, i) => a + s.pc.find(p => p.id === i).v, 0);
-      return { title: `${n} circled`, acts: [
-        { id: 'to1', ic: 'split', label: 'Move them to the ' + cname(s, 1), hint: 'All the circled ones', pri: true, run: () => { this.move(ctx, ref.ids, 1); } },
-        { id: 'to2', ic: 'split', label: 'Move them to the ' + cname(s, 2), hint: 'All the circled ones', run: () => { this.move(ctx, ref.ids, 2); } },
-        { id: 'to0', ic: 'join', label: 'Move them back to the whole', hint: 'The whole does not change', run: () => { this.move(ctx, ref.ids, 0); } },
-        W2.colAct(() => s.col['p' + ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'p' + i, c)), 'Show them in one color', 'Color them')] };
-    },
-    partActs(ctx, c) {
-      const s = ctx.s; ctx.sel = { c };
-      const inW = sumAt(s, 0);
-      return { title: 'The ' + cname(s, c) + ': ' + (s.cup === c ? '?' : fmt(sumAt(s, c))), acts: [
-        { id: 'one', ic: 'plus', label: 'Move one here', hint: 'From the whole. Or drag one', pri: true, dis: !inW, why: 'The whole is empty: slide back first', run: () => { this.move(ctx, this.take(s, 0, 1), c); } },
-        { id: 'five', ic: 'plus', label: 'Move 5 here', hint: 'Five at once, from the whole', dis: inW < 5, why: 'The whole has fewer than 5', run: () => { this.move(ctx, this.take(s, 0, 5), c); } },
-        { id: 'back', ic: 'join', label: 'Move them back', hint: 'Back to the whole', dis: !sumAt(s, c), why: 'This part is empty', run: () => { this.move(ctx, s.pc.filter(p => p.loc === c).map(p => p.id), 0); } },
-        s.cup === c ? { id: 'cup', ic: 'eye', label: 'Lift the cup', hint: 'Or tap the cup', close: true, run: () => { s.cup = null; s.rev[c === 1 ? 'a' : 'b'] = true; } }
-          : { id: 'cup', ic: 'eyeoff', label: 'Hide it under a cup', hint: 'How many are hiding?', close: true, run: () => { s.cup = c; s.rev[c === 1 ? 'a' : 'b'] = false; s.all = false; } }] };
-    },
-    wholeActs(ctx) {
-      const s = ctx.s; ctx.sel = { c: 0 };
-      return { title: 'The whole: ' + (ctx.shown('w') ? fmt(s.w) : '?'), acts: [
-        { id: 'make', ic: 'split', label: `Make the parts ${s.a} and ${s.b}`, hint: 'Split it like the problem', pri: true, run: () => { s.pc.forEach(p => { p.loc = p.t; }); } },
-        { id: 'slide', ic: 'join', label: 'Slide back', hint: 'Is the whole still the same?', dis: !sumAt(s, 1) && !sumAt(s, 2), why: 'They are all in the whole', run: () => { s.pc.forEach(p => { p.loc = 0; }); } },
-        W2.colAct(() => s.col.c0 || null, c => this.setCol(ctx, 'c0', c), 'Color the whole circle')] };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
+    // a tap acts at once (no pop-up): a "?" box shows (again: hides); the cup lifts; a fact lights the circles; a counter in
+    // the whole goes into the picked part (else the first part), a counter in a part goes back to the whole; a circle is
+    // picked (a part's − / + and cup go under the picture)
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s;
       const c = k => el.closest && el.closest(k);
-      if (c('.w2-q')) { const k = c('.w2-q').dataset.q; return ctx.act(() => { if (ctx.shown(k)) { ctx.s.rev[k] = false; ctx.s.all = false; } else ctx.s.rev[k] = true; }); }
-      if (c('[data-cup]')) return ctx.act(() => { const k = ctx.s.cup === 1 ? 'a' : 'b'; ctx.s.cup = null; ctx.s.rev[k] = true; });
+      if (c('.w2-q')) { const k = c('.w2-q').dataset.q; return ctx.act(() => { if (ctx.shown(k)) { s.rev[k] = false; s.all = false; } else s.rev[k] = true; }); }
+      if (c('[data-cup]')) return ctx.act(() => { const k = s.cup === 1 ? 'a' : 'b'; ctx.sel = { c: s.cup }; s.cup = null; s.rev[k] = true; });
       if (c('[data-fact]')) { const i = +c('[data-fact]').dataset.fact; ctx.sel = ctx.sel && ctx.sel.fact === i ? null : { fact: i }; return ctx.draw(); }
-      if (c('[data-pc]')) { const i = +c('[data-pc]').dataset.pc; ctx.sel = { ids: [i] }; ctx.draw(); return ctx.bubble(at, () => this.pcActs(ctx, i)); }
-      const ci = c('[data-c]'); if (ci) { const k = +ci.dataset.c; ctx.sel = { c: k }; ctx.draw(); return ctx.bubble(at, () => k ? this.partActs(ctx, k) : this.wholeActs(ctx)); }
+      if (c('[data-pc]')) {
+        const i = +c('[data-pc]').dataset.pc, p = s.pc.find(x => x.id === i); if (!p) return;
+        const to = p.loc ? 0 : (this.pickC(ctx) || 1);
+        return ctx.act(() => { this.move(ctx, [i], to); ctx.sel = to ? { c: to } : p.loc === 0 && ctx.sel && ctx.sel.c ? ctx.sel : null; });
+      }
+      const ci = c('[data-c]'); if (ci) { const k = +ci.dataset.c; ctx.sel = ctx.sel && ctx.sel.c === k ? null : { c: k }; ctx.draw(); }
     },
     mount(ctx) {
       W1.gestures(ctx, {
         grab: el => { const p = el.closest && el.closest('[data-pc]'); return p ? { id: +p.dataset.pc } : null; },
         lift: (ref, on) => { const e = ctx.v.box.querySelector(`[data-pc="${ref.id}"]`); if (e) e.classList.toggle('sel', on); },
         over: (ref, p) => { const c = inCircle(ctx.s, p[0], p[1]); ctx.v.box.querySelectorAll('.pm-c').forEach(e => e.classList.toggle('hi', +e.dataset.c === c)); return c < 0 ? { text: 'Put it in a circle' } : { text: 'Put it in the ' + cname(ctx.s, c), go: true }; },
-        drop: (ref, p) => { const c = inCircle(ctx.s, p[0], p[1]), pc = ctx.s.pc.find(x => x.id === ref.id); if (c < 0 || !pc || pc.loc === c) { if (c < 0) ctx.toast('Counters stay in a circle'); return ctx.draw(); } ctx.act(() => { this.move(ctx, [ref.id], c); }); },
-        ring: (ids, r, e) => { const ref = { ids }; ctx.sel = { ids }; ctx.draw(); ctx.bubble(pt(e), () => this.groupActs(ctx, ref)); },
-        inside: r => { const s = ctx.s, pos = place(s), ids = []; s.pc.forEach(p => { const q = pos[p.id]; const inn = q && W1.inRect(r, q.x, q.y) && s.cup !== p.loc; const el = ctx.v.box.querySelector(`[data-pc="${p.id}"]`); if (el) el.classList.toggle('sel', !!inn); if (inn) ids.push(p.id); }); return ids; },
-        good: ids => ids.length > 0,
+        drop: (ref, p) => { const c = inCircle(ctx.s, p[0], p[1]), pc = ctx.s.pc.find(x => x.id === ref.id); if (c < 0 || !pc || pc.loc === c) { if (c < 0) ctx.toast('Counters stay in a circle'); return ctx.draw(); } ctx.act(() => { this.move(ctx, [ref.id], c); if (c) ctx.sel = { c }; }); },
+        noRing: () => true,
       });
     },
     pcC(ctx, c) { const s = ctx.s, pos = place(s), p = s.pc.find(x => x.loc === c && s.cup !== c) || s.pc[0]; return p && pos[p.id] ? P2S(ctx, pos[p.id].x, pos[p.id].y) : null; },
     cC(ctx, c, dy = 0) { const [cx, cy, R] = GEO[ctx.s.side][c]; return P2S(ctx, cx + R * 0.6, cy + R * 0.6 + dy); },
     help: [
-      { demo: 'drag', say: 'Drag a counter from the whole into a part.', show: ctx => ({ pts: [def.pcC(ctx, 0), def.cC(ctx, 1)] }) },
-      { demo: 'tap', say: 'Tap a part. Move one or 5 here, or hide it under a cup.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 2)] }) },
-      { demo: 'tap', say: 'Tap the whole to make the parts or slide back.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 0)] }) },
-      { demo: 'circle', say: 'Draw a ring around counters to move them together.', show: ctx => { const [cx, cy, R] = GEO[ctx.s.side][0]; return { pts: ellipse(ctx, cx, cy, R * 0.8, R * 0.6) }; } },
-      { demo: 'field', say: 'Tap a ? to see how many.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="w"]')] }) },
+      { demo: 'drag', say: 'Drag a counter from the whole into a part. Or tap it.', show: ctx => ({ pts: [def.pcC(ctx, 0), def.cC(ctx, 1)] }) },
+      { demo: 'tap', say: 'Tap a part, then use − and + under the mat, or hide it under a cup.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 2)] }) },
+      { demo: 'tap', say: 'Make the parts or Slide back with the buttons under the mat.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="make"]') || def.cC(ctx, 0)] }) },
+      { demo: 'field', say: 'Tap a ? to see how many.', show: ctx => ({ tap: true, pts: [def.qC(ctx, 0)] }) },
+      { demo: 'tap', say: 'The gear has + − Facts: the four facts from the mat.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
+    qC(ctx, c) { return P2S(ctx, ...boxAt(ctx.s, c)); },
     tips: ['"Here are 6 counters. This is the whole." Move some into each part: "5 is a part. 1 is a part. The whole is 6."',
       'Slide back and ask "Is it still 6?" Then make a different pair (4 and 2).',
-      'Missing part: tap a part and hide it under a cup. "There were 10. I see 7. How many are hiding?" Tap the cup to check.',
-      'Facts (top right) writes 5 + 1 = 6, 1 + 5 = 6, 6 − 1 = 5 and 6 − 5 = 1 from the mat; tap a fact to light the circles.'],
+      'Missing part: tap a part, then Cup. "There were 10. I see 7. How many are hiding?" Tap the cup to check.',
+      '+ − Facts (in the gear) writes 5 + 1 = 6, 1 + 5 = 6, 6 − 1 = 5 and 6 − 5 = 1 from the mat; tap a fact to light the circles.'],
     coach: [
-      { at: ctx => { const p = def.pcC(ctx, 0); return p ? { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 } : null; }, say: 'Drag a counter into a part.', side: 'below' },
-      { at: ctx => { const [cx, cy, R] = GEO[ctx.s.side][2]; return R2S(ctx, cx - R, cy - R, 2 * R, 2 * R); }, say: 'Tap a part to see what you can do.', side: 'left' },
+      { at: ctx => { const p = def.pcC(ctx, 0); return p ? { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 } : null; }, say: 'Tap or drag a counter into a part.', side: 'below' },
+      { at: ctx => { const [cx, cy, R] = GEO[ctx.s.side][2]; return R2S(ctx, cx - R, cy - R, 2 * R, 2 * R); }, say: 'Tap a part: its − and + go under the mat.', side: 'left' },
       HELPBTN],
     place, sumAt,
   };

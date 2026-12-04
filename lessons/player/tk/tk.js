@@ -348,7 +348,8 @@
     // def.layout (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
     // always go beside it; 'under' = a wide model (a number line, bar model, strips): the controls always go under it;
     // none = a grid or array (square fit): beside whenever that draws it bigger
-    const L = ctx.def.layout, tall = L === 'side' && tab;
+    const L = typeof ctx.def.layout === 'function' ? ctx.def.layout(ctx) : ctx.def.layout,   // or by problem type: a function of ctx
+    tall = L === 'side' && tab;
     if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
