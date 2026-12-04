@@ -39,7 +39,7 @@ L = dict(
              a="strawberry, banana, strawberry, banana, strawberry, banana",
              notes="SAY: 'I choose 2 fruits: strawberry and banana.' Put them on a stick: strawberry, banana, again and again. "
                    "Say each one aloud. SAY: 'I have used strawberry and banana to make my pattern.' Read it to the end."),
-        dict(prompt="Find the mistake.", svg=row(["ball", "car", "ball", "car", "car", "ball", "car"], s=80),
+        dict(prompt="Find the mistake.", svg=row(["ball", "car", "ball", "car", "car"], s=80),
              a="the second car in a row (the 5th picture) is extra",
              notes="SAY: 'We have a problem. My pattern is not right.' Read it aloud, pointing: 'ball, car, ball, car, car ...' "
                    "Stop: 'Car, car? After car comes ball.' Take the extra car away. Read it again. SAY: 'The car is in the wrong place.'"),
@@ -49,9 +49,9 @@ L = dict(
              a="any AB action pattern, e.g. clap, jump, clap, jump",
              notes="Children choose 2 action cards. A child lays them out: clap, jump, clap, jump. The class acts it out together. "
                    "ASK: 'What will come next?' Repeat with new actions (stamp, wave)."),
-        dict(prompt="Find the mistake.", svg=row(["flower", "star", "flower", "flower", "star", "flower", "star"], s=80),
-             a="a star is missing between the 2 flowers (3rd and 4th pictures)",
-             notes="Read it aloud: 'flower, star, flower, flower ...' Stop. ASK: 'What is wrong?' A star is missing. A child puts a star "
+        dict(prompt="Find the mistake.", svg=row(["flower", "star", "flower", "star", "flower", "flower"], s=80),
+             a="a star is missing between the 2 flowers (5th and 6th pictures)",
+             notes="Read it aloud: 'flower, star, flower, star, flower, flower.' Stop. ASK: 'What is wrong?' A star is missing. A child puts a star "
                    "between the 2 flowers. Read it again: 'flower, star, flower, star ...' All say: 'I need a star to fix my pattern.'"),
         dict(prompt="Make a cube pattern. Choose 2 colors.", svg=stack(tray(["cube", "cube"], s=70, col=[RED, GRN]), train([], s=70, blanks=6), gap=30),
              a="any AB cube pattern, e.g. red, green, red, green, red, green",
@@ -61,7 +61,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Color a pattern. Use 2 colors.", svg=train([], s=74, blanks=6, write=True),
              a="any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue"),
-        dict(stars=1, prompt="Circle the mistake.", svg=row(["apple", "banana", "apple", "banana", "banana", "apple"], s=80, write=True),
+        dict(stars=1, prompt="Circle the mistake.", svg=row(["apple", "banana", "apple", "banana", "banana"], s=80, write=True),
              a="the second banana in a row (the 5th picture)"),
         dict(stars=2, prompt="Color the beads. Make a pattern.", svg=beads(6, s=70),
              a="any AB pattern in 2 colors"),
@@ -204,16 +204,16 @@ _add26(L, {
     "ido": [
         (None, None, _S(["Put only a strawberry and a banana in a tray.", "Thread strawberry, banana on a stick, again and again."], ["Draw a red dot, a yellow line, again and again.", "Read it to the end."],
                         "“2 things, the same order, again and again.”", [PMk("AB", 3, 0, "objects")])),
-        (None, [PMk("AB", 3, 0, "objects", mistake=5)], _S(["Lay toy balls and cars: ball, car, ball, car, car, ball, car.", "Read it, touching each one.", "Take the extra car away."],
+        (None, [PMk("AB", 3, 0, "objects", mistake=5)], _S(["Lay toy balls and cars: ball, car, ball, car, car.", "Read it, touching each one.", "Take the extra car away."],
                         ["Point and read along the row.", "Cross out the second car of car, car."], "“After car comes ball. Car, car breaks the pattern.”",
                         [PMk("AB", 3, 0, "objects", mistake=5)])),
     ],
     "wedo": [
         (None, [PMk("AB", 2, 2, "shapes")], _S(["Lay 2 action cards: clap, jump.", "Lay them again: clap, jump.", "Act it out."], ["Draw a hand, a leg, a hand, a leg.", "Point and act each one."],
                         "“Clap, jump, clap, jump: 2 actions again and again.”", [PMk("AB", 2, 2, "shapes")])),
-        (None, [PMk("AB", 3, 0, "shapes", mistake=4)], _S(["Lay flower and star cards with a star missing.", "Read along. Stop at flower, flower.", "Put a star between them."],
+        (None, [PMk("AB", 3, 0, "shapes", mistake=6)], _S(["Lay flower and star cards with a star missing.", "Read along. Stop at flower, flower.", "Put a star between them."],
                         ["Point and read along the row.", "Draw a star between the 2 flowers."], "“After flower comes star. A star is missing.”",
-                        [PMk("AB", 3, 0, "shapes", mistake=4)])),
+                        [PMk("AB", 3, 0, "shapes", mistake=6)])),
         (None, None, _S(["Give 3 red and 3 green cubes.", "Build red, green, red, green, red, green."], ["Color 6 squares: red, green, again and again.", "Read it to a partner."],
                         "“2 colors, the same order, again and again.”", [CUB(red=3, green=3), PMk("AB", 3, 0, "colors")])),
     ],
@@ -272,13 +272,13 @@ set_best(L, {
     "prereq": [b.PATB("AB", 2, 2, items="shapes"), [b.PAT("AB", items="colors", repeats=2, blanks=0), b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.CT(4)]],
     "ido": [[b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="objects", repeats=3, blanks=0), b.PAT("AB", items="colors", repeats=3, blanks=0)],
             b.PATB("AB", 3, 0, items="objects", mistake=5)],
-    "wedo": [[b.PAT("AB", items="shapes", repeats=2, blanks=2), b.PAT("AB", items="objects", repeats=2, blanks=2)], b.PATB("AB", 3, 0, items="shapes", mistake=4),
+    "wedo": [[b.PAT("AB", items="shapes", repeats=2, blanks=2), b.PAT("AB", items="objects", repeats=2, blanks=2)], b.PATB("AB", 3, 0, items="shapes", mistake=6),
              [b.OBI(("cube", 3, "red"), ("cube", 3, "green")), b.PAT("AB", items="colors", repeats=3, blanks=0), b.CT(6)]],
     "youdo": [[b.OBI(("cube", 3, "red"), ("cube", 3, "blue")), b.PAT("AB", items="colors", repeats=3, blanks=0), b.PAT("AB", items="shapes", repeats=3, blanks=0)],
               b.PATB("AB", 3, 0, items="objects", mistake=5, colors=("red", "yellow")),
               [b.PAT("AB", items="colors", repeats=3, blanks=0), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="objects", repeats=3, blanks=0)],
               [b.PAT("AB", items="shapes", repeats=3, blanks=0), b.PB(["square", "triangle"]), b.PAT("AB", items="colors", repeats=3, blanks=0)]],
-    "exit": [[b.PAT("AB", items="colors", repeats=3, blanks=0), b.CN(6, color="red"), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow"))]],
+    "exit": [[b.PAT("AC", items="colors", repeats=3, blanks=0), b.CN(6, color="red"), b.OBI(("cube", 3, "red"), ("cube", 3, "yellow"))]],
 })
 set_support_tools(L, {
     "warm": [(b.CN(2, color="red"), b.DC(2)), (b.OBI(("teddy", 3), ("ball", 1)), b.SORT(["teddy", "teddy", "ball", "teddy"], ["the same", "different"], answers=["the same", "the same", "different", "the same"])),
@@ -286,11 +286,11 @@ set_support_tools(L, {
              (b.BAL(["leaf"], ["cube", "cube", "cube"]), b.BAL(["leaf"], ["cube", "cube", "cube"]))],
     "prereq": [b.PATS("AB", 2, 2, items="shapes"), (b.OBI(("cube", 2, "red"), ("cube", 2, "yellow")), b.PAT("AB", items="colors", repeats=2, blanks=0))],
     "ido": [(b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="objects", repeats=3, blanks=0)), b.PATS("AB", 3, 0, items="objects", mistake=5)],
-    "wedo": [(b.PAT("AB", items="objects", repeats=2, blanks=2), b.PAT("AB", items="shapes", repeats=2, blanks=2)), b.PATS("AB", 3, 0, items="shapes", mistake=4),
+    "wedo": [(b.PAT("AB", items="objects", repeats=2, blanks=2), b.PAT("AB", items="shapes", repeats=2, blanks=2)), b.PATS("AB", 3, 0, items="shapes", mistake=6),
              (b.OBI(("cube", 3, "red"), ("cube", 3, "green")), b.PAT("AB", items="colors", repeats=3, blanks=0))],
     "youdo": [(b.OBI(("cube", 3, "red"), ("cube", 3, "blue")), b.PAT("AB", items="colors", repeats=3, blanks=0)), b.PATS("AB", 3, 0, items="objects", mistake=5, colors=("red", "yellow")),
               (b.OBI(("cube", 3, "red"), ("cube", 3, "yellow")), b.PAT("AB", items="colors", repeats=3, blanks=0)), (b.PB(["square", "triangle"]), b.PAT("AB", items="shapes", repeats=3, blanks=0))],
-    "exit": [(b.CN(6, color="red"), b.PAT("AB", items="colors", repeats=3, blanks=0))],
+    "exit": [(b.CN(6, color="red"), b.PAT("AC", items="colors", repeats=3, blanks=0))],
 })
 
 
@@ -310,20 +310,20 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='point', prompt='Point to 2 fruits.', correct_when='Points to strawberry, banana, strawberry, banana, strawberry, banana', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 3, 'color': 'red'}, {'kind': 'cube', 'n': 3, 'color': 'yellow'}]}),
-        dict(mode='point', prompt='Point to the mistake.', answer=2, at=2, correct_when='Points to the second car in a row (the 5th picture) is extra', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'mistake': 5, 'repeats': 3}),
+        dict(mode='point', prompt='Point to the mistake.', answer=5, at=5, correct_when='Points to the second car in a row (the 5th picture): it is extra', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'mistake': 5, 'repeats': 3}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to 2 actions.', correct_when='Points to any AB action pattern, e.g. clap, jump, clap, jump', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 2, 'repeats': 2}),
-        dict(mode='point', prompt='Point to the mistake.', answer=3, at=3, correct_when='Points to a star is missing between the 2 flowers (3rd and 4th pictures)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 0, 'mistake': 4, 'repeats': 3}),
-        dict(mode='point', prompt='Point to 2 colors.', correct_when='Points to any AB cube pattern, e.g. red, green, red, green, red, green', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 3, 'color': 'red'}, {'kind': 'cube', 'n': 3, 'color': 'green'}]}),
+        dict(mode='say', prompt='Make an action pattern with clap and jump.', frame='clap, jump, ___, ___.', correct_when='Does it and says it (or points while the adult says it): any AB action pattern, e.g. clap, jump, clap, jump'),
+        dict(mode='point', prompt='Point to the mistake.', answer=6, at=6, correct_when='Points to the last flower: a star is missing between the 2 flowers (5th and 6th pictures)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 0, 'mistake': 6, 'repeats': 3}),
+        dict(mode='build', prompt='Use red and green cubes to make a pattern.', correct_when='Builds it: any AB cube pattern, e.g. red, green, red, green, red, green', tool={'k': 'patternmaker', 'pattern': 'AD', 'items': 'colors', 'blanks': 4, 'repeats': 1}),
     ],
     "youdo": [
-        dict(mode='build', prompt='Put a counter on a pattern.', correct_when='Builds it: any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 3, 'color': 'red'}, {'kind': 'cube', 'n': 3, 'color': 'blue'}]}),
-        dict(mode='point', prompt='Point to the mistake.', answer=2, at=2, correct_when='Points to the second banana in a row (the 5th picture)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'mistake': 5, 'repeats': 3}),
+        dict(mode='build', prompt='Use cubes to make a pattern with 2 colors.', correct_when='Builds it: any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 4, 'repeats': 1}),
+        dict(mode='point', prompt='Point to the mistake.', answer=5, at=5, correct_when='Points to the second banana in a row (the 5th picture)', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'objects', 'blanks': 0, 'mistake': 5, 'repeats': 3}),
         dict(mode='build', prompt='Use cubes to show the beads.', correct_when='Builds it: any AB pattern in 2 colors', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
         dict(mode='build', prompt='Use cubes to show your own pattern.', correct_when='Builds it: any AB pattern, e.g. circle, line, circle, line, circle, line', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'shapes', 'blanks': 0, 'repeats': 3}),
     ],
     "exit": [
-        dict(mode='build', prompt='Put a counter on a pattern.', correct_when='Builds it: any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my ...', tool={'k': 'patternmaker', 'pattern': 'AB', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
+        dict(mode='build', prompt='Use red and yellow cubes to make a pattern.', correct_when='Builds it: any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my ...', tool={'k': 'patternmaker', 'pattern': 'AC', 'items': 'colors', 'blanks': 0, 'repeats': 3}),
     ],
 })

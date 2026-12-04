@@ -581,6 +581,33 @@ def _tree(x, y, w, h):
             f'<ellipse cx="{x+w/2}" cy="{y+h*0.3}" rx="{w*0.48}" ry="{h*0.3}" fill="#4caf50" {K}/>')
 
 
+_LOW = {}
+
+
+def _pos_low(kind, s):
+    """how far below its center a picture reaches (about), so pos() can rest it ON a surface (picture fixes, 4 Dec)."""
+    if kind not in _LOW:
+        import re as _re
+        try:
+            m = pkpic(kind, 0, 1000, 100)
+        except Exception:
+            m = ""
+        ys = []
+        for t in _re.finditer(r'<(circle|ellipse)\b[^>]*>', m):
+            a = dict(_re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "cy" in a:
+                ys.append(float(a["cy"]) + float(a.get("ry", a.get("r", 0))))
+        for t in _re.finditer(r'<(rect|svg)\b[^>]*>', m):
+            a = dict(_re.findall(r'(\w+)="([-\d.]+)"', t.group(0)))
+            if "y" in a:
+                ys.append(float(a["y"]) + float(a.get("height", 0)))
+        for t in _re.finditer(r'(?:points|d|y1|y2)="([^"]*)"', m):
+            ys += [float(v) for v in _re.findall(r'-?\d+\.?\d*', t.group(1)) if 940 <= float(v) <= 1070]
+        ys = [v for v in ys if 940 <= v <= 1070]
+        _LOW[kind] = (max(ys) - 1000) / 100 if ys else 0.5
+    return _LOW[kind] * s
+
+
 def pos(item, where, ref, W=260, H=200, s=None, icol=None):
     """one position picture: `item` (a picture kind) placed `where` (on, under, in, behind, front, between, next, beside)
     a `ref` (table, chair, box, cones, bush, tree, trees)."""
@@ -588,13 +615,15 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
     gy = H - 6                                  # ground line
     body = f'<line x1="2" y1="{gy}" x2="{W-2}" y2="{gy}" stroke="#9aa3ad" stroke-width="3"/>'
     it = lambda x, y: pkpic(item, x, y, s, icol) if item else ""      # item None: the place alone (to draw in)
+    # "on": the item's lowest point rests ON the surface (picture fixes, 4 Dec: it floated above the lid or seat)
+    sit = lambda y: y - (_pos_low(item, s) if item else s / 2) + 2
     if ref in ("table", "chair"):
         tw, th = W * 0.62, H * 0.5
         tx, ty = (W - tw) / 2, gy - th
         draw = _table(tx, ty, tw, th) if ref == "table" else _chair(tx, gy - th * 1.5, tw, th * 1.5)
         top = ty if ref == "table" else gy - th * 1.5 + th * 1.5 * 0.45
         if where == "on":
-            body += draw + it(W / 2, top - s / 2)
+            body += draw + it(W / 2, sit(top))
         elif where == "under":
             body += draw + it(W / 2, gy - s / 2 - 2)
         else:                                    # next to
@@ -605,7 +634,7 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
         if where == "in":
             body += _box_back(bx, by, bw, bh) + it(bx + bw * 0.56, by - s * 0.12) + _box_front(bx, by, bw, bh)
         elif where == "on":
-            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, by - bh * 0.09 - s / 2)
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.56, sit(by - bh * 0.09))
         elif where == "behind":                  # at the back, peeking out at the side: part hidden, not in
             body += it(bx + bw * 1.1, gy - bh * 0.22 - s / 2) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
         elif where == "front":

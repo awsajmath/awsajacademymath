@@ -52,8 +52,8 @@ L = dict(
     prereq=[
         dict(q=f'Circle the model that matches the map.{V(stack(caption(scene([("tree", .25, .4, 80), ("pond", .7, .6, 110)], W=260, H=160), "map", fs=22), side(F(scene([("pond", .25, .6, 110), ("tree", .72, .4, 80)], W=200, H=130, style="model")), F(scene([("tree", .25, .4, 80), ("pond", .7, .6, 110)], W=200, H=130, style="model")), gap=20), gap=14))}',
              a="the model on the right (the tree is on the left, the pond on the right)", slide="Circle the model that matches the map."),
-        dict(q=f'Circle what comes first.{V(stack(F(land("house", 120)), F(land("school", 120)), gap=18))}',
-             a="the house, at the top (you leave the house first, then go to school)", slide="Circle what comes first: house or school."),
+        dict(q=f'Sara walks from the house to school. Circle what comes first.{V(stack(_road([("house", "up"), ("school", "up")], W=300, H=200, start=True), side(F(land("house", 100)), F(land("school", 100)), gap=30), gap=14))}',
+             a="the house, on the left (Sara leaves the house first, then goes to school)", slide="Sara walks from the house to school. Circle what comes first."),
     ],
     intro=dict(
         vocab=[("map", "a picture that shows where places are"), ("route", "the way you go"), ("first, next", "the order we pass things")],
@@ -78,8 +78,8 @@ L = dict(
              notes="A child walks a finger along the road from the house. ASK: 'What does Sara pass first?' (the trees) 'Next?' (the park) 'Where does the road end?' (school). "
                    "All say: 'First, I pass the trees. Next, I pass the park.'"),
         dict(prompt="Find the carpet on our class map.",
-             svg=room([("table", .25, .3, 80), ("shelf", .78, .2, 80), (None, .72, .62, 90)], W=460, H=320, write=True),
-             a="in the dashed space, next to the door (as in our classroom)",
+             svg=room([("table", .25, .3, 80), ("shelf", .78, .2, 80), ("carpet", .7, .52, 90)], W=460, H=320, write=True),
+             a="the pink carpet, next to the door (as in our classroom)",
              notes="Show big paper shaped like the classroom with the door and windows drawn. Show a photo of the carpet. ASK: 'Where is our carpet? Is it next to the door?' "
                    "A child puts the photo on the map. Do the same for the tables and the book shelf. SAY: 'The carpet is next to the door.'"),
         dict(prompt="Find the treasure. Look for the X.",
@@ -96,7 +96,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Draw the way from the house to the school.", svg=_road([("house", "up"), ("palms", "down"), ("school", "up")], W=380, H=280, trace=True),
              a="a line traced along the road from the house to the school"),
-        dict(stars=1, prompt="Circle what Sara passes first.", svg=_road([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")], W=380, H=280, write=True),
+        dict(stars=1, prompt="Circle what Sara passes first.", svg=_road([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")], W=380, H=280, write=True, start=True),
              a="the palm trees (first after the house)"),
         dict(stars=2, prompt="Draw the park next to the trees.", svg=_road([("house", "up"), ("palms", "down"), ("park", "down"), ("school", "up")], W=380, H=280, gap_at=(2,)),
              a="a park (swings or a slide) drawn in the dashed box next to the trees"),
@@ -104,9 +104,12 @@ L = dict(
              a="the child's house at the start and the school at the end; any place they pass in the middle"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Show the way on the map. 2. Explain what is first.",
-             svg=_road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=520, H=240), work="",
-             a="first the shop, next the palm trees, last the school. “First, I pass the shop. Next, I pass the trees.”"),
+        dict(prompt="Draw the way from the house to the school.",
+             svg=_road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=380, H=260, trace=True), work="",
+             a="a line traced along the road from the house to the school"),
+        dict(prompt="Circle what you pass first.",
+             svg=_road([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")], W=380, H=260, write=True, start=True), work="",
+             a="the shop. “First, I pass the shop. Next, I pass the trees.”"),
     ],
 )
 L["sheet_skip"] = ["learn", "ido", "wedo"]
@@ -236,12 +239,18 @@ for p, g in zip(L["youdo"], [
         watch="Drawing things out of order. Response: “What do you pass first? Draw it first, near your house.”", reveals="Recalls a real route and puts places in order."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
+    _gd(intro="In this problem we draw the way from the house to the school.",
+        steps=["Start at the house.", "Trace the road with a finger.", "Draw the line to the school."],
+        tools=[ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])],
+        point="A route goes from the start to the end along the road.", reveals="Draws from the house along the road to the school. Note who starts at the school.",
+        ell="Frame: “I go from the ___ to the ___.”", tier2="Allow tracing with a finger first.",
+        watch="Starting at the school. Note it; do not correct during the exit ticket."),
     _gd(intro="In this problem we follow a map. What do we pass first?",
-        steps=["Start at the house.", "Walk a finger along the road.", "Say what comes first and next.", "Say where it ends."],
+        steps=["Start at the house.", "Walk a finger along the road.", "Circle the first thing: the shop.", "Say what comes first and next."],
         tools=[ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])],
         point="Follow a map and say the places in order from the start.", reveals="Names the shop, then the trees, then the school. Note who skips or jumbles the order.",
         ell="Frame: “First, I pass the ___. Next, I pass the ___.”", tier2="Allow pointing to each place first.",
-        watch="Starting at the school. Note it; do not correct during the exit ticket."),
+        watch="Circling the school. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
 
 # ---------- 4-box warm-up, 2x2, easy to hard (Tim, 24 Nov: PK uses 4 boxes like other grades) ----------
@@ -317,6 +326,9 @@ _add26(L, {
                         "“Your map shows the way you really go, in order.”", [ROAD([("house", "up"), (None, "down"), ("school", "up")])])),
     ],
     "exit": [
+        (None, None, _S(["Move a toy person along a paper road from the house to the school."],
+                        ["Trace the road with a finger first.", "Then draw the line with a pencil."],
+                        "“The road takes us from the house to the school.”", [ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])])),
         (None, None, _S(["Move a toy person along a paper road: house, shop, trees, school."],
                         ["Walk a finger along the map.", "Hold up 1 finger at the shop, 2 at the trees."],
                         "“First the shop, next the trees, last the school.”", [ROAD([("house", "up"), ("shop", "down"), ("palms", "up"), ("school", "down")])])),
@@ -385,7 +397,7 @@ set_best(L, {
              [_gm("wedo", 2), b.PS("park", [["treasure", "next to", "palm"]], ask="next to", above=True), b.POS("teddy")], _mb("wedo", 3, ask="next to park")],
     "youdo": [_mb("youdo", 0), _mb("youdo", 1, ask="first"), _mb("youdo", 2, ask="next to trees"),
               [_HS, b.PS("park", [["house", "on", "road"], ["school", "on", "road"]], above=True, path=["house", "school"]), {"k": "grid", "cols": 8, "rows": 4}]],
-    "exit": [_mb("exit", 0, ask="first")],
+    "exit": [_mb("exit", 0), _mb("exit", 1, ask="first")],
 })
 set_support_tools(L, {
     "warm": [(b.CN(6, rows=3, color="red"), b.NC(5, 7)), (b.PB(["square", "triangle"]), b.S2("circle", "triangle", "square", show=["sides"])),
@@ -395,7 +407,7 @@ set_support_tools(L, {
     "wedo": [_ms("wedo", 0), (b.PS("classroom", [["carpet", "next to", "door"]], above=False), b.GMAP(cols=8, rows=6, items=[[0, 3, "door"], [1, 3, "carpet"]], char="none")),
              (b.PS("park", [["treasure", "next to", "palm"]], above=False), _gm("wedo", 2)), _ms("wedo", 3)],
     "youdo": [_ms("youdo", 0), _ms("youdo", 1), _ms("youdo", 2), (b.PS("park", [["house", "on", "road"], ["school", "on", "road"]], above=False), _HS)],
-    "exit": [_ms("exit", 0)],
+    "exit": [_ms("exit", 0), _ms("exit", 1)],
 })
 
 
@@ -411,7 +423,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the model that matches the map.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the model on the right (the tree is on the left, the pond on the right)', tool={'k': 'gridmap', 'cols': 4, 'rows': 3, 'items': [[1, 1, 'tree'], [2, 1, 'pond']], 'start': [0, 0], 'mode': 'arrows', 'label': 'Grid map: the map'}),
-        dict(mode='hold_up', card='word', prompt='Show the house card or the school card.', choices=['house', 'school'], answer='house', correct_when='Shows house: the house, at the top (you leave the house first, then go to school)', tool={'k': 'numbertrack', 'from': 1, 'to': 2, 'marker': 1}),
+        dict(mode='hold_up', card='picture', prompt='Show the house card or the school card.', choices=['house', 'school'], answer='house', pics={'house': land('house', 84), 'school': land('school', 84)}, correct_when='Shows house: the house (Sara leaves the house first, then goes to school)', tool={'k': 'numbertrack', 'from': 1, 'to': 2, 'marker': 1}),
     ],
     "ido": [
         dict(mode='point', prompt='Point to the house.', correct_when='Points to the house goes at the start of the road', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
@@ -419,17 +431,18 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='point', prompt='Point to what is next.', correct_when='Points to first the palm trees, next the park', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'palms'], [4, 0, 'park'], [6, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
-        dict(mode='point', prompt='Point to the carpet on our class map.', correct_when='Points to in the dashed space, next to the door (as in our classroom)', tool={'k': 'gridmap', 'cols': 8, 'rows': 6, 'items': [[0, 3, 'door'], [1, 3, 'carpet']], 'char': 'none'}),
+        dict(mode='point', prompt='Point to the carpet on our class map.', correct_when='Points to the pink carpet, next to the door (as in our classroom)', tool={'k': 'gridmap', 'cols': 8, 'rows': 6, 'items': [[0, 3, 'door'], [1, 3, 'carpet']], 'char': 'none'}),
         dict(mode='point', prompt='Point to the X.', correct_when='Points to next to the palm tree. “The treasure is next to the tree.”', tool={'k': 'gridmap', 'cols': 6, 'rows': 4, 'items': [[1, 2, 'palm'], [4, 2, 'bush'], [1, 0, 'park'], [4, 0, 'house']], 'start': [0, 0], 'mode': 'arrows', 'goal': [2, 2]}),
         dict(mode='build', prompt='Use a counter on the map to show the shop next to the park.', correct_when='Builds it: in the dashed box, next to the park', tool={'k': 'gridmap', 'cols': 9, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'palms'], [4, 0, 'park'], [8, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
     ],
     "youdo": [
         dict(mode='build', prompt='Use a counter on the map to show the way from the house to the school.', correct_when='Builds it: a line traced along the road from the house to the school', tool={'k': 'gridmap', 'cols': 5, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'palms'], [4, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '4 right', 'showRoute': True}),
-        dict(mode='point', prompt='Point to what Sara passes first.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the palm trees (first after the house)', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'palms'], [4, 0, 'park'], [6, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
+        dict(mode='tap', card='picture', prompt='Point to what Sara passes first.', choices=['trees', 'park', 'school'], answer='trees', pics={'trees': land('palms', 84), 'park': land('park', 84), 'school': land('school', 84)}, correct_when='Points to the palm trees (first after the house)', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'palms'], [4, 0, 'park'], [6, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
         dict(mode='build', prompt='Use a counter on the map to show the park next to the trees.', correct_when='Builds it: a park (swings or a slide) drawn in the dashed box next to the trees', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'palms'], [6, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
         dict(mode='build', prompt='Use a counter on the map to show your house and your school on the map.', correct_when="Builds it: the child's house at the start and the school at the end; any place they pass in the ...", tool={'k': 'gridmap', 'cols': 5, 'rows': 3, 'items': [[0, 2, 'house'], [4, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '4 right', 'showRoute': True}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to first the shop, next the palm trees, last the school. “First, I pass the shop. Next, I pass the ...', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
+        dict(mode='point', prompt='Show the way from the house to the school with your finger.', correct_when='Moves a finger along the road from the house to the school', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
+        dict(mode='tap', card='picture', prompt='Point to what you pass first.', choices=['shop', 'trees', 'school'], answer='shop', pics={'shop': land('shop', 84), 'trees': land('palms', 84), 'school': land('school', 84)}, correct_when='Points to the shop. “First, I pass the shop.”', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
     ],
 })
