@@ -3,7 +3,7 @@ Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 10 teaching slides, 
 pre-teach and its Guide D teaching guide (Curriculum Hub). Estimate = a good guess of where a number goes. Read the 2
 ends, find halfway first (10 to 20: 15), then decide which end the number is closer to. A 0 to 10 line above the 10 to
 20 line shows 13 sits like 3 and 19 like 9. Estimates may differ: accept a range. Pictures are our own: big number
-lines, halfway marks, arrows, a paint spill. Test formats practised: circle 1 answer, True / False.
+lines, halfway marks, arrows, a paint spill. Test formats practiced: circle 1 answer, True / False.
 K rules: at most 2 frame lines a problem, 4-page sheet. Year build yb71."""
 from defs._yb71 import N, attach, finish_warm, guide, gd, fr, TF, wq, Wm, nc, W, choices, pick, kline, kdraw, spill, stack2
 from defs._yb18 import wshapes
@@ -98,7 +98,7 @@ L["guide"] = guide(
     avoid="Counting every mark (estimate instead). Asking for one exact answer. Saying halfway of 10 to 20 is 5.",
     strands=["shape (last term)", "counting (fluency)", "1 more (last month)", "addition within 10 (last term)"],
     checks=["7 on a 0 to 10 line.", "Halfway on 0 to 10 is 5.", "2 is closer to 0."],
-    gate="if children cannot find halfway or say “closer to” on a 0 to 10 line, run the TA pre-teach first: children in a line, “Who is closer to the door?”",
+    gate="if children cannot find halfway or say “closer to” on a 0 to 10 line, run the instructional assistant pre-teach first: children in a line, “Who is closer to the door?”",
     vocab=[("estimate", "a good guess"), ("halfway", "the middle of the line"), ("closer to", "nearer to")],
     words=["“What is the start? What is the end?”", "“What number is halfway? How do you know?”", "“Is it closer to 10 or to 20?”",
            "“Use the 0 to 10 line to help you.”"],
@@ -130,7 +130,7 @@ attach(L, {
           "Frame: “After 6 comes 7.”", "Put a finger on each mark.", "Writing 8. Response: “Touch every mark. What comes after 6?”", tools=[NL(0, 10, labels="all")]),
         N("In this problem we find halfway.", "Halfway is the middle: 5 steps from 0 and 5 steps from 10.", ["Find both ends.", "Find the middle mark.", "Write 5."],
           "Halfway: 2 hands meet in the middle.", "Fold a 0 to 10 paper strip in half.", "Writing 10. Response: “10 is the end. Where is the middle?”",
-          stuck="Gate: run the TA pre-teach midpoint game first.", tools=[NL(0, 10)]),
+          stuck="Gate: run the instructional assistant pre-teach midpoint game first.", tools=[NL(0, 10)]),
         N("In this problem we say which end is closer.", "2 is 2 steps from 0 and 8 steps from 10, so 2 is closer to 0.", ["Find 2.", "Look at 0. Look at 10.", "Circle 0."],
           "Frame: “2 is closer to 0.”", "Hop a finger from 2 to each end and count the hops.", "Circling 10. Response: “Which end did you reach first?”", tools=[NL(0, 10)]),
     ],
@@ -391,3 +391,52 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put a counter on the line to show 18.', correct_when='Builds it: after 15, close to 20', tool={'k': 'numberline', 'from': 10, 'to': 20, 'labels': 'ends', 'marks': [15]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 3 type, draw an arrow to estimate): halfway and "before or after" are done; students draw the arrow
+add_problem(L, "wedo", dict(wide=True, prompt="Draw an arrow to estimate 13.", svg=kdraw(10, 20, 10, label_list=[10, 15, 20], mid=H),
+                            work=fr("15 is halfway.") + fr("13 is less than 15. It goes before halfway."), a="before 15, between 10 and 15",
+                            notes="Partly worked: halfway (15) is found, and 13 is before halfway. Students draw the arrow between 10 and 15."),
+            dict(intro="In this problem we finish the last step.", point="15 is halfway. 13 is less than 15, so the arrow goes before halfway, between 10 and 15.",
+                 steps=["Read the first line: 15 is halfway.", "Read the second line: 13 goes before halfway.", "Students draw the arrow between 10 and 15."],
+                 say="“15 is halfway. 13 is less. Before or after 15? Draw your arrow.”", student="“13 is closer to 10 than 20.”",
+                 ell="Frame: “___ is before halfway.”", tier2="Lay a 0 to 10 strip on top: 3 on the top line, straight down to 13.",
+                 watch="Drawing the arrow after 15. Response: “Is 13 more or less than 15?”",
+                 stuck="Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5.", tools=[NL(10, 20, marks=[15])]),
+            S([FOLD, "Put a counter before the fold for 13."], ["Draw the line with 15 in the middle.", "13 is less: draw the arrow before 15."],
+              "“13 is less than 15, so it goes before halfway.”", [NL(10, 20, marks=[15, 13]), RK(13)]),
+            best=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 13}, {"k": "rekenrek", "beads": 20, "show": 13}],
+            tools=({"k": "rekenrek", "beads": 20, "show": 13}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15]}),
+            nopencil=dict(mode='build', prompt='Put a counter on the line to show 13.', correct_when='Builds it: before 15, between 10 and 15',
+                          tool={'k': 'numberline', 'from': 10, 'to': 20, 'labels': 'ends', 'marks': [15]}),
+            at=0)
+# decision 7: 3 ★ of one type in a row ("Is ___ closer to 10 or to 20? Circle."): 19, 12 and a new 17
+move(L, "youdo", 2, 1)
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Is 17 closer to 10 or to 20? Circle.", svg=kline(10, 20, 1, label_list=[10, 17, 20], mid=H),
+                             work=fr(pick("10", "20")), a="20"),
+            dict(intro="In this problem we say which end is closer.", point="★ 17 is after halfway (15), so it is closer to 20.", steps=["Find 17.", "Is it after 15?", "Circle 20."],
+                 tell="“Look at halfway first.”", ell="Frame: “17 is closer to 20.”", tier2="Hop from 17 to each end and count the hops.",
+                 watch="Circling 10. Response: “Is 17 before or after 15?”",
+                 stuck="Reteach the prerequisite: closer on 0 to 10. Hop from 2 to each end: 2 hops to 0, 8 hops to 10. Fewer hops is closer.",
+                 tools=[NL(10, 20, marks=[15, 17])]),
+            S(["Put a counter on 17 on a 10 to 20 track.", "Hop to 20: 3 hops. Hop to 10: 7 hops."], ["Draw the line with 15 in the middle.", "17 is after 15."],
+              "“3 hops to 20, so 17 is closer to 20.”", [NTR(10, 20, marker=17)]),
+            best=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15, 17]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 17}, {"k": "rekenrek", "beads": 20, "show": 17}],
+            tools=({"k": "numbertrack", "from": 10, "to": 20, "marker": 17}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15, 17]}),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the closer end.', choices=[10, 20], answer=20, correct_when='Points to or taps 20: 20',
+                          tool={'k': 'numberline', 'from': 10, 'to': 20, 'labels': 'ends', 'marks': [15, 17]}),
+            at=2)
+_H = "Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5."
+_C = "Reteach the prerequisite: closer on 0 to 10. Hop from 2 to each end: 2 hops to 0, 8 hops to 10. Fewer hops is closer."
+_O = "Reteach the prerequisite: count 10 to 20 on a number track, finger on each box."
+fill_teacher(L, {
+    "prereq": [("“Touch each mark. What comes after 6?”", _O), ("“Where do the 2 halves meet?”", None), ("“Hop to each end. Which is fewer hops?”", _H)],
+    "ido": [(None, _H), ("“3 on the top line. Go straight down. What is under it?”", _H), ("“Is 17 before or after halfway?”", _C)],
+    "wedo": [(None, None), ("“Is 12 more or less than 15?”", _C), ("“Between means in the gap.”", _O), ("“Where is 15? Is the arrow there?”", _H),
+             ("“Which end is the arrow near?”", _C)],
+    "youdo": [(None, _C), (None, _C), (None, None), (None, _O), (None, _H), (None, _C), (None, _C), (None, _H), (None, _H)],
+    "exit": [("“Read it yourself. Find halfway first.”", _H), ("“Read it yourself. Find halfway first.”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "closer to 10 or to 20" problems
