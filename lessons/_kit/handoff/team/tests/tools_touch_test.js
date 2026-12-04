@@ -16,6 +16,8 @@
 //  6. Show steps: one step a tap, with words; after the answer the steps play by themselves (Pause / Play) and Start
 //     again stops them; with reduced motion nothing plays by itself.
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
+//  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
+//     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -309,6 +311,46 @@ async function steps(b) {
   }
 }
 
+// ---------------------------------------------------------------- 8: Clear
+async function clearBtn(b) {
+  console.log('8. Clear on the bottom bar, and it works');
+  for (const k of KEYS) {
+    const { ctx, p } = await open(b); await tool(p, k);
+    const r = await p.evaluate(async ([k, C, cfg]) => {
+      const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+      const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
+      if (cfg) { window.LESSON.best = window.LESSON.best || {}; window.LESSON.best[pk] = { tools: [cfg] }; c._canLoad = null; const L = c.v.bar.querySelector('[data-t="load"]'); if (L && !L.disabled) { L.click(); await sleep(150); } }
+      const vis = e => !!e && !e.hidden && getComputedStyle(e).display !== 'none' && e.getBoundingClientRect().width > 0;
+      const btns = [...c.v.bar.querySelectorAll('[data-t="clear"], [data-t="reset"]')].filter(vis);
+      const cl = btns.find(e => /^Clear/.test(e.getAttribute('aria-label') || ''));
+      out.bar = !!cl; out.gear = [...c.v.gear.querySelectorAll('button')].some(e => /^Clear$/i.test((e.textContent || '').trim()));
+      if (!cl) return out;
+      const start = JSON.stringify(Object.assign({}, c.s, { ink: undefined }));
+      // moves: taps on the picture's parts and the first − / + under it, and a pen line
+      const ps = [...c.v.box.querySelectorAll(c.def.parts || '[data-x]')];
+      for (let i = 0; i < Math.min(4, ps.length); i++) { try { c.def.tap && c.def.tap(c, ps[(i * 5) % ps.length], ps[(i * 5) % ps.length].getBoundingClientRect()); } catch (e) { } await sleep(40); }
+      const plus = c.v.vals.querySelector('[data-cd="1"]'); if (plus && !plus.disabled) { plus.click(); await sleep(60); }
+      c.s.ink.push({ t: 'pen', c: 'ink', d: [[10, 10], [60, 60]] }); c.draw(); await sleep(40);
+      out.moved = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) !== start;
+      // the bar is painted again after the moves: find the button again
+      const cl2 = [...c.v.bar.querySelectorAll('[data-t="clear"], [data-t="reset"]')].filter(vis).find(e => /^Clear/.test(e.getAttribute('aria-label') || ''));
+      cl2.click(); await sleep(250);
+      out.ink = c.s.ink.length;
+      out.back = JSON.stringify(Object.assign({}, c.s, { ink: undefined })) === start;
+      out.own = cl2.dataset.t === 'clear';
+      return out;
+    }, [k, C, PROB[k]]);
+    ok(r.bar, `${k}: a Clear button on the bottom bar`);
+    ok(!r.gear, `${k}: Clear is not behind the gear`);
+    if (r.bar) {
+      ok(r.ink === 0, `${k}: Clear wipes the drawing (${r.ink} lines left)`);
+      if (!r.own) ok(r.back, `${k}: Clear (the same as Start again here) brings back the start (moved ${r.moved})`);
+    }
+    ok(!p.errs.length, `${k}: Clear: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+    await ctx.close();
+  }
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -332,7 +374,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

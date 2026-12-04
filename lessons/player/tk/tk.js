@@ -415,8 +415,13 @@
     V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack');
   }
   const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
+  // the tool's own Clear (Tim, 4 Dec: "every tool needs a clear button", on the bottom bar, never behind the gear): a
+  // button marked clear: true, or one that wipes everything the class added (Clear, Empty, Rub out, Take away every ...)
+  const CLR_K = ['clear', 'clr', 'empty', 'rub', 'pins'], CLR_NOT = /\b(this|part)\b/i;
+  const clearCtl = ctx => ctlList(ctx).find(c => c.t === 'btn' && (c.clear || (CLR_K.includes(c.k) && !CLR_NOT.test(c.label || ''))));
   function ctlHTML(ctx, inGear) {
-    return ctlList(ctx).filter(c => !!c.opt === !!inGear).map(c => {
+    const clr = clearCtl(ctx);
+    return ctlList(ctx).filter(c => !!c.opt === !!inGear && c !== clr).map(c => {
       const k = esc(c.k), lab = esc(c.label || '');
       if (c.t === 'step') {
         const lo = c.min != null && +c.val <= c.min, hi = c.max != null && +c.val >= c.max;
@@ -478,7 +483,10 @@
       `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
       BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
       BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' }) +
-      BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' }) +
+      // Clear: the tool's own clear and the drawing; a tool with no clear of its own has one button, Clear = Start again
+      (clearCtl(ctx) ? BB('clear', 'eraser', 'Clear', { title: 'Clear: ' + (clearCtl(ctx).label || 'clear').replace(/^Clear:?\s*/i, '').toLowerCase() + ', and the drawing', ws: 'Clear' }) +
+        BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' })
+        : BB('reset', 'eraser', 'Clear', { title: ctx.loaded ? 'Clear: back to the problem as loaded, the drawing wiped' : 'Clear: back to how it opened, the drawing wiped', ws: 'Clear' })) +
       '</div>' + `<button type="button" class="wy-b wyfb" data-t="fb" title="Feedback on this tool: tell us what is wrong or what you need" aria-label="Feedback on this tool">${FBPILL()}</button>` +
       BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help' });
     // the words of the step on show, big, under the picture
@@ -529,6 +537,12 @@
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
+    if (t === 'clear') {
+      const c = clearCtl(ctx); stopLoop(ctx); if (ctx.stp) leaveSteps(ctx, true);
+      if (c && !c.dis) ctx.act(() => { const r = c.run(); ctx.s.ink = []; return r === false && !ctx.s.ink.length ? false : undefined; });
+      else { ctx.s.ink = []; ctx.draw(); }
+      return ctx.toast('Cleared');
+    }
     if (t === 'load') return loadThis(ctx);
     if (t === 'steps') return nextStep(ctx);
     if (t === 'play') { if (!ctx.stp) return; if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
