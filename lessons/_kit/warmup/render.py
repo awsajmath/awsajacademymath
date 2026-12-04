@@ -171,7 +171,7 @@ def ndig(v): return len(re.sub(r'[,.:]', '', v))
 
 def fit_svg(s, maxw_px, maxh_px, minw_px=0):
     """Scale an SVG so it is as big as the card allows (focus picture rule)."""
-    m = re.search(r'width="([0-9.]+)" height="([0-9.]+)"', s)
+    m = re.search(r'width="([0-9.]+)(?:px)?" height="([0-9.]+)(?:px)?"', s)
     if not m: return s
     w, h = float(m.group(1)), float(m.group(2))
     f = min(maxw_px / w, maxh_px / h)

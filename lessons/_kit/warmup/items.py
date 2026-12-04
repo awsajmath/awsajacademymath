@@ -156,8 +156,11 @@ def b10(n, s=7):
     return svg.base10_hto(n // 100, n // 10 % 10, n % 10, s=s)
 
 
-def clock(h, m, f=1.0):
-    return scale(svg.clock(h, m, r=62), f)
+def clock(h, m, f=1.0, key=False):
+    """The ONE shared clock (lessons/_kit/clock.py): hour hand blue and short, minute hand red and long. Drawn at
+    170 px (4.5 cm), scaled by f; the papers never print it below 4.5 cm (min_h_mm)."""
+    from clock import clock_svg
+    return clock_svg(h, m, size=170 * f, key=key)
 
 
 def big(t, size=None):
@@ -376,7 +379,8 @@ def other(domain, grade, level, rng):
         if gi <= 2 or sup:
             h = rng.randint(1, 12)
             if sup or gi <= 1:
-                return item('time', grade, level, f"Circle {h}:00.", {'type': 'circle', 'options': [clock(h, 0, .9), clock(12, h * 5 % 60, .9)], 'right': 0},
+                wrong = (h % 12 + 1, 0) if h == 12 else (12, h * 5 % 60)          # never the same time as the right one
+                return item('time', grade, level, f"Circle {h}:00.", {'type': 'circle', 'options': [clock(h, 0, .9), clock(*wrong, .9)], 'right': 0},
                             mistakes='The second clock: mixed up the hour and minute hands.', say='The short hand shows the hour.',
                             stuck="Show o'clock on the clock tool.")
             m = 30
