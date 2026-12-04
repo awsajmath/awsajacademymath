@@ -113,7 +113,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept sensible estimates: two partners can differ and both be right.</p>
 <h4>Skip if overloaded</h4><p>Protect: halfway, closer to, place and explain. Leave the ★★★ Tiny and Huda problems until closer-to on 100s is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>934 is closer to 900 than 1,000. Shows: closer-to reasoning between marks.</li><li>250 goes a quarter of the way along 0 to 1,000. Shows: placing and explaining an estimate.</li></ul>
-<h4>Show call</h4><p>Show Ron's arrow for 685 drawn just after 600 on a 0 to 1,000 line in 100s. “What mistake has Ron made? Show a better estimate.” (685 is past halfway between 600 and 700, so it is closer to 700.)</p>""",
+<h4>Show call</h4><p>Show Rami's arrow for 685 drawn just after 600 on a 0 to 1,000 line in 100s. “What mistake has Rami made? Show a better estimate.” (685 is past halfway between 600 and 700, so it is closer to 700.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Halfway between ___ and ___ is ___.” “___ is more / less than halfway, so it is closer to ___.”</p><h4>Support</h4><p>Keep a big 0 to 1,000 line with 500 in red, and 100 flats, on display.</p>""",
 }

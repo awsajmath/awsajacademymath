@@ -213,7 +213,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A written × 50 method. Counting past 1,000. Sliding back into 5s (100, 105).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, place value, 10 more.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 5s.</li><li>Count in 100s.</li><li>50 + 50 = 100.</li></ul>
-<div class="dnm"><b>Gate:</b> if counting in 5s is shaky, stay there first (TA pre-teach: 5s on fingers and a 5s track). Counting in 50s is the 5s pattern ten times bigger.</div>""",
+<div class="dnm"><b>Gate:</b> if counting in 5s is shaky, stay there first (instructional assistant pre-teach: 5s on fingers and a 5s track). Counting in 50s is the 5s pattern ten times bigger.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>count in 50s</b> = add 50 each time</li><li><b>multiple of 50</b> = a number we say in the 50s count</li><li><b>50 more / 50 less</b> = the next number / the one before</li></ul>
 <h4>Teacher words</h4><ul><li>“Add another 50. What do we say next?”</li><li>“How many fifties make 100?”</li><li>“50 more than 250 is …? 50 less than 300 is …?”</li></ul>
 <h4>Routine</h4><p>Point to the box, jump +50, say it, write it. Choral, partner, on your own.</p>""",
@@ -249,7 +249,7 @@ for p, g in zip(L["prereq"], [
         ell="Count with hands: show 5 fingers for each number. Frame: “After 20 comes ___.”",
         tier2="Count 5 fingers at a time with a partner's hands.",
         watch="21 (adding 1). Response: “We count in 5s. 20 and 5 more.”",
-        stuck="Gate: if counting in 5s is shaky, run the TA pre-teach (5s on fingers and a track) first."),
+        stuck="Gate: if counting in 5s is shaky, run the instructional assistant pre-teach (5s on fingers and a track) first."),
     _gd(intro="In this problem we add 50 and 50.",
         steps=["Show 50 dh and 50 dh.", "2 fifties make 100.", "Write 100."],
         tools=[{"k": "coins", "coins": [50, 50], "total": False}, NL50(0, 100, jumps=[[0, 50, "+50"], [50, 100, "+50"]])],

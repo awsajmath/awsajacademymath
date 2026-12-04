@@ -109,7 +109,7 @@ L["warm_guide"] = warm_guide("Read every box aloud. Help: make 10 (9 + 1 + 4); t
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find how many tens make 1 hundred.", steps=["Count in tens to 100.", "Count the tens: 10."], tools=[{"k": "hundred", "end": 100, "multiples": 10}],
         point="1 hundred = 10 tens.", say="“Lay 10 rods on a flat.”", ell="Choral count in tens.", tier2="Put 10 rods on top of a flat.",
-        watch="Writing 100. Response: “How many rods?”", stuck="Gate: if this is shaky, run the TA pre-teach with bundles of straws."),
+        watch="Writing 100. Response: “How many rods?”", stuck="Gate: if this is shaky, run the instructional assistant pre-teach with bundles of straws."),
     _gd(intro="In this problem we find what the 3 in 234 is worth.", steps=["The 3 is in the tens.", "Circle 30."], tools=[PV(234)],
         point="Value of a digit: the standard partition.", say="“What is the 3 worth?”", ell="Frame: “The 3 is worth 30.”", tier2="Build 234 with blocks.", watch="Writing 3. Response: “Count the rods in 10s.”"),
     _gd(intro="In this problem we find the same as 1 ten.", steps=["A rod is 1 ten.", "Count its cubes: 10.", "Circle 10 ones."], tools=[{"k": "bundles", "tens": 1, "ones": 0}],

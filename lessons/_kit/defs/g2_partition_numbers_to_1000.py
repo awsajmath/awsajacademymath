@@ -89,7 +89,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>538 = 500 + 3 + 8 (the tens digit, not its value). Other ways to partition come next lesson.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add facts, time, money, subtract tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition a 2-digit number: 24 = 20 + 4.</li><li>Part-whole model to 100.</li><li>Count hundreds, tens and ones.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student writes 24 = 2 + 4, stop. Build 24 with rods and cubes and partition it in a part-whole model (TA pre-teach) before 3-digit numbers.</div>""",
+<div class="dnm"><b>Gate:</b> if a student writes 24 = 2 + 4, stop. Build 24 with rods and cubes and partition it in a part-whole model (instructional assistant pre-teach) before 3-digit numbers.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>partition</b> = split a number into parts</li><li><b>part</b> = a piece of the whole</li><li><b>whole</b> = all of it, the number</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the value of this digit? Where is it?”</li><li>“What is the whole? What are the parts?”</li><li>“Write it as an addition: ___ + ___ + ___.”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it: place, value, part, addition. Choral, partner, alone.</p>""",

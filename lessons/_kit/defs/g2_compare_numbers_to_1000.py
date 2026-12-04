@@ -80,7 +80,7 @@ L["guide"] = guide(
     avoid="Comparing the ones first or the first digit you see. The “crocodile” story: say “greater than” and “less than”.",
     strands=["addition (fluency)", "multiplication (last week)", "counting (last month)", "place value (last term)"],
     checks=["64 is greater than 46.", "3 hundreds 0 tens 5 ones = 305.", "38 &lt; 83."],
-    gate="if a student cannot read a 3-digit number in a place value chart, stop: run the TA pre-teach (make 2 numbers with counters and compare the hundreds).",
+    gate="if a student cannot read a 3-digit number in a place value chart, stop: run the instructional assistant pre-teach (make 2 numbers with counters and compare the hundreds).",
     vocab=[("greater than", "more than (&gt;)"), ("less than", "fewer than (&lt;)"), ("place value", "what a digit is worth")],
     words=["“Look at the hundreds first.”", "“The hundreds are the same. What next?”", "“Which is greater? How do you know?”", "“Read it: 476 is greater than 467.”"],
     routine="Line up the numbers, compare hundreds, then tens, then ones; say the sentence, then write the sign.",
@@ -113,7 +113,7 @@ attach(L, {
           "Say “3 hundreds, 0 tens, 5 ones”.", "Make it with counters.", "Writing 35. Response: “There are 0 tens. Write 0.”", tools=[PV(305)]),
         N("In this problem we write a sign.", "3 tens is less than 8 tens, so 38 &lt; 83.", ["Tens: 3 and 8.", "3 is less.", "Write &lt;."],
           "Frame: “38 is less than 83.”", "Give a sign card to turn.", "Writing &gt;. Response: “Read it aloud. Is 38 greater?”",
-          stuck="Gate: if place value is not secure, run the TA pre-teach first.", tools=[NL(0, 100, [38, 83])]),
+          stuck="Gate: if place value is not secure, run the instructional assistant pre-teach first.", tools=[NL(0, 100, [38, 83])]),
     ],
     "ido": [
         N("In this problem we compare 2 numbers in charts.", "The hundreds are worth the most: 3 hundreds beats 2 hundreds.",
