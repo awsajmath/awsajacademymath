@@ -168,7 +168,7 @@ for p, g in zip(L["exit"], [
     _gd(point="64 = LXIV, 99 = XCIX.", ell="Read the numbers aloud.", tier2="Allow the key card.", watch="IC for 99. Response: “Tens then ones: XC and IX.”",
         reveals="Number to numeral, tens then ones."),
     _gd(point="Read by position: XC = 90, VII = 7, so XCVII = 97.", ell="Frame: “XC is ___ because the X is before the C.”", tier2="Allow the key card and letter cards.", watch="Writing 117 (adding XC as 110). Response: “Is the X before or after the C?”",
-        reveals="Students who write 117 need the TA pre-teach tomorrow."),
+        reveals="Students who write 117 need the instructional assistant pre-teach tomorrow."),
 ]): p["guide"] = g
 
 # ---------- Year build upgrade (yb12, 24 Nov rules): spaced 4-box warm-up, student line, Introduce / How to do it /

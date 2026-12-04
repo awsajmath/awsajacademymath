@@ -153,7 +153,7 @@ attach(L, {
         N("In this problem we explain 325 = 300 + 20 + 5.", "3 hundreds, 2 tens, 5 ones: each part is a digit's value.", "Frame: “325 has ___ hundreds, ___ tens and ___ ones.”",
           "Base 10: build 325 and point to each part.", "Writing 3, 2, 5 without the values. Response: “3 hundreds is worth 300.”",
           steps="1. Build 325. 2. Count the flats, rods, cubes. 3. Complete the frame. 4. Say: the same number.", tell="“Each digit has a value.”",
-          reveals="Explains place value in words (the CCSS test format).", tools=[PV(325)]),
+          reveals="Explains place value in words (the CCSS assessment format).", tools=[PV(325)]),
         N("In this problem we check Tiny's answer.", "6 tens + 5 tens = 11 tens = 110, not 1,100.", "Frame: “Tiny is not right because ___.”",
           "Build 11 rods. Exchange 10 for a flat.", "Agreeing with Tiny. Response: “Is 11 tens 1,100?”",
           steps="1. 6 + 5 = 11. 2. 11 tens. 3. 11 tens = 110. 4. Explain.", tell="“Say it in tens first.”", reveals="Scales across 100 correctly.", tools=[PV(110)]),

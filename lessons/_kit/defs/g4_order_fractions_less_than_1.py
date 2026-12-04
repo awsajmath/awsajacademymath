@@ -131,7 +131,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Ordering before converting. Fractions greater than 1 (next step).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, fractions, money, subtract.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Compare two fractions: 9/12 &gt; 3/12.</li><li>Equivalent fractions: 1/5 = 4/20.</li><li>Ascending = smallest first.</li></ul>
-<div class="dnm"><b>Gate:</b> ordering unit fractions and same-denominator fractions must be secure. Run the TA pre-teach: 3/8, 1/8, 5/8, 7/8, 2/8 ascending, then 1/5, 1/7, 1/8, 1/4, 1/3 descending with bars.</div>""",
+<div class="dnm"><b>Gate:</b> ordering unit fractions and same-denominator fractions must be secure. Run the instructional assistant pre-teach: 3/8, 1/8, 5/8, 7/8, 2/8 ascending, then 1/5, 1/7, 1/8, 1/4, 1/3 descending with bars.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>order</b> = put in a line by size</li><li><b>ascending</b> = smallest to greatest</li><li><b>descending</b> = greatest to smallest</li></ul>
 <h4>Teacher words</h4><ul><li>“Are we ordering ascending or descending?”</li><li>“What is the same about these fractions?”</li><li>“How can we make all the denominators the same?”</li><li>“Where does each fraction sit on the number line?”</li></ul>
 <h4>Routine</h4><p>Read it, convert it, place it on the line, say the order, justify it.</p>""",
@@ -151,7 +151,7 @@ L["warm_guide"] = warm_guide(['multiply facts', 'fractions', 'money', 'subtract'
 for p, g in zip(L["prereq"], [
     _gd(intro="We compare 2 fractions with the same denominator.", point="Same denominator: compare the numerators.", say="“Same size parts. Which has more?”", ell="Frame: “9/12 is greater than 3/12.”",
         tier2="Draw two twelfths bars.", watch="Choosing 3/12. “Count the parts: 9 is more than 3.”",
-        stuck="Gate: if this fails, run the TA pre-teach (same-denominator ordering) first."),
+        stuck="Gate: if this fails, run the instructional assistant pre-teach (same-denominator ordering) first."),
     _gd(intro="We make an equivalent fraction.", point="Equivalent fractions by multiplying: 1/5 = 4/20.", say="“5 × what = 20? So 1 × 4 = ?”", ell="Say “times 4, times 4” while pointing top and bottom.",
         tier2="Times table square: find 20 in the 5 column.", watch="Writing 16/20 (adding 15). “Multiply, never add.”"),
     _gd(intro="We check the word ascending.", point="Ascending = smallest first.", say="“Ascending: like climbing stairs, start low.”", ell="Gesture: hand climbing up for ascending, down for descending.",

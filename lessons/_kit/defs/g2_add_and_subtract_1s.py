@@ -101,7 +101,7 @@ L["guide"] = guide(
     avoid="Any exchange (no ones column reaches 10 here). Do not change the tens or hundreds.",
     strands=["addition facts (fluency)", "place value (last week)", "money (last month)", "count on and back (last term)"],
     checks=["34 + 2 = 36.", "46 − 3 = 43.", "5 hundreds, 2 tens and 6 ones is 526."],
-    gate="if students cannot place a 3-digit number into H, T and O columns, stay here. Build numbers on the chart (TA pre-teach) first.",
+    gate="if students cannot place a 3-digit number into H, T and O columns, stay here. Build numbers on the chart (instructional assistant pre-teach) first.",
     vocab=[("ones", "the column on the right: each counter is 1"), ("digit", "one of the numbers 0 to 9 in a number"),
            ("column", "the hundreds, tens or ones part of the chart")],
     words=["“Which column changes when you add 1s?”", "“What ones fact do you already know?”",

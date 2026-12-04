@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Subtracting riyals and dirhams the wrong way (QR 5 − QR 2 and 60 dh = QR 3 and 60 dh). Decimal points (Grade 3).",
     strands=["subtraction (fluency)", "number bonds (last month)", "place value (last week)", "multiplication (last term)"],
     checks=["100 − 65 = 35.", "QR 10 − QR 4 = QR 6.", "50 dh, 25 dh, 10 dh, 5 dh = 90 dh."],
-    gate="if a student cannot find bonds to 100 in 5s and 10s, stop: run the TA pre-teach (count up to 100 dh with coins).",
+    gate="if a student cannot find bonds to 100 in 5s and 10s, stop: run the instructional assistant pre-teach (count up to 100 dh with coins).",
     vocab=[("change", "money you get back"), ("cost", "the price"), ("difference", "how much more")],
     words=["“What does it cost? What do you pay?”", "“Count up to the next riyal.”", "“Now count the riyals.”", "“What is the change?”"],
     routine="Say the cost and the money paid, count up to the next riyal, count up in riyals, add the jumps.",
@@ -121,7 +121,7 @@ attach(L, {
         N("In this problem we subtract riyals.", "10 take 4 is 6.", ["Start at 4.", "Count up to 10.", "QR 6."], "Frame: “QR 10 − QR 4 = QR 6.”",
           "Count up on fingers.", "Writing QR 14. Response: “Take away.”", tools=[NL(0, 10, [[4, 10, "+6"]])]),
         N("In this problem we count coins.", "Count from the biggest coin: 50, 75, 85, 90.", ["Start with 50.", "Add 25: 75.", "Add 10: 85.", "Add 5: 90."], "Frame: “There are 90 dirhams.”",
-          "Touch each coin and say its value.", "Writing 4 (counting coins). Response: “What is each coin worth?”", stuck="Gate: if bonds to 100 are not secure, run the TA pre-teach first.",
+          "Touch each coin and say its value.", "Writing 4 (counting coins). Response: “What is each coin worth?”", stuck="Gate: if bonds to 100 are not secure, run the instructional assistant pre-teach first.",
           tools=[C((), (50, 25, 10, 5))]),
     ],
     "ido": [

@@ -22,6 +22,8 @@ KINDS = {
     'cow': 'cow', 'sheep': 'sheep', 'camel': 'camel', 'ant': 'ant', 'banana': 'banana', 'giraffe': 'giraffe',
     'wolf': 'wolf', 'cakeslice': 'shortcake', 'date': 'date', 'sandwich': 'sandwich',
     'grandma': 'old_woman',          # a new kind (picture fixes, 4 Dec): marks Grandma's house on the PK4 story map
+    'catbody': 'catbody',                     # a whole cat (picture fixes, 4 Dec); 'cat' stays the cat face
+    'childlight': 'child_light', 'childmedium': 'child_medium', 'childdark': 'child_dark',   # a child's face, 3 skin tones (4 Dec)
 }
 
 _cache = {}

@@ -326,8 +326,9 @@ def scene_pairs(kind, n, s=74, per=4, gap=20, cols=None):
 
 
 # ---------- combine two groups ----------
-def tank(a, ka="fish", b=0, kb="fish", W=420, H=230, ca=None, cb=None, sa=46, sb=46, write=False):
-    """a fish tank: a group of a on the left, a group of b on the right, a gap between them."""
+def tank(a, ka="fish", b=0, kb="fish", W=420, H=230, ca=None, cb=None, sa=46, sb=46, write=False, blank=False):
+    """a fish tank: a group of a on the left, a group of b on the right, a gap between them.
+    blank: (with no b) a dashed box on the right, the place to draw the second group."""
     body = (f'<rect x="8" y="18" width="{W-16}" height="{H-26}" rx="8" fill="#d6efff" stroke="{INK}" stroke-width="3"/>'
             f'<rect x="8" y="18" width="{W-16}" height="26" fill="#a9d8f5"/>'
             f'<rect x="2" y="6" width="{W-4}" height="16" rx="4" fill="#555" stroke="{INK}" stroke-width="2"/>'
@@ -346,6 +347,9 @@ def tank(a, ka="fish", b=0, kb="fish", W=420, H=230, ca=None, cb=None, sa=46, sb
         return out
     body += grp(a, ka, 20, W * 0.45, sa, ca)
     if b: body += grp(b, kb, W * 0.55, W - 20, sb, cb)
+    elif blank:
+        body += (f'<rect x="{W*0.56}" y="56" width="{W*0.4}" height="{H-96}" rx="10" fill="white" fill-opacity="0.75" '
+                 f'stroke="#2f6fd1" stroke-width="3" stroke-dasharray="9 7"/>')
     out = svg._svg(W, H, body)
     return _w(out) if write else out
 

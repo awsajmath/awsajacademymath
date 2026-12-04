@@ -17,7 +17,8 @@ L = dict(
     id="PK_Conceptual_subitising_to_10", warm_h=30, check_h=46,
     tools=["dots", "tenframe", "partwhole", "counters"],
     grade="PK4",
-    title="Conceptual subitising to 10",
+    title="Conceptual subitizing to 10",
+    slug="pk-conceptual-subitising-to-10",  # old title "Conceptual subitising to 10" (UK spelling): the slug keeps the live URL
     ican="I can see small groups and say how many in all.",
     ccss="K.CC.B.5, K.OA.A.3",
     wrm="WRM Reception · Spring Block 5 · Step 4",
@@ -90,7 +91,7 @@ L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
 L["sheet_skip"] = ["learn", "ido", "wedo"]
 finish(L)
 
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 4 · Conceptual subitising to 10"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Spring · Block 5 · Step 4 · Conceptual subitizing to 10"
 L["guide_url"] = "https://drive.google.com/file/d/1A8mQRk1x5twLdF7ScfJljrAtGBRrPwBX/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Children see the small groups (parts) inside a number to 10 and say the whole: “I see ___ and ___. There are ___ in all.”</p>

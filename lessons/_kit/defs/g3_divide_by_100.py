@@ -169,7 +169,7 @@ L["guide"] = guide(
     avoid="“Take off two zeros”, “move the decimal point”. Hundredths and decimals (later steps).",
     strands=["add (fluency)", "subtract 4-digit numbers", "factor pairs", "shapes"],
     checks=["1,000 = 10 hundreds.", "300 ÷ 10 = 30 (÷ 10 moves 1 place).", "800 = 8 hundreds."],
-    gate="if ÷ 10 and “1,000 = 10 hundreds” are not secure, ÷ 100 becomes a trick. Run the TA pre-teach: 2,100 ÷ 10 ÷ 10 on the chart.",
+    gate="if ÷ 10 and “1,000 = 10 hundreds” are not secure, ÷ 100 becomes a trick. Run the instructional assistant pre-teach: 2,100 ÷ 10 ÷ 10 on the chart.",
     vocab=[("divide", "split into equal groups"), ("hundred", "100: 10 tens"), ("exchange", "swap 1 thousand for 10 hundreds")],
     words=["“How many groups of 100 are in this number?”", "“Exchange 1 thousand for 10 hundreds. How many hundreds now?”",
            "“÷ 100 is the same as ÷ 10, then ÷ 10. How many places?”", "“Move every digit 2 places to the right.”"],
@@ -212,7 +212,7 @@ finish(L, {
         N("In this problem we find the hundreds in 800.", "800 is 8 groups of 100, so 800 = 8 hundreds.",
           ["Count in 100s to 800.", "Count the hundreds: 8.", "Write 8."], "Frame: “800 = ___ hundreds.”", "Lay out counters of 100.",
           "Writing 80. Response: “How many counters of 100?”", tools=[CT(8), PV(800)],
-          stuck="Gate: if this is not secure, run the TA pre-teach first."),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first."),
     ],
     "ido": [
         N("In this problem we find the hundreds in 700.", "÷ 100 asks: how many groups of 100? 7 counters of 100 make 700, so 700 ÷ 100 = 7.",

@@ -69,7 +69,7 @@
     },
     {
      "id": "PK_Subitise_0_to_5",
-     "title": "Subitise 0 to 5",
+     "title": "Subitize 0 to 5",
      "week": "W11",
      "codes": [
       "K.CC.B.5"
@@ -97,7 +97,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_5",
-     "title": "Conceptual subitising to 5",
+     "title": "Conceptual subitizing to 5",
      "week": "W12",
      "codes": [
       "K.CC.B.5",
@@ -180,7 +180,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Standard",
       "rule": "sampled",
-      "msg": "\"Subitise 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -406,7 +406,7 @@
        "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "Exit ticket 1",
@@ -638,7 +638,7 @@
        "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "You Do 1",
@@ -696,7 +696,7 @@
     },
     {
      "id": "PK_Subitise_0_to_5",
-     "title": "Subitise 0 to 5",
+     "title": "Subitize 0 to 5",
      "week": "W11",
      "codes": [
       "K.CC.B.5"
@@ -724,7 +724,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_5",
-     "title": "Conceptual subitising to 5",
+     "title": "Conceptual subitizing to 5",
      "week": "W12",
      "codes": [
       "K.CC.B.5",
@@ -807,7 +807,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Priority",
       "rule": "sampled",
-      "msg": "\"Subitise 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1033,7 +1033,7 @@
        "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "Exit ticket 1",
@@ -1265,7 +1265,7 @@
        "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "You Do 1",
@@ -1323,7 +1323,7 @@
     },
     {
      "id": "PK_Subitise_0_to_5",
-     "title": "Subitise 0 to 5",
+     "title": "Subitize 0 to 5",
      "week": "W11",
      "codes": [
       "K.CC.B.5"
@@ -1351,7 +1351,7 @@
     },
     {
      "id": "PK_Conceptual_subitising_to_5",
-     "title": "Conceptual subitising to 5",
+     "title": "Conceptual subitizing to 5",
      "week": "W12",
      "codes": [
       "K.CC.B.5",
@@ -1434,7 +1434,7 @@
       "level": "WARN",
       "where": "PK.CC.4 Essential",
       "rule": "sampled",
-      "msg": "\"Subitise 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Subitize 0 to 5\" (PK_Subitise_0_to_5, W11) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1660,7 +1660,7 @@
        "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "Exit ticket 1",
@@ -1892,7 +1892,7 @@
        "image": "/lessons/tests/pk-numbers-0-to-5/paper/PK_CC_4-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Conceptual_subitising_to_5",
-        "title": "Conceptual subitising to 5",
+        "title": "Conceptual subitizing to 5",
         "url": "/lessons/pk-conceptual-subitising-to-5/",
         "week": "W12",
         "problem": "You Do 1",

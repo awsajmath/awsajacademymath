@@ -22,8 +22,8 @@ L = dict(
     id="PK_Subitise_4_and_5", warm_h=30, check_h=46,
     tools=["dots", "tenframe", "counters", "timer"],
     grade="PK4",
-    title="Subitise 4 and 5",
-    slug="pk-subitise-4-and-5",  # keep the live URL
+    title="Subitize 4 and 5",
+    slug="pk-subitise-4-and-5",  # keep the live URL (old title "Subitise 4 and 5", UK spelling)
     ican="I can see 4 and 5 without counting.",
     ccss="K.CC.B.5",
     wrm="WRM Reception · Autumn Block 5 · Step 2",
@@ -89,7 +89,7 @@ L = dict(
 L["sheet_skip"] = ["learn", "ido", "wedo"]   # a list so the lesson stays JSON-safe
 
 # ---------- Guide D (Reception Aut B5 Step 2), keyed to problem types ----------
-L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 2 · Subitise 4 and 5"
+L["guide_src"] = "White Rose Teaching Guide (Guide D) · Reception · Autumn · Block 5 · Step 2 · Subitize 4 and 5"
 L["guide_url"] = "https://drive.google.com/file/d/1ESzQpZlIBppj2dcRA_A_eEqjKck6LXDg/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Children see 4 and 5 in a flash, without counting, and show them on their fingers: “I can see ___ without counting.”</p>

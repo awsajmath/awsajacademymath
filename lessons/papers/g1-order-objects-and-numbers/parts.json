@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g1-order-objects-and-numbers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g1-order-objects-and-numbers/warmup-core.json",
+    "support": "lessons/papers/g1-order-objects-and-numbers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g1-order-objects-and-numbers/homework-core.json",
+    "support": "lessons/papers/g1-order-objects-and-numbers/homework-support.json"
+   }
+  }
+ ]
+}

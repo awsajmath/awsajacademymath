@@ -89,7 +89,7 @@ L["guide"] = guide(
     avoid="Comparing 3 fifths and 35% without changing them first. Mixed numbers and improper fractions.",
     strands=["multiply facts (fluency)", "percentages (last week)", "algebra (last month)", "multiply (last term)"],
     checks=["3 fifths = 60%.", "0.45 is less than 0.5.", "1 half = 0.5 = 50%."],
-    gate="if changing between forms (yesterday) is not secure, compare 3 fifths and 0.3 by making both tenths first (TA pre-teach).",
+    gate="if changing between forms (yesterday) is not secure, compare 3 fifths and 0.3 by making both tenths first (instructional assistant pre-teach).",
     vocab=[("order", "put in size order"), ("ascending", "smallest first"), ("descending", "greatest first")],
     words=["“Are they in the same form? Change them first.”", "“Write them all as hundredths.”", "“Is it more or less than a half?”",
            "“Where does it go on the number line?”"],

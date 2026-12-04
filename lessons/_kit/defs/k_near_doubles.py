@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting all from 1. The × sign. Doubling the wrong number (double 4 for 3 + 4 then adding 1).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), shape (last term), count to 100 (last month), compare (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Double 4 is 8.</li><li>1 more than 6 is 7.</li><li>1 less than 9 is 8.</li></ul>
-<div class="dnm"><b>Gate:</b> if doubles to 5 are not secure, near doubles cannot work. Run the TA pre-teach: build double 4 = 8, then add 1 more counter: 9.</div>""",
+<div class="dnm"><b>Gate:</b> if doubles to 5 are not secure, near doubles cannot work. Run the instructional assistant pre-teach: build double 4 = 8, then add 1 more counter: 9.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>double</b> = 2 groups the same, added</li><li><b>1 more</b> = the next number</li><li><b>near double</b> = a double and 1 more</li></ul>
 <h4>Teacher words</h4><ul><li>“Are the rows the same? Which counter is extra?”</li><li>“Double ___ is ___. 1 more is ___.”</li><li>“How do you know?”</li></ul>
 <h4>Routine</h4><p>Build it, ring the extra one, say it, write it. Choral, partner, on your own.</p>""",
@@ -156,7 +156,7 @@ notes = {
     "prereq": [
         _gd(intro="In this problem we find double 4.", steps=["Count the top row: 4.", "Count the bottom row: 4.", "Count all: 8."], tools=[TFK(8)],
             point="Double 4 is 4 and 4 more: 8.", ell="Frame: “Double 4 is 8.”", tier2="Build it on a real ten frame.",
-            watch="Writing 44. Response: “Count all the counters.”", stuck="Gate: if doubles are not secure, run the TA pre-teach first."),
+            watch="Writing 44. Response: “Count all the counters.”", stuck="Gate: if doubles are not secure, run the instructional assistant pre-teach first."),
         _gd(intro="In this problem we find 1 more than 6.", steps=["Find 6 on the number track.", "Move 1 step on.", "Say 7."],
             tools=[{"k": "numbertrack", "from": 1, "to": 10, "marks": [6]}], point="1 more is the next number when we count.",
             ell="Frame: “1 more than 6 is 7.”", tier2="6 cubes, add 1 cube, count on.", watch="Writing 5. Response: “More: count on, not back.”"),

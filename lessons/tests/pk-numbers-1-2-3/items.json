@@ -41,7 +41,7 @@
     },
     {
      "id": "PK_Subitise_1_2_and_3",
-     "title": "Subitise 1, 2 and 3",
+     "title": "Subitize 1, 2 and 3",
      "week": "W04",
      "codes": [
       "K.CC.B.5"
@@ -236,7 +236,7 @@
        "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
+        "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "Exit ticket 1",
@@ -324,7 +324,7 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
        "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
@@ -336,8 +336,8 @@
        "paper_answer": "4",
        "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -463,7 +463,7 @@
        "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
+        "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "You Do 1",
@@ -638,7 +638,7 @@
     },
     {
      "id": "PK_Subitise_1_2_and_3",
-     "title": "Subitise 1, 2 and 3",
+     "title": "Subitize 1, 2 and 3",
      "week": "W04",
      "codes": [
       "K.CC.B.5"
@@ -833,7 +833,7 @@
        "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
+        "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "Exit ticket 1",
@@ -921,7 +921,7 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
        "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
@@ -933,8 +933,8 @@
        "paper_answer": "4",
        "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1060,7 +1060,7 @@
        "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
+        "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "You Do 1",
@@ -1235,7 +1235,7 @@
     },
     {
      "id": "PK_Subitise_1_2_and_3",
-     "title": "Subitise 1, 2 and 3",
+     "title": "Subitize 1, 2 and 3",
      "week": "W04",
      "codes": [
       "K.CC.B.5"
@@ -1430,7 +1430,7 @@
        "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
+        "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "Exit ticket 1",
@@ -1518,7 +1518,7 @@
        "ccss": [
         "K.CC.B.4"
        ],
-       "prompt": "Show me 5 fingers. Fold 1 down. Point to how many on the track.",
+       "prompt": "Show me 5 fingers. Fold 1 down. How many now? Circle the number.",
        "form_prompt": "Show me 5 fingers. Fold 1 down. How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
@@ -1530,8 +1530,8 @@
        "paper_answer": "4",
        "answer_full": "4 (“1 less than 5 is 4”)",
        "points": 1,
-       "help": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
-       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. Point to how many on the track.\" Point to the picture. The child points to a number. Record what they show.",
+       "help": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
+       "read_aloud": "Say: \"Show me 5 fingers. Fold 1 down. How many now? Circle the number.\" Point to the picture. The child circles a number. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1657,7 +1657,7 @@
        "image": "/lessons/tests/pk-numbers-1-2-3/paper/PK_CC_2-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Subitise_1_2_and_3",
-        "title": "Subitise 1, 2 and 3",
+        "title": "Subitize 1, 2 and 3",
         "url": "/lessons/pk-subitise-1-2-and-3/",
         "week": "W04",
         "problem": "You Do 1",

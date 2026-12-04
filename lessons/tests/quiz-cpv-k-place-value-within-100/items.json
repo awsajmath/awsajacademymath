@@ -1,0 +1,1089 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "unit",
+ "unit": "K.NBT.2",
+ "name": "Place Value within 100",
+ "grade": "K",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-k-place-value-within-100",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "standard": {
+   "name": "Standard pacing",
+   "lessons_per_week": 4,
+   "forms": {
+    "w09": {
+     "name": "Weekly quiz W09",
+     "week": 9,
+     "paper": "quiz-cpv-k-place-value-within-100/standard-w09.json",
+     "key": "quiz-cpv-k-place-value-within-100/standard-w09.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-k-place-value-within-100/standard-w09.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Count_from_50_to_100",
+       "title": "Count from 50 to 100"
+      },
+      {
+       "id": "K_Tens_to_100",
+       "title": "Tens to 100"
+      },
+      {
+       "id": "K_The_number_line_to_100",
+       "title": "The number line to 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 standard W09 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "59, 60, 61, 62, 63",
+       "answer_full": "59, 60, 61, 62, 63",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Noor says: “After 79 comes 90.” Circle True or False.",
+       "form_prompt": "Noor says: “After 79 comes 90.” Circle True or False. True False After 79 comes ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. After 79 comes 80.",
+       "points": 1,
+       "help": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture. Point to each box as you read: \"After 79 comes …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “After 79 comes 90.” Circle True or False.\" Point to the picture. Point to each box as you read: \"After 79 comes …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False After 79 comes ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "7 full ten frames. How many tens? What number?",
+       "form_prompt": "7 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 70",
+       "accept": [
+        "7; 70",
+        "7, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "7 tens. 70.",
+       "points": 1,
+       "help": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nowrite"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "1 ten is equal to 10 ones. True or false?",
+       "form_prompt": "1 ten is equal to 10 ones. True or false?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "rod_over_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "What number is at the arrow?",
+       "form_prompt": "What number is at the arrow? The arrow is at ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "75",
+       "accept": [
+        "75"
+       ],
+       "paper_answer": "75",
+       "answer_full": "75",
+       "points": 1,
+       "help": "Say: \"What number is at the arrow?\" Point to the picture. Point to each box as you read: \"The arrow is at …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What number is at the arrow?\" Point to the picture. Point to each box as you read: \"The arrow is at …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The arrow is at ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_100",
+        "title": "The number line to 100",
+        "url": "/lessons/k-the-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "K_Estimate_on_a_number_line_to_50"
+       },
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "Estimate the number at the arrow.",
+       "form_prompt": "Estimate the number at the arrow. It is about ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "40",
+       "accept": [
+        "40"
+       ],
+       "paper_answer": "about 41",
+       "answer_full": "about 41 (accept 41 or 42). It is closer to 40.",
+       "points": 1,
+       "help": "Say: \"Estimate the number at the arrow.\" Point to the picture. Point to each box as you read: \"It is about …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Estimate the number at the arrow.\" Point to the picture. Point to each box as you read: \"It is about …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "It is about ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Estimate_on_a_number_line_to_50",
+        "title": "Estimate on a number line to 50",
+        "url": "/lessons/k-estimate-on-a-number-line-to-50/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-standard-w09-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 2,
+        "lesson": "K_20_30_40_and_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Complete the sentences.",
+       "form_prompt": "Complete the sentences. (a) ___ ones (b) ___ tens Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; · 2",
+       "accept": [
+        "20; · 2",
+        "20, · 2"
+       ],
+       "paper_answer": "2 tens",
+       "answer_full": "20 ones · 2 tens",
+       "points": 1,
+       "help": "Say: \"Complete the sentences.\" Point to the picture. Point to each box as you read: \"… ones. … tens.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentences.\" Point to the picture. Point to each box as you read: \"… ones. … tens.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ones ___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "problem": "You Do 5",
+        "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "forms": {
+    "w10": {
+     "name": "Weekly quiz W10",
+     "week": 10,
+     "paper": "quiz-cpv-k-place-value-within-100/priority-w10.json",
+     "key": "quiz-cpv-k-place-value-within-100/priority-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-k-place-value-within-100/priority-w10.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Tens_to_100",
+       "title": "Tens to 100"
+      },
+      {
+       "id": "K_The_number_line_to_100",
+       "title": "The number line to 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 priority W10 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "7 full ten frames. How many tens? What number?",
+       "form_prompt": "7 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 70",
+       "accept": [
+        "7; 70",
+        "7, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "7 tens. 70.",
+       "points": 1,
+       "help": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nowrite"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "1 ten is equal to 10 ones. True or false?",
+       "form_prompt": "1 ten is equal to 10 ones. True or false?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "rod_over_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "What number is at the arrow?",
+       "form_prompt": "What number is at the arrow? The arrow is at ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "75",
+       "accept": [
+        "75"
+       ],
+       "paper_answer": "75",
+       "answer_full": "75",
+       "points": 1,
+       "help": "Say: \"What number is at the arrow?\" Point to the picture. Point to each box as you read: \"The arrow is at …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"What number is at the arrow?\" Point to the picture. Point to each box as you read: \"The arrow is at …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The arrow is at ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_100",
+        "title": "The number line to 100",
+        "url": "/lessons/k-the-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.2"
+       ],
+       "prompt": "On a 0 to 100 line, is 39 before or after the middle?",
+       "form_prompt": "On a 0 to 100 line, is 39 before or after the middle?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Before",
+       "accept": [
+        "Before",
+        "before"
+       ],
+       "paper_answer": "Before",
+       "answer_full": "Before. 39 is less than 50 (left of the midpoint).",
+       "points": 1,
+       "help": "Say: \"On a 0 to 100 line, is 39 before or after the middle?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"On a 0 to 100 line, is 39 before or after the middle?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "before after",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_The_number_line_to_100",
+        "title": "The number line to 100",
+        "url": "/lessons/k-the-number-line-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 1,
+        "lesson": "K_Count_from_50_to_100"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "59, 60, 61, 62, 63",
+       "answer_full": "59, 60, 61, 62, 63",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 2,
+        "lesson": "K_Count_from_20_to_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "40, 41",
+       "accept": [
+        "40, 41"
+       ],
+       "paper_answer": "40, 41",
+       "answer_full": "40, 41",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-priority-w10-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 4,
+        "lesson": "K_Use_a_number_line_to_20"
+       },
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Say: \"Count the crayons. Write the number.\" Point to the picture. Point to each box as you read: \"… crayons.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons. Write the number.\" Point to the picture. Point to each box as you read: \"… crayons.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "forms": {
+    "w10": {
+     "name": "Weekly quiz W10",
+     "week": 10,
+     "paper": "quiz-cpv-k-place-value-within-100/essential-w10.json",
+     "key": "quiz-cpv-k-place-value-within-100/essential-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-k-place-value-within-100/essential-w10.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "K_Tens_to_100",
+       "title": "Tens to 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-k-place-value-within-100 essential W10 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "7 full ten frames. How many tens? What number?",
+       "form_prompt": "7 full ten frames. How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 70",
+       "accept": [
+        "7; 70",
+        "7, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "7 tens. 70.",
+       "points": 1,
+       "help": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"7 full ten frames. How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nowrite"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "1 ten is equal to 10 ones. True or false?",
+       "form_prompt": "1 ten is equal to 10 ones. True or false?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1 ten is equal to 10 ones. True or false?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "Exit ticket 2",
+        "helper": "rod_over_ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many apples?",
+       "form_prompt": "How many apples? There are ___ apples.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30 apples",
+       "answer_full": "30 apples",
+       "points": 1,
+       "help": "Say: \"How many apples?\" Point to the picture. Point to each box as you read: \"There are … apples.\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Point to each box as you read: \"There are … apples.\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ apples.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "You Do 4",
+        "helper": "trays"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "How many tens? What number?",
+       "form_prompt": "How many tens? What number? There are (a) ___ tens. This is equal to (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 50",
+       "accept": [
+        "5; 50",
+        "5, 50"
+       ],
+       "paper_answer": "50",
+       "answer_full": "5 tens. 50.",
+       "points": 1,
+       "help": "Say: \"How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? What number?\" Point to the picture. Point to each box as you read: \"There are … tens. This is equal to …\" The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "There are ___ tens. This is equal to ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "problem": "You Do 1",
+        "helper": "rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 1,
+        "lesson": "K_Count_from_50_to_100"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "59, 60, 61, 62, 63",
+       "answer_full": "59, 60, 61, 62, 63",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_50_to_100",
+        "title": "Count from 50 to 100",
+        "url": "/lessons/k-count-from-50-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 2,
+        "lesson": "K_Count_from_20_to_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Count forwards. Complete the number track.",
+       "form_prompt": "Count forwards. Complete the number track.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "40, 41",
+       "accept": [
+        "40, 41"
+       ],
+       "paper_answer": "40, 41",
+       "answer_full": "40, 41",
+       "points": 1,
+       "help": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count forwards. Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_from_20_to_50",
+        "title": "Count from 20 to 50",
+        "url": "/lessons/k-count-from-20-to-50/",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-k-place-value-within-100-essential-w10-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 4,
+        "lesson": "K_Count_within_20"
+       },
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13, 14",
+       "accept": [
+        "13, 14"
+       ],
+       "paper_answer": "13, 14",
+       "answer_full": "13, 14. 18, 17, 16.",
+       "points": 1,
+       "help": "Say: \"Count on. Then count back. Fill in the tracks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count on. Then count back. Fill in the tracks.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "problem": "You Do 4",
+        "helper": "stack_svgs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

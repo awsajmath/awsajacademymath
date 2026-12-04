@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="A fixed left-to-right rule. Formal column multiplication.",
     strands=["add and subtract", "fractions", "money", "time"],
     checks=["Commutative facts: 5 × 6 = 6 × 5 = 30.", "Read an array: 3 rows of 4 = 3 × 4 = 12.", "Factor pair of 24: 4 × 6."],
-    gate="if two-number facts and “the order can swap” are not secure, do not start three numbers. Run the TA pre-teach (table games) first.",
+    gate="if two-number facts and “the order can swap” are not secure, do not start three numbers. Run the instructional assistant pre-teach (table games) first.",
     vocab=[("factor", "a number we multiply"), ("product", "the answer when we multiply"), ("order", "which number comes first")],
     words=["“Which two will you multiply first? Why that pair?”", "“One array is 3 × 2. How many arrays?”",
            "“Does changing the order change the product?”", "“Can you make 10 first?”"],
@@ -141,7 +141,7 @@ finish(L, {
           ["Count in 4s to 24.", "Count your steps: 6.", "Write 6."],
           "Frame: “4 × ___ = 24.”", "Count in 4s on fingers: 4, 8, 12, 16, 20, 24.",
           "Writing 20 (24 − 4). Response: “4 times what? Count in 4s.”", tools=[MC(4, 6), EG(4, 6)],
-          stuck="Gate: if facts are not secure, run the TA pre-teach table games first."),
+          stuck="Gate: if facts are not secure, run the instructional assistant pre-teach table games first."),
     ],
     "ido": [
         N("In this problem we see 3 × 2 × 4 in arrays.", "One array is 3 × 2 = 6. There are 4 arrays, so 4 groups of 6 = 24. The array shows why we multiply two first.",

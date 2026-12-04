@@ -609,7 +609,15 @@ def pos(item, where, ref, W=260, H=200, s=None, icol=None):
         elif where == "behind":                  # at the back, peeking out at the side: part hidden, not in
             body += it(bx + bw * 1.1, gy - bh * 0.22 - s / 2) + _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
         elif where == "front":
-            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh) + it(bx + bw * 0.5, gy - s / 2 - 2)
+            # picture fixes (4 Dec): the box stands further back on a floor, and the item stands on the floor nearer to us,
+            # lower than the box and off to one side, so it is plainly in front of the box (not read as inside it)
+            fy = gy - s * 0.42                          # the box's base: further back
+            by = fy - bh
+            body = (f'<polygon points="2,{gy} {W-2},{gy} {W-12},{fy-4} 12,{fy-4}" fill="#eef0f3"/>'
+                    f'<line x1="2" y1="{gy}" x2="{W-2}" y2="{gy}" stroke="#9aa3ad" stroke-width="3"/>')
+            body += _box_back(bx, by, bw, bh) + f'<polygon points="{bx},{by} {bx+bw*0.12},{by-bh*0.18} {bx+bw*1.12},{by-bh*0.18} {bx+bw},{by}" fill="#e8c07a" {K}/>' + _box_front(bx, by, bw, bh)
+            ix = max(s / 2 + 4, bx + bw * 0.02)
+            body += f'<ellipse cx="{ix}" cy="{gy-3}" rx="{s*0.42}" ry="{s*0.08}" fill="#c9ccd1"/>' + it(ix, gy - s / 2 - 3)
         else:                                    # next to
             bx = 8
             body += _box_back(bx, by, bw, bh) + _box_front(bx, by, bw, bh) + it(W - s / 2 - 8, gy - s / 2 - 2)

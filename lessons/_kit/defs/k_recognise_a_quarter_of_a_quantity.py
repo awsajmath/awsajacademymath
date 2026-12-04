@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 7 · Recognise a quarter of a quantity"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 2 · Step 7 · Recognize a quarter of a quantity"
 L["guide_url"] = "https://drive.google.com/file/d/10VKG4hmTW2CNgzBLRfSSEdnvdF4UlOy7/view"
 L["guide"] = guide(
     one="When a whole group is split into 4 EQUAL groups, each group is a quarter: “There are 4 equal groups. Each group is a quarter of ___.”",
@@ -154,7 +154,7 @@ fin(L, {
         N("In this problem 2 groups.", "★★ 2 equal groups are halves, not quarters.", ["Count the groups: 2.", "Quarters need 4.", "Circle No."],
           "Frame: “They are halves, not quarters.”", "Show 2 fingers and 4 fingers.", "Circling Yes (equal). Response: “How many groups make quarters?”",
           tell="“Count the groups first.”", tools=[EQG(2, 2)]),
-        N("In this problem we find the picture with quarters.", "★★ Only A has 4 equal groups (a test format: circle 1 answer).",
+        N("In this problem we find the picture with quarters.", "★★ Only A has 4 equal groups (an assessment format: circle 1 answer).",
           ["Count the groups in A, B, C.", "Find 4 equal groups.", "Circle A."], "Read A, B, C aloud.",
           "Cover the other rows.", "Circling B (3 groups). Response: “Quarters need 4 groups.”", tell="“4 groups, all equal.”", tools=[EQG(4, 3)]),
         N("In this problem a bar of 12 in 4 parts.", "★★ 3 in each part: a quarter of 12 is 3.", ["Count the parts: 4.", "Count 1 part: 3.", "Write 12 and 3."],

@@ -76,7 +76,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 4 · Metres, centimetres and millimetres"
+L["guide_src"] = "Guide D · WRM Y3 · Spring · Block 2 · Step 4 · Meters, centimeters and millimeters"
 L["guide_url"] = "https://drive.google.com/file/d/1Kkrd-lKrhfUDkPlNoGrDVuU4J42pgdwe/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>mm, cm and m are three units of length, smallest to largest, and we choose the unit that fits the object: “I would measure the ___ in ___.”</p>

@@ -80,7 +80,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Bonds to 100 that are not tens (45 + 55): later.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: time, data, length, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10: 3 + 7.</li><li>1 ten = 10 ones.</li><li>Count in tens to 100.</li></ul>
-<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the TA pre-teach (recall all bonds to 10) first.</div>""",
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not automatic, stay there. Run the instructional assistant pre-teach (recall all bonds to 10) first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = 10 ones</li><li><b>hundred</b> = 10 tens</li><li><b>bond to 100</b> = 2 numbers that make 100</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the same? What is different?”</li><li>“How many more tens to make 100?”</li><li>“Which bond to 10 helps?”</li></ul>
 <h4>Routine</h4><p>Bond to 10 first, then the tens bond under it. Choral, partner, alone.</p>""",
@@ -98,7 +98,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read every question aloud. Allow cubes to check the length.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bonds to 10.", say="“What goes with 3 to make 10?”", ell="Frame: “3 and 7 make 10.”", tier2="Fill a ten frame: 3 red, count the empty squares.",
-        watch="Writing 13. Response: “3 and what make 10?”", stuck="Gate: if bonds to 10 are slow, run the TA pre-teach first."),
+        watch="Writing 13. Response: “3 and what make 10?”", stuck="Gate: if bonds to 10 are slow, run the instructional assistant pre-teach first."),
     _gd(point="1 ten = 10 ones.", say="“How many ones in one ten stick?”", ell="Hold up a stick: “one ten, ten ones.”", tier2="Lay 10 cubes along a rod.",
         watch="Writing 1. Response: “Count the cubes.”"),
     _gd(point="Count in tens to 100.", say="“60, 70, 80 ...”", ell="Stretch “nine-TY”, “one hun-dred”.", tier2="Point to rods while counting.",
@@ -160,7 +160,7 @@ from defs._yb22 import fix_prompts  # noqa: E402
 from lessons import BOX  # noqa: E402
 
 L["youdo"][4] = dict(stars=2, prompt="True or false? Circle.", work=tf_rows("40 + 60 = 100", "20 + 70 = 100", "50 + 50 = 100"),
-    a="True · False (20 + 80 = 100) · True", guide=_gd(intro="In this problem we decide if each bond to 100 is true or false. Tests ask it this way.",
+    a="True · False (20 + 80 = 100) · True", guide=_gd(intro="In this problem we decide if each bond to 100 is true or false. Assessments ask it this way.",
         steps=["Cover the 0s: 4 + 6, 2 + 7, 5 + 5.", "Is it a bond to 10?", "Yes: the tens make 100. Circle True.", "No: circle False."],
         tools=[{"k": "hundred", "end": 100, "multiples": 10}, {"k": "rekenrek", "beads": 100, "show": 40}],
         point="4 tens + 6 tens = 10 tens = 100, because 4 + 6 = 10.", ell="Teach “true” (it is right) and “false” (it is wrong). Thumbs up, thumbs down.",

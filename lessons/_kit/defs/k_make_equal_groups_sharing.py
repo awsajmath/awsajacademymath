@@ -28,7 +28,7 @@ L = dict(
     student_intro="In this lesson we will share things into equal groups. We give 1 to each group at a time.",
     warm4=W4, warm=WARM, warm_domains=["Counting", "Shape", "Compare", "Count to 100"],
     prereq=[
-        dict(q=f'Count the sweets.{vis(rows_of(8, 4, "sweet", s=26, gap=8))}{big("{B}")}', a="8", slide="Count the sweets."),
+        dict(q=f'Count the candies.{vis(rows_of(8, 4, "sweet", s=26, gap=8))}{big("{B}")}', a="8", slide="Count the candies."),
         dict(q=f'Are the groups equal?{vis(plates([3, 3], "counter", s=22, r=40))}{choices(["Yes", "No"])}', a="Yes", slide="Are the 2 groups equal?"),
         dict(q=f'Complete.{big("Double 4 is {B}")}', a="8", slide="Double 4 is ___"),
     ],
@@ -39,8 +39,8 @@ L = dict(
         stem="___ shared into ___ equal groups is ___ in each group.",
     ),
     ido=[
-        dict(prompt="Share 8 sweets between 2 plates. Draw them.", svg=share_h(8, 2, "sweet"),
-             work=fr("Each plate has {B} sweets."), a="4"),
+        dict(prompt="Share 8 candies between 2 plates. Draw them.", svg=share_h(8, 2, "sweet"),
+             work=fr("Each plate has {B} candies."), a="4"),
     ],
     wedo=[
         dict(prompt="Share 6 counters into 3 groups. Draw them.", svg=share_h(6, 3, "counter"),
@@ -86,13 +86,13 @@ L["guide"] = guide(
     model="Real plates or hoops and counters; the things to share drawn above empty plates; children in a row.",
     avoid="The ÷ symbol and number sentences (later). Grabbing handfuls instead of dealing one at a time.",
     strands=["counting (fluency)", "shapes (last term)", "compare numbers (last month)", "count to 100 (last week)"],
-    checks=["Count a group: 8 sweets.", "Equal groups: 3 and 3 are equal.", "Double 4 is 8 (yesterday)."],
-    gate="if a child cannot count a set to 10, count the things first, then share 4 cookies between 2 plates with real objects (TA pre-teach).",
+    checks=["Count a group: 8 candies.", "Equal groups: 3 and 3 are equal.", "Double 4 is 8 (yesterday)."],
+    gate="if a child cannot count a set to 10, count the things first, then share 4 cookies between 2 plates with real objects (instructional assistant pre-teach).",
     vocab=[("share", "give 1 to each group at a time"), ("equal groups", "groups with the same number"), ("each", "every one of the groups")],
     words=["“One for this plate, one for that plate.”", "“Keep going until none are left.”", "“Is it fair? Are the groups equal?”",
            "“How many in each group?”"],
     routine="Deal 1 at a time, cross off each one you share, count 1 group, check the others are the same. Choral, partner, on your own.",
-    route=["8 sweets, 2 plates: deal 1 to each plate, cross off each sweet.", "None left: count 1 plate: 4.", "Check the other plate: 4. “8 shared into 2 equal groups is 4 in each group.”"],
+    route=["8 candies, 2 plates: deal 1 to each plate, cross off each sweet.", "None left: count 1 plate: 4.", "Check the other plate: 4. “8 shared into 2 equal groups is 4 in each group.”"],
     ido_watch=["<b>Grabs a handful</b>: “One at a time to each plate.”", "<b>Forgets which were shared</b>: “Cross off each sweet as you share it.”"],
     talk="Partner A deals the counters one at a time; partner B checks each group. Swap. Both say the stem.",
     wedo_watch=["<b>Says Yes to 3, 2, 3</b>: “Count each plate. Are they all the same?”", "<b>Writes 10</b> for the apples: “How many does ONE child get?”"],
@@ -116,8 +116,8 @@ L["learn_guide"] = learn_guide(
 
 fin(L, {
     "prereq": [
-        N("In this problem we count the sweets.", "Count each sweet once: 8.", ["Touch each sweet.", "Say the last number: 8.", "Write 8."],
-          "Frame: “There are 8 sweets.”", "Put a counter on each sweet.", "Counting a sweet twice. Response: “Touch each one once.”", tools=[CNT(8, 4)]),
+        N("In this problem we count the candies.", "Count each sweet once: 8.", ["Touch each sweet.", "Say the last number: 8.", "Write 8."],
+          "Frame: “There are 8 candies.”", "Put a counter on each sweet.", "Counting a sweet twice. Response: “Touch each one once.”", tools=[CNT(8, 4)]),
         N("In this problem we check if the groups are equal.", "3 and 3 are the same, so the groups are equal.",
           ["Count each plate: 3 and 3.", "The same: equal.", "Circle Yes."], "Forced choice: “equal or not equal?”",
           "Pair the counters one to one.", "Circling No. Response: “Count each plate.”", tools=[EQG(2, 3)]),
@@ -126,8 +126,8 @@ fin(L, {
           tools=[{"k": "fingers", "n": 8}], stuck="Gate: if counting to 10 is not secure, count and share 4 real cookies first."),
     ],
     "ido": [
-        N("In this problem we share 8 sweets between 2 plates.", "We give 1 to each plate at a time, so both plates get the same: 4 and 4.",
-          ["Give 1 sweet to each plate. Cross off 2 sweets.", "Again and again until none are left.", "Count 1 plate: 4.", "Check the other plate: 4."],
+        N("In this problem we share 8 candies between 2 plates.", "We give 1 to each plate at a time, so both plates get the same: 4 and 4.",
+          ["Give 1 sweet to each plate. Cross off 2 candies.", "Again and again until none are left.", "Count 1 plate: 4.", "Check the other plate: 4."],
           "Chorus: “one for this plate, one for that plate”.", "Real plates and 8 counters; deal them out first.",
           "Putting 5 on one plate. Response: “Is it fair? One at a time.”",
           say="“One for this plate, one for that plate. Keep going until none are left.”", student="“8 shared into 2 equal groups is 4 in each group.”",
@@ -163,7 +163,7 @@ fin(L, {
         N("In this problem we share 9 stars into 3 groups.", "★★ 1 to each group at a time: 3 in each group.",
           ["Give 1 star to each group.", "Again until none are left.", "Count 1 group: 3."], "Frame: “3 in each group.”",
           "9 counters and 3 plates.", "Writing 9. Response: “How many in ONE group?”", tell="“3 groups: deal to all 3.”", tools=[SHARE(9, 3)]),
-        N("In this problem we circle how many are in each group.", "★★ 8 shared into 4 groups is 2 in each group (a test format: circle 1 answer).",
+        N("In this problem we circle how many are in each group.", "★★ 8 shared into 4 groups is 2 in each group (an assessment format: circle 1 answer).",
           ["Draw 1 dot on each plate, then again.", "Stop at 8 dots.", "Each plate has 2: circle a) 2."], "Read the choices aloud.",
           "8 real counters onto 4 plates.", "Circling 4 (the plates). Response: “How many on ONE plate?”", tell="“Draw dots to share.”", tools=[SHARE(8, 4)]),
         N("In this problem we share 20 balls into 5 boxes.", "★★★ 1 to each box at a time: 4 in each box.",
@@ -336,12 +336,12 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[69, 70, 71], answer=70, correct_when='Points to or taps 70: 70', tool={'k': 'hundred', 'window': [61, 80], 'hide': [70]}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many sweets with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'countmat', 'n': 8, 'kind': 'star', 'layout': 'array'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many candies with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'countmat', 'n': 8, 'kind': 'star', 'layout': 'array'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups equal?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'tenframe', 'count': 4, 'count2': 4}),
     ],
     "ido": [
-        dict(mode='build', prompt='Use counters on the plates to share 8 sweets between 2 plates.', correct_when='Builds it: 4', tool={'k': 'sharemat', 'mode': 'share', 'total': 8, 'groups': 2, 'item': 'sweet', 'plate': 'plate', 'answer': 4}),
+        dict(mode='build', prompt='Use counters on the plates to share 8 candies between 2 plates.', correct_when='Builds it: 4', tool={'k': 'sharemat', 'mode': 'share', 'total': 8, 'groups': 2, 'item': 'sweet', 'plate': 'plate', 'answer': 4}),
     ],
     "wedo": [
         dict(mode='build', prompt='Use counters on the plates to share 6 counters into 3 groups.', correct_when='Builds it: 2', tool={'k': 'sharemat', 'mode': 'share', 'total': 6, 'groups': 3, 'item': 'counter', 'plate': 'hoop', 'answer': 2}),

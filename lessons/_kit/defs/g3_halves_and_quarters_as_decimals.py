@@ -88,7 +88,7 @@ L["guide"] = guide(
     avoid="Memorizing the 3 facts with no model. Reading the digits of a fraction as a decimal (1/4 as 0.4).",
     strands=["multiply (fluency)", "fractions (last week)", "subtract (last term)", "divide (last month)"],
     checks=["1 quarter = 1/4.", "50 hundredths = 0.5.", "1/2 = 5/10."],
-    gate="if tenths and hundredths as decimals are shaky, recap with the TA pre-teach and a shaded hundred square first.",
+    gate="if tenths and hundredths as decimals are shaky, recap with the instructional assistant pre-teach and a shaded hundred square first.",
     vocab=[("half", "1 of 2 equal parts"), ("quarter", "1 of 4 equal parts"), ("equivalent", "the same amount, written another way")],
     words=["“How many hundredths are shaded?”", "“So what is 1/2 as a decimal?”", "“1/2 is 5 tenths. How do we write that?”",
            "“How can 1/2 and 1/4 help you find 3/4?”"],
@@ -124,7 +124,7 @@ attach(L, {
           tools=[DG(50)]),
         N("In this problem we write a half in tenths.", "Half of 10 equal parts is 5 parts: 1/2 = 5/10.", ["Split a bar into 10.", "Shade half: 5 parts.", "Write 5."],
           "Frame: “1 half is 5 tenths.”", "Fold a 10-part strip in half.", "Writing 2. Response: “How many tenths make half of the bar?”",
-          stuck="Gate: if tenths and hundredths as decimals are shaky, run the TA pre-teach first.", tools=[FB(10, 5)]),
+          stuck="Gate: if tenths and hundredths as decimals are shaky, run the instructional assistant pre-teach first.", tools=[FB(10, 5)]),
     ],
     "ido": [
         N("In this problem we write 1 half and 1 quarter as decimals.", "Half the square is 50 of 100 squares (5 columns): 50/100 = 0.5. A quarter is 25 squares: 25/100 = 0.25.",

@@ -97,7 +97,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Different denominators. Fractions bigger than 1.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply, place value, money, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add fractions with the same denominator.</li><li>Difference between 9 and 3.</li><li>Name a shaded fraction.</li></ul>
-<div class="dnm"><b>Gate:</b> students must name a fraction from a bar (numerator and denominator). If not, run the TA pre-teach first: shade and name parts of a bar.</div>""",
+<div class="dnm"><b>Gate:</b> students must name a fraction from a bar (numerator and denominator). If not, run the instructional assistant pre-teach first: shade and name parts of a bar.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>numerator</b> = how many parts: subtract these</li><li><b>denominator</b> = how many equal parts in 1 whole: it stays the same</li><li><b>difference</b> = how much more one is than the other</li></ul>
 <h4>Teacher words</h4><ul><li>“Did the parts change size?”</li><li>“Which number changes? Which stays the same?”</li><li>“Is taking away the same as finding the difference?”</li></ul>
 <h4>Routine</h4><p>Shade, cross out, count what is left, say the stem, write it.</p>""",
@@ -126,7 +126,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we add 3 sevenths and 2 sevenths.", steps=["Add the numerators: 3 + 2 = 5.", "Keep the denominator: 7.", "Write 5 sevenths."],
         tools=[{"k": "fractionbar", "den": 7, "shaded": 5}], point="Same denominator: add the numerators.", say="“3 sevenths and 2 sevenths?”",
         ell="Frame: “3 sevenths and 2 sevenths is ___ sevenths.”", tier2="Shade a 7-part bar.",
-        watch="Writing 5 over 14. Response: “Did the parts change size?”", stuck="Gate: if naming fractions is not secure, run the TA pre-teach."),
+        watch="Writing 5 over 14. Response: “Did the parts change size?”", stuck="Gate: if naming fractions is not secure, run the instructional assistant pre-teach."),
     _gd(intro="In this problem we find the difference between 9 and 3.", steps=["Count on from 3 to 9.", "4, 5, 6, 7, 8, 9: 6 steps.", "Write 6."],
         tools=[{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "jumps": [[3, 9, "?"]]}], point="Difference: how much more 9 is than 3.",
         say="“How much more is 9 than 3?”", ell="Frame: “The difference is ___.”", tier2="Two towers of cubes.",

@@ -97,7 +97,7 @@ L["guide"] = guide(
     avoid="Written division or number lines; use sharing into 4 equal groups.",
     strands=["addition (fluency)", "fractions (last month)", "place value (last month)", "subtraction (last term)"],
     checks=["Share 8 into 4 equal groups: 2 in each.", "3 of 4 equal parts shaded: 3 quarters.", "Groups of 3, 3, 2, 4 are not equal."],
-    gate="if finding 1 quarter is not secure, share 8, then 12, into 4 equal groups and name 1 quarter first (TA pre-teach).",
+    gate="if finding 1 quarter is not secure, share 8, then 12, into 4 equal groups and name 1 quarter first (instructional assistant pre-teach).",
     vocab=[("quarter", "one of 4 equal parts"), ("equal parts", "parts that are the same size"), ("whole", "all of it")],
     words=["“How do you find 1 quarter? How can that help you find 3 quarters?”", "“How many equal groups do we need?”",
            "“How many groups do we count for 3 quarters?”", "“If you know 1 quarter, how do you find 3 quarters?”"],

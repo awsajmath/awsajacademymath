@@ -81,7 +81,7 @@ L["guide"] = guide(
     avoid="Leaving an improper fraction part (3 13/10). Adding the denominators. Saying you must change to improper fractions first: partition is often quicker.",
     strands=["multiply facts", "factors", "perimeter", "add 3-digit numbers"],
     checks=["Add a whole: 4 1/3 + 2.", "Add the same denominator: 2/7 + 3/7.", "Improper to mixed: 13/9 = 1 4/9."],
-    gate="if adding to a mixed number is not secure, do 4 1/3 + 2 and 2/5 + 3 1/5 with a part-whole model first (TA pre-teach).",
+    gate="if adding to a mixed number is not secure, do 4 1/3 + 2 and 2/5 + 3 1/5 with a part-whole model first (instructional assistant pre-teach).",
     vocab=[("mixed number", "a whole number and a fraction: 2 1/5"), ("partition", "split a number into parts: 2 1/5 = 2 + 1/5"),
            ("improper fraction", "numerator greater than the denominator: 13/9")],
     words=["“Partition both mixed numbers.”", "“Add the wholes. Then add the parts.”", "“Are the denominators the same?”",

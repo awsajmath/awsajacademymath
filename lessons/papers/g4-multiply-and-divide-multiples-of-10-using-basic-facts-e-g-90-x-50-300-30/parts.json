@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/warmup-core.json",
+    "support": "lessons/papers/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/homework-core.json",
+    "support": "lessons/papers/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/homework-support.json"
+   }
+  }
+ ]
+}

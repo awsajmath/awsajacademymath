@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Round up / round down” (it leads to 6,432 → 5,432). Say “the thousand before / the next thousand”.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: multiply, money, fractions, multiply three numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 1,000s: 3,000.</li><li>Round to the nearest 100: 583 → 600.</li><li>The two thousands a number is between: 4,823 → 4,000 and 5,000.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot name the two thousands a number is between, run the TA pre-teach: a counting stick 0 to 10,000 and “before / after 4,823”.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot name the two thousands a number is between, run the instructional assistant pre-teach: a counting stick 0 to 10,000 and “before / after 4,823”.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>nearest</b> = the closest</li><li><b>halfway</b> = the middle: 500 more than the thousand</li><li><b>multiple</b> = 1,000, 2,000, 3,000 ... are multiples of 1,000</li></ul>
 <h4>Teacher words</h4><ul><li>“Which two thousands is it between?”</li><li>“Mark halfway: 500 along.”</li><li>“Count the jumps of 100 to each end. Which is fewer?”</li><li>“To round to the nearest 1,000, which place do we look at?” (The hundreds.)</li></ul>
 <h4>Routine</h4><p>Find the two thousands, place the number, compare to halfway, say the stem, write the answer.</p>""",
@@ -126,7 +126,7 @@ finish(L, {
              ell="Choral count with a clap.", tier2="Use a counting stick from 0 to 10,000.",
              watch="Writing 3,001 or 3,100. Response: “We add 1 thousand.”",
              tools=[{"k": "numberline", "from": 0, "to": 5000, "step": 1000, "labels": "all"}],
-             stuck="Gate: run the TA pre-teach with a counting stick."),
+             stuck="Gate: run the instructional assistant pre-teach with a counting stick."),
         dict(intro="In this problem we round 583 to the nearest 100.", point="583 is between 500 and 600; 83 is past halfway (50): 600.",
              steps=["583 is between 500 and 600.", "Halfway is 550.", "583 is past halfway: 600."],
              ell="Frame: “It is closer to ___.”", tier2="Number line 500 to 600.",

@@ -126,11 +126,11 @@ L["guide_url"] = "https://drive.google.com/file/d/1ZBSw4a-0iyj0i4vdCR8F0ERvnhRQa
 L["guide"] = {
     "Title": f"""<h4>Lesson in one sentence</h4><p>The same part-whole can be written with the minus sign: whole {M} part = part. “___ minus ___ is ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the whole always comes first. 5 {M} 2 = 3 is right; 2 {M} 5 does not work, because we cannot take 5 away from 2. Order matters, unlike adding.</div>
-<h4>Key model</h4><p>The labelled part-whole model (whole on top, 2 parts below) beside the subtraction sentence; counters in a closed hand for the hidden part.</p>
+<h4>Key model</h4><p>The labeled part-whole model (whole on top, 2 parts below) beside the subtraction sentence; counters in a closed hand for the hidden part.</p>
 <h4>Avoid</h4><p>Take-away and counting-back methods (later steps). The bond still does the work: “6 is 4 and 2.”</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, length, compare, counting.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Find a part: 4 + ___ = 6 (Step 11).</li><li>Point to the whole in a model.</li><li>Count one part of a cube tower.</li></ul>
-<div class="dnm"><b>Gate:</b> this step is Step 11 written a new way. If finding a part is not secure, run the TA pre-teach first: hide counters in 2 hands, write each part in the model, stay with 3 + ___ = 5.</div>""",
+<div class="dnm"><b>Gate:</b> this step is Step 11 written a new way. If finding a part is not secure, run the instructional assistant pre-teach first: hide counters in 2 hands, write each part in the model, stay with 3 + ___ = 5.</div>""",
     "Learn": f"""<h4>Teach 3 words only</h4><ul><li><b>minus {M}</b> = take a part away</li><li><b>whole</b> = all of it</li><li><b>part</b> = some of it</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What is one of the parts?”</li><li>“What is the addition sentence? What is the subtraction sentence?”</li><li>“We start at the whole, then take a part away.”</li><li>“Does 2 {M} 5 make sense? Which number is the whole?”</li></ul>
 <h4>Routine</h4><p>Read it, model it, say the structure (“whole minus part”), write it. Show {M} beside + and =: “plus”, “minus”, “is equal to”.</p>""",
@@ -154,7 +154,7 @@ for p, g in zip(L["prereq"], [
         tools=[PW(6, [4, None]), {"k": "counters", "n": 6}],
         point="Find a part with a bond (Step 11).", say="“What goes with 4 to make 6?”", ell="Frame: “4 and 2 make 6.”",
         tier2="Put 6 counters on the whole. Move 4 to a part. Count the rest.", watch="Writing 10 (adding 4 and 6). Response: “6 is the whole. Can a part be 10?”",
-        stuck="Gate: run the TA pre-teach (counters hidden in 2 hands) before the lesson."),
+        stuck="Gate: run the instructional assistant pre-teach (counters hidden in 2 hands) before the lesson."),
     _gd(intro="In this problem we find the whole.", steps=["Point to the top circle.", "It is joined to both parts.", "Circle 9."],
         point="The whole is all of it: the circle joined to both parts.", say="“Point to the whole. Point to the parts.”", ell="Point and chorus: “whole, part, part”.",
         tier2="Put 9 counters on the whole, then split them 5 and 4.", watch="Circling 5 (the first number read). Response: “The whole is all of it. Which is the biggest?”"),

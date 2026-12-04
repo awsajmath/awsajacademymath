@@ -105,7 +105,7 @@ L["student_intro"] = "In this lesson we will name riyal notes. The number on a n
 finish_warm(L, WARM4, "Touch each cube once as you count; trace the round shape with a finger; put a finger on 10, then count on to the arrow; find both numbers on a number track.")
 
 # ---------- Guide D (Y1 Sum B5 Step 3), keyed to problem types ----------
-L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 3 · Recognise notes (Qatari riyal notes)"
+L["guide_src"] = "Guide D · WRM Y1 · Summer · Block 5 · Step 3 · Recognize notes (Qatari riyal notes)"
 L["guide_url"] = "https://drive.google.com/file/d/1pNaTPujWRRT4PYkDT6Nkt6n26wSh0NkA/view"
 L["guide"] = guide(
     one="Notes are paper money. The number on a note is its value, so a greater number is worth more: “This is a QR ___ note.”",
