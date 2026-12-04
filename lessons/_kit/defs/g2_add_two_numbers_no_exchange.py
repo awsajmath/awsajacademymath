@@ -230,7 +230,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Showing the bare digits first. Adding the hundreds first (it works today, but breaks next lesson). “Carry”: today there is nothing to exchange.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Fluency (bonds to 9), money, place value, add 10s.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>345 in hundreds, tens and ones.</li><li>Number bonds to 9.</li><li>Add 2-digit numbers, no exchange: 43 + 23.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot do 43 + 23 with base 10, stay there first. TA pre-teach: build 43, add 3 ones, then 2 tens; then 31 + 34 one under the other.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot do 43 + 23 with base 10, stay there first. instructional assistant pre-teach: build 43, add 3 ones, then 2 tens; then 31 + 34 one under the other.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column method</b> = line up ones under ones, tens under tens</li><li><b>ones</b> = the place on the right: we start here</li><li><b>total</b> = the answer when we add</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column do we add first?” (the ones)</li><li>“Do you have enough ones to make a ten?”</li><li>“Point to the counters. Now say it.”</li></ul>
 <h4>Routine</h4><p>Read it, build it in the chart, say the stem for one column, write that digit, next column. Choral, partner, alone.</p>""",
@@ -277,7 +277,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “3 ones plus 3 ones is equal to ___ ones.”",
         tier2="Build 43 and 23 with base 10, one under the other.",
         watch="Writing 606 (6 and 6 apart). Response: “6 tens and 6 ones: 66.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (43 + 23 with base 10) first."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (43 + 23 with base 10) first."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we add 212 and 147 with base 10.",

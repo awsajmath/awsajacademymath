@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Estimating a number with no mark (that is the next lesson). Lines in 10s from 0 to 100 (that was last week).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shape, add, count in 10s, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on across a 10: 57, 58, 59, 60.</li><li>Read a 0 to 100 line in 10s: 70.</li><li>Count the intervals from 30 to 40: 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot say the start, the end and how many intervals, stop. Label a 0 to 100 line in 10s together first (the TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot say the start, the end and how many intervals, stop. Label a 0 to 100 line in 10s together first (the instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>start, end</b> = the first and last numbers</li><li><b>count on</b> = keep counting in 1s</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the start? What is the end?”</li><li>“Is each interval worth 10 or 1?”</li><li>“Which two 10s is it between? Count on in 1s from ___.”</li></ul>
 <h4>Routine</h4><p>Read start and end, say “each is 1”, find the two 10s, count on. Choral, partner, on your own.</p>""",
@@ -114,6 +114,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Reads each mark as 10:</b> “Start and end are 40 and 50. So each interval is 1.”</li><li><b>Labels the gap, not the mark:</b> “The number lives on the mark. Touch it and say it.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the start, the end and the arrow; partner B says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Tiny counts in 10s (58):</b> “Check the start and end first. 28 to 38 is 10 jumps of 1.”</li><li><b>Thinks every line starts at 0:</b> “Read the labels. This line starts at 45.”</li></ul>
+<p>We Do 1 is partly worked: “It is between 60 and 70.” is written. Students count on and write 64.</p>
 <h4>If stuck</h4><p>Go back to a 0 to 10 line, then a line from one 10 to the next, then a line like 45 to 55.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 100 square and a long number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill a 1s line and read an arrow on a marked 1. Leave the number words and Tiny until reading is secure.</p>""",
@@ -436,3 +437,62 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put a counter on the number line to show fifty-nine.', correct_when='Builds it: 4 marks after 55 (1 mark before 60). 59 is between 50 and 60.', tool={'k': 'numberline', 'from': 55, 'to': 65, 'step': 1, 'labels': 'ends', 'marks': [{'at': 59, 'show': '?'}]}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+
+
+def _arrow(a, n):
+    """one 1s arrow on the line a to a + 10: its best tools, support tools and No writing way."""
+    nl1 = {"k": "numberline", "from": a, "to": a + 10, "step": 1, "labels": "ends", "marks": [{"at": n, "show": "?"}], "answer": n}
+    hs = {"k": "hundred", "window": [a // 10 * 10 + 1, a // 10 * 10 + 20], "shade": [n]}
+    return dict(best=[nl1, {"k": "bundles", "tens": n // 10, "ones": n % 10}, hs], tools=(nl1, hs),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[n - 1, n, n + 1], answer=n,
+                              correct_when=f'Shows {n} (the number cards): {n}', tool=nl1))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 2 type): the two 10s are found; students count on and write the number
+add_problem(L, "wedo", dict(wide=True, prompt="Write the number the arrow points to.", svg=nl(60, 70, 10, arrows=[(64, None)], **W),
+                            work=eq("It is between 60 and 70. It is {B}."), a="64",
+                            notes="Partly worked: the two 10s are found (60 and 70). Students count on in 1s and write 64."),
+            dict(intro="In this problem we finish the last step.", point="The first step is done: the arrow is between 60 and 70. Each interval is worth 1. Count on from 60: 61, 62, 63, 64.",
+                 steps=["Read the done part together: between 60 and 70.", "Each interval is worth 1.", "Count on from 60, a finger on each mark: 61, 62, 63, 64.", "Students write 64."],
+                 say="“The arrow is between 60 and 70. Count on from 60. What number is it?”", student="“It is between 60 and 70. It is 64.”",
+                 ell="Frame: “It is between 60 and 70. It is ___.”", tier2="Touch each mark with a finger while counting.",
+                 watch="Writing 65 (counted the 60 mark as 1). Response: “60 is the start. The first jump lands on 61.”",
+                 stuck="Reteach the prerequisite: count on in 1s from a 10. Point along a 100 square: 60, 61, 62, 63, 64.",
+                 tools=[_nl(60, 70, [64], hide=True, answer=64)]),
+            _read(60, 64), at=0, **_arrow(60, 64))
+# decision 7: 3 ★ "Fill in the number line." in a row (the I Do 1 type: 30 to 40 and new 50 to 60 and 70 to 80); the arrows follow
+for _a, _at in ((50, 1), (70, 2)):
+    _miss = [_a + 3, _a + 4, _a + 6, _a + 7, _a + 8, _a + 9]
+    add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Fill in the number line.", svg=nl(_a, _a + 10, 10, labels=[_a, _a + 1, _a + 2, _a + 5, _a + 10], boxes=_miss, **W),
+                                 a=f"{_a + 3}, {_a + 4} · {_a + 6}, {_a + 7}, {_a + 8}, {_a + 9}"),
+                dict(intro=f"In this problem we fill in a number line from {_a} to {_a + 10}.", point=f"★ Fill a 1s line from {_a} to {_a + 10}.",
+                     steps=[f"Read start {_a}, end {_a + 10}.", "Each interval is 1.", f"Count on from {_a + 2}: {_a + 3}, {_a + 4}.", f"Count on from {_a + 5} to {_a + 9}."],
+                     tell=f"“Your last box must be 1 less than {_a + 10}.”", ell="Read the given numbers aloud first.", tier2=f"Use a 100 square row {_a + 1} to {_a + 10}.",
+                     watch=f"Writing {_a + 20}, {_a + 30}. Response: “Start {_a}, end {_a + 10}. Count in 1s.”",
+                     stuck="Reteach the prerequisite: count on in 1s from a 10. Point along a 100 square row and say each number.",
+                     tools=[_nl(_a, _a + 10, _miss, hide=True)]),
+                _fill(_a, _miss),
+                best=[{"k": "numberline", "from": _a, "to": _a + 10, "step": 1, "labels": "ends", "marks": [{"at": m, "show": "?"} for m in _miss]}, {"k": "numbertrack", "from": _a, "to": _a + 10, "hide": _miss}],
+                tools=({"k": "numberline", "from": _a, "to": _a + 10, "step": 1, "labels": "ends", "marks": [{"at": m, "show": "?"} for m in _miss]}, {"k": "numbertrack", "from": _a, "to": _a + 10, "hide": _miss}),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.',
+                              steps=[{'prompt': f'Show the {o} missing number.', 'choices': [m - 1, m, m + 1], 'answer': m, 'card': 'number'} for o, m in zip(["1st", "2nd", "3rd", "4th", "5th", "6th"], _miss)],
+                              correct_when=f'Says {_miss[0]}, {_miss[1]} · {", ".join(map(str, _miss[2:]))} (or holds up the cards)', tool=_nl(_a, _a + 10, _miss, hide=True)),
+                at=_at)
+_R = "Reteach the prerequisite: count on in 1s from a 10. Point along a 100 square from the start of the row."
+_F = "Reteach the prerequisite: count on in 1s across a 10 (28, 29, 30). Use a number track of 10 cubes."
+_I = "Reteach the prerequisite: each interval is worth 1 between two 10s. Lay 10 cubes from one 10 to the next and count them."
+_P = "Reteach the prerequisite: read a number word as tens and ones. Sixty-one: 6 tens and 1 one, 61. Build it with rods and cubes."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count on in 1s to 10, then say the next ten: 58, 59, 60."), (None, None),
+               (None, "Reteach the prerequisite: count the spaces, not the marks. Lay 10 cubes end to end and count them.")],
+    "ido": [(None, _F), (None, _R)],
+    "wedo": [(None, None), (None, _R), (None, _I), (None, _F), (None, _P)],
+    "youdo": [(None, _F), (None, None), (None, None), (None, _R), (None, _R), (None, _F), (None, _I), (None, _R), (None, _I), (None, _P)],
+    "exit": [("“Read it yourself. Start, end, then count on.”", _R), ("“Read it yourself. Write the number first.”", _P)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Fill in the number line." problems
+for _p in L["wedo"][1:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

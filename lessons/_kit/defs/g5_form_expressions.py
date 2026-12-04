@@ -232,7 +232,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Putting a number in for the letter (substitution is Step 4). Keep it symbolic. The ÷ to fraction case (x/2) is left out for this group.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Rotate: times facts (fluency), place value (last term), fractions (last month), geometry (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Function machine with numbers: 5 → × 3 → + 2 = 17.</li><li>“More than” with a number: 3 more than 10 is 13.</li><li>Repeated addition is multiplication: 4 + 4 + 4 = 3 × 4.</li></ul>
-<div class="dnm"><b>Gate:</b> if x + x + x = 3x (three of the same thing) is not secure, coefficients (2x, 3x) and simplifying will fail. Build it with cubes before any writing. Run the TA pre-teach: cubes and counters through + and × machines.</div>""",
+<div class="dnm"><b>Gate:</b> if x + x + x = 3x (three of the same thing) is not secure, coefficients (2x, 3x) and simplifying will fail. Build it with cubes before any writing. Run the instructional assistant pre-teach: cubes and counters through + and × machines.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>unknown</b> = a number we do not know yet</li><li><b>expression</b> = numbers and letters with + − × ÷ (no = sign)</li><li><b>simplify</b> = put the same things together</li></ul>
 <h4>Teacher words</h4><ul><li>“The letter stands for a number we do not know yet.”</li><li>“3 more than n: do we add or multiply?”</li><li>“How many cubes? That is the number in front of the letter.”</li><li>“x × 2: we write it as 2x.”</li></ul>
 <h4>Routine</h4><p>Read it, build it with tiles, say it (“2 cubes and 3 ones”), write it, check. Rehearse: choral, partner, on your own.</p>""",
@@ -263,7 +263,7 @@ for p, g in zip(L["prereq"], [
         ell="Pre-teach “groups of”. Frame: “3 groups of 4 is 3 × 4.”",
         tier2="Three cups of 4 counters.",
         watch="Writing 12 in the box (the total, not the group size). Say: “3 times what? How many in each group?”",
-        stuck="Gate: if this is not secure, x + x + x = 3x will not land. Build it with cubes first (TA pre-teach)."),
+        stuck="Gate: if this is not secure, x + x + x = 3x will not land. Build it with cubes first (instructional assistant pre-teach)."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: unknown, expression and simplify.", point="A letter stands for a number we do not know yet. An expression shows what happens to it.",
                        ell="Pre-teach 3 words only: unknown, expression, simplify. Say each, students repeat, point to the cubes. Read 2x as “two x”.",

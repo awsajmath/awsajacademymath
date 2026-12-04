@@ -65,8 +65,8 @@ L = dict(
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("206,000 &lt; 260,000", "54,321 &gt; 543,210", "1,000,000 &gt; 999,999"),
              a="True; False; True"),
         dict(stars=3, prompt="Write a digit to make it true.", work=frs("43{B},500 &gt; 438,500", "9{B}5,000 &lt; 915,000"), a="9; 0"),
-        dict(stars=3, prompt="Mo says: “318,240 is less than 318,420.” Explain if Mo is right.",
-             work=frs("The first different column is {B}.", "Mo is {B}."), a="hundreds (2 &lt; 4); Mo is right.", multistep=True),
+        dict(stars=3, prompt="Mariam says: “318,240 is less than 318,420.” Is Mariam right?",
+             work=frs("The first different column is {B}.", "Mariam is {B}."), a="hundreds (2 &lt; 4); Mariam is right.", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Write &lt;, &gt; or =.", work=fr("538,204 {B} 538,402" + SP + "87,650 {B} 87,560"), a="&lt;; &gt;"),
@@ -129,7 +129,7 @@ attach(L, {
     "wedo": [
         N("In this problem we compare.", "Same until tens: 8 &gt; 0, so &gt;.", ["Left to right.", "Tens decide."], "Partners say the stem.", "Shade the column.",
           "Writing =. Response: “Look at every column.”", tools=[PV6(477380)]),
-        N("In this problem we compare test-style.", "726,189 and 725,189: the thousands decide, 6 &gt; 5. 96,121 and 96,211: the hundreds decide, 1 &lt; 2.", ["Find the first difference."], "Frame: “___ &gt; ___ because ___.”",
+        N("In this problem we compare assessment-style.", "726,189 and 725,189: the thousands decide, 6 &gt; 5. 96,121 and 96,211: the hundreds decide, 1 &lt; 2.", ["Find the first difference."], "Frame: “___ &gt; ___ because ___.”",
           "Place value table.", "Writing &gt; for the second. Response: “Hundreds: 1 or 2?”", tools=[{"k": "compare", "a": 96121, "b": 96211}]),
         N("In this problem we order.", "Greatest first: 45,985, 45,590, 45,006, 4,923.", ["Count digits.", "Compare hundreds."], "Frame: “Descending: greatest first.”",
           "Number line.", "Putting 4,923 first. Response: “Count its digits.”", tools=[NL_T(0, 50000, 10000)]),
@@ -152,7 +152,7 @@ attach(L, {
         N("In this problem we find missing digits.", "439,500 &gt; 438,500 (9); 905,000 &lt; 915,000 (0).", ["Find the deciding column.", "Choose a digit."],
           "Frame: “The digit must be ___.”", "Try digits in a table.", "Writing 8 (equal). Response: “Must it be greater?”", tell="“Try a digit, then check.”",
           reveals="Reasons about the deciding column. Skip if overloaded.", tools=[PV6(439500)]),
-        N("In this problem we explain.", "Hundreds: 2 &lt; 4, so 318,240 &lt; 318,420. Mo is right.", ["Line up.", "First difference: hundreds."],
+        N("In this problem we explain.", "Hundreds: 2 &lt; 4, so 318,240 &lt; 318,420. Mariam is right.", ["Line up.", "First difference: hundreds."],
           "Frame: “The first different column is ___.”", "Place value table.", "Saying wrong (4 &gt; 2 in the tens). Response: “Stop at the first difference.”",
           tell="“Name the column.”", reveals="Explains a comparison. Skip if overloaded.", tools=[PV6(318240)]),
     ],
@@ -330,3 +330,34 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the columns are compared from the left to the thousands; students write the sign
+add_problem(L, "wedo", dict(prompt="Write &lt;, &gt; or =.", svg=pvt(["382145", "386145"], hl=2, names=["A", "B"]),
+                            work=fr("HTh and TTh are the same. Th: 2 and 6. 2 is less.") + fr("382,145 {B} 386,145"), a="&lt;",
+                            notes="Partly worked: the columns are compared from the left and the thousands decide. Students write the sign."),
+            dict(intro="In this problem we finish the last step.", point="HTh and TTh are the same. The thousands decide: 2 thousands is less than 6 thousands, so 382,145 &lt; 386,145.",
+                 steps=["Read the line: HTh and TTh are the same.", "Th: 2 and 6. 2 is less.", "Students write &lt; in the box."],
+                 say="“The first column that is different is the thousands. 2 or 6: which is less? Write the sign.”", student="“382,145 is less than 386,145.”",
+                 ell="Frame: “___ is less than ___.”", tier2="Cover the table. Uncover one column at a time from the left.",
+                 watch="Writing &gt; (turns the sign round). Response: “The open side faces the greater number.”",
+                 stuck="Reteach the prerequisite: compare 4-digit numbers from the left: 2,145 and 6,145 in a Th H T O chart.", tools=[PV6(382145)]),
+            _cmp(("382,145", "386,145")),
+            best=[PV6(382145), {"k": "compare", "a": 382145, "b": 386145}, NL_T(380000, 390000, 1000)],
+            tools=(PV6(382145), NL_T(380000, 390000, 1000)), at=0)
+_F = "Reteach the prerequisite: compare 4-digit numbers from the left. Build 3,562 and 3,526 with counters and match each column."
+_D = "Reteach the prerequisite: count the digits. Write each number in a place value table, ones under ones. More digits is greater."
+_O = "Reteach the prerequisite: compare 2 numbers first. Put 2 cards in a table; then add the next card."
+fill_teacher(L, {
+    "prereq": [("“Count the digits. Which number has more?”", _D), ("“Which column is the 4 in? What is it worth?”", None),
+               ("“Put each part in its own column. Read the number.”", "Reteach the prerequisite: read a 5-digit number. Build 15,120 with place value counters.")],
+    "ido": [(None, _F), ("“Count the digits. Which number has more?”", _D)],
+    "wedo": [(None, None), ("“Which column is the first to be different?”", _F), ("“Look for the first difference in each pair.”", _F),
+             ("“Descending: greatest first. Count the digits.”", _O), ("“Is Tiny right? Line up the columns.”", _D)],
+    "youdo": [(None, _F), (None, _D), (None, "Reteach the prerequisite: = means the same value. Work out 40,000 + 6 first: 40,006."), (None, _O), (None, _D), (None, _D),
+              (None, "Reteach the prerequisite: the first different column decides. Try each digit in a table."), (None, _F)],
+    "exit": [("“Read it yourself. Compare from the left.”", _F), ("“Read it yourself. Count the digits first.”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write <, > or =" problems

@@ -474,7 +474,7 @@ def _report(doc, level):
     return {'map': out_map, 'pages': len(doc.pages), 'youdoPage': yd, 'level': level, 'overflow': over}
 
 
-PAGE_CAP = {'PK4': 2, 'Kindergarten': 4}          # Teacher: student sheet at most PK4 2 pages, K 4, Grade 1 to 5 5
+PAGE_CAP = {'PK4': 2}          # Teacher: student sheet at most PK4 2 pages, K to Grade 5 5 (K was 4; Tim, 4 Dec: allow a 5th page)
 
 
 def page_cap(L):

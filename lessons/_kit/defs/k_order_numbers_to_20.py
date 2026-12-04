@@ -1,6 +1,6 @@
 """Kindergarten · Order numbers to 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 12 teaching slides, worksheet, answers, true or false,
-TA pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: named ten-frame panels,
+instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: named ten-frame panels,
 cube towers, a 0 to 20 number line with ringed numbers, number and word cards, tile rows and ten frames to fill."""
 import svg
 from lessons import SBOX, choices, yes_no
@@ -44,9 +44,9 @@ L = dict(
         stem="___ is the greatest. ___ is the smallest. In order: ___, ___, ___.",
     ),
     ido=[
-        dict(prompt="Write the numbers in order. Start with the smallest.", svg=nc(named([("Mo", 19), ("Max", 8), ("Kim", 11)], cell=24)),
+        dict(prompt="Write the numbers in order. Start with the smallest.", svg=nc(named([("Mona", 19), ("Amir", 8), ("Noor", 11)], cell=24)),
              work=SL, a="8, 11, 19",
-             notes="ASK: 'Do all the numbers have a ten?' Max's 8 has no ten, so it is the smallest. 19 has the most ones after the ten: greatest. Then order: 8, 11, 19."),
+             notes="ASK: 'Do all the numbers have a ten?' Amir's 8 has no ten, so it is the smallest. 19 has the most ones after the ten: greatest. Then order: 8, 11, 19."),
         dict(prompt="Circle 13, 18 and 15. Write them greatest first. Then smallest first.", svg=line20(lo=10, hi=20, unit=44, fs=28),
              work=SL + SL, a="18, 15, 13 · 13, 15, 18. 15 stays in the middle.",
              notes="DO: Circle each number. SAY: '18 is furthest along: greatest.' Read back from the right, then from the left. ASK: 'What do you notice?' The middle number stays the same; the ends swap."),
@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Tiny writes numbers from greatest to smallest. What could the missing number be?", svg=cards([17, None, 13]),
              work=big("{B}"), a="14, 15 or 16 (any one)",
              notes="ASK: 'Less than 17 and greater than 13: which numbers?' Point to them on the line. 'Can it be 17?' No: it must be smaller than 17."),
-        dict(prompt="True or false? If I order 3, 15 and 10 either way, 10 is in the middle.", svg=cards([3, 15, 10]),
+        dict(prompt="Order 3, 15 and 10 both ways. 10 is in the middle both times. True or false?", svg=cards([3, 15, 10]),
              work=f'<p class="frame">{pick("True", "False")}</p>', a="True. 3, 10, 15 and 15, 10, 3: 10 is in the middle.",
              notes="Partners order them smallest first, then greatest first. ASK: 'What stays the same?' 10 is in the middle both ways."),
     ],
@@ -99,11 +99,11 @@ L["guide"] = {
 <h4>Avoid</h4><p>Judging by the ones digit alone (“9 is greater than 15”). Ordering only one way.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: number words, count, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Compare two numbers: 14 &lt; 16.</li><li>Read a teen number on ten frames: 19.</li><li>Fewest: the tower of 2.</li></ul>
-<div class="dnm"><b>Gate:</b> if comparing two numbers is not secure, ordering three will not be. Run the TA pre-teach first: build cube towers, say “___ has the most. ___ has the fewest.”</div>""",
+<div class="dnm"><b>Gate:</b> if comparing two numbers is not secure, ordering three will not be. Run the instructional assistant pre-teach first: build cube towers, say “___ has the most. ___ has the fewest.”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>greatest</b> = the most</li><li><b>smallest</b> = the least</li><li><b>order</b> = put in a line by size</li></ul>
 <h4>Teacher words</h4><ul><li>“Which is the greatest? How do you know?”</li><li>“Do all the numbers have tens?”</li><li>“Are we starting with the smallest or the greatest?”</li></ul>
 <h4>Routine</h4><p>Find each number on the line, find the greatest and the smallest, say the direction word, write the order.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Read the three numbers.</li><li>Check the tens: a number with no ten is the smallest.</li><li>Find the greatest, then the smallest.</li><li>Say “smallest first” or “greatest first”, then write.</li><li>Order the other way: the ends swap.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Read the three numbers.</li><li>Check the tens: a number with no ten is the smallest.</li><li>Find the greatest, then the smallest.</li><li>Say “smallest first” or “greatest first”, then write.</li><li>Order the other way: the ends swap.</li><li>We Do 1, partly worked: 7 has no ten and is written first; students write 12 and 16.</li></ol>
 <h4>Watch for</h4><ul><li><b>Orders one way only:</b> “Now start with the greatest. Read it backwards.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A finds the greatest and the smallest, B writes the order. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Says 0 is not a number:</b> “Zero is none at all. It is the smallest.”</li><li><b>Picks 17 for the missing number:</b> “It must be smaller than 17.”</li></ul>""",
@@ -121,7 +121,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Read a teen number on ten frames.", say="“One full ten and how many more?”", ell="Frame: “1 ten and 9 ones is 19.”", tier2="Count on from 10 along the second frame.",
         watch="Writing 9 (forgets the ten). Response: “The full frame is 10. Count on: 11, 12 ...”"),
     _gd(point="Fewest means the least.", say="“Which tower has the fewest cubes?”", ell="Teach “fewest” with a small pinch gesture.", tier2="Build the three towers with real cubes.",
-        watch="Pointing to the tallest. Response: “Fewest is the least. Which is shortest?”", stuck="Gate: if this breaks, run the TA pre-teach towers first."),
+        watch="Pointing to the tallest. Response: “Fewest is the least. Which is shortest?”", stuck="Gate: if this breaks, run the instructional assistant pre-teach towers first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="Ordering is comparing three numbers: find the greatest and the smallest.", ell="Pre-teach 3 words: greatest, smallest, order. Hands high for greatest, low for smallest.",
                        student="“___ is the greatest. ___ is the smallest. In order: ___, ___, ___.” Rehearse: choral, partner, on your own.",
@@ -193,7 +193,7 @@ upgrade(L, {
         dict(intro="In this problem we find the tower with the fewest cubes.", steps=["Count each tower: 5, 2, 7.", "2 is the fewest.", "Circle that tower."], tools=[{"k": "unitmeasure", "mode": "height", "items": [{"name": "A", "len": 5}, {"name": "B", "len": 2}, {"name": "C", "len": 7}], "unit": "cubes", "units": True}]),
     ],
     "ido": [
-        dict(intro="In this problem Mo, Max and Kim made numbers. We order them.", steps=["Do all the numbers have a ten? 8 does not.", "8 is the smallest.", "19 and 11: compare the ones. 11 is next.", "Write 8, 11, 19."],
+        dict(intro="In this problem Mona, Amir and Noor make numbers. We order them.", steps=["Do all the numbers have a ten? 8 does not.", "8 is the smallest.", "19 and 11: compare the ones. 11 is next.", "Write 8, 11, 19."],
              tools=[TF(19), TF(8), TF(11)], point="A number with no ten is less than a number with a ten, so 8 is smallest; 11 and 19 both have a ten, so we compare the ones."),
         dict(intro="In this problem we order 13, 18 and 15 both ways.", steps=["Circle 13, 15 and 18.", "Greatest first: read from the right: 18, 15, 13.", "Smallest first: read from the left: 13, 15, 18.", "15 stays in the middle."],
              tools=[NL(13, 15, 18)], point="On the line numbers get greater to the right, so reading right to left gives greatest first; the middle number stays in the middle."),
@@ -391,3 +391,55 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 20, 19, 9', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [9, 20, 19]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+from defs._yb18 import F as _F, INK as _INK, W as _W  # noqa: E402
+
+
+def slots_part(vals, w=64, h=52, gap=26, fs=34):
+    """slots() with the first numbers already written (a partly worked order); None = an empty box to write in."""
+    b = ""
+    for i, v in enumerate(vals):
+        x = 4 + i * (w + gap)
+        b += f'<rect x="{x}" y="4" width="{w}" height="{h}" fill="white" stroke="{_INK}" stroke-width="2.4" data-cell="{0 if v is not None else 1}"/>'
+        if v is not None:
+            b += f'<text x="{x + w / 2}" y="{4 + h / 2 + fs * 0.36}" {_F} font-size="{fs}" font-weight="700" fill="#1F5FA8" text-anchor="middle">{v}</text>'
+        if i < len(vals) - 1:
+            b += f'<text x="{x + w + gap / 2}" y="{4 + h}" {_F} font-size="{fs}" text-anchor="middle">,</text>'
+    return _W(svg._svg(8 + len(vals) * w + (len(vals) - 1) * gap, h + 8, b))
+
+
+# decision 7: a partly worked We Do 1 (the I Do 1 type): 7 has no ten, so it is written first; students write 12 and 16
+add_problem(L, "wedo", dict(prompt="Write the numbers in order. Start with the smallest.", svg=nc(named([("Omar", 16), ("Salma", 7), ("Hamad", 12)], cell=24)),
+                            work=fr("7 has no ten. 7 is the smallest.") + vis(slots_part([7, None, None])), a="7, 12, 16",
+                            notes="Partly worked: 7 has no ten, so it is the smallest and is written first. Students write 12 and 16."),
+            dict(intro="In this problem we finish the last step.", point="7 has no ten, so it is the smallest. 12 and 16 both have a ten: compare the ones. 12, then 16.",
+                 steps=["Read the first line: 7 has no ten. 7 is the smallest.", "12 and 16 both have a ten. 2 ones is less than 6 ones.", "Students write 12, then 16."],
+                 say="“7 is done. 12 and 16 both have a ten. Which is smaller?”", student="“7, 12, 16.”",
+                 ell="Point to each panel and say its number first.", tier2="Build 12 and 16 on real ten frames.", watch="Writing 16, 12. Response: “Smallest first. Which has fewer ones?”",
+                 stuck="Reteach the prerequisite: compare 2 teen numbers. Build 12 and 16 on ten frames: the full frames match, so compare the loose counters.", tools=[TF(16), TF(7), TF(12)]),
+            _ord([16, 7, 12]), best=[NL(16, 7, 12), TF(16), TW(16, 7, 12)], tools=([TF(16), TW(7, 12, 16)], NL(16, 7, 12)),
+            nopencil=dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 7, 12, 16', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [16, 7, 12]}), at=0)
+# decision 7: 3 ★ problems of one type in a row (write in order, smallest first: the I Do 1 type): 12, 8, 15 and 20, 13, 9, and a new 14, 6, 11.
+move(L, "youdo", 0, 2)          # "Circle the greatest number" follows as the 4th ★
+add_problem(L, "youdo", dict(stars=1, prompt="Write the numbers in order. Start with the smallest.", svg=cards([14, 6, 11]), work=SL, a="6, 11, 14"),
+            dict(intro="In this problem we order 14, 6 and 11.", point="★ 6 has no ten: smallest. 11 and 14 have a ten: compare the ones. 6, 11, 14.",
+                 steps=["6 has no ten: smallest.", "11 and 14: compare the ones.", "Write 6, 11, 14."], tell="“Check the tens first.”",
+                 ell="Say “smallest first” before writing.", tier2="Find each number on the 0 to 20 line.", watch="Writing 14, 6, 11 (copying the cards). Response: “Which is the smallest? Start there.”",
+                 stuck="Reteach the prerequisite: a number with no ten is less than a teen number. Build 6 and 11 on ten frames.", tools=[NL(6, 11, 14)]),
+            _ord([14, 6, 11]), best=[NL(14, 6, 11), TW(14, 6, 11), TF(11)], tools=([TF(14), TW(6, 11, 14)], NL(14, 6, 11)),
+            nopencil=dict(mode='point', prompt='Point to them in order.', correct_when='Points to them in order: 6, 11, 14', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [14, 6, 11]}), at=2)
+_T = "Reteach the prerequisite: a number with no ten is less than a teen number. Build both on ten frames: one has a full frame."
+_C = "Reteach the prerequisite: compare 2 numbers on the 0 to 20 line. Ring both: the one further along is greater."
+_W2 = "Reteach the prerequisite: number words to 20. Match each word card to a number card."
+fill_teacher(L, {
+    "prereq": [(None, "Reteach the prerequisite: count to 20 on a line. Point to 14, then count on to 16."),
+               (None, "Reteach the prerequisite: a full ten frame is 10. Fill one frame and count on: 11, 12."), (None, None)],
+    "ido": [(None, _T), (None, _C)],
+    "wedo": [(None, None), (None, _W2), (None, _T), (None, "Reteach the prerequisite: between. Lay cards 13 to 17 and cover the ends."), (None, _C)],
+    "youdo": [(None, _T), (None, _T), (None, None), (None, _C), (None, "Reteach the prerequisite: count in 5s to 20. Count each row of tiles in groups of 5."),
+              (None, _C), (None, _W2), (None, "Reteach the prerequisite: between. Ring 9 and 17 on the line and point to the numbers between."), (None, _T)],
+    "exit": [("“Read it yourself. Smallest first.”", _C), ("“Read it yourself. Greatest first.”", _T)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write the numbers in order. Start with the smallest." problems

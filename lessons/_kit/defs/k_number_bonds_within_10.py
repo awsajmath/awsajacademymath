@@ -39,7 +39,7 @@ L = dict(
     prereq=[
         dict(q=f'Count the cubes.<div class="vis">{tower(4, 0, s=34)}</div><p class="big">{SBOX}</p>', a="4", slide="Count the cubes."),
         dict(q=f'Find the whole.<div class="vis">{svg.part_whole(None, [5, 3], r=24)}</div>', a="8", slide="The parts are 5 and 3. Find the whole."),
-        dict(q=f'Count them all.<div class="vis">{tf2(3, 7, cell=24)}</div><p class="big">{SBOX}</p>', a="10", slide="3 red and 7 yellow. How many altogether?"),
+        dict(q=f'Count them all.<div class="vis">{tf2(3, 7, cell=24)}</div><p class="big">{SBOX}</p>', a="10", slide="3 red and 7 yellow. How many in all?"),
     ],
     intro=dict(
         vocab=[("part", "some of it"), ("whole", "all of it"), ("number bond", "2 parts that make the whole")],
@@ -108,7 +108,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Rushing to recall drills. Changing the whole. Keep it about splitting a whole.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting (fluency), length (earlier grade), count back (last month), compare (last month).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count a set: 4 cubes.</li><li>Read a part-whole model: 5 + 3 = 8.</li><li>Add 3 + 7 = 10.</li></ul>
-<div class="dnm"><b>Gate:</b> if the part-whole model is not secure, stay there. Run the TA pre-teach: 7 counters, all one color, turn some over, “3 plus 4 is equal to 7”, then “How else could we make 7?”</div>""",
+<div class="dnm"><b>Gate:</b> if the part-whole model is not secure, stay there. Run the instructional assistant pre-teach: 7 counters, all one color, turn some over, “3 plus 4 is equal to 7”, then “How else could we make 7?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>part</b> = some of it</li><li><b>whole</b> = all of it</li><li><b>number bond</b> = 2 parts that make the whole</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the whole? What could the parts be?”</li><li>“3 and 1 are a number bond to 4.”</li><li>“How else could you make this whole?”</li></ul>
 <h4>Routine</h4><p>See it, touch each part, say the stem, write it. Rehearse: choral, partner, on your own.</p>""",
@@ -134,7 +134,7 @@ for p, g in zip(L["prereq"], [
         point="Count a set once; the last number is how many.", say="“Touch and count. How many cubes?”", watch="Counting a cube twice. Response: “Touch each cube once as you count.”",
         ell="Teach “touch and count”: touch each cube as you say a number. Frame: “There are ___ cubes.”", tier2="Give a real tower of 4 cubes; move each cube aside as they count it."),
     _gd(intro="In this problem the parts are 5 and 3. We find the whole.", steps=['Point to the parts: 5 and 3.', 'Count on from 5: 6, 7, 8.', 'Write 8.'], tools=[{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}],
-        point="Read a part-whole model as a number sentence.", say="“The parts are 5 and 3. What is the whole?”", stuck="Gate: if the model is not secure, run the TA pre-teach first.",
+        point="Read a part-whole model as a number sentence.", say="“The parts are 5 and 3. What is the whole?”", stuck="Gate: if the model is not secure, run the instructional assistant pre-teach first.",
         ell="Point: top circle “whole”, bottom circles “parts”. Students read “5 plus 3 is equal to 8” chorally.", tier2="Put 5 and 3 counters in the part circles, slide them into the whole and count.",
         watch="Writing 2 (taking away). Response: “The parts go together. 5 and 3 together is?”"),
     _gd(intro="In this problem we add 3 and 7.", steps=['Say the parts: 3 and 7.', 'Count on from 7: 8, 9, 10.', 'Write 10.'], tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [3, 7], "answer": 10}],
@@ -283,7 +283,7 @@ add_support(L, {
         S(["Put a counter on each dot: 4 and 5.", "Push all the counters together. Count: 9."], BV(4, 5), "“4 is a part. 5 is a part. The whole is 9.”", [{"k": "dotcards", "n": 9, "parts": [4, 5]}, PWT(9, 4, 5)]),
         S(["Put 8 red and 1 yellow counter on a ten frame.", "Count the counters, not the squares: 9."], ["Draw the ten frame.", "Cross the empty square. Count the dots: 9."], "“8 and 1 are a number bond to 9. The whole is 9, not 10.”", [{"k": "tenframe", "count": 9}, PWT(9, 8, 1)]),
         S(["Take 4 two-color counters.", "Turn some over. Say the parts.", "Turn them again: a new bond. Still 4."], ["Draw 4 circles.", "Color some red and some yellow.", "Draw 4 more and color them a new way."], "“The counters move between the parts. The whole stays 4.”", [{"k": "counters", "n": 4}, PWT(4, "?", "?")]),
-        S(["Build each sentence with 2 colors of cubes.", "Count each tower. Keep the towers of 5."], ["Draw dots for each sentence.", "Ring the ones with 5 dots."], "“A bond to 5 must make 5 altogether.”", [{"k": "counters", "n": 5}, PWT(5, "?", "?")]),
+        S(["Build each sentence with 2 colors of cubes.", "Count each tower. Keep the towers of 5."], ["Draw dots for each sentence.", "Ring the ones with 5 dots."], "“A bond to 5 must make 5 in all.”", [{"k": "counters", "n": 5}, PWT(5, "?", "?")]),
     ],
     "youdo": [
         S(["Put a counter on each dot: 4 and 3.", "Push them together. Count: 7."], BV(4, 3), "“4 and 3 are a number bond to 7.”", [{"k": "dotcards", "n": 7, "parts": [4, 3]}, PWT(7, 4, 3)]),

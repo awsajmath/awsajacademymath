@@ -87,7 +87,7 @@ L["guide"] = guide(
     avoid="Leaving 100 dh or more in the dirhams, or dropping the exchanged riyal (QR 5 and 10 dh for QR 6 and 10 dh). “Bigger take smaller” in the dirhams. Lining up digits without place value.",
     strands=["multiplication (fluency)", "place value (last term)", "subtraction (last month)", "division (last term)"],
     checks=["135 dh = QR 1 and 35 dh.", "QR 1 more than QR 5 and 42 dh is QR 6 and 42 dh.", "82 − 55 = 27."],
-    gate="if converting dirhams to riyals (135 dh = QR 1 and 35 dh) is shaky, exchanges fail: run the TA pre-teach (convert and partition) first.",
+    gate="if converting dirhams to riyals (135 dh = QR 1 and 35 dh) is shaky, exchanges fail: run the instructional assistant pre-teach (convert and partition) first.",
     vocab=[("total", "all the amounts added together"), ("change", "the money you get back"), ("difference", "how much more one amount is")],
     words=["“Add the riyals. Add the dirhams. Put them together.”", "“Is it 100 dirhams or more? Exchange for QR 1.”",
            "“Count up: to the next 10 dirhams, to the next riyal, then on.”", "“Which part is missing? Whole take part.”"],
@@ -122,7 +122,7 @@ NOTES = {
           "Frame: “QR 1 more is ___.”", "Add a QR 1 note.", "Writing QR 5 and 43 dh. Response: “QR 1 more, not 1 dh.”", tools=[C((5,), (25, 10, 5, 1, 1))]),
         N("In this problem we subtract.", "82 − 55: count up from 55: + 5 to 60, + 22 to 82: 27.", ["55 + 5 = 60.", "60 + 22 = 82.", "5 + 22 = 27."],
           "Frame: “82 − 55 = 27.”", "Use a number line.", "Writing 33 (bigger take smaller). Response: “Count up from 55.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach first.", tools=[col("-", 82, 55)]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[col("-", 82, 55)]),
     ],
     "ido": [
         N("In this problem we add 2 amounts.", "Add riyals to riyals and dirhams to dirhams, then put them together.",

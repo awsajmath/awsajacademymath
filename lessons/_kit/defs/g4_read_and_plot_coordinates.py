@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Other quadrants and negative numbers.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: multiply facts, fractions (eighths in 1 whole), money (QR), rounding to 100.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>The origin is (0, 0).</li><li>The y-coordinate of (5, 7) is 7.</li><li>6 across, 8 up: (6, 8).</li></ul>
-<div class="dnm"><b>Gate:</b> if the order of the numbers is not secure, run the TA pre-teach: walk across, then up, on a floor grid.</div>""",
+<div class="dnm"><b>Gate:</b> if the order of the numbers is not secure, run the instructional assistant pre-teach: walk across, then up, on a floor grid.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>x-coordinate</b> = the first number: how far across</li><li><b>y-coordinate</b> = the second number: how far up</li><li><b>origin</b> = the point (0, 0)</li></ul>
 <h4>Teacher words</h4><ul><li>“Which axis do you look at first?”</li><li>“What is the same? What is different?”</li></ul>
 <h4>Routine</h4><p>Finger on the origin, across, up, say the pair, write it (or plot it).</p>""",
@@ -127,7 +127,7 @@ finish(L, {
              watch="Writing 5. Response: “x first, then y.”"),
         dict(intro="We write the coordinates.", point="6 across, 8 up: (6, 8).", ell="Frame: “(___, ___).”", tier2="Write the across number in the blue box.",
              watch="Writing (8, 6). Response: “Across goes first.”", tools=[GR()],
-             stuck="Gate: if the order is mixed up, run the TA pre-teach on a floor grid first."),
+             stuck="Gate: if the order is mixed up, run the instructional assistant pre-teach on a floor grid first."),
     ],
     "ido": [
         dict(intro="We read the coordinates of A.", point="2 across, 4 up: (2, 4).", steps=["Finger on the origin.", "Across to 2.", "Up to 4.", "Write (2, 4)."],

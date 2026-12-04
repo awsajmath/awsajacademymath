@@ -29,23 +29,23 @@ L = dict(
              a="9", slide="Count the apples. Circle how many."),
     ],
     intro=dict(
-        vocab=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("altogether", "the whole number")],
+        vocab=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("in all", "the whole number")],
         svg=side(eggs(13, s=56, gap=14), caption(numcard(13, w=110, h=130, fs=86), "13 has 10 and 3", fs=28), gap=50),
         rule="11, 12 and 13 are 10 and some more.",
         stem="___ has 10 and ___.",
     ),
     ido=[
-        dict(prompt="Amir fills a box with 10. Then 3 more. What number is it?", svg=eggs(13, s=70, gap=20),
+        dict(prompt="Amir fills a box with 10. Amir puts 3 more in the next box. How many pom-poms?", svg=eggs(13, s=70, gap=20),
              a="“I can see 13.” “13 has 10 and 3.”",
              notes="SHOW the full box. SAY: 'The box is full. That is 10.' Do not count it again. Point to the second box and count on: 'ten ... 11, 12, 13.' "
                    "All say: 'I can see 13. 13 has 10 and 3.'"),
-        dict(prompt="Noor fills a box with 10. Then 1 more. What number is it?", svg=eggs(11, s=70, gap=20),
+        dict(prompt="Noor fills a box with 10. Noor puts 1 more in the next box. How many pom-poms?", svg=eggs(11, s=70, gap=20),
              a="“I can see 11.” “11 has 10 and 1.”",
              notes="Point to the full box: 'ten.' Point to the 1 pom-pom: '11.' SAY: 'eleven.' Stress the word. "
                    "All say: '11 has 10 and 1.' Children hold up 10 fingers, then a partner holds up 1 more."),
     ],
     wedo=[
-        dict(prompt="Mo fills a box with 10. Then 2 more. What number is it?", svg=eggs(12, s=70, gap=20),
+        dict(prompt="Rami fills a box with 10. Rami puts 2 more in the next box. How many pom-poms?", svg=eggs(12, s=70, gap=20),
              a="“I can see 12.” “12 has 10 and 2.”",
              notes="ASK: 'Is the box full? How many is that?' (10) 'Count on: ten ... 11, 12.' A child builds 12 with a real egg box and pom-poms. "
                    "All say: '12 has 10 and 2.'"),
@@ -95,7 +95,7 @@ L["guide"] = gdict(
     warm="4 boxes, 4 minutes. Read each box aloud; children point first, then circle. Boxes 1 and 2 are easier, boxes 3 and 4 harder. Rotate: red, blue pattern (patterns), the taller tower (height), the cube (3-D shapes), the empty boxes to 10 (bonds to 10).",
     check=["Count a full ten frame: 10.", "Count 9 apples, touching each one."],
     gate="if a child cannot say 11, 12, 13 in order, count on and back to 13 together before building.",
-    words=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("altogether", "the whole number")],
+    words=[("ten", "a full egg box or ten frame: 10"), ("and", "put with it"), ("in all", "the whole number")],
     tw=["“Is the box full? How many is that?”", "“Count on: ten ... 11, 12, 13.”", "“What number have you built?”", "“What do you notice?”"],
     routine="See the ten, touch the extra ones, count on, say the stem, build it.",
     ido=["Full box and 3 more: count on to 13.", "Full box and 1 more: 11.", "Say “___ has 10 and ___.”"],
@@ -111,8 +111,8 @@ L["guide"] = gdict(
     resources="WRM Reception Summer Block 1 Step 1 slides and adult-led ideas (egg-box game, cubes, number shapes, staircases, counting books). Materials: 10-hole egg boxes, pom-poms, two ten frames, counters, cubes, a number track 1 to 13.",
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: say the colors in order; stand two real cube towers side by side.")
-L["learn_guide"] = _gd(intro="In this part we learn 3 words: ten, and, altogether.", point="11, 12 and 13 are 10 and some more.",
-                       ell="Pre-teach: ten (show 10 fingers), and (push two groups together), altogether (sweep both hands round both).",
+L["learn_guide"] = _gd(intro="In this part we learn 3 words: ten, and, in all.", point="11, 12 and 13 are 10 and some more.",
+                       ell="Pre-teach: ten (show 10 fingers), and (push two groups together), in all (sweep both hands round both).",
                        student="“___ has 10 and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Use a real egg box: fill it, then add 1 pom-pom at a time.")
 attach(L,
@@ -159,7 +159,7 @@ attach(L,
         _gd(intro="In this problem we play the egg-box game.",
             steps=["Look at the full box: 10.", "Look at the other box.", "Count on: 11, 12.", "Say the number."],
             tools=[TF(12)],
-            point="See the full box as 10, then count on the rest. 10 and 2 is 12.", say="“How many altogether? How do you know the full box is 10?”", student="“12 has 10 and 2.”",
+            point="See the full box as 10, then count on the rest. 10 and 2 is 12.", say="“How many in all? How do you know the full box is 10?”", student="“12 has 10 and 2.”",
             ell="Frame: “I can see ___.”", tier2="Start with 1 pom-pom in the second box.",
             watch="Counting the full box. Response: “Is it full? A full box always has 10. Start at 10.”"),
         _gd(intro="In this problem we find 11, 12 and 13 on a number track.",
@@ -362,6 +362,76 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put counters to show 11.', correct_when='Builds it: 10 counters in the first frame and 1 in the second', tool={'k': 'tenframe', 'count': 10, 'count2': 1, 'frames': 2}),
     ],
     "exit": [
-        dict(mode='say', prompt='Say: “13 has 10 and ___.”?', frame='13 has 10 and ___.', correct_when='Says it (or points while the adult says it): 10 and 3: “13 has 10 and 3.”', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),
+        dict(mode='say', prompt='Say: “13 has 10 and ___.”', frame='13 has 10 and ___.', correct_when='Says it (or points while the adult says it): 10 and 3: “13 has 10 and 3.”', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+from defs._w07_k import _place, _size  # noqa: E402
+
+
+def _counted(pic, xs, labels, fs=30):
+    """the picture with numbers under it (x centers xs); a None label is a dashed ? box: the step children do."""
+    w, h = _size(pic)
+    body = _place(pic, 0, 0)
+    for x, t in zip(xs, labels):
+        if t is None:
+            body += (f'<rect x="{x-22}" y="{h+6}" width="44" height="44" rx="8" fill="white" stroke="{BLU}" stroke-width="3" stroke-dasharray="7 5"/>'
+                     f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">?</text>')
+        else:
+            body += f'<text x="{x}" y="{h+40}" font-family="Andika, sans-serif" font-size="{fs}" font-weight="700" fill="{BLU}" text-anchor="middle">{t}</text>'
+    return svg._svg(w, h + 56, body)
+
+
+# decision 7: a partly worked We Do 1 (the I Do type): the full box is 10 and the count on is started (11, 12); children say the last number
+_bw = 5 * 70 + 24
+add_problem(L, "wedo", dict(prompt="Salma fills a box with 10. Salma puts 3 more in the next box. How many pom-poms?",
+                            svg=_counted(eggs(13, s=70, gap=20, sidebyside=True), [_bw / 2] + [_bw + 20 + 12 + 35 + 70 * i for i in range(3)], ["10", "11", "12", None]),
+                            a="“I can see 13.” “13 has 10 and 3.”",
+                            notes="Partly worked: the full box is 10 and the count on is started: 11, 12. Children touch the last pom-pom and say 13. "
+                                  "SAY: 'The box is full: 10. Count on: 11, 12 ...' (13) All say: '13 has 10 and 3.'"),
+            dict(intro="In this problem we finish the last step.", point="The full box is 10. Count on: 11, 12, 13. 13 has 10 and 3.",
+                 steps=["Point to the full box: 10.", "Read the count on: 11, 12.", "Children touch the last pom-pom and say 13."],
+                 say="“The box is full: 10. 11, 12 ... What number comes next?”", student="“13 has 10 and 3.”",
+                 ell="Frame: “I can see ___.” Say “thir-teen” slowly.", tier2="Use a real egg box of 10 and 3 pom-poms.",
+                 watch="Saying 3 (counts only the second box). Response: “The full box counts too: it is 10. 10 ... 11, 12, 13.”",
+                 stuck="Reteach the prerequisite: count on past 10: chant 8, 9, 10, 11, 12, 13 on a number track, touching each box.",
+                 tools=[TF(13), NT(10)]),
+            _ten(13),
+            best=[_TT(3), b.RK(13), _TR(3)], tools=(_TT(3), b.NT(8, 14, marker=10)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card that shows how many.', choices=[12, 13, 14], answer=13,
+                          correct_when='Shows 13 (the 13 card): “I can see 13.” “13 has 10 and 3.”', tool={'k': 'tenframe', 'count': 10, 'count2': 3, 'frames': 2}),
+            at=0)
+
+
+# decision 7: 3 ★ problems of one type in a row: count the pom-poms, circle the number (11, then 13 and 12 new)
+def _pom(n, cards, at):
+    k = n - 10
+    prob = dict(stars=1, prompt="Count the pom-poms. Circle the number.", svg=stack(eggs(n, s=56, gap=14), cards_(cards), gap=30, write=True), a=f"{n} (10 and {k})")
+    note = dict(intro=f"In this problem we count 10 and {k} more.", point=f"★ A full ten and {k} more is {n}. The full box is 10, so count on {k}.",
+                steps=["Point to the full box: 10.", f"Count on: {', '.join(str(10 + i) for i in range(1, k + 1))}.", f"Circle {n}."],
+                tell="“The full box is 10. Count on.”", ell=f"Frame: “{n} has 10 and {k}.”", tier2="Build it with a real box first.",
+                watch=f"Circling {k} or 10. Response: “The full box is 10. Count on the pink pom-poms: {n}.”",
+                stuck="Reteach the prerequisite: count on past 10: chant 8, 9, 10, 11, 12, 13 on a number track, touching each box.",
+                tools=[TF(n)])
+    add_problem(L, "youdo", prob, note, _ten(n), best=[_TT(k), b.RK(n), _TR(k)], tools=(_TT(k), b.NT(8, 14, marker=10)),
+                nopencil=dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=sorted(cards), answer=n,
+                              correct_when=f'Points to or taps {n}: {n} (10 and {k})', tool={'k': 'tenframe', 'count': 10, 'count2': k, 'frames': 2}),
+                at=at)
+
+
+cards_ = lambda ns: cards(ns, w=80, h=92, fs=52)
+_pom(13, [12, 13, 14], 1)
+_pom(12, [11, 12, 13], 2)
+# PK4 sheet page 2 holds 2 You Do problems beside the exit ticket: the first 2 ★ are on the sheet, the third ★ starts Extra Practice
+_O = "Reteach the prerequisite: count on past 10: chant 8, 9, 10, 11, 12, 13 on a number track, touching each box."
+_T = "Reteach the prerequisite: a full ten frame is 10: fill a ten frame with counters, one in each box, and count to 10."
+fill_teacher(L, {
+    "prereq": [(None, _T), (None, None)],
+    "ido": [(None, _T), (None, _O)],
+    "wedo": [(None, None), (None, _O), (None, "Reteach the prerequisite: 1 more: build a tower, add 1 cube, count again."), (None, _T), (None, _O)],
+    "youdo": [(None, _O), (None, None), (None, None), (None, _T), (None, _O), (None, _T)],
+    "exit": [("“Build 13 on the ten frames. How many in the full frame? How many more?”", _O)],
+})
+for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Count the pom-poms. Circle the number." (all that fit beside the exit ticket)

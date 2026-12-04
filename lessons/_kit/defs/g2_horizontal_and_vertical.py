@@ -134,7 +134,7 @@ attach(L, {
           "Use a paper square corner.", "Circling A (long arms). Response: “Look at the turn, not the arms.”", tools=[{"k": "angle", "deg": 50}]),
         N("In this problem we check a straight line.", "A straight line does not bend; this one curves.",
           ["Lay a ruler on it.", "It does not match.", "No."], "Frame: “It is not straight. It curves.”",
-          "Lay a ruler on the line.", "Saying yes. Response: “Does the ruler touch all of it?”", stuck="Gate: practise straight lines with a ruler first."),
+          "Lay a ruler on the line.", "Saying yes. Response: “Does the ruler touch all of it?”", stuck="Gate: practice straight lines with a ruler first."),
     ],
     "ido": [
         N("In this problem we find horizontal lines.", "Horizontal lines go straight across like the horizon, long or short.",

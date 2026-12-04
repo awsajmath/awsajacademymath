@@ -25,7 +25,7 @@ L = dict(
     warm_domains=["Shapes", "Money", "Time", "Word problems"],
     prereq=[
         dict(q=f'How many? Count in 10s.<div class="vis">{rods(4, s=8)}</div>' + eq("{B}"), a="40", slide="4 tens. How many? ___"),
-        dict(q="Find 10 more than 90." + eq("{B}"), a="100", slide="Find 10 more than 90. ___"),
+        dict(q="What is 10 more than 90?" + eq("{B}"), a="100", slide="What is 10 more than 90? ___"),
         dict(q=f'Count in 100s.<div class="vis">{flats(3, s=8)}</div>' + eq("{B}"), a="300", slide="Count the hundreds. ___"),
     ],
     intro=dict(
@@ -48,13 +48,14 @@ L = dict(
                            svg.side_by_side(svg._svg(34, 80, '<text x="4" y="52" font-family="Andika, sans-serif" font-size="30" font-weight="700">B</text>'), rods(9, s=8, gap=4), gap=6), gap=14),
              work=picks("A", "B"), a="A (10 tens = 100). B is 9 tens = 90.",
              notes="ASK: 'Count the tens in A: 10, 20 … 100. In B?' (90.) SAY: '10 tens make 100. B needs 1 more ten.'"),
-        dict(wide=True, prompt="Count in 100s. Complete the track.", svg=ntrack(["100", "200", "", "400", "", "", "700"]),
+        dict(wide=True, prompt="Count in 100s. Complete the track.",   # picture option (decision 8): a flat for each box
+             svg=svg.stack(ntrack(["100", "200", "", "400", "", "", "700"]), flats(7, s=6, per_row=7), gap=12).replace("<svg ", '<svg data-write="1" ', 1),
              work="", a="300, 500, 600",
              notes="Choral count in 100s, finger on each box. ASK: 'What comes after 400? How do you know?' (100 more.)"),
         dict(prompt="There are 100 pencils in each box. How many pencils?", svg=bags(4),
              work=eq("{B} pencils"), a="400 pencils",
              notes="Touch each box: '100, 200, 300, 400.' Partners say: 'There are 400 pencils. 4 hundreds.'"),
-        dict(prompt="Eva has 5 bags of 100 counters. Eva gets 2 more bags. How many counters now?",
+        dict(prompt="Aisha has 5 bags. Each bag has 100 counters. Aisha gets 2 more bags. How many counters does Aisha have now?",
              svg=svg.stack(bags(5, color="#cfe6f7"), bags(2), gap=14),
              work=eq("{B} counters"), a="700 counters (5 hundreds + 2 hundreds = 7 hundreds)",
              notes="SAY: '5 hundreds and 2 more hundreds.' ASK: 'How many hundreds now?' (7.) 'So how many counters?' (700.)"),
@@ -69,17 +70,17 @@ L = dict(
              work="", a="800, 600"),
         dict(stars=2, prompt="Count the tens. Make groups of 100. Complete.", svg=rods(15, s=8, gap=4),
              work=eqs("{B} hundred", "{B} tens left"), a="1 hundred (1 group of 100) · 5 tens left"),
-        dict(stars=2, prompt="Rosie counts in 100s from 0. Circle the numbers Rosie says.",
+        dict(stars=2, prompt="Mona counts in 100s from 0. Circle the numbers Mona says.",
              work=picks("500", "50", "900") + picks("99", "1,000", "10"), a="500, 900, 1,000"),
-        dict(stars=3, prompt="Amir needs 700 counters. Amir has 400. There are 100 in each bag. Find how many more bags Amir needs.",
+        dict(stars=3, prompt="Amir needs 700 counters. Amir has 400 counters. Each bag has 100 counters. How many more bags does Amir need?",
              svg=bags(4, color="#cfe6f7"), work=eq("{B} more bags"), a="3 more bags (400 + 300 = 700)"),
-        dict(stars=3, wide=True, prompt="Tiny says, “I made ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
+        dict(stars=3, wide=True, prompt="Tiny says: “I have ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
              work=eq("10 hundreds = {B}"), a="1,000"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=eqs("100 = {B} tens", "600 = {B} tens"), a="10 · 60"),
-        dict(wide=True, prompt="Mo counts: 8 hundred, 9 hundred, 10 hundred. What should Mo say last?",
-             svg=svg.speech("Mo", "8 hundred, 9 hundred, 10 hundred.", 330), work=eq("Mo should say {B}."), a="1,000"),
+        dict(wide=True, prompt="Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?",
+             svg=svg.speech("Mo", "8 hundred, 9 hundred, 10 hundred.", 330), work=eq("10 hundred is {B}."), a="1,000"),
     ],
 )
 
@@ -89,7 +90,7 @@ L["warm4"] = [
       "Count the money: 25 dh, 10 dh, 5 dh, 1 dh. ___ dirhams", "Money", "last term"),
     W(f'Circle the time.<div class="vis">{svg.clock(7, 30)}</div>' + picks("7 o’clock", "half past 7"), "half past 7",
       "Circle the time. 7 o’clock or half past 7?", "Time", "last month"),
-    W(f'Noor has 26 stickers. Noor gives away 9. Find how many are left.<div class="vis">{svg.bar_model([(17, "?"), 9], whole=26, unit=9)}</div>' + eq("{B} stickers"),
+    W(f'Noor has 26 stickers. Noor gives away 9. How many stickers are left?<div class="vis">{svg.bar_model([(17, "?"), 9], whole=26, unit=9)}</div>' + eq("{B} stickers"),
       "17 stickers (26 − 9 = 17)", "Noor has 26 stickers. Noor gives away 9. How many are left?", "Word problems", "last week"),
 ]
 L["student_intro"] = "In this lesson we will count in 100s. We will find how many tens are in a hundred."
@@ -104,7 +105,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Numbers with tens and ones (253): that is Step 8. Dropping zeros (6 for 600).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: shapes, money, time, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Tens as a unit: 4 tens = 40.</li><li>10 more than 90.</li><li>Count flats in 100s.</li></ul>
-<div class="dnm"><b>Gate:</b> students must count in 10s to 100 first. If not, run the TA pre-teach: count forward and back in 10s on a number track, then chant 100s with flats.</div>""",
+<div class="dnm"><b>Gate:</b> students must count in 10s to 100 first. If not, run the instructional assistant pre-teach: count forward and back in 10s on a number track, then chant 100s with flats.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>hundred</b> = 10 tens, a flat (100)</li><li><b>ten</b> = 10 ones, a rod (10)</li><li><b>thousand</b> = 10 hundreds (1,000)</li></ul>
 <h4>Teacher words</h4><ul><li>“This is one hundred flat. How much is it worth?”</li><li>“How many tens are in 100? In 200?”</li><li>“What comes after 500? After 900?”</li></ul>
 <h4>Routine</h4><p>See it (flat), count the tens, say “10 tens = 1 hundred”, write the number. Choral, partner, on your own.</p>""",
@@ -115,7 +116,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is this one ten or one hundred?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Flats and rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count in 100s, tens in a hundred, ten hundreds is 1,000. Leave Amir's bags until counting in 100s is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 tens in 100, 60 tens in 600. Shows: tens in a hundred.</li><li>Mo should say 1,000. Shows: 10 hundreds is renamed 1 thousand.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>10 tens in 100, 60 tens in 600. Shows: tens in a hundred.</li><li>10 hundred is 1,000. Shows: 10 hundreds is renamed 1 thousand.</li></ul>
 <h4>Show call</h4><p>Show 1 flat beside 10 rods. “Are these equal? How do you know? How many tens in the flat?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens in 100.” “There are ___ hundreds in ___.” “10 hundreds is equal to 1 thousand.”</p><h4>Support</h4><p>Base 10 flats and rods; a place value chart with a Hundreds column.</p>""",
@@ -135,7 +136,7 @@ for p, g in zip(L["prereq"], [
         point="A ten is one unit worth 10.", say="“4 tens. Count in 10s.”",
         ell="Frame: “4 tens is ___.”", tier2="Count real rods in 10s.",
         watch="Writing 4. Response: “4 tens, not 4 ones. Count in 10s.”",
-        stuck="Gate: if counting in 10s is not secure, run the TA pre-teach first."),
+        stuck="Gate: if counting in 10s is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find 10 more than 90.", steps=["Show 9 rods.", "Add 1 more rod.", "Count: 10 tens is 100."],
         tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": "all", "jumps": [[90, 100, "+10"]]}],
         point="10 more than 90 is 100: 10 tens.", say="“After 90 comes?”",
@@ -185,11 +186,11 @@ for p, g in zip(L["wedo"], [
         student="“There are 400 pencils.”",
         ell="Pre-teach “box” and “pencil”. Frame: “There are ___ pencils.”", tier2="Count on fingers in 100s.",
         watch="Writing 4. Response: “4 boxes of 100. How many pencils?”"),
-    _gd(intro="In this problem Eva gets 2 more bags of 100.",
-        steps=["Eva has 5 hundreds.", "2 more hundreds.", "5 hundreds + 2 hundreds = 7 hundreds.", "Write 700."],
+    _gd(intro="In this problem Aisha gets 2 more bags of 100.",
+        steps=["Aisha has 5 hundreds.", "2 more hundreds.", "5 hundreds + 2 hundreds = 7 hundreds.", "Write 700."],
         tools=[{"k": "pvchart", "digits": 500}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [500, 200], "answer": 700}],
         point="Add hundreds like ones: 5 + 2 = 7, so 5 hundreds + 2 hundreds = 7 hundreds.", say="“How many hundreds now?”",
-        student="“Eva has 700 counters.”",
+        student="“Aisha has 700 counters.”",
         ell="Frame: “5 hundreds and 2 hundreds is ___ hundreds.”", tier2="Use flats for the bags.",
         watch="Writing 7. Response: “7 bags of 100. How many counters?”"),
 ]): p["guide"] = g
@@ -223,7 +224,7 @@ for p, g in zip(L["youdo"], [
         steps=["Count in 100s from 0: 100, 200 … 1,000.", "Circle each number you say.", "50, 99 and 10 are not in the count."],
         tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],
         point="★★ Multiples of 100 end in 00.", tell="“Say the count. Circle only the numbers you say.”",
-        ell="Pre-teach “circle”. Frame: “Rosie says ___.”", tier2="Count on a 100s number line and match.",
+        ell="Pre-teach “circle”. Frame: “Mona says ___.”", tier2="Count on a 100s number line and match.",
         watch="Circling 50 or 10. Response: “Do we say 50 when we count in 100s?”"),
     _gd(intro="In this problem Amir needs 700 counters. Amir has 400.",
         steps=["Amir has 4 hundreds.", "Amir needs 7 hundreds.", "Count on: 500, 600, 700.", "That is 3 more bags."],
@@ -248,7 +249,7 @@ for p, g in zip(L["exit"], [
         reveals="Unitizes a hundred as 10 tens."),
     _gd(intro="In this problem we fix Mo's last number.", steps=["After 900 comes 1,000.", "Write 1,000."],
         tools=[{"k": "numberline", "from": 0, "to": 1000, "step": 100, "labels": "all"}],
-        point="10 hundreds is 1 thousand.", ell="Frame: “Mo should say ___.”", tier2="Count on a 100s line.",
+        point="10 hundreds is 1 thousand.", ell="Frame: “10 hundred is ___.”", tier2="Count on a 100s line.",
         watch="Writing 10 hundred. Response: “10 hundreds has a new name.”",
         reveals="Renames 10 hundreds as 1 thousand."),
 ]): p["guide"] = g
@@ -453,3 +454,49 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[900, 1000, 1100], answer=1000, correct_when='Shows 1000 (number cards, arrow cards or base ten): 1,000', tool={'k': 'base10', 'a': 900, 'b': 100, 'op': '+'}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+
+
+def _flats(n, wedo=False, at=0):
+    cnt = ", ".join(str(100 * (i + 1)) for i in range(n))
+    if wedo:   # partly worked: the first counts are written; students write the last one
+        prob = dict(prompt="What number is shown? Count in 100s.", svg=flats(n, s=9, per_row=4),
+                    work=eq(", ".join(str(100 * (i + 1)) for i in range(n - 1)) + ", {B}"), a=f"{100 * n} ({n} hundreds)",
+                    notes=f"Partly worked: the first {n - 1} counts are done. Students write the last one.")
+        intro, say = "In this problem we finish the count.", f"“The first {n - 1} flats are counted. Touch the last flat. 100 more is ___?”"
+    else:
+        prob = dict(stars=1, prompt="What number is shown?", svg=flats(n, s=9, per_row=4), work=eq("{B}"), a=f"{100 * n}")
+        intro, say = f"In this problem we count {n} flats in 100s.", "“Each flat is 100. Count in 100s.”"
+    note = dict(intro=intro, point=f"Each flat is 1 hundred. {n} hundreds is {100 * n}.", steps=["Touch each flat.", f"Count in 100s: {cnt}.", f"Write {100 * n}."],
+                say=say, ell=f"Frame: “There are ___ hundreds. The number is ___.”", tier2="Use real flats. Touch each one as you count.",
+                watch=f"Writing {n} (the number of flats). Response: “Each flat is 100. Count in 100s.”",
+                stuck="Reteach the prerequisite: 10 tens make 100. Lay 10 rods on a flat, then count flats in 100s.",
+                tools=[{"k": "pvchart", "digits": 100 * n}, _l100(_up(0, n), "ends")])
+    sup = dict(concrete=[FLATS + f" Touch each one: {cnt}."], visual=[f"Draw a line in 100s. Jump {n} times."], say=f"“{n} hundreds is {100 * n}.”",
+               tools=[PV(100 * n), _l100(_up(0, n), "ends")])
+    add_problem(L, "wedo" if wedo else "youdo", prob, note, sup,
+                best=[{"k": "base10", "a": 100 * n, "op": "show"}, {"k": "pvchart", "digits": 100 * n}],
+                tools=([{"k": "base10", "a": 100 * n, "op": "show"}, {"k": "pvchart", "digits": 100 * n}], {"k": "pvchart", "digits": 100 * n}),
+                nopencil=dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[100 * n - 100, 100 * n, 100 * n + 100], answer=100 * n,
+                              correct_when=f'Shows {100 * n} (number cards, arrow cards or base ten): {100 * n}', tool={'k': 'base10', 'a': 100 * n, 'op': 'show'}),
+                at=at)
+
+
+_flats(4, wedo=True, at=0)     # decision 7: a partly worked We Do 1 (the I Do 1 type)
+_flats(7, at=2)                # decision 7: 3 ★ problems that count hundreds in a row (bags, flats, flats)
+_H = "Reteach the prerequisite: 10 tens make 100. Lay 10 rods on a flat, then count flats in 100s."
+_T = "Reteach the prerequisite: count in 10s to 100 on a hundred square."
+_C = "Reteach the prerequisite: count in 100s with flats: 100, 200, 300. Then say the numbers on the track."
+fill_teacher(L, {
+    "prereq": [(None, None), (None, _T), (None, _H)],
+    "ido": [(None, _H), (None, _H)],
+    "wedo": [(None, None), (None, _H), (None, _C), (None, _H), (None, "Reteach the prerequisite: count on in 100s from 500. Put 5 flats out, then add 2.")],
+    "youdo": [(None, _H), (None, _H), (None, None), (None, _C), (None, _H), (None, "Reteach the prerequisite: count back in 100s with flats. Take one flat away each time."),
+              (None, _H), (None, _C), (None, "Reteach the prerequisite: count on in 100s from 400 to 700. Put out flats one at a time."),
+              (None, "Reteach the prerequisite: count in 100s to 1,000 with flats.")],
+    "exit": [("“Read it yourself. How many tens in 100?”", _H), ("“Read it yourself. What comes after 900?”", "Reteach the prerequisite: count in 100s to 1,000 with flats.")],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ problems that count hundreds
+for _p in L["wedo"][3:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

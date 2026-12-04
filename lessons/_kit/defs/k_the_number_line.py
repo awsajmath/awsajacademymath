@@ -87,7 +87,7 @@ L["guide"] = guide(
     words=["“Touch each mark and say the number.”", "“1 more is 1 jump this way. 1 less is 1 jump back.”",
            "“Count the jumps, not the numbers.”", "“How do you know?”"],
     routine="Put a finger on 0, touch each mark, say the number; to count jumps, say 1 at each landing.",
-    route=["Track and line side by side: same numbers, boxes or marks.", "Find a number: circle 6.", "1 more (7) and 1 less (5).",
+    route=["Track and line side by side: same numbers, boxes or marks.", "Find a number: circle 6.", "We Do 1, partly worked: 0 to 5 are touched; students count on and circle 8.", "1 more (7) and 1 less (5).",
            "Greater numbers are further along: circle a number greater than 6.", "Fill in missing numbers.", "Count the jumps from 8 to 5: 3."],
     ido_watch=["<b>Points between marks:</b> “The number sits on the mark.”", "<b>Counts the start number as a jump:</b> “Count when you land.”"],
     talk="Partner A says a number. Partner B puts a finger on it and says 1 more and 1 less. Swap.",
@@ -337,3 +337,38 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many jumps with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [3, 6], 'jumps': [[3, 4, ''], [4, 5, ''], [5, 6, '']]}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+_FIND_NP = lambda n: dict(mode='tap', card='number', prompt='Point to the right number.', choices=[n - 1, n, n + 1], answer=n, correct_when=f'Points to or taps {n}: {n}',
+                          tool={'k': 'numberline', 'from': 0, 'to': 10, 'step': 1, 'labels': 'all', 'marks': [{'at': n, 'show': '?', 'answer': n}], 'jumps': HOP(0, n)})
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the marks 0 to 5 are already touched (dots); students count on and circle 8
+add_problem(L, "wedo", dict(wide=True, prompt="Circle the number 8.", svg=KL(dots=(0, 1, 2, 3, 4, 5)), work=fr("0, 1, 2, 3, 4, 5. Keep counting."), a="8",
+                            notes="Partly worked: the marks 0 to 5 are touched (dots). Students count on 6, 7, 8 and circle 8."),
+            dict(intro="In this problem we finish the last step.", point="The dots show 0 to 5 are counted. Count on along the marks: 6, 7, 8. Circle 8.",
+                 steps=["Read the line: 0, 1, 2, 3, 4, 5.", "Finger on 5. Touch the next marks: 6, 7, 8.", "Students circle 8."],
+                 say="“0 to 5 are done. Keep counting. Stop on 8.”", student="“This mark is 8.”",
+                 ell="Frame: “This mark is 8.”", tier2="Walk a floor number line from 5 to 8.", watch="Circling between marks. Response: “The number is on the mark.”",
+                 stuck="Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10.", tools=[NL_T(0, 10, jumps=J(5, 8))]),
+            _find(8), best=FIND(8), tools=(TR(5), NL(jumps=HOP(0, 8))), nopencil=_FIND_NP(8), at=0)
+# decision 7: 3 ★ problems of one type in a row (circle the number: the I Do 1 type): 2, and new 4 and 9. Greater than 8 and the missing numbers follow.
+for _at, _n in ((1, 4), (2, 9)):
+    add_problem(L, "youdo", dict(stars=1, wide=True, prompt=f"Circle the number {_n}.", svg=KL(), a=str(_n)),
+                dict(intro=f"In this problem we find {_n}.", point=f"★ {_n} is {_n} marks from 0.", steps=["Finger on 0.", f"Touch 0 to {_n}.", f"Circle {_n}."],
+                     tell="“Start at 0.”", ell=f"Frame: “This mark is {_n}.”", tier2="Count along with a finger.",
+                     watch=f"Circling {_n + 1}. Response: “Start at 0. Touch each mark.”",
+                     stuck="Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10.", tools=[NL()]),
+                _find(_n), best=FIND(_n), tools=(TR(0), NL(jumps=HOP(0, _n))), nopencil=_FIND_NP(_n), at=_at)
+_C = "Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10."
+_M = "Reteach the prerequisite: 1 more and 1 less on a track. Hop a finger 1 box forward, then 1 box back."
+_J = "Reteach the prerequisite: count jumps. Walk a floor number line and say 1 number each time you land."
+fill_teacher(L, {
+    "prereq": [("“0, 1, 2. What comes next?”", _C), ("“Say 8. What is 1 more?”", "Reteach the prerequisite: 1 more. Build 8 cubes and add 1."),
+               ("“Say 3. What is 1 less?”", "Reteach the prerequisite: 1 less. Build 3 cubes and take 1 away.")],
+    "ido": [(None, _C), ("“Find 6. Jump 1 to the right.”", _M), ("“Finger on 8. Count when you land.”", _J)],
+    "wedo": [(None, None), ("“What comes after 6?”", _C), ("“Find 5. Jump 1 back.”", _M), ("“Count the marks from 0.”", _C)],
+    "youdo": [(None, _C), (None, None), (None, None), (None, "Reteach the prerequisite: greater. Build towers of 8 and 9 cubes: 9 is taller."), (None, _C), (None, _C), (None, _J),
+              (None, "Reteach the prerequisite: greater. Build towers of 4, 9 and 6 cubes."), (None, _J), (None, _M)],
+    "exit": [("“Read it yourself. Start at 0.”", _C), ("“Read it yourself. Count when you land.”", _J)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Circle the number" problems

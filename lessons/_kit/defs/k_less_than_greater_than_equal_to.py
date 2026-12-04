@@ -96,6 +96,7 @@ L["guide"] = guide(
            "“How do you know?”"],
     routine="Count both, say the sentence, write the sign with the open side to the greater number, read it back.",
     route=["Make the 3 signs with straws.", "Build 2 towers; find the taller one.", "Say the sentence: “2 is less than 3.”",
+           "We Do 1, partly worked: “4 is taller” is written; students circle greater than.",
            "Write the sign: the open side faces 3.", "Then ten frames and bare numbers.", "Only then: draw a picture and “6 &lt; ?”."],
     ido_watch=["<b>Mixes up &lt; and &gt;:</b> “The open side faces the greater number.”", "<b>Says “bigger”:</b> “For numbers we say greater.”"],
     talk="Partner A builds 2 towers. Partner B says the sentence and writes the sign. Swap.",
@@ -366,3 +367,40 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the answer.', frame='5 > ___', correct_when='Says it (or points while the adult says it): 5 > 2', tool={'k': 'compare', 'a': 5, 'b': 2}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, set_stars  # noqa: E402
+_BEST = lambda a, b: [CMP(a, b), {"k": "matchline", "a": a, "b": b, "kind_a": "apple", "kind_b": "apple", "mode": "towers"}, {"k": "cube", "towers": [a, b]}]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the towers are counted and the taller one is found; students circle the words
+add_problem(L, "wedo", dict(prompt="Count. Circle the words.", svg=towers_sym(4, 2), work=fr("4 is taller. 4 is more.") + fr("4 is " + pick("less than", "greater than") + " 2."),
+                            a="4 is greater than 2.", notes="Partly worked: the towers are counted and the taller one is found. Students circle greater than."),
+            dict(intro="In this problem we finish the last step.", point="The 4 tower is taller, so 4 is more. 4 is greater than 2.",
+                 steps=["Read the first line: 4 is taller. 4 is more.", "Say the sentence: “4 is greater than 2.”", "Students circle greater than."],
+                 say="“The 4 tower is taller. Say the sentence. Circle the words.”", student="“4 is greater than 2.”",
+                 ell="Frame: “4 is greater than 2.”", tier2="Build both towers with real cubes.", watch="Circling less than. Response: “Which tower is taller? Is it 4?”",
+                 stuck="Reteach the prerequisite: which has more. Stand a tower of 4 and a tower of 2 side by side. Touch the taller one: more.", tools=[CMP(4, 2)]),
+            _cmp(4, 2), best=_BEST(4, 2), tools=({"k": "cube", "n": 4}, CMP(4, 2)),
+            nopencil=dict(mode='say', prompt='Say greater than or less than.', frame='4 is ___ 2.', correct_when='Says it: 4 is greater than 2', tool=CMP(4, 2)), at=0)
+# decision 7: 3 ★ problems of one type in a row (count, write the sign): 5 and 3, 6 and 6, and a new 2 and 4. Circle the words follows.
+add_problem(L, "youdo", dict(stars=1, prompt="Count. Write &lt;, &gt; or =.", svg=towers_sym(2, 4), work=SIGN(2, 4), a="2 &lt; 4"),
+            dict(intro="In this problem we write a sign.", point="★ 4 is taller, so 2 is less than 4: 2 &lt; 4.", steps=["Count both.", "Say it.", "Write &lt;."],
+                 tell="“Say it before you write.”", ell="Frame: “2 is less than 4.”", tier2="Cubes.", watch="Writing &gt;. Response: “Open to the greater number.”",
+                 stuck="Reteach the prerequisite: which has more. Build towers of 2 and 4 and touch the taller one.", tools=[CMP(2, 4)]),
+            _cmp(2, 4), best=_BEST(2, 4), tools=({"k": "cube", "n": 2}, CMP(2, 4)),
+            nopencil=dict(mode='say', prompt='Say greater than, less than or equal to.', frame='2 is ___ 4.', correct_when='Says it: 2 < 4 (2 is less than 4)', tool=CMP(2, 4)), at=2)
+_M = "Reteach the prerequisite: which has more. Stand 2 cube towers side by side and touch the taller one: more."
+_O = "Reteach the prerequisite: the open side faces the greater number. Make the sign with 2 straws between 2 towers."
+_E = "Reteach the prerequisite: equal means the same. Build 2 towers and match them cube to cube."
+_C = "Reteach the prerequisite: count to 10 with 1 touch for each object. Touch each cube and say 1 number."
+_T = "Reteach the prerequisite: numbers on a track. Find both numbers on a 0 to 10 track: the one further along is greater."
+fill_teacher(L, {
+    "prereq": [("“Which tower is taller? It has more cubes.”", _C), ("“Count the top row, then the bottom row.”", "Reteach the prerequisite: count to 10. Put a cube on each counter and count them."),
+               ("“Which comes first when we count, 4 or 7?”", "Reteach the prerequisite: count to 10 on a track. Walk along it: 4 comes before 7.")],
+    "ido": [(None, _M), ("“Are the towers the same? Say the sentence.”", _E), ("“Draw 1 cube. Then draw 3 cubes. Which is taller?”", _O)],
+    "wedo": [(None, None), ("“Count each frame. Say the sentence. Then write the sign.”", _O), ("“Draw 4 cubes and 3 cubes. Say the sentence.”", _M),
+             ("“Read each card. Is it true?”", _T)],
+    "youdo": [(None, _O), (None, _E), (None, None), (None, _M), (None, "Reteach the prerequisite: number words to 10. Show five with 5 fingers."),
+              (None, "Reteach the prerequisite: 0 means none. Show 0 cubes and 3 cubes."), (None, _O), (None, _T), (None, _E)],
+    "exit": [("“Read it yourself. Say it, then write the sign.”", _O), ("“Read it yourself. Greater than: which sign?”", _O)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count. Write <, > or =." problems

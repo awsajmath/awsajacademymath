@@ -59,8 +59,8 @@ L = dict(
         dict(stars=2, prompt="Circle all the numbers less than 718.", svg=num_row([634, 800, 715, 720, 66, 1000]), a="634, 715 and 66"),
         dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("392 {B}") + big("300 + 90 + 2"), a="= (300 + 90 + 2 = 392)"),
         dict(stars=2, prompt="Which number is the greatest? Circle.", work=choices(["489", "498", "849", "839"]), a="849"),
-        dict(stars=3, prompt="Film A lasts 200 minutes. Film B lasts 185 minutes. Which film lasts longer? Explain why.",
-             work=fr("Film {S} lasts longer.") + lines(1), a="Film A. 200 has 2 hundreds; 185 has 1 hundred."),
+        dict(stars=3, prompt="Film A is 200 minutes long. Film B is 185 minutes long. Which film is longer?",
+             work=fr("Film {S} is longer."), a="Film A. 200 has 2 hundreds; 185 has 1 hundred."),
         dict(stars=3, prompt="Write a digit to make it true.", work=big("621 &gt; 6{B}4"), a="0 or 1 (the tens must be less than 2)"),
     ],
     exit=[
@@ -80,7 +80,7 @@ L["guide"] = guide(
     avoid="Comparing the ones first or the first digit you see. The “crocodile” story: say “greater than” and “less than”.",
     strands=["addition (fluency)", "multiplication (last week)", "counting (last month)", "place value (last term)"],
     checks=["64 is greater than 46.", "3 hundreds 0 tens 5 ones = 305.", "38 &lt; 83."],
-    gate="if a student cannot read a 3-digit number in a place value chart, stop: run the TA pre-teach (make 2 numbers with counters and compare the hundreds).",
+    gate="if a student cannot read a 3-digit number in a place value chart, stop: run the instructional assistant pre-teach (make 2 numbers with counters and compare the hundreds).",
     vocab=[("greater than", "more than (&gt;)"), ("less than", "fewer than (&lt;)"), ("place value", "what a digit is worth")],
     words=["“Look at the hundreds first.”", "“The hundreds are the same. What next?”", "“Which is greater? How do you know?”", "“Read it: 476 is greater than 467.”"],
     routine="Line up the numbers, compare hundreds, then tens, then ones; say the sentence, then write the sign.",
@@ -113,7 +113,7 @@ attach(L, {
           "Say “3 hundreds, 0 tens, 5 ones”.", "Make it with counters.", "Writing 35. Response: “There are 0 tens. Write 0.”", tools=[PV(305)]),
         N("In this problem we write a sign.", "3 tens is less than 8 tens, so 38 &lt; 83.", ["Tens: 3 and 8.", "3 is less.", "Write &lt;."],
           "Frame: “38 is less than 83.”", "Give a sign card to turn.", "Writing &gt;. Response: “Read it aloud. Is 38 greater?”",
-          stuck="Gate: if place value is not secure, run the TA pre-teach first.", tools=[NL(0, 100, [38, 83])]),
+          stuck="Gate: if place value is not secure, run the instructional assistant pre-teach first.", tools=[NL(0, 100, [38, 83])]),
     ],
     "ido": [
         N("In this problem we compare 2 numbers in charts.", "The hundreds are worth the most: 3 hundreds beats 2 hundreds.",
@@ -347,3 +347,49 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to all the numbers greater than 450.', correct_when='Points to 540 and 454', tool={'k': 'pvchart', 'digits': 450}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+_SIGN = lambda a, b: dict(mode='hold_up', card='word', prompt='Show the sign: greater than, less than or equal to.', choices=['<', '=', '>'], answer='>' if a > b else '<',
+                          correct_when=f'Shows {">" if a > b else "<"} ({"greater" if a > b else "less"} than): {a} {">" if a > b else "<"} {b}', tool={'k': 'pvchart', 'digits': a})
+# decision 7: a partly worked We Do 1 (the I Do 2 type): the hundreds and tens are compared; students write the sign
+add_problem(L, "wedo", dict(prompt="Write &lt;, &gt; or =.", svg=pvt2(531, 517),
+                            work=fr("Hundreds: 5 and 5. The same.") + fr("Tens: 3 and 1. 3 tens is more."), a="531 &gt; 517",
+                            notes="Partly worked: the hundreds and tens are compared. Students write the sign."),
+            dict(intro="In this problem we finish the last step.", point="The hundreds are the same. 3 tens is more than 1 ten, so 531 is greater: 531 > 517.",
+                 steps=["Read the first line: hundreds 5 and 5, the same.", "Read the second line: 3 tens is more.", "Students write > in the circle."],
+                 say="“The hundreds are the same. 3 tens is more. Which number is greater? Write the sign.”", student="“531 is greater than 517.”",
+                 ell="Frame: “___ is greater than ___.”", tier2="Build both numbers with base 10.", watch="Writing < (looks at the ones: 1 and 7). Response: “Tens first. 3 tens or 1 ten?”",
+                 stuck="Reteach the prerequisite: compare 2-digit numbers by the tens first: 31 and 17 with rods.", tools=[PV(531), PV(517)]),
+            dict(concrete=["Build 531 and 517 with base 10.", "Hundreds: 5 and 5. Tens: 3 rods and 1 rod."], visual=["Write both in H T O. Ring the first place that is different."],
+                 say="“More tens: greater.”", tools=[PV(531), PV(517)]),
+            best=[{"k": "pvchart", "digits": 531}, {"k": "base10", "a": 531, "op": "show"}],
+            tools=({"k": "base10", "a": 531, "op": "show"}, {"k": "pvchart", "digits": 531}),
+            nopencil=_SIGN(531, 517), at=0)
+# decision 7: 3 ★ problems of one type in a row (write <, > or =): 295 and 372, 757 and 747, and a new 614 and 641
+move(L, "youdo", 2, 1)          # 757 and 747
+set_stars(L["youdo"][2], 2)     # "Which number is greater? Circle A or B." follows as ★★
+add_problem(L, "youdo", dict(stars=1, prompt="Write &lt;, &gt; or =.", work=cmp_line(614, 641), a="614 &lt; 641"),
+            dict(intro="In this problem we compare 614 and 641.", steps=["Hundreds: 6 and 6, the same.", "Tens: 1 and 4. 1 ten is less.", "Write <."],
+                 point="★ Hundreds first. If they are the same, the tens.", tell="“Hundreds first, then tens.”", ell="Frame: “614 is less than 641.”", tier2="Build both with base 10.",
+                 watch="Writing = (the same digits). Response: “Which place is different?”",
+                 stuck="Reteach the prerequisite: compare 2-digit numbers by the tens first: 14 and 41 with rods.", tools=[PV(614), PV(641)]),
+            dict(concrete=["Build 614 and 641 with base 10.", "Hundreds the same. Tens: 1 rod and 4 rods."], visual=["Write both in H T O. Ring the tens."], say="“Fewer tens: less.”", tools=[PV(614), PV(641)]),
+            best=[{"k": "pvchart", "digits": 614}, {"k": "base10", "a": 614, "op": "show"}],
+            tools=({"k": "base10", "a": 614, "op": "show"}, {"k": "pvchart", "digits": 641}),
+            nopencil=_SIGN(614, 641), at=2)
+_H = "Reteach the prerequisite: compare by the greatest place first. Build both numbers with base 10 and compare the flats."
+_T = "Reteach the prerequisite: compare 2-digit numbers by the tens first, with rods."
+_S = "Reteach the prerequisite: the words greater than and less than. Point to the bigger tower of cubes: greater."
+fill_teacher(L, {
+    "prereq": [("“Which has more tens?”", _T), ("“How many tens? Write 0 if none.”", "Reteach the prerequisite: 0 holds a place. Build 305 with no rods."),
+               ("“38 or 83: which is greater?”", _T)],
+    "ido": [(None, _H), (None, _T)],
+    "wedo": [(None, None), ("“Hundreds first. Then tens. Which is greater?”", _T), ("“Check the hundreds first. Then the tens.”", _H),
+             ("“Hundreds the same? Look at the tens.”", _S), ("“Hundreds the same? Look at the tens.”", _T)],
+    "youdo": [(None, _H), (None, _T), (None, None), (None, _H), (None, _H), (None, "Reteach the prerequisite: 300 + 90 + 2 is 392. Build it with base 10."),
+              (None, _H), (None, _H), (None, _T)],
+    "exit": [("“Read it yourself. Hundreds first.”", _T), ("“Read it yourself. Check the hundreds, then the tens.”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Write <, > or =" problems

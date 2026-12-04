@@ -77,7 +77,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Partitioning, comparing or rounding. They are later steps.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, fractions, multiply, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Thousands: 10 hundreds make 1,000.</li><li>Read a 3-digit chart: 413.</li><li>Zero as a placeholder: the tens digit of 807 is 0.</li></ul>
-<div class="dnm"><b>Gate:</b> if the Th H T O places are not secure, stay here. Run the TA pre-teach: on a counting stick, count in thousands to 10,000 and in hundreds through 2,000, cover a number and ask “What number is missing? How do you know?”</div>""",
+<div class="dnm"><b>Gate:</b> if the Th H T O places are not secure, stay here. Run the instructional assistant pre-teach: on a counting stick, count in thousands to 10,000 and in hundreds through 2,000, cover a number and ask “What number is missing? How do you know?”</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>digit</b> = one figure, 0 to 9</li><li><b>value</b> = what a digit is worth</li><li><b>placeholder</b> = a 0 that holds an empty place</li></ul>
 <h4>Teacher words</h4><ul><li>“What number is shown? What is the value of each digit?”</li><li>“Which place? So what is this counter worth?”</li><li>“This place is empty. What do we write?”</li><li>“Why is the thousands counter worth more than the ones?”</li></ul>
 <h4>Routine</h4><p>Read it, place counters by place, say each value, write the number. Rehearse the stem: choral, partner, on your own.</p>""",

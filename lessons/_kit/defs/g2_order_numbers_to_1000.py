@@ -8,6 +8,7 @@ Test formats practised: multiple choice, "circle all that apply", True / False w
 Year build yb65."""
 from defs._yb65 import N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, SBOX
 from defs._w07_g2 import pvc
+from lessons import yes_no
 
 PV = lambda n: {"k": "pvchart", "cols": ["H", "T", "O"], "digits": str(n)}
 NL = lambda a, b, s: {"k": "numberline", "from": a, "to": b, "step": s, "labels": "all"}
@@ -67,8 +68,8 @@ L = dict(
         dict(prompt="Order from smallest to greatest.", work=choices([509, 590, 95]) + fr(O3), a="95, 509, 590"),
         dict(prompt="Order the bags from heaviest to lightest.", work=choices(["450 g", "405 g", "540 g"]) + fr("{B} g, {B} g, {B} g"),
              a="540 g, 450 g, 405 g"),
-        dict(prompt="Tiny says: “84 is the greatest. 8 is the biggest digit.” Circle True or False. Explain.", work=choices([435, 84, 348]) + TF,
-             a="False. 84 has no hundreds. 435 is the greatest."),
+        dict(prompt="Tiny says: “84 is the greatest. 8 is the biggest digit.” Is Tiny right? Circle Yes or No.", work=choices([435, 84, 348]) + yes_no(),
+             a="No. 84 has no hundreds. 435 is the greatest."),
         dict(prompt="Which list is in ascending order? Circle it.", work=mc(["123, 132, 213", "312, 231, 123", "132, 123, 213"]),
              a="a) 123, 132, 213"),
     ],
@@ -81,7 +82,7 @@ L = dict(
              a="520, 250, 205 dirhams"),
         dict(stars=2, prompt="Circle all the numbers greater than 450.", work=choices([405, 504, 499, 450, 540]), a="504, 499 and 540"),
         dict(stars=3, prompt="The numbers are in ascending order. Write the missing digit.", work=big(f"325, 3{SBOX}5, 345"), a="3 (335)"),
-        dict(stars=3, prompt="Order from smallest to greatest. Explain how you know.", work=choices([909, 99, 990, 900]) + fr(O4),
+        dict(stars=3, prompt="Order from smallest to greatest.", work=choices([909, 99, 990, 900]) + fr(O4),
              a="99, 900, 909, 990. 99 has no hundreds; then compare the tens."),
     ],
     exit=[
@@ -151,8 +152,8 @@ attach(L, {
           "Frame: “95 is smallest.”", "H T O chart.", "Putting 95 last. Response: “How many hundreds?”", tools=[NL(0, 600, 100)]),
         N("In this problem we order masses.", "Heaviest first: 540 g (5 hundreds), then 450 g, then 405 g.", ["Hundreds: 540 first.", "450 and 405: tens 5 and 0."],
           "Frame: “540 g is the heaviest.”", "H T O chart.", "Lightest first. Response: “Heaviest to lightest: greatest first.”", tools=[PV(540)]),
-        N("In this problem we check Tiny.", "84 has no hundreds, so it is the smallest. 435 is the greatest.", ["How many hundreds in 84? 0.", "Circle False."],
-          "Frame: “84 is smallest because it has 0 hundreds.”", "Build 84 and 435.", "Circling True. Response: “Compare the hundreds, not the biggest digit.”",
+        N("In this problem we check Tiny.", "84 has no hundreds, so it is the smallest. 435 is the greatest.", ["How many hundreds in 84? 0.", "Circle No."],
+          "Frame: “84 is smallest because it has 0 hundreds.”", "Build 84 and 435.", "Circling Yes. Response: “Compare the hundreds, not the biggest digit.”",
           tools=[PV(84)]),
         N("In this problem we spot ascending order.", "a) gets bigger each time: 123, 132, 213.", ["Check each list.", "Smallest to greatest?", "Circle a)."],
           "Frame: “Ascending means smallest first.”", "Point up a staircase.", "Circling b). Response: “b) goes down: descending.”"),
@@ -373,7 +374,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [94, 95, 96], 'answer': 95, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [508, 509, 510], 'answer': 509, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [589, 590, 591], 'answer': 590, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 95, 509, 590', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '509'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ g.', 'choices': [539, 540, 541], 'answer': 540, 'card': 'number'}, {'prompt': '___ g.', 'choices': [449, 450, 451], 'answer': 450, 'card': 'number'}, {'prompt': '___ g.', 'choices': [404, 405, 406], 'answer': 405, 'card': 'number'}], correct_when='Says 540 g, 450 g, 405 g (or holds up the number cards): 540 g, 450 g, 405 g', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '540'}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. 84 has no hundreds. 435 is the greatest.', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '84'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 84 has no hundreds. 435 is the greatest.', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '84'}),
         dict(mode='tap', card='word', prompt='Point to the right answer.', choices=['123, 132, 213', '312, 231, 123', '132, 123, 213'], answer='123, 132, 213', correct_when='Points to or taps 123, 132, 213: a) 123, 132, 213', tool={'k': 'numberline', 'from': 100, 'to': 300, 'step': 10, 'labels': 'all'}),
     ],
     "youdo": [
@@ -391,3 +392,35 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [278, 279, 280], 'answer': 279, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [198, 199, 200], 'answer': 199, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [194, 195, 196], 'answer': 195, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [178, 179, 180], 'answer': 179, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 279, 199, 195, 179 dirhams', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '195'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the smallest number is placed; students order the other two
+add_problem(L, "wedo", dict(prompt="Order from smallest to greatest.", svg=chart(431, 413, 341), work=fr("341, {B}, {B}"), a="341, 413, 431",
+                            notes="Partly worked: the smallest number (341, 3 hundreds) is placed. Students order the other two."),
+            dict(intro="In this problem we finish the order.", point="341 has the fewest hundreds, so it is first. 431 and 413 both have 4 hundreds: tens 3 and 1, so 413 comes next.",
+                 steps=["Read the first number: 341 (3 hundreds).", "431 and 413: the same hundreds. Compare the tens: 3 and 1.", "Students write 413, then 431."],
+                 say="“341 is first. Now 431 and 413. The hundreds are the same. Look at the tens.”", student="“341, 413, 431.”",
+                 ell="Frame: “___ is smaller than ___.”", tier2="Build 431 and 413 with base 10.", watch="Writing 431, 413. Response: “Same hundreds. Which has fewer tens?”",
+                 stuck="Reteach the prerequisite: compare 2 numbers by hundreds, then tens. Build both with base 10.", tools=[PV(413), PV(431)]),
+            dict(concrete=["Build 431, 413 and 341 with base 10.", "Line them up: fewest flats first.", "Same flats: fewer rods first."], visual=["Write each in H T O. Ring the hundreds, then the tens."],
+                 say="“Hundreds first, then tens.”", tools=[PV(341), PV(413), PV(431)]),
+            best=[PV(413), {"k": "base10", "a": 413, "op": "show"}],
+            tools=({"k": "base10", "a": 413, "op": "show"}, PV(431)),
+            nopencil=dict(mode='point', prompt='Point to the numbers from smallest to greatest.', correct_when='Points to 341, then 413, then 431', tool=PV(413)),
+            at=0)
+# decision 7: 3 ★ "Order from smallest to greatest." in a row; "greatest to smallest" follows as ★★
+move(L, "youdo", 3, 2)
+set_stars(L["youdo"][2], 1); set_stars(L["youdo"][3], 2)
+_H = "Reteach the prerequisite: compare 2 numbers by hundreds, then tens, then ones. Build both with base 10."
+_Z = "Reteach the prerequisite: a 2-digit number has no hundreds. Build 84 and 348 side by side."
+fill_teacher(L, {
+    "prereq": [("“Which number is greater?”", _H), ("“Hundreds, tens, ones. Which is greater?”", _H), ("“Hundreds first.”", _H)],
+    "ido": [(None, _H), ("“84 has no hundreds. It is the smallest.”", _Z), ("“Greatest first: which has the most hundreds?”", _H)],
+    "wedo": [(None, None), ("“95 has no hundreds. Which is smallest?”", _Z), ("“Heaviest first. Which has the most hundreds?”", _H),
+             ("“How many hundreds in 84?”", _Z), ("“Ascending means smallest first. Check each list.”", "Reteach the prerequisite: the word ascending. Climb a staircase of cubes: small to big.")],
+    "youdo": [(None, _H), (None, _H), (None, _H), (None, _H), (None, _H), (None, _H), (None, "Reteach the prerequisite: count in 10s from 325 to 345."), (None, _Z)],
+    "exit": [("“Read it yourself. Hundreds first.”", _H), ("“Read it yourself. Most first.”", _H)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Order from smallest to greatest." problems

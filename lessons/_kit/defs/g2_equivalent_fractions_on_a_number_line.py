@@ -152,7 +152,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A multiply or divide rule for numerator and denominator. Lines that start or end out of line.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Read every box aloud. Rotate: multiply facts, time, add 2-digit numbers, shapes.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Label a number line in quarters.</li><li>4/4 = 1.</li><li>Equivalent = the same amount.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot label a marked line or say “4/4 = 1”, stay here. Run the TA pre-teach: label two equal lines and line up 0 and 1.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot label a marked line or say “4/4 = 1”, stay here. Run the instructional assistant pre-teach: label two equal lines and line up 0 and 1.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same amount</li><li><b>number line</b> = numbers at points on a line</li><li><b>in line</b> = straight up and down from each other</li></ul>
 <h4>Teacher words</h4><ul><li>“What are the start and end numbers of each line?”</li><li>“Are 0 and 1 in line?”</li><li>“Which fractions are in line with 1/2?”</li></ul>
 <h4>Routine</h4><p>Line up 0 and 1, trace straight down, say the pair, write it.</p>""",

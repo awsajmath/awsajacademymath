@@ -100,7 +100,7 @@ L["guide"] = guide(
     avoid="Spending and change (later steps). Stay on equal value.",
     strands=["doubles (fluency)", "money (last week)", "count in 2s (last month)", "compare numbers (last term)"],
     checks=["A 25 dh coin is worth 25 dh.", "10, 10, 5 dh = 25 dh.", "20 is 10 and 10."],
-    gate="if students cannot name coin values or split a small number, stop: run the TA pre-teach (dot patterns: how do you see them? then coins).",
+    gate="if students cannot name coin values or split a small number, stop: run the instructional assistant pre-teach (dot patterns: how do you see them? then coins).",
     vocab=[("value", "how much it is worth"), ("worth the same as", "the same value"), ("way", "how we make it")],
     words=["“Is it still 60 dh?”", "“Swap the coins. Count again.”", "“One ___ is worth the same as ___.”", "“How do you know it is the same?”"],
     routine="Make the amount, swap coins, count again, say the stem.",
@@ -134,7 +134,7 @@ attach(L, {
           "Touch each coin.", "Writing 3. Response: “Count the value.”", tools=[CO((), (10, 10, 5))]),
         N("In this problem we find a part.", "20 is the whole; 10 and 10 make 20.", ["Whole: 20.", "Part: 10.", "10 + ? = 20: 10."], "Frame: “20 is 10 and 10.”",
           "Use 20 cubes in 2 groups.", "Writing 30. Response: “Is the part more than the whole?”",
-          stuck="Gate: if splitting small numbers is not secure, run the TA pre-teach dot patterns first.", tools=[PW(20, 10, "?")]),
+          stuck="Gate: if splitting small numbers is not secure, run the instructional assistant pre-teach dot patterns first.", tools=[PW(20, 10, "?")]),
     ],
     "ido": [
         N("In this problem we compare 2 sets.", "A has 6 coins, B has 2, but both are worth 60 dh.", ["A: 10, 20, 30, 40, 50, 60.", "B: 50, 60.", "Same."],

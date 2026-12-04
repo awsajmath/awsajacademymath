@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, prompt="Which number rounds to 40,000 (nearest 10,000)? Circle.", work=mc(["34,999", "35,000", "45,000", "46,000"]), a="b) 35,000"),
         dict(stars=3, prompt="Tiny says: “24,555 rounds to 30,000 (nearest 10,000).” Explain why Tiny is wrong.",
              work=frs("The thousands digit is {B}.", "It rounds to {B}."), a="4; 20,000", multistep=True),
-        dict(stars=3, prompt="A number rounds to 90,000 (nearest 10,000). Find the smallest and the greatest whole number.",
+        dict(stars=3, prompt="A number rounds to 90,000 (nearest 10,000). What are the smallest and the greatest whole numbers?",
              work=frs("smallest: {B}", "greatest: {B}"), a="85,000; 94,999", multistep=True),
     ],
     exit=[
@@ -82,7 +82,7 @@ L["guide"] = guide(
     avoid="“Round up / round down” (78,564 turns into 88,564); the digit rule without the line; the nearest 100,000 (next step).",
     strands=["multiply (fluency)", "place value (last week)", "money (last term)", "add (last month)"],
     checks=["470 rounds to 500.", "4,700 is between 4,000 and 5,000.", "40,000 + 10,000 = 50,000."],
-    gate="if students cannot name the multiple before and the next multiple, rehearse on a number line first (TA pre-teach: 47 is between 40 and 50).",
+    gate="if students cannot name the multiple before and the next multiple, rehearse on a number line first (instructional assistant pre-teach: 47 is between 40 and 50).",
     vocab=[("multiple", "10,000, 20,000, 30,000 ..."), ("nearest", "the closest"), ("halfway", "the middle of 2 multiples")],
     words=["“What are we rounding to? Which column?”", "“Which 2 multiples is it between?”", "“Is it closer to the multiple before or the next one?”",
            "“Look one place to the right: 5 or more, or less than 5?”"],
@@ -368,3 +368,45 @@ _sst(L, {
     ],
 })
 # ---- end best tools ----
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move, set_stars  # noqa: E402,F401
+_NB = lambda lo, hi, v: [NL_T(lo, hi, 1000, marks=[v, (lo + hi) // 2]), PV_T(v), {"k": "arrowcards", "n": v, "split": True}]
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the 2 multiples and halfway are written; students finish the stem
+add_problem(L, "wedo", dict(wide=True, prompt="Round 67,300 to the nearest 10,000.", svg=RL(60000, 70000, 67300),
+                            work=fr("Between 60,000 and 70,000. Halfway is 65,000.") + STEM, a="70,000; 70,000",
+                            notes="Partly worked: the 2 multiples and halfway are written. Students say which multiple is closer and write the rounded number."),
+            dict(intro="In this problem we finish the last step.", point="The 2 multiples (60,000 and 70,000) and halfway (65,000) are done. 67,300 is after halfway, so it is closer to 70,000.",
+                 steps=["Read the first line: 60,000 and 70,000. Halfway 65,000.", "Find 67,300 on the line: after halfway.", "Students write 70,000 and 70,000."],
+                 say="“The multiples and halfway are done. Is 67,300 before or after halfway?”", student="“67,300 is closer to 70,000. It rounds to 70,000.”",
+                 ell="Frame: “67,300 is closer to ___.”", tier2="Count the thousand jumps: 7 to 60,000, 3 to 70,000.",
+                 watch="Writing 67,000 or 60,000. Response: “Round to a multiple of 10,000. Before or after halfway?”",
+                 stuck="Reteach the prerequisite: halfway. Fold a 60,000 to 70,000 strip in half: the fold is 65,000.", tools=[NL_T(60000, 70000, 1000, marks=[65000, 67300])]),
+            _sup(["Make a floor line with tape: 60,000 at one end, 70,000 at the other.", "Stand on 67,300. Count the thousand steps to each end: 7 and 3.", "Fewer steps to 70,000."],
+                 ["Number line 60,000 to 70,000 in 1,000s.", "Halfway, 65,000, is marked.", "67,300 is after halfway."],
+                 "“67,300 is after halfway, so it is closer to 70,000.”", [NL_T(60000, 70000, 1000, marks=[65000, 67300])]),
+            best=_NB(60000, 70000, 67300), tools=(PV_T(67300), NL_T(60000, 70000, 1000, marks=[65000, 67300])), at=0)
+# decision 7: 3 ★ problems of one type in a row (round on a number line, the I Do 1 type): 32,442, 7,906 and a new 56,210; the chart problem 78,675 follows
+move(L, "youdo", 2, 1)          # 7,906
+add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Round 56,210 to the nearest 10,000.", svg=RL(50000, 60000, 56210), work=STEM, a="60,000; 60,000"),
+            dict(intro="In this problem we round 56,210 on a number line.", point="★ 56,210 is after halfway (55,000), so it is closer to 60,000.",
+                 steps=["Name 50,000 and 60,000.", "Find halfway: 55,000.", "Say the stem."], tell="“Find halfway first.”", ell="Frame: “56,210 is closer to ___.”",
+                 tier2="Count the big jumps.", watch="Writing 50,000 or 56,000. Response: “Before or after halfway? Round to a multiple of 10,000.”",
+                 stuck="Reteach the prerequisite: halfway. Fold a 50,000 to 60,000 strip in half: the fold is 55,000.", tools=[NL_T(50000, 60000, 1000, marks=[56210])]),
+            _sup(["Build 56,210: 5 ten thousands, 6 thousands.", "Count thousands to 50,000 (6) and to 60,000 (4)."], ["Number line 50,000 to 60,000. Mark halfway, 55,000.", "56,210 is after halfway."],
+                 "“56,210 is closer to 60,000.”", [NL_T(50000, 60000, 1000, marks=[56210, 55000])]),
+            best=_NB(50000, 60000, 56210), tools=(PV_T(56210), NL_T(50000, 60000, 1000, marks=[56210, 55000])), at=2)
+_H = "Reteach the prerequisite: halfway. Fold a strip between the 2 multiples in half: the fold is halfway."
+_M = "Reteach the prerequisite: the 2 multiples. Count in 10,000s on a number line and say the one before and the one after."
+_C = "Reteach the prerequisite: the digit to the right. Put the number in a place value chart, shade the rounding column and ring the next digit."
+fill_teacher(L, {
+    "prereq": [("“Which 2 hundreds is 470 between? Where is halfway?”", _H), ("“Look at the thousands digit. What is the next thousand?”", None),
+               ("“Count in 10,000s: 40,000, ...”", "Reteach the prerequisite: count in 10,000s with ten thousand counters.")],
+    "ido": [(None, _M), (None, _C)],
+    "wedo": [(None, None), ("“Is it before or after halfway? Halfway goes to the next multiple.”", _H), ("“Nearest 10,000: look at the thousands digit.”", _C),
+             ("“Look at the thousands digit of each number.”", _H)],
+    "youdo": [(None, _H), (None, _M), (None, None), (None, _C), (None, _C), (None, _H), (None, _C), (None, _H)],
+    "exit": [("“Read it yourself. Name the 2 multiples and halfway.”", _H), ("“Read it yourself. Which digit do you look at each time?”", _C)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "round on a number line" problems
+for _p in L["wedo"][2:]: _p["extra"] = True        # taught on the slides; on the Extra Practice sheet, so the ★ block fits

@@ -21,11 +21,12 @@ import json, re, sys
 site, idx = sys.argv[1], sys.argv[2]
 L = json.load(open(idx, encoding='utf-8'))['lessons']
 # must match clNorm in LOOKUP below
-norm = lambda t: re.sub(r'([a-z])iz(e|es|ed|ing)\b', r'\1is\2', re.sub(r'[^a-z0-9]+', ' ', re.sub(r'(\d)\s*-\s*d\b', r'\1d', t.lower()).replace('&', ' and ')).strip())  # US/UK: recognize = recognise
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from us_titles import cl_norm as norm, us_title, JS_SP   # US/UK: recognize = recognise, liters = litres (keys are the US form)
 WR_GRADE = {'Reception': 'PK', 'Year 1': 'K', 'Year 2': 'G1', 'Year 3': 'G2', 'Year 4': 'G3', 'Year 5': 'G4', 'Year 6': 'G5'}
 TERMS = ['Autumn', 'Spring', 'Summer']
 def entry(x):
-    e = {'path': x['path'], 'sheet': x['sheet'], 'title': x['title'], 'grade': x['grade']}
+    e = {'path': x['path'], 'sheet': x['sheet'], 'title': us_title(x['title']), 'grade': x['grade']}
     if x.get('extra'):
         e['extra'] = x['extra']            # Extra Practice PDF: a 3rd choice in the READY popup
     if x.get('enrichment'):
@@ -111,7 +112,7 @@ else:
     app = app[:k] + 'custom&&React.createElement(CustomLessonBox,{cl:custom}),' + app[k:]
 
 # ---- lookup with looser matching + the small "▶" chip in every other place that names a lesson ----
-LOOKUP = ('/*CL_LOOKUP*/const clNorm=t=>(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim().replace(/([a-z])iz(e|es|ed|ing)\\b/g,"$1is$2");'
+LOOKUP = ('/*CL_LOOKUP*/' + JS_SP + 'const clNorm=t=>{const x=(t||"").toLowerCase().replace(/(\\d)\\s*-\\s*d\\b/g,"$1d").replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim().replace(/ +/g," ");return usSp(x);};'
           'const clTail=x=>x.replace(/ (?:review|pre teach|preteach)$/,"").replace(/ (?:step|part|day|lesson|s) ?\\d+$/,"").replace(/ \\d$/,"");'
           'const clHead=x=>x.replace(/^(?:(?:no|step|lesson|s|b|w|wk) ?)?\\d+ (?:s ?\\d+ )?/,"");'
           'const clCache={};'

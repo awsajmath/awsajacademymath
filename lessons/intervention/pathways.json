@@ -243,7 +243,7 @@
       {
        "step": "pk-subitise-1-2-and-3",
        "kind": "core",
-       "title": "Subitise 1, 2 and 3",
+       "title": "Subitize 1, 2 and 3",
        "critical": true,
        "ccss": "K.CC.B.5",
        "unit": "PK.CC.2",
@@ -300,7 +300,7 @@
        "builds_on": [
         {
          "step": "pk-subitise-1-2-and-3",
-         "title": "Subitise 1, 2 and 3",
+         "title": "Subitize 1, 2 and 3",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -432,7 +432,7 @@
       {
        "step": "pk-subitise-4-and-5",
        "kind": "core",
-       "title": "Subitise 4 and 5",
+       "title": "Subitize 4 and 5",
        "critical": true,
        "ccss": "K.CC.B.5",
        "unit": "PK.CC.3",
@@ -489,7 +489,7 @@
        "builds_on": [
         {
          "step": "pk-subitise-4-and-5",
-         "title": "Subitise 4 and 5",
+         "title": "Subitize 4 and 5",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -621,7 +621,7 @@
       {
        "step": "pk-subitise-0-to-5",
        "kind": "core",
-       "title": "Subitise 0 to 5",
+       "title": "Subitize 0 to 5",
        "critical": true,
        "ccss": "K.CC.B.5",
        "unit": "PK.CC.4",
@@ -678,7 +678,7 @@
        "builds_on": [
         {
          "step": "pk-subitise-0-to-5",
-         "title": "Subitise 0 to 5",
+         "title": "Subitize 0 to 5",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -720,7 +720,7 @@
       {
        "step": "pk-conceptual-subitising-to-5",
        "kind": "core",
-       "title": "Conceptual subitising to 5",
+       "title": "Conceptual subitizing to 5",
        "critical": true,
        "ccss": "K.CC.B.5, K.OA.A.3",
        "unit": "PK.CC.4",
@@ -966,7 +966,7 @@
       {
        "step": "pk-conceptual-subitising",
        "kind": "optional",
-       "title": "Conceptual subitising",
+       "title": "Conceptual subitizing",
        "critical": false,
        "ccss": "K.CC.B.5, K.OA.A.3",
        "unit": "PK.CC.5",
@@ -1080,7 +1080,7 @@
       {
        "step": "pk-conceptual-subitising-to-10",
        "kind": "core",
-       "title": "Conceptual subitising to 10",
+       "title": "Conceptual subitizing to 10",
        "critical": true,
        "ccss": "K.CC.B.5, K.OA.A.3",
        "unit": "PK.CC.6",
@@ -1137,7 +1137,7 @@
        "builds_on": [
         {
          "step": "pk-conceptual-subitising-to-10",
-         "title": "Conceptual subitising to 10",
+         "title": "Conceptual subitizing to 10",
          "strand": "counting-place-value",
          "grade": "PK"
         }
@@ -27597,7 +27597,7 @@
       {
        "step": "pk-visualise-from-different-positions",
        "kind": "optional",
-       "title": "Visualise from different positions",
+       "title": "Visualize from different positions",
        "critical": false,
        "ccss": "K.G.A.1",
        "unit": "PK.G.6",

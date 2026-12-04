@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Carry” (say exchange). Rushing to a written method before the chart.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add, place value, money, time.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>4 × 3 = 12.</li><li>4 × 30 = 120.</li><li>23 × 2 = 46 (no exchange).</li></ul>
-<div class="dnm"><b>Gate:</b> students need the 2, 3, 4, 5 and 10 times tables and × 10s (4 × 30). If not, run the TA pre-teach first.</div>""",
+<div class="dnm"><b>Gate:</b> students need the 2, 3, 4, 5 and 10 times tables and × 10s (4 × 30). If not, run the instructional assistant pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiply</b> = equal groups (×)</li><li><b>partition</b> = split into tens and ones</li><li><b>exchange</b> = swap 10 ones for 1 ten</li></ul>
 <h4>Teacher words</h4><ul><li>“Partition the number. Multiply the ones. Multiply the tens.”</li><li>“Do we have 10 or more ones? Exchange 10 ones for 1 ten.”</li><li>“How do we join the parts?”</li></ul>
 <h4>Routine</h4><p>Build it, partition, multiply the ones, multiply the tens, exchange, add.</p>""",
@@ -123,7 +123,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find 4 × 3.", steps=["4 groups of 3.", "Count in 3s: 3, 6, 9, 12.", "Write 12."],
         tools=[{"k": "multchart", "col": 3, "hit": [4, 3]}], point="A times-table fact we use for the ones.", say="“4 groups of 3?”",
         ell="Frame: “4 groups of 3 is ___.”", tier2="Count in 3s on fingers.", watch="Writing 7. Response: “Times means groups.”",
-        stuck="Gate: if the facts are not secure, run the TA pre-teach first."),
+        stuck="Gate: if the facts are not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find 4 × 30.", steps=["30 is 3 tens.", "4 × 3 tens = 12 tens.", "12 tens = 120."],
         tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 120}], point="4 × 3 tens = 12 tens = 120.", say="“How many tens?”",
         ell="Frame: “4 × 3 tens is ___ tens.”", tier2="Use 10 counters: 4 rows of 3 tens.", watch="Writing 12. Response: “12 tens. What is that worth?”"),

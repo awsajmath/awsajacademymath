@@ -33,8 +33,8 @@ L = dict(
     warm_domains=["Length", "Shapes", "Money", "Word problems"],
     prereq=[
         dict(q=calc("200 + 50"), a="250", slide="200 + 50 = ___", calc=True),
-        dict(q="Find the value of the 8 in 384." + eq("{B}"), a="80", slide="What is the 8 in 384 worth? ___"),
-        dict(q="Find how many hundreds are in 500." + eq("{B}"), a="5", slide="How many hundreds are in 500? ___"),
+        dict(q="What is the value of the 8 in 384?" + eq("{B}"), a="80", slide="What is the 8 in 384 worth? ___"),
+        dict(q="How many hundreds are in 500?" + eq("{B}"), a="5", slide="How many hundreds are in 500? ___"),
     ],
     intro=dict(
         vocab=[("place value chart", "Hundreds, Tens, Ones columns"), ("digit", "one symbol: 0 to 9"), ("value", "what a digit is worth")],
@@ -56,11 +56,11 @@ L = dict(
              notes="ASK: 'How many hundreds in 423?' (4.) Draw 4 circles marked 100 in the Hundreds column. Then 2 tens, then 3 ones. Partners check: 'Does it show 423?'"),
         dict(prompt="What number is shown?", svg=pv3(3, 0, 5), work=eq("{B}"), a="305",
              notes="ASK: 'How many tens?' (none.) SAY: 'The tens column is empty, so we write 0 tens: 305.'"),
-        dict(multistep=False, prompt="Eva makes a number with 7 counters. 4 are hundreds. The rest are tens or ones. Find a number Eva could make.",
+        dict(multistep=False, prompt="Sara has 7 place value counters. 4 counters are hundreds. The other counters are tens or ones. Write a number Sara can make.",
              svg=counters_loose("hhhh", r=22, cols=4), work=eq("{B}"), a="430, 421, 412 or 403",
              notes="SAY: '4 hundreds is 400. There are 3 more counters.' Try 3 tens: 430. Try 2 tens and 1 one: 421. ASK: 'Is there another way?'"),
-        dict(prompt="Whitney says, “I have 3 tens, 8 ones and 4 hundreds.” Find Whitney's number.",
-             svg=svg.speech("Whitney", "3 tens, 8 ones, 4 hundreds", 300), work=eq("{B}"), a="438",
+        dict(prompt="Huda has 3 tens, 8 ones and 4 hundreds. What is Huda’s number?",
+             svg=svg.speech("Huda", "3 tens, 8 ones, 4 hundreds", 300), work=eq("{B}"), a="438",
              notes="SAY: 'The parts are in a different order. Put them in a chart: hundreds first.' 4 hundreds, 3 tens, 8 ones: 438."),
     ],
     youdo=[
@@ -69,28 +69,28 @@ L = dict(
         dict(stars=1, wide=True, prompt="Draw counters to show 476.", svg=pv3(0, 0, 0, blank=True, cw=190), work="", a="4 hundreds, 7 tens, 6 ones"),
         dict(stars=2, prompt="Complete.", work=eqs("832 has {B} tens.", "457 has {B} hundreds."), a="3 · 4"),
         dict(stars=2, prompt="Complete.", work=eqs("209 has {B} tens.", "73 has {B} hundreds."), a="0 · 0"),
-        dict(stars=2, wide=True, prompt="Tiny says, “My number is 51.” Is Tiny correct?",
+        dict(stars=2, wide=True, prompt="Tiny says: “My number is 51.” Is Tiny right? Circle Yes or No.",
              svg=svg.side_by_side(pv3(0, 5, 1, kinds=("h", "h", "o")), svg.speech("Tiny", "My number is 51.", 200), gap=20),
              work=yes_no() + eq("The number is {B}."), a="No. The 100 counters are in the tens column. The number is 501"),
-        dict(stars=3, multistep=True, prompt="Tommy has 4 hundreds, 21 tens and 14 ones. Find Tommy's number.",
+        dict(stars=3, multistep=True, prompt="Omar has 4 hundreds, 21 tens and 14 ones. What is Omar’s number?",
              work="", a="624 (400 + 210 + 14)"),
-        dict(stars=3, multistep=False, prompt="Mo makes a number with 6 counters. 3 are hundreds. The rest are tens or ones. Find 2 numbers Mo could make.",
+        dict(stars=3, multistep=False, prompt="Mo has 6 place value counters. 3 counters are hundreds. The other counters are tens or ones. Write 2 numbers Mo can make.",
              svg=counters_loose("hhh", r=22, cols=3), work=eqs("{B}", "{B}"), a="Any 2 of 330, 321, 312, 303"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", svg=pv3(5, 2, 8),
              work=eqs("{B} hundreds {B} tens {B} ones", "The number is {B}."), a="5 hundreds 2 tens 8 ones. The number is 528"),
-        dict(wide=True, prompt="Tiny says, “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny correct?",
+        dict(wide=True, prompt="Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
              svg=svg.speech("Tiny", "2 tens, 6 ones and 3 hundreds is 263.", 380), work=yes_no() + eq("The number is {B}."), a="No. The number is 326"),
     ],
 )
 
 L["warm4"] = [
-    W(f'Find the length.<div class="vis">{measure("crayon", 6, "cm", n=8, word=False)}</div>' + eq("{B} cm"), "6 cm", "How long is the crayon? ___ cm", "Length", "earlier grade"),
+    W(f'How long is the crayon?<div class="vis">{measure("crayon", 6, "cm", n=8, word=False)}</div>' + eq("{B} cm"), "6 cm", "How long is the crayon? ___ cm", "Length", "earlier grade"),
     W(f'Count the sides.<div class="vis">{poly(5)}</div>' + eq("{B} sides"), "5 sides", "Count the sides of the shape. ___ sides", "Shapes", "last term"),
     W(f'Count the money.<div class="vis">{coins_svg([25, 10, 10, 1, 1], grade="Grade 2")}</div>' + eq("{B} dirhams"), "47 dirhams",
       "Count the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. ___ dirhams", "Money", "last month"),
-    W(f'Ali has 38 cards. Ali gets 24 more. Find how many cards now.<div class="vis">{svg.bar_model([38, 24], whole="?", unit=5)}</div>' + eq("{B} cards"),
+    W(f'Ali has 38 cards. Ali gets 24 more cards. How many cards does Ali have now?<div class="vis">{svg.bar_model([38, 24], whole="?", unit=5)}</div>' + eq("{B} cards"),
       "62 cards (38 + 24 = 62)", "Ali has 38 cards. Ali gets 24 more. How many cards now?", "Word problems", "last week"),
 ]
 L["student_intro"] = "In this lesson we will read and make 3-digit numbers in a place value chart."
@@ -105,17 +105,17 @@ L["guide"] = {
 <h4>Avoid</h4><p>“A bigger counter is worth more.” Writing the parts in the order they are said (263 for 2 tens, 6 ones, 3 hundreds).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: length, shapes, money, word problems.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>200 + 50 = 250.</li><li>The 8 in 384 is worth 80.</li><li>500 is 5 hundreds.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot partition a 3-digit number into hundreds, tens and ones with base 10, run the TA pre-teach first.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot partition a 3-digit number into hundreds, tens and ones with base 10, run the instructional assistant pre-teach first.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>place value chart</b> = Hundreds, Tens, Ones columns</li><li><b>digit</b> = one symbol: 0 to 9</li><li><b>value</b> = what a digit is worth</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column shows hundreds?”</li><li>“What is this counter worth? How do you know?”</li><li>“What is the same about base 10 and the counters? What is different?”</li></ul>
 <h4>Routine</h4><p>Point to the column, say the parts, write the number. Choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Read counters in a chart column by column.</li><li>Write the parts as an addition.</li><li>Read loose counters by their labels.</li></ol>
 <h4>Watch for</h4><ul><li><b>Bigger counter = more:</b> “All counters are the same size. Read the label.”</li><li><b>Counting counters (8):</b> “What is each counter worth?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws counters, partner B reads the number; swap.</p>
-<h4>Watch for</h4><ul><li><b>35 for 305:</b> “Is the tens column empty? Write 0.”</li><li><b>Whitney's parts in order said (384):</b> “Hundreds first.”</li></ul>
+<h4>Watch for</h4><ul><li><b>35 for 305:</b> “Is the tens column empty? Write 0.”</li><li><b>Huda’s parts in order said (384):</b> “Hundreds first.”</li></ul>
 <h4>If stuck</h4><p>Build it with base 10 beside the counters.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a chart on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read the chart, read loose counters, draw a number, Tiny's chart. Leave Tommy's number and Mo's counters until the chart is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read the chart, read loose counters, draw a number, Tiny's chart. Leave Omar’s number and Mo's counters until the chart is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>528 is 5 hundreds, 2 tens, 8 ones. Shows: reads each column.</li><li>Tiny: No, 326. Shows: the order of the parts does not change the value.</li></ul>
 <h4>Show call</h4><p>Show 2 hundreds and 6 ones, no tens. “What number is it? Why is there a 0?” (206.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -134,7 +134,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we add 200 and 50.", steps=["200 is 2 hundreds.", "50 is 5 tens.", "Write 250."],
         tools=[{"k": "pvchart", "digits": 250}], point="Hundreds and tens join to make one number.",
         say="“2 hundreds and 5 tens. What number?”", ell="Frame: “200 and 50 make ___.”", tier2="Build it with base 10.",
-        watch="Writing 2050. Response: “Say it: 2 hundreds, 5 tens. How many digits?”", stuck="Gate: if partitioning is not secure, run the TA pre-teach."),
+        watch="Writing 2050. Response: “Say it: 2 hundreds, 5 tens. How many digits?”", stuck="Gate: if partitioning is not secure, run the instructional assistant pre-teach."),
     _gd(intro="In this problem we find the value of the 8 in 384.", steps=["384: the 8 is in the tens place.", "8 tens is 80.", "Write 80."],
         tools=[{"k": "pvchart", "digits": 384}], point="The tens digit 8 is worth 80.", say="“What is the 8 worth?”",
         ell="Frame: “The 8 is worth ___.”", tier2="Use a place value chart.", watch="Writing 8. Response: “8 tens. What is that worth?”"),
@@ -173,19 +173,19 @@ for p, g in zip(L["wedo"], [
         student="“305 is made of 3 hundreds, 0 tens and 5 ones.”",
         ell="Frame: “There are no tens, so I write 0.”", tier2="Point to each column and say the digit.",
         watch="Writing 35. Response: “Is 35 the same as 3 hundreds?”"),
-    _gd(intro="In this problem Eva uses 7 counters. 4 are hundreds.",
+    _gd(intro="In this problem Sara uses 7 counters. 4 are hundreds.",
         steps=["4 hundreds is 400.", "There are 3 more counters.", "Try 3 tens: 430.", "Try 2 tens, 1 one: 421."],
         tools=[{"k": "pvchart", "digits": 430}],
         point="The same number of counters can make different numbers, because each column has its own value.", say="“Is there another way?”",
-        student="“Eva could make 430.”",
-        ell="Frame: “Eva could make ___.”", tier2="Give 7 real counters to place in a chart.",
+        student="“Sara can make 430.”",
+        ell="Frame: “Sara can make ___.”", tier2="Give 7 real counters to place in a chart.",
         watch="Writing 47. Response: “4 hundreds. What is that worth?”"),
-    _gd(intro="In this problem Whitney says the parts in a different order.",
+    _gd(intro="In this problem Huda says the parts in a different order.",
         steps=["Find the hundreds: 4.", "Find the tens: 3.", "Find the ones: 8.", "Write 438."],
         tools=[{"k": "pvchart", "digits": 438}],
         point="The order we say the parts does not change the number; the chart puts them in order.", say="“Hundreds first. How many hundreds?”",
-        student="“Whitney's number is 438.”",
-        ell="Frame: “Whitney's number is ___.”", tier2="Write each part in a chart.",
+        student="“Huda’s number is 438.”",
+        ell="Frame: “Huda’s number is ___.”", tier2="Write each part in a chart.",
         watch="Writing 384. Response: “Which part is the hundreds?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -212,9 +212,9 @@ for p, g in zip(L["youdo"], [
         steps=["The counters say 100.", "They are in the tens column.", "Move them: 5 hundreds.", "The number is 501."],
         tools=[{"k": "pvchart", "digits": 501}], point="★★ Counters go in the column that matches their value.",
         tell="“Look at the label on each counter.”",
-        ell="Frame: “Tiny is not correct. The number is ___.”", tier2="Move real counters to the right column.",
+        ell="Frame: “Tiny is not right. The number is ___.”", tier2="Move real counters to the right column.",
         watch="Agreeing 51. Response: “What do the counters say? Which column are they in?”"),
-    _gd(intro="In this problem Tommy has more than 9 tens and 9 ones.",
+    _gd(intro="In this problem Omar has more than 9 tens and 9 ones.",
         steps=["4 hundreds = 400.", "21 tens = 210.", "14 ones = 14.", "400 + 210 + 14 = 624."],
         tools=[{"k": "pvchart", "digits": 624}], point="★★★ 10 tens make 1 hundred; 10 ones make 1 ten.",
         tell="“21 tens is more than 9 tens. Exchange 10 tens for 1 hundred.”",
@@ -224,7 +224,7 @@ for p, g in zip(L["youdo"], [
         steps=["3 hundreds is 300.", "3 more counters.", "Try 3 tens: 330.", "Try 2 tens, 1 one: 321."],
         tools=[{"k": "pvchart", "digits": 330}], point="★★★ The same counters can make different numbers.",
         tell="“Use all 6 counters.”",
-        ell="Frame: “Mo could make ___.”", tier2="Use 6 real counters in a chart.",
+        ell="Frame: “Mo can make ___.”", tier2="Use 6 real counters in a chart.",
         watch="Using 7 counters. Response: “Count your counters: 6.”", reveals="Works in a system. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -398,7 +398,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundreds.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '___ tens.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ ones.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 4 hundreds, 2 tens, 3 ones (or holds up the number cards): 4 hundreds, 2 tens, 3 ones', tool={'k': 'pvchart', 'digits': 423}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[304, 305, 306], answer=305, correct_when='Points to or taps 305: 305', tool={'k': 'base10', 'a': 305, 'op': 'show'}),
-        dict(mode='point', prompt='Point to a number Eva could make.', correct_when='Points to 430, 421, 412 or 403', tool={'k': 'pvchart', 'digits': 430}),
+        dict(mode='point', prompt='Point to a number Sara can make.', correct_when='Points to 430, 421, 412 or 403', tool={'k': 'pvchart', 'digits': 430}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[437, 438, 439], answer=438, correct_when='Shows 438 (number cards, arrow cards or base ten): 438', tool={'k': 'base10', 'a': 438, 'op': 'show'}),
     ],
     "youdo": [
@@ -407,12 +407,71 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundreds.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': '___ tens.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': '___ ones.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}], correct_when='Says 4 hundreds, 7 tens, 6 ones (or holds up the number cards): 4 hundreds, 7 tens, 6 ones', tool={'k': 'pvchart', 'digits': 476}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '3 and ___.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 3 · 4', tool={'k': 'base10', 'a': 832, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}, {'prompt': '0 and ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 0 · 0', tool={'k': 'base10', 'a': 209, 'op': 'show'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The 100 counters are in the tens column. The number is 501', tool={'k': 'base10', 'a': 501, 'op': 'show'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The 100 counters are in the tens column. The number is 501', tool={'k': 'base10', 'a': 501, 'op': 'show'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[623, 624, 625], answer=624, correct_when='Shows 624 (number cards, arrow cards or base ten): 624 (400 + 210 + 14)', tool={'k': 'base10', 'a': 624, 'op': 'show'}),
-        dict(mode='point', prompt='Point to 2 numbers Mo could make.', correct_when='Points to Any 2 of 330, 321, 312, 303', tool={'k': 'pvchart', 'digits': 330}),
+        dict(mode='point', prompt='Point to 2 numbers Mo can make.', correct_when='Points to Any 2 of 330, 321, 312, 303', tool={'k': 'pvchart', 'digits': 330}),
     ],
     "exit": [
         dict(mode='say', prompt='Tell me the answer, then show each number with your cards.', frame='___ hundreds ___ tens ___ ones.', correct_when='Says 5 hundreds 2 tens 8 ones (or holds up the number cards): 5 hundreds 2 tens 8 ones. The number is 528', tool={'k': 'base10', 'a': 528, 'op': 'show'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The number is 326', tool={'k': 'base10', 'a': 326, 'op': 'show'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The number is 326', tool={'k': 'base10', 'a': 326, 'op': 'show'}),
     ],
 })
+
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/REPORT.md) ----------
+from defs._cpvfix import add_problem, fill_teacher  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type; the hundreds, tens and ones line is done, students finish the sum)
+add_problem(L, "wedo", dict(wide=True, prompt="What number is shown?", svg=pv3(2, 4, 9),
+                            work=eqs("2 hundreds 4 tens 9 ones", "200 + 40 + 9 = {B}"), a="249",
+                            notes="Partly worked: the first line is done. Students finish the last step."),
+            dict(intro="In this problem we finish the last step.", point="The first line is done: 2 hundreds, 4 tens, 9 ones. Students add the values: 200 + 40 + 9 = 249.",
+                 steps=["Read the first line together: 2 hundreds, 4 tens, 9 ones.", "Say each value: 200, 40, 9.", "Students write 249."],
+                 say="“The first line is done. 2 hundreds is 200. 4 tens is 40. 9 ones is 9. What is the number?”",
+                 student="“249 is made of 2 hundreds, 4 tens and 9 ones.”", ell="Frame: “The number is ___.”", tier2="Build 249 with base 10 beside the chart.",
+                 watch="Writing 2409 or 15. Response: “Say the values: 200, 40, 9. Put them together.”",
+                 stuck="Reteach the prerequisite: the value of each column (ones, tens, hundreds). Build 200, 40 and 9 with base 10 and say each value.",
+                 tools=[{"k": "pvchart", "digits": 249}]),
+            _read(249, "“The first line is done. Say the values: 200, 40, 9.”"),
+            best=[{"k": "base10", "a": 249, "op": "show"}, {"k": "pvchart", "digits": 249}, {"k": "arrowcards", "n": 249, "split": True}],
+            tools=([{"k": "base10", "a": 249, "op": "show"}, {"k": "pvchart", "digits": 249}], {"k": "pvchart", "digits": 249}),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the right number.', choices=[248, 249, 294], answer=249, correct_when='Points to or taps 249: 200 + 40 + 9 = 249', tool={'k': 'pvchart', 'digits': 249}),
+            at=0)
+# decision 7: 3 ★ problems of one type (What number is shown?) before switching: a third one, before the drawing problem
+add_problem(L, "youdo", dict(stars=1, prompt="What number is shown?", svg=pv3(1, 3, 5), work=eq("{B}"), a="135"),
+            dict(intro="In this problem we read a place value chart.", steps=["Count the hundreds: 1.", "Count the tens: 3.", "Count the ones: 5.", "Write 135."],
+                 point="Read each column.", say="“Read the columns from left to right: hundreds, tens, ones.”", ell="Frame: “The number is ___.”",
+                 tier2="Build it with base 10.", watch="Writing 9 (counting counters). Response: “What is each counter worth?”",
+                 stuck="Reteach the prerequisite: the value of each column. Put 1 flat, 3 rods and 5 cubes on a chart and read it.",
+                 tools=[{"k": "pvchart", "digits": 135}]),
+            _read(135),
+            best=[{"k": "base10", "a": 135, "op": "show"}, {"k": "pvchart", "digits": 135}, {"k": "arrowcards", "n": 135, "split": True}],
+            tools=([{"k": "base10", "a": 135, "op": "show"}, {"k": "pvchart", "digits": 135}], {"k": "pvchart", "digits": 135}),
+            nopencil=dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[134, 135, 153], answer=135, correct_when='Points to or taps 135: 135', tool={'k': 'base10', 'a': 135, 'op': 'show'}),
+            at=2)
+# teacher wording: an "If stuck" line naming the prerequisite on every problem (final order)
+fill_teacher(L, {
+    "prereq": [(None, None),
+               (None, "Reteach the prerequisite: the tens column. Build 384 with base 10 and count the rods: 8 tens is 80."),
+               (None, "Reteach the prerequisite: 1 flat is 100. Count 5 flats in 100s: 100, 200, 300, 400, 500.")],
+    "ido": [(None, "Reteach the prerequisite: the value of each column. Build 358 with base 10 next to the chart."),
+            (None, "Reteach the prerequisite: read the label on a counter. Sort real counters into 100s, 10s and 1s.")],
+    "wedo": [(None, None),
+             (None, "Reteach the prerequisite: the first digit is the hundreds. Place real counters for 423, then draw them."),
+             (None, "Reteach the prerequisite: 0 means none. Build 305: no rods, so write 0 tens."),
+             (None, "Reteach the prerequisite: 1 hundred counter is 100. Put 4 hundreds in a chart, then add the other 3 counters."),
+             (None, "Reteach the prerequisite: hundreds go first. Write each part in an H T O chart.")],
+    "youdo": [(None, "Reteach the prerequisite: the value of each column. Build 268 with base 10."),
+              (None, "Reteach the prerequisite: read the label on a counter. Sort the counters first."),
+              (None, None),
+              (None, "Reteach the prerequisite: the first digit is the hundreds. Place real counters for 476, then draw."),
+              (None, "Reteach the prerequisite: the names of the columns. Write the number in an H T O chart."),
+              (None, "Reteach the prerequisite: 0 means none. Put 209 and 73 in a chart."),
+              (None, "Reteach the prerequisite: counters go in the column of their value. Move real counters to the right column."),
+              (None, "Reteach the prerequisite: 10 tens make 1 hundred. Swap 10 rods for a flat."),
+              (None, "Reteach the prerequisite: 1 hundred counter is 100. Put 3 hundreds in a chart, then the other 3 counters.")],
+    "exit": [("“Read it yourself. Read each column.”", "Reteach the prerequisite: the value of each column. Build 528 with base 10."),
+             ("“Read it yourself. Is Tiny right?”", "Reteach the prerequisite: hundreds go first. Write each part in an H T O chart.")],
+})
+# the main sheet's You Do: the 3 ★ reading problems; the others are on the Extra Practice sheet
+for _p in L["youdo"][3:]: _p["extra"] = True
+for _p in L["wedo"][3:]: _p["extra"] = True          # Sara's and Huda's problems: taught on the slides, on the Extra Practice sheet

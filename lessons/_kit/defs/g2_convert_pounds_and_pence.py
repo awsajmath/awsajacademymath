@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="Decimal points (QR 2.24): write “QR 2 and 24 dh”. Treating riyals and dirhams as one number (QR 5 and 1 dh = 51 dh).",
     strands=["bonds to 100 (fluency)", "count in 100s (last month)", "place value (last term)", "multiplication (last week)"],
     checks=["50 + 50 = 100.", "50 + 25 + 10 = 85 dh.", "100 is 45 and 55."],
-    gate="if a student cannot say QR 1 = 100 dh, stop: build 100 dh with coins (2 × 50 dh, 4 × 25 dh) until they can (TA pre-teach).",
+    gate="if a student cannot say QR 1 = 100 dh, stop: build 100 dh with coins (2 × 50 dh, 4 × 25 dh) until they can (instructional assistant pre-teach).",
     vocab=[("riyal", "QR 1 is 100 dirhams"), ("dirham", "dh: the smaller unit"), ("convert", "write it a new way, same value")],
     words=["“How many dirhams make QR 1?”", "“Circle 100 dh. That is 1 riyal.”", "“What is left? Those stay dirhams.”", "“The riyals are the hundreds.”"],
     routine="Circle each 100 dh, count the riyals, name the dirhams left, say it 2 ways.",
@@ -146,7 +146,7 @@ attach(L, {
     "wedo": [
         N("In this problem we total a written list.", "Notes first, then coins greatest first, then say it 2 ways.", ["QR 1, QR 1: QR 2.", "25, 50, 60, 65, 66 dh.", "QR 2 and 66 dh = 266 dh."],
           "Point to each word: riyal or dirham?", "Cross out each item as you count it.", "Writing 68 (counting every item as the same). Response: “Notes first, then coins.”",
-          reveals="Test format: a written list, no pictures.", tools=[CO((1, 1), (25, 25, 10, 5, 1))]),
+          reveals="Assessment format: a written list, no pictures.", tools=[CO((1, 1), (25, 25, 10, 5, 1))]),
         N("In this problem there are no tens.", "QR 3 is 300 dh; 300 + 7 = 307.", ["QR 3 = 300 dh.", "Add 7.", "307 dh."], "Frame: “QR 3 and 7 dh is 307 dh.”",
           "Use a place value chart: 0 tens.", "Writing 37. Response: “How many dirhams is QR 3?”", tools=[PV(307)]),
         N("In this problem we choose the match.", "150 is 1 hundred and 50: QR 1 and 50 dh.", ["150 = 100 + 50.", "QR 1 and 50 dh.", "Circle a."], "Read each choice aloud.",

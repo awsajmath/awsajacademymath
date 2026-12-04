@@ -90,7 +90,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 3D shapes: sphere, cube, cuboid, cylinder, cone and pyramid."
 finish_warm(L, WARM4, "Read every box aloud. Help: fingers for 3 + 2; point to each shape and say “above”; real cups of water; 5 cubes, take 2 away.")
 
-L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 1 · Recognise and name 3-D shapes"
+L["guide_src"] = "Guide D · WRM Y1 · Autumn · Block 3 · Step 1 · Recognize and name 3-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1xvKGlXpujy1NHwjkBp-r5l6--DVTmAKQ/view"
 L["guide"] = guide(
     one="3D shapes are solids we can hold, and each has a name: “This is a ___ because it has ___.”",
@@ -99,7 +99,7 @@ L["guide"] = guide(
     avoid="Counting faces, edges or vertices (later steps); naming from pictures only; 2D names for solids (“circle” for a sphere).",
     strands=["add within 5 (fluency)", "position (last week)", "capacity (last month)", "subtract within 5 (last term)"],
     checks=["Names a circle.", "Knows a solid can be held; a flat shape cannot.", "A sphere rolls."],
-    gate="if children cannot tell a solid they can hold from a flat shape, stay on the TA pre-teach: a box and a paper square side by side.",
+    gate="if children cannot tell a solid they can hold from a flat shape, stay on the instructional assistant pre-teach: a box and a paper square side by side.",
     vocab=[("3D shape", "a solid shape you can hold"), ("flat face", "a flat side; it does not roll"), ("curved surface", "a round side; it can roll")],
     words=["“What shape is this? How do you know?”", "“Show me a flat face. Show me a curved surface.”", "“Which object is like this shape?”",
            "“Cube or cuboid? Are all the faces squares?”"],
