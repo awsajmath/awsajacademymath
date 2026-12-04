@@ -357,7 +357,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the triangle so its point is up', tool={'k': 'patternblocks', 'pieces': ['triangle', 'square']}),
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the triangle until its long side faces the mast; it fits the sail space', tool={'k': 'tangram'}),
         dict(mode='point', prompt='Point to my shape.', correct_when='Points to the triangle: “It is a triangle. It is turned.”', tool={'k': 'shapes2d', 'shapes': [{'name': 'triangle', 'rotate': 90}, 'triangle']}),
-        dict(mode='point', prompt='Point to show your answer.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to turn the red shape so its long side is at the top', tool={'k': 'patternblocks', 'pieces': ['trapezoid'], 'outline': 'hexagon'}),
+        dict(mode='point', prompt='Point to show your answer.', correct_when='Points to turn the red shape so its long side is at the top', tool={'k': 'patternblocks', 'pieces': ['trapezoid'], 'outline': 'hexagon'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shape that fits the space.', correct_when='Points to the triangle (turn it to fit)', tool={'k': 'patternblocks', 'pieces': ['triangle', 'square']}),

@@ -302,8 +302,8 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='build', prompt='Share 6 dates between 3 teddies.', correct_when='Builds it: 2 each. “There are 2 in each. There are 6 altogether.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 2, 'total': 6, 'item': 'dates'}),
-        dict(mode='point', prompt='Point to the left over.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 1 each, 2 left over', tool={'k': 'equalgroups', 'groups': 4, 'each': 1, 'total': 6, 'remainder': 2, 'item': 'dates'}),
-        dict(mode='point', prompt='Point to the left over.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 3 each, 1 left over', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'strawberries'}),
+        dict(mode='point', prompt='Point to the left over.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to 1 each, 2 left over', tool={'k': 'equalgroups', 'groups': 4, 'each': 1, 'total': 6, 'remainder': 2, 'item': 'dates'}),
+        dict(mode='point', prompt='Point to the left over.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to 3 each, 1 left over', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'strawberries'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 each. “There are 3 in each. There are 9 altogether.”', tool={'k': 'equalgroups', 'groups': 3, 'each': 3, 'total': 9, 'item': 'cookies'}),
     ],
     "youdo": [

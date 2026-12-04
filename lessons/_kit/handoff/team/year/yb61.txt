@@ -1,0 +1,10 @@
+G5 | W29 | none | - | Translations | wrm B13 S4 | ccss 5.G.A.1 | kind standard
+K | W30 | none | - | Add ones using number bonds | wrm B5 S2 | ccss K.OA.A.1,1.OA.C.6 | kind standard
+G1 | W30 | none | - | Use a place value chart | wrm B1 S4 | ccss  | kind support_block
+G1 | W30 | none | - | Divide by 2 | wrm B5 S10 | ccss  | kind support_block
+G2 | W30 | none | - | Divide by 3 | wrm B3 S7 | ccss 3.OA.A.2,3.OA.C.7 | kind priority
+G3 | W30 | none | - | Flexible partitioning of numbers to 10,000 | wrm B1 S7 | ccss 4.NBT.A.2 | kind priority
+G3 | W30 | none | - | Partition numbers to 10,000 | wrm B1 S6 | ccss 4.NBT.A.2 | kind priority
+G4 | W30 | none | - | Convert units of time | wrm B14 S5 | ccss 4.MD.A.1 | kind standard
+G4 | W30 | none | - | Draw line graphs | wrm B9 S1 | ccss  | kind support_block
+G4 | W30 | none | - | Read and interpret line graphs | wrm B9 S2 | ccss  | kind support_block

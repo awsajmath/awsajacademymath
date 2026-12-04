@@ -1,0 +1,262 @@
+"""G3 · Convert mixed numbers to improper fractions.
+Sources: WRM Y4 Spring Block 3 (Fractions) Step 7 teaching slides, worksheet, answers, TA pre-teach, TA worksheet,
+true or false and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg: whole bars of the same
+length cut into equal parts (count the parts in the wholes, then add the extra parts), a number line in quarters
+with whole numbers above and improper fractions below, and the stem sentence written out step by step.
+Pitched at the Year 4 step: bar models first, then the stem, then 'multiply the wholes by the denominator'."""
+from lessons import SBOX, BOX, choices, yes_no, lines, _gd
+from defs._w09_g3g4 import M, nl, xeq, bubble, strack, row, col, R, C1, C2, C3
+from defs._g4_fractions_b import fbars
+
+B = lambda rows, unit=110, h=50, write=False: fbars(rows, unit=unit, h=h, gap=12, fs=30, bgap=10, write=write)
+CV = lambda w, n, d, fs=36: xeq([M(w, n, d), "=", (None, d)], fs=fs, write=True)
+
+
+def stem(plural, single=None):
+    """The WRM stem sentence, cut to 2 frame lines (the equation under the bars takes the final answer)."""
+    more = single or plural
+    return (f'<p class="frame">The whole number is {BOX} That is {BOX} {plural}.</p>'
+            f'<p class="frame">{BOX} + {BOX} more {more} = {BOX} {plural}</p>')
+
+
+def qline(top=None, boxes=(), arrows=None, w=600, fs=26):
+    """0 to 4 in quarters: whole numbers above, improper fractions (4/4, 8/4, 12/4, 16/4) under the wholes."""
+    return nl(4, 0, 4, w=w, fs=fs, top={0: "0", 4: "1", 8: "2", 12: "3", 16: "4"},
+              marks={0: "0", 4: (4, 4), 8: (8, 4), 12: (12, 4), 16: (16, 4)}, boxes=boxes, arrows=arrows)
+
+
+L = dict(
+    id="G3_Convert_mixed_numbers_to_improper_fractions", warm_h=30, check_h=48,
+    tools=["grid", "numberline", "multchart", "counters"],
+    grade="Grade 3",
+    title="Convert mixed numbers to improper fractions",
+    ican="I can count all the equal parts to change a mixed number into an improper fraction.",
+    ccss="3.NF.A.1, 4.NF.B.3.B",
+    wrm="WRM Year 4 · Spring Block 3 · Step 7",
+    warm_domains=["Place value", "Add and subtract", "Time", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">463 = 400 + {SBOX} + 3</p>', a="60", slide="463 = 400 + ___ + 3"),
+             high=dict(q=f'What number is 7 hundreds and 15 ones?<p class="big">{SBOX}</p>', a="715", slide="What number is 7 hundreds and 15 ones?")),
+        dict(low=dict(q=f'<p class="big">46 + 37 = {SBOX}</p>', a="83", slide="46 + 37 = ___"),
+             high=dict(q=f'<p class="big">412 − 175 = {SBOX}</p>', a="237", slide="412 − 175 = ___")),
+        dict(low=dict(q=f'Quarter past 9.<p class="big">9:{SBOX}</p>', a="15", slide="Quarter past 9 = 9:___"),
+             high=dict(q=f'The minute hand points to 8. It is<p class="big">2:{SBOX}</p>', a="40", slide="The minute hand points to 8. It is 2:___")),
+        dict(low=dict(q=f'3 quarters (25¢ each).<p class="big">{SBOX} ¢</p>', a="75¢", slide="3 quarters = ___ cents"),
+             high=dict(q=f'2 quarters and 4 dimes.<p class="big">{SBOX} ¢</p>', a="90¢", slide="2 quarters and 4 dimes = ___ cents")),
+    ],
+    prereq=[
+        dict(q=f'How many fifths in 1 whole? {B([R(5, 5, lab=None)], unit=200, h=40)}<p class="frame">{SBOX} fifths</p>', a="5",
+             slide="How many fifths in 1 whole?"),
+        dict(q=f'Count in 3s. {strack(["3", "6", "9", None, None], cw=64, ch=56, fs=28)}', a="12, 15", slide="Count in 3s: 3, 6, 9, ___, ___"),
+        dict(q=f'Circle the mixed number.{choices(["7/4", "1 3/4"])}', a="1 3/4", slide="Which is the mixed number: 7/4 or 1 3/4?"),
+    ],
+    intro=dict(
+        vocab=[("mixed number", "a whole number and a fraction, like 1 1/4"),
+               ("improper fraction", "the top is the same as or greater than the bottom, like 5/4"),
+               ("convert", "write the same amount a different way")],
+        svg=col(B([R(4, 5, nb=2, lab=None)], unit=150, h=50), xeq([M(1, 1, 4), "=", (4, 4), "+", (1, 4), "=", (5, 4)], fs=34), gap=8),
+        rule="Count the parts in all the wholes. Then add the extra parts. The denominator stays the same.",
+        stem="Each whole is worth ___ quarters. All the wholes are worth ___. Adding the extra parts, altogether there are ___.",
+    ),
+    ido=[
+        dict(prompt="Same bar, two names. Write 1 2/3 as an improper fraction.",
+             svg=col(B([R(3, 5, nb=2, lab=None)], unit=150, h=50), CV(1, 2, 3), gap=8), a="1 2/3 = 5/3",
+             notes="SAY: 'This is 1 whole and 2 thirds: 1 2/3.' Point to the first bar: 'Each whole is 3 thirds.' Count every shaded part: 1, 2, 3, 4, 5. 'There are 5 thirds: 5/3. Same bar, two names.'"),
+        dict(prompt="Write each whole number as quarters.",
+             svg=B([R(4, 4, nb=1, lab="box"), R(4, 8, nb=2, fill=C2, lab="box"), R(4, 12, nb=3, fill=C3, lab="box")], unit=110, h=44, write=True),
+             a="1 = 4/4, 2 = 8/4, 3 = 12/4",
+             notes="SAY: 'Each whole is worth 4 quarters.' Count on in 4s: 4, 8, 12. 'So 2 wholes are 8 quarters: 2 × 4 = 8.' Show the pattern: 'I can multiply the whole number by the denominator.'"),
+        dict(prompt="Convert 3 4/5. Say the stem.",
+             svg=col(B([R(5, 19, nb=4, lab=None)], unit=110, h=48), CV(3, 4, 5), gap=8),
+             a="3 wholes = 15 fifths. 4 more fifths. 15 + 4 = 19. So 3 4/5 = 19/5.",
+             notes="THINK ALOUD: 'The whole number is 3. Each whole is worth 5 fifths. 3 wholes: 5, 10, 15 fifths (3 × 5 = 15). There are 4 more fifths. 15 + 4 = 19. So the improper fraction is 19/5.' Point to the 4 extra parts: 'Don't forget these.'"),
+    ],
+    wedo=[
+        dict(prompt="Use the stem to convert 2 3/6.",
+             svg=col(B([R(6, 15, nb=3, lab=None)], unit=120, h=48), CV(2, 3, 6), gap=8),
+             work=stem("sixths"), a="2 wholes = 12 sixths. 3 more sixths. 12 + 3 = 15. So 2 3/6 = 15/6.",
+             notes="Partner A says the whole number and counts the wholes in 6s (6, 12). Partner B adds the extra parts (12 + 3 = 15). Both say the full stem. ASK: 'Did the denominator change?' (No, still sixths.)"),
+        dict(wide=True, prompt="Use the number line to convert 1 3/4.", svg=qline(arrows={7: M(1, 3, 4)}, w=620), work=CV(1, 3, 4, fs=32),
+             a="1 3/4 = 7/4",
+             notes="Point to 1 on top and 4/4 below: 'Same point.' Count on 3 quarters from 4/4: 5/4, 6/4, 7/4. 'Land on the mark.' 1 3/4 = 7/4."),
+        dict(prompt="Convert 2 1/3. Teddy says 3/3. Alex says 6/3. Who is right?",
+             svg=col(row(bubble("Teddy", [M(2, 1, 3), "=", (3, 3)], fs=26), bubble("Alex", [M(2, 1, 3), "=", (6, 3)], fs=26), gap=30),
+                     B([R(3, 7, nb=3, lab=None)], unit=100, h=44), gap=10),
+             work=choices(["Teddy", "Alex", "Neither"]) + f'<p class="frame">2 1/3 = {BOX}</p>',
+             a="Neither. 2 wholes = 6 thirds, add 1 more third: 7/3.",
+             notes="ASK: 'What did Teddy do?' (Added 2 + 1.) 'Each whole is 3 thirds, not 1.' 'What did Alex do?' (2 × 3 = 6.) 'He found the wholes but forgot the extra third.' Count the bars: 3, 6, 7. 7/3."),
+        dict(prompt="True or false? The missing numerator is 16 every time.",
+             svg=row(xeq([M(2, 4, 6), "=", (None, 6)], fs=28), xeq([M(5, 1, 3), "=", (None, 3)], fs=28), xeq([M(3, 1, 5), "=", (None, 5)], fs=28), gap=30),
+             work=choices(["True", "False"]), a="True. 16/6, 16/3 and 16/5.",
+             notes="Split the class: each table does one. 2 × 6 + 4 = 16. 5 × 3 + 1 = 16. 3 × 5 + 1 = 16. SAY: 'Same numerator, different denominators: they are different amounts.'"),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write the mixed number and the improper fraction.", svg=col(B([R(3, 8, nb=3, lab=None)], unit=120, h=50),
+             xeq([M(None, None, 3), "=", (None, 3)], fs=36, write=True), gap=10), a="2 2/3 = 8/3"),
+        dict(stars=1, prompt="Write each whole number as an improper fraction.",
+             svg=col(row(xeq(["4 =", (None, 4)], fs=34), xeq(["8 =", (None, 2)], fs=34), gap=50),
+                     row(xeq(["3 =", (None, 5)], fs=34), xeq(["5 =", (None, 6)], fs=34), gap=50), gap=6),
+             a="16/4, 16/2, 15/5, 30/6"),
+        dict(stars=1, prompt="Use the stem to convert 2 1/4.", svg=col(B([R(4, 9, nb=3, lab=None)], unit=110, h=46), CV(2, 1, 4), gap=8),
+             work=stem("quarters", "quarter"), a="2 wholes = 8 quarters. 1 more quarter. 8 + 1 = 9. So 2 1/4 = 9/4."),
+        dict(stars=2, wide=True, prompt="Use the number line to convert.", svg=qline(w=640),
+             work=f'{row(CV(2, 2, 4, fs=32), CV(3, 3, 4, fs=32), gap=60)}', a="2 2/4 = 10/4, 3 3/4 = 15/4"),
+        dict(stars=2, prompt="Convert 3 1/6. Multiply, then add.",
+             svg=col(row(xeq(["3 × 6 =", "box"], fs=30), xeq(["box", "+ 1 =", "box"], fs=30), gap=40), CV(3, 1, 6, fs=32), gap=4),
+             a="3 × 6 = 18, 18 + 1 = 19, so 3 1/6 = 19/6"),
+        dict(stars=2, prompt="Complete. What do you notice?",
+             svg=col(xeq([M(4, 2, 3), "=", (14, 3)], fs=30), row(xeq([M(5, 2, 3), "=", (None, 3)], fs=30), xeq([M(6, 2, 3), "=", (None, 3)], fs=30), gap=40), gap=4),
+             work=f'<p class="frame">The numerator goes up by {BOX}</p>', a="17/3, 20/3. 1 more whole adds 3 thirds: up by 3."),
+        dict(stars=3, prompt="Tiny knows this fact. Use it to convert.", svg=bubble("Tiny", [M(4, 5, 8), "=", (37, 8)], fs=30),
+             work=f'{row(xeq([M(4, 4, 8), "=", (None, 8)], fs=32, write=True), xeq([M(5, 5, 8), "=", (None, 8)], fs=32, write=True), gap=40)}',
+             a="4 4/8 = 36/8 (1 less eighth). 5 5/8 = 45/8 (1 more whole = 8 more eighths)."),
+        dict(stars=3, prompt="Find a missing improper fraction. Convert both mixed numbers first.",
+             svg=xeq([M(3, 5, 7), "&lt;", (None, 7), "&lt;", M(5, 2, 7)], fs=34, write=True),
+             a="3 5/7 = 26/7 and 5 2/7 = 37/7, so any of 27/7 to 36/7, e.g. 30/7"),
+    ],
+    exit=[
+        dict(wide=True, work="", prompt="Convert 2 3/5 to an improper fraction. Count the parts in the wholes, then add.",
+             svg=row(B([R(5, 13, nb=3, lab=None)], unit=120, h=50), CV(2, 3, 5), gap=30),
+             a="10/5 + 3/5 = 13/5"),
+        dict(wide=True, work="", prompt="Teddy says 3 1/4 = 5/4. Is he right? Write the correct improper fraction.",
+             svg=row(bubble("Teddy", [M(3, 1, 4), "=", (5, 4)], fs=30), CV(3, 1, 4), gap=40),
+             a="No. 3 wholes = 12 quarters, + 1 = 13/4"),
+    ],
+)
+L["exit"][1]["work"] = yes_no()
+
+# ---------- Guide D (Y4 Spr B3 Step 7), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y4 · Spring · Block 3 · Step 7 · Convert mixed numbers to improper fractions"
+L["guide_url"] = "https://drive.google.com/file/d/1cq1ach9lfyn9IHCQbSRXbxoRnr8xigRX/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A mixed number and an improper fraction can name the same amount. Count the parts in all the wholes, then add the extra parts: “Each whole is worth ___. All the wholes are worth ___. Adding the extra parts, altogether there are ___.”</p>
+<div class="dnm"><b>Do not miss:</b> wholes → parts (whole × denominator), then ADD the fractional part: 2 3/5 = 10/5 + 3/5 = 13/5.</div>
+<h4>Key model</h4><p>Bar model and number line; times tables for the wholes.</p>
+<h4>Avoid</h4><p>A bare “× then add” rule with no picture. Students only memorise it.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: place value, add and subtract, time, money.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Parts in 1 whole: 5 fifths.</li><li>Count in the denominator: 3, 6, 9, 12, 15.</li><li>Mixed number or improper fraction: 1 3/4 is mixed.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot say how many parts are in 2 or 3 wholes, stay here. Run the TA pre-teach: bar models, 3 4/5 → 19/5 and 2 1/4 → 9/4, touch counting every part.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>mixed number</b> = a whole number and a fraction</li><li><b>improper fraction</b> = top the same as or greater than the bottom</li><li><b>convert</b> = write the same amount a different way (the amount does not change)</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the whole number? What is the fraction part?”</li><li>“How many parts in 1 whole? In all the wholes?”</li><li>“Now add the extra parts. Don't forget them.”</li></ul>
+<h4>Routine</h4><p>Read it, model it (split each whole, count the parts), say the stem, solve it, check it. Rehearse: choral, partner, alone.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Same bar, two names: 1 2/3 = 5/3.</li><li>Whole numbers as quarters: 1 = 4/4, 2 = 8/4, 3 = 12/4 (multiply the whole by the denominator).</li><li>The full stem: 3 4/5 = 15/5 + 4/5 = 19/5.</li></ol>
+<h4>Watch for</h4><ul><li><b>Adds whole + numerator (3 4/5 = 7/5):</b> “Each whole is 5 fifths, not 1.”</li><li><b>Forgets the fractional part (15/5):</b> point to the last parts: “How many more?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A counts the parts in the wholes, partner B adds the extra parts. Both say the stem.</p>
+<h4>Watch for</h4><ul><li><b>Teddy (2 + 1 = 3/3):</b> “Each whole is 3 thirds.”</li><li><b>Alex (2 × 3 = 6/3):</b> “You found the wholes. Now add the extra part.”</li><li><b>Number line:</b> “Count the jumps, not the marks.”</li></ul>
+<h4>If stuck</h4><p>Smaller numbers first (1 1/4), times table square on the table.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips, a 0 to 4 number line and a times table square on the tables.</p>
+<h4>Skip if overloaded</h4><p>Protect: count parts in the wholes, add the fractional part, say the stem. Leave the ★★★ problems (Tiny, missing number) until the bar method is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/5 = 10/5 + 3/5 = 13/5. Shows: wholes → parts, then add.</li><li>Teddy, 3 1/4 = 5/4: No, 13/4. Shows: can justify the correct conversion.</li></ul>
+<h4>Show call</h4><p>Teddy (3 + 2 = 5/4) and Alex (3 × 2 = 6/4) for 3 1/4: “What did each get wrong? What is correct?” (13/4.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stem</h4><p>“The whole number is ___. That is ___ fifths. There are ___ more fifths. ___ + ___ = ___. So the improper fraction is ___.”</p><h4>Support</h4><p>Fraction strips, cubes, a number line and a times table square.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Have real quarters and dimes and a clock face on the table.")
+L["learn_guide"] = _gd(point="Count the parts in all the wholes, then add the extra parts. The denominator stays the same.",
+                       ell="Pre-teach 3 words: mixed number, improper fraction, convert. Gesture “convert”: turn a card over, same card.",
+                       student="“Each whole is worth ___ quarters. All the wholes are worth ___. Adding the extra parts, altogether there are ___.” Rehearse: choral, partner, alone.",
+                       tier2="Model before rule: lay fraction strips and touch count every part. Keep the bar up while students convert.")
+for p, g in zip(L["prereq"], [
+    _gd(point="The denominator is the parts in 1 whole.", say="“How many equal parts in this whole?”",
+        ell="Frame: “There are 5 fifths in 1 whole.” Chorus it.", tier2="Touch and count each part.",
+        watch="Saying 1 (one bar). Response: “Count the parts, not the bar.”"),
+    _gd(point="Count in the denominator to find the parts in the wholes.", say="“3, 6, 9… what comes next?”",
+        ell="Choral count with a clap on each 3.", tier2="Times table square: read down the 3 column.",
+        watch="Counting on by 1 (10, 11). Response: “Jump 3 each time.”",
+        stuck="Gate: if counting in 3s, 4s and 5s is not secure, give the times table square for the whole lesson."),
+    _gd(point="Know which is the mixed number.", say="“Which one has a whole number and a fraction?”",
+        ell="Point to the whole number and say “whole”, the fraction and say “part”.", tier2="Forced choice: hold up each card, thumbs up or down.",
+        watch="Circling 7/4 because the top is big. Response: “A mixed number has a whole number in front.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="Same bar, two names: 1 2/3 = 5/3.", say="“Count every shaded third.”", student="“1 2/3 is the same as 5/3.”",
+        ell="Point to “mixed number” and “improper fraction” on the vocab card as you say each name.",
+        tier2="Fraction strips: lay 1 whole and 2 thirds, then count the pieces.",
+        steps="1. Count the parts in 1 whole: 3. 2. Count all shaded parts: 5. 3. Write 5/3.",
+        watch="Writing 5/6 (all parts as the bottom). Response: “The bottom is the parts in ONE whole.”"),
+    _gd(point="Whole numbers as fractions: whole × denominator.", say="“Each whole is worth 4 quarters. 2 wholes?”",
+        student="“2 wholes are 8 quarters. 2 = 8/4.”",
+        ell="Frame: “___ wholes are ___ quarters.” Partners take turns per row.", tier2="Count on in 4s on fingers: 4, 8, 12.",
+        steps="1. Parts in 1 whole: 4. 2. Count the bars in 4s. 3. Write over 4.",
+        watch="Writing 2/4 for 2 wholes. Response: “2 is the wholes. Count the quarters.”"),
+    _gd(point="The full stem: 3 4/5 = 15/5 + 4/5 = 19/5.", say="“The whole number is 3. That is 15 fifths. Now the extra parts.”",
+        student="“3 wholes are 15 fifths. 4 more fifths. 15 + 4 = 19. 19/5.”",
+        ell="Echo each line of the stem. Point to each box as you say it.", tier2="Cover the last bar, count the wholes in 5s, uncover and add 4.",
+        steps="1. Whole number: 3. 2. 3 × 5 = 15 fifths. 3. Add 4 more: 19. 4. Write 19/5.",
+        watch="Writing 7/5 (3 + 4). Response: “Each whole is 5 fifths, not 1.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Stem with sixths: 12 + 3 = 15, so 15/6.", say="“How many sixths in 2 wholes?”",
+        student="“2 wholes are 12 sixths. 3 more sixths. 15/6.”",
+        ell="Partners say alternate lines of the stem.", tier2="Count on in 6s with a times table square.",
+        watch="Writing 12/6 (forgot the extra parts). Response: “You found the wholes. Now add the extra parts.”"),
+    _gd(point="Count on from a whole on the number line: 1 3/4 = 7/4.", say="“Find 1. Below it is 4/4. Count on 3 quarters.”",
+        student="“4/4, 5/4, 6/4, 7/4. 1 3/4 is 7/4.”",
+        ell="Point up (whole numbers) and down (improper fractions). Frame: “It is the same point.”",
+        tier2="Hop a finger along each quarter and say the fraction.",
+        steps="1. Find 1 on top. 2. Read 4/4 below it. 3. Count on 3 jumps. 4. Write 7/4.",
+        watch="Counting the tick marks, not the jumps (6/4). Response: “Count the jumps between the marks.”"),
+    _gd(point="Spot both errors: Teddy adds, Alex forgets the extra part.", say="“What did Teddy do? What did Alex do?”",
+        student="“Neither. 2 wholes are 6 thirds, plus 1 more is 7/3.”",
+        ell="Frame: “Teddy is wrong because ___. Alex is wrong because ___.”", tier2="Point to the bars: count all the shaded thirds.",
+        watch="Choosing Alex (6/3 looks right). Response: “6/3 is exactly 2. Where is the 1/3?”"),
+    _gd(point="Different mixed numbers can have the same numerator.", say="“Check each one: multiply, then add.”",
+        student="“True. 2 × 6 + 4 = 16, 5 × 3 + 1 = 16, 3 × 5 + 1 = 16.”",
+        ell="Forced choice first: “True or false?” Then “because ___.”", tier2="Give each student one to check with a bar sketch.",
+        watch="Thinking 16/6, 16/3 and 16/5 are equal. Response: “Same top, different parts. Sixths are smaller than thirds.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Read both names from the bars: 2 2/3 = 8/3.",
+        steps="1. Count the full bars: 2. 2. Count the extra thirds: 2. 3. Count all the shaded thirds: 8. 4. Write 2 2/3 = 8/3.",
+        tell="“Full bars are the whole number. Count every shaded part for the top.”",
+        ell="Frame: “There are 2 wholes and 2 more thirds.”", tier2="Number each shaded part as you count.",
+        watch="Writing 8/9 (all parts as the bottom). Response: “The bottom is the parts in ONE bar.”"),
+    _gd(point="Whole numbers as fractions: whole × denominator.",
+        steps="1. Look at the bottom: parts in 1 whole. 2. Multiply: whole × bottom. 3. Write the top.",
+        tell="“4 wholes, 4 quarters in each: 4 × 4.”",
+        ell="Frame: “___ wholes are ___ quarters.”", tier2="Times table square. Do 4 = 16/4 together first.",
+        watch="Writing 4/4 for 4. Response: “4/4 is only 1 whole. 4 wholes is 16 quarters.”"),
+    _gd(point="Use the stem with quarters: 2 1/4 = 9/4.",
+        steps="1. Whole number: 2. 2. 2 × 4 = 8 quarters. 3. 1 more quarter: 8 + 1 = 9. 4. Write 9/4.",
+        tell="“Say each line of the stem. Don't forget the extra quarter.”",
+        ell="Whisper the stem to a partner before writing.", tier2="Cover the extra quarter, count the wholes in 4s, then uncover.",
+        watch="Writing 8/4. Response: “Point to the last quarter. Did you add it?”"),
+    _gd(point="★★ Count on from a whole on the number line.",
+        steps="1. Find the whole number on top. 2. Read the fraction below it. 3. Count on the extra quarters. 4. Write it.",
+        tell="“2 is 8/4. Count on 2 more jumps.”",
+        ell="Frame: “2 is 8/4, so 2 2/4 is ___.”", tier2="Hop a finger along the jumps and say each quarter.",
+        watch="Counting from 0 each time, or counting marks. Response: “Start at the whole. Count the jumps.”"),
+    _gd(point="★★ Multiply, then add: 3 × 6 + 1 = 19, so 19/6.",
+        steps="1. Multiply the whole by the denominator: 3 × 6 = 18. 2. Add the numerator: 18 + 1 = 19. 3. Keep the bottom: 19/6.",
+        tell="“Multiply, then add. The bottom stays 6.”",
+        ell="Students say each step: “Multiply, then add.”", tier2="Sketch 3 bars in sixths and 1 more sixth.",
+        watch="Writing 18/6 or 10/6 (3 + 6 + 1). Response: “Each whole is 6 sixths. Then add the 1.”"),
+    _gd(point="★★ Pattern: 1 more whole adds 3 thirds.",
+        steps="1. Check 4 2/3 = 14/3. 2. 5 2/3: 5 × 3 + 2 = 17. 3. 6 2/3: 6 × 3 + 2 = 20. 4. Look: up by 3.",
+        tell="“What changes each time? What stays the same?”",
+        ell="Frame: “The numerator goes up by ___ because ___.”", tier2="Work out one, then add 3 for the next.",
+        watch="Thinking it goes up by 1. Response: “1 more WHOLE, not 1 more part. A whole is 3 thirds.”"),
+    _gd(point="★★★ Use a known fact: 1 less part = 1 less; 1 more whole = 8 more.", student="“4 4/8 is 1 eighth less: 36/8. 5 5/8 is 1 whole more: 45/8.”",
+        steps="1. 4 4/8 has 1 eighth less than 4 5/8: 37 − 1 = 36. 2. 5 5/8 has 1 whole more: 37 + 8 = 45.",
+        tell="“Compare with Tiny's number. What is different?”",
+        ell="Frame: “It is 1 ___ less, so ___.”", tier2="Work it out with × then +, then compare with 37/8.",
+        watch="Adding 1 for 1 more whole (38/8). Response: “1 whole is 8 eighths. Add 8.”",
+        reveals="Understands what each part of the mixed number is worth."),
+    _gd(point="★★★ Convert both ends first, then choose a top between them.", student="“3 5/7 is 26/7 and 5 2/7 is 37/7, so 30/7 works.”",
+        steps="1. 3 5/7: 3 × 7 + 5 = 26. 2. 5 2/7: 5 × 7 + 2 = 37. 3. Pick a top between 26 and 37, over 7.",
+        tell="“Write both mixed numbers as sevenths first.”",
+        ell="Frame: “___ is between 26/7 and 37/7.”", tier2="Give the two conversions; student picks the number.",
+        watch="Writing 26/7 or 37/7 (the ends). Response: “It must be bigger than 26/7 and smaller than 37/7.”",
+        reveals="Uses conversion to compare. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="2 3/5 = 10/5 + 3/5 = 13/5.", reveals="Wholes → parts, then adds the fractional part.",
+        ell="Read the question aloud. Stem on the board: “The whole number is ___. That is ___ fifths.”",
+        tier2="The bar is on the page; let them count. No other help.",
+        watch="Writing 10/5 (forgot the 3) or 5/5 (2 + 3). Note it: re-teach with the bar tomorrow."),
+    _gd(point="Teddy is wrong: 3 1/4 = 13/4.", reveals="Can justify the correct conversion, not just compute it.",
+        ell="Read Teddy's bubble aloud. Frame: “No, because each whole is ___ quarters.”",
+        tier2="Read the yes or no question aloud. Times table square allowed.",
+        watch="Writing 12/4 (forgot the 1). Note it: “You found the wholes, now add the extra part.”"),
+]): p["guide"] = g

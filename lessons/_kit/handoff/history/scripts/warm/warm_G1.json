@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "G1_Recognise_tens_and_ones",
+  "grade": "Grade 1",
+  "title": "Recognise tens and ones",
+  "ccss": "1.NBT.B.2",
+  "wrm": "WRM Year 2 · Autumn Block 1 · Step 3",
+  "ican": "I can count tens and ones and write the number.",
+  "prereq": "[{'q': 'How many? [picture] ', 'a': '10 (one ten)', 'slide': 'How many? Is it one ten?', 'guide': ' Teaching point A full ten frame is one ten. Teacher words “How many? How do you know it is ten?” ELL access Model the answer frame: “It is ten. It is full.” Tier 2 access Let students touch and count the 10 counters once, then say “one ten”. Watch for Counting the empty squares or recounting from 1 every time. Response: “Is every square full? A full frame is ten.” '}, {'q': 'Count in tens. 10, 20, 30, , ', 'a': '40, 50', 'slide': '10, 20, 30, ___, ___', 'guide': ' Teaching point Count in tens from 10. Teacher words “Count the tens with me: 10, 20, 30…” ELL access Choral count with a clap on each ten, then partners. Frame: “After 30 comes ___.” Tier 2 access Count along the count-in-tens strip with a finger. Watch for Saying “40, 41” (switching to ones). Response: “We are counting tens. 30, then 40, then…” '}, {'q': 'Draw a line to match. [picture] [picture] 1 10 ', 'a': 'rod → 10, cube → 1', 'slide': 'Match: rod → ? cube → ?', 'guide': ' Teaching point A rod is 10 and a cube is 1. Teacher words “Point to a ten. Point to a one.” ELL access Use the gesture: long hand for a ten, one finger for a one. Tier 2 access Lay a real rod next to 10 cubes to show they are the same. Watch for Matching the rod to 1 because it is one thing. Response: “Count the cubes in the rod. How many?” If stuck Gate: if a student cannot see a rod or full frame as one ten, stop and compare a ten frame (counters lift out) with a rod (cannot be split). '}]",
+  "files": [
+   "lessons.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count the dots. [picture]",
+     "a": "6",
+     "slide": "Count the dots: ● ● ● ● ● ●"
+    },
+    "high": {
+     "q": "What comes next? 15, 16, 17,",
+     "a": "18",
+     "slide": "15, 16, 17, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "2 + 1 =",
+     "a": "3",
+     "slide": "2 + 1 = ___"
+    },
+    "high": {
+     "q": "5 + 3 =",
+     "a": "8",
+     "slide": "5 + 3 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "4 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the circle . [picture]",
+     "a": "the first shape",
+     "slide": "Circle the circle."
+    },
+    "high": {
+     "q": "[picture] A triangle has sides.",
+     "a": "3",
+     "slide": "A triangle has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W05"
+ },
+ {
+  "id": "G1_Add_across_a_10",
+  "grade": "Grade 1",
+  "title": "Add across a 10",
+  "ccss": "1.NBT.C.4, 1.OA.C.6",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 9",
+  "ican": "I can add across a 10 by making the ten first.",
+  "prereq": "[{'q': ' The bond to 10 for 8 is ', 'a': '2', 'slide': 'The bond to 10 for 8 is ___', 'guide': ' Teaching point Bond to 10 for 8. Teacher words “8 needs how many to make 10?” ELL access Frame: “8 and 2 make 10.” Tier 2 access Fill a ten frame with 8 counters. Watch for Writing 18. Response: “8 and what make 10?” If stuck Gate: if bonds are slow, run the TA pre-teach first. '}, {'q': 'Split 5. [picture] ', 'a': '1', 'slide': '5 is 4 and ___', 'guide': ' Teaching point Split a number into 2 parts. Teacher words “5 is 4 and ___.” ELL access Teach “split”: chop with your hand. Tier 2 access Split 5 cubes into 4 and 1. Watch for Writing 9. Response: “5 is the whole. 4 is one part.” '}, {'q': ' 10 + 3 = ', 'a': '13', 'slide': '10 + 3 = ___', 'guide': ' Teaching point 10 + ones. Teacher words “10 and 3 more?” ELL access Read “ten plus three is thirteen”. Tier 2 access Full frame and 3 counters. Watch for Writing 103. Response: “1 ten and 3 ones: 13.” '}]",
+  "files": [
+   "defs/g1_add_across_a_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "38 = tens ones",
+     "a": "3 tens 8 ones",
+     "slide": "38 = ___ tens ___ ones"
+    },
+    "high": {
+     "q": "10 less than 72 is",
+     "a": "62",
+     "slide": "10 less than 72 is ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "46 + = 50",
+     "a": "4",
+     "slide": "46 + ___ = 50"
+    },
+    "high": {
+     "q": "+ 83 = 90",
+     "a": "7",
+     "slide": "___ + 83 = 90"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "8 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "A rectangle has sides.",
+     "a": "4",
+     "slide": "A rectangle has ___ sides."
+    },
+    "high": {
+     "q": "A hexagon has sides.",
+     "a": "6",
+     "slide": "A hexagon has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G1_Add_to_the_next_10",
+  "grade": "Grade 1",
+  "title": "Add to the next 10",
+  "ccss": "1.NBT.C.4, 1.OA.C.6",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 8",
+  "ican": "I can use a bond to 10 to add to the next 10.",
+  "prereq": "[{'q': ' [picture] 7 + = 10 ', 'a': '3', 'slide': '7 + ___ = 10', 'guide': ' Teaching point Bonds to 10 on a ten frame. Teacher words “Count the empty squares.” ELL access Frame: “7 and 3 make 10.” Tier 2 access Put counters in the empty squares. Watch for Writing 17. Response: “7 and what make 10?” If stuck Gate: if bonds are slow, run the TA pre-teach first. '}, {'q': ' 57 has ones ', 'a': '7', 'slide': 'How many ones in 57?', 'guide': ' Teaching point Ones in a 2-digit number. Teacher words “How many ones in 57?” ELL access Point to the ones digit: “ones.” Tier 2 access Build 57 with base 10; point to the cubes. Watch for Writing 5. Response: “5 is the tens. Which digit is ones?” '}, {'q': 'The next 10 after 43 is ', 'a': '50', 'slide': 'What is the next 10 after 43?', 'guide': ' Teaching point The next multiple of 10. Teacher words “Next 10 after 43?” ELL access Teach “next”. Tier 2 access Count on a number line to the ten. Watch for Writing 40 or 44. Response: “40 is before 43. The next ten is after.” '}]",
+  "files": [
+   "defs/g1_add_to_the_next_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "42",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "10 more than 56 is",
+     "a": "66",
+     "slide": "10 more than 56 is ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "30 + 70 =",
+     "a": "100",
+     "slide": "30 + 70 = ___"
+    },
+    "high": {
+     "q": "60 + = 100",
+     "a": "40",
+     "slide": "60 + ___ = 100"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the shorter line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the shorter line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "5 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "A square has sides.",
+     "a": "4",
+     "slide": "A square has ___ sides."
+    },
+    "high": {
+     "q": "A pentagon has sides.",
+     "a": "5",
+     "slide": "A pentagon has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G1_Bonds_to_100_tens",
+  "grade": "Grade 1",
+  "title": "Bonds to 100 (tens)",
+  "ccss": "1.NBT.B.2, 1.NBT.C.4, K.OA.A.4",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 4",
+  "ican": "I can use bonds to 10 to find bonds to 100 in tens.",
+  "prereq": "[{'q': ' 3 + = 10 ', 'a': '7', 'slide': '3 + ___ = 10', 'guide': ' Teaching point Bonds to 10. Teacher words “What goes with 3 to make 10?” ELL access Frame: “3 and 7 make 10.” Tier 2 access Fill a ten frame: 3 red, count the empty squares. Watch for Writing 13. Response: “3 and what make 10?” If stuck Gate: if bonds to 10 are slow, run the TA pre-teach first. '}, {'q': ' [picture] 1 ten = ones ', 'a': '10', 'slide': '1 ten = ___ ones', 'guide': ' Teaching point 1 ten = 10 ones. Teacher words “How many ones in one ten stick?” ELL access Hold up a stick: “one ten, ten ones.” Tier 2 access Lay 10 cubes along a rod. Watch for Writing 1. Response: “Count the cubes.” '}, {'q': 'Count in tens. [picture] ', 'a': '90, 100', 'slide': '60, 70, 80, ___, ___', 'guide': ' Teaching point Count in tens to 100. Teacher words “60, 70, 80 ...” ELL access Stretch “nine-TY”, “one hun-dred”. Tier 2 access Point to rods while counting. Watch for Writing 81. Response: “1 more ten, not 1 more.” '}]",
+  "files": [
+   "defs/g1_bonds_to_100_tens.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "6 tens =",
+     "a": "60",
+     "slide": "6 tens = ___"
+    },
+    "high": {
+     "q": "47 = tens ones",
+     "a": "4 tens 7 ones",
+     "slide": "47 = ___ tens ___ ones"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "5 + 4 =",
+     "a": "9",
+     "slide": "5 + 4 = ___"
+    },
+    "high": {
+     "q": "9 + 6 =",
+     "a": "15",
+     "slide": "9 + 6 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "7 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "A triangle has sides.",
+     "a": "3",
+     "slide": "A triangle has ___ sides."
+    },
+    "high": {
+     "q": "A rectangle has corners.",
+     "a": "4",
+     "slide": "A rectangle has ___ corners."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G1_Count_on_to_120",
+  "grade": "Grade 1",
+  "title": "Count on to 120",
+  "ccss": "1.NBT.A.1",
+  "wrm": "Custom CCSS lesson · #13",
+  "ican": "I can count on to 120 from any number, and read and write the numbers.",
+  "prereq": "[{'q': 'Count on. [picture] ', 'a': '100', 'slide': '97, 98, 99, ___', 'guide': ' Teaching point Count on to 100. Teacher words “97, 98, 99 ...” ELL access Stretch “one hun-dred”. Tier 2 access Point on a hundred square. Watch for Saying 910. Response: “After 99 comes one hundred.” If stuck Gate: if the count to 100 is shaky, practise 50 to 100 first. '}, {'q': 'What comes after 59? ', 'a': '60', 'slide': 'What comes after 59?', 'guide': ' Teaching point Cross a ten. Teacher words “What comes after 59?” ELL access Frame: “After 59 comes 60.” Tier 2 access Count on a track: 57, 58, 59, 60. Watch for Saying 50. Response: “59, then a new ten: sixty.” '}, {'q': ' 10 tens = ', 'a': '100', 'slide': '10 tens = ___', 'guide': ' Teaching point 10 tens = 100. Teacher words “Count the tens: 10, 20 ... 100.” ELL access Choral count in tens. Tier 2 access Count 10 real bundles. Watch for Writing 10. Response: “10 tens. Count in tens.” '}]",
+  "files": [
+   "defs/g1_count_on_to_120.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 45, 46, 47,",
+     "a": "48",
+     "slide": "45, 46, 47, ___"
+    },
+    "high": {
+     "q": "What comes next? 78, 79,",
+     "a": "80",
+     "slide": "78, 79, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "8 + 2 =",
+     "a": "10",
+     "slide": "8 + 2 = ___"
+    },
+    "high": {
+     "q": "36 + 4 =",
+     "a": "40",
+     "slide": "36 + 4 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "6 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "A triangle has corners.",
+     "a": "3",
+     "slide": "A triangle has ___ corners."
+    },
+    "high": {
+     "q": "A cube has faces.",
+     "a": "6",
+     "slide": "A cube has ___ faces."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W09"
+ },
+ {
+  "id": "G1_10_more_10_less",
+  "grade": "Grade 1",
+  "title": "10 more, 10 less",
+  "ccss": "1.NBT.C.5",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 13",
+  "ican": "I can find 10 more and 10 less than a number.",
+  "prereq": "[{'q': 'Count in 10s. 20, , 40 ', 'a': '30', 'slide': '20, ___, 40', 'guide': ' Teaching point Count in 10s. Teacher words “10, 20 ... keep going.” ELL access Count in 10s chorally, a finger for each ten. Tier 2 access Lay down ten rods one at a time while counting. Watch for Saying 21 after 20. Response: “We count in tens: 10, 20, 30.” '}, {'q': ' [picture] tens ones ', 'a': '5 tens 6 ones', 'slide': '56 = ___ tens and ___ ones', 'guide': ' Teaching point Tens and ones in a 2-digit number. Teacher words “How many tens? How many ones?” ELL access Point to a rod: “ten”, a cube: “one”. Frame: “___ tens ___ ones.” Tier 2 access Touch-count the rods, then the cubes. Watch for Writing 6 tens 5 ones. Response: “Rods are tens. Count the rods.” If stuck Gate: if tens and ones are not secure, build 2 or 3 numbers with base 10 before the lesson. '}, {'q': ' 1 less than 17 is ', 'a': '16', 'slide': '1 less than 17 is ___', 'guide': ' Teaching point 1 less. Teacher words “1 less than 17?” ELL access Frame: “1 less than 17 is ___.” Tier 2 access Use a number track and step one square. Watch for Writing 18 for 1 less. Response: “Less goes back.” '}]",
+  "files": [
+   "defs/g1_10_more_10_less.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "24",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "1 less than 40 is",
+     "a": "39",
+     "slide": "1 less than 40 is ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "10 − 4 =",
+     "a": "6",
+     "slide": "10 − 4 = ___"
+    },
+    "high": {
+     "q": "50 − 3 =",
+     "a": "47",
+     "slide": "50 − 3 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "7 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the square . [picture]",
+     "a": "the square",
+     "slide": "Circle the square."
+    },
+    "high": {
+     "q": "A circle has corners.",
+     "a": "0",
+     "slide": "A circle has ___ corners."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G1_Add_and_subtract_10s",
+  "grade": "Grade 1",
+  "title": "Add and subtract 10s",
+  "ccss": "1.NBT.C.4, 1.NBT.C.6",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 14",
+  "ican": "I can add and subtract 10s. The ones stay the same.",
+  "prereq": "[{'q': ' 6 − 3 = ', 'a': '3', 'slide': '6 − 3 = ___', 'guide': ' Teaching point Known facts within 10. Teacher words “6 − 3? So what is 6 tens − 3 tens?” ELL access Point to “−” and say “take away”. Frame: “6 take away 3 is ___.” Tier 2 access Give 6 cubes; students take 3 away and count what is left. Watch for Adding (9) instead of subtracting. Response: “Point to the sign. Take away means fewer.” '}, {'q': 'What number? [picture] ', 'a': '50', 'slide': 'What number is shown? (5 packs of 10)', 'guide': ' Teaching point Count packs of 10 in tens. Teacher words “Count the packs in tens: 10, 20…” ELL access Pre-teach “pack of 10”. Frame: “There are ___ packs. That is ___.” Tier 2 access Students touch each pack as the class counts “10, 20, 30, 40, 50”. Watch for Saying 5 (counting packs as ones). Response: “Each pack is ten. Count in tens.” '}, {'q': ' 10 more than is 76 ', 'a': '66', 'slide': '10 more than ___ is 76', 'guide': ' Teaching point 10 more and 10 less. Teacher words “10 more than what is 76? Count back 10.” ELL access Teach “10 more” with a hand moving up, “10 less” with a hand moving down. Frame: “10 more than ___ is 76.” Tier 2 access Use a hundred square: one row up from 76. Or build 76 and take away one rod. Watch for Writing 86 (added 10). Response: “76 is the bigger number. What is 10 less than 76?” If stuck Gate: if 10 more / 10 less is not secure, teach that first with one rod at a time. '}]",
+  "files": [
+   "defs/g1_add_and_subtract_10s.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 10, 20, 30,",
+     "a": "40",
+     "slide": "Count in 10s: 10, 20, 30, ___"
+    },
+    "high": {
+     "q": "What number? [picture]",
+     "a": "53",
+     "slide": "What number is shown?"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "5 + 3 =",
+     "a": "8",
+     "slide": "5 + 3 = ___"
+    },
+    "high": {
+     "q": "12 + 5 =",
+     "a": "17",
+     "slide": "12 + 5 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "3 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "[picture] A triangle has corners.",
+     "a": "3",
+     "slide": "A triangle has ___ corners."
+    },
+    "high": {
+     "q": "A square has sides.",
+     "a": "4",
+     "slide": "A square has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G1_Subtract_1digit_from_2digit_across_10",
+  "grade": "Grade 1",
+  "title": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+  "ccss": "1.OA.C.6, 2.NBT.B.5",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 12",
+  "ican": "I can subtract a 1-digit number by jumping back to the ten first.",
+  "prereq": "[{'q': ' 40 − 6 = ', 'a': '34', 'slide': '40 − 6 = ___', 'guide': ' Teaching point Subtract from a multiple of 10 (yesterday). Teacher words “If 10 − 6 = 4, then 40 − 6 = ?” ELL access Frame: “If 10 − 6 = 4, then 40 − 6 = ___.” Tier 2 access Give the bond first: 6 and 4 make 10. Watch for Writing 46. Response: “Take away. One ten fewer: it is in the 30s.” '}, {'q': 'Split 8. [picture] ', 'a': '2', 'slide': '8 is 6 and ___', 'guide': ' Teaching point Split a number into 2 parts. Teacher words “8 is 6 and what?” ELL access Point to the whole, then the parts. Frame: “8 is 6 and ___.” Tier 2 access Break a stick of 8 cubes into 6 and the rest. Watch for Writing 14 (added). Response: “8 is the whole. The parts are smaller.” '}, {'q': ' 15 − 5 = ', 'a': '10', 'slide': '15 − 5 = ___', 'guide': ' Teaching point Take away the ones to land on the ten. Teacher words “15 take away 5 lands on?” ELL access Frame: “15 take away 5 is 10.” Tier 2 access Show 15 on a ten frame plus 5; remove the 5. Watch for Writing 20 or 11. Response: “Take away all 5 ones. What is left?” If stuck Gate: if reaching the ten is not secure, practise “32 to 30 is 2” on the TA pre-teach number line. '}]",
+  "files": [
+   "defs/g1_subtract_1digit_from_2digit_across_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "42",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "10 less than 67 is",
+     "a": "57",
+     "slide": "10 less than 67 is ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "7 + 3 =",
+     "a": "10",
+     "slide": "7 + 3 = ___"
+    },
+    "high": {
+     "q": "9 + 6 =",
+     "a": "15",
+     "slide": "9 + 6 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the shorter line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the shorter line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "9 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the circle . [picture]",
+     "a": "the circle",
+     "slide": "Circle the circle."
+    },
+    "high": {
+     "q": "A triangle has sides.",
+     "a": "3",
+     "slide": "A triangle has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G1_Subtract_from_a_10",
+  "grade": "Grade 1",
+  "title": "Subtract from a 10",
+  "ccss": "1.OA.C.6, 2.NBT.B.5",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 11",
+  "ican": "I can use a bond to 10 to subtract from 10, 20, 30 and more.",
+  "prereq": "[{'q': ' 4 + = 10 ', 'a': '6', 'slide': '4 + ___ = 10', 'guide': ' Teaching point Know the bond to 10. Teacher words “4 and what make 10?” ELL access Frame: “4 and ___ make 10.” Choral, then partners. Tier 2 access Fill a ten frame with 4 counters and count the empty squares. Watch for Answering 14 (added). Response: “The whole is 10. What is the missing part?” '}, {'q': ' [picture] 10 − 5 = ', 'a': '5', 'slide': '10 − 5 = ___', 'guide': ' Teaching point Subtract from 10 on a ten frame. Teacher words “10 take away 5?” ELL access Point to the crossed counters: “taken away”. Frame: “10 take away 5 is ___.” Tier 2 access Cover the crossed counters and count the rest. Watch for Counting the crossed counters. Response: “Count only the ones that are left.” '}, {'q': ' 50 = tens ', 'a': '5', 'slide': 'How many tens in 50?', 'guide': ' Teaching point A multiple of 10 is a number of tens. Teacher words “How many tens make 50?” ELL access Count in 10s together, holding up a finger per ten. Tier 2 access Show 5 ten rods and count them in tens. Watch for Saying 50 or 0. Response: “Count the rods: 10, 20, 30, 40, 50. How many rods?” If stuck Gate: if bonds to 10 are not instant, run the TA pre-teach (10 − 3, then 20 − 3 on ten frames) first. '}]",
+  "files": [
+   "defs/g1_subtract_from_a_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "35",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "72 = tens and ones",
+     "a": "7 tens and 2 ones",
+     "slide": "72 = ___ tens and ___ ones"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 3 =",
+     "a": "9",
+     "slide": "6 + 3 = ___"
+    },
+    "high": {
+     "q": "8 + 5 =",
+     "a": "13",
+     "slide": "8 + 5 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "6 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the triangle . [picture]",
+     "a": "the triangle",
+     "slide": "Circle the triangle."
+    },
+    "high": {
+     "q": "A square has corners.",
+     "a": "4",
+     "slide": "A square has ___ corners."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W10"
+ },
+ {
+  "id": "G1_Add_two_2digit_across_10",
+  "grade": "Grade 1",
+  "title": "Add two 2-digit numbers (across a 10)",
+  "ccss": "1.NBT.C.4",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 16",
+  "ican": "I can add two 2-digit numbers and exchange 10 ones for 1 ten.",
+  "prereq": "[{'q': ' 5 + 6 = ', 'a': '11', 'slide': '5 + 6 = ___', 'guide': ' Teaching point Add ones past 10. Teacher words “5 + 5 = 10, and 1 more is 11.” ELL access Frame: “5 and 6 make ___.” Choral, then partners. Tier 2 access Use a ten frame: fill it, then the extra one. Watch for Answering 10 or 12 by miscounting. Response: “Make 10 first: 5 + 5, then 1 more.” '}, {'q': 'What is 14? [picture] ten ones ', 'a': '1 ten 4 ones', 'slide': '14 = ___ ten ___ ones', 'guide': ' Teaching point A teen number is 1 ten and some ones. Teacher words “14 is 1 ten and how many ones?” ELL access Point to the full row of 10 and say “one ten”. Frame: “14 is ___ ten and ___ ones.” Tier 2 access Count 14 cubes, swap 10 for a rod. Watch for Writing 14 ones and 0 tens, or 4 tens. Response: “Find the 10. That is 1 ten. What is left?” If stuck Gate: if 10 ones = 1 ten is not secure, rehearse the swap with real cubes and rods before the lesson. '}, {'q': ' 35 + 21 = ', 'a': '56', 'slide': '35 + 21 = ___', 'guide': ' Teaching point Add two 2-digit numbers with no exchange. Teacher words “Ones first, then tens.” ELL access Point to the ones digits, then the tens digits. Frame: “5 ones + 1 one = ___ ones.” Tier 2 access Build 35 and 21 with base 10 and push them together. Watch for Adding a ten to a one (35 + 21 = 47). Response: “Ones with ones, tens with tens.” '}]",
+  "files": [
+   "defs/g1_add_two_2digit_across_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Bonds",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count in 10s. 23, 33, 43,",
+     "a": "53",
+     "slide": "Count in 10s: 23, 33, 43, ___"
+    },
+    "high": {
+     "q": "10 less than 71 is",
+     "a": "61",
+     "slide": "10 less than 71 is ___"
+    }
+   },
+   {
+    "domain": "Bonds",
+    "low": {
+     "q": "7 + 3 =",
+     "a": "10",
+     "slide": "7 + 3 = ___"
+    },
+    "high": {
+     "q": "8 + 7 =",
+     "a": "15",
+     "slide": "8 + 7 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the shorter line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the shorter line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "7 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the triangle . [picture]",
+     "a": "the triangle (right)",
+     "slide": "Circle the triangle."
+    },
+    "high": {
+     "q": "A pentagon has sides.",
+     "a": "5",
+     "slide": "A pentagon has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G1_Add_two_2digit_not_across_10",
+  "grade": "Grade 1",
+  "title": "Add two 2-digit numbers (not across a 10)",
+  "ccss": "1.NBT.C.4",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 15",
+  "ican": "I can add two 2-digit numbers: ones with ones, tens with tens.",
+  "prereq": "[{'q': 'What is 42? [picture] tens ones ', 'a': '4 tens 2 ones', 'slide': '42 = ___ tens ___ ones', 'guide': ' Teaching point Partition a 2-digit number into tens and ones. Teacher words “42 is how many tens and ones?” ELL access Hold up a rod (“ten”) and a cube (“one”). Frame: “42 is ___ tens and ___ ones.” Tier 2 access Make 42 with 4 rods and 2 cubes. Watch for Writing 2 tens 4 ones. Response: “Count the rods first. How many tens?” '}, {'q': ' 3 tens + 4 tens = tens ', 'a': '7 tens', 'slide': '3 tens + 4 tens = ___ tens', 'guide': ' Teaching point Add tens to tens. Teacher words “3 tens + 4 tens. Count the rods: 1, 2… 7 tens.” ELL access Frame: “3 tens and 4 tens make ___ tens.” Choral, then partners. Tier 2 access Count in tens on the rods. Watch for Writing 70 tens or 7 ones. Response: “We count rods. How many rods?” If stuck Gate: if adding tens is shaky, run the TA pre-teach (make 42, add 3 tens) before the main lesson. '}, {'q': ' 42 + 30 = ', 'a': '72', 'slide': '42 + 30 = ___', 'guide': ' Teaching point Add a multiple of 10: only the tens change. Teacher words “30 more than 42?” ELL access “Add 30 means add 3 tens.” Tier 2 access Build 42 and add 3 rods, counting on in tens: 52, 62, 72. Watch for 42 + 30 = 45 (added 3 ones). Response: “30 is 3 tens. Add rods, not cubes.” '}]",
+  "files": [
+   "defs/g1_add_two_2digit_not_across_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Bonds",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "34",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "10 more than 46 is",
+     "a": "56",
+     "slide": "10 more than 46 is ___"
+    }
+   },
+   {
+    "domain": "Bonds",
+    "low": {
+     "q": "6 + = 10",
+     "a": "4",
+     "slide": "6 + ___ = 10"
+    },
+    "high": {
+     "q": "30 + = 100",
+     "a": "70",
+     "slide": "30 + ___ = 100"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the bottom line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "6 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "[picture] A triangle has sides.",
+     "a": "3",
+     "slide": "A triangle has ___ sides."
+    },
+    "high": {
+     "q": "A hexagon has sides.",
+     "a": "6",
+     "slide": "A hexagon has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G1_Subtract_two_2digit_across_10",
+  "grade": "Grade 1",
+  "title": "Subtract two 2-digit numbers (across a 10)",
+  "ccss": "1.NBT.C.6, 2.NBT.B.5",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 18",
+  "ican": "I can subtract a 2-digit number and exchange 1 ten for 10 ones.",
+  "prereq": "[{'q': ' 13 − 3 = ', 'a': '10', 'slide': '13 − 3 = ___', 'guide': ' Teaching point Subtract the ones of a teen number. Teacher words “13 take away 3?” ELL access Frame: “13 take away 3 is ___.” Choral, then partners. Tier 2 access Use 13 cubes: a ten frame and 3. Watch for Answering 16 (added). Response: “Take away means fewer. Point to the sign.” '}, {'q': ' [picture] 1 ten = ones ', 'a': '10', 'slide': '1 ten = ___ ones', 'guide': ' Teaching point 1 ten is 10 ones. Teacher words “How many cubes make one rod?” ELL access Hold up a rod: “one ten”, then 10 cubes: “ten ones”. Frame: “1 ten = ___ ones.” Tier 2 access Lay 10 cubes next to a rod. Watch for Saying 1. Response: “Count the cubes that make the rod.” If stuck Gate: if 1 ten = 10 ones is not secure, swap a rod for ten cubes and count them before the lesson. '}, {'q': ' 15 − 6 = ', 'a': '9', 'slide': '15 − 6 = ___', 'guide': ' Teaching point Subtract across 10. Teacher words “15 − 5 = 10, then 1 more: 9.” ELL access Frame: “15 take away 5 is 10. 10 take away 1 is ___.” Tier 2 access Use a ten frame and 5 extra counters. Watch for Answering 11 (counting on). Response: “Take away 6. Should the answer be more or less than 15?” '}]",
+  "files": [
+   "defs/g1_subtract_two_2digit_across_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "27",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "10 more than 89 is",
+     "a": "99",
+     "slide": "10 more than 89 is ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "3 + 4 =",
+     "a": "7",
+     "slide": "3 + 4 = ___"
+    },
+    "high": {
+     "q": "36 + 23 =",
+     "a": "59",
+     "slide": "36 + 23 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the shorter line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the shorter line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "8 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the square . [picture]",
+     "a": "the square (middle)",
+     "slide": "Circle the square."
+    },
+    "high": {
+     "q": "A rectangle has sides.",
+     "a": "4",
+     "slide": "A rectangle has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G1_Subtract_two_2digit_not_across_10",
+  "grade": "Grade 1",
+  "title": "Subtract two 2-digit numbers (not across a 10)",
+  "ccss": "1.NBT.C.6, 2.NBT.B.5",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 17",
+  "ican": "I can subtract a 2-digit number: ones from ones, tens from tens.",
+  "prereq": "[{'q': ' 8 − 7 = ', 'a': '1', 'slide': '8 − 7 = ___', 'guide': ' Teaching point Subtract ones. Teacher words “8 take away 7?” ELL access Frame: “8 take away 7 is ___.” Choral, then partners. Tier 2 access Use 8 cubes. Watch for Answering 15 (added). Response: “Point to the sign. Take away means fewer.” '}, {'q': ' 48 − 7 = ', 'a': '41', 'slide': '48 − 7 = ___', 'guide': ' Teaching point Subtract ones from a 2-digit number: only the ones change. Teacher words “48 − 7. Which column changes?” ELL access Point to the ones digit and say “ones”. Frame: “8 ones take away 7 ones is ___ one.” Tier 2 access Build 48 with base 10 and take away 7 cubes. Watch for Taking 7 from the tens (answer 8). Response: “7 is ones. Take 7 cubes, not rods.” '}, {'q': ' 58 − 20 = ', 'a': '38', 'slide': '58 − 20 = ___', 'guide': ' Teaching point Subtract a multiple of 10: only the tens change. Teacher words “58 − 20 is 58 take away 2 tens.” ELL access Frame: “To subtract 20, I take away ___ tens.” Tier 2 access Build 58 and remove 2 rods. Watch for Writing 56 (took 2 ones). Response: “20 is 2 tens. Take rods.” If stuck Gate: if this is not secure, run the TA pre-teach (build 58, remove 2 tens) before the main lesson. '}]",
+  "files": [
+   "defs/g1_subtract_two_2digit_not_across_10.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Subtract",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "Count back in 10s. 80, 70, 60,",
+     "a": "50",
+     "slide": "Count back in 10s: 80, 70, 60, ___"
+    },
+    "high": {
+     "q": "10 less than 56 is",
+     "a": "46",
+     "slide": "10 less than 56 is ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "9 − 4 =",
+     "a": "5",
+     "slide": "9 − 4 = ___"
+    },
+    "high": {
+     "q": "15 − 3 =",
+     "a": "12",
+     "slide": "15 − 3 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "5 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the circle . [picture]",
+     "a": "the circle (left)",
+     "slide": "Circle the circle."
+    },
+    "high": {
+     "q": "An octagon has sides.",
+     "a": "8",
+     "slide": "An octagon has ___ sides."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W11"
+ },
+ {
+  "id": "G1_Count_sides_on_2D_shapes",
+  "grade": "Grade 1",
+  "title": "Count sides on 2D shapes",
+  "ccss": "1.G.A.1",
+  "wrm": "WRM Year 2 · Autumn Block 3 · Step 2",
+  "ican": "I can count the sides of a 2D shape and use them to name the shape.",
+  "prereq": "[{'q': 'What is this shape called? [picture] circle square triangle ', 'a': 'circle', 'slide': 'What is this shape called? circle, square or triangle?', 'guide': ' Teaching point Name common 2D shapes. Teacher words “What is this shape called?” ELL access Forced choice: point to each word as you read it. Frame: “It is a ___.” Tier 2 access Hold up real circle, square and triangle tiles; students pick the match. Watch for Saying “ball” or “round”. Response: “A flat round shape is a circle. Say “circle”.” If stuck Sort and name triangle, square and circle tiles first. '}, {'q': 'Which line is curved ? [picture] A B ', 'a': 'A', 'slide': 'Which line is curved: A or B?', 'guide': ' Teaching point Tell straight from curved. Teacher words “Is this line straight or curved? Run your finger along it.” ELL access Gesture: flat hand slide for “straight”, a wavy hand for “curved”. Frame: “Line ___ is curved.” Tier 2 access Trace a ruler edge (straight) and a plate edge (curved). Watch for Choosing B because it is longer. Response: “Run your finger on it. Does it bend?” If stuck Gate: if straight versus curved is not secure, run the TA pre-teach (trace and count each side of a tile) before the main lesson. '}, {'q': 'Count the sticks. [picture] ', 'a': '9', 'slide': 'Count the sticks.', 'guide': ' Teaching point Count reliably, one number for each object. Teacher words “Touch and count each one.” ELL access Count aloud together, one number per touch. Frame: “There are ___ sticks.” Tier 2 access Move each stick as it is counted. Watch for Counting a stick twice or skipping one: the same error as counting sides. Response: “Touch each stick once and say one number.” '}]",
+  "files": [
+   "defs/g1_count_sides_on_2d_shapes.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Measure"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 6, 7, 8,",
+     "a": "9",
+     "slide": "What comes next? 6, 7, 8, ___"
+    },
+    "high": {
+     "q": "Count in 10s. 20, 30, 40,",
+     "a": "50",
+     "slide": "Count in 10s: 20, 30, 40, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "4 + 3 =",
+     "a": "7",
+     "slide": "4 + 3 = ___"
+    },
+    "high": {
+     "q": "23 + 10 =",
+     "a": "33",
+     "slide": "23 + 10 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "9 − 2 =",
+     "a": "7",
+     "slide": "9 − 2 = ___"
+    },
+    "high": {
+     "q": "50 − 20 =",
+     "a": "30",
+     "slide": "50 − 20 = ___"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "4 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G1_Mixed_addition_and_subtraction",
+  "grade": "Grade 1",
+  "title": "Mixed addition and subtraction",
+  "ccss": "1.NBT.C.4, 1.OA.A.1",
+  "wrm": "WRM Year 2 · Autumn Block 2 · Step 19",
+  "ican": "I can look at the symbol and choose to add or subtract.",
+  "prereq": "[{'q': ' 45 − 23 Circle one. add subtract ', 'a': 'subtract', 'slide': '45 − 23: add or subtract?', 'guide': ' Teaching point Read the symbol before the numbers. Teacher words “Is this add or subtract? How do you know?” ELL access Point to the symbol and name it: “minus, subtract”. Frame: “The symbol is ___, so I ___.” Tier 2 access Give two cards, + and −; students hold up the one that matches. Watch for Looking only at the numbers. Response: “Point to the symbol first. What does it say?” '}, {'q': ' 45 + 23 = ', 'a': '68', 'slide': '45 + 23 = ___', 'guide': ' Teaching point Add two 2-digit numbers, no exchange. Teacher words “Show 45 + 23 with base 10. Ones first.” ELL access Frame: “5 ones + 3 ones = ___ ones. 4 tens + 2 tens = ___ tens.” Tier 2 access Build 45, add 2 rods and 3 cubes, count. Watch for Adding a ten to a one. Response: “Ones with ones, tens with tens.” If stuck Gate: if this is not secure, run the TA pre-teach (17 + 21, then 48 − 14 with base 10) before the main lesson. '}, {'q': ' [picture] 1 ten = ones ', 'a': '10', 'slide': '1 ten = ___ ones', 'guide': ' Teaching point 1 ten is the same as 10 ones. Teacher words “How many ones in 1 ten?” ELL access Hold up a rod: “one ten”, then 10 cubes: “ten ones”. Frame: “1 ten = ___ ones.” Tier 2 access Lay 10 cubes next to a rod. Same length. Watch for Saying 1: “Count the cubes in the rod.” '}]",
+  "files": [
+   "defs/g1_mixed_addition_and_subtraction.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Bonds",
+   "Measure",
+   "Shapes"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What number? [picture]",
+     "a": "34",
+     "slide": "What number is shown?"
+    },
+    "high": {
+     "q": "Count in 10s. 23, 33, 43,",
+     "a": "53",
+     "slide": "Count in 10s: 23, 33, 43, ___"
+    }
+   },
+   {
+    "domain": "Bonds",
+    "low": {
+     "q": "7 + = 10",
+     "a": "3",
+     "slide": "7 + ___ = 10"
+    },
+    "high": {
+     "q": "60 + = 100",
+     "a": "40",
+     "slide": "60 + ___ = 100"
+    }
+   },
+   {
+    "domain": "Measure",
+    "low": {
+     "q": "Circle the longer line. [picture]",
+     "a": "the top line",
+     "slide": "Circle the longer line."
+    },
+    "high": {
+     "q": "How many cubes long? [picture] cubes",
+     "a": "5 cubes",
+     "slide": "How many cubes long is the pencil?"
+    }
+   },
+   {
+    "domain": "Shapes",
+    "low": {
+     "q": "Circle the square . [picture]",
+     "a": "the middle shape",
+     "slide": "Circle the square."
+    },
+    "high": {
+     "q": "[picture] A triangle has corners.",
+     "a": "3",
+     "slide": "A triangle has ___ corners."
+    }
+   }
+  ],
+  "check": [],
+  "week": "W12"
+ },
+ {
+  "id": "G1_Count_vertices_on_2D_shapes",
+  "grade": "Grade 1",
+  "title": "Count vertices on 2D shapes",
+  "ccss": "1.G.A.1",
+  "wrm": "WRM Year 2 · Autumn Block 3 · Step 3",
+  "ican": "I can count the vertices of a 2D shape.",
+  "prereq": "[{'q': 'Count the sides. [picture] ', 'a': '4', 'slide': 'Count the sides of the rectangle.', 'guide': ' Teaching point Count sides by marking each one. Teacher words “Count the sides. Mark each one.” ELL access Point to one side and say “side”; students echo. Tier 2 access Trace each side of a real rectangle tile with a finger. Watch for Counting the same side twice. Response: “Put a mark on each side as you count.” '}, {'q': 'What is this shape called? [picture] hexagon pentagon ', 'a': 'hexagon', 'slide': 'What is this shape called? hexagon or pentagon?', 'guide': ' Teaching point Name a common 2D shape. Teacher words “What shape is this? How do you know?” ELL access Forced choice: point to each word as you read it. Tier 2 access Count the sides first: 6 sides means hexagon. Watch for Guessing from the look. Response: “Count the sides to be sure.” '}, {'q': 'Is the red line a side? [picture] Yes No ', 'a': 'Yes', 'slide': 'Is the red line a side?', 'guide': ' Teaching point A side is a straight edge of the shape. Teacher words “Show me one straight side.” ELL access Gesture: run a finger along the red line and say “side”. Tier 2 access Trace the red side on a real square tile. Watch for Pointing to a corner as a side. Response: “A side is a line. A corner is a point.” If stuck Gate: if side is not secure, run the TA pre-teach (mark and count sides) before the main lesson. '}]",
+  "files": [
+   "defs/g1_count_vertices_on_2d_shapes.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Shape"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 12, 13, 14,",
+     "a": "15",
+     "slide": "What comes next? 12, 13, 14, ___"
+    },
+    "high": {
+     "q": "Count in 2s. 2, 4, 6,",
+     "a": "8",
+     "slide": "Count in 2s: 2, 4, 6, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "5 + 2 =",
+     "a": "7",
+     "slide": "5 + 2 = ___"
+    },
+    "high": {
+     "q": "32 + 5 =",
+     "a": "37",
+     "slide": "32 + 5 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "8 − 3 =",
+     "a": "5",
+     "slide": "8 − 3 = ___"
+    },
+    "high": {
+     "q": "67 − 20 =",
+     "a": "47",
+     "slide": "67 − 20 = ___"
+    }
+   },
+   {
+    "domain": "Shape",
+    "low": {
+     "q": "How many sides? [picture] sides",
+     "a": "3 sides",
+     "slide": "How many sides does a triangle have?"
+    },
+    "high": {
+     "q": "How many sides? [picture] sides",
+     "a": "6 sides",
+     "slide": "How many sides does a hexagon have?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G1_Draw_2D_shapes",
+  "grade": "Grade 1",
+  "title": "Draw 2D shapes",
+  "ccss": "1.G.A.1, 2.G.A.1, K.G.B.5",
+  "wrm": "WRM Year 2 · Autumn Block 3 · Step 4",
+  "ican": "I can draw 2D shapes with straight sides.",
+  "prereq": "[{'q': 'Is it a square? [picture] Yes No ', 'a': 'Yes (a turned square is still a square)', 'slide': 'Is it a square?', 'guide': ' Teaching point A turned square is still a square. Teacher words “Is it a square? How do you know?” ELL access Frame: “It is a square because it has 4 equal sides.” Tier 2 access Turn a real square tile while students watch. Watch for Saying no because it is tilted. Response: “Turn it. Is it still 4 equal sides?” '}, {'q': 'How many sides? [picture] ', 'a': '6', 'slide': 'How many sides does a hexagon have?', 'guide': ' Teaching point Count the sides of a hexagon: 6. Teacher words “How many straight sides?” ELL access Point to each side and count together. Tier 2 access Mark a start dot; touch and count each side. Watch for Counting a side twice. Response: “Stop at your start dot.” '}, {'q': 'How many vertices? [picture] ', 'a': '3', 'slide': 'How many vertices does a triangle have?', 'guide': ' Teaching point Count the vertices of a triangle: 3. Teacher words “How many vertices?” ELL access Gesture: pinch at each vertex and say “vertex”. Tier 2 access Put a sticker on each vertex. Watch for Counting sides as vertices. Response: “A vertex is a point, where two sides meet.” If stuck Gate: if sides and vertices are not secure, run the TA pre-teach (hexagon: 6 sides, 6 vertices). '}]",
+  "files": [
+   "defs/g1_draw_2d_shapes.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Shape"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 17, 18, 19,",
+     "a": "20",
+     "slide": "What comes next? 17, 18, 19, ___"
+    },
+    "high": {
+     "q": "Count in 5s. 15, 20, 25,",
+     "a": "30",
+     "slide": "Count in 5s: 15, 20, 25, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "6 + 3 =",
+     "a": "9",
+     "slide": "6 + 3 = ___"
+    },
+    "high": {
+     "q": "45 + 20 =",
+     "a": "65",
+     "slide": "45 + 20 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "10 − 4 =",
+     "a": "6",
+     "slide": "10 − 4 = ___"
+    },
+    "high": {
+     "q": "58 − 6 =",
+     "a": "52",
+     "slide": "58 − 6 = ___"
+    }
+   },
+   {
+    "domain": "Shape",
+    "low": {
+     "q": "How many vertices? [picture] vertices",
+     "a": "4 vertices",
+     "slide": "How many vertices does a square have?"
+    },
+    "high": {
+     "q": "How many vertices? [picture] vertices",
+     "a": "5 vertices",
+     "slide": "How many vertices does a pentagon have?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G1_Lines_of_symmetry_on_shapes",
+  "grade": "Grade 1",
+  "title": "Lines of symmetry on shapes",
+  "ccss": "1.G.A.1, 4.G.A.3",
+  "wrm": "WRM Year 2 · Autumn Block 3 · Step 5",
+  "ican": "I can find and draw a vertical line of symmetry on a shape.",
+  "prereq": "[{'q': 'Is this line vertical or horizontal? [picture] vertical horizontal ', 'a': 'vertical', 'slide': 'Is this line vertical or horizontal?', 'guide': ' Teaching point Vertical means straight up and down. Teacher words “Show me a vertical line with your arm.” ELL access Gesture: arm up and down for vertical, flat across for horizontal. Tier 2 access Point to a door edge (vertical) and the floor line (horizontal). Watch for Mixing the two words. Response: “Vertical: like a tall building.” If stuck Gate: if vertical is not secure, repeat the building, horizon and lift warm-up first. '}, {'q': 'Are the two halves the same? [picture] Yes No ', 'a': 'Yes (one is a mirror of the other)', 'slide': 'Are the two halves the same?', 'guide': ' Teaching point Two halves can match like a mirror. Teacher words “Are these two halves the same?” ELL access Frame: “The halves are the same.” Tier 2 access Give two cut halves to put on top of each other. Watch for Saying no because they face different ways. Response: “Flip one over. Do they match?” '}, {'q': 'What is this shape called? [picture] rectangle circle ', 'a': 'rectangle', 'slide': 'What is this shape called? rectangle or circle?', 'guide': ' Teaching point Name a common shape: rectangle. Teacher words “What is this shape called?” ELL access Forced choice: point to each word as you read it. Tier 2 access Count the sides: 4 sides, 2 long and 2 short. Watch for Calling it a square. Response: “Are all the sides the same length?” '}]",
+  "files": [
+   "defs/g1_lines_of_symmetry_on_shapes.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Shape"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 27, 28, 29,",
+     "a": "30",
+     "slide": "What comes next? 27, 28, 29, ___"
+    },
+    "high": {
+     "q": "Count in 10s. 46, 56, 66,",
+     "a": "76",
+     "slide": "Count in 10s: 46, 56, 66, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "7 + 3 =",
+     "a": "10",
+     "slide": "7 + 3 = ___"
+    },
+    "high": {
+     "q": "53 + 24 =",
+     "a": "77",
+     "slide": "53 + 24 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "9 − 5 =",
+     "a": "4",
+     "slide": "9 − 5 = ___"
+    },
+    "high": {
+     "q": "86 − 33 =",
+     "a": "53",
+     "slide": "86 − 33 = ___"
+    }
+   },
+   {
+    "domain": "Shape",
+    "low": {
+     "q": "How many vertices? [picture] vertices",
+     "a": "3 vertices",
+     "slide": "How many vertices does a triangle have?"
+    },
+    "high": {
+     "q": "How many vertices? [picture] vertices",
+     "a": "6 vertices",
+     "slide": "How many vertices does a hexagon have?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G1_Sort_2D_shapes",
+  "grade": "Grade 1",
+  "title": "Sort 2D shapes",
+  "ccss": "1.G.A.1, K.G.B.4",
+  "wrm": "WRM Year 2 · Autumn Block 3 · Step 7",
+  "ican": "I can sort 2D shapes into groups and say the rule.",
+  "prereq": "[{'q': 'What is this shape called? [picture] pentagon hexagon ', 'a': 'pentagon', 'slide': 'What is this shape called? pentagon or hexagon?', 'guide': ' Teaching point Name a pentagon. Teacher words “Name this shape. How do you know?” ELL access Forced choice: point to each word as you read it. Tier 2 access Count the sides first: 5 sides means pentagon. Watch for Guessing hexagon. Response: “Count the sides. 5 or 6?” If stuck Gate: if naming is not secure, run the TA pre-teach with real pentagon and triangle tiles. '}, {'q': 'How many sides? [picture] ', 'a': '4', 'slide': 'How many sides does this shape have?', 'guide': ' Teaching point Count the sides of a kite: 4. Teacher words “How many straight sides?” ELL access Point and count aloud together. Tier 2 access Touch each side once; mark a start dot. Watch for Counting a side twice. Response: “Stop at your start dot.” '}, {'q': 'How many vertices? [picture] ', 'a': '5', 'slide': 'How many vertices does this shape have?', 'guide': ' Teaching point Count the vertices: 5. Teacher words “Point to each vertex.” ELL access Gesture: pinch each vertex and say “vertex”. Tier 2 access Mark each vertex as you count. Watch for Counting sides instead. Response: “Vertices are points where two sides meet.” '}]",
+  "files": [
+   "defs/g1_sort_2d_shapes.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Shape"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 36, 37, 38,",
+     "a": "39",
+     "slide": "What comes next? 36, 37, 38, ___"
+    },
+    "high": {
+     "q": "Count back in 10s. 90, 80, 70,",
+     "a": "60",
+     "slide": "Count back in 10s: 90, 80, 70, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "4 + 4 =",
+     "a": "8",
+     "slide": "4 + 4 = ___"
+    },
+    "high": {
+     "q": "36 + 30 =",
+     "a": "66",
+     "slide": "36 + 30 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "7 − 2 =",
+     "a": "5",
+     "slide": "7 − 2 = ___"
+    },
+    "high": {
+     "q": "75 − 41 =",
+     "a": "34",
+     "slide": "75 − 41 = ___"
+    }
+   },
+   {
+    "domain": "Shape",
+    "low": {
+     "q": "How many sides? [picture] sides",
+     "a": "5 sides",
+     "slide": "How many sides does a pentagon have?"
+    },
+    "high": {
+     "q": "How many vertices? [picture] vertices",
+     "a": "6 vertices",
+     "slide": "How many vertices does a hexagon have?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W13"
+ },
+ {
+  "id": "G1_Count_faces_on_3D_shapes",
+  "grade": "Grade 1",
+  "title": "Count faces on 3D shapes",
+  "ccss": "1.G.A.1, 2.G.A.1",
+  "wrm": "WRM Year 2 · Autumn Block 3 · Step 8",
+  "ican": "I can count the faces on a 3D shape.",
+  "prereq": "[{'q': 'Which is a cube? [picture] A [picture] B A B ', 'a': 'A', 'slide': 'Which is a cube: A or B?', 'guide': ' Teaching point Name a cube: all its faces are squares. Teacher words “Which is a cube? How do you know?” ELL access Forced choice: point to A and B as you say “cube”. Tier 2 access Hold a real cube and a real cuboid side by side. Watch for Choosing the cuboid. Response: “Are all the faces the same square?” If stuck Gate: if naming 3D shapes is not secure, run the TA pre-teach before the lesson. '}, {'q': 'Which is a hexagon? [picture] A B ', 'a': 'B', 'slide': 'Which is a hexagon: A or B?', 'guide': ' Teaching point Name a 2D shape: hexagon. Teacher words “Which is a hexagon?” ELL access Word and picture card for hexagon. Tier 2 access Count the sides: 6 means hexagon. Watch for Guessing. Response: “Count the sides first.” '}, {'q': 'How many sides? [picture] ', 'a': '5', 'slide': 'How many sides does a pentagon have?', 'guide': ' Teaching point Count reliably: a pentagon has 5 sides. Teacher words “Touch and count each side.” ELL access Count aloud together. Tier 2 access Mark a start dot. Watch for Counting a side twice. Response: “Stop at your start dot.” '}]",
+  "files": [
+   "defs/g1_count_faces_on_3d_shapes.py"
+  ],
+  "warm_domains": [
+   "Number",
+   "Add",
+   "Subtract",
+   "Shape"
+  ],
+  "warm": [
+   {
+    "domain": "Number",
+    "low": {
+     "q": "What comes next? 45, 46, 47,",
+     "a": "48",
+     "slide": "What comes next? 45, 46, 47, ___"
+    },
+    "high": {
+     "q": "Count in 5s. 35, 40, 45,",
+     "a": "50",
+     "slide": "Count in 5s: 35, 40, 45, ___"
+    }
+   },
+   {
+    "domain": "Add",
+    "low": {
+     "q": "5 + 5 =",
+     "a": "10",
+     "slide": "5 + 5 = ___"
+    },
+    "high": {
+     "q": "48 + 21 =",
+     "a": "69",
+     "slide": "48 + 21 = ___"
+    }
+   },
+   {
+    "domain": "Subtract",
+    "low": {
+     "q": "10 − 3 =",
+     "a": "7",
+     "slide": "10 − 3 = ___"
+    },
+    "high": {
+     "q": "64 − 30 =",
+     "a": "34",
+     "slide": "64 − 30 = ___"
+    }
+   },
+   {
+    "domain": "Shape",
+    "low": {
+     "q": "How many sides? [picture] sides",
+     "a": "3 sides",
+     "slide": "How many sides does a triangle have?"
+    },
+    "high": {
+     "q": "How many vertices? [picture] vertices",
+     "a": "5 vertices",
+     "slide": "How many vertices does a pentagon have?"
+    }
+   }
+  ],
+  "check": [],
+  "week": "W14"
+ }
+]

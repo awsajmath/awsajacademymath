@@ -1,0 +1,10 @@
+G2 | W23 | none | - | Solve problems with time | wrm B10 S12 | ccss 2.MD.C.7,3.MD.A.1 | kind standard
+G2 | W23 | none | - | Horizontal and vertical | wrm B11 S5 | ccss  | kind support_block
+G3 | W23 | none | - | Calculate with money (US: dollars & cents) | wrm B10 S5 | ccss 3.OA.D.8,4.MD.A.2 | kind standard
+G3 | W23 | none | - | Convert between pounds and pence | wrm B10 S2 | ccss 2.MD.C.8,4.MD.A.1 | kind standard
+G3 | W23 | none | - | Estimate with money (US: dollars & cents) | wrm B10 S4 | ccss 3.NBT.A.1,4.MD.A.2 | kind standard
+G3 | W23 | none | - | Solve problems with money (US: dollars & cents) | wrm B10 S6 | ccss 2.MD.C.8,4.MD.A.2 | kind standard
+G3 | W23 | none | - | Triangles | wrm B12 S4 | ccss 3.G.A.1 | kind standard
+G4 | W23 | none | - | 3D shapes | wrm B10 S10 | ccss 1.G.A.1 | kind standard
+G4 | W23 | none | - | Regular and irregular polygons | wrm B10 S9 | ccss 4.G.A.2,5.G.B.3 | kind standard
+G4 | W23 | none | - | Area of compound shapes | wrm B8 S5 | ccss  | kind support_block

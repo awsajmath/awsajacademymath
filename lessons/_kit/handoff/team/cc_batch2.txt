@@ -1,0 +1,8 @@
+G2 "Compare units: inches, feet, yards and centimetres" (W17)
+G2 "Measure lengths of a set of objects to the nearest whole unit" (W17)
+G2 "Record the measurement data in a table" (W17)
+G2 "Show measurement data on a line plot" (W18)
+G2 "Solve 'longer by' problems using bar models" (W18)
+G2 "Solve 'shorter by' problems using bar models" (W18)
+G2 "Partition a rectangle into rows and columns of squares" (W26)
+G3 "Properties of multiplication: commutative, identity and distributive" (W05)

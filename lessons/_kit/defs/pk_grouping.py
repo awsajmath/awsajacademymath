@@ -347,7 +347,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many biscuits on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. “There are 4 groups of 2.”', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'raisins'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many towers on your fingers.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 towers of 3 (towers of 2 make 6 towers)', tool={'k': 'cube', 'towers': [3, 3, 3, 3]}),
-        dict(mode='point', prompt='Point to what is left.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to 2 pots of 3. 1 seed is left over.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'seeds'}),
+        dict(mode='point', prompt='Point to what is left.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to 2 pots of 3. 1 seed is left over.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': 7, 'remainder': 1, 'item': 'seeds'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many teams on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2 teams of 4', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': 8, 'item': 'children'}),
     ],
     "youdo": [

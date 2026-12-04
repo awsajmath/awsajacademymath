@@ -1,0 +1,17 @@
+[
+ {"id":"pk-short","grade":"PK4","file":"tests/pk-numbers-9-10-bonds-to-10/standard-pre.html","key":"8 and ___ make 10","src":"PK4 unit assessment, Numbers 9 & 10; Bonds to 10, Standard pre, Q4","pre":"8 and","ans":"2","post":"make 10."},
+ {"id":"pk-long","grade":"PK4","file":"tests/pk-numbers-beyond-10-to-20-beyond/standard-pre.html","key":"Count on: 11, 12, ___","src":"PK4 unit assessment, Numbers Beyond 10, Standard pre, Q2","pre":"11, 12,","ans":"13","post":""},
+ {"id":"k-short","grade":"K","file":"tests/k-addition-and-subtraction-within-10/standard-pre.html","key":"4 red. 2 yellow","src":"K unit assessment, Addition and Subtraction within 10, Standard pre, Q4","pre":"4 + 2 =","ans":"6","post":""},
+ {"id":"k-long","grade":"K","file":"tests/k-place-value-within-100/standard-pre.html","key":"What number is at the arrow?","src":"K unit assessment, Place Value within 100, Standard pre, Q5","pre":"The arrow is at","ans":"65","post":"."},
+ {"id":"g1-short","grade":"G1","file":"tests/g1-addition-and-subtraction/standard-pre.html","key":"Make both sides the same","src":"G1 unit assessment, Addition and Subtraction, Standard pre, Q7","pre":"10 + 4 = 12 +","ans":"2","post":""},
+ {"id":"g1-long","grade":"G1","file":"tests/rung-counting-place-value-g1/rung-post.html","key":"Count the straws. Write the number.","src":"G1 strand assessment, Counting and Place Value rung, post, Q6","pre":"The number is","ans":"113","post":"."},
+ {"id":"g2-short","grade":"G2","file":"tests/g2-statistics/standard-pre.html","key":"How many more chose Red than Blue?","src":"G2 unit assessment, Statistics, Standard pre, Q4","pre":"","ans":"3","post":"more"},
+ {"id":"g2-long","grade":"G2","file":"g2-make-connections/sheet.html","key":"600 + 400","src":"G2 lesson sheet, Make connections","pre":"600 + 400 =","ans":"1,000","post":""},
+ {"id":"g3-short","grade":"G3","file":"tests/g3-statistics/standard-pre.html","key":"How many more hours of sun","src":"G3 unit assessment, Statistics, Standard pre, Q3","pre":"","ans":"2","post":"more hours"},
+ {"id":"g3-long","grade":"G3","file":"tests/g3-place-value/standard-pre.html","key":"Round 3,152 to the nearest 10","src":"G3 unit assessment, Place Value, Standard pre, Q6","pre":"3,152 →","ans":"3,150","post":""},
+ {"id":"g4-short","grade":"G4","file":"tests/g4-decimals-tenths-and-hundredths/standard-pre.html","key":"Write the fraction as a decimal","src":"G4 unit assessment, Decimals, Standard pre, Q3","pre":"<span class=\"fr\"><i>5</i><i>10</i></span> =","ans":"0.5","post":""},
+ {"id":"g4-long","grade":"G4","file":"tests/g4-place-value/standard-pre.html","key":"Round 565,210 to the nearest 1,000","src":"G4 unit assessment, Place Value, Standard pre, Q7","pre":"565,210 rounds to","ans":"565,000","post":"."},
+ {"id":"g5-short","grade":"G5","file":"tests/g5-decimals/standard-pre.html","key":"54 ÷ 10","src":"G5 unit assessment, Decimals, Standard pre, Q6","pre":"54 ÷ 10 =","ans":"5.4","post":""},
+ {"id":"g5-tim","grade":"G5","file":"g5-multiply-by-10-100-and-1000/sheet.html","key":"3.12 × 1,000. Which","src":"G5 lesson sheet, Multiply by 10, 100 and 1,000, I Do 3 (Tim's example)","pre":"3.12 × 1,000 =","ans":"3,120","post":""},
+ {"id":"g5-long","grade":"G5","file":"tests/g5-place-value/standard-pre.html","key":"Write the number with commas","src":"G5 unit assessment, Place Value, Standard pre, Q2","pre":"2360325 =","ans":"2,360,325","post":""}
+]

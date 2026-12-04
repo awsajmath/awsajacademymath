@@ -1,0 +1,10 @@
+G2 | W33 | none | - | Divide a 2-digit number by a 1-digit number - flexible partitioning | wrm B4 S8 | ccss 3.OA.A.2,4.NBT.B.6 | kind standard
+G2 | W33 | none | - | Divide a 2-digit number by a 1-digit number - no exchange | wrm B4 S7 | ccss 3.OA.A.2,4.NBT.B.6 | kind standard
+G2 | W33 | none | - | Divide a 2-digit number by a 1-digit number - with remainders | wrm B4 S9 | ccss 3.OA.A.2,4.NBT.B.6 | kind standard
+G2 | W33 | none | - | Add and subtract capacity and volume | wrm B7 S11 | ccss  | kind support_block
+G4 | W33 | none | - | Cube numbers | wrm B3 S7 | ccss 6.EE.A.1 | kind standard
+G4 | W33 | none | - | Multiply a 4-digit number by a 2-digit number | wrm B5 S5 | ccss 5.NBT.B.5 | kind standard
+G4 | W33 | none | - | Round to 1 decimal place | wrm B7 S11 | ccss 5.NBT.A.4 | kind standard
+G4 | W33 | none | - | Round to the nearest whole number | wrm B7 S10 | ccss 5.NBT.A.4 | kind standard
+G4 | W33 | none | - | Understand negative numbers | wrm B13 S1 | ccss  | kind support_block
+G5 | W33 | none | - | Form equations | wrm B7 S6 | ccss 6.EE.B.6,6.EE.B.7 | kind standard

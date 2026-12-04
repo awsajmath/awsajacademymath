@@ -1,0 +1,10 @@
+G1 | W14 | none | - | Count vertices on 3D shapes | wrm B3 S10 | ccss 1.G.A.1,2.G.A.1 | kind standard
+G1 | W14 | none | - | Sort 3D shapes | wrm B3 S11 | ccss 1.G.A.1,K.G.B.4 | kind standard
+G1 | W14 | none | - | Recognise the equivalence of a half and two quarters | wrm B8 S12 | ccss  | kind support_block
+G2 | W14 | none | - | Add and subtract 100s | wrm B2 S4 | ccss  | kind support_block
+G2 | W14 | none | - | Add and subtract 10s | wrm B2 S3 | ccss  | kind support_block
+G2 | W14 | none | - | Add 10s across a 100 | wrm B2 S7 | ccss  | kind support_block
+G2 | W14 | none | - | Add two numbers (across a 10) | wrm B2 S13 | ccss  | kind support_block
+G2 | W14 | none | - | Add two numbers (no exchange) | wrm B2 S11 | ccss  | kind support_block
+G2 | W14 | old | G2_Subtract_two_numbers_across_a_10 | Subtract two numbers (across a 10) | wrm B2 S15 | ccss  | kind support_block
+G2 | W14 | none | - | Measure in centimetres and millimetres | wrm B5 S3 | ccss 2.MD.A.1,2.MD.A.2,4.MD.A.1 | kind standard

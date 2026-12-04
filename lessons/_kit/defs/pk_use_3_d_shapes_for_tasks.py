@@ -354,14 +354,14 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the shapes that roll.', correct_when='Points to the sphere rolls (curved surface); the cube stays or slides (flat faces)', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube']}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: can the sphere stack?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The sphere rolls off: it has a curved surface.', tool={'k': 'shapes3d', 'shapes': ['cuboid', 'cube', 'sphere']}),
-        dict(mode='point', prompt='Point to the best shape for the bottom.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to the cuboid. “I have chosen this shape because it has a flat top and bottom.”', tool={'k': 'shapes3d', 'shapes': ['cuboid', 'cylinder', 'square pyramid', 'sphere'], 'show': ['faces2d']}),
+        dict(mode='point', prompt='Point to the best shape for the bottom.', correct_when='Points to the cuboid. “I have chosen this shape because it has a flat top and bottom.”', tool={'k': 'shapes3d', 'shapes': ['cuboid', 'cylinder', 'square pyramid', 'sphere'], 'show': ['faces2d']}),
         dict(mode='point', prompt='Point to the best shape for the top.', correct_when='Points to the cone: its flat face sits on the tower and it makes a pointed roof', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere'], 'show': ['faces2d']}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the shape that will roll down the ramp.', correct_when='Points to the cylinder (lying down, it rolls on its curved surface)', tool={'k': 'shapes3d', 'shapes': ['square pyramid', 'cylinder']}),
         dict(mode='point', prompt='Point to the best shape for a ball game.', correct_when='Points to the sphere (it rolls every way)', tool={'k': 'shapes3d', 'shapes': ['cube', 'square pyramid', 'sphere']}),
         dict(mode='match', prompt='Move each one to its match.', pairs=[['sphere', 'rolls'], ['cube and cuboid', 'stacks']], correct_when='Moves or points each one to its match: sphere to rolls; cube and cuboid to stacks', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cuboid']}),
-        dict(mode='point', prompt='Point to shapes that stack.', choices=['top', 'bottom'], answer='top', at='top', correct_when='Points to a tower of cubes or cuboids (a cone or pyramid only on top)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid', 'cone']}),
+        dict(mode='point', prompt='Point to shapes that stack.', correct_when='Points to a tower of cubes or cuboids (a cone or pyramid only on top)', tool={'k': 'shapes3d', 'shapes': ['cube', 'cuboid', 'cone']}),
     ],
     "exit": [
         dict(mode='say', prompt='Explain: “I chose it because ___.”?', frame='I chose it because ___.', correct_when='Says it (or points while the adult says it): the cube or the cuboid: “because it has flat faces”', tool={'k': 'shapes3d', 'shapes': ['sphere', 'cube', 'cone', 'cuboid'], 'show': ['faces2d']}),

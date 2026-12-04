@@ -294,7 +294,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 8 + 8 with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 (the number cards): 16', tool={'k': 'tenframe', 'count': 8, 'count2': 8}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['QR 14', 'QR 15', 'QR 16'], answer='QR 15', correct_when='Points to or taps QR 15: QR 15', tool={'k': 'coins', 'bills': [10, 5], 'coins': []}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}], correct_when='Says 18 and 20 (or holds up the cards): 18, 20', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 2, 'labels': 'all', 'jumps': [[16, 18, '+2'], [18, 20, '+2']]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [17, 18, 19], 'answer': 18, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [19, 20, 21], 'answer': 20, 'card': 'number'}], correct_when='Says 18 and 20 (or holds up the cards): 18, 20', tool={'k': 'numberline', 'from': 10, 'to': 20, 'step': 2, 'labels': 'all', 'jumps': [[16, 18, '+2'], [18, 20, '+2']]}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[45, 54], answer=54, correct_when='Points to or taps 54: 54', tool={'k': 'compare', 'a': 45, 'b': 54}),
     ],
     "prereq": [
@@ -303,7 +303,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'partwhole', 'whole': 20, 'parts': [10, '?']}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'A: ___ dh.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'B: ___ dh.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says 60 and 60 (or holds up the cards): A 60 dh, B 60 dh: the same', tool={'k': 'coins', 'bills': [], 'coins': [10, 10, 10, 10, 10, 10]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'A: ___ dh.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}, {'prompt': 'B: ___ dh.', 'choices': [59, 60, 61], 'answer': 60, 'card': 'number'}], correct_when='Says 60 and 60 (or holds up the cards): A 60 dh, B 60 dh: the same', tool={'k': 'coins', 'bills': [], 'coins': [10, 10, 10, 10, 10, 10]}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'coins', 'bills': [], 'coins': [25, 5, 5, 5, 5, 5]}),
     ],
     "wedo": [

@@ -257,7 +257,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[900, 1000, 1100], answer=1000, correct_when='Shows 1000 (number cards, arrow cards or base ten): 1,000', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 250}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}, {'prompt': '200 and ___.', 'choices': [799, 800, 801], 'answer': 800, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 200 mL; 800 mL', tool={'k': 'jug', 'value': 800, 'max': 1000, 'step': 200, 'minor': 2, 'unit': 'ml'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}, {'prompt': '200 and ___.', 'choices': [799, 800, 801], 'answer': 800, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 200 mL; 800 mL', tool={'k': 'jug', 'value': 800, 'max': 1000, 'step': 200, 'minor': 2, 'unit': 'ml'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[740, 750, 760], answer=750, correct_when='Shows 750 mL (number cards, arrow cards or base ten): 750 mL', tool={'k': 'jug', 'value': 750, 'max': 1000, 'step': 250, 'minor': 2, 'unit': 'ml'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ L ... mL.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 L ___ mL.', 'choices': [399, 400, 401], 'answer': 400, 'card': 'number'}], correct_when='Says 1 L 400 mL (or holds up 1 and 400): 1 L 400 mL', tool={'k': 'jug', 'value': 1400, 'max': 2000, 'step': 200, 'minor': 2, 'unit': 'ml'}),
     ],
@@ -278,7 +278,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer and how you know.', frame='I know because ___.', correct_when='Says it (or points while the adult says it): 700 mL; 1 L 200 mL; B', tool={'k': 'jug', 'value': 700, 'max': 1000, 'step': 100, 'minor': 2, 'unit': 'ml'}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': '250 and ___.', 'choices': [749, 750, 751], 'answer': 750, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 250 mL; 750 mL'),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': '250 and ___.', 'choices': [749, 750, 751], 'answer': 750, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 250 mL; 750 mL'),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ L ... mL.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 L ___ mL.', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}], correct_when='Says 1 L 200 mL (or holds up 1 and 200): 1 L 200 mL'),
     ],
 })

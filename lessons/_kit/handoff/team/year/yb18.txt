@@ -1,0 +1,10 @@
+K | W07 | none | - | Compare numbers | wrm B1 S13 | ccss  | kind support_block
+K | W07 | old | K_20_30_40_and_50 | 20, 30, 40 and 50 | wrm B6 S2 | ccss K.CC.A.1,1.NBT.B.2 | kind standard
+K | W07 | old | K_Compare_numbers_to_20 | Compare numbers to 20 | wrm B4 S11 | ccss K.CC.C.7,1.NBT.B.3 | kind standard
+K | W07 | old | K_Count_from_20_to_50 | Count from 20 to 50 | wrm B6 S1 | ccss K.CC.A.1,1.NBT.A.1 | kind standard
+K | W07 | old | K_Order_numbers_to_20 | Order numbers to 20 | wrm B4 S12 | ccss K.CC.C.7,1.NBT.B.3 | kind standard
+K | W07 | old | K_1_more_1_less | 1 more, 1 less | wrm B12 S5 | ccss  | kind support_block
+G1 | W07 | old | G1_Compare_objects | Compare objects | wrm B1 S12 | ccss 1.NBT.B.3 | kind standard
+G1 | W07 | none | - | Equal and unequal parts | wrm B8 S2 | ccss  | kind support_block
+G1 | W07 | none | - | Find the whole | wrm B8 S9 | ccss  | kind support_block
+G1 | W07 | none | - | Unit fractions | wrm B8 S10 | ccss  | kind support_block

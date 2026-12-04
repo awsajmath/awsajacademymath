@@ -1,0 +1,10 @@
+G3 | W19 | none | - | Compare areas | wrm B3 S4 | ccss 3.MD.C.6 | kind standard
+G3 | W19 | none | - | Make shapes | wrm B3 S3 | ccss 3.MD.C.5,3.MD.C.6 | kind standard
+G3 | W19 | none | - | What is area? | wrm B3 S1 | ccss 3.MD.C.5 | kind standard
+G4 | W19 | none | - | Order and compare any decimals with up to 3 decimal places | wrm B7 S9 | ccss 4.NF.C.7,5.NBT.A.3 | kind standard
+G4 | W19 | none | - | Order and compare decimals (same number of decimal places) | wrm B7 S8 | ccss 4.NF.C.7,5.NBT.A.3 | kind standard
+G4 | W19 | none | - | Thousandths as decimals | wrm B7 S6 | ccss 4.NBT.A.1,5.NBT.A.3 | kind standard
+G4 | W19 | none | - | Thousandths on a place value chart | wrm B7 S7 | ccss 4.NBT.A.1,5.NBT.A.3 | kind standard
+G5 | W19 | none | - | Decimal and fraction equivalents | wrm B9 S1 | ccss 5.NF.B.3,4.NF.C.6 | kind standard
+G5 | W19 | none | - | Fractions as division | wrm B9 S2 | ccss 5.NF.B.3 | kind standard
+G5 | W19 | none | - | Use scale factors | wrm B6 S6 | ccss 5.NF.B.5,6.RP.A.3 | kind standard

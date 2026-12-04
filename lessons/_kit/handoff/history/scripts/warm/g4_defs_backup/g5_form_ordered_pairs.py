@@ -1,0 +1,221 @@
+"""G5 · Form ordered pairs from corresponding terms (custom CCSS lesson #30, 5.OA.B.3).
+No White Rose step exists. Sources: CCSS 5.OA.B.3 (form ordered pairs of corresponding terms from two patterns and
+graph them on a coordinate plane; its "Add 3" and "Add 6" example), the Essential Element M.EE.5.OA.3 (identify and
+extend numerical patterns) for the SPED access notes, and the MW4K sheets the site lists (Coordinate Plane 02
+Identifying Ordered Pairs, 07 Plotting Points), reworded and redrawn. Pictures: two-row tables with an x row (blue)
+and a y row (red), ordered-pair boxes (x blue, y red) and big first-quadrant grids, one scaled 0 to 24 on the y-axis.
+Money is in dollars."""
+from lessons import BOX, SBOX, choices, _gd
+from defs._g5_coordinates import seq_table, pairs_row, grid, hstack, vstack, text_lines, big, answer_line
+
+XY = ("x", "y")
+
+
+def tab(rows, **k):
+    return seq_table(rows, letters=XY, **k)
+
+
+def TP(rows, pairs, per=3, mm=44, **k):
+    """a table with the ordered pairs to write under it."""
+    return big(vstack(tab(rows, **k), pairs_row(pairs, per=per, fs=26, bw=40), gap=16), mm)
+
+
+def plot(pairs_txt, xmax=10, ymax=10, ystep=1, cell=30, extra=None, mm=58, label_every=1):
+    """a blank grid to plot on, with the pairs listed beside it."""
+    t = text_lines(pairs_txt, fs=30, gap=16)
+    side = vstack(t, extra, gap=24, center=False) if extra else t
+    return big(hstack(grid(xmax, ymax, ystep=ystep, cell=cell, write=True, label_every=label_every), side, gap=50), mm)
+
+
+L = dict(
+    id="G5_Form_ordered_pairs", warm_h=30, check_h=48,
+    tools=["grid", "numberline", "multchart", "counters"],
+    grade="Grade 5",
+    title="Form ordered pairs from corresponding terms",
+    ican="I can make ordered pairs from two patterns and plot them on a coordinate grid.",
+    ccss="5.OA.B.3",
+    wrm="Custom CCSS lesson · #30",
+    warm_domains=["Number", "Add", "Fractions", "Measurement"],
+    warm=[
+        dict(low=dict(q=f'Round to the nearest 1,000.<p class="big">6,498 → {BOX}</p>', a="6,000", slide="Round 6,498 to the nearest 1,000."),
+             high=dict(q=f'Round to the nearest tenth.<p class="big">3.96 → {BOX}</p>', a="4.0", slide="Round 3.96 to the nearest tenth.")),
+        dict(low=dict(q=f'<p class="big">5,600 + 3,850 = {BOX}</p>', a="9,450", slide="5,600 + 3,850 = ___"),
+             high=dict(q=f'<p class="big">6,000 − 3,548 = {BOX}</p>', a="2,452", slide="6,000 − 3,548 = ___")),
+        dict(low=dict(q=f'<p class="big">¼ of 36 = {BOX}</p>', a="9", slide="¼ of 36 = ___"),
+             high=dict(q=f'<p class="big">⅚ of 42 = {BOX}</p>', a="35", slide="⅚ of 42 = ___")),
+        dict(low=dict(q=f'<p class="big">5 L = {BOX} mL</p>', a="5,000", slide="5 L = ___ mL"),
+             high=dict(q=f'<p class="big">2 L 400 mL = {BOX} mL</p>', a="2,400", slide="2 L 400 mL = ___ mL")),
+    ],
+    prereq=[
+        dict(q=f'Write the point.<p class="big">across 2, up 6</p><p class="big">( {SBOX} , {SBOX} )</p>', a="(2, 6)", slide="Write the point: across 2, up 6."),
+        dict(q=f'Add 3 from 0.<p class="big">0, 3, 6, {SBOX}</p>', a="9", slide="Add 3 from 0: 0, 3, 6, ___"),
+        dict(q=f'In (4, 8), which number is y?<p class="big">{SBOX}</p>', a="8", slide="In (4, 8), which number is the y-coordinate?"),
+    ],
+    intro=dict(
+        vocab=[("corresponding terms", "terms in the same place (the same column)"),
+               ("ordered pair", "(x, y): the x term first, the y term second"),
+               ("plot", "mark the point on the grid: across x, up y")],
+        svg=hstack(vstack(tab([("Add 1", [0, 1, 2, 3]), ("Add 2", [0, 2, 4, 6])]), pairs_row([(0, 0), (1, 2), (2, 4), (3, 6)], per=2, fs=26, bw=40), gap=16),
+                   grid(6, 8, cell=30, pts=[(0, 0, ""), (1, 2, ""), (2, 4, ""), (3, 6, "")], lines=[([(0, 0), (3, 6)], False, "#e07b00")]), gap=40),
+        rule="Pattern x gives the first number. Pattern y gives the second number. Take each column: (x, y). Plot each pair: across x, up y.",
+        stem="The ordered pair is (___, ___). I go across ___ and up ___.",
+    ),
+    ido=[
+        dict(prompt="Make an ordered pair from each column.",
+             svg=TP([("Add 1", [0, 1, 2, 3, 4]), ("Add 2", [0, 2, 4, 6, 8])], [(0, 0)] + [(None, None)] * 4),
+             work="", a="(0, 0), (1, 2), (2, 4), (3, 6), (4, 8)",
+             notes="SAY: 'The blue row is x. The red row is y. Take one column at a time.' Point to column 2: 'x is 1, y is 2: the pair is (1, 2).' Write each pair. SAY: 'The x term always goes first.'"),
+        dict(wide=True, prompt="Plot the pairs. Join them. What do you notice?",
+             svg=plot(["(0, 0)", "(1, 2)", "(2, 4)", "(3, 6)", "(4, 8)"], extra=answer_line("I notice:", bw=180)),
+             work="", a="The points make a straight line. Each y is 2 times x.",
+             notes="DO: For each pair: across x, up y, dot. Join with a ruler. ASK: 'What do you notice?' (A straight line going up.) SAY: 'Each y is 2 times x, so the line goes up 2 for every 1 across.'"),
+    ],
+    wedo=[
+        dict(prompt="Make an ordered pair from each column.",
+             svg=TP([("Add 2", [0, 2, 4, 6, 8]), ("Add 1", [0, 1, 2, 3, 4])], [(None, None)] * 5),
+             work="", a="(0, 0), (2, 1), (4, 2), (6, 3), (8, 4)",
+             notes="Partner A points to a column, partner B says the pair: 'x is 2, y is 1: (2, 1).' Swap. SAY: 'Now x is the bigger pattern.'"),
+        dict(prompt="Tiny says (2, 1) is a pair from this table. Is Tiny correct?",
+             svg=big(tab([("Add 1", [0, 1, 2, 3]), ("Add 2", [0, 2, 4, 6])]), 30),
+             work=f'{choices(["Yes", "No"])}<p class="frame">The pair is ( {SBOX} , {SBOX} )</p>', a="No. x is 1 and y is 2, so the pair is (1, 2).",
+             notes="ASK: 'Which row is x?' (Add 1.) 'In the column with 1 and 2, x is 1.' So (1, 2). SAY: 'Tiny put y first. x always comes first.'"),
+        dict(wide=True, prompt="Plot the pairs from We Do 1. Join them.",
+             svg=plot(["(0, 0)", "(2, 1)", "(4, 2)", "(6, 3)", "(8, 4)"], extra=answer_line("I notice:", bw=180)),
+             work="", a="A straight line. Each x is 2 times y (y is half of x).",
+             notes="Partner A reads the pair: 'across 4, up 2'. Partner B plots. ASK: 'Compare with the I Do line. Which is steeper?' (I Do: y is 2 times x, steeper.)"),
+        dict(wide=True, prompt="Add 3 and Add 6. Write the pairs, then plot them. The y-axis counts in 2s.",
+             svg=big(hstack(vstack(tab([("Add 3", [0, 3, 6, 9, 12]), ("Add 6", [0, 6, 12, 18, 24])], cw=52), pairs_row([(None, None)] * 5, per=2, fs=24, bw=36), gap=14),
+                            grid(12, 24, ystep=2, cell=26, write=True, fs=16), gap=40), 72),
+             work="", a="(0, 0), (3, 6), (6, 12), (9, 18), (12, 24). A straight line: each y is 2 times x.",
+             notes="SAY: 'Look at the y-axis: each square is 2.' Plot (3, 6): across 3, up 6 means up 3 squares. ASK: 'Each y is how many times x?' (2.) This is the Common Core example: Add 6 terms are twice the Add 3 terms."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Make an ordered pair from each column.",
+             svg=TP([("Add 1", [0, 1, 2, 3]), ("Add 3", [0, 3, 6, 9])], [(None, None)] * 4, per=2), work="", a="(0, 0), (1, 3), (2, 6), (3, 9)"),
+        dict(stars=1, prompt="Plot the pairs. Join them.",
+             svg=big(hstack(grid(cell=30, write=True), text_lines(["(0, 0)", "(1, 3)", "(2, 6)", "(3, 9)"], fs=30, gap=18), gap=24), 56),
+             work="", a="(0, 0), (1, 3), (2, 6), (3, 9) make a straight line."),
+        dict(stars=1, prompt="Fill in the table. Then write the pairs.",
+             svg=TP([("Add 1", [0, 1, None]), ("Add 4", [0, None, None])], [(None, None)] * 3), work="", a="x: 0, 1, 2 · y: 0, 4, 8 · (0, 0), (1, 4), (2, 8)"),
+        dict(stars=2, prompt="Read the points. Write the pairs. What are the two rules?",
+             svg=big(hstack(grid(cell=30, pts=[(0, 0, ""), (2, 3, ""), (4, 6, ""), (6, 9, "")]), vstack(pairs_row([(0, 0)] + [(None, None)] * 3, per=1, fs=24, bw=36), gap=8), gap=24), 56),
+             work=f'<p class="frame">x: add {SBOX} &nbsp; y: add {SBOX}</p>', a="(0, 0), (2, 3), (4, 6), (6, 9). x: add 2, y: add 3."),
+        dict(stars=2, prompt="Tiny says the pair from the 3rd column is (6, 3). Is Tiny correct?",
+             svg=big(tab([("Add 3", [0, 3, 6]), ("Add 6", [0, 6, 12])]), 30),
+             work=f'{choices(["Yes", "No"])}<p class="frame">The pair is ( {SBOX} , {SBOX} )</p>', a="No. The 3rd column is x = 6, y = 12: (6, 12). Tiny swapped the terms."),
+        dict(stars=2, prompt="Ana saves $5 each week. Write the pairs (week, dollars).",
+             svg=TP([("Week: add 1", [0, 1, 2, 3, 4]), ("Dollars: add 5", [0, 5, 10, 15, 20])], [(None, None)] * 5, hw=150, head="Column"),
+             work=f'<p class="frame">Each y is {SBOX} times x.</p>', a="(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x."),
+        dict(stars=3, prompt="x: Add 2 from 0. y: Add 4 from 0. Plot (0, 0), (2, 4), (4, 8), (6, 12), (8, 16). Then write the next pair.",
+             svg=big(vstack(grid(10, 20, ystep=2, cell=28, write=True, fs=17), hstack(text_lines(["Next pair:"], fs=26), pairs_row([(None, None)], fs=26, bw=40), gap=10), gap=8), 60),
+             work="", a="A straight line. Next pair: (10, 20)."),
+        dict(stars=3, prompt="x: Add 1 from 0. y: Add 3 from 0. Is (7, 21) on this graph? Explain.",
+             svg=big(tab([("Add 1", [0, 1, 2, 3, "…"]), ("Add 3", [0, 3, 6, 9, "…"])]), 30),
+             work=f'{choices(["Yes", "No"])}<p class="frame">Each y is {SBOX} times x.</p><p class="frame">{SBOX} × 7 = {SBOX}</p>', a="Yes. Each y is 3 times x, and 3 × 7 = 21."),
+    ],
+    exit=[
+        dict(wide=True, prompt="x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+             svg=big(pairs_row([(None, None)] * 4, per=2, fs=28, bw=44), 26), work="", a="(0, 0), (2, 6), (4, 12), (6, 18)"),
+        dict(wide=True, prompt="In these pairs, each y is ___ times x.", work=f'<p class="frame">{SBOX} times</p>', a="3 times"),
+    ],
+)
+
+# ---------- Custom guide (Guide D format) ----------
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.B.3"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Corresponding terms of two patterns make ordered pairs (x, y): the x pattern gives the first number, the y pattern the second; plotted, the points make a straight line. “The ordered pair is (___, ___).”</p>
+<div class="dnm"><b>Do not miss:</b> keep the order: x term first, y term second, from the SAME column. (1, 2) and (2, 1) are different points.</div>
+<h4>Key model</h4><p>A two-row table: x row blue, y row red. Pair boxes in the same colours. A big grid; one grid counts in 2s on the y-axis.</p>
+<h4>Avoid</h4><p>Mixing terms from different columns. Start every pattern at 0 so the × relationship shows. No negative numbers.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, fractions, measurement.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Write a point from across and up: (2, 6).</li><li>Extend a pattern: add 3 from 0 gives 9 next.</li><li>Name y in (4, 8): 8.</li></ul>
+<div class="dnm"><b>Gate:</b> if students cannot read or plot a point across-then-up, re-teach The first quadrant routine (finger on the origin, across, up) before forming pairs.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>corresponding terms</b> = in the same column</li><li><b>ordered pair</b> = (x, y), x first</li><li><b>plot</b> = mark the point: across x, up y</li></ul>
+<h4>Teacher words</h4><ul><li>“Take one column. Top number first, bottom number second.”</li><li>“Which row is x? Which row is y?”</li><li>“Across x, up y. Dot.”</li><li>“What do you notice about the points?”</li></ul>
+<h4>Routine</h4><p>Fill the patterns, take a column, say the pair, write it, plot it. Rehearse: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Two patterns from 0 (add 1 and add 2).</li><li>Each column gives one pair: (x, y).</li><li>Plot the pairs: across x, up y.</li><li>Notice: a straight line; each y is 2 times x.</li></ol>
+<h4>Watch for</h4><ul><li><b>Swapping:</b> “x row first. x is across.”</li><li><b>Mixing columns:</b> “Keep a finger in one column.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A points to a column, partner B says the pair; swap. Stem: “The ordered pair is (___, ___). I go across ___ and up ___.”</p>
+<h4>Watch for</h4><ul><li><b>Tiny's (2, 1):</b> y written first.</li><li><b>The y-axis in 2s:</b> “Each square is 2. Up 6 is 3 squares.”</li></ul>
+<h4>If stuck</h4><p>Cover all columns but one with two cards. Say the top number, then the bottom number.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students keep a finger in one column while writing a pair.</p>
+<h4>Skip if overloaded</h4><p>Protect: form pairs from columns and plot on the 0 to 10 grid. Reduce or skip the ★★★ scaled grid and the (7, 21) reasoning until pairs are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>(0, 0), (2, 6), (4, 12), (6, 18). Shows: forms pairs from corresponding terms.</li><li>Each y is 3 times x. Shows: sees the relationship in the pairs.</li></ul>
+<h4>Show call</h4><p>Tiny's pair (6, 3) from the column x = 3, y = 6: “Is that the same point? Plot both and see.”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“The ordered pair is (___, ___).” · “I go across ___ and up ___.” · “Each y is ___ times x.”</p><h4>Support</h4><p>Large grid and a ruler on every table. x is blue, y is red in the table, the pair boxes and the axes.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a number line and fraction strips.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Across, then up, gives (x, y).", say="“Across 2 is x. Up 6 is y.”", ell="Gesture across, then up; students say “across 2, up 6”.",
+        tier2="Trace it on a small grid with a finger.", watch="Writing (6, 2). Response: “Across comes first.”",
+        stuck="Gate: if this is not secure, re-teach the first quadrant routine before forming pairs."),
+    _gd(point="Extend a pattern from a rule.", say="“Add 3 to the last term.”", ell="Frame: “6 add 3 is ___.”",
+        tier2="Jump in 3s on the number line tool.", watch="Writing 7 (adding 1). Response: “The rule is add 3.”"),
+    _gd(point="In (x, y) the second number is y.", say="“Which number is second?”", ell="Point and say “x first, y second”; students echo.",
+        tier2="Colour the 4 blue and the 8 red.", watch="Saying 4. Response: “4 is first: that is x. y is second.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Corresponding terms make ordered pairs: the x term first, the y term second. Plotted, they make a line.",
+                       ell="Pre-teach 3 words only: corresponding terms, ordered pair, plot. Point to a column for “corresponding”.",
+                       student="“The ordered pair is (___, ___). I go across ___ and up ___.” Rehearse: choral, partner, on your own.",
+                       tier2="EE access (M.EE.5.OA.3): extend one pattern first. Cover the table with two cards so only one column shows; read top then bottom.")
+for p, g in zip(L["ido"], [
+    _gd(point="Each column makes one pair: (x term, y term).", say="“x is 1, y is 2: the pair is (1, 2).”", student="“The ordered pair is (1, 2).”",
+        ell="Point to the blue x row and the red y row; match the colours to the pair boxes.", tier2="Show one column at a time with two cards.",
+        watch="Writing (2, 1). Response: “Blue x row first. Which number is in the blue row?”",
+        steps="1. Finger on one column. 2. Top (x) first. 3. Bottom (y) second. 4. Write (x, y)."),
+    _gd(point="Plot each pair; the points make a straight line.", say="“Across x, up y, dot. What do you notice?”", student="“The points make a straight line.”",
+        ell="Students say “across 3, up 6” before each dot.", tier2="Plot with counters first, then dots.",
+        watch="Plotting (2, 4) at (4, 2). Response: “Across 2 first, then up 4.”",
+        steps="1. Read the pair. 2. Across x. 3. Up y. 4. Dot. 5. Join with a ruler."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Pairs when x is the bigger pattern: (2, 1), (4, 2)…", say="“Point to a column. Top first.”", student="“The ordered pair is (4, 2).”",
+        ell="Partner A points, partner B says the pair; swap.", tier2="Use the two-card cover-up.",
+        watch="Writing the smaller number first out of habit. Response: “x is the top row, even if it is bigger.”"),
+    _gd(point="The order matters: (1, 2) is not (2, 1).", say="“Which row is x? So which number comes first?”", student="“Tiny is wrong. The pair is (1, 2).”",
+        ell="Frame: “Tiny is ___ because ___.”", tier2="Plot (1, 2) and (2, 1) with two counters to see two places.",
+        watch="Agreeing because both numbers are there. Response: “Same numbers, different order, different point.”"),
+    _gd(point="Plot the pairs; compare the two lines.", say="“Across 4, up 2. Which line is steeper?”", student="“Each x is 2 times y.”",
+        ell="Teach “steeper” with a hand slope gesture.", tier2="Plot with counters, then dots, then join.",
+        watch="Plotting (4, 2) at (2, 4). Response: “x first: across 4.”"),
+    _gd(point="Scaled y-axis: each square is 2. Add 6 terms are 2 times Add 3 terms.", say="“Up 6 on this axis is 3 squares.”", student="“The pair is (3, 6). Each y is 2 times x.”",
+        ell="Point to the y-axis labels and count “2, 4, 6” together.", tier2="Write the y value beside the axis mark before plotting.",
+        watch="Counting squares as 1 each (plotting (3, 6) at 6 squares up). Response: “Read the axis numbers, not the squares.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Make pairs from each column.", steps="1. Finger on a column. 2. Top (x) first. 3. Bottom (y) second. 4. Write (x, y).",
+        tell="“Keep your finger in one column. Blue number first.”", ell="Say each pair quietly before writing.",
+        tier2="Cover the other columns with two cards.", watch="Writing (3, 1). Response: “Blue row first: (1, 3).”"),
+    _gd(point="Plot the pairs and join them.", steps="1. Read the pair. 2. Across x. 3. Up y. 4. Dot. 5. Join with a ruler.",
+        tell="“Across first, then up. The dots should make a straight line. If one is off the line, check it.”", ell="Say “across ___, up ___” for each pair.",
+        tier2="Use a counter first.", watch="Plotting (1, 3) at (3, 1). Response: “Across 1, then up 3.”"),
+    _gd(point="Fill the patterns, then make pairs.", steps="1. Fill x: add 1. 2. Fill y: add 4. 3. Make a pair from each column.",
+        tell="“Use each row's rule. Then pair up the columns.”", ell="Frame: “The rule is add ___.”",
+        tier2="Number line in 4s for the y row.", watch="Filling y with add 1. Response: “Read the red rule: add 4.”"),
+    _gd(point="Read pairs from a graph and find the rules.", steps="1. Read each point: across, up. 2. Write the pairs. 3. Look at the x numbers: the jump is the x rule. 4. Same for y.",
+        tell="“Read across first. Then look at how x grows and how y grows.”", ell="Frame: “x goes up by ___. y goes up by ___.”",
+        tier2="Write the x numbers in one list and the y numbers in another.", watch="Giving the rule as the pair, e.g. (2, 3). Response: “The rule is the jump: add 2, add 3.”"),
+    _gd(point="Tiny swapped x and y: the 3rd column is (6, 12).", steps="1. Find the 3rd column. 2. Top is x, bottom is y. 3. Compare with Tiny.",
+        tell="“Count the columns carefully. Is Tiny's pair in the right order? Is it the right column?”", student="“Tiny is wrong. The pair is (6, 12).”",
+        ell="Frame: “Tiny is ___ because ___.”", tier2="Point and count the columns: 1st, 2nd, 3rd.",
+        watch="Writing (3, 6) (the 2nd column). Response: “The 1st column starts with 0. Count again.”", reveals="Order and column matching."),
+    _gd(point="A money context: (week, dollars). Each y is 5 times x.", steps="1. Pair each column: (week, dollars). 2. Compare: dollars ÷ week. 3. Write the times number.",
+        tell="“Week is x, dollars is y. Week 0 has $0.”", ell="Teach “saves” and “each week”. Read $5 as “five dollars”.",
+        tier2="Play dollar bills for weeks 1 and 2.", watch="Writing (5, 1). Response: “Week first: (1, 5).”"),
+    _gd(point="Plot on a scaled y-axis and extend the line.", steps="1. Read the y-axis: each square is 2. 2. Plot each pair. 3. Join. 4. Next pair: add 2 to x and 4 to y.",
+        tell="“Look at the y-axis numbers. One square is 2, not 1.”", ell="Count the y-axis aloud: “2, 4, 6…”.",
+        tier2="Write each y value at the side before plotting.", watch="Plotting y as squares (8 squares up for 8). Response: “Find 8 on the axis.”",
+        reveals="Reads a scaled axis and extends the pattern. Skip if overloaded."),
+    _gd(point="Use the relationship: each y is 3 times x, so (7, 21) is on the graph.", steps="1. Compare columns: y is 3 times x. 2. Test 7: 3 × 7. 3. Is it 21? Decide.",
+        tell="“You do not need to fill the whole table. Find the times number and test.”", ell="Frame: “Each y is ___ times x, and ___ × 7 = ___.”",
+        tier2="Count on in 3s seven times on the number line.", watch="Saying no because 21 is not in the table. Response: “Keep the patterns going, or use × 3.”",
+        reveals="Uses the relationship to predict. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Form pairs from corresponding terms.", ell="Point to the x list and the y list before starting.", tier2="Allow two cards to cover columns.",
+        watch="Writing (6, 2). Response: “x first.”", reveals="Forms ordered pairs in the right order."),
+    _gd(point="Each y is 3 times x.", ell="Frame: “Each y is ___ times x.”", tier2="Allow the times chart.",
+        watch="Writing 4 (6 − 2). Response: “Check 12 and 4: is it 4 more?”", reveals="Sees the relationship. Students who answer “4 more” need the column check again."),
+]): p["guide"] = g

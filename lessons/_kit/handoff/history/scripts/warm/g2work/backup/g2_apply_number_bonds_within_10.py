@@ -1,0 +1,242 @@
+"""G2 · Apply number bonds within 10.
+Sources: WRM Y3 Autumn Block 2 Step 1 teaching slides, worksheet, TA pre-teach, answers, true or false and its
+Guide D teaching guide (Curriculum Hub). Pictures redrawn for SPED/ELL: place value counters (ones, tens, hundreds),
+part-whole models and bar models."""
+import svg
+from lessons import BOX, SBOX, choices, yes_no, _gd
+from defs._g2_w09 import bm, plus, frame, eqn, vis, story, pick
+
+pv = svg.pv_counters
+PW = svg.part_whole
+
+L = dict(
+    id="G2_Apply_number_bonds_within_10", warm_h=30, check_h=46,
+    tools=["tenframe", "pv1", "pv10", "pv100", "counters"],
+    grade="Grade 2",
+    title="Apply number bonds within 10",
+    ican="I can use a number bond I know to add and subtract tens and hundreds.",
+    ccss="2.OA.B.2",
+    wrm="WRM Year 3 · Autumn Block 2 · Step 1",
+    warm_domains=["Number", "Count", "Shapes", "Money"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">5 tens and 2 ones = {SBOX}</p>', a="52", slide="5 tens and 2 ones = ___"),
+             high=dict(q=f'<p class="big">400 + 30 + 6 = {SBOX}</p>', a="436", slide="400 + 30 + 6 = ___")),
+        dict(low=dict(q=f'Count in 10s.<p class="big">20, 30, 40, {SBOX}</p>', a="50", slide="Count in 10s: 20, 30, 40, ___"),
+             high=dict(q=f'Count in 100s.<p class="big">300, 400, 500, {SBOX}</p>', a="600", slide="Count in 100s: 300, 400, 500, ___")),
+        dict(low=dict(q=f'A triangle has {SBOX} sides.', a="3", slide="A triangle has ___ sides."),
+             high=dict(q=f'A rectangle has {SBOX} corners.', a="4", slide="A rectangle has ___ corners.")),
+        dict(low=dict(q=f'<p class="big">3 dimes = {SBOX}¢</p>', a="30¢", slide="3 dimes = ___¢"),
+             high=dict(q=f'<p class="big">2 quarters = {SBOX}¢</p>', a="50¢", slide="2 quarters = ___¢")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">7 + {SBOX} = 10</p>', a="3", slide="7 + ___ = 10"),
+        dict(q=f'Fill in the part.<div class="vis">{PW(8, [5, None], r=28)}</div>', a="3", slide="The whole is 8. One part is 5. What is the other part?"),
+        dict(q=f'<div class="vis">{pv(0, 4, 0, r=16)}</div><p class="big">4 tens = {SBOX}</p>', a="40", slide="4 tens = ___"),
+    ],
+    intro=dict(
+        vocab=[("number bond", "2 parts that make a whole: 6 + 2 = 8"), ("tens", "groups of 10"), ("hundreds", "groups of 100")],
+        svg=svg.stack(plus(pv(0, 0, 6, r=15), pv(0, 0, 2, r=15)), plus(pv(0, 6, 0, r=15), pv(0, 2, 0, r=15)), gap=16),
+        rule="Use a fact you know. Same digits, bigger unit: 6 + 2 = 8, so 60 + 20 = 80.",
+        stem="I know ___ + ___ = ___, so ___ + ___ = ___.",
+    ),
+    ido=[
+        dict(prompt="Ones, then tens.", svg=svg.stack(plus(pv(0, 0, 5, r=15), pv(0, 0, 2, r=15)), plus(pv(0, 5, 0, r=15), pv(0, 2, 0, r=15)), gap=16),
+             work=eqn("5 ones + 2 ones = {B} ones") + eqn("5 tens + 2 tens = {B} tens") + eqn("50 + 20 = {B}"),
+             a="7 ones · 7 tens · 70",
+             notes="DO: Count 5 ones and 2 ones: 7 ones. Swap each 1 for a 10 counter. SAY: 'Same shape. Now they are tens. 5 tens + 2 tens = 7 tens. 7 tens is 70.' ASK: 'What changed? The digits or the unit?' (the unit)."),
+        dict(prompt="Use the fact you know.", svg=svg.side_by_side(PW(6, [2, 4], r=30), PW(60, [20, 40], r=30), PW(None, [200, 400], r=30), gap=26),
+             work=eqn("2 + 4 = {B}") + eqn("20 + 40 = {B}") + eqn("200 + 400 = {B}"),
+             a="6 · 60 · 600",
+             notes="SAY: 'I know 2 + 4 = 6.' Point to the tens model: 'So 2 tens + 4 tens = 6 tens: 60.' Then hundreds: 'So 200 + 400 = 600.' Chorus the stem: 'I know 2 + 4 = 6, so 20 + 40 = 60.'"),
+        dict(prompt="Write four number sentences.", svg=bm(80, [10, 70], W=360),
+             work=eqn("10 + 70 = {B} &nbsp;&nbsp;&nbsp; {B} + {B} = 80") + eqn("80 − {B} = {B} &nbsp;&nbsp;&nbsp; 80 − {B} = {B}"),
+             a="10 + 70 = 80 · 70 + 10 = 80 · 80 − 10 = 70 · 80 − 70 = 10",
+             notes="SAY: 'The top is the whole: 80. The parts are 10 and 70.' Two additions: parts to whole, either order. Two subtractions: whole take away a part. ASK: 'Which number is always first in a subtraction?' (the whole)."),
+    ],
+    wedo=[
+        dict(prompt="Use the fact you know.", svg="",
+             work=eqn("3 + 1 = {B}") + eqn("30 + 10 = {B} &nbsp;&nbsp;&nbsp; 300 + 100 = {B}"), a="4 · 40 · 400",
+             notes="Partners say: 'I know 3 + 1 = 4, so 30 + 10 = 40, so 300 + 100 = 400.' Show tens counters for 30 + 10 if needed."),
+        dict(prompt="It works for subtraction too.", svg=svg.side_by_side(pv(0, 0, 9, r=13), pv(0, 9, 0, r=13), gap=40),
+             work=eqn("9 − 2 = {B}") + eqn("90 − 20 = {B} &nbsp;&nbsp;&nbsp; 900 − 200 = {B}"), a="7 · 70 · 700",
+             notes="Cross out 2 ones, then 2 tens. SAY: '9 − 2 = 7, so 9 tens − 2 tens = 7 tens: 70.' ASK: 'What will 900 − 200 be? How do you know?'"),
+        dict(prompt="Fill in the missing parts.", svg=svg.side_by_side(PW(100, [70, None], r=32), PW(100, [90, None], r=32), gap=50),
+             work=eqn("70 + {B} = 100") + eqn("90 + {B} = 100"), a="30 · 10",
+             notes="ASK: 'What goes with 7 to make 10?' (3) 'So what goes with 70 to make 100?' (30.) Same for 9 and 1, 90 and 10."),
+        dict(prompt="Kim has 400 pencils. She buys 500 more. How many does she have now?", svg=bm("?", [400, 500], W=360),
+             work=eqn("400 + 500 = {B}") + frame(f'Kim has {BOX} pencils.'), a="900 pencils",
+             notes="ASK: 'Which fact helps?' (4 + 5 = 9.) SAY: '4 hundreds + 5 hundreds = 9 hundreds: 900.' Point to the ? on the whole."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Use the fact you know.", svg=plus(pv(0, 4, 0, r=14), pv(0, 3, 0, r=14)),
+             work=eqn("4 + 3 = {B}") + eqn("40 + 30 = {B} &nbsp;&nbsp;&nbsp; 400 + 300 = {B}"), a="7 · 70 · 700"),
+        dict(stars=1, prompt="Complete.", svg=plus(svg.base10(6, 0, s=11), svg.base10(3, 0, s=11)),
+             work=eqn("6 tens + 3 tens = {B} tens") + eqn("60 + 30 = {B}"), a="9 tens · 90"),
+        dict(stars=1, prompt="Use the fact you know.", svg="",
+             work=eqn("8 − 5 = {B}") + eqn("80 − 50 = {B} &nbsp;&nbsp;&nbsp; 800 − 500 = {B}"), a="3 · 30 · 300"),
+        dict(stars=2, prompt="Fill in the missing parts.", svg=svg.side_by_side(PW(100, [60, None], r=32), PW(90, [20, None], r=32), gap=40),
+             work="", a="40 · 70"),
+        dict(stars=2, prompt="Write four number sentences.", svg=bm(60, [20, 40], W=320),
+             work=eqn("{B} + {B} = 60") + eqn("{B} + {B} = 60") + eqn("60 − {B} = {B}") + eqn("60 − {B} = {B}"),
+             a="20 + 40 = 60 · 40 + 20 = 60 · 60 − 20 = 40 · 60 − 40 = 20"),
+        dict(stars=2, prompt="Complete.", svg="",
+             work=eqn("200 + 300 = {B}") + eqn("{B} + 300 = 700") + eqn("900 − {B} = 600"), a="500 · 400 · 300"),
+        dict(stars=3, prompt="There are 400 girls in a school. There are 100 more boys than girls. How many children altogether?", svg="",
+             work=eqn("Boys: 400 + 100 = {B}") + eqn("Altogether: 400 + {B} = {B}"), a="Boys 500. Altogether 400 + 500 = 900"),
+        dict(stars=3, prompt="Max adds two tens numbers. He gets 70. Write 3 different additions.", svg="",
+             work=eqn("{B} + {B} = 70") + eqn("{B} + {B} = 70") + eqn("{B} + {B} = 70"),
+             a="Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)"),
+    ],
+    exit=[
+        dict(wide=True, prompt="I know 7 + 2 = 9. Use it.",
+             work=eqn("70 + 20 = {B}") + eqn("700 + 200 = {B}"), a="90 · 900"),
+        dict(wide=True, prompt="Tiny says 30 + 5 = 80. Is Tiny right? Fix it.",
+             work=yes_no() + eqn("30 + {B} = 80"), a="No. 3 + 5 = 8, so 30 + 50 = 80"),
+    ],
+)
+
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 2 · Step 1 · Apply number bonds within 10"
+L["guide_url"] = "https://drive.google.com/file/d/1bkWNulLMPBgObq3HppD3jWngu-FYoR33/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>A bond within 10 scales to tens and hundreds: “I know 2 + 4 = 6, so 20 + 40 = 60, so 200 + 400 = 600.”</p>
+<div class="dnm"><b>Do not miss:</b> scale EVERY number. 30 + 5 = 80 is wrong: 30 + 50 = 80.</div>
+<h4>Key model</h4><p>Place value counters (same shape, bigger unit), part-whole and bar models.</p>
+<h4>Avoid</h4><p>Column methods and exchanging. This is mental, related facts only.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, count, shapes, money.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Bonds to 10.</li><li>Missing part in a part-whole model.</li><li>4 tens = 40.</li></ul>
+<div class="dnm"><b>Gate:</b> if bonds to 10 are not recalled, stay here. Run the TA pre-teach (ten frame, all bonds to 10) before scaling.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>number bond</b> = 2 parts that make a whole</li><li><b>tens</b> = groups of 10</li><li><b>hundreds</b> = groups of 100</li></ul>
+<h4>Teacher words</h4><ul><li>“What fact do you already know?”</li><li>“The digits are the same. What has changed?”</li><li>“If you know 4 + 2 = 6, what is 40 + 20?”</li></ul>
+<h4>Routine</h4><p>Know it, build it in ones, swap the unit, say it, write it.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Recall the bond in ones.</li><li>Swap to tens counters: same shape.</li><li>Then hundreds.</li><li>Say the “so” stem.</li><li>Fact family from a bar model.</li></ol>
+<h4>Watch for</h4><ul><li><b>Only one number grows (60 + 2):</b> “Every part becomes tens: 60 + 20.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>A says the fact in ones, B says it in tens; swap for hundreds.</p>
+<h4>Watch for</h4><ul><li><b>Counts on fingers:</b> go back to the ten frame and rehearse the bond.</li></ul>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters out.</p>
+<h4>Skip if overloaded</h4><p>Protect: recall the bond, scale × 10, say the stem. Leave the ★★★ problems and the hundreds rows until tens are secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: scales all parts.</li><li>Tiny is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
+<h4>Show call</h4><p>Show “3 + 5 = 8”. “So what is 30 + 50? 300 + 500? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I know ___ + ___ = ___, so ___ + ___ = ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100) and ten frames.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base 10, shapes and coins on the table.")
+L["learn_guide"] = _gd(point="Same digits, bigger unit: ones, tens, hundreds.",
+                       ell="Pre-teach 3 words: number bond, tens, hundreds. Say the unit every time: “6 tens + 2 tens = 8 tens.”",
+                       student="“I know ___ + ___ = ___, so ___ + ___ = ___.” Choral, partner, alone.",
+                       tier2="Lay the bond in ones counters, then swap each one for a ten counter in the same place.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Recall a bond to 10.", say="“What goes with 7 to make 10?”",
+        ell="Frame: “7 and ___ make 10.”",
+        tier2="Fill a ten frame with 7 counters; count the gaps.",
+        watch="Counting on from 7 with fingers and getting 4. Response: “Count the empty boxes on the ten frame.”",
+        stuck="Gate: if bonds to 10 are not recalled, run the TA pre-teach first."),
+    _gd(point="Find a missing part.", say="“The whole is 8. One part is 5. What is the other part?”",
+        ell="Point: “whole” at the top, “part” at the bottom. Frame: “The other part is ___.”",
+        tier2="Give 8 counters: put 5 in one circle, the rest in the other.",
+        watch="Writing 13 (adding). Response: “The parts make the whole. 5 and what make 8?”"),
+    _gd(point="Tens counters: 4 tens is 40.", say="“Count in tens.”",
+        ell="Frame: “4 tens is ___.”",
+        tier2="Touch each counter: 10, 20, 30, 40.",
+        watch="Writing 4. Response: “Each counter is 10.”"),
+]): p["guide"] = g
+for p, g in zip(L["ido"], [
+    _gd(point="5 ones + 2 ones = 7 ones, so 5 tens + 2 tens = 7 tens.", say="“Same shape. Now they are tens.”",
+        student="“5 tens + 2 tens = 7 tens. 7 tens is 70.”",
+        ell="Say the unit every time: ones, tens. Gesture small for ones, big for tens.",
+        tier2="Swap each ones counter for a tens counter, one at a time.",
+        steps="1. Add the ones. 2. Swap to tens. 3. Say “___ tens”. 4. Write the number.",
+        watch="Writing 7 for 50 + 20. Response: “7 what? 7 tens is 70.”"),
+    _gd(point="One fact gives the tens and hundreds facts.", say="“I know 2 + 4 = 6, so …”",
+        student="“I know 2 + 4 = 6, so 20 + 40 = 60.”",
+        ell="Teach “so” as “that means”. Chorus the stem.",
+        tier2="Cover the hundreds model until tens are secure.",
+        watch="20 + 40 = 600. Response: “2 tens + 4 tens = 6 tens. 60.”"),
+    _gd(point="One bar gives two additions and two subtractions.", say="“Which is the whole? Which are the parts?”",
+        student="“The whole is 80. The parts are 10 and 70.”",
+        ell="Point to the whole, then each part, before speaking.",
+        tier2="Cover one part with a hand to show 80 − 10 = 70.",
+        watch="Writing 10 − 80. Response: “The whole comes first in a subtraction.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Ones, tens, hundreds: same digits.", say="“Say it in ones, then tens, then hundreds.”",
+        ell="Partners say the stem in turn.",
+        tier2="Show 3 + 1 with counters, then tens counters.",
+        watch="300 + 100 = 4000. Response: “3 hundreds + 1 hundred = 4 hundreds.”"),
+    _gd(point="Subtraction scales too.", say="“9 − 2 = 7, so 90 − 20 = ?”",
+        ell="Frame: “I know 9 − 2 = 7, so 90 − 20 = ___.”",
+        tier2="Cross out 2 counters in each picture.",
+        watch="90 − 20 = 7. Response: “7 what? 7 tens.”"),
+    _gd(point="Bonds to 10 give bonds to 100.", say="“7 and what make 10? So 70 and what make 100?”",
+        ell="Frame: “70 and ___ make 100.”",
+        tier2="Use a ten frame of tens counters: 7 filled, count the gaps.",
+        watch="Writing 3 or 40. Response: “7 + 3 = 10, so 70 + 30 = 100.”"),
+    _gd(point="Use a bond in a story.", say="“What fact helps? 4 + 5.”",
+        student="“I know 4 + 5 = 9, so 400 + 500 = 900.”",
+        ell="Pre-teach “buys more” means add. Frame: “Kim has ___ pencils.”",
+        tier2="Give hundreds counters: 4 and 5.",
+        watch="Answering 9. Response: “9 hundreds. Write 900.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="4 + 3 = 7, so 40 + 30 = 70, so 400 + 300 = 700.",
+        steps="1. Add the ones fact. 2. Say “tens”. 3. Say “hundreds”.",
+        tell="“The digits stay the same. Only the unit changes.”",
+        ell="Frame: “I know 4 + 3 = 7, so ___.”",
+        tier2="Use tens counters for row 2.",
+        watch="40 + 30 = 7. Response: “7 tens is 70.”"),
+    _gd(point="6 tens + 3 tens = 9 tens = 90.",
+        steps="1. Count the rods. 2. Say “___ tens”. 3. Write the number.",
+        tell="“Each rod is a ten.”",
+        ell="Frame: “6 tens and 3 tens is ___ tens.”",
+        tier2="Give real rods to count.",
+        watch="Writing 9 for 60 + 30. Response: “9 tens: 90.”"),
+    _gd(point="8 − 5 = 3, so 80 − 50 = 30.",
+        steps="1. Do the ones fact. 2. Make it tens. 3. Make it hundreds.",
+        tell="“Use 8 − 5 for all three.”",
+        ell="Frame: “I know 8 − 5 = 3, so ___.”",
+        tier2="Cross out 5 of 8 tens counters.",
+        watch="800 − 500 = 3. Response: “3 hundreds: 300.”"),
+    _gd(point="Bonds to 100 from bonds to 10.",
+        steps="1. Read the whole. 2. Say the ones bond (6 + 4). 3. Write the tens part.",
+        tell="“6 and 4 make 10, so 60 and 40 make 100.”",
+        ell="Frame: “The other part is ___.”",
+        tier2="Ten frame with tens counters.",
+        watch="Writing 4. Response: “4 tens: 40.”"),
+    _gd(point="Fact family from a bar.",
+        steps="1. Find the whole. 2. Write 2 additions. 3. Write 2 subtractions: whole first.",
+        tell="“Subtraction starts with the whole: 60.”",
+        ell="Frame: “60 − ___ = ___.”",
+        tier2="Cover a part with a sticky note for each subtraction.",
+        watch="Writing 20 − 60. Response: “Start with the whole.”"),
+    _gd(point="Hundreds facts and missing numbers.",
+        steps="1. Find the ones fact. 2. Say it in hundreds. 3. Write it.",
+        tell="“For the box, ask: what goes with 3 to make 7?”",
+        ell="Frame: “___ hundreds and 3 hundreds make 7 hundreds.”",
+        tier2="Hundreds counters to build each one.",
+        watch="Writing 4 for ___ + 300 = 700. Response: “4 hundreds: 400.”"),
+    _gd(point="Two steps: find the boys, then add.",
+        steps="1. Boys = 400 + 100. 2. Add girls and boys. 3. Use 4 + 5 = 9.",
+        tell="“100 more than 400 is the boys, not the total.”",
+        ell="Pre-teach “more than” and “altogether”.",
+        tier2="Draw two bars: girls 400, boys 400 and 100.",
+        watch="Answering 500. Response: “That is the boys. Now add the girls.”",
+        reveals="Whether the student can plan two steps."),
+    _gd(point="Bonds to 7 give tens to 70.",
+        steps="1. Think of bonds to 7. 2. Make them tens. 3. Write three.",
+        tell="“1 + 6 = 7, so 10 + 60 = 70.”",
+        ell="Frame: “___ tens + ___ tens = 7 tens.”",
+        tier2="Give 7 tens counters to split two ways.",
+        watch="Writing 35 + 35 (not tens). Response: “Use tens numbers that end in 0.”",
+        reveals="Uses bonds to make many tens facts."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Scale the bond to tens and hundreds.",
+        ell="Read aloud. Frame: “I know 7 + 2 = 9, so ___.”",
+        tier2="Allow tens and hundreds counters.",
+        watch="Writing 9. Response: “9 tens.”",
+        reveals="Scales all parts by ten and hundred."),
+    _gd(point="Spot the unit error.",
+        ell="Frame: “Tiny is wrong because ___.”",
+        tier2="Build 30 and 5 with counters: is it 80?",
+        watch="Circling Yes. Response: “Is 5 a ten? 3 + 5 = 8, so 30 + 50.”",
+        reveals="Reasons about the unit."),
+]): p["guide"] = g
