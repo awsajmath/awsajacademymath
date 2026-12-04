@@ -4,11 +4,11 @@ Report: `handoff/picture-audit/G2.md`. Branch: `picture-audit-g2`. Report only: 
 
 ## Progress
 
-- Lessons done: **123 of 149** (55 before this pass, 68 in this pass).
-- Lessons left: 26: g2-subtract-1s-across-a-10, g2-subtract-a-2-digit-number-from-a-3-digit-number, g2-subtract-fractions, g2-subtract-lengths, g2-subtract-money-us-dollars-cents, g2-subtract-two-numbers-across-a-10, g2-subtract-two-numbers-across-a-100, g2-subtract-two-numbers-no-exchange, g2-tell-the-time-to-5-minutes, g2-tell-the-time-to-the-minute, g2-the-2-4-and-8-times-tables, g2-the-3-times-table, g2-the-4-times-table, g2-the-8-times-table, g2-turns-and-angles, g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
-- Whole grade: Total faults logged: **616** (wrong 11, misleading 206, cosmetic 399). Hand rows: 113.
-- This pass: 155 faults (wrong 1, misleading 56, cosmetic 98).
-- This pass by fault type: layout or choices 37, unclear or too small 33, answer boxes or tiles 30, details do not match 29, cut off or overlap 19, picture not matching words 3, unfinished or missing picture 3, wrong or unclear count 1.
+- Lessons done: **131 of 149** (55 before this pass, 76 in this pass).
+- Lessons left: 18: g2-tell-the-time-to-5-minutes, g2-tell-the-time-to-the-minute, g2-the-2-4-and-8-times-tables, g2-the-3-times-table, g2-the-4-times-table, g2-the-8-times-table, g2-turns-and-angles, g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
+- Whole grade: Total faults logged: **636** (wrong 11, misleading 217, cosmetic 408). Hand rows: 121.
+- This pass: 175 faults (wrong 1, misleading 67, cosmetic 107).
+- This pass by fault type: layout or choices 39, details do not match 39, unclear or too small 35, answer boxes or tiles 34, cut off or overlap 21, picture not matching words 3, unfinished or missing picture 3, wrong or unclear count 1.
 
 ## Screenshots and examples
 
