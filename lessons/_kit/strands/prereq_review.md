@@ -226,7 +226,7 @@ Hand check (pilot strand, every cross-grade edge read and set in `HAND`):
 - G5 Add and subtract integers sits in Four Operations (G5.NBT.2) but is addition and subtraction; its edges go to the G4 addition and subtraction steps, and its chain follows the Addition and Subtraction strand.
 - G5.NBT.2 pilot chains (Four Operations) were read in full; each reaches PK through division (sharing, grouping) or multiplication (doubles).
 
-Steps 73; chain length (grades below) average 4.0; chains with a to-build rung 0.
+Steps 77; chain length (grades below) average 4.1; chains with a to-build rung 0.
 
 | Grade | Step | Requires (grade below) | Score | Flag |
 |---|---|---|---|---|

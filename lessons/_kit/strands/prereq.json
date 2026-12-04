@@ -17104,7 +17104,7 @@
    "step": "g4-common-multiples",
    "title": "Common multiples",
    "unit": "G4.OA.1",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G4",
    "ccss": [
     "4.OA.B.4",
@@ -17185,7 +17185,7 @@
    "step": "g4-common-factors",
    "title": "Common factors",
    "unit": "G4.OA.1",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G4",
    "ccss": [
     "4.OA.B.4",
@@ -21152,7 +21152,7 @@
    "step": "g5-common-factors",
    "title": "Common factors",
    "unit": "G5.NBT.2",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G5",
    "ccss": [
     "4.OA.B.4",
@@ -21197,7 +21197,7 @@
    "step": "g5-common-multiples",
    "title": "Common multiples",
    "unit": "G5.NBT.2",
-   "strand": "Multiplication, Division, Operations",
+   "strand": "Multiplication and Division",
    "grade": "G5",
    "ccss": [
     "4.OA.B.4",

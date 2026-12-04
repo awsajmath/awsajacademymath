@@ -316,6 +316,9 @@ FULL_CHAIN_KEEP = [
 ]
 
 
+RENAMED = {'Multiplication, Division, Operations': 'Multiplication and Division'}   # strand 3, renamed 4 Dec
+
+
 def keep_full_chain(out):
     """Put FULL_CHAIN_KEEP steps that the builder did not produce back in, from the previous prereq.json, after the
     step that came before them there."""
@@ -328,6 +331,7 @@ def keep_full_chain(out):
         if e['step'] in FULL_CHAIN_KEEP and e['step'] not in have:
             after = next((prev[j]['step'] for j in range(i - 1, -1, -1) if prev[j]['step'] in have), None)
             k = next((n for n, x in enumerate(out) if x['step'] == after), -1)
+            e['strand'] = RENAMED.get(e['strand'], e['strand'])
             out.insert(k + 1, e); have.add(e['step']); kept.append(e['step'])
     return out, kept
 
