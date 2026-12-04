@@ -215,7 +215,7 @@
     ctx.save = () => { ctx.hist.push(snap(ctx.s)); if (ctx.hist.length > 30) ctx.hist.shift(); };
     ctx.act = fn => { leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { if (ctx.stp) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
-    ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; if (def.onReset) def.onReset(ctx); ctx.draw(); };
+    ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
     ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); persist(ctx); fit(ctx); };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then

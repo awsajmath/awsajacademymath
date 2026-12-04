@@ -117,7 +117,7 @@
   const curP = (ctx) => { const s = ctx.s, sp = ctx.sel && ctx.sel.p; if (sp != null && sp <= s.hi && sp >= -s.dp) return sp; return s.ask != null ? s.ask : 0; };
   const askHid = (ctx, p) => ctx.s.ask === p && !ctx.shown('a');
   const def = {
-    key: 'arrowcards', title: 'Place value arrow cards', icon: '🃏', place: 'tab', kit: 'Place value', headH: 0, winId: 'p-arrowcards',
+    key: 'arrowcards', title: 'Place value arrow cards', icon: '🃏', place: 'tab', kit: 'Place value', headH: 0, fluid: 'both', winId: 'p-arrowcards',
     winW: (ctx, AW) => Math.min(AW * 0.6, 1000),
     init(cfg) {
       let v = cfg.n != null ? cfg.n : cfg.target != null ? 0 : 347, q = false, note = '';
