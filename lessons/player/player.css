@@ -35,6 +35,12 @@ section.on{display:block}
 .acell .badge{position:absolute;left:18px;top:18px}.atxt{margin-left:70px;font:700 36px Andika}
 .avis{margin:18px 0 0 70px}.avis svg,.avis img{max-height:140px;max-width:340px;width:auto;height:auto}
 .aval{position:absolute;right:26px;bottom:20px;font:700 50px Andika;color:#1E7B34}
+/* warm-up answer cells: text, picture, answer stack top to bottom; the picture shrinks to leave the answer its own
+   band at the bottom, so a long answer that wraps never paints over the picture */
+.acell,.acell>.fitz{display:flex;flex-direction:column}.acell .atxt{flex:none}
+.acell .avis{flex:1 1 0;min-height:64px;max-height:140px}.w4ans .acell .avis{max-height:120px}
+.agrid .acell .avis>svg,.agrid .acell .avis>img{max-height:100%}
+.acell .aval{position:static;flex:none;margin-top:auto;padding-top:6px;align-self:flex-end;text-align:right;line-height:1.1;max-width:100%}
 .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
 .ccell{position:relative;border:3px solid #6A4C93;border-radius:8px;height:700px;padding:20px;text-align:center}
 .ccell .badge{position:absolute;left:18px;top:18px;background:#6A4C93}
