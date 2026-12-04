@@ -34,7 +34,7 @@ L = dict(
     prereq=[
         dict(q=f'<p>Count the stars. Circle the number.</p>{V(stack(tens_of("star", 10, s=34, gap=8), numcards([8, 9, 10], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
              a="10", slide="Count the stars. Circle the number."),
-        dict(q=f'<p>Count all the fingers. Circle the number.</p>{V(stack(hands(8, s=80), numcards([7, 8, 9], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
+        dict(q=f'<p>Count all the fingers. Circle the number.</p>{V(stack(hands(8, s=110), numcards([7, 8, 9], w=56, h=66, fs=44, gap=20, write=False), gap=14))}',
              a="8", slide="Count all the fingers. Circle the number."),
     ],
     intro=dict(
@@ -83,8 +83,9 @@ L = dict(
              a="10 things drawn (for example 2 rows of 5)"),
     ],
     exit=[
-        dict(wide=True, prompt="Show me 10 on the ten frame. Then make it 9.", svg=side(NC(10), tenframe(0, s=70), NC(9), gap=40), work="",
-             a="fills the ten frame (10), then takes 1 counter off: 9"),
+        # picture fixes (4 Dec): one paper task (draw 9); "show 10, then make it 9" with real counters is in the teacher note
+        dict(wide=True, prompt="Draw 9 counters on the ten frame.", svg=tenframe(0, s=80), work="",
+             a="9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -111,7 +112,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Skips a bead or a box:</b> “Move each one as you count.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Counters, ten frames and bead strings on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: 9 and 10 on a ten frame. Leave crossing out (★★) and drawing 10 (★★★) until making 9 and 10 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child fills a ten frame: “10. It is full.”</li><li>Child takes one off: “Now there are 9.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>On paper: the child draws 9 counters on the ten frame: “1 box is empty. 9.”</li><li>Then with real counters: fill the frame (“10. It is full.”), take one off (“Now there are 9.”)</li></ul>
 <h4>Show call</h4><p>Show 9 on fingers. “Is this 10? How do you know?” (one finger is down)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are 9 in all.” “There are 10 in all.” “There are ___.”</p>
@@ -195,8 +196,8 @@ for p, g in zip(L["youdo"], [
         reveals="Can make 10 and check by counting. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Show 10 on the ten frame. Then make it 9.",
-        steps=["Fill the ten frame: 10.", "Say: “It is full.”", "Take 1 off.", "Say: “Now there are 9.”"],
+    _gd(intro="Draw 9 counters on the ten frame.",
+        steps=["Draw the top row: 5.", "Draw 4 more below: 6, 7, 8, 9.", "Say: “1 box is empty. There are 9.”"],
         tools=[TF(10), TF(9)],
         point="Represent 10 and 9; link a full frame to 10.", reveals="Fills the frame without gaps and takes one off for 9. Note who recounts from 1.",
         ell="Frame: “There are ___.”", tier2="Allow real counters.",
@@ -349,7 +350,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put 10 counters.', correct_when='Builds it: 10 things drawn (for example 2 rows of 5)', tool={'k': 'counters', 'n': 10, 'color': 'red', 'rows': 5}),
     ],
     "exit": [
-        dict(mode='build', prompt='Show me 10 on the ten frame.', correct_when='Builds it: fills the ten frame (10), then takes 1 counter off: 9', tool={'k': 'tenframe', 'count': 10}),
+        dict(mode='build', prompt='Show 9 on the ten frame.', correct_when='Builds it: 9 counters, 1 box empty', tool={'k': 'tenframe', 'count': 0}),
     ],
 })
 
@@ -404,6 +405,6 @@ fill_teacher(L, {
     "ido": [(None, _F5), (None, _T)],
     "wedo": [(None, None), (None, _F5), (None, _F5), (None, _F5), (None, "Reteach the prerequisite: say 1 to 10 in order. Count along a number track with a finger.")],
     "youdo": [(None, None), (None, None), (None, None), (None, _F5), (None, _T), (None, _F5), (None, "Reteach the prerequisite: 10 is 2 rows of 5. Fill a ten frame, then draw the same.")],
-    "exit": [("“Show me 10. Now make it 9.”", None)],
+    "exit": [("“Draw 9 counters on the ten frame.” Then: “Show me 10. Now make it 9.”", None)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many? Circle the number" problems

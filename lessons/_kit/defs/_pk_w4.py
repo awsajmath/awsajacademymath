@@ -49,7 +49,9 @@ def dots(n):
 
 
 def fingers(n):
-    return _box("Count the fingers.", hand(n, s=140), str(n), "Count the fingers.", "Number", "fluency",
+    # picture fixes (4 Dec): the approved hand set (handoff/mockups/hands/hands.js), not the old block hand
+    from defs._hands import ahand
+    return _box("Count the fingers.", ahand(n, 140), str(n), "Count the fingers.", "Number", "fluency",
                 "counting fingers", "show the same fingers on your hand and count them")
 
 
@@ -150,10 +152,12 @@ def shape_pick(target, kinds, name, when="last month"):
                 f"Circle the {name}.", "Shapes", when, "shapes", "trace each shape with a finger and count its corners")
 
 
-def position(item, where, ref, other, word=None, when="last month"):
+def position(item, where, ref, other, word=None, when="last month", kind=None, s=None):
+    """kind: the picture to draw when it is not the item's name (e.g. "catbody", a whole cat for "cat")."""
     word = word or where
+    k = kind or item
     return _box(f'Circle the {item} <b>{word}</b> the {ref}.',
-                side(F(pos(item, other, ref, W=170, H=140)), F(pos(item, where, ref, W=170, H=140)), gap=24),
+                side(F(pos(k, other, ref, W=170, H=140, s=s)), F(pos(k, where, ref, W=170, H=140, s=s)), gap=24),
                 f"the second picture (the {item} is {word} the {ref})", f"Circle the {item} {word} the {ref}.", "Position",
                 when, "position", f"put a real {item} {word} a {ref}")
 

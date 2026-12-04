@@ -439,3 +439,5 @@ fill_teacher(L, {
     "exit": [("“Color 16 cubes. How many in the ten? How many more?”", _O)],
 })
 for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Count the cubes. Circle the number." (all that fit beside the exit ticket)
+
+L["np_numbers"] = [17, 18, 19, 20]      # picture fixes (4 Dec): Check B, We Do 2 and 4 and Extra Practice use 17 to 20: the card list has them all

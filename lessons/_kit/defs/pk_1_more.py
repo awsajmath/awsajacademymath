@@ -110,7 +110,7 @@ L = dict(
              a="3. “1 more than 2 is 3.”",
              notes="ASK: 'How many apples?' (2) 'If we put 1 more, how many?' A child adds a real counter on the class five frame. Count forwards from 2: '2 ... 3.' "
                    "A child points to 3 on the number track. All say: '1 more than 2 is 3.'"),
-        dict(prompt="4 balls. 1 more. Is the five frame full?", svg=_plus1(fiveframe(4, "ball", s=110), "ball", s=96),
+        dict(prompt="4 balls. 1 more. How many now?", svg=_plus1(fiveframe(4, "ball", s=110), "ball", s=96),
              a="5. The five frame is full. “1 more than 4 is 5.”",
              notes="ASK: 'How many balls?' (4) 'How many gaps?' (1) Put 1 more: 'Now it is full. 4 ... 5.' Children jump from 4 to 5 on a floor number track. "
                    "All say: '1 more than 4 is 5.'"),

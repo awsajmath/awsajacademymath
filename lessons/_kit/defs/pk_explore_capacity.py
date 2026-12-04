@@ -68,7 +68,7 @@ L = dict(
              a="the big jug (it holds 6 stones; the small jug holds 2)"),
     ],
     exit=[
-        dict(wide=True, multistep=False, prompt="1. Fill the cup with stones. Count. 2. Circle the one that holds more.", svg=side(F(vessel("mug", 0, s=1.4)), _stones(3, s=50), F(vessel("bowl", 0, s=1.3)), gap=40),
+        dict(wide=True, multistep=False, prompt="1. Fill a real cup with stones. Count. 2. Circle the one that holds more.", svg=side(F(vessel("mug", 0, s=1.4)), F(vessel("bowl", 0, s=1.3)), gap=90),
              work="", a="The cup holds about 3 or 4 stones (counts to the top). The bowl holds more."),
     ],
 )
@@ -344,6 +344,6 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the jug that holds more.', correct_when='Points to the big jug (it holds 6 stones; the small jug holds 2)', tool={'k': 'cube', 'towers': [2, 6]}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the one that holds more.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.', tool={'k': 'counters', 'n': 4, 'color': 'red'}),
+        dict(mode='point', prompt='Point to the one that holds more.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the bowl: it holds more. (With a real cup: it holds about 3 or 4 stones, counted to the top.)', tool={'k': 'counters', 'n': 4, 'color': 'red'}),
     ],
 })

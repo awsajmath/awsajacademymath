@@ -22,9 +22,10 @@ L = dict(
              a="the flower", slide="Circle what comes next.", strand="Patterns", when="last week"),
     ],
     prereq=[
-        dict(q=f'Look at the dots. Show how many on your fingers.{V(dplate(3, s=150))}', a="3 (shows 3 fingers)",
-             slide="Look at the dots. Show how many on your fingers."),
-        dict(q=f'Touch and count the bananas.{V(line_of("banana", 2, s=90, gap=40))}', a="2", slide="Touch and count the bananas."),
+        # picture fixes (4 Dec): number cards to circle, so the paper check can be marked; the fingers stay in the teacher note
+        dict(q=f'Look at the dots. Circle how many.{V(stack(dplate(3, s=150), numcards([1, 2, 3], w=70, h=84, fs=56, gap=36), gap=20))}', a="3 (on the right). Then shows 3 fingers",
+             slide="Look at the dots. Circle how many."),
+        dict(q=f'Touch and count the bananas. Circle how many.{V(stack(line_of("banana", 2, s=90, gap=40), numcards([1, 2, 3], w=70, h=84, fs=56, gap=36), gap=20))}', a="2 (in the middle)", slide="Touch and count the bananas. Circle how many."),
     ],
     intro=dict(
         vocab=[("show", "make the number with things"), ("in all", "all of them"), ("each", "one for every one")],
@@ -84,7 +85,7 @@ L["guide"] = guide(
     model="Baby Bear's party: 1 cup, 1 bowl and 1 spoon for each bear; a five frame for claps.",
     avoid="Numbers past 3. Moving on before touch-counting is secure.",
     rotate="mass, patterns",
-    check=["See 3 on a dot plate and show 3 fingers.", "Touch and count 2 bananas."],
+    check=["See 3 on a dot plate: circle 3, then show 3 fingers.", "Touch and count 2 bananas: circle 2."],
     gate="if a child cannot say one, two, three while touching one object at a time, count 2 then 3 objects with them first.",
     words=["<b>show</b> = make the number with things", "<b>in all</b> = all of them", "<b>each</b> = one for every one"],
     tw=["“How many in all?”", "“How many do we need?”", "“Does it matter which one we start from?”"],
@@ -112,10 +113,10 @@ L["learn_guide"] = _gd(intro="In this lesson we will show 1, 2 and 3 in differen
 N = lambda n: [{"k": "counters", "n": n, "color": "red"}, {"k": "tenframe", "count": n}]
 attach(L, {
     "prereq": [
-        _gd(intro="Look at the plate. How many dots?", steps=["Look at the dots.", "Say how many: 3.", "Show 3 fingers."],
+        _gd(intro="Look at the plate. How many dots?", steps=["Look at the dots.", "Say how many: 3.", "Circle 3.", "Show 3 fingers."],
             tools=[{"k": "dotcards", "n": 3}, {"k": "fingers", "n": 3}], point="See 3 without counting (last lesson): the dots make a shape we know.",
             ell="Frame: “There are 3 dots.”", tier2="Count the dots with a finger to check.", watch="Showing 2. Response: “Look again. Count to check.”"),
-        _gd(intro="Here are 2 bananas. Touch and count.", steps=["Touch the first banana: 1.", "Touch the next: 2.", "Say: “2.”"],
+        _gd(intro="Here are 2 bananas. Touch and count.", steps=["Touch the first banana: 1.", "Touch the next: 2.", "Say: “2.” Circle 2."],
             tools=N(2), point="Touch each banana once and say one number, so none is missed or counted twice.", ell="Count together: 1, 2.", tier2="Move a counter onto each banana.",
             watch="Touching one twice. Response: “One touch, one number.”",
             stuck="Gate: if touch-counting is not secure, count 2 then 3 real objects before the lesson."),

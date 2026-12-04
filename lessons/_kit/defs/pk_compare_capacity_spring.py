@@ -43,15 +43,16 @@ L = dict(
              a="the big glass on the right. Check: fill each with the same cup and count.",
              notes="ASK: 'Which holds the most?' Take guesses. Many point to the tall one. SAY: 'Let's check. We use the same cup each time.' "
                    "Do not tell the answer yet."),
-        dict(prompt="How many cups of water fill the small glass?", svg=side(cups(4, s=1.1, gap=14), vessel("glass", 0, 1.3), gap=60),
+        # picture fixes (4 Dec): only the cups that fill each glass are drawn (4 cups beside every glass read as 4)
+        dict(prompt="How many cups of water fill the small glass?", svg=side(cups(2, s=1.1, gap=14), vessel("glass", 0, 1.3), gap=60),
              a="2 cupfuls. “The glass holds 2 cupfuls.”",
              notes="DO: Pour cup by cup into the small glass. Count together: 1, 2. SAY: 'It is full.' All say: 'The glass holds 2 cupfuls.'"),
     ],
     wedo=[
-        dict(prompt="How many cups fill the tall glass?", svg=side(cups(4, s=1.1, gap=14), vessel("tall", 0, 1.0), gap=60),
+        dict(prompt="How many cups fill the tall glass?", svg=side(cups(2, s=1.1, gap=14), vessel("tall", 0, 1.0), gap=60),
              a="2 cupfuls. The tall glass holds the same as the small glass.",
              notes="A child pours cup by cup. The class counts: 1, 2. ASK: 'Is it full?' SAY: 'The tall glass holds 2 cupfuls. Tall does not mean more.'"),
-        dict(prompt="How many cups fill the big glass?", svg=side(cups(4, s=1.1, gap=14), vessel("glass", 0, 1.7), gap=60),
+        dict(prompt="How many cups fill the big glass?", svg=side(cups(3, s=1.1, gap=14), vessel("glass", 0, 1.7), gap=60),
              a="3 cupfuls. “The big glass holds 3 cupfuls.”",
              notes="A child pours; the class counts: 1, 2, 3. All say: 'The big glass holds 3 cupfuls.'"),
         dict(prompt="Which holds the most?", svg=_row(holds("glass", 2, 1.2), holds("tall", 2, 1.0), holds("glass", 3, 1.7), gap=60),

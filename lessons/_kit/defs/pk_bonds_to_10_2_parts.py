@@ -101,9 +101,9 @@ L = dict(
              a="any two-color split of 10, for example 7 and 3; the child says “7 and 3 are a bond to 10.”"),
     ],
     exit=[
-        dict(wide=True, multistep=False, prompt="1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
-             svg=side(tenframe(0, s=60), tenframe(8, s=60), qbox(80), gap=40), work="",
-             a="any two parts that make 10 (for example 6 and 4); the other part of 8 is 2"),
+        dict(prompt="8 and ___ make 10. Write the part.",          # picture fixes (4 Dec): Exit 2 (Exit 1, 2 parts of 10, is added below)
+             svg=side(tenframe(8, s=52), qbox(80), gap=30), work="",
+             a="2. 8 and 2 make 10."),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -214,10 +214,10 @@ for p, g in zip(L["youdo"], [
         reveals="Can make and name a bond to 10. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
-    _gd(intro="Make a bond to 10. Then find the other part of 8.",
-        steps=["Fill the ten frame in 2 colors.", "Say: “___ is a part and ___ is a part.”", "Look at 8: count the empty boxes.", "Say: “The other part is 2.”"],
-        tools=[TF(10), PW(8, 2)],
-        point="Build 10 from two parts; find a missing part by counting the empty boxes.", reveals="Makes a bond to 10 and finds 2 as the other part of 8. Note who counts the counters instead of the gaps.",
+    _gd(intro="Find the other part of 8.",
+        steps=["Look at 8: count the empty boxes.", "Say: “The other part is 2.”", "Write 2."],
+        tools=[TF(8), PW(8, 2)],
+        point="Find a missing part by counting the empty boxes.", reveals="Finds 2 as the other part of 8. Note who counts the counters instead of the gaps.",
         ell="Frame: “___ is a part and ___ is a part.”", tier2="Allow real counters.",
         watch="Saying 8 for the other part. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -288,7 +288,7 @@ _add26(L, {
                         ["Color some boxes red, the rest blue.", "Count each color."], "“Each color is a part. The full frame is the whole: 10.”", [TF2(7, 3), PW(7, 3)])),
     ],
     "exit": [
-        (None, None, _S(["Fill a ten frame with 2 colors. Say the parts.", "Put 8 counters on a ten frame. Count the empty boxes: 2."], ["Point to the empty boxes in the 8 frame.", "Count them: 2."],
+        (None, None, _S(["Put 8 counters on a ten frame.", "Count the empty boxes: 2."], ["Point to the empty boxes in the 8 frame.", "Count them: 2."],
                         "“8 is a part. The empty boxes are the other part: 2.”", [TF(8), {"k": "partwhole", "whole": 10, "parts": [8, "?"], "answer": 2}])),
     ],
 })
@@ -397,7 +397,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your 2 parts.', frame='7 and 3 are a bond to ___.', correct_when='Says it (or points while the adult says it): any two-color split of 10, for example 7 and 3; the child says “7 and 3 are a bond to 10.”', tool={'k': 'tenframe', 'count': 7, 'count2': 3}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Say: “___ and ___ make 10.” 8 and ___ make 10?', steps=[{'prompt': '___ and ... make 10.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': '8 and ___ make 10.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): any two parts that make 10 (for example 6 and 4); the other part of 8 is 2', tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
+        dict(mode='hold_up', card='fingers', prompt='Show the other part of 8 on your fingers.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 8 and 2 make 10.', tool={'k': 'tenframe', 'count': 8}),
     ],
 })
 
@@ -466,6 +466,20 @@ fill_teacher(L, {
     "ido": [(None, _T), (None, _W)],
     "wedo": [(None, None), (None, "Reteach the prerequisite: share fairly: give one cube to you, one to me, until all 10 are gone."), (None, _O), (None, _O), (None, _W)],
     "youdo": [(None, _O), (None, None), (None, None), (None, _O), (None, _W), (None, _T)],
-    "exit": [("“Show me 2 parts of 10. Now 8 and how many make 10?”", _O)],
+    "exit": [("“8 and how many make 10?”", _O)],
 })
 for _p in L["youdo"][2:]: _p["extra"] = True       # the main sheet's You Do: 2 ★ "Draw counters to make 10" (all that fit beside the exit ticket)
+
+# ---------- picture fixes (4 Dec): the exit ticket's 2 questions are 2 items, each with its own picture ----------
+add_problem(L, "exit", dict(prompt="Show 2 parts of 10. Color the ten frame in 2 colors.", svg=tenframe(0, s=52), work="",
+                            a="any two parts that make 10 (for example 6 and 4). “6 and 4 make 10.”"),
+            dict(intro="Make 10 from 2 parts.", steps=["Color some boxes red.", "Color the other boxes blue.", "Say: “___ and ___ make 10.”"],
+                 point="Build 10 from two parts.", say="“Show me 2 parts of 10.”", student="“6 and 4 make 10.”",
+                 reveals="Makes a bond to 10 and says it. Note who leaves boxes empty.", ell="Frame: “___ and ___ make 10.”", tier2="Allow real counters in 2 colors.",
+                 watch="Leaving boxes empty. Note it; do not correct during the exit ticket.", stuck=_O, tools=[TF2(6, 4), PW(6, 4)]),
+            _S(["Fill a ten frame with counters in 2 colors.", "Say the parts."], ["Color the boxes in 2 colors.", "Count each color."],
+               "“___ is a part and ___ is a part. They make 10.”", [TF2(6, 4), PW(6, 4)]),
+            best=[_TF(6), b.TF(8), _P(6)], tools=(_TF(6), b.TF(8)),
+            nopencil=dict(mode='build', prompt='Fill the ten frame with 2 colors and say the parts.', correct_when='Builds it: any two parts that make 10 (for example 6 and 4)',
+                          tool={'k': 'tenframe', 'count': 6, 'count2': 4}),
+            at=0)

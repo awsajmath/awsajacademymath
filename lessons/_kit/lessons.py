@@ -512,10 +512,11 @@ def _np_pics(e):
         if t.get('card') in ('picture', 'word'): names += [str(x) for x in t['choices']]
     for x, y in e.get('pairs') or []: names += [str(x), str(y)]
     for items in (e.get('groups') or {}).values(): names += [str(x) for x in items]
-    pics = {}
+    pics = dict(e.get('pics') or {})                  # a def may give its own picture for a name (picture fixes, 4 Dec): it wins
     if e.get('card') in ('word', 'picture'):           # G2: clocks, fraction bars, coins, tick / cross (nopencil_pics.py)
         import nopencil_pics as _npp
         for w in [str(x) for x in e.get('choices') or []] + [str(x) for t in e.get('steps') or [] for x in t['choices']]:
+            if w in pics: continue
             svg = _npp.pic(w)
             if svg: pics[w] = svg
         names = [w for w in names if w not in pics]
@@ -530,13 +531,43 @@ def _np_pics(e):
             if w in pics: continue
             p = wordpics.wordpic(w)
             if p: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{p}</svg>'
+    # picture fixes (4 Dec): "3 dots" / "2 fish" draw that many (dots in dice patterns), and "brown leaf" / "red leaf"
+    # draw the leaf in that color; before, every such card showed ONE picture in its own color.
+    import re as _re
+    _COL = {'red': '#e5484d', 'brown': '#9a6a3a', 'green': '#3f9b3a', 'yellow': '#f2c300', 'blue': '#2f6fd1',
+            'orange': '#f08a24', 'purple': '#7b4bb7', 'pink': '#e85d9a', 'white': '#ffffff', 'black': '#222222', 'gray': '#9aa0a6'}
+    _DICE = {1: [(50, 50)], 2: [(27, 27), (73, 73)], 3: [(24, 24), (50, 50), (76, 76)], 4: [(28, 28), (72, 28), (28, 72), (72, 72)],
+             5: [(24, 24), (76, 24), (50, 50), (24, 76), (76, 76)], 6: [(28, 20), (72, 20), (28, 50), (72, 50), (28, 80), (72, 80)]}
+
+    def _grid(n):
+        rows = {2: [1, 1], 3: [2, 1], 4: [2, 2], 5: [3, 2], 6: [3, 3], 7: [4, 3], 8: [4, 4], 9: [5, 4], 10: [5, 5]}[n]
+        out, cols, dy = [], max(rows), 100 / len(rows)
+        for r, m in enumerate(rows):
+            x0 = (100 - m * 100 / cols) / 2
+            out += [(x0 + (c + 0.5) * 100 / cols, dy * (r + 0.5)) for c in range(m)]
+        return out, 0.88 * 100 / max(cols, len(rows))
     for w in names:
         if w in pics or not str(w).strip(): continue
-        for k in (w.split()[-1], w.split()[-1].rstrip('s'), w.replace(' ', '')):
+        words = str(w).split()
+        n, col = 1, None
+        if len(words) > 1 and _re.fullmatch(r'\d+', words[0]) and 2 <= int(words[0]) <= 10:
+            n, words = int(words[0]), words[1:]
+        if len(words) > 1 and words[0].lower() in _COL:
+            col, words = _COL[words[0].lower()], words[1:]
+        w2 = ' '.join(words)
+        sz = 0.5 if set(w2.lower().split()) & {'small', 'little', 'tiny'} else 1.0   # "small bear" drawn smaller than "big bear"
+        for k in (w2.split()[-1], w2.split()[-1].rstrip('s'), w2.replace(' ', '')):
             try:
-                svg = pkpic(k, 50, 50, 84)
+                y1, s1 = 50 + (84 - 84 * sz) / 2, 84 * sz
+                svg = pkpic(k, 50, y1, s1, col) if col else pkpic(k, 50, y1, s1)
             except Exception:
                 continue
+            if svg and n > 1:
+                if k == 'dot' and n <= 6:
+                    pos, s = _DICE[n], 32
+                else:
+                    pos, s = _grid(n)
+                svg = ''.join((pkpic(k, x, y, s, col) if col else pkpic(k, x, y, s)) for x, y in pos)
             if svg: pics[w] = f'<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">{svg}</svg>'; break
     if pics: e['pics'] = pics
     return e
