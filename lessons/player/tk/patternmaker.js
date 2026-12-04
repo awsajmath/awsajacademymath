@@ -4,14 +4,14 @@
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a thing in the tray = put it in the next empty ? box (or drag
    it into a box: the box says if it fits); tap a filled box = empty it; tap an empty ? box = show what goes there (tap it
    again = hide it); tap a thing in the row = change it to the next thing (to fix the mistake). Under the picture: ? boxes
-   − / +, Repeats − / +; the pattern unit (a ? to show). Behind the gear: the pattern AB | AAB | ABB | ABC | AABB | ABCD, the
+   − / +; the pattern unit (a ? to show). Behind the gear: Repeats − / +, the pattern AB | AAB | ABB | ABC | AABB | ABCD, the
    things (shapes, cubes, one color, pictures), Empty the boxes. Show steps: say the pattern, fix the mistake, each box in
    turn, then the part that repeats. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W3 = window.AwsajW3; if (!TK || !W1 || !W3) return;
   const { esc, clamp, int, NS, P2S, HELPBTN, elC, size } = TK.util;
-  const W = 900, Y = 96, TY = 262;
+  const PS = 92;
   const T2 = () => window.AwsajTools2 || {};
   const SETS = () => T2().PSETS || { shapes: [['circle', 'red'], ['square', 'blue'], ['triangle', 'yellow'], ['star', 'green'], ['heart', 'purple']] };
   const letters = p => String(p || 'AB').toUpperCase().replace(/[^A-E]/g, '').split('').map(ch => ch.charCodeAt(0) - 65);
@@ -43,7 +43,7 @@
         { t: 'step', k: 'nb', label: '? boxes', val: s.bl.length, min: 0, max: 8,
           inc: () => { if (s.row.length + s.bl.length >= 18) { ctx.toast('Up to 18 things'); return false; } const u = letters(s.pat); s.bl.push({ w: u[(s.row.length + s.bl.length) % u.length], g: null }); s.nb = s.bl.length; },
           dec: () => { if (!s.bl.length) return false; s.bl.pop(); s.nb = s.bl.length; delete s.rev['b' + s.bl.length]; ctx.sel = null; } },
-        { t: 'step', k: 'reps', label: 'Repeats', val: s.reps, min: 1, max: 8, inc: () => re({ reps: s.reps + 1 }), dec: () => re({ reps: s.reps - 1 }) },
+        { t: 'step', k: 'reps', label: 'Repeats', val: s.reps, min: 1, max: 8, opt: true, inc: () => re({ reps: s.reps + 1 }), dec: () => re({ reps: s.reps - 1 }) },
         { t: 'seg', k: 'pat', label: 'Pattern', val: s.pat, opt: true, opts: ['AB', 'AAB', 'ABB', 'ABC', 'AABB', 'ABCD'].map(x => [x, x]), pick: v => re({ pat: String(v) }) },
         { t: 'seg', k: 'set', label: 'Things', val: s.set, opt: true, opts: [['shapes', 'Shapes'], ['colors', 'Cubes'], ['shape', 'One color'], ['objects', 'Pictures']].filter(o => SETS()[o[0]]), pick: v => { s.set = v; } },
         { t: 'btn', k: 'empty', label: 'Empty the boxes', ic: 'trash', opt: true, dis: !s.bl.some((b, k) => b.g != null || s.rev['b' + k]), why: 'The boxes are empty',
@@ -63,10 +63,15 @@
       return out;
     },
     summary: ctx => { const s = ctx.s; return { pattern: s.pat, set: s.set, row: s.row.slice(), blanks: s.bl.map(b => b.g), want: s.bl.map(b => b.w), shown: s.bl.map((b, k) => ctx.shown('b' + k)), right: s.bl.filter(b => b.g === b.w).length, unit: unitOf(s), mistake: s.mis, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    geo(s) { const n = s.row.length + s.bl.length, sz = clamp(Math.floor(860 / Math.max(n, 6)), 48, 110); return { n, sz, x0: (W - n * sz) / 2 }; },
+    // the row and the tray as close as they can be, the drawing as wide as the wider of them (no wide empty margin)
+    geo(s) {
+      const n = s.row.length + s.bl.length, sz = clamp(Math.floor(880 / Math.max(n, 6)), 48, 116), N = this.trayN(s), tw = N * (PS + 18) + 18;
+      const W = Math.max(n * sz, tw) + 12, Y = sz / 2 + 6, TY = Y + sz / 2 + 22 + PS / 2;
+      return { n, sz, W, Y, TY, H: TY + PS / 2 + 20, x0: (W - n * sz) / 2, px0: (W - tw) / 2 + 18 };
+    },
     trayN: s => Math.min(SETS()[s.set].length, Math.max(...letters(s.pat), 1) + 2),
     draw(ctx) {
-      const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {}, H = 330;
+      const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {}, { W, H, Y, TY } = G;
       let g = '';
       s.row.forEach((x, i) => { const cx = G.x0 + i * G.sz + G.sz / 2; g += `<g data-it="${i}"><rect class="w3-hit${sel.it === i ? ' sel' : ''}" x="${cx - G.sz / 2 + 2}" y="${Y - G.sz / 2}" width="${G.sz - 4}" height="${G.sz}" rx="12"/>${shape(s, x, s.col['p' + i], cx, Y, G.sz * 0.92)}</g>`; });
       s.bl.forEach((b, k) => {
@@ -74,13 +79,13 @@
         g += `<g data-bl="${k}"><rect class="pm-box${on ? ' on' : ok ? ' ok' : b.g != null ? ' no' : ''}${sel.bl === k ? ' hi' : ''}" x="${cx - G.sz * 0.44}" y="${Y - G.sz * 0.44}" width="${G.sz * 0.88}" height="${G.sz * 0.88}" rx="12"/>` +
           (show != null ? shape(s, show, null, cx, Y, G.sz * 0.8) : `<text class="pm-q" x="${cx}" y="${Y + 2}" font-size="${G.sz * 0.5}" text-anchor="middle" dominant-baseline="middle">?</text>`) + '</g>';
       });
-      const N = this.trayN(s), ps = 92, px0 = (W - N * (ps + 18) + 18) / 2;
+      const N = this.trayN(s), ps = PS, px0 = G.px0;
       g += `<rect class="sc-tray" x="${px0 - 18}" y="${TY - ps / 2 - 14}" width="${N * (ps + 18) + 18}" height="${ps + 28}" rx="16"/>`;
       for (let k = 0; k < N; k++) { const x = px0 + k * (ps + 18) + ps / 2; g += `<g data-tray="${k}"><rect class="pm-ti${sel.tray === k ? ' hi' : ''}" x="${x - ps / 2}" y="${TY - ps / 2}" width="${ps}" height="${ps}" rx="14"/>${shape(s, k, null, x, TY, ps * 0.85)}</g>`; }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Pattern">${g}</svg>`;
       size(ctx, W, H);
     },
-    trayX(s, k) { const N = this.trayN(s), ps = 92, px0 = (W - N * (ps + 18) + 18) / 2; return px0 + k * (ps + 18) + ps / 2; },
+    trayX(s, k) { return this.geo(s).px0 + k * (PS + 18) + PS / 2; },
     fill(ctx, k, v) { const b = ctx.s.bl[k]; b.g = v; ctx.toast(v === b.w ? 'Yes! It fits the pattern' : 'Look again: say the pattern out loud'); },
     nextBlank: s => s.bl.findIndex(b => b.g == null),
     parts: '[data-it], [data-bl], [data-tray]',
@@ -98,7 +103,7 @@
       if (it) { const i = +it.dataset.it; return ctx.act(() => { ctx.sel = { it: i }; s.row[i] = (s.row[i] + 1) % this.trayN(s); if (s.mis === i && unitOf(s)) ctx.toast('Fixed: the pattern repeats now'); }); }
       if (tr) { const v = +tr.dataset.tray, k = this.nextBlank(s); if (k < 0) { ctx.toast(s.bl.length ? 'Every box is filled' : 'Add a ? box first'); return; } return ctx.act(() => { ctx.sel = { bl: k }; this.fill(ctx, k, v); }); }
     },
-    blankAt(ctx, p) { const s = ctx.s, G = this.geo(s); if (Math.abs(p[1] - Y) > G.sz * 0.7) return -1; const i = Math.floor((p[0] - G.x0) / G.sz) - s.row.length; return i >= 0 && i < s.bl.length ? i : -1; },
+    blankAt(ctx, p) { const s = ctx.s, G = this.geo(s); if (Math.abs(p[1] - G.Y) > G.sz * 0.7) return -1; const i = Math.floor((p[0] - G.x0) / G.sz) - s.row.length; return i >= 0 && i < s.bl.length ? i : -1; },
     mount(ctx) {
       W1.gestures(ctx, {
         grab: el => { const t = el.closest && el.closest('[data-tray]'); return t ? { v: +t.dataset.tray } : null; },
@@ -107,12 +112,12 @@
         noRing: () => true,
       });
     },
-    blC(ctx, k) { const s = ctx.s, G = this.geo(s); return P2S(ctx, G.x0 + (s.row.length + k + 0.5) * G.sz, Y); },
-    trayC(ctx, k) { return P2S(ctx, this.trayX(ctx.s, k), TY); },
+    blC(ctx, k) { const s = ctx.s, G = this.geo(s); return P2S(ctx, G.x0 + (s.row.length + k + 0.5) * G.sz, G.Y); },
+    trayC(ctx, k) { return P2S(ctx, this.trayX(ctx.s, k), this.geo(ctx.s).TY); },
     help: [
       { demo: 'drag', say: 'Drag a thing from the tray into a ? box.', show: ctx => ({ pts: [def.trayC(ctx, ctx.s.bl.length ? ctx.s.bl[0].w : 0), ctx.s.bl.length ? def.blC(ctx, 0) : def.trayC(ctx, 1)] }) },
       { demo: 'tap', say: 'Or tap a thing in the tray: it goes in the next box. Tap a ? box to show it.', show: ctx => ({ tap: true, pts: [ctx.s.bl.length ? def.blC(ctx, 0) : def.trayC(ctx, 0)] }) },
-      { demo: 'tap', say: 'Tap a thing in the pattern to change it.', show: ctx => { const G = def.geo(ctx.s); return { tap: true, pts: [P2S(ctx, G.x0 + G.sz / 2, Y)] }; } },
+      { demo: 'tap', say: 'Tap a thing in the pattern to change it.', show: ctx => { const G = def.geo(ctx.s); return { tap: true, pts: [P2S(ctx, G.x0 + G.sz / 2, G.Y)] }; } },
       { demo: 'field', say: 'Tap the ? under the pattern to see the pattern unit.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="u"]')] }) },
     ],
     tips: ['Say the pattern together before filling a box: "red, blue, red, blue, ..."',
