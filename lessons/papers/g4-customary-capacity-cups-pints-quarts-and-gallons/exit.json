@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Customary capacity: cups, pints, quarts and gallons",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Customary_capacity-exit-1",
+   "n": 1,
+   "prompt": "Convert 6 quarts to pints.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Convert 6 quarts to pints.\" Point to the picture.",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Customary capacity: cups, pints, quarts and gallons",
+    "url": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+    "problem": "Exit 1"
+   },
+   "answer": "12 pints",
+   "answer_full": "12 pints",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 413 123\" width=\"413\" height=\"123\"><text x=\"161.1\" y=\"43.3\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >6 × 2 =</text><rect x=\"238.9\" y=\"6.0\" width=\"79.2\" height=\"48.6\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"108.4\" y=\"105.9\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >6 quarts =</text><rect x=\"214.8\" y=\"68.6\" width=\"79.2\" height=\"48.6\" rx=\"5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"352.7\" y=\"105.9\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >pints</text></svg>",
+   "teacher": {
+    "introduce": "Convert 6 quarts to pints.",
+    "ell": "Read aloud. Frame: “6 quarts = ___ pints.”",
+    "tier2": "Fact card."
+   }
+  },
+  {
+   "id": "G4_Customary_capacity-exit-2",
+   "n": 2,
+   "prompt": "Complete the table.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Complete the table.\" Point to the picture.",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Customary capacity: cups, pints, quarts and gallons",
+    "url": "lessons/g4-customary-capacity-cups-pints-quarts-and-gallons/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+   "answer_full": "2 gallons = 8 quarts; 3 gallons = 12 quarts",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 344 212\" width=\"344\" height=\"212\"><rect x=\"2\" y=\"2\" width=\"170\" height=\"52\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"37.9\" font-family=\"Andika, sans-serif\" font-size=\"25.8\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >gallons</text><rect x=\"172\" y=\"2\" width=\"170\" height=\"52\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"257.0\" y=\"37.9\" font-family=\"Andika, sans-serif\" font-size=\"25.8\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\" >quarts</text><rect x=\"2\" y=\"54\" width=\"170\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"90.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >1</text><rect x=\"172\" y=\"54\" width=\"170\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"257.0\" y=\"90.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >4</text><rect x=\"2\" y=\"106\" width=\"170\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"142.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >2</text><rect x=\"172\" y=\"106\" width=\"170\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"2\" y=\"158\" width=\"170\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"87.0\" y=\"194.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\" >3</text><rect x=\"172\" y=\"158\" width=\"170\" height=\"52\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "teacher": {
+    "introduce": "Complete the gallons and quarts table.",
+    "ell": "Frame: “___ gallons = ___ quarts.”",
+    "tier2": "Count in 4s."
+   }
+  }
+ ]
+}

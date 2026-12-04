@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Subtract lengths",
+  "grade": "G2",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G2_Subtract_lengths-exit-1",
+   "n": 1,
+   "prompt": "A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference.",
+   "kind": "text",
+   "answer_line": "3 m 60 cm = ___ cm\n___ cm − 125 cm = ___ cm",
+   "read_aloud": "Say: \"A desk is 3 m 60 cm long. A table is 125 cm long. Find the difference.\"",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Subtract lengths",
+    "url": "lessons/g2-subtract-lengths/",
+    "problem": "Exit 1"
+   },
+   "answer": "360 cm. 360 − 125 = 235 cm (2 m and 35 cm).",
+   "answer_full": "360 cm. 360 − 125 = 235 cm (2 m and 35 cm).",
+   "work": "<p class=\"frame\">3&nbsp;m 60&nbsp;cm = <span class=\"box\"></span> cm</p><p class=\"frame\"><span class=\"box\"></span> cm − 125&nbsp;cm = <span class=\"box\"></span> cm</p>",
+   "teacher": {
+    "introduce": "In this problem we convert, then subtract.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow base 10 and a meter stick."
+   }
+  },
+  {
+   "id": "G2_Subtract_lengths-exit-2",
+   "n": 2,
+   "prompt": "Subtract. Convert first.",
+   "kind": "number",
+   "answer_line": "5 cm − 20 mm = ___ cm",
+   "read_aloud": "Say: \"Subtract. Convert first.\"",
+   "ccss": "2.MD.B.5",
+   "source_lesson": {
+    "title": "Subtract lengths",
+    "url": "lessons/g2-subtract-lengths/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 cm (20 mm = 2 cm)",
+   "answer_full": "3 cm (20 mm = 2 cm)",
+   "work": "<p class=\"frame\">5&nbsp;cm − 20&nbsp;mm = <span class=\"box\"></span> cm</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we convert, then subtract.",
+    "ell": "Read it aloud. Point to mm.",
+    "tier2": "Allow a ruler."
+   }
+  }
+ ]
+}

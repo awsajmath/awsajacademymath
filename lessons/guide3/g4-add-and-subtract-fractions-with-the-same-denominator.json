@@ -15,7 +15,7 @@
    "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
    "ask": "How many minutes from 3:35 to 4:20?",
    "look_for": {
-    "right": "1: 92 · 2: < (7/4 < 9/4) · 3: 45 minutes · 4: QR 4",
+    "right": "1: 92 · 2: < ( 7/4 < 9/4 ) · 3: 45 minutes · 4: QR 4",
     "mistake": "Says 85 minutes: subtracts 335 from 420 like whole numbers."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Check each box and fix any mistake in that box.",
    "ask": "How many minutes from 3:35 to 4:20?",
    "look_for": {
-    "right": "1: 92 · 2: < (7/4 < 9/4) · 3: 45 minutes · 4: QR 4",
+    "right": "1: 92 · 2: < ( 7/4 < 9/4 ) · 3: 45 minutes · 4: QR 4",
     "mistake": "Says 85 minutes: subtracts 335 from 420 like whole numbers."
    }
   },
@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
-    "right": "5: 3 fifths (3/5) · 6: 1 1/5 · 7: 7/7",
+    "right": "5: 3 fifths ( 3/5 ) · 6: 1 1/5 · 7: 7/7",
     "mistake": "Writes 1 6/5: keeps all 6 fifths after the whole."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 6/5 as a mixed number?",
    "look_for": {
-    "right": "5: 3 fifths (3/5) · 6: 1 1/5 · 7: 7/7",
+    "right": "5: 3 fifths ( 3/5 ) · 6: 1 1/5 · 7: 7/7",
     "mistake": "Writes 1 6/5: keeps all 6 fifths after the whole."
    }
   },
@@ -123,21 +123,39 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 3/5 + 4/5 = 7/5 = 1 2/5 · 2: 9/6 = 1 3/6 and 9/9 = 1 · 3: 2 3/8 = 19/8. 19/8 − 9/8 = 10/8 = 1 2/8 liters",
+    "right": "3/5 + 4/5 = 7/5 = 1 2/5",
     "mistake": "Writes 7/10 for 3/5 + 4/5: adds the denominators."
    }
   },
   {
    "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Look out: 9/9 is exactly 1 whole.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 3/5 + 4/5 = 7/5 = 1 2/5 · 2: 9/6 = 1 3/6 and 9/9 = 1 · 3: 2 3/8 = 19/8. 19/8 − 9/8 = 10/8 = 1 2/8 liters",
-    "mistake": "Writes 7/10 for 3/5 + 4/5: adds the denominators."
+    "right": "9/6 = 1 3/6 and 9/9 = 1",
+    "mistake": "Writing 1 9/9 ."
    }
   },
   {
    "n": 16,
+   "say": "Change the mixed number into eighths first.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "2 3/8 = 19/8 . 19/8 − 9/8 = 10/8 = 1 2/8 liters",
+    "mistake": "Writing 2 3/8 = 23/8 ."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 3/5 + 4/5 = 7/5 = 1 2/5 · 2: 9/6 = 1 3/6 and 9/9 = 1 · 3: 2 3/8 = 19/8 . 19/8 − 9/8 = 10/8 = 1 2/8 liters",
+    "mistake": "Writes 7/10 for 3/5 + 4/5: adds the denominators."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is 7/9 + 8/9?",
    "look_for": {
@@ -146,7 +164,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
    "say": "Cross out 3 fifths from the end and count what is left.",
    "ask": "What is 9/5 − 3/5?",
    "look_for": {
@@ -155,7 +173,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 20,
    "say": "Look at the sign first, then add or subtract the numerators.",
    "ask": "What are the 2 answers?",
    "look_for": {
@@ -164,7 +182,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 21,
    "say": "The denominator stays 8, so find the missing numerator.",
    "ask": "What are the missing numerators?",
    "look_for": {
@@ -173,7 +191,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 22,
    "say": "Look at every sign: some are plus and some are minus.",
    "ask": "What are the 2 answers?",
    "look_for": {
@@ -182,7 +200,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 23,
    "say": "2 wholes is 16 eighths, so find numerators that make 16.",
    "ask": "Which 2 pairs make 2?",
    "look_for": {

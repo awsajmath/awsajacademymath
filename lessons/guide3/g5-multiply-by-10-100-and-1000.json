@@ -123,21 +123,57 @@
    "say": "Turn to page 4, start at ★, and go as far as you can.",
    "ask": "What is 5.7 × 10?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
+    "right": "57",
     "mistake": "Writes 5.70: adds a zero on the end instead of moving the digits."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "Is 28.600 right for 14.3 × 200?",
+   "say": "Look out: 3.600 has the same value as 3.6.",
+   "ask": "Which is equal to 3.6 × 100?",
    "look_for": {
-    "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
-    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
+    "right": "b) 360 (the digits move 2 places to the left)",
+    "mistake": "Circling 3.600 (adds zeros) or 3,600 (3 places)."
    }
   },
   {
    "n": 16,
+   "say": "The gray 0 only holds a place.",
+   "ask": "0.86 × 100 = ?",
+   "look_for": {
+    "right": "86",
+    "mistake": "Writing 8.6 (1 place) or 860 (3 places)."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Say how many places before you write.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "265.3, 607, 382",
+    "mistake": "Writing 2,653 for 26.53 × 10."
+   }
+  },
+  {
+   "n": 18,
+   "say": "In this problem we check Kim's answer and explain.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "mistake": "Agreeing with Kim."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "Is 28.600 right for 14.3 × 200?",
+   "look_for": {
+    "right": "1: 57 · 2: b) 360 (the digits move 2 places to the left) · 3: 86 · 4: 265.3, 607, 382 · 5: Kim is not correct. 14.3 × 2 = 28.6, and × 100 moves the digits 2 places left: 2,860.",
+    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
+   }
+  },
+  {
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 4.7 × 100?",
    "look_for": {
@@ -146,7 +182,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
+   "say": "Use the inverse to find each missing number.",
+   "ask": "What times 1,000 makes 5,500?",
+   "look_for": {
+    "right": "1,000. 103. 3.044.",
+    "mistake": "Writing 304.4 for □ × 10 = 30.44."
+   }
+  },
+  {
+   "n": 22,
    "say": "Each × 10 moves the digits 1 place to the left.",
    "ask": "What is 6.058 × 1,000?",
    "look_for": {
@@ -155,7 +200,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 23,
    "say": "Check each one.",
    "ask": "What is 0.4 × 100?",
    "look_for": {

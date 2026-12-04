@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order and compare decimals (same number of decimal places)",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places-exit-1",
+   "n": 1,
+   "prompt": "Write >, < or =.",
+   "kind": "text",
+   "answer_line": "0.756 ___ 0.719\n0.4 ___ 0.40",
+   "read_aloud": "Say: \"Write >, < or =.\"",
+   "ccss": "4.NF.C.7, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Order and compare decimals (same number of decimal places)",
+    "url": "lessons/g4-order-and-compare-decimals-same-number-of-decimal-places/",
+    "problem": "Exit 1"
+   },
+   "answer": ">. =.",
+   "answer_full": ">. =.",
+   "work": "<p class=\"frame\">0.756 <span class=\"box\"></span> 0.719</p><p class=\"frame\">0.4 <span class=\"box\"></span> 0.40</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 pairs.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places-exit-2",
+   "n": 2,
+   "prompt": "Order in ascending order: 0.379, 0.209, 0.693, 0.172",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order in ascending order: 0.379, 0.209, 0.693, 0.172\"",
+   "ccss": "4.NF.C.7, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Order and compare decimals (same number of decimal places)",
+    "url": "lessons/g4-order-and-compare-decimals-same-number-of-decimal-places/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.172, 0.209, 0.379, 0.693",
+   "answer_full": "0.172, 0.209, 0.379, 0.693",
+   "work": "<p class=\"big\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order 4 decimals.",
+    "ell": "Read it aloud. Point to the boxes.",
+    "tier2": "Allow a chart."
+   }
+  }
+ ]
+}

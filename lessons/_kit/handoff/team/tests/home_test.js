@@ -50,14 +50,12 @@ async function setup(b) {
   ok(!(await p.$('#maSetup')), 'Done closes My class');
   ok(await p.evaluate(() => document.querySelector('#maClass').dataset.class === 'G3'), 'home shows the class after setup');
   await noErr(p, 'setup'); await sideways(p, 'setup');
-  // the lesson list: the class's pacing on a chip, no pacing tabs
+  // the lesson list: the pacing tabs (Tim, 4 Dec: the old look), on the class's pacing; a tab changes My class too
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maUnits'); await p.waitForTimeout(600);
-  const chip = await p.evaluate(() => { const e = document.querySelector('#maLessonList .hm-pacechip'); return e ? { pace: e.dataset.pace, text: e.innerText, rows: document.querySelectorAll('#maLessonList [data-lesson-row]').length } : null; });
-  ok(chip && chip.pace === 'Priority' && /pacing: Priority/.test(chip.text) && /change/.test(chip.text), 'lesson list: pacing chip ' + JSON.stringify(chip));
-  ok(!(await p.$('#maLessonList [data-pace-btn], #maLessonList [role=tablist]')), 'lesson list: the pacing tabs are gone');
-  await p.click('#maLessonList [data-pace-change]'); await p.waitForSelector('#maSetup');
-  await p.click('#maSetup [data-gl-pace=Essential]'); await p.click('#maSetup [data-close]'); await p.waitForTimeout(300);
-  ok(await p.evaluate(() => document.querySelector('#maLessonList .hm-pacechip').dataset.pace === 'Essential'), 'chip "change" changes the pacing at once');
+  const tabs = await p.evaluate(() => { const e = document.querySelector('#maLessonList [role=tablist][data-pace]'); return e ? { pace: e.dataset.pace, n: e.querySelectorAll('[data-pace-btn]').length } : null; });
+  ok(tabs && tabs.pace === 'Priority' && tabs.n === 3, 'lesson list: the 3 pacing tabs, on the class pacing ' + JSON.stringify(tabs));
+  await p.click('#maLessonList [data-pace-btn=Essential]'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => document.querySelector('#maLessonList [data-pace]').dataset.pace === 'Essential'), 'a tab changes the pacing at once');
   c = await store(p); ok(c && c.pace === 'Essential', 'and saves it in My class');
   await noErr(p, 'lesson list');
   await ctx.close();
@@ -278,11 +276,14 @@ async function teachParts(b) {
   ok(c2.homework && c2.practice && !c2.lesson && !c2.warmup && !c2.exit, 'missing parts show "coming" ' + JSON.stringify(c2));
   await p.keyboard.press('Escape');
   // lesson rows in a lesson list: Teach, Parts, Group
-  await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-parts]'); await p.waitForTimeout(500);
+  // lesson rows in a lesson list: the old look, Sheet, Slides, Print, Group, plus HW (Tim, 4 Dec)
+  await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maLessonList [data-hw-lesson]'); await p.waitForTimeout(800);
   const L = await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-lesson-row]')].filter(r => r.querySelector('.ll-lb')).map(r => [...r.querySelectorAll('.ll-lb > *')].map(e => e.textContent.trim()).join('|')));
-  ok(L.length > 5 && L.every(x => x === 'Teach|Parts|Group'), 'lesson rows: Teach | Parts | Group (no Sheet, Slides or Print) ' + L[0]);
-  await p.click('#maLessonList [data-parts]'); await p.waitForSelector('#maParts [data-part-row]');
-  ok(await p.evaluate(() => document.querySelectorAll('#maParts [data-part-row]').length >= 5), 'a lesson row opens Parts');
+  ok(L.length > 5 && L.every(x => /^(Sheet\|)?Slides\|Print\|Group\|HW( · coming)?$/.test(x)), 'lesson rows: Sheet | Slides | Print | Group | HW ' + L[0]);
+  const hw = await p.evaluate(() => { const a = document.querySelector('#maLessonList a[data-hw-lesson]'); return a ? a.getAttribute('href') : ''; });
+  ok(/^lessons\/paper\/\?src=lessons%2Fpapers%2F.+homework-core\.json$/.test(hw) && real(hw), 'HW opens the homework paper in the player ' + hw);
+  ok(await p.evaluate(() => [...document.querySelectorAll('#maLessonList [data-hw-lesson]')].every(e => e.tagName === 'A' || /coming/.test(e.textContent))), 'a lesson without homework: HW coming');
+
   await noErr(p, 'parts rows'); await sideways(p, 'parts rows'); await ctx.close();
 }
 

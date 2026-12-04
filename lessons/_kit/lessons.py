@@ -3,6 +3,19 @@ Sources: WRM Y2 Aut B1 Step 3 (Recognise tens and ones) and WRM Y5 Aut B3 Step 1
 their Guide D teaching guides, TA worksheets and teaching slides."""
 import svg
 
+def _tj(o):
+    """tool data as JSON for a data-* attribute: a story or label typed with an entity ("45&nbsp;cm", "&lt;") is plain
+    text in the tool, so its strings are unescaped first; the attribute escape then happens once (no "&amp;nbsp;")."""
+    import json as _j2, html as _h2
+    def un(x):
+        if isinstance(x, str): return _h2.unescape(x).replace("\u00a0", " ")
+        if isinstance(x, list): return [un(v) for v in x]
+        if isinstance(x, tuple): return [un(v) for v in x]
+        if isinstance(x, dict): return {k: un(v) for k, v in x.items()}
+        return x
+    return _j2.dumps(un(o))
+
+
 BOX = '<span class="box"></span>'
 SBOX = '<span class="box sm"></span>'
 
@@ -391,7 +404,7 @@ def _gd(**k):
         if isinstance(v, (list, tuple)): return '<ol>' + ''.join(f'<li>{i}</li>' for i in v) + '</ol>'
         return f'<p>{v}</p>'
     tools = k.get('tools')
-    top = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(tools))}"></div>' if tools else ''
+    top = f'<div class="gtools" data-tools="{_h.escape(_tj(tools))}"></div>' if tools else ''
     # best: the problem's 2-3 best tools, ranked best first (same dicts as tools; planned keys allowed; keys checked
     # against tools_catalog.py). The player shows them as the "Best tools" row at the TOP of the guide
     # (handoff/team/BESTTOOLS.md). The div goes LAST in the note so defs that read a note's leading gtools div still work.
@@ -401,15 +414,15 @@ def _gd(**k):
     if best is not None:
         best = _tc.validate_best(best)
         bm = {t['k']: _tc.meta(t['k']) for t in best if _tc.is_planned(t['k'])}
-        tail = (f'<div class="gbest" data-src="best" data-best="{_h.escape(_j.dumps(best))}"'
-                + (f' data-meta="{_h.escape(_j.dumps(bm))}"' if bm else '') + '></div>')
+        tail = (f'<div class="gbest" data-src="best" data-best="{_h.escape(_tj(best))}"'
+                + (f' data-meta="{_h.escape(_tj(bm))}"' if bm else '') + '></div>')
     sup = k.get('support')                        # Visual / concrete support card (opened only if needed)
     card = ''
     if sup:
         if not isinstance(sup, dict): sup = {'concrete': sup}
         parts = [('concrete', 'Concrete (hands-on)'), ('visual', 'Visual'), ('say', 'Teacher words'), ('ideas', 'More ideas')]
         stools = sup.get('tools')
-        st = f'<div class="gtools" data-tools="{_h.escape(_j.dumps(stools))}"></div>' if stools else ''
+        st = f'<div class="gtools" data-tools="{_h.escape(_tj(stools))}"></div>' if stools else ''
         # concrete_tool / visual_tool: the tool that matches the hands-on way and the picture way (a virtual twin of
         # the materials, pre-loaded; planned keys show as "coming soon"), right under that part of the card
         inner = ''.join(f'<h5>{t}</h5>{body2(sup[x])}' + (support_tool_div(x, sup[x + "_tool"]) if sup.get(x + '_tool') else '')
@@ -599,7 +612,7 @@ def set_nopencil(L, ways):
     out = {}
     def put(g, e):
         g0 = g or ''
-        ng = _re.sub(r'<div class="gnopencil"[^>]*></div>', '', str(g0)) + f'<div class="gnopencil" data-np="{_h.escape(_j.dumps(e))}"></div>'
+        ng = _re.sub(r'<div class="gnopencil"[^>]*></div>', '', str(g0)) + f'<div class="gnopencil" data-np="{_h.escape(_tj(e))}"></div>'
         if hasattr(g0, 'kw'):
             n2 = type(g0)(ng); n2.kw = dict(g0.kw); return n2
         return ng
@@ -634,8 +647,8 @@ def support_tool_div(role, tools):
     import json as _j, html as _h, tools_catalog as _tc
     tl = _tc.validate_tools(tools, f'support {role}_tool')
     bm = {t['k']: _tc.meta(t['k']) for t in tl if _tc.is_planned(t['k'])}
-    return (f'<div class="gstool" data-role="{role}" data-best="{_h.escape(_j.dumps(tl))}"'
-            + (f' data-meta="{_h.escape(_j.dumps(bm))}"' if bm else '') + '></div>')
+    return (f'<div class="gstool" data-role="{role}" data-best="{_h.escape(_tj(tl))}"'
+            + (f' data-meta="{_h.escape(_tj(bm))}"' if bm else '') + '></div>')
 
 
 def set_support_tools(L, tools):

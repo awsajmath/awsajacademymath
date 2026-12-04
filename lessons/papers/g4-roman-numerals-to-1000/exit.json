@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Roman numerals to 1,000",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Roman_numerals_to_1000-exit-1",
+   "n": 1,
+   "prompt": "Write 683 in Roman numerals.",
+   "kind": "text",
+   "answer_line": "683 = ___",
+   "read_aloud": "Say: \"Write 683 in Roman numerals.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Roman numerals to 1,000",
+    "url": "lessons/g4-roman-numerals-to-1000/",
+    "problem": "Exit 1"
+   },
+   "answer": "DCLXXXIII",
+   "answer_full": "DCLXXXIII",
+   "work": "<p class=\"frame\">683 = <span class=\"box\" style=\"width:4.2em\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 683.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Roman_numerals_to_1000-exit-2",
+   "n": 2,
+   "prompt": "Write the numbers.",
+   "kind": "text",
+   "answer_line": "DCX = ___    CDX = ___",
+   "read_aloud": "Say: \"Write the numbers.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Roman numerals to 1,000",
+    "url": "lessons/g4-roman-numerals-to-1000/",
+    "problem": "Exit 2"
+   },
+   "answer": "610; 410",
+   "answer_full": "610; 410",
+   "work": "<p class=\"frame\">DCX = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp;CDX = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we read DCX and CDX.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}
