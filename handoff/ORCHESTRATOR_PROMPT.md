@@ -71,6 +71,14 @@ The first account's main session has helpers on these branches. Fetch them, don'
 5. **`regenerate-pilot`: the Regenerate pilot. Only after Tim picks a placement** from the `regenerate-mockups` screenshots. Build a working pilot on 3 CPV lessons per REGENERATE_SPEC.md, with a checker that runs thousands of generations with 0 failures.
 6. **Strand rollouts.** Only after Tim approves each CPV pilot: warm-up and homework, preskills, weekly quizzes and the lesson fixes for the other 6 strands. One sub-session per strand; the prompts are in `handoff/STRAND_ROLLOUT_PROMPTS.md`.
 
+7. **`answer-boxes-all`: every number answer in a joined box.**
+   - **Status:** branch `answer-boxes-joined` (finished) only restyled the existing digit strips, the answers of 5 or more characters: 445 pages in G2 to G5.
+   - **Still wide single boxes:** about 13,600 answers on paper (for example, Round 453 to the nearest 10) and the slide blanks. PK, K and G1 have no digit boxes at all.
+   - **Job:** turn every number answer into a joined dashed box, sized for the grade (PK4 and K 2.0 cm, G1 and G2 1.5 cm, G3 to G5 1.2 cm). The current boxes are too short, so fix that too. Make slides and paper match.
+   - **Overlap:** coordinate with the other account's `paper-pilot` branch, which changes the same functions in `render_sheet2.py`. Ask Tim which goes first.
+   - **Drift:** a full re-render drifts content, so use targeted changes as `answer-boxes-joined` did. See its report in `handoff/answer-boxes-joined/`.
+   - **Same pass:** fix the visible "Unit test", "Strand test", "Rung test" and "Pre-test" wording on the papers, which should say "assessment".
+
 ## Report to Tim
 Report after each finished job:
 - what was done, plus screenshots;
