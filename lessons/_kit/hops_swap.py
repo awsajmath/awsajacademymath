@@ -52,6 +52,40 @@ def read_chart(svg):
     return num, k, op, show, (hi, lo)
 
 
+HOPS = re.compile(r'<svg\b(?:(?!</svg>).)*?<path data-hop="1"(?:(?!<svg\b).)*?</svg>', re.S)
+
+
+def read_hops(svg):
+    """(num, k, op, show, span) of a hop chart (pv_shift since 4 Dec), or None."""
+    from defs._w07_g5 import PV
+    lab2e = {v[0]: e for e, v in PV.items()}
+    texts = [(float(x), float(y), t) for x, y, t in re.findall(r'<text x="([0-9.]+)" y="([0-9.]+)"[^>]*>([^<]*)</text>', svg)]
+    heads = sorted((x, t) for x, y, t in texts if t in lab2e and y < 40)
+    if len(heads) < 2: return None
+    cw = heads[1][0] - heads[0][0]
+    col = {x: lab2e[t] for x, t in heads}
+    def e_at(x):
+        best = min(col, key=lambda c: abs(c - x))
+        return col[best] if abs(best - x) < cw / 3 else None
+    rows = sorted({y for x, y, t in texts if re.fullmatch(r'\d', t) and y > 40})
+    if not rows: return None
+    top = {e_at(x): t for x, y, t in texts if y == rows[0] and re.fullmatch(r'\d', t)}
+    if None in top: return None
+    es = sorted(top, reverse=True)
+    ip = ''.join(top[e] for e in es if e >= 0) or '0'
+    fp = ''.join(top.get(e, '0') for e in range(-1, min(es) - 1, -1)) if min(es) < 0 else ''
+    num = ip + ('.' + fp if fp else '')
+    n = len(re.findall(r'data-hop="1"', svg))
+    left = re.search(r'places? left', svg) is not None or re.search(r'>[^<]*×', svg) is not None
+    k = n if left else -n
+    big = [t for x, y, t in texts if ':' in t and re.search(r'[×÷?]', t)]
+    op = big[0].split(':')[0].strip() if big else None
+    if op is None:
+        q = [t for x, y, t in texts if '?' in t]
+        op = ('× ?' if left else '÷ ?') if q else None
+    return num, k, op, len(rows) > 1, (lab2e[heads[0][1]], lab2e[heads[-1][1]])
+
+
 def swap(html, key=False):
     from defs._w07_g5 import pv_shift
     n = [0]
@@ -82,7 +116,21 @@ def swap(html, key=False):
         inner = re.sub(r'^<svg[^>]*>', '', new)
         n[0] += 1
         return open_ + inner
-    return OLD.sub(one, html), n[0]
+    html = OLD.sub(one, html)
+    if key:                                   # a key's hop chart with an empty answer row: the row filled in
+        def fill(m):
+            old = m.group(0)
+            r = read_hops(old)
+            if not r or r[3]: return old
+            num, k, op, show, span = r
+            new = pv_shift(num, k, op=op, show=True, arrows=True, span=span)
+            vb_old = re.search(r'viewBox="([^"]+)"', old.split('>', 1)[0]).group(1)
+            vb_new = re.search(r'viewBox="([^"]+)"', new).group(1)
+            if vb_old != vb_new: return old       # (the same drawing with its answer row filled: the same size)
+            n[0] += 1
+            return old.split('>', 1)[0] + '>' + re.sub(r'^<svg[^>]*>', '', new)
+        html = HOPS.sub(fill, html)
+    return html, n[0]
 
 
 if __name__ == '__main__':

@@ -166,6 +166,8 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
     """a place value chart with columns from T, O, t, h, th. vals: one per column: a count of counters (counters mode)
     or a digit / '' / None (a write-in box) in digits mode. The decimal point sits on the line after Ones."""
     hh = 46
+    # Tim, 4 Dec: decimal counters (0.1, 0.01, 0.001) are big enough to read: a larger counter, a larger label
+    if mode == "counters" and any(v and len(DH[k][3]) >= 4 for k, v in zip(cols, vals)): r = max(r, 23)
     per = max(1, min(5, int((cw - 10) // (2 * r + 6))))
     mx = max([v or 0 for v in vals if isinstance(v, int)] + [0]) if mode == "counters" else 0
     nr = max(1, (mx + per - 1) // per)
@@ -173,7 +175,7 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
     b, write = "", False
     for j, (k, v) in enumerate(zip(cols, vals)):
         name, head, cc, lab = DH[k]
-        if short:
+        if short and (cw - 10) / (len(name) * 0.56) < 16:     # Tim, 4 Dec: the whole word whenever it fits
             name = {"Tenths": "Tth", "Hundredths": "Hth", "Thousandths": "Thth"}.get(name, name)
         x = 4 + j * cw
         b += (f'<rect x="{x}" y="2" width="{cw}" height="{hh}" fill="{head}" stroke="{INK}" stroke-width="2" data-cell="0"/>'
@@ -185,7 +187,7 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
                 m = min(per, v - rr * per)
                 cx = x + cw / 2 + (c2 - (m - 1) / 2) * (2 * r + 6)
                 cy = 2 + hh + rh / 2 + (rr - (nr - 1) / 2) * (2 * r + 6)
-                f2 = r * (0.9 if len(lab) <= 2 else 0.68 if len(lab) <= 3 else 0.56 if len(lab) <= 4 else 0.47)
+                f2 = r * (0.9 if len(lab) <= 2 else 0.72 if len(lab) <= 3 else 0.62 if len(lab) <= 4 else 0.53)
                 b += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{cc}" stroke="{INK}" stroke-width="1.5" data-cell="0"/>'
                       + T(cx, cy + f2 * 0.36, lab, f2, fill="white"))
         elif mode == "digits":
@@ -196,7 +198,7 @@ def dchart(cols, vals, mode="counters", cw=150, r=19, rh=None, fs=52, short=Fals
                 b += T(x + cw / 2, 2 + hh + rh / 2 + fs * 0.36, str(v), fs, w="400")
     if "O" in cols and cols.index("O") + 1 < len(cols):
         px = 4 + (cols.index("O") + 1) * cw
-        b += f'<circle cx="{px}" cy="{2 + hh + rh - 12}" r="8" fill="{INK}"/>'
+        b += f'<circle cx="{px}" cy="{2 + hh + rh - 16}" r="14" fill="{INK}"/>'   # the decimal point: about 3x (Tim, 4 Dec)
     out = svg._svg(round(8 + len(cols) * cw), round(4 + hh + rh), b)
     return WR(out) if write else nc(out)
 
