@@ -442,7 +442,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use a counter on the map to show your house and your school on the map.', correct_when="Builds it: the child's house at the start and the school at the end; any place they pass in the ...", tool={'k': 'gridmap', 'cols': 5, 'rows': 3, 'items': [[0, 2, 'house'], [4, 2, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '4 right', 'showRoute': True}),
     ],
     "exit": [
-        dict(mode='build', prompt='Walk the bug from the house to the school.', correct_when='Builds it: the bug goes along the road from the house to the school', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
+        dict(mode='point', prompt='Show the way from the house to the school with your finger.', correct_when='Moves a finger along the road from the house to the school', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
         dict(mode='tap', card='picture', prompt='Point to what you pass first.', choices=['shop', 'trees', 'school'], answer='shop', pics={'shop': land('shop', 84), 'trees': land('palms', 84), 'school': land('school', 84)}, correct_when='Points to the shop. “First, I pass the shop.”', tool={'k': 'gridmap', 'cols': 7, 'rows': 3, 'items': [[0, 2, 'house'], [2, 0, 'shop'], [4, 2, 'palms'], [6, 0, 'school']], 'start': [0, 1], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
     ],
 })
