@@ -22,7 +22,7 @@
   // "1:30" or 1.5 (minutes) -> seconds
   const secs = v => { const m = String(v == null ? '' : v).match(/^\s*(\d+):(\d{1,2})\s*$/); if (m) return +m[1] * 60 + +m[2]; const x = num(v, NaN); return Number.isFinite(x) ? Math.round(x * 60) : NaN; };
   const def = {
-    key: 'timer', title: 'Timer', icon: '⏱', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-timer',
+    key: 'timer', title: 'Timer', icon: '⏱', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-timer', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.45, 560),
     init(cfg) {
       const lm = String(cfg.label || '').match(/(\d+)\s*min/i), m = clamp(int(cfg.minutes, lm ? +lm[1] : 1), 0, 60), sec = clamp(int(cfg.seconds, 0), 0, 59), t = clamp(m * 60 + sec, 1, 3600);
@@ -63,6 +63,11 @@
     ang(s, t) { return Math.min(360, t / 3600 * 360 * (s.total > 600 ? 1 : 6)); },
     draw(ctx) {
       const { s, v } = ctx, t = left(s), c = s.col.d || '#e5484d', a = this.ang(s, t);
+      // laid out for the room's shape (Tim, 4 Dec: the picture fills the tool area): a wide room has the time left (and the
+      // time used) in big digits beside the dial, a square or tall room has them on the dial
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, ra = rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 1;
+      const SW = ra > 1.3 ? Math.round(Math.min(H * ra, H * 2) - W) : 0, side = SW >= 160, VW = side ? W + SW : W;
+      const SX = W + SW / 2 - 6, FS = Math.round(Math.min(150, SW / 2.3));
       // the dial: up to 10 minutes (0-10 round the face) or up to 60 minutes; the red sector is the time left
       const big = s.total > 600, max = big ? 60 : 10;
       let g = `<g data-dial="1"><circle class="w4-face${s.run ? ' hi' : ''}" cx="${CX}" cy="${CY}" r="${R}"/>`;
@@ -70,14 +75,16 @@
         g += a >= 359.9 ? `<circle cx="${CX}" cy="${CY}" r="${R - 18}" style="fill:${c}" class="w4-sec"/>` : `<path class="w4-sec" d="M${CX} ${CY} L${CX} ${CY - R + 18} A${R - 18} ${R - 18} 0 ${lg} 1 ${x.toFixed(1)} ${y.toFixed(1)} Z" style="fill:${c}"/>`; }
       for (let i = 0; i < max; i++) { const [x1, y1] = pt(i * 360 / max, R - 4), [x2, y2] = pt(i * 360 / max, R - 24); g += `<line class="w4-tk" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }
       for (let i = 0; i < max; i += big ? 5 : 1) { const [x, y] = pt(i * 360 / max, R - 62); g += W4.txt(x, y, String(i), 40, 'w4-lab tm-num'); }
-      g += `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="104"/>` + W4.txt(CX, CY + 4, mmss(t), 70, 'w4-t') + '</g>';
+      g += side ? `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="34"/></g>` + W4.txt(SX, this.used(s) ? CY - FS * 0.3 : CY + 4, mmss(t), FS, 'w4-t')
+        : `<circle class="w4-mid" cx="${CX}" cy="${CY}" r="104"/>` + W4.txt(CX, CY + 4, mmss(t), 70, 'w4-t') + '</g>';
       // the time used: a "?" on the dial (tap to show), once some time has gone
       if (this.used(s)) { const on = ctx.shown('used');
-        g += `<g class="w2-q${on ? ' on' : ''}" data-q="used"><rect x="${CX - 90}" y="${CY + 106}" width="180" height="50" rx="12"/><text x="${CX}" y="${CY + 132}" font-size="34" text-anchor="middle" dominant-baseline="middle" font-weight="700">Used ${on ? mmss(s.total - t) : '?'}</text></g>`; }
+        const k = side ? Math.min(1.6, SW / 200) : 1, ux = side ? SX : CX, uy = side ? CY + FS * 0.25 : CY + 106, uw = 180 * k, uh = 50 * k;
+        g += `<g class="w2-q${on ? ' on' : ''}" data-q="used"><rect x="${ux - uw / 2}" y="${uy}" width="${uw}" height="${uh}" rx="${12 * k}"/><text x="${ux}" y="${uy + uh / 2 + 1}" font-size="${Math.round(34 * k)}" text-anchor="middle" dominant-baseline="middle" font-weight="700">Used ${on ? mmss(s.total - t) : '?'}</text></g>`; }
       const [hx, hy] = pt(a, R - 18);
       g += `<g data-handle="1"><circle class="w4-grip" cx="${hx}" cy="${hy}" r="26"/></g>`;
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Timer: ${mmss(t)} left">${g}</svg>`;
-      size(ctx, W, H);
+      v.box.innerHTML = `<svg viewBox="0 0 ${VW} ${H}" xmlns="${NS}" role="img" aria-label="Timer: ${mmss(t)} left">${g}</svg>`;
+      size(ctx, VW, H);
     },
     start(ctx) { const s = ctx.s; if (s.run) { s.left = left(s); s.run = false; return; } if (left(s) <= 0) s.left = s.total; s.endAt = Date.now() + s.left * 1000; s.run = true; },
     parts: '[data-dial], [data-handle], [data-q]',

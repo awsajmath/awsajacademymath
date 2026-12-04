@@ -29,7 +29,9 @@
     document.head.appendChild(st);
   }
   const Z = N => N > 12 ? 50 : 64;                           // cell size
-  const geo = s => { const z = Z(s.N), n = s.N + 1; return { z, W: n * z, H: n * z, X: c => c * z, Y: r => r * z }; };
+  // the cells take the room's shape (Tim, 4 Dec: the picture fills the tool area): z tall and zw wide, zw from the room's
+  // width over its height (s._ar, kept out of the state's JSON; 1 until the room is known)
+  const geo = s => { const z = Z(s.N), n = s.N + 1, zw = Math.round(z * (s._ar || 1)); return { z, zh: z, zw, W: n * zw, H: n * z, X: c => c * zw, Y: r => r * z }; };
   const dark = c => { const m = /^#?([0-9a-f]{6})$/i.exec(c || ''); if (!m) return true; const v = parseInt(m[1], 16), r = v >> 16, g = (v >> 8) & 255, b = v & 255; return 0.299 * r + 0.587 * g + 0.114 * b > 150; };
   const fact = s => s.hit ? s.hit.slice() : null;
   function setFact(s, r, c) {
@@ -45,7 +47,7 @@
   const lineCol = (s, a, k) => { const cs = []; for (let j = 1; j <= s.N; j++) cs.push(s.col[a === 'c' ? cid(j, k) : cid(k, j)] || null); return cs.every(x => x && x === cs[0]) ? cs[0] : null; };
 
   const def = {
-    key: 'multchart', title: 'Multiplication chart', icon: '✖️', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mult',
+    key: 'multchart', title: 'Multiplication chart', icon: '✖️', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-mult', fluid: 'both',
     winW: (ctx, AW) => Math.min(780, AW * 0.5),
     init(cfg) {
       const c = cfg && typeof cfg.k === 'string' ? cfg : (Object.keys(cfg || {}).length ? cfg : null);
@@ -91,31 +93,33 @@
     },
     summary: ctx => { const s = ctx.s; return { upTo: s.N, column: curCol(s), row: curRow(s), hit: s.hit, hidden: Object.keys(s.hid).length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const { s, v } = ctx, G = geo(s), z = G.z, sel = ctx.sel, f = fact(s);
+      const s0 = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, n0 = s0.N + 1, z0 = Z(s0.N);
+      Object.defineProperty(s0, '_ar', { value: rm.w > 40 && rm.h > 40 ? clamp(((rm.w / rm.h) * (n0 * z0 + 12) - 12) / (n0 * z0), 0.8, 2.2) : 1, writable: true, configurable: true, enumerable: false });
+      const { s, v } = ctx, G = geo(s), z = G.z, zw = G.zw, sel = ctx.sel, f = fact(s);
       // the numbers fill more of each cell (half of it, 3 digits as wide as fits) and grow with A+: the chart always fits its
       // room (no scroll at A+ x2, item 18), so the cells stay the same and the writing in them grows (tool audit, small text)
-      const fs = Math.round(Math.min(z * 0.56, z * 0.5 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (z - 6) / 1.65));
+      const zm = Math.min(z, zw), fs = Math.round(Math.min(zm * 0.6, zm * 0.54 * Math.max(1, ctx.z || 1))), fs3 = Math.round(Math.min(fs, (zw - 6) / 1.65));
       const lit = (r, c) => f ? ((c === f[1] && r <= f[0]) || (r === f[0] && c <= f[1])) : (s.hc && c === s.hc) || (s.hr && r === s.hr);
-      let g = `<rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${z}" height="${z}"/>` + `<text class="mc-t h" x="${z / 2}" y="${z / 2 + 1}" font-size="${fs + 4}" text-anchor="middle" dominant-baseline="central">×</text>`;
+      let g = `<rect class="mc-x" data-r="0" data-c="0" x="0" y="0" width="${zw}" height="${z}"/>` + `<text class="mc-t h" x="${zw / 2}" y="${z / 2 + 1}" font-size="${fs + 4}" text-anchor="middle" dominant-baseline="central">×</text>`;
       for (let k = 1; k <= s.N; k++) {
         const hc = (f && f[1] === k) || s.hc === k, hr = (f && f[0] === k) || s.hr === k;
-        g += `<rect class="mc-h${hc ? ' lit' : ''}${sel === cid(0, k) ? ' sel' : ''}" data-r="0" data-c="${k}" x="${G.X(k)}" y="0" width="${z}" height="${z}"/><text class="mc-t h" x="${G.X(k) + z / 2}" y="${z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
-        g += `<rect class="mc-h${hr ? ' lit' : ''}${sel === cid(k, 0) ? ' sel' : ''}" data-r="${k}" data-c="0" x="0" y="${G.Y(k)}" width="${z}" height="${z}"/><text class="mc-t h" x="${z / 2}" y="${G.Y(k) + z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
+        g += `<rect class="mc-h${hc ? ' lit' : ''}${sel === cid(0, k) ? ' sel' : ''}" data-r="0" data-c="${k}" x="${G.X(k)}" y="0" width="${zw}" height="${z}"/><text class="mc-t h" x="${G.X(k) + zw / 2}" y="${z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
+        g += `<rect class="mc-h${hr ? ' lit' : ''}${sel === cid(k, 0) ? ' sel' : ''}" data-r="${k}" data-c="0" x="0" y="${G.Y(k)}" width="${zw}" height="${z}"/><text class="mc-t h" x="${zw / 2}" y="${G.Y(k) + z / 2 + 1}" font-size="${fs}" font-weight="700" text-anchor="middle" dominant-baseline="central">${k}</text>`;
       }
       for (let r = 1; r <= s.N; r++) for (let c = 1; c <= s.N; c++) {
         const id = cid(r, c), col = s.col[id], hit = f && f[0] === r && f[1] === c, hid = s.hid[id] && !s.all, x = G.X(c), y = G.Y(r);
         const cls = 'mc-c' + (hit ? ' hit' : lit(r, c) ? ' lit' : '') + (sel === id ? ' sel' : '');
-        g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${z}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : ''}/>`;
+        g += `<rect class="${cls}${hid ? ' qbox' : ''}" data-r="${r}" data-c="${c}" x="${x}" y="${y}" width="${zw}" height="${z}"${col && !hid ? ` style="fill:${esc(col)}"` : ''}/>`;
         const tc = hid ? 'qtxt' : col ? 'mc-t ' + (dark(col) ? 'dk' : 'lt') : hit ? 'mc-t hit' : 'mc-t';
         const txt = hid || (hit && !ctx.shown('p')) ? '?' : String(r * c);
-        g += `<text class="${tc}" x="${x + z / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;
+        g += `<text class="${tc}" x="${x + zw / 2}" y="${y + z / 2 + 1}" font-size="${String(r * c).length > 2 ? fs3 : fs}" font-weight="${hit ? 700 : 400}" text-anchor="middle" dominant-baseline="central">${txt}</text>`;
       }
-      g += `<rect class="mc-edge" x="0" y="0" width="${G.H}" height="${G.H}"/><line class="mc-edge" x1="${z}" y1="0" x2="${z}" y2="${G.H}"/><line class="mc-edge" x1="0" y1="${z}" x2="${G.H}" y2="${z}"/>`;
-      if (f) g += `<rect class="mc-ring" x="${G.X(f[1]) + 3}" y="${G.Y(f[0]) + 3}" width="${z - 6}" height="${z - 6}" rx="8"/>`;
+      g += `<rect class="mc-edge" x="0" y="0" width="${G.W}" height="${G.H}"/><line class="mc-edge" x1="${zw}" y1="0" x2="${zw}" y2="${G.H}"/><line class="mc-edge" x1="0" y1="${z}" x2="${G.W}" y2="${z}"/>`;
+      if (f) g += `<rect class="mc-ring" x="${G.X(f[1]) + 3}" y="${G.Y(f[0]) + 3}" width="${zw - 6}" height="${z - 6}" rx="8"/>`;
       // read down: an arrow beside the lit column, its tip exactly at the end of the line (pointing down)
       const c = curCol(s);
       if (c) {
-        const ax = G.X(c) + z - 8, y1 = z + 8, y2 = f ? G.Y(f[0]) - 3 : G.H - 5, hh = 14, hw = 6.5;
+        const ax = G.X(c) + zw - 8, y1 = z + 8, y2 = f ? G.Y(f[0]) - 3 : G.H - 5, hh = 14, hw = 6.5;
         if (y2 - y1 > hh + 8)
         g += `<g class="mc-down" data-x="${ax}" data-y1="${y1}" data-y2="${y2}"><line class="mc-arrow" x1="${ax}" y1="${y1}" x2="${ax}" y2="${y2 - hh + 2}"/>` +
           `<path class="mc-head" d="M${ax - hw} ${y2 - hh} L${ax + hw} ${y2 - hh} L${ax} ${y2} Z"/></g>`;
@@ -140,7 +144,7 @@
       if (s.hit && s.hit[0] === r && s.hit[1] === c) return ctx.act(() => { const on = ctx.shown('p'); s.rev.p = !on; if (on) s.all = false; });
       ctx.act(() => { setFact(s, r, c); s.rev.p = false; });
     },
-    cellAt(ctx, e) { const s = ctx.s, G = geo(s), p = svgPt(ctx.svg(), e), r = Math.floor(p[1] / G.z), c = Math.floor(p[0] / G.z); return r >= 0 && c >= 0 && r <= s.N && c <= s.N ? [r, c] : null; },
+    cellAt(ctx, e) { const s = ctx.s, G = geo(s), p = svgPt(ctx.svg(), e), r = Math.floor(p[1] / G.z), c = Math.floor(p[0] / G.zw); return r >= 0 && c >= 0 && r <= s.N && c <= s.N ? [r, c] : null; },
     mount(ctx) {
       const { v } = ctx; let g = null;
       v.box.addEventListener('pointerdown', e => { const u = e.target.closest('[data-r]'); if (!u || e.button || !ctx.svg()) return; g = { r: +u.dataset.r, c: +u.dataset.c, x: e.clientX, y: e.clientY, el: u, mode: null }; v.box.setPointerCapture(e.pointerId); });
@@ -160,7 +164,7 @@
       const end = e => { if (!g) return; const G0 = g; g = null; if (!G0.mode && e.type === 'pointerup') this.tap(ctx, G0.el, pt(e)); };
       v.box.addEventListener('pointerup', end); v.box.addEventListener('pointercancel', () => { g = null; });
     },
-    cellC(ctx, r, c) { const G = geo(ctx.s); return P2S(ctx, G.X(c) + G.z / 2, G.Y(r) + G.z / 2); },
+    cellC(ctx, r, c) { const G = geo(ctx.s); return P2S(ctx, G.X(c) + G.zw / 2, G.Y(r) + G.z / 2); },
     help: [
       { demo: 'tap', say: 'Tap a number to see its fact: row × column. Tap it again to see the product.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, Math.min(3, ctx.s.N), Math.min(4, ctx.s.N))] }) },
       { demo: 'drag', say: 'Drag down a column to light it. Read down: 6, 12, 18 …', show: ctx => { const c = Math.min(6, ctx.s.N); return { pts: [def.cellC(ctx, 0, c), def.cellC(ctx, Math.ceil(ctx.s.N / 2), c), def.cellC(ctx, ctx.s.N, c)] }; } },
@@ -173,8 +177,8 @@
       'Color the multiples of 2 and of 4 in two colors: every multiple of 4 is also a multiple of 2.',
       'Drag from × to a number to show a fact as row × column; the ringed ? is the product until tapped.'],
     coach: [
-      { at: ctx => { const G = geo(ctx.s), c = Math.min(4, ctx.s.N); return R2S(ctx, G.X(c), G.Y(Math.min(3, ctx.s.N)), G.z, G.z); }, say: 'Tap a number to see its fact.', side: 'right' },
-      { at: ctx => { const G = geo(ctx.s), c = Math.min(6, ctx.s.N); return R2S(ctx, G.X(c), 0, G.z, G.H); }, say: 'Drag down a column to read its multiples.', side: 'right' },
+      { at: ctx => { const G = geo(ctx.s), c = Math.min(4, ctx.s.N); return R2S(ctx, G.X(c), G.Y(Math.min(3, ctx.s.N)), G.zw, G.z); }, say: 'Tap a number to see its fact.', side: 'right' },
+      { at: ctx => { const G = geo(ctx.s), c = Math.min(6, ctx.s.N); return R2S(ctx, G.X(c), 0, G.zw, G.H); }, say: 'Drag down a column to read its multiples.', side: 'right' },
       HELPBTN],
     geo, setFact,
   };

@@ -69,19 +69,23 @@
   }
   const total = b => b.segs.reduce((a, sg) => a + sg.w, 0);
   // the drawing: every bar row, in drawing units; px per unit from the longest bar
-  function layout(bars, y0) {
+  function layout(bars, y0, bh = BH) {
     const mx = Math.max(1e-9, ...bars.map(b => total(b) + (b.gap ? b.gap.w : 0))), u = AW / mx, rows = [];
     let y = y0;
     bars.forEach(b => {
-      const r = { b, y, segs: [], gap: null, brace: null }; let x = BX;
-      b.segs.forEach(sg => { const w = Math.max(44, sg.w * u); r.segs.push([x, y, w, BH]); x += w; });
-      r.end = x; if (b.gap) { const w = Math.max(44, b.gap.w * u); r.gap = [x, y, w, BH]; }
-      y += BH;
+      const r = { b, y, bh, segs: [], gap: null, brace: null }; let x = BX;
+      b.segs.forEach(sg => { const w = Math.max(44, sg.w * u); r.segs.push([x, y, w, bh]); x += w; });
+      r.end = x; if (b.gap) { const w = Math.max(44, b.gap.w * u); r.gap = [x, y, w, bh]; }
+      y += bh;
       if (b.brace) { r.brace = [BX, y + 6, r.end - BX, 104]; y += 112; } else y += 26;
       r.h = y - r.y; rows.push(r);
     });
     return { rows, u, end: y };
   }
+  // a taller row draws its numbers bigger (up to 1.5 times)
+  const fz = r => Math.min(1.5, Math.max(1, r.bh / BH));
+  // the students' bars: as tall as the room's shape allows (s._bh, kept out of the state's JSON)
+  const lay = s => layout(s.bars, Y0, s._bh || BH);
   // one model's SVG (the students' one: interactive; the problem's: pre = 'm', non-interactive, `step` 1-4)
   function bars2svg(s, L, o = {}) {
     const sel = o.sel || {}, pre = o.pre || '', col = o.col || {}, lit = o.lit || null, step = o.step == null ? 9 : o.step;
@@ -90,17 +94,17 @@
     L.rows.forEach(r => {
       const b = r.b, bid = pre + 'b' + b.id;
       const lab = b.label || '', lq = lab === '?';
-      g += `<g ${pre ? '' : `data-blab="${b.id}"`}><rect class="pa-hit${sel.k === bid + 'l' ? ' hi' : ''}" x="8" y="${r.y}" width="${LW - 14}" height="${BH}" rx="12"/>` +
-        (lq ? `<rect class="qbox" x="${LW / 2 - 34}" y="${r.y + BH / 2 - 26}" width="68" height="52" rx="10"/>` + PA.label(LW / 2, r.y + BH / 2, '?', 34, 'qtxt')
-          : lab ? PA.label(LW / 2, r.y + BH / 2, lab, 30, 'pa-unit', LW - 24) : PA.label(LW / 2, r.y + BH / 2, pre ? '' : 'name?', 22, 'pa-empty')) + '</g>';
+      g += `<g ${pre ? '' : `data-blab="${b.id}"`}><rect class="pa-hit${sel.k === bid + 'l' ? ' hi' : ''}" x="8" y="${r.y}" width="${LW - 14}" height="${r.bh}" rx="12"/>` +
+        (lq ? `<rect class="qbox" x="${LW / 2 - 34}" y="${r.y + r.bh / 2 - 26}" width="68" height="52" rx="10"/>` + PA.label(LW / 2, r.y + r.bh / 2, '?', 34, 'qtxt')
+          : lab ? PA.label(LW / 2, r.y + r.bh / 2, lab, Math.round(30 * fz(r)), 'pa-unit', LW - 24) : PA.label(LW / 2, r.y + r.bh / 2, pre ? '' : 'name?', 22, 'pa-empty')) + '</g>';
       r.segs.forEach((q, i) => {
         const sg = b.segs[i], k = bid + 's' + i, v = val(sg.v), c = col[k], t = vtxt(s, v), hid = isQ(v);
         g += `<g ${pre ? '' : `data-seg="${b.id}_${i}"`}><rect class="pa-seg${b.segs.length > 1 && i % 2 ? ' alt' : ''}${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c && !hid ? ` style="fill:${c}"` : ''}/>` +
-          (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, hid ? 38 : 32, hid ? 'qtxt' : 'pa-pt', q[2] - 10) : '') + '</g>';
+          (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round((hid ? 38 : 32) * fz(r)), hid ? 'qtxt' : 'pa-pt', q[2] - 10) : '') + '</g>';
       });
       if (r.gap) {
         const q = r.gap, k = bid + 'g', v = val(b.gap.v), t = vtxt(s, v), hid = isQ(v), c = col[k];
-        g += `<g ${pre ? '' : `data-gap="${b.id}"`}><rect class="pa-seg gap${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c ? ` style="fill:${c};fill-opacity:.5"` : ''}/>` + (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, 32, hid ? 'qtxt' : 'atxt', q[2] - 10) : '') + '</g>';
+        g += `<g ${pre ? '' : `data-gap="${b.id}"`}><rect class="pa-seg gap${hid ? ' q' : ''}${sel.k === k || (lit && lit.has(k)) ? ' hi' : ''}" x="${q[0]}" y="${q[1]}" width="${q[2]}" height="${q[3]}"${c ? ` style="fill:${c};fill-opacity:.5"` : ''}/>` + (t ? PA.label(q[0] + q[2] / 2, q[1] + q[3] / 2, t, Math.round(32 * fz(r)), hid ? 'qtxt' : 'atxt', q[2] - 10) : '') + '</g>';
       }
       if (r.brace && step >= 4 || r.brace && !pre) {
         const [x, y, w] = r.brace, m = x + w / 2, k = bid + 'r', v = val(b.brace.v), t = vtxt(s, v), hid = isQ(v), c = col[k];
@@ -108,7 +112,7 @@
         const bw = Math.max(90, (t || 'xx').length * 20 + 30);
         g += `<rect class="${hid ? 'qbox' : 'pa-pv'}${sel.k === k ? ' hi' : ''}" x="${m - bw / 2}" y="${y + 42}" width="${bw}" height="56" rx="12"${c && !hid ? ` style="stroke:${c}"` : ''}/>` + (t ? PA.label(m, y + 71, t, hid ? 36 : 32, hid ? 'qtxt' : 'pa-pt', bw - 12) : PA.label(m, y + 71, pre ? '' : 'total?', 22, 'pa-empty')) + '</g>';
       }
-      if (!pre) g += `<rect class="pa-end" data-end="${b.id}" x="${r.end - 18}" y="${r.y - 8}" width="36" height="${BH + 16}" rx="8"/><line class="bm-grip" x1="${r.end - 4}" x2="${r.end - 4}" y1="${r.y + 24}" y2="${r.y + BH - 24}"/><line class="bm-grip" x1="${r.end + 4}" x2="${r.end + 4}" y1="${r.y + 24}" y2="${r.y + BH - 24}"/>`;
+      if (!pre) g += `<rect class="pa-end" data-end="${b.id}" x="${r.end - 18}" y="${r.y - 8}" width="36" height="${r.bh + 16}" rx="8"/><line class="bm-grip" x1="${r.end - 4}" x2="${r.end - 4}" y1="${r.y + 24}" y2="${r.y + r.bh - 24}"/><line class="bm-grip" x1="${r.end + 4}" x2="${r.end + 4}" y1="${r.y + 24}" y2="${r.y + r.bh - 24}"/>`;
     });
     return g;
   }
@@ -219,7 +223,7 @@
     return s.T.bars.map(b => { const c = clone(b); c.segs.forEach(sg => { sg.v = fill(sg.v); }); if (c.gap) c.gap.v = fill(c.gap.v); if (c.brace) c.brace.v = fill(c.brace.v); return c; });
   }
   const def = {
-    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder',
+    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder', fluid: 'both',
     noSide: true,       // the story (under the picture) needs the full width: the controls never go in a column beside it
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,
@@ -298,13 +302,28 @@
       return h;
     },
     summary: ctx => { const s = ctx.s, c = s.T ? check(s) : null; return { bars: s.bars.map(b => ({ label: b.label, parts: b.segs.map(sg => sg.v), gap: b.gap ? b.gap.v : null, brace: b.brace ? b.brace.v : null })), check: c, show: s.show, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    // the drawing's height with bars bh tall (and the empty workspace grown by `more`)
+    height(s, bh, more) {
+      let y = layout(s.bars, Y0, bh).end + (s.bars.length ? 4 : 0);
+      if (!s.bars.length) y += (s.story ? 180 : 280) + more + 4;
+      y += 6 + 88 + 10;
+      const step = s.all ? 9 : s.show;
+      if (s.T && step > 0) y = layout(s.T.bars, y + 50).end + 16;
+      return y;
+    },
     draw(ctx) {
       const { s, v } = ctx, sel = ctx.sel || {};
-      const L = layout(s.bars, Y0);
+      // laid out for the room's shape (Tim, 4 Dec: the picture fills the tool area): the bars grow taller (or the empty
+      // workspace fills) into the height the room has over the 900-wide drawing
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, Ht = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
+      Object.defineProperty(s, '_bh', { value: BH, writable: true, configurable: true, enumerable: false });
+      let spare = Ht ? Ht - this.height(s, BH, 0) : 0;
+      if (spare > 0 && s.bars.length) s._bh = Math.round(Math.min(200, BH + spare / s.bars.length));
+      const L = lay(s);
       let g = bars2svg(s, L, { sel, col: s.col, lit: ctx.lit || null });
       let y = L.end + (s.bars.length ? 4 : 0);
       // no bars yet: the empty workspace (a tap = a new bar)
-      if (!s.bars.length) { const h0 = s.story ? 180 : 280; g += `<g data-tray="bar"><rect class="pa-ti" x="6" y="${y}" width="${W - 12}" height="${h0}" rx="18" style="stroke:var(--line)"/><text x="${W / 2}" y="${y + h0 / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="pa-empty" pointer-events="none">Tap New bar${s.story ? ', or a name in the story' : ''}</text></g>`; y += h0 + 4; }
+      if (!s.bars.length) { const h0 = (s.story ? 180 : 280) + Math.max(0, Math.floor(spare) - 2); g += `<g data-tray="bar"><rect class="pa-ti" x="6" y="${y}" width="${W - 12}" height="${h0}" rx="18" style="stroke:var(--line)"/><text x="${W / 2}" y="${y + h0 / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="pa-empty" pointer-events="none">Tap New bar${s.story ? ', or a name in the story' : ''}</text></g>`; y += h0 + 4; }
       // the tray: a tap acts (a new bar, a brace for the picked bar, a ? on the picked part); a drag puts it where it drops
       const ty = y + 6, TH = 88;
       g += `<rect class="pa-trayb" x="6" y="${ty}" width="${W - 12}" height="${TH}" rx="16"/>`;
@@ -429,7 +448,7 @@
     },
     // what is under a drawing point: { bar, kind, i } (a row: the bar)
     hit(s, p) {
-      const L = layout(s.bars, Y0), inR = (r, m = 0) => r && p[0] >= r[0] - m && p[0] <= r[0] + r[2] + m && p[1] >= r[1] - m && p[1] <= r[1] + r[3] + m;
+      const L = lay(s), inR = (r, m = 0) => r && p[0] >= r[0] - m && p[0] <= r[0] + r[2] + m && p[1] >= r[1] - m && p[1] <= r[1] + r[3] + m;
       for (const r of L.rows) {
         for (let i = 0; i < r.segs.length; i++) if (inR(r.segs[i])) return { b: r.b, kind: 'seg', i };
         if (inR(r.gap)) return { b: r.b, kind: 'gap', i: 0 };
@@ -464,7 +483,7 @@
       });
       // stretch a bar by its right end (equal parts stay equal)
       PA.drag(ctx, '[data-end]', {
-        start: el => { const s = s0(), b = def.bar(s, +el.dataset.end); if (!b) return null; const L = layout(s.bars, Y0); return { b, u: L.u, x0: L.rows.find(r => r.b === b).end, t0: total(b), saved: false }; },
+        start: el => { const s = s0(), b = def.bar(s, +el.dataset.end); if (!b) return null; const L = lay(s); return { b, u: L.u, x0: L.rows.find(r => r.b === b).end, t0: total(b), saved: false }; },
         move: (st, p) => {
           const s = s0(), b = def.bar(s, st.b.id); if (!b) return;
           let t = Math.max(st.t0 * 0.08, st.t0 + (p[0] - st.x0) / st.u);
@@ -495,8 +514,8 @@
       });
     },
     trayC(ctx, k) { return elC(ctx, `[data-tray="${k}"]`); },
-    segC(ctx, j, i) { const s = ctx.s, L = layout(s.bars, Y0), r = L.rows[clamp(j, 0, L.rows.length - 1)]; if (!r) return null; const q = r.segs[clamp(i, 0, r.segs.length - 1)]; return P2S(ctx, q[0] + q[2] / 2, q[1] + q[3] / 2); },
-    endC(ctx, j) { const s = ctx.s, L = layout(s.bars, Y0), r = L.rows[clamp(j, 0, L.rows.length - 1)]; return r ? P2S(ctx, r.end, r.y + BH / 2) : null; },
+    segC(ctx, j, i) { const s = ctx.s, L = lay(s), r = L.rows[clamp(j, 0, L.rows.length - 1)]; if (!r) return null; const q = r.segs[clamp(i, 0, r.segs.length - 1)]; return P2S(ctx, q[0] + q[2] / 2, q[1] + q[3] / 2); },
+    endC(ctx, j) { const s = ctx.s, L = lay(s), r = L.rows[clamp(j, 0, L.rows.length - 1)]; return r ? P2S(ctx, r.end, r.y + r.bh / 2) : null; },
     help: [
       { demo: 'tap', say: 'Tap New bar in the tray, or drag it up. Or tap a name in the story.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'bar') || elC(ctx, '.wy-f button')] }) },
       { demo: 'drag', say: 'Drag the right end of a bar to make it longer or shorter.', show: ctx => { const a = def.endC(ctx, 0) || def.trayC(ctx, 'bar'); return { pts: [a, [a[0] + 60, a[1]], [a[0] + 110, a[1]]] }; } },

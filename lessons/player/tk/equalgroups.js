@@ -38,12 +38,24 @@
   const eachOf = s => { const c = counts(s); return c.length && c.every(x => x === c[0]) ? c[0] : null; };
   const done = s => s.mode === 'group' ? pileOf(s).length < Math.max(1, s.E) : pileOf(s).length < Math.max(1, s.G);
   let LBL = 22;               // the pile label's size (drawing units): it grows in a small room and with A+
+  let HT = 0;                 // the drawing's height that matches its room's shape (W wide), 0 until the room is known
+  // the plates (and their counters) as big as the room's shape allows (Tim, 4 Dec: the picture fills the tool area): the
+  // plates per row that draw them biggest, the plates as tall as the room's height lets them, the counters about 80% of their cell
   function lay(s) {
     const np = pileOf(s).length, pr = Math.max(1, Math.ceil(np / PER_ROW)), pileH = np ? 42 + LBL + pr * ISP : 24 + LBL;
-    const per = s.G <= 6 ? Math.max(1, s.G) : Math.min(6, Math.ceil(s.G / Math.ceil(s.G / 6))), slot = W / Math.max(per, 3);
-    const mx = Math.max(s.E, ...counts(s), 1), cols = Math.ceil(Math.sqrt(mx)), rows = Math.ceil(mx / cols);
-    const isp = Math.min(ISP, (slot * 0.8) / (cols + 0.6)), R = clamp(Math.max(cols, rows) * isp * 0.62 + 26, 70, slot / 2 - 12);
-    const y0 = PILE.y + pileH + 30, rowH = 2 * R + 34, nR = Math.max(1, Math.ceil(s.G / per));
+    const mx = Math.max(s.E, ...counts(s), 1), cols = Math.ceil(Math.sqrt(mx)), rows = Math.ceil(mx / cols), n = Math.max(cols, rows);
+    const y0 = PILE.y + pileH + 30, G = Math.max(1, s.G);
+    const one = per => {
+      const slot = W / Math.max(per, 3), nR = Math.ceil(G / per);
+      const isp0 = Math.min(ISP, (slot * 0.8) / (cols + 0.6)), R0 = clamp(n * isp0 * 0.62 + 26, 70, slot / 2 - 12);
+      const hFit = HT ? ((HT - y0 - 6) / nR - 34) / 2 : 0, R = Math.max(R0, Math.min(slot / 2 - 12, hFit, 260));
+      const isp = Math.max(isp0, Math.min(slot * 0.9 / (cols + 0.2), (R - 14) / ((n - 1) * 0.707 + 0.55)));
+      return { per, slot, nR, R, isp };
+    };
+    const base = s.G <= 6 ? G : Math.min(6, Math.ceil(G / Math.ceil(G / 6)));
+    let best = one(base);
+    if (HT) for (let nR = 1; nR <= Math.min(4, G); nR++) { const c = one(Math.ceil(G / nR)); if (c.per <= 10 && c.R > best.R * 1.03) best = c; }
+    const { per, slot, nR, R, isp } = best, rowH = 2 * R + 34;
     const plate = k => { const row = Math.floor(k / per), n = Math.min(per, s.G - row * per), col = k % per; return [W / 2 + (col - (n - 1) / 2) * slot, y0 + R + row * rowH]; };
     return { pileH, per, R, isp, plate, H: y0 + nR * rowH + 6, cols };
   }
@@ -157,6 +169,7 @@
       const { s, v } = ctx, sel = ctx.sel || {}, np = pileOf(s).length;
       // the labels are at least 17 px on screen (aimed at 18.5: the controls under the picture take some of the room) (times A+) however small the room draws the picture (tool audit D15, small text)
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, want = 18.5 * (ctx.z || 1), k0 = rm.w > 0 ? rm.w / W : 0;
+      HT = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
       LBL = 22; const H0 = lay(s).H, kPx = k0 > 0 ? Math.min(k0, rm.h > 40 ? rm.h / H0 : k0) : 0;
       LBL = kPx > 0 ? Math.round(clamp(want * 1.08 / kPx, 22, 60)) : 22;
       const L = lay(s), P = posOf(s, L), nfs = kPx > 0 ? clamp(want / kPx, 20, 64) : 20;
@@ -168,7 +181,7 @@
         g += T(cx, cy + L.R + 8 + nfs * 0.5, String(inG(s, k).length), nfs, 'eg-n');   // the count grows with a small room (tool audit D15)
       }
       s.items.forEach(it => {
-        const [x, y] = P[it.id], c = s.col['i' + it.id] || RED, r = it.g < 0 ? IR : Math.min(IR, L.isp * 0.4);
+        const [x, y] = P[it.id], c = s.col['i' + it.id] || RED, r = it.g < 0 ? IR : L.isp * 0.4;
         g += `<g class="eg-it${sel.i === it.id ? ' sel' : ''}" data-i="${it.id}"><circle class="eg-c" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" style="fill:${esc(c)}"/>` +
           `<circle class="eg-shine" cx="${(x - r * 0.32).toFixed(1)}" cy="${(y - r * 0.32).toFixed(1)}" r="${(r * 0.3).toFixed(1)}"/></g>`;
       });

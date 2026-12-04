@@ -18,11 +18,15 @@
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PC = window.AwsajPC; if (!TK || !W1 || !W2 || !PC) return;
   const { clamp, int, NS, P2S, R2S, elC, HELPBTN, size, fracHTML, COLORS } = TK.util;
   // drawing units: the strip (X0, SY, L × SH), its number line (LY), the square (QX, QY, SQ); the grips sit GP past an edge
-  const X0 = 24, L = 1000, SY = 20, SH = 340, LY = SY + SH + 130, SQ = 500, QX = 16, QY = 16, GP = 44, MAXP = 30, MAXC = 12;
+  const X0 = 24, L = 1000, SY = 20, SQ = 500, QX = 16, QY = 16, GP = 44, MAXP = 30, MAXC = 12;
   const SW_A = '#f6c17a', SW_B = '#9ecbe8';
   const RM = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const SQP = { 2: [2, 1], 4: [2, 2], 6: [3, 2], 8: [4, 2], 9: [3, 3], 12: [4, 3], 16: [4, 4] };
   const FOLDM = f => { const t = String(f).toLowerCase(); return /half|^2$/.test(t) ? 2 : /third|^3$/.test(t) ? 3 : /quarter|^4$/.test(t) ? 4 : /fifth|^5$/.test(t) ? 5 : int(t, 2); };
+  // the strip's height grows to its room's shape (Tim, 4 Dec: the picture fills the tool area): kept on the state out of
+  // its JSON (s._sh, not enumerable), 340 until the room is known; the number line sits LY under the strip
+  const SHf = s => s._sh || 340, LYf = s => SY + SHf(s) + 130;
+  let sqNow = false;      // the drawn paper is a square: no room fit (the frame may put the controls beside it)
   const gcd = (a, b) => b ? gcd(b, a % b) : a;
   const cnt = s => [...s.on].filter(x => x !== '0').length;
   const FW = m => m === 2 ? 'half' : m === 3 ? '3' : String(m);
@@ -30,6 +34,17 @@
   const factor = n => { const out = []; for (const m of [2, 3, 5]) while (n > 1 && n % m === 0) { out.push(m); n /= m; } return n === 1 && out.length ? out : null; };
   const def = {
     key: 'paperfold', title: 'Paper folding', icon: '📄', place: 'tab', kit: 'Fractions', headH: 0, winId: 'p-paperfold',
+    // a strip is a wide model: the controls go under it and it is laid out for its room; a square keeps a square fit
+    ctrlAt: ctx => ctx.s.sq ? undefined : 'under',
+    get fluid() { return sqNow ? undefined : 'both'; },
+    // the strip as tall as the room's shape allows (the picture keeps L wide)
+    fitRoom(ctx) {
+      const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      const set = v => Object.defineProperty(s, '_sh', { value: v, writable: true, configurable: true, enumerable: false });
+      if (s.sq || !(rm.w > 40 && rm.h > 40)) return set(340);
+      const W = X0 + L + GP + 40, extra = s.line && !this.folded(s) ? SY + 130 + 112 : SY + 34;
+      set(Math.round(clamp(W * rm.h / rm.w - extra, 200, 760)));
+    },
     swatches: [[SW_A, 'Orange pencil'], [SW_B, 'Blue pencil']].concat(COLORS),
     winW: (ctx, AW) => Math.min(AW * 0.62, ctx.s.sq ? 720 : 1000),
     init(cfg) {
@@ -186,16 +201,17 @@
     // ------------------------------------------------------------- picture
     rects(s) {               // the parts as rectangles in drawing units (open paper)
       if (s.sq) { const w = SQ / s.c, h = SQ / s.r, out = []; for (let y = 0; y < s.r; y++) for (let x = 0; x < s.c; x++) out.push([QX + x * w, QY + y * h, w, h]); return out; }
-      const w = L / s.p; return Array.from({ length: s.p }, (_, i) => [X0 + i * w, SY, w, SH]);
+      const w = L / s.p; return Array.from({ length: s.p }, (_, i) => [X0 + i * w, SY, w, SHf(s)]);
     },
     // tight around the paper (and its grips): the picture fills the tool
-    geo(s) { return s.sq ? { W: QX + SQ + GP + 40, H: QY + SQ + GP + 40 } : { W: X0 + L + GP + 40, H: s.line && !this.folded(s) ? LY + 112 : SY + SH + 34 }; },
+    geo(s) { return s.sq ? { W: QX + SQ + GP + 40, H: QY + SQ + GP + 40 } : { W: X0 + L + GP + 40, H: s.line && !this.folded(s) ? LYf(s) + 112 : SY + SHf(s) + 34 }; },
     fillOf(ctx, i, v) { const s = ctx.s; if (s.col['p' + i]) return s.col['p' + i]; return v & 1 ? SW_A : SW_B; },
     draw(ctx) {
+      sqNow = !!ctx.s.sq; this.fitRoom(ctx);
       const { s, v } = ctx, { W, H } = this.geo(s), an = RM() ? null : ctx._anim; ctx._anim = null;
       let g = '';
       if (this.folded(s)) {
-        const fw = s.sq ? SQ / s.fc : L / s.f, fh = s.sq ? SQ / s.fr : SH, x = s.sq ? QX : X0, y = s.sq ? QY : SY, n = Math.min(6, s.sq ? s.fc * s.fr : s.f);
+        const fw = s.sq ? SQ / s.fc : L / s.f, fh = s.sq ? SQ / s.fr : SHf(s), x = s.sq ? QX : X0, y = s.sq ? QY : SY, n = Math.min(6, s.sq ? s.fc * s.fr : s.f);
         g += `<g data-folded="1" class="pf-fold${ctx.sel && ctx.sel.folded ? ' sel' : ''}">`;
         for (let k = n - 1; k >= 0; k--) g += `<rect class="pf-paper${k ? ' under' : ''}" x="${x + k * 5}" y="${y + k * 5}" width="${fw}" height="${fh}" rx="4"/>`;
         g += `<rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${Math.max(fw + 40, 120)}" height="${fh + 40}" rx="12"/>` +
@@ -208,22 +224,23 @@
       } else {
         const R = this.rects(s), a = [...s.on].map(Number);
         if (s.sq) g += `<rect class="pf-paper" x="${QX}" y="${QY}" width="${SQ}" height="${SQ}" rx="4"/>`;
-        else g += `<rect class="pf-paper" x="${X0}" y="${SY}" width="${L}" height="${SH}" rx="4"/>`;
+        else g += `<rect class="pf-paper" x="${X0}" y="${SY}" width="${L}" height="${SHf(s)}" rx="4"/>`;
         R.forEach(([x, y, w, h], i) => {
           const on = a[i], sel = ctx.sel && ctx.sel.part === i;
           g += `<g data-part="${i}"${sel ? ' class="sel"' : ''}><rect class="pf-part" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
           if (on & 1 || (on && !s.sq)) g += `<rect class="pf-sh" x="${x + 2}" y="${y + 2}" width="${w - 4}" height="${h - 4}" style="fill:${s.sq ? (s.col['p' + i] || SW_A) : this.fillOf(ctx, i, 1)}"/>`;
           if (s.sq && on & 2) g += `<rect class="pf-sh b" x="${x + 2}" y="${y + 2}" width="${w - 4}" height="${h - 4}" style="fill:${SW_B}"/>`;
           if (sel) g += `<rect class="pf-selr" x="${x + 3}" y="${y + 3}" width="${w - 6}" height="${h - 6}"/>`;
-          if (!s.sq && s.lab && s.p > 1 && w >= 56) g += `<g class="pc-onsh">${PC.fracSVG(x + w / 2, y + h / 2, 1, s.p, Math.min(48, w * 0.42))}</g>`;
+          if (!s.sq && s.lab && s.p > 1 && w >= 56) g += `<g class="pc-onsh">${PC.fracSVG(x + w / 2, y + h / 2, 1, s.p, Math.min(Math.max(48, h * 0.15), w * 0.42, 80))}</g>`;
           g += '</g>';
         });
         if (s.sq) { for (let i = 1; i < s.c; i++) g += `<line class="pf-crease" x1="${QX + i * SQ / s.c}" x2="${QX + i * SQ / s.c}" y1="${QY}" y2="${QY + SQ}"/>`; for (let i = 1; i < s.r; i++) g += `<line class="pf-crease" y1="${QY + i * SQ / s.r}" y2="${QY + i * SQ / s.r}" x1="${QX}" x2="${QX + SQ}"/>`; }
-        else for (let i = 1; i < s.p; i++) g += `<line class="pf-crease" x1="${X0 + i * L / s.p}" x2="${X0 + i * L / s.p}" y1="${SY}" y2="${SY + SH}"/>`;
+        else for (let i = 1; i < s.p; i++) g += `<line class="pf-crease" x1="${X0 + i * L / s.p}" x2="${X0 + i * L / s.p}" y1="${SY}" y2="${SY + SHf(s)}"/>`;
         if (!s.sq && s.line) {
+          const LY = LYf(s);
           g += `<g data-line="1"><rect class="w2-hit" x="${X0 - 30}" y="${LY - 40}" width="${L + 60}" height="110" rx="14"/><line class="pf-nl" x1="${X0}" x2="${X0 + L}" y1="${LY}" y2="${LY}"/>`;
           for (let i = 0; i <= s.p; i++) { const x = X0 + i * L / s.p;
-            g += `<line class="pf-guide" x1="${x}" x2="${x}" y1="${SY + SH}" y2="${LY}"/><line class="pf-tick" x1="${x}" x2="${x}" y1="${LY - 16}" y2="${LY + 16}"/>`;
+            g += `<line class="pf-guide" x1="${x}" x2="${x}" y1="${SY + SHf(s)}" y2="${LY}"/><line class="pf-tick" x1="${x}" x2="${x}" y1="${LY - 16}" y2="${LY + 16}"/>`;
             if (i === 0 || i === s.p) g += `<text class="pc-t" x="${x}" y="${LY + 48}" font-size="40" text-anchor="middle" dominant-baseline="middle">${i ? 1 : 0}</text>`;
             else if (s.p <= 16) g += PC.fracSVG(x, LY + 60, i, s.p, s.p > 10 ? 24 : 32); }
           g += '</g>';
@@ -238,9 +255,9 @@
       size(ctx, W, H);
     },
     grips(s) {
-      const fd = this.folded(s), fw = s.sq ? SQ / s.fc : L / s.f, fh = s.sq ? SQ / s.fr : SH;
+      const fd = this.folded(s), fw = s.sq ? SQ / s.fc : L / s.f, fh = s.sq ? SQ / s.fr : SHf(s);
       if (s.sq) return [[QX + (fd ? fw : SQ) + GP, QY + (fd ? fh : SQ) / 2, 'c'], [QX + (fd ? fw : SQ) / 2, QY + (fd ? fh : SQ) + GP, 'r']];
-      return [[X0 + (fd ? fw : L) + GP, SY + SH / 2, 'c']];
+      return [[X0 + (fd ? fw : L) + GP, SY + SHf(s) / 2, 'c']];
     },
     // ------------------------------------------------------------- parts
     parts: '[data-part], [data-grip], [data-folded], [data-line]',
@@ -267,9 +284,9 @@
     mount(ctx) {
       W1.gestures(ctx, {
         grab: el => { const g = el.closest && el.closest('[data-grip]'); return g ? { grip: g.dataset.grip } : null; },
-        over: (ref, p) => { const s = ctx.s, gp = this.grips(s).find(x => x[2] === ref.grip); const far = ref.grip === 'r' ? gp[1] - p[1] : gp[0] - p[0], span = ref.grip === 'r' ? (s.sq ? SQ / s.fr : SH) : (s.sq ? SQ / s.fc : L / s.f);
+        over: (ref, p) => { const s = ctx.s, gp = this.grips(s).find(x => x[2] === ref.grip); const far = ref.grip === 'r' ? gp[1] - p[1] : gp[0] - p[0], span = ref.grip === 'r' ? (s.sq ? SQ / s.fr : SHf(s)) : (s.sq ? SQ / s.fc : L / s.f);
           return far > span * 0.4 ? { text: 'Let go to fold it in half', go: true } : { text: 'Drag it over to the other edge' }; },
-        drop: (ref, p) => { const s = ctx.s, gp = this.grips(s).find(x => x[2] === ref.grip); const far = ref.grip === 'r' ? gp[1] - p[1] : gp[0] - p[0], span = ref.grip === 'r' ? (s.sq ? SQ / s.fr : SH) : (s.sq ? SQ / s.fc : L / s.f);
+        drop: (ref, p) => { const s = ctx.s, gp = this.grips(s).find(x => x[2] === ref.grip); const far = ref.grip === 'r' ? gp[1] - p[1] : gp[0] - p[0], span = ref.grip === 'r' ? (s.sq ? SQ / s.fr : SHf(s)) : (s.sq ? SQ / s.fc : L / s.f);
           if (far > span * 0.4) return ctx.act(() => this.fold(ctx, 2, ref.grip === 'r' ? 'r' : 'c')); ctx.draw(); },
         paint: (g, el, first) => { const pp = el.closest && el.closest('[data-part]'); if (!pp || this.folded(ctx.s)) return; const i = +pp.dataset.part, a = [...ctx.s.on].map(Number);
           if (first) { ctx.save(); g.to = a[i] ? 0 : 1; g.seen = {}; } if (g.seen[i]) return; g.seen[i] = 1;
@@ -281,7 +298,7 @@
     partC(ctx, i) { const r = this.rects(ctx.s)[clamp(i, 0, (ctx.s.sq ? ctx.s.c * ctx.s.r : ctx.s.p) - 1)]; return P2S(ctx, r[0] + r[2] / 2, r[1] + r[3] / 2); },
     help: [
       { demo: 'tap', say: 'Tap the round grip to fold the paper in half. Or drag it over to the other edge.', show: ctx => ({ tap: true, pts: [def.gripC(ctx)] }) },
-      { demo: 'tap', say: 'Tap the folded paper to open it. Count the equal parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, ctx.s.sq ? QX + 60 : X0 + 60, ctx.s.sq ? QY + 60 : SY + SH / 2)] }) },
+      { demo: 'tap', say: 'Tap the folded paper to open it. Count the equal parts.', show: ctx => ({ tap: true, pts: [P2S(ctx, ctx.s.sq ? QX + 60 : X0 + 60, ctx.s.sq ? QY + 60 : SY + SHf(ctx.s) / 2)] }) },
       { demo: 'tap', say: 'Tap a part to shade it. Tap it again to rub it out.', show: ctx => ({ tap: true, pts: [def.partC(ctx, 0)] }) },
       { demo: 'paint', say: 'Drag across parts to shade them.', show: ctx => ({ pts: [def.partC(ctx, 0), def.partC(ctx, 2)] }) },
       { demo: 'step', say: 'Use − and + under the picture to fold into more or fewer equal parts.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="p"][data-cd="1"]') || elC(ctx, '[data-cc="c"][data-cd="1"]')] }) },

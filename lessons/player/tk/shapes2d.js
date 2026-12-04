@@ -113,19 +113,38 @@
   const nameOf = sh => sh.label || NAMES[sh.n] || sh.n;
   const nice = n => (NAMES[n] || n);
   const listOf = v => Array.isArray(v) ? v : (typeof v === 'string' && v.trim() ? v.split(',').map(x => x.trim()).filter(Boolean) : []);
+  // the shapes in rows; with the room's shape known (s.fitRa: its width over its height, kept with the shapes' places) the
+  // shapes per row that draw them biggest, each as big as its cell and the room's height allow (Tim, 4 Dec: the picture
+  // fills the tool area)
   function layout(s) {
-    const n = s.shapes.length, per = n <= 4 ? Math.max(1, n) : Math.ceil(n / 2), rows = Math.ceil(n / per), cw = W / Math.max(per, 2);
-    const R = Math.min(98, cw * 0.3), rowH = 2 * R * 1.2 + 120;
-    return { R, cw, per, rowH, H: rows * rowH + 20, at: i => [cw * ((i % per) + 0.5) + (W - cw * per) / 2, 70 + Math.floor(i / per) * rowH + R * 1.2] };
+    const n = s.shapes.length, ra = s.fitRa || 0, per0 = n <= 4 ? Math.max(1, n) : Math.ceil(n / 2);
+    const one = per => {
+      const rows = Math.ceil(n / per), cw = W / Math.max(per, 2), R0 = Math.min(98, cw * 0.3);
+      if (!ra) return { per, rows, cw, R: R0, rowH: 2 * R0 * 1.2 + 120, top: 70 + R0 * 1.2 };
+      const Rh = ((W / ra - 20) / rows - 104) / 2.42, R = clamp(Rh, Math.min(R0, 70), Math.min(cw * 0.4, 200));
+      return { per, rows, cw, R, rowH: 2.42 * R + 104, top: 1.42 * R + 24 };
+    };
+    let L = one(per0);
+    if (ra) for (let rows = 1; rows <= Math.min(3, n); rows++) { const c = one(Math.ceil(n / rows)); if (c.R > L.R * 1.03) L = c; }
+    const { R, cw, per, rowH, rows, top } = L;
+    return { R, cw, per, rowH, H: rows * rowH + 20, at: i => [cw * ((i % per) + 0.5) + (W - cw * per) / 2, top + Math.floor(i / per) * rowH] };
   }
   function place(s) { const L = layout(s); s.R = L.R; s.H = L.H; s.shapes.forEach((sh, i) => { [sh.x, sh.y] = L.at(i); }); }
+  // a new room: the shapes in their places in the rows go to their new places, a shape moved elsewhere keeps its place
+  // (its height scaled with the drawing)
+  function refit(s, ra) {
+    const old = layout(s); s.fitRa = Math.round(ra * 100) / 100;
+    const L = layout(s); if (Math.abs(L.R - s.R) < 0.5 && Math.abs(L.H - s.H) < 0.5) return;
+    s.shapes.forEach((sh, i) => { const [ox, oy] = old.at(i); if (Math.hypot(sh.x - ox, sh.y - oy) < 3) [sh.x, sh.y] = L.at(i); else sh.y = sh.y * L.H / (s.H || L.H); });
+    s.R = L.R; s.H = L.H;
+  }
   const world = (s, sh) => { const c = Math.cos(sh.rot * D2R), sn = Math.sin(sh.rot * D2R), R = s.R; return p => [sh.x + R * (p[0] * c - p[1] * sn), sh.y + R * (p[0] * sn + p[1] * c)]; };
   const P2 = pts => pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
   const handleAt = (s, sh) => { const a = sh.rot * D2R, d = s.R * 1.42; return [sh.x + d * Math.sin(a), sh.y - d * Math.cos(a)]; };
   const toggle = (a, x) => { const i = a.indexOf(x); if (i >= 0) a.splice(i, 1); else a.push(x); };
 
   const def = {
-    key: 'shapes2d', title: '2D shapes', icon: '⬠', place: 'tab', kit: 'Shapes', headH: 0, winId: 'p-shapes2d',
+    key: 'shapes2d', title: '2D shapes', icon: '⬠', place: 'tab', kit: 'Shapes', headH: 0, winId: 'p-shapes2d', fluid: 'both',
     winW: (ctx, AW) => Math.min(880, AW * 0.5),
     init(cfg) {
       let list = cfg.shapes != null ? listOf(cfg.shapes) : cfg.shape != null ? [cfg.shape] : cfg.name != null ? [cfg.name] : ['square', 'rectangle', 'triangle', 'circle'];
@@ -225,6 +244,7 @@
     clearCols(s, i) { Object.keys(s.col).forEach(id => { if (id === 'f' + i || id.startsWith('s' + i + '_') || id.startsWith('v' + i + '_')) delete s.col[id]; }); },
     summary: ctx => ({ shapes: ctx.s.shapes.map(sh => ({ name: nameOf(sh), rot: sh.rot, sides: sh.sm.length, corners: sh.vm.length, sym: sh.sym })), current: ctx.s.cur, coloured: Object.keys(ctx.s.col).length, ink: ctx.s.ink.length }),
     draw(ctx) {
+      { const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }; if (rm.w > 40 && rm.h > 40) refit(ctx.s, rm.w / rm.h); }
       const { s, v } = ctx, R = s.R, sel = ctx.sel || {}, H = Math.max(s.H, ...s.shapes.map(sh => sh.y + R * 1.7));
       let g = `<rect class="sh-bg" data-bg="1" x="0" y="0" width="${W}" height="${H}"/>`;
       s.shapes.forEach((sh, i) => {
@@ -265,7 +285,7 @@
           if (on) h += badge(out(p, 32), sh.vm.indexOf(j) + 1, VXC);
           h += `<circle class="sh-vx" data-v="${j}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="18"/>`;
         });
-        const by = Math.max(...poly.map(p => p[1])) + (sh.sm.length || sh.vm.length ? 62 : 38), name = nameOf(sh), fs = clamp((layout(s).cw - 16) / (name.length * 0.56), 16, 28);
+        const name = nameOf(sh), fs = clamp((layout(s).cw - 16) / (name.length * 0.56), 16, 28 * clamp(R / 98, 1, 1.3)), by = Math.max(...poly.map(p => p[1])) + (sh.sm.length || sh.vm.length ? 42 : 20) + fs * 0.7;
         if (s.hideNames && !ctx.shown('n' + i)) h += `<g data-q="n${i}"><rect class="qbox" x="${sh.x - 46}" y="${by - 22}" width="92" height="44" rx="10"/>${T(sh.x, by + 1, '?', 28, 'qtxt')}</g>`;
         else h += T(sh.x.toFixed(1), by.toFixed(1), name, fs.toFixed(1), cur ? 't-acc' : 't-ink');
         if (cur) { const [hx, hy] = handleAt(s, sh), a = sh.rot * D2R, e = [sh.x + s.R * 1.08 * Math.sin(a), sh.y - s.R * 1.08 * Math.cos(a)];
