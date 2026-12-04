@@ -162,7 +162,7 @@
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
     const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
-      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
+      choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
       work: typeof it.work === 'string' ? it.work : null };
@@ -239,8 +239,9 @@
       return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
         body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
     }
-    const fm = o.kind === 'fraction' && /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || ''));
-    if (fm) ans = `<div class="pp-aline">${fm[1] ? digitBox(fm[1].length, fm[1], true) : ''}<span class="pp-fbox">${digitBox(fm[2].length, fm[2], true)}<b></b>${digitBox(fm[3].length, fm[3], true)}</span></div>`;
+    // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
+    const fb = o.kind === 'fraction' && o.frac_boxes, fk = key ? /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || '')) || [] : [];
+    if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
     else if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
     else if (o.answer_line) ans = `<div class="pp-aline">${esc(o.answer_line).replace(/_{3,}/, digitBox(o.boxes, kd, true))}</div>`;

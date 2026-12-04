@@ -554,6 +554,8 @@ def _item(n, c, slug, kind):
             it['answer_full'] = ans_text(c)
     elif t == 'fraction':
         it.update(kind='fraction', answer=a['value'], paper_answer=a['value'])
+        m = re.match(r'\s*(?:(\d+)\s+)?(\d+)\s*/\s*(\d+)\s*$', str(a['value']))
+        if m: it['frac_boxes'] = [len(m.group(1) or ''), len(m.group(2)), len(m.group(3))]   # whole, top, bottom: stacked boxes
     elif t == 'work':
         it.update(kind={'circle': 'circle', 'number': 'number'}.get(a['kind'], 'text'), work=a['work'], answer=a['value'],
                   paper_answer=a['value'], answer_full=a['full'])
