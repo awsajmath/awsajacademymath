@@ -25,7 +25,7 @@
    "ask": "What are the coordinates of point A?",
    "look_for": {
     "right": "1: 56 · 2: (3, 2) · 3: 29 · 4: 5,913",
-    "mistake": "Writing (2, 3)."
+    "mistake": "Writes (2, 3): reads up before across."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 3/4 in twelfths?",
    "look_for": {
     "right": "5: 9/12 · 6: 6 · 7: 3",
-    "mistake": "Writes 3/12 for A: changes the denominator but not the numerator."
+    "mistake": "Item 5: writes 3/12: changes the denominator but not the numerator."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is a common factor of 6 and 9?",
    "look_for": {
     "right": "5: 9/12 · 6: 6 · 7: 3",
-    "mistake": "Circles 2 for C: 2 goes into 6, but not into 9."
+    "mistake": "Item 7: circles 2: 2 goes into 6, but not into 9."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 6/9 simplified?",
    "look_for": {
     "right": "÷ 3: 6/9 = 2/3",
-    "mistake": "Writing 3/4.5 by halving."
+    "mistake": "Writes 2/9: divides the top by 3 but not the bottom."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 12/16 simplified?",
    "look_for": {
     "right": "÷ 2: 6/8 , ÷ 2 again: 3/4 (or ÷ 4 in one step)",
-    "mistake": "Stopping at 6/8."
+    "mistake": "Writes 6/8: divides by 2 once and stops before the simplest form."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. ÷ 5 top and bottom: 35/40 = 7/8 . Tiny divided 40 by 4.",
-    "mistake": "Agreeing with 7/10."
+    "mistake": "Circles Yes: does not see that Tiny divided 35 by 5 but 40 by 4."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which fraction is in its simplest form?",
    "look_for": {
     "right": "1: 2/4 = 1/2 · 2: ÷ 3: 3/9 = 1/3 · 3: ÷ 2: 4/10 = 2/5 · 4: ÷ 5: 10/15 = 2/3 · 5: 5/9 (5 and 9 have no common factor but 1)",
-    "mistake": "Choosing a fraction that can still be divided."
+    "mistake": "Item 5: circles 6/8: 6 and 8 can still be divided by 2."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 18/24 simplified?",
    "look_for": {
     "right": "÷ 6: 18/24 = 3/4",
-    "mistake": "Stopping at 9/12."
+    "mistake": "Writes 9/12: divides by 2 once and stops before the simplest form."
    }
   },
   {

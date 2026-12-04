@@ -34,7 +34,7 @@
    "ask": "What undoes × 5?",
    "look_for": {
     "right": "5: 15 · 6: ÷ 5 · 7: 10 (2 + 8)",
-    "mistake": "Choosing × 5 again."
+    "mistake": "Says − 5: undoes × with the wrong operation."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 8 + 3?",
    "look_for": {
     "right": "11, then 1. The input is 1.",
-    "mistake": "Undoing in the wrong order or using the same steps."
+    "mistake": "Writes 15: does + 10 and − 3 again instead of undoing them."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 2 × 5 + 2?",
    "look_for": {
     "right": "1: 10, then 12 · 2: 19 − 4 = 15, 15 ÷ 3 = 5. The input is 5. · 3: × 10 · + 10 · × 4",
-    "mistake": "Doing + 2 first."
+    "mistake": "Item 1: writes 20: does + 2 before × 5."
    }
   },
   {
