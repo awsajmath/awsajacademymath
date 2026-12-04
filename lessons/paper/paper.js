@@ -74,22 +74,35 @@
      this paper; nothing else on the page changes, and the page is fitted again. */
   const FKEY = g => 'awsajFluency:' + g + ':' + (Q.get('class') || 'my class');
   const fOffset = g => { try { return parseInt(localStorage.getItem(FKEY(g)) || '0', 10) || 0; } catch (e) { return 0; } };
+  // the grade's ladder: paper.fluency.ladder, else lessons/papers/fluency/<grade>.json (warmups-all, awsaj-fluency/1) for a
+  // warm-up or homework with a fluency row
+  function ladderUrl(F) {
+    const g = F.generic; if (!g || !F.items.some(it => it.fluency)) return '';
+    if (g.fluency && g.fluency.ladder) return g.fluency.ladder;
+    return /^(PK|K|G[1-5])$/i.test(g.grade || '') && /warm|home/i.test(g.kind || g.title || '') ? 'lessons/papers/fluency/' + String(g.grade).toUpperCase() + '.json' : '';
+  }
   function applyFluency(F, ladder) {
-    const fl = F.generic && F.generic.fluency; if (!fl || !ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
-    const g = String(ladder.grade || F.generic.grade || ''), max = ladder.levels.length, base = Math.max(1, Math.min(max, +fl.level || 1));
+    const P = F.generic || {}; if (!ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
+    const max = ladder.levels.length, slug = (String(P.lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1];
+    // the lesson's own level: paper.fluency.level, else the ladder's lessons map, else from the paper's fluency week
+    const own = (P.fluency && +P.fluency.level) || (ladder.lessons && slug && +ladder.lessons[slug]) || (P.fluency_week && Math.ceil(P.fluency_week / 2)) || 0;
+    if (!own) return null;
+    const g = String(ladder.grade || P.grade || ''), base = Math.max(1, Math.min(max, own));
     const lv = Math.max(1, Math.min(max, base + fOffset(g))), L = ladder.levels[lv - 1] || {};
     const info = { grade: g, base, level: lv, max, name: L.name || '' };
     const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
-    if (lv === base || !row.length || !(L.items || []).length) return info;
+    // Support keeps the Support pool (its pictures and number ranges)
+    const src = /support/i.test(P.level || '') && (L.items_support || []).length ? L.items_support : L.items || [];
+    if (lv === base || !row.length || !src.length) return info;
     // a fixed order for this paper (a small seeded shuffle), then as many as the row has
     let seed = [...String(F.generic.title || '') + String(F.generic.subtitle || '') + lv].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
-    const pool = L.items.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    const pool = src.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
     row.forEach((ix, k) => { const old = F.items[ix], nw = pool[k % pool.length];
       F.items[ix] = Object.assign({}, nw, { n: old.n, id: (old.id || 'f') + '-L' + lv, _sec: old._sec, _col: old._col, fluency: nw.fluency || { stage: L.stages && L.stages[0] } }); });
     return info;
   }
-  const fluencyBar = (info, print) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
-    `<span><b>Fluency row</b> level ${info.level} of ${info.max}${info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
+  const fluencyBar = (info, print, small) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}${small ? ' pp-flu-s' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
+    `<span>${small ? `Level ${info.level}` : `<b>Fluency row</b> level ${info.level} of ${info.max}`}${small ? '' : info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
     `<button type="button" data-flu="-1"${info.level <= 1 ? ' disabled' : ''}>Easier</button><button type="button" data-flu="0"${info.level === info.base ? ' disabled' : ''}>Same</button>` +
     `<button type="button" data-flu="1"${info.level >= info.max ? ' disabled' : ''}>Harder</button></div>`;
   // a press: one more level (from where it is now), or back to the lesson's level; then the page is built and fitted again
@@ -504,7 +517,7 @@
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
+      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
@@ -876,7 +889,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
     if (!F || !F.items.length) return fail('This paper has no questions yet.');
     let flu = null;
-    if (F.generic && F.generic.fluency && F.generic.fluency.ladder) { try { const x = new XMLHttpRequest(); x.open('GET', site(F.generic.fluency.ladder), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
+    if (ladderUrl(F)) { try { const x = new XMLHttpRequest(); x.open('GET', site(ladderUrl(F)), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
     printPage(d, F, isKey, flu);
     return;
   }
@@ -900,7 +913,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const cells = F.generic ? null : await paperCells(F, F.items.length, isKey);
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
     let flu = null;
-    if (F.generic && F.generic.fluency && F.generic.fluency.ladder) { try { flu = applyFluency(F, await getJSON(site(F.generic.fluency.ladder))); } catch (e) { flu = null; } }
+    if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
     const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu);
     document.open(); document.write(html); document.close();
   })();
