@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 6 sevenths shared between 2?",
    "look_for": {
-    "right": "A: 2 · B: 3 sevenths · C: 3/5",
+    "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
     "mistake": "Writing 3 fourteenths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What fraction is shaded?",
    "look_for": {
-    "right": "A: 2 · B: 3 sevenths · C: 3/5",
+    "right": "5: 2 · 6: 3 sevenths · 7: 3/5",
     "mistake": "Writes 3/2 for C: puts the shaded parts over the unshaded parts."
    }
   },

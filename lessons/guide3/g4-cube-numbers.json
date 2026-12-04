@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 3 squared?",
    "look_for": {
-    "right": "A: 9 · B: 36 · C: 64",
+    "right": "5: 9 · 6: 36 · 7: 64",
     "mistake": "Writes 6: multiplies 3 × 2."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 3 squared?",
    "look_for": {
-    "right": "A: 9 · B: 36 · C: 64",
+    "right": "5: 9 · 6: 36 · 7: 64",
     "mistake": "Writes 6: multiplies 3 × 2."
    }
   },

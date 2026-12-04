@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 − 8?",
    "look_for": {
-    "right": "A: −2 · B: −3 · C: −3 °C",
+    "right": "5: −2 · 6: −3 · 7: −3 °C",
     "mistake": "Writes 3: does 8 − 5 instead and does not go past 0."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What number comes between −3 and −1?",
    "look_for": {
-    "right": "A: −2 · B: −3 · C: −3 °C",
+    "right": "5: −2 · 6: −3 · 7: −3 °C",
     "mistake": "Writing 2 without the minus sign."
    }
   },

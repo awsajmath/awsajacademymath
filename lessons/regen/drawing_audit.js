@@ -113,6 +113,12 @@ async function auditPage(page, type, items) {
         const tr = [...rng.getClientRects()].filter((x) => x.width > 0)[0];
         if (tr && (tr.left < j.r.l - 1 || tr.right > j.r.r + 1)) add('box', 'digit "' + d.textContent + '" outside its box');
       }));
+      // a box drawn in the picture (meta.slots) must fit its slot
+      body.querySelectorAll('foreignObject').forEach((fo) => {
+        const fr = R2(fo.getBoundingClientRect()), jb = fo.querySelector('.jb'); if (!jb) return;
+        const r = R2(jb.getBoundingClientRect());
+        if (r.l < fr.l - 1 || r.r > fr.r + 1 || r.t < fr.t - 1 || r.b > fr.b + 1) add('box', 'answer box runs out of its place in the picture');
+      });
       for (let a = 0; a < jbs.length; a++) for (let b = a + 1; b < jbs.length; b++) if (inter(jbs[a].r, jbs[b].r) > 4) add('box', 'answer boxes overlap');
     });
     const sheet = document.querySelector('#sheet').getBoundingClientRect();

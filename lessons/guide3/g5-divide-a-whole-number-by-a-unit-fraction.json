@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many quarters make 1 whole?",
    "look_for": {
-    "right": "A: 4 · B: 3 · C: 15",
+    "right": "5: 4 · 6: 3 · 7: 15",
     "mistake": "Says 1 for A: counts the whole as 1 part, not 4 quarters."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many thirds make 1 whole?",
    "look_for": {
-    "right": "A: 4 · B: 3 · C: 15",
+    "right": "5: 4 · 6: 3 · 7: 15",
     "mistake": "Writes 1/3 for B: names one part, not how many thirds fit in 1."
    }
   },

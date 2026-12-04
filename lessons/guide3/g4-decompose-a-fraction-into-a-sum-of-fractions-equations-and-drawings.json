@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 5 = 2 + ___?",
    "look_for": {
-    "right": "A: 3 eighths (3/8) · B: 5/5 · C: 3",
+    "right": "5: 3 eighths (3/8) · 6: 5/5 · 7: 3",
     "mistake": "Writes 7: adds 5 + 2."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 5 = 2 + ___?",
    "look_for": {
-    "right": "A: 3 eighths (3/8) · B: 5/5 · C: 3",
+    "right": "5: 3 eighths (3/8) · 6: 5/5 · 7: 3",
     "mistake": "Writes 7: adds 5 + 2."
    }
   },

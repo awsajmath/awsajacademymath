@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
-    "right": "A: 60 · B: 60 · C: 7",
+    "right": "5: 60 · 6: 60 · 7: 7",
     "mistake": "Says 100: thinks time uses tens."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
-    "right": "A: 60 · B: 60 · C: 7",
+    "right": "5: 60 · 6: 60 · 7: 7",
     "mistake": "Says 100: thinks time uses tens."
    }
   },

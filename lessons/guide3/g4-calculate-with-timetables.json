@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 09:50 + 20 minutes?",
    "look_for": {
-    "right": "A: 10:10 · B: 6 · C: a) 5 pm",
+    "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
     "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 09:50 + 20 minutes?",
    "look_for": {
-    "right": "A: 10:10 · B: 6 · C: a) 5 pm",
+    "right": "5: 10:10 · 6: 6 · 7: a) 5 pm",
     "mistake": "Writes 09:70: does not change 60 minutes to 1 hour."
    }
   },

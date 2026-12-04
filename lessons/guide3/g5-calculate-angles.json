@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 180 − 98?",
    "look_for": {
-    "right": "A: 82 · B: 85 · C: b) 180°",
+    "right": "5: 82 · 6: 85 · 7: b) 180°",
     "mistake": "Writes 92 for A: counts on 2 to 100, then 90 (not 80) to 180."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What do angles on a straight line add to?",
    "look_for": {
-    "right": "A: 82 · B: 85 · C: b) 180°",
+    "right": "5: 82 · 6: 85 · 7: b) 180°",
     "mistake": "Circles 360° for C: mixes up a straight line and a full turn."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 3 rows of 5 is ___?",
    "look_for": {
-    "right": "A: 8 · B: 24 · C: 15",
+    "right": "5: 8 · 6: 24 · 7: 15",
     "mistake": "Writes 8: adds 3 + 5."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 3 rows of 5 is ___?",
    "look_for": {
-    "right": "A: 8 · B: 24 · C: 15",
+    "right": "5: 8 · 6: 24 · 7: 15",
     "mistake": "Writes 8: adds 3 + 5."
    }
   },

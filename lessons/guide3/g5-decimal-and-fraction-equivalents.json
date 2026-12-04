@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 2/5 in tenths?",
    "look_for": {
-    "right": "A: 0.7 · B: 4/10 · C: 0.5",
+    "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
     "mistake": "Writes 2/10 for B: changes the denominator but not the numerator."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 1/2 as a decimal?",
    "look_for": {
-    "right": "A: 0.7 · B: 4/10 · C: 0.5",
+    "right": "5: 0.7 · 6: 4/10 · 7: 0.5",
     "mistake": "Writes 1.2 for C: writes the 1 and the 2 of 1/2 as a decimal."
    }
   },

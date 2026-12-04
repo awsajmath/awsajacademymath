@@ -3,28 +3,29 @@
   "strand": "addition-subtraction",
   "rules_file": "lessons/regen/strands/addsub_rules.json",
   "problems": 1493,
-  "covered": 586,
-  "percent": 39,
+  "covered": 597,
+  "percent": 40,
   "lessons": 81,
   "skipped_lessons": [],
   "by_type": {
-   "not yet": 907,
+   "not yet": 896,
    "addsub_tens": 147,
    "addsub_column": 141,
    "addsub_bond": 87,
-   "addsub_objects": 57,
+   "addsub_objects": 61,
    "addsub_numberline": 35,
    "addsub_missing": 35,
+   "addsub_change": 16,
    "addsub_three": 15,
    "addsub_compare": 15,
-   "addsub_moreless": 13,
    "addsub_balance": 13,
    "addsub_estimate": 12,
-   "addsub_change": 9,
-   "addsub_factfamily": 7
+   "addsub_moreless": 8,
+   "addsub_factfamily": 7,
+   "addsub_lessmore": 5
   },
   "lessons_by_type": {
-   "addsub_objects": 24,
+   "addsub_objects": 25,
    "addsub_change": 2,
    "addsub_bond": 23,
    "addsub_moreless": 7,
@@ -34,13 +35,14 @@
    "addsub_missing": 20,
    "addsub_three": 2,
    "addsub_compare": 2,
+   "addsub_lessmore": 1,
    "addsub_column": 23,
    "addsub_estimate": 3,
    "addsub_balance": 1
   },
   "share_by_grade": {
-   "PK": "22 of 52",
-   "K": "106 of 409",
+   "PK": "31 of 52",
+   "K": "108 of 409",
    "G1": "147 of 339",
    "G2": "204 of 433",
    "G3": "40 of 100",
@@ -48,14 +50,14 @@
   },
   "by_grade": {
    "PK": {
-    "not yet": 30,
-    "addsub_objects": 13,
-    "addsub_change": 9
+    "not yet": 21,
+    "addsub_objects": 15,
+    "addsub_change": 16
    },
    "K": {
-    "not yet": 303,
+    "not yet": 301,
     "addsub_bond": 42,
-    "addsub_objects": 33,
+    "addsub_objects": 35,
     "addsub_moreless": 4,
     "addsub_numberline": 27
    },
@@ -66,9 +68,10 @@
     "addsub_factfamily": 5,
     "addsub_objects": 11,
     "addsub_missing": 17,
-    "addsub_moreless": 9,
+    "addsub_moreless": 4,
     "addsub_three": 7,
-    "addsub_compare": 8
+    "addsub_compare": 8,
+    "addsub_lessmore": 5
    },
    "G2": {
     "addsub_tens": 84,
@@ -106,8 +109,8 @@
    "not yet": [
     "PK PK_Add_more prereq 1: | Count the counters. Circle how many. [PIC][PIC][PIC][PIC]",
     "PK PK_Add_more ido 1: Show 5 fingers. Show 2 more. How many now? |",
-    "PK PK_Add_more wedo 3: The bus: first 2 children. Then 2 more get on. How many now? |",
-    "PK PK_Add_more wedo 4: First 3 ducks in the pond. Then 2 more. How many now? |"
+    "PK PK_Add_more youdo 1: Count all the counters. Circle how many. |",
+    "PK PK_Add_more youdo 2: There are 4 apples. Draw 2 more. |"
    ],
    "addsub_objects": [
     "PK PK_Add_more prereq 2: | 4 counters and 1 more. Circle how many now. [PIC][PIC][PIC][PIC]",
@@ -117,9 +120,9 @@
    ],
    "addsub_change": [
     "PK PK_How_many_did_I_add ido 1: First there was 1 marble. Now there are 4. How many were added? |",
+    "PK PK_How_many_did_I_add ido 2: First there were 4 marbles. Now there are 6. How many were added? |",
     "PK PK_How_many_did_I_add wedo 1: First there were 6. Now there are 9. How many were added? |",
-    "PK PK_How_many_did_I_add wedo 2: First there were 9. Now there are 10. How many were added? |",
-    "PK PK_How_many_did_I_add wedo 3: Hidden cubes: first 5. Now 8. How many did I add? |"
+    "PK PK_How_many_did_I_add wedo 2: First there were 9. Now there are 10. How many were added? |"
    ],
    "addsub_bond": [
     "K K_Part_whole_model exit 2: The whole is 6. 2 is a part. Find the other part. | The other part is .",
@@ -168,6 +171,12 @@
     "G1 G1_Compare_number_sentences wedo 2: 1. Cross out 3 on the top row. 2. Cross out 4 on the bottom row. 3. Compare. | 9 \u2212 3 9 \u2212 4",
     "G1 G1_Compare_number_sentences youdo 2: Write <, > or =. | 7 + 22 4 + 22",
     "G1 G1_Compare_number_sentences youdo 3: Write <, > or =. | 30 + 4 29 + 5"
+   ],
+   "addsub_lessmore": [
+    "G1 G1_10_more_10_less ido 1: Find 10 less and 10 more than 32. | 10 less than 32 is 10 more than 32 is",
+    "G1 G1_10_more_10_less ido 2: Find 10 less and 10 more than 68. | 10 less: 10 more:",
+    "G1 G1_10_more_10_less wedo 1: Use base 10. Find 10 less and 10 more than 29. | 10 less: 10 more:",
+    "G1 G1_10_more_10_less youdo 2: Find 10 less and 10 more than 45. | 10 less: 10 more:"
    ],
    "addsub_column": [
     "G2 G2_Add_and_subtract_1s wedo 3: Add. Use the column method. |",

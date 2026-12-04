@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which fractions are unit fractions?",
    "look_for": {
-    "right": "A: 1/4 and 1/7 · B: 1/6 · C: Yes",
+    "right": "5: 1/4 and 1/7 · 6: 1/6 · 7: Yes",
     "mistake": "Circles 3/4: thinks every fraction with a 4 is a unit fraction."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which fractions are unit fractions?",
    "look_for": {
-    "right": "A: 1/4 and 1/7 · B: 1/6 · C: Yes",
+    "right": "5: 1/4 and 1/7 · 6: 1/6 · 7: Yes",
     "mistake": "Circles 3/4: thinks every fraction with a 4 is a unit fraction."
    }
   },

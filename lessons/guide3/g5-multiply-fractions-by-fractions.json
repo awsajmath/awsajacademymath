@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/3 of 6?",
    "look_for": {
-    "right": "A: 2 · B: 8/3 · C: 3/20",
+    "right": "5: 2 · 6: 8/3 · 7: 3/20",
     "mistake": "Writes 18: multiplies 6 by 3 instead of finding 1/3 of 6."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 6/40 in simplest form?",
    "look_for": {
-    "right": "A: 2 · B: 8/3 · C: 3/20",
+    "right": "5: 2 · 6: 8/3 · 7: 3/20",
     "mistake": "Writes 3/40: divides only the numerator by 2, not the denominator."
    }
   },

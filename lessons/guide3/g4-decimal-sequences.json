@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 8.9 + 0.4?",
    "look_for": {
-    "right": "A: 15 · B: 9.3 · C: 70/100",
+    "right": "5: 15 · 6: 9.3 · 7: 70/100",
     "mistake": "Writes 8.13: does not exchange 10 tenths."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 8.9 + 0.4?",
    "look_for": {
-    "right": "A: 15 · B: 9.3 · C: 70/100",
+    "right": "5: 15 · 6: 9.3 · 7: 70/100",
     "mistake": "Writes 8.13: does not exchange 10 tenths."
    }
   },

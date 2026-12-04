@@ -144,6 +144,22 @@ module.exports = {
       const hi = Math.max(N, ans);
       return { answer: [H.fmt(ans)], score: [d === 1 ? 0 : d === 10 ? 1 : 2, d === 1 ? (hi <= 10 ? 0 : hi <= 20 ? 1 : 2) : d === 10 && hi > 100 ? 1 : 0] };
     },
+    addsub_lessmore(p, H) {
+      const m = /^Find (1|10|100) less and \1 more than ([\d,]+)\.$/.exec(p.prompt), d = +m[1], N = n(m[2]);
+      const pic = p.picture;
+      H.ok(n(texts(H.part(pic, 'start'))[0]) === N, 'addsub_lessmore: the start number is in the middle of the line');
+      H.ok(texts(H.part(pic, 'labless'))[0] === '−' + H.fmt(d) && texts(H.part(pic, 'labmore'))[0] === '+' + H.fmt(d), 'addsub_lessmore: the hops are labelled with the step');
+      const hop = (name) => { const g = /data-from="([\d.]+)" data-to="([\d.]+)"/.exec(H.part(pic, name)); return [+g[1], +g[2]]; };
+      const slots = [...pic.matchAll(/<foreignObject data-slot="(\d)" x="([\d.]+)" y="[\d.]+" width="([\d.]+)"/g)].map((x) => +x[2] + +x[3] / 2);
+      const hl = hop('hopless'), hm = hop('hopmore');
+      H.ok(slots.length === 2 && slots[0] === hl[1] && slots[1] === hm[1], 'addsub_lessmore: each answer box sits where its hop lands');
+      const mid = +(/<g data-part="start"><text x="([\d.]+)"/.exec(pic)[1]);
+      H.ok(hl[0] === mid && hm[0] === mid && hl[1] < mid && hm[1] > mid && Math.abs((mid - hl[1]) - (hm[1] - mid)) < 1, 'addsub_lessmore: both hops start at the middle, the same length, one each way');
+      H.ok(/stroke="#C62828"/.test(H.part(pic, 'hopless')) && /stroke="#2E7D32"/.test(H.part(pic, 'hopmore')), 'addsub_lessmore: minus hop red, plus hop green');
+      H.ok(p.meta.slots === 2 && p.frame === '', 'addsub_lessmore: the boxes are in the picture');
+      const hi = N + d;
+      return { answer: [H.fmt(N - d), H.fmt(hi)], score: [d === 1 ? (hi <= 20 ? 0 : 1) : d === 10 && hi <= 100 ? 2 : 3, d === 100 ? 1 : 0, hi <= 10 ? 0 : 1] };
+    },
     addsub_factfamily(p, H) {
       const pm = /^Complete the fact family for ([\d,]+), ([\d,]+) and ([\d,]+)\.$/.exec(p.prompt), a = n(pm[1]), b = n(pm[2]), w = n(pm[3]);
       H.ok(a + b === w, 'addsub_factfamily: the parts make the whole');
@@ -224,6 +240,7 @@ module.exports = {
     [[{ type: 'addsub_column', params: { grade: 'G3', op: '−' } }], { count: 10, level: 'same' }],
     [[{ type: 'addsub_moreless', params: { grade: 'G1' } }, { type: 'addsub_factfamily', params: { grade: 'G1' } }], { count: 8, level: 'mixed' }],
     [[{ type: 'addsub_change', params: { grade: 'PK' } }], { count: 6, level: 'mixed' }],
+    [[{ type: 'addsub_lessmore', params: { grade: 'G1' } }], { count: 6, level: 'mixed' }],
     [[{ type: 'addsub_estimate', params: { grade: 'G4' } }, { type: 'addsub_balance', params: { grade: 'G4' } }], { count: 8, level: 'mixed' }],
     [[{ type: 'addsub_numberline', params: { grade: 'G1', op: '−' } }, { type: 'addsub_missing', params: { grade: 'G1' } }, { type: 'addsub_three', params: { grade: 'G1' } }], { count: 9, layout: 'sections' }]
   ]

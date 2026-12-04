@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is the angle less than or greater than a right angle?",
    "look_for": {
-    "right": "A: 90° · B: 180° · C: less than",
+    "right": "5: 90° · 6: 180° · 7: less than",
     "mistake": "Says greater than: looks at the length of the arms."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Is the angle less than or greater than a right angle?",
    "look_for": {
-    "right": "A: 90° · B: 180° · C: less than",
+    "right": "5: 90° · 6: 180° · 7: less than",
     "mistake": "Says greater than: looks at the length of the arms."
    }
   },

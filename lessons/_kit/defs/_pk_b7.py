@@ -10,7 +10,7 @@ import random
 import svg
 from lessons import _gd  # noqa: F401
 from defs._w07_k import _w
-from defs._pk_a import pkpic, side, stack, frame, caption, numcard, INK, BLU, _F
+from defs._pk_a import lettered, pkpic, side, stack, frame, caption, numcard, INK, BLU, _F
 from defs._k_addition import RED, YEL, GRN, ORG, K
 
 PUR, PNK, TEAL, NAVY = "#7b4bb7", "#e85d9a", "#1aa39a", "#2b3a8c"
@@ -22,7 +22,7 @@ V = lambda s: f'<div class="vis">{s}</div>'
 
 def opts(*svgs, gap=30, pad=10, write=False):
     """pictures side by side, each in its own box (to circle one)."""
-    out = side(*[frame(s, pad=pad) for s in svgs], gap=gap)
+    out = lettered(*[frame(s, pad=pad) for s in svgs], gap=gap)
     return _w(out) if write else out
 
 

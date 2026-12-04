@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Is 24 a multiple of 6?",
    "look_for": {
-    "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
+    "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
     "mistake": "Says no for B: thinks 24 must be 6 × 6 to be a multiple of 6."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 12 a factor or a multiple of 3?",
    "look_for": {
-    "right": "A: 21 · B: Yes: 6 × 4 = 24 · C: multiple",
+    "right": "5: 21 · 6: Yes: 6 × 4 = 24 · 7: multiple",
     "mistake": "Says factor for C: mixes up the words because 3 goes into 12."
    }
   },

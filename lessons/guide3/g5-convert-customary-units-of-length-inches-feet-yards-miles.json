@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "How many feet are in 1 yard?",
    "look_for": {
-    "right": "A: 12 · B: 3 · C: 48",
+    "right": "5: 12 · 6: 3 · 7: 48",
     "mistake": "Says 12 for B: gives the inches in a foot, not the feet in a yard."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 4 × 12?",
    "look_for": {
-    "right": "A: 12 · B: 3 · C: 48",
+    "right": "5: 12 · 6: 3 · 7: 48",
     "mistake": "Writes 16 for C: does 4 × 4 instead of 4 × 12."
    }
   },

@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 480 ÷ 4?",
    "look_for": {
-    "right": "A: 120 · B: 282 · C: 10",
+    "right": "5: 120 · 6: 282 · 7: 10",
     "mistake": "Writes 12: forgets the 0."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is 480 ÷ 4?",
    "look_for": {
-    "right": "A: 120 · B: 282 · C: 10",
+    "right": "5: 120 · 6: 282 · 7: 10",
     "mistake": "Writes 12: forgets the 0."
    }
   },

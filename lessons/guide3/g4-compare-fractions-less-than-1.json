@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 2/5 = ___ /20?",
    "look_for": {
-    "right": "A: 8/20 · B: 3 · C: Yes (half of 8 is 4, and 3 is less than 4)",
+    "right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)",
     "mistake": "Writes 2/20: changes only the denominator."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 2/5 = ___ /20?",
    "look_for": {
-    "right": "A: 8/20 · B: 3 · C: Yes (half of 8 is 4, and 3 is less than 4)",
+    "right": "5: 8/20 · 6: 3 · 7: Yes (half of 8 is 4, and 3 is less than 4)",
     "mistake": "Writes 2/20: changes only the denominator."
    }
   },

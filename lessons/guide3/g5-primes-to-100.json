@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the factors of 8?",
    "look_for": {
-    "right": "A: 1, 2, 4, 8 · B: Yes: 12 ÷ 3 = 4 · C: Yes: 5 + 1 = 6",
+    "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
     "mistake": "Leaving out 1 or 8."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is 51 divisible by 3?",
    "look_for": {
-    "right": "A: 1, 2, 4, 8 · B: Yes: 12 ÷ 3 = 4 · C: Yes: 5 + 1 = 6",
+    "right": "5: 1, 2, 4, 8 · 6: Yes: 12 ÷ 3 = 4 · 7: Yes: 5 + 1 = 6",
     "mistake": "Saying no because 51 looks prime."
    }
   },

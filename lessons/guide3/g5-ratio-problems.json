@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "For every 2 red beads, how many blue?",
    "look_for": {
-    "right": "A: 3 · B: 5 · C: 35",
+    "right": "5: 3 · 6: 5 · 7: 35",
     "mistake": "Counting all the blue beads."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 20 ÷ 4?",
    "look_for": {
-    "right": "A: 3 · B: 5 · C: 35",
+    "right": "5: 3 · 6: 5 · 7: 35",
     "mistake": "Writes 16: subtracts 20 − 4 instead of finding how many groups of 4."
    }
   },

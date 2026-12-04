@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 1/4 + 1/4 + 1/4?",
    "look_for": {
-    "right": "A: 3/4 inch · B: 3/4 · C: 4 (4 eighths)",
+    "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
     "mistake": "Writes 3/12 for B: adds the tops and adds the bottoms."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Check your answers and tick the ones you got right.",
    "ask": "How many eighths make 1/2?",
    "look_for": {
-    "right": "A: 3/4 inch · B: 3/4 · C: 4 (4 eighths)",
+    "right": "5: 3/4 inch · 6: 3/4 · 7: 4 (4 eighths)",
     "mistake": "Saying 2 eighths."
    }
   },
