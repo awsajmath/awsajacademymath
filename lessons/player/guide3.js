@@ -60,7 +60,8 @@
     set: (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } } };
 
   /* ---------- the written lines: lessons/guide3/<slug>.json (written elsewhere; only read here) ---------- */
-  const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || (window.LESSON || {}).id || '';
+  // only real lesson folders have guide lines (not the paper player, tools or other pages under lessons/)
+  const SLUG = [(location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1], (window.LESSON || {}).id].filter(x => /^(pk|k|g[1-5])-/.test(x || ''))[0] || '';
   let HAND = {}, handDone = !window.fetch;
   if (SLUG && window.fetch) fetch('../guide3/' + encodeURIComponent(SLUG) + '.json', { cache: 'no-cache' })
     .then(r => r.ok ? r.json() : null).then(j => {
