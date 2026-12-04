@@ -142,10 +142,11 @@ STOPPED (out of usage): 105 / 150 lessons done, 2127 slides. Still to do (45 les
 - g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## G5
-Stopped (out of usage): 107 / 135 lessons, 2131 slides. Checker: 0 failures.
-Still to do (28): g5-round-any-integer, g5-round-decimals, g5-rules-of-divisibility, g5-scale-drawing, g5-shapes-same-area, g5-short-division, g5-similar-shapes, g5-solve-1-step-equations, g5-solve-2-step-equations, g5-solve-multi-step-problems, g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words.
+Lessons done: 112 / 135. Slides written: 2238. Checker (`--grade g5`): 0 failures.
+Still to do (23): g5-short-division, g5-similar-shapes, g5-solve-1-step-equations, g5-solve-2-step-equations, g5-solve-multi-step-problems, g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words.
 - Multi-problem slides (Warm-up, Check, You Do lists and answers, 2-card exits) list every badge answer exactly as the slide gives it.
 - Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (found by matching the slide HTML).
+- Slides that say "Test ..." (e.g. g5-rules-of-divisibility) get "check" in the lines.
 - Odd: several lessons use names that are not Qatar names (Dora, Tommy, Whitney, Rosie, Scott, Ron, Eva, Max, Sam, Jack, Huan ...); the lines avoid adding new ones.
 - Odd: some exit tickets have only 1 card (e.g. g5-number-line-to-10000000, g5-ratio-and-fractions, g5-primes-to-100, g5-read-and-interpret-pie-charts).
 - Odd: g5-formulae We Do 3 says "Test it with 1 spider." on the slide itself; lessons/index.json slide counts are stale for some lessons.
