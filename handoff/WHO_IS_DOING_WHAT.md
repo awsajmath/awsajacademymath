@@ -15,7 +15,12 @@ cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is 
   - tools-frame: session_013pHDnPdFhyC1iDqyqTzWJi
   - audit-assessments (+ fix-answer-choices, wording pass): session_013pHDnPiTVTyVbhd9C7Xnvb
   - picture-audit-* (all 7 grades, then picture-audit-all summary): session_013pHDnM4DJcYiH5ifWqzeCt
-- Next wave (after one finishes): assessment-player, weekly-quiz-pilot, cpv-lesson-fixes, Regenerate pilot.
+  - cpv-lesson-fixes (rollout of the approved recipe): session_013pHDnMav1wtUnoFcyYNhhK
+- Next wave (after one finishes): assessment-player, weekly-quiz-pilot, papers built in the player (file limit), Regenerate pilot.
+  - slide-size-audit (report only, Tim's new "fill the slide" rule): session_013pHDnQAAaM6g7DsJWWxuf7
+- FINAL JOB (Tim, 4 Dec, when everything is finished): save all the new resources and pathways to the school Google Drive (connector signed in as the school account), shared drive "Awsaj Elementary Curriclum Hub" > Math Curriculum PK-5 > White Rose Maths Primary (1bsCJFujsEghicw7Kk9D8a1KiaVdtqdtv). Tim chose to FIT INTO THE EXISTING folders: lessons go in **Lessons > Reception / Year 1..6 > the existing numbered Block folder (e.g. Year 3 > 01 Autumn Block 1 - Place value) > new 'NN Lesson' subfolder** (Warm-up, Lesson, Exit ticket, Homework PDFs and keys); assessments go in **Training > Assessments 2026-27** (1NubVVe8VchrcydTaoHEozRIeVobyWvFv; it already has an index sheet and a Forms folder); add two new top-level folders under White Rose Maths Primary: **Intervention pathway** (strand / rung) and **Weekly quizzes**. Existing folders allow adding children but not editing. Confirm the grade-to-Year mapping with Tim before uploading. Upload one file per call (file reference), in batches.
+- Done 4 Dec: site works on GitHub Pages and Cloudflare (publish.py, _config.yml, .assetsignore). Tim to turn on Pages.
+- Tim answered 21 open questions on 4 Dec: all in SPED_ELL_DECISIONS.md. Tool window: A, docked as a tab in the teacher wording panel (decided 4 Dec; mockup to confirm).
 
 ## First account (helpers, GitHub branches only, no Cloudflare)
 | Work | Branch | Notes |

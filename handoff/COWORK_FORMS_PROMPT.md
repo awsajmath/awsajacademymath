@@ -19,7 +19,7 @@ You are helping me, the curriculum lead, build the Google Forms for our 2026-27 
    2. "Student ID": "Your school ID. No school ID yet? Type your Qatar ID." It must accept the school ID pattern or an 11-digit Qatar ID. Use the patterns in the script's config; the Form holds no list of IDs.
    3. "Name".
 4. **Each assessment question**, from its item in items.json:
-   - First an image item showing `image`. Add the site address in front of it: https://awsaj-math.tjm-my-worker.workers.dev + image. This is a cut-out of the actual paper question, so students see exactly what is on paper.
+   - First an image item showing `image`. Add the GitHub address in front of it: https://raw.githubusercontent.com/timjmills/awsajacademymath/main/ + image (the cut-outs are kept on GitHub and are not on the live site, Tim 4 Dec). This is a cut-out of the actual paper question, so students see exactly what is on paper.
    - Then the question, titled "<n>. <form_prompt>", with `help` as its help text (it is also the read-aloud line).
    - `kind` "choice": a multiple choice item with `choices`. Mark the one in `accept` correct and give it `points`.
    - `kind` "choice" with `"multi": true` ("Circle all ..." questions): a **checkbox** item with `choices`, not a multiple choice item. Mark **every** value in `accept` correct (each is exactly one of the choices); the student must tick all of them and no others to get the `points`.
