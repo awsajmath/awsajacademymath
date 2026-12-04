@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's make wrapping paper with a pattern.", "ask": "What comes next?", "look_for": {"right": "Star, heart, star, heart.", "mistake": "Changes the order."}},
   {"n": 13, "say": "Do the problems on page 2.", "ask": "Which strip is a pattern?", "look_for": {"right": "1: the top strip (circle, triangle, circle, triangle) · 2: green, red, green", "mistake": "Circles the busy strip with no repeat."}},
   {"n": 14, "say": "Let's check our answers.", "ask": "What color came before the gap?", "look_for": {"right": "1: the top strip (circle, triangle, circle, triangle) · 2: green, red, green", "mistake": "Starts again with red after the gap."}},
-  {"n": 15, "say": "Circle the pattern and say it.", "ask": "Which one is a pattern?", "look_for": {"right": "The star, moon fabric: this is a star, moon pattern.", "mistake": "Circles the spots."}},
+  {"n": 15, "say": "Circle the pattern and say it.", "ask": "Which one is a pattern?", "look_for": {"right": "The star, moon fabric: this is a star, moon pattern.", "mistake": "Circles the spots: does not look for a part that repeats."}},
   {"n": 16, "say": "Say the scarf colors with me.", "ask": "What comes next?", "look_for": {"right": "The yellow stripe (on the left).", "mistake": "Circles blue again."}},
   {"n": 17, "say": "Keep the pattern going around the plate.", "ask": "How many blues before yellow?", "look_for": {"right": "Blue, blue, yellow.", "mistake": "Colors blue, yellow, blue: one blue only."}}
  ]}

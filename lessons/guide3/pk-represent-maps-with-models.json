@@ -4,7 +4,7 @@
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "Which cup is full?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the empty cup."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "What comes after ball?", "look_for": {"right": "1: 6 · 2: the cup on the right · 3: 5 · 4: the star (in the middle)", "mistake": "Circles the ball again."}},
   {"n": 4, "say": "Show me what you know.", "ask": "Where is the cat next to the box?", "look_for": {"right": "A: the bottom picture · B: the blue pond (bottom right)", "mistake": "Circles the cat in the box."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Where is the pond on the map?", "look_for": {"right": "A: the bottom picture · B: the blue pond (bottom right)", "mistake": "Circles the tree."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Where is the pond on the map?", "look_for": {"right": "A: the bottom picture · B: the blue pond (bottom right)", "mistake": "Circles the tree: does not know the word pond."}},
   {"n": 6, "say": "A model puts each thing in the same place.", "ask": "Where is the cow?", "look_for": {"right": "The cow is next to the tree.", "mistake": "Puts things anywhere on the model."}},
   {"n": 7, "say": "I look at the farm map.", "ask": "What can you see on the map?", "look_for": {"right": "A tree, a cow, a fence, ducks in a pond and sheep.", "mistake": "Names things but does not point to where."}},
   {"n": 8, "say": "I use the map to place the cow.", "ask": "Where does the cow go?", "look_for": {"right": "At the top, next to the tree.", "mistake": "Puts the cow anywhere."}},

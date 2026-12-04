@@ -16,6 +16,6 @@
   {"n": 14, "say": "Let's check our answers.", "ask": "What is double 3?", "look_for": {"right": "1: 2 apples drawn: double 2 is 4 · 2: 3 counters drawn: 6", "mistake": "Fills the whole bottom row."}},
   {"n": 15, "say": "Make the double and count all.", "ask": "What is double 4?", "look_for": {"right": "4 more in the bottom row: double 4 is 8.", "mistake": "Adds 1, not the same again."}},
   {"n": 16, "say": "Draw the same again.", "ask": "What is double 4?", "look_for": {"right": "4 strawberries drawn: double 4 is 8.", "mistake": "Draws 5: 1 more."}},
-  {"n": 17, "say": "Put 4 in the pot.", "ask": "What comes out?", "look_for": {"right": "8 (double 4 is 8).", "mistake": "Circles 6 or 7."}},
+  {"n": 17, "say": "Put 4 in the pot.", "ask": "What comes out?", "look_for": {"right": "8 (double 4 is 8).", "mistake": "Circles 7: counts 4 and 3, not 4 and 4."}},
   {"n": 18, "say": "Make the ladybug wings the same.", "ask": "How many spots will you draw?", "look_for": {"right": "3 spots on the other wing: double 3 is 6.", "mistake": "Draws spots anywhere."}}
  ]}
