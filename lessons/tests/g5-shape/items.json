@@ -911,9 +911,9 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
-        "quadrilateral, parallelogram"
+        "quadrilateral and parallelogram"
        ],
        "paper_answer": "quadrilateral, parallelogram",
        "answer_full": "quadrilateral, parallelogram",
@@ -1589,9 +1589,9 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
-        "quadrilateral, parallelogram"
+        "quadrilateral and parallelogram"
        ],
        "paper_answer": "quadrilateral, parallelogram",
        "answer_full": "quadrilateral, parallelogram",
@@ -2267,9 +2267,9 @@
         "rhombus",
         "square"
        ],
-       "answer": "quadrilateral, parallelogram",
+       "answer": "quadrilateral and parallelogram",
        "accept": [
-        "quadrilateral, parallelogram"
+        "quadrilateral and parallelogram"
        ],
        "paper_answer": "quadrilateral, parallelogram",
        "answer_full": "quadrilateral, parallelogram",

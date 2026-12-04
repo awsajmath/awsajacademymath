@@ -389,9 +389,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "rectangular prism 6 faces",
+       "answer": "6; 2",
        "accept": [
-        "rectangular prism 6 faces"
+        "6; 2",
+        "6, 2"
        ],
        "paper_answer": "rectangular prism 6 faces",
        "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
@@ -465,10 +466,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "A square-based pyramid has 5",
+       "answer": "5",
        "accept": [
-        "A square-based pyramid has 5",
-        "a square-based pyramid has 5"
+        "5"
        ],
        "paper_answer": "A square-based pyramid has 5 vertices",
        "answer_full": "A square-based pyramid has 5 vertices.",
@@ -508,10 +508,10 @@
         "B",
         "C"
        ],
-       "answer": "C, the sphere",
+       "answer": "C",
        "accept": [
-        "C, the sphere",
-        "c, the sphere"
+        "C",
+        "c"
        ],
        "paper_answer": "C, the sphere",
        "answer_full": "C, the sphere. It is the only one with a curved surface.",
@@ -800,10 +800,9 @@
         "more",
         "fewer"
        ],
-       "answer": "A cylinder has fewer vertices than a cube",
+       "answer": "fewer",
        "accept": [
-        "A cylinder has fewer vertices than a cube",
-        "a cylinder has fewer vertices than a cube"
+        "fewer"
        ],
        "paper_answer": "A cylinder has fewer vertices than a cube",
        "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
@@ -843,10 +842,10 @@
         "B",
         "C"
        ],
-       "answer": "B, the cylinder",
+       "answer": "B",
        "accept": [
-        "B, the cylinder",
-        "b, the cylinder"
+        "B",
+        "b"
        ],
        "paper_answer": "B, the cylinder",
        "answer_full": "B, the cylinder (it has a curved surface)",
@@ -1219,9 +1218,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "rectangular prism 6 faces",
+       "answer": "6; 2",
        "accept": [
-        "rectangular prism 6 faces"
+        "6; 2",
+        "6, 2"
        ],
        "paper_answer": "rectangular prism 6 faces",
        "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
@@ -1261,10 +1261,10 @@
         "B",
         "C"
        ],
-       "answer": "C, the sphere",
+       "answer": "C",
        "accept": [
-        "C, the sphere",
-        "c, the sphere"
+        "C",
+        "c"
        ],
        "paper_answer": "C, the sphere",
        "answer_full": "C, the sphere. It is the only one with a curved surface.",
@@ -1517,10 +1517,10 @@
         "B",
         "C"
        ],
-       "answer": "B, the cylinder",
+       "answer": "B",
        "accept": [
-        "B, the cylinder",
-        "b, the cylinder"
+        "B",
+        "b"
        ],
        "paper_answer": "B, the cylinder",
        "answer_full": "B, the cylinder (it has a curved surface)",
