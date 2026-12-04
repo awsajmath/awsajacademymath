@@ -112,17 +112,16 @@ def grid_shape(rows, cols, k=0, cell=64, pad=16):
     return svg._svg(cols * cell + 2 * pad, rows * cell + 2 * pad, b)
 
 
-def squares(rows, cols, W=460, H=230):
-    """A rectangle in rows and columns of same-size squares (G2 partition lesson), as big as W x H allows."""
-    pad = 16
-    cell = min((W - 2 * pad) / cols, (H - 2 * pad) / rows, 78)
-    x0 = (W - cols * cell) / 2; y0 = (H - rows * cell) / 2
+def squares(rows, cols, cell=60):
+    """A rectangle in rows and columns of same-size squares (G2 partition lesson); the drawing is tight to the
+    rectangle, so it is as big as the card allows."""
+    pad = 8
     b = ''
     for r in range(rows):
         for c in range(cols):
-            b += f'<rect x="{x0 + c * cell:.1f}" y="{y0 + r * cell:.1f}" width="{cell:.1f}" height="{cell:.1f}" fill="#fde08a" stroke="{INK}" stroke-width="3" data-sq="{r},{c}"/>'
-    b += f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{cols * cell:.1f}" height="{rows * cell:.1f}" fill="none" stroke="{INK}" stroke-width="4.5"/>'
-    return svg._svg(W, H, b)
+            b += f'<rect x="{pad + c * cell}" y="{pad + r * cell}" width="{cell}" height="{cell}" fill="#fde08a" stroke="{INK}" stroke-width="3" data-sq="{r},{c}"/>'
+    b += f'<rect x="{pad}" y="{pad}" width="{cols * cell}" height="{rows * cell}" fill="none" stroke="{INK}" stroke-width="4.5"/>'
+    return svg._svg(cols * cell + 2 * pad, rows * cell + 2 * pad, b)
 
 
 def two_bars(d1, k1, d2, k2=0, w=420, h=78, fs=30, lab1=None, lab2=None):
@@ -140,7 +139,7 @@ def two_bars(d1, k1, d2, k2=0, w=420, h=78, fs=30, lab1=None, lab2=None):
 
 
 # ---------------------------------------------------------------- number lines and scales
-def nline(d, at=None, wholes=1, labels=None, boxes=(), W=420, fs=30, line=0, y=None, x0=34, bodyonly=False, dot=None):
+def nline(d, at=None, wholes=1, labels=None, boxes=(), W=420, fs=34, line=0, y=None, x0=34, bodyonly=False, dot=None):
     """A number line from 0 to `wholes` in parts of 1/d. Whole numbers are labelled under the line. labels: {mark: (n, d)}
     stacked fractions under those marks; boxes: marks with a '?' box; at: a red arrow above that mark; dot: a dot on
     that mark. data-tick on every mark (the mark index), data-line = which line."""

@@ -33,6 +33,7 @@ SKILLS = {
     'reason': 'fraction of an amount word problems (the rest, what is left, the whole)',
     'add': 'add fractions with the same denominator',
     'sub': 'subtract fractions with the same denominator (and from 1 whole)',
+    'partwhole': 'partition the whole: the fraction that makes 1 whole with a given part',
     'halfshape': 'circle the shape cut in halves / quarters / thirds (review)',
     'halfset': 'half / a quarter / a third of a small amount (review)',
 }
@@ -45,7 +46,7 @@ ORD = {1: ('whole', 'wholes'), 2: ('half', 'halves'), 3: ('third', 'thirds'), 4:
 NAMES = ['Mariam', 'Ahmed', 'Fatima', 'Khalid', 'Noor', 'Hamad', 'Aisha', 'Omar', 'Salma', 'Yousef']
 HE = {'Mariam': 'she', 'Fatima': 'she', 'Noor': 'she', 'Aisha': 'she', 'Salma': 'she'}
 
-RULES = [('add fraction', 'add'), ('subtract fraction', 'sub'), ('compare and order non-unit', 'cmpnon'),
+RULES = [('partition the whole', 'partwhole'), ('add fraction', 'add'), ('subtract fraction', 'sub'), ('compare and order non-unit', 'cmpnon'),
          ('compare and order unit', 'cmpunit'), ('count in fractions', 'countfr'), ('equivalent fractions as bar', 'eqbar'),
          ('equivalent fractions on a number line', 'eqline'), ('scales', 'scale'), ('fractions on a number line', 'numline'),
          ('non-unit fractions of a set', 'nonunitset'), ('unit fractions of a set', 'unitset'), ('rows and columns', 'grid'),
@@ -89,7 +90,22 @@ def mk(skill, grade, level, prompt, answer, pic='', *, focus=True, mistakes='', 
     it = I.item(skill, grade, level, prompt, answer, pic, focus, read or words(prompt), mistakes, say, stuck, calc)
     it['teacher'].update(ell=ell, tier2=tier2)
     it['steps'] = steps or []
+    mh = min_h(pic, answer)
+    if mh: it['min_h_mm'] = mh
     return it
+
+
+def min_h(pic, answer):
+    """The smallest print height (mm) a picture can have and still be read: labels at least 3.5 mm high; a drawing
+    with no labels (bars, groups of objects, squares) at least 16 mm, so parts and objects can be counted."""
+    if pic:
+        h = float(re.search(r'height="([\d.]+)"', pic).group(1))
+        fs = [float(x) for x in re.findall(r'font-size="([\d.]+)"', pic)]
+        return round(max(16, 3.5 * h / min(fs)) if fs else 16)
+    opts = answer.get('options') or []
+    if opts and all(str(o).lstrip().startswith('<svg') for o in opts):
+        return 30 if answer.get('stack') or len(opts) > 2 else 24
+    return 0
 
 
 def _shape_pic(kind, d, k):
@@ -165,7 +181,7 @@ def make(skill, grade, level, rng, title=''):
                       calc=dict(d=d, kind=kind),
                       steps=[S('Count the equal parts.', f'1 … {d}'), S(f'{d} {ORD[d][1]} make 1 whole.', d)])
         d = rng.choice([3, 4, 5, 6, 8]); k = rng.randint(1, d - 1); kind = rng.choice(['bar', 'pie'])
-        return mk(skill, g, level, 'What fraction is still needed to make 1 whole?', FR(d - k, d), _shape_pic(kind, d, k),
+        return mk(skill, g, level, 'How much more makes 1 whole?', FR(d - k, d), _shape_pic(kind, d, k),
                   mistakes=f'{k}/{d}: wrote the shaded part. {d - k}/{k}: wrong denominator. 1/{d}: one more part only.',
                   say=f'1 whole is {d}/{d}. How many parts are not shaded yet?', stuck=f'Count the parts that are not shaded. Reteach: {d}/{d} = 1 whole.',
                   ell='Point: "shaded", "not shaded", "1 whole". Students point to the white parts and count.', tier2='Shade the white parts one at a time with a finger, counting. Then write the count over ' + str(d) + '.',
@@ -247,9 +263,9 @@ def make(skill, grade, level, rng, title=''):
         marks = [s, s + 1, s + 2, s + 3]
         if back: marks = marks[::-1]
         box = marks[3]
-        pic = D.nline(d, labels={m: (m, d) for m in marks[:3]}, boxes=(box,), fs=26 if d > 8 else 28)
+        pic = D.nline(d, labels={m: (m, d) for m in marks[:3]}, boxes=(box,), W=460, fs=26 if d > 8 else 32)
         dirw = 'back' if back else 'on'
-        return mk(skill, g, level, f'Count {dirw} in {ORD[d][1]}. What fraction goes in the box?', FR(box, d), pic,
+        return mk(skill, g, level, f'Count {dirw} in {ORD[d][1]}.', FR(box, d), pic, read=f'Count {dirw} in {ORD[d][1]}. What fraction goes in the box?',
                   mistakes=f'{box}/{d + 1} or {box + 1}/{d}: counted the marks, not the jumps. {"Counted on, not back." if back else ""}'.strip(),
                   say=f'Each jump is 1/{d}. The bottom number stays {d}.', stuck=f'Point to each mark and say the fractions aloud. Reteach: counting in {ORD[d][1]}.',
                   ell=f'Chorus: "1 {ORD[d][0]}, 2 {ORD[d][1]}, 3 {ORD[d][1]} …" while pointing to the marks.', tier2='Lay a fraction strip on the line and count the parts aloud.',
@@ -282,7 +298,7 @@ def make(skill, grade, level, rng, title=''):
     if skill == 'eqbar':
         if sup:
             a, b = rng.choice([(2, 4), (2, 6), (3, 6), (4, 8)]); k = 1; m = b // a
-            return mk(skill, g, level, 'What fraction of the bottom bar is shaded?', FR(m, b), D.two_bars(a, k, b, m, lab1=(k, a), lab2='?'),
+            return mk(skill, g, level, 'Write the bottom fraction.', FR(m, b), D.two_bars(a, k, b, m, lab1=(k, a), lab2='?'), read='What fraction of the bottom bar is shaded?',
                       mistakes=f'{m}/{a}: used the top bar\'s denominator. 1/{b}: counted one part.',
                       say=f'The bars are the same size. Count the parts in the bottom bar and the shaded ones.', stuck=f'Count all the bottom parts, then the shaded ones. Reteach: equivalent fractions with bars.',
                       ell='Point: "the same amount". Students trace the shaded parts on both bars.', tier2='Fold 2 same-size strips; lay one on the other.',
@@ -302,13 +318,13 @@ def make(skill, grade, level, rng, title=''):
         d = rng.choice([2, 3, 4]) if sup else rng.choice([4, 5, 6, 8] if use_jug else [3, 4, 5, 6, 8, 10])
         k = rng.randint(1, d - 1)
         if use_jug:
-            return mk(skill, g, level, 'What fraction of 1 liter is in the jug?', FR(k, d), D.jug(d, k),
+            return mk(skill, g, level, 'How much water is in the jug?', FR(k, d), D.jug(d, k), read='How much water is in the jug? Write it as a fraction of 1 liter.',
                       mistakes=f'{k}/{d + 1}: counted the lines from the bottom. {k} liters: forgot the whole is 1 liter.',
                       say='The top line is 1 liter. Count the equal parts. Count up to the water.', stuck='Count the parts from the bottom of the jug. Reteach: fractions and scales.',
                       ell='Point: "1 liter" (top line), "water". Students count the parts up to the water.', tier2='Hold a fraction strip upright next to the jug; shade up to the water.',
                       calc=dict(d=d, k=k, kind='jug'),
                       steps=[S('The top line is 1 liter. Count the equal parts.', d), S('Count the parts up to the water.', k), S(f'There is {k}/{d} liter.', f'{k}/{d}')])
-        return mk(skill, g, level, 'How long is the ribbon, as a fraction of 1 meter?', FR(k, d), D.ribbon(d, k),
+        return mk(skill, g, level, 'How long is the ribbon?', FR(k, d), D.ribbon(d, k), read='How long is the ribbon? Write it as a fraction of 1 meter.',
                   mistakes=f'{k}/{d + 1}: counted the lines, not the parts. {k} m: forgot the stick is 1 meter.',
                   say='The stick is 1 meter. Count the equal parts. Count the parts under the ribbon.', stuck='Count the gaps, not the lines. Reteach: fractions and scales.',
                   ell='Point: "1 meter", "ribbon", "equal parts". Students count the parts under the ribbon.', tier2='Use a meter stick and a ribbon; fold a paper strip the same way.',
@@ -379,6 +395,20 @@ def make(skill, grade, level, rng, title=''):
                   steps=[S(f'Find 1/{d} of {n}.', f'{n} ÷ {d} = {per}'), S(f'The rest is {d - k} parts.', f'{d} − {k} = {d - k}'),
                          S('Find those parts.', f'{d - k} × {per} = {(d - k) * per}'), S(f'{(d - k) * per} are {c2}.', (d - k) * per)])
 
+    if skill == 'partwhole':
+        d = rng.choice([3, 4, 5, 6]) if sup else rng.choice([5, 6, 7, 8, 9, 10, 12])
+        a = rng.randint(1, d - 1); r = d - a
+        parts = [(a, d), '+', '?', '=', '1']
+        pic = D.expr_bar(parts, d, a, 0, 'add') if sup else D.expr(parts)
+        return mk(skill, g, level, 'What fraction makes 1 whole?', FR(r, d), pic,
+                  read=f'{fw(a, d)} plus what equals 1 whole?',
+                  mistakes=f'{a}/{d}: wrote the part given. {r}/{d + r}: changed the denominator. 1/{d}: one part only.',
+                  say=f'1 whole is {d}/{d}. How many more {ORD[d][1]} make {d}/{d}?', stuck=f'Count the white parts of a bar in {d}. Reteach: partition the whole.',
+                  ell=f'Point: "1 whole" (sweep the bar), "part". Say "{d} {ORD[d][1]} make 1 whole".', tier2=f'Use a strip in {d} parts: shade {a}, count the rest.',
+                  calc=dict(a=a, d=d),
+                  steps=[S(f'1 whole is {d}/{d}.', f'1 = {d}/{d}'), S('Find the missing parts.', f'{d} − {a} = {r}'),
+                         S(f'{a}/{d} + {r}/{d} = 1.', f'{r}/{d}')])
+
     if skill in ('add', 'sub'):
         add = skill == 'add'
         if sup:
@@ -403,7 +433,7 @@ def make(skill, grade, level, rng, title=''):
         r = a + b if add else a - b
         sign = '+' if add else '−'
         lead = '1' if whole else f'{a}/{d}'
-        prompt = 'Add the fractions.' if add else ('Take away from 1 whole.' if whole else 'Subtract the fractions.')
+        prompt = 'Add.' if add else ('Take away from 1 whole.' if whole else 'Subtract.')
         return mk(skill, g, level, prompt, FR(r, d), pic,
                   read=f'{prompt} {words(f"{lead} {sign} {b}/{d}")} equals what?',
                   mistakes=(f'{r}/{d + d}: added the denominators too. ' if add else f'{r} over 0: subtracted the denominators too. ')
@@ -642,6 +672,12 @@ def solve(it):
         if c['mode'] == 'whole': return str(c['left'] // (c['d'] - c['k']) * c['d'])
         if pic: assert len(_attrs(pic, 'data-obj')) == c['n'] and len(_attrs(pic, 'data-grp')) == c['d']
         return str(c['n'] - c['n'] // c['d'] * c['k'])
+    if sk == 'partwhole':
+        (an, d), = _raw(pic)
+        assert 'data-num="1"' in pic
+        if 'data-p=' in pic:
+            ps = _parts(pic); assert len(ps) == d and sum(x for x, _ in ps) == an
+        return f'{d - an}/{d}'
     if sk in ('add', 'sub'):
         fr = _raw(pic)
         ops = re.findall(r'data-op="1"[^>]*>([^<]+)<', pic)
