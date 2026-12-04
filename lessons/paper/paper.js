@@ -515,7 +515,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       // the Guide's Say line follows the step
       const cur = st[k - 1], id = S.dataset.id;
       document.querySelectorAll('.pp-gsay').forEach(p => { if (p.dataset.id !== id) return; if (!p.dataset.orig) p.dataset.orig = p.textContent;
-        p.textContent = cur ? (cur.say || `Say: "${cur.what}${cur.chg ? ': ' + cur.chg : ''}."`) : p.dataset.orig; });
+        p.textContent = cur ? (cur.say || `Say: "${(cur.what + (cur.chg ? ': ' + cur.chg : '')).replace(/[.\s]+$/, '')}."`) : p.dataset.orig; });
       done(S);
     }
     document.addEventListener('click', e => {

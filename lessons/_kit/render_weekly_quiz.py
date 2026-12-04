@@ -433,7 +433,12 @@ def box_answers(it):
     if len(an) != nbox:
         parts = [x.strip() for x in str(it.get('form_answer') or '').split(';')]
         an = parts if len(parts) == nbox and all(parts) else [''] * nbox
-    return [H.unescape(x) for x in an]
+    an = [H.unescape(x) for x in an]
+    # a number in a box must be a whole number of the answer text (never a piece of 8,550): else the key gives the note only
+    full = ' '.join([RU.plain(it.get('a')), str(it.get('answer') or ''), str(it.get('form_answer') or '')])
+    toks = set(re.findall(r'(?<![\d,])\d{1,3}(?:,\d{3})+(?![\d])|(?<![\d,])\d+(?![\d,])|(?<![\d,])\d+(?=,\s)', full))
+    if any(NUM_RE.fullmatch(x) and x not in toks for x in an): an = [''] * nbox
+    return an
 
 
 def paper_work(it):
@@ -472,6 +477,18 @@ def item_json(it, S):
              # KEY (never in the student view)
              answer=pa, paper_answer=pa, answer_full=it['answer_full'] or pa, accept=it['form_accept'])
     if an: o['box_answers'] = an
+    if len(an) >= 2 and all(an):                    # Show steps: one box at a time, in the paper's order (no made-up working)
+        labels = []
+        for line in re.findall(r'<p\b.*?</p>', str(it.get('work') or ''), flags=re.S):
+            segs = RU.plain(line).split('___')
+            for i in range(len(segs) - 1):
+                after = re.split(r'\s+and\s+|[.;:]\s|,\s|[.;:]$', segs[i + 1])[0].strip()
+                before = re.split(r'[.;:]\s|,\s|\s+and\s+', segs[i])[-1].strip().rstrip(' =')
+                lab = after if re.match(r'^[A-Za-z]', after) else before
+                labels.append(lab if re.search(r'[A-Za-z0-9]', lab) and not re.fullmatch(r'[\d,]+', lab) else '')
+        st = [dict(do=(labels[i] if i < len(labels) and labels[i] else f'Box {i + 1}')[:40], change=a) for i, a in enumerate(an)]
+        st.append(dict(do='The answer', change=pa))
+        o['steps'] = st
     if 'class="pick"' in work:                      # the right word(s) to circle
         picks = [RU.plain(x) for x in re.findall(r'<span class="pick">(.*?)</span>', work)]
         low = ' ' + RU.plain(it.get('a') or pa).lower() + ' '
