@@ -63,6 +63,7 @@ Start here. `PLAN.md` is the full history (newest at the top); this page is what
 - **Choices: DECIDED by Tim (4 Dec).**
   - **Check problems:** option 3's blue letter circles, but no box around the numbers (as in option 4). Choices sit at the bottom of the card, leaving room in the middle to work the problem out. Always leave work room.
   - **Warm-up picture problems:** option 4.
+  - **Check problems are numbered, not lettered** (Tim, 4 Dec). They continue from the Warm-up numbers (for example 5, 6, 7), so choices can use A, B, C.
   - The combined mockup is `mockups/stacking/option-5.png`.
   - Earlier notes: recommend option 3, the lettered list. If the choices are lettered A, B, C, the Check problems need numbers instead (continue from the Warm-up, e.g. 5, 6, 7). Choice markup: `choices()` in `lessons/_kit/lessons.py`; the CSS rule that makes boxes wrap is in `render_sheet2.py` around line 381. PK picture choices are one SVG each and need their own change.
 - **Hops: DECIDED by Tim (4 Dec).** Variant 1, the one-digit hops, with a visible gap between hops: no hop's arrowhead may touch the next arc. See `mockups/hops/variant-1b.png`. Earlier notes: recommend variant 1, hops on the first digit only plus "Every digit moves n places". Change `pv_shift` in `defs/_w07_g5.py`. It is used by 4 defs and 26 assessment items, plus FDP-G5-A3. Hop labels must not give away the answer in the `op="× ?"` items.
