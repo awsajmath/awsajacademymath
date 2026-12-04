@@ -242,3 +242,8 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Fluency is interleaved, not blocked (Tim, 4 Dec)
 - Keep the content and times-table plan, but do NOT do addition and subtraction first in any grade. From week 1, every Quick facts row and homework Facts section mixes operations (add and subtract facts, the grade's times tables, rotating mental skills), with new facts in small sets and older ones spaced back (interleaving and spaced retrieval). G4 and G5 still assume nothing and grow every operation in parallel to the full 12 x 12 (G5 also every division fact).
+
+## Operations and algebra back to the end of each grade; 8th strand (Tim, 4 Dec)
+- Move the operations lessons and units, with any algebra, back to the end of each grade, as they were before the resequence (they had been moved next to Multiplication and Division).
+- They become an 8th and final strand in the Intervention pathway.
+- Report first (branch ops-algebra-strand, handoff/ops-algebra-strand/REPORT.md); Tim approves the list before data changes.
