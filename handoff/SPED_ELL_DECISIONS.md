@@ -185,3 +185,6 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - Every place-value shift (×/÷ 10, 100, 1,000) uses the hops (variant 1b), never the old diagonal arrows: assessments, keys, sheets and slides.
 - G5 FDP rung key faults to fix everywhere: "1 tens" must be singular; Answer notes must read clearly; readable column headings and counter labels; the footer must not touch the page number; shorter titles.
 - Base-ten style (Tim, 4 Dec): A, the slide look (handoff/tools-frame/base10-style-a.png): bright yellow tens and red ones with 3D faces, matching the slides and paper, used wherever the tools draw base-ten pieces. Layout per model type: tall models with the controls beside, wide models with the controls under, grids and arrays square.
+
+## Picture fixes (Tim, 4 Dec)
+- The picture audit is done (3,546 rows; branch picture-audit-all). Fix now, grade by grade, PK4 first. Any picture where you can't tell what the object is counts as misleading. Order: wrong, then misleading, then cosmetic. Every picture must be clearly recognizable, named in the words, and show the math (e.g. objects on a balance for heavier and lighter; no third figure between the choices). Before/after screenshots after each grade. Session: picture audits (session_013pHDnM4DJcYiH5ifWqzeCt), branch picture-fixes.
