@@ -11,9 +11,28 @@ Branch `assessment-player`, merged with origin/main (b76b0cf04) and origin/weekl
 4. **Size** (`python3 lessons/_kit/publish.py --check`, passes): before 9,400 files, 963.5 MB (0.964 GB). After, with all 228 quizzes: 9,653 files, 973.3 MB (0.973 GB). The quizzes as HTML, PDF and PNG would have added about 148 MB (over 1 GB). No change to publish.py was needed.
 5. **Screenshots** (G2 Place Value, Standard W01): `quiz-slides.png` (Slides, 1366 x 768), `quiz-key-slides-steps.png` (Key slides, Show steps at step 2 of 4), `quiz-print-paper.png` and `quiz-print-key.png` (print preview, 2 pages each).
 
+## check_choice_agree (coordinator's job 1, done)
+`lessons/_kit/tests/check_choice_agree.py` reads a paper built in the player (a form whose `paper` is an awsaj-paper/1 .json) instead of its HTML pages: the JSON's choices must match items.json and the key must ring the Form's right option(s). It found 4 real quiz problems, now fixed in the renderer: 2 "put in order" items are a typed answer on the Form (not single choice), 2 "circle 2 numbers" items are checkbox questions, and the player's key rings both. Result: 352 choice items, **0 failures** (was 80 + 4).
+
 ## Tests (port 8993)
 - `paper_player_test.js`: **107 passed, 0 failed** (new: no play button, cut-outs from RAW_BASE, quiz folders hold no HTML/PDF/PNG, 228 awsaj-paper/1 files, the list opens the player, quiz slides and key slides, last step fills the boxes, print paper and key: page size, nothing cut off, red answers only on the key).
 - `menus_test.js`: **110 passed, 0 failed**.
+
+## Size plan (coordinator's job 2, 4 Dec): REPORT ONLY, nothing changed yet
+Measured on this branch: 9,653 published files, 973.3 MB (the coordinator's merged copy: 0.981 GB).
+| Where | MB | Can it go? |
+|---|---|---|
+| **Fonts embedded as base64 in 3,080 HTML pages** (lesson `sheet.html` 935, `extra.html` 913, assessment papers and keys about 1,230): 4 fonts, about 92 KB a page | **285.7** | **Yes.** The 4 embedded fonts are byte-identical to `lessons/player/fonts/andika-400.woff`, `andika-700.woff`, `lexend-latin-400-normal.woff`, `lexend-latin-700-normal.woff`, already published. Replace each `url('data:font/woff;base64,...')` with a relative `url(../player/fonts/...)` (`../../player/fonts/` under `lessons/tests/`). Nothing a teacher sees changes. |
+| Identical inline CSS repeated in each sheet (about 34 KB a page) | 107 (repeated copies) | Not now: the player copies only `<style>` (not `<link>`) when it shows a sheet, so this needs a player change (tools-frame / player owners). |
+| PDFs (lesson sheets 74, Extra Practice 25.5, cards 11, assessments 71.4, docs 8) | 190.5 | **Not recommended.** raw.githubusercontent.com serves PDFs as `application/octet-stream` with a sandbox CSP and `nosniff`: "Open the PDF" would download instead of opening, and printing from the tab breaks. pdf.js in the Sheet view would still work (CORS is open). |
+| Duplicate files (same bytes) | 0.2 | Nothing to gain (1 pair). |
+| Cut-out PNGs | 0 | Already left out (`lessons/tests/*/paper`). |
+
+**Plan:** fonts only. Saves about **286 MB**: 0.973 to about **0.688 GB** here (0.981 to about 0.695 on the coordinator's merge), with no file removed and no change to what teachers use.
+1. A new one-off script `lessons/_kit/unembed_fonts.py` rewrites the 3,080 HTML files (exact byte match on the 4 fonts; anything else is left alone; `--check` lists any page that still embeds a font). Commit only those HTML files (no CRLF noise).
+2. **Needs the owners of the renderers** (render_sheet2.py / render_test.py and the sessions that re-render sheets and assessments): write the font `url()` instead of base64 in the HTML they save, or re-run the script after every render. WeasyPrint PDFs keep their fonts (they are built from the same CSS with `base_url`, or keep base64 in memory for the PDF only and save the HTML with the link).
+3. Check: `publish.py --check`, menus_test, lessonlist_test, the player's Sheet view and Print of a lesson sheet and an assessment (fonts load through the player's `<base href>`), and a screenshot of one sheet before and after (must be identical).
+Risk: a sheet.html saved alone (for example to Drive) shows a system font instead of Andika; the PDFs are unchanged.
 
 ## Needs the coordinator
 - `forms-manifest.json` and the Forms builder: the quiz Forms now have no cut-out pictures (`image` is empty). Suggestion: cut each question's picture from the print view (`&print=sheet.html`, one `.pp-card[data-q]` per question) when the Forms are built, and keep them out of the deploy as now.
