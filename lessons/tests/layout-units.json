@@ -8,7 +8,7 @@
  "G2.OA.1 standard-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.1 priority-pre": {
@@ -20,7 +20,7 @@
  "G2.OA.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.1 essential-pre": {
@@ -32,7 +32,7 @@
  "G2.OA.1 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G2.OA.4 standard-pre": {
@@ -116,7 +116,7 @@
  "G3.OA.2 standard-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 1,
   "findings": []
  },
  "G3.OA.2 priority-pre": {
@@ -126,9 +126,9 @@
   "findings": []
  },
  "G3.OA.2 priority-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 0,
+  "warn": 2,
   "findings": []
  },
  "G3.OA.2 essential-pre": {
@@ -144,9 +144,9 @@
   "findings": []
  },
  "G3.OA.4 standard-pre": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "G3.OA.4 standard-post": {
@@ -156,9 +156,9 @@
   "findings": []
  },
  "G3.OA.4 priority-pre": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "G3.OA.4 priority-post": {
@@ -168,9 +168,9 @@
   "findings": []
  },
  "G3.OA.4 essential-pre": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "G3.OA.4 essential-post": {
@@ -182,7 +182,7 @@
  "G4.OA.1 standard-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G4.OA.1 standard-post": {
@@ -194,7 +194,7 @@
  "G4.OA.1 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G4.OA.1 priority-post": {
@@ -206,7 +206,7 @@
  "G4.OA.1 essential-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G4.OA.1 essential-post": {
@@ -258,9 +258,9 @@
   "findings": []
  },
  "G5.NBT.2 standard-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G5.NBT.2 priority-pre": {
@@ -270,9 +270,9 @@
   "findings": []
  },
  "G5.NBT.2 priority-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "G5.NBT.2 essential-pre": {
@@ -326,13 +326,13 @@
  "G5.OA.2 essential-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G5.OA.2 essential-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "G5.OA.3 standard-pre": {

@@ -624,7 +624,7 @@
      "name": "Post-assessment",
      "paper": "g5-four-operations/standard-post.pdf",
      "key": "g5-four-operations/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
@@ -1549,7 +1549,7 @@
      "name": "Post-assessment",
      "paper": "g5-four-operations/priority-post.pdf",
      "key": "g5-four-operations/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {

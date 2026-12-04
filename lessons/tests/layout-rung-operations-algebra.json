@@ -12,7 +12,7 @@
  "RUNG.operations-algebra.G3 rung-pre": {
   "pages": 2,
   "fail": 0,
-  "warn": 2
+  "warn": 0
  },
  "RUNG.operations-algebra.G3 rung-post": {
   "pages": 2,
@@ -25,9 +25,9 @@
   "warn": 4
  },
  "RUNG.operations-algebra.G4 rung-post": {
-  "pages": 2,
+  "pages": 1,
   "fail": 0,
-  "warn": 3
+  "warn": 1
  },
  "RUNG.operations-algebra.G5 rung-pre": {
   "pages": 3,
@@ -37,6 +37,6 @@
  "RUNG.operations-algebra.G5 rung-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 4
+  "warn": 5
  }
 }

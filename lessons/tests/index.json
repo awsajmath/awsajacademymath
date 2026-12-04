@@ -4410,7 +4410,7 @@
         "paper": "g3-multiplication-and-division-b/priority-post.pdf",
         "key": "g3-multiplication-and-division-b/priority-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -5123,7 +5123,7 @@
         "paper": "g3-operations-and-algebra/standard-pre.pdf",
         "key": "g3-operations-and-algebra/standard-pre-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g3-operations-and-algebra/standard-post.pdf",
@@ -5146,7 +5146,7 @@
         "paper": "g3-operations-and-algebra/priority-pre.pdf",
         "key": "g3-operations-and-algebra/priority-pre-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g3-operations-and-algebra/priority-post.pdf",
@@ -5169,7 +5169,7 @@
         "paper": "g3-operations-and-algebra/essential-pre.pdf",
         "key": "g3-operations-and-algebra/essential-pre-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        },
        "post": {
         "paper": "g3-operations-and-algebra/essential-post.pdf",
@@ -6453,7 +6453,7 @@
         "paper": "g5-four-operations/standard-post.pdf",
         "key": "g5-four-operations/standard-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -6486,7 +6486,7 @@
         "paper": "g5-four-operations/priority-post.pdf",
         "key": "g5-four-operations/priority-post-key.pdf",
         "items": 8,
-        "pages": 2
+        "pages": 3
        }
       }
      },
@@ -9520,7 +9520,7 @@
       "paper": "rung-operations-algebra-g4/rung-post.pdf",
       "key": "rung-operations-algebra-g4/rung-post-key.pdf",
       "items": 4,
-      "pages": 2
+      "pages": 1
      }
     }
    },

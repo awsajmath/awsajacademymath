@@ -42,12 +42,12 @@
  "RUNG.multiplication-division-operations.G4 rung-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 1
+  "warn": 2
  },
  "RUNG.multiplication-division-operations.G4 rung-post": {
   "pages": 3,
-  "fail": 0,
-  "warn": 0
+  "fail": 1,
+  "warn": 2
  },
  "RUNG.multiplication-division-operations.G5 rung-pre": {
   "pages": 3,

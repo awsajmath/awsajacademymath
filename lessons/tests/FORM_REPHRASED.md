@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (1207)
+## Rephrased (1206)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -250,23 +250,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g3-fractions | essential-post 6 | Count the equal divisions. Complete. | Count the equal divisions. Complete. 1 1/2 = 1 (a) ___/4 and 2 2/4 = 2 (b) ___/2 Type the answers in order, with a ; between them. | 2; 1 |
 | g3-money | standard-pre 1 | Order from smallest to greatest. Write the letters. | Order from smallest to greatest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | B; A; D; C |
 | g3-money | standard-post 1 | Order from greatest to smallest. Write the letters. | Order from greatest to smallest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | D; B; C; A |
-| g3-multiplication-and-division-a | standard-pre 4 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
+| g3-multiplication-and-division-a | standard-pre 4 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90 |
 | g3-multiplication-and-division-a | standard-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
-| g3-multiplication-and-division-a | standard-post 3 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
+| g3-multiplication-and-division-a | standard-post 3 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 4 |
 | g3-multiplication-and-division-a | standard-post 4 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
-| g3-multiplication-and-division-a | standard-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
-| g3-multiplication-and-division-a | standard-post 7 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90; 99 |
-| g3-multiplication-and-division-a | priority-pre 5 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
+| g3-multiplication-and-division-a | standard-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 49 |
+| g3-multiplication-and-division-a | standard-post 7 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 99 |
+| g3-multiplication-and-division-a | priority-pre 5 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90 |
 | g3-multiplication-and-division-a | priority-pre 8 | Find 4 × 12. Use the counters. | Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them. | 40; 8; 48 |
 | g3-multiplication-and-division-a | priority-post 2 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
-| g3-multiplication-and-division-a | priority-post 4 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
+| g3-multiplication-and-division-a | priority-post 4 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 4 |
 | g3-multiplication-and-division-a | priority-post 5 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
-| g3-multiplication-and-division-a | priority-post 6 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
+| g3-multiplication-and-division-a | priority-post 6 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 49 |
 | g3-multiplication-and-division-a | essential-pre 8 | Find 4 × 12. Use the counters. | Find 4 × 12. Use the counters. 4 × 10 = (a) ___ 4 × 2 = (b) ___ 4 × 12 = (c) ___ Type the answers in order, with a ; between them. | 40; 8; 48 |
 | g3-multiplication-and-division-a | essential-post 3 | Find the missing number. | Find the missing number. 6 × (a) ___ = 36 (b) ___ ÷ 7 = 10 Type the answers in order, with a ; between them. | 6; 70 |
-| g3-multiplication-and-division-a | essential-post 4 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 72; 4 |
-| g3-multiplication-and-division-a | essential-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
-| g3-multiplication-and-division-a | essential-post 7 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90; 99 |
+| g3-multiplication-and-division-a | essential-post 4 | Find the answers. | Find the answers. 8 × 9 = (a) ___ 36 ÷ 9 = (b) ___ Type the answers in order, with a ; between them. | 4 |
+| g3-multiplication-and-division-a | essential-post 5 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 49 |
+| g3-multiplication-and-division-a | essential-post 7 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 99 |
 | g3-multiplication-and-division-b | standard-pre 1 | Write a multiplication for the strawberries. | Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 6; 1; 6 |
 | g3-multiplication-and-division-b | standard-pre 4 | Use the array. Complete. | Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 3; 63 |
 | g3-multiplication-and-division-b | standard-pre 5 | A menu has 3 breads and 7 fillings. How many sandwiches? | A menu has 3 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
@@ -753,22 +753,22 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-cpv-g2-place-value | essential-w02 1 | Complete the part-whole model. | Complete the part-whole model. How many do you complete? Type the number. | 736 |
 | quiz-cpv-g2-place-value | essential-w02 2 | Complete the part-whole model. | Complete the part-whole model. How many do you complete? Type the number. | 649 |
 | quiz-cpv-g2-place-value | essential-w04 6 | What number is shown? | What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 2; 5; 8; 258 |
-| quiz-cpv-g3-place-value | standard-w11 7 | This line goes from 0 to 50 with 5 intervals. What is each interval worth? | This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them. | 10 |
-| quiz-cpv-g3-place-value | standard-w12 3 | Complete. | Complete. How many do you complete? Type the number. | 50 |
-| quiz-cpv-g3-place-value | standard-w14 1 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
-| quiz-cpv-g3-place-value | standard-w14 2 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 330; 600 |
-| quiz-cpv-g3-place-value | standard-w14 3 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
-| quiz-cpv-g3-place-value | standard-w14 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
-| quiz-cpv-g3-place-value | priority-w13 1 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
-| quiz-cpv-g3-place-value | priority-w13 2 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 330; 600 |
-| quiz-cpv-g3-place-value | priority-w13 3 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
-| quiz-cpv-g3-place-value | priority-w13 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
-| quiz-cpv-g3-place-value | priority-w13 6 | Complete. | Complete. How many do you complete? Type the number. | 50 |
-| quiz-cpv-g3-place-value | essential-w13 1 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
-| quiz-cpv-g3-place-value | essential-w13 2 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 330; 600 |
-| quiz-cpv-g3-place-value | essential-w13 3 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
-| quiz-cpv-g3-place-value | essential-w13 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
-| quiz-cpv-g3-place-value | essential-w13 7 | Complete. | Complete. How many do you complete? Type the number. | 50 |
+| quiz-cpv-g3-place-value | standard-w10 7 | This line goes from 0 to 50 with 5 intervals. What is each interval worth? | This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them. | 10 |
+| quiz-cpv-g3-place-value | standard-w11 3 | Complete. | Complete. How many do you complete? Type the number. | 50 |
+| quiz-cpv-g3-place-value | standard-w13 1 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
+| quiz-cpv-g3-place-value | standard-w13 2 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 330; 600 |
+| quiz-cpv-g3-place-value | standard-w13 3 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| quiz-cpv-g3-place-value | standard-w13 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
+| quiz-cpv-g3-place-value | priority-w12 1 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
+| quiz-cpv-g3-place-value | priority-w12 2 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 330; 600 |
+| quiz-cpv-g3-place-value | priority-w12 3 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| quiz-cpv-g3-place-value | priority-w12 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
+| quiz-cpv-g3-place-value | priority-w12 5 | Complete. | Complete. How many do you complete? Type the number. | 50 |
+| quiz-cpv-g3-place-value | essential-w12 1 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 150; 600 |
+| quiz-cpv-g3-place-value | essential-w12 2 | Round each number to the nearest 10. | Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them. | 610; 330; 600 |
+| quiz-cpv-g3-place-value | essential-w12 3 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
+| quiz-cpv-g3-place-value | essential-w12 4 | Round 513 to the nearest 100. | Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them. | 500; 600; 500 |
+| quiz-cpv-g3-place-value | essential-w12 6 | Complete. | Complete. How many do you complete? Type the number. | 50 |
 | quiz-cpv-g4-place-value | standard-w01 2 | Complete. | Complete. 70,300 = (a) ___ + (b) ___ Type the answers in order, with a ; between them. | 70,000 + 300 |
 | quiz-cpv-g4-place-value | standard-w01 7 | Round 723 to the nearest 100. | Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them. | 700; 800; 700 |
 | quiz-cpv-g4-place-value | standard-w02 2 | Complete for 63,309. | Complete for 63,309. 10,000 more is (a) ___ . 10,000 less is (b) ___ . Type the answers in order, with a ; between them. | 73,309; 53,309 |
@@ -813,8 +813,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-cpv-g4-place-value | essential-w07 3 | Find 80 ÷ 4. | Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 20 |
 | quiz-cpv-g4-place-value | essential-w07 4 | Find 40 × 30. | Find 40 × 30. 4 × 3 = (a) ___ 4 tens × 3 tens = (b) ___ hundreds 40 × 30 = (c) ___ Type the answers in order, with a ; between them. | 12; 12; 1,200 |
 | quiz-cpv-g4-place-value | essential-w07 6 | Write <, > or =. | Write <, > or =. 538,204 (a) ___ 538,402 87,650 (b) ___ 87,560 Type the answers in order, with a ; between them. | <; > |
-| quiz-cpv-g4-place-value | essential-w32 5 | Find 3,500 ÷ 7. | Find 3,500 ÷ 7. 35 ÷ 7 = (a) ___ 35 hundreds ÷ 7 = (b) ___ hundreds 3,500 ÷ 7 = (c) ___ Type the answers in order, with a ; between them. | 5; 5; 500 |
-| quiz-cpv-g4-place-value | essential-w32 7 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them. | 7; 069; 7; 096 |
+| quiz-cpv-g4-place-value | essential-w31 5 | Find 3,500 ÷ 7. | Find 3,500 ÷ 7. 35 ÷ 7 = (a) ___ 35 hundreds ÷ 7 = (b) ___ hundreds 3,500 ÷ 7 = (c) ___ Type the answers in order, with a ; between them. | 5; 5; 500 |
 | quiz-cpv-g5-place-value | standard-w01 2 | Complete. | Complete. 604,821 = 600,000 + (a) ___ + (b) ___ + 20 + 1 Type the answers in order, with a ; between them. | 4,000; 800 |
 | quiz-cpv-g5-place-value | standard-w01 4 | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. | Write in digits: two million, eighty-three thousand, twelve. Then write half a million. Digits: (a) ___ Half a million: (b) ___ Type the answers in order, with a ; between them. | 500,000 |
 | quiz-cpv-g5-place-value | standard-w01 6 | Find 5,400 ÷ 90. | Find 5,400 ÷ 90. 54 ÷ 9 = (a) ___ 540 tens ÷ 9 tens = (b) ___ 5,400 ÷ 90 = (c) ___ Type the answers in order, with a ; between them. | 6; 60; 60 |
@@ -1176,18 +1175,18 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-g2 | rung-post 4 | Use 12 × 3 = 36 to find 14 × 3. | Use 12 × 3 = 36 to find 14 × 3. 14 × 3 = 36 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 6; 42 |
 | rung-multiplication-division-operations-g2 | rung-post 5 | Count the groups. Complete. | Count the groups. Complete. (a) ___ groups of 4 = (b) ___ (c) ___ × 4 = (d) ___ Type the answers in order, with a ; between them. | 5; 2; 0. 5; 20 |
 | rung-multiplication-division-operations-g2 | rung-post 6 | Circle the pairs. Is 7 odd or even? | Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them. | 3; 1 |
-| rung-multiplication-division-operations-g3 | rung-pre 3 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 60; 90 |
+| rung-multiplication-division-operations-g3 | rung-pre 3 | Complete the table. | Complete the table. 10 × 6 = (a) ___ 10 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90 |
 | rung-multiplication-division-operations-g3 | rung-pre 7 | A menu has 3 breads and 4 fillings. How many sandwiches? | A menu has 3 breads and 4 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 4; 12 |
 | rung-multiplication-division-operations-g3 | rung-post 3 | Use 9 × 3 = 27. | Use 9 × 3 = 27. 9 × 6 = (a) ___ 9 × 9 = (b) ___ Type the answers in order, with a ; between them. | 54; 81 |
-| rung-multiplication-division-operations-g3 | rung-post 4 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 35; 14; 49 |
-| rung-multiplication-division-operations-g3 | rung-post 6 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 90; 99 |
+| rung-multiplication-division-operations-g3 | rung-post 4 | Split 7 into 5 + 2. | Split 7 into 5 + 2. 5 × 7 = (a) ___ 2 × 7 = (b) ___ 7 × 7 = (c) ___ Type the answers in order, with a ; between them. | 49 |
+| rung-multiplication-division-operations-g3 | rung-post 6 | Use 10 and 1. | Use 10 and 1. 10 × 9 = (a) ___ 11 × 9 = (b) ___ Type the answers in order, with a ; between them. | 99 |
 | rung-multiplication-division-operations-g3 | rung-post 7 | A menu has 6 breads and 7 fillings. How many sandwiches? | A menu has 6 breads and 7 fillings. How many sandwiches? (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 6; 7; 42 |
 | rung-multiplication-division-operations-g4 | rung-pre 5 | Look at the array. Complete. | Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them. | 3; 5; 3; 5 |
 | rung-multiplication-division-operations-g4 | rung-pre 6 | Is 7 a prime number? | Is 7 a prime number? Factors: (a) ___ and (b) ___ Yes No Type the answers in order, with a ; between them. | 1; 7 |
 | rung-multiplication-division-operations-g4 | rung-pre 7 | Write the equation. | Write the equation. (a) ___ = (b) ___ × (c) ___ Type the answers in order, with a ; between them. | 28; 4; 7 |
 | rung-multiplication-division-operations-g4 | rung-pre 8 | 7 boxes of 24 eggs. How many eggs? | 7 boxes of 24 eggs. How many eggs? 24 × 7 = (a) ___ Answer: (b) ___ eggs Type the answers in order, with a ; between them. | 24; 168 |
 | rung-multiplication-division-operations-g4 | rung-post 3 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
-| rung-multiplication-division-operations-g4 | rung-post 4 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 3,102 |
+| rung-multiplication-division-operations-g4 | rung-post 4 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
 | rung-multiplication-division-operations-g4 | rung-post 6 | Is 14 a prime number? | Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them. | 1; 2; 7; 14 |
 | rung-multiplication-division-operations-g4 | rung-post 8 | 4 children share 96 stickers. How many each? | 4 children share 96 stickers. How many each? 96 ÷ 4 = (a) ___ Answer: (b) ___ stickers Type the answers in order, with a ; between them. | 96; 24 |
 | rung-multiplication-division-operations-g5 | rung-post 8 | Estimate 790 − 210. | Estimate 790 − 210. ≈ (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 800; 200; 600 |
@@ -1900,9 +1899,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-cpv-g2-place-value | essential-w02 7 | Complete the part-whole model. | 40 and 6 |
 | quiz-cpv-g2-place-value | essential-w04 4 | Write <, > or =. | = |
 | quiz-cpv-g2-place-value | essential-w13 3 | Is 934 closer to 900 or 1,000? | 900 |
-| quiz-cpv-g3-place-value | standard-w11 5 | Is 934 closer to 900 or 1,000? | 900 |
-| quiz-cpv-g3-place-value | priority-w11 6 | Is 934 closer to 900 or 1,000? | 900 |
-| quiz-cpv-g3-place-value | essential-w11 5 | Is 934 closer to 900 or 1,000? | 900 |
+| quiz-cpv-g3-place-value | standard-w10 5 | Is 934 closer to 900 or 1,000? | 900 |
+| quiz-cpv-g3-place-value | priority-w10 6 | Is 934 closer to 900 or 1,000? | 900 |
+| quiz-cpv-g3-place-value | essential-w10 5 | Is 934 closer to 900 or 1,000? | 900 |
 | quiz-cpv-k-place-value-within-10 | standard-w01 4 | Circle 6 balls. | 6 balls circled; 6 |
 | quiz-cpv-k-place-value-within-10 | standard-w02 3 | Complete the number track. | 3, 4, 5, 6 |
 | quiz-cpv-k-place-value-within-10 | standard-w02 7 | Circle 4 cars. | 4 cars circled; 4 |

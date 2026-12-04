@@ -398,10 +398,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "60; 90",
+       "answer": "90",
        "accept": [
-        "60; 90",
-        "60, 90"
+        "90"
        ],
        "paper_answer": "90",
        "answer_full": "60; 90",
@@ -682,10 +681,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "72; 4",
+       "answer": "4",
        "accept": [
-        "72; 4",
-        "72, 4"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "72; 4",
@@ -762,10 +760,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 14; 49",
+       "answer": "49",
        "accept": [
-        "35; 14; 49",
-        "35, 14, 49"
+        "49"
        ],
        "paper_answer": "49",
        "answer_full": "35; 14; 49",
@@ -841,10 +838,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "90; 99",
+       "answer": "99",
        "accept": [
-        "90; 99",
-        "90, 99"
+        "99"
        ],
        "paper_answer": "99",
        "answer_full": "90; 99",
@@ -1302,10 +1298,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "60; 90",
+       "answer": "90",
        "accept": [
-        "60; 90",
-        "60, 90"
+        "90"
        ],
        "paper_answer": "90",
        "answer_full": "60; 90",
@@ -1590,10 +1585,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "72; 4",
+       "answer": "4",
        "accept": [
-        "72; 4",
-        "72, 4"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "72; 4",
@@ -1670,10 +1664,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 14; 49",
+       "answer": "49",
        "accept": [
-        "35; 14; 49",
-        "35, 14, 49"
+        "49"
        ],
        "paper_answer": "49",
        "answer_full": "35; 14; 49",
@@ -2445,10 +2438,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "72; 4",
+       "answer": "4",
        "accept": [
-        "72; 4",
-        "72, 4"
+        "4"
        ],
        "paper_answer": "4",
        "answer_full": "72; 4",
@@ -2485,10 +2477,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "35; 14; 49",
+       "answer": "49",
        "accept": [
-        "35; 14; 49",
-        "35, 14, 49"
+        "49"
        ],
        "paper_answer": "49",
        "answer_full": "35; 14; 49",
@@ -2564,10 +2555,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "90; 99",
+       "answer": "99",
        "accept": [
-        "90; 99",
-        "90, 99"
+        "99"
        ],
        "paper_answer": "99",
        "answer_full": "90; 99",

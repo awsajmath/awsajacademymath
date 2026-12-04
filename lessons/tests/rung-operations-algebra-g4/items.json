@@ -1,7 +1,7 @@
 {
  "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
  "unit": "RUNG.operations-algebra.G4",
- "name": "Operations and Algebra, Grade 4",
+ "name": "Operations and Algebra",
  "grade": "G4",
  "strand": "Operations and Algebra",
  "slug": "rung-operations-algebra-g4",
@@ -267,7 +267,7 @@
      "name": "Post-assessment",
      "paper": "rung-operations-algebra-g4/rung-post.pdf",
      "key": "rung-operations-algebra-g4/rung-post-key.pdf",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "items": [
       {
