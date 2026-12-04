@@ -219,6 +219,19 @@
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
   // accept, picture_alt); key view adds them
+  /* long additions and subtractions as a column problem (Tim, 4 Dec, Practice engine answers 4): "4,527 + 1,386 =" with
+     both numbers 3 digits or more, in a grade that has learned the column method (Grade 2 up: White Rose Year 3), not
+     in Quick facts (mental): place value headings, the numbers in their columns, the answer row under a line */
+  let curGrade = '';
+  const COLUMN_GRADES = /^G[2-5]$/;
+  const PVH = [['O', '#e04a3a'], ['T', '#f2b705'], ['H', '#3f9b3a'], ['Th', '#2f6fbd'], ['TTh', '#8e44ad'], ['HTh', '#d35400'], ['M', '#16a085']];
+  function columnOf(o) {
+    if (!COLUMN_GRADES.test(curGrade) || o.svg || o.image || o.choices.length || (o.work && o.work.trim()) || /fact/i.test(o.sec || '')) return null;
+    const m = String(o.prompt).match(/^\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*([+\-−–])\s*(\d{1,3}(?:,\d{3})+|\d{3,})\s*=\s*\??\s*$/);
+    if (!m) return null;
+    const a = m[1].replace(/,/g, ''), b = m[3].replace(/,/g, ''); if (a.length < 3 || b.length < 3) return null;
+    return { a, b, op: /[+]/.test(m[2]) ? '+' : '−' };
+  }
   function pickItem(it, isKey) {
     const ra = it.read_aloud || it.help || '';
     const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: clocksIn(it.svg || ''), kind: it.kind || '',
@@ -232,6 +245,7 @@
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
       picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : ''), box_answers: it.box_answers, pick_answers: it.pick_answers });
     if (o.svg) { const c = chartSvg(o.svg, o.prompt); if (c) { o.svg = c; o.side = true; } }
+    o.column = columnOf(o);
     if (o.work != null) o.parts = workParts(o, isKey);
     return o;
   }
@@ -298,7 +312,16 @@
       return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
         body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
     }
-    if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
+    if (o.column) {
+      const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
+      const n = Math.max(C.a.length, C.b.length, Array.isArray(o.boxes) ? 0 : +o.boxes || 0, kdig.length, C.op === '+' ? Math.max(C.a.length, C.b.length) : 0);
+      const cell = (d, i) => `<i>${esc(d[d.length - n + i] || '')}</i>`;
+      const row = (d, op) => `<div class="pp-crow"><b>${op || ''}</b>${[...Array(n).keys()].map(i => cell(d, i)).join('')}</div>`;
+      const heads = [...Array(n).keys()].map(i => { const h = PVH[n - 1 - i] || ['', '#888']; return `<i style="--pv:${h[1]}">${h[0]}</i>`; }).join('');
+      ans = `<div class="pp-column"><div class="pp-crow pp-chead"><b></b>${heads}</div>${row(C.a)}${row(C.b, C.op)}<div class="pp-crule"></div>` +
+        `<div class="pp-crow pp-cans"><b></b>${digitBox(n, kdig || null, true)}</div></div>`;
+      cls = ' pp-hascol';
+    } else if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
     else if (o.answer_line) {
       // each blank its own joined box (boxes: a count, or one count per blank); the key fills them from the answer's numbers.
@@ -313,7 +336,8 @@
     }
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     if (o.side) cls += ' pp-side';
-    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+    const pr = o.column ? (o.column.op === '+' ? 'Add.' : 'Subtract.') : o.prompt;
+    return `<div class="pp-card${cls}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(pr)}</span></div>` +
       (o.svg ? `<div class="pp-fig vis">${o.svg}</div>` : '') + ans + '</div>';
   }
   /* key view (DESIGN_RULES 4b): Show steps teaches one step at a time, in one fixed numbered column whose room is kept
@@ -425,6 +449,7 @@
   function build(d, F, isKey, srcPath, cells, nav) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
+    curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
     const items = F.items.map(it => pickItem(it, isKey));
     const multi = new Set(items.map(o => o.sec)).size > 1;
     const label = o => (multi && o.sec ? o.sec + ' · ' : '') + 'Question ' + o.n;
@@ -537,6 +562,12 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
 .pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
 .pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
+/* a column addition or subtraction: headings, the numbers in their columns, a line, the answer row (joined box) */
+.pp-column{display:flex;flex-direction:column;align-items:center;font:400 calc(var(--dw) * .72) Andika,sans-serif;margin:1mm auto}
+.pp-crow{display:flex;align-items:center}.pp-crow > b{width:calc(var(--dw) * .8);text-align:center;font-weight:700}
+.pp-crow > i{font-style:normal;width:var(--dw);text-align:center;line-height:1.15}
+.pp-chead > i{font:700 9pt Lexend,sans-serif;color:#fff;background:var(--pv);border-radius:1mm;margin:0 .3mm;width:calc(var(--dw) - .6mm);line-height:1.6}
+.pp-crule{align-self:stretch;border-top:0.6mm solid #111;margin:.8mm 0}.pp-cans .pp-box{margin:0}
 /* grids, graphs and charts: the question and its boxes on the left, the drawing on the right at the card's full height */
 .pp-card.pp-side{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:4mm;align-items:start}
 .pp-side > *{grid-column:1}.pp-side > .pp-fig{grid-column:2;grid-row:1 / span 9;align-self:stretch;height:auto;min-height:var(--fh,0)}
@@ -553,6 +584,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
   function printPage(d, F, isKey) {
     const A = about(d, F, isKey), G = F.generic || {};
     const g = String(A.grade || d.grade || '').toUpperCase(), dw = DIGIT_MM[g] || 12, young = /^(PK|K)$/.test(g);
+    curGrade = g;
     const items = F.items.map(it => pickItem(it, isKey));
     const pc = G.color || '#0F7C7A';
     const cellOf = o => {
@@ -605,7 +637,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
         const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
         const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
         c.dataset.wide = ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3 ? 1 : '';
-        c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs') && line <= 18 ? 1 : '';
+        c.dataset.fact = !c.querySelector('.pp-fig, .pp-pic, .pp-circle, .pp-choices, .pp-wline, .pp-chs, .pp-column') && line <= 18 ? 1 : '';
         // a clock: a circle with 12, 3, 6 and 9 on it
         c.querySelectorAll('.pp-fig').forEach(fg => { const h = fg.innerHTML; fg.dataset.min = isClockSvg(h) ? 45 : 15;
           // its labels' size (the biggest font-size of its text, in drawing units) and its height in drawing units
@@ -696,7 +728,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       const gs = [...pb.querySelectorAll(':scope > .grid:not(.gf)')];
       const res = { ok: !narrow && fits && pb.scrollHeight <= pb.clientHeight + 2, t: n ? grown / n : 1, need: total(0, true) / PX, room: room / PX };
       // the spare height goes into the last review block (cards taller, content spread), unless it is most of the page
-      if (gs.length && room - total(h, capped) < 0.3 * room) gs[gs.length - 1].classList.add('gstretch');
+      // (a page with more after it always fills to its foot: no part-empty page before the last)
+      if (gs.length && (room - total(h, capped) < 0.3 * room || (pg.nextElementSibling && pg.nextElementSibling.matches('.page')))) gs[gs.length - 1].classList.add('gstretch');
       return res;
     };
     const best = pg => {           // every mix of 2 or 3 to a row for the review blocks; the one where the drawings grow most
