@@ -33,7 +33,7 @@
    "say": "Answer the 3 checks on your own.",
    "ask": "Which angle is acute?",
    "look_for": {
-    "right": "A: B · B: 90 · C: 140",
+    "right": "5: B · 6: 90 · 7: 140",
     "mistake": "Picks the widest angle: mixes up acute and obtuse."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Tick each answer you got right.",
    "ask": "Which angle is acute?",
    "look_for": {
-    "right": "A: B · B: 90 · C: 140",
+    "right": "5: B · 6: 90 · 7: 140",
     "mistake": "Picks the widest angle: mixes up acute and obtuse."
    }
   },
