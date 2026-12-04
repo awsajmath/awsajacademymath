@@ -162,6 +162,9 @@ def _ints(s):
 def key_number(t, text, answer):
     """the lesson problem's own number, to pick its tier (the count, the start number, the number to round ...)"""
     m = None
+    if t == "est_half":  # the halfway number itself (the lesson's line is in its picture)
+        n = _ints(answer)
+        return n[0] if n else None
     for r in FAMILY_BY_TYPE.get(t, []):
         if r.get("number") and r["match_rx"].search(text):
             m = re.search(r["number"], text, re.I)

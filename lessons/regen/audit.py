@@ -210,7 +210,7 @@ def key_number(t, r):
 
 
 def gen_number(t, g):
-    if t in ("count", "tensones", "numwords", "numberline"):
+    if t in ("count", "tensones", "numwords", "numberline", "est_half"):  # the answer, not the line's end
         n = ints(g.get("answer", ""))
         return max(n) if n else None
     return g.get("max")

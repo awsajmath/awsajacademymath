@@ -935,7 +935,7 @@
   // Among the tiers that fit, the lowest one wins (the plainest problem of that size).
   function band(n) { n = Math.abs(n); return n <= 5 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : n <= 99 ? 3 : 2 + String(Math.floor(n)).length; }
   function sizeOf(p) {
-    if (['count', 'tensones', 'numwords', 'numberline'].indexOf(p.type) >= 0) {
+    if (['count', 'tensones', 'numwords', 'numberline', 'est_half'].indexOf(p.type) >= 0) {
       var ns = (p.answer.match(/\d[\d,]*/g) || []).map(function (x) { return Number(x.replace(/,/g, '')); });
       return Math.max.apply(null, ns);
     }
@@ -1030,7 +1030,7 @@
     p.example = true; p.title = 'Example: watch first';
     return p;
   }
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer; }
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture : ''); }
 
   // items: [{type, params}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {
