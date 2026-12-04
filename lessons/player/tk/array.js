@@ -104,7 +104,7 @@
       g += lab('r', OX - 30, OY + s.r * SP / 2, String(s.r), 'end');
       for (let i = 0; i < s.r; i++) for (let j = 0; j < s.c; j++) {
         const id = did(i, j);
-        g += `<g data-d="${id}"><rect class="ar-hit" x="${OX + j * SP}" y="${OY + i * SP}" width="${SP}" height="${SP}"/><circle class="ar-dot${sel === id ? ' sel' : ''}" cx="${G.x(j)}" cy="${G.y(i)}" r="${SP * 0.34}" style="fill:${esc(fill(s, i, j))}"/></g>`;
+        g += `<g data-d="${id}"><rect class="ar-hit" x="${OX + j * SP}" y="${OY + i * SP}" width="${SP}" height="${SP}"/><circle class="ar-dot${sel === id ? ' sel' : ''}" cx="${G.x(j)}" cy="${G.y(i)}" r="${SP * 0.42}" style="fill:${esc(fill(s, i, j))}"/></g>`;
       }
       // the split: a dashed line between two columns, braces with each part's fact under the array
       const sx = OX + (s.split || s.c) * SP;

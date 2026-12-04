@@ -159,7 +159,8 @@
   }
 
   /* ---------------- geometry (drawing units) */
-  const GUT = 64, HEAD = 52, DIG = 66, PAD = 12, CW = 50;     // tight: the blocks fill the tool (Tim, 4 Dec)
+  // tight, so the blocks fill the tool (Tim, 4 Dec): GUT (the + / − beside a second row) only with two rows
+  let GUT = 64; const HEAD = 52, DIG = 66, PAD = 12, CW = 50;
   function blockWH(k, n) {                                // the width and height the blocks of one cell need
     n = Math.max(n, 1);
     if (k <= 0) { const lines = Math.ceil(n / 5); return [24 + 5 * 36, 24 + lines * 36 + Math.floor((lines - 1) / 2) * 12]; }
@@ -175,15 +176,33 @@
     if (k === 2) return [x + 12 + p * (240 + 9 * 14 + 20) + q * 14, y + 12 + q * 14, 240, 240];
     return [x + 12 + p * (300 + 9 * 24 + 20) + q * 24, y + 12 + q * 8, 300, 300];
   }
+  /* the mat fills its room (Tim, 4 Dec: the blocks big, no white margins): each cell is as wide and each row as tall as
+     its blocks need (plus the digit box), the written column only when it does not make the blocks smaller (s._fit.wc),
+     then the cells (or rows) stretch to the room's shape (s._fit.ra, its width / height), the blocks centred in them */
   function geo(s) {
-    const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [];
-    E.forEach(e => { const n = Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1); cw[e] = Math.max(si(s, e) <= 0 ? 228 : 210, blockWH(si(s, e), n)[0] + 4); });
-    for (let r = 0; r < R; r++) rh.push(Math.max(120, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
-    let cx = GUT; E.forEach(e => { x[e] = cx; cx += cw[e]; });
+    const E = exps(s), R = two(s) ? 2 : 1, cw = {}, x = {}, rh = [], bx = {}, F = s._fit || {};
+    GUT = R > 1 ? 64 : 12;
+    E.forEach(e => { const n = Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1); cw[e] = Math.max(si(s, e) <= 0 ? 204 : 120, blockWH(si(s, e), n)[0] + 4, 100); });
+    for (let r = 0; r < R; r++) rh.push(Math.max(96, ...E.map(e => blockWH(si(s, e), N(s, r, e))[1])) + DIG + (E.some(e => N(s, r, e) >= 10) ? 70 : 0));
+    const colW0 = s.colm && two(s) && s.op !== 'show' && F.wc !== false ? (E.length + 1) * CW + 40 : 0;
+    let matW = GUT + E.reduce((a, e) => a + cw[e], 0), matH = HEAD + rh.reduce((a, h) => a + h, 0) + (R - 1) * PAD;
+    let W = matW + (colW0 ? colW0 + 40 : 0) + 16, H = matH + 16;
+    if (F.ra > 0) {
+      if (W / H < F.ra) { const add = (H * F.ra - W) / E.length; E.forEach(e => { cw[e] += add; }); matW += add * E.length; W = H * F.ra; }
+      else { const add = (W / F.ra - H) / R; for (let r = 0; r < R; r++) rh[r] += add; matH += add * R; H = W / F.ra; }
+    }
+    let cx = GUT; E.forEach(e => { x[e] = cx; bx[e] = cx + 4 + Math.max(0, (cw[e] - 4 - blockWH(si(s, e), Math.max(N(s, 0, e), R > 1 ? N(s, 1, e) : 0, 1))[0]) / 2); cx += cw[e]; });
     const ry = [HEAD]; for (let r = 1; r < R; r++) ry.push(ry[r - 1] + rh[r - 1] + PAD);
-    const matW = cx, matH = ry[R - 1] + rh[R - 1];
-    const colX = matW + 40, colW = s.colm && two(s) && s.op !== 'show' ? (E.length + 1) * CW + 40 : 0;
-    return { E, R, cw, x, rh, ry, matW, matH, colX, colW, W: matW + (colW ? colW + 40 : 0) + 16, H: matH + 16 };
+    return { E, R, cw, x, bx, rh, ry, matW, matH, colX: matW + 40, colW: colW0, W, H };
+  }
+  // choose the written column and the room's shape for this room (called by draw)
+  function fitRoom(ctx) {
+    const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+    const set = f => Object.defineProperty(s, '_fit', { value: f, writable: true, configurable: true, enumerable: false });
+    if (!(rm.w > 40 && rm.h > 40)) return set({});
+    const k = f => { set(f); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); };
+    const wc = !(s.colm && two(s) && s.op !== 'show') || k({ wc: true }) >= k({ wc: false }) * 0.92;
+    set({ wc, ra: rm.w / rm.h });
   }
   const cellAt = (s, G, px, py) => {
     if (px < GUT || px > G.matW || py < HEAD - 40 || py > G.matH) return null;
@@ -243,7 +262,7 @@
       G.E.forEach(e => {
         const n = N(s, r, e), k = si(s, e), ten = n >= 10 && e < 3 - s.off, hi = lit === e || (sel.cell && sel.cell.r === r && sel.cell.e === e) || (s.cmpE === e && ctx.shown('cmp'));
         g += `<rect class="b10-cell c${clamp(k, 0, 3)}${ten ? ' ten' : ''}${hi ? ' hi' : ''}" data-cell="${r}:${e}" x="${G.x[e] + 4}" y="${y}" width="${G.cw[e] - 8}" height="${h}" rx="14"/>`;
-        cell(s, r, e).forEach((id, i) => { g += blockSVG(s, k, blockAt(k, i, G.x[e] + 4, y + 4), id, (fresh.has(id) ? ' new' : '') + (selIds.has(id) ? ' sel' : '')); });
+        cell(s, r, e).forEach((id, i) => { g += blockSVG(s, k, blockAt(k, i, G.bx[e], y + 4), id, (fresh.has(id) ? ' new' : '') + (selIds.has(id) ? ' sel' : '')); });
         if (ten) {
           const bx = G.x[e] + G.cw[e] / 2, by = y + h - DIG - 40;
           g += `<g class="b10-xch" data-xch="${r}:${e}"><rect x="${bx - 100}" y="${by - 30}" width="200" height="62" rx="31"/>` + T(bx, by - 9, '10 or more', 17, 'b10-xt') + T(bx, by + 14, 'Exchange ▸', 21, 'b10-xt') + '</g>';
@@ -261,7 +280,7 @@
 
   /* ---------------- the tool */
   const def = {
-    key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10',
+    key: 'base10', title: 'Base-ten blocks', icon: '🧱', place: 'split', kit: 'Place value', headH: 0, winId: 'p-base10', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.72, Math.max(760, geo(ctx.s).W * 0.62 + 80)),
     swatches: [['#f2d39b', 'Wood']].concat(TK.util.COLORS),
     init(cfg, ctx) { const s = setup(cfg, ctx.grade ? W2.gradeNum(ctx.grade) : 99); s.rev = {}; return s; },
@@ -329,6 +348,7 @@
     summary: ctx => { const s = ctx.s; return { op: s.op, off: s.off, places: exps(s), rows: [0, 1].map(r => Object.fromEntries(exps(s).map(e => [e, N(s, r, e)]))), value: [rowU(s, 0), two(s) ? rowU(s, 1) : null].map(u => u == null ? null : fmtU(s, u)), a: fmtU(s, s.aU), b: s.bU == null ? null : fmtU(s, s.bU), steps: s.log.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx; s.cmpE = s.op === 'show' && two(s) ? exps(s).find(x => N(s, 0, x) !== N(s, 1, x)) : null;
+      fitRoom(ctx);
       const R = render(ctx); v.box.innerHTML = R.svg; size(ctx, R.G.W, R.G.H); s.fresh = [];
     },
     parts: '[data-p], [data-cell], [data-xch]',
@@ -400,7 +420,7 @@
           ctx.sel = { ids }; ctx.draw(); void e;
         },
         inside: rr => { const s = ctx.s, G = geo(s), ids = [];
-          for (let r = 0; r < G.R; r++) G.E.forEach(e => cell(s, r, e).forEach((id, i) => { const b = blockAt(si(s, e), i, G.x[e] + 4, G.ry[r] + 4), inn = W1.inRect(rr, b[0] + b[2] / 2, b[1] + b[3] / 2);
+          for (let r = 0; r < G.R; r++) G.E.forEach(e => cell(s, r, e).forEach((id, i) => { const b = blockAt(si(s, e), i, G.bx[e], G.ry[r] + 4), inn = W1.inRect(rr, b[0] + b[2] / 2, b[1] + b[3] / 2);
             const el = v.box.querySelector(`[data-p="${id}"]`); if (el) el.classList.toggle('sel', inn); if (inn) ids.push(id); }));
           return ids; },
         good: ids => { const s = ctx.s, by = {}; ids.forEach(i => { const w = where(s, i); if (w) by[w.r + ':' + w.e] = (by[w.r + ':' + w.e] || 0) + 1; }); return Object.values(by).some(n => n >= 10); },
@@ -408,7 +428,7 @@
       });
     },
     // help: screen points of a block / a column
-    blockC(ctx, r, e, i) { const s = ctx.s, G = geo(s); if (!G.x[e] && G.x[e] !== 0) return null; const b = blockAt(si(s, e), i, G.x[e] + 4, G.ry[r] + 4); return P2S(ctx, b[0] + b[2] / 2, b[1] + Math.min(b[3], 60) / 2); },
+    blockC(ctx, r, e, i) { const s = ctx.s, G = geo(s); if (!G.x[e] && G.x[e] !== 0) return null; const b = blockAt(si(s, e), i, G.bx[e], G.ry[r] + 4); return P2S(ctx, b[0] + b[2] / 2, b[1] + Math.min(b[3], 60) / 2); },
     cellC(ctx, r, e) { const s = ctx.s, G = geo(s); return G.x[e] == null ? null : P2S(ctx, G.x[e] + G.cw[e] / 2, G.ry[r] + G.rh[r] - DIG - 20); },
     lowE: ctx => ctx.s.lo, topE: ctx => { const s = ctx.s; return exps(s).find(e => e > s.lo && N(s, 0, e)) != null ? exps(s).find(e => e > s.lo && N(s, 0, e)) : Math.min(s.hi, s.lo + 1); },
     help: [
