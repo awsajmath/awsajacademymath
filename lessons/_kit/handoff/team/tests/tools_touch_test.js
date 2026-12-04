@@ -145,7 +145,12 @@ function cfgToks(c, out = []) {
   if (typeof c === 'object') { Object.keys(c).forEach(x => { if (!ANSK.includes(x)) cfgToks(c[x], out); }); return out; }
   out.push(...toks(c)); return out;
 }
-const ansToks = c => { const a = []; if (c.answer != null) a.push(...toks(c.answer)); if (Array.isArray(c.answers)) c.answers.forEach(x => a.push(...toks(x))); return a; };
+// the config's answers, at any depth (a mark's or a model's own answer too)
+function ansToks(c, a = []) {
+  if (Array.isArray(c)) c.forEach(x => ansToks(x, a));
+  else if (c && typeof c === 'object') Object.keys(c).forEach(x => { if (x === 'answer' || x === 'answers') a.push(...toks([].concat(c[x]).join(' '))); else ansToks(c[x], a); });
+  return a;
+}
 
 async function load(b) {
   console.log('4-5. Load this problem (sample problems), Start again');
@@ -156,7 +161,11 @@ async function load(b) {
   const extra = [{ lesson: 'two models', problem_key: 'x', question: '1/2 = ?/10. Shade the tenths bar to show 1 half.', cfg: { k: 'fractionbar', models: [{ den: 2, shaded: 1, name: '1/2' }, { den: 10, shaded: '?', answer: 5 }], align: 'stack' }, two: true }];
   for (const r of extra.concat(S)) {
     const k = r.cfg.k; await tool(p, k);
-    const giv = [...new Set(cfgToks(r.cfg).filter(t => toks(r.question).includes(t)))], ans = ansToks(r.cfg).filter(t => !giv.includes(t));
+    // the numbers the problem gives: in its text and in its config (not the config's answer). A number line's jump sizes
+    // are its steps (Show steps, Next jump), so they are not on the line at Load (its first jump's start is)
+    const cA = ansToks(r.cfg), jl = k === 'numberline' ? (r.cfg.jumps || []).map(j => toks(j[2])).flat() : [];
+    const cT = cfgToks(k === 'numberline' ? Object.assign({}, r.cfg, { jumps: (r.cfg.jumps || []).map(j => j.slice(0, 2)) }) : r.cfg);
+    const giv = [...new Set(cT.filter(t => toks(r.question).includes(t) && !cA.includes(t)))], ans = cA.filter(t => !giv.includes(t)); void jl;
     const out = await p.evaluate(async ([k, C, cfg, giv, ans]) => {
       const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms));
       const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
