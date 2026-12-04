@@ -99,19 +99,23 @@ def two_rows(rows, cw=54, ch=50, lw=92):
 
 
 # ---------------------------------------------------------------- patterns (PK, K, G1)
-def pattern_row(seq, r=26):
-    """Shapes in a row ((kind, color) each) and a dashed box with ? for the next one, about 400 wide at most."""
+def pattern_row(seq, r=26, cand=None):
+    """Shapes in a row ((kind, color) each) and a dashed box for the next one, about 420 wide at most: '?' in the
+    box, or the candidate shape `cand` (a choice row for "circle the row with the right shape in the box")."""
     n = len(seq) + 1
-    step = min(2 * r + 18, 400 / n)
-    r = min(r, (step - 12) / 2)
+    step = min(2 * r + 16, 420 / n)
+    r = min(r, (step - 14) / 2)
     W = n * step + 8
-    H = 2 * r + 34
+    H = 2 * r + 24
     b = ''
     for i, (k, c) in enumerate(seq):
         b += tok(k, 4 + step / 2 + i * step, H / 2, r, c, tag=f'{k}-{c}')
-    x = 4 + len(seq) * step + 4
-    b += f'<rect x="{x:.1f}" y="{H / 2 - r - 6:.1f}" width="{step - 8:.1f}" height="{2 * r + 12:.1f}" rx="8" fill="#fff" stroke="{BLUE_T}" stroke-width="2.5" stroke-dasharray="7 5"/>'
-    b += T(x + (step - 8) / 2, H / 2 + 11, '?', fs=32, fill=BLUE_T)
+    x = 4 + len(seq) * step + 2
+    b += f'<rect x="{x:.1f}" y="{H / 2 - r - 7:.1f}" width="{step - 4:.1f}" height="{2 * r + 14:.1f}" rx="8" fill="#fff" stroke="{BLUE_T}" stroke-width="2.5" stroke-dasharray="7 5"/>'
+    if cand:
+        b += tok(cand[0], x + (step - 4) / 2, H / 2, r, cand[1], tag=f'cand-{cand[0]}')
+    else:
+        b += T(x + (step - 4) / 2, H / 2 + 11, '?', fs=32, fill=BLUE_T)
     return wrap(W, H, b)
 
 

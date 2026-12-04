@@ -944,6 +944,9 @@ PAT_NAME = {'circle': 'circle', 'square': 'square', 'triangle': 'triangle', 'sta
 
 
 def r_patterns(grade, level, rng):
+    """Circle the row with the right shape in the box: 3 rows of the same pattern, each with a different shape in the
+    dashed "next" box (the shape that repeats, a shape from the pattern in the wrong place, a new shape). The rows are
+    the same size, stacked at one scale (the choices ARE the question)."""
     sup = level == 'Support'
     units = PAT_UNITS.get(grade, PAT_UNITS['G2'])
     u = rng.choice(units[:2] if sup else units)
@@ -952,20 +955,28 @@ def r_patterns(grade, level, rng):
     m = dict(zip(letters, pick))
     L = len(u)
     reps = 3 if L == 2 else 2
-    shown = (u * 4)[:L * reps + (rng.randint(0, L - 1) if not sup else 0)]
+    n_shown = min(7, L * reps + (rng.randint(0, L - 1) if not sup else 0))
+    shown = (u * 4)[:n_shown]
     nxt = u[len(shown) % L]
     seq = [m[c] for c in shown]
-    right = PAT_NAME[m[nxt][0]]
-    others = [PAT_NAME[m[c][0]] for c in letters if c != nxt] + [PAT_NAME[pick[-1][0]]]
-    a_ = choice(rng, right, others)
-    return mk('patterns', grade, level, 'What shape comes next?', a_, P.pattern_row(seq, r=26 if len(seq) <= 7 else 22),
-              calc=dict(unit=u, shown=len(shown), names={c: PAT_NAME[m[c][0]] for c in letters}, opts=a_['options']),
-              read='Say the pattern. What shape comes next?',
-              steps=[('Say the pattern out loud.', ', '.join(PAT_NAME[m[c][0]] for c in u) + ' …'), (f'The part that repeats is {", ".join(PAT_NAME[m[c][0]] for c in u)}.', u),
-                     ('What came last? What comes after it?', PAT_NAME[m[shown[-1]][0]] + ' → ?'), (f'Next is the {right}.', right)],
-              mistakes='The same shape as the last one: did not see the repeat. A new shape: the pattern only uses its own shapes.',
-              say='Read the pattern with me, touching each shape.', stuck='Clap or say the pattern. Build it with shape blocks.',
-              ell='Say the shape names together; accept pointing to a shape.', tier2='Build the pattern with real shapes, then add the next one.')
+    right = m[nxt]
+    wrong = [m[c] for c in letters if c != nxt] + [pick[-1]]
+    cands = [right] + wrong[:2]
+    rng.shuffle(cands)
+    opts = [P.pattern_row(seq, r=24, cand=cd) for cd in cands]
+    name = lambda c: PAT_NAME[m[c][0]]
+    return mk('patterns', grade, level, 'Circle the row with the right shape in the box.',
+              {'type': 'circle', 'options': opts, 'right': cands.index(right), 'stack': True},
+              calc=dict(unit=u, shown=len(shown)),
+              read='Say the pattern. Which shape comes next? Circle that row.',
+              steps=[('Say the pattern out loud.', ', '.join(name(c) for c in u) + ' …'),
+                     (f'The part that repeats is {", ".join(name(c) for c in u)}.', u),
+                     ('What came last? What comes after it?', name(shown[-1]) + ' → ?'),
+                     (f'Next is the {name(nxt)}. Circle that row.', name(nxt))],
+              mistakes='A row with the same shape as the last one: did not see the repeat. A row with a new shape: the pattern only uses its own shapes.',
+              say='Read the pattern with me, touching each shape. Then check the box in each row.',
+              stuck='Clap or say the pattern. Build it with shape blocks.',
+              ell='Say the shape names together; accept pointing to a row.', tier2='Build the pattern with real shapes, then add the next one.')
 
 
 def r_missing(grade, level, rng):
@@ -1244,12 +1255,15 @@ def solve(it):
     if sk == 'powers':
         return n_(c['n'] ** c['p'])
     if sk == 'patterns':
-        u = c['unit']
-        nxt = u[c['shown'] % len(u)]
-        shapes = re.findall(r'data-k="([a-z]+)-[a-z]+"', pic)
-        assert len(shapes) == c['shown']
-        # the pattern in the picture repeats with the unit's length
-        L = len(u)
-        assert all(shapes[i] == shapes[i % L] for i in range(len(shapes)))
-        return c['opts'].index(shapes[c['shown'] % L] if c['shown'] >= L else c['names'][nxt])
+        # read the shapes of each row; the next shape repeats the first L shapes of the pattern
+        L = len(c['unit'])
+        good = []
+        for i, o in enumerate(a['options']):
+            shapes = re.findall(r'data-k="([a-z]+)-[a-z]+"', o)
+            cand = re.search(r'data-k="cand-([a-z]+)"', o).group(1)
+            shapes = [x for x in shapes if x != 'cand']
+            assert len(shapes) == c['shown'] and all(shapes[j] == shapes[j % L] for j in range(len(shapes)))
+            if cand == shapes[len(shapes) % L]: good.append(i)
+        assert len(good) == 1, good
+        return good[0]
     raise KeyError(sk)
