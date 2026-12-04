@@ -26,10 +26,7 @@ FIXED = {
     ('pk-explore-capacity', 'exit-0'): dict(choices=LR, answer='right', at='right'),         # cup, stones, bowl: the bowl
     ('pk-select-shapes-for-a-purpose', 'wedo-3'): dict(choices=[1, 2, 3, 4], answers=[2, 3], at=[2, 3]),  # boat, trapezoid, triangle, circle
     ('pk-1-less', 'youdo-3'): TEACHER,                                                       # cross out 1 balloon (moved from youdo-0 by the CPV reorder)
-    ('pk-explore-grouping', 'wedo-1'): TEACHER,
     ('pk-explore-grouping', 'youdo-3'): TEACHER,
-    ('pk-even-and-odd-sharing', 'exit-0'): TEACHER,
-    ('pk-explore-even-and-odd', 'exit-0'): TEACHER,
     ('pk-continue-patterns-beyond-10-14-20', 'wedo-2'): TEACHER,
     ('pk-create-own-maps-from-familiar-places', 'wedo-0'): TEACHER,
     ('pk-create-own-maps-from-familiar-places', 'exit-0'): TEACHER,
@@ -50,6 +47,8 @@ FIXED = {
     ('pk-play-with-and-build-doubles', 'pre-0'): dict(choices=LMR, answers=['left', 'right'], at=['left', 'right']),
     ('pk-replicate-and-build-scenes-and-constructions', 'pre-1'): dict(choices=LMR, answers=['left', 'right'], at=['left', 'right']),
 }
+# picture fixes (4 Dec): pk-explore-grouping wedo-1 (0, 1 or 2 left over), pk-even-and-odd-sharing exit-0 (even / odd
+# card) and pk-explore-even-and-odd exit-0 (odd / even for each group) are no longer point items: they have card answers.
 FINGERS_OR = 'Show each answer with your fingers or number cards, one at a time.'
 passes = fails = 0
 

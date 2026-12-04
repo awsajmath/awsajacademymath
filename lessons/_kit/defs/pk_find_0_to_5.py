@@ -332,7 +332,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='sort', prompt='Put each one in its group.', groups={'0': ['blank card', 'fist'], 'Not 0': ['2 card', '3 fingers']}, correct_when='Moves or points each one to its group: 0: blank card, fist; Not 0: 2 card, 3 fingers', tool={'k': 'tenframe', 'count': 0, 'five': True}),
-        dict(mode='hold_up', card='number', prompt='Count the bean bags in each bucket.', steps=[dict(prompt='This bucket: how many?', choices=[0, 1, 2], answer=2), dict(prompt='That bucket: how many?', choices=[0, 1, 2], answer=0)], correct_when='Shows 2 for the first bucket, then 0 for the empty bucket (zero)', tool={'k': 'countmat', 'n': 0, 'kind': 'beanbag', 'layout': 'scatter'}),
+        dict(mode='hold_up', card='number', prompt='Count the bean bags in each bucket.', steps=[{'prompt': 'This bucket: how many?', 'choices': [0, 1, 2], 'answer': 2}, {'prompt': 'That bucket: how many?', 'choices': [0, 1, 2], 'answer': 0}], correct_when='Shows 2 for the first bucket, then 0 for the empty bucket (zero)', tool={'k': 'countmat', 'n': 0, 'kind': 'beanbag', 'layout': 'scatter'}),
         dict(mode='point', prompt='Point to your partner: the same amount.', correct_when='Points to 3, 3 dots and 3 fingers show the same amount', tool={'k': 'dotcards', 'n': 3, 'layout': 'dice'}),
     ],
     "youdo": [

@@ -369,7 +369,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the odd card or the even card.', choices=['odd', 'even'], answer='odd', correct_when='Shows odd: 5 spots: 2 pairs and one left over, so 5 is odd', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'cube', 'pairs': True}),
     ],
     "exit": [
-        dict(mode='hold_up', card='word', prompt='Show odd or even for each group.', steps=[dict(prompt='The red group: odd or even?', choices=['odd', 'even'], answer='even', card='word'), dict(prompt='The blue group: odd or even?', choices=['odd', 'even'], answer='odd', card='word')], correct_when='Shows even for the red group (4: everyone has a partner) and odd for the blue group (5: one left over)', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'counter', 'pairs': True}),
+        dict(mode='hold_up', card='word', prompt='Show odd or even for each group.', steps=[{'prompt': 'The red group: odd or even?', 'choices': ['odd', 'even'], 'answer': 'even', 'card': 'word'}, {'prompt': 'The blue group: odd or even?', 'choices': ['odd', 'even'], 'answer': 'odd', 'card': 'word'}], correct_when='Shows even for the red group (4: everyone has a partner) and odd for the blue group (5: one left over)', tool={'k': 'sharemat', 'n': 5, 'groups': 2, 'kind': 'counter', 'pairs': True}),
     ],
 })
 
