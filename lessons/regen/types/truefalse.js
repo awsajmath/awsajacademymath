@@ -60,7 +60,7 @@
     var why = ['', ''];
     why[1 - right] = mistake;
     return {
-      prompt: statement + ' True or False?', story: P.story ? K.storyName(r) + ' says:' : '', picture: '',
+      prompt: 'True or False?', frame: statement, story: P.story ? K.storyName(r) + ' says:' : '', picture: '',
       ans: [ITEMS[right]], choices: { items: ITEMS.slice(), right: right, why: why },
       steps: steps, mistake: mistake, meta: meta
     };

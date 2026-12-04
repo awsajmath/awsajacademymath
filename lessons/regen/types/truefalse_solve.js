@@ -7,7 +7,7 @@ const PLACES = { one: 0, ones: 0, ten: 1, tens: 1, hundred: 2, hundreds: 2, thou
 const ITEMS = ['True', 'False'];
 
 function statement(p, H, re, what) {
-  const m = /^(.*) True or False\?$/.exec(p.prompt);
+  const m = /^(.*) True or False\?$/.exec((p.frame + ' True or False?'));
   H.ok(!!m, what + ': the prompt is a statement, then True or False?');
   H.ok(JSON.stringify(p.choices && p.choices.items) === JSON.stringify(ITEMS), what + ': choices are True, False (in that order)');
   H.ok(!p.story || /^[A-Z][a-z]+ says:$/.test(p.story), what + ': a name says the statement');
@@ -42,7 +42,7 @@ module.exports = {
       return verdict(c === m, [digitsOf(n), cross ? 1 : 0], p, H, 'tf_moreless');
     },
     tf_place(p, H) {
-      let s = /^In ([\d,]+), the (\d) is worth ([\d,]+)\. True or False\?$/.exec(p.prompt);
+      let s = /^In ([\d,]+), the (\d) is worth ([\d,]+)\. True or False\?$/.exec((p.frame + ' True or False?'));
       if (s) {
         statement(p, H, /^In ([\d,]+), the (\d) is worth ([\d,]+)\.$/, 'tf_place');
         const str = String(H.num(s[1])), d = s[2];
