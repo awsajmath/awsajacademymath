@@ -34,3 +34,12 @@ Most students haven't learned the unit yet, so a full pre-assessment mostly meas
 - **The full assessment is given only as the post-assessment.**
 - Weekly quizzes show progress between the pre- and post-assessments.
 - In the key, the 3 core questions say what to do: "3 of 3: may already know this unit; check with the post-assessment and consider faster pacing."
+
+## Review lesson rule (Tim, 4 Dec): the teacher decides, with guidance
+The pre-assessment's Preskills section guides the choice; it never forces it. For each preskill (2 questions):
+- **2 right:** no review lesson needed.
+- **1 wrong:** **"Weak. Best to do the review lesson."** A strong suggestion, not a requirement; the teacher decides.
+- **2 wrong:** **"Do the review lesson before the unit."**
+- **If most of the class misses the same preskill:** teach that review lesson to the whole class.
+
+The key and the record show this guidance per student. In preskills_cpv.json, set `miss_rule` to `{ "1": "suggest", "2": "recommend" }`, with the teacher deciding.
