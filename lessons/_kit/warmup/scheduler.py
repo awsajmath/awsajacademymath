@@ -140,8 +140,8 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     cards = cards[:3]
     if pc: cards.append(pc)
     W = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
-    # one page (the paper player's print layout, fit.paper_fit): while the paper has under FIT.LEAN mm to spare, swap a
-    # review card for a smaller one, an earlier-lesson card for another earlier lesson, the Check for the lesson's other
+    # one page (the paper player's print layout, fit.paper_fit): while the paper has under FIT.LEAN mm to spare, put the
+    # quick facts in another order (they pack in number order), swap a review card for a smaller one, an earlier-lesson card for another earlier lesson, the Check for the lesson's other
     # Check, a mental fact for another of its skill; a swap is kept only when the whole paper needs less
     fr = _Fit('warm-up', W)
     cm = lambda c, w=95: _card_mm(c, 'warm-up', g, w)
@@ -155,7 +155,7 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
                 alt['part'] = W['cards'][i]['part']
                 if fr.trial(W['cards'], i, alt): return True
         return False
-    _fit_loop(fr, [review, lambda: _swap_steps(W, 'cards', fr, cm, 95), lambda: _swap_check(W, 'cards', fr, cm, 95, (0, 3, 4, 5)),
+    _fit_loop(fr, [lambda: _order_facts(W, fr), review, lambda: _swap_steps(W, 'cards', fr, cm, 95), lambda: _swap_check(W, 'cards', fr, cm, 95, (0, 3, 4, 5)),
                    lambda: _swap_mental(W, fr)])
     _finish(W, fr, FIT.warm_rows)
     return W
@@ -236,6 +236,21 @@ def _swap_mental(X, fr):
                 if k_ in f0: b_[k_] = f0[k_]
             b_['key'] = ('m', b_['expr'])
             if fr.trial(X['facts'], i, b_): return True
+    return False
+
+
+def _order_facts(X, fr):
+    """The quick facts in another order (the same facts, each with its answer and steps; numbered in the new order). The
+    facts grid places each card at or after the one before (paper.js .gf, from 5 Dec), so the reading order is the number
+    order; the order decides how the wide Fill in the box facts pack (fit.gf_orders)."""
+    from . import render as R
+    f0 = list(X['facts'])
+    cards = [FIT.Card(R._fact_item(k + 1, f, X['slug'], fr.kind), X['grade']) for k, f in enumerate(f0)]
+    for o in FIT.gf_orders(cards, X['grade'] in ('PK', 'K')):
+        X['facts'][:] = [f0[i] for i in o]
+        t = fr.measure()
+        if t < fr.t - .5: fr.t = t; return True
+    X['facts'][:] = f0
     return False
 
 
@@ -337,8 +352,8 @@ def _finish(X, fr, rows):
 def fit_home(H, rng):
     """One page (Tim, 4 Dec): while the paper (fit.paper_fit, the paper player's print layout) has under FIT.LEAN mm to
     spare, swap a Before card for a smaller review card, the recent-lesson card for another earlier lesson, today's
-    question for another variant, the Check question for another, or a mental fact for a shorter one, or put the Before
-    cards in another order. A swap is kept only when the whole paper needs less. H['over_mm'] records what is still over
+    question for another variant, the Check question for another, or a mental fact for a shorter one, or put the facts
+    or the Before cards in another order. A swap is kept only when the whole paper needs less. H['over_mm'] records what is still over
     (0 = fits)."""
     g, level, kind = H['grade'], H['level'], 'homework'
     fr = _Fit(kind, H)
@@ -349,7 +364,7 @@ def fit_home(H, rng):
             for alt in _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, cm(H['before'][i]) - .5, cm):
                 if fr.trial(H['before'], i, alt): return True
         return False
-    _fit_loop(fr, [review, lambda: _order_before(H, fr), lambda: _swap_steps(H, 'this_year', fr, cm, 62),
+    _fit_loop(fr, [lambda: _order_facts(H, fr), review, lambda: _order_before(H, fr), lambda: _swap_steps(H, 'this_year', fr, cm, 62),
                    lambda: _swap_today(H, fr, cm, 62), lambda: _swap_check(H, 'this_year', fr, cm, 62, (2, 3, 4, 5, 0)),
                    lambda: _swap_mental(H, fr)], rounds=20)
     _finish(H, fr, FIT.home_rows)

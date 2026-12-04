@@ -8,7 +8,9 @@ before a paper spills onto a second page. What it follows from paper.js:
   * a card is a quick fact (data-fact 1) when it has no drawing or choices and a short answer line (and its prompt is
     not "Fill in the box." or "Write <, > or =."), or 2 when it has one of those prompts and its answer line is longer; a
     grid of 3 or more quick facts is the facts grid (.gf), 4 to a row or 3 (best() tries both; PK4 and K: 3), a data-fact
-    2 card spanning 2 columns, packed densely;
+    2 card spanning 2 columns, each card at or after the one before (from 5 Dec; it was packed densely, which could
+    read 1, 2, 3, 5 then 4, 6), so the scheduler orders the facts to pack well (gf_orders) and gf_order_errors checks
+    that every facts grid reads in number order;
   * every other grid is laid out 2 or 3 to a row (every mix is tried, as best() does), a card taking the full row when
     its drawings' minimum width does not fit a column, a card left alone at the end of a row taking the rest of it;
   * a card's widest line (Card.min_width: the number and the prompt's longest unbreakable run, the widest answer box or
@@ -23,7 +25,7 @@ before a paper spills onto a second page. What it follows from paper.js:
   * the paper goes onto 2 pages when no mix of columns fits (need > room + 1 mm) or a drawing is too narrow to keep its
     labels readable. A paper over one page reports its smallest need (best() keeps the mix that needs least).
 Checked against the 1,684 G1 to G3 papers measured in a browser at e2cc3a63a (handoff/warmups-all/pagecount-g1-all.txt,
--g2-all.txt, -g3-all.txt), with the spans as the player had them then (CAL minc 0): one page or two agrees on 1,659
+-g2-all.txt, -g3-all.txt), with the spans and flow as the player had them then (CAL minc 0, dense 1): one page or two agrees on 1,659
 (98.5%; before this round 1,530, 90.9%), need minus room is off by 1.5 mm on average (before: 11.2 mm). Of the 401
 papers the browser put within 10 mm of the page or over it, the model is under by 3 mm or more on 16, by 10 mm or more
 on 10, so the scheduler keeps LEAN mm to spare: at 5 mm, 3 of the 1,363 papers it would accept spilled (at 8 mm still 3).
@@ -58,6 +60,7 @@ CAL = dict(
     text=1.0,                                   # text widths x this (kerning, rounding)
     margin=-3.0,                                # added to every paper's need (the 1,684 measured G1 to G3 papers: -3)
     stretch=1, minc=1,                          # grid rows stretch (paper.js measures a card at its row's height); widest-line spans
+    dense=0,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
 
@@ -495,27 +498,81 @@ class Card:
 
 
 # ------------------------------------------------------------------------------------------------ the page
+def gf_spans(cards, young, n):
+    """Columns each quick fact takes in a facts grid n to a row (paper.js lay(): a Fill in the box fact spans 2; a fact
+    wider than its column(s) spans 2, or the row)."""
+    col = (BODY_W - (n - 1) * CAL['gap']) / n
+    out = []
+    for cd in cards:
+        s = min(2 if cd.fact == 2 else 1, n)
+        if CAL["minc"]:
+            mw = cd.min_width(True, young)
+            if mw > s * col + (s - 1) * CAL["gap"] + .3: s = 2 if mw <= 2 * col + CAL["gap"] + .3 else n
+        out.append(s)
+    return out
+
+
+def gf_place(spans, n, dense=None):
+    """CSS grid auto-placement of cards with these spans, n to a row: [(row, col)] in card order. Sparse (the player's
+    .gf since 4 Dec): each card goes at or after the one before, so the reading order is the number order. Dense (the
+    player before, CAL dense=1): each card goes in the first gap it fits, which can read a later number first."""
+    dense = CAL['dense'] if dense is None else dense
+    occ, out, cur = set(), [], (0, 0)
+
+    def free(r, c, s): return c + s <= n and all((r, c + j) not in occ for j in range(s))
+    for s in spans:
+        r, c = (0, 0) if dense else cur
+        while not free(r, c, s):
+            c += 1
+            if c >= n: r, c = r + 1, 0
+        for j in range(s): occ.add((r, c + j))
+        out.append((r, c)); cur = (r, c + s)
+    return out
+
+
 def _gf_height(cards, young, n=None):
     n = n or (3 if young else 4)
     col = (BODY_W - (n - 1) * CAL['gap']) / n
-    occ, rows = {}, {}
-
-    def free(r, c, s): return c + s <= n and all((r, c + j) not in occ for j in range(s))
-    for cd in cards:
-        s = min(2 if cd.fact == 2 else 1, n)
-        if CAL["minc"]:                        # paper.js lay(): a fact wider than its column(s) spans 2, or the row
-            mw = cd.min_width(True, young)
-            if mw > s * col + (s - 1) * CAL["gap"] + .3: s = 2 if mw <= 2 * col + CAL["gap"] + .3 else n
-        r = 0
-        while True:
-            c = next((c for c in range(n) if free(r, c, s)), None)
-            if c is not None: break
-            r += 1
-        for j in range(s): occ[(r, c + j)] = 1
+    rows = {}
+    spans = gf_spans(cards, young, n)
+    for cd, s, (r, _) in zip(cards, spans, gf_place(spans, n)):
         w = s * col + (s - 1) * CAL['gap']
         rows[r] = max(rows.get(r, 0), cd.height(w, gf=True, young=young)[0])
     hs = [rows[r] for r in sorted(rows)]
     return sum(hs) + CAL['gap'] * (len(hs) - 1)
+
+
+def gf_orders(cards, young):
+    """Other orders of the quick facts that may pack the facts grid tighter (lists of indexes into cards): the reading
+    order the old dense flow gave, 4 and 3 to a row, and the wide facts first or last."""
+    out, k = [], range(len(cards))
+    for n in ((3,) if young else (4, 3)):
+        sp = gf_spans(cards, young, n)
+        pl = gf_place(sp, n, dense=True)
+        out += [sorted(k, key=lambda i: pl[i]), sorted(k, key=lambda i: -sp[i]), sorted(k, key=lambda i: sp[i])]
+    seen, res = {tuple(k)}, []
+    for o in out:
+        if tuple(o) not in seen: seen.add(tuple(o)); res.append(o)
+    return res
+
+
+def gf_order_errors(P):
+    """Facts grids whose printed reading order (row by row, left to right) is not the number order, 4 and 3 to a row
+    (PK4 and K: 3): ['<section>, <n> to a row: <numbers in reading order>']. Empty when every grid reads in order."""
+    g = str((P.get('paper') or {}).get('grade') or '').upper()
+    young = g in ('PK', 'K')
+    errs = []
+    for s in P.get('sections') or []:
+        its = s.get('items') or []
+        cards = [Card(it, g) for it in its]
+        if not (len(cards) >= 3 and all(c.fact for c in cards)): continue
+        nums = [it.get('n') for it in its]
+        for n in ((3,) if young else (4, 3)):
+            pl = gf_place(gf_spans(cards, young, n), n)
+            seen = [nums[i] for i in sorted(range(len(its)), key=lambda i: pl[i])]
+            if seen != sorted(nums) or nums != list(range(nums[0], nums[0] + len(nums))):
+                errs.append(f"{s.get('title')}, {n} to a row: {seen}")
+    return errs
 
 
 def _grid_rows(cards, n):

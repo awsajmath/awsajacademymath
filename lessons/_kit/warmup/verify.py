@@ -20,6 +20,8 @@ from . import bank as B
 from . import catalog as C
 from . import checkcard as K
 from . import scheduler as S
+from . import fit as FIT
+from . import render as R
 
 UK = re.compile(r'\b(colour|centre|metre|litre|grey|favourite|recognise|organise|realise|practise|neighbour|behaviour|'
                 r'programme|maths|millimetre|centimetre|kilometre|millilitre|travelled|labelled|cheque|analyse|'
@@ -144,6 +146,10 @@ def run(slugs):
             W, H = S.warmup(s, lv), S.homework(s, lv)
             for kind, P, items in (('warm', W, W['cards']), ('home', H, H['this_year'] + H['before'])):
                 cnt['papers'] += 1
+                # the facts grid reads in number order in the paper player (4 and 3 to a row)
+                errs = FIT.gf_order_errors(R.paper_json('warm-up' if kind == 'warm' else 'homework', P, s))
+                for e in errs: fails.append(f'{s} {kind} {lv} facts out of order: {e}')
+                if not errs: cnt['facts in number order'] += 1
                 for i, f in enumerate(P['facts']):
                     try:
                         v = fact_answer(f)
