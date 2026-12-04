@@ -16,6 +16,14 @@ then `python3 render_group.py <Id>`). One commit per fix. Before and after scree
 | 5 | g2-read-time-on-a-digital-clock | 3 (Warm-up answers, box 2) | The slide asks "What time does the clock show?"; the answer is now `20 minutes past 4`, not just `20`. | 3b2f4591 | 05-g2-digital-clock-s3-before/after.png |
 | 6 | g1-find-three-quarters | 12 (We Do 4) and its Extra copy | The choices are lettered A to D; the answer is now `B. 6` (was `b) 6`). The guide step "Circle b." is "Circle B." and the no-pencil card matches. | 4175f1b6 | 06-g1-three-quarters-s12-before/after.png |
 
+After guide3 reached main, its file for fix 6 still said `b) 6`; `lessons/guide3/g1-find-three-quarters.json` slide 12 now
+says `B. 6` (its own commit). Its ASK on that slide is "What is a quarter of 8?" (answer 2) while LOOK FOR is the final
+answer 6; left for the guide3 owner. The guide3 file for fix 1 already had `c) 0.53`. `check_guide3.py`: 935 lessons,
+0 failures.
+
+Checks on the tree after merging origin/main (twice, the second time with guide3): menus_test 106 passed, 0 failed;
+lessonlist_test 2879 passed, 0 failed; `unembed_fonts.py --only` on the 6 re-rendered folders: 0 pages to change.
+
 Side effects of re-rendering: each page picks up every renderer change made on main since it was last rendered (for
 example the boxed multiple-choice cards and the You Do answers layout). That is expected; nothing else in the defs changed.
 
