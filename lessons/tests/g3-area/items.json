@@ -184,6 +184,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Each square is 1 square unit. Find the area.",
        "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
        "form": "as on paper",
@@ -220,6 +222,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -256,6 +260,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find the area of the shape.",
        "form_prompt": "Find the area of the shape. The area is ___ squares.",
        "form": "as on paper",
@@ -292,6 +298,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. The area is ___ squares.",
        "form": "as on paper",
@@ -329,6 +337,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Draw a shape with an area of 5 square units.",
        "form_prompt": "Draw a shape with an area of 5 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -366,6 +376,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Draw a shape with an area of 6 square units.",
        "form_prompt": "Draw a shape with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -402,6 +414,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find each area. Then write <, > or =.",
        "form_prompt": "Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -439,6 +453,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -484,6 +500,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Each square is 1 square unit. Find the area.",
        "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
        "form": "as on paper",
@@ -520,6 +538,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. The area is ___ square units.",
        "form": "as on paper",
@@ -556,6 +576,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Number each square. Find the area.",
        "form_prompt": "Number each square. Find the area. The area is ___ squares.",
        "form": "as on paper",
@@ -592,6 +614,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Count the rows. Find the area.",
        "form_prompt": "Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -630,6 +654,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Find the area of the shape.",
        "form_prompt": "Find the area of the shape. The area is ___ square units.",
        "form": "as on paper",
@@ -667,6 +693,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Draw 2 different rectangles. Each has an area of 12 square units.",
        "form_prompt": "Draw 2 different rectangles. Each has an area of 12 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -676,8 +704,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12",
-       "answer_full": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 (or turned: 6 rows of 2, 4 rows of 3).",
+       "paper_answer": "Two of: 2 rows of 6, 3 rows of 4, 4 rows of 3, 1 row of 12",
+       "answer_full": "Two of: 2 rows of 6, 3 rows of 4, 4 rows of 3, 1 row of 12.",
        "points": 1,
        "help": "Say: \"Draw 2 different rectangles. Each has an area of 12 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw 2 different rectangles. Each has an area of 12 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -703,6 +731,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -739,6 +769,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the smaller area.",
        "form_prompt": "Circle the shape with the smaller area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -933,6 +965,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Each square is 1 square unit. Find the area.",
        "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
        "form": "as on paper",
@@ -969,6 +1003,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1005,6 +1041,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find the area of the shape.",
        "form_prompt": "Find the area of the shape. The area is ___ squares.",
        "form": "as on paper",
@@ -1041,6 +1079,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. The area is ___ squares.",
        "form": "as on paper",
@@ -1078,6 +1118,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Draw a shape with an area of 5 square units.",
        "form_prompt": "Draw a shape with an area of 5 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1115,6 +1157,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Draw a shape with an area of 6 square units.",
        "form_prompt": "Draw a shape with an area of 6 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1151,6 +1195,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find each area. Then write <, > or =.",
        "form_prompt": "Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1188,6 +1234,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1233,6 +1281,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Each square is 1 square unit. Find the area.",
        "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
        "form": "as on paper",
@@ -1269,6 +1319,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. The area is ___ square units.",
        "form": "as on paper",
@@ -1305,6 +1357,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Number each square. Find the area.",
        "form_prompt": "Number each square. Find the area. The area is ___ squares.",
        "form": "as on paper",
@@ -1341,6 +1395,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Count the rows. Find the area.",
        "form_prompt": "Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1379,6 +1435,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Find the area of the shape.",
        "form_prompt": "Find the area of the shape. The area is ___ square units.",
        "form": "as on paper",
@@ -1416,6 +1474,8 @@
         "3.MD.C.5",
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5 · 3.MD.C.6",
        "prompt": "Draw 2 different rectangles. Each has an area of 12 square units.",
        "form_prompt": "Draw 2 different rectangles. Each has an area of 12 square units. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1425,8 +1485,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12",
-       "answer_full": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12 (or turned: 6 rows of 2, 4 rows of 3).",
+       "paper_answer": "Two of: 2 rows of 6, 3 rows of 4, 4 rows of 3, 1 row of 12",
+       "answer_full": "Two of: 2 rows of 6, 3 rows of 4, 4 rows of 3, 1 row of 12.",
        "points": 1,
        "help": "Say: \"Draw 2 different rectangles. Each has an area of 12 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw 2 different rectangles. Each has an area of 12 square units.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -1452,6 +1512,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1488,6 +1550,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the smaller area.",
        "form_prompt": "Circle the shape with the smaller area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1648,6 +1712,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Each square is 1 square unit. Find the area.",
        "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
        "form": "as on paper",
@@ -1684,6 +1750,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1720,6 +1788,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find the area of the shape.",
        "form_prompt": "Find the area of the shape. The area is ___ squares.",
        "form": "as on paper",
@@ -1756,6 +1826,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. The area is ___ squares.",
        "form": "as on paper",
@@ -1792,6 +1864,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Find each area. Then write <, > or =.",
        "form_prompt": "Find each area. Then write <, > or =. A = (a) ___ B = (b) ___ A (c) ___ B Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1829,6 +1903,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1874,6 +1950,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Each square is 1 square unit. Find the area.",
        "form_prompt": "Each square is 1 square unit. Find the area. The area is ___ square units.",
        "form": "as on paper",
@@ -1910,6 +1988,8 @@
        "ccss": [
         "3.MD.C.5"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.5",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. The area is ___ square units.",
        "form": "as on paper",
@@ -1946,6 +2026,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Number each square. Find the area.",
        "form_prompt": "Number each square. Find the area. The area is ___ squares.",
        "form": "as on paper",
@@ -1982,6 +2064,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Count the rows. Find the area.",
        "form_prompt": "Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2019,6 +2103,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the greater area.",
        "form_prompt": "Circle the shape with the greater area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2055,6 +2141,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": false,
+       "ccss_label": "3.MD.C.6",
        "prompt": "Circle the shape with the smaller area.",
        "form_prompt": "Circle the shape with the smaller area. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",

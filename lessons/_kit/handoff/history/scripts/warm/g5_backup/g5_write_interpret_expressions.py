@@ -1,0 +1,222 @@
+"""G5 · Write and interpret numerical expressions (words to expressions, expressions to words).
+Custom CCSS lesson #26 (5.OA.A.2). No White Rose step exists. Sources: the CCSS standard and its examples
+("add 8 and 7, then multiply by 2" is 2 × (8 + 7); 3 × (18932 + 921) is three times as large as 18932 + 921),
+and problems made for this class. Pictures: word cards (the first step is blue and goes in blue parentheses,
+"then" the second step goes outside), colour-coded expressions, and bar models showing "times as large"
+without working anything out."""
+from lessons import BOX, SBOX, choices, _gd
+from defs._g5_expressions import expr, chunks, chunks_v, bar_stack
+from defs._g5_algebra import vstack, hstack
+
+WB = '<span class="box" style="width:44mm"></span>'
+EXPR = f'<p class="frame">Expression: {WB}</p>'
+
+
+L = dict(
+    id="G5_Write_and_interpret_numerical_expressions", warm_h=30, check_h=48,
+    tools=["counters", "multchart", "numberline", "grid"],
+    grade="Grade 5",
+    title="Write and interpret numerical expressions (words to expressions, expressions to words)",
+    ican="I can write words as an expression with ( ), and say what an expression means without working it out.",
+    ccss="5.OA.A.2",
+    wrm="Custom CCSS lesson · #26",
+    warm_domains=["Number", "Add", "Times", "Fractions"],
+    warm=[
+        dict(low=dict(q=f'What is the value of the 4?<p class="big">54,321 → {BOX}</p>', a="4,000", slide="What is the value of the 4 in 54,321?"),
+             high=dict(q=f'Round to the nearest 1,000.<p class="big">63,749 → {BOX}</p>', a="64,000", slide="Round 63,749 to the nearest 1,000.")),
+        dict(low=dict(q=f'<p class="big">725 + 175 = {BOX}</p>', a="900", slide="725 + 175 = ___"),
+             high=dict(q=f'<p class="big">12,000 − 4,560 = {BOX}</p>', a="7,440", slide="12,000 − 4,560 = ___")),
+        dict(low=dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___"),
+             high=dict(q=f'<p class="big">125 × 8 = {BOX}</p>', a="1,000", slide="125 × 8 = ___")),
+        dict(low=dict(q=f'<p class="big">¼ of 28 = {BOX}</p>', a="7", slide="¼ of 28 = ___"),
+             high=dict(q=f'<p class="big">⅜ of 40 = {BOX}</p>', a="15", slide="⅜ of 40 = ___")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">(8 + 7) × 2 = {SBOX}</p>', a="30", slide="(8 + 7) × 2 = ___"),
+        dict(q=f'<p class="big">double 9 = {SBOX}</p>', a="18", slide="double 9 = ___"),
+        dict(q=f'Which is “the sum of 4 and 5”?{choices(["4 × 5", "4 + 5", "5 − 4"])}', a="4 + 5", slide="Which is “the sum of 4 and 5”?"),
+    ],
+    intro=dict(
+        vocab=[("expression", "numbers and signs, no =, like 2 × (8 + 7)"), ("sum / product", "sum = add, product = multiply"),
+               ("times as large", "3 times as large = 3 of them")],
+        svg=vstack(chunks("add 8 and 7", "multiply by 2"), expr("2 × (8 + 7)", fs=44), gap=12),
+        rule="The first step goes in ( ). “Then …” goes outside the ( ). 3 × ( ) is 3 times as large as what is inside: you do not need to work it out.",
+        stem="First ___, then ___. I write ___.",
+    ),
+    ido=[
+        dict(prompt="Write an expression: add 8 and 7, then multiply by 2.", svg=chunks_v("add 8 and 7", "multiply by 2"),
+             work=EXPR, a="2 × (8 + 7) (or (8 + 7) × 2)",
+             notes="Read the card. SAY: 'What happens first? Add 8 and 7. The first step goes in blue parentheses: (8 + 7).' Draw one bar for 8 + 7. 'Then multiply by 2: two of the same bar.' Write 2 × (8 + 7). ASK: 'Why the parentheses?' (Without them, 2 × 8 + 7 = 23 is a different number.) We do not need to work it out."),
+        dict(prompt="How does 3 × (18,932 + 921) compare with 18,932 + 921? Do not work it out.", svg=bar_stack("18,932 + 921", 3),
+             work=f'<p class="frame">It is {SBOX} times as large.</p>', a="3 times as large",
+             notes="SAY: 'These numbers are big. We do not need to work it out.' Point: the top bar is 18,932 + 921. The bottom has 3 of the same bar. 'So 3 × (18,932 + 921) is 3 times as large as 18,932 + 921.' Students repeat the sentence."),
+    ],
+    wedo=[
+        dict(prompt="Write an expression: subtract 3 from 10, then multiply by 4.", svg=chunks_v("subtract 3 from 10", "multiply by 4"),
+             work=EXPR, a="4 × (10 − 3) (or (10 − 3) × 4)",
+             notes="Partner A reads the first card and writes it in blue parentheses: (10 − 3). Watch for (3 − 10): 'from 10' means start at 10. Partner B adds the second step outside: 4 × (10 − 3). ASK: 'Is 10 − 3 × 4 the same?' (No: × would go first.)"),
+        dict(prompt="Write an expression: add 6 and 9, then divide by 3.", svg=chunks_v("add 6 and 9", "divide by 3"),
+             work=EXPR, a="(6 + 9) ÷ 3",
+             notes="First step in ( ): (6 + 9). Then ÷ 3 outside. For ÷ the order matters: (6 + 9) ÷ 3, not 3 ÷ (6 + 9). Say: 'First add 6 and 9, then divide by 3. I write (6 + 9) ÷ 3.'"),
+        dict(prompt="Which words match 5 × (12 − 4)?", svg=expr("5 × (12 − 4)", fs=44),
+             work=choices(["A: multiply 5 by 12, then subtract 4", "B: subtract 4 from 12, then multiply by 5"]), a="B: subtract 4 from 12, then multiply by 5",
+             notes="ASK: 'What is in the parentheses? That happens first.' (12 − 4.) 'What is outside?' (× 5.) So: subtract 4 from 12, then multiply by 5. The first choice would be 5 × 12 − 4."),
+        dict(prompt="Compare (562 + 438) ÷ 2 with 562 + 438. Do not work it out.", svg=expr("(562 + 438) ÷ 2", fs=44),
+             work=choices(["A: twice as large", "B: half as large", "C: the same"]), a="B: half as large",
+             notes="SAY: 'What is in the parentheses? 562 + 438. Then ÷ 2: we split it into 2 equal parts.' So it is half as large. Draw one bar and cut it in half if needed."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Write an expression: add 4 and 5, then multiply by 3.", svg=chunks_v("add 4 and 5", "multiply by 3"), work=EXPR, a="3 × (4 + 5)"),
+        dict(stars=1, prompt="Write an expression: subtract 2 from 9, then multiply by 6.", svg=chunks_v("subtract 2 from 9", "multiply by 6"), work=EXPR, a="6 × (9 − 2)"),
+        dict(stars=1, prompt="Which expression is “the sum of 20 and 30, then double it”?", svg=chunks_v("add 20 and 30", "double it"),
+             work=choices(["A: 2 × 20 + 30", "B: 2 × (20 + 30)", "C: 20 + 30 + 2"]), a="B: 2 × (20 + 30)"),
+        dict(stars=2, prompt="Write it in words.", svg=expr("(15 − 6) × 2", fs=44),
+             work=f'<p class="frame">Subtract {SBOX} from {SBOX},</p><p class="frame">then multiply by {SBOX}.</p>', a="Subtract 6 from 15, then multiply by 2."),
+        dict(stars=2, prompt="Do not work it out. Complete the sentence.", svg=bar_stack("2,345 + 678", 4),
+             work=f'<p class="frame">4 × (2,345 + 678) is {SBOX} times as large as 2,345 + 678.</p>', a="4"),
+        dict(stars=2, prompt="Which is larger? Do not work it out.",
+             svg=vstack(expr("7 × (48 + 25)", fs=40), expr("5 × (48 + 25)", fs=40), gap=12),
+             work=choices(["A: 7 × (48 + 25)", "B: 5 × (48 + 25)"]), a="A: 7 × (48 + 25): 7 of them is more than 5 of them."),
+        dict(stars=3, prompt="Sam has 12 stickers. He gets 8 more. Then he shares them equally among 4 friends. Write one expression.",
+             work=EXPR + f'<p class="frame">Each friend gets {SBOX}.</p>', a="(12 + 8) ÷ 4 = 5"),
+        dict(stars=3, prompt="Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Fix the expression.",
+             work=choices(["Yes", "No"]) + EXPR, a="No. + 3 only adds 3. 3 × (1,250 + 375) is 3 times as large."),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write an expression: add 9 and 6, then multiply by 5.", svg=chunks_v("add 9 and 6", "multiply by 5"), work=EXPR, a="5 × (9 + 6)"),
+        dict(wide=True, prompt="Do not work it out. How does 2 × (3,456 + 128) compare with 3,456 + 128?", svg=expr("2 × (3,456 + 128)", fs=40),
+             work=f'<p class="frame">It is {SBOX} times as large.</p>', a="2 times as large (twice as large)"),
+    ],
+)
+
+# ---------- Awsaj custom guide in Guide D format (5.OA.A.2), keyed to problem types ----------
+L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.2"
+L["guide_url"] = ""
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>We turn words into expressions (“add 8 and 7, then multiply by 2” is 2 × (8 + 7)) and read what an expression means without working it out (3 × (18,932 + 921) is 3 times as large as 18,932 + 921).</p>
+<div class="dnm"><b>Do not miss:</b> the first step goes in parentheses; “then …” goes outside. A number × ( ) tells how many times as large: no calculating needed.</div>
+<h4>Key model</h4><p>Word cards: the first step in a blue card (it becomes the blue parentheses), “then”, the second step in a grey card (outside). Bar models: one bar, and the same bar 3 times.</p>
+<h4>Standard</h4><p>CCSS 5.OA.A.2: write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, times, fractions.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Parentheses first: (8 + 7) × 2 = 30.</li><li>Double = × 2: double 9 = 18.</li><li>Word to sign: the sum of 4 and 5 = 4 + 5.</li></ul>
+<div class="dnm"><b>Gate:</b> if the operation words (sum, difference, product, double, share) are not secure, pre-teach a word-to-sign card before the lesson: add / sum / plus → +; subtract / difference / from → −; multiply / times / product / double → ×; divide / share / half → ÷.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>expression</b> = numbers and signs, no =</li><li><b>sum / product</b> = add / multiply</li><li><b>times as large</b> = that many of them</li></ul>
+<h4>Teacher words</h4><ul><li>“What happens first? Put it in parentheses.”</li><li>“What happens then? It goes outside.”</li><li>“Do we need to work it out to compare?”</li><li>“How many of them are there?”</li></ul>
+<h4>Routine</h4><p>Words to expression: read it, find “then”, write the first step in ( ), add the second step outside. Expression to words: say the inside first, then the outside.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Words card: add 8 and 7 (blue), then multiply by 2 (grey).</li><li>Write (8 + 7), then 2 × (8 + 7). Show the bar: two of the same bar.</li><li>Interpret 3 × (18,932 + 921) with bars: 3 times as large, no calculating.</li><li>We Do: −, ÷, expression to words, and “half as large”.</li></ol>
+<h4>Watch for</h4><ul><li><b>Writing 2 × 8 + 7:</b> “Which part is first? It needs parentheses.”</li><li><b>Calculating huge numbers:</b> “Do we need to? How many of them?”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A writes the first step in parentheses, partner B adds the second step; swap. Stem: “First ___, then ___. I write ___.”</p>
+<h4>Watch for</h4><ul><li><b>“Subtract 3 from 10” written 3 − 10:</b> “from 10” means start at 10.</li><li><b>3 ÷ (6 + 9):</b> for ÷ the order matters; the group is divided by 3.</li></ul>
+<h4>If stuck</h4><p>Cover the second card. Write only the first step in ( ). Then uncover it.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Students may underline “then” in each prompt.</p>
+<h4>Skip if overloaded</h4><p>Protect: words to expression with ( ), and “n × ( ) is n times as large”. Reduce or skip: the sticker story and Tiny's error.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 × (9 + 6). Shows: writes the first step in parentheses and the second outside.</li><li>2 × (3,456 + 128) is 2 times as large. Shows: interprets without evaluating.</li></ul>
+<h4>Show call</h4><p>Show 2 × 8 + 7 beside 2 × (8 + 7). “Which one matches ‘add 8 and 7, then multiply by 2’? How do you know?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“First ___, then ___. I write ___.” · “___ × ( ) is ___ times as large as ___.”</p><h4>Support</h4><p>Word-to-sign card on the table. Blue first step, grey second step.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Parentheses first.", say="“What is inside the parentheses? Do that first.”",
+        ell="Cup two hands round 8 + 7 and say “parentheses first”.",
+        tier2="Two towers of 15 cubes (8 + 7 each).",
+        watch="8 + 14 = 22 (× first). Say: “Parentheses beat ×. What is 8 + 7?”"),
+    _gd(point="double = × 2.", ell="Gesture: two hands, the same amount in each.",
+        tier2="Counters: 9 in each hand, then count all.",
+        watch="Writing 11 (9 + 2). Say: “Double means two of them: 9 and 9.”"),
+    _gd(point="Word to sign: sum = add.", ell="Word-to-sign card.",
+        tier2="Forced choice from the card: “sum: + or ×?”",
+        watch="Choosing 4 × 5 (mixing sum and product). Say: “Sum is add. Product is times.”",
+        stuck="Gate: pre-teach the word-to-sign card."),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="The first step goes in parentheses; “then” the second step goes outside. n × ( ) is n times as large.",
+                       ell="Pre-teach 3 words only: expression, sum / product, times as large. Point to the blue card, then the blue parentheses.",
+                       student="“First ___, then ___. I write ___.” Rehearse: choral, partner, on your own.",
+                       tier2="Access (EE-style): build it with cubes. Make 8 + 7 as one tower; “multiply by 2” makes a second tower the same. Two towers = 2 × (8 + 7).")
+for p, g in zip(L["ido"], [
+    _gd(point="Words to expression: the first step in ( ), the second step outside.", say="“What happens first? Put it in parentheses.”", student="“First add 8 and 7, then multiply by 2. I write 2 × (8 + 7).”",
+        ell="Point to the blue card, then the blue parentheses.",
+        tier2="Build one tower of 8 + 7 cubes, then a second the same: 2 × (8 + 7).",
+        watch="2 × 8 + 7 (no parentheses: that is 23, not 30)."),
+    _gd(point="Interpret without calculating: 3 × ( ) is 3 times as large.", say="“Do we need to work it out? How many of them?”", student="“3 × (18,932 + 921) is 3 times as large as 18,932 + 921.”",
+        ell="Pre-teach “times as large” with towers: 1 tower, then 3 towers the same.",
+        tier2="Count the bars: 1 on top, 3 below.",
+        watch="Starting to add 18,932 + 921. Say: “Stop. Do we need the answer, or just how many?”",
+        reveals="Reads the structure, not the numbers."),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="“Subtract 3 from 10” is 10 − 3, in ( ), then × 4.", say="“From 10: where do we start?”", watch="(3 − 10) × 4, or 10 − 3 × 4. Say: “From 10 means start at 10.”", ell="Partner A writes the first step, partner B the second.",
+        tier2="10 cubes, take away 3, then make 4 towers the same."),
+    _gd(point="÷ outside the parentheses: (6 + 9) ÷ 3.", watch="3 ÷ (6 + 9) (the order of ÷ matters).", student="“First add 6 and 9, then divide by 3.”",
+        ell="Pre-teach “divide by” with a gesture: hand chops the bar into parts.",
+        tier2="15 counters shared into 3 cups."),
+    _gd(point="Expression to words: say the inside first, then the outside.", say="“What is in the parentheses? What is outside?”",
+        ell="Frame: “Inside is ___. Outside is ___.” Read each choice aloud.",
+        tier2="Cover the 5 × with a finger. Read the inside first, then uncover.",
+        watch="Choosing “multiply 5 by 12, then subtract 4” (that is 5 × 12 − 4)."),
+    _gd(point="÷ 2 makes it half as large.", say="“We split it into 2 equal parts.”",
+        ell="Pre-teach “half” and “twice”: fold and unfold a strip.",
+        watch="Choosing “twice as large” because of the 2. Say: “Is it × 2 or ÷ 2?”",
+        tier2="Fold a paper strip in half.", reveals="Interprets ÷ without calculating."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="★ Words to expression with +, then ×.",
+        steps="1. Read card 1: add 4 and 5. Write (4 + 5). 2. Read card 2: multiply by 3. Write 3 × outside. 3. Expression: 3 × (4 + 5).",
+        tell="“The first card goes in parentheses. The “then” card goes outside. You do not need to work it out.”",
+        ell="Frame: “First add 4 and 5, then multiply by 3. I write 3 × (4 + 5).”",
+        tier2="Build a tower of 4 + 5 cubes, then 3 towers the same.",
+        watch="3 × 4 + 5. Say: “Where are the parentheses? What happens first?”"),
+    _gd(point="★ Words to expression with −, then ×.",
+        steps="1. Card 1: subtract 2 from 9. Start at 9: (9 − 2). 2. Card 2: multiply by 6 outside. 3. Expression: 6 × (9 − 2).",
+        tell="“Look out for “from 9”: start at 9, then take away 2.”",
+        ell="Point to “from” and say “start here”. Gesture: finger on 9, then step back 2.",
+        tier2="9 cubes, take 2 away, then 6 towers the same.",
+        watch="(2 − 9) × 6: “from 9” means start at 9."),
+    _gd(point="★ “double it” = × 2 of the whole sum.",
+        steps="1. Sum of 20 and 30: (20 + 30). 2. Double it: 2 × the whole thing. 3. Match: B, 2 × (20 + 30).",
+        tell="““It” means the whole sum. Look for the choice with parentheses round 20 + 30.”",
+        ell="Pre-teach “sum” = add and “double” = × 2. Frame: “Double the sum is 2 × (20 + 30).”",
+        tier2="Forced choice between A and B only. Ask: “Is only 20 doubled, or both?”",
+        watch="2 × 20 + 30 (only the 20 is doubled)."),
+    _gd(point="★★ Expression to words.",
+        steps="1. Read inside the parentheses: 15 − 6. Say “subtract 6 from 15”. 2. Read outside: × 2. Say “then multiply by 2”. 3. Fill the boxes.",
+        tell="“Say the inside first, then the outside. Look out: “subtract 6 from 15” puts the 6 first.”",
+        tier2="Cover × 2 while doing the first line.",
+        watch="Writing “Subtract 15 from 6”. Say: “Which number do we start at?”",
+        student="“Subtract 6 from 15, then multiply by 2.”", ell="Use the frame words: subtract, from, then, multiply."),
+    _gd(point="★★ n × ( ) is n times as large.",
+        steps="1. Look at the top bar: 2,345 + 678. 2. Count the bars below: 4. 3. Write 4 in the box.",
+        tell="“Do not work it out. Count how many of the same bar.”",
+        ell="Frame: “4 × ( ) is 4 times as large.” Choral, then partners.",
+        tier2="Count the bars.", watch="Trying to add 2,345 + 678. Say: “Do we need the answer? Count the bars.”"),
+    _gd(point="★★ Compare without calculating: 7 of them is more than 5 of them.",
+        steps="1. Look inside: both are (48 + 25), the same. 2. Look outside: 7 × and 5 ×. 3. 7 of them is more than 5 of them, so A.",
+        tell="“Look at what is the same and what is different. You do not need to work it out.”",
+        ell="Frame: “A is larger because 7 of them is more than 5 of them.”",
+        tier2="Draw 7 bars and 5 bars of the same length.",
+        watch="Working out both, slowly, or choosing B. Say: “The inside is the same. Compare the outside.”",
+        reveals="Uses structure to compare."),
+    _gd(point="★★★ Story to expression: (12 + 8) ÷ 4.",
+        steps="1. First step: 12 and 8 more: (12 + 8). 2. Then share among 4: ÷ 4 outside. 3. Expression: (12 + 8) ÷ 4. 4. Work it out: 20 ÷ 4 = 5.",
+        tell="“Find the first thing that happens in the story. Look out for “then”.”",
+        ell="Pre-teach “gets more” (+) and “shares equally” (÷). Underline each in the story.",
+        watch="12 + 8 ÷ 4 (no parentheses).", tier2="Skip if overloaded."),
+    _gd(point="★★★ Adding 3 is not 3 times as large.",
+        steps="1. Look at the outside: + 3. 2. Ask: “Does + 3 make 3 of them?” No. 3. Fix it: 3 × (1,250 + 375).",
+        tell="“Look out: + 3 only adds 3. Times as large needs ×.”",
+        ell="Frame: “Tiny is wrong because + 3 only adds 3.”",
+        watch="Agreeing with Tiny because of the 3. Say: “+ 3 or × 3? Which makes 3 bars?”",
+        student="“Tiny is wrong. 3 × (1,250 + 375) is 3 times as large.”", tier2="Skip if overloaded.", reveals="Knows the difference between + 3 and × 3."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Words to expression: 5 × (9 + 6).",
+        ell="Remind once: “The first card goes in parentheses.”",
+        tier2="Word cards stay on the desk. Point to the blue card.",
+        watch="5 × 9 + 6 (no parentheses). Note who drops them.",
+        reveals="Writes the first step in parentheses. Students who write 5 × 9 + 6 need the word cards again."),
+    _gd(point="Interpret: 2 × ( ) is twice as large.",
+        ell="Read “times as large” aloud once.",
+        tier2="Allow a quick sketch: one bar, then two bars.",
+        watch="Working out 3,456 + 128, or writing 3,584. Note who calculates.",
+        reveals="Interprets without evaluating. Students who calculate need the bar model again."),
+]): p["guide"] = g

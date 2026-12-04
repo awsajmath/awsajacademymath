@@ -267,6 +267,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Mark each side. Count the sides. Write the name.",
        "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
        "form": "as on paper",
@@ -303,6 +305,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices.",
        "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -340,6 +344,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Draw a shape with 5 straight sides. Name it.",
        "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -376,18 +382,19 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many faces on each?",
        "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; cylinder",
+       "answer": "rectangular prism 6 faces",
        "accept": [
-        "6; cylinder",
-        "6, cylinder"
+        "rectangular prism 6 faces"
        ],
-       "paper_answer": "cuboid 6 faces",
-       "answer_full": "cuboid 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "paper_answer": "rectangular prism 6 faces",
+       "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
        "points": 1,
        "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
@@ -413,6 +420,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many edges?",
        "form_prompt": "How many edges? A triangular prism has ___ edges.",
        "form": "as on paper",
@@ -449,14 +458,17 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many vertices?",
        "form_prompt": "How many vertices? ___ vertices",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "A square-based pyramid has 5",
        "accept": [
-        "5"
+        "A square-based pyramid has 5",
+        "a square-based pyramid has 5"
        ],
        "paper_answer": "A square-based pyramid has 5 vertices",
        "answer_full": "A square-based pyramid has 5 vertices.",
@@ -485,6 +497,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle the odd one out.",
        "form_prompt": "Circle the odd one out.",
        "form": "as on paper",
@@ -494,10 +508,10 @@
         "B",
         "C"
        ],
-       "answer": "C",
+       "answer": "C, the sphere",
        "accept": [
-        "C",
-        "c"
+        "C, the sphere",
+        "c, the sphere"
        ],
        "paper_answer": "C, the sphere",
        "answer_full": "C, the sphere. It is the only one with a curved surface.",
@@ -526,12 +540,14 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the 10th shape? Circle its name.",
        "form_prompt": "What is the 10th shape? Circle its name.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "cuboid",
+        "rectangular prism",
         "pyramid",
         "cone"
        ],
@@ -542,10 +558,10 @@
        "paper_answer": "cone",
        "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
        "points": 1,
-       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"rectangular prism\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"rectangular prism\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "cuboid pyramid cone",
+       "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-standard-pre-8.png",
@@ -575,6 +591,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Kim says it is a square. Circle Yes or No.",
        "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
        "form": "as on paper",
@@ -611,6 +629,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle each vertex. Count.",
        "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
        "form": "as on paper",
@@ -647,6 +667,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Can you draw 2 rectangles that are the same?",
        "form_prompt": "Can you draw 2 rectangles that are the same?",
        "form": "as on paper",
@@ -684,6 +706,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "True or false? A square-based pyramid has 4 faces.",
        "form_prompt": "True or false? A square-based pyramid has 4 faces.",
        "form": "as on paper",
@@ -724,6 +748,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "True or false? All 3D shapes have an even number of edges.",
        "form_prompt": "True or false? All 3D shapes have an even number of edges.",
        "form": "as on paper",
@@ -764,6 +790,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Choose a word. Complete the sentence.",
        "form_prompt": "Choose a word. Complete the sentence.",
        "form": "as on paper",
@@ -772,9 +800,10 @@
         "more",
         "fewer"
        ],
-       "answer": "fewer",
+       "answer": "A cylinder has fewer vertices than a cube",
        "accept": [
-        "fewer"
+        "A cylinder has fewer vertices than a cube",
+        "a cylinder has fewer vertices than a cube"
        ],
        "paper_answer": "A cylinder has fewer vertices than a cube",
        "answer_full": "A cylinder has fewer vertices than a cube (0 and 8).",
@@ -803,6 +832,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle the shape that rolls.",
        "form_prompt": "Circle the shape that rolls.",
        "form": "as on paper",
@@ -812,10 +843,10 @@
         "B",
         "C"
        ],
-       "answer": "B",
+       "answer": "B, the cylinder",
        "accept": [
-        "B",
-        "b"
+        "B, the cylinder",
+        "b, the cylinder"
        ],
        "paper_answer": "B, the cylinder",
        "answer_full": "B, the cylinder (it has a curved surface)",
@@ -844,6 +875,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the next shape? Circle its name.",
        "form_prompt": "What is the next shape? Circle its name.",
        "form": "as on paper",
@@ -1063,6 +1096,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Mark each side. Count the sides. Write the name.",
        "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
        "form": "as on paper",
@@ -1099,6 +1134,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices.",
        "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1136,6 +1173,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Kay sorted these. Is Kay right? Circle.",
        "form_prompt": "Kay sorted these. Is Kay right? Circle.",
        "form": "as on paper",
@@ -1173,18 +1212,19 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "How many faces on each?",
        "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; cylinder",
+       "answer": "rectangular prism 6 faces",
        "accept": [
-        "6; cylinder",
-        "6, cylinder"
+        "rectangular prism 6 faces"
        ],
-       "paper_answer": "cuboid 6 faces",
-       "answer_full": "cuboid 6 faces · cylinder 2 faces (and 1 curved surface)",
+       "paper_answer": "rectangular prism 6 faces",
+       "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
        "points": 1,
        "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
@@ -1210,6 +1250,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle the odd one out.",
        "form_prompt": "Circle the odd one out.",
        "form": "as on paper",
@@ -1219,10 +1261,10 @@
         "B",
         "C"
        ],
-       "answer": "C",
+       "answer": "C, the sphere",
        "accept": [
-        "C",
-        "c"
+        "C, the sphere",
+        "c, the sphere"
        ],
        "paper_answer": "C, the sphere",
        "answer_full": "C, the sphere. It is the only one with a curved surface.",
@@ -1251,12 +1293,14 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the 10th shape? Circle its name.",
        "form_prompt": "What is the 10th shape? Circle its name.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "cuboid",
+        "rectangular prism",
         "pyramid",
         "cone"
        ],
@@ -1267,10 +1311,10 @@
        "paper_answer": "cone",
        "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
        "points": 1,
-       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"rectangular prism\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"rectangular prism\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "cuboid pyramid cone",
+       "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-priority-pre-6.png",
@@ -1300,6 +1344,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Kim says it is a square. Circle Yes or No.",
        "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
        "form": "as on paper",
@@ -1336,6 +1382,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle each vertex. Count.",
        "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
        "form": "as on paper",
@@ -1372,6 +1420,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle the word that names this shape.",
        "form_prompt": "Circle the word that names this shape.",
        "form": "as on paper",
@@ -1414,6 +1464,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "True or false? A square-based pyramid has 4 faces.",
        "form_prompt": "True or false? A square-based pyramid has 4 faces.",
        "form": "as on paper",
@@ -1454,6 +1506,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle the shape that rolls.",
        "form_prompt": "Circle the shape that rolls.",
        "form": "as on paper",
@@ -1463,10 +1517,10 @@
         "B",
         "C"
        ],
-       "answer": "B",
+       "answer": "B, the cylinder",
        "accept": [
-        "B",
-        "b"
+        "B, the cylinder",
+        "b, the cylinder"
        ],
        "paper_answer": "B, the cylinder",
        "answer_full": "B, the cylinder (it has a curved surface)",
@@ -1495,6 +1549,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the next shape? Circle its name.",
        "form_prompt": "What is the next shape? Circle its name.",
        "form": "as on paper",
@@ -1730,6 +1786,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Mark each side. Count the sides. Write the name.",
        "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a",
        "form": "as on paper",
@@ -1766,6 +1824,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Kim says it is a square. Circle Yes or No.",
        "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a",
        "form": "as on paper",
@@ -1802,6 +1862,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices.",
        "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A hexagon has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1839,6 +1901,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle each vertex. Count.",
        "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
        "form": "as on paper",
@@ -1875,6 +1939,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Kay sorted these. Is Kay right? Circle.",
        "form_prompt": "Kay sorted these. Is Kay right? Circle.",
        "form": "as on paper",
@@ -1912,6 +1978,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Circle the word that names this shape.",
        "form_prompt": "Circle the word that names this shape.",
        "form": "as on paper",
@@ -1954,12 +2022,14 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the 10th shape? Circle its name.",
        "form_prompt": "What is the 10th shape? Circle its name.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "cuboid",
+        "rectangular prism",
         "pyramid",
         "cone"
        ],
@@ -1970,10 +2040,10 @@
        "paper_answer": "cone",
        "answer_full": "cone (positions 1, 4, 7, 10 are cones)",
        "points": 1,
-       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"cuboid\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"rectangular prism\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is the 10th shape? Circle its name.\" Point to the picture. Read the choices: \"rectangular prism\", \"pyramid\", \"cone\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "cuboid pyramid cone",
+       "answer_line": "rectangular prism pyramid cone",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-shape/paper/G1_G_1-essential-pre-7.png",
@@ -1994,6 +2064,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the next shape? Circle its name.",
        "form_prompt": "What is the next shape? Circle its name.",
        "form": "as on paper",
@@ -2042,6 +2114,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the sides of each shape.",
        "form_prompt": "Count the sides of each shape. A pentagon has (a) ___ sides. A triangle has (b) ___ sides. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2079,6 +2153,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the sides. Write the name.",
        "form_prompt": "Count the sides. Write the name. A has ___ sides.",
        "form": "as on paper",
@@ -2115,6 +2191,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices.",
        "form_prompt": "Count the vertices. A pentagon has (a) ___ vertices. A triangle has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2152,6 +2230,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices. Write the name.",
        "form_prompt": "Count the vertices. Write the name. A has ___ vertices.",
        "form": "as on paper",
@@ -2188,6 +2268,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Sort: triangles and pentagons.",
        "form_prompt": "Sort: triangles and pentagons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2224,6 +2306,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Sort: 4 sides or not 4 sides.",
        "form_prompt": "Sort: 4 sides or not 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2260,6 +2344,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "Find the missing shape. Circle its name.",
        "form_prompt": "Find the missing shape. Circle its name.",
        "form": "as on paper",
@@ -2300,6 +2386,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.2",
        "prompt": "What is the next shape? Circle its name.",
        "form_prompt": "What is the next shape? Circle its name.",
        "form": "as on paper",

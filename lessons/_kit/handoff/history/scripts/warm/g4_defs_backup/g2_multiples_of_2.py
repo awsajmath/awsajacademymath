@@ -1,0 +1,258 @@
+"""G2 · Multiples of 2 (intervention strand).
+Sources: WRM Y3 Autumn Block 3 Step 3 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
+and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: a number line with jumps of 2,
+big number tracks, pairs of counters, a 1 to 30 square and number cards."""
+import svg
+from lessons import BOX, SBOX, lines, yes_no, choices, _gd
+from defs._g2_mult import (F, groups, jumps, track4, hsq, cards, sort_rows, label, roomy, pw, vis, frame, BLUE, RED, GRN, YEL)
+
+
+def ones_card(n):
+    """a number card with the ones digit in red and the column names underneath."""
+    d = str(n); cw = 50
+    W = cw * len(d) + 20
+    body = f'<rect x="3" y="3" width="{W}" height="76" rx="8" fill="#dbeafb" stroke="#222" stroke-width="2.2"/>'
+    names = ["H", "T", "O"][-len(d):]
+    for i, ch in enumerate(d):
+        x = 13 + i * cw + cw / 2
+        last = i == len(d) - 1
+        body += (f'<text x="{x}" y="58" {F} font-size="46" text-anchor="middle" fill="{RED if last else "#222"}"'
+                 f'{" font-weight=\"700\"" if last else ""}>{ch}</text>'
+                 f'<text x="{x}" y="104" {F} font-size="18" text-anchor="middle" fill="{RED if last else "#666"}">{names[i]}</text>')
+    return svg._svg(W + 6, 112, body)
+
+
+def yn(t):
+    return f'<p class="frame">{t} <span class="pick">Yes</span> <span class="pick">No</span></p>'
+
+
+L = dict(
+    id="G2_Multiples_of_2", warm_h=30, check_h=48,
+    tools=["numberline", "hundred", "counters", "multchart"],
+    grade="Grade 2",
+    title="Multiples of 2",
+    ican="I can find multiples of 2 and tell if a number is even.",
+    ccss="2.OA.C.3, 2.OA.C.4",
+    wrm="WRM Year 3 · Autumn Block 3 · Step 3",
+    warm_domains=["Number", "Add", "Time", "Length"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">6 tens and 8 ones = {SBOX}</p>', a="68", slide="6 tens and 8 ones = ___"),
+             high=dict(q=f'<p class="big">700 + 5 = {SBOX}</p>', a="705", slide="700 + 5 = ___")),
+        dict(low=dict(q=f'<p class="big">52 + 34 = {SBOX}</p>', a="86", slide="52 + 34 = ___"),
+             high=dict(q=f'<p class="big">68 + 27 = {SBOX}</p>', a="95", slide="68 + 27 = ___")),
+        dict(low=dict(q=f'Half past 9 is 9:{SBOX}', a="30", slide="Half past 9 is 9:___"),
+             high=dict(q=f'Quarter to 5 is 4:{SBOX}', a="45", slide="Quarter to 5 is 4:___")),
+        dict(low=dict(q=f'Circle the <b>longer</b> one.{choices(["1 cm", "1 m"])}', a="1 m", slide="Which is longer: 1 cm or 1 m?"),
+             high=dict(q=f'Circle the best guess. A bed is about…{choices(["2 cm", "2 m", "20 m"])}', a="2 m", slide="A bed is about 2 cm, 2 m or 20 m long?")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">2 + 2 + 2 = {SBOX}</p>', a="6", slide="2 + 2 + 2 = ___"),
+        dict(q=f'Count in 2s.<p class="big">24, 26, 28, {SBOX}</p>', a="30", slide="Count in 2s: 24, 26, 28, ___"),
+        dict(q=f'How many groups of 2?<div class="vis">{groups(4, 2, r=8)}</div><p class="big">{SBOX} groups</p>', a="4", slide="How many groups of 2?"),
+    ],
+    intro=dict(
+        vocab=[("multiple of 2", "a number we land on counting in 2s"), ("even", "splits into 2 equal groups"), ("ones digit", "the last digit")],
+        svg=jumps(2, 10, unit=50),
+        rule="Count in 2s: 0, 2, 4, 6, 8, 10 … Multiples of 2 are even. Their ones digit is 0, 2, 4, 6 or 8.",
+        stem="The ones digit is ___, so ___ is / is not a multiple of 2.",
+    ),
+    ido=[
+        dict(prompt="Count in 2s. Fill in the number line.", wide=True, svg=jumps(2, 10, blanks={6, 7, 8, 9, 10}, unit=62),
+             work="", a="12, 14, 16, 18, 20",
+             notes="DO: Jump with your finger and say each number: 0, 2, 4 … 10. Then keep going and write 12, 14, 16, 18, 20. SAY: 'Every number we land on is a multiple of 2.' ASK: 'What is the ones digit each time?' (0, 2, 4, 6, 8)."),
+        dict(prompt="16 counters. How many groups of 2?", svg=groups(8, 2, r=11, per_row=4, color=RED),
+             work=frame(f'{BOX} groups of 2') + frame(f'{BOX} × 2 = 16'), a="8 groups of 2. 8 × 2 = 16. 16 is a multiple of 2",
+             notes="SAY: '16 splits into groups of 2 with none left over. 8 × 2 = 16. So 16 is a multiple of 2. It is even.' ASK: 'Could we split 15 into 2s with none left?' (No, 1 left.)"),
+        dict(prompt="Is 194 a multiple of 2? Look at the ones digit.", svg=ones_card(194),
+             work=frame(f'The ones digit is {BOX}.') + yes_no(), a="The ones digit is 4. Yes, 194 is a multiple of 2",
+             notes="THINK ALOUD: Cover the hundreds and tens. '194: the ones digit is 4. 4 is even, so 194 is a multiple of 2.' Then write 37: 'The ones digit is 7. 7 is odd. Not a multiple of 2.'"),
+    ],
+    wedo=[
+        dict(prompt="Count on, then back, in 2s. Fill in the tracks.", wide=True,
+             svg=roomy(svg.stack(track4(["68", "70", "72", "", "", "", "", "82"]), track4(["108", "106", "", "", "", "98"]), gap=14)),
+             work="", a="74, 76, 78, 80 · 104, 102, 100",
+             notes="ASK: 'Going up or down?' Count on together for track 1, back for track 2. Partners say each number aloud as they write."),
+        dict(prompt="What is the next multiple of 2? What is the one before?", svg=cards([198], w=110, h=70),
+             work=frame(f'Next: {BOX}{"&nbsp;" * 6}Before: {BOX}'), a="200 · 196",
+             notes="ASK: 'Count on 2 from 198.' (199, 200: 200.) 'Count back 2.' (197, 196: 196.) Cold call for the stem: 'The next multiple of 2 is 200.'"),
+        dict(prompt="Shade the multiples of 2.", wide=True, svg=roomy(hsq(30, write=True)),
+             work=frame(f'They end in {BOX}, {BOX}, {BOX}, {BOX} or {BOX}.'), a="2, 4, 6 … 30. They end in 0, 2, 4, 6 or 8",
+             notes="Count in 2s while students shade. ASK: 'What do you notice?' (every other column: the 2, 4, 6, 8 and 10 columns). SAY: 'Multiples of 2 end in 0, 2, 4, 6 or 8.'"),
+        dict(prompt="Sort the numbers: 52, 9, 772, 200, 39, 261", svg=sort_rows(["even", "odd"], w=330, lw=90, h=62),
+             work="", a="Even: 52, 772, 200 · Odd: 9, 39, 261",
+             notes="Partner A reads the ones digit, partner B says even or odd. ASK: 'How do you know 772 is even?' (ones digit 2)."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Count in 2s. Fill in the missing numbers.", svg=track4(["2", "4", "6", "", "", "12", "", ""], per_row=4),
+             work="", a="8, 10, 14, 16"),
+        dict(stars=1, prompt="Count back in 2s. Fill in the missing numbers.", svg=track4(["18", "16", "", "12", "", "", "6", ""], per_row=4),
+             work="", a="14, 10, 8, 4"),
+        dict(stars=1, prompt="How many groups of 2?", svg=groups(6, 2, r=11, per_row=3, color=GRN),
+             work=frame(f'{BOX} × 2 = {BOX}'), a="6 × 2 = 12"),
+        dict(stars=2, prompt="Circle the multiples of 2.", svg=cards([38, 23, 102, 249, 636, 47], per_row=3), work="", a="38, 102, 636"),
+        dict(stars=2, prompt="Write three multiples of 2 between 80 and 100.", work=frame(f'{BOX}{"&nbsp;" * 4}{BOX}{"&nbsp;" * 4}{BOX}'),
+             a="Any three even numbers from 82 to 98, e.g. 82, 84, 86"),
+        dict(stars=2, prompt="Whitney knows 2 × 5 = 10 and 2 × 10 = 20. Use these facts.",
+             work=frame(f'2 × 6 = 10 + {BOX} = {BOX}') + frame(f'2 × 15 = 20 + {BOX} = {BOX}'), a="2 × 6 = 10 + 2 = 12 · 2 × 15 = 20 + 10 = 30"),
+        dict(stars=3, prompt="Ron says: when you add two odd numbers, the answer is a multiple of 2. Try it.",
+             work=frame(f'3 + 5 = {BOX}') + frame(f'7 + 9 = {BOX}') + yn("Is Ron correct?"), a="8 · 16 · Yes, both answers are even"),
+        dict(stars=3, prompt="Three multiples of 2 between 0 and 20 add to 38. Find one way.",
+             work=frame(f'{BOX} + {BOX} + {BOX} = 38'), a="e.g. 18 + 14 + 6, 18 + 12 + 8, 16 + 12 + 10"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Write the next multiple of 2 after 30, and the one before 30.",
+             work=vis(track4(["", "30", ""], w=80, h=60)) + frame(f'Next: {BOX}') + frame(f'Before: {BOX}'), a="32 · 28"),
+        dict(wide=True, prompt="Is 354 a multiple of 2? How do you know?",
+             work=vis(ones_card(354)) + frame(f'The ones digit is {BOX}.') + yes_no(), a="Yes. The ones digit is 4, so it is even"),
+    ],
+)
+
+# ---------- Guide D (Y3 Aut B3 Step 3), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 3 · Multiples of 2"
+L["guide_url"] = "https://drive.google.com/file/d/1k7SwoTgasIFc0qg-QqSJ4b5namC1ehk3/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Multiples of 2 are the numbers we land on counting in 2s; they are even, and the ones digit tells you: “I count in 2s… The ones digit is ___, so it is / is not a multiple of 2.”</p>
+<div class="dnm"><b>Do not miss:</b> multiples of 2 = counting in 2s = even numbers. Look at the ones digit: 0, 2, 4, 6 or 8.</div>
+<h4>Key model</h4><p>A number line in 2s, then the 1 to 30 square (every other column), then the ones digit.</p>
+<h4>Avoid</h4><p>Reciting the 2 times-table without linking multiple, even and the ones digit.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add, time, length.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>Repeated addition of 2.</li><li>Count on in 2s from 24.</li><li>Groups of 2.</li></ul>
+<div class="dnm"><b>Gate:</b> if a student cannot count in 2s, use the TA pre-teach first (counting stick in 2s; link to the 2 times-table).</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>multiple of 2</b> = a number we land on counting in 2s</li><li><b>even</b> = splits into 2 equal groups</li><li><b>ones digit</b> = the last digit</li></ul>
+<h4>Teacher words</h4><ul><li>“What is the next multiple of 2? The one before?”</li><li>“Which digit tells you if it is a multiple of 2?”</li><li>“Can it split into groups of 2 with none left over?”</li></ul>
+<h4>Routine</h4><p>Jump in 2s, read the ones digit, say even or odd, justify. Rehearse the stem: choral, partner, on your own.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Count on and back in 2s on the number line.</li><li>Fill missing multiples (+2, -2).</li><li>Link: multiples of 2 split into groups of 2 (even).</li><li>The shortcut: look at the ones digit.</li></ol>
+<h4>Watch for</h4><ul><li><b>Counts in 1s:</b> “Jump 2 each time. Say the number you land on.”</li><li><b>Checks the wrong digit</b> (194 “odd” because of the 9): cover the tens and hundreds.</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A reads the ones digit, partner B says even or odd and why; swap.</p>
+<h4>Watch for</h4><ul><li><b>Miscounts going back in 2s:</b> point to each box and say the number.</li><li><b>Only checks small numbers:</b> “The ones digit works for any size.”</li></ul>
+<h4>If stuck</h4><p>Start with small multiples (2, 4, 6) and forced choice: “Even or odd?” before bigger numbers.</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep the number line in 2s visible.</p>
+<h4>Skip if overloaded</h4><p>Protect: count in 2s, find multiples, link to even, the ones-digit rule. Leave Whitney's facts and the ★★★ problems until the core is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>After 30: 32. Before 30: 28. Shows: finds multiples with +2 and -2.</li><li>354 is a multiple of 2: the ones digit is 4. Shows: uses the even ones-digit rule.</li></ul>
+<h4>Show call</h4><p>“Is 68 an even number? How do you know?” (Yes, the ones digit is 8.)</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“I count in 2s.” “The ones digit is ___, so ___ is / is not a multiple of 2.” “The next multiple of 2 is ___.”</p><h4>Support</h4><p>Number line in 2s, hundred square and counters on the tables.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have base ten, a clock and a metre stick on the table.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Repeated addition of 2.", say="“2 + 2 + 2? Count in 2s.”",
+        ell="Read the sum aloud together: “2 plus 2 plus 2.” Frame: “Three 2s is ___.”",
+        tier2="Use pairs of counters and touch each pair.",
+        watch="2 + 2 + 2 = 4 (adding two 2s). Response: “How many 2s can you see? Touch each one.”"),
+    _gd(point="Count on in 2s from 24.", say="“24, 26, 28… keep going.”",
+        ell="Point to each number as the class says it. Frame: “After 28 comes ___.”",
+        tier2="Count along a number line in 2s.",
+        watch="29 (adding 1). Response: “Each step is 2. 28 and 2 more is…?”",
+        stuck="Gate: if counting in 2s is not secure, use the TA pre-teach (counting stick in 2s) first."),
+    _gd(point="Count groups of 2.", say="“How many groups of 2?”",
+        ell="Point to each plate: “one group of 2…” Frame: “There are ___ groups.”",
+        tier2="Students touch each plate and tally one mark per plate.",
+        watch="Answering 8 (the total). Response: “That is the counters. How many plates?”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Multiples of 2 are the numbers we land on counting in 2s. They are even.",
+                       ell="Pre-teach 3 words only: multiple of 2, even, ones digit. Say each word, students repeat, point to the number line.",
+                       student="“The ones digit is ___, so ___ is / is not a multiple of 2.” Rehearse: choral, partner, on your own.",
+                       tier2="Model before procedure: jump in 2s on the number line and split counters into 2s before stating the rule.")
+for p, g in zip(L["ido"], [
+    _gd(point="Count on in 2s on a number line.", say="“What is the next multiple of 2?”", student="“I count in 2s: 12, 14, 16, 18, 20.”",
+        ell="Say “jump” with a hop of the hand. Students echo each number.",
+        tier2="Hop a finger along the line.",
+        watch="Counting in 1s (writing 11 after 10). Response: “Each jump is 2. 10 and 2 more is 12.”"),
+    _gd(point="Multiples of 2 split into groups of 2 with none left: they are even.", say="“Can it split into 2s with none left over?”",
+        student="“16 is 8 groups of 2. 16 is a multiple of 2.”",
+        ell="Gesture: two fingers for each group of 2. Pre-teach “left over”.",
+        tier2="Give 16 real counters to pair up on the table.",
+        watch="Answering 16 for the number of groups. Response: “16 is the counters. How many pairs?”"),
+    _gd(point="Use the ones digit only.", say="“Which digit tells you if it is a multiple of 2?”", student="“The ones digit is 4, so 194 is a multiple of 2.”",
+        ell="Point to the ones place and say “ones digit” together. Frame: “The ones digit is ___.”",
+        tier2="Cover the hundreds and tens so only the ones digit shows.",
+        watch="Judging by the 9 in 194. Response: “Cover it up. Only the ones digit matters.”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="Count on and back in 2s.", say="“Going up or down?”",
+        ell="Gesture up (hand rises) for count on and down for count back. Students say “on” or “back”.",
+        tier2="Say each number aloud with a partner; give a number line from 60 to 110.",
+        watch="Miscounting back in 2s (105). Response: “Back means take 2. 106 take 2 is…?”"),
+    _gd(point="Next and previous multiple of 2.", say="“What is the next multiple of 2? The one before?”", student="“The next multiple of 2 is 200. The one before is 196.”",
+        ell="Pre-teach “next” (point forward) and “before” (point back).",
+        tier2="Show 194 to 202 on a short number line and hop 2 each way.",
+        watch="Writing 199 (adding 1). Response: “Is 199 a multiple of 2? Look at the ones digit.”"),
+    _gd(point="Shade the multiples of 2: every other column.", say="“What do you notice?”", student="“Multiples of 2 end in 0, 2, 4, 6 or 8.”",
+        ell="Pre-teach “shade” and “column”. Frame: “They end in ___.”",
+        tier2="Count aloud in 2s while shading. Tap 1, shade 2.",
+        watch="Shading the odd numbers. Response: “Start at 2. Is 1 a multiple of 2?”"),
+    _gd(point="Sort by the ones digit: even or odd.", say="“How do you know 772 is even?”", student="“The ones digit is 2, so it is even.”",
+        ell="Point to “even” and “odd” labels. Students say “even” or “odd” for each card.",
+        tier2="Cover all but the ones digit on each number.",
+        watch="Sorting 261 as even because of the 2. Response: “Look at the ones digit only: 1.”",
+        stuck="Forced choice: “Even or odd?” for each ones digit first."),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Count on in 2s.",
+        steps="1. Read the numbers given. 2. Add 2 each time. 3. Check with the 12.",
+        tell="“Every step is 2. Use the 12 to check.”",
+        ell="Count aloud: “2, 4, 6, ___.” Point to each box.",
+        tier2="Number line in 2s or pairs of counters.",
+        watch="Missing 8 after 6. Response: “6 and 2 more is…?”"),
+    _gd(point="Count back in 2s.",
+        steps="1. Read the numbers given. 2. Take away 2 each time. 3. Check with the 12 and the 6.",
+        tell="“The numbers get smaller. Take 2 each time.”",
+        ell="Gesture down for “back”. Frame: “___ take away 2 is ___.”",
+        tier2="Number line in 2s; hop backwards with a finger.",
+        watch="Writing 15 after 16. Response: “Back in 2s, not 1s. 16 take 2 is…?”"),
+    _gd(point="Groups of 2 to a × fact.",
+        steps="1. Count the groups. 2. Each group has 2. 3. Count in 2s to the total. 4. Write “groups × 2”.",
+        tell="“The first box is how many groups. The last box is all the counters.”",
+        ell="Frame: “6 groups of 2 is ___.” Say it, then write it.",
+        tier2="Pairs of real counters.",
+        watch="Writing 6 as the total. Response: “6 is the groups. Count all the counters in 2s.”"),
+    _gd(point="★★ The ones digit for big numbers.",
+        steps="1. Find the ones digit. 2. Is it 0, 2, 4, 6 or 8? 3. If yes, circle it.",
+        tell="“Look at the last digit only. Ignore the rest.”",
+        ell="Point to the ones digit on each card. Frame: “The ones digit is ___, so it is / is not.”",
+        tier2="Cover the hundreds and tens with a finger. Give a 0, 2, 4, 6, 8 card to check against.",
+        watch="Circling 23 or 249 because of an even tens digit. Response: “Which digit is the ones digit?”",
+        reveals="Whether the student reads the ones digit only."),
+    _gd(point="★★ Find even numbers in a range.",
+        steps="1. Start after 80. 2. Count in 2s: 82, 84… 3. Stop before 100. 4. Write three.",
+        tell="“Between means do not use 80 or 100.”",
+        ell="Pre-teach “between” with two hands and a gap. Frame: “___ is between 80 and 100.”",
+        tier2="Give a number line from 80 to 100 to circle on.",
+        watch="Writing 80 or 100 (not between), or an odd number. Response: “Is it after 80 and before 100? Check the ones digit.”",
+        reveals="Uses the ones-digit rule to generate numbers."),
+    _gd(point="★★ Use known 2s facts: 2 × 6 = 2 × 5 + 2.", say="“2 × 5 = 10. One more 2?”",
+        steps="1. Start with the fact you know. 2. How many more 2s? 3. Add them on.",
+        tell="“Use the fact you know. 6 is one more than 5, so add one more 2.”",
+        ell="Frame: “2 × 5 is 10. One more 2 is ___.”",
+        tier2="Build 5 pairs, then add 1 pair. For 15, build 10 pairs and 5 pairs.",
+        watch="Adding 1 or 5 instead of 2 or 10. Response: “One more group of 2. How much is that?”",
+        reveals="Deriving facts. Skip if overloaded."),
+    _gd(point="★★★ Test a general statement with examples.", student="“Ron is right. 3 + 5 = 8 and 7 + 9 = 16. Both are even.”",
+        steps="1. Add each pair. 2. Check the ones digit of the answer. 3. Even? Then Ron is correct.",
+        tell="“Try it, then check if each answer is even.”",
+        ell="Pre-teach “odd” and “correct”. Frame: “Ron is correct because ___.”",
+        tier2="Build 3 and 5 as pairs of cubes; the two odd ones pair up.",
+        watch="Thinking odd + odd is odd. Response: “Look at 8. Is the ones digit even?”",
+        reveals="Reasoning about odd and even. Skip if overloaded."),
+    _gd(point="★★★ Three even numbers to 38.",
+        steps="1. Pick a big even number, like 18. 2. Find what is left: 38 - 18 = 20. 3. Split 20 into two even numbers.",
+        tell="“All three numbers must be even and under 20. Check the total is 38.”",
+        ell="Frame: “___ + ___ + ___ = 38.”",
+        tier2="Give even number cards from 2 to 18 to try. Start with 18.",
+        watch="Using an odd number or a number over 20. Response: “Check: is it even? Is it less than 20?”",
+        reveals="Working systematically with multiples of 2. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="Next and previous multiple of 2.",
+        ell="Point to “next” and “before” in the frames.",
+        tier2="Allow a number line in 2s.",
+        watch="Writing 31 and 29. Response: “Count in 2s, not 1s.”",
+        reveals="Finds multiples with +2 and -2. Students who write 31 and 29 are counting in 1s."),
+    _gd(point="Is 354 a multiple of 2?",
+        ell="Students say the stem: “The ones digit is ___, so ___.”",
+        tier2="Allow them to cover the 3 and 5.",
+        watch="Judging by the 3 or 5. Response: “Only the ones digit tells you.”",
+        reveals="Uses the even ones-digit rule to justify."),
+]): p["guide"] = g
+# sheet order: the two full rows (tracks, 1 to 30 square) first, then next/before beside the sort
+L["wedo"] = [L["wedo"][i] for i in (0, 2, 1, 3)]

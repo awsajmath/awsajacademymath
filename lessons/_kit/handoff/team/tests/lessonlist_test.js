@@ -9,8 +9,10 @@
 //  - the pacing tab counts equal the lessons listed (no domain exam or MAP entries are counted or listed)
 //  - every Sheet / Slides / Print / Group button links to a real file
 //  - wording: no "Review and support lessons", no "lesson to build", no "test", no em dash
+//  - each unit has its own color (Tim, 4 Dec): neighboring units differ, a unit keeps its color on every pacing and in every
+//    domain; unit text and buttons have contrast >= 4.5 (bar, card title and kicker, pre/post buttons, the "Unit:" line)
 // At 390 px (every grade and block, Standard pacing): no sideways scroll, nothing past the right edge, buttons >= 44 px.
-// Dark color scheme: the unit card title is readable (contrast >= 4.5).
+// Dark color scheme: the unit card text is readable (contrast >= 4.5) in every block of Grades 3 and 5.
 // Screenshots -> lessons/_kit/handoff/team/qa/lessonlist/.
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
@@ -54,7 +56,8 @@ const read = p => p.evaluate(() => {
   const bars = [...L.querySelectorAll('[data-glance-unit]')].map(e => { const r = e.getBoundingClientRect(); return { u: e.dataset.glanceUnit, from: +e.dataset.from, to: +e.dataset.to, l: r.left, r: r.right, t: Math.round(r.top) }; });
   const counts = Object.fromEntries([...L.querySelectorAll('[data-pace-count]')].map(e => [e.dataset.paceCount, parseInt(e.textContent.replace(/\D+/g, ''), 10)]));
   const pace = (L.querySelector('[data-pace]') || {}).dataset ? L.querySelector('[data-pace]').dataset.pace : '';
-  return { rows, seq, bars, counts, pace, text: document.querySelector('#maUnits').innerText, enrich: !L.querySelector('[data-pace]') };
+  const colors = [...L.querySelectorAll('[data-ucolor]')].map(e => [e.dataset.unitCard || e.dataset.unitStop || e.dataset.glanceUnit || e.dataset.lessonUnit, e.dataset.ucolor]);
+  return { rows, seq, bars, counts, pace, colors, text: document.querySelector('#maUnits').innerText, enrich: !L.querySelector('[data-pace]') };
 });
 // every lesson of a pacing (domain exams and MAP left out), as "week:index" like data-src
 const expected = (p, g, pace) => p.evaluate(([g, tr]) => { const pg = PAC.grades[g], out = [], kind = Object.values(pg.units).some(u => u.kind);
@@ -67,13 +70,27 @@ const expected = (p, g, pace) => p.evaluate(([g, tr]) => { const pg = PAC.grades
   });
   return out; }, [g, pace.toLowerCase()]);
 
+// text contrast of every unit colored element in the block on screen: [label, ratio]
+const CONTRAST = () => {
+  const rgb = s => (s.match(/[\d.]+/g) || []).slice(0, 3).map(Number), lum = a => { const [r, g, b] = a.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  const cr = (f, bg) => { const a = lum(rgb(f)), d = lum(rgb(bg)); return (Math.max(a, d) + 0.05) / (Math.min(a, d) + 0.05); };
+  const bgOf = e => { for (let x = e; x; x = x.parentElement) { const c = getComputedStyle(x).backgroundColor; if (c && !/rgba\(.*,\s*0\)$|transparent/.test(c)) return c; } return 'rgb(255,255,255)'; };
+  const out = [], add = (label, e) => { if (e) out.push([label, +cr(getComputedStyle(e).color, bgOf(e)).toFixed(2)]); };
+  document.querySelectorAll('#maLessonList .ll-bar').forEach(e => add('bar ' + e.dataset.glanceUnit, e));
+  document.querySelectorAll('#maLessonList .ll-ub').forEach(e => { const id = e.dataset.unitCard; add('card kicker ' + id, e.querySelector('.k')); add('card title ' + id, e.querySelector('h2 span'));
+    add('card line ' + id, e.querySelector('.s')); e.querySelectorAll('.as-unit .as-b').forEach(b => add('pre button ' + id, b)); e.querySelectorAll('.as-strand .as-b').forEach(b => add('strand button ' + id, b)); });
+  document.querySelectorAll('#maLessonList .ll-ue .as-b').forEach(b => add('post button ' + b.closest('.ll-ue').dataset.unitStop, b));
+  document.querySelectorAll('#maLessonList .ll-ls:not(.o) small i').forEach(e => add('row unit ' + e.closest('.ll-ls').dataset.lessonUnit, e));
+  return out;
+};
 const fileOk = h => { const f = h.split('#')[0]; return fs.existsSync(path.join(ROOT, f.endsWith('/') ? f + 'index.html' : f)); };
 
 async function desktop(b) {
   const { ctx, p } = await open(b, 1366, 900);
   for (const g of GRADES) {
     await grade(p, g);
-    const blocks = await blocksOf(p), seen = {}, nRows = {};
+    const blocks = await blocksOf(p), seen = {}, nRows = {}, ucol = new Map();
+    const FAM = c => (c === '5' ? '0' : c);   // teal and cyan count as alike
     for (const pace of PACES) {
       seen[pace] = new Map(); nRows[pace] = 0;
       // the pacing is set on a domain and kept for every block (the enrichment lessons follow it too)
@@ -107,6 +124,13 @@ async function desktop(b) {
         ok(!/Review and support lessons|lesson to build/i.test(R.text), `${L}: no "Review and support lessons" / "lesson to build"`);
         ok(!/\btests?\b/i.test(R.text), `${L}: says "assessment", never "test" (${(R.text.match(/.{20}\btests?\b.{20}/i) || [''])[0]})`);
         ok(!/\u2014/.test(R.text), `${L}: no em dash`);
+        // unit colors: one per unit for the whole grade, neighbors differ, text readable
+        const cbad = R.colors.filter(([id, c]) => { if (!ucol.has(id)) ucol.set(id, c); return ucol.get(id) !== c; });
+        ok(!cbad.length, `${L}: a unit keeps one color (${cbad.slice(0, 2).join('; ')})`);
+        const bc = R.bars.map(x => ucol.get(x.u));
+        ok(bc.every((c, i) => c != null && (!i || FAM(c) !== FAM(bc[i - 1]))), `${L}: neighboring units have different colors ${JSON.stringify(R.bars.map((x, i) => [x.u, bc[i]]))}`);
+        if (pace === 'Standard' || blk === blocks[0]) { const lo = (await p.evaluate(CONTRAST)).filter(([, v]) => v < 4.5);
+          ok(!lo.length, `${L}: unit text contrast >= 4.5 (${lo.slice(0, 3).map(x => x.join(' ')).join('; ')})`); }
         R.rows.forEach(r => { const m = seen[pace]; m.set(r.src, (m.get(r.src) || []).concat(blk)); });
         nRows[pace] += R.rows.length;
       }
@@ -155,16 +179,15 @@ async function phone(b) {  // (the Group planner below the list is its own compo
 // dark color scheme: the unit card text stays readable
 async function dark(b) {
   const { ctx, p } = await open(b, 1366, 900, 'dark');
+  for (const g of ['G3', 'G5']) {
+    await grade(p, g);
+    for (const blk of await blocksOf(p)) {
+      await pick(p, `#maUnits [data-unit="${blk}"]`);
+      const lo = (await p.evaluate(CONTRAST)).filter(([, v]) => v < 4.5);
+      ok(!lo.length, `dark ${g} ${blk}: unit text contrast >= 4.5 (${lo.slice(0, 3).map(x => x.join(' ')).join('; ')})`);
+    }
+  }
   await grade(p, 'G5'); await pick(p, '#maUnits [data-unit="2"]');
-  const c = await p.evaluate(() => {
-    const rgb = s => (s.match(/[\d.]+/g) || []).slice(0, 3).map(Number), lum = a => { const [r, g, b] = a.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
-    const cr = (f, bg) => { const a = lum(rgb(f)), d = lum(rgb(bg)); return (Math.max(a, d) + 0.05) / (Math.min(a, d) + 0.05); };
-    const card = document.querySelector('.ll-ub'), bg = getComputedStyle(card).backgroundColor;
-    const row = document.querySelector('.ll-ls');
-    return { h2: cr(getComputedStyle(card.querySelector('h2')).color, bg), unit: cr(getComputedStyle(card.querySelector('h2 span')).color, bg), s: cr(getComputedStyle(card.querySelector('.s')).color, bg),
-      row: cr(getComputedStyle(row.querySelector('.t b')).color, getComputedStyle(row).backgroundColor) };
-  });
-  ok(Object.values(c).every(x => x >= 4.5), `dark: unit card and lesson text contrast >= 4.5 ${JSON.stringify(c)}`);
   if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'g5-d2-dark.jpg'), type: 'jpeg', quality: 70 });
   ok(!p.errs.length, `dark: console errors ${p.errs.join(' | ').slice(0, 300)}`);
   await ctx.close();

@@ -239,7 +239,7 @@
       "level": "WARN",
       "where": "G5.G.1 Standard post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -258,6 +258,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -298,6 +300,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -336,6 +340,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ °",
        "form": "as on paper",
@@ -375,6 +381,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Circle the fact you use.",
        "form_prompt": "Circle the fact you use.",
        "form": "as on paper",
@@ -416,6 +424,8 @@
         "4.G.A.1",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.G.A.1 · 4.MD.C.6",
        "prompt": "Draw a line 6 cm long. Draw an angle of 60° at one end.",
        "form_prompt": "Draw a line 6 cm long. Draw an angle of 60° at one end. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -456,6 +466,8 @@
         "4.G.A.1",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.G.A.1 · 4.MD.C.6",
        "prompt": "Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°.",
        "form_prompt": "Draw a triangle. The base is 5 cm. The angles at the base are 45° and 70°. The 3rd angle is ___ °.",
        "form": "as on paper",
@@ -493,6 +505,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle True or False. All squares are rhombuses.",
        "form_prompt": "Circle True or False. All squares are rhombuses.",
        "form": "as on paper",
@@ -534,6 +548,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle every name for this rhombus.",
        "form_prompt": "Circle every name for this rhombus.",
        "form": "as on paper",
@@ -586,6 +602,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -626,6 +644,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -664,6 +684,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ °",
        "form": "as on paper",
@@ -703,6 +725,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Circle the fact you use.",
        "form_prompt": "Circle the fact you use.",
        "form": "as on paper",
@@ -744,6 +768,8 @@
         "4.G.A.1",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.G.A.1 · 4.MD.C.6",
        "prompt": "Draw a line 8 cm long. Draw an angle of 80° at one end.",
        "form_prompt": "Draw a line 8 cm long. Draw an angle of 80° at one end. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -784,6 +810,8 @@
         "4.G.A.1",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.G.A.1 · 4.MD.C.6",
        "prompt": "Which tool do you use to draw a 45° angle? Circle.",
        "form_prompt": "Which tool do you use to draw a 45° angle? Circle.",
        "form": "as on paper",
@@ -827,6 +855,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
@@ -868,22 +898,30 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Count the right angles in the rectangle.",
-       "form_prompt": "Count the right angles in the rectangle.",
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle every name for this parallelogram.",
+       "form_prompt": "Circle every name for this parallelogram.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
        ],
-       "paper_answer": "4 right angles",
-       "answer_full": "4 right angles",
+       "answer": "quadrilateral, parallelogram",
+       "accept": [
+        "quadrilateral, parallelogram"
+       ],
+       "paper_answer": "quadrilateral, parallelogram",
+       "answer_full": "quadrilateral, parallelogram",
        "points": 1,
-       "help": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-standard-post-8.png",
@@ -892,7 +930,7 @@
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
         "week": "W29",
-        "problem": "You Do 3",
+        "problem": "You Do 7",
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
@@ -1047,7 +1085,7 @@
       "level": "WARN",
       "where": "G5.G.1 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -1066,6 +1104,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -1106,6 +1146,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -1144,6 +1186,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ °",
        "form": "as on paper",
@@ -1183,6 +1227,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Circle the fact you use.",
        "form_prompt": "Circle the fact you use.",
        "form": "as on paper",
@@ -1224,6 +1270,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle True or False. All squares are rhombuses.",
        "form_prompt": "Circle True or False. All squares are rhombuses.",
        "form": "as on paper",
@@ -1265,6 +1313,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle every name for this rhombus.",
        "form_prompt": "Circle every name for this rhombus.",
        "form": "as on paper",
@@ -1317,6 +1367,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -1357,6 +1409,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -1395,6 +1449,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ °",
        "form": "as on paper",
@@ -1434,6 +1490,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Circle the fact you use.",
        "form_prompt": "Circle the fact you use.",
        "form": "as on paper",
@@ -1475,6 +1533,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
@@ -1516,22 +1576,30 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Count the right angles in the rectangle.",
-       "form_prompt": "Count the right angles in the rectangle.",
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle every name for this parallelogram.",
+       "form_prompt": "Circle every name for this parallelogram.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
        ],
-       "paper_answer": "4 right angles",
-       "answer_full": "4 right angles",
+       "answer": "quadrilateral, parallelogram",
+       "accept": [
+        "quadrilateral, parallelogram"
+       ],
+       "paper_answer": "quadrilateral, parallelogram",
+       "answer_full": "quadrilateral, parallelogram",
        "points": 1,
-       "help": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-priority-post-6.png",
@@ -1540,7 +1608,7 @@
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
         "week": "W29",
-        "problem": "You Do 3",
+        "problem": "You Do 7",
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",
@@ -1695,7 +1763,7 @@
       "level": "WARN",
       "where": "G5.G.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+      "msg": "no number to change: You Do 7 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
      }
     ]
    },
@@ -1714,6 +1782,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -1754,6 +1824,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -1792,6 +1864,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ °",
        "form": "as on paper",
@@ -1831,6 +1905,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Circle the fact you use.",
        "form_prompt": "Circle the fact you use.",
        "form": "as on paper",
@@ -1872,6 +1948,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle True or False. All squares are rhombuses.",
        "form_prompt": "Circle True or False. All squares are rhombuses.",
        "form": "as on paper",
@@ -1913,6 +1991,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle every name for this rhombus.",
        "form_prompt": "Circle every name for this rhombus.",
        "form": "as on paper",
@@ -1965,6 +2045,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -2005,6 +2087,8 @@
         "4.MD.C.5",
         "4.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.5 · 4.MD.C.6",
        "prompt": "Measure the angle.",
        "form_prompt": "Measure the angle. ___ °",
        "form": "as on paper",
@@ -2043,6 +2127,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ °",
        "form": "as on paper",
@@ -2082,6 +2168,8 @@
        "ccss": [
         "4.MD.C.7"
        ],
+       "review": true,
+       "ccss_label": "Review · 4.MD.C.7",
        "prompt": "Circle the fact you use.",
        "form_prompt": "Circle the fact you use.",
        "form": "as on paper",
@@ -2123,6 +2211,8 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
        "prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
@@ -2164,22 +2254,30 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Count the right angles in the rectangle.",
-       "form_prompt": "Count the right angles in the rectangle.",
+       "review": false,
+       "ccss_label": "5.G.B.3 · 5.G.B.4",
+       "prompt": "Circle every name for this parallelogram.",
+       "form_prompt": "Circle every name for this parallelogram.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
+       "kind": "choice",
+       "choices": [
+        "quadrilateral",
+        "parallelogram",
+        "rectangle",
+        "rhombus",
+        "square"
        ],
-       "paper_answer": "4 right angles",
-       "answer_full": "4 right angles",
+       "answer": "quadrilateral, parallelogram",
+       "accept": [
+        "quadrilateral, parallelogram"
+       ],
+       "paper_answer": "quadrilateral, parallelogram",
+       "answer_full": "quadrilateral, parallelogram",
        "points": 1,
-       "help": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the right angles in the rectangle.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle every name for this parallelogram.\" Point to the picture. Read the choices: \"quadrilateral\", \"parallelogram\", \"rectangle\", \"rhombus\", \"square\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "quadrilateral parallelogram rectangle rhombus square",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-shape/paper/G5_G_1-essential-post-6.png",
@@ -2188,7 +2286,7 @@
         "title": "Classify two-dimensional figures in a hierarchy",
         "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
         "week": "W29",
-        "problem": "You Do 3",
+        "problem": "You Do 7",
         "helper": "quad"
        },
        "how": "as in the lesson, no number to change",

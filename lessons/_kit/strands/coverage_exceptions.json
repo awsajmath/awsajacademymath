@@ -1,0 +1,181 @@
+{
+ "about": "Leftovers in coverage.md that Tim has approved, each with a reason. Only Tim approves reasons.",
+ "exceptions": [
+  {
+   "key": "g2-doubling-and-halving",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Multiplication, Division, Operations (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-compare-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-divide-a-1-or-2-digit-number-by-100",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-divide-a-1-digit-number-by-10",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-divide-a-2-digit-number-by-10",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-flexibly-partition-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-halves-and-quarters-as-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-hundredths-as-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-hundredths-as-fractions",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-hundredths-on-a-place-value-chart",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-make-a-whole-with-hundredths",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-make-a-whole-with-tenths",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-order-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-partition-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-round-to-the-nearest-whole-number",
+   "reason": "On no pacing and in no site unit. Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-tenths-as-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-tenths-as-fractions",
+   "reason": "On no pacing and in no site unit. Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-tenths-on-a-number-line",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g3-tenths-on-a-place-value-chart",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-add-and-subtract-decimals-across-1",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-add-decimals-with-different-numbers-of-decimal-places",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-add-decimals-with-the-same-number-of-decimal-places",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-complements-to-1",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-decimal-sequences",
+   "reason": "On no pacing and in no site unit. Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-multiply-and-divide-decimals-missing-values",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+   "reason": "On no pacing and in no site unit (it carries a next-grade CCSS code: probably taken off the calendar in the 27 Nov off-grade move). Proposed: keep as an extra lesson in Fractions, Decimals and Percentages (for the Intervention stream), or add it to a unit. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-common-factors (off-grade)",
+   "reason": "Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-common-multiples (off-grade)",
+   "reason": "Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-equivalent-fractions-decimals-and-percentages (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-percentages-as-decimals (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-percentages-as-fractions (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g4-understand-percentages (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-common-factors (off-grade)",
+   "reason": "Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-common-multiples (off-grade)",
+   "reason": "Common factors and multiples: 6.NS.B.4 (GCF, LCM) sits beside the on-grade factor work. Proposed: keep as an extension; strand tests use only the on-grade codes. Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-equivalent-fractions-decimals-and-percentages (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-fractions-to-percentages (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-order-fractions-decimals-and-percentages (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-percentage-of-an-amount-multi-step (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-percentage-of-an-amount-one-step (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-percentages-missing-values (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  },
+  {
+   "key": "g5-understand-percentages (off-grade)",
+   "reason": "Percentages: CCSS puts percent in 6.RP, but the strand is named Fractions, Decimals and Percentages and WRM teaches it. Proposed: keep as an off-grade extension; no percentages in strand-test items before G6 (handoff 14, A8). Approved by Tim, 28 Nov 2026."
+  }
+ ]
+}

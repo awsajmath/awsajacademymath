@@ -1,0 +1,4066 @@
+{
+ "G1_Recognise_tens_and_ones": {
+  "grade": "Grade 1",
+  "title": "Recognise tens and ones",
+  "current": [
+   "rod",
+   "cube",
+   "tenframe",
+   "counters",
+   "hundred"
+  ],
+  "tools": [
+   "bundles",
+   "rod",
+   "cube",
+   "tenframe",
+   "pvchart",
+   "partwhole"
+  ],
+  "modes": {}
+ },
+ "G4_Multiples": {
+  "grade": "Grade 4",
+  "title": "Multiples",
+  "current": [
+   "multchart",
+   "hundred",
+   "numberline",
+   "counters"
+  ],
+  "tools": [
+   "hundred",
+   "multchart",
+   "numberline",
+   "sorter",
+   "countingstick"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G1_10_more_10_less": {
+  "grade": "Grade 1",
+  "title": "10 more, 10 less",
+  "current": [
+   "rod",
+   "cube",
+   "hundred",
+   "pvchart",
+   "numberline"
+  ],
+  "tools": [
+   "hundred",
+   "rod",
+   "cube",
+   "pvchart",
+   "numberline",
+   "bundles"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G1_10s_and_1s_on_the_number_line_to_100": {
+  "grade": "Grade 1",
+  "title": "10s and 1s on the number line to 100",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker"
+   ]
+  }
+ },
+ "G1_Add_across_a_10": {
+  "grade": "Grade 1",
+  "title": "Add across a 10",
+  "current": [
+   "tenframe",
+   "counters",
+   "numberline",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "tenframe",
+   "numberline",
+   "partwhole",
+   "rekenrek",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "double ten frame"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ]
+  }
+ },
+ "G1_Add_and_subtract_10s": {
+  "grade": "Grade 1",
+  "title": "Add and subtract 10s",
+  "current": [
+   "rod",
+   "cube",
+   "pvchart",
+   "numberline",
+   "hundred"
+  ],
+  "tools": [
+   "hundred",
+   "rod",
+   "cube",
+   "pvchart",
+   "numberline",
+   "bundles"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G1_Add_to_the_next_10": {
+  "grade": "Grade 1",
+  "title": "Add to the next 10",
+  "current": [
+   "tenframe",
+   "rod",
+   "cube",
+   "numberline",
+   "counters"
+  ],
+  "tools": [
+   "tenframe",
+   "numberline",
+   "partwhole",
+   "rekenrek",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "double ten frame"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ]
+  }
+ },
+ "G1_Add_two_2digit_across_10": {
+  "grade": "Grade 1",
+  "title": "Add two 2-digit numbers (across a 10)",
+  "current": [
+   "rod",
+   "cube",
+   "pvchart",
+   "tenframe",
+   "numberline"
+  ],
+  "tools": [
+   "rod",
+   "cube",
+   "pvchart",
+   "columnmethod",
+   "numberline",
+   "barmodel"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ],
+   "columnmethod": [
+    "add"
+   ]
+  }
+ },
+ "G1_Add_two_2digit_not_across_10": {
+  "grade": "Grade 1",
+  "title": "Add two 2-digit numbers (not across a 10)",
+  "current": [
+   "rod",
+   "cube",
+   "pvchart",
+   "numberline",
+   "hundred"
+  ],
+  "tools": [
+   "rod",
+   "cube",
+   "pvchart",
+   "columnmethod",
+   "numberline",
+   "barmodel"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ],
+   "columnmethod": [
+    "add"
+   ]
+  }
+ },
+ "G1_Bonds_to_100_tens": {
+  "grade": "Grade 1",
+  "title": "Bonds to 100 (tens)",
+  "current": [
+   "rod",
+   "hundred",
+   "counters",
+   "tenframe"
+  ],
+  "tools": [
+   "hundred",
+   "rod",
+   "partwhole",
+   "barmodel",
+   "rekenrek",
+   "coins"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "G1_Compare_numbers": {
+  "grade": "Grade 1",
+  "title": "Compare numbers",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "compare",
+   "rod",
+   "cube",
+   "numberline",
+   "hundred"
+  ],
+  "modes": {}
+ },
+ "G1_Compare_objects": {
+  "grade": "Grade 1",
+  "title": "Compare objects",
+  "current": [
+   "rod",
+   "cube",
+   "tenframe",
+   "counters"
+  ],
+  "tools": [
+   "compare",
+   "bundles",
+   "rod",
+   "cube",
+   "numberline"
+  ],
+  "modes": {}
+ },
+ "G1_Count_faces_on_3D_shapes": {
+  "grade": "Grade 1",
+  "title": "Count faces on 3D shapes",
+  "current": [
+   "cube",
+   "counters",
+   "timer"
+  ],
+  "tools": [
+   "shapes3d",
+   "nets",
+   "objects"
+  ],
+  "modes": {}
+ },
+ "G1_Count_in_2s_5s_and_10s": {
+  "grade": "Grade 1",
+  "title": "Count in 2s, 5s and 10s",
+  "current": [
+   "hundred",
+   "numberline",
+   "cube",
+   "counters",
+   "rod"
+  ],
+  "tools": [
+   "hundred",
+   "countingstick",
+   "numberline",
+   "equalgroups",
+   "coins"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps"
+   ],
+   "hundred": [
+    "shade multiples"
+   ]
+  }
+ },
+ "G1_Count_in_3s": {
+  "grade": "Grade 1",
+  "title": "Count in 3s",
+  "current": [
+   "hundred",
+   "numberline",
+   "cube",
+   "counters"
+  ],
+  "tools": [
+   "hundred",
+   "countingstick",
+   "numberline",
+   "equalgroups",
+   "cube"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps"
+   ],
+   "hundred": [
+    "shade multiples"
+   ]
+  }
+ },
+ "G1_Count_on_to_120": {
+  "grade": "Grade 1",
+  "title": "Count on to 120",
+  "current": [
+   "hundred",
+   "rod",
+   "cube",
+   "numberline",
+   "counters"
+  ],
+  "tools": [
+   "hundred",
+   "bundles",
+   "numberline",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "hundred": [
+    "1 to 120"
+   ]
+  }
+ },
+ "G1_Count_sides_on_2D_shapes": {
+  "grade": "Grade 1",
+  "title": "Count sides on 2D shapes",
+  "current": [
+   "dots",
+   "grid",
+   "counters",
+   "timer"
+  ],
+  "tools": [
+   "shapes2d",
+   "geoboard",
+   "dots",
+   "sorter"
+  ],
+  "modes": {}
+ },
+ "G1_Count_vertices_on_2D_shapes": {
+  "grade": "Grade 1",
+  "title": "Count vertices on 2D shapes",
+  "current": [
+   "dots",
+   "grid",
+   "counters",
+   "timer"
+  ],
+  "tools": [
+   "shapes2d",
+   "geoboard",
+   "dots",
+   "sorter"
+  ],
+  "modes": {}
+ },
+ "G1_Draw_2D_shapes": {
+  "grade": "Grade 1",
+  "title": "Draw 2D shapes",
+  "current": [
+   "grid",
+   "dots",
+   "timer"
+  ],
+  "tools": [
+   "geoboard",
+   "dots",
+   "grid",
+   "shapes2d",
+   "ruler"
+  ],
+  "modes": {
+   "dots": [
+    "bigger dots, snap lines"
+   ]
+  }
+ },
+ "G1_Estimate_numbers_on_a_number_line": {
+  "grade": "Grade 1",
+  "title": "Estimate numbers on a number line",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker"
+   ]
+  }
+ },
+ "G1_Lines_of_symmetry_on_shapes": {
+  "grade": "Grade 1",
+  "title": "Lines of symmetry on shapes",
+  "current": [
+   "grid",
+   "dots",
+   "timer"
+  ],
+  "tools": [
+   "symmetry",
+   "shapes2d",
+   "grid",
+   "geoboard",
+   "patternblocks"
+  ],
+  "modes": {}
+ },
+ "G1_Mixed_addition_and_subtraction": {
+  "grade": "Grade 1",
+  "title": "Mixed addition and subtraction",
+  "current": [
+   "numberline",
+   "rod",
+   "cube",
+   "pv10",
+   "hundred"
+  ],
+  "tools": [
+   "barmodel",
+   "partwhole",
+   "numberline",
+   "factfamily",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G1_Order_objects_and_numbers": {
+  "grade": "Grade 1",
+  "title": "Order objects and numbers",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "bundles",
+   "numcards",
+   "compare",
+   "numberline",
+   "rod",
+   "cube"
+  ],
+  "modes": {}
+ },
+ "G1_Sort_2D_shapes": {
+  "grade": "Grade 1",
+  "title": "Sort 2D shapes",
+  "current": [
+   "counters",
+   "grid",
+   "timer"
+  ],
+  "tools": [
+   "sorter",
+   "shapes2d",
+   "geoboard"
+  ],
+  "modes": {}
+ },
+ "G1_Subtract_1digit_from_2digit_across_10": {
+  "grade": "Grade 1",
+  "title": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+  "current": [
+   "numberline",
+   "rod",
+   "cube",
+   "tenframe",
+   "pvchart"
+  ],
+  "tools": [
+   "tenframe",
+   "numberline",
+   "partwhole",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "tenframe": [
+    "double ten frame"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ]
+  }
+ },
+ "G1_Subtract_from_a_10": {
+  "grade": "Grade 1",
+  "title": "Subtract from a 10",
+  "current": [
+   "tenframe",
+   "counters",
+   "numberline",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "tenframe",
+   "numberline",
+   "partwhole",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "tenframe": [
+    "double ten frame"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ]
+  }
+ },
+ "G1_Subtract_two_2digit_across_10": {
+  "grade": "Grade 1",
+  "title": "Subtract two 2-digit numbers (across a 10)",
+  "current": [
+   "rod",
+   "cube",
+   "pvchart",
+   "numberline",
+   "tenframe"
+  ],
+  "tools": [
+   "rod",
+   "cube",
+   "pvchart",
+   "columnmethod",
+   "barmodel",
+   "numberline"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ],
+   "columnmethod": [
+    "subtract"
+   ]
+  }
+ },
+ "G1_Subtract_two_2digit_not_across_10": {
+  "grade": "Grade 1",
+  "title": "Subtract two 2-digit numbers (not across a 10)",
+  "current": [
+   "rod",
+   "cube",
+   "pvchart",
+   "numberline",
+   "hundred"
+  ],
+  "tools": [
+   "rod",
+   "cube",
+   "pvchart",
+   "columnmethod",
+   "barmodel",
+   "numberline"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps",
+    "open number line"
+   ],
+   "columnmethod": [
+    "subtract"
+   ]
+  }
+ },
+ "G2_Add_2digit_and_3digit_numbers": {
+  "grade": "Grade 2",
+  "title": "Add 2-digit and 3-digit numbers",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "numberline"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "columnmethod",
+   "flat",
+   "barmodel"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "columnmethod": [
+    "add"
+   ]
+  }
+ },
+ "G2_Add_and_subtract_on_a_number_line": {
+  "grade": "Grade 2",
+  "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+  "current": [
+   "numberline",
+   "hundred",
+   "pv10",
+   "pv1",
+   "rod"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "barmodel",
+   "pv10",
+   "pv1",
+   "coins"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps",
+    "open number line"
+   ],
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "G2_Add_two_numbers_across_a_100": {
+  "grade": "Grade 2",
+  "title": "Add two numbers (across a 100)",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "flat"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "columnmethod",
+   "flat",
+   "barmodel"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "columnmethod": [
+    "add"
+   ]
+  }
+ },
+ "G2_Add_up_to_four_two_digit_numbers": {
+  "grade": "Grade 2",
+  "title": "Add up to four two-digit numbers",
+  "current": [
+   "pv10",
+   "pv1",
+   "rod",
+   "cube",
+   "hundred"
+  ],
+  "tools": [
+   "columnmethod",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "columnmethod": [
+    "add"
+   ]
+  }
+ },
+ "G2_Apply_number_bonds_within_10": {
+  "grade": "Grade 2",
+  "title": "Apply number bonds within 10",
+  "current": [
+   "tenframe",
+   "pv1",
+   "pv10",
+   "pv100",
+   "counters"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "barmodel",
+   "pv1",
+   "pv10",
+   "pv100"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "G2_Complements_to_100": {
+  "grade": "Grade 2",
+  "title": "Complements to 100",
+  "current": [
+   "hundred",
+   "numberline",
+   "rod",
+   "cube",
+   "tenframe"
+  ],
+  "tools": [
+   "hundred",
+   "partwhole",
+   "barmodel",
+   "numberline",
+   "coins",
+   "rod"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Doubling_and_halving": {
+  "grade": "Grade 2",
+  "title": "Doubling and halving",
+  "current": [
+   "tenframe",
+   "counters",
+   "cube",
+   "rod",
+   "numberline"
+  ],
+  "tools": [
+   "barmodel",
+   "tenframe",
+   "counters",
+   "numberline",
+   "cube",
+   "rod"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups",
+    "share"
+   ]
+  }
+ },
+ "G2_Estimate_answers": {
+  "grade": "Grade 2",
+  "title": "Estimate answers",
+  "current": [
+   "numberline",
+   "hundred",
+   "pvchart",
+   "pv100",
+   "pv10"
+  ],
+  "tools": [
+   "numberline",
+   "columnmethod",
+   "pvchart",
+   "hundred",
+   "pv100",
+   "pv10"
+  ],
+  "modes": {
+   "numberline": [
+    "rounding (nearest marker)"
+   ]
+  }
+ },
+ "G2_Estimate_on_a_number_line_to_1000": {
+  "grade": "Grade 2",
+  "title": "Estimate on a number line to 1,000",
+  "current": [
+   "numberline",
+   "flat",
+   "pv100",
+   "pv10"
+  ],
+  "tools": [
+   "numberline",
+   "flat",
+   "pv100",
+   "pv10",
+   "countingstick"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker"
+   ]
+  }
+ },
+ "G2_Inverse_operations": {
+  "grade": "Grade 2",
+  "title": "Inverse operations",
+  "current": [
+   "numberline",
+   "pv10",
+   "counters",
+   "hundred"
+  ],
+  "tools": [
+   "barmodel",
+   "partwhole",
+   "factfamily",
+   "numberline",
+   "columnmethod",
+   "pv10"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Make_decisions": {
+  "grade": "Grade 2",
+  "title": "Make decisions",
+  "current": [
+   "numberline",
+   "pv10",
+   "hundred",
+   "counters"
+  ],
+  "tools": [
+   "barmodel",
+   "partwhole",
+   "factfamily",
+   "numberline",
+   "columnmethod",
+   "pv10"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Multiples_of_10": {
+  "grade": "Grade 2",
+  "title": "Multiples of 10",
+  "current": [
+   "tenframe",
+   "pv10",
+   "numberline",
+   "hundred",
+   "counters"
+  ],
+  "tools": [
+   "bundles",
+   "tenframe",
+   "pv10",
+   "hundred",
+   "numberline",
+   "coins"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Multiples_of_2": {
+  "grade": "Grade 2",
+  "title": "Multiples of 2",
+  "current": [
+   "numberline",
+   "hundred",
+   "counters",
+   "multchart"
+  ],
+  "tools": [
+   "hundred",
+   "countingstick",
+   "equalgroups",
+   "numberline",
+   "multchart",
+   "array"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Multiples_of_5_and_10": {
+  "grade": "Grade 2",
+  "title": "Multiples of 5 and 10",
+  "current": [
+   "hundred",
+   "numberline",
+   "counters",
+   "multchart"
+  ],
+  "tools": [
+   "hundred",
+   "coins",
+   "countingstick",
+   "numberline",
+   "multchart",
+   "equalgroups"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Multiplication_equal_groups": {
+  "grade": "Grade 2",
+  "title": "Multiplication - equal groups",
+  "current": [
+   "counters",
+   "cube",
+   "dots",
+   "timer"
+  ],
+  "tools": [
+   "equalgroups",
+   "array",
+   "barmodel",
+   "dice",
+   "counters",
+   "cube"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ]
+  }
+ },
+ "G2_Multiply_by_3": {
+  "grade": "Grade 2",
+  "title": "Multiply by 3",
+  "current": [
+   "counters",
+   "numberline",
+   "cube",
+   "multchart"
+  ],
+  "tools": [
+   "equalgroups",
+   "array",
+   "barmodel",
+   "numberline",
+   "multchart",
+   "countingstick"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Multiply_by_4": {
+  "grade": "Grade 2",
+  "title": "Multiply by 4",
+  "current": [
+   "counters",
+   "numberline",
+   "cube",
+   "multchart"
+  ],
+  "tools": [
+   "equalgroups",
+   "array",
+   "barmodel",
+   "numberline",
+   "multchart",
+   "countingstick"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Number_line_to_100": {
+  "grade": "Grade 2",
+  "title": "Number line to 100",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "numberline": [
+    "drag a marker"
+   ]
+  }
+ },
+ "G2_Odd_and_even_numbers": {
+  "grade": "Grade 2",
+  "title": "Odd and even numbers",
+  "current": [
+   "counters",
+   "cube",
+   "tenframe",
+   "hundred"
+  ],
+  "tools": [
+   "tenframe",
+   "array",
+   "counters",
+   "hundred",
+   "cube"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ]
+  }
+ },
+ "G2_One_step_word_problems_bar_models": {
+  "grade": "Grade 2",
+  "title": "Solve one-step word problems using bar models",
+  "current": [
+   "numberline",
+   "pv10",
+   "counters",
+   "hundred"
+  ],
+  "tools": [
+   "barmodel",
+   "partwhole",
+   "columnmethod",
+   "numberline",
+   "coins",
+   "pv10"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Reasoning_about_multiplication": {
+  "grade": "Grade 2",
+  "title": "Reasoning about multiplication",
+  "current": [
+   "counters",
+   "cube",
+   "dots",
+   "multchart"
+  ],
+  "tools": [
+   "equalgroups",
+   "array",
+   "barmodel",
+   "numberline",
+   "multchart",
+   "countingstick"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Subtract_2digit_from_3digit": {
+  "grade": "Grade 2",
+  "title": "Subtract a 2-digit number from a 3-digit number",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "rod"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "columnmethod",
+   "barmodel",
+   "numberline"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "columnmethod": [
+    "subtract"
+   ],
+   "numberline": [
+    "open number line"
+   ]
+  }
+ },
+ "G2_Subtract_two_numbers_across_a_10": {
+  "grade": "Grade 2",
+  "title": "Subtract two numbers (across a 10)",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "rod"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "columnmethod",
+   "barmodel",
+   "numberline"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "columnmethod": [
+    "subtract"
+   ],
+   "numberline": [
+    "open number line"
+   ]
+  }
+ },
+ "G2_Subtract_two_numbers_across_a_100": {
+  "grade": "Grade 2",
+  "title": "Subtract two numbers (across a 100)",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "flat"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "columnmethod",
+   "barmodel",
+   "numberline"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "columnmethod": [
+    "subtract"
+   ],
+   "numberline": [
+    "open number line"
+   ]
+  }
+ },
+ "G2_The_3_times_table": {
+  "grade": "Grade 2",
+  "title": "The 3 times-table",
+  "current": [
+   "counters",
+   "numberline",
+   "hundred",
+   "multchart"
+  ],
+  "tools": [
+   "equalgroups",
+   "array",
+   "barmodel",
+   "numberline",
+   "multchart",
+   "countingstick"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_The_4_times_table": {
+  "grade": "Grade 2",
+  "title": "The 4 times-table",
+  "current": [
+   "counters",
+   "numberline",
+   "hundred",
+   "multchart",
+   "dots"
+  ],
+  "tools": [
+   "equalgroups",
+   "array",
+   "barmodel",
+   "numberline",
+   "multchart",
+   "countingstick"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Two_step_word_problems": {
+  "grade": "Grade 2",
+  "title": "Solve two-step word problems identifying both operations",
+  "current": [
+   "numberline",
+   "pv10",
+   "counters",
+   "hundred"
+  ],
+  "tools": [
+   "barmodel",
+   "partwhole",
+   "columnmethod",
+   "numberline",
+   "coins",
+   "pv10"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G2_Use_arrays": {
+  "grade": "Grade 2",
+  "title": "Use arrays",
+  "current": [
+   "counters",
+   "grid",
+   "dots",
+   "multchart"
+  ],
+  "tools": [
+   "array",
+   "counters",
+   "multchart",
+   "grid",
+   "equalgroups"
+  ],
+  "modes": {}
+ },
+ "G3_Add_fractions_and_mixed_numbers": {
+  "grade": "Grade 3",
+  "title": "Add fractions and mixed numbers",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "barmodel",
+   "numberline",
+   "partwhole",
+   "fractioncircles"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G3_Add_two_or_more_fractions": {
+  "grade": "Grade 3",
+  "title": "Add two or more fractions",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "barmodel",
+   "numberline",
+   "partwhole",
+   "fractioncircles"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G3_Compare_and_order_mixed_numbers": {
+  "grade": "Grade 3",
+  "title": "Compare and order mixed numbers",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionstrips",
+   "numberline",
+   "compare",
+   "fractionbar",
+   "ruler"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Compare_and_order_non_unit_fractions": {
+  "grade": "Grade 3",
+  "title": "Compare and order non-unit fractions",
+  "current": [
+   "grid",
+   "numberline",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionstrips",
+   "numberline",
+   "compare",
+   "fractionbar",
+   "ruler"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Convert_mixed_numbers_to_improper_fractions": {
+  "grade": "Grade 3",
+  "title": "Convert mixed numbers to improper fractions",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractioncircles",
+   "fractionbar",
+   "numberline",
+   "partwhole",
+   "multchart"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Count_beyond_1": {
+  "grade": "Grade 3",
+  "title": "Count beyond 1",
+  "current": [
+   "numberline",
+   "rod",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "numberline",
+   "fractionbar",
+   "fractionstrips",
+   "rod",
+   "ruler"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Efficient_multiplication": {
+  "grade": "Grade 3",
+  "title": "Efficient multiplication",
+  "current": [
+   "counters",
+   "dots",
+   "multchart",
+   "numberline"
+  ],
+  "tools": [
+   "array",
+   "areamodel",
+   "multchart",
+   "barmodel",
+   "equalgroups"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups"
+   ]
+  }
+ },
+ "G3_Equivalent_fraction_families": {
+  "grade": "Grade 3",
+  "title": "Equivalent fraction families",
+  "current": [
+   "grid",
+   "numberline",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionstrips",
+   "numberline",
+   "multchart",
+   "fractionbar"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "stacked lines"
+   ]
+  }
+ },
+ "G3_Equivalent_fractions_on_a_number_line": {
+  "grade": "Grade 3",
+  "title": "Equivalent fractions on a number line",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "numberline",
+   "fractionstrips",
+   "fractionbar",
+   "ruler"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "stacked lines"
+   ]
+  }
+ },
+ "G3_Estimate_on_a_number_line_to_10000": {
+  "grade": "Grade 3",
+  "title": "Estimate on a number line to 10,000",
+  "current": [
+   "numberline",
+   "pvchart",
+   "flat"
+  ],
+  "tools": [
+   "numberline",
+   "pvchart",
+   "flat",
+   "countingstick",
+   "scale"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker",
+    "zoom"
+   ]
+  }
+ },
+ "G3_Find_1_10_100_1000_more_or_less": {
+  "grade": "Grade 3",
+  "title": "Find 1, 10, 100, 1,000 more or less",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "numberline"
+  ],
+  "tools": [
+   "pvchart",
+   "gattegno",
+   "pv100",
+   "pv10",
+   "pv1",
+   "numberline"
+  ],
+  "modes": {
+   "pvchart": [
+    "thousands column",
+    "1,000 counter"
+   ]
+  }
+ },
+ "G3_Fractions_on_a_number_line": {
+  "grade": "Grade 3",
+  "title": "Fractions on a number line",
+  "current": [
+   "numberline",
+   "rod",
+   "grid",
+   "counters"
+  ],
+  "tools": [
+   "numberline",
+   "fractionbar",
+   "fractionstrips",
+   "rod",
+   "ruler"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Number_line_to_1000": {
+  "grade": "Grade 3",
+  "title": "Number line to 1,000",
+  "current": [
+   "numberline",
+   "pv100",
+   "pv10",
+   "flat",
+   "pvchart"
+  ],
+  "tools": [
+   "numberline",
+   "pvchart",
+   "flat",
+   "countingstick",
+   "scale"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker",
+    "zoom"
+   ]
+  }
+ },
+ "G3_Number_line_to_10000": {
+  "grade": "Grade 3",
+  "title": "Number line to 10,000",
+  "current": [
+   "numberline",
+   "pvchart",
+   "pv100",
+   "flat"
+  ],
+  "tools": [
+   "numberline",
+   "pvchart",
+   "flat",
+   "countingstick",
+   "scale"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker",
+    "zoom"
+   ]
+  }
+ },
+ "G3_Number_lines_with_mixed_numbers": {
+  "grade": "Grade 3",
+  "title": "Number lines with mixed numbers",
+  "current": [
+   "numberline",
+   "rod",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "numberline",
+   "fractionbar",
+   "fractionstrips",
+   "rod",
+   "ruler"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Partition_a_mixed_number": {
+  "grade": "Grade 3",
+  "title": "Partition a mixed number",
+  "current": [
+   "rod",
+   "counters",
+   "numberline",
+   "grid"
+  ],
+  "tools": [
+   "fractioncircles",
+   "fractionbar",
+   "numberline",
+   "partwhole",
+   "multchart"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Partition_numbers_to_1000": {
+  "grade": "Grade 3",
+  "title": "Partition numbers to 1,000",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "flat",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "partwhole",
+   "arrowcards",
+   "flat",
+   "gattegno"
+  ],
+  "modes": {
+   "pvchart": [
+    "thousands column",
+    "1,000 counter"
+   ]
+  }
+ },
+ "G3_Partition_shapes_into_equal_areas": {
+  "grade": "Grade 3",
+  "title": "Partition shapes into equal areas",
+  "current": [
+   "grid",
+   "dots",
+   "counters",
+   "cube"
+  ],
+  "tools": [
+   "fractionbar",
+   "fractioncircles",
+   "partition",
+   "patternblocks",
+   "geoboard"
+  ],
+  "modes": {}
+ },
+ "G3_Represent_numbers_to_1000": {
+  "grade": "Grade 3",
+  "title": "Represent numbers to 1,000",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "flat",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "partwhole",
+   "arrowcards",
+   "flat",
+   "gattegno"
+  ],
+  "modes": {
+   "pvchart": [
+    "thousands column",
+    "1,000 counter"
+   ]
+  }
+ },
+ "G3_Represent_numbers_to_10000": {
+  "grade": "Grade 3",
+  "title": "Represent numbers to 10,000",
+  "current": [
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1",
+   "flat"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "partwhole",
+   "arrowcards",
+   "flat",
+   "gattegno"
+  ],
+  "modes": {
+   "pvchart": [
+    "thousands column",
+    "1,000 counter"
+   ]
+  }
+ },
+ "G3_Roman_numerals": {
+  "grade": "Grade 3",
+  "title": "Roman numerals",
+  "current": [
+   "hundred",
+   "pvchart",
+   "pv10",
+   "pv1"
+  ],
+  "tools": [
+   "roman",
+   "hundred",
+   "pvchart",
+   "clock"
+  ],
+  "modes": {}
+ },
+ "G3_Round_to_the_nearest_10": {
+  "grade": "Grade 3",
+  "title": "Round to the nearest 10",
+  "current": [
+   "numberline",
+   "hundred",
+   "pvchart",
+   "pv10",
+   "pv1"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "pvchart",
+   "pv10",
+   "pv100"
+  ],
+  "modes": {
+   "numberline": [
+    "rounding (nearest marker)"
+   ]
+  }
+ },
+ "G3_Round_to_the_nearest_100": {
+  "grade": "Grade 3",
+  "title": "Round to the nearest 100",
+  "current": [
+   "numberline",
+   "pvchart",
+   "pv100",
+   "pv10",
+   "flat"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "pvchart",
+   "pv10",
+   "pv100"
+  ],
+  "modes": {
+   "numberline": [
+    "rounding (nearest marker)"
+   ]
+  }
+ },
+ "G3_Round_to_nearest_10_100_or_1000": {
+  "grade": "Grade 3",
+  "title": "Round to the nearest 10, 100 or 1,000",
+  "current": [
+   "numberline",
+   "pvchart",
+   "pv100",
+   "pv10",
+   "pv1"
+  ],
+  "tools": [
+   "numberline",
+   "hundred",
+   "pvchart",
+   "pv10",
+   "pv100"
+  ],
+  "modes": {
+   "numberline": [
+    "rounding (nearest marker)"
+   ]
+  }
+ },
+ "G3_Subtract_from_mixed_numbers": {
+  "grade": "Grade 3",
+  "title": "Subtract from mixed numbers",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "barmodel",
+   "numberline",
+   "partwhole",
+   "fractioncircles"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G3_Subtract_from_whole_amounts": {
+  "grade": "Grade 3",
+  "title": "Subtract from whole amounts",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "barmodel",
+   "numberline",
+   "partwhole",
+   "fractioncircles"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G3_Subtract_two_fractions": {
+  "grade": "Grade 3",
+  "title": "Subtract two fractions",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "barmodel",
+   "numberline",
+   "partwhole",
+   "fractioncircles"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G3_Thousands": {
+  "grade": "Grade 3",
+  "title": "Thousands",
+  "current": [
+   "pv100",
+   "flat",
+   "tenframe",
+   "pvchart",
+   "numberline"
+  ],
+  "tools": [
+   "pv100",
+   "pv10",
+   "pv1",
+   "pvchart",
+   "partwhole",
+   "arrowcards",
+   "flat",
+   "gattegno"
+  ],
+  "modes": {
+   "pvchart": [
+    "thousands column",
+    "1,000 counter"
+   ]
+  }
+ },
+ "G3_Understand_improper_fractions": {
+  "grade": "Grade 3",
+  "title": "Understand improper fractions",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "dots"
+  ],
+  "tools": [
+   "fractioncircles",
+   "fractionbar",
+   "numberline",
+   "partwhole",
+   "multchart"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G3_Understand_the_numerators_of_non_unit_fractions": {
+  "grade": "Grade 3",
+  "title": "Understand the numerators of non-unit fractions",
+  "current": [
+   "grid",
+   "counters",
+   "rod",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "fractioncircles",
+   "partition",
+   "patternblocks",
+   "geoboard"
+  ],
+  "modes": {}
+ },
+ "G3_Understand_the_whole": {
+  "grade": "Grade 3",
+  "title": "Understand the whole",
+  "current": [
+   "grid",
+   "counters",
+   "rod",
+   "dots"
+  ],
+  "tools": [
+   "fractionbar",
+   "fractioncircles",
+   "partition",
+   "patternblocks",
+   "geoboard"
+  ],
+  "modes": {}
+ },
+ "G4_Add_subtract_fractions_same_denominator": {
+  "grade": "Grade 4",
+  "title": "Add and subtract fractions with the same denominator",
+  "current": [
+   "grid",
+   "numberline",
+   "counters",
+   "multchart"
+  ],
+  "tools": [
+   "fractionbar",
+   "numberline",
+   "barmodel",
+   "partwhole",
+   "fractioncircles",
+   "jug"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G4_Common_factors": {
+  "grade": "Grade 4",
+  "title": "Common factors",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "dots"
+  ],
+  "tools": [
+   "array",
+   "factorpairs",
+   "multchart",
+   "hundred",
+   "sorter",
+   "counters"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples (sieve)"
+   ]
+  }
+ },
+ "G4_Common_multiples": {
+  "grade": "Grade 4",
+  "title": "Common multiples",
+  "current": [
+   "hundred",
+   "multchart",
+   "counters",
+   "numberline"
+  ],
+  "tools": [
+   "hundred",
+   "multchart",
+   "numberline",
+   "sorter",
+   "countingstick"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G4_Compare_fractions_less_than_1": {
+  "grade": "Grade 4",
+  "title": "Compare fractions less than 1",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractionstrips",
+   "numberline",
+   "compare",
+   "multchart",
+   "fractionbar"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G4_Compare_and_order_fractions_greater_than_1": {
+  "grade": "Grade 4",
+  "title": "Compare and order fractions greater than 1",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractionstrips",
+   "numberline",
+   "compare",
+   "multchart",
+   "fractionbar"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G4_Convert_improper_fractions_to_mixed_numbers": {
+  "grade": "Grade 4",
+  "title": "Convert improper fractions to mixed numbers",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractioncircles",
+   "fractionbar",
+   "numberline",
+   "multchart",
+   "partwhole"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G4_Convert_mixed_numbers_to_improper_fractions": {
+  "grade": "Grade 4",
+  "title": "Convert mixed numbers to improper fractions",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractioncircles",
+   "fractionbar",
+   "numberline",
+   "multchart",
+   "partwhole"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G4_Decompose_a_fraction": {
+  "grade": "Grade 4",
+  "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+  "current": [
+   "numberline",
+   "grid",
+   "counters",
+   "multchart"
+  ],
+  "tools": [
+   "fractionbar",
+   "partwhole",
+   "numberline",
+   "fractionstrips",
+   "barmodel"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "numberline": [
+    "fractions",
+    "jumps"
+   ]
+  }
+ },
+ "G4_Divide_4digit_by_1digit": {
+  "grade": "Grade 4",
+  "title": "Divide a 4-digit number by a 1-digit number",
+  "current": [
+   "pvchart",
+   "counters",
+   "multchart",
+   "grid"
+  ],
+  "tools": [
+   "divisionframe",
+   "pv100",
+   "pv10",
+   "pv1",
+   "array",
+   "barmodel",
+   "multchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "share"
+   ],
+   "pvchart": [
+    "thousands column"
+   ]
+  }
+ },
+ "G4_Divide_and_interpret_the_remainder": {
+  "grade": "Grade 4",
+  "title": "Multi-step word problems: divide and interpret the remainder",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "numberline"
+  ],
+  "tools": [
+   "barmodel",
+   "equalgroups",
+   "divisionframe",
+   "numberline",
+   "multchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "share"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G4_Divide_with_remainders": {
+  "grade": "Grade 4",
+  "title": "Divide with remainders",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "pvchart"
+  ],
+  "tools": [
+   "equalgroups",
+   "divisionframe",
+   "numberline",
+   "multchart",
+   "barmodel",
+   "counters"
+  ],
+  "modes": {
+   "barmodel": [
+    "share"
+   ],
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G4_Efficient_division": {
+  "grade": "Grade 4",
+  "title": "Efficient division",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "pvchart"
+  ],
+  "tools": [
+   "divisionframe",
+   "pv100",
+   "pv10",
+   "pv1",
+   "array",
+   "barmodel",
+   "multchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "share"
+   ],
+   "pvchart": [
+    "thousands column"
+   ]
+  }
+ },
+ "G4_Equivalent_to_a_non_unit_fraction": {
+  "grade": "Grade 4",
+  "title": "Find fractions equivalent to a non-unit fraction",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractionstrips",
+   "fractionbar",
+   "multchart",
+   "numberline",
+   "fractioncircles"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "stacked lines"
+   ]
+  }
+ },
+ "G4_Equivalent_to_a_unit_fraction": {
+  "grade": "Grade 4",
+  "title": "Find fractions equivalent to a unit fraction",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractionstrips",
+   "fractionbar",
+   "multchart",
+   "numberline",
+   "fractioncircles"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "stacked lines"
+   ]
+  }
+ },
+ "G4_Extend_growing_shape_patterns": {
+  "grade": "Grade 4",
+  "title": "Extend growing shape patterns",
+  "current": [
+   "grid",
+   "dots",
+   "counters",
+   "numberline"
+  ],
+  "tools": [
+   "patternmaker",
+   "ruletable",
+   "dots",
+   "cube",
+   "grid"
+  ],
+  "modes": {}
+ },
+ "G4_Factors": {
+  "grade": "Grade 4",
+  "title": "Factors",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "dots"
+  ],
+  "tools": [
+   "array",
+   "factorpairs",
+   "multchart",
+   "hundred",
+   "sorter",
+   "counters"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples (sieve)"
+   ]
+  }
+ },
+ "G4_Find_emergent_features": {
+  "grade": "Grade 4",
+  "title": "Find emergent features (e.g., units digit cycle)",
+  "current": [
+   "hundred",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "hundred",
+   "multchart",
+   "ruletable",
+   "numberline"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ]
+  }
+ },
+ "G4_Find_missing_numbers": {
+  "grade": "Grade 4",
+  "title": "Find missing numbers",
+  "current": [
+   "numberline",
+   "pvchart",
+   "grid",
+   "counters"
+  ],
+  "tools": [
+   "barmodel",
+   "partwhole",
+   "balance",
+   "numberline",
+   "pvchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "compare"
+   ]
+  }
+ },
+ "G4_Follow_a_given_rule_to_extend_a_number_pattern": {
+  "grade": "Grade 4",
+  "title": "Follow a given rule to extend a number pattern",
+  "current": [
+   "numberline",
+   "hundred",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "ruletable",
+   "numberline",
+   "hundred",
+   "multchart",
+   "patternmaker"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G4_Multiples_of_10_100_and_1000": {
+  "grade": "Grade 4",
+  "title": "Multiples of 10, 100 and 1,000",
+  "current": [
+   "pvchart",
+   "multchart",
+   "numberline",
+   "grid"
+  ],
+  "tools": [
+   "pvslider",
+   "pvchart",
+   "gattegno",
+   "multchart",
+   "areamodel"
+  ],
+  "modes": {
+   "pvchart": [
+    "thousands column"
+   ]
+  }
+ },
+ "G4_Multiplicative_comparison_times_as_many": {
+  "grade": "Grade 4",
+  "title": "Multiplicative comparison: times as many",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "rod"
+  ],
+  "tools": [
+   "barmodel",
+   "ratiotable",
+   "multchart",
+   "cube",
+   "coins"
+  ],
+  "modes": {
+   "barmodel": [
+    "compare",
+    "groups"
+   ]
+  }
+ },
+ "G4_Multiplicative_comparison_word_problems": {
+  "grade": "Grade 4",
+  "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "rod"
+  ],
+  "tools": [
+   "barmodel",
+   "ratiotable",
+   "multchart",
+   "cube",
+   "coins"
+  ],
+  "modes": {
+   "barmodel": [
+    "compare",
+    "groups"
+   ]
+  }
+ },
+ "G4_Multiply_2digit_by_2digit": {
+  "grade": "Grade 4",
+  "title": "Multiply a 2-digit number by a 2-digit number",
+  "current": [
+   "grid",
+   "multchart",
+   "pvchart"
+  ],
+  "tools": [
+   "areamodel",
+   "columnmethod",
+   "array",
+   "pvchart",
+   "multchart"
+  ],
+  "modes": {
+   "columnmethod": [
+    "multiply"
+   ]
+  }
+ },
+ "G4_Order_fractions_less_than_1": {
+  "grade": "Grade 4",
+  "title": "Order fractions less than 1",
+  "current": [
+   "numberline",
+   "grid",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractionstrips",
+   "numberline",
+   "compare",
+   "multchart",
+   "fractionbar"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "mixed numbers"
+   ]
+  }
+ },
+ "G4_Prime_numbers": {
+  "grade": "Grade 4",
+  "title": "Prime numbers",
+  "current": [
+   "hundred",
+   "counters",
+   "multchart",
+   "grid"
+  ],
+  "tools": [
+   "array",
+   "factorpairs",
+   "multchart",
+   "hundred",
+   "sorter",
+   "counters"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples (sieve)"
+   ]
+  }
+ },
+ "G4_Recognise_equivalent_fractions": {
+  "grade": "Grade 4",
+  "title": "Recognise equivalent fractions",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "fractionstrips",
+   "fractionbar",
+   "multchart",
+   "numberline",
+   "fractioncircles"
+  ],
+  "modes": {
+   "numberline": [
+    "fractions",
+    "stacked lines"
+   ]
+  }
+ },
+ "G4_Short_division": {
+  "grade": "Grade 4",
+  "title": "Short division",
+  "current": [
+   "pvchart",
+   "counters",
+   "multchart",
+   "grid"
+  ],
+  "tools": [
+   "divisionframe",
+   "pv100",
+   "pv10",
+   "pv1",
+   "array",
+   "barmodel",
+   "multchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "share"
+   ],
+   "pvchart": [
+    "thousands column"
+   ]
+  }
+ },
+ "G4_Solve_problems_mult_and_div": {
+  "grade": "Grade 4",
+  "title": "Solve problems with multiplication and division",
+  "current": [
+   "grid",
+   "multchart",
+   "counters",
+   "pvchart"
+  ],
+  "tools": [
+   "barmodel",
+   "areamodel",
+   "divisionframe",
+   "columnmethod",
+   "multchart",
+   "coins"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups",
+    "share"
+   ],
+   "columnmethod": [
+    "multiply"
+   ]
+  }
+ },
+ "G4_Solve_problems_with_multiplication": {
+  "grade": "Grade 4",
+  "title": "Solve problems with multiplication",
+  "current": [
+   "grid",
+   "multchart",
+   "pvchart",
+   "counters"
+  ],
+  "tools": [
+   "barmodel",
+   "areamodel",
+   "columnmethod",
+   "multchart",
+   "coins"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups",
+    "compare"
+   ],
+   "columnmethod": [
+    "multiply"
+   ]
+  }
+ },
+ "G5_1_step_function_machines": {
+  "grade": "Grade 5",
+  "title": "1-step function machines",
+  "current": [
+   "multchart",
+   "numberline",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "functionmachine",
+   "ruletable",
+   "balance",
+   "multchart",
+   "coins"
+  ],
+  "modes": {}
+ },
+ "G5_2_step_function_machines": {
+  "grade": "Grade 5",
+  "title": "2-step function machines",
+  "current": [
+   "multchart",
+   "numberline",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "functionmachine",
+   "ruletable",
+   "balance",
+   "multchart",
+   "coins"
+  ],
+  "modes": {}
+ },
+ "G5_Add_and_subtract_decimals": {
+  "grade": "Grade 5",
+  "title": "Add and subtract decimals",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid",
+   "numberline"
+  ],
+  "tools": [
+   "pvchart",
+   "decimalgrid",
+   "columnmethod",
+   "numberline",
+   "coins",
+   "barmodel"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns"
+   ],
+   "numberline": [
+    "decimals"
+   ],
+   "columnmethod": [
+    "add",
+    "subtract"
+   ],
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "G5_Common_factors": {
+  "grade": "Grade 5",
+  "title": "Common factors",
+  "current": [
+   "counters",
+   "multchart",
+   "grid",
+   "hundred"
+  ],
+  "tools": [
+   "array",
+   "factorpairs",
+   "multchart",
+   "sorter",
+   "hundred"
+  ],
+  "modes": {}
+ },
+ "G5_Common_multiples": {
+  "grade": "Grade 5",
+  "title": "Common multiples",
+  "current": [
+   "hundred",
+   "multchart",
+   "cube",
+   "counters"
+  ],
+  "tools": [
+   "hundred",
+   "multchart",
+   "sorter",
+   "numberline",
+   "countingstick"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples"
+   ]
+  }
+ },
+ "G5_Divide_by_10_100_and_1000": {
+  "grade": "Grade 5",
+  "title": "Divide by 10, 100 and 1,000",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "pvslider",
+   "pvchart",
+   "gattegno",
+   "counters",
+   "decimalgrid"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns",
+    "thousands column"
+   ]
+  }
+ },
+ "G5_Divide_by_a_decimal": {
+  "grade": "Grade 5",
+  "title": "Divide by a decimal",
+  "current": [
+   "grid",
+   "pvchart",
+   "numberline",
+   "counters"
+  ],
+  "tools": [
+   "decimalgrid",
+   "numberline",
+   "pvchart",
+   "coins",
+   "barmodel"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns"
+   ],
+   "numberline": [
+    "decimals",
+    "jumps"
+   ],
+   "barmodel": [
+    "share"
+   ]
+  }
+ },
+ "G5_Divide_decimals_by_integers": {
+  "grade": "Grade 5",
+  "title": "Divide decimals by integers",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid",
+   "numberline"
+  ],
+  "tools": [
+   "pvchart",
+   "divisionframe",
+   "barmodel",
+   "decimalgrid",
+   "coins"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns"
+   ],
+   "barmodel": [
+    "share"
+   ]
+  }
+ },
+ "G5_Evaluate_expressions_with_brackets": {
+  "grade": "Grade 5",
+  "title": "Evaluate expressions with parentheses, brackets and braces",
+  "current": [
+   "counters",
+   "multchart",
+   "numberline",
+   "grid"
+  ],
+  "tools": [
+   "expression",
+   "barmodel",
+   "array",
+   "multchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups",
+    "partwhole"
+   ]
+  }
+ },
+ "G5_Factors": {
+  "grade": "Grade 5",
+  "title": "Factors",
+  "current": [
+   "counters",
+   "grid",
+   "multchart",
+   "hundred"
+  ],
+  "tools": [
+   "array",
+   "factorpairs",
+   "multchart",
+   "sorter",
+   "hundred"
+  ],
+  "modes": {}
+ },
+ "G5_Form_expressions": {
+  "grade": "Grade 5",
+  "title": "Form expressions",
+  "current": [
+   "cube",
+   "counters",
+   "grid",
+   "numberline"
+  ],
+  "tools": [
+   "barmodel",
+   "expression",
+   "functionmachine",
+   "balance",
+   "cube"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "groups"
+   ]
+  }
+ },
+ "G5_Form_ordered_pairs": {
+  "grade": "Grade 5",
+  "title": "Form ordered pairs from corresponding terms",
+  "current": [
+   "grid",
+   "numberline",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "ruletable",
+   "coordgrid",
+   "numberline",
+   "multchart"
+  ],
+  "modes": {}
+ },
+ "G5_Generate_two_sequences": {
+  "grade": "Grade 5",
+  "title": "Generate two sequences using two different rules",
+  "current": [
+   "numberline",
+   "hundred",
+   "multchart",
+   "counters"
+  ],
+  "tools": [
+   "ruletable",
+   "coordgrid",
+   "numberline",
+   "hundred",
+   "multchart"
+  ],
+  "modes": {
+   "numberline": [
+    "jumps"
+   ]
+  }
+ },
+ "G5_Mental_calculations_and_estimation": {
+  "grade": "Grade 5",
+  "title": "Mental calculations and estimation",
+  "current": [
+   "numberline",
+   "hundred",
+   "pvchart",
+   "multchart"
+  ],
+  "tools": [
+   "numberline",
+   "barmodel",
+   "array",
+   "pvchart",
+   "coins"
+  ],
+  "modes": {
+   "numberline": [
+    "rounding (nearest marker)",
+    "jumps"
+   ],
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "G5_Multiply_and_divide_decimals_in_context": {
+  "grade": "Grade 5",
+  "title": "Multiply and divide decimals in context",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid",
+   "numberline"
+  ],
+  "tools": [
+   "barmodel",
+   "pvchart",
+   "decimalgrid",
+   "coins",
+   "scale",
+   "ruler"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups",
+    "share"
+   ],
+   "pvchart": [
+    "decimal columns"
+   ]
+  }
+ },
+ "G5_Multiply_by_10_100_and_1000": {
+  "grade": "Grade 5",
+  "title": "Multiply by 10, 100 and 1,000",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "pvslider",
+   "pvchart",
+   "gattegno",
+   "counters",
+   "decimalgrid"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns",
+    "thousands column"
+   ]
+  }
+ },
+ "G5_Multiply_decimals_by_decimals": {
+  "grade": "Grade 5",
+  "title": "Multiply decimals by decimals",
+  "current": [
+   "grid",
+   "pvchart",
+   "flat",
+   "counters"
+  ],
+  "tools": [
+   "decimalgrid",
+   "areamodel",
+   "pvchart",
+   "numberline",
+   "coins"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns"
+   ],
+   "numberline": [
+    "decimals"
+   ]
+  }
+ },
+ "G5_Multiply_decimals_by_integers": {
+  "grade": "Grade 5",
+  "title": "Multiply decimals by integers",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "pvchart",
+   "decimalgrid",
+   "barmodel",
+   "columnmethod",
+   "numberline",
+   "scale"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns"
+   ],
+   "barmodel": [
+    "groups"
+   ],
+   "numberline": [
+    "decimals",
+    "jumps"
+   ],
+   "columnmethod": [
+    "multiply"
+   ]
+  }
+ },
+ "G5_Order_of_operations": {
+  "grade": "Grade 5",
+  "title": "Order of operations",
+  "current": [
+   "counters",
+   "multchart",
+   "numberline",
+   "grid"
+  ],
+  "tools": [
+   "expression",
+   "barmodel",
+   "array",
+   "multchart"
+  ],
+  "modes": {
+   "barmodel": [
+    "groups",
+    "partwhole"
+   ]
+  }
+ },
+ "G5_Powers_of_10_with_exponents": {
+  "grade": "Grade 5",
+  "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+  "current": [
+   "pvchart",
+   "counters",
+   "grid"
+  ],
+  "tools": [
+   "pvslider",
+   "pvchart",
+   "gattegno",
+   "counters",
+   "decimalgrid"
+  ],
+  "modes": {
+   "pvchart": [
+    "decimal columns",
+    "thousands column"
+   ]
+  }
+ },
+ "G5_Primes_to_100": {
+  "grade": "Grade 5",
+  "title": "Primes to 100",
+  "current": [
+   "hundred",
+   "counters",
+   "multchart",
+   "grid"
+  ],
+  "tools": [
+   "hundred",
+   "array",
+   "factorpairs",
+   "multchart",
+   "pvchart"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples (sieve)"
+   ]
+  }
+ },
+ "G5_Rules_of_divisibility": {
+  "grade": "Grade 5",
+  "title": "Rules of divisibility",
+  "current": [
+   "hundred",
+   "multchart",
+   "pvchart",
+   "counters"
+  ],
+  "tools": [
+   "hundred",
+   "array",
+   "factorpairs",
+   "multchart",
+   "pvchart"
+  ],
+  "modes": {
+   "hundred": [
+    "shade multiples (sieve)"
+   ]
+  }
+ },
+ "G5_Solve_multi_step_problems": {
+  "grade": "Grade 5",
+  "title": "Solve multi-step problems",
+  "current": [
+   "multchart",
+   "numberline",
+   "grid",
+   "counters"
+  ],
+  "tools": [
+   "barmodel",
+   "columnmethod",
+   "ratiotable",
+   "coins",
+   "scale",
+   "ruler"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "groups",
+    "compare"
+   ]
+  }
+ },
+ "G5_The_first_quadrant": {
+  "grade": "Grade 5",
+  "title": "The first quadrant",
+  "current": [
+   "grid",
+   "numberline",
+   "counters",
+   "timer"
+  ],
+  "tools": [
+   "coordgrid",
+   "grid",
+   "ruler",
+   "shapes2d"
+  ],
+  "modes": {}
+ },
+ "G5_Write_and_interpret_numerical_expressions": {
+  "grade": "Grade 5",
+  "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+  "current": [
+   "counters",
+   "multchart",
+   "numberline",
+   "grid"
+  ],
+  "tools": [
+   "barmodel",
+   "expression",
+   "functionmachine",
+   "balance",
+   "cube"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole",
+    "groups"
+   ]
+  }
+ },
+ "K_1_more_1_less": {
+  "grade": "Kindergarten",
+  "title": "1 more, 1 less",
+  "current": [
+   "tenframe",
+   "counters",
+   "rod",
+   "cube",
+   "hundred"
+  ],
+  "tools": [
+   "numbertrack",
+   "tenframe",
+   "hundred",
+   "counters",
+   "cube"
+  ],
+  "modes": {
+   "hundred": [
+    "1 to 100"
+   ]
+  }
+ },
+ "K_20_30_40_and_50": {
+  "grade": "Kindergarten",
+  "title": "20, 30, 40 and 50",
+  "current": [
+   "tenframe",
+   "rod",
+   "counters",
+   "cube"
+  ],
+  "tools": [
+   "bundles",
+   "tenframe",
+   "rod",
+   "hundred",
+   "rekenrek",
+   "countingstick"
+  ],
+  "modes": {
+   "tenframe": [
+    "many ten frames"
+   ]
+  }
+ },
+ "K_Addition_add_more": {
+  "grade": "Kindergarten",
+  "title": "Addition - add more",
+  "current": [
+   "tenframe",
+   "counters",
+   "numberline",
+   "cube"
+  ],
+  "tools": [
+   "tenframe",
+   "numbertrack",
+   "partwhole",
+   "barmodel",
+   "rekenrek",
+   "counters"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Addition_add_together": {
+  "grade": "Kindergarten",
+  "title": "Addition - add together",
+  "current": [
+   "tenframe",
+   "counters",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "barmodel",
+   "counters",
+   "dotcards"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Addition_problems": {
+  "grade": "Kindergarten",
+  "title": "Addition problems",
+  "current": [
+   "counters",
+   "tenframe",
+   "numberline",
+   "cube"
+  ],
+  "tools": [
+   "tenframe",
+   "numbertrack",
+   "partwhole",
+   "barmodel",
+   "rekenrek",
+   "counters"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Compare_numbers_to_20": {
+  "grade": "Kindergarten",
+  "title": "Compare numbers to 20",
+  "current": [
+   "tenframe",
+   "numberline",
+   "cube",
+   "counters"
+  ],
+  "tools": [
+   "compare",
+   "tenframe",
+   "numbertrack",
+   "cube",
+   "numcards"
+  ],
+  "modes": {
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Count_from_20_to_50": {
+  "grade": "Kindergarten",
+  "title": "Count from 20 to 50",
+  "current": [
+   "hundred",
+   "numberline",
+   "rod",
+   "cube"
+  ],
+  "tools": [
+   "hundred",
+   "numbertrack",
+   "bundles",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "hundred": [
+    "1 to 100"
+   ]
+  }
+ },
+ "K_Count_from_50_to_100": {
+  "grade": "Kindergarten",
+  "title": "Count from 50 to 100",
+  "current": [
+   "hundred",
+   "counters",
+   "tenframe",
+   "rod"
+  ],
+  "tools": [
+   "hundred",
+   "numbertrack",
+   "bundles",
+   "rekenrek",
+   "rod",
+   "cube"
+  ],
+  "modes": {
+   "hundred": [
+    "1 to 100"
+   ]
+  }
+ },
+ "K_Count_in_10s": {
+  "grade": "Kindergarten",
+  "title": "Count in 10s",
+  "current": [
+   "tenframe",
+   "counters",
+   "hundred",
+   "rod"
+  ],
+  "tools": [
+   "bundles",
+   "tenframe",
+   "rod",
+   "hundred",
+   "rekenrek",
+   "countingstick"
+  ],
+  "modes": {
+   "tenframe": [
+    "many ten frames"
+   ]
+  }
+ },
+ "K_Estimate_on_a_number_line_to_50": {
+  "grade": "Kindergarten",
+  "title": "Estimate on a number line to 50",
+  "current": [
+   "numberline",
+   "hundred",
+   "counters",
+   "rod"
+  ],
+  "tools": [
+   "numberline",
+   "numbertrack",
+   "rekenrek",
+   "hundred",
+   "counters"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker"
+   ]
+  }
+ },
+ "K_Fact_families_addition_facts": {
+  "grade": "Kindergarten",
+  "title": "Fact families - addition facts",
+  "current": [
+   "counters",
+   "tenframe",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "factfamily",
+   "partwhole",
+   "barmodel",
+   "tenframe",
+   "counters"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "K_Fact_families_the_eight_facts": {
+  "grade": "Kindergarten",
+  "title": "Fact families - the eight facts",
+  "current": [
+   "counters",
+   "cube",
+   "tenframe",
+   "dots"
+  ],
+  "tools": [
+   "factfamily",
+   "partwhole",
+   "barmodel",
+   "tenframe",
+   "counters"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "K_Find_a_part": {
+  "grade": "Kindergarten",
+  "title": "Find a part",
+  "current": [
+   "counters",
+   "tenframe",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "counters",
+   "barmodel",
+   "rekenrek",
+   "dotcards"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Introduce_parts_and_wholes": {
+  "grade": "Kindergarten",
+  "title": "Introduce parts and wholes",
+  "current": [
+   "counters",
+   "cube",
+   "tenframe",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "counters",
+   "barmodel",
+   "rekenrek",
+   "dotcards"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Number_bonds_to_10": {
+  "grade": "Kindergarten",
+  "title": "Number bonds to 10",
+  "current": [
+   "tenframe",
+   "counters",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "rekenrek",
+   "barmodel",
+   "counters",
+   "fingers"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "K_Number_bonds_within_10": {
+  "grade": "Kindergarten",
+  "title": "Number bonds within 10",
+  "current": [
+   "counters",
+   "tenframe",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "rekenrek",
+   "barmodel",
+   "counters",
+   "fingers"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "K_Order_numbers_to_20": {
+  "grade": "Kindergarten",
+  "title": "Order numbers to 20",
+  "current": [
+   "numberline",
+   "tenframe",
+   "cube",
+   "counters"
+  ],
+  "tools": [
+   "compare",
+   "tenframe",
+   "numbertrack",
+   "cube",
+   "numcards"
+  ],
+  "modes": {
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Part_whole_model": {
+  "grade": "Kindergarten",
+  "title": "Part-whole model",
+  "current": [
+   "counters",
+   "cube",
+   "tenframe",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "counters",
+   "barmodel",
+   "rekenrek",
+   "dotcards"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "K_Systematic_number_bonds_within_10": {
+  "grade": "Kindergarten",
+  "title": "Systematic number bonds within 10",
+  "current": [
+   "counters",
+   "tenframe",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "rekenrek",
+   "barmodel",
+   "counters",
+   "fingers"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ]
+  }
+ },
+ "K_Tens_to_100": {
+  "grade": "Kindergarten",
+  "title": "Tens to 100",
+  "current": [
+   "tenframe",
+   "rod",
+   "cube",
+   "hundred"
+  ],
+  "tools": [
+   "bundles",
+   "tenframe",
+   "rod",
+   "hundred",
+   "rekenrek",
+   "countingstick"
+  ],
+  "modes": {
+   "tenframe": [
+    "many ten frames"
+   ]
+  }
+ },
+ "K_The_number_line_to_100": {
+  "grade": "Kindergarten",
+  "title": "The number line to 100",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "counters"
+  ],
+  "tools": [
+   "numberline",
+   "numbertrack",
+   "rekenrek",
+   "hundred",
+   "counters"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker"
+   ]
+  }
+ },
+ "K_The_number_line_to_50": {
+  "grade": "Kindergarten",
+  "title": "The number line to 50",
+  "current": [
+   "numberline",
+   "hundred",
+   "rod",
+   "counters"
+  ],
+  "tools": [
+   "numberline",
+   "numbertrack",
+   "rekenrek",
+   "hundred",
+   "counters"
+  ],
+  "modes": {
+   "numberline": [
+    "estimate (hide labels)",
+    "drag a marker"
+   ]
+  }
+ },
+ "K_Write_number_sentences": {
+  "grade": "Kindergarten",
+  "title": "Write number sentences",
+  "current": [
+   "counters",
+   "tenframe",
+   "cube",
+   "dots"
+  ],
+  "tools": [
+   "partwhole",
+   "tenframe",
+   "barmodel",
+   "counters",
+   "dotcards"
+  ],
+  "modes": {
+   "barmodel": [
+    "partwhole"
+   ],
+   "tenframe": [
+    "double ten frame"
+   ]
+  }
+ },
+ "PK_1_less": {
+  "grade": "PK4",
+  "title": "1 less",
+  "current": [
+   "tenframe",
+   "counters",
+   "cube",
+   "numberline"
+  ],
+  "tools": [
+   "numbertrack",
+   "tenframe",
+   "cube",
+   "objects",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "five frame"
+   ]
+  }
+ },
+ "PK_1_more": {
+  "grade": "PK4",
+  "title": "1 more",
+  "current": [
+   "tenframe",
+   "counters",
+   "cube",
+   "numberline"
+  ],
+  "tools": [
+   "numbertrack",
+   "tenframe",
+   "cube",
+   "objects",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "five frame"
+   ]
+  }
+ },
+ "PK_Describe_position": {
+  "grade": "PK4",
+  "title": "Describe position",
+  "current": [
+   "cube",
+   "counters",
+   "timer"
+  ],
+  "tools": [
+   "position",
+   "objects",
+   "cube"
+  ],
+  "modes": {}
+ },
+ "PK_Find_4_and_5": {
+  "grade": "PK4",
+  "title": "Find 4 and 5",
+  "current": [
+   "counters",
+   "dots",
+   "cube",
+   "tenframe"
+  ],
+  "tools": [
+   "objects",
+   "tenframe",
+   "dotcards",
+   "fingers",
+   "numbertrack",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "five frame"
+   ]
+  }
+ },
+ "PK_Represent_4_and_5": {
+  "grade": "PK4",
+  "title": "Represent 4 and 5",
+  "current": [
+   "tenframe",
+   "counters",
+   "dots",
+   "cube"
+  ],
+  "tools": [
+   "objects",
+   "tenframe",
+   "dotcards",
+   "fingers",
+   "numbertrack",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "five frame"
+   ]
+  }
+ },
+ "PK_Shapes_in_the_environment": {
+  "grade": "PK4",
+  "title": "Shapes in the environment",
+  "current": [
+   "timer",
+   "counters",
+   "cube"
+  ],
+  "tools": [
+   "shapes2d",
+   "shapes3d",
+   "sorter",
+   "objects"
+  ],
+  "modes": {}
+ },
+ "PK_Subitise_4_and_5": {
+  "grade": "PK4",
+  "title": "Subitise 4 and 5",
+  "current": [
+   "dots",
+   "tenframe",
+   "counters",
+   "timer"
+  ],
+  "tools": [
+   "dotcards",
+   "tenframe",
+   "fingers",
+   "dice",
+   "counters"
+  ],
+  "modes": {
+   "tenframe": [
+    "five frame"
+   ]
+  }
+ }
+}

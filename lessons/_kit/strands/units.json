@@ -1,0 +1,1401 @@
+{
+ "about": "Unit to strand mapping, exported from the record template Units tab (28 Nov; checked the same against the current template 1_sTvb..., not OLD 2). The Sheet is the source of truth. The Sheet has 95 units (the handoff says 96).",
+ "count": 95,
+ "strands": [
+  {
+   "name": "Counting and Place Value",
+   "slug": "counting-place-value"
+  },
+  {
+   "name": "Addition and Subtraction",
+   "slug": "addition-subtraction"
+  },
+  {
+   "name": "Multiplication, Division, Operations",
+   "slug": "multiplication-division-operations"
+  },
+  {
+   "name": "Fractions, Decimals and Percentages",
+   "slug": "fractions-decimals-percentages"
+  },
+  {
+   "name": "Measurement",
+   "slug": "measurement"
+  },
+  {
+   "name": "Geometry",
+   "slug": "geometry"
+  },
+  {
+   "name": "Statistics and Data",
+   "slug": "statistics-data"
+  }
+ ],
+ "units": [
+  {
+   "unit": "PK.CC.1",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Match, Sort & Compare",
+   "weeks": "W01 to W02",
+   "start": "W01",
+   "end": "W02",
+   "ccss": [
+    "K.CC.C.6",
+    "K.MD.B.3"
+   ]
+  },
+  {
+   "unit": "PK.G.1",
+   "grade": "PK",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Compare Size, Mass & Capacity; Patterns",
+   "weeks": "W03 to W04",
+   "start": "W03",
+   "end": "W04",
+   "ccss": [
+    "K.MD.A.2"
+   ]
+  },
+  {
+   "unit": "PK.CC.2",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Numbers 1, 2 & 3",
+   "weeks": "W04 to W06",
+   "start": "W04",
+   "end": "W06",
+   "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.3"
+   ]
+  },
+  {
+   "unit": "PK.G.2",
+   "grade": "PK",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Circles & Triangles; Position",
+   "weeks": "W06 to W07",
+   "start": "W06",
+   "end": "W07",
+   "ccss": [
+    "K.G.A.1",
+    "K.G.A.2",
+    "K.G.B.4"
+   ]
+  },
+  {
+   "unit": "PK.CC.3",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Numbers 4 & 5",
+   "weeks": "W07 to W09",
+   "start": "W07",
+   "end": "W09",
+   "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.3"
+   ]
+  },
+  {
+   "unit": "PK.G.3",
+   "grade": "PK",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shapes with 4 Sides; Day & Night",
+   "weeks": "W09 to W10",
+   "start": "W09",
+   "end": "W10",
+   "ccss": [
+    "K.G.A.1",
+    "K.G.A.2",
+    "K.G.B.6"
+   ]
+  },
+  {
+   "unit": "PK.CC.4",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Numbers 0 to 5",
+   "weeks": "W10 to W12",
+   "start": "W10",
+   "end": "W12",
+   "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.3"
+   ]
+  },
+  {
+   "unit": "PK.MD.1",
+   "grade": "PK",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Mass & Capacity",
+   "weeks": "W12 to W13",
+   "start": "W12",
+   "end": "W13",
+   "ccss": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ]
+  },
+  {
+   "unit": "PK.CC.5",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Numbers 6, 7 & 8; Doubles",
+   "weeks": "W13 to W18",
+   "start": "W13",
+   "end": "W18",
+   "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.OA.A.1",
+    "K.OA.A.2",
+    "K.OA.A.3"
+   ]
+  },
+  {
+   "unit": "PK.MD.2",
+   "grade": "PK",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Length, Height & Time",
+   "weeks": "W18 to W19",
+   "start": "W18",
+   "end": "W19",
+   "ccss": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ]
+  },
+  {
+   "unit": "PK.CC.6",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Numbers 9 & 10; Bonds to 10",
+   "weeks": "W20 to W24",
+   "start": "W20",
+   "end": "W24",
+   "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.CC.C.6",
+    "K.CC.C.7",
+    "K.OA.A.1",
+    "K.OA.A.3",
+    "K.OA.A.4"
+   ]
+  },
+  {
+   "unit": "PK.G.4",
+   "grade": "PK",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "3-D Shapes & Patterns",
+   "weeks": "W24 to W27",
+   "start": "W24",
+   "end": "W27",
+   "ccss": [
+    "K.G.A.1",
+    "K.G.A.2",
+    "K.G.A.3",
+    "K.G.B.4"
+   ]
+  },
+  {
+   "unit": "PK.CC.7",
+   "grade": "PK",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Numbers Beyond 10 (to 20 & Beyond)",
+   "weeks": "W27 to W28",
+   "start": "W27",
+   "end": "W28",
+   "ccss": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.NBT.A.1"
+   ]
+  },
+  {
+   "unit": "PK.OA.1",
+   "grade": "PK",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition & Subtraction",
+   "weeks": "W29 to W29",
+   "start": "W29",
+   "end": "W29",
+   "ccss": [
+    "K.OA.A.1",
+    "K.OA.A.2"
+   ]
+  },
+  {
+   "unit": "PK.G.5",
+   "grade": "PK",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Compose & Decompose Shapes",
+   "weeks": "W30 to W32",
+   "start": "W30",
+   "end": "W32",
+   "ccss": [
+    "K.G.A.2",
+    "K.G.A.3",
+    "K.G.B.4",
+    "K.G.B.6"
+   ]
+  },
+  {
+   "unit": "PK.CC.8",
+   "grade": "PK",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Sharing & Grouping; Doubles",
+   "weeks": "W32 to W34",
+   "start": "W32",
+   "end": "W34",
+   "ccss": [
+    "K.OA.A.1"
+   ]
+  },
+  {
+   "unit": "PK.G.6",
+   "grade": "PK",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Patterns, Position & Maps",
+   "weeks": "W34 to W39",
+   "start": "W34",
+   "end": "W39",
+   "ccss": [
+    "K.G.A.1",
+    "K.G.B.5"
+   ]
+  },
+  {
+   "unit": "PK.G.7",
+   "grade": "PK",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Consolidation: Patterns & Relationships",
+   "weeks": "W39 to W39",
+   "start": "W39",
+   "end": "W39",
+   "ccss": []
+  },
+  {
+   "unit": "K.CC.1",
+   "grade": "K",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value within 10",
+   "weeks": "W01 to W05",
+   "start": "W01",
+   "end": "W05",
+   "ccss": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.CC.C.6",
+    "K.CC.C.7",
+    "K.MD.B.3"
+   ]
+  },
+  {
+   "unit": "K.CC.2",
+   "grade": "K",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value within 20",
+   "weeks": "W05 to W07",
+   "start": "W05",
+   "end": "W07",
+   "ccss": [
+    "K.CC.A.3",
+    "K.CC.B.4",
+    "K.CC.B.5",
+    "K.CC.C.7",
+    "K.NBT.A.1"
+   ]
+  },
+  {
+   "unit": "K.OA.3",
+   "grade": "K",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division",
+   "weeks": "W08 to W17",
+   "start": "W08",
+   "end": "W17",
+   "ccss": [
+    "K.CC.A.1",
+    "K.OA.A.1"
+   ]
+  },
+  {
+   "unit": "K.OA.1",
+   "grade": "K",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition and Subtraction within 10",
+   "weeks": "W10 to W15",
+   "start": "W10",
+   "end": "W15",
+   "ccss": [
+    "K.OA.A.1",
+    "K.OA.A.2",
+    "K.OA.A.3",
+    "K.OA.A.4",
+    "K.OA.A.5"
+   ]
+  },
+  {
+   "unit": "K.OA.2",
+   "grade": "K",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition and Subtraction within 20",
+   "weeks": "W15 to W17",
+   "start": "W15",
+   "end": "W17",
+   "ccss": [
+    "K.OA.A.1"
+   ]
+  },
+  {
+   "unit": "K.NBT.1",
+   "grade": "K",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value within 50",
+   "weeks": "W19 to W20",
+   "start": "W19",
+   "end": "W20",
+   "ccss": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.B.4",
+    "K.NBT.A.1"
+   ]
+  },
+  {
+   "unit": "K.NBT.2",
+   "grade": "K",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value within 100",
+   "weeks": "W20 to W20",
+   "start": "W20",
+   "end": "W20",
+   "ccss": [
+    "K.CC.A.1",
+    "K.CC.A.2",
+    "K.CC.B.4",
+    "K.NBT.A.1"
+   ]
+  },
+  {
+   "unit": "K.MD.1",
+   "grade": "K",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Length and Height",
+   "weeks": "W21 to W22",
+   "start": "W21",
+   "end": "W22",
+   "ccss": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ]
+  },
+  {
+   "unit": "K.MD.2",
+   "grade": "K",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Mass and Volume",
+   "weeks": "W22 to W25",
+   "start": "W22",
+   "end": "W25",
+   "ccss": [
+    "K.MD.A.1",
+    "K.MD.A.2"
+   ]
+  },
+  {
+   "unit": "K.G.3",
+   "grade": "K",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Position and Direction",
+   "weeks": "W25 to W27",
+   "start": "W25",
+   "end": "W27",
+   "ccss": [
+    "K.G.A.1"
+   ]
+  },
+  {
+   "unit": "K.G.1",
+   "grade": "K",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shape",
+   "weeks": "W27 to W29",
+   "start": "W27",
+   "end": "W29",
+   "ccss": [
+    "K.G.A.2",
+    "K.G.A.3",
+    "K.G.B.4"
+   ]
+  },
+  {
+   "unit": "K.G.2",
+   "grade": "K",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions",
+   "weeks": "W33 to W35",
+   "start": "W33",
+   "end": "W35",
+   "ccss": []
+  },
+  {
+   "unit": "K.MD.3",
+   "grade": "K",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Money",
+   "weeks": "W36 to W37",
+   "start": "W36",
+   "end": "W37",
+   "ccss": [
+    "K.CC.A.1"
+   ]
+  },
+  {
+   "unit": "K.MD.4",
+   "grade": "K",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Time",
+   "weeks": "W37 to W38",
+   "start": "W37",
+   "end": "W38",
+   "ccss": []
+  },
+  {
+   "unit": "G1.OA.1",
+   "grade": "G1",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition and Subtraction",
+   "weeks": "W01 to W03",
+   "start": "W01",
+   "end": "W03",
+   "ccss": [
+    "1.NBT.B.2",
+    "1.NBT.C.4",
+    "1.NBT.C.5",
+    "1.NBT.C.6",
+    "1.OA.A.1",
+    "1.OA.A.2",
+    "1.OA.B.3",
+    "1.OA.B.4",
+    "1.OA.C.5",
+    "1.OA.C.6",
+    "1.OA.D.7",
+    "1.OA.D.8"
+   ]
+  },
+  {
+   "unit": "G1.NBT.1",
+   "grade": "G1",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value",
+   "weeks": "W04 to W08",
+   "start": "W04",
+   "end": "W08",
+   "ccss": [
+    "1.NBT.A.1",
+    "1.NBT.B.2",
+    "1.NBT.B.3"
+   ]
+  },
+  {
+   "unit": "G1.G.1",
+   "grade": "G1",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shape",
+   "weeks": "W12 to W15",
+   "start": "W12",
+   "end": "W15",
+   "ccss": [
+    "1.G.A.1"
+   ]
+  },
+  {
+   "unit": "G1.G.2",
+   "grade": "G1",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions",
+   "weeks": "W16 to W18",
+   "start": "W16",
+   "end": "W18",
+   "ccss": [
+    "1.G.A.3"
+   ]
+  },
+  {
+   "unit": "G1.G.3",
+   "grade": "G1",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Position and Direction",
+   "weeks": "W18 to W20",
+   "start": "W18",
+   "end": "W20",
+   "ccss": [
+    "1.G.A.1"
+   ]
+  },
+  {
+   "unit": "G1.MD.2",
+   "grade": "G1",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Length and Height",
+   "weeks": "W20 to W21",
+   "start": "W20",
+   "end": "W21",
+   "ccss": [
+    "1.MD.A.1",
+    "1.MD.A.2"
+   ]
+  },
+  {
+   "unit": "G1.MD.3",
+   "grade": "G1",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Mass, Capacity and Temperature",
+   "weeks": "W22 to W22",
+   "start": "W22",
+   "end": "W22",
+   "ccss": []
+  },
+  {
+   "unit": "G1.MD.4",
+   "grade": "G1",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Time",
+   "weeks": "W22 to W23",
+   "start": "W22",
+   "end": "W23",
+   "ccss": [
+    "1.MD.B.3"
+   ]
+  },
+  {
+   "unit": "G1.MD.5",
+   "grade": "G1",
+   "strand": "Statistics and Data",
+   "strand_slug": "statistics-data",
+   "name": "Statistics",
+   "weeks": "W23 to W25",
+   "start": "W23",
+   "end": "W25",
+   "ccss": [
+    "1.MD.C.4"
+   ]
+  },
+  {
+   "unit": "G1.MD.1",
+   "grade": "G1",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Money",
+   "weeks": "W26 to W27",
+   "start": "W26",
+   "end": "W27",
+   "ccss": [
+    "1.NBT.B.3",
+    "1.NBT.C.4",
+    "1.OA.A.1"
+   ]
+  },
+  {
+   "unit": "G1.OA.2",
+   "grade": "G1",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division",
+   "weeks": "W29 to W33",
+   "start": "W29",
+   "end": "W33",
+   "ccss": []
+  },
+  {
+   "unit": "G2.NBT.1",
+   "grade": "G2",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value",
+   "weeks": "W01 to W03",
+   "start": "W01",
+   "end": "W03",
+   "ccss": [
+    "2.MD.B.6",
+    "2.NBT.A.1",
+    "2.NBT.A.2",
+    "2.NBT.A.3",
+    "2.NBT.A.4",
+    "2.NBT.B.8"
+   ]
+  },
+  {
+   "unit": "G2.NBT.2",
+   "grade": "G2",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition and Subtraction",
+   "weeks": "W04 to W09",
+   "start": "W04",
+   "end": "W09",
+   "ccss": [
+    "2.NBT.B.5",
+    "2.NBT.B.7",
+    "2.NBT.B.8",
+    "2.NBT.B.9",
+    "2.OA.B.2"
+   ]
+  },
+  {
+   "unit": "G2.OA.2",
+   "grade": "G2",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division B",
+   "weeks": "W09 to W12",
+   "start": "W09",
+   "end": "W12",
+   "ccss": [
+    "2.NBT.A.2",
+    "2.OA.C.4"
+   ]
+  },
+  {
+   "unit": "G2.OA.1",
+   "grade": "G2",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division A",
+   "weeks": "W10 to W12",
+   "start": "W10",
+   "end": "W12",
+   "ccss": [
+    "2.NBT.A.2",
+    "2.OA.C.3",
+    "2.OA.C.4"
+   ]
+  },
+  {
+   "unit": "G2.MD.1",
+   "grade": "G2",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Length and Perimeter",
+   "weeks": "W14 to W16",
+   "start": "W14",
+   "end": "W16",
+   "ccss": [
+    "2.MD.A.1",
+    "2.MD.A.2",
+    "2.MD.A.4",
+    "2.MD.B.5"
+   ]
+  },
+  {
+   "unit": "G2.MD.2",
+   "grade": "G2",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Mass and Capacity",
+   "weeks": "W18 to W18",
+   "start": "W18",
+   "end": "W18",
+   "ccss": []
+  },
+  {
+   "unit": "G2.MD.3",
+   "grade": "G2",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Money",
+   "weeks": "W19 to W20",
+   "start": "W19",
+   "end": "W20",
+   "ccss": [
+    "2.MD.C.8"
+   ]
+  },
+  {
+   "unit": "G2.MD.4",
+   "grade": "G2",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Time",
+   "weeks": "W20 to W23",
+   "start": "W20",
+   "end": "W23",
+   "ccss": [
+    "2.MD.C.7"
+   ]
+  },
+  {
+   "unit": "G2.MD.5",
+   "grade": "G2",
+   "strand": "Statistics and Data",
+   "strand_slug": "statistics-data",
+   "name": "Statistics",
+   "weeks": "W23 to W25",
+   "start": "W23",
+   "end": "W25",
+   "ccss": [
+    "2.MD.D.10"
+   ]
+  },
+  {
+   "unit": "G2.G.1",
+   "grade": "G2",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions A",
+   "weeks": "W26 to W27",
+   "start": "W26",
+   "end": "W27",
+   "ccss": [
+    "2.G.A.3",
+    "2.MD.B.6"
+   ]
+  },
+  {
+   "unit": "G2.G.2",
+   "grade": "G2",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shape",
+   "weeks": "W28 to W29",
+   "start": "W28",
+   "end": "W29",
+   "ccss": [
+    "2.G.A.1",
+    "2.MD.A.1"
+   ]
+  },
+  {
+   "unit": "G2.NF.1",
+   "grade": "G2",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions B",
+   "weeks": "W35 to W38",
+   "start": "W35",
+   "end": "W38",
+   "ccss": []
+  },
+  {
+   "unit": "G3.OA.1",
+   "grade": "G3",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division A",
+   "weeks": "W02 to W05",
+   "start": "W02",
+   "end": "W05",
+   "ccss": [
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.C.7",
+    "3.OA.D.9"
+   ]
+  },
+  {
+   "unit": "G3.OA.2",
+   "grade": "G3",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division B",
+   "weeks": "W04 to W07",
+   "start": "W04",
+   "end": "W07",
+   "ccss": [
+    "3.NBT.A.3",
+    "3.OA.A.3",
+    "3.OA.A.4",
+    "3.OA.B.5",
+    "3.OA.B.6",
+    "3.OA.D.8"
+   ]
+  },
+  {
+   "unit": "G3.NF.1",
+   "grade": "G3",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions",
+   "weeks": "W07 to W11",
+   "start": "W07",
+   "end": "W11",
+   "ccss": [
+    "3.NF.A.1",
+    "3.NF.A.2",
+    "3.NF.A.3",
+    "3.NF.A.3.A",
+    "3.NF.A.3.B",
+    "3.NF.A.3.C"
+   ]
+  },
+  {
+   "unit": "G3.NBT.1",
+   "grade": "G3",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value",
+   "weeks": "W11 to W14",
+   "start": "W11",
+   "end": "W14",
+   "ccss": [
+    "3.NBT.A.1"
+   ]
+  },
+  {
+   "unit": "G3.NBT.2",
+   "grade": "G3",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition and Subtraction",
+   "weeks": "W14 to W17",
+   "start": "W14",
+   "end": "W17",
+   "ccss": [
+    "3.NBT.A.1",
+    "3.NBT.A.2"
+   ]
+  },
+  {
+   "unit": "G3.MD.1",
+   "grade": "G3",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Area",
+   "weeks": "W19 to W19",
+   "start": "W19",
+   "end": "W19",
+   "ccss": [
+    "3.MD.C.5",
+    "3.MD.C.6"
+   ]
+  },
+  {
+   "unit": "G3.MD.2",
+   "grade": "G3",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Length and Perimeter",
+   "weeks": "W20 to W22",
+   "start": "W20",
+   "end": "W22",
+   "ccss": [
+    "3.MD.D.8"
+   ]
+  },
+  {
+   "unit": "G3.MD.3",
+   "grade": "G3",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Money",
+   "weeks": "W22 to W23",
+   "start": "W22",
+   "end": "W23",
+   "ccss": [
+    "3.NBT.A.1",
+    "3.OA.D.8"
+   ]
+  },
+  {
+   "unit": "G3.MD.4",
+   "grade": "G3",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Time",
+   "weeks": "W24 to W26",
+   "start": "W24",
+   "end": "W26",
+   "ccss": [
+    "3.MD.A.1"
+   ]
+  },
+  {
+   "unit": "G3.MD.5",
+   "grade": "G3",
+   "strand": "Statistics and Data",
+   "strand_slug": "statistics-data",
+   "name": "Statistics",
+   "weeks": "W26 to W27",
+   "start": "W26",
+   "end": "W27",
+   "ccss": [
+    "3.MD.B.3"
+   ]
+  },
+  {
+   "unit": "G3.G.1",
+   "grade": "G3",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shape",
+   "weeks": "W28 to W30",
+   "start": "W28",
+   "end": "W30",
+   "ccss": [
+    "3.G.A.1"
+   ]
+  },
+  {
+   "unit": "G3.G.2",
+   "grade": "G3",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Position and Direction",
+   "weeks": "W38 to W38",
+   "start": "W38",
+   "end": "W38",
+   "ccss": [
+    "3.G.A.1"
+   ]
+  },
+  {
+   "unit": "G4.NBT.1",
+   "grade": "G4",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value",
+   "weeks": "W01 to W03",
+   "start": "W01",
+   "end": "W03",
+   "ccss": [
+    "4.NBT.A.1",
+    "4.NBT.A.2",
+    "4.NBT.A.3"
+   ]
+  },
+  {
+   "unit": "G4.NBT.2",
+   "grade": "G4",
+   "strand": "Addition and Subtraction",
+   "strand_slug": "addition-subtraction",
+   "name": "Addition and Subtraction",
+   "weeks": "W03 to W10",
+   "start": "W03",
+   "end": "W10",
+   "ccss": [
+    "4.NBT.A.3",
+    "4.NBT.B.4",
+    "4.OA.A.3"
+   ]
+  },
+  {
+   "unit": "G4.NBT.3",
+   "grade": "G4",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division B",
+   "weeks": "W06 to W10",
+   "start": "W06",
+   "end": "W10",
+   "ccss": [
+    "4.NBT.B.5",
+    "4.NBT.B.6",
+    "4.OA.A.2",
+    "4.OA.A.3"
+   ]
+  },
+  {
+   "unit": "G4.OA.1",
+   "grade": "G4",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Multiplication and Division A",
+   "weeks": "W06 to W09",
+   "start": "W06",
+   "end": "W09",
+   "ccss": [
+    "4.NBT.A.1",
+    "4.OA.B.4"
+   ]
+  },
+  {
+   "unit": "G4.NF.1",
+   "grade": "G4",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions A",
+   "weeks": "W11 to W15",
+   "start": "W11",
+   "end": "W15",
+   "ccss": [
+    "4.NF.A.1",
+    "4.NF.A.2",
+    "4.NF.B.3"
+   ]
+  },
+  {
+   "unit": "G4.NF.2",
+   "grade": "G4",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions B",
+   "weeks": "W16 to W17",
+   "start": "W16",
+   "end": "W17",
+   "ccss": [
+    "4.NF.B.4"
+   ]
+  },
+  {
+   "unit": "G4.NF.3",
+   "grade": "G4",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Decimals (tenths and hundredths)",
+   "weeks": "W17 to W20",
+   "start": "W17",
+   "end": "W20",
+   "ccss": [
+    "4.MD.A.2",
+    "4.NF.C.5",
+    "4.NF.C.6",
+    "4.NF.C.7"
+   ]
+  },
+  {
+   "unit": "G4.G.1",
+   "grade": "G4",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shape",
+   "weeks": "W21 to W23",
+   "start": "W21",
+   "end": "W23",
+   "ccss": [
+    "4.G.A.1",
+    "4.G.A.2",
+    "4.MD.C.6",
+    "4.MD.C.7"
+   ]
+  },
+  {
+   "unit": "G4.G.2",
+   "grade": "G4",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Position and Direction",
+   "weeks": "W23 to W25",
+   "start": "W23",
+   "end": "W25",
+   "ccss": [
+    "4.G.A.1",
+    "4.G.A.3"
+   ]
+  },
+  {
+   "unit": "G4.MD.1",
+   "grade": "G4",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Perimeter and Area",
+   "weeks": "W26 to W27",
+   "start": "W26",
+   "end": "W27",
+   "ccss": [
+    "4.MD.A.3"
+   ]
+  },
+  {
+   "unit": "G4.MD.2",
+   "grade": "G4",
+   "strand": "Statistics and Data",
+   "strand_slug": "statistics-data",
+   "name": "Statistics",
+   "weeks": "W27 to W34",
+   "start": "W27",
+   "end": "W34",
+   "ccss": [
+    "4.MD.A.2",
+    "4.OA.A.3"
+   ]
+  },
+  {
+   "unit": "G4.MD.3",
+   "grade": "G4",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Converting Units",
+   "weeks": "W29 to W31",
+   "start": "W29",
+   "end": "W31",
+   "ccss": [
+    "4.MD.A.1",
+    "4.MD.A.2"
+   ]
+  },
+  {
+   "unit": "G4.MD.4",
+   "grade": "G4",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Volume",
+   "weeks": "W32 to W32",
+   "start": "W32",
+   "end": "W32",
+   "ccss": []
+  },
+  {
+   "unit": "G4.NBT.5",
+   "grade": "G4",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Negative Numbers",
+   "weeks": "W37 to W38",
+   "start": "W37",
+   "end": "W38",
+   "ccss": []
+  },
+  {
+   "unit": "G5.NBT.1",
+   "grade": "G5",
+   "strand": "Counting and Place Value",
+   "strand_slug": "counting-place-value",
+   "name": "Place Value",
+   "weeks": "W01 to W02",
+   "start": "W01",
+   "end": "W02",
+   "ccss": [
+    "5.NBT.A.1",
+    "5.NBT.A.2"
+   ]
+  },
+  {
+   "unit": "G5.NBT.2",
+   "grade": "G5",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Four Operations",
+   "weeks": "W02 to W11",
+   "start": "W02",
+   "end": "W11",
+   "ccss": [
+    "5.NBT.A.2",
+    "5.NBT.B.5",
+    "5.NBT.B.6",
+    "5.NBT.B.7",
+    "5.OA.A.1",
+    "5.OA.A.2"
+   ]
+  },
+  {
+   "unit": "G5.NBT.3",
+   "grade": "G5",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Decimals",
+   "weeks": "W05 to W09",
+   "start": "W05",
+   "end": "W09",
+   "ccss": [
+    "5.NBT.A.1",
+    "5.NBT.A.2",
+    "5.NBT.A.3",
+    "5.NBT.A.4",
+    "5.NBT.B.7",
+    "5.OA.B.3"
+   ]
+  },
+  {
+   "unit": "G5.OA.2",
+   "grade": "G5",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Algebra",
+   "weeks": "W12 to W12",
+   "start": "W12",
+   "end": "W12",
+   "ccss": [
+    "5.OA.A.2"
+   ]
+  },
+  {
+   "unit": "G5.NF.1",
+   "grade": "G5",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions A",
+   "weeks": "W14 to W16",
+   "start": "W14",
+   "end": "W16",
+   "ccss": [
+    "5.NF.A.1",
+    "5.NF.A.2"
+   ]
+  },
+  {
+   "unit": "G5.NF.2",
+   "grade": "G5",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions B",
+   "weeks": "W16 to W18",
+   "start": "W16",
+   "end": "W18",
+   "ccss": [
+    "5.NF.B.4",
+    "5.NF.B.6",
+    "5.NF.B.7"
+   ]
+  },
+  {
+   "unit": "G5.NF.3",
+   "grade": "G5",
+   "strand": "Fractions, Decimals and Percentages",
+   "strand_slug": "fractions-decimals-percentages",
+   "name": "Fractions and Decimals",
+   "weeks": "W19 to W19",
+   "start": "W19",
+   "end": "W19",
+   "ccss": [
+    "5.NF.B.3"
+   ]
+  },
+  {
+   "unit": "G5.MD.1",
+   "grade": "G5",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Converting Units",
+   "weeks": "W20 to W21",
+   "start": "W20",
+   "end": "W21",
+   "ccss": [
+    "5.MD.A.1"
+   ]
+  },
+  {
+   "unit": "G5.MD.2",
+   "grade": "G5",
+   "strand": "Measurement",
+   "strand_slug": "measurement",
+   "name": "Area, Perimeter and Volume",
+   "weeks": "W21 to W23",
+   "start": "W21",
+   "end": "W23",
+   "ccss": [
+    "5.MD.C.4",
+    "5.MD.C.5"
+   ]
+  },
+  {
+   "unit": "G5.MD.3",
+   "grade": "G5",
+   "strand": "Statistics and Data",
+   "strand_slug": "statistics-data",
+   "name": "Statistics",
+   "weeks": "W25 to W28",
+   "start": "W25",
+   "end": "W28",
+   "ccss": [
+    "5.G.A.2"
+   ]
+  },
+  {
+   "unit": "G5.G.1",
+   "grade": "G5",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Shape",
+   "weeks": "W26 to W28",
+   "start": "W26",
+   "end": "W28",
+   "ccss": []
+  },
+  {
+   "unit": "G5.G.2",
+   "grade": "G5",
+   "strand": "Geometry",
+   "strand_slug": "geometry",
+   "name": "Position and Direction",
+   "weeks": "W29 to W30",
+   "start": "W29",
+   "end": "W30",
+   "ccss": [
+    "5.G.A.1",
+    "5.G.A.2"
+   ]
+  },
+  {
+   "unit": "G5.OA.1",
+   "grade": "G5",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Ratio",
+   "weeks": "W31 to W33",
+   "start": "W31",
+   "end": "W33",
+   "ccss": [
+    "5.NF.B.5"
+   ]
+  },
+  {
+   "unit": "G5.OA.3",
+   "grade": "G5",
+   "strand": "Multiplication, Division, Operations",
+   "strand_slug": "multiplication-division-operations",
+   "name": "Projects & Taskmaster",
+   "weeks": "W38 to W38",
+   "start": "W38",
+   "end": "W38",
+   "ccss": [
+    "5.OA.A.1"
+   ]
+  }
+ ]
+}

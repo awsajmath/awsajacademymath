@@ -260,6 +260,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cylinder.",
        "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -297,6 +299,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Circle the shape of a cube face.",
        "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -333,6 +337,8 @@
        "ccss": [
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
        "prompt": "Circle the shape that will roll down the ramp.",
        "form_prompt": "Circle the shape that will roll down the ramp. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -370,6 +376,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the part that repeats.",
        "form_prompt": "1. Show the same pattern. 2. Show the part that repeats. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -407,6 +415,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
        "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -444,6 +454,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle the pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Circle the pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -490,6 +502,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cube.",
        "form_prompt": "Circle the cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -527,6 +541,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Match each shape to its print.",
        "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -536,8 +552,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to square, cylinder to circle, cuboid to rectangle",
-       "answer_full": "cube to square, cylinder to circle, cuboid to rectangle",
+       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
        "points": 1,
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -563,6 +579,8 @@
        "ccss": [
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
        "prompt": "Circle the best shape for a ball game.",
        "form_prompt": "Circle the best shape for a ball game. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -600,6 +618,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle the part that repeats.",
        "form_prompt": "Circle the part that repeats. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -637,6 +657,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Color the next bead.",
        "form_prompt": "Color the next bead. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -674,6 +696,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle the pattern.",
        "form_prompt": "Circle the pattern. Which one? Type top or bottom.",
        "form": "rephrased",
@@ -867,6 +891,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cylinder.",
        "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -904,6 +930,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cube.",
        "form_prompt": "Circle the cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -941,6 +969,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Circle the shape of a cube face.",
        "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -978,6 +1008,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Match each shape to its print.",
        "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -987,8 +1019,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to square, cylinder to circle, cuboid to rectangle",
-       "answer_full": "cube to square, cylinder to circle, cuboid to rectangle",
+       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
        "points": 1,
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1014,6 +1046,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "1. Find the cylinder. 2. Find a cube in our room.",
        "form_prompt": "1. Find the cylinder. 2. Find a cube in our room.",
        "form": "as on paper",
@@ -1051,6 +1085,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
        "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1097,6 +1133,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the shapes that roll.",
        "form_prompt": "Circle the shapes that roll. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1134,6 +1172,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
        "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1171,6 +1211,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Circle the shape of a cube face.",
        "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1208,6 +1250,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Match each shape to its print.",
        "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1217,8 +1261,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to square, cylinder to circle, cuboid to rectangle",
-       "answer_full": "cube to square, cylinder to circle, cuboid to rectangle",
+       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
        "points": 1,
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1244,6 +1288,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Circle the things that are spheres.",
        "form_prompt": "Circle the things that are spheres. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1281,6 +1327,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Color the next bead.",
        "form_prompt": "Color the next bead. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1455,6 +1503,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cylinder.",
        "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1492,6 +1542,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cube.",
        "form_prompt": "Circle the cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1529,6 +1581,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
        "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1566,6 +1620,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Color the next bead.",
        "form_prompt": "Color the next bead. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1612,6 +1668,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the shapes that roll.",
        "form_prompt": "Circle the shapes that roll. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1649,6 +1707,8 @@
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
        "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1686,6 +1746,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Color the cubes under it. Show the same pattern.",
        "form_prompt": "Color the cubes under it. Show the same pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1723,6 +1785,8 @@
         "K.G.A.1",
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Draw the next 2.",
        "form_prompt": "Draw the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",

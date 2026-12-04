@@ -131,6 +131,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.8",
        "prompt": "Order from smallest to greatest. Write the letters.",
        "form_prompt": "Order from smallest to greatest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -169,6 +171,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.8",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. A ___ B",
        "form": "as on paper",
@@ -205,6 +209,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.8",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. QR 40 and 7 dh ___ QR 40 and 3 dh",
        "form": "as on paper",
@@ -250,6 +256,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.8",
        "prompt": "Order from greatest to smallest. Write the letters.",
        "form_prompt": "Order from greatest to smallest. Write the letters. (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -288,6 +296,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.8",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. QR 7 and 43 dh ___ QR 7 and 34 dh",
        "form": "as on paper",
@@ -324,6 +334,8 @@
        "ccss": [
         "2.MD.C.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.C.8",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. QR 4 and 7 dh ___ QR 4 and 70 dh",
        "form": "as on paper",

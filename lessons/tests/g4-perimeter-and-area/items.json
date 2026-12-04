@@ -193,6 +193,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. 6 + 3 + 6 + 3 = ___ cm",
        "form": "as on paper",
@@ -229,6 +231,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -265,6 +269,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8",
        "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
        "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -301,6 +307,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -342,6 +350,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Split it into rectangles.",
        "form_prompt": "Find the area. Split it into rectangles. ___ cm²",
        "form": "as on paper",
@@ -378,6 +388,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Estimate the area.",
        "form_prompt": "Estimate the area. about ___ cm²",
        "form": "as on paper",
@@ -423,6 +435,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter of the square.",
        "form_prompt": "Find the perimeter of the square. 4 × 5 = ___ cm",
        "form": "as on paper",
@@ -459,6 +473,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8",
        "prompt": "Find a.",
        "form_prompt": "Find a. a = ___ cm",
        "form": "as on paper",
@@ -495,6 +511,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8",
        "prompt": "A triangle has sides of 6 cm, 10 cm and 8 cm. Find the perimeter.",
        "form_prompt": "A triangle has sides of 6 cm, 10 cm and 8 cm. Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -531,6 +549,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -572,6 +592,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Split the shape into A and B.",
        "form_prompt": "Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -609,6 +631,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "1 square is 100 m². Estimate the area of the lake.",
        "form_prompt": "1 square is 100 m². Estimate the area of the lake. about ___ m²",
        "form": "as on paper",
@@ -756,6 +780,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. 6 + 3 + 6 + 3 = ___ cm",
        "form": "as on paper",
@@ -792,6 +818,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter of the square.",
        "form_prompt": "Find the perimeter of the square. 4 × 5 = ___ cm",
        "form": "as on paper",
@@ -828,6 +856,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -869,6 +899,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "A garden is 10 m long and 4 m wide. Find the area.",
        "form_prompt": "A garden is 10 m long and 4 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -909,6 +941,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Split it into rectangles.",
        "form_prompt": "Find the area. Split it into rectangles. ___ cm²",
        "form": "as on paper",
@@ -945,6 +979,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Split the shape into A and B.",
        "form_prompt": "Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -991,6 +1027,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -1027,6 +1065,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "A square has a perimeter of 36 cm. How long is 1 side?",
        "form_prompt": "A square has a perimeter of 36 cm. How long is 1 side? 1 side = ___ cm",
        "form": "as on paper",
@@ -1063,6 +1103,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1104,6 +1146,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "A garden is 10 m long and 2 m wide. Find the area.",
        "form_prompt": "A garden is 10 m long and 2 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1144,6 +1188,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Each square is 1 cm².",
        "form_prompt": "Find the area. Each square is 1 cm². ___ cm²",
        "form": "as on paper",
@@ -1180,6 +1226,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Whole − cut-out.",
        "form_prompt": "Find the area. Whole − cut-out. ___ m²",
        "form": "as on paper",
@@ -1318,6 +1366,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. 6 + 3 + 6 + 3 = ___ cm",
        "form": "as on paper",
@@ -1354,6 +1404,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter of the square.",
        "form_prompt": "Find the perimeter of the square. 4 × 5 = ___ cm",
        "form": "as on paper",
@@ -1390,6 +1442,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1431,6 +1485,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "A garden is 10 m long and 4 m wide. Find the area.",
        "form_prompt": "A garden is 10 m long and 4 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1471,6 +1527,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Split it into rectangles.",
        "form_prompt": "Find the area. Split it into rectangles. ___ cm²",
        "form": "as on paper",
@@ -1507,6 +1565,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Split the shape into A and B.",
        "form_prompt": "Find the area. Split the shape into A and B. A = (a) ___ cm² B = (b) ___ cm² total = (c) ___ cm² Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1553,6 +1613,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the perimeter.",
        "form_prompt": "Find the perimeter. Perimeter = ___ cm",
        "form": "as on paper",
@@ -1589,6 +1651,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "A square has a perimeter of 36 cm. How long is 1 side?",
        "form_prompt": "A square has a perimeter of 36 cm. How long is 1 side? 1 side = ___ cm",
        "form": "as on paper",
@@ -1625,6 +1689,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area of the rectangle.",
        "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1666,6 +1732,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "A garden is 10 m long and 2 m wide. Find the area.",
        "form_prompt": "A garden is 10 m long and 2 m wide. Find the area. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square m Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1706,6 +1774,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Each square is 1 cm².",
        "form_prompt": "Find the area. Each square is 1 cm². ___ cm²",
        "form": "as on paper",
@@ -1742,6 +1812,8 @@
        "ccss": [
         "4.MD.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
        "prompt": "Find the area. Whole − cut-out.",
        "form_prompt": "Find the area. Whole − cut-out. ___ m²",
        "form": "as on paper",

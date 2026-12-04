@@ -1,0 +1,10 @@
+G4 | W11 | old | G4_Find_missing_numbers | Find missing numbers | wrm B2 S8 | ccss  | kind support_block
+G4 | W11 | old | G4_Divide_and_interpret_the_remainder | Multi-step word problems: divide and interpret the remainder | wrm None | ccss 4.OA.A.3,5.NBT.B.6 | kind ccss_build
+G4 | W11 | old | G4_Convert_improper_fractions_to_mixed_numbers | Convert improper fractions to mixed numbers | wrm B4 S4 | ccss 4.NF.B.3 | kind intervention
+G4 | W11 | old | G4_Recognise_equivalent_fractions | Recognise equivalent fractions | wrm B4 S3 | ccss 4.NF.A.1 | kind priority
+G4 | W11 | old | G4_Equivalent_to_a_non_unit_fraction | Find fractions equivalent to a non-unit fraction | wrm B4 S2 | ccss 4.NF.A.1 | kind standard
+G4 | W11 | old | G4_Equivalent_to_a_unit_fraction | Find fractions equivalent to a unit fraction | wrm B4 S1 | ccss 4.NF.A.1 | kind standard
+G4 | W11 | old | G4_Solve_problems_mult_and_div | Solve problems with multiplication and division | wrm B5 S11 | ccss 4.OA.A.2,4.OA.A.3 | kind standard
+G5 | W11 | old | G5_Evaluate_expressions_with_brackets | Evaluate expressions with parentheses, brackets and braces | wrm None | ccss 5.OA.A.1 | kind ccss_build
+G5 | W11 | old | G5_Write_and_interpret_numerical_expressions | Write and interpret numerical expressions (words to expressions, expressions to words) | wrm None | ccss 5.OA.A.2 | kind ccss_build
+K | W12 | none | - | 1 more and 1 less | wrm B4 S7 | ccss  | kind support_block

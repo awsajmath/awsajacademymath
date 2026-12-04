@@ -1,0 +1,10 @@
+K | W09 | old | K_Tens_to_100 | Tens to 100 | wrm B12 S2 | ccss K.CC.A.1,1.NBT.B.2 | kind standard
+K | W09 | none | - | Related facts | wrm B5 S9 | ccss  | kind support_block
+K | W09 | none | - | Make arrays | wrm B9 S6 | ccss  | kind support_block
+G1 | W09 | none | - | Related facts | wrm B2 S3 | ccss  | kind support_block
+G1 | W09 | old | G1_Add_across_a_10 | Add across a 10 | wrm B2 S9 | ccss 1.NBT.C.4,1.OA.C.6 | kind standard
+G1 | W09 | old | G1_Add_to_the_next_10 | Add to the next 10 | wrm B2 S8 | ccss 1.NBT.C.4,1.OA.C.6 | kind standard
+G1 | W09 | old | G1_Bonds_to_100_tens | Bonds to 100 (tens) | wrm B2 S4 | ccss 1.NBT.B.2,1.NBT.C.4,K.OA.A.4 | kind standard
+G1 | W09 | none | - | Use arrays | wrm B5 S6 | ccss  | kind support_block
+G1 | W09 | none | - | The 5 times-table | wrm B5 S15 | ccss  | kind support_block
+G1 | W09 | none | - | The 5 and 10 times-tables | wrm B5 S17 | ccss  | kind support_block

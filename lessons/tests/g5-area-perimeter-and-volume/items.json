@@ -259,6 +259,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert feet to inches.",
        "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
        "form": "as on paper",
@@ -295,6 +297,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8",
        "prompt": "A rectangle is 5 cm by 2 cm. Find its area.",
        "form_prompt": "A rectangle is 5 cm by 2 cm. Find its area. ___ cm²",
        "form": "as on paper",
@@ -336,6 +340,8 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8 · 4.MD.A.3",
        "prompt": "Find the area and the perimeter.",
        "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -373,6 +379,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.C.6",
        "prompt": "Count the squares. Find the area.",
        "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -411,6 +419,8 @@
         "5.MD.C.3",
         "5.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
        "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
        "form": "as on paper",
@@ -448,6 +458,8 @@
         "5.MD.C.5",
         "5.MD.C.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
        "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -486,6 +498,8 @@
         "5.MD.C.5",
         "5.MD.C.5.C"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
        "form_prompt": "Find the volume of the solid.",
        "form": "as on paper",
@@ -523,6 +537,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Count the bead strings that are ¾ inch long.",
        "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
        "form": "as on paper",
@@ -568,6 +584,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert yards to feet.",
        "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
        "form": "as on paper",
@@ -604,6 +622,8 @@
        "ccss": [
         "3.MD.D.8"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8",
        "prompt": "A rectangle is 8 cm by 5 cm. Find its area.",
        "form_prompt": "A rectangle is 8 cm by 5 cm. Find its area. ___ cm²",
        "form": "as on paper",
@@ -645,6 +665,8 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8 · 4.MD.A.3",
        "prompt": "Find the area and the perimeter of the rectilinear shape.",
        "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -682,6 +704,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.C.6",
        "prompt": "Count the squares. Find the area.",
        "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -720,6 +744,8 @@
         "5.MD.C.3",
         "5.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. Find the volume.",
        "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
        "form": "as on paper",
@@ -757,6 +783,8 @@
         "5.MD.C.5",
         "5.MD.C.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
        "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -795,6 +823,8 @@
         "5.MD.C.5",
         "5.MD.C.5.C"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
        "form_prompt": "Split the solid into 2 prisms. Find the volume.",
        "form": "as on paper",
@@ -832,6 +862,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Find the difference between the longest lace and the shortest lace.",
        "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
        "form": "as on paper",
@@ -1083,6 +1115,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert feet to inches.",
        "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
        "form": "as on paper",
@@ -1120,6 +1154,8 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8 · 4.MD.A.3",
        "prompt": "Find the area and the perimeter.",
        "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1157,6 +1193,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.C.6",
        "prompt": "Count the squares. Find the area.",
        "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1195,6 +1233,8 @@
         "5.MD.C.3",
         "5.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
        "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
        "form": "as on paper",
@@ -1232,6 +1272,8 @@
         "5.MD.C.5",
         "5.MD.C.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
        "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1270,6 +1312,8 @@
         "5.MD.C.5",
         "5.MD.C.5.C"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
        "form_prompt": "Find the volume of the solid.",
        "form": "as on paper",
@@ -1307,6 +1351,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Count the bead strings that are ¾ inch long.",
        "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
        "form": "as on paper",
@@ -1352,6 +1398,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert yards to feet.",
        "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
        "form": "as on paper",
@@ -1389,6 +1437,8 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8 · 4.MD.A.3",
        "prompt": "Find the area and the perimeter of the rectilinear shape.",
        "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1426,6 +1476,8 @@
        "ccss": [
         "3.MD.C.6"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.C.6",
        "prompt": "Count the squares. Find the area.",
        "form_prompt": "Count the squares. Find the area. (a) ___ full squares (b) ___ half squares Area = (c) ___ square cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1464,6 +1516,8 @@
         "5.MD.C.3",
         "5.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. Find the volume.",
        "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
        "form": "as on paper",
@@ -1501,6 +1555,8 @@
         "5.MD.C.5",
         "5.MD.C.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
        "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1539,6 +1595,8 @@
         "5.MD.C.5",
         "5.MD.C.5.C"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
        "form_prompt": "Split the solid into 2 prisms. Find the volume.",
        "form": "as on paper",
@@ -1576,6 +1634,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Find the difference between the longest lace and the shortest lace.",
        "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
        "form": "as on paper",
@@ -1794,6 +1854,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert feet to inches.",
        "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
        "form": "as on paper",
@@ -1831,6 +1893,8 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8 · 4.MD.A.3",
        "prompt": "Find the area and the perimeter.",
        "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1869,6 +1933,8 @@
         "5.MD.C.3",
         "5.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
        "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
        "form": "as on paper",
@@ -1906,6 +1972,8 @@
         "5.MD.C.5",
         "5.MD.C.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
        "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1944,6 +2012,8 @@
         "5.MD.C.5",
         "5.MD.C.5.C"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Find the volume of the solid.",
        "form_prompt": "Find the volume of the solid.",
        "form": "as on paper",
@@ -1981,6 +2051,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Count the bead strings that are ¾ inch long.",
        "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
        "form": "as on paper",
@@ -2026,6 +2098,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert yards to feet.",
        "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
        "form": "as on paper",
@@ -2063,6 +2137,8 @@
         "3.MD.D.8",
         "4.MD.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.D.8 · 4.MD.A.3",
        "prompt": "Find the area and the perimeter of the rectilinear shape.",
        "form_prompt": "Find the area and the perimeter of the rectilinear shape. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2101,6 +2177,8 @@
         "5.MD.C.3",
         "5.MD.C.4"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.3 · 5.MD.C.4",
        "prompt": "Each cube is 1 cm³. Find the volume.",
        "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
        "form": "as on paper",
@@ -2138,6 +2216,8 @@
         "5.MD.C.5",
         "5.MD.C.5.A"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.A",
        "prompt": "Find the volume.",
        "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2176,6 +2256,8 @@
         "5.MD.C.5",
         "5.MD.C.5.C"
        ],
+       "review": false,
+       "ccss_label": "5.MD.C.5 · 5.MD.C.5.C",
        "prompt": "Split the solid into 2 prisms. Find the volume.",
        "form_prompt": "Split the solid into 2 prisms. Find the volume.",
        "form": "as on paper",
@@ -2213,6 +2295,8 @@
        "ccss": [
         "5.MD.B.2"
        ],
+       "review": false,
+       "ccss_label": "5.MD.B.2",
        "prompt": "Find the difference between the longest lace and the shortest lace.",
        "form_prompt": "Find the difference between the longest lace and the shortest lace. ___ feet",
        "form": "as on paper",
