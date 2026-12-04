@@ -58,7 +58,7 @@ L = dict(
         dict(prompt="Tiny counts up from 24 to 40. Circle the numbers Tiny says.", work=choices([49, 29, 19, 39]), a="29, 39",
              notes="ASK: 'Is 49 between 24 and 40?' (no, it is after 40). 'Is 19?' (no, before 24). Partners check each card on the hundred square."),
         dict(prompt="Rami counts back from 43: “43, 42, 41, 40, 41, 42.” What mistake does Rami make?", svg=trk([43, 42, 41, 40, 41, 42], **T),
-             work=fr("After 40: {B}"), a="Rami turns around at 40 and counts forwards. Counting back, 40 then 39.",
+             work=fr("Counting back, after 40 comes {B}"), a="Rami turns around at 40 and counts forwards. Counting back, 40 then 39.",
              notes="ASK: 'Forwards or backwards?' Point down. 'After 40, keep going down: 39, 38.' Rami changes direction at the ten."),
         dict(prompt="Which number is <b>forty-one</b>? Circle it.", work=choices([14, 41, 40]), a="41",
              notes="Say both slowly: 'four-TEEN, for-TY-one.' ASK: 'Forty-one: 4 tens and 1 more.' Point to 41 on the hundred square."),
