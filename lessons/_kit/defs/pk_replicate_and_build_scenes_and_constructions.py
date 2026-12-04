@@ -367,7 +367,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='point', prompt='Point to the cat behind the tree.', answer=2, at=2, correct_when='Points to the second picture (the cat is behind the tree)', tool={'k': 'position', 'obj': 'teddy'}),
-        dict(mode='point', prompt='Point to the 2 towers that are the same.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the first and the last tower (red, blue, yellow)', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 1, 'color': 'red'}, {'kind': 'cube', 'n': 1, 'color': 'blue'}, {'kind': 'cube', 'n': 1, 'color': 'yellow'}]}),
+        dict(mode='point', prompt='Point to the 2 towers that are the same.', choices=['left', 'middle', 'right'], answer='left', answers=['left', 'right'], at=['left', 'right'], correct_when='Points to the first and the last tower (red, blue, yellow)', tool={'k': 'objects', 'items': [{'kind': 'cube', 'n': 1, 'color': 'red'}, {'kind': 'cube', 'n': 1, 'color': 'blue'}, {'kind': 'cube', 'n': 1, 'color': 'yellow'}]}),
     ],
     "ido": [
         dict(mode='point', prompt='Point to where each thing goes.', correct_when='Points to The girl is opposite the tree. The house is in between. The cat is behind the tree. The car is in ...', tool={'k': 'position', 'obj': 'car'}),

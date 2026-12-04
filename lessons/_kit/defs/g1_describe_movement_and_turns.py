@@ -388,7 +388,7 @@ set_nopencil(L, {
     "warm": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer to 12 − 5 on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'tenframe', 'count': 10, 'count2': 2}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['left of', 'right of'], answer='left of', correct_when='Shows left of: left of', tool={'k': 'position', 'obj': 'ball'}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 40 and 50 (or holds up the cards): 40, 50', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'jumps': [[30, 40, '+10'], [40, 50, '+10']]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [39, 40, 41], 'answer': 40, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}], correct_when='Says 40 and 50 (or holds up the cards): 40, 50', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 10, 'jumps': [[30, 40, '+10'], [40, 50, '+10']]}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['quarter', 'half', 'full'], answer='half', correct_when='Points to or taps half: half', tool={'k': 'turns', 'start': 'up', 'turn': 'half', 'end': True}),
     ],
     "prereq": [

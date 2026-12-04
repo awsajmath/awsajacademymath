@@ -347,7 +347,7 @@ set_support_tools(L, {
 from lessons import set_nopencil  # noqa: E402
 set_nopencil(L, {
     "warm": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}, {'prompt': '100 and ___.', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 100 cm. 200 cm.', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [1, 2]}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [99, 100, 101], 'answer': 100, 'card': 'number'}, {'prompt': '100 and ___.', 'choices': [199, 200, 201], 'answer': 200, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 100 cm. 200 cm.', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [1, 2]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 8 + 8 with your number cards.', choices=[15, 16, 17], answer=16, correct_when='Shows 16 (the number cards): 16', tool={'k': 'tenframe', 'count': 8, 'count2': 8, 'frames': 2}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 47 + 30 with your number cards.', choices=[76, 77, 78], answer=77, correct_when='Shows 77 (the number cards): 77', tool={'k': 'bundles', 'tens': 4, 'ones': 7}),
         dict(mode='hold_up', card='word', prompt='Show the card: 90 cm or 1 m?', choices=['90 cm', '1 m'], answer='1 m', correct_when='Shows 1 m: 1 m (1 m = 100 cm)', tool={'k': 'convert', 'pair': 'm-cm', 'rows': [1]}),
