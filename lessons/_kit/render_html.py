@@ -105,13 +105,60 @@ def fitwrap(body):
     return body
 
 
+def map_blanks(t, a):
+    """the number for each "___" in the text t, read from the answer a by the words around each blank (Tim, 4 Dec:
+    "78 is between ___ and ___. 78 rounds to ___" with "78 is between 70 and 80. ... 78 rounds to 80." gives 70, 80, 80).
+    None if a blank cannot be matched to a number."""
+    parts = re.split(r"_{3,}", t or ""); a = H.unescape(a or ""); pos = 0; out = []
+    words = lambda s: re.sub(r"[^\w]+", " ", s.lower()).split()
+    num = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
+    for i in range(len(parts) - 1):
+        found = None
+        b = words(parts[i])[-3:]
+        if b:
+            m = re.compile(r"\b" + r"\W+".join(map(re.escape, b)) + r"\W+" + num, re.I).search(a, pos)
+            if m: found, pos = m.group(1), m.end()
+        if found is None:
+            f = words(parts[i + 1])[:3]
+            if f:
+                m = re.compile(num + r"\W+" + r"\W+".join(map(re.escape, f)) + r"\b", re.I).search(a, pos)
+                if m: found, pos = m.group(1), m.end(1)
+        if found is None: return _blank_fallback(parts, a)
+        out.append(found)
+    return out
+
+
+def _blank_fallback(parts, a):
+    """one blank: the answer's own number ("33,000 (look at the hundreds)"); more: the answer's numbers that are not in
+    the sentence itself, in order, when there is exactly one per blank ("35,000 · 30,000")."""
+    n = len(parts) - 1
+    if n == 1 and num_of(a): return [num_of(a)]
+    num = r"(?<![\w.,])(\d{1,3}(?:,\d{3})+|\d+)(?![\w,]\d)"
+    have = set(re.findall(num, " ".join(parts)))
+    ns = [x for x in re.findall(num, a) if x not in have]
+    return ns if len(ns) == n else None
+
+
 def annotated(p):
-    """p with data-an on its answer boxes (render_sheet2.annotate_answers), or p unchanged."""
+    """p with data-an on its answer boxes (render_sheet2.annotate_answers), or p unchanged. Boxes it leaves without a
+    number get one from the answer's words when every blank can be matched (map_blanks)."""
     try:
         import render_sheet2 as R2
-        return R2.annotate_answers(p)
+        p = R2.annotate_answers(p)
     except Exception:
-        return p
+        pass
+    w = p.get("work") if isinstance(p.get("work"), str) else ""
+    bx = list(re.finditer(r'<span class="box[^"]*"(?![^>]*data-an)[^>]*></span>', w))
+    if bx and 'data-an' not in w:
+        t = plain(strip_svgs(w))
+        if t.count("___") == len(bx):
+            ns = map_blanks(t, p.get("a"))
+            if ns and all(is_num_answer(n) for n in ns):
+                it = iter(ns)
+                w = re.sub(r'<span class="box[^"]*"(?![^>]*data-an)[^>]*></span>',
+                           lambda m: m.group(0)[:-len("></span>")] + f' data-an="{next(it)}"></span>', w)
+                p = dict(p, work=w)
+    return p
 
 
 def slide_box_below(text, p, key=False):
@@ -133,7 +180,7 @@ def fill_blanks(text, p, key=False):
     q = annotated(dict(p))
     ans = re.findall(r'data-an="([^"]*)"', "".join(v for v in (q.get("q"), q.get("work")) if isinstance(v, str)))
     if len(ans) != n:
-        ans = [str(p.get("a", "")).strip()] if n == 1 else []
+        ans = [str(p.get("a", "")).strip()] if n == 1 else (map_blanks(text, p.get("a")) or [])
     if len(ans) != n: return text
     it = iter(ans)
     k = "!" if key else ""
@@ -444,17 +491,10 @@ CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radiu
               ".sch{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.02em .3em;margin:.1em .22em;"
               "line-height:1.25;background:#fff;white-space:nowrap}"
               ".frame:has(.sch),.frame:has(.spick){white-space:nowrap}")   # the choices stay on one line, side by side
-# one joined answer box (Tim, 4 Dec, Simplify item 7 and DESIGN_RULES 1): when a problem's whole work line is one blank and
-# its answer is a number, the slide shows a joined box with a space per digit (light dashed dividers), centered
-JBOX_CSS = (".jbox{font-size:2.6em;display:inline-flex;border:4px solid #111;border-radius:12px;background:#fff;vertical-align:middle;margin:.1em 0}"
-            ".jbox i{display:block;width:.95em;height:1.25em}.jbox i+i{border-left:2px dashed #888}.jbox b{display:block;width:.3em;"
-            "height:1.25em;border-left:2px dashed #888;position:relative}.jbox b::after{content:',';position:absolute;left:-.12em;bottom:-.1em}")
-def jbox(answer):
-    """the joined answer box for a number answer ("268", "1,000"), or None."""
+def num_of(answer):
+    """the number of an answer ("268", "1,000", "268 (2 hundreds)"), or None (two numbers, a fraction, a sum...)."""
     m = re.match(r"\s*(\d{1,3}(?:,\d{3})+|\d+)\b(?!\s*[/.:]\d|,\s*\d|\s+(?:and|or)\b|\s*[-+×÷=<>])", H.unescape(answer or ""))
-    if not m: return None
-    cells = "".join("<b></b>" if ch == "," else "<i></i>" for ch in m.group(1)).replace("<i></i><b></b>", "<i></i><b></b>")
-    return f'<span class="jbox">{cells}</span>'
+    return m.group(1) if m else None
 
 
 def exit_paper(L, slug):
@@ -466,14 +506,14 @@ def exit_paper(L, slug):
         pic = p.get("svg") or outer_svg(w) or ""
         work = strip_svgs(w) if p.get("svg") or outer_svg(w) else w
         one = len(re.findall(r'class="box|_{3,}|\{B\}', work)) == 1 and not re.search(r'class="(pick|ch)"', work)
-        num = jbox(p.get("a")) if one else None; prompt = plain(p["prompt"])
+        num = num_of(p.get("a")) if one else None; prompt = plain(p["prompt"])
         it = {"id": f'{L["id"]}-exit-{n}', "n": n, "prompt": prompt, "kind": "number" if num else "text",
               "answer_line": plain(work), "read_aloud": f'Say: "{prompt}"' + (" Point to the picture." if pic else ""),
               "ccss": L.get("ccss", ""), "source_lesson": {"title": L.get("title", ""), "url": f"lessons/{slug}/", "problem": f"Exit {n}"},
               "answer": H.unescape(p.get("a", "")), "answer_full": H.unescape(p.get("a", ""))}
         if pic: it["svg"] = pic
         if work.strip(): it["work"] = work
-        if num: it["boxes"] = num.count("<i>")
+        if num: it["boxes"] = sum(c.isdigit() for c in num)
         if p.get("img"): it["image"] = f'lessons/{slug}/img/{p["img"]}'
         t = {k2: g[k1] for k1, k2 in (("Introduce", "introduce"), ("Teacher words", "say"), ("ELL access", "ell"),
                                       ("Tier 2-3 access", "tier2"), ("If stuck", "if_stuck")) if g.get(k1)}
@@ -516,6 +556,8 @@ def slide(sec, inner, notes="", answer=""):
     dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", "", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
+    if 'class="jbox"' in inner or 'class="sbox"' in inner:     # a line with answer boxes never wraps (fill shrinks it to fit)
+        inner = "<style>.frame:has(.jbox),.frame:has(.sbox),.ctxt:has(.jbox),.wtxt:has(.jbox){white-space:nowrap}</style>" + inner
     try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
         import answer_boxes as _AB
         inner = _AB.given_points(inner)
@@ -529,7 +571,6 @@ def slide(sec, inner, notes="", answer=""):
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
     if 'class="sch"' in inner or 'class="spick"' in inner: inner = f"<style>{CHOICE_CSS}</style>" + inner
-    if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
     notes = stack_fracs(H.escape(H.unescape(notes or ""), quote=False))          # notes are HTML now: fractions stacked there too
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
@@ -620,11 +661,14 @@ def build(L, youdo=None, extra=None, exits=None):
         if lt:
             bv = box_letters(v, lt)
             if bv: v, work = bv, ""
-        if work.strip() == "___" and jbox(p.get("a")):
+        if "\u27e6" in work or "___" in work:   # a sentence with answer boxes: one clause per line (Tim, 4 Dec)
+            work = re.sub(r"(\u27e7|_{3,})[ \t\u00a0]+([.,?!])", r"\1\2", work)
+            work = re.sub(r"([.?!])[ \t\u00a0]+(?=[A-Z0-9\u27e6_])", r"\1\n", work)
+        if work.strip() == "___" and num_of(p.get("a")):
             work = "\x05"                       # replaced by the joined box below (after escaping)
         if p.get("big"):
             return f'<div class="bignum">{esc(p["big"])}</div>'
-        jb = lambda t: t.replace("\x05", jbox(p.get("a")) or "___")
+        jb = lambda t: t.replace("\x05", f"\u27e6{num_of(p.get('a'))}\u27e7")   # drawn by slide() (MARK_RE) as the joined box
         if v:
             return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
         return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
