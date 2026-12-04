@@ -9,6 +9,7 @@
 //   over  - two parts of the card (prompt, frame, picture, answer row ...) overlap
 //   box   - a digit sits outside its answer box, or two answer boxes overlap
 //   fill  - the picture uses less than 55% of its area in both directions (too small)
+//   small - a label in the picture is drawn under 11 px tall on the card
 // The picture-matches-numbers checks are the solvers in strands/*_test.js (they count the drawn parts);
 // this script runs them through strands_test.js and reports the result.
 // Usage: python3 -m http.server PORT (repo root), then
@@ -81,14 +82,24 @@ async function auditPage(page, type, items) {
       const svg = body.querySelector('.pic svg');
       if (svg) {
         const vb = svg.viewBox && svg.viewBox.baseVal && svg.viewBox.baseVal.width ? svg.viewBox.baseVal : { x: 0, y: 0, width: +svg.getAttribute('width'), height: +svg.getAttribute('height') };
-        let bb; try { bb = svg.getBBox(); } catch (e) { bb = null; }
-        if (bb && (bb.x < vb.x - 1 || bb.y < vb.y - 1 || bb.x + bb.width > vb.x + vb.width + 1 || bb.y + bb.height > vb.y + vb.height + 1))
-          add('clip', 'drawing ' + [bb.x, bb.y, bb.x + bb.width, bb.y + bb.height].map(Math.round).join(',') + ' outside viewBox ' + [vb.x, vb.y, vb.x + vb.width, vb.y + vb.height].map(Math.round).join(','));
+        // every drawn element, in the svg's own units; a text's box is cut down to its ink (no line gap below digits)
+        const ctm = svg.getScreenCTM().inverse(), pt = svg.createSVGPoint();
+        const toUser = (x, y) => { pt.x = x; pt.y = y; const q = pt.matrixTransform(ctm); return q; };
+        svg.querySelectorAll('rect,circle,ellipse,line,polyline,polygon,path,text').forEach((el) => {
+          const r = el.getBoundingClientRect(); if (!r.width && !r.height) return;
+          let a = toUser(r.left, r.top), b = toUser(r.right, r.bottom);
+          if (el.tagName === 'text') { const h = b.y - a.y; a = { x: a.x + 1, y: a.y + h * 0.22 }; b = { x: b.x - 1, y: b.y - h * 0.2 }; }
+          const out = Math.max(vb.x - a.x, vb.y - a.y, b.x - (vb.x + vb.width), b.y - (vb.y + vb.height));
+          if (out > 1.5) add('clip', el.tagName + (el.tagName === 'text' ? ' "' + el.textContent.trim() + '"' : '') + ' is cut off at the picture edge (' + Math.round(out) + ' units)');
+        });
         const texts = [...svg.querySelectorAll('text')].map((t) => ({ t, r: R2(t.getBoundingClientRect()) })).filter((x) => x.r.w > 0 && x.t.textContent.trim());
         for (let a = 0; a < texts.length; a++) for (let b = a + 1; b < texts.length; b++) {
           const ov = inter(texts[a].r, texts[b].r), small = Math.min(texts[a].r.w * texts[a].r.h, texts[b].r.w * texts[b].r.h);
           if (small > 0 && ov / small > 0.2) add('text', '"' + texts[a].t.textContent.trim() + '" overlaps "' + texts[b].t.textContent.trim() + '"');
         }
+        // small: a label drawn under 11 px tall on the card cannot be read at slide size
+        const tiny = texts.filter((x) => x.r.h < 11);
+        if (tiny.length) add('small', tiny.length + ' label(s) drawn under 11 px tall (' + tiny.slice(0, 3).map((x) => '"' + x.t.textContent.trim() + '" ' + x.r.h.toFixed(0) + ' px').join(', ') + ')');
         const pic = R2(svg.parentElement.getBoundingClientRect()), sr = R2(svg.getBoundingClientRect());
         // drawn size: the viewBox is fitted into the svg box keeping its shape
         const k = Math.min(sr.w / vb.width, sr.h / vb.height), dw = vb.width * k, dh = vb.height * k;
@@ -144,7 +155,7 @@ async function auditPage(page, type, items) {
   L.push('Every strand type: ' + SEEDS + ' problems (codes v1 to v' + SEEDS + ', spread over the type\'s grades, settings and Easier, Same and Harder), drawn with the key on, on demo-size cards (325 x 690 px) by `demo_strands.html`\'s own renderer, at 1x and 2x.', '');
   L.push('**Result: ' + total + ' problems found** in ' + types.length + ' types (' + types.length * SEEDS * 2 + ' cards checked).' + (total ? ' By kind: ' + Object.entries(kinds).map(([k, v]) => k + ' ' + v).join(', ') + '.' : ''), '');
   L.push('**The picture matches the numbers:** the solvers in `strands/*_test.js` read every picture (they count shaded and equal parts, bar and circle part sizes, array rows and columns, number-line marks and hops, column digits, counters and blocks) and work the answer out from it. `node lessons/regen/strands_test.js ' + SEEDS + '`: ' + solverLine + '.', '');
-  L.push('Checks on every card: **cut** (a part runs past the card edge), **clip** (the drawing runs outside its own SVG area), **text** (two labels in a picture overlap), **over** (two parts of the card overlap), **box** (a digit outside its answer box, or two boxes overlap), **fill** (the picture uses under 55% of its area both ways).', '');
+  L.push('Checks on every card: **cut** (a part runs past the card edge), **clip** (the drawing runs outside its own SVG area), **text** (two labels in a picture overlap), **over** (two parts of the card overlap), **box** (a digit outside its answer box, or two boxes overlap), **fill** (the picture uses under 55% of its area both ways), **small** (a label in the picture is drawn under 11 px tall on the card).', '');
   L.push('## Problems', '');
   if (!total) L.push('None.', '');
   for (const r of results.filter((r) => r.issues.length)) {
