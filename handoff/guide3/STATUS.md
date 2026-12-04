@@ -39,7 +39,7 @@ Pilot done: 5 lessons, 91 slides, checker 0 failures (`--grade pk`).
 - `pk-find-4-and-5` (counting, 20 slides), `pk-combine-2-groups` (addition, 20), `pk-compare-mass` (measurement, 17), `pk-compare-circles-and-triangles` (shape, 17), `pk-copy-and-continue-simple-patterns` (patterns, 17).
 - Words: SAY at most 10 words, ASK at most 8; "in all", never "altogether".
 - Left: 105 PK4 lessons (after Tim checks the pilot).
-- PK4 part A: 44 of 52 done (left: pk-even-and-odd-sharing, pk-explain-shape-arrangements, pk-explore-capacity, pk-explore-even-and-odd, pk-explore-grouping, pk-explore-height, pk-explore-length, pk-explore-mapping)
+- PK4 part A: 52 of 52 done. Lesson notes: `pk-explore-grouping` slides 6, 7, 9, 10, 11 and 15 say "altogether" on the slide (PK4 lines say "in all").
 - PK4 part B: 39 of 53 done (left: pk-rotate-shapes onward, 14 lessons)
 
 ## G3 (pilot)
