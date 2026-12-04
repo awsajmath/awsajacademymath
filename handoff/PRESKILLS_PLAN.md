@@ -43,3 +43,13 @@ The pre-assessment's Preskills section guides the choice; it never forces it. Fo
 - **If most of the class misses the same preskill:** teach that review lesson to the whole class.
 
 The key and the record show this guidance per student. In preskills_cpv.json, set `miss_rule` to `{ "1": "suggest", "2": "recommend" }`, with the teacher deciding.
+
+## Decisions after the pilot (Tim, 4 Dec)
+Pilot: branch `preskills-pilot`, report `handoff/PRESKILLS_PILOT_REPORT.md`.
+1. **The very first skills (PK.CC.1, the PK rung):** the Preskills part becomes **readiness checks**, 2 to 3 pre-math items (matching, same and different, pointing to a picture), labeled RC1, RC2 with the same "For the teacher" box.
+2. **PK4 prerequisite links:** add proper prerequisite links between PK4 units in the data first, then pick the PK4 preskills from them (don't hand-pick).
+3. **G4.NBT.5:** build its critical-path steps, its unit assessment and its short pre-assessment.
+4. **The 22 reused strand questions:** same type and picture, **new numbers**.
+5. **Unit questions:** hand-pick 3 per unit covering the main ideas, easy to hard, one idea each (split any 2-part question).
+6. **Assessment player view (build it):** like the lesson player. Clicking an assessment's slides or PDF opens it in the player, question by question, with the same options as lesson problems (read aloud with a quality voice only, picture option, No-writing, teacher wording, Show steps on keys).
+7. **"For the teacher" unit line:** "Unit questions show what is still to learn. No action needed. 3 of 3 right: this student may already know the unit; consider faster pacing or enrichment."
