@@ -30,6 +30,13 @@ The CPV intervention rungs use the grade lessons themselves (`lessons/interventi
 | G4 | 15 | to do |
 | G5 | 7 | to do |
 
+## Small slides (for the slide-size fix; Tim's 4 Dec "problems fill the space" rule)
+This branch makes nothing smaller: the choice boxes and gaps keep the slide's existing text size. Not fixed here (the slide-size audit, branch `slide-size-audit`, leads that fix). Clearly small in the slides this branch changes:
+- every lesson: the You Do answer list and the Exit ticket cards;
+- G2 Compare numbers to 1,000: We Do 5 "153 ☐ 160", Extra Practice 3 "392 ☐ / 300 + 90 + 2", 4 "489 498 849 839", 6 "621 > 6☐4";
+- in general, any problem whose work is a single text line with no picture (it shows at the "huge" text size, about a third of the slide).
+More from the rollout will be listed here.
+
 ## Left
 - The answer boxes stay in the old style until the joined-box job lands (not this branch).
 - Warm-ups and homework are not touched here (branch `warmup-audit`).
