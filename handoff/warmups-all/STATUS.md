@@ -72,3 +72,6 @@ Page count tool: handoff/warmups-all/pagecount.html?list=pagecount-g3.txt&n=8&al
 3. Run the full audit with 30 papers per strand, then write `DRAWING_AUDIT.md`.
 4. Render all 935 lessons, land them (`land_papers.py --dir ... --only ...`) and run all the checks.
 5. Merge origin/main, run the tests, and message the coordinator with screenshots per grade.
+
+## One page in the player print: fitloop
+Run `python3 -m warmup.fitloop <grade>` per grade after the banks are in (needs `python3 -m http.server 8979`): it measures every paper in the paper player and makes over-page papers more compact. See `FITLOOP.md`. A G3 trial went from 202 to 69 of 576 over one page.
