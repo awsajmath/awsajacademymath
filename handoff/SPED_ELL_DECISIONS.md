@@ -126,3 +126,14 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
   2. G1 "Circle the odd one out" is split into two questions: circle the odd one out (choice), then "It is the only one with a ___" (choice of words).
   3. G2 bowls and plates stays as 3 questions (30 ÷ 6, 30 ÷ 5, then bowl or plate).
   4. Lettered-list choices and joined digit boxes go on every assessment in the same pass as "every number answer in a joined box", after Tim approves the pilot pages; Form pictures are re-cut once.
+- **Weekly quiz answers** (Tim, 4 Dec, from `handoff/WEEKLY_QUIZ_PILOT_REPORT.md`):
+  1. Rung pace: 2 lessons a week, core steps only.
+  2. The first week of a grade's strand reviews last year's same strand (2 or 3 questions).
+  3. Use the lessons' own problems now; swap them for Regenerate twins at the same level once the Regenerate pilot works.
+  4. One Google Form per quiz.
+- **Paper player answers** (Tim, 4 Dec, from `handoff/assessment-player/STATUS.md`):
+  1. Keep two pills: "Slides" (student view) and "Key slides".
+  2. **No read-aloud play button for now**, not even with a natural voice or a recording. Remove it from the player.
+  3. The four-part lesson mockups 1 to 3 (`handoff/assessment-player/mockup-parts-*.png`) are approved. Build after `warmup-audit` is merged. Practice joins as a 5th part when open.
+  4. The Exit ticket is its own short paper (half page, key, opens in the player, can feed a Form), built from the lesson's exit items.
+  5. Questions with no HTML twin: the renderers add the structured version for every question (fits the file-limit plan); cut-outs then only feed the Forms.
