@@ -83,12 +83,59 @@ Notes:
 - STOPPED early (out of usage). Still to do (20): g2-subtract-two-numbers-across-a-100, g2-subtract-two-numbers-no-exchange, g2-tell-the-time-to-5-minutes, g2-tell-the-time-to-the-minute, g2-the-2-4-and-8-times-tables, g2-the-3-times-table, g2-the-4-times-table, g2-the-8-times-table, g2-turns-and-angles, g2-two-way-tables, g2-understand-the-denominators-of-unit-fractions, g2-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole, g2-unit-fractions-of-a-set-of-objects, g2-units-of-time, g2-use-am-and-pm, g2-use-arrays, g2-use-scales, g2-what-is-perimeter, g2-years-months-and-days.
 
 ## G4
-100 / 150 lessons done, 2018 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
+105 / 150 lessons done, 2127 slides. Checker: 1 failure (--grade g4), on purpose: a wrong lesson key, listed below.
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (coordinator rule).
 Lesson answers that look wrong (the guide line gives the right math, so the checker flags these on purpose):
 - g4-decimals-up-to-2-decimal-places slide 12 (We Do 3): "Which number has 5 in the tenths? a) 53 b) 5.3 c) 0.53 d) 0.35". The key says b) 5.3, but in 5.3 the 5 is in the ones; the right choice is c) 0.53. The def (lessons/_kit/defs/g4_decimals_up_to_2_decimal_places.py line 56) and its teacher notes need the fix. Guide line: right "c) 0.53".
 - Not a key error, but a wording note: g4-measure-angles-up-to-180 slide 13 notes say "(test question)"; the house rule says "assessment".
+
+STOPPED (out of usage): 105 / 150 lessons done, 2127 slides. Still to do (45 lessons, slugs.txt order 106-150):
+- g4-perimeter-of-polygons
+- g4-perimeter-of-rectangles
+- g4-perimeter-of-rectilinear-shapes
+- g4-place-value-10-times-and-one-tenth-of-a-digit-s-value
+- g4-points-lines-line-segments-and-rays
+- g4-powers-of-10
+- g4-prime-numbers
+- g4-problem-solving-with-coordinates
+- g4-read-and-interpret-line-graphs
+- g4-read-and-interpret-tables
+- g4-read-and-interpret-timetables
+- g4-read-and-plot-coordinates
+- g4-read-and-write-numbers-to-1000000
+- g4-recognise-equivalent-fractions
+- g4-reflection-in-horizontal-and-vertical-lines
+- g4-regular-and-irregular-polygons
+- g4-roman-numerals-to-1000
+- g4-round-to-1-decimal-place
+- g4-round-to-check-answers
+- g4-round-to-the-nearest-10-100-or-1000
+- g4-round-to-the-nearest-whole-number
+- g4-round-within-100000
+- g4-round-within-1000000
+- g4-short-division
+- g4-solve-problems-with-multiplication-and-division
+- g4-solve-problems-with-multiplication
+- g4-square-numbers
+- g4-subtract-decimals-with-different-numbers-of-decimal-places
+- g4-subtract-decimals-with-the-same-number-of-decimal-places
+- g4-subtract-fractions
+- g4-subtract-from-a-mixed-number-breaking-the-whole
+- g4-subtract-from-a-mixed-number
+- g4-subtract-two-mixed-numbers
+- g4-subtract-whole-numbers-with-more-than-four-digits
+- g4-thousandths-as-decimals
+- g4-thousandths-as-fractions
+- g4-thousandths-on-a-place-value-chart
+- g4-translation-with-coordinates
+- g4-translation
+- g4-two-way-tables
+- g4-understand-and-use-degrees
+- g4-understand-negative-numbers
+- g4-understand-percentages
+- g4-use-fractions-as-operators
+- g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## G5
 In progress: 99 / 135 lessons, 1972 slides (alphabetical order; next: g5-read-and-interpret-pie-charts). Checker: 0 failures.
