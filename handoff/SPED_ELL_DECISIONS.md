@@ -306,6 +306,7 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - **Always visual and color-coded:** every step has a visual (no text-only steps). Colors keep the same meaning everywhere (current part, running result, regrouping, given numbers), match between the problem, the visual and the note, and show the central idea (rods, groups, shaded parts, labeled hops). Earlier steps stay muted. AA contrast, never color alone.
 - **On the student sheet:** Steps on a sheet problem opens its matching slide in a pop-up to play the steps; closing returns to the sheet in the same spot (one engine, the sheet keeps its look). Printed steps key: not decided.
 - **Pen on the steps:** the full pen toolbar (pen, highlighter, colors, Magic color, eraser, Clear) works on the steps view and pop-up; ink is kept per step through Next/Back.
+- **Guide follows the steps:** the teacher guide panel SAY / ASK / LOOK changes with each step (SAY every step, ASK at the start of each part, LOOK once per part); without step lines it shows the slide lines. Multi-part look: mockups `handoff/mockups/multistep/` A/B/C, pick pending.
 
 ## Help pages (Tim, 4 Dec, later)
 - Build a help page for each tool and for each page of the site, once things are close to final. Not started.
