@@ -1,0 +1,66 @@
+# paper-pilot: status (4 Dec, third account, session_013pHDnLusWSzzEaBohieenV)
+
+**Pilot only. Do NOT roll out to all lessons until Tim approves these pilot pages.**
+
+## Done
+1. **Reviewed and fixed the WIP** from the stopped second account:
+   - Per-digit boxes now use Tim's **joined dashed box** (DESIGN_RULES 1, Option 2) from `answer_boxes.JOINED_CSS`
+     (merged branch `answer-boxes-joined` into this branch). The separate-box CSS and its gap widths are gone; widths
+     re-measured for the joined box.
+   - Fixed wrong answers in boxes: a box between two numbers ("47 [ ] 91", Write <, > or =) was getting a 2-digit
+     number box; open answers ("Any number less than 48") were getting the example's digit count. Both now stay one box.
+   - Multi-box lines now read right ("7,000 − [ ] = [ ]" → 6,000 and 1,000).
+   - Boxes the answer pass missed (two facts side by side on one line) now get digit boxes too.
+   - Choices inside a problem ("41 is less than / greater than / equal to 38", "Circle <, > or =") are **circled in
+     place, no letters** (DESIGN_RULES 2). PK compare questions ("Circle the set with more") are circled in place too;
+     other PK picture choices keep option 4 (letter bubble).
+   - **Hands:** the WIP had no shared module. Added `lessons/_kit/hands.py` + `hands_data.json` (built by
+     `hands_build.js` from the approved `handoff/mockups/hands/hands.js`). PK `hand()` (`defs/_pk_a.py`) uses it; tones
+     take turns so a page is mixed.
+   - Hops (variant 1b) in `pv_shift` were already right; checked by the test and on the G5 pilot page.
+2. **Slides match the paper:** number-answer blanks on I Do, We Do, Exit, Extra Practice, You Do pop-ups, warm-up and
+   Check slides draw the same joined box (same digit count), sized by grade; answer slides show the digits in red.
+   Check problems are numbered on from the warm-up (5, 6, 7) on the slides and in the teacher guide.
+3. **Pilot lessons** (one per grade) rendered with `python3 lessons/_kit/paper_pilot.py -j 4` into `lessons/_pp/<slug>/`
+   (slides `index.html`, `sheet.html/.pdf`, `extra.html/.pdf`). The live lessons are untouched.
+   PK4 compare size, K fact families, G1 compare numbers, G2 find 1, 10 or 100 more or less, G3 round to the nearest
+   1,000, G4 round to check answers, G5 multiply by 10, 100 and 1,000.
+4. **G4 place value assessments** (the one Tim saw): all 16 papers converted in place with
+   `answer_boxes.py --digits` ("Round 453 to the nearest 10" is now 3 joined digit spaces; key digits red), PDFs
+   re-printed (page counts unchanged), Form cut-outs re-cut (48 items, 0 problems).
+5. **Wording:** "Pre-test", "Post-test", "Unit test", "Strand test", "Rung test" → "assessment" on the G4 place value
+   papers and in the generators (`render_test.py`, `render_unit_test.py`, `render_strand_test.py`, `render_rung_test.py`).
+6. Merge housekeeping: 30 assessment PDFs that conflicted between main and answer-boxes-joined were re-printed from the
+   merged HTML; G3 place value, G4 statistics, perimeter and area, volume cut-outs re-cut.
+
+## Tests (port 8977)
+- `menus_test.js`: 110 passed, 0 failed
+- `paper_pilot_test.py 8977` (static + layout in Chrome): 898 passed, 0 failed
+- `checker_test.py`: 2078 passed, 0 failed; `cards_test.py`: 26303 passed, 0 failed
+- G4 place value layout check (16 papers): nothing clipped, no overflow, no split strips
+- Wording scan of the pilot sheets: no "test", "TA" or em dashes
+
+## Screenshots (handoff/paper-pilot/)
+Per grade (`pk`, `k`, `g1` to `g5`): `<g>-sheet-p1.png` (warm-up and Check), `<g>-sheet-p<n>.png` (the page with the
+most answer boxes), `<g>-slide-check.png`, `<g>-slide-problem.png` (1366 x 768). Plus `g5-sheet-hops-p2.png` (hops),
+`g4-place-value-pre-p1.png` and `g4-place-value-pre-key-p1.png`.
+
+## Left (after Tim approves)
+- Roll out grade by grade. About 15,400 single number boxes with a known answer remain in 2,186 published pages, and
+  about 21,000 slide blanks. Plan: `answer_boxes.py --digits` + `--pdf` + `paper_cutouts.py` for assessments (no
+  re-render), and per-lesson slide/sheet updates in batches (a full `render_site.py` drifts content; don't).
+- Swap the other hand drawers to `hands.py`: `_pk_b5.py`, `_yb01.py`, `_yb63.py`, `_yb26.py`,
+  `g1_recognise_equal_groups.py` and wrappers, and `lessons/player/tk/fingers.js`.
+- Key PDFs keep their teacher-notes pages as printed, so those pages still say "Unit test" until the next full key
+  re-print.
+- The wording fix on the other ~1,200 assessment papers (shared with `audit-assessments`; coordinate first).
+
+## Questions for Tim (one at a time; each with a recommendation)
+1. **Do the pilot pages look right** (joined boxes at 2.0 / 1.5 / 1.2 cm on paper, the same boxes on the slides, red
+   digits on answer slides and keys)? *Recommendation: approve, then roll out one grade at a time, G4 first.*
+2. **PK4 papers have no write-in boxes** (children circle or point; "Count the fingers" has no box). Add 2 cm boxes for
+   PK4 number answers? *Recommendation: no boxes for PK4 (they show or circle); boxes from K up.*
+3. **Circle in place vs letters:** choices inside a sentence and compare questions are circled in place with no letters;
+   lettered A, B, C only for a list of possible answers at the bottom. *Recommendation: keep this split.*
+4. **Open answers** ("Write any number less than 48") keep one plain box, because the digit count is the student's.
+   *Recommendation: keep one box.*
