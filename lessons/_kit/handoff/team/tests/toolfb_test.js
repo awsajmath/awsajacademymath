@@ -1,7 +1,7 @@
 // Tool feedback: every tool has a clear Feedback button, and the form it opens is about tools.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/toolfb_test.js PORT [--shots DIR]
 // Checks (classic player, the A+ player in light and dark, and a page with a tool and no player):
-//  - 3 kit tools open in a lesson; each title bar has a Feedback button (word "Feedback" where there is room), >= 44 px,
+//  - 3 kit tools open in a lesson; each shows a Feedback button in its bottom bar, never behind the gear (word "Feedback" where there is room), >= 44 px,
 //    with an aria-label
 //  - pressing it opens the feedback dialog with the "This tool" scope on, the tool tags (Doesn't do what I wanted, ...),
 //    and the tool prompt in the empty note; context lines say what goes with the note
@@ -66,15 +66,15 @@ async function lesson(p, q = '') {
 const panelSel = k => `.panel[data-tk="${k}"]`;
 async function openTool(p, k) {
   await p.evaluate(k => window.AwsajTK.open(k), k);
-  await p.waitForSelector(panelSel(k) + ' .ph .pfb', { timeout: 8000 });
+  await p.waitForSelector(panelSel(k) + ' .wy-bar .wyfb', { timeout: 8000 });
   await p.waitForTimeout(500);
 }
 async function btnInfo(p, k) {
   return p.evaluate(sel => {
-    const b = document.querySelector(sel + ' .ph .pfb'); if (!b) return null;
+    const b = document.querySelector(sel + ' .wy-bar .wyfb'); if (!b) return null;
     const r = b.getBoundingClientRect(), w = b.querySelector('.wyfbw'), cs = getComputedStyle(b);
     return { w: r.width, h: r.height, aria: b.getAttribute('aria-label'), word: !!(w && w.offsetWidth > 0 && /Feedback/.test(w.textContent)),
-      icon: !!b.querySelector('svg'), bar: b.closest('.ph').getBoundingClientRect().width, border: parseFloat(cs.borderTopWidth) || 0, vis: r.width > 0 && cs.visibility !== 'hidden' };
+      icon: !!b.querySelector('svg'), bar: b.closest('.wy-bar').getBoundingClientRect().width, border: parseFloat(cs.borderTopWidth) || 0, vis: r.width > 0 && cs.visibility !== 'hidden' };
   }, panelSel(k));
 }
 async function formInfo(p) {
@@ -129,17 +129,17 @@ async function playerRun(b, o) {
     const k = tools[i];
     await openTool(p, k);
     const bi = await btnInfo(p, k);
-    ok(!!bi && bi.vis, `${tag} ${k}: the title bar has a Feedback button`);
+    ok(!!bi && bi.vis, `${tag} ${k}: the bottom bar shows a Feedback button`);
     if (!bi) continue;
     ok(bi.w >= 44 && bi.h >= 44, `${tag} ${k}: Feedback button at least 44 px (${Math.round(bi.w)}x${Math.round(bi.h)})`);
     ok(/feedback/i.test(bi.aria || ''), `${tag} ${k}: aria-label (${bi.aria})`);
     ok(bi.icon && bi.border >= 2, `${tag} ${k}: an outlined pill with the icon`);
-    // the word shows where the title bar has room (wider than 620 px); a narrower bar keeps the outlined icon pill
-    if (bi.bar > 640) ok(bi.word, `${tag} ${k}: the word "Feedback" shows in a ${Math.round(bi.bar)} px title bar`);
-    if (bi.bar < 600) ok(!bi.word, `${tag} ${k}: a narrow ${Math.round(bi.bar)} px title bar shows only the icon`);
-    if (i === 0) await shot(p, `${o.aplus ? 'aplus' : 'classic'}_${o.dark ? 'dark' : 'light'}_button`, await clipOf(p, panelSel(k) + ' .ph', 10));
+    // the word shows where the bottom bar has room; a narrow bar keeps the outlined icon pill
+    if (bi.bar > 640) ok(bi.word, `${tag} ${k}: the word "Feedback" shows in a ${Math.round(bi.bar)} px bottom bar`);
+    if (bi.bar < 560) ok(!bi.word, `${tag} ${k}: a narrow ${Math.round(bi.bar)} px bottom bar shows only the icon`);
+    if (i === 0) await shot(p, `${o.aplus ? 'aplus' : 'classic'}_${o.dark ? 'dark' : 'light'}_button`, await clipOf(p, panelSel(k) + ' .wy-bar', 10));
     if (i === 0 && !o.aplus) await shot(p, `classic_light_window`);
-    await p.click(panelSel(k) + ' .ph .pfb');
+    await p.click(panelSel(k) + ' .wy-bar .wyfb');
     await p.waitForSelector('#fbm.open', { timeout: 4000 });
     const f = await formInfo(p);
     ok(f.open, `${tag} ${k}: the feedback dialog opens`);
@@ -162,7 +162,7 @@ async function playerRun(b, o) {
   }
   // the scope switch still has the other scopes' own tags (and keeps them)
   await openTool(p, tools[0]);
-  await p.click(panelSel(tools[0]) + ' .ph .pfb');
+  await p.click(panelSel(tools[0]) + ' .wy-bar .wyfb');
   await p.waitForSelector('#fbm.open');
   await p.click('#fbScope button[data-s="general"]');
   const g = await formInfo(p);
@@ -188,15 +188,15 @@ window.addEventListener('load', () => { window.CTX = AwsajTK.mount('numberline',
 </script></body></html>`;
   await p.route(BASE + '__toolfb_alone.html', r => r.fulfill({ status: 200, contentType: 'text/html', body: html }));
   await p.goto(BASE + '__toolfb_alone.html');
-  await p.waitForFunction(() => window.CTX && document.querySelector('.wy-mbar .wyfb'), null, { timeout: 10000 });
+  await p.waitForFunction(() => window.CTX && document.querySelector('.wy-bar .wyfb'), null, { timeout: 10000 });
   await p.waitForTimeout(600);
   ok(await p.evaluate(() => !window.AwsajPlayer), `${tag}: no lesson player on the page`);
-  const bi = await p.evaluate(() => { const b = document.querySelector('.wy-mbar .wyfb'), r = b.getBoundingClientRect(), w = b.querySelector('.wyfbw');
+  const bi = await p.evaluate(() => { const b = document.querySelector('.wy-bar .wyfb'), r = b.getBoundingClientRect(), w = b.querySelector('.wyfbw');
     return { w: r.width, h: r.height, aria: b.getAttribute('aria-label'), word: !!(w && w.offsetWidth > 0) }; });
   ok(bi.w >= 44 && bi.h >= 44, `${tag}: Feedback button at least 44 px (${Math.round(bi.w)}x${Math.round(bi.h)})`);
   ok(bi.word && /feedback/i.test(bi.aria || ''), `${tag}: the word "Feedback" and an aria-label`);
-  await shot(p, `standalone_${o.dark ? 'dark' : 'light'}_button`, await clipOf(p, '.wy-mbar', 10));
-  await p.click('.wy-mbar .wyfb');
+  await shot(p, `standalone_${o.dark ? 'dark' : 'light'}_button`, await clipOf(p, '.wy-bar', 10));
+  await p.click('.wy-bar .wyfb');
   await p.waitForSelector('.wy-fb', { timeout: 4000 });
   const f = await p.evaluate(() => ({ tags: [...document.querySelectorAll('.wy-fb .wy-fbtags button')].map(b => b.dataset.t), ph: document.querySelector('.wy-fb textarea').placeholder }));
   ok(JSON.stringify(f.tags) === JSON.stringify(TOOL_TAGS), `${tag}: the tool tags show`);
@@ -219,7 +219,7 @@ window.addEventListener('load', () => { window.CTX = AwsajTK.mount('numberline',
   ok(await p.evaluate(() => JSON.parse(localStorage.getItem('awsaj_feedback_queue') || '[]').length === 0), `${tag}: nothing left waiting`);
   // the tracker cannot take it: the note waits on this device
   p.trackerDown = true;
-  await p.click('.wy-mbar .wyfb'); await p.waitForSelector('.wy-fb');
+  await p.click('.wy-bar .wyfb'); await p.waitForSelector('.wy-fb');
   await p.click('.wy-fb .wy-fbtags button[data-t="Love it"]');
   const n1 = p.posts.length;
   await p.click('.wy-fb .send');

@@ -1,0 +1,83 @@
+/* The teacher screen, layout A "Coach panel" (coach.js; Tim, 4 Dec): A+ with the simple toolbar */
+/* top bar: Back, the title centered, Print (its own 64 px; the part bar row is under it) */
+html.coach #aphdr{height:64px!important}
+html.coach #aphdr .ttl{position:absolute;left:50%;transform:translateX(-50%);max-width:calc(100% - 320px);text-align:center;flex:none}
+html.coach #aphdr .ttl b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+html.coach #aphdr .ttl span{display:inline}
+html.coach #aphdr #apHdrPrint{margin-left:0}
+html.coach #aphdr #coachChip{margin-left:auto}
+/* the part bar row under it */
+#coachRow{display:none}
+html.coach #coachRow{display:flex;align-items:center;position:fixed;left:0;right:0;top:64px;height:64px;padding:0 8px;box-sizing:border-box;z-index:41;background:var(--c-panel,#fff);border-bottom:1px solid var(--c-line,#d4d6dc)}
+html.coach #coachRow #partbar{height:58px;flex:1 1 auto;min-width:0;margin:0;gap:8px}
+html.coach #coachRow #partbar .pb-track{flex:1 1 auto;justify-content:space-between}
+html.coach #coachRow #partbar .pb-part{flex:1 1 0;padding:0 12px}
+html.coach #coachRow #partbar .pb-name{font-size:16px}
+html.coach #coachRow #partbar .pb-dot{width:14px;height:14px}
+html.coach #coachRow #partbar .pb-dot.c{width:19px;height:19px}
+html.coach #coachRow #partbar .pb-dots{gap:6px}
+html.coach #coachRow #partbar .pb-pill{color:var(--c-ink,#1b1b1f);padding:0 10px 0 12px}
+/* no duplicate controls: the part bar shows where we are */
+html.coach #sbar #sbCount{display:none}
+/* the toolbar folds to a handle */
+#coachBarH{display:none}
+html.coach.coach-barfold #sbar{display:none}
+html.coach.coach-barfold #coachBarH{display:inline-flex;position:fixed;left:12px;bottom:10px;z-index:62;align-items:center;gap:6px;height:44px;padding:0 14px;border-radius:12px;border:2px solid var(--c-line,#c9ccd3);background:var(--c-panel,#fff);color:var(--c-ink,#1b1b1f);font:700 15px Lexend,'Segoe UI',sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.18);cursor:pointer}
+#coachBarH .lu{width:20px;height:20px}
+#coachBarF{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:10px;border:2px solid var(--sb-line,#c9ccd3);background:transparent;color:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#coachBarF .lu{width:22px;height:22px}
+/* the pacing timer chip: top right, left of Print (in the thin strip when the top is folded) */
+#coachChip{display:inline-flex;align-items:center;gap:7px;position:relative;height:44px;padding:0 12px 4px;margin-right:8px;border-radius:12px;border:2px solid var(--c-line,#c9ccd3);background:var(--c-panel,#fff);color:var(--c-ink,#1b1b1f);font:15px Lexend,'Segoe UI',sans-serif;white-space:nowrap;cursor:pointer;flex:none}
+#coachChip .lu{width:18px;height:18px;flex:none}
+#coachChip .ch-t b{font-weight:700;margin-right:2px}
+#coachChip .ch-line{position:absolute;left:10px;right:10px;bottom:5px;height:4px;border-radius:2px;background:#e3e5ea;overflow:hidden}
+#coachChip .ch-line i{display:block;height:100%;border-radius:2px;background:#7fb685}
+#coachChip.pc-ahead .ch-line i{background:#7fa6d6}
+#coachChip.pc-behind .ch-line i{background:#e2b65a}
+#coachChip.pc-behind{border-color:#e9cf96}
+#coachChip.paused{opacity:.7}
+#coachPop{position:fixed;z-index:80;width:260px;background:#fff;color:#1b1b1f;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.3);padding:12px 14px;font:15px Lexend,'Segoe UI',sans-serif;box-sizing:border-box}
+#coachPop[hidden]{display:none}
+#coachPop .cpo-r{display:flex;justify-content:space-between;gap:10px;padding:5px 0}
+#coachPop .cpo-r span{color:#5b6170}
+#coachPop .cpo-idle{color:#5b6170}
+#coachPop .cpo-pace{display:inline-block;margin:4px 0;font:600 13px/1 system-ui,sans-serif;padding:5px 9px;border-radius:999px;background:#e7f3e8;color:#1B5E20}
+#coachPop .cpo-pace.pc-ahead{background:#e6effa;color:#1F4E8C}
+#coachPop .cpo-pace.pc-behind{background:#fdf1dc;color:#8a5a00}
+#coachPop .cpo-f{display:flex;gap:8px;margin-top:8px;padding-top:10px;border-top:1px solid #eceef2}
+#coachPop .cpo-f button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;border-radius:10px;border:1px solid #c9ccd3;background:#fff;font:600 15px Lexend,sans-serif;cursor:pointer;color:inherit}
+#coachPop .cpo-f .lu{width:17px;height:17px}
+/* the top folds to one thin strip: Back, the part track, the chip, the expand button */
+#coachBack{display:none}
+#coachTopT{flex:none;width:44px;height:44px;margin-left:8px;border-radius:10px;border:2px solid var(--c-line,#c9ccd3);background:var(--c-panel,#fff);color:var(--c-ink,#1b1b1f);cursor:pointer;display:flex;align-items:center;justify-content:center}
+#coachTopT .lu{width:22px;height:22px}
+html.coach.coach-thin #aphdr{display:none!important}
+html.coach.coach-thin #coachRow{top:0;height:46px;padding:0 6px;gap:6px}
+html.coach.coach-thin #coachBack{display:inline-flex;align-items:center;gap:4px;flex:none;height:38px;padding:0 12px 0 8px;border-radius:10px;border:2px solid var(--c-line,#c9ccd3);background:var(--c-panel,#fff);color:var(--c-ink,#1b1b1f);font:600 15px Lexend,'Segoe UI',sans-serif;cursor:pointer}
+html.coach.coach-thin #coachBack .lu{width:18px;height:18px}
+html.coach.coach-thin #coachRow #partbar{height:40px;flex:1 1 auto;min-width:0}
+html.coach.coach-thin #coachRow #partbar .pb-pills{display:none}
+html.coach.coach-thin #coachRow #partbar .pb-part{flex-direction:row;align-items:center;gap:8px}
+html.coach.coach-thin #coachRow #partbar .pb-name{font-size:14px}
+html.coach.coach-thin #coachRow #partbar .pb-dot{width:11px;height:11px}
+html.coach.coach-thin #coachRow #partbar .pb-dot.c{width:15px;height:15px}
+html.coach.coach-thin #coachRow #partbar .pb-paper{display:none}
+html.coach.coach-thin #coachRow #partbar .pb-lab{display:none}
+html.coach.coach-thin #coachRow #partbar .pb-track{padding-left:4px}
+html.coach.coach-thin #coachChip{height:38px;margin-right:0}
+/* Plan */
+#coachPlan{position:fixed;right:16px;bottom:130px;z-index:80;width:min(440px,calc(100vw - 32px));background:#fff;color:#1b1b1f;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.35);padding:14px 16px;font:16px Lexend,'Segoe UI',sans-serif;box-sizing:border-box}
+#coachPlan[hidden]{display:none}
+#coachPlan .cp-h b{display:block;font-size:18px}
+#coachPlan .cp-h span{display:block;font-size:13px;color:#5b6170;margin:4px 0 10px}
+#coachPlan .cp-r{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #eceef2}
+#coachPlan .cp-r.off{opacity:.5}
+#coachPlan .cp-on{flex:1;display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer}
+#coachPlan .cp-on input{width:22px;height:22px}
+#coachPlan input[type=number]{width:56px;height:38px;font:600 17px Lexend,sans-serif;text-align:center;border:1px solid #c9ccd3;border-radius:8px}
+#coachPlan .cp-pm{width:38px;height:38px;border-radius:8px;border:1px solid #c9ccd3;background:#f6f7f9;font:700 20px/1 sans-serif;cursor:pointer}
+#coachPlan .cp-u{font-size:13px;color:#5b6170}
+#coachPlan .cp-f{display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid #eceef2;flex-wrap:wrap}
+#coachPlan .cp-tot{flex:1}
+#coachPlan .cp-f button{height:38px;padding:0 12px;border-radius:9px;border:1px solid #c9ccd3;background:#fff;font:600 14px Lexend,sans-serif;cursor:pointer}
+#coachPlan .cp-f .go{background:#1F5FA8;color:#fff;border-color:#1F5FA8}

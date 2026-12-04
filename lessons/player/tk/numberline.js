@@ -4,9 +4,12 @@
      labels ("all" | "ends" | "none" | [values]), marks ([values] or [{at, show: "?", label, answer}]) and mark (one mark),
      jumps ([[from, to, "label", answer?]]; label "?" = the size is the question; shown one at a time), answer, answers,
      label (the window title), and hide ([values] shown as "?" to work out; new, optional).
-   Gestures: drag from one number to another = a jump (a ghost arc while dragging); tap the faint next jump (or above the
-   line) = show it; tap a "?" = show it; tap a number or a jump = its bubble. Parity: every gesture is a bubble action.
-   Header: Start · Jumps · = Land on (jumps), or the "?" marks; the line range (from, to, by / parts) and the numbers shown. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Drag from one number to another = a jump; tap a number =
+   jump there from where you are (the first tap with no jumps: start there); tap a jump = hide or show its size; tap a "?"
+   = show it; tap the faint next jump = show it. Under the picture: Next jump, Back a jump; behind the gear: Start − / +,
+   End − / +, Count by − / + (or Parts in each whole), Numbers on the line All | Ends | None.
+   The problem's jumps are its steps (Show steps, Next jump); Load shows the line, its marks and the start, and an answer
+   that is a number on the line shows as "?" until Show answer. */
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
@@ -22,6 +25,7 @@
   const mod = (x, m) => ((x % m) + m) % m;
   const nice = x => { const p = Math.pow(10, Math.floor(Math.log10(x))), r = x / p; return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 5 ? 5 : 10) * p; };
   const dpl = x => { const s = String(+x); if (/e-/.test(s)) return 6; const i = s.indexOf('.'); return i < 0 ? 0 : s.length - i - 1; };
+  const NICE = [0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000, 10000];
   const nums = l => (Array.isArray(l) ? l : l == null ? [] : [l]).map(parseNum).filter(x => Number.isFinite(x));
 
   // the line's numbers as text: fixed places, or a fraction ("1 3/4") on a fraction line
@@ -102,7 +106,7 @@
   function addJump(s, a, b) { dropJ(s, s.shown); s.jumps = s.jumps.slice(0, s.shown); s.jumps.push({ a, b, t: '', user: true }); s.shown = s.jumps.length; s.marker = b; }
 
   const def = {
-    key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', headH: 0, winId: 'p-nl',
+    key: 'numberline', title: 'Number line', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-nl',
     winW: (ctx, AW) => Math.min(1500, AW), fluid: 'both',
     init(raw) {
       const has = Object.keys(raw).length > 0;
@@ -152,14 +156,36 @@
       });
       return out;
     },
-    edit: {},
-    settings: {
-      a: ctx => ({ title: 'Start the line at', value: ctx.s.a, dot: true, neg: true, ok: v => def.range(ctx.s, { a: v }), bad: 'That line does not fit (up to 400 steps)' }),
-      z: ctx => ({ title: 'End the line at', value: ctx.s.z, dot: true, neg: true, ok: v => def.range(ctx.s, { z: v }), bad: 'That line does not fit (up to 400 steps)' }),
-      st: ctx => ({ title: 'Count by', value: ctx.s.step, dot: true, ok: v => def.range(ctx.s, { step: v }), bad: 'Use a step that makes 1 to 400 equal parts' }),
-      d: ctx => ({ title: 'Each whole in how many parts? (2 to 60)', value: ctx.s.D, ok: v => Number.isInteger(v) && v >= 2 && v <= 60 ? def.range(ctx.s, { D: v }) : false }),
-      lab: ctx => ({ title: 'Numbers on the line', value: ctx.s.lmode, choice: (ctx.s.setVals ? [['set', 'Some (the problem\'s)']] : []).concat([['all', 'All'], ['ends', 'Just the ends'], ['none', 'None']]),
-        ok: v => { ctx.s.lmode = v; ctx.s.flip = {}; } }),
+    // what the model shows (tools_touch_test): the numbers written on the line, the marks' shown answers, the jump sizes
+    // on show and the readings shown; drawn by draw()
+    shows: ctx => (ctx._shows || []).concat(ctx.s.D ? [] : ['Count by ' + fmtV(ctx.s, ctx.s.step)]),   // the line counts by its step (30, 40, 50: by 10)
+    hideAnswer(cfg, A) {      // an answer that is a number on the line: a "?" there until Show answer
+      const h = nums(cfg.hide); A.vals.forEach(v => { if (A.hit(v) && !h.some(x => Math.abs(x - v) < 1e-9)) h.push(v); });
+      if (h.length) cfg.hide = h; return cfg;
+    },
+    controls(ctx) {
+      const s = ctx.s, st = stepOf(s), L = s.jumps.length, mv = (o, why) => { if (def.range(s, o) === false) { ctx.toast(why || 'That line does not fit (up to 400 steps)'); return false; } };
+      const ni = NICE.findIndex(x => Math.abs(x - s.step) < 1e-9);
+      return [
+        s.shown < L ? { t: 'btn', k: 'next', label: `Next jump (${s.shown + 1} of ${L})`, ic: 'next', pri: true, run: () => { s.shown++; } } : null,
+        s.shown > 0 ? { t: 'btn', k: 'back', label: 'Back a jump', ic: 'back', run: () => {
+          const i = s.shown - 1, j = s.jumps[i];
+          if (j.user) { dropJ(s, i); s.jumps = s.jumps.slice(0, i); }
+          s.shown = i; s.marker = s.shown ? s.jumps[s.shown - 1].b : (j.user ? j.a : null); } } : null,
+        { t: 'step', k: 'a', label: 'Start', val: s.a, html: esc(fmtV(s, s.a)), opt: true, inc: () => mv({ a: s.a + st }, 'The start must be before the end'), dec: () => mv({ a: s.a - st }) },
+        { t: 'step', k: 'z', label: 'End', val: s.z, html: esc(fmtV(s, s.z)), opt: true, inc: () => mv({ z: s.z + st }), dec: () => mv({ z: s.z - st }, 'The end must be after the start') },
+        s.D ? { t: 'step', k: 'd', label: 'Parts in each whole', val: s.D, min: 2, max: 60, opt: true, inc: () => mv({ D: s.D + 1 }), dec: () => mv({ D: s.D - 1 }) }
+          : s.open ? null : { t: 'step', k: 'st', label: 'Count by', val: s.step, html: esc(fmtV(s, s.step)), opt: true,
+            inc: () => mv({ step: ni >= 0 ? NICE[Math.min(NICE.length - 1, ni + 1)] : nice(s.step * 1.5) }, 'Use a step that makes 1 to 400 equal parts'),
+            dec: () => mv({ step: ni >= 0 ? NICE[Math.max(0, ni - 1)] : nice(s.step / 2) }, 'That makes more than 400 steps') },
+        { t: 'seg', k: 'lab', label: 'Numbers on the line', val: s.lmode, opt: true, opts: (s.setVals ? [['set', 'Some']] : []).concat([['all', 'All'], ['ends', 'Ends'], ['none', 'None']]), pick: v => { s.lmode = v; s.flip = {}; } },
+      ];
+    },
+    // Show steps: the problem's jumps one at a time (else its "?" marks)
+    steps(ctx) {
+      const s = ctx.s;
+      if (s.jumps.length) return s.jumps.map((j, i) => ({ say: `${i ? 'Then jump' : `Start at ${fmtV(s, j.a)}. Jump`} ${ansTxt(s, j)} to ${fmtV(s, j.b)}`, run: S => { S.shown = i + 1; S.rev['j' + i] = true; } }));
+      return s.marks.map((m, i) => m.q ? { say: `The mark is at ${m.ans != null ? m.ans : fmtV(s, m.v)}`, run: S => { S.rev['m' + i] = true; } } : null).filter(Boolean);
     },
     range(s, o) {
       const a = o.a != null ? o.a : s.a, z = o.z != null ? o.z : s.z, st = o.step != null ? o.step : s.step, D = o.D != null ? o.D : s.D;
@@ -167,15 +193,6 @@
       if (D) { if ((z - a) * D > 400) return false; } else if (!(st > 0) || (z - a) / st > 400 || (z - a) / st < 1 - 1e-9) return false;
       Object.assign(s, { a, z, step: st, D }); return true;
     },
-    extras(ctx) {
-      const s = ctx.s, B = (f, t, v) => `<button type="button" data-f="${f}" title="${t}" aria-label="${t}: ${esc(v)}">${esc(v)}</button>`;
-      const labName = { set: 'some', all: 'all', ends: 'ends', none: 'none' }[s.lmode];
-      return (s.shown < s.jumps.length ? `<button type="button" class="wy-tb" data-nextj="1" title="Show the next jump">${TK.util.icon('next')}<span>Next jump ${s.shown}/${s.jumps.length}</span></button>` : '') +
-        `<span class="wy-set">Line ${B('a', 'Start the line at', fmtV(s, s.a))} to ${B('z', 'End the line at', fmtV(s, s.z))} ` +
-        (s.D ? `wholes in ${B('d', 'Parts in each whole', String(s.D))} parts` : s.open ? '' : `by ${B('st', 'Count by', fmtV(s, s.step))}`) +
-        ` · numbers ${B('lab', 'Numbers on the line', labName)}</span>`;
-    },
-    headClick(ctx, b) { if (b.dataset.nextj) ctx.act(() => { if (ctx.s.shown >= ctx.s.jumps.length) return false; ctx.s.shown++; }); },
     answer(ctx, on) { const s = ctx.s; if (on) { s.eyeShown = s.shown; s.shown = s.jumps.length; } else if (s.eyeShown != null) { s.shown = Math.min(s.eyeShown, s.jumps.length); delete s.eyeShown; } },
     summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, step: s.D ? '1/' + s.D : s.step, jumps: s.jumps.map(j => [j.a, j.b]), shown: s.shown, marks: s.marks.length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
@@ -185,7 +202,7 @@
       // bigger numbers (up to 1.5 x) when its panel is taller than the line needs
       const G = rm.w > 60 && rm.h > G1.H * T0 / ref * 1.1 ? geom(s, clamp(rm.w * ref / clamp(rm.h * ref / G1.H, T0, T0 * 1.5), 420, 4000)) : G1, X = G.X, W = G.W, sel = ctx.sel || {};
       ctx.G = G;
-      let g = '';
+      let g = ''; const SH = ctx._shows = [];
       if (s.shown < s.jumps.length) g += `<rect data-nj="1" class="nl-next" x="0" y="0" width="${W}" height="${G.lineY - 24}" fill="transparent"/>`;
       // the line with an arrowhead at each end: each head's tip is the line's end, pointing along the line (Tim, 27 Nov)
       { const L0 = X(s.a) - 30, L1 = X(s.z) + 30, y = G.lineY;
@@ -197,7 +214,9 @@
       const firstA = s.jumps.length ? key(s.jumps[0].a) : null, ends = new Set();
       s.jumps.slice(0, s.shown).forEach(j => { ends.add(key(j.a)); ends.add(key(j.b)); });
       if (s.marker != null) ends.add(key(s.marker));
-      const base = p => s.lmode === 'none' ? false : s.lmode === 'ends' ? (Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9)
+      // the problem's start (the first jump's start) and the ends of the jumps on show are always written (Load shows what the
+      // problem gives, TOOLS_PLAN decision 4), unless the line shows no numbers
+      const base = p => s.lmode !== 'none' && (p.key === firstA || ends.has(p.key)) ? true : s.lmode === 'none' ? false : s.lmode === 'ends' ? (Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9)
         : s.lmode === 'set' ? (s.setVals || []).some(x => Math.abs(x - p.v) < 1e-6)
         : G.open ? (!s.jumps.length || p.key === firstA || ends.has(p.key) || markKeys.has(p.key)) : G.thin(p);
       const hw = G.open ? 60 : Math.max(28, G.u);
@@ -207,18 +226,27 @@
         const hi = (ctx.hiT != null ? ctx.hiT : sel.t) === p.key;
         g += `<g class="nl-num" data-tick="${p.key}" data-v="${p.v}"><rect class="nl-hit${hi ? ' hi' : ''}" x="${p.x - hw / 2}" y="${G.lineY - 30}" width="${hw}" height="${G.H - G.lineY + 30}" rx="10"/>` +
           `<line class="nl-tick" x1="${p.x}" y1="${G.lineY - t}" x2="${p.x}" y2="${G.lineY + t}" stroke-width="${t >= 22 ? 4 : 3}" pointer-events="none"/>`;
+        // a "?" mark on a number the line writes (3 when the answer is 12/4): the number goes over the line
+        const qm = qAt.has(p.key) && base(p) && s.marks.find(m => m.q && key(m.v) === p.key);
+        if (qm && String(qm.ans) !== fmtV(s, p.v)) { g += `<text x="${p.x}" y="${G.lineY - 30}" font-size="${G.fs}" text-anchor="middle" class="t-ink" font-weight="700" pointer-events="none">${esc(fmtV(s, p.v))}</text>`; SH.push(fmtV(s, p.v)); }
         if (isHid(ctx, p.key) && !qAt.has(p.key)) g += `<rect class="qbox" data-q="v${p.key}" x="${p.x - 34}" y="${G.y0 - 4}" width="68" height="${G.LH + 8}" rx="10"/><text x="${p.x}" y="${G.y0 + G.LH / 2 + 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`;
-        else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) g += `<g pointer-events="none" class="nl-lab">${label(s, G, p.v, p.x, G.y0)}</g>`;
+        else if (!qAt.has(p.key) && (base(p) !== !!s.flip[p.key] || (s.hide[p.key] && ctx.shown('v' + p.key)))) { g += `<g pointer-events="none" class="nl-lab">${label(s, G, p.v, p.x, G.y0)}</g>`; SH.push(fmtV(s, p.v)); }
         g += '</g>';
       });
       s.marks.forEach((m, mi) => {
         if (!G.inR(m.v)) return; const x = X(m.v);
         g += `<g class="nl-mk" data-mark="${mi}"><circle class="nl-mark" cx="${x}" cy="${G.lineY}" r="11"/>`;
+        if (m.t != null && m.t !== '') SH.push(m.t);
+        // a plain mark (437 on a line from 400 to 500): its number over the dot, unless the line writes it already
+        else if (!m.q && !s.hide[key(m.v)] && !(G.pts.some(p => p.key === key(m.v) && base(p) !== !!s.flip[p.key]))) {
+          const near = s.marks.some((o, oi) => oi !== mi && !o.q && Math.abs(X(o.v) - x) < fmtV(s, m.v).length * G.fs * 0.6), up = near && mi % 2;
+          g += `<text x="${x}" y="${G.lineY - 26 - (up ? G.fs + 6 : 0)}" font-size="${G.fs}" text-anchor="middle" class="nl-mt" pointer-events="none">${esc(fmtV(s, m.v))}</text>`; SH.push(fmtV(s, m.v));
+        }
         if (m.t != null && m.t !== '') g += `<text x="${x}" y="${G.lineY - 26}" font-size="${G.fs}" text-anchor="middle" class="nl-mt" pointer-events="none">${esc(m.t)}</text>`;
         if (m.q) {
           const k = 'm' + mi, on = ctx.shown(k), ans = m.ans != null ? String(m.ans) : null, w = Math.max(68, (ans ? ans.length * 18 : fmtV(s, m.v).length * 18) + 26), h = G.LH + 10, y = G.y0 - 6;
           g += `<g data-q="${k}" class="nl-q"><rect class="${on ? 'abox' : 'qbox'}" x="${x - w / 2}" y="${y}" width="${w}" height="${h}" rx="10"/>` +
-            (on ? (ans != null ? ansSVG(x, y + h / 2, h, ans) : label(s, G, m.v, x, y + 4, 'atxt')) : `<text x="${x}" y="${y + h / 2 + 2}" font-size="34" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`) + '</g>';
+            (on ? (SH.push(ans != null ? String(ans) : fmtV(s, m.v)), ans != null ? ansSVG(x, y + h / 2, h, ans) : label(s, G, m.v, x, y + 4, 'atxt')) : `<text x="${x}" y="${y + h / 2 + 2}" font-size="34" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text>`) + '</g>';
         }
         g += '</g>';
       });
@@ -236,12 +264,13 @@
           `<path class="nl-arc" d="${arcTo(r.xa, y1, xm, cy, r.xb, y1, 10)}"/><polygon class="nl-head" data-tip="${r.xb},${y1}" data-dir="${dx.toFixed(4)},${dy.toFixed(4)}" points="${r.xb},${y1} ${bx - dy * 8},${by + dx * 8} ${bx + dy * 8},${by - dx * 8}"/>`;
         const hid = (j.t === '?' || s.jhide[i]) && !ctx.shown('j' + i), lab = ansTxt(s, j);
         if (hid) g += `<g data-q="j${i}"><rect class="qbox" x="${xm - 40}" y="${y1 - r.h - G.jfs - 22}" width="80" height="${G.jfs + 16}" rx="10"/><text x="${xm}" y="${y1 - r.h - 14 - G.jfs / 2 + 2}" font-size="30" text-anchor="middle" dominant-baseline="middle" class="qtxt">?</text></g>`;
-        else if (j.t === '?' || s.jhide[i]) { const w = Math.max(70, lab.length * 18 + 24); g += `<g data-q="j${i}"><rect class="abox" x="${xm - w / 2}" y="${y1 - r.h - G.jfs - 22}" width="${w}" height="${G.jfs + 16}" rx="10"/>${ansSVG(xm, y1 - r.h - 14 - G.jfs / 2, G.jfs + 16, lab)}</g>`; }
-        else if (j.t || j.user) g += `<text x="${xm}" y="${y1 - r.h - 12}" font-size="${G.jfs}" text-anchor="middle" class="nl-jl" pointer-events="none">${esc(lab)}</text>`;
+        else if (j.t === '?' || s.jhide[i]) { SH.push(lab); const w = Math.max(70, lab.length * 18 + 24); g += `<g data-q="j${i}"><rect class="abox" x="${xm - w / 2}" y="${y1 - r.h - G.jfs - 22}" width="${w}" height="${G.jfs + 16}" rx="10"/>${ansSVG(xm, y1 - r.h - 14 - G.jfs / 2, G.jfs + 16, lab)}</g>`; }
+        else if (j.t || j.user) SH.push(lab), g += `<text x="${xm}" y="${y1 - r.h - 12}" font-size="${G.jfs}" text-anchor="middle" class="nl-jl" pointer-events="none">${esc(lab)}</text>`;
         g += '</g>';
       });
       if (ctx.preview) { const xa = X(ctx.preview.a), xb = ctx.preview.x, hh = clamp(Math.abs(xb - xa) * 0.5, 36, 130); g += `<path class="nl-arc ghost" d="M${xa} ${G.lineY - 4} Q${(xa + xb) / 2} ${G.lineY - 4 - 2 * hh} ${xb} ${G.lineY - 4}" pointer-events="none"/>`; }
       if (s.marker != null && G.inR(s.marker) && !s.shown) { const x = X(s.marker); g += `<path class="nl-marker" d="M${x} ${G.lineY - 12} l-14 -24 h28 z" pointer-events="none"/>`; }
+      def.read(ctx).forEach(it => { if (s.all || s.rev[it.k]) SH.push(it.val); });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Number line from ${esc(fmtV(s, s.a))} to ${esc(fmtV(s, s.z))}">${g}</svg>`;
       ctx.minFs = ref; size(ctx, W, G.H);
       // colours by stable part id: numbers v<key> (badge + tick), jumps j<i>, marks m<i>
@@ -266,53 +295,27 @@
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
     vOf(ctx, k) { const p = (ctx.G || geom(ctx.s)).pts.find(q => q.key === k); return p ? p.v : null; },
-    tickActs(ctx, k) {
-      const s = ctx.s, t = this.vOf(ctx, k); if (t == null) return null; const L = land(s); ctx.sel = { t: k };
-      const hid = isHid(ctx, k), G = ctx.G, p = G.pts.find(q => q.key === k);
-      const shownLab = !hid && p && (s.flip[k] ? !this.baseVis(ctx, p) : this.baseVis(ctx, p));
-      return { title: hid ? 'This number' : fmtV(s, t), acts: [
-        { id: 'jump', ic: 'jump', label: `Jump here from ${fmtV(s, L)}`, hint: 'Or drag from one number to another', pri: true, dis: Math.abs(L - t) < 1e-9, why: 'You are already there', run: () => { addJump(s, L, t); ctx.toast(`Jump ${diffTxt(s, t - L)}`); } },
-        { id: 'start', ic: 'mark', label: 'Start here', hint: 'Takes away the jumps', run: () => { dropJ(s, 0); s.jumps = []; s.shown = 0; s.marker = t; } },
-        hid ? { id: 'show', ic: 'eye', label: 'Show this number', hint: 'Or tap its ?', run: () => { s.rev['v' + k] = true; } }
-          : shownLab ? { id: 'hide', ic: 'eyeoff', label: 'Hide this number', hint: 'It shows a ? to work out', run: () => { s.hide[k] = true; s.rev['v' + k] = false; s.all = false; } }
-            : { id: 'label', ic: 'eye', label: 'Show this number', hint: 'Writes it under the line', run: () => { s.flip[k] = !s.flip[k]; } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this number', colour: { get: () => s.col['v' + k] || null, set: x => this.setCol(ctx, 'v' + k, x) } }] };
-    },
     baseVis(ctx, p) {
       const s = ctx.s, G = ctx.G;
       if (s.lmode === 'none') return false; if (s.lmode === 'ends') return Math.abs(p.v - s.a) < 1e-9 || Math.abs(p.v - s.z) < 1e-9;
       if (s.lmode === 'set') return (s.setVals || []).some(x => Math.abs(x - p.v) < 1e-6);
       return G.open ? true : G.thin(p);
     },
-    jumpActs(ctx, i) {
-      const s = ctx.s; if (i >= s.shown) return null; ctx.sel = { j: i };
-      const j = s.jumps[i], q = j.t === '?' || s.jhide[i], hid = q && !ctx.shown('j' + i);
-      return { title: hid ? 'This jump' : `Jump ${ansTxt(s, j)}`, acts: [
-        hid ? { id: 'show', ic: 'eye', label: 'Show the size', hint: 'Or tap its ?', pri: true, run: () => { s.rev['j' + i] = true; } }
-          : { id: 'hide', ic: 'eyeoff', label: 'Hide the size', hint: 'It shows a ? to work out', pri: true, run: () => { s.jhide[i] = true; s.rev['j' + i] = false; s.all = false; } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color jumps to compare them', colour: { get: () => s.col['j' + i] || null, set: x => this.setCol(ctx, 'j' + i, x) } },
-        { id: 'del', ic: 'close', label: 'Take this jump away', hint: 'And the jumps after it', close: true, run: () => { dropJ(s, i); s.jumps = s.jumps.slice(0, i); s.shown = Math.min(s.shown, i); s.marker = s.shown ? s.jumps[s.shown - 1].b : null; } }] };
-    },
-    markActs(ctx, i) {
-      const s = ctx.s, m = s.marks[i]; if (!m) return null; ctx.sel = {};
-      const acts = [];
-      if (m.q) acts.push(ctx.shown('m' + i) ? { id: 'hide', ic: 'eyeoff', label: 'Hide the answer', hint: 'Shows the ? again', pri: true, run: () => { s.rev['m' + i] = false; s.all = false; } }
-        : { id: 'show', ic: 'eye', label: 'Show the answer', hint: 'Or tap its ?', pri: true, run: () => { s.rev['m' + i] = true; } });
-      acts.push({ id: 'jump', ic: 'jump', label: `Jump here from ${fmtV(s, land(s))}`, hint: 'Or drag from one number to another', dis: Math.abs(land(s) - m.v) < 1e-9, why: 'You are already there', run: () => { addJump(s, land(s), m.v); } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this mark', colour: { get: () => s.col['m' + i] || null, set: x => this.setCol(ctx, 'm' + i, x) } });
-      return { title: m.q ? 'This mark' : 'Mark ' + fmtV(s, m.v), acts };
-    },
     nearest(ctx, x, tol) {
       const G = ctx.G; let best = null, bd = Infinity;
       G.pts.forEach(p => { const d = Math.abs(p.x - x); if (d < bd) { bd = d; best = p; } });
       return best && (tol == null || bd <= tol) ? best : null;
     },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up)
+    tap(ctx, el) {
       TK.closePops(); if (!el.closest) return;
-      const jp = el.closest('[data-jump]'), mk = el.closest('.nl-mk'), tk = el.closest('[data-tick]');
-      if (jp) { const i = +jp.dataset.jump; ctx.sel = { j: i }; ctx.draw(); return ctx.bubble(at, () => this.jumpActs(ctx, i)); }
-      if (mk) { const i = +mk.dataset.mark; ctx.draw(); return ctx.bubble(at, () => this.markActs(ctx, i)); }
-      if (tk) { const k = tk.dataset.tick; ctx.sel = { t: k }; ctx.draw(); return ctx.bubble(at, () => this.tickActs(ctx, k)); }
+      const s = ctx.s, jp = el.closest('[data-jump]'), mk = el.closest('.nl-mk'), tk = el.closest('[data-tick]');
+      const jumpTo = t => { const L = land(s); if (!s.jumps.length && s.marker == null) return ctx.act(() => { s.marker = t; ctx.toast(`Start at ${fmtV(s, t)}`); });
+        if (Math.abs(L - t) < 1e-9) return ctx.toast('You are already there'); ctx.act(() => { addJump(s, L, t); ctx.toast(`Jump ${diffTxt(s, t - L)}`); }); };
+      if (jp) { const i = +jp.dataset.jump, j = s.jumps[i], q = j.t === '?' || s.jhide[i];
+        return ctx.act(() => { if (q && !ctx.shown('j' + i)) s.rev['j' + i] = true; else { s.jhide[i] = true; s.rev['j' + i] = false; s.all = false; } }); }
+      if (mk) { const i = +mk.dataset.mark, m = s.marks[i]; if (m.q) return ctx.act(() => { const on = ctx.shown('m' + i); s.rev['m' + i] = !on; if (on) s.all = false; }); return jumpTo(m.v); }
+      if (tk) { const k = tk.dataset.tick; if (isHid(ctx, k)) return ctx.act(() => { s.rev['v' + k] = true; }); const t = this.vOf(ctx, k); if (t != null) return jumpTo(t); }
     },
     mount(ctx) {
       const { v } = ctx; let g = null;
@@ -356,17 +359,17 @@
     help: [
       { demo: 'jump', say: 'Drag from one number to another to make a jump.', show: ctx => { const a = def.tx(ctx, 0.3), b = def.tx(ctx, 0.6), Y = ctx.G.lineY; return { pts: [P2S(ctx, a.x, Y), P2S(ctx, (a.x + b.x) / 2, Y - 70), P2S(ctx, b.x, Y)] }; } },
       { demo: 'tap', say: 'Tap the faint jump to show the next one.', show: ctx => { const s = ctx.s, G = ctx.G, r = G.arcs.find(q => q.idx === s.shown) || G.arcs[0]; return { tap: true, pts: [r ? P2S(ctx, (r.xa + r.xb) / 2, G.lineY - r.h) : P2S(ctx, def.tx(ctx, 0.5).x, G.lineY - 40)] }; } },
-      { demo: 'tap', say: 'Tap a number to jump there, start there or hide it.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.tx(ctx, 0.8).x, ctx.G.lineY + 20)] }) },
-      { demo: 'colour', say: 'Tap a jump or a number to color it or hide it.', show: ctx => { const G = ctx.G, r = G.arcs.find(q => q.idx < ctx.s.shown); return { tap: true, pts: [r ? P2S(ctx, (r.xa + r.xb) / 2, G.lineY - r.h) : P2S(ctx, def.tx(ctx, 0.5).x, G.lineY + 20)] }; } },
-      { demo: 'field', say: 'Tap the numbers at the top to change the line.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-f="z"]')] }) },
+      { demo: 'tap', say: 'Tap a number to jump there from where you are.', show: ctx => ({ tap: true, pts: [P2S(ctx, def.tx(ctx, 0.8).x, ctx.G.lineY + 20)] }) },
+      { demo: 'colour', say: 'Tap a jump to hide its size (?) or show it again.', show: ctx => { const G = ctx.G, r = G.arcs.find(q => q.idx < ctx.s.shown); return { tap: true, pts: [r ? P2S(ctx, (r.xa + r.xb) / 2, G.lineY - r.h) : P2S(ctx, def.tx(ctx, 0.5).x, G.lineY + 20)] }; } },
+      { demo: 'field', say: 'The gear changes the line: Start, End and Count by.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
     tips: ['Show one jump at a time: the faint jump is the next step of the model; students say it before you tap.',
-      'Hide a number or a jump size (?) to make the missing number the question.',
-      'Color the jumps of one strategy green and another strategy orange to compare them.',
-      'The line range (from, to, by) is in the header; it opens from the problem\'s own numbers.'],
+      'Tap a jump to hide its size (?) and make it the question.',
+      'Color jumps with the pen\'s Color parts to compare two strategies.',
+      'The line range (Start, End, Count by) is behind the gear; Load this problem sets it from the problem.'],
     coach: [
       { at: ctx => { const p = def.tx(ctx, 0.3); return R2S(ctx, p.x - 40, ctx.G.lineY - 60, 80, ctx.G.H - ctx.G.lineY + 50); }, say: 'Drag from this number to another one to make a jump.', side: 'right' },
-      { at: ctx => { const p = def.tx(ctx, 0.8); return R2S(ctx, p.x - 40, ctx.G.lineY - 60, 80, ctx.G.H - ctx.G.lineY + 50); }, say: 'Tap a number to see what you can do.', side: 'right' },
+      { at: ctx => { const p = def.tx(ctx, 0.8); return R2S(ctx, p.x - 40, ctx.G.lineY - 60, 80, ctx.G.H - ctx.G.lineY + 50); }, say: 'Tap a number to jump there.', side: 'right' },
       HELPBTN],
     geom, fmtV, land,
   };

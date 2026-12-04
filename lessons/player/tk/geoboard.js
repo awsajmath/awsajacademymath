@@ -3,16 +3,21 @@
    size = pegs per side (3 to 11; 5 when not given; grows to fit the shapes). A shape is a list of pegs [column, row], counted
    from the TOP-LEFT peg (row 0 is the top row), so [[2,0],[4,1],[3,4],[1,4],[0,1]] is an upright pentagon; any polygon works
    (the G1 plus shape and 4-point star are hand-set lists of 12 and 8 pegs). Several shapes = several bands, each its own colour.
-   show picks the counts in the header (each "?" until tapped; sides and vertices when not given). copy: true draws the shapes
-   on a small board beside an empty one ("Copy this").
-   Gestures: tap pegs one after another to stretch a band, tap its first peg to close it; drag from a peg to another peg to
-   stretch a side; drag a corner to another peg to move it; tap a band -> bubble (count the sides, area and perimeter, colour,
-   take it off); tap a corner -> bubble (start a band here, move this corner, take this corner out, colour); tap the board -> bubble. */
+   show picks the readings under the picture (each "?" until tapped; sides and vertices when not given). copy: true draws the
+   shapes on a small board beside an empty one ("Copy this").
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap pegs one after another to stretch a band (tap its first peg
+   to close it, tap the last peg again to let go of it); tap a corner of a band = pick it, then tap a peg = move the corner
+   there (tap it again = let go); tap a band = pick it (its counts show under the picture); tap the board = let go. Drag from
+   a peg to another peg to stretch a side; drag a corner to another peg to move it. Under the picture: Count the sides and
+   Squares (area and perimeter) for the band; while stretching a band: Close and Back (take back the last peg); with a
+   corner picked: Take out (the corner) and New band (start one here). Behind the gear: Pegs on each side − / +, Take the
+   band off, Throw this band away (while stretching), Clear (all the bands). Show steps: count the sides, the corners, then
+   the squares inside and the side lengths when they are asked. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, PC = window.AwsajPC; if (!TK || !W1 || !W2 || !PC) return;
   const { clamp, int, esc, NS, P2S, R2S, elC, HELPBTN, size, fracHTML, fmt } = TK.util;
-  const G = 100, PAD = 60, MINN = 3, MAXN = 11;
+  const G = 100, PAD = 50, MINN = 3, MAXN = 11;
   const PAL = ['#1E88E5', '#E53935', '#43A047', '#FB8C00', '#D81B60', '#8E44AD'];
   const PALN = { '#1E88E5': 'blue', '#E53935': 'red', '#43A047': 'green', '#FB8C00': 'orange', '#D81B60': 'pink', '#8E44AD': 'purple', '#FDD835': 'yellow' };
   const SHOWS = ['sides', 'vertices', 'area', 'perimeter', 'angles'];
@@ -46,7 +51,7 @@
       const bands = sh.map(p => p.map(q => [Math.min(q[0], n - 1), Math.min(q[1], n - 1)])).map((pts, i) => ({ id: i, pts, c: PAL[i % PAL.length] }));
       const show = (Array.isArray(cfg.show) ? cfg.show : typeof cfg.show === 'string' ? [cfg.show] : []).map(x => String(x).toLowerCase()).map(x => x === 'corners' ? 'vertices' : x === 'right angles' ? 'angles' : x).filter(x => SHOWS.includes(x));
       const copy = cfg.copy === true && bands.length > 0;
-      return { n, bands: copy ? [] : bands, model: copy ? bands : [], copy, nid: bands.length, cur: copy || !bands.length ? null : 0, dr: null, mv: null,
+      return { n, bands: copy ? [] : bands, model: copy ? bands : [], copy, nid: bands.length, cur: copy || !bands.length ? null : 0, dr: null,
         show: show.length ? show : ['sides', 'vertices'], lab: {}, ar: {} };
     },
     fix(ctx) { const s = ctx.s; s.bands = s.bands || []; s.model = s.model || []; s.lab = s.lab || {}; s.ar = s.ar || {}; s.show = s.show || ['sides', 'vertices']; },
@@ -61,15 +66,12 @@
         return { k, label: L[k], val: String(c[k]) };
       });
     },
-    edit: {},
-    settings: { size: ctx => ({ title: `Pegs on each side (${MINN} to ${MAXN})`, value: ctx.s.n, bad: 'A band is outside that board', ok: v => def.resize(ctx, v) }) },
     resize(ctx, v) { const s = ctx.s; if (!Number.isInteger(v) || v < MINN || v > MAXN) return false; if (s.bands.concat(s.model).some(b => b.pts.some(q => q[0] >= v || q[1] >= v)) || (s.dr && s.dr.some(q => q[0] >= v || q[1] >= v))) return false; s.n = v; },
-    extras(ctx) { return `<span class="wy-set">Board <button type="button" data-f="size" title="Pegs on each side" aria-label="Pegs on each side: ${ctx.s.n}">${ctx.s.n} × ${ctx.s.n}</button></span>`; },
     note(ctx) {
       const s = ctx.s, b = this.curBand(s);
-      if (s.mv) return 'Tap a peg to move the corner there.';
+      if (ctx.sel && ctx.sel.peg) return 'Tap a peg to move the corner there.';
       if (s.dr) return s.dr.length >= 3 ? 'Tap the first peg to close the shape.' : 'Tap the next peg.';
-      if (!b) return s.copy ? 'Copy the shape: tap pegs to stretch a band.' : 'Tap pegs one after another to stretch a band.';
+      if (!b) return s.copy ? 'Copy the shape: tap pegs to stretch a band.' : 'Tap pegs to stretch a band.';
       const c = counts(b);
       return (s.bands.length > 1 ? `Counting the ${esc(colName(ctx, b))} band.` : '') + (c.cross ? ' <b class="pc-warn">Sides cross</b>' : '');
     },
@@ -93,8 +95,8 @@
         const cx = cp.reduce((a, p) => a + p[0], 0) / cp.length, cy = cp.reduce((a, p) => a + p[1], 0) / cp.length, ccw = PC.area(cp) > 0 ? 1 : -1;
         cp.forEach((p, i) => { const q = cp[(i + 1) % cp.length], mx = (p[0] + q[0]) / 2, my = (p[1] + q[1]) / 2, L = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1;
           let nx = (q[1] - p[1]) / L * ccw, ny = -(q[0] - p[0]) / L * ccw; if ((mx + nx * 10 - cx) ** 2 + (my + ny * 10 - cy) ** 2 < (mx - cx) ** 2 + (my - cy) ** 2) { nx = -nx; ny = -ny; }
-          const lx = mx + nx * 34, ly = my + ny * 34, t = s.ar[b.id] || (all && s.show.includes('perimeter')) ? (Math.abs(L / G - Math.round(L / G)) < 1e-6 ? String(Math.round(L / G)) : '') : String(i + 1);
-          if (t) g += `<g class="gb-lab"><circle cx="${lx}" cy="${ly}" r="22" style="stroke:${c}"/><text x="${lx}" y="${ly + 1}" font-size="26" text-anchor="middle" dominant-baseline="middle">${t}</text></g>`; });
+          const lx = mx + nx * 28, ly = my + ny * 28, t = s.ar[b.id] || (all && s.show.includes('perimeter')) ? (Math.abs(L / G - Math.round(L / G)) < 1e-6 ? String(Math.round(L / G)) : '') : String(i + 1);
+          if (t) g += `<g class="gb-lab"><circle cx="${lx}" cy="${ly}" r="21" style="stroke:${c}"/><text x="${lx}" y="${ly + 1}" font-size="26" text-anchor="middle" dominant-baseline="middle">${t}</text></g>`; });
       }
       if (live && cn.length >= 3 && (s.show.includes('angles') || all)) cn.forEach((q, i) => { if (!rightAt(cn, i)) return;
         const a = cn[(i + cn.length - 1) % cn.length], bb = cn[(i + 1) % cn.length], p = this.pegXY(s, q, x0), u = [(a[0] - q[0]) / len(a, q), (a[1] - q[1]) / len(a, q)], w = [(bb[0] - q[0]) / len(bb, q), (bb[1] - q[1]) / len(bb, q)], r = 22;
@@ -107,7 +109,7 @@
       if (s.copy) {
         g += `<rect class="gb-board model" x="4" y="4" width="${x0 - 44}" height="${H - 8}" rx="24"/><text class="w2-lab" x="${(x0 - 40) / 2}" y="${H - 18}" font-size="22" text-anchor="middle">Copy this</text>`;
         s.model.forEach(b => { g += this.bandSVG(ctx, b, 0, false); });
-        for (let x = 0; x < s.n; x++) for (let y = 0; y < s.n; y++) { const p = this.pegXY(s, [x, y], 0); g += `<circle class="gb-peg" cx="${p[0]}" cy="${p[1]}" r="8"/>`; }
+        for (let x = 0; x < s.n; x++) for (let y = 0; y < s.n; y++) { const p = this.pegXY(s, [x, y], 0); g += `<circle class="gb-peg" cx="${p[0]}" cy="${p[1]}" r="11"/>`; }
       }
       g += `<rect class="gb-board${ctx.sel && ctx.sel.board ? ' hi' : ''}" data-board="1" x="${x0 + 4}" y="4" width="${W - x0 - 8}" height="${H - 8}" rx="24"/>`;
       s.bands.forEach(b => { g += this.bandSVG(ctx, b, x0, true); });
@@ -116,12 +118,12 @@
         g += `<polyline class="gb-draft" points="${PC.pstr(P)}"/>`;
         if (s.dr.length >= 3) g += `<circle class="gb-first" cx="${P[0][0]}" cy="${P[0][1]}" r="26"/>`;
       }
-      const cb = this.curBand(s), mv = s.mv;
+      const cb = this.curBand(s), pk = ctx.sel && ctx.sel.peg;
       for (let x = 0; x < s.n; x++) for (let y = 0; y < s.n; y++) {
         const p = this.pegXY(s, [x, y], x0), corner = cb && corners(cb.pts).some(q => q[0] === x && q[1] === y), last = s.dr && same(s.dr[s.dr.length - 1], [x, y]);
-        const moving = mv && (this.band(s, mv.b) || { pts: [] }).pts[mv.i], isMv = moving && same(moving, [x, y]);
-        g += `<g data-peg="${x},${y}"><circle class="gb-phit${ctx.sel && ctx.sel.peg === x + ',' + y ? ' sel' : ''}" cx="${p[0]}" cy="${p[1]}" r="34"/>` +
-          `<circle class="gb-peg${corner ? ' corner' : ''}${last || isMv ? ' last' : ''}" cx="${p[0]}" cy="${p[1]}" r="${corner || last || isMv ? 13 : 10}"${corner ? ` style="stroke:${s.col['b' + cb.id] || cb.c}"` : ''}/></g>`;
+        const isMv = pk === x + ',' + y;
+        g += `<g data-peg="${x},${y}"><circle class="gb-phit${ctx.sel && ctx.sel.peg === x + ',' + y ? ' sel' : ''}" cx="${p[0]}" cy="${p[1]}" r="40"/>` +
+          `<circle class="gb-peg${corner ? ' corner' : ''}${last || isMv ? ' last' : ''}" cx="${p[0]}" cy="${p[1]}" r="${corner || last || isMv ? 18 : 14}"${corner ? ` style="stroke:${s.col['b' + cb.id] || cb.c}"` : ''}/></g>`;
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Geoboard ${s.n} by ${s.n} pegs, ${s.bands.length} bands">${g}</svg>`;
       size(ctx, W, H);
@@ -135,7 +137,7 @@
       ctx.toast(c.cross ? 'Sides cross: is it still a shape?' : `A shape with ${c.sides} sides`);
     },
     addPeg(ctx, q) { const s = ctx.s; if (!s.dr) s.dr = [q]; else if (!same(s.dr[s.dr.length - 1], q)) s.dr.push(q); else return false; },
-    moveCorner(ctx, ref, q) { const s = ctx.s, b = this.band(s, ref.b); if (!b || !q) return false; if (same(b.pts[ref.i], q)) return false; b.pts[ref.i] = q; s.cur = b.id; s.mv = null; },
+    moveCorner(ctx, ref, q) { const s = ctx.s, b = this.band(s, ref.b); if (!b || !q) return false; if (same(b.pts[ref.i], q)) return false; b.pts[ref.i] = q; s.cur = b.id; },
     takeCorner(ctx, ref) { const s = ctx.s, b = this.band(s, ref.b); if (!b || b.pts.length <= 3) return false; b.pts.splice(ref.i, 1); },
     takeBand(ctx, id) { const s = ctx.s; s.bands = s.bands.filter(b => b.id !== id); delete s.col['b' + id]; delete s.lab[id]; delete s.ar[id]; if (s.cur === id) s.cur = s.bands.length ? s.bands[0].id : null; },
     parts: '[data-band], [data-peg]',
@@ -143,52 +145,82 @@
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-band]'); return c ? 'b' + c.dataset.band : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^b\d+$/.test(id) || !this.band(ctx.s, +id.slice(1))) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    bandActs(ctx, id) {
-      const s = ctx.s, b = this.band(s, id); if (!b) return null; ctx.sel = { band: id }; const c = counts(b);
-      return { title: `The ${colName(ctx, b)} band: ${c.sides} sides`, acts: [
-        { id: 'count', ic: 'tap', label: s.lab[id] ? 'Hide the side numbers' : 'Count the sides', hint: 'Numbers each side, then shows sides and vertices', pri: true, run: () => { s.cur = id; s.lab[id] = !s.lab[id]; if (s.lab[id]) { s.rev.sides = true; s.rev.vertices = true; } } },
-        { id: 'area', ic: 'split', label: s.ar[id] ? 'Hide the squares' : 'Area and perimeter', hint: 'Shows the squares inside and each side\'s length', run: () => { s.cur = id; s.ar[id] = !s.ar[id]; if (s.ar[id]) ['area', 'perimeter'].forEach(k => { if (!s.show.includes(k)) s.show.push(k); }); } },
-        W2.colAct(() => s.col['b' + id] || null, cc => this.setCol(ctx, 'b' + id, cc), 'Color this band'),
-        { id: 'take', ic: 'trash', label: 'Take the band off', hint: 'The pegs stay', close: true, run: () => this.takeBand(ctx, id) }] };
+    // the picked corner (ctx.sel.peg): its place in a band, found again (the band may have changed)
+    pickedCorner(ctx) { const p = ctx.sel && ctx.sel.peg; if (!p) return null; const q = p.split(',').map(Number), r = this.vertexAt(ctx.s, q); return r ? { q, ref: r } : null; },
+    controls(ctx) {
+      const s = ctx.s, b = this.curBand(s), pc = this.pickedCorner(ctx), id = b ? b.id : -1;
+      const vis = s.dr ? [
+        { t: 'btn', k: 'close', label: 'Close the shape', html: 'Close', ic: 'check', pri: true, dis: s.dr.length < 3, why: 'A shape needs at least 3 pegs', run: () => this.closeDraft(ctx) },
+        { t: 'btn', k: 'back', label: 'Take back the last peg', html: 'Back', ic: 'undo', run: () => { s.dr.pop(); if (!s.dr.length) s.dr = null; } },
+      ] : pc ? [
+        { t: 'btn', k: 'takec', label: 'Take this corner out', html: 'Take out', ic: 'minus', dis: this.band(s, pc.ref.b).pts.length <= 3, why: 'A shape needs at least 3 corners',
+          run: () => { this.takeCorner(ctx, pc.ref); ctx.sel = null; } },
+        { t: 'btn', k: 'start', label: 'Start a new band here', html: 'New band', ic: 'plus', run: () => { s.dr = [pc.q]; ctx.sel = null; } },
+      ] : !b ? [] : [
+        { t: 'btn', k: 'count', label: s.lab[id] ? 'Hide the side numbers' : 'Count the sides', html: 'Count sides', ic: 'tap', on: !!s.lab[id], dis: !b, why: 'Stretch a band first',
+          run: () => { s.cur = id; s.lab[id] = !s.lab[id]; if (s.lab[id]) { s.rev.sides = true; s.rev.vertices = true; } } },
+        { t: 'btn', k: 'area', label: s.ar[id] ? 'Hide the squares' : 'Area and perimeter: the squares inside and each side\'s length', html: 'Squares', ic: 'split', on: !!s.ar[id], dis: !b, why: 'Stretch a band first',
+          run: () => { s.cur = id; s.ar[id] = !s.ar[id]; if (s.ar[id]) ['area', 'perimeter'].forEach(k => { if (!s.show.includes(k)) s.show.push(k); }); } },
+      ];
+      return vis.concat([
+        { t: 'step', k: 'size', label: 'Pegs on each side', val: s.n, min: MINN, max: MAXN, opt: true,
+          inc: () => this.resize(ctx, s.n + 1), dec: () => { if (this.resize(ctx, s.n - 1) === false) { ctx.toast('A band is in the way'); return false; } } },
+        s.dr ? { t: 'btn', k: 'drop', label: 'Throw this band away', ic: 'trash', opt: true, run: () => { s.dr = null; } } : null,
+        { t: 'btn', k: 'take', label: 'Take the band off', ic: 'minus', opt: true, dis: !b, why: 'There are no bands', run: () => { this.takeBand(ctx, id); ctx.sel = null; } },
+        { t: 'btn', k: 'clear', label: 'Clear', ic: 'trash', opt: true, dis: !s.bands.length && !s.dr, why: 'The board is empty',
+          run: () => { s.bands = []; s.dr = null; s.col = {}; s.lab = {}; s.ar = {}; s.cur = null; ctx.sel = null; } },
+      ]);
     },
-    cornerActs(ctx, q) {
-      const s = ctx.s, ref = this.vertexAt(s, q); if (!ref) return null; const b = this.band(s, ref.b); ctx.sel = { peg: q.join(',') };
-      return { title: `A corner of the ${colName(ctx, b)} band`, acts: [
-        { id: 'move', ic: 'next', label: 'Move this corner', hint: 'Or drag the corner to another peg', pri: true, close: true, run: () => { s.mv = ref; s.cur = ref.b; ctx.toast('Tap a peg to move the corner there'); } },
-        { id: 'start', ic: 'plus', label: 'Start a new band here', hint: 'Then tap more pegs. Tap here again to close', close: true, run: () => { s.dr = [q]; } },
-        { id: 'takec', ic: 'minus', label: 'Take this corner out', hint: 'The band gets one side fewer', dis: b.pts.length <= 3, why: 'A shape needs at least 3 corners', run: () => this.takeCorner(ctx, ref) },
-        W2.colAct(() => s.col['b' + b.id] || null, cc => this.setCol(ctx, 'b' + b.id, cc), 'Color this band')] };
+    // what the model shows (tools_touch_test): the readings on show, the numbers on the band's sides, the board's size
+    shows(ctx) {
+      const s = ctx.s, out = [String(s.n)];
+      def.read(ctx).forEach(r => { if (ctx.shown(r.k)) out.push(r.val); });
+      s.bands.forEach(b => { const n = corners(b.pts).length; if (n < 3) return;
+        if (s.ar[b.id] || (s.all && s.show.includes('perimeter'))) corners(b.pts).forEach((p, i, a) => { const L = len(p, a[(i + 1) % n]); if (Math.abs(L - Math.round(L)) < 1e-6) out.push(String(Math.round(L))); });
+        else if (s.lab[b.id] || s.all) for (let i = 1; i <= n; i++) out.push(String(i)); });
+      return out;
     },
-    draftActs(ctx) {
-      const s = ctx.s; if (!s.dr) return null;
-      return { title: `A new band: ${W2.plural(s.dr.length, 'peg')}`, acts: [
-        { id: 'close', ic: 'check', label: 'Close the shape', hint: 'Or tap the first peg', pri: true, dis: s.dr.length < 3, why: 'A shape needs at least 3 pegs', close: true, run: () => this.closeDraft(ctx) },
-        { id: 'back', ic: 'undo', label: 'Take back the last peg', hint: 'The band lets go of it', close: true, run: () => { s.dr.pop(); if (!s.dr.length) s.dr = null; } },
-        { id: 'drop', ic: 'trash', label: 'Throw this band away', hint: 'The other bands stay', close: true, run: () => { s.dr = null; } }] };
+    // a count that is the problem's answer: its reading is there (a "?"), so Show answer shows it
+    hideAnswer(cfg, A) {
+      const sh = (Array.isArray(cfg.shapes) ? cfg.shapes : Array.isArray(cfg.shape) ? [cfg.shape] : []).filter(p => Array.isArray(p) && p.length >= 3 && p.every(Array.isArray));
+      if (!sh.length || cfg.copy === true) return cfg;
+      const c = counts({ pts: sh[0].map(q => [int(q[0], 0), int(q[1], 0)]) }), show = (Array.isArray(cfg.show) ? cfg.show : cfg.show ? [cfg.show] : []).slice();
+      const add = k => { if (!show.includes(k)) show.push(k); };
+      if (A.hit(c.sides)) { add('sides'); if (!show.includes('vertices') && !cfg.show) add('vertices'); }
+      if (A.hit(c.area)) add('area'); if (c.whole && A.hit(Math.round(c.perimeter))) add('perimeter'); if (c.angles && A.hit(c.angles)) add('angles');
+      if (show.length) cfg.show = show;
+      return cfg;
     },
-    boardActs(ctx) {
-      const s = ctx.s; ctx.sel = { board: true };
-      return { title: `Board: ${s.n} × ${s.n} pegs`, acts: [
-        { id: 'bigger', ic: 'plus', label: 'Bigger board', hint: 'One more peg on each side', pri: true, dis: s.n >= MAXN, why: `Up to ${MAXN} pegs on each side`, run: () => this.resize(ctx, s.n + 1) },
-        { id: 'smaller', ic: 'minus', label: 'Smaller board', hint: 'One peg fewer on each side', dis: s.n <= MINN || this.resize({ s: Object.assign({}, s) }, s.n - 1) === false, why: 'A band is in the way', run: () => this.resize(ctx, s.n - 1) },
-        { id: 'clear', ic: 'trash', label: 'Take all the bands off', hint: 'An empty board', dis: !s.bands.length && !s.dr, why: 'The board is empty', close: true, run: () => { s.bands = []; s.dr = null; s.mv = null; s.col = {}; s.lab = {}; s.ar = {}; s.cur = null; } }] };
+    // Show steps: number the sides, count the corners, then the squares inside and the side lengths (when they are asked)
+    steps(ctx) {
+      const s = ctx.s, b = this.curBand(s); if (!b) return [];
+      const c = counts(b), id = b.id, list = n => Array.from({ length: Math.min(n, 12) }, (_, k) => k + 1).join(', '); if (c.sides < 3) return [];
+      const out = [
+        { say: `Count the sides: ${list(c.sides)}`, run: S => { S.cur = id; S.lab[id] = true; S.rev.sides = true; } },
+        { say: `Count the corners: ${list(c.vertices)}. ${c.sides} sides and ${c.vertices} corners`, run: S => { S.rev.vertices = true; } }];
+      if (s.show.includes('angles')) out.push({ say: c.angles ? `The small squares mark ${c.angles} right angle${c.angles === 1 ? '' : 's'}` : 'There are no right angles', run: S => { S.rev.angles = true; } });
+      if (s.show.includes('area')) out.push({ say: `Count the squares inside: ${areaTxt(c.area)}`, run: S => { S.ar[id] = true; S.lab[id] = false; S.rev.area = true; } });
+      if (s.show.includes('perimeter')) out.push({ say: c.whole ? `Add the side lengths: perimeter ${Math.round(c.perimeter)} units` : 'Some sides slant: they are longer than 1 unit each', run: S => { S.ar[id] = true; S.lab[id] = false; S.rev.perimeter = true; } });
+      return out;
     },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): pegs stretch a band; a corner is picked, then a peg moves it there; a band is picked
+    tap(ctx, el) {
       TK.closePops();
       const s = ctx.s, pg = el.closest && el.closest('[data-peg]'), bd = el.closest && el.closest('[data-band]');
       if (pg) {
-        const q = pg.dataset.peg.split(',').map(Number);
-        if (s.mv) return ctx.act(() => this.moveCorner(ctx, s.mv, q));
+        const q = pg.dataset.peg.split(',').map(Number), pc = this.pickedCorner(ctx);
         if (s.dr) {
           if (s.dr.length >= 3 && same(s.dr[0], q)) return ctx.act(() => this.closeDraft(ctx));
-          if (same(s.dr[s.dr.length - 1], q)) { ctx.draw(); return ctx.bubble(at, () => this.draftActs(ctx)); }
+          if (same(s.dr[s.dr.length - 1], q)) return ctx.act(() => { s.dr.pop(); if (!s.dr.length) s.dr = null; });
           return ctx.act(() => this.addPeg(ctx, q));
         }
-        if (this.vertexAt(s, q)) { ctx.sel = { peg: q.join(',') }; ctx.draw(); return ctx.bubble(at, () => this.cornerActs(ctx, q)); }
-        return ctx.act(() => this.addPeg(ctx, q));
+        if (pc) { if (same(pc.q, q)) { ctx.sel = null; return ctx.draw(); } ctx.sel = null; return ctx.act(() => this.moveCorner(ctx, pc.ref, q)); }
+        const r = this.vertexAt(s, q);
+        if (r) { s.cur = r.b; ctx.sel = { peg: q.join(',') }; return ctx.draw(); }
+        ctx.sel = null; return ctx.act(() => this.addPeg(ctx, q));
       }
-      if (bd) { const id = +bd.dataset.band; ctx.act(() => { if (s.cur === id) return false; s.cur = id; }); ctx.sel = { band: id }; ctx.draw(); return ctx.bubble(at, () => this.bandActs(ctx, id)); }
-      if (el.closest && el.closest('[data-board]')) { ctx.sel = { board: true }; ctx.draw(); return ctx.bubble(at, () => this.boardActs(ctx)); }
+      if (bd) { const id = +bd.dataset.band; s.cur = id; ctx.sel = ctx.sel && ctx.sel.band === id ? null : { band: id }; return ctx.draw(); }
+      if (ctx.sel) { ctx.sel = null; ctx.draw(); }
     },
     mount(ctx) {
       const { v } = ctx;
@@ -215,16 +247,18 @@
       { demo: 'tap', say: 'Tap pegs one after another to stretch a band.', show: ctx => ({ pts: [def.pegC(ctx, [0, ctx.s.n - 1]), def.pegC(ctx, [2, ctx.s.n - 1]), def.pegC(ctx, [2, ctx.s.n - 3])] }) },
       { demo: 'tap', say: 'Tap the first peg again to close the shape.', show: ctx => ({ tap: true, pts: [def.pegC(ctx, [0, ctx.s.n - 1])] }) },
       { demo: 'drag', say: 'Drag a corner to another peg. Watch the shape change.', show: ctx => { const q = def.firstCorner(ctx); return { pts: [def.pegC(ctx, q), def.pegC(ctx, [Math.min(ctx.s.n - 1, q[0] + 1), q[1]])] }; } },
-      { demo: 'tap', say: 'Tap a band to count its sides or color it.', show: ctx => ({ tap: true, pts: [def.sideC(ctx)] }) },
+      { demo: 'tap', say: 'Tap a corner, then tap another peg: the corner moves there.', show: ctx => { const q = def.firstCorner(ctx); return { tap: true, pts: [def.pegC(ctx, q), def.pegC(ctx, [Math.min(ctx.s.n - 1, q[0] + 1), q[1]])] }; } },
+      { demo: 'tap', say: 'Tap Count sides under the picture to number each side.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="count"]')] }) },
       { demo: 'field', say: 'Tap the ? to see how many sides.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button')] }) },
     ],
-    tips: ['"Make a square, 3 pegs by 3 pegs." Then ask how many sides; Count the sides (tap the band) numbers them.',
-      'Counting pegs is not the side length: 4 pegs in a row make a side 3 units long. Area and perimeter labels each side.',
+    tips: ['"Make a square, 3 pegs by 3 pegs." Then ask how many sides; Count sides numbers them.',
+      'Counting pegs is not the side length: 4 pegs in a row make a side 3 units long. Squares shows the area and each side\'s length.',
       'Move one corner: is it still a square? A turned square is still a square.',
-      'Several bands: each has its own color. The header counts the band you tapped last.'],
+      'Several bands: each has its own color. The readings count the band you tapped last.',
+      'The gear has Pegs on each side, Take the band off and Clear.'],
     coach: [
-      { at: ctx => R2S(ctx, PAD - 34, PAD - 34 + (ctx.s.n - 1) * G, 68, 68), say: 'Tap pegs one after another to stretch a band.', side: 'right' },
-      { at: ctx => { const b = def.curBand(ctx.s); if (!b) return null; const p = def.pegXY(ctx.s, b.pts[0]); return R2S(ctx, p[0] - 34, p[1] - 34, 68, 68); }, say: 'Drag a corner to another peg.', side: 'right' },
+      { at: ctx => R2S(ctx, PAD - 40, PAD - 40 + (ctx.s.n - 1) * G, 80, 80), say: 'Tap pegs one after another to stretch a band.', side: 'right' },
+      { at: ctx => { const b = def.curBand(ctx.s); if (!b) return null; const p = def.pegXY(ctx.s, b.pts[0]); return R2S(ctx, p[0] - 40, p[1] - 40, 80, 80); }, say: 'Drag a corner to another peg.', side: 'right' },
       HELPBTN],
     counts, corners,
   };

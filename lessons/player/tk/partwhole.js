@@ -3,8 +3,10 @@
    { k: 'factfamily', whole, parts: [a, b], facts: true | 8 }. Any value may be "?" (worked out, or answers[i] / answer);
    words ("house", "roof") and money ("QR 6 and 21 dh") show as written. factfamily (or facts) lists the 4 (or 8) number
    sentences under the model, each "?" until tapped.
-   Gestures: tap a circle -> bubble (show / hide, change, colour, counters); tap a "?" fact = show it; with counters on, drag a
-   counter from one circle into a part = move 1 there (the whole stays). Every gesture is also a bubble action. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. Tap a circle to pick it (a "?" shows); under the
+   picture, for the picked circle: its number − / +, Hide (?) / Show; tap a fact to show or hide it; with counters on, drag a
+   counter from one part into the other = move 1 there (the whole stays). Behind the gear: No facts | 4 facts | 8 facts,
+   Counters. Show steps: how the "?" is worked out (6 + 4 = 10, 10 − 6 = 4). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
@@ -48,20 +50,30 @@
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; s.hid = s.hid || {}; s.st = s.st || {}; },
     val(s, k) { const S = solved(s); return k === 'w' ? S.whole.v : S.parts[+k.slice(1)].v; },
-    read(ctx) {
-      const s = ctx.s, firstQ = KEYS(s).find(k => this.isQk(s, k));
-      return KEYS(s).map(k => ({ k, label: NAME(k), val: txt(s, this.val(s, k)), big: k === firstQ, small: s.parts.length > 3 && k !== firstQ }));
+    // the circles show every number (a "?" until shown): no readings row, so the picture keeps its room
+    read: () => [],
+    pick(ctx) { const k = ctx.sel && ctx.sel.k; return k && KEYS(ctx.s).includes(k) ? k : null; },
+    controls(ctx) {
+      const s = ctx.s, k = this.pick(ctx), v = k ? this.val(s, k) : null, n = num(v), hid = !!k && this.hidden(ctx, k), keep = () => { ctx.sel = { k }; };
+      const set = x => { if (k === 'w') s.whole = x; else s.parts[+k.slice(1)] = x; };
+      const can2 = s.parts.length === 2;
+      return [
+        k && !hid && isNum(v) && fin(n) ? { t: 'step', k: 'val', label: NAME(k), val: n, html: esc(txt(s, v)), min: 0, max: 1e7, inc: () => { keep(); set(Math.round((n + 1) * 1000) / 1000); }, dec: () => { keep(); if (n - 1 < 0) return false; set(Math.round((n - 1) * 1000) / 1000); } } : null,
+        !k ? null : hid ? { t: 'btn', k: 'show', label: `Show ${NAME(k)}`, ic: 'eye', pri: true, run: () => { keep(); s.rev[k] = true; } }
+          : { t: 'btn', k: 'hide', label: 'Hide (?)', ic: 'eyeoff', run: () => { keep(); s.hid[k] = true; s.rev[k] = false; s.all = false; } },
+        { t: 'seg', k: 'facts', label: 'Fact family', val: s.facts, opt: true, dis: !can2, opts: can2 ? [[0, 'No facts'], [4, '4 facts'], [8, '8 facts']] : [[0, 'No facts']], pick: x => { s.facts = +x; } },
+        { t: 'btn', k: 'ctr', label: s.ctr ? 'Hide the counters' : 'Show counters', ic: 'fill', opt: true, on: !!s.ctr, run: () => { s.ctr = !s.ctr; } },
+      ];
     },
-    edit: new Proxy({}, { get: (o, k) => (typeof k === 'string' && /^(w|p\d)$/.test(k)) ? (ctx => def.editOf(ctx, k)) : undefined }),
-    editOf(ctx, k) {
-      const s = ctx.s, v = this.val(s, k); if (!isNum(v) && !isQ(v)) return null;
-      return { title: `${NAME(k)}: type a number`, value: fin(num(v)) ? num(v) : '', dot: true, ok: n => { if (!(n >= 0) || n > 1e7) return false; if (k === 'w') s.whole = n; else s.parts[+k.slice(1)] = n; } };
+    // what the model shows (tools_touch_test): each circle's number on show, the facts on show
+    shows(ctx) { const s = ctx.s, out = []; KEYS(s).forEach(k => { if (!this.hidden(ctx, k)) out.push(txt(s, this.val(s, k))); }); facts(s).forEach((f, i) => { if (ctx.shown('f' + i)) out.push(f); }); return out; },
+    // a number that is the problem's answer (not one it gives) becomes a "?" (worked out from the others)
+    hideAnswer(cfg, A) { const q = v => v != null && !isQ(v) && A.hit(num(v)); if (q(cfg.whole)) cfg.whole = '?'; if (Array.isArray(cfg.parts)) cfg.parts = cfg.parts.map(v => q(v) ? '?' : v); return cfg; },
+    // Show steps: how each "?" is worked out from the others
+    steps(ctx) {
+      const s = ctx.s, S = solved(s), ps = S.parts.map(p => txt(s, p.v)), w = txt(s, S.whole.v);
+      return KEYS(s).filter(k => this.isQk(s, k)).map(k => ({ say: k === 'w' ? `${ps.join(' + ')} = ${w}` : `${w} − ${ps.filter((_, i) => 'p' + i !== k).join(' − ')} = ${txt(s, this.val(s, k))}`, run: X => { X.rev[k] = true; } }));
     },
-    extras(ctx) {
-      const s = ctx.s, can = s.parts.length === 2;
-      return `<div class="wy-seg" role="group" aria-label="Fact family">` + [[0, 'No facts'], [4, '4 facts'], [8, '8 facts']].map(([f, l]) => `<button type="button" data-facts="${f}" aria-pressed="${s.facts === f}" title="${l}" aria-label="${l}"${!can && f ? ' disabled' : ''}>${l}</button>`).join('') + '</div>';
-    },
-    headClick(ctx, b) { if (b.dataset.facts != null) ctx.act(() => { if (ctx.s.facts === +b.dataset.facts) return false; ctx.s.facts = +b.dataset.facts; }); },
     summary: ctx => { const s = ctx.s, S = solved(s); return { whole: S.whole.v, parts: S.parts.map(p => p.v), facts: s.facts, counters: s.ctr, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     hidden(ctx, k) { return (this.isQk(ctx.s, k) || ctx.s.hid[k]) && !ctx.shown(k); },
     draw(ctx) {
@@ -106,29 +118,12 @@
       const S = solved(s), i = +k.slice(1), j = 1 - i;
       s.parts[i] = num(S.parts[i].v) + 1; s.parts[j] = num(S.parts[j].v) - 1;
     },
-    acts(ctx, k) {
-      const s = ctx.s; if (k !== 'w' && +k.slice(1) >= s.parts.length) return null; ctx.sel = { k };
-      const hid = this.hidden(ctx, k), v = this.val(s, k), numeric = isNum(v) || isQ(v), n = num(v);
-      const acts = [
-        hid ? { id: 'show', ic: 'eye', label: 'Show the number', hint: 'Or tap the ? at the top', pri: true, run: () => { s.rev[k] = true; } }
-          : { id: 'hide', ic: 'eyeoff', label: 'Hide it (?)', hint: 'It shows ? until you tap it', run: () => { s.hid[k] = true; s.rev[k] = false; s.all = false; } },
-        { id: 'chg', ic: 'pencil', label: 'Change the number', hint: 'Type a new number', pri: !hid, dis: !numeric, why: 'This part is a word, not a number', close: true, run: () => { s.rev[k] = true; setTimeout(() => { const b = ctx.v.vals.querySelector(`[data-k="${k}"]`); if (b) b.click(); }, 0); } },
-        { id: 'col', ic: 'palette', label: 'Color', hint: 'Color this circle', colour: { get: () => s.col[k] || null, set: x => def.setCol(ctx, k, x) } }];
-      if (s.ctr && k !== 'w' && s.parts.length === 2) acts.push({ id: 'move', ic: 'next', label: 'Move 1 counter here', hint: 'Or drag a counter into this part', dis: !this.canMove(s, k), why: 'The other part has no counters to move', run: () => this.move1(s, k) });
-      else acts.push({ id: 'ctr', ic: 'fill', label: s.ctr ? 'Hide the counters' : 'Show counters', hint: 'Counters show each number (up to 20)', dis: !s.ctr && !(Number.isInteger(n) && n <= 20 && n > 0), why: 'Counters show whole numbers up to 20', run: () => { s.ctr = !s.ctr; } });
-      return { title: NAME(k) + (hid ? ' (?)' : ': ' + txt(s, v)), acts };
-    },
-    factActs(ctx, i) {
-      const s = ctx.s; if (i >= facts(s).length) return null;
-      return { title: 'Fact ' + (i + 1), acts: [
-        { id: 'hidef', ic: 'eyeoff', label: 'Hide this fact', hint: 'It shows ? until you tap it', pri: true, close: true, run: () => { s.rev['f' + i] = false; s.all = false; } },
-        { id: 'allf', ic: 'eye', label: 'Show every fact', hint: 'Or tap each ?', run: () => { facts(s).forEach((_, j) => { s.rev['f' + j] = true; }); } }] };
-    },
-    tap(ctx, el, at) {
-      TK.closePops();
+    // a tap acts at once (no pop-up): a fact shows or hides; a circle's "?" shows; a circle is picked (its − / + under it)
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s;
       const c = el.closest && el.closest('[data-c]'), f = el.closest && el.closest('[data-fact]');
-      if (f) { const i = +f.dataset.fact; if (!ctx.shown('f' + i)) return ctx.act(() => { ctx.s.rev['f' + i] = true; }); return ctx.bubble(at, () => this.factActs(ctx, i)); }
-      if (c) { const k = c.dataset.c; ctx.sel = { k }; ctx.draw(); return ctx.bubble(at, () => this.acts(ctx, k)); }
+      if (f) { const i = +f.dataset.fact, on = ctx.shown('f' + i); return ctx.act(() => { s.rev['f' + i] = !on; if (on) s.all = false; }); }
+      if (c) { const k = c.dataset.c; if (this.hidden(ctx, k)) return ctx.act(() => { s.rev[k] = true; ctx.sel = { k }; }); ctx.sel = { k }; ctx.draw(); }
     },
     mount(ctx) {
       W1.gestures(ctx, {
@@ -141,17 +136,17 @@
     circAt(ctx, p) { const G = geo(ctx.s); if (Math.hypot(p[0] - G.cx, p[1] - G.wy) < G.wr) return 'w'; const i = G.xs.findIndex(x => Math.hypot(p[0] - x, p[1] - G.py) < G.pr + 10); return i >= 0 ? 'p' + i : null; },
     cC(ctx, k) { const G = geo(ctx.s); return k === 'w' ? P2S(ctx, G.cx, G.wy) : P2S(ctx, G.xs[+k.slice(1)], G.py); },
     help: [
-      { demo: 'tap', say: 'Tap a circle. A bubble shows what you can do with it.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 'p0')] }) },
-      { demo: 'field', say: 'Tap a ? to see the number. Tap a number at the top to change it.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f button')] }) },
+      { demo: 'tap', say: 'Tap a circle, then change it with − and + under the model.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 'p0')] }) },
+      { demo: 'field', say: 'Tap a ? to see the number.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 'w')] }) },
       { demo: 'drag', say: 'Show counters, then drag a counter into the other part.', show: ctx => ({ pts: [def.cC(ctx, 'p0'), def.cC(ctx, 'w'), def.cC(ctx, 'p1')] }) },
-      { demo: 'tap', say: 'Choose 4 facts or 8 facts at the top to see the fact family.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-facts="4"]')] }) },
+      { demo: 'tap', say: 'The gear has 4 facts or 8 facts: the fact family.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
     tips: ['Cover a part (Hide it) and ask: the whole is 10, one part is 6, what is the other part?',
       'Counters make the bond concrete: drag counters from one part to the other and watch the whole stay the same.',
       'The fact family uses the same three numbers: show the facts one at a time and ask for the next.',
       'Words work too (house: roof, door, window) for the PK-G1 idea of parts and a whole.'],
     coach: [
-      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.xs[0] - G.pr, G.py - G.pr, 2 * G.pr, 2 * G.pr); }, say: 'Tap a part to show, hide or change it.', side: 'right' },
+      { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.xs[0] - G.pr, G.py - G.pr, 2 * G.pr, 2 * G.pr); }, say: 'Tap a part, then use − and + under the model.', side: 'right' },
       { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.cx - G.wr, G.wy - G.wr, 2 * G.wr, 2 * G.wr); }, say: 'The whole is at the top: the parts make the whole.', side: 'right' },
       HELPBTN],
     facts, solved, geo,
