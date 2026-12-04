@@ -32,11 +32,18 @@ CSS = """
 .dboxes .db { display: inline-flex; align-items: center; justify-content: center; border: 1.4px solid #222; background: #fff;
   font: 700 calc(var(--bx) * .62) Andika, sans-serif; color: #c62828; width: var(--bx); height: var(--bx); box-sizing: border-box; }
 .dboxes .pu { font: 700 calc(var(--bx) * .6) Andika, sans-serif; line-height: 1; padding-bottom: .5mm; }
-.lch { display: flex; flex-wrap: nowrap; justify-content: center; gap: 9mm; margin: 4mm 0 1mm; }
-.lch .o { display: inline-flex; align-items: center; gap: 2mm; font: 700 16pt Andika, sans-serif; color: #111; white-space: nowrap; }
-.lch .o .L { display: inline-flex; align-items: center; justify-content: center; width: 8mm; height: 8mm; border-radius: 50%;
-  background: #1f5fa8; color: #fff; font: 700 11pt Lexend, sans-serif; }
-.lch .o.right { outline: 0.9mm solid #c62828; outline-offset: 1.2mm; border-radius: 5mm; }
+.lch { display: flex; flex-direction: column; align-items: flex-start; gap: 2.5mm; margin: 8mm 0 1mm 2mm; }
+.lch .o { display: inline-flex; align-items: center; gap: 4mm; font: 400 20pt Andika, sans-serif; color: #111; white-space: nowrap; padding: 0 3mm 0 0; }
+.L { display: inline-flex; align-items: center; justify-content: center; width: 9mm; height: 9mm; border-radius: 50%; flex: none;
+  border: 1.4px solid #1f4e8c; color: #1f4e8c; background: #fff; font: 700 11pt Lexend, sans-serif; }
+.lch .o.right, .pch .o.right { outline: 0.9mm solid #c62828; outline-offset: 1mm; border-radius: 6mm; }
+.pch { display: flex; flex-direction: column; gap: 3mm; margin: 3mm 0 1mm; }
+.pch .o { display: flex; align-items: center; gap: 4mm; }
+.pch .o .L { width: 12mm; height: 12mm; font-size: 14pt; border-color: #222; color: #555; }
+.pch .pbox { border: 1.6px solid #777; border-radius: 4mm; padding: 2mm 4mm; }
+.pch .pbox svg { display: block; max-height: 22mm; max-width: 100%; width: auto; }
+.dboxes .db { border-radius: 1.2mm; }
+.dboxes .pu { align-self: flex-end; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
 
@@ -68,11 +75,25 @@ def choices_html(q, key):
     """blue letter circles A, B, C, no box around the choice, in a row at the bottom of the card."""
     o = ''.join(f'<span class="o{" right" if key and c == q["answer"] else ""}"><span class="L">{"ABCDE"[i]}</span>{H.escape(c)}</span>'
                 for i, c in enumerate(q['choices']))
-    return f'<div class="lch">{o}</div>'
+    note = ''
+    if key and q.get('mistakes'):
+        note = '<div class="knote">' + '; '.join(f'{"ABCDE"[q["choices"].index(c)]} {H.escape(c)}: {H.escape(m)}' for c, m in q['mistakes'].items()) + '</div>'
+    return f'<div class="lch">{o}</div>{note}'
+
+
+def picchoices_html(q, key):
+    """PK picture choices: a letter circle beside each picture box, one per line (option 5)."""
+    import svg as _svg
+    M = sys.modules['defs.' + q['def_module']]; ns = dict(vars(M)); ns.setdefault('svg', _svg)
+    o = ''.join(f'<div class="o{" right" if key and c == q["answer"] else ""}"><span class="L">{"ABCDE"[i]}</span>'
+                f'<div class="pbox">{eval(e, ns)}</div></div>' for i, (c, e) in enumerate(zip(q['choices'], q['render']['picchoices'])))
+    return f'<div class="pch">{o}</div>'
 
 
 def work_for(q, grade, key):
     r = q.get('render') or {}
+    if r.get('picchoices'):
+        return picchoices_html(q, key)
     if r.get('incircle'):
         return f'<div class="knote">Answer: {H.escape(q["answer"])} (circled in the picture)</div>' if key else ''
     if q['kind'] == 'choice':
@@ -112,6 +133,7 @@ def build(t, L, d, key=False):
             ti = ST.to_test_item(it, n)
             w = work_for(q, g, key)
             if w is not None: ti['work'] = w; ti['_own'] = True
+            if (q.get('render') or {}).get('picchoices'): ti['wide'] = True
             cells.append(RT.item_cell(ti, n + 1, n, key, ' · '.join(q['ccss']) if key else '')); allits.append(ti); n += 1
         rs = RT.rows_of(cells, G_)
         if key and not all(x.get('_own') for x in allits): rs = [RT.fill_block(x, allits) for x in rs]

@@ -43,31 +43,31 @@ NEW = {
                     accept=['teddy', '2', 'the teddy'], read_aloud='Look at the teddy at the top. Find the same teddy. Circle it.',
                     picture='A teddy in a yellow box at the top; a ball, a teddy and a pencil in a row under it',
                     render=dict(svg="find_row('teddy', ['ball', 'teddy', 'pencil'], s=96, ts=110)", incircle=True)),
-    'count-5-1': dict(def_module='pk_represent_4_and_5', source_problem='Exit ticket 1',
+    'count-5-1': dict(mistakes={'3': 'skipped a counter', '5': 'counted the empty box'}, def_module='pk_represent_4_and_5', source_problem='Exit ticket 1',
                       prompt='How many counters? Circle the number.', kind='choice', choices=['3', '4', '5'], answer='4',
                       accept=['4', 'four'], read_aloud='Count the counters. How many counters? Circle the number.',
                       picture='A five frame with 4 red counters and 1 empty box', render=dict(svg='fiveframe(4, s=100)')),
-    'count-5-2': dict(def_module='pk_represent_4_and_5', source_problem='You Do 1',
+    'count-5-2': dict(mistakes={'3': 'skipped stars', '4': 'missed the last star'}, def_module='pk_represent_4_and_5', source_problem='You Do 1',
                       prompt='How many stars? Circle the number.', kind='choice', choices=['3', '4', '5'], answer='5',
                       accept=['5', 'five'], read_aloud='Count the stars. Touch each star. How many stars? Circle the number.',
                       picture='5 yellow stars in one straight row', render=dict(svg="line_of('star', 5, s=64, gap=16)")),
-    'count-10-1': dict(def_module='pk_represent_9_and_10', source_problem='Exit ticket 1',
+    'count-10-1': dict(mistakes={'8': 'skipped a counter', '10': 'counted the empty box'}, def_module='pk_represent_9_and_10', source_problem='Exit ticket 1',
                        prompt='How many counters? Circle the number.', kind='choice', choices=['8', '9', '10'], answer='9',
                        accept=['9', 'nine'], read_aloud='Count the counters on the ten frame. How many? Circle the number.',
                        picture='A ten frame with 9 red counters and 1 empty box', render=dict(svg='tenframe(9, s=62)')),
-    'count-10-2': dict(def_module='pk_represent_9_and_10', source_problem='You Do 1',
+    'count-10-2': dict(mistakes={'8': 'skipped balls', '9': 'missed the last ball'}, def_module='pk_represent_9_and_10', source_problem='You Do 1',
                        prompt='How many balls? Circle the number.', kind='choice', choices=['8', '9', '10'], answer='10',
                        accept=['10', 'ten'], read_aloud='Count the balls. Touch each ball. How many balls? Circle the number.',
                        picture='10 yellow balls in one straight row', render=dict(svg="line_of('ball', 10, s=48, gap=10)")),
-    'compare-10-1': dict(def_module='pk_compare_numbers_to_10', source_problem='Exit ticket 1',
+    'compare-10-1': dict(mistakes={'top': 'chose the shorter row'}, def_module='pk_compare_numbers_to_10', source_problem='Exit ticket 1',
                          prompt='Circle the row with more.', kind='choice', choices=['top', 'bottom'], answer='bottom',
                          accept=['bottom', 'the bottom row', '9'], read_aloud='Look at the 2 rows of apples. Which row has more? Circle it.',
-                         picture='2 rows of apples lined up one to one: 7 on top, 9 below', render=dict(svg="rows_match(7, 9, 'apple', 'apple', s=40, gap=10)")),
-    'compare-10-2': dict(def_module='pk_compare_numbers_to_10', source_problem='You Do 3',
+                         picture='2 rows of apples lined up one to one: 7 on top, 9 below', render=dict(svg=None, picchoices=["line_of('apple', 7, s=40, gap=10)", "line_of('apple', 9, s=40, gap=10)"])),
+    'compare-10-2': dict(mistakes={'6': 'chose the smaller number'}, def_module='pk_compare_numbers_to_10', source_problem='You Do 3',
                          prompt='Circle the bigger number.', kind='choice', choices=['6', '9'], answer='9',
                          accept=['9', 'nine'], read_aloud='Look at 6 and 9. Which number is bigger? Circle it.',
                          picture='No picture: the number cards 6 and 9', render=dict(svg=None)),
-    'count-20-1': dict(def_module='pk_build_numbers_beyond_10_14_20', source_problem='You Do 1',
+    'count-20-1': dict(mistakes={'13': 'missed 1 of the 4', '15': 'counted the full frame as 11'}, def_module='pk_build_numbers_beyond_10_14_20', source_problem='You Do 1',
                        prompt='How many counters? Circle the number.', kind='choice', choices=['13', '14', '15'], answer='14',
                        accept=['14', 'fourteen'], read_aloud='One ten frame is full. That is 10. Count on. How many counters? Circle the number.',
                        picture='2 ten frames: a full frame of 10 red counters and a frame with 4 blue counters', render=dict(svg='frames(14, s=50)')),
@@ -138,6 +138,13 @@ NEW = {
                             accept=['30000', '30,000', '30 thousand', 'thirty thousand'],
                             read_aloud='Look at the place value chart. Find the 3. What is the value of the 3 in 438,206? Write it.',
                             picture='A place value chart (HTh TTh Th | H T O) with the digits of 438,206', render=dict(svg="pvc(438206, C6, mode='digits')")),
+}
+
+# Picture choices (Tim, 4 Dec, DESIGN_RULES 2 / option 5): a letter circle beside each picture box, one per line.
+# A reused strand item whose 2 sets were drawn as one picture is split into its 2 sets here (same helper, same counts).
+RENDER_OVERRIDE = {
+    'CPV-PK-A1': dict(svg=None, picchoices=["row([('apple', None)] * 2, s=64, gap=18)", "row([('apple', None)] * 5, s=64, gap=18)"]),
+    'CPV-PK-B1': dict(svg=None, picchoices=["row([('apple', None)] * 5, s=64, gap=18)", "row([('apple', None)] * 1, s=64, gap=18)"]),
 }
 
 # ------------------------------------------------------------------ the preskill library
@@ -276,7 +283,7 @@ def make_item(pid, k, n, strand_items, steps):
         s = strand_items[k]
         it = dict(base, prompt=s['prompt'], form_prompt=s['gform']['prompt'], help=s['gform']['help'], read_aloud=s['read_aloud'],
                   kind=s['kind'], choices=s['choices'], answer=s['answer'], accept=s['accept'], ccss=s['ccss'], picture=s['picture'],
-                  render=s['render'], def_module=s['def_module'],
+                  render=RENDER_OVERRIDE.get(k, s['render']), def_module=s['def_module'],
                   source_lesson=dict(id=s['lesson_id'], title=s['source_title'], url='/lessons/' + s['source_lesson'] + '/', problem=s['source_problem']),
                   how=f'reused: strand item {k} (the same question as the strand assessment, Form {k.split("-")[2][0]})', reuse_of=k,
                   image=f'/lessons/tests/strand-{STRAND}/paper/{k}.png')
@@ -290,6 +297,9 @@ def make_item(pid, k, n, strand_items, steps):
                   source_lesson=dict(id=lid, title=st['title'], url='/lessons/' + st['step'] + '/', problem=s['source_problem']),
                   how='new: modeled on the source lesson problem, drawn with its own picture helper; numbers changed', reuse_of=None,
                   image=None)
+        if s.get('mistakes'): it['mistakes'] = s['mistakes']
+    if it['kind'] == 'choice':          # students may circle the letter (A, B, C) or the choice itself
+        it['accept'] = list(dict.fromkeys(it['accept'] + ['ABCDE'[it['choices'].index(it['answer'])]]))
     it['points'] = 1
     return it
 
