@@ -849,13 +849,13 @@
         "K.CC.C.6"
        ],
        "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 is even",
        "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
@@ -886,12 +886,11 @@
        "prompt": "2 here and 5 here. How many altogether?",
        "form_prompt": "2 here and 5 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 5 make 7.” “There are 7 altogether.”",
+       "answer": "7",
        "accept": [
-        "“2 and 5 make 7.” “There are 7 altogether.”",
-        "“2 and 5 make 7.” “there are 7 altogether.”"
+        "7"
        ],
        "paper_answer": "“2 and 5 make 7.” “There are 7 altogether.”",
        "answer_full": "“2 and 5 make 7.” “There are 7 altogether.”",
@@ -958,13 +957,13 @@
         "K.OA.A.4"
        ],
        "prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part.",
-       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. How many do you show? Type the number.",
+       "form_prompt": "1. Show 2 parts of 10. Say: “___ and ___ make 10.” 2. 8 and ___ make 10. Write the part. 8 and how many make 10? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "2",
        "accept": [
-        "10"
+        "2"
        ],
        "paper_answer": "any two parts that make 10",
        "answer_full": "any two parts that make 10 (for example 6 and 4); the other part of 8 is 2",
@@ -1028,13 +1027,13 @@
         "K.CC.A.2"
        ],
        "prompt": "Say what comes after 19. Say what comes after 29.",
-       "form_prompt": "Say what comes after 19. Say what comes after 29.",
+       "form_prompt": "Say what comes after 19. Say what comes after 29. What comes after 19? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "20 and 30",
+       "answer": "20",
        "accept": [
-        "20 and 30"
+        "20"
        ],
        "paper_answer": "20 and 30",
        "answer_full": "20 and 30",
@@ -1320,7 +1319,7 @@
         "K.CC.A.2"
        ],
        "prompt": "Circle the number that comes after 39.",
-       "form_prompt": "Circle the number that comes after 39. How many do you circle? Type the number.",
+       "form_prompt": "Circle the number that comes after 39. Which number comes after 39? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],

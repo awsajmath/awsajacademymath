@@ -418,13 +418,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1088,13 +1088,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1175,13 +1175,13 @@
        "review": false,
        "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the sphere: it rolls",
+       "answer": "1",
        "accept": [
-        "the sphere: it rolls"
+        "1"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",
@@ -1584,13 +1584,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1710,13 +1710,13 @@
        "review": false,
        "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the sphere: it rolls",
+       "answer": "1",
        "accept": [
-        "the sphere: it rolls"
+        "1"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",

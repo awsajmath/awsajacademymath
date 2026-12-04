@@ -165,12 +165,11 @@
        "prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7: “First there were 4",
+       "answer": "7",
        "accept": [
-        "7: “First there were 4",
-        "7: “first there were 4"
+        "7"
        ],
        "paper_answer": "7: “First there were 4",
        "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 altogether.”",
@@ -383,13 +382,13 @@
         "K.OA.A.2"
        ],
        "prompt": "There are 4 apples. Draw 2 more.",
-       "form_prompt": "There are 4 apples. Draw 2 more.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "There are 4 apples. Draw 2 more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 apples drawn: now there are 6",
+       "answer": "1",
        "accept": [
-        "2 apples drawn: now there are 6"
+        "1"
        ],
        "paper_answer": "2 apples drawn: now there are 6",
        "answer_full": "2 apples drawn: now there are 6",
@@ -488,13 +487,13 @@
         "K.OA.A.2"
        ],
        "prompt": "First 6. Now 8. Color yellow counters to make 8.",
-       "form_prompt": "First 6. Now 8. Color yellow counters to make 8.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "First 6. Now 8. Color yellow counters to make 8. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2 counters colored yellow: 2 were added",
+       "answer": "1",
        "accept": [
-        "2 counters colored yellow: 2 were added"
+        "1"
        ],
        "paper_answer": "2 counters colored yellow: 2 were added",
        "answer_full": "2 counters colored yellow: 2 were added",
@@ -523,13 +522,13 @@
         "K.OA.A.2"
        ],
        "prompt": "Draw an X on 1 apple. Circle how many are left.",
-       "form_prompt": "Draw an X on 1 apple. Circle how many are left. Which one? Type left, middle or right.",
+       "form_prompt": "Draw an X on 1 apple. Circle how many are left. How many are left? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "3",
        "accept": [
-        "left"
+        "3"
        ],
        "paper_answer": "X on 1 apple; 3 are left",
        "answer_full": "X on 1 apple; 3 are left (on the left)",

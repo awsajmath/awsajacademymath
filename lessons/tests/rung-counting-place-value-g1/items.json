@@ -337,9 +337,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": ">",
        "accept": [
-        "17"
+        ">"
        ],
        "paper_answer": "83 > 17",
        "answer_full": "83 > 17",
@@ -376,7 +376,8 @@
        "choices": [],
        "answer": "98, 99, 100, 101",
        "accept": [
-        "98, 99, 100, 101"
+        "98, 99, 100, 101",
+        "98; 99; 100; 101"
        ],
        "paper_answer": "98, 99, 100, 101",
        "answer_full": "98, 99, 100, 101",
@@ -449,7 +450,8 @@
        "choices": [],
        "answer": "6, 8, 10, 12, 14",
        "accept": [
-        "6, 8, 10, 12, 14"
+        "6, 8, 10, 12, 14",
+        "6; 8; 10; 12; 14"
        ],
        "paper_answer": "6, 8, 10, 12, 14",
        "answer_full": "6, 8, 10, 12, 14",
@@ -632,9 +634,9 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "17",
+       "answer": ">",
        "accept": [
-        "17"
+        ">"
        ],
        "paper_answer": "43 > 17",
        "answer_full": "43 > 17",

@@ -265,8 +265,8 @@
         "4.MD.B.4"
        ],
        "prompt": "Show the data on the line plot.",
-       "form_prompt": "Show the data on the line plot. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the data on the line plot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -403,7 +403,7 @@
         "4.MD.A.1"
        ],
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. What is the missing number? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -557,8 +557,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/8 − 2/8 = 4/8 inch",
+       "answer": "4/8",
        "accept": [
+        "4/8",
         "6/8 − 2/8 = 4/8 inch"
        ],
        "paper_answer": "6/8 − 2/8 = 4/8 inch",
@@ -690,7 +691,7 @@
         "4.MD.A.1"
        ],
        "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. How many do you complete? Type the number.",
+       "form_prompt": "Complete the table. What is the missing number? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],

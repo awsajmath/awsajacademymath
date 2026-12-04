@@ -325,13 +325,13 @@
         "1.G.A.3"
        ],
        "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Color 1 quarter. Write the fraction. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "1 part colored",
+       "answer": "1",
        "accept": [
-        "1 part colored"
+        "1"
        ],
        "paper_answer": "1 part colored",
        "answer_full": "1 part colored. 1 quarter.",
@@ -431,9 +431,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "/3",
+       "answer": "1/3",
        "accept": [
-        "/3"
+        "1/3",
+        "3"
        ],
        "paper_answer": "1/3",
        "answer_full": "1/3 (3 equal parts, 1 shaded)",
@@ -465,10 +466,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "any 3 parts colored; 3/4",
+       "answer": "3/4",
        "accept": [
-        "any 3 parts colored; 3/4",
-        "any 3 parts colored, 3/4"
+        "3/4"
        ],
        "paper_answer": "any 3 parts colored; 3/4",
        "answer_full": "any 3 parts colored; 3/4",

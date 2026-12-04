@@ -147,10 +147,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
-        "half past 6; 6:30",
-        "half past 6, 6:30"
+        "6; 6; 30",
+        "6, 6, 30"
        ],
        "paper_answer": "half past 6; 6:30",
        "answer_full": "half past 6; 6:30",
@@ -376,15 +376,17 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
        "prompt": "Write the time.",
        "form_prompt": "Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
-        "half past 9; 9:30",
-        "half past 9, 9:30"
+        "9; 9; 30",
+        "9, 9, 30"
        ],
        "paper_answer": "half past 9; 9:30",
        "answer_full": "half past 9; 9:30",
@@ -415,6 +417,8 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
        "prompt": "What time is it?",
        "form_prompt": "What time is it? It is half past ___ .",
        "form": "as on paper",
@@ -451,29 +455,30 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
        "prompt": "Circle the times you could be asleep.",
        "form_prompt": "Circle the times you could be asleep.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 2 at night",
-        "b) 2 in the day",
-        "c) half past 10 at night",
-        "d) half past 10 in the morning"
+        "2 at night",
+        "2 in the day",
+        "half past 10 at night",
+        "half past 10 in the morning"
        ],
-       "answer": "a) and c)",
+       "answer": "2 at night and half past 10 at night",
        "accept": [
-        "a) and c)",
-        "a",
-        "and c)"
+        "2 at night",
+        "half past 10 at night"
        ],
-       "paper_answer": "a) and c)",
-       "answer_full": "a) and c)",
+       "paper_answer": "2 at night and half past 10 at night",
+       "answer_full": "2 at night and half past 10 at night (2 in the day = mixes up day and night; half past 10 in the morning = mixes up morning and night)",
        "points": 1,
-       "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"a) 2 at night\", \"b) 2 in the day\", \"c) half past 10 at night\", \"d) half past 10 in the morning\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"a) 2 at night\", \"b) 2 in the day\", \"c) half past 10 at night\", \"d) half past 10 in the morning\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the times you could be asleep.\" Point to the picture. Read the choices: \"2 at night\", \"2 in the day\", \"half past 10 at night\", \"half past 10 in the morning\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 2 at night b) 2 in the day c) half past 10 at night d) half past 10 in the morning",
+       "answer_line": "A 2 at night B 2 in the day C half past 10 at night D half past 10 in the morning",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g1-time/paper/G1_MD_4-standard-post-3.png",
@@ -486,7 +491,12 @@
         "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "2 in the day": "mixes up day and night",
+        "half past 10 in the morning": "mixes up morning and night"
+       }
       },
       {
        "id": "G1_MD_4-standard-post-4",
@@ -494,6 +504,8 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
        "prompt": "How many hours in 1 day?",
        "form_prompt": "How many hours in 1 day? ___ hours",
        "form": "as on paper",
@@ -530,6 +542,8 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
        "prompt": "1 hour and 10 minutes. How many minutes?",
        "form_prompt": "1 hour and 10 minutes. How many minutes? ___ minutes",
        "form": "as on paper",
@@ -566,6 +580,8 @@
        "ccss": [
         "1.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "1.MD.B.3",
        "prompt": "85 minutes is 1 hour and how many minutes?",
        "form_prompt": "85 minutes is 1 hour and how many minutes? ___ minutes",
        "form": "as on paper",
@@ -664,10 +680,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
-        "half past 6; 6:30",
-        "half past 6, 6:30"
+        "6; 6; 30",
+        "6, 6, 30"
        ],
        "paper_answer": "half past 6; 6:30",
        "answer_full": "half past 6; 6:30",
@@ -784,10 +800,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
-        "half past 9; 9:30",
-        "half past 9, 9:30"
+        "9; 9; 30",
+        "9, 9, 30"
        ],
        "paper_answer": "half past 9; 9:30",
        "answer_full": "half past 9; 9:30",
@@ -953,10 +969,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 6; 6:30",
+       "answer": "6; 6; 30",
        "accept": [
-        "half past 6; 6:30",
-        "half past 6, 6:30"
+        "6; 6; 30",
+        "6, 6, 30"
        ],
        "paper_answer": "half past 6; 6:30",
        "answer_full": "half past 6; 6:30",
@@ -1073,10 +1089,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "half past 9; 9:30",
+       "answer": "9; 9; 30",
        "accept": [
-        "half past 9; 9:30",
-        "half past 9, 9:30"
+        "9; 9; 30",
+        "9, 9, 30"
        ],
        "paper_answer": "half past 9; 9:30",
        "answer_full": "half past 9; 9:30",

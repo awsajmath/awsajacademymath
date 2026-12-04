@@ -1,0 +1,86 @@
+[
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 3,
+"file": "content/1-g2-compare-numbers-to-1000-s3.png",
+"raw": true
+},
+{
+"lesson": "g4-roman-numerals-to-1000",
+"slide": 3,
+"file": "content/1-g4-roman-numerals-to-1000-s3.png",
+"raw": true
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 13,
+"file": "content/2-g2-compare-numbers-to-1000-s13.png",
+"raw": true
+},
+{
+"lesson": "g4-roman-numerals-to-1000",
+"slide": 13,
+"file": "content/2-g4-roman-numerals-to-1000-s13.png",
+"raw": true
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 11,
+"file": "content/3-g2-compare-numbers-to-1000-s11.png",
+"raw": true
+},
+{
+"lesson": "g4-kilograms-and-kilometres",
+"slide": 13,
+"file": "content/3-g4-kilograms-and-kilometres-s13.png",
+"raw": true
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 7,
+"file": "content/4-g2-compare-numbers-to-1000-s7.png",
+"raw": true
+},
+{
+"lesson": "g4-compare-volume",
+"slide": 19,
+"file": "content/4-g4-compare-volume-s19.png",
+"raw": true
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 4,
+"file": "content/5-g2-compare-numbers-to-1000-s4.png",
+"raw": true
+},
+{
+"lesson": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+"slide": 2,
+"file": "content/5-g3-divide-a-3-digit-number-by-a-1-digit-number-s2.png",
+"raw": true
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 4,
+"file": "content/6-g2-compare-numbers-to-1000-s4.png",
+"raw": true
+},
+{
+"lesson": "g5-divide-by-a-decimal",
+"slide": 2,
+"file": "content/6-g5-divide-by-a-decimal-s2.png",
+"raw": true
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 6,
+"file": "content/7-g2-compare-numbers-to-1000-s6.png",
+"raw": true
+},
+{
+"lesson": "g5-compare-and-order-any-integers",
+"slide": 8,
+"file": "content/7-g5-compare-and-order-any-integers-s8.png",
+"raw": true
+}
+]

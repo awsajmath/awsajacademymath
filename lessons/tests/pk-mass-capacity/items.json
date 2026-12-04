@@ -159,14 +159,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -306,12 +305,11 @@
        "prompt": "Count the cubes. Circle the number.",
        "form_prompt": "Count the cubes. Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "answer": "3",
        "accept": [
-        "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
-        "3: “the mass of the plum is 3 cubes.” heavier objects need more cubes"
+        "3"
        ],
        "paper_answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
        "answer_full": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes.",
@@ -566,13 +564,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -692,14 +690,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -801,13 +798,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -954,13 +951,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",
@@ -1080,14 +1077,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -1189,13 +1185,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right",
+       "answer": "1",
        "accept": [
-        "right"
+        "1"
        ],
        "paper_answer": "the glass colored blue right to the top",
        "answer_full": "the glass colored blue right to the top",
@@ -1342,13 +1338,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "1",
        "accept": [
-        "top"
+        "1"
        ],
        "paper_answer": "stones drawn up to the top of the jug",
        "answer_full": "stones drawn up to the top of the jug (about 2 more)",

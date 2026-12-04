@@ -389,9 +389,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -793,9 +793,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1053,6 +1053,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Circle all the colors with more than 8 cars.",
        "form_prompt": "Circle all the colors with more than 8 cars.",
        "form": "as on paper",
@@ -1063,17 +1065,18 @@
         "yellow",
         "red"
        ],
-       "answer": "red and white",
+       "answer": "white and red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
-       "paper_answer": "red and white",
-       "answer_full": "red and white",
+       "paper_answer": "white and red",
+       "answer_full": "white and red (blue = 7 cars: counted the half square as 2 cars (8), and 8 is not more than 8; yellow = 3 cars: counted the squares as cars, or circled every color)",
        "points": 1,
        "help": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "blue white yellow red",
+       "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-priority-post-1.png",
@@ -1086,7 +1089,12 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "blue": "7 cars: counted the half square as 2 cars (8), and 8 is not more than 8",
+        "yellow": "3 cars: counted the squares as cars, or circled every color"
+       }
       },
       {
        "id": "G2_MD_5-priority-post-2",
@@ -1094,14 +1102,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1130,6 +1140,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "1 circle = 10. How many circles show 60?",
        "form_prompt": "1 circle = 10. How many circles show 60? ___ circles",
        "form": "as on paper",
@@ -1169,6 +1181,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw 12 cars. 1 circle = 2 cars.",
        "form_prompt": "Draw 12 cars. 1 circle = 2 cars. How many do you draw? Type the number.",
        "form": "rephrased",
@@ -1205,6 +1219,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many children have a dog.",
        "form_prompt": "Find how many children have a dog. ___ children",
        "form": "as on paper",
@@ -1241,6 +1257,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Circle the pet with the fewest children.",
        "form_prompt": "Circle the pet with the fewest children.",
        "form": "as on paper",
@@ -1283,6 +1301,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Blue. 2 children chose blue.",
        "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1319,6 +1339,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many chose Dog?",
        "form_prompt": "How many chose Dog? ___ children",
        "form": "as on paper",
@@ -1519,9 +1541,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1704,6 +1726,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Circle all the colors with more than 8 cars.",
        "form_prompt": "Circle all the colors with more than 8 cars.",
        "form": "as on paper",
@@ -1714,17 +1738,18 @@
         "yellow",
         "red"
        ],
-       "answer": "red and white",
+       "answer": "white and red",
        "accept": [
-        "red and white"
+        "white",
+        "red"
        ],
-       "paper_answer": "red and white",
-       "answer_full": "red and white",
+       "paper_answer": "white and red",
+       "answer_full": "white and red (blue = 7 cars: counted the half square as 2 cars (8), and 8 is not more than 8; yellow = 3 cars: counted the squares as cars, or circled every color)",
        "points": 1,
        "help": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle all the colors with more than 8 cars.\" Point to the picture. Read the choices: \"blue\", \"white\", \"yellow\", \"red\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "blue white yellow red",
+       "answer_line": "A blue B white C yellow D red",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-statistics/paper/G2_MD_5-essential-post-1.png",
@@ -1737,7 +1762,12 @@
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true,
+       "mistakes": {
+        "blue": "7 cars: counted the half square as 2 cars (8), and 8 is not more than 8",
+        "yellow": "3 cars: counted the squares as cars, or circled every color"
+       }
       },
       {
        "id": "G2_MD_5-essential-post-2",
@@ -1745,14 +1775,16 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many more white cars than red cars.",
        "form_prompt": "Find how many more white cars than red cars. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12 − 10 = 2",
+       "answer": "2",
        "accept": [
-        "12 − 10 = 2"
+        "2"
        ],
        "paper_answer": "12 − 10 = 2 more",
        "answer_full": "12 − 10 = 2 more",
@@ -1781,6 +1813,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Find how many children have a dog.",
        "form_prompt": "Find how many children have a dog. ___ children",
        "form": "as on paper",
@@ -1817,6 +1851,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Circle the pet with the fewest children.",
        "form_prompt": "Circle the pet with the fewest children.",
        "form": "as on paper",
@@ -1859,6 +1895,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "Draw the bar for Blue. 2 children chose blue.",
        "form_prompt": "Draw the bar for Blue. 2 children chose blue. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1895,6 +1933,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
        "prompt": "How many chose Dog?",
        "form_prompt": "How many chose Dog? ___ children",
        "form": "as on paper",

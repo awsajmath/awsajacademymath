@@ -251,7 +251,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -288,13 +288,13 @@
         "K.CC.B.5"
        ],
        "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
-       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom.",
+       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "5",
        "accept": [
-        "top"
+        "5"
        ],
        "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
        "answer_full": "7: top row 5 and 2 below; the full top row is 5",
@@ -325,13 +325,13 @@
         "K.CC.B.4"
        ],
        "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 is even",
        "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
@@ -361,14 +361,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Point to the double.",
-       "form_prompt": "Point to the double.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to the double. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 3 and 3 domino; double 4 is 8",
+       "answer": "1",
        "accept": [
-        "the 3 and 3 domino; double 4 is 8",
-        "the 3 and 3 domino, double 4 is 8"
+        "1"
        ],
        "paper_answer": "the 3 and 3 domino; double 4 is 8",
        "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
@@ -401,12 +400,11 @@
        "prompt": "2 here and 3 here. How many altogether?",
        "form_prompt": "2 here and 3 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "answer": "5",
        "accept": [
-        "“2 and 3 make 5.” “There are 5 altogether.”",
-        "“2 and 3 make 5.” “there are 5 altogether.”"
+        "5"
        ],
        "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
        "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
@@ -440,13 +438,13 @@
         "K.OA.A.3"
        ],
        "prompt": "Say the parts and the whole. Then show 7 a different way.",
-       "form_prompt": "Say the parts and the whole. Then show 7 a different way.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Say the parts and the whole. Then show 7 a different way. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“6 is a part and 1 is a part",
+       "answer": "1",
        "accept": [
-        "“6 is a part and 1 is a part"
+        "1"
        ],
        "paper_answer": "“6 is a part and 1 is a part",
        "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
@@ -485,13 +483,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -634,12 +632,11 @@
        "prompt": "2 here and 4 here. How many altogether?",
        "form_prompt": "2 here and 4 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "answer": "6",
        "accept": [
-        "“2 and 4 make 6.” “There are 6 altogether.”",
-        "“2 and 4 make 6.” “there are 6 altogether.”"
+        "6"
        ],
        "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
        "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
@@ -933,7 +930,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -970,13 +967,13 @@
         "K.CC.B.5"
        ],
        "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
-       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom.",
+       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "5",
        "accept": [
-        "top"
+        "5"
        ],
        "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
        "answer_full": "7: top row 5 and 2 below; the full top row is 5",
@@ -1007,13 +1004,13 @@
         "K.CC.B.4"
        ],
        "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 is even",
        "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
@@ -1043,14 +1040,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Point to the double.",
-       "form_prompt": "Point to the double.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to the double. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 3 and 3 domino; double 4 is 8",
+       "answer": "1",
        "accept": [
-        "the 3 and 3 domino; double 4 is 8",
-        "the 3 and 3 domino, double 4 is 8"
+        "1"
        ],
        "paper_answer": "the 3 and 3 domino; double 4 is 8",
        "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
@@ -1083,12 +1079,11 @@
        "prompt": "2 here and 3 here. How many altogether?",
        "form_prompt": "2 here and 3 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "answer": "5",
        "accept": [
-        "“2 and 3 make 5.” “There are 5 altogether.”",
-        "“2 and 3 make 5.” “there are 5 altogether.”"
+        "5"
        ],
        "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
        "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
@@ -1122,13 +1117,13 @@
         "K.OA.A.3"
        ],
        "prompt": "Say the parts and the whole. Then show 7 a different way.",
-       "form_prompt": "Say the parts and the whole. Then show 7 a different way.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Say the parts and the whole. Then show 7 a different way. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“6 is a part and 1 is a part",
+       "answer": "1",
        "accept": [
-        "“6 is a part and 1 is a part"
+        "1"
        ],
        "paper_answer": "“6 is a part and 1 is a part",
        "answer_full": "“6 is a part and 1 is a part. The whole is 7.” A different way: for example 4 and 3, or 5 and 2",
@@ -1167,13 +1162,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -1316,12 +1311,11 @@
        "prompt": "2 here and 4 here. How many altogether?",
        "form_prompt": "2 here and 4 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "answer": "6",
        "accept": [
-        "“2 and 4 make 6.” “There are 6 altogether.”",
-        "“2 and 4 make 6.” “there are 6 altogether.”"
+        "6"
        ],
        "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
        "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",
@@ -1584,7 +1578,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1621,13 +1615,13 @@
         "K.CC.B.5"
        ],
        "prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row.",
-       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. Which one? Type top or bottom.",
+       "form_prompt": "1. Build 7 on the ten frame. 2. Find how many in the top row. How many are in the top row? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "top",
+       "answer": "5",
        "accept": [
-        "top"
+        "5"
        ],
        "paper_answer": "7: top row 5 and 2 below; the full top row is 5",
        "answer_full": "7: top row 5 and 2 below; the full top row is 5",
@@ -1694,13 +1688,13 @@
         "K.CC.B.4"
        ],
        "prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even.",
-       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. How many do you make? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Make pairs. Circle odd or even. 2. Add 1 more. Say odd or even. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
        "paper_answer": "6 is even",
        "answer_full": "6 is even (3 pairs, everyone has a partner); 7 is odd (one left over)",
@@ -1730,14 +1724,13 @@
         "K.OA.A.1"
        ],
        "prompt": "Point to the double.",
-       "form_prompt": "Point to the double.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to the double. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 3 and 3 domino; double 4 is 8",
+       "answer": "1",
        "accept": [
-        "the 3 and 3 domino; double 4 is 8",
-        "the 3 and 3 domino, double 4 is 8"
+        "1"
        ],
        "paper_answer": "the 3 and 3 domino; double 4 is 8",
        "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
@@ -1770,12 +1763,11 @@
        "prompt": "2 here and 3 here. How many altogether?",
        "form_prompt": "2 here and 3 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 3 make 5.” “There are 5 altogether.”",
+       "answer": "5",
        "accept": [
-        "“2 and 3 make 5.” “There are 5 altogether.”",
-        "“2 and 3 make 5.” “there are 5 altogether.”"
+        "5"
        ],
        "paper_answer": "“2 and 3 make 5.” “There are 5 altogether.”",
        "answer_full": "“2 and 3 make 5.” “There are 5 altogether.”",
@@ -1817,13 +1809,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -2002,12 +1994,11 @@
        "prompt": "2 here and 4 here. How many altogether?",
        "form_prompt": "2 here and 4 here. How many altogether?",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "“2 and 4 make 6.” “There are 6 altogether.”",
+       "answer": "6",
        "accept": [
-        "“2 and 4 make 6.” “There are 6 altogether.”",
-        "“2 and 4 make 6.” “there are 6 altogether.”"
+        "6"
        ],
        "paper_answer": "“2 and 4 make 6.” “There are 6 altogether.”",
        "answer_full": "“2 and 4 make 6.” “There are 6 altogether.”",

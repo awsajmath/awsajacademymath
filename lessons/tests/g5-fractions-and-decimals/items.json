@@ -86,9 +86,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8/10",
+       "answer": "8/10; 8/100",
        "accept": [
-        "8/10"
+        "8/10; 8/100",
+        "8/10, 8/100"
        ],
        "paper_answer": "8/10",
        "answer_full": "8/10. 8/100.",
@@ -126,9 +127,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53/100 = 0.53",
+       "answer": "53/100; 0.53",
        "accept": [
-        "53/100 = 0.53"
+        "53/100; 0.53",
+        "53/100, 0.53"
        ],
        "paper_answer": "53/100 = 0.53",
        "answer_full": "53/100 = 0.53",
@@ -165,9 +167,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/9",
+       "answer": "3/9; 6/10",
        "accept": [
-        "3/9"
+        "3/9; 6/10",
+        "3/9, 6/10"
        ],
        "paper_answer": "3/9",
        "answer_full": "3/9. 6/10.",
@@ -249,9 +252,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6/10",
+       "answer": "6/10; 6/100",
        "accept": [
-        "6/10"
+        "6/10; 6/100",
+        "6/10, 6/100"
        ],
        "paper_answer": "6/10",
        "answer_full": "6/10. 6/100.",
@@ -289,9 +293,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "13/100 = 0.13",
+       "answer": "13/100; 0.13",
        "accept": [
-        "13/100 = 0.13"
+        "13/100; 0.13",
+        "13/100, 0.13"
        ],
        "paper_answer": "13/100 = 0.13",
        "answer_full": "13/100 = 0.13",
@@ -328,9 +333,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -458,9 +464,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8/10",
+       "answer": "8/10; 8/100",
        "accept": [
-        "8/10"
+        "8/10; 8/100",
+        "8/10, 8/100"
        ],
        "paper_answer": "8/10",
        "answer_full": "8/10. 8/100.",
@@ -498,9 +505,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53/100 = 0.53",
+       "answer": "53/100; 0.53",
        "accept": [
-        "53/100 = 0.53"
+        "53/100; 0.53",
+        "53/100, 0.53"
        ],
        "paper_answer": "53/100 = 0.53",
        "answer_full": "53/100 = 0.53",
@@ -537,9 +545,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/9",
+       "answer": "3/9; 6/10",
        "accept": [
-        "3/9"
+        "3/9; 6/10",
+        "3/9, 6/10"
        ],
        "paper_answer": "3/9",
        "answer_full": "3/9. 6/10.",
@@ -621,9 +630,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6/10",
+       "answer": "6/10; 6/100",
        "accept": [
-        "6/10"
+        "6/10; 6/100",
+        "6/10, 6/100"
        ],
        "paper_answer": "6/10",
        "answer_full": "6/10. 6/100.",
@@ -661,9 +671,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "13/100 = 0.13",
+       "answer": "13/100; 0.13",
        "accept": [
-        "13/100 = 0.13"
+        "13/100; 0.13",
+        "13/100, 0.13"
        ],
        "paper_answer": "13/100 = 0.13",
        "answer_full": "13/100 = 0.13",
@@ -700,9 +711,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",
@@ -830,9 +842,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8/10",
+       "answer": "8/10; 8/100",
        "accept": [
-        "8/10"
+        "8/10; 8/100",
+        "8/10, 8/100"
        ],
        "paper_answer": "8/10",
        "answer_full": "8/10. 8/100.",
@@ -870,9 +883,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53/100 = 0.53",
+       "answer": "53/100; 0.53",
        "accept": [
-        "53/100 = 0.53"
+        "53/100; 0.53",
+        "53/100, 0.53"
        ],
        "paper_answer": "53/100 = 0.53",
        "answer_full": "53/100 = 0.53",
@@ -909,9 +923,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3/9",
+       "answer": "3/9; 6/10",
        "accept": [
-        "3/9"
+        "3/9; 6/10",
+        "3/9, 6/10"
        ],
        "paper_answer": "3/9",
        "answer_full": "3/9. 6/10.",
@@ -993,9 +1008,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6/10",
+       "answer": "6/10; 6/100",
        "accept": [
-        "6/10"
+        "6/10; 6/100",
+        "6/10, 6/100"
        ],
        "paper_answer": "6/10",
        "answer_full": "6/10. 6/100.",
@@ -1033,9 +1049,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "13/100 = 0.13",
+       "answer": "13/100; 0.13",
        "accept": [
-        "13/100 = 0.13"
+        "13/100; 0.13",
+        "13/100, 0.13"
        ],
        "paper_answer": "13/100 = 0.13",
        "answer_full": "13/100 = 0.13",
@@ -1072,9 +1089,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4/9",
+       "answer": "4/9; 5/10",
        "accept": [
-        "4/9"
+        "4/9; 5/10",
+        "4/9, 5/10"
        ],
        "paper_answer": "4/9",
        "answer_full": "4/9. 5/10.",

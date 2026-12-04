@@ -359,8 +359,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
+       "answer": "322",
        "accept": [
+        "322",
         "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322"
        ],
        "paper_answer": "23 × 4 = 92, 23 × 10 = 230, 92 + 230 = 322",
@@ -464,7 +465,8 @@
        "choices": [],
        "answer": "15, 21, 27, 33",
        "accept": [
-        "15, 21, 27, 33"
+        "15, 21, 27, 33",
+        "15; 21; 27; 33"
        ],
        "paper_answer": "15, 21, 27, 33",
        "answer_full": "15, 21, 27, 33",
@@ -534,10 +536,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "42 ÷ 6 = 7",
        "answer_full": "42 ÷ 6 = 7. 42 is 7 times as many as 6.",
@@ -574,10 +576,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24; 168",
+       "answer": "168; 168",
        "accept": [
-        "24; 168",
-        "24, 168"
+        "168; 168",
+        "168, 168"
        ],
        "paper_answer": "24 × 7 = 168 eggs",
        "answer_full": "24 × 7 = 168 eggs",
@@ -759,9 +761,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "34",
+       "answer": "Subtract 4",
        "accept": [
-        "34"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 34",
@@ -831,10 +838,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4.; 4",
+       "answer": "4; 4",
        "accept": [
-        "4.; 4",
-        "4., 4"
+        "4; 4",
+        "4, 4"
        ],
        "paper_answer": "12 ÷ 3 = 4",
        "answer_full": "12 ÷ 3 = 4. 12 is 4 times as many as 3.",
@@ -871,10 +878,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "96; 24",
+       "answer": "24; 24",
        "accept": [
-        "96; 24",
-        "96, 24"
+        "24; 24",
+        "24, 24"
        ],
        "paper_answer": "96 ÷ 4 = 24 stickers",
        "answer_full": "96 ÷ 4 = 24 stickers",

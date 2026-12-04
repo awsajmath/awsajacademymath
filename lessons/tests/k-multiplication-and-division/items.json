@@ -232,10 +232,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10.; 10",
+       "answer": "10; 10",
        "accept": [
-        "10.; 10",
-        "10., 10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "5 + 5 = 10",
        "answer_full": "5 + 5 = 10. Double 5 is 10.",
@@ -688,7 +688,8 @@
        "choices": [],
        "answer": "50, 30, 10",
        "accept": [
-        "50, 30, 10"
+        "50, 30, 10",
+        "50; 30; 10"
        ],
        "paper_answer": "50, 30, 10",
        "answer_full": "50, 30, 10",
@@ -986,7 +987,8 @@
        "choices": [],
        "answer": "50, 30, 10",
        "accept": [
-        "50, 30, 10"
+        "50, 30, 10",
+        "50; 30; 10"
        ],
        "paper_answer": "50, 30, 10",
        "answer_full": "50, 30, 10",

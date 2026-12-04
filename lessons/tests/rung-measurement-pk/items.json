@@ -299,14 +299,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -343,8 +342,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any shirt named: stripy, spotty or flower pattern",
-       "answer_full": "any shirt named: stripy, spotty or flower pattern",
+       "paper_answer": "any shirt named: striped, spotted or flower pattern",
+       "answer_full": "any shirt named: striped, spotted or flower pattern",
        "points": 1,
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -370,14 +369,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -407,12 +405,11 @@
        "prompt": "Count the cubes. Circle the number.",
        "form_prompt": "Count the cubes. Circle the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
+       "answer": "3",
        "accept": [
-        "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
-        "3: “the mass of the plum is 3 cubes.” heavier objects need more cubes"
+        "3"
        ],
        "paper_answer": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes",
        "answer_full": "3: “The mass of the plum is 3 cubes.” Heavier objects need more cubes.",
@@ -440,14 +437,13 @@
         "K.MD.A.1"
        ],
        "prompt": "Point to the long one. Point to the short one.",
-       "form_prompt": "Point to the long one. Point to the short one.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Point to the long one. Point to the short one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The scarf is long",
+       "answer": "1",
        "accept": [
-        "“The scarf is long",
-        "“the scarf is long"
+        "1"
        ],
        "paper_answer": "“The scarf is long",
        "answer_full": "“The scarf is long. The clip is short.” Then makes a dough worm long.",
@@ -552,8 +548,8 @@
         "K.MD.A.2",
         "K.MD.A.1"
        ],
-       "prompt": "Circle the spotty T-shirt.",
-       "form_prompt": "Circle the spotty T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the spotted T-shirt.",
+       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -561,11 +557,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotty T-shirt",
-       "answer_full": "the spotty T-shirt (middle)",
+       "paper_answer": "the spotted T-shirt",
+       "answer_full": "the spotted T-shirt (middle)",
        "points": 1,
-       "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/paper/RUNG_measurement_PK-rung-post-2.png",

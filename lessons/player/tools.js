@@ -96,7 +96,7 @@
   const WHOLE = '#1F5FA8';
   const wholeTag = (cx, cy) => `<g class="tk-whole-tag" pointer-events="none"><rect x="${cx - 52}" y="${cy - 14}" width="104" height="28" rx="14" fill="${WHOLE}"/>` +
     `<text x="${cx}" y="${cy + 1}" font-size="18" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central" ${FONT}>1 whole</text></g>`;
-  // a ring box round x, y, w, h (pad outside it); the tag sits on the ring's top edge (tagX: its centre, default the box's right end)
+  // a ring box round x, y, w, h (pad outside it); the tag sits on the ring's top edge (tagX: its center, default the box's right end)
   const wholeRing = (x, y, w, h, pad = 12, tagX) => `<rect class="tk-whole" x="${x - pad}" y="${y - pad}" width="${w + 2 * pad}" height="${h + 2 * pad}" rx="${pad + 6}" fill="none" stroke="${WHOLE}" stroke-width="5" pointer-events="none"/>` +
     wholeTag(tagX != null ? tagX : x + w - 52, y - pad);
   const wholeCircle = (cx, cy, r, pad = 10) => `<circle class="tk-whole" cx="${cx}" cy="${cy}" r="${r + pad}" fill="none" stroke="${WHOLE}" stroke-width="5" pointer-events="none"/>` + wholeTag(cx, cy - r - pad);

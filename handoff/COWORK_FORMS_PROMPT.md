@@ -2,7 +2,7 @@ You are helping me, the curriculum lead, build the Google Forms for our 2026-27 
 
 ## What to build
 1. Read the list of Forms to make: https://awsaj-math.tjm-my-worker.workers.dev/lessons/tests/forms-manifest.json
-   - It lists 142 Forms: 14 strand assessments, 43 rung assessments and 85 unit assessments, with 3,974 questions in all.
+   - It lists 142 Forms: 14 strand assessments, 43 rung assessments and 85 unit assessments, with 3,994 questions in all.
    - Each entry has the Form title, its type, and an `items_json` link.
    - That link holds the questions: blank items and answer keys only, with no student data.
 2. Make one Google Form per manifest entry, using the entry's `form` value as the title:
@@ -21,7 +21,9 @@ You are helping me, the curriculum lead, build the Google Forms for our 2026-27 
 4. **Each assessment question**, from its item in items.json:
    - First an image item showing `image`. Add the GitHub address in front of it: https://raw.githubusercontent.com/timjmills/awsajacademymath/main/ + image (the cut-outs are kept on GitHub and are not on the live site, Tim 4 Dec). This is a cut-out of the actual paper question, so students see exactly what is on paper.
    - Then the question, titled "<n>. <form_prompt>", with `help` as its help text (it is also the read-aloud line).
-   - `kind` "choice": a multiple choice item with `choices`. Mark the one(s) in `accept` correct and give it `points`.
+   - `kind` "choice": a multiple choice item with `choices`. Mark the one in `accept` correct and give it `points`.
+   - `kind` "choice" with `"multi": true` ("Circle all ..." questions): a **checkbox** item with `choices`, not a multiple choice item. Mark **every** value in `accept` correct (each is exactly one of the choices); the student must tick all of them and no others to get the `points`.
+   - `mistakes` (on some choice items) names the common mistake behind each wrong choice. It is for the teacher's key only: do not show it on the Form.
    - `kind` number, text, measure, time, fraction or money: a short-answer item worth `points`. Apps Script cannot set correct answers on short-answer items. Do not try; the Router scores these from `accept` with the `normalize` rules at the top of each items.json.
    - `form` "paper" or `scoring` "teacher": the teacher marks these. Make a multiple choice item "Teacher: Right / Wrong / Not answered" with the help text "The teacher marks this one from the paper or by watching."
 5. **Settings on every Form:**

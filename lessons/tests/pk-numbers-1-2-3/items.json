@@ -216,13 +216,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Look at the dots. Show how many on your fingers.",
-       "form_prompt": "Look at the dots. Show how many on your fingers.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Look at the dots. Show how many on your fingers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3, shows 3 fingers without counting each dot",
+       "answer": "1",
        "accept": [
-        "3, shows 3 fingers without counting each dot"
+        "1"
        ],
        "paper_answer": "3, shows 3 fingers without counting each dot",
        "answer_full": "3, shows 3 fingers without counting each dot",
@@ -289,7 +289,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -325,7 +325,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -552,13 +552,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -813,13 +813,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Look at the dots. Show how many on your fingers.",
-       "form_prompt": "Look at the dots. Show how many on your fingers.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Look at the dots. Show how many on your fingers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3, shows 3 fingers without counting each dot",
+       "answer": "1",
        "accept": [
-        "3, shows 3 fingers without counting each dot"
+        "1"
        ],
        "paper_answer": "3, shows 3 fingers without counting each dot",
        "answer_full": "3, shows 3 fingers without counting each dot",
@@ -886,7 +886,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -922,7 +922,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1149,13 +1149,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",
@@ -1410,13 +1410,13 @@
         "K.CC.B.5"
        ],
        "prompt": "Look at the dots. Show how many on your fingers.",
-       "form_prompt": "Look at the dots. Show how many on your fingers.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Look at the dots. Show how many on your fingers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "3, shows 3 fingers without counting each dot",
+       "answer": "1",
        "accept": [
-        "3, shows 3 fingers without counting each dot"
+        "1"
        ],
        "paper_answer": "3, shows 3 fingers without counting each dot",
        "answer_full": "3, shows 3 fingers without counting each dot",
@@ -1483,7 +1483,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Put 1 more counter. Point to how many now on the track.",
-       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+       "form_prompt": "Put 1 more counter. Point to how many now on the track. How many counters are there now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1519,7 +1519,7 @@
         "K.CC.B.4"
        ],
        "prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3?",
-       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many do you show? Type the number.",
+       "form_prompt": "Show me 5 fingers. Fold 1 down. How many? Which number is before 3? How many fingers are up now? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1746,13 +1746,13 @@
         "K.CC.B.4"
        ],
        "prompt": "Cross out 1 balloon.",
-       "form_prompt": "Cross out 1 balloon. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Cross out 1 balloon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "left",
+       "answer": "1",
        "accept": [
-        "left"
+        "1"
        ],
        "paper_answer": "1 balloon crossed out; 2 balloons left",
        "answer_full": "1 balloon crossed out; 2 balloons left",

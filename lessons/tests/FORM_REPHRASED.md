@@ -354,23 +354,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-fractions-b | essential-post 4 | Jump 3 times. Each jump is 3/5. Write a mixed number. | Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them. | 9/5 = 1 4/5 |
 | g4-fractions-b | essential-post 7 | Find 4/5 of 40. | Find 4/5 of 40. 40 ÷ 5 = (a) ___ 4/5 of 40 = (b) ___ Type the answers in order, with a ; between them. | 8; 32 |
 | g4-multiplication-and-division-a | standard-pre 2 | Look at the array. Complete. | Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them. | 3; 5; 3; 5 |
-| g4-multiplication-and-division-a | standard-pre 6 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
-| g4-multiplication-and-division-a | standard-pre 7 | How many times as many? | How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 7.; 7 |
-| g4-multiplication-and-division-a | standard-pre 8 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
+| g4-multiplication-and-division-a | standard-pre 7 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
+| g4-multiplication-and-division-a | standard-pre 8 | How many times as many? | How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 7.; 7 |
+| g4-multiplication-and-division-a | standard-pre 9 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
 | g4-multiplication-and-division-a | standard-post 6 | 30 = 5 × 6. Write two sentences. | 30 = 5 × 6. Write two sentences. 30 is (a) ___ times as many as 6. 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 6 |
 | g4-multiplication-and-division-a | standard-post 7 | How many times as many? | How many times as many? 30 ÷ 5 = (a) ___ 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 6.; 6 |
 | g4-multiplication-and-division-a | standard-post 8 | 17 children. A tent sleeps 3. How many tents are needed? | 17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them. | 17 ÷ 3 = 5 r 2 |
 | g4-multiplication-and-division-a | priority-pre 2 | Look at the array. Complete. | Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them. | 3; 5; 3; 5 |
-| g4-multiplication-and-division-a | priority-pre 6 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
-| g4-multiplication-and-division-a | priority-pre 7 | How many times as many? | How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 7.; 7 |
-| g4-multiplication-and-division-a | priority-pre 8 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
+| g4-multiplication-and-division-a | priority-pre 7 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
+| g4-multiplication-and-division-a | priority-pre 8 | How many times as many? | How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 7.; 7 |
+| g4-multiplication-and-division-a | priority-pre 9 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
 | g4-multiplication-and-division-a | priority-post 6 | 30 = 5 × 6. Write two sentences. | 30 = 5 × 6. Write two sentences. 30 is (a) ___ times as many as 6. 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 6 |
 | g4-multiplication-and-division-a | priority-post 7 | How many times as many? | How many times as many? 30 ÷ 5 = (a) ___ 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 6.; 6 |
 | g4-multiplication-and-division-a | priority-post 8 | 17 children. A tent sleeps 3. How many tents are needed? | 17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them. | 17 ÷ 3 = 5 r 2 |
 | g4-multiplication-and-division-a | essential-pre 3 | Is 14 a prime number? | Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them. | 1; 2; 7; 14 |
-| g4-multiplication-and-division-a | essential-pre 6 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
-| g4-multiplication-and-division-a | essential-pre 7 | How many times as many? | How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 7.; 7 |
-| g4-multiplication-and-division-a | essential-pre 8 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
+| g4-multiplication-and-division-a | essential-pre 7 | 40 = 5 × 8. Write two sentences. | 40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 8 |
+| g4-multiplication-and-division-a | essential-pre 8 | How many times as many? | How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them. | 7.; 7 |
+| g4-multiplication-and-division-a | essential-pre 9 | 22 eggs. A box holds 6. How many full boxes? | 22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them. | 22 ÷ 6 = 3 r 4 |
 | g4-multiplication-and-division-a | essential-post 6 | 30 = 5 × 6. Write two sentences. | 30 = 5 × 6. Write two sentences. 30 is (a) ___ times as many as 6. 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 6 |
 | g4-multiplication-and-division-a | essential-post 7 | How many times as many? | How many times as many? 30 ÷ 5 = (a) ___ 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 6.; 6 |
 | g4-multiplication-and-division-a | essential-post 8 | 17 children. A tent sleeps 3. How many tents are needed? | 17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them. | 17 ÷ 3 = 5 r 2 |
@@ -765,8 +765,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-g4 | rung-pre 8 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 42; 4 |
 | rung-geometry-g4 | rung-post 6 | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. | A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them. | 8; ; 32 |
 | rung-geometry-g4 | rung-post 8 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 22; 7 |
-| rung-geometry-g5 | rung-pre 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 7; 0 |
-| rung-geometry-g5 | rung-post 1 | These points are on an axis. Write their coordinates. | These points are on an axis. Write their coordinates. D ( (a) ___ , (b) ___ ) E ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them. | 0; 9; 4; 0 |
+| rung-geometry-g5 | rung-pre 2 | A point is on the y-axis, 8 up. Write its coordinates. | A point is on the y-axis, 8 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 8 |
+| rung-geometry-g5 | rung-post 2 | A point is on the y-axis, 5 up. Write its coordinates. | A point is on the y-axis, 5 up. Write its coordinates. ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | 0; 5 |
 | rung-geometry-k | rung-post 2 | Draw a square to the right of the star. | Draw a square to the right of the star. Which one? Type left, middle or right. | right |
 | rung-geometry-pk | rung-pre 1 | Circle what we do at night. | Circle what we do at night. Which one? Type first, second or third. | first |
 | rung-geometry-pk | rung-pre 4 | 1. Show the same pattern. 2. Show the next 2. | 1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number. | 2 |
@@ -1098,23 +1098,23 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | k-position-and-direction | essential-pre 6 | Draw a square below the triangle. | a square under the triangle |
 | k-shape | standard-pre 1 | Circle the cylinder. | B |
 | k-shape | standard-pre 2 | Circle the odd one out. | the cylinder |
-| k-shape | standard-pre 4 | Sort the shapes. Write the letters. | triangles: A, D |
-| k-shape | standard-pre 5 | Draw the next 2 shapes. | circle, circle |
+| k-shape | standard-pre 5 | Sort the shapes. Write the letters. | triangles: A, D |
+| k-shape | standard-pre 6 | Draw the next 2 shapes. | circle, circle |
 | k-shape | standard-post 1 | Circle the cubes. | A and C |
 | k-shape | standard-post 2 | Sort the shapes. Write the letters in the hoops. | spheres: A, C |
 | k-shape | standard-post 3 | Circle the triangles. | B and C |
 | k-shape | standard-post 6 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
 | k-shape | priority-pre 1 | Circle the cylinder. | B |
 | k-shape | priority-pre 2 | Circle the odd one out. | the cylinder |
-| k-shape | priority-pre 4 | Sort the shapes. Write the letters. | triangles: A, D |
+| k-shape | priority-pre 5 | Sort the shapes. Write the letters. | triangles: A, D |
 | k-shape | priority-post 1 | Circle the cubes. | A and C |
 | k-shape | priority-post 2 | Sort the shapes. Write the letters in the hoops. | spheres: A, C |
 | k-shape | priority-post 3 | Circle the triangles. | B and C |
 | k-shape | priority-post 5 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
 | k-shape | essential-pre 1 | Circle the cylinder. | B |
 | k-shape | essential-pre 2 | Circle the cubes. | A and C |
-| k-shape | essential-pre 4 | Circle the triangles. | B and C |
-| k-shape | essential-pre 6 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
+| k-shape | essential-pre 5 | Circle the triangles. | B and C |
+| k-shape | essential-pre 8 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |
 | k-shape | essential-post 1 | Circle the cone. | B |
 | k-shape | essential-post 2 | Color the flat shapes blue. Color the solid shapes red. | blue: A, C, E |
 | k-shape | essential-post 6 | Complete the triangle. Draw the last side. | a line along the dashed side |
@@ -1411,10 +1411,10 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-geometry-g4 | rung-post 1 | Draw a line segment from R to S. | A straight segment from R to S, no arrows |
 | rung-geometry-g4 | rung-post 3 | Circle all the acute angles. | A and C |
 | rung-geometry-g4 | rung-post 5 | Draw a 50° angle. The vertex is the red dot. | An acute angle of 50° |
-| rung-geometry-g5 | rung-pre 2 | Write the coordinates of a point 5 across and 7 up. | (5, 7) |
-| rung-geometry-g5 | rung-post 2 | Write the coordinates of a point 5 across and 6 up. | (5, 6) |
-| rung-geometry-k | rung-pre 6 | Sort the shapes. Write the letters. | triangles: A, D |
-| rung-geometry-k | rung-pre 7 | Draw the next 2 shapes. | circle, circle |
+| rung-geometry-g5 | rung-pre 1 | Write the coordinates of a point 5 across and 7 up. | (5, 7) |
+| rung-geometry-g5 | rung-post 1 | Write the coordinates of a point 5 across and 6 up. | (5, 6) |
+| rung-geometry-k | rung-pre 7 | Sort the shapes. Write the letters. | triangles: A, D |
+| rung-geometry-k | rung-pre 8 | Draw the next 2 shapes. | circle, circle |
 | rung-geometry-k | rung-post 1 | Complete the sentence. Circle the turn. | quarter turn |
 | rung-geometry-k | rung-post 4 | Draw a square below the triangle. | a square under the triangle |
 | rung-geometry-k | rung-post 5 | Draw a rectangle. Use the dots. | any rectangle: 2 long sides, 2 short sides |

@@ -7,11 +7,11 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | Grade | Units | Tests | Questions | With new numbers | Gate FAIL |
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 28 (4%) | 0 |
-| K | 11 | 66 | 406 | 182 (44%) | 0 |
+| K | 11 | 66 | 412 | 182 (44%) | 0 |
 | G1 | 9 | 54 | 346 | 150 (43%) | 0 |
-| G2 | 10 | 60 | 398 | 158 (39%) | 0 |
+| G2 | 10 | 60 | 406 | 166 (40%) | 0 |
 | G3 | 11 | 62 | 394 | 86 (21%) | 0 |
-| G4 | 13 | 74 | 496 | 168 (33%) | 0 |
+| G4 | 13 | 74 | 499 | 168 (33%) | 0 |
 | G5 | 14 | 76 | 470 | 214 (45%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.G.2 Fractions, K.MD.3 Money, K.MD.4 Time, G1.MD.1 Money, G1.OA.2 Multiplication and Division, G2.MD.2 Mass and Capacity, G2.NF.1 Fractions B, G3.G.2 Position and Direction, G4.NBT.5 Negative Numbers.
@@ -1325,9 +1325,9 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 7 / 7 | 0 of 14 | W29 | 0 FAIL, 14 WARN |
-| Priority pacing | 6 | 6 | 6 / 6 | 0 of 12 | W30 | 0 FAIL, 12 WARN |
-| Essential pacing | 4 | 4 | 8 / 8 | 0 of 16 | W30 | 0 FAIL, 16 WARN |
+| Standard pacing | 7 | 7 | 9 / 7 | 0 of 16 | W29 | 0 FAIL, 16 WARN |
+| Priority pacing | 6 | 6 | 8 / 6 | 0 of 14 | W30 | 0 FAIL, 14 WARN |
+| Essential pacing | 4 | 4 | 10 / 8 | 0 of 18 | W30 | 0 FAIL, 18 WARN |
 
 ### Standard pacing
 
@@ -1335,11 +1335,11 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W27 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Sort 3D shapes | `K_Sort_3D_shapes` | W27 | K.G.A.2, K.G.B.4 | 2 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W28 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
-| Sort 2D shapes | `K_Sort_2D_shapes` | W29 | K.G.A.2, K.G.B.4 | 4 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Patterns with 2D and 3D shapes | `K_Patterns_with_2D_and_3D_shapes` | W29 | K.G.A.2 | 5 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Build and draw shapes | `K_Build_and_draw_shapes` | W29 | K.G.B.5 | 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2) |
-| Compose shapes from smaller shapes | `K_Compose_shapes` | W29 | K.G.B.6 | 7 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 7 (Exit ticket 2) |
+| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W28 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
+| Sort 2D shapes | `K_Sort_2D_shapes` | W29 | K.G.A.2, K.G.B.4 | 5 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Patterns with 2D and 3D shapes | `K_Patterns_with_2D_and_3D_shapes` | W29 | K.G.A.2 | 6 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Build and draw shapes | `K_Build_and_draw_shapes` | W29 | K.G.B.5 | 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2) |
+| Compose shapes from smaller shapes | `K_Compose_shapes` | W29 | K.G.B.6 | 9 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 7 (Exit ticket 2) |
 
 ### Priority pacing
 
@@ -1347,19 +1347,19 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 |---|---|---|---|---|---|
 | Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W27 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | Sort 3D shapes | `K_Sort_3D_shapes` | W27 | K.G.A.2, K.G.B.4 | 2 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W28 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
-| Sort 2D shapes | `K_Sort_2D_shapes` | W29 | K.G.A.2, K.G.B.4 | 4 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Build and draw shapes | `K_Build_and_draw_shapes` | W30 | K.G.B.5 | 5 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
-| Compose shapes from smaller shapes | `K_Compose_shapes` | W30 | K.G.B.6 | 6 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2) |
+| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W28 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
+| Sort 2D shapes | `K_Sort_2D_shapes` | W29 | K.G.A.2, K.G.B.4 | 5 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Build and draw shapes | `K_Build_and_draw_shapes` | W30 | K.G.B.5 | 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
+| Compose shapes from smaller shapes | `K_Compose_shapes` | W30 | K.G.B.6 | 8 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W27 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
-| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W28 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
-| Build and draw shapes | `K_Build_and_draw_shapes` | W29 | K.G.B.5 | 5 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 6 (K.G.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
-| Compose shapes from smaller shapes | `K_Compose_shapes` | W30 | K.G.B.6 | 7 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
+| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W28 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 5 (K.G.A.2, K.G.A.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Build and draw shapes | `K_Build_and_draw_shapes` | W29 | K.G.B.5 | 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
+| Compose shapes from smaller shapes | `K_Compose_shapes` | W30 | K.G.B.6 | 9 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 10 (K.G.B.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ## G1.OA.1 Addition and Subtraction
 
@@ -1940,8 +1940,8 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 4 of 8 | W12 | 0 FAIL, 4 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 4 of 8 | W13 | 0 FAIL, 4 WARN |
+| Standard pacing | 2 | 2 | 6 / 6 | 8 of 12 | W12 | 0 FAIL, 4 WARN |
+| Priority pacing | 2 | 2 | 6 / 6 | 8 of 12 | W13 | 0 FAIL, 4 WARN |
 | Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W12 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
@@ -1949,14 +1949,14 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Multiples of 10 | `G2_Multiples_of_10` | W09 | 2.NBT.A.2, 3.NBT.A.3 | 1 (2.NBT.A.2; You Do 1; as in the lesson, no number to change); 2 (2.NBT.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Reasoning about multiplication | `G2_Reasoning_about_multiplication` | W12 | 2.OA.C.4, 3.OA.B.5 | 3 (2.OA.C.4; You Do 1; numbers changed); 4 (2.OA.C.4; You Do 6; numbers changed) | 3 (You Do 1); 4 (You Do 6) |
+| Reasoning about multiplication | `G2_Reasoning_about_multiplication` | W12 | 2.OA.C.4, 3.OA.B.5 | 3 (2.OA.C.4; You Do 1; numbers changed); 4 (2.OA.C.4; You Do 6; numbers changed); 5 (2.OA.C.4; You Do 6; numbers changed); 6 (2.OA.C.4; You Do 6; numbers changed) | 3 (You Do 1); 4 (You Do 6); 5 (You Do 6); 6 (You Do 6) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Multiples of 10 | `G2_Multiples_of_10` | W09 | 2.NBT.A.2, 3.NBT.A.3 | 1 (2.NBT.A.2; You Do 1; as in the lesson, no number to change); 2 (2.NBT.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Reasoning about multiplication | `G2_Reasoning_about_multiplication` | W13 | 2.OA.C.4, 3.OA.B.5 | 3 (2.OA.C.4; You Do 1; numbers changed); 4 (2.OA.C.4; You Do 6; numbers changed) | 3 (You Do 1); 4 (You Do 6) |
+| Reasoning about multiplication | `G2_Reasoning_about_multiplication` | W13 | 2.OA.C.4, 3.OA.B.5 | 3 (2.OA.C.4; You Do 1; numbers changed); 4 (2.OA.C.4; You Do 6; numbers changed); 5 (2.OA.C.4; You Do 6; numbers changed); 6 (2.OA.C.4; You Do 6; numbers changed) | 3 (You Do 1); 4 (You Do 6); 5 (You Do 6); 6 (You Do 6) |
 
 ### Essential pacing
 
@@ -2867,9 +2867,9 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 12 | 8 | 8 / 8 | 8 of 16 | W11 | 0 FAIL, 12 WARN |
-| Priority pacing | 12 | 8 | 8 / 8 | 8 of 16 | W11 | 0 FAIL, 12 WARN |
-| Essential pacing | 11 | 8 | 8 / 8 | 10 of 16 | W11 | 0 FAIL, 9 WARN |
+| Standard pacing | 12 | 8 | 9 / 8 | 8 of 17 | W11 | 0 FAIL, 13 WARN |
+| Priority pacing | 12 | 8 | 9 / 8 | 8 of 17 | W11 | 0 FAIL, 13 WARN |
+| Essential pacing | 11 | 8 | 9 / 8 | 10 of 17 | W11 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
@@ -2882,11 +2882,11 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Prime numbers | `G4_Prime_numbers` | W09 | 4.OA.B.4 | sampled | sampled |
 | Multiples of 10, 100 and 1,000 | `G4_Multiples_of_10_100_and_1000` | W09 | 4.OA.B.4 | 3 (4.OA.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 6 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W10 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
-| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 7 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
+| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 8 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 9 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
 ### Priority pacing
 
@@ -2899,11 +2899,11 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Prime numbers | `G4_Prime_numbers` | W09 | 4.OA.B.4 | sampled | sampled |
 | Multiples of 10, 100 and 1,000 | `G4_Multiples_of_10_100_and_1000` | W09 | 4.OA.B.4 | 3 (4.OA.B.4; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 6 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W10 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
-| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 7 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
+| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 8 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 9 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
 ### Essential pacing
 
@@ -2915,11 +2915,11 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Factors | `G4_Factors` | W08 | 4.OA.B.4 | sampled | sampled |
 | Prime numbers | `G4_Prime_numbers` | W08 | 4.OA.B.4 | 3 (4.OA.B.4; You Do 2; as in the lesson, no number to change) | 3 (You Do 5) |
 | Follow a given rule to extend a number pattern | `G4_Follow_a_given_rule_to_extend_a_number_pattern` | W09 | 4.OA.C.5 | 4 (4.OA.C.5; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Find emergent features (e.g., units digit cycle) | `G4_Find_emergent_features` | W09 | 4.OA.C.5 | 5 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change); 6 (4.OA.C.5; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Extend growing shape patterns | `G4_Extend_growing_shape_patterns` | W09 | 4.OA.C.5 | sampled | sampled |
-| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 6 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
-| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 7 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 8 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Multiplicative comparison: times as many | `G4_Multiplicative_comparison_times_as_many` | W10 | 4.OA.A.1 | 7 (4.OA.A.1; You Do 4; numbers changed) | 6 (You Do 4) |
+| Multiplicative comparison word problems: how many times as many? (unknown multiplier) | `G4_Multiplicative_comparison_word_problems` | W10 | 4.OA.A.2 | 8 (4.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Multi-step word problems: divide and interpret the remainder | `G4_Divide_and_interpret_the_remainder` | W11 | 4.OA.A.3, 5.NBT.B.6 | 9 (4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
 ## G4.NF.1 Fractions A
 
@@ -2941,7 +2941,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W13 | 4.NF.A.2 | sampled | sampled |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | sampled | sampled |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.B, 4.NF.B.3 | sampled | sampled |
 | Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W13 | 4.NF.B.3 | 5 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |
@@ -2965,7 +2965,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | sampled | sampled |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Compare and order fractions greater than 1 | `G4_Compare_and_order_fractions_greater_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | sampled | sampled |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.B, 4.NF.B.3 | sampled | sampled |
 | Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | 5 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 7; as in the lesson, no number to change) | 6 (You Do 8) |
@@ -2986,7 +2986,7 @@ No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Pattern
 | Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W12 | 4.NF.B.3 | sampled | sampled |
 | Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W12 | 4.NF.A.2 | 3 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
 | Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W13 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.b, 4.NF.B.3 | 5 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W13 | 4.NF.B.3.B, 4.NF.B.3 | 5 (4.NF.B.3.B, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W14 | 4.NF.B.3 | sampled | sampled |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W14 | 4.NF.B.3 | 6 (4.NF.B.3; You Do 6; as in the lesson, no number to change) | 6 (You Do 6) |
 | Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W14 | 4.NF.B.3 | sampled | sampled |

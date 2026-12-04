@@ -26,7 +26,7 @@
   const cross = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
   const segX = (a, b, c, d) => { const d1 = cross(c, d, a), d2 = cross(c, d, b), d3 = cross(a, b, c), d4 = cross(a, b, d); return ((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) && ((d3 > 0 && d4 < 0) || (d3 < 0 && d4 > 0)); };
   const pstr = pts => pts.map(p => `${Math.round(p[0] * 100) / 100},${Math.round(p[1] * 100) / 100}`).join(' ');
-  /* the extra pictures (100 × 100 box), outlines in the kit's ink colour (#1d2a3a is swapped for the theme's edge by w2.css) */
+  /* the extra pictures (100 × 100 box), outlines in the kit's ink color (#1d2a3a is swapped for the theme's edge by w2.css) */
   const E = '#1d2a3a';
   const XPIC = {
     counter: f => `<circle cx="50" cy="50" r="40" fill="${f}" stroke="${E}" stroke-width="4"/><circle cx="50" cy="50" r="26" fill="none" stroke="${E}" stroke-width="2" opacity=".35"/>`,
