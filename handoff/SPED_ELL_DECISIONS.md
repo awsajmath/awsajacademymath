@@ -179,3 +179,8 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
 - Tool size (Tim, 4 Dec): the size of layout B (handoff/tools-frame/base10-layout-b.png), but the tool stays a TAB beside the teacher directions in one panel (tab row: Guide, Additional supports, Contents, the tool). No collapsed icon strip. The picture (blocks, dots) fills the tool area.
 - Base-ten blocks (Tim, 4 Dec): keep the tens upright but make the rods and cubes wider and chunkier so they fill the tool. They look too plain: 3 style mockups for Tim to choose from. Each tool's layout is fitted to its model type (tall, wide or grid) and to the problem type where it matters, for the best fit.
+
+## Decimal answers and place-value shifts (Tim, 4 Dec)
+- Decimal answers in joined boxes: a small blank circle sits between every pair of digit spaces, and the student fills the one where the point goes. On the key the right circle is filled red; on slides the Answer step fills it. Decimal points in given numbers are printed big and bold. Whole-number answers keep comma marks, with no circles.
+- Every place-value shift (×/÷ 10, 100, 1,000) uses the hops (variant 1b), never the old diagonal arrows: assessments, keys, sheets and slides.
+- G5 FDP rung key faults to fix everywhere: "1 tens" must be singular; Answer notes must read clearly; readable column headings and counter labels; the footer must not touch the page number; shorter titles.
