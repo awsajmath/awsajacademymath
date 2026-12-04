@@ -30,3 +30,6 @@ Notes:
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 
 ## G5
+In progress: 45 / 135 lessons, 916 slides (alphabetical order; next: g5-equivalent-fractions-on-a-number-line). Checker: 0 failures.
+- Multi-problem slides (Warm-up, Check, You Do lists and answers, 2-card exits) list every badge answer exactly as the slide gives it.
+- Odd: several lessons use names that are not Qatar names (Dora, Tommy, Whitney, Rosie, Scott, Ron, Eva ...); the lines avoid names.
