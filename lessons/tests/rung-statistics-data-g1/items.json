@@ -157,8 +157,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 gates and 4 marks",
-       "answer_full": "2 gates and 4 marks",
+       "paper_answer": "2 groups of 5 and 4 marks",
+       "answer_full": "2 groups of 5 and 4 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -221,9 +221,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "11 − 5 = 6",
+       "answer": "6",
        "accept": [
-        "11 − 5 = 6"
+        "6"
        ],
        "paper_answer": "11 − 5 = 6 more",
        "answer_full": "11 − 5 = 6 more",
@@ -486,8 +486,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1 gate and 2 marks",
-       "answer_full": "1 gate and 2 marks",
+       "paper_answer": "1 group of 5 and 2 marks",
+       "answer_full": "1 group of 5 and 2 marks",
        "points": 1,
        "help": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Draw tally marks for 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -701,9 +701,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6 − 3 = 3",
+       "answer": "3",
        "accept": [
-        "6 − 3 = 3"
+        "3"
        ],
        "paper_answer": "6 − 3 = 3 more",
        "answer_full": "6 − 3 = 3 more",

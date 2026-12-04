@@ -468,15 +468,13 @@
         "K.G.B.5"
        ],
        "prompt": "1. Find the house on the map. 2. Find it on the model.",
-       "form_prompt": "1. Find the house on the map. 2. Find it on the model.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "1. Find the house on the map. 2. Find it on the model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "points to the house on both; “The house is next to the tree.”",
+       "answer": "1",
        "accept": [
-        "points to the house on both; “The house is next to the tree.”",
-        "points to the house on both, “The house is next to the tree.”",
-        "points to the house on both; “the house is next to the tree.”"
+        "1"
        ],
        "paper_answer": "points to the house on both; “The house is next to the tree.”",
        "answer_full": "points to the house on both; “The house is next to the tree.”",
@@ -507,14 +505,13 @@
         "K.G.B.5"
        ],
        "prompt": "Find the end of the map path.",
-       "form_prompt": "Find the end of the map path.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the end of the map path. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "to the park. “I followed the map",
+       "answer": "1",
        "accept": [
-        "to the park. “I followed the map",
-        "to the park. “i followed the map"
+        "1"
        ],
        "paper_answer": "to the park. “I followed the map",
        "answer_full": "to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”",
@@ -1211,13 +1208,13 @@
         "K.G.B.5"
        ],
        "prompt": "Color the tower the same.",
-       "form_prompt": "Color the tower the same. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the tower the same. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
        "paper_answer": "green at the bottom, red in the middle, blue at the top",
        "answer_full": "green at the bottom, red in the middle, blue at the top",
@@ -1720,14 +1717,13 @@
         "K.G.A.1"
        ],
        "prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
-       "form_prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Find the ball. Explain: “It is in between the ___ and the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The ball is in between the slide and the swing.”",
+       "answer": "1",
        "accept": [
-        "“The ball is in between the slide and the swing.”",
-        "“the ball is in between the slide and the swing.”"
+        "1"
        ],
        "paper_answer": "“The ball is in between the slide and the swing.”",
        "answer_full": "“The ball is in between the slide and the swing.”",

@@ -1,6 +1,28 @@
 # Who is doing what (both accounts, read before starting work)
 
+**New account? Start with `handoff/MASTER_PROMPT.md`.**
+
 Updated 4 Dec by the first account. Edit this file when you take or finish something.
+
+## Third account (from 4 Dec, owns every branch below; the first and second accounts are stopped)
+Session: claude/quirky-ptolemy-moam2v. Took over all unfinished branches from both accounts:
+tools-frame, paper-pilot, audit-assessments, picture-audit-pk4/k/g1 to g5, warmup-audit, preskills-pilot,
+regenerate-mockups, answer-boxes-joined, audit-reports-4dec, assessment-player, weekly-quiz-pilot,
+cpv-lesson-fixes, fix-answer-choices. Tables above are history; this section is current.
+- In progress (coordinator): Practice page mockup (5th part in the part switch, Recent practice pages).
+- Sub-sessions started 4 Dec (briefs in handoff/subsessions/):
+  - paper-pilot (+ joined answer boxes, job 1): session_013pHDnLusWSzzEaBohieenV
+  - tools-frame: session_013pHDnPdFhyC1iDqyqTzWJi
+  - audit-assessments (+ fix-answer-choices, wording pass): session_013pHDnPiTVTyVbhd9C7Xnvb
+  - picture-audit-* (all 7 grades, then picture-audit-all summary): session_013pHDnM4DJcYiH5ifWqzeCt
+  - cpv-lesson-fixes (rollout of the approved recipe): session_013pHDnMav1wtUnoFcyYNhhK
+- Next wave (after one finishes): assessment-player, weekly-quiz-pilot, papers built in the player (file limit), Regenerate pilot.
+  - slide-size-audit (report only, Tim's new "fill the slide" rule): session_013pHDnQAAaM6g7DsJWWxuf7
+- FINAL JOB (Tim, 4 Dec, when everything is finished): save all the new resources and pathways to the school Google Drive (connector signed in as the school account), shared drive "Awsaj Elementary Curriclum Hub" > Math Curriculum PK-5 > White Rose Maths Primary (1bsCJFujsEghicw7Kk9D8a1KiaVdtqdtv). Tim chose to FIT INTO THE EXISTING folders: lessons go in **Lessons > Reception / Year 1..6 > the existing numbered Block folder (e.g. Year 3 > 01 Autumn Block 1 - Place value) > new 'NN Lesson' subfolder** (Warm-up, Lesson, Exit ticket, Homework PDFs and keys); assessments go in **Training > Assessments 2026-27** (1NubVVe8VchrcydTaoHEozRIeVobyWvFv; it already has an index sheet and a Forms folder); add two new top-level folders under White Rose Maths Primary: **Intervention pathway** (strand / rung) and **Weekly quizzes**. Existing folders allow adding children but not editing. Confirm the grade-to-Year mapping with Tim before uploading. Upload one file per call (file reference), in batches.
+- Done 4 Dec: site works on GitHub Pages and Cloudflare (publish.py, _config.yml, .assetsignore). Tim to turn on Pages.
+- Tim answered 21 open questions on 4 Dec: all in SPED_ELL_DECISIONS.md. Tool window: A, docked as a tab in the teacher wording panel (decided 4 Dec; mockup to confirm).
+- us-titles-wording (session_013pHDnLBYZBJyVRUj2os8uE): US lesson titles, builder wording pass, G1 split Q8 shape numbers. Merged on main 4 Dec: slide fill (slide-size-audit), audit-assessments + fix-answer-choices.
+- papers-in-player (Tim's separate session, branch assessment-player): print on demand, weekly quizzes as JSON only. Brief: handoff/subsessions/papers-in-player.md.
 
 ## First account (helpers, GitHub branches only, no Cloudflare)
 | Work | Branch | Notes |
@@ -20,10 +42,11 @@ One session per strand, from `handoff/STRAND_ROLLOUT_PROMPTS.md`, on branch `str
 - tools-frame (gear, Show steps)
 - paper-pilot (digit boxes)
 - audit-assessments (key PDFs still to rebuild)
-- checker-fixes
+- checker-fixes: **merged to main 4 Dec (3613284bb)**
 - the hands swap
-- unit colors
+- unit colors: **merged to main 4 Dec (e7fe1a4ca)**
 - picture audits for all 7 grades
+- Second account's handoff: branch `claude/keen-feynman-ve68yu`, files `handoff/README.md` (section "Move to another account"), `handoff/DESIGN.md` (every look decision: choices layout and work room, answer box sizes, hands approved, hops, tools with Feedback always visible) and `handoff/CONTINUE_PROMPT.md`. Its open branches hold unreviewed WIP: tools-frame, paper-pilot, audit-assessments, lesson-colors.
 
 ## Not yet owned (from SPED_ELL_DECISIONS.md)
 - Step strip (6)
@@ -43,3 +66,32 @@ Start the fixes for 6, 7, 8, 12 and 15 after the audit reports land.
 
 ## Cloudflare
 Deploys happen only when Tim asks. `handoff/deploy_main.sh` deploys GitHub main to awsaj-math (never the tracker). Last deploy: main 2515c6e4, version adab7e1d, 4 Dec.
+
+
+## 4 Dec, later: coordinator session started
+Tim opened a **coordinator session** from `handoff/ORCHESTRATOR_PROMPT.md`. It runs sub-sessions for:
+1. the tool bar options;
+2. the PK4 hand card;
+3. the tool leftovers;
+4. the CPV audit fixes;
+5. the Regenerate pilot (after Tim picks);
+6. the strand rollouts.
+
+**The first account's main session starts no new jobs.** It only finishes and collects its running helpers:
+- `answer-boxes-joined`
+- `assessment-player`
+- `regenerate-mockups`
+- `weekly-quiz-pilot`
+- `cpv-lesson-fixes`
+- `fix-answer-choices`
+
+It shows Tim their screenshots, then hands each branch to the coordinator to merge.
+
+## 4 Dec, end: the first account has STOPPED all work
+Tim moved all work to the new session. The first account's helpers were told to push their WIP with a `handoff/<branch>/STATUS.md` and stop:
+- `assessment-player`
+- `weekly-quiz-pilot`
+- `cpv-lesson-fixes`
+- `fix-answer-choices`
+
+Finished branches: `warmup-audit`, `preskills-pilot`, `regenerate-mockups`, `answer-boxes-joined`, `audit-reports-4dec`. **The new session owns all of these.** See `handoff/MASTER_PROMPT.md` section 7.

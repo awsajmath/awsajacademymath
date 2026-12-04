@@ -85,8 +85,8 @@
      "name": "Pre-test",
      "paper": "g2-multiplication-and-division-b/standard-pre.pdf",
      "key": "g2-multiplication-and-division-b/standard-pre-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "G2_OA_2-standard-pre-1",
@@ -94,6 +94,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Count in 10s. Fill the track.",
        "form_prompt": "Count in 10s. Fill the track.",
        "form": "as on paper",
@@ -101,7 +103,8 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250"
+        "220, 240, 250",
+        "220; 240; 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -130,6 +133,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "How much money?",
        "form_prompt": "How much money? 6 × 10 = ___ dh",
        "form": "as on paper",
@@ -166,6 +171,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 2 × 4 ___ 4 × 2",
        "form": "as on paper",
@@ -205,25 +212,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
-       "form_prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 30 slices into 6 bowls. How many slices are in each bowl?",
+       "form_prompt": "Share 30 slices into 6 bowls. How many slices are in each bowl? 30 ÷ 6 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "bowl",
-        "plate"
-       ],
+       "kind": "number",
+       "choices": [],
        "answer": "5",
        "accept": [
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 · 6 · a plate (6 > 5)",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 30 slices into 6 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 30 slices into 6 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "30 ÷ 6 = ___ 30 ÷ 5 = ___ bowl plate",
+       "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-4.png",
@@ -241,6 +247,96 @@
         "4": "6",
         "12": "30"
        }
+      },
+      {
+       "id": "G2_OA_2-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 30 slices onto 5 plates. How many slices are on each plate?",
+       "form_prompt": "Share 30 slices onto 5 plates. How many slices are on each plate? 30 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Share 30 slices onto 5 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 30 slices onto 5 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       }
+      },
+      {
+       "id": "G2_OA_2-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form_prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "bowl",
+        "plate"
+       ],
+       "answer": "plate",
+       "accept": [
+        "plate"
+       ],
+       "paper_answer": "plate",
+       "answer_full": "plate (bowl = more groups means more in each)",
+       "points": 1,
+       "help": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A bowl B plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       },
+       "mistakes": {
+        "bowl": "more groups means more in each"
+       }
       }
      ]
     },
@@ -248,8 +344,8 @@
      "name": "Post-test",
      "paper": "g2-multiplication-and-division-b/standard-post.pdf",
      "key": "g2-multiplication-and-division-b/standard-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "G2_OA_2-standard-post-1",
@@ -257,14 +353,16 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 700, 120, 510",
+       "answer": "1",
        "accept": [
-        "50, 700, 120, 510"
+        "1"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -293,6 +391,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Use the ten frames. Complete.",
        "form_prompt": "Use the ten frames. Complete. 24 × 10 = (a) ___ 24 tens is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -330,6 +430,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 4 × 8 ___ 8 × 4",
        "form": "as on paper",
@@ -369,25 +471,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 20 slices into 5 bowls. How many slices are in each bowl?",
+       "form_prompt": "Share 20 slices into 5 bowls. How many slices are in each bowl? 20 ÷ 5 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "bowl",
-        "plate"
-       ],
+       "kind": "number",
+       "choices": [],
        "answer": "4",
        "accept": [
         "4"
        ],
        "paper_answer": "4",
-       "answer_full": "4 · 5 · a plate (5 > 4)",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 20 slices into 5 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"20 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 20 slices into 5 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"20 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "20 ÷ 5 = ___ 20 ÷ 4 = ___ bowl plate",
+       "answer_line": "20 ÷ 5 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-4.png",
@@ -404,6 +505,96 @@
         "3": "4",
         "4": "5",
         "12": "20"
+       }
+      },
+      {
+       "id": "G2_OA_2-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 20 slices onto 4 plates. How many slices are on each plate?",
+       "form_prompt": "Share 20 slices onto 4 plates. How many slices are on each plate? 20 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Share 20 slices onto 4 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"20 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 20 slices onto 4 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"20 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-5.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       }
+      },
+      {
+       "id": "G2_OA_2-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form_prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "bowl",
+        "plate"
+       ],
+       "answer": "plate",
+       "accept": [
+        "plate"
+       ],
+       "paper_answer": "plate",
+       "answer_full": "plate (bowl = more groups means more in each)",
+       "points": 1,
+       "help": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A bowl B plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-standard-post-6.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "mistakes": {
+        "bowl": "more groups means more in each"
        }
       }
      ]
@@ -471,8 +662,8 @@
      "name": "Pre-test",
      "paper": "g2-multiplication-and-division-b/priority-pre.pdf",
      "key": "g2-multiplication-and-division-b/priority-pre-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "G2_OA_2-priority-pre-1",
@@ -480,6 +671,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Count in 10s. Fill the track.",
        "form_prompt": "Count in 10s. Fill the track.",
        "form": "as on paper",
@@ -487,7 +680,8 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250"
+        "220, 240, 250",
+        "220; 240; 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -516,6 +710,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "How much money?",
        "form_prompt": "How much money? 6 × 10 = ___ dh",
        "form": "as on paper",
@@ -552,6 +748,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 2 × 4 ___ 4 × 2",
        "form": "as on paper",
@@ -591,25 +789,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
-       "form_prompt": "Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.",
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 30 slices into 6 bowls. How many slices are in each bowl?",
+       "form_prompt": "Share 30 slices into 6 bowls. How many slices are in each bowl? 30 ÷ 6 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "bowl",
-        "plate"
-       ],
+       "kind": "number",
+       "choices": [],
        "answer": "5",
        "accept": [
         "5"
        ],
        "paper_answer": "5",
-       "answer_full": "5 · 6 · a plate (6 > 5)",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Share 30 slices into 6 bowls, or onto 5 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 30 slices into 6 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 30 slices into 6 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"30 ÷ 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "30 ÷ 6 = ___ 30 ÷ 5 = ___ bowl plate",
+       "answer_line": "30 ÷ 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-4.png",
@@ -627,6 +824,96 @@
         "4": "6",
         "12": "30"
        }
+      },
+      {
+       "id": "G2_OA_2-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 30 slices onto 5 plates. How many slices are on each plate?",
+       "form_prompt": "Share 30 slices onto 5 plates. How many slices are on each plate? 30 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Share 30 slices onto 5 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 30 slices onto 5 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"30 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W13",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       }
+      },
+      {
+       "id": "G2_OA_2-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form_prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "bowl",
+        "plate"
+       ],
+       "answer": "plate",
+       "accept": [
+        "plate"
+       ],
+       "paper_answer": "plate",
+       "answer_full": "plate (bowl = more groups means more in each)",
+       "points": 1,
+       "help": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A bowl B plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W13",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       },
+       "mistakes": {
+        "bowl": "more groups means more in each"
+       }
       }
      ]
     },
@@ -634,8 +921,8 @@
      "name": "Post-test",
      "paper": "g2-multiplication-and-division-b/priority-post.pdf",
      "key": "g2-multiplication-and-division-b/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 4,
+     "pages": 3,
+     "minutes": 6,
      "items": [
       {
        "id": "G2_OA_2-priority-post-1",
@@ -643,14 +930,16 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 700, 120, 510",
+       "answer": "1",
        "accept": [
-        "50, 700, 120, 510"
+        "1"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -679,6 +968,8 @@
        "ccss": [
         "2.NBT.A.2"
        ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Use the ten frames. Complete.",
        "form_prompt": "Use the ten frames. Complete. 24 × 10 = (a) ___ 24 tens is (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -716,6 +1007,8 @@
        "ccss": [
         "2.OA.C.4"
        ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
        "prompt": "Write <, > or =.",
        "form_prompt": "Write <, > or =. 4 × 8 ___ 8 × 4",
        "form": "as on paper",
@@ -755,25 +1048,24 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
-       "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 20 slices into 5 bowls. How many slices are in each bowl?",
+       "form_prompt": "Share 20 slices into 5 bowls. How many slices are in each bowl? 20 ÷ 5 = ___",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "bowl",
-        "plate"
-       ],
+       "kind": "number",
+       "choices": [],
        "answer": "4",
        "accept": [
         "4"
        ],
        "paper_answer": "4",
-       "answer_full": "4 · 5 · a plate (5 > 4)",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Share 20 slices into 5 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"20 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 20 slices into 5 bowls. How many slices are in each bowl?\" Point to the picture. Read the answer line: \"20 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "20 ÷ 5 = ___ 20 ÷ 4 = ___ bowl plate",
+       "answer_line": "20 ÷ 5 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-4.png",
@@ -790,6 +1082,96 @@
         "3": "4",
         "4": "5",
         "12": "20"
+       }
+      },
+      {
+       "id": "G2_OA_2-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Share 20 slices onto 4 plates. How many slices are on each plate?",
+       "form_prompt": "Share 20 slices onto 4 plates. How many slices are on each plate? 20 ÷ 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Share 20 slices onto 4 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"20 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Share 20 slices onto 4 plates. How many slices are on each plate?\" Point to the picture. Read the answer line: \"20 ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 ÷ 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-5.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W13",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       }
+      },
+      {
+       "id": "G2_OA_2-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form_prompt": "Which has more slices: a bowl or a plate? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "bowl",
+        "plate"
+       ],
+       "answer": "plate",
+       "accept": [
+        "plate"
+       ],
+       "paper_answer": "plate",
+       "answer_full": "plate (bowl = more groups means more in each)",
+       "points": 1,
+       "help": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which has more slices: a bowl or a plate? Circle.\" Point to the picture. Read the choices: \"bowl\", \"plate\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A bowl B plate",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-multiplication-and-division-b/paper/G2_OA_2-priority-post-6.png",
+       "source_lesson": {
+        "id": "G2_Reasoning_about_multiplication",
+        "title": "Reasoning about multiplication",
+        "url": "/lessons/g2-reasoning-about-multiplication/",
+        "week": "W13",
+        "problem": "You Do 6",
+        "helper": "bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "mistakes": {
+        "bowl": "more groups means more in each"
        }
       }
      ]
@@ -875,7 +1257,8 @@
        "choices": [],
        "answer": "220, 240, 250",
        "accept": [
-        "220, 240, 250"
+        "220, 240, 250",
+        "220; 240; 250"
        ],
        "paper_answer": "220, 240, 250",
        "answer_full": "220, 240, 250",
@@ -941,13 +1324,13 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10.",
-       "form_prompt": "Circle the multiples of 10. I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 700, 120, 510",
+       "answer": "1",
        "accept": [
-        "50, 700, 120, 510"
+        "1"
        ],
        "paper_answer": "50, 700, 120, 510",
        "answer_full": "50, 700, 120, 510",
@@ -1023,13 +1406,13 @@
         "2.NBT.A.2"
        ],
        "prompt": "Circle the multiples of 10. How do you know?",
-       "form_prompt": "Circle the multiples of 10. How do you know? I know (a) ___ is a multiple of 10 because (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle the multiples of 10. How do you know? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "70 and 300",
+       "answer": "1",
        "accept": [
-        "70 and 300"
+        "1"
        ],
        "paper_answer": "70 and 300",
        "answer_full": "70 and 300. They end in 0 (they are made of only tens)",

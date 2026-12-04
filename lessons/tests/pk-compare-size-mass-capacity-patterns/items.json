@@ -245,14 +245,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -326,8 +325,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any shirt named: stripy, spotty or flower pattern",
-       "answer_full": "any shirt named: stripy, spotty or flower pattern",
+       "paper_answer": "any shirt named: striped, spotted or flower pattern",
+       "answer_full": "any shirt named: striped, spotted or flower pattern",
        "points": 1,
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -354,14 +353,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -543,8 +541,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the spotty T-shirt.",
-       "form_prompt": "Circle the spotty T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the spotted T-shirt.",
+       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -552,11 +550,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotty T-shirt",
-       "answer_full": "the spotty T-shirt (middle)",
+       "paper_answer": "the spotted T-shirt",
+       "answer_full": "the spotted T-shirt (middle)",
        "points": 1,
-       "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -878,14 +876,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.”",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Hold a book and a pencil. Say: “The ___ is heavier than the ___.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "“The book is heavier than the pencil.”",
+       "answer": "1",
        "accept": [
-        "“The book is heavier than the pencil.”",
-        "“the book is heavier than the pencil.”"
+        "1"
        ],
        "paper_answer": "“The book is heavier than the pencil.”",
        "answer_full": "“The book is heavier than the pencil.”",
@@ -959,8 +956,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any shirt named: stripy, spotty or flower pattern",
-       "answer_full": "any shirt named: stripy, spotty or flower pattern",
+       "paper_answer": "any shirt named: striped, spotted or flower pattern",
+       "answer_full": "any shirt named: striped, spotted or flower pattern",
        "points": 1,
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -987,14 +984,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1176,8 +1172,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the spotty T-shirt.",
-       "form_prompt": "Circle the spotty T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the spotted T-shirt.",
+       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1185,11 +1181,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotty T-shirt",
-       "answer_full": "the spotty T-shirt (middle)",
+       "paper_answer": "the spotted T-shirt",
+       "answer_full": "the spotted T-shirt (middle)",
        "points": 1,
-       "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1498,8 +1494,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any shirt named: stripy, spotty or flower pattern",
-       "answer_full": "any shirt named: stripy, spotty or flower pattern",
+       "paper_answer": "any shirt named: striped, spotted or flower pattern",
+       "answer_full": "any shirt named: striped, spotted or flower pattern",
        "points": 1,
        "help": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Show a pattern. Say: “This is a ___ pattern.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1525,8 +1521,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the spotty T-shirt.",
-       "form_prompt": "Circle the spotty T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the spotted T-shirt.",
+       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1534,11 +1530,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotty T-shirt",
-       "answer_full": "the spotty T-shirt (middle)",
+       "paper_answer": "the spotted T-shirt",
+       "answer_full": "the spotted T-shirt (middle)",
        "points": 1,
-       "help": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotty T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1562,14 +1558,13 @@
         "K.MD.A.2"
        ],
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+       "answer": "1",
        "accept": [
-        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
-        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
+        "1"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1724,8 +1719,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "stripy to stripy, spotty to spotty, star to star",
-       "answer_full": "stripy to stripy, spotty to spotty, star to star",
+       "paper_answer": "striped to striped, spotted to spotted, star to star",
+       "answer_full": "striped to striped, spotted to spotted, star to star",
        "points": 1,
        "help": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",

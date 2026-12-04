@@ -370,13 +370,13 @@
         "K.G.A.1"
        ],
        "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "first",
+       "answer": "1",
        "accept": [
-        "first"
+        "1"
        ],
        "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
        "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
@@ -474,13 +474,13 @@
         "K.G.A.1"
        ],
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -758,13 +758,13 @@
         "K.G.B.5"
        ],
        "prompt": "Color the tower the same.",
-       "form_prompt": "Color the tower the same. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Color the tower the same. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "bottom",
+       "answer": "1",
        "accept": [
-        "bottom"
+        "1"
        ],
        "paper_answer": "green at the bottom, red in the middle, blue at the top",
        "answer_full": "green at the bottom, red in the middle, blue at the top",

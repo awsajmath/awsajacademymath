@@ -196,7 +196,7 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
   const stamp = () => new Date().toISOString().slice(0, 10);
   $('xCopy').onclick = async () => {
     const t = digest(shown());
-    try { await navigator.clipboard.writeText(t); $('xCopy').textContent = '✓ Copied — paste it into Claude'; }
+    try { await navigator.clipboard.writeText(t); $('xCopy').textContent = '✓ Copied, paste it into Claude'; }
     catch (e) { save('feedback-for-claude-' + stamp() + '.md', t, 'text/markdown'); $('xCopy').textContent = '✓ Saved as a file'; }
     setTimeout(() => { $('xCopy').textContent = '📋 Copy for Claude'; }, 3000);
   };
@@ -215,7 +215,7 @@ ${r.reply ? `<div class="ptext">Reply: ${esc(r.reply)}</div>` : ''}
       const r = await fetch(TRACKER + '/api/feedback?status=' + encodeURIComponent(st) + '&limit=2000', { headers: h });
       if (r.status === 404) {
         state = 'missing';
-        banner('warn', '<b>The tracker has not been set up for feedback yet</b> — see <a href="https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/TRACKER_FEEDBACK.md" target="_blank" rel="noopener">TRACKER_FEEDBACK.md</a> (steps for the Cloudflare dashboard). ' +
+        banner('warn', '<b>The tracker has not been set up for feedback yet</b> – see <a href="https://github.com/timjmills/awsajacademymath/blob/drafts-w09/lessons/_kit/TRACKER_FEEDBACK.md" target="_blank" rel="noopener">TRACKER_FEEDBACK.md</a> (steps for the Cloudflare dashboard). ' +
           (localRows.length ? `Until then, notes wait in each teacher's browser. This browser has <b>${localRows.length}</b>, shown below.` : 'Until then, notes wait in each teacher\'s browser. This browser has none waiting.'));
       } else if (r.status === 401 || r.status === 403) {
         state = 'auth'; banner('err', 'Please sign in first: open the <a href="../index.html">home page</a>, then My Teaching, and come back to this page.');

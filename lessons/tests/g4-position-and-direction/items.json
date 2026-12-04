@@ -172,8 +172,8 @@
         "4.G.A.3"
        ],
        "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the line of symmetry. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -474,8 +474,8 @@
         "4.G.A.3"
        ],
        "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the line of symmetry. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
@@ -776,8 +776,8 @@
         "4.G.A.3"
        ],
        "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the line of symmetry. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",

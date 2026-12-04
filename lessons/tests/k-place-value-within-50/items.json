@@ -248,7 +248,8 @@
        "choices": [],
        "answer": "30, 31",
        "accept": [
-        "30, 31"
+        "30, 31",
+        "30; 31"
        ],
        "paper_answer": "30, 31",
        "answer_full": "30, 31",
@@ -564,7 +565,8 @@
        "choices": [],
        "answer": "20, 21",
        "accept": [
-        "20, 21"
+        "20, 21",
+        "20; 21"
        ],
        "paper_answer": "20, 21",
        "answer_full": "20, 21",
@@ -1051,7 +1053,8 @@
        "choices": [],
        "answer": "30, 31",
        "accept": [
-        "30, 31"
+        "30, 31",
+        "30; 31"
        ],
        "paper_answer": "30, 31",
        "answer_full": "30, 31",
@@ -1367,7 +1370,8 @@
        "choices": [],
        "answer": "20, 21",
        "accept": [
-        "20, 21"
+        "20, 21",
+        "20; 21"
        ],
        "paper_answer": "20, 21",
        "answer_full": "20, 21",
@@ -1816,7 +1820,8 @@
        "choices": [],
        "answer": "30, 31",
        "accept": [
-        "30, 31"
+        "30, 31",
+        "30; 31"
        ],
        "paper_answer": "30, 31",
        "answer_full": "30, 31",
@@ -2093,7 +2098,8 @@
        "choices": [],
        "answer": "20, 21",
        "accept": [
-        "20, 21"
+        "20, 21",
+        "20; 21"
        ],
        "paper_answer": "20, 21",
        "answer_full": "20, 21",

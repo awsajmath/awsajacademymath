@@ -43,6 +43,15 @@
 - **× and ÷ by 10ⁿ:** number-line **hops** on one digit (variant 1b), with a visible gap between hops. No arrowhead touches the next arc. Hop labels never give away the answer.
 - **Hands:** the approved hand set, original drawings (never the reference art). Light, brown and dark brown, mixed on every page. Finger order: 1 index; 2 adds middle; 3 adds ring; 4 adds little; 5 open hand.
 
+## 4b. Show answer and Show steps (Tim, 4 Dec)
+- **Show steps teaches the problem one step at a time, like a teacher would.** Each press of **Next step** reveals ONE step only. A step is a short plain-English sentence plus **an action on the picture itself**: the blocks being counted light up, a ten is added and glows, a hop appears on the number line, a digit moves into its place value column. Earlier steps stay visible but dimmed; the current step is highlighted.
+- **Buttons:** Next step, Back a step, Start over. The step counter reads "Step 2 of 4".
+- **Teacher wording follows the steps:** the Guide panel shows the Say line for the current step.
+- **The answer comes last:** the final step fills the joined answer box (red on keys). Never show the full list of steps at once.
+- **Orderly, so students see the logic** (Tim, 4 Dec): steps build top to bottom in one fixed column, numbered 1, 2, 3, each on its own line, lined up on the left, with the same spacing. Each step says what we do and why in a few plain words ("10 more: add 1 ten."), and the matching number change is shown right beside it (5 tens, then 6 tens), so cause and effect are next to each other. The picture change and the written step use the same color. Nothing jumps around or reflows when a step appears; the space for all steps is reserved from the start. One idea per step.
+- **Show answer** is separate: it shows only the final answer in the answer box, for checking.
+- This applies everywhere there is a Show steps or Show answer: lessons, tools, warm-ups, homework, quizzes, assessments (key view), review lessons and Example mode in Regenerate.
+
 ## 5. Language (beginning English learners)
 - **Beginning level only:** very short sentences, present tense, familiar Qatar settings and names, and the same question verbs every time ("How many in all?", "How many are left?"). **Simpler English, the same math.**
 - **Key words** are part of the lesson. Give them good pictures on the slides. Keep them off the student sheets.
@@ -87,3 +96,7 @@ Automatic checks to build (`PICTURE_AUDIT_PLAN.md`, phase 2) and run on every pa
 - an arrow end misses its head;
 - a drawn count differs from the data;
 - choices are boxed cards or unlettered.
+
+## Slides: problems fill the space (Tim, 4 Dec)
+Every problem on a slide is **large and centered, using the full slide area** below the bar: the numbers, the picture and the answer box are scaled up together until the content fills the space (keep the slide's margins). Example: on G2 Compare numbers to 1,000 many slides ("153 ☐ 160", "Write a digit to make it true", "489 498 849 839", the Exit ticket cards, the You Do answer list) use a small part of the slide.
+**Exception:** when students need to work something out on the slide, keep a clear room-to-work area (the problem is still as large as possible in the rest). Report-first: the slide-size audit lists every small slide before any fix.

@@ -217,8 +217,10 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Count the sweets.",
-       "form_prompt": "Count the sweets. The number is ___",
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Count the candies.",
+       "form_prompt": "Count the candies. The number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -229,8 +231,8 @@
        "paper_answer": "243",
        "answer_full": "243",
        "points": 1,
-       "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The number is ___",
        "scoring": "auto",
@@ -254,6 +256,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Partition 364.",
        "form_prompt": "Partition 364.",
        "form": "as on paper",
@@ -291,6 +295,8 @@
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Write the number at the arrow.",
        "form_prompt": "Write the number at the arrow.",
        "form": "as on paper",
@@ -327,6 +333,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round each number to the nearest 10.",
        "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -371,6 +379,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 613 to the nearest 100.",
        "form_prompt": "Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -412,6 +422,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 3,152 to the nearest 10.",
        "form_prompt": "Round 3,152 to the nearest 10. 3,152 → ___",
        "form": "as on paper",
@@ -463,6 +475,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Write the number shown.",
        "form_prompt": "Write the number shown. The number is ___",
        "form": "as on paper",
@@ -500,6 +514,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -537,14 +553,17 @@
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form_prompt": "Complete the number line. What are the missing numbers? Type them in order, with a ; between them.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "200; 300",
        "accept": [
-        "200"
+        "200; 300",
+        "200, 300"
        ],
        "paper_answer": "200",
        "answer_full": "200 · 300",
@@ -573,6 +592,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round each number to the nearest 10.",
        "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -617,6 +638,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 733 to the nearest 100.",
        "form_prompt": "Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -656,6 +679,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 3,252 to the nearest 10.",
        "form_prompt": "Round 3,252 to the nearest 10. 3,252 → ___",
        "form": "as on paper",
@@ -888,8 +913,10 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Count the sweets.",
-       "form_prompt": "Count the sweets. The number is ___",
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Count the candies.",
+       "form_prompt": "Count the candies. The number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -900,8 +927,8 @@
        "paper_answer": "243",
        "answer_full": "243",
        "points": 1,
-       "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The number is ___",
        "scoring": "auto",
@@ -925,6 +952,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Partition 364.",
        "form_prompt": "Partition 364.",
        "form": "as on paper",
@@ -962,6 +991,8 @@
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Write the number at the arrow.",
        "form_prompt": "Write the number at the arrow.",
        "form": "as on paper",
@@ -998,6 +1029,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round each number to the nearest 10.",
        "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1042,6 +1075,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 613 to the nearest 100.",
        "form_prompt": "Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1083,6 +1118,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 3,152 to the nearest 10.",
        "form_prompt": "Round 3,152 to the nearest 10. 3,152 → ___",
        "form": "as on paper",
@@ -1134,6 +1171,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Write the number shown.",
        "form_prompt": "Write the number shown. The number is ___",
        "form": "as on paper",
@@ -1171,6 +1210,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1208,14 +1249,17 @@
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.MD.B.6 · 2.NBT.A.1",
        "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. How many do you complete? Type the number.",
+       "form_prompt": "Complete the number line. What are the missing numbers? Type them in order, with a ; between them.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "200; 300",
        "accept": [
-        "200"
+        "200; 300",
+        "200, 300"
        ],
        "paper_answer": "200",
        "answer_full": "200 · 300",
@@ -1244,6 +1288,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round each number to the nearest 10.",
        "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1288,6 +1334,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 733 to the nearest 100.",
        "form_prompt": "Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1327,6 +1375,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 3,252 to the nearest 10.",
        "form_prompt": "Round 3,252 to the nearest 10. 3,252 → ___",
        "form": "as on paper",
@@ -1513,8 +1563,10 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Count the sweets.",
-       "form_prompt": "Count the sweets. The number is ___",
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Count the candies.",
+       "form_prompt": "Count the candies. The number is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1525,8 +1577,8 @@
        "paper_answer": "243",
        "answer_full": "243",
        "points": 1,
-       "help": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the sweets.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the candies.\" Point to the picture. Read the answer line: \"The number is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "The number is ___",
        "scoring": "auto",
@@ -1550,6 +1602,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Partition 364.",
        "form_prompt": "Partition 364.",
        "form": "as on paper",
@@ -1586,6 +1640,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round each number to the nearest 10.",
        "form_prompt": "Round each number to the nearest 10. 812 rounds to (a) ___ 145 rounds to (b) ___ 797 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1630,6 +1686,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 613 to the nearest 100.",
        "form_prompt": "Round 613 to the nearest 100. 613 is between (a) ___ and (b) ___ . 613 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1671,6 +1729,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 3,152 to the nearest 10.",
        "form_prompt": "Round 3,152 to the nearest 10. 3,152 → ___",
        "form": "as on paper",
@@ -1722,6 +1782,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Write the number shown.",
        "form_prompt": "Write the number shown. The number is ___",
        "form": "as on paper",
@@ -1759,6 +1821,8 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
+       "review": true,
+       "ccss_label": "Review · 2.NBT.A.1 · 2.NBT.A.3",
        "prompt": "Complete the part-whole model.",
        "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1795,6 +1859,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round each number to the nearest 10.",
        "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 135 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1839,6 +1905,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 733 to the nearest 100.",
        "form_prompt": "Round 733 to the nearest 100. 733 is between (a) ___ and (b) ___ . 733 rounds to (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1878,6 +1946,8 @@
        "ccss": [
         "3.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NBT.A.1",
        "prompt": "Round 3,252 to the nearest 10.",
        "form_prompt": "Round 3,252 to the nearest 10. 3,252 → ___",
        "form": "as on paper",

@@ -250,8 +250,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 4/9",
+       "answer": "4; 4/9",
        "accept": [
+        "4; 4/9",
+        "4, 4/9",
         "4 4/9"
        ],
        "paper_answer": "4 4/9",
@@ -443,13 +445,14 @@
         "4.NF.B.4"
        ],
        "prompt": "Write the answer as an improper fraction and as a mixed number.",
-       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/3 = 1 2/3",
+       "answer": "5/3; 1 2/3",
        "accept": [
-        "5/3 = 1 2/3"
+        "5/3; 1 2/3",
+        "5/3, 1 2/3"
        ],
        "paper_answer": "5/3 = 1 2/3",
        "answer_full": "5/3 = 1 2/3",
@@ -519,8 +522,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4 4/6",
+       "answer": "4; 4/6",
        "accept": [
+        "4; 4/6",
+        "4, 4/6",
         "4 4/6"
        ],
        "paper_answer": "4 4/6",
@@ -897,13 +902,14 @@
         "4.NF.B.4"
        ],
        "prompt": "Write the answer as an improper fraction and as a mixed number.",
-       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/3 = 1 2/3",
+       "answer": "5/3; 1 2/3",
        "accept": [
-        "5/3 = 1 2/3"
+        "5/3; 1 2/3",
+        "5/3, 1 2/3"
        ],
        "paper_answer": "5/3 = 1 2/3",
        "answer_full": "5/3 = 1 2/3",
@@ -1163,8 +1169,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/4 = 2 1/4",
+       "answer": "2 1/4",
        "accept": [
+        "2 1/4",
         "9/4 = 2 1/4"
        ],
        "paper_answer": "9/4 = 2 1/4",
@@ -1195,13 +1202,14 @@
         "4.NF.B.4"
        ],
        "prompt": "Use the number line. Write the answer 2 ways.",
-       "form_prompt": "Use the number line. Write the answer 2 ways.",
+       "form_prompt": "Use the number line. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/4 = 1 2/4",
+       "answer": "6/4; 1 2/4",
        "accept": [
-        "6/4 = 1 2/4"
+        "6/4; 1 2/4",
+        "6/4, 1 2/4"
        ],
        "paper_answer": "6/4 = 1 2/4",
        "answer_full": "6/4 = 1 2/4",
@@ -1235,9 +1243,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12/5 = 2 2/5",
+       "answer": "12/5; 2; 2/5",
        "accept": [
-        "12/5 = 2 2/5"
+        "12/5; 2; 2/5",
+        "12/5, 2, 2/5"
        ],
        "paper_answer": "12/5 = 2 2/5",
        "answer_full": "12/5 = 2 2/5",
@@ -1271,9 +1280,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9/5 = 1 4/5",
+       "answer": "9/5; 1; 4/5",
        "accept": [
-        "9/5 = 1 4/5"
+        "9/5; 1; 4/5",
+        "9/5, 1, 4/5"
        ],
        "paper_answer": "9/5 = 1 4/5",
        "answer_full": "9/5 = 1 4/5",
@@ -1644,13 +1654,14 @@
         "4.NF.B.4"
        ],
        "prompt": "Write the answer as an improper fraction and as a mixed number.",
-       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "5/3 = 1 2/3",
+       "answer": "5/3; 1 2/3",
        "accept": [
-        "5/3 = 1 2/3"
+        "5/3; 1 2/3",
+        "5/3, 1 2/3"
        ],
        "paper_answer": "5/3 = 1 2/3",
        "answer_full": "5/3 = 1 2/3",
@@ -1910,8 +1921,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9/4 = 2 1/4",
+       "answer": "2 1/4",
        "accept": [
+        "2 1/4",
         "9/4 = 2 1/4"
        ],
        "paper_answer": "9/4 = 2 1/4",
@@ -1942,13 +1954,14 @@
         "4.NF.B.4"
        ],
        "prompt": "Use the number line. Write the answer 2 ways.",
-       "form_prompt": "Use the number line. Write the answer 2 ways.",
+       "form_prompt": "Use the number line. Write the answer 2 ways. (a) ___ (improper fraction) (b) ___ (mixed number) Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/4 = 1 2/4",
+       "answer": "6/4; 1 2/4",
        "accept": [
-        "6/4 = 1 2/4"
+        "6/4; 1 2/4",
+        "6/4, 1 2/4"
        ],
        "paper_answer": "6/4 = 1 2/4",
        "answer_full": "6/4 = 1 2/4",
@@ -1982,9 +1995,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12/5 = 2 2/5",
+       "answer": "12/5; 2; 2/5",
        "accept": [
-        "12/5 = 2 2/5"
+        "12/5; 2; 2/5",
+        "12/5, 2, 2/5"
        ],
        "paper_answer": "12/5 = 2 2/5",
        "answer_full": "12/5 = 2 2/5",
@@ -2018,9 +2032,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9/5 = 1 4/5",
+       "answer": "9/5; 1; 4/5",
        "accept": [
-        "9/5 = 1 4/5"
+        "9/5; 1; 4/5",
+        "9/5, 1, 4/5"
        ],
        "paper_answer": "9/5 = 1 4/5",
        "answer_full": "9/5 = 1 4/5",

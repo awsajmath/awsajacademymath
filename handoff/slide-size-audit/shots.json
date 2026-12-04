@@ -1,0 +1,784 @@
+[
+{
+"lesson": "g4-multiply-a-4-digit-number-by-a-2-digit-number",
+"slide": 16,
+"file": "01-g4-multiply-a-4-digit-number-by-a-2-digit-number-s16.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 278,
+"y": 288,
+"w": 279,
+"h": 78
+}
+},
+{
+"lesson": "g5-add-and-subtract-decimals",
+"slide": 14,
+"file": "02-g5-add-and-subtract-decimals-s14.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 257,
+"y": 288,
+"w": 322,
+"h": 78
+}
+},
+{
+"lesson": "g5-add-and-subtract-integers",
+"slide": 16,
+"file": "03-g5-add-and-subtract-integers-s16.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 214,
+"y": 288,
+"w": 407,
+"h": 78
+}
+},
+{
+"lesson": "g1-recognise-tens-and-ones",
+"slide": 20,
+"file": "04-g1-recognise-tens-and-ones-s20.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 357,
+"y": 150,
+"w": 885,
+"h": 81
+}
+},
+{
+"lesson": "g1-write-numbers-to-100-in-words",
+"slide": 18,
+"file": "05-g1-write-numbers-to-100-in-words-s18.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 515,
+"y": 150,
+"w": 570,
+"h": 81
+}
+},
+{
+"lesson": "g2-measure-and-draw-accurately",
+"slide": 11,
+"file": "06-g2-measure-and-draw-accurately-s11.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 344,
+"y": 150,
+"w": 913,
+"h": 81
+}
+},
+{
+"lesson": "g2-measure-and-draw-accurately",
+"slide": 12,
+"file": "07-g2-measure-and-draw-accurately-s12.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 319,
+"y": 150,
+"w": 961,
+"h": 81
+}
+},
+{
+"lesson": "g2-measure-in-centimetres-and-millimetres",
+"slide": 12,
+"file": "08-g2-measure-in-centimetres-and-millimetres-s12.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 203,
+"y": 150,
+"w": 1193,
+"h": 81
+}
+},
+{
+"lesson": "g2-measure-in-centimetres-and-millimetres",
+"slide": 17,
+"file": "09-g2-measure-in-centimetres-and-millimetres-s17.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 203,
+"y": 150,
+"w": 1193,
+"h": 81
+}
+},
+{
+"lesson": "g3-add-up-to-two-4-digit-numbers-no-exchange",
+"slide": 18,
+"file": "10-g3-add-up-to-two-4-digit-numbers-no-exchange-s18.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 527,
+"y": 150,
+"w": 539,
+"h": 81
+}
+},
+{
+"lesson": "g3-subtract-two-4-digit-numbers-more-than-one-exchange",
+"slide": 17,
+"file": "11-g3-subtract-two-4-digit-numbers-more-than-one-exchange-s17.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 551,
+"y": 150,
+"w": 493,
+"h": 81
+}
+},
+{
+"lesson": "g3-triangles",
+"slide": 13,
+"file": "12-g3-triangles-s13.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 302,
+"y": 150,
+"w": 996,
+"h": 81
+}
+},
+{
+"lesson": "g3-write-money-using-decimals",
+"slide": 19,
+"file": "13-g3-write-money-using-decimals-s19.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 270,
+"y": 150,
+"w": 1060,
+"h": 81
+}
+},
+{
+"lesson": "g4-multiples",
+"slide": 11,
+"file": "14-g4-multiples-s11.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 398,
+"y": 150,
+"w": 804,
+"h": 81
+}
+},
+{
+"lesson": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+"slide": 18,
+"file": "15-g4-multiply-a-2-digit-number-by-a-2-digit-number-s18.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 425,
+"y": 150,
+"w": 749,
+"h": 81
+}
+},
+{
+"lesson": "g4-read-and-write-numbers-to-1000000",
+"slide": 16,
+"file": "16-g4-read-and-write-numbers-to-1000000-s16.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 446,
+"y": 150,
+"w": 707,
+"h": 81
+}
+},
+{
+"lesson": "g5-draw-shapes-accurately",
+"slide": 7,
+"file": "17-g5-draw-shapes-accurately-s7.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 159,
+"y": 150,
+"w": 1282,
+"h": 81
+}
+},
+{
+"lesson": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+"slide": 22,
+"file": "18-g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form-s22.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 491,
+"y": 150,
+"w": 618,
+"h": 81
+}
+},
+{
+"lesson": "g5-the-mean",
+"slide": 8,
+"file": "19-g5-the-mean-s8.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 418,
+"y": 150,
+"w": 765,
+"h": 81
+}
+},
+{
+"lesson": "g5-the-mean",
+"slide": 10,
+"file": "20-g5-the-mean-s10.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 433,
+"y": 150,
+"w": 735,
+"h": 81
+}
+},
+{
+"lesson": "g1-add-by-making-10",
+"slide": 4,
+"file": "21-g1-add-by-making-10-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 118,
+"y": 361,
+"w": 1339,
+"h": 96
+}
+},
+{
+"lesson": "g1-find-change-us-dollars-cents",
+"slide": 4,
+"file": "22-g1-find-change-us-dollars-cents-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 92,
+"y": 361,
+"w": 1419,
+"h": 96
+}
+},
+{
+"lesson": "g1-subtract-two-2-digit-numbers-not-across-a-10",
+"slide": 4,
+"file": "23-g1-subtract-two-2-digit-numbers-not-across-a-10-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 136,
+"y": 361,
+"w": 1357,
+"h": 96
+}
+},
+{
+"lesson": "g2-add-1s-across-a-10",
+"slide": 4,
+"file": "24-g2-add-1s-across-a-10-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 100,
+"y": 361,
+"w": 1375,
+"h": 96
+}
+},
+{
+"lesson": "g2-add-lengths",
+"slide": 4,
+"file": "25-g2-add-lengths-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 80,
+"y": 361,
+"w": 1414,
+"h": 96
+}
+},
+{
+"lesson": "g2-complements-to-100",
+"slide": 4,
+"file": "26-g2-complements-to-100-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 118,
+"y": 361,
+"w": 1375,
+"h": 96
+}
+},
+{
+"lesson": "g2-divide-by-8",
+"slide": 4,
+"file": "27-g2-divide-by-8-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 136,
+"y": 361,
+"w": 1321,
+"h": 96
+}
+},
+{
+"lesson": "g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange",
+"slide": 4,
+"file": "28-g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 136,
+"y": 361,
+"w": 1339,
+"h": 96
+}
+},
+{
+"lesson": "g2-multiply-by-8",
+"slide": 4,
+"file": "29-g2-multiply-by-8-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 79,
+"y": 361,
+"w": 1377,
+"h": 96
+}
+},
+{
+"lesson": "g2-related-calculations",
+"slide": 4,
+"file": "30-g2-related-calculations-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 117,
+"y": 361,
+"w": 1358,
+"h": 96
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 2,
+"file": "g2/g2-compare-numbers-to-1000-s2.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 155,
+"y": 240,
+"w": 1241,
+"h": 483
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 3,
+"file": "g2/g2-compare-numbers-to-1000-s3.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 145,
+"y": 155,
+"w": 1376,
+"h": 658
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 4,
+"file": "g2/g2-compare-numbers-to-1000-s4.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 82,
+"y": 167,
+"w": 1393,
+"h": 417
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 5,
+"file": "g2/g2-compare-numbers-to-1000-s5.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 82,
+"y": 167,
+"w": 1393,
+"h": 628
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 6,
+"file": "g2/g2-compare-numbers-to-1000-s6.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 50,
+"y": 144,
+"w": 1490,
+"h": 625
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 7,
+"file": "g2/g2-compare-numbers-to-1000-s7.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 175,
+"y": 150,
+"w": 1250,
+"h": 641
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 8,
+"file": "g2/g2-compare-numbers-to-1000-s8.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 175,
+"y": 150,
+"w": 1250,
+"h": 361
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 9,
+"file": "g2/g2-compare-numbers-to-1000-s9.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 175,
+"y": 150,
+"w": 1250,
+"h": 361
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 10,
+"file": "g2/g2-compare-numbers-to-1000-s10.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 175,
+"y": 150,
+"w": 1250,
+"h": 564
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 11,
+"file": "g2/g2-compare-numbers-to-1000-s11.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 261,
+"y": 150,
+"w": 1079,
+"h": 334
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 12,
+"file": "g2/g2-compare-numbers-to-1000-s12.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 609,
+"y": 150,
+"w": 382,
+"h": 334
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 13,
+"file": "g2/g2-compare-numbers-to-1000-s13.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 50,
+"y": 142,
+"w": 1493,
+"h": 580
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 14,
+"file": "g2/g2-compare-numbers-to-1000-s14.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 121,
+"y": 138,
+"w": 1372,
+"h": 576
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 15,
+"file": "g2/g2-compare-numbers-to-1000-s15.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 145,
+"y": 171,
+"w": 1358,
+"h": 256
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 16,
+"file": "g2/g2-compare-numbers-to-1000-s16.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 283,
+"y": 150,
+"w": 1035,
+"h": 334
+}
+},
+{
+"lesson": "g2-compare-numbers-to-1000",
+"slide": 17,
+"file": "g2/g2-compare-numbers-to-1000-s17.png",
+"usable": {
+"x": 50,
+"y": 122,
+"w": 1500,
+"h": 768
+},
+"bb": {
+"x": 364,
+"y": 150,
+"w": 871,
+"h": 334
+}
+}
+]

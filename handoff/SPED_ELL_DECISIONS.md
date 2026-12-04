@@ -97,3 +97,83 @@ Report: `handoff/warmup-audit/REPORT.md` on branch `warmup-audit`.
 8. **Intervention rung papers:** no grade printed (the rung name only); the box size follows the rung's level.
 9. **White Rose Flashback 4:** we don't use it. Where its problem sequences and visuals are good, we may take or replicate them in our warm-ups and homework (the site is private).
 10. **"Which is longer?":** both layouts, depending on level and difficulty. Easier: lined up, starting at the same left line. Harder: objects not aligned (side by side or offset), so students must reason or measure.
+
+## One player for every paper (Tim, 4 Dec)
+Assessments, short pre-assessments, warm-ups, homework, weekly quizzes and review lesson sheets all open in **the same player as lessons**, one question per slide, with the same options as lesson problems. Student mode hides answers; key mode shows them step by step. It is built on branch `assessment-player`, and every paper builder outputs the shared item format in `handoff/assessment-player/PAPER_ITEM_FORMAT.md`.
+
+## The lesson as four parts in order (Tim, 4 Dec)
+Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticket, Homework.**
+- **On the lesson row** (grade pages, pathway pages) and in the player's top bar, each part has the same three choices: **PDF, Slides, Print.**
+- **In the player,** the teacher moves **up or down** between the parts in that order (for example, the end of the Warm-up leads into the Lesson, and the end of the Lesson into the Exit ticket), and can print the current part from anywhere.
+- All four parts open in the same player (see "One player for every paper").
+- The warm-up includes the old Check as its prerequisite card. The exit ticket keeps its own No-writing card and decision point.
+- **Lesson row layout: Option A, the part switch** (Tim, 4 Dec). The row keeps today's look. A 4-part switch (Warm-up | Lesson | Exit ticket | Homework, Lesson selected by default) replaces Sheet and Slides. Tapping a part pops up PDF, Slides and Print. Group stays. Mockup: `handoff/mockups/lesson-parts/lesson-row-options.png` (top row).
+- **PK and K homework:** Core has 6 facts + 3 This year + 3 Before; Support has 4 + 3 + 2. One page, with 2 cm boxes.
+- **Practice page output: one button makes the PDF and shows it on the board** (Tim, 4 Dec). In both Practice page dialogs (one problem and whole lesson), "Show on board" becomes "PDF + show on board": it makes the student page PDF and opens it on the board in the player. "Print PDF + key" stays. The key is never shown on the board. Matches `REGENERATE_SPEC.md` Output line. The mockups on `regenerate-mockups` still show the old label.
+- **Regenerate placement: A, the corner button** (Tim, 4 Dec). A small round button in the top-right corner of each problem opens the menu (Same, Easier, Harder, Example, Practice page, Back, Forward, Original). The same button sits on PDF problems in the viewer (hidden when printed) and on assessment questions. Mockups: `handoff/regenerate-mockups/placement-A-corner*.png` on branch `regenerate-mockups`. This unblocks the Regenerate pilot (job 5 in `handoff/ORCHESTRATOR_PROMPT.md`).
+- **Retake output matches the Practice page** (Tim, 4 Dec). The Retake panel's buttons are "PDF + show on board" and "Print retake + key". The key is never shown on the board.
+- **Quick facts review mix: half and half** (Tim, 4 Dec). With spaced review on, 3 of the 6 facts are from the class level and 3 from earlier steps, so the menu's "3 of the 6" text is true. The mockup row (only 1 Step 6 fact) must be fixed to 3 + 3. Pilot checker: count facts by step on every row it makes.
+- **Pilot check:** in `pdf-corner.png` the bottom bar says "Page 1 of 5" but the side bar says "p. 4/5". Check whether the real Sheet view has this mismatch and fix it if so.
+- **Opening a Practice page in the player** (Tim, 4 Dec). Pressing "PDF + show on board" does four things:
+  1. A temporary 5th part, **Practice**, appears in the part switch after Homework (Warm-up | Lesson | Exit ticket | Homework | Practice) and is selected. One problem per slide; the usual tools work. The teacher can switch back to the Lesson and return at any time. No tabs inside the player.
+  2. The student page **PDF also opens in a new browser tab** (from the same click, so browsers allow it), so the teacher can save or print it and keep it after leaving the player.
+  3. **Recent practice pages** are saved in that browser on that computer (last 10 per lesson), listed under the Practice part with date and version code. A new page is added to the list; it does not delete older ones.
+  4. The **version code** (e.g. v7) remakes the same page and key on any computer. The saved list does not follow the teacher to other computers (that would need teacher accounts).
+  **Mockup approved** (Tim, 4 Dec): `handoff/mockups/practice-part/` (green "5 Practice v7" after Homework; its menu has Open PDF, Print + key, Close Practice, Recent practice pages, Open by code). Build it in the Regenerate pilot.
+- **File limit (19,000 files on Cloudflare): build papers in the player, skip cut-outs in the deploy** (Tim, 4 Dec). Keep one small JSON per paper (awsaj-paper/1); the player builds the slides and the printable page (Print or Save as PDF) on demand, instead of committing every HTML and PDF. Google Form cut-out pictures stay on GitHub but are left out of the deploy. Do this before merging `warmup-audit` and `weekly-quiz-pilot`.
+- **Answer-choice fix answers** (Tim, 4 Dec, from `handoff/fix-answer-choices/STATUS.md`):
+  1. The helper's own mistake notes are accepted; list them all in the report.
+  2. G1 "Circle the odd one out" is split into two questions: circle the odd one out (choice), then "It is the only one with a ___" (choice of words).
+  3. G2 bowls and plates stays as 3 questions (30 ÷ 6, 30 ÷ 5, then bowl or plate).
+  4. Lettered-list choices and joined digit boxes go on every assessment in the same pass as "every number answer in a joined box", after Tim approves the pilot pages; Form pictures are re-cut once.
+- **Weekly quiz answers** (Tim, 4 Dec, from `handoff/WEEKLY_QUIZ_PILOT_REPORT.md`):
+  1. Rung pace: 2 lessons a week, core steps only.
+  2. The first week of a grade's strand reviews last year's same strand (2 or 3 questions).
+  3. Use the lessons' own problems now; swap them for Regenerate twins at the same level once the Regenerate pilot works.
+  4. One Google Form per quiz.
+- **Paper player answers** (Tim, 4 Dec, from `handoff/assessment-player/STATUS.md`):
+  1. Keep two pills: "Slides" (student view) and "Key slides".
+  2. **No read-aloud play button for now**, not even with a natural voice or a recording. Remove it from the player.
+  3. The four-part lesson mockups 1 to 3 (`handoff/assessment-player/mockup-parts-*.png`) are approved. Build after `warmup-audit` is merged. Practice joins as a 5th part when open.
+  4. The Exit ticket is its own short paper (half page, key, opens in the player, can feed a Form), built from the lesson's exit items.
+  5. Questions with no HTML twin: the renderers add the structured version for every question (fits the file-limit plan); cut-outs then only feed the Forms.
+- **Tool bar: Option 1** (Tim, 4 Dec), `handoff/mockups/toolbar/option-1-*.png`: a slim strip at the top right (3 best tools, All tools, Hide) and the teacher wording in a side panel with its own Hide. **Tool window placement is open:** Tim does not want a tool to cover the problem if at all possible. The `tools-frame` session makes 3 placement mockups (`handoff/tools-frame/tool-window-*.png`) for him to choose from.
+- **Measurement strand assessment wording** (Tim, 4 Dec): plain wording with the math word kept, and "Circle" to match the paper, e.g. "Circle the container that holds more (greater capacity)." Apply the same pattern to the other 29 Nov changes, then re-render (`render_strand_test.py measurement`) and re-cut (`paper_cutouts.py <port> strand-measurement`).
+- **Preskills pilot answers** (Tim, 4 Dec): the 9 PK4 links in `lessons/_kit/strands/cpv_preskills_links.json` are approved (they go into `prereq.json`); G4.NBT.5's 2 steps, their prerequisites and PS1 to PS3 are approved; for 3 of 3 unit questions keep both the page-1 box line and the key's faster-pacing note.
+- **CPV lesson-fix recipe approved for rollout** (Tim, 4 Dec), from `cpv-lesson-fixes` (G2 Compare numbers to 1,000): partly worked We Do 1, 3 ★ of one type in You Do, harder problems to Extra Practice, plain-English word problems. In the same pass fix: "&gt;"/"&lt;" shown as text in Let's learn; loose "A B" under I Do pictures (use choice boxes like the sheet); "is less than is greater than" run together on slides (two word boxes to circle); numbers with no gaps in "Which is the greatest?" lists. Send Tim 2 or 3 before/after pairs per grade.
+- **Slides: problems large and centered, using the full space** (Tim, 4 Dec), unless the problem needs room to work it out, then give room for that. Rule in `handoff/DESIGN_RULES.md`. A report-only slide-size audit comes first (`handoff/subsessions/slide-size-audit.md`).
+- **One site for GitHub Pages and Cloudflare** (Tim, 4 Dec: compatible with both; push to GitHub only, never deploy to Cloudflare from a session). `lessons/_kit/publish.py` holds the one exclude list and writes `_config.yml` (GitHub Pages) and `.assetsignore` (Cloudflare); `--check` tests both limits (today 9,396 files, 0.96 GB: OK for both, but GitHub Pages is near its 1 GB limit, so the "papers built in the player" change must come before the warm-up and weekly-quiz merges). The Form cut-outs are left out of both and load from raw.githubusercontent.com (`COWORK_FORMS_PROMPT.md` updated). When the paper player merges, its cut-out fallback must use the same GitHub address. Checked: a local Jekyll 3.10 build, and the home page, grade list, a lesson, sheet, group page and PD mode served under `/awsajacademymath/` with 0 failed requests; menus_test 110/0. **Tim to do:** turn on GitHub Pages (Settings, Pages, branch main, folder root). Feedback and sign-in on the github.io copy need the tracker Worker to allow that address; sessions must not touch that Worker.
+
+## Drive layout (Tim, 4 Dec)
+- Fit the new resources into the existing White Rose Maths Primary folders: lessons in Lessons > Year > existing Block folder > NN Lesson; assessments in Training > Assessments 2026-27; new top-level folders Intervention pathway and Weekly quizzes. Upload when everything is finished.
+
+## Tool window placement (Tim, 4 Dec)
+- Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
+
+## Answer-box pilot (Tim, 4 Dec)
+- Fix two things before rollout: multi-box lines stay on one line on the sheet (G4 item 3 "7,000 − [ ] = [ ]"), and the slide boxes get bigger with nothing cut off at 1366 x 768. New screenshots, then roll out one grade at a time, Grade 4 first.
+
+## Slide size fix (Tim, 4 Dec)
+- The player scales each problem UP to fill the usable area (cap about 2x) and centers it, mirroring today's shrink-to-fit. Go-ahead given after the round 2 pilot: now ON for every lesson. Slides that need working out keep NO labeled box: the work space is left blank or shown as grid paper (Tim, 4 Dec). Pilot on one lesson per grade first, with screenshots, before turning it on everywhere.
+
+## Answer-box rollout approved (Tim, 4 Dec)
+- Approved. Rule: every number answer with a known answer uses ONE large outer box split into digit spaces by dashed lines (the joined box), on sheets, slides, assessments and keys. No plain single box where the digit count is known. Roll out one grade at a time, Grade 4 first, with screenshots after each grade.
+
+## Slide fill on everywhere; slide content bugs (Tim, 4 Dec)
+- Slide fill (round 2 pilot): Tim said turn ON for every lesson; ?fill=0 switches it off. Merged to main 4 Dec (menus_test 110/0).
+- Fix all six slide content bugs in the lesson builder (handoff/slide-size-audit/REPORT.md, "Content problems"): You Do rows show the real problem, choices become separate boxes to circle, every "Which...?" gets a way to answer, no stray "A B", no "&lt;" shown as text, no broken "38 [ ] 83: write". Pilot on g2 Compare numbers to 1,000 first, screenshots to Tim, then roll out. Owner: cpv-lesson-fixes session (it already edits render_html.py).
+
+## Tool tabs approved (Tim, 4 Dec)
+- The tool-as-a-tab layout (handoff/tools-frame/tool-window-tabs-1/2.png) is approved, with three fixes: draw the base-ten blocks bigger, keep only one Hide button, and let slide fill use the space left of the panel. Then convert the other 79 tools.
+
+## Slide content fixes approved (Tim, 4 Dec)
+- The 6 content fixes on g2 Compare numbers to 1,000 are approved. Make the You Do problems and the choice boxes bigger so they fill the space, then roll out to every lesson grade by grade (cpv-lesson-fixes session).
+
+## Wording and small answers (Tim, 4 Dec)
+- The verb "test" (try or check, e.g. "Test each corner") stays. Only the noun meaning an assessment changes.
+- Lesson titles: rename to US spelling everywhere in one coordinated change (home app lookups included).
+- Run the wording pass on the lesson and assessment generators too, so a re-render keeps it.
+- G1 split question 8: number the shapes 1, 2, 3 in part 2; the choices stay A, B, C.
+- K practice sheets: allow a 5th page, as in G1 to G5.
+- PK4 and K: use "in all" everywhere (not "altogether").
+- PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.

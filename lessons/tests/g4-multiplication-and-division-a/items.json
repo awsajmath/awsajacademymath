@@ -143,7 +143,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
@@ -165,7 +165,13 @@
      },
      {
       "level": "WARN",
-      "where": "G4.OA.1 Standard pre 8",
+      "where": "G4.OA.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Find_emergent_features as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Standard pre 9",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
@@ -225,7 +231,7 @@
      "paper": "g4-multiplication-and-division-a/standard-pre.pdf",
      "key": "g4-multiplication-and-division-a/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_OA_1-standard-pre-1",
@@ -233,6 +239,8 @@
        "ccss": [
         "4.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
        "prompt": "Find 4,500 ÷ 100.",
        "form_prompt": "Find 4,500 ÷ 100. 4,500 ÷ 100 = ___",
        "form": "as on paper",
@@ -272,6 +280,8 @@
        "ccss": [
         "4.OA.B.4"
        ],
+       "review": false,
+       "ccss_label": "4.OA.B.4",
        "prompt": "Look at the array. Complete.",
        "form_prompt": "Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -309,6 +319,8 @@
        "ccss": [
         "4.OA.B.4"
        ],
+       "review": false,
+       "ccss_label": "4.OA.B.4",
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -345,14 +357,21 @@
        "ccss": [
         "4.OA.C.5"
        ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
        "prompt": "Find the rule. Write the next number.",
        "form_prompt": "Find the rule. Write the next number. The rule is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "Subtract 4",
        "accept": [
-        "14"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -387,26 +406,26 @@
        "ccss": [
         "4.OA.C.5"
        ],
-       "prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
-       "form_prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Start at 2. Add 3. Write the next 2 numbers.",
+       "form_prompt": "Start at 2. Add 3. Write the next 2 numbers.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Alternate",
-        "All odd",
-        "All even"
-       ],
+       "kind": "text",
+       "choices": [],
        "answer": "11, 14",
        "accept": [
-        "11, 14"
+        "11, 14",
+        "11 14",
+        "11; 14"
        ],
        "paper_answer": "11, 14",
-       "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
+       "answer_full": "11, 14",
        "points": 1,
-       "help": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Start at 2. Add 3. Write the next 2 numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 2. Add 3. Write the next 2 numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Alternate All odd All even",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-5.png",
@@ -425,8 +444,56 @@
        "id": "G4_OA_1-standard-pre-6",
        "n": 6,
        "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Write O or E under each number. What do you notice? Circle.",
+       "form_prompt": "Write O or E under each number. What do you notice? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Alternate",
+        "All odd",
+        "All even"
+       ],
+       "answer": "Alternate",
+       "accept": [
+        "Alternate"
+       ],
+       "paper_answer": "Alternate",
+       "answer_full": "Alternate (All even = looked only at the start number 2; All odd = looked only at the step + 3)",
+       "points": 1,
+       "help": "Say: \"Write O or E under each number. What do you notice? Circle.\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write O or E under each number. What do you notice? Circle.\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A Alternate B All odd C All even",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "All even": "looked only at the start number 2",
+        "All odd": "looked only at the step + 3"
+       }
+      },
+      {
+       "id": "G4_OA_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
         "4.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.1",
        "prompt": "40 = 5 × 8. Write two sentences.",
        "form_prompt": "40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -446,7 +513,7 @@
        "answer_line": "40 is ___ times as many as 8. 40 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -463,20 +530,22 @@
        }
       },
       {
-       "id": "G4_OA_1-standard-pre-7",
-       "n": 7,
+       "id": "G4_OA_1-standard-pre-8",
+       "n": 8,
        "ccss": [
         "4.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.2",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -487,7 +556,7 @@
        "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -504,19 +573,24 @@
        }
       },
       {
-       "id": "G4_OA_1-standard-pre-8",
-       "n": 8,
+       "id": "G4_OA_1-standard-pre-9",
+       "n": 9,
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "22 eggs. A box holds 6. How many full boxes?",
        "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3r4; 3",
+        "3 R 4; 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -527,7 +601,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-standard-pre-9.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -670,9 +744,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "Subtract 4",
        "accept": [
-        "24"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 24",
@@ -714,7 +793,8 @@
        "choices": [],
        "answer": "12, 16, 20",
        "accept": [
-        "12, 16, 20"
+        "12, 16, 20",
+        "12; 16; 20"
        ],
        "paper_answer": "12, 16, 20",
        "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
@@ -789,10 +869,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -830,9 +910,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5r2; 6",
+        "5 R 2; 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
@@ -978,7 +1061,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 13,
     "findings": [
      {
       "level": "WARN",
@@ -1000,7 +1083,13 @@
      },
      {
       "level": "WARN",
-      "where": "G4.OA.1 Priority pre 8",
+      "where": "G4.OA.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Find_emergent_features as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Priority pre 9",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
@@ -1060,7 +1149,7 @@
      "paper": "g4-multiplication-and-division-a/priority-pre.pdf",
      "key": "g4-multiplication-and-division-a/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_OA_1-priority-pre-1",
@@ -1068,6 +1157,8 @@
        "ccss": [
         "4.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
        "prompt": "Find 4,500 ÷ 100.",
        "form_prompt": "Find 4,500 ÷ 100. 4,500 ÷ 100 = ___",
        "form": "as on paper",
@@ -1107,6 +1198,8 @@
        "ccss": [
         "4.OA.B.4"
        ],
+       "review": false,
+       "ccss_label": "4.OA.B.4",
        "prompt": "Look at the array. Complete.",
        "form_prompt": "Look at the array. Complete. (a) ___ × (b) ___ = 15, so (c) ___ and (d) ___ are factors of 15. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1144,6 +1237,8 @@
        "ccss": [
         "4.OA.B.4"
        ],
+       "review": false,
+       "ccss_label": "4.OA.B.4",
        "prompt": "Show the 2 steps for 13 × 300.",
        "form_prompt": "Show the 2 steps for 13 × 300. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1180,14 +1275,21 @@
        "ccss": [
         "4.OA.C.5"
        ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
        "prompt": "Find the rule. Write the next number.",
        "form_prompt": "Find the rule. Write the next number. The rule is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "Subtract 4",
        "accept": [
-        "14"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -1222,26 +1324,26 @@
        "ccss": [
         "4.OA.C.5"
        ],
-       "prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
-       "form_prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Start at 2. Add 3. Write the next 2 numbers.",
+       "form_prompt": "Start at 2. Add 3. Write the next 2 numbers.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Alternate",
-        "All odd",
-        "All even"
-       ],
+       "kind": "text",
+       "choices": [],
        "answer": "11, 14",
        "accept": [
-        "11, 14"
+        "11, 14",
+        "11 14",
+        "11; 14"
        ],
        "paper_answer": "11, 14",
-       "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
+       "answer_full": "11, 14",
        "points": 1,
-       "help": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Start at 2. Add 3. Write the next 2 numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 2. Add 3. Write the next 2 numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Alternate All odd All even",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-5.png",
@@ -1260,8 +1362,56 @@
        "id": "G4_OA_1-priority-pre-6",
        "n": 6,
        "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Write O or E under each number. What do you notice? Circle.",
+       "form_prompt": "Write O or E under each number. What do you notice? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Alternate",
+        "All odd",
+        "All even"
+       ],
+       "answer": "Alternate",
+       "accept": [
+        "Alternate"
+       ],
+       "paper_answer": "Alternate",
+       "answer_full": "Alternate (All even = looked only at the start number 2; All odd = looked only at the step + 3)",
+       "points": 1,
+       "help": "Say: \"Write O or E under each number. What do you notice? Circle.\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write O or E under each number. What do you notice? Circle.\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A Alternate B All odd C All even",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "All even": "looked only at the start number 2",
+        "All odd": "looked only at the step + 3"
+       }
+      },
+      {
+       "id": "G4_OA_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
         "4.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.1",
        "prompt": "40 = 5 × 8. Write two sentences.",
        "form_prompt": "40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1281,7 +1431,7 @@
        "answer_line": "40 is ___ times as many as 8. 40 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -1298,20 +1448,22 @@
        }
       },
       {
-       "id": "G4_OA_1-priority-pre-7",
-       "n": 7,
+       "id": "G4_OA_1-priority-pre-8",
+       "n": 8,
        "ccss": [
         "4.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.2",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -1322,7 +1474,7 @@
        "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -1339,19 +1491,24 @@
        }
       },
       {
-       "id": "G4_OA_1-priority-pre-8",
-       "n": 8,
+       "id": "G4_OA_1-priority-pre-9",
+       "n": 9,
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "22 eggs. A box holds 6. How many full boxes?",
        "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3r4; 3",
+        "3 R 4; 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -1362,7 +1519,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-priority-pre-9.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -1505,9 +1662,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "Subtract 4",
        "accept": [
-        "24"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 24",
@@ -1549,7 +1711,8 @@
        "choices": [],
        "answer": "12, 16, 20",
        "accept": [
-        "12, 16, 20"
+        "12, 16, 20",
+        "12; 16; 20"
        ],
        "paper_answer": "12, 16, 20",
        "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
@@ -1624,10 +1787,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -1665,9 +1828,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5r2; 6",
+        "5 R 2; 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
@@ -1804,7 +1970,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -1820,7 +1986,13 @@
      },
      {
       "level": "WARN",
-      "where": "G4.OA.1 Essential pre 8",
+      "where": "G4.OA.1 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Find_emergent_features as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.OA.1 Essential pre 9",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
      },
@@ -1868,7 +2040,7 @@
      "paper": "g4-multiplication-and-division-a/essential-pre.pdf",
      "key": "g4-multiplication-and-division-a/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_OA_1-essential-pre-1",
@@ -1876,6 +2048,8 @@
        "ccss": [
         "4.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
        "prompt": "Find 25 × 100.",
        "form_prompt": "Find 25 × 100. 25 × 100 = ___",
        "form": "as on paper",
@@ -1916,6 +2090,8 @@
        "ccss": [
         "4.NBT.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
        "prompt": "Find 4,500 ÷ 100.",
        "form_prompt": "Find 4,500 ÷ 100. 4,500 ÷ 100 = ___",
        "form": "as on paper",
@@ -1955,6 +2131,8 @@
        "ccss": [
         "4.OA.B.4"
        ],
+       "review": false,
+       "ccss_label": "4.OA.B.4",
        "prompt": "Is 14 a prime number?",
        "form_prompt": "Is 14 a prime number? Factors: (a) ___ (b) ___ (c) ___ (d) ___ Yes No Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1992,14 +2170,21 @@
        "ccss": [
         "4.OA.C.5"
        ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
        "prompt": "Find the rule. Write the next number.",
        "form_prompt": "Find the rule. Write the next number. The rule is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "Subtract 4",
        "accept": [
-        "14"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 14",
@@ -2034,26 +2219,26 @@
        "ccss": [
         "4.OA.C.5"
        ],
-       "prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
-       "form_prompt": "Start at 2. Add 3. Write O or E. What do you notice?",
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Start at 2. Add 3. Write the next 2 numbers.",
+       "form_prompt": "Start at 2. Add 3. Write the next 2 numbers.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Alternate",
-        "All odd",
-        "All even"
-       ],
+       "kind": "text",
+       "choices": [],
        "answer": "11, 14",
        "accept": [
-        "11, 14"
+        "11, 14",
+        "11 14",
+        "11; 14"
        ],
        "paper_answer": "11, 14",
-       "answer_full": "11, 14. E, O, E, O, E: odd and even alternate.",
+       "answer_full": "11, 14",
        "points": 1,
-       "help": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Start at 2. Add 3. Write O or E. What do you notice?\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Start at 2. Add 3. Write the next 2 numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 2. Add 3. Write the next 2 numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Alternate All odd All even",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-5.png",
@@ -2072,8 +2257,56 @@
        "id": "G4_OA_1-essential-pre-6",
        "n": 6,
        "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Write O or E under each number. What do you notice? Circle.",
+       "form_prompt": "Write O or E under each number. What do you notice? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Alternate",
+        "All odd",
+        "All even"
+       ],
+       "answer": "Alternate",
+       "accept": [
+        "Alternate"
+       ],
+       "paper_answer": "Alternate",
+       "answer_full": "Alternate (All even = looked only at the start number 2; All odd = looked only at the step + 3)",
+       "points": 1,
+       "help": "Say: \"Write O or E under each number. What do you notice? Circle.\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write O or E under each number. What do you notice? Circle.\" Point to the picture. Read the choices: \"Alternate\", \"All odd\", \"All even\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A Alternate B All odd C All even",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Find_emergent_features",
+        "title": "Find emergent features (e.g., units digit cycle)",
+        "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
+        "week": "W09",
+        "problem": "Exit ticket 1",
+        "helper": "two"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "mistakes": {
+        "All even": "looked only at the start number 2",
+        "All odd": "looked only at the step + 3"
+       }
+      },
+      {
+       "id": "G4_OA_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
         "4.OA.A.1"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.1",
        "prompt": "40 = 5 × 8. Write two sentences.",
        "form_prompt": "40 = 5 × 8. Write two sentences. 40 is (a) ___ times as many as 8. 40 is (b) ___ times as many as 5. Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -2093,7 +2326,7 @@
        "answer_line": "40 is ___ times as many as 8. 40 is ___ times as many as 5.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
@@ -2110,20 +2343,22 @@
        }
       },
       {
-       "id": "G4_OA_1-essential-pre-7",
-       "n": 7,
+       "id": "G4_OA_1-essential-pre-8",
+       "n": 8,
        "ccss": [
         "4.OA.A.2"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.2",
        "prompt": "How many times as many?",
        "form_prompt": "How many times as many? 21 ÷ 3 = (a) ___ 21 is (b) ___ times as many as 3. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7.; 7",
+       "answer": "7; 7",
        "accept": [
-        "7.; 7",
-        "7., 7"
+        "7; 7",
+        "7, 7"
        ],
        "paper_answer": "21 ÷ 3 = 7",
        "answer_full": "21 ÷ 3 = 7. 21 is 7 times as many as 3.",
@@ -2134,7 +2369,7 @@
        "answer_line": "21 ÷ 3 = ___ 21 is ___ times as many as 3.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-7.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-8.png",
        "source_lesson": {
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
@@ -2151,19 +2386,24 @@
        }
       },
       {
-       "id": "G4_OA_1-essential-pre-8",
-       "n": 8,
+       "id": "G4_OA_1-essential-pre-9",
+       "n": 9,
        "ccss": [
         "4.OA.A.3"
        ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
        "prompt": "22 eggs. A box holds 6. How many full boxes?",
        "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3r4; 3",
+        "3 R 4; 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
@@ -2174,7 +2414,7 @@
        "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-8.png",
+       "image": "/lessons/tests/g4-multiplication-and-division-a/paper/G4_OA_1-essential-pre-9.png",
        "source_lesson": {
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
@@ -2321,9 +2561,14 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "Subtract 4",
        "accept": [
-        "24"
+        "Subtract 4",
+        "minus 4",
+        "take away 4",
+        "−4",
+        "-4",
+        "− 4"
        ],
        "paper_answer": "Subtract 4",
        "answer_full": "Subtract 4. 24",
@@ -2365,7 +2610,8 @@
        "choices": [],
        "answer": "12, 16, 20",
        "accept": [
-        "12, 16, 20"
+        "12, 16, 20",
+        "12; 16; 20"
        ],
        "paper_answer": "12, 16, 20",
        "answer_full": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
@@ -2440,10 +2686,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6.; 6",
+       "answer": "6; 6",
        "accept": [
-        "6.; 6",
-        "6., 6"
+        "6; 6",
+        "6, 6"
        ],
        "paper_answer": "30 ÷ 5 = 6",
        "answer_full": "30 ÷ 5 = 6. 30 is 6 times as many as 5.",
@@ -2481,9 +2727,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5r2; 6",
+        "5 R 2; 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",

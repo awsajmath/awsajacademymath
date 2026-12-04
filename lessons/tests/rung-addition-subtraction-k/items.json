@@ -273,8 +273,8 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts.",
-       "form_prompt": "The whole is 7. The parts are 2 and 5. Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "The whole is 7. The parts are 2 and 5. Finish the subtraction facts.",
+       "form_prompt": "The whole is 7. The parts are 2 and 5. Finish the subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -285,8 +285,8 @@
        "paper_answer": "7 − 2 = 5, 7 − 5 = 2",
        "answer_full": "7 − 2 = 5, 7 − 5 = 2",
        "points": 1,
-       "help": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtraction facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The whole is 7. The parts are 2 and 5. Finish the subtraction facts.\" Point to the picture. Read the answer line: \"7 − 2 = blank 7 − 5 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-2.png",
@@ -341,8 +341,8 @@
        "ccss": [
         "K.OA.A.5"
        ],
-       "prompt": "Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.",
-       "form_prompt": "Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has. 9 − 2 = ___",
+       "prompt": "Jo has 9 candies. Ben has 2 fewer than Jo. Find how many Ben has.",
+       "form_prompt": "Jo has 9 candies. Ben has 2 fewer than Jo. Find how many Ben has. 9 − 2 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -351,10 +351,10 @@
         "7"
        ],
        "paper_answer": "9 − 2 = 7",
-       "answer_full": "9 − 2 = 7. Ben has 7 sweets.",
+       "answer_full": "9 − 2 = 7. Ben has 7 candies.",
        "points": 1,
-       "help": "Say: \"Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Jo has 9 sweets. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Jo has 9 candies. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Jo has 9 candies. Ben has 2 fewer than Jo. Find how many Ben has.\" Point to the picture. Read the answer line: \"9 − 2 = blank\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-addition-subtraction-k/paper/RUNG_addition-subtraction_K-rung-pre-4.png",

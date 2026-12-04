@@ -235,8 +235,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
+        "hexagon; 6",
         "hexagon, 6"
        ],
        "paper_answer": "hexagon, 6",
@@ -271,10 +272,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "6; 12; 8",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -350,10 +351,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 5",
+       "answer": "8; 5",
        "accept": [
-        "8; ; 5",
-        "8, , 5"
+        "8; 5",
+        "8, 5"
        ],
        "paper_answer": "5 clay balls",
        "answer_full": "8 straws; 5 clay balls",
@@ -622,10 +623,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; ; 4",
+       "answer": "6; 4",
        "accept": [
-        "6; ; 4",
-        "6, , 4"
+        "6; 4",
+        "6, 4"
        ],
        "paper_answer": "4 clay balls",
        "answer_full": "6 straws; 4 clay balls",
@@ -864,8 +865,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
+        "hexagon; 6",
         "hexagon, 6"
        ],
        "paper_answer": "hexagon, 6",
@@ -900,10 +902,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "6; 12; 8",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -1381,8 +1383,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "hexagon, 6",
+       "answer": "hexagon; 6",
        "accept": [
+        "hexagon; 6",
         "hexagon, 6"
        ],
        "paper_answer": "hexagon, 6",
@@ -1417,10 +1420,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "6; 12; 8",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",

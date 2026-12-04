@@ -328,8 +328,8 @@
         "4.G.A.1",
         "4.MD.C.6"
        ],
-       "prompt": "Draw a 80° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 80° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw an 80° angle. The vertex is the red dot.",
+       "form_prompt": "Draw an 80° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -340,8 +340,8 @@
        "paper_answer": "An acute angle of 80°",
        "answer_full": "An acute angle of 80°",
        "points": 1,
-       "help": "Say: \"Draw a 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an 80° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/paper/RUNG_geometry_G4-rung-pre-5.png",
@@ -666,10 +666,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 32",
+       "answer": "8; 32",
        "accept": [
-        "8; ; 32",
-        "8, , 32"
+        "8; 32",
+        "8, 32"
        ],
        "paper_answer": "8 sides; 32 cm",
        "answer_full": "8 sides; 32 cm",

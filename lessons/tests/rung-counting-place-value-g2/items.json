@@ -264,10 +264,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 lines, 2 dots. 5; 2",
+       "answer": "5; 2",
        "accept": [
-        "5 lines, 2 dots. 5; 2",
-        "5 lines, 2 dots. 5, 2"
+        "5; 2",
+        "5, 2"
        ],
        "paper_answer": "5 lines, 2 dots",
        "answer_full": "5 lines, 2 dots. 5 tens and 2 ones.",
@@ -481,9 +481,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10",
+       "answer": "10; 10",
        "accept": [
-        "10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "10",
        "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
@@ -740,7 +741,8 @@
        "choices": [],
        "answer": "350, 400, 450, 500",
        "accept": [
-        "350, 400, 450, 500"
+        "350, 400, 450, 500",
+        "350; 400; 450; 500"
        ],
        "paper_answer": "350, 400, 450, 500",
        "answer_full": "350, 400, 450, 500",

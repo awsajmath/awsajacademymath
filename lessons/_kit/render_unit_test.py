@@ -44,6 +44,7 @@ import render_test as RT
 import render_sheet2 as R2
 import render_html as RH
 from tests import tracks as T
+from tests import choice_fixes as CF
 
 OUT = os.path.join(RT.SITE, 'tests')
 UNITS_JSON = os.path.join(B, 'strands', 'units.json')
@@ -62,7 +63,25 @@ GNAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2', 'G3
 READ_ALOUD = {'PK', 'K', 'G1', 'G2'}
 OLD_PILOT_FILES = ('intervention', 'normal', 'priority')        # the 28 Nov pilot's three versions (superseded)
 
+# the key: the answer digits in red in the same one-per-digit boxes as the paper (DESIGN_RULES 1; audit 05 split items)
+KEY_DGT_CSS = """.dstrip.dgt .dc::after { content: attr(data-d); display: block; text-align: center; color: #c62828; font: 700 calc(var(--dsq) * .62) Andika, sans-serif;
+  line-height: calc(var(--dsq) - 0.9mm); }"""
 CSS3 = """
+/* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
+   bottom of the card; picture letters print as the circles alone, in one row */
+p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
+p.chl5 .r5 { display: flex; align-items: center; gap: 3.5mm; }
+p.chl5 .l5 { display: inline-flex; align-items: center; justify-content: center; flex: none; box-sizing: border-box;
+  width: 9mm; height: 9mm; border: 0.5mm solid #1f4e8c; border-radius: 50%; color: #1f4e8c; font: 700 12pt Lexend, sans-serif; }
+p.chl5 .ch { border: 0; margin: 0; padding: 0.3mm 2mm; min-height: 0; min-width: 0; line-height: 1.25; text-align: left;
+  font-size: calc(18pt * var(--k)); }
+p.choices.lets5 { white-space: nowrap; }
+p.choices.lets5 .ch.cl5 { width: calc(var(--ah) * .8 * var(--k)); height: calc(var(--ah) * .8 * var(--k)); min-width: 0; min-height: 0;
+  line-height: calc(var(--ah) * .8 * var(--k) - 1.2mm); padding: 0; margin: 0 2.5mm; border: 0.6mm solid #1f4e8c;
+  border-radius: 50%; color: #1f4e8c; font-family: Lexend, sans-serif; font-weight: 700; }
+.knote.kn5 { position: static; align-self: flex-end; flex: none; margin: 0.5mm 0 0.5mm auto; width: max-content; }
+p.chl5 .ch.kc { border: 0.9mm solid #c62828 !important; border-radius: 4mm; color: #c62828; }
+p.choices.lets5 .ch.cl5.kc { border-radius: 50%; color: #c62828; }
 .ccssl { text-align: right; line-height: 1; margin: 0.4mm 0 0.6mm; flex: none; }
 .ccssl .ccss { display: inline-block; font: 700 7.5pt Andika, sans-serif; color: #3d4752; background: #eef2f7; border: 0.7px solid #9aa6b2;
   border-radius: 1.5mm; padding: 0.2mm 1.3mm; line-height: 1.25; white-space: nowrap; }
@@ -124,6 +143,13 @@ def load_lessons():
         _LOADED = True
 
 
+def ccss_label(codes, g):
+    """the CCSS codes as printed: a code below the test's grade reads "Review · 3.MD.A.2" (assessment fix 2, curriculum lead,
+    29 Nov: the lesson on the calendar reviews an earlier grade's standard)."""
+    if codes and all(code_g(c) < gnum(g) for c in codes): return "Review · " + " · ".join(codes)
+    return " · ".join(("Review · " + c) if code_g(c) < gnum(g) else c for c in codes)
+
+
 def item_codes(l, g, uid=None):
     """the CCSS codes printed on an item from lesson l: its on-grade codes (at most 2), else its first code."""
     cs = [c for c in l.codes if CODE_RE.match(c) and code_g(c) <= gnum(g)]
@@ -173,6 +199,12 @@ def lesson_candidates(l, uid):
         avoid = unit_maps + ([iA['mapping']] if iA.get('mapping') else [])
         dB, iB = LI.variant(P, g, u['strand'], l.L['title'], sB, avoid=avoid)
         if dB is None: continue
+        fix = TEST_FIX.get((l.L['id'], P.label))
+        if fix:                                    # the test's own key for a lesson problem (assessment fix 6)
+            import importlib
+            mod = importlib.import_module('defs.' + fix['module'])
+            for d in (dA, dB):
+                d.update({k: (eval(v[5:], vars(mod)) if isinstance(v, str) and v.startswith('eval:') else v) for k, v in fix.items() if k != 'module'})
         if any(not isinstance(d.get(k) or '', str) for d in (dA, dB) for k in ('prompt', 'work', 'svg', 'a')): continue
         if not text_ok(dA, g) or not text_ok(dB, g): continue
         num = iA['how'] == 'numbers' and iB['how'] == 'numbers'
@@ -190,12 +222,38 @@ def lesson_candidates(l, uid):
     fixed = []
     for x in out:
         if x[2][1]['how'] == 'numbers': fixed.append(x); continue
+        par = PARALLEL_POST.get((l.L['id'], x[1].label))
+        if par:                                    # a post item of the same kind as the pre item (assessment fix 6)
+            import importlib
+            mod = importlib.import_module('defs.' + par['module'])
+            dB = dict(x[2][0], prompt=par['prompt'], svg=eval(par['svg'], vars(mod)), a=par['a'])
+            fixed.append((x[0], x[1], x[2], (dB, dict(x[2][1], sibling=par['sibling'], source_label=par['sibling'])), x[1])); continue
         sib = next((y for y in nonum if y is not x and y[1].kind == x[1].kind and _helper(y[1]) == _helper(x[1])), None) or \
               next((y for y in nonum if y is not x), None)
         if sib: fixed.append((x[0], x[1], x[2], (sib[2][0], dict(sib[2][1], sibling=sib[1].label)), sib[1]))
         else: fixed.append(x)
     _CAND[key] = fixed
     return fixed
+
+
+# A lesson problem whose test key differs from the lesson's (assessment fix 6, curriculum lead 29 Nov): G3 Shape "Circle all
+# the isosceles triangles" is keyed A, C and D on the tests (D, the equilateral triangle, has 2 equal sides too). The lesson
+# itself still teaches "exactly 2 equal sides" (its sort problem and guide), so the lesson file is not changed here.
+TEST_FIX = {
+    ('G3_Triangles', 'You Do 5'): dict(module='g3_triangles', work='eval:fr("{S}, {S}, {S}")',
+                                       a='A, C and D (D has 3 equal sides, so it has 2 equal sides too)'),
+}
+
+
+# Pre and post items that must be parallel (assessment fix 6, curriculum lead 29 Nov). The lesson's sibling problem of
+# the same helper was a different task (G5 Shape pre-8 "Circle every name for this rhombus", post-8 "Count the right
+# angles"); the post item is now the lesson's own parallel problem (its parallelogram version, which the lesson's
+# exit_swap moved to You Do, so the def file's You Do list does not show it).
+PARALLEL_POST = {
+    ('G5_Classify_two_dimensional_figures_in_a_hierarchy', 'You Do 1'): dict(
+        module='g5_classify_two_dimensional_figures', sibling='You Do 7',
+        prompt='Circle every name for this parallelogram.', svg='quad("parallelogram")', a='quadrilateral, parallelogram'),
+}
 
 
 def text_ok(d, g):
@@ -275,7 +333,11 @@ def build_items(uid, tr, by, tw):
                 else: sibP, (dB, iB) = P, x[2]
             used.add(sibP.label)
             for form, d, info, PP in (('pre', dA, iA, P), ('post', dB, iB, sibP)):
-                forms[form].append(make_item(uid, tr, form, len(forms[form]) + 1, l, PP, d, info, g, tw[tr]))
+                for dd in CF.split(l.L['id'], PP.label, d, PP.mod):     # audit 05: one question per item
+                    dd = CF.prepare(l.L['id'], PP.label, dd)
+                    it = make_item(uid, tr, form, len(forms[form]) + 1, l, PP, dd, info, g, tw[tr])
+                    if dd.get('_split'): it['split'] = dd['_split']
+                    forms[form].append(CF.apply(l.L['id'], PP.label, it))
     return forms, untested
 
 
@@ -290,7 +352,7 @@ def plain(s):
 
 def choices_of(d):
     w = str(d.get('work') or '')
-    return [plain(x) for x in re.findall(r'<span class="ch">(.*?)</span>', w, flags=re.S)]
+    return [plain(x).replace(' / ', '/').strip() for x in CF.ch_spans(w)]      # nested spans (a stacked fraction) kept whole
 
 
 def kind_of(ans, ch):
@@ -436,8 +498,8 @@ def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     fk = fk or kind_of(fa, ch)
     return dict(form_prompt=fp, form_answer=fa, form_kind=fk, form_how=fhow, form_accept=accept_of(fa, fk), model_boxes=bool(d.get('model_boxes')),
         id=f'{uid.replace(".", "_")}-{tr}-{form}-{n}', n=n, unit=uid, version=tr, form=form,
-        ccss=item_codes(l, g, uid), lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
-        lesson_codes=l.codes, source=P.label, source_kind=P.kind, helper=_helper(P), how=how, mapping=mp,
+        ccss=item_codes(l, g, uid), review=[c for c in item_codes(l, g, uid) if code_g(c) < gnum(g)], grade=g, lesson=l.L['id'], lesson_title=l.L['title'], lesson_slug=T.lesson_slug(l.L), week=l.week,
+        lesson_codes=l.codes, source=info.get('source_label') or P.label, source_kind=P.kind, helper=_helper(P), how=how, mapping=mp,
         equations=info.get('equations', 0), derived=info.get('derived', 0),
         prompt=d.get('prompt', ''), svg=d.get('svg'), work=d.get('work', ''), a=d.get('a', ''), wide=d.get('wide'),
         calc=d.get('calc'), h=d.get('h'), img=d.get('img'),
@@ -484,10 +546,13 @@ def gate(uid, tr, forms, by, tw, untested):
                 if not on_grade(c, g): add('WARN', w, 'ccss', f'{c} is below {g} (the lesson has no {g} code)')
             # answers: the independent check again, on the final item
             P = next((p for p in LI.problems(L) if p.label == it['source']), None)
-            if P is None: add('FAIL', w, 'source', f'{it["source"]} of {L["id"]} not found')
+            par = any(k[0] == L['id'] and v['sibling'] == it['source'] for k, v in PARALLEL_POST.items())
+            if P is None and par: pass             # a PARALLEL_POST item: the lesson problem as it is, no number changed
+            elif P is None: add('FAIL', w, 'source', f'{it["source"]} of {L["id"]} not found')
             else:
                 e0 = [t for _x, t in LI.equations(LI.filled_text(P.orig))]
                 e1 = [t for _x, t in LI.equations(LI.filled_text(it))]
+                if it.get('split') and all(e1): e1 = e0     # a part of a split problem (audit 05): its own sentences all true
                 if e0 != e1: add('FAIL', w, 'answer', f'a number sentence changed truth ({e0} -> {e1})')
             if not str(it.get('a') or '').strip(): add('FAIL', w, 'answer', 'no answer')
             txt = ' '.join(plain(it.get(k)) for k in ('prompt', 'work', 'a'))
@@ -509,6 +574,8 @@ def gate(uid, tr, forms, by, tw, untested):
         miss = sorted(need - got)
         if miss: add('FAIL', f'{name} {form}', 'coverage', f'misses {", ".join(miss)} (taught by this version\'s lessons)')
     pre, post = forms['pre'], forms['post']
+    pre = [it for it in pre if not (it.get('split') and it['split'][2])]      # a split problem counts once
+    post = [it for it in post if not (it.get('split') and it['split'][2])]
     if [it['lesson'] for it in pre] != [it['lesson'] for it in post]: add('FAIL', name, 'parallel', 'pre and post do not test the same lessons in order')
     for a, b in zip(pre, post):
         if a['how'] == 'numbers changed' and LI.visible_numbers(a) == LI.visible_numbers(b) and LI.svg_numbers(a) == LI.svg_numbers(b):
@@ -525,7 +592,7 @@ def gate(uid, tr, forms, by, tw, untested):
 # ------------------------------------------------------------------ HTML
 def cell(it, n, idx, key=False):
     c = RT.item_cell(it, n, idx, False, '')
-    code = " · ".join(it["ccss"])
+    code = ccss_label(it["ccss"], it["grade"]) if it.get("grade") else " · ".join(it["ccss"])
     tag = f'<div class="ccssl"><span class="ccss">{code}</span></div>'
     wmm = 1.55 * len(code) + 4
     m = re.match(r'(<div data-q="[^"]*" class="[^"]*"[^>]*>)', c)
@@ -536,16 +603,22 @@ def cell(it, n, idx, key=False):
     elif m:
         c = m.group(1) + tag + c[m.end():]
     if key:
-        ans = RH.stack_fracs(H.escape(it['answer_full'] or it['answer']))
+        ans = RH.stack_fracs(H.escape(it.get('key_answer') or it['answer_full'] or it['answer']))   # key_answer: audit 05 items
         if 'class="cgrid"' in c and 'calcA' in c[:300]:
             c = c.replace('<div class="cgrid"></div>', f'<div class="cgrid"><span class="kcalc">{ans}</span></div>', 1)
+        elif 'class="box dgt"' in str(it.get('work')):
+            pass                                        # the digits print in red in their boxes (KEY_DGT_CSS)
         elif re.search(r'<span class="prompt">.*?</span></div>', c, flags=re.S):
             c = re.sub(r'(<span class="prompt">.*?</span></div>)', lambda m: m.group(1) + f'<div class="knote">Answer: {ans}</div>', c, count=1, flags=re.S)
         elif tag in c:
             c = c.replace(tag, tag + f'<div class="knote">Answer: {ans}</div>', 1)
+        if it.get('key_answer'):     # audit 05 items: the answer under the CCSS tag, in the flow (never over the lettered choices)
+            kn = f'<div class="knote">Answer: {ans}</div>'
+            if kn in c and tag in c: c = c.replace(kn, '', 1).replace(tag, tag + kn, 1)
+            c = c.replace('<div class="knote">', '<div class="knote kn5">', 1)
         if it['kind'] == 'choice':
             right = {x.lower() for x in [it['answer']] + it['accept']}
-            c = re.sub(r'<span class="ch">(.*?)</span>', lambda m: f'<span class="ch kc">{m.group(1)}</span>' if plain(m.group(1)).lower() in right else m.group(0), c, flags=re.S)
+            c = CF.mark_right(c, lambda x: plain(x).replace(' / ', '/').lower() in right)
     return c
 
 
@@ -578,7 +651,7 @@ def build_html(uid, tr, form, its, key=False):
     blk(bar + rs[0], grow=True)
     for r in rs[1:]: blk(r, grow=True)
     pk = g == 'PK'
-    style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + CSS3
+    style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + CSS3 + (KEY_DGT_CSS if key else '')
     body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{style}</style></head><body class="{body}">'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
@@ -593,7 +666,7 @@ def notes_html(uid, tr, form, its, by, tw, untested):
         acc = ' · '.join(H.escape(a) for a in it['accept'])
         link = f'<a href="../../{it["lesson_slug"]}/">{H.escape(it["lesson_title"])}</a>'
         rows.append(f'<tr><td class="n">{it["n"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
-                    f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td>'
+                    f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(ccss_label([c], it["grade"]) if it.get("grade") else c for c in it["ccss"])}</td>'
                     f'<td>{link}<br><span style="color:#555">W{it["week"]:02d} · {H.escape(it["source"])}, {H.escape(it["how"])}</span></td>'
                     f'<td>{H.escape(it["read_aloud"])}</td></tr>')
     head = ('<tr><th style="width:7mm">#</th><th style="width:34mm">Answer</th><th style="width:40mm">Counts as right</th>'
@@ -744,7 +817,9 @@ def forms_json(uid, plans):
         for form, fname, _ in FORMS:
             v['forms'][form] = dict(name=fname, paper=f'{slug(uid)}/{tr}-{form}.pdf', key=f'{slug(uid)}/{tr}-{form}-key.pdf',
                                     pages=(P.get('pages') or {}).get(form), minutes=round(len(P['forms'][form]) * MIN_PER_ITEM[u['grade']]),
-                                    items=[dict(id=it['id'], n=it['n'], ccss=it['ccss'], prompt=plain(it['prompt']),
+                                    items=[dict(id=it['id'], n=it['n'], ccss=it['ccss'], review=bool(it.get('review')),
+                                                ccss_label=ccss_label(it['ccss'], it['grade']) if it.get('grade') else ' · '.join(it['ccss']),
+                                                prompt=plain(it['prompt']),
                                                 form_prompt=it['form_prompt'], form=it['form_how'] or 'as on paper', kind=it['form_kind'],
                                                 choices=it['choices'], answer=it['form_answer'], accept=it['form_accept'],
                                                 paper_answer=it['answer'], answer_full=it['answer_full'], points=1,
@@ -752,7 +827,7 @@ def forms_json(uid, plans):
                                                 picture=bool(picture_svg(it)), image=it.get('image'),
                                                 source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
                                                                    week=f'W{it["week"]:02d}', problem=it['source'], helper=it['helper']),
-                                                how=it['how'], numbers_changed=it['mapping'])
+                                                how=it['how'], numbers_changed=it['mapping']) | CF.extra(it)
                                            for it in P['forms'][form]])
         out['versions'][tr] = v
     return out

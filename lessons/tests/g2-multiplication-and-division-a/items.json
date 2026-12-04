@@ -293,9 +293,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -329,10 +330,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 2. 5; 2; 10",
+       "answer": "5; 2; 10",
        "accept": [
-        "5 columns of 2. 5; 2; 10",
-        "5 columns of 2. 5, 2, 10"
+        "5; 2; 10",
+        "5, 2, 10",
+        "2; 5; 10"
        ],
        "paper_answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
@@ -373,7 +375,8 @@
        "choices": [],
        "answer": "8, 10, 14, 16",
        "accept": [
-        "8, 10, 14, 16"
+        "8, 10, 14, 16",
+        "8; 10; 14; 16"
        ],
        "paper_answer": "8, 10, 14, 16",
        "answer_full": "8, 10, 14, 16",
@@ -410,7 +413,8 @@
        "choices": [],
        "answer": "20, 25, 35, 40",
        "accept": [
-        "20, 25, 35, 40"
+        "20, 25, 35, 40",
+        "20; 25; 35; 40"
        ],
        "paper_answer": "20, 25, 35, 40",
        "answer_full": "20, 25, 35, 40",
@@ -444,10 +448,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+       "answer": "6; 3; 18; 18; 3; 6",
        "accept": [
-        "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
-        "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
+        "6; 3; 18; 18; 3; 6",
+        "6, 3, 18, 18, 3, 6",
+        "6; 3; 18; 18; 6; 3",
+        "6, 3, 18, 18, 6, 3",
+        "3; 6; 18; 18; 3; 6",
+        "3, 6, 18, 18, 3, 6",
+        "3; 6; 18; 18; 6; 3",
+        "3, 6, 18, 18, 6, 3"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -481,10 +491,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 2; 0, 5; 4; 20",
+       "answer": "4; 5; 20; 5; 4; 20",
        "accept": [
-        "4; 5; 2; 0, 5; 4; 20",
-        "4, 5, 2, 0, 5, 4, 20"
+        "4; 5; 20; 5; 4; 20",
+        "4, 5, 20, 5, 4, 20",
+        "5; 4; 20; 4; 5; 20",
+        "5, 4, 20, 4, 5, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -514,14 +526,14 @@
         "2.OA.C.3"
        ],
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1",
+       "answer": "7; 1; odd",
        "accept": [
-        "7; 1",
-        "7, 1"
+        "7; 1; odd",
+        "7, 1, odd"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -603,9 +615,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -639,10 +658,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 columns of 5. 6; 5; 30",
+       "answer": "6; 5; 30",
        "accept": [
-        "6 columns of 5. 6; 5; 30",
-        "6 columns of 5. 6, 5, 30"
+        "6; 5; 30",
+        "6, 5, 30",
+        "5; 6; 30"
        ],
        "paper_answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
@@ -683,7 +703,8 @@
        "choices": [],
        "answer": "14, 10, 8, 4",
        "accept": [
-        "14, 10, 8, 4"
+        "14, 10, 8, 4",
+        "14; 10; 8; 4"
        ],
        "paper_answer": "14, 10, 8, 4",
        "answer_full": "14, 10, 8, 4",
@@ -720,7 +741,8 @@
        "choices": [],
        "answer": "30, 50, 60, 80",
        "accept": [
-        "30, 50, 60, 80"
+        "30, 50, 60, 80",
+        "30; 50; 60; 80"
        ],
        "paper_answer": "30, 50, 60, 80",
        "answer_full": "30, 50, 60, 80",
@@ -823,14 +845,14 @@
         "2.OA.C.3"
        ],
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1",
+       "answer": "3; 1; odd",
        "accept": [
-        "3; 1",
-        "3, 1"
+        "3; 1; odd",
+        "3, 1, odd"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -1126,9 +1148,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -1162,10 +1185,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 2. 5; 2; 10",
+       "answer": "5; 2; 10",
        "accept": [
-        "5 columns of 2. 5; 2; 10",
-        "5 columns of 2. 5, 2, 10"
+        "5; 2; 10",
+        "5, 2, 10",
+        "2; 5; 10"
        ],
        "paper_answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
@@ -1206,7 +1230,8 @@
        "choices": [],
        "answer": "8, 10, 14, 16",
        "accept": [
-        "8, 10, 14, 16"
+        "8, 10, 14, 16",
+        "8; 10; 14; 16"
        ],
        "paper_answer": "8, 10, 14, 16",
        "answer_full": "8, 10, 14, 16",
@@ -1243,7 +1268,8 @@
        "choices": [],
        "answer": "20, 25, 35, 40",
        "accept": [
-        "20, 25, 35, 40"
+        "20, 25, 35, 40",
+        "20; 25; 35; 40"
        ],
        "paper_answer": "20, 25, 35, 40",
        "answer_full": "20, 25, 35, 40",
@@ -1277,10 +1303,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+       "answer": "6; 3; 18; 18; 3; 6",
        "accept": [
-        "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
-        "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
+        "6; 3; 18; 18; 3; 6",
+        "6, 3, 18, 18, 3, 6",
+        "6; 3; 18; 18; 6; 3",
+        "6, 3, 18, 18, 6, 3",
+        "3; 6; 18; 18; 3; 6",
+        "3, 6, 18, 18, 3, 6",
+        "3; 6; 18; 18; 6; 3",
+        "3, 6, 18, 18, 6, 3"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -1314,10 +1346,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 2; 0, 5; 4; 20",
+       "answer": "4; 5; 20; 5; 4; 20",
        "accept": [
-        "4; 5; 2; 0, 5; 4; 20",
-        "4, 5, 2, 0, 5, 4, 20"
+        "4; 5; 20; 5; 4; 20",
+        "4, 5, 20, 5, 4, 20",
+        "5; 4; 20; 4; 5; 20",
+        "5, 4, 20, 4, 5, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -1347,14 +1381,14 @@
         "2.OA.C.3"
        ],
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1",
+       "answer": "7; 1; odd",
        "accept": [
-        "7; 1",
-        "7, 1"
+        "7; 1; odd",
+        "7, 1, odd"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -1436,9 +1470,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -1472,10 +1513,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 columns of 5. 6; 5; 30",
+       "answer": "6; 5; 30",
        "accept": [
-        "6 columns of 5. 6; 5; 30",
-        "6 columns of 5. 6, 5, 30"
+        "6; 5; 30",
+        "6, 5, 30",
+        "5; 6; 30"
        ],
        "paper_answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
@@ -1516,7 +1558,8 @@
        "choices": [],
        "answer": "14, 10, 8, 4",
        "accept": [
-        "14, 10, 8, 4"
+        "14, 10, 8, 4",
+        "14; 10; 8; 4"
        ],
        "paper_answer": "14, 10, 8, 4",
        "answer_full": "14, 10, 8, 4",
@@ -1553,7 +1596,8 @@
        "choices": [],
        "answer": "30, 50, 60, 80",
        "accept": [
-        "30, 50, 60, 80"
+        "30, 50, 60, 80",
+        "30; 50; 60; 80"
        ],
        "paper_answer": "30, 50, 60, 80",
        "answer_full": "30, 50, 60, 80",
@@ -1656,14 +1700,14 @@
         "2.OA.C.3"
        ],
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1",
+       "answer": "3; 1; odd",
        "accept": [
-        "3; 1",
-        "3, 1"
+        "3; 1; odd",
+        "3, 1, odd"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",
@@ -1959,9 +2003,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -1995,10 +2040,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 columns of 2. 5; 2; 10",
+       "answer": "5; 2; 10",
        "accept": [
-        "5 columns of 2. 5; 2; 10",
-        "5 columns of 2. 5, 2, 10"
+        "5; 2; 10",
+        "5, 2, 10",
+        "2; 5; 10"
        ],
        "paper_answer": "10",
        "answer_full": "5 columns of 2. 5 × 2 = 10",
@@ -2039,7 +2085,8 @@
        "choices": [],
        "answer": "8, 10, 14, 16",
        "accept": [
-        "8, 10, 14, 16"
+        "8, 10, 14, 16",
+        "8; 10; 14; 16"
        ],
        "paper_answer": "8, 10, 14, 16",
        "answer_full": "8, 10, 14, 16",
@@ -2076,7 +2123,8 @@
        "choices": [],
        "answer": "20, 25, 35, 40",
        "accept": [
-        "20, 25, 35, 40"
+        "20, 25, 35, 40",
+        "20; 25; 35; 40"
        ],
        "paper_answer": "20, 25, 35, 40",
        "answer_full": "20, 25, 35, 40",
@@ -2110,10 +2158,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
+       "answer": "6; 3; 18; 18; 3; 6",
        "accept": [
-        "6; 3; 1; 8 (or 3 × 6 = 18), 18; 3; 6",
-        "6, 3, 1, 8 (or 3 × 6 = 18), 18, 3, 6"
+        "6; 3; 18; 18; 3; 6",
+        "6, 3, 18, 18, 3, 6",
+        "6; 3; 18; 18; 6; 3",
+        "6, 3, 18, 18, 6, 3",
+        "3; 6; 18; 18; 3; 6",
+        "3, 6, 18, 18, 3, 6",
+        "3; 6; 18; 18; 6; 3",
+        "3, 6, 18, 18, 6, 3"
        ],
        "paper_answer": "6 × 3 = 18",
        "answer_full": "6 × 3 = 18 (or 3 × 6 = 18), 18 ÷ 3 = 6 (or 18 ÷ 6 = 3)",
@@ -2147,10 +2201,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 5; 2; 0, 5; 4; 20",
+       "answer": "4; 5; 20; 5; 4; 20",
        "accept": [
-        "4; 5; 2; 0, 5; 4; 20",
-        "4, 5, 2, 0, 5, 4, 20"
+        "4; 5; 20; 5; 4; 20",
+        "4, 5, 20, 5, 4, 20",
+        "5; 4; 20; 4; 5; 20",
+        "5, 4, 20, 4, 5, 20"
        ],
        "paper_answer": "4 × 5 = 20, 5 × 4 = 20",
        "answer_full": "4 × 5 = 20, 5 × 4 = 20",
@@ -2180,14 +2236,14 @@
         "2.OA.C.3"
        ],
        "prompt": "Circle the pairs. Is 15 odd or even?",
-       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 1",
+       "answer": "7; 1; odd",
        "accept": [
-        "7; 1",
-        "7, 1"
+        "7; 1; odd",
+        "7, 1, odd"
        ],
        "paper_answer": "15 is odd",
        "answer_full": "7 pairs. 1 left over. 15 is odd.",
@@ -2269,9 +2325,16 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -2305,10 +2368,11 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6 columns of 5. 6; 5; 30",
+       "answer": "6; 5; 30",
        "accept": [
-        "6 columns of 5. 6; 5; 30",
-        "6 columns of 5. 6, 5, 30"
+        "6; 5; 30",
+        "6, 5, 30",
+        "5; 6; 30"
        ],
        "paper_answer": "30",
        "answer_full": "6 columns of 5. 6 × 5 = 30",
@@ -2349,7 +2413,8 @@
        "choices": [],
        "answer": "14, 10, 8, 4",
        "accept": [
-        "14, 10, 8, 4"
+        "14, 10, 8, 4",
+        "14; 10; 8; 4"
        ],
        "paper_answer": "14, 10, 8, 4",
        "answer_full": "14, 10, 8, 4",
@@ -2386,7 +2451,8 @@
        "choices": [],
        "answer": "30, 50, 60, 80",
        "accept": [
-        "30, 50, 60, 80"
+        "30, 50, 60, 80",
+        "30; 50; 60; 80"
        ],
        "paper_answer": "30, 50, 60, 80",
        "answer_full": "30, 50, 60, 80",
@@ -2489,14 +2555,14 @@
         "2.OA.C.3"
        ],
        "prompt": "Circle the pairs. Is 7 odd or even?",
-       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is (c) ___ (odd or even). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1",
+       "answer": "3; 1; odd",
        "accept": [
-        "3; 1",
-        "3, 1"
+        "3; 1; odd",
+        "3, 1, odd"
        ],
        "paper_answer": "7 is odd",
        "answer_full": "3 pairs. 1 left over. 7 is odd.",

@@ -107,6 +107,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.A.2",
        "prompt": "The bottle is half full. 200 mL is inside. Estimate the capacity.",
        "form_prompt": "The bottle is half full. 200 mL is inside. Estimate the capacity. about ___ mL",
        "form": "as on paper",
@@ -146,6 +148,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.A.2",
        "prompt": "Read the jug. The jug holds 1,000 mL when full.",
        "form_prompt": "Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -186,6 +190,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.A.2",
        "prompt": "A bottle is a quarter full with 150 mL inside. Estimate its capacity.",
        "form_prompt": "A bottle is a quarter full with 150 mL inside. Estimate its capacity. about ___ mL",
        "form": "as on paper",
@@ -231,6 +237,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.A.2",
        "prompt": "The bottle is half full. 100 mL is inside. Estimate the capacity.",
        "form_prompt": "The bottle is half full. 100 mL is inside. Estimate the capacity. about ___ mL",
        "form": "as on paper",
@@ -270,6 +278,8 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.A.2",
        "prompt": "Read the jug. The jug holds 1,000 mL when full.",
        "form_prompt": "Read the jug. The jug holds 1,000 mL when full. Volume: (a) ___ mL Capacity: (b) ___ mL Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -310,14 +320,17 @@
        "ccss": [
         "3.MD.A.2"
        ],
+       "review": true,
+       "ccss_label": "Review · 3.MD.A.2",
        "prompt": "A 500 mL carton fills a glass to half full. Estimate the capacity of the glass.",
        "form_prompt": "A 500 mL carton fills a glass to half full. Estimate the capacity of the glass. about ___ mL",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "1,000",
        "accept": [
-        "1"
+        "1,000",
+        "1000"
        ],
        "paper_answer": "1,000 mL",
        "answer_full": "1,000 mL (1 L)",

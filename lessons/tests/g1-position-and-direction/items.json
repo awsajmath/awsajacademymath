@@ -200,6 +200,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -238,6 +240,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle 2 words.",
        "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -274,6 +278,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The counter moves to the star. How many squares down?",
        "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
        "form": "as on paper",
@@ -312,6 +318,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form": "as on paper",
@@ -354,6 +362,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "A left turn is the same as a quarter turn ___. Circle the word.",
        "form_prompt": "A left turn is the same as a quarter turn ___. Circle the word.",
        "form": "as on paper",
@@ -393,14 +403,19 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Draw the next shape. Complete the sentence.",
        "form_prompt": "Draw the next shape. Complete the sentence. The shape makes a ___ turn counterclockwise each time.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "quarter",
        "accept": [
-        "2"
+        "quarter",
+        "quarter turn",
+        "a quarter turn",
+        "a quarter"
        ],
        "paper_answer": "quarter; the next half circle turned once more",
        "answer_full": "quarter; the next half circle turned once more (like the 2nd turned upside down)",
@@ -438,6 +453,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -476,6 +493,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
        "form_prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
        "form": "as on paper",
@@ -513,6 +532,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The counter moves to the star. How many squares down?",
        "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
        "form": "as on paper",
@@ -551,6 +572,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -591,6 +614,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "How many squares does the token move forwards?",
        "form_prompt": "How many squares does the token move forwards? It moves ___ squares forwards.",
        "form": "as on paper",
@@ -627,6 +652,8 @@
        "ccss": [
         "1.G.A.1"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.1",
        "prompt": "Draw the next shape.",
        "form_prompt": "Draw the next shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -855,6 +882,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -893,6 +922,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Circle the shape the 2 triangles make.",
        "form_prompt": "Circle the shape the 2 triangles make.",
        "form": "as on paper",
@@ -932,6 +963,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle 2 words.",
        "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -968,6 +1001,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the thing to the left of the ball.",
        "form_prompt": "Circle the thing to the left of the ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1004,6 +1039,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The counter moves to the star. How many squares down?",
        "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
        "form": "as on paper",
@@ -1042,15 +1079,17 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The counter moves to the star. Complete the moves.",
        "form_prompt": "The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5; ; 3",
+       "answer": "5; 3",
        "accept": [
-        "5; ; 3",
-        "5, , 3"
+        "5; 3",
+        "5, 3"
        ],
        "paper_answer": "3 squares right",
        "answer_full": "5 squares up; 3 squares right",
@@ -1082,6 +1121,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form": "as on paper",
@@ -1124,6 +1165,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -1173,6 +1216,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1211,6 +1256,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1247,6 +1294,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
        "form_prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
        "form": "as on paper",
@@ -1284,6 +1333,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the animal between the cat and the frog.",
        "form_prompt": "Circle the animal between the cat and the frog. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1320,6 +1371,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The counter moves to the star. How many squares down?",
        "form_prompt": "The counter moves to the star. How many squares down? ___ squares down",
        "form": "as on paper",
@@ -1358,15 +1411,17 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The counter moves to the star. Complete the moves.",
        "form_prompt": "The counter moves to the star. Complete the moves. (a) ___ squares up (b) ___ squares right Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; ; 3",
+       "answer": "4; 3",
        "accept": [
-        "4; ; 3",
-        "4, , 3"
+        "4; 3",
+        "4, 3"
        ],
        "paper_answer": "3 squares right",
        "answer_full": "4 squares up; 3 squares right",
@@ -1398,6 +1453,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the way it turns.",
        "form_prompt": "Circle the way it turns.",
        "form": "as on paper",
@@ -1437,14 +1494,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the arrow points right",
+       "answer": "1",
        "accept": [
-        "the arrow points right"
+        "1"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",
@@ -1632,6 +1691,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1670,6 +1731,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Circle the shape the 2 triangles make.",
        "form_prompt": "Circle the shape the 2 triangles make.",
        "form": "as on paper",
@@ -1709,6 +1772,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle 2 words.",
        "form_prompt": "Circle 2 words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1745,6 +1810,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the thing to the left of the ball.",
        "form_prompt": "Circle the thing to the left of the ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1781,6 +1848,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form_prompt": "The arrow points up. It does a half turn. Circle the arrow after.",
        "form": "as on paper",
@@ -1823,6 +1892,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the turn.",
        "form_prompt": "Circle the turn.",
        "form": "as on paper",
@@ -1872,6 +1943,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1910,6 +1983,8 @@
        "ccss": [
         "1.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "1.G.A.2",
        "prompt": "Count the cubes.",
        "form_prompt": "Count the cubes.",
        "form": "as on paper",
@@ -1946,6 +2021,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
        "form_prompt": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
        "form": "as on paper",
@@ -1983,6 +2060,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the animal between the cat and the frog.",
        "form_prompt": "Circle the animal between the cat and the frog. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -2019,6 +2098,8 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "Circle the way it turns.",
        "form_prompt": "Circle the way it turns.",
        "form": "as on paper",
@@ -2058,14 +2139,16 @@
        "ccss": [
         "K.G.A.1"
        ],
+       "review": true,
+       "ccss_label": "Review · K.G.A.1",
        "prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form_prompt": "The arrow does a full turn. Draw the arrow after.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "The arrow does a full turn. Draw the arrow after. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the arrow points right",
+       "answer": "1",
        "accept": [
-        "the arrow points right"
+        "1"
        ],
        "paper_answer": "the arrow points right",
        "answer_full": "the arrow points right (back where it started)",

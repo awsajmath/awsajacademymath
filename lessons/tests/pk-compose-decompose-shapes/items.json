@@ -208,6 +208,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Circle the shape of a cube face.",
        "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -244,15 +246,16 @@
        "ccss": [
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
        "prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
-       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "yes: both are squares; one is turned",
+       "answer": "1",
        "accept": [
-        "yes: both are squares; one is turned",
-        "yes: both are squares, one is turned"
+        "1"
        ],
        "paper_answer": "yes: both are squares; one is turned",
        "answer_full": "yes: both are squares; one is turned",
@@ -281,6 +284,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shape that fits the door.",
        "form_prompt": "Circle the shape that fits the door. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -317,6 +322,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape next to the circle.",
        "form_prompt": "Circle the shape next to the circle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -353,14 +360,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Show the triangle with shapes. Count the pieces.",
-       "form_prompt": "Show the triangle with shapes. Count the pieces. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the triangle with shapes. Count the pieces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "any build with no gaps: 2 pieces",
        "answer_full": "any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces",
@@ -389,16 +398,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Copy the house. Draw the 2 missing shapes.",
-       "form_prompt": "Copy the house. Draw the 2 missing shapes.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Copy the house. Draw the 2 missing shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
+       "answer": "1",
        "accept": [
-        "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
-        "a triangle roof on top of the square and a circle window, the child says “I can see a triangle on top of the square.”",
-        "a triangle roof on top of the square and a circle window; the child says “i can see a triangle on top of the square.”"
+        "1"
        ],
        "paper_answer": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
        "answer_full": "a triangle roof on top of the square and a circle window; the child says “I can see a triangle on top of the square.”",
@@ -437,6 +446,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Match each shape to its print.",
        "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -446,8 +457,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to square, cylinder to circle, cuboid to rectangle",
-       "answer_full": "cube to square, cylinder to circle, cuboid to rectangle",
+       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
        "points": 1,
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -473,6 +484,8 @@
        "ccss": [
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
        "prompt": "Circle the shape that does not belong.",
        "form_prompt": "Circle the shape that does not belong. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -509,6 +522,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shape that fits the space.",
        "form_prompt": "Circle the shape that fits the space. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -545,6 +560,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape between the 2 circles.",
        "form_prompt": "Circle the shape between the 2 circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -581,6 +598,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the pieces. Circle the number.",
        "form_prompt": "Count the pieces. Circle the number.",
        "form": "as on paper",
@@ -617,6 +636,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the copy that is the same.",
        "form_prompt": "Circle the copy that is the same. Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -805,6 +826,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Circle the shape of a cube face.",
        "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -841,15 +864,16 @@
        "ccss": [
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
        "prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
-       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Compare the 2 shapes. Circle yes if they are the same shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "yes: both are squares; one is turned",
+       "answer": "1",
        "accept": [
-        "yes: both are squares; one is turned",
-        "yes: both are squares, one is turned"
+        "1"
        ],
        "paper_answer": "yes: both are squares; one is turned",
        "answer_full": "yes: both are squares; one is turned",
@@ -878,6 +902,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shape that fits the door.",
        "form_prompt": "Circle the shape that fits the door. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -914,6 +940,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape that fits the space.",
        "form_prompt": "Circle the shape that fits the space. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -950,14 +978,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Show the triangle with shapes. Count the pieces.",
-       "form_prompt": "Show the triangle with shapes. Count the pieces. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the triangle with shapes. Count the pieces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "any build with no gaps: 2 pieces",
        "answer_full": "any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces",
@@ -986,14 +1016,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "1",
        "accept": [
-        "the 2 triangles"
+        "1"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
@@ -1032,6 +1064,8 @@
         "K.G.A.3",
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.3 · K.G.B.4",
        "prompt": "Match each shape to its print.",
        "form_prompt": "Match each shape to its print. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1041,8 +1075,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "cube to square, cylinder to circle, cuboid to rectangle",
-       "answer_full": "cube to square, cylinder to circle, cuboid to rectangle",
+       "paper_answer": "cube to square, cylinder to circle, rectangular prism to rectangle",
+       "answer_full": "cube to square, cylinder to circle, rectangular prism to rectangle",
        "points": 1,
        "help": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Match each shape to its print.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1068,6 +1102,8 @@
        "ccss": [
         "K.G.B.4"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.4",
        "prompt": "Circle the shape that does not belong.",
        "form_prompt": "Circle the shape that does not belong. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1104,6 +1140,8 @@
        "ccss": [
         "K.G.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
        "prompt": "Circle the shape that fits the space.",
        "form_prompt": "Circle the shape that fits the space. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1140,6 +1178,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape that fits the space.",
        "form_prompt": "Circle the shape that fits the space. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1176,6 +1216,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the pieces. Circle the number.",
        "form_prompt": "Count the pieces. Circle the number.",
        "form": "as on paper",
@@ -1212,14 +1254,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Cut on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "1",
        "accept": [
-        "the 2 triangles"
+        "1"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (on the left)",
@@ -1338,14 +1382,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Show the triangle with shapes. Count the pieces.",
-       "form_prompt": "Show the triangle with shapes. Count the pieces. How many do you show? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Show the triangle with shapes. Count the pieces. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
        "paper_answer": "any build with no gaps: 2 pieces",
        "answer_full": "any build with no gaps: 2 pieces (red and green), 3 pieces or 4 triangles; the child counts the pieces",
@@ -1374,6 +1420,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the pieces. Circle the number.",
        "form_prompt": "Count the pieces. Circle the number.",
        "form": "as on paper",
@@ -1410,14 +1458,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Cut the rectangle on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "1",
        "accept": [
-        "the 2 triangles"
+        "1"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
@@ -1446,14 +1496,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Cut on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2 triangles",
+       "answer": "1",
        "accept": [
-        "the 2 triangles"
+        "1"
        ],
        "paper_answer": "the 2 triangles",
        "answer_full": "the 2 triangles (on the left)",
@@ -1491,6 +1543,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Count the pieces. Circle the number.",
        "form_prompt": "Count the pieces. Circle the number.",
        "form": "as on paper",
@@ -1527,6 +1581,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the 2 shapes that make the triangle.",
        "form_prompt": "Circle the 2 shapes that make the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1563,14 +1619,16 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Cut on the line. Circle the shapes you make.",
-       "form_prompt": "Cut on the line. Circle the shapes you make.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Cut on the line. Circle the shapes you make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "the 2 rectangles",
+       "answer": "1",
        "accept": [
-        "the 2 rectangles"
+        "1"
        ],
        "paper_answer": "the 2 rectangles",
        "answer_full": "the 2 rectangles (in the middle)",
@@ -1599,6 +1657,8 @@
        "ccss": [
         "K.G.B.6"
        ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
        "prompt": "Circle the shape the 2 triangles make.",
        "form_prompt": "Circle the shape the 2 triangles make. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
