@@ -518,9 +518,11 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wyt.wy-side .wy-bl { gap: 8px; }
 
 /* Show steps: the part this step is about (Tim, 4 Dec), a thick accent outline and glow; HTML parts get an outline */
-.wyt svg .wy-shi { stroke: var(--accent) !important; stroke-width: 6px !important; filter: drop-shadow(0 0 6px var(--accent)); paint-order: stroke; }
-.wyt svg g.wy-shi > * { stroke: var(--accent); stroke-width: 5px; }
+/* orange, so it stands out from the tools' own blues (the geoboard's band, the number line's jumps) */
+.wy { --wy-shi: #f08c00; }
+.wyt svg .wy-shi { stroke: var(--wy-shi) !important; stroke-width: 10px !important; filter: drop-shadow(0 0 7px var(--wy-shi)); paint-order: stroke; }
+.wyt svg g.wy-shi > * { stroke: var(--wy-shi); stroke-width: 6px; }
 .wyt svg text.wy-shi { stroke-width: 3px !important; }
-.wyt :not(svg *).wy-shi { outline: 5px solid var(--accent); outline-offset: 3px; border-radius: 10px; box-shadow: 0 0 12px var(--accent); }
+.wyt :not(svg *).wy-shi { outline: 5px solid var(--wy-shi); outline-offset: 3px; border-radius: 10px; box-shadow: 0 0 14px var(--wy-shi); }
 @media (prefers-reduced-motion: no-preference) { .wyt .wy-shi { animation: wyshi .45s ease-out; } }
 @keyframes wyshi { from { opacity: .55; } to { opacity: 1; } }
