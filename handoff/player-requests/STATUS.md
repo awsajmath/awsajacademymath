@@ -23,8 +23,9 @@ Branch `player-requests`, from origin/main after simplify-player landed.
    edge above the Pen button (kept on screen) and no longer shrinks the slide. Screenshot `6-pen-menu-no-shift-g2-aplus.png`.
    Test `player_requests_test.js`: the stage rect is identical before / after the pen menu and More, both layouts.
 
-## Waiting
-- Magic color ON by default: asked the coordinator (A: on the toolbar by default, recommended; B: the active tool on open).
+7. **Magic color on the bar by default** (Tim picked A): a fixed toolbar button after Eraser (no longer in More). Off
+   when a lesson opens, so taps open pictures and problems big; when on, a tap colors instead. Fixed on the way: Magic
+   color's tap handler did not know the new toolbar, so a second tap on the button could not turn it off (magic.js).
 
 ## Tests
 See the coordinator message (head commit) for the numbers.

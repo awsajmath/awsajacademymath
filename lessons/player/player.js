@@ -678,7 +678,7 @@
     if (openPicture(pic)) e.stopPropagation();
   }, true);
   slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => {
-    if (tool !== 'point' || si !== cur) return;
+    if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
     setPick(k); openPop(k);          // Tim, 5 Dec: a tap on any problem shows it big (You Do, warm-up, check, exit, answers)
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);

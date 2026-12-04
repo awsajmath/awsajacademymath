@@ -74,6 +74,8 @@
     { id: 'next', label: 'Next', ic: 'chevron-right', el: pick('#apNext', '#next'), title: 'Next (→)', cls: 'go' },
     { id: 'pen', label: 'Pen', ic: 'pen-line', el: inkSel('pen'), run: toggleInk('pen'), title: 'Pen (P). Tap again for the pointer' },
     { id: 'eraser', label: 'Eraser', ic: 'eraser', el: inkSel('eraser'), run: toggleInk('eraser'), title: 'Eraser (E). Tap again for the pointer' },
+    // Magic color on the bar by default (Tim, 5 Dec, option A); taps open pictures and problems big until it is picked
+    { id: 'mgcolor', label: 'Magic color', ic: 'paintbrush', el: pick('#apTeach [data-ink="color"]', '#mgColor'), title: 'Magic color: tap part of a picture to color it (M). Tap again to stop' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer on this slide (A)', cls: 'ans',
       word: el => /hide/i.test((el && el.textContent) || '') ? 'Hide answer' : 'Show answer', icw: el => /hide/i.test((el && el.textContent) || '') ? 'eye-off' : 'eye' },
     { id: 'tools', label: 'Tools', ic: 'toolbox', el: pick('#apAll', '#moreBtn'), title: 'Math tools for this problem and the tool library' }
@@ -85,7 +87,6 @@
     { id: 'colors', g: 'Writing', label: 'Color and size', ic: 'palette', special: 'colors', title: 'Pen color and pencil size ([ and ])' },
     { id: 'undo', g: 'Writing', label: 'Undo', ic: 'undo-2', el: pick('#apUndo', '#undo'), title: 'Undo (Ctrl+Z)' },
     { id: 'clear', g: 'Writing', label: 'Clear', ic: 'trash-2', el: () => $('#clear'), title: 'Clear the ink on this slide or page' },
-    { id: 'mgcolor', g: 'Writing', label: 'Magic color', ic: 'paintbrush', el: pick('#apTeach [data-ink="color"]', '#mgColor'), title: 'Magic color: tap part of a picture to color it (M)' },
     { id: 'mganswer', g: 'Writing', label: 'Magic answer', ic: 'scan-eye', el: pick('#apTeach [data-ink="answer"]', '#mgAns'), title: 'Magic answer: tap an answer box to show its answer' },
     // Lesson
     { id: 'pkup', g: 'Lesson', label: 'Last problem', ic: 'chevron-up', el: () => $('#pkUp'), title: 'Pick the last problem (↑)' },

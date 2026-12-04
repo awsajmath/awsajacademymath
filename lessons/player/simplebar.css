@@ -74,3 +74,10 @@ html.sb.aplus:not(.sb-pin-np) #aphdr #apNp{display:none!important}
 #sbFsGo .lu{width:72px;height:72px}
 #sbFsGo b{font-size:40px}
 #sbFsGo small{font-size:18px;opacity:.85}
+/* the buttons keep their size; a narrow screen first trims spacing, then the Full screen word and the switch icons */
+#sbar .sb-b{flex:none}
+#sbar.tight .sb-b{padding:0 10px;gap:6px}
+#sbar.tight .sb-in{gap:5px}
+#sbar.tight .sb-gap{width:6px}
+#sbar.tighter .sb-b[data-sb=fs]{padding:0 12px}
+#sbar.tighter{font-size:16px}

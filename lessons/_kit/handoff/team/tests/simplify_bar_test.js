@@ -26,9 +26,9 @@ async function lesson(b, slug, layout) {
     const old = document.querySelector(document.documentElement.classList.contains('aplus') ? '#apbar' : '#bar');
     return { bs, oldVis: old ? getComputedStyle(old).visibility : 'none', sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth };
   });
-  ok(geo.bs.length === 8, `${tag}: 8 buttons on the bar (${geo.bs.length})`);
+  ok(geo.bs.length === 9, `${tag}: 9 buttons on the bar (${geo.bs.length})`);
   ok(await p.$$eval('#sbar #sbView [data-v]', x => x.map(b => b.textContent.trim()).join()) === 'Slides,PDF', `${tag}: the Slides | PDF switch is on the bar`);
-  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Show answer', 'Tools', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
+  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Magic color', 'Show answer', 'Tools', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
   ok(geo.bs.every(x => x.h >= 48 && x.l >= 0 && x.r <= 1366), `${tag}: big (48 px+) and inside 1366 px`);
   ok(geo.bs.every((x, i) => i === 0 || x.l >= geo.bs[i - 1].r - 0.5), `${tag}: no two buttons overlap`);
   ok(geo.oldVis === 'hidden', `${tag}: the old bar is hidden (${geo.oldVis})`);
@@ -100,13 +100,25 @@ async function lesson(b, slug, layout) {
   await p.evaluate(() => { const P = window.AwsajPlayer, i = P.slides.findIndex(s => s.querySelectorAll('.wcell, .acell, .ccell, .ecell, .ylist > li').length > 1); if (i >= 0) P.nav.go(i); });
   await p.waitForTimeout(600);
   if (await p.evaluate(() => window.AwsajPlayer.probs().length > 1)) {
-    const box = await p.evaluate(() => { const c = window.AwsajPlayer.probs()[1].getBoundingClientRect(); return [c.left + c.width / 2, c.top + c.height / 2]; });
+    const box = await p.evaluate(() => { const c = window.AwsajPlayer.probs()[1].getBoundingClientRect(); return [c.left + 10, c.top + c.height - 10]; });   // not on a picture (a picture opens by itself)
     await p.mouse.click(box[0], box[1]); await p.waitForTimeout(600);
     const big = await p.evaluate(() => { const e = document.getElementById('ydpop'); const r = e && e.getBoundingClientRect(); return { open: window.AwsajPlayer.popOpen(), w: r ? r.width : 0, title: (document.querySelector('#ydhead .ypt') || {}).textContent }; });
     ok(big.open && big.w > 500 && /2 of/.test(big.title), `${tag}: a tap on problem 2 shows it big (${JSON.stringify(big)})`);
     await p.keyboard.press('Escape'); await p.waitForTimeout(200);
     ok(!(await p.evaluate(() => window.AwsajPlayer.popOpen())), `${tag}: Esc closes the big view`);
   } else ok(false, `${tag}: a slide with several problems in the first slides`);
+  // Magic color on the bar (Tim, 5 Dec, option A): off at first (taps open things big); on, a tap colors instead
+  ok(!(await p.$('#sbMore [data-sb=mgcolor]')), `${tag}: Magic color is on the bar, not in More`);
+  ok(!(await p.evaluate(() => /mg-color/.test(document.body.className))), `${tag}: Magic color is not the active tool on open`);
+  await p.click('#sbar [data-sb=mgcolor]'); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => /mg-color/.test(document.body.className)) && await p.$eval('#sbar [data-sb=mgcolor]', e => e.classList.contains('on')), `${tag}: Magic color turns on from the bar`);
+  if (await p.evaluate(() => window.AwsajPlayer.probs().length > 1)) {
+    const c = await p.evaluate(() => { const r = window.AwsajPlayer.probs()[0].getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+    await p.mouse.click(c[0], c[1]); await p.waitForTimeout(400);
+    ok(!(await p.evaluate(() => window.AwsajPlayer.popOpen())), `${tag}: with Magic color on, a tap does not open the big view`);
+  }
+  if (await p.evaluate(() => /mg-color/.test(document.body.className))) { await p.click('#sbar [data-sb=mgcolor]'); await p.waitForTimeout(300); }
+  ok(!(await p.evaluate(() => /mg-color/.test(document.body.className))), `${tag}: Magic color off again`);
   // Slides | PDF (Tim, 5 Dec): the sheet's pages in the player, no new tab; the switch shows which is on
   const tabs0 = p.context().pages().length;
   await p.click('#sbView [data-v=pdf]'); await p.waitForTimeout(1500);
@@ -141,7 +153,7 @@ async function lesson(b, slug, layout) {
   await p.click('#sbar [data-sb=hl]'); await p.waitForTimeout(200);
   ok(await tool() === 'hl', `${tag}: pinned Highlight works`);
   await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
-  ok(await p.$$eval('#sbar .sb-b.pinned', x => x.length) === 0 && await p.$$eval('#sbar .sb-in > .sb-b', x => x.length) === 8, `${tag}: Reset -> the 8 again`);
+  ok(await p.$$eval('#sbar .sb-b.pinned', x => x.length) === 0 && await p.$$eval('#sbar .sb-in > .sb-b', x => x.length) === 9, `${tag}: Reset -> the 9 again`);
   ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
   await ctx.close();
 }

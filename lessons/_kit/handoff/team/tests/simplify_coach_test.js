@@ -33,7 +33,7 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     ok(S && S.t >= R.b - 1 && S.r <= D.l + 1 && S.b <= B.t + 1, `${tag}: the slide left, between the row and the toolbar`);
     ok(S.w >= (vp[0] - D.w) * 0.85, `${tag}: the slide is large (${Math.round(S.w)} of ${Math.round(vp[0] - D.w)})`);
     ok(!(await box(p, '#sbCount')) && !(await box(p, '#navToc')) && !(await p.evaluate(() => [...document.querySelectorAll('#apTabs .ap-tab')].some(t => /Contents/.test(t.textContent) && t.offsetParent))), `${tag}: no counter, no Contents`);
-    ok((await p.$$eval('#sbar .sb-in > .sb-b', x => x.length)) === 8, `${tag}: 8 buttons (7 + Full screen) and the Slides | PDF switch`);
+    ok((await p.$$eval('#sbar .sb-in > .sb-b', x => x.length)) === 9, `${tag}: 9 buttons (7 + Full screen + Magic color) and the Slides | PDF switch`);
     // resize: drag the edge, the slide refits
     const e0 = await box(p, '#apEdge');
     if (e0) {
