@@ -72,7 +72,22 @@ These are errors or odd wording **on the lesson slides themselves** (lessons/<sl
 | g1-non-unit-fractions | You Do item 3 | Opening quote mark on its own line. |
 | several G1 | answers | Answer stems cut off: "Both sides are the", "The dots do not", "When I fold it, the sides do not". |
 | many G1 | You Do | Slides show only instructions, no numbers or pictures (work is on the printed sheet). |
-| all grades | Check answers, Exit | Slides say "tick" (UK; US "check"). The guide's stock lines follow the slides ("Tick each answer ...", about 800 lines); change slides and guide together. |
+| all grades | Check answers, Exit | Slides and guide say "tick". Tim (4 Dec): keep "tick"; no change. |
+
+### Added by the G2 full read (picture checks)
+| lesson | slide(s) | problem |
+|---|---|---|
+| g2-add-two-numbers-across-a-100 | 16 (Exit) | Answer says "13 tens: exchange" for 284 + 135; it is 11 tens. |
+| g2-understand-the-numerators-of-non-unit-fractions | 18 | One blank ("4/5 is [] lots of 1/5") but the answer reads "4 and 3". |
+| g2-scaling | 10 | The ribbons have no numbers, but the answer cites "16 = 4 × 4". |
+| g2-read-time-on-a-digital-clock | 9, 19 | The clock for 5:55 has the hour hand straight at 6, not just before it. |
+| g2-recognise-and-describe-2d-shapes | 18 | Choice words run together: "A triangle has 3 straight curved sides." |
+| g2-number-line-to-100 | 15, 16 | You Do problem 3 shows no number line. |
+| g2-make-3d-shapes | 10 | We Do 1 repeats the I Do answer (12 straws, 8 clay balls), but the picture is a rectangular prism. |
+| g2-find-change-us-dollars-cents | You Do 6 | Depends on a breakfast menu that is not on the slide. |
+| g2-solve-problems-with-time (Warm-up 3, Check B), g2-units-of-time (Warm-up 2) | | The answer is printed on the question slide ("(clock shows 4:35)"). |
+| g2-hundreds-tens-and-ones | 2, 4 | Answers show on the question slides. |
+| g2-understand-the-numerators-of-non-unit-fractions | 3 | Warm-up boxes 3 and 4 render very small. |
 
 ### Added by the sweep (G1 to G5)
 | lesson | slide(s) | problem |
