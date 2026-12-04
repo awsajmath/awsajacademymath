@@ -57,8 +57,21 @@ def visual(p, cls="vis"):
     o = outer_svg(p.get("q", ""))
     return f'<div class="{cls}">{o}</div>' if o else ""
 
-def esc(t): return H.escape(t)
-def lines_html(t): return "<br>".join(esc(x) for x in t.split("\n"))
+def esc(t): return H.escape(H.unescape(t))      # text that already holds "&gt;" shows ">" (not "&gt;"): CPV fix, Tim, 4 Dec
+# choices on slides (CPV fix, Tim, 4 Dec): the work keeps its choices as marks through plain(), then lines_html draws them
+# like the sheet: words and letters to circle ("A" "B", "is less than" "is greater than") in their own boxes, and a
+# list of numbers to circle ("489 498 849 839") spread out with even gaps, never run together.
+_CH0, _CH1, _PK0, _PK1 = "\x01", "\x02", "\x03", "\x04"
+def key_words_text(L):
+    """key_words as plain text for the player's guide panel (it shows text): "more than (>)", never "(&gt;)"."""
+    return [dict(k, w=H.unescape(k["w"]), m=H.unescape(k["m"])) for k in key_words(L)]
+def mark_choices(s):
+    s = re.sub(r'<span class="ch">(.*?)</span>', lambda m: _CH0 + re.sub(r"<[^>]+>", "", m.group(1)) + _CH1, s or "", flags=re.S)
+    return re.sub(r'<span class="pick">(.*?)</span>', lambda m: _PK0 + re.sub(r"<[^>]+>", "", m.group(1)) + _PK1, s, flags=re.S)
+def lines_html(t):
+    out = "<br>".join(esc(x) for x in t.split("\n"))
+    out = re.sub(_CH0 + r"\s*(.*?)\s*" + _CH1 + r"\s*", lambda m: f'<span class="sch">{m.group(1)}</span>', out)
+    return re.sub(_PK0 + r"\s*(.*?)\s*" + _PK1, lambda m: f'<span class="spick">{m.group(1)}</span>', out)
 
 def bar(label, title, sec):
     return f'<div class="bar" style="background:{SEC[sec]}"><span>{esc(label)}</span><small>{esc(title)}</small></div>'
@@ -270,6 +283,12 @@ def _wk(p):
     return w if isinstance(w, str) else ""
 
 
+# slide choices (CPV fix, Tim, 4 Dec): word and letter boxes like the sheet's, and numbers to circle with even gaps
+CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.05em .55em;margin:.1em .4em;"
+              "line-height:1.25;background:#fff;white-space:nowrap}"
+              ".sch{display:inline-block;margin:.1em .75em;white-space:nowrap}")
+
+
 def slide(sec, inner, notes="", answer=""):
     # a fraction with an answer space ("___/4", "3/___", "___/___"): stacked, with the box as numerator or denominator
     def _fb(m):
@@ -283,7 +302,8 @@ def slide(sec, inner, notes="", answer=""):
     a = f'<div class="answer" hidden>Answer: {esc(answer)}</div>' if answer else ""
     inner, a = stack_fracs(inner), stack_fracs(a)
     if "sfrac" in inner + a: inner = f"<style>{FRAC_CSS}</style>" + inner
-    notes = stack_fracs(H.escape(notes or "", quote=False))          # notes are HTML now: fractions stacked there too
+    if 'class="sch"' in inner or 'class="spick"' in inner: inner = f"<style>{CHOICE_CSS}</style>" + inner
+    notes = stack_fracs(H.escape(H.unescape(notes or ""), quote=False))          # notes are HTML now: fractions stacked there too
     return dict(html=f'<section data-sec="{sec}">{inner}{a}</section>', notes=notes, has_answer=bool(answer))
 
 def enrich_badge(L):
@@ -359,7 +379,7 @@ def build(L, youdo=None, extra=None, exits=None):
     def pbody(p):
         v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
         if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
-        work = plain(_wk(p))
+        work = plain(mark_choices(_wk(p)))
         if p.get("big"):
             return f'<div class="bignum">{esc(p["big"])}</div>'
         if v:
@@ -384,7 +404,7 @@ def build(L, youdo=None, extra=None, exits=None):
         v = visual(p, "evis") if (p.get("img") or p.get("svg")) else ""
         o = outer_svg(_wk(p)) if not v else None
         if o: v = f'<div class="evis">{o}</div>'
-        work = plain(_wk(p))
+        work = plain(mark_choices(_wk(p)))
         return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
     ex = ""; xs = [L["exit"][i] for i in (range(len(L["exit"])) if exits is None else exits)]
     for i, p in enumerate(xs):
