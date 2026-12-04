@@ -43,6 +43,7 @@ Code is protected: in JS, JSON and `<script>` only prose string literals change 
 - `menus_test.js`: 110 passed, 0 failed.
 - `lessonlist_test.js` 2879 / 0 failed; `toolfb_test.js` 247 / 0; `tools_aplus_test.js` 256 / 0; `guide_tabs_test.js` 828 / 0.
 - `checker_test.py` 2078 / 0 failed (after putting back "rectangular prism" in g1-shape key notes, which the re-render had turned into "cuboid"; also fixed in choice_fixes.py); `cards_test.py` 26303 / 0 failed.
+- `nopencil_test.js`: 6 failed, all PK No-writing position answers already in the audit (F3: pk-make-pairs-odd-and-even pre-1, pk-my-day-and-night exit-0, pk-patterns-and-relationships pre-1, pk-play-with-and-build-doubles pre-0, pk-replicate-and-build-scenes-and-constructions pre-1, pk-select-shapes-for-a-purpose wedo-3). Not caused here: two of those lessons are unchanged on this branch, and the other four only had a tool label respelled ("Subitizing flash"). Out of this brief (lesson cards, audit F).
 - `check_choice_agree.py`: 314 choice items, 0 failures. Unit render gate: 13 units, 0 FAIL.
 
 ## Left
