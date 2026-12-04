@@ -102,6 +102,15 @@ class _Bank:
         m = self.grades.get(grade)
         if m is not None and hasattr(m, 'review') and domain in (getattr(m, 'REVIEW', {}) or {}):
             return self._tag(m.review(domain, grade, level, rng), m)
+        if self.base is None or domain not in (getattr(self.base, 'REVIEW', {}) or {}):
+            # no module of that grade (and not the base) has the domain: use the grade module that has it, the
+            # nearest grade at or below the one asked for, else the lowest above it
+            have = [g for g, gm in self.grades.items() if hasattr(gm, 'review') and domain in (getattr(gm, 'REVIEW', {}) or {})]
+            if have:
+                k = I.G_ORDER.index(grade) if grade in I.G_ORDER else len(I.G_ORDER)
+                below = [g for g in have if I.G_ORDER.index(g) <= k]
+                g = max(below, key=I.G_ORDER.index) if below else min(have, key=I.G_ORDER.index)
+                return self._tag(self.grades[g].review(domain, grade, level, rng), self.grades[g])
         if self.base is None: raise NotImplementedError(self.name)
         return self.base.review(domain, grade, level, rng)
 
