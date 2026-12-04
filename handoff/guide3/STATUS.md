@@ -40,7 +40,7 @@ Pilot done: 5 lessons, 91 slides, checker 0 failures (`--grade pk`).
 - Words: SAY at most 10 words, ASK at most 8; "in all", never "altogether".
 - Left: 105 PK4 lessons (after Tim checks the pilot).
 - PK4 part A: 52 of 52 done. Lesson notes: `pk-explore-grouping` slides 6, 7, 9, 10, 11 and 15 say "altogether" on the slide (PK4 lines say "in all").
-- PK4 part B: 46 of 53 done (left: pk-subitise-4-and-5 onward, 7 lessons). Lesson notes: `pk-sharing` slides 6 to 9, 12 and 15 say "altogether"; slide 14 answer 2 says "2 buttons on each plate" for a share between 4 teddies.
+- PK4 part B: 49 of 53 done (left: pk-use-3-d-shapes-for-tasks onward, 4 lessons). Lesson notes: `pk-sharing` slides 6 to 9, 12 and 15 say "altogether"; slide 14 answer 2 says "2 buttons on each plate" for a share between 4 teddies.; `pk-talk-about-time` slide 1 says "in one minute" but slides 9 and 15 say "in 30 seconds".
 
 ## G3 (pilot)
 Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
