@@ -11,7 +11,7 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
   const { esc, clamp, NS, P2S, R2S, elC, HELPBTN, size, icon } = TK.util;
-  const C = 64, PAD = 14;
+  const C = 64, PAD = 6;
   const PV = { 7: ['TM', 'ten millions'], 6: ['M', 'millions'], 5: ['HTh', 'hundred thousands'], 4: ['TTh', 'ten thousands'], 3: ['Th', 'thousands'], 2: ['H', 'hundreds'], 1: ['T', 'tens'], 0: ['O', 'ones'], '-1': ['Tth', 'tenths'], '-2': ['Hth', 'hundredths'], '-3': ['Thth', 'thousandths'] };
   const GIVEN = new Set(['given', 'sign', 'ph', 'rlbl']);
   const SYM = { '+': '+', '-': '−', x: '×', '÷': '÷' };
@@ -32,25 +32,32 @@
     catch (e) { ctx._err = /\?/.test(String(s.a) + String(s.b)) ? 'This problem has a missing digit (?). Tap the numbers at the top to type them.' : (e.user ? e.message : 'This problem cannot be shown.'); }
     return ctx._m;
   }
+  // m._rh: the rows grow taller (up to 1.5 times) in a tall room, the digits with them (Tim, 4 Dec: the picture fills the area)
   function geom(m) {
-    let y = PAD; const Y = [], H = [];
-    m.rows.forEach(r => { const h = r.h === 'head' ? C * 0.72 : r.h === 'small' ? C * 0.56 : C; Y.push(y); H.push(h); y += (r.h === 'head' ? h + 6 : h); });
-    return { Y, H, W: PAD * 2 + (m.left + m.ncol) * C, Ht: y + PAD, X: c => PAD + (c + m.left) * C };
+    let y = PAD; const Y = [], H = [], k = m._rh || 1;
+    m.rows.forEach(r => { const h = (r.h === 'head' ? C * 0.72 : r.h === 'small' ? C * 0.56 : C) * k; Y.push(y); H.push(h); y += (r.h === 'head' ? h + 6 : h); });
+    return { Y, H, W: PAD * 2 + (m.left + m.ncol) * C, Ht: y + PAD, X: c => PAD + (c + m.left) * C, small: r => m.rows[r].h === 'small' };
   }
   const boxOf = (it, g) => { const x = g.X(it.c), y = g.Y[it.r], h = g.H[it.r]; return it.pre ? [x + 2, y + 2, C * 0.34, h * 0.46] : [x + 3, y + 3, C - 6, h - 6]; };
   function textOf(it, g, preAt) {
-    const x = g.X(it.c), y = g.Y[it.r], h = g.H[it.r], small = h < C;
-    if (it.pre) return [x + C * 0.19, y + h * 0.26, small ? h * 0.42 : C * 0.3];
+    const x = g.X(it.c), y = g.Y[it.r], h = g.H[it.r], small = g.small(it.r), f = Math.min(1.3, h / C);
+    if (it.pre) return [x + C * 0.19, y + h * 0.26, small ? h * 0.42 : C * 0.3 * f];
     const shift = preAt[it.r + ',' + it.c] ? C * 0.09 : 0;
-    return [x + C / 2 + shift, y + h / 2 + (small ? 0 : 1), small ? h * 0.72 : C * 0.62];
+    return [x + C / 2 + shift, y + h / 2 + (small ? 0 : 1), small ? Math.min(h * 0.72, C * 0.5) : C * 0.62 * f];
   }
   const T = (x, y, s, sz, cls) => `<text x="${r1(x)}" y="${r1(y)}" font-size="${r1(sz)}" font-weight="700" text-anchor="middle" dominant-baseline="central" class="${cls}" pointer-events="none">${esc(s)}</text>`;
   const cross = (t, it) => { const w = t[2] * 0.36 * Math.max(1, String(it.t).length), hh = t[2] * 0.42; return `<line class="cm-x" x1="${r1(t[0] - w)}" y1="${r1(t[1] + hh)}" x2="${r1(t[0] + w)}" y2="${r1(t[1] - hh)}" stroke-width="${t[2] > 30 ? 4 : 2.5}"/>`; };
 
   const def = {
-    key: 'column', title: 'Column method', icon: '▦', place: 'split', kit: 'Column', headH: 0, winId: 'p-column',
+    key: 'column', title: 'Column method', icon: '▦', place: 'split', kit: 'Column', headH: 0, winId: 'p-column', fluid: 'both', ctrlAt: 'side',
     titleFor: (key, cfg) => { if (cfg.a == null || cfg.b == null) return 'Column method'; return 'Column method: ' + String(cfg.a) + ' ' + SYM[normOp(cfg.op)] + ' ' + String(cfg.b); },
     winW: (ctx, AW) => Math.min(AW * 0.5, 820),
+    // the rows as tall as the room's shape allows (s fluid: drawn again when the room changes)
+    fitRows(ctx, m) {
+      m._rh = 1; const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }; if (!(rm.w > 40 && rm.h > 40)) return;
+      const g = geom(m), ra = rm.w / rm.h, sum = g.H.reduce((a, h) => a + h, 0);
+      if (g.W / g.Ht > ra) m._rh = Math.min(1.5, 1 + (g.W / ra - g.Ht) / sum);
+    },
     init(cfg) {
       const has = Object.keys(cfg).length > 0;
       const s = { op: normOp(cfg.op), a: cfg.a != null ? String(cfg.a) : has ? '' : '345', b: cfg.b != null ? String(cfg.b) : has ? '' : '278',
@@ -126,6 +133,7 @@
     draw(ctx) {
       const { s, v } = ctx, m = model(ctx);
       if (!m) { v.box.innerHTML = `<svg viewBox="0 0 600 160" xmlns="${NS}" role="img" aria-label="Column method"><text x="300" y="80" font-size="30" text-anchor="middle" class="t-muted">Type two numbers at the top</text></svg>`; size(ctx, 600, 160); this.pad(ctx); return; }
+      this.fitRows(ctx, m);
       const g = geom(m), { Y, H, X } = g, last = m.steps.length - 1, manual = s.mode === 'manual', K = manual ? (s.showAns || s.all ? last : -1) : clamp(s.k, 0, last);
       if (!manual && s.k > last) s.k = last;
       const vis = it => manual ? (GIVEN.has(it.k) || s.showAns || s.all) : it.s <= K;
@@ -134,12 +142,12 @@
       if (sp && K > 0) { (sp.hc || []).forEach(c => { if (c >= 0 && c < m.ncol) o += `<rect class="cm-band" x="${r1(X(c))}" y="${r1(bodyTop)}" width="${C}" height="${r1(bodyBot - bodyTop)}"/>`; }); if (sp.hr != null) o += `<rect class="cm-band" x="${r1(X(0))}" y="${r1(Y[sp.hr])}" width="${C * m.ncol}" height="${r1(H[sp.hr])}"/>`; }
       Object.keys(s.col).forEach(id => { const mm = id.match(/^c(-?\d+)$/); if (mm && +mm[1] < m.ncol) o += `<rect x="${r1(X(+mm[1]))}" y="${r1(bodyTop)}" width="${C}" height="${r1(bodyBot - bodyTop)}" style="fill:${s.col[id]};fill-opacity:.18" pointer-events="none"/>`; });
       m.pv.forEach((p, c) => { if (p == null || !PV[p]) return; const on = s.hdr === c; o += `<g data-h="${c}"><rect class="cm-h${on ? ' on' : ''}" x="${r1(X(c) + 3)}" y="${r1(Y[0])}" width="${C - 6}" height="${r1(H[0])}" rx="8"/>${T(X(c) + C / 2, Y[0] + H[0] / 2, PV[p][0], PV[p][0].length > 3 ? C * 0.3 : C * 0.36, 'cm-ht')}</g>`; });
-      m.rows.forEach((row, r) => { if (row.h !== 'big') return; const [c0, c1] = row.g || [0, m.ncol - 1]; for (let c = c0; c <= c1; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[r])}" width="${C}" height="${C}"/>`; });
-      if (m.bracket) for (let c = -m.left; c < 0; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[m.bracket.r])}" width="${C}" height="${C}"/>`;
+      m.rows.forEach((row, r) => { if (row.h !== 'big') return; const [c0, c1] = row.g || [0, m.ncol - 1]; for (let c = c0; c <= c1; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[r])}" width="${C}" height="${r1(H[r])}"/>`; });
+      if (m.bracket) for (let c = -m.left; c < 0; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[m.bracket.r])}" width="${C}" height="${r1(H[m.bracket.r])}"/>`;
       if (sp && K > 0) m.items.forEach(it => { if (it.s !== K && it.x !== K) return; const b = boxOf(it, g); o += `<rect class="cm-new" x="${r1(b[0])}" y="${r1(b[1])}" width="${r1(b[2])}" height="${r1(b[3])}" rx="6"/>`; });
       m.lines.forEach(l => { if (manual || l.s <= K) o += `<line class="cm-line" x1="${r1(X(l.c0 - (l.c0 > 0 ? 0.15 : (m.op === '÷' ? 0.15 : 1))))}" x2="${r1(X(l.c1 + 1) + 4)}" y1="${r1(Y[l.r] + H[l.r])}" y2="${r1(Y[l.r] + H[l.r])}"/>`; });
-      if (m.bracket) { const yt = Y[m.bracket.r], yb = yt + C, x0 = X(0); o += `<path class="cm-line" stroke-width="4.5" stroke-linejoin="round" d="M ${r1(x0 - 8)} ${r1(yb + 2)} Q ${r1(x0 + 8)} ${r1((yt + yb) / 2)} ${r1(x0 - 2)} ${r1(yt)} L ${r1(X(m.bracket.c1) + 4)} ${r1(yt)}"/>`; }
-      m.dots.forEach(d => { if (manual || d.s <= K) o += `<circle class="cm-pt" cx="${r1(X(d.c + 1))}" cy="${r1(Y[d.r] + C * 0.82)}" r="${r1(C * 0.075)}"/>`; });
+      if (m.bracket) { const yt = Y[m.bracket.r], yb = yt + H[m.bracket.r], x0 = X(0); o += `<path class="cm-line" stroke-width="4.5" stroke-linejoin="round" d="M ${r1(x0 - 8)} ${r1(yb + 2)} Q ${r1(x0 + 8)} ${r1((yt + yb) / 2)} ${r1(x0 - 2)} ${r1(yt)} L ${r1(X(m.bracket.c1) + 4)} ${r1(yt)}"/>`; }
+      m.dots.forEach(d => { if (manual || d.s <= K) o += `<circle class="cm-pt" cx="${r1(X(d.c + 1))}" cy="${r1(Y[d.r] + H[d.r] * 0.82)}" r="${r1(C * 0.075)}"/>`; });
       const preAt = {};
       if (manual) m.slots.forEach(sl => { if (sl.pre) preAt[sl.r + ',' + sl.c] = 1; });
       m.items.forEach(it => { if (it.pre && vis(it)) preAt[it.r + ',' + it.c] = 1; });
@@ -164,7 +172,7 @@
       // bring-down arrows: the head's tip is the line's end, along the line (straight down)
       m.arrows.forEach(a => {
         if (!(manual ? (s.showAns || s.all) : a.s <= K)) return;
-        const x = X(a.c) + C * 0.86, y0 = Y[a.r0] + C * 0.92, y1 = Y[a.r1] + C * 0.12, cur = !manual && a.s === K, w = cur ? 3.5 : 2.5;
+        const x = X(a.c) + C * 0.86, y0 = Y[a.r0] + H[a.r0] * 0.92, y1 = Y[a.r1] + H[a.r1] * 0.12, cur = !manual && a.s === K, w = cur ? 3.5 : 2.5;
         // the dashes stop short of the head and a solid piece runs into its tip, so the head never floats in a gap
         o += `<g class="cm-arrow${cur ? ' cur' : ''}" stroke-width="${w}" data-tip="${r1(x)},${r1(y1)}" data-dir="0,1"><line x1="${r1(x)}" x2="${r1(x)}" y1="${r1(y0)}" y2="${r1(y1 - 16)}" stroke-dasharray="7 5"/>` +
           `<line class="cm-shaft" x1="${r1(x)}" x2="${r1(x)}" y1="${r1(y1 - 16)}" y2="${r1(y1 - 1.5)}"/><path class="cm-head" d="M ${r1(x - 7)} ${r1(y1 - 12)} L ${r1(x)} ${r1(y1)} L ${r1(x + 7)} ${r1(y1 - 12)}"/></g>`;

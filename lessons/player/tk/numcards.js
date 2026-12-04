@@ -10,8 +10,16 @@
   const TK = window.AwsajTK, W1 = window.AwsajW1, W3 = window.AwsajW3; if (!TK || !W1 || !W3) return;
   const { esc, clamp, int, NS, P2S, HELPBTN, elC, size } = TK.util;
   // the row of cards fits its width (no wide empty margins): fewer cards draw bigger
-  const geo = (n, fp) => { const per = Math.max(1, Math.min(n, fp || 10)), w = Math.min(150, Math.floor(860 / per) - 12), h = Math.round(w * 1.35); return { per, w, h, x0: 14, W: per * (w + 12) + 16, rows: Math.ceil(n / per) }; };
-  const pos = (G, i) => [G.x0 + (i % G.per) * (G.w + 12), 14 + Math.floor(i / G.per) * (G.h + 22)];
+  // in a room (ra: its width / height) the cards widen a little (from 1.35 down to 1.1 times as tall as wide) to its shape
+  // and the rows are centered in it (Tim, 4 Dec: the picture fills the tool area, large and centered)
+  const geo = (n, fp, ra) => {
+    const per = Math.max(1, Math.min(n, fp || 10)), rows = Math.ceil(n / per), w0 = Math.min(150, Math.floor(860 / per) - 12), h = Math.round(w0 * 1.35);
+    const Hh = rows * (h + 16) - 16 + 16, Wof = w => per * (w + 12) - 12 + 16;
+    let w = w0; if (ra > 0) w = clamp(((Hh * ra) - 16 + 12) / per - 12, w0, h / 1.1);
+    let W = Wof(w), H = Hh; if (ra > 0) { W = Math.max(W, H * ra); H = Math.max(H, W / ra); }
+    return { per, w, h, rows, x0: (W - Wof(w)) / 2 + 8, y0: (H - Hh) / 2 + 8, W, H };
+  };
+  const pos = (G, i) => [G.x0 + (i % G.per) * (G.w + 12), G.y0 + Math.floor(i / G.per) * (G.h + 16)];
   function deal(a, z, mix, seed) {
     const v = []; for (let x = a; x <= z; x++) v.push(x);
     if (mix) { let r = seed || 7; const rnd = () => { r = (r * 9301 + 49297) % 233280; return r / 233280; }; for (let i = v.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [v[i], v[j]] = [v[j], v[i]]; } if (v.length > 1 && v.every((x, i) => i === 0 || x > v[i - 1])) [v[0], v[1]] = [v[1], v[0]]; }
@@ -67,13 +75,14 @@
       const s = ctx.s, rm = ctx.room(), n = s.c.length, set = p => Object.defineProperty(s, '_per', { value: p, writable: true, configurable: true, enumerable: false });
       let best = Math.max(1, Math.min(n, 10)); set(best);
       if (!(rm.w > 0 && rm.h > 0) || n < 4) return;
-      const k = p => { const G = geo(n, p), H = 18 + G.rows * (G.h + 22); return Math.min(rm.w / G.W, rm.h / H); }; let kb = k(best);
+      const k = p => { const G = geo(n, p, s._ra); return Math.min(rm.w / G.W, rm.h / G.H); }; let kb = k(best);
       [Math.ceil(n / 2), Math.ceil(n / 3)].filter(p => p >= 2 && p < best).forEach(p => { const kp = k(p); if (kp > kb * 1.03) { best = p; kb = kp; } });
       set(best);
     },
     draw(ctx) {
+      const rm = ctx.room(); Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
       this.fit(ctx);
-      const { s, v } = ctx, G = geo(s.c.length, s._per), sel = ctx.sel || {}, H = 18 + G.rows * (G.h + 22), W = G.W;
+      const { s, v } = ctx, G = geo(s.c.length, s._per, s._ra), sel = ctx.sel || {}, H = G.H, W = G.W;
       let g = '';
       s.c.forEach((c, i) => {
         const [x, y] = pos(G, i), col = s.col['v' + c.v], dn = this.hidden(ctx, c);
@@ -83,7 +92,7 @@
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Number cards">${g}</svg>`;
       size(ctx, W, H);
     },
-    slotAt(ctx, p) { const G = geo(ctx.s.c.length, ctx.s._per), r = clamp(Math.floor((p[1] - 14 + 11) / (G.h + 22)), 0, G.rows - 1), c = clamp(Math.round((p[0] - G.x0 - G.w / 2) / (G.w + 12)), 0, G.per - 1); return clamp(r * G.per + c, 0, ctx.s.c.length - 1); },
+    slotAt(ctx, p) { const G = geo(ctx.s.c.length, ctx.s._per, ctx.s._ra), r = clamp(Math.floor((p[1] - G.y0 + 8) / (G.h + 16)), 0, G.rows - 1), c = clamp(Math.round((p[0] - G.x0 - G.w / 2) / (G.w + 12)), 0, G.per - 1); return clamp(r * G.per + c, 0, ctx.s.c.length - 1); },
     move(ctx, from, to) { const s = ctx.s; if (from === to) return false; const [c] = s.c.splice(from, 1); s.c.splice(to, 0, c); s.rev.ok = false; },
     parts: '[data-card]',
     partLabel: (ctx, el) => { const c = ctx.s.c[+el.dataset.card]; return def.hidden(ctx, c) ? 'A card, face down' : 'Card ' + c.v; },
@@ -107,7 +116,7 @@
         noRing: () => true,
       });
     },
-    cardC(ctx, i) { const G = geo(ctx.s.c.length, ctx.s._per), [x, y] = pos(G, i); return P2S(ctx, x + G.w / 2, y + G.h / 2); },
+    cardC(ctx, i) { const G = geo(ctx.s.c.length, ctx.s._per, ctx.s._ra), [x, y] = pos(G, i); return P2S(ctx, x + G.w / 2, y + G.h / 2); },
     help: [
       { demo: 'drag', say: 'Drag a card to a new place. The others make room.', show: ctx => ({ pts: [def.cardC(ctx, 0), def.cardC(ctx, Math.min(2, ctx.s.c.length - 1))] }) },
       { demo: 'tap', say: 'Tap a card to turn it over.', show: ctx => ({ tap: true, pts: [def.cardC(ctx, ctx.s.c.length - 1)] }) },

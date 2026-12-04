@@ -31,15 +31,48 @@
   const PNAME = { top: ['left part', 'right part'], bottom: ['left part', 'right part'], left: ['top part', 'bottom part'], right: ['top part', 'bottom part'] };
   const cname = (s, c) => c ? PNAME[s.side][c - 1] : 'whole';
   const sumAt = (s, c) => s.pc.filter(p => p.loc === c).reduce((a, p) => a + p.v, 0);
-  const MW = s => DIM[s.side][0], BASEH = s => DIM[s.side][1], H = s => BASEH(s) + (s.facts ? FACTH : 0);
-  // the centre of a circle's number box: under its circle (the whole on top: beside it)
-  const boxAt = (s, c) => { const [cx, cy, R] = GEO[s.side][c]; return s.side === 'top' && !c ? [cx + R + 105, cy] : [cx, cy + R + 50]; };
+  /* the layout for the room (Tim, 4 Dec: the picture fills the tool area, large and centered): with the whole on top, the
+     parts move out sideways or down to match the room's shape (the whole's box beside it, the parts' boxes under them or
+     beside them, outside); then the mat is centered in its room. s._lay (kept off the saved state) is set in draw. */
+  function layFor(s, ra) {
+    const fh = s.facts ? FACTH : 0;
+    if (s.side !== 'top' || !(ra > 0)) {
+      const [W0, H0] = DIM[s.side], C = GEO[s.side].map(c => c.slice());
+      const box = C.map(([cx, cy, R], c) => s.side === 'top' && !c ? [cx + R + 105, cy] : [cx, cy + R + 50]);
+      return pad({ W: W0, BH: H0, C, box }, ra, fh);
+    }
+    const R = 200, D = 2 * R + 30, P = 8, BX = 190;
+    let best = null;
+    for (const under of [false, true]) for (let i = 0; i <= 16; i++) {
+      const dy = R + 50 + (D - R - 50) * i / 16, dx = Math.sqrt(D * D - dy * dy);
+      const W = (under ? Math.max(dx + R, R + BX) * 2 : (dx + R + BX) * 2) + 2 * P, BH = 2 * R + dy + 2 * P + (under ? 92 : 0);
+      const k = Math.min(ra / W, 1 / (BH + fh));
+      if (!best || k > best.k * 1.001) best = { k, under, dx, dy, W, BH };
+    }
+    const { under, dx, dy, W, BH } = best, cx = W / 2, cy = P + R;
+    const C = [[cx, cy, R], [cx - dx, cy + dy, R], [cx + dx, cy + dy, R]];
+    const box = [[cx + R + 105, cy], ...[1, 2].map(c => under ? [C[c][0], C[c][1] + R + 50] : [C[c][0] + (c === 1 ? -1 : 1) * (R + 20 + 85), C[c][1]])];
+    return pad({ W, BH, C, box }, ra, fh);
+  }
+  // the room's shape: the mat centered in it (more width, or more height over and under it)
+  function pad(L, ra, fh) {
+    if (!(ra > 0)) return L;
+    const H = L.BH + fh;
+    if (L.W / H < ra) { const ox = (H * ra - L.W) / 2; L.W += 2 * ox; L.C.forEach(c => { c[0] += ox; }); L.box.forEach(b => { b[0] += ox; }); }
+    else { const oy = (L.W / ra - H) / 2; L.BH += 2 * oy; L.C.forEach(c => { c[1] += oy; }); L.box.forEach(b => { b[1] += oy; }); }
+    return L;
+  }
+  const LAY = s => s._lay || layFor(s, 0);
+  const MW = s => LAY(s).W, BASEH = s => LAY(s).BH, H = s => BASEH(s) + (s.facts ? FACTH : 0);
+  const CIRC = s => LAY(s).C;
+  // the center of a circle's number box: under its circle (the whole on top: beside it; a wide room: the parts' too)
+  const boxAt = (s, c) => LAY(s).box[c];
   const noun = (s, n) => s.kind === 'ten' ? (n === 1 ? 'piece' : 'pieces') : s.kind === 'counter' ? (n === 1 ? 'counter' : 'counters') : (n === 1 ? s.kind : s.kind + 's');
   // where each piece sits: tens rods first, then ones / counters in rows of five, centred in its circle
   function place(s) {
     const pos = {};
     [0, 1, 2].forEach(c => {
-      const [cx, cy, R] = GEO[s.side][c], ps = s.pc.filter(p => p.loc === c).sort((a, b) => b.v - a.v || a.id - b.id);
+      const [cx, cy, R] = CIRC(s)[c], ps = s.pc.filter(p => p.loc === c).sort((a, b) => b.v - a.v || a.id - b.id);
       const tens = ps.filter(p => p.v === 10), ones = ps.filter(p => p.v === 1);
       if (s.kind === 'ten') {
         const rows = Math.ceil(ones.length / 5), bw = tens.length * 30 + (ones.length ? Math.min(5, ones.length) * 26 + (tens.length ? 16 : 0) : 0), bh = Math.max(tens.length ? 120 : 0, rows * 26);
@@ -53,9 +86,9 @@
     });
     return pos;
   }
-  const inCircle = (s, x, y) => { for (const c of [1, 2, 0]) { const [cx, cy, R] = GEO[s.side][c]; if ((x - cx) ** 2 + (y - cy) ** 2 <= (R + 10) ** 2) return c; } return -1; };
+  const inCircle = (s, x, y) => { for (const c of [1, 2, 0]) { const [cx, cy, R] = CIRC(s)[c]; if ((x - cx) ** 2 + (y - cy) ** 2 <= (R + 10) ** 2) return c; } return -1; };
   const def = {
-    key: 'partmat', title: 'Part-whole mat', icon: '⚪', place: 'split', kit: 'Counting', headH: 0, winId: 'p-partmat',
+    key: 'partmat', title: 'Part-whole mat', icon: '⚪', place: 'split', kit: 'Counting', headH: 0, winId: 'p-partmat', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.5, 820),
     init(cfg) {
       const parts = Array.isArray(cfg.parts) && cfg.parts.length >= 2 ? cfg.parts.slice(0, 2) : cfg.whole != null ? [cfg.whole, 0] : [5, 1];
@@ -134,7 +167,9 @@
     },
     summary: ctx => { const s = ctx.s; return { whole: s.w, a: sumAt(s, 1), b: sumAt(s, 2), inWhole: sumAt(s, 0), pieces: s.pc.length, kind: s.kind, side: s.side, cup: s.cup, facts: s.facts, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
-      const s = ctx.s, G = GEO[s.side], pos = place(s), sel = ctx.sel || {}, hh = H(s), ids = new Set(sel.ids || []), W = MW(s), BH = BASEH(s);
+      const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      Object.defineProperty(s, '_lay', { value: layFor(s, rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0), writable: true, configurable: true, enumerable: false });
+      const G = CIRC(s), pos = place(s), sel = ctx.sel || {}, hh = H(s), ids = new Set(sel.ids || []), W = MW(s), BH = BASEH(s);
       const lit = sel.fact != null ? [0, 1, 2] : sel.c != null ? [sel.c] : [];
       let g = `<rect class="w2-hit" x="0" y="0" width="${W}" height="${hh}"/>`;
       [1, 2].forEach(c => { g += `<line class="pm-ln" x1="${G[0][0]}" y1="${G[0][1]}" x2="${G[c][0]}" y2="${G[c][1]}"/>`; });
@@ -195,7 +230,7 @@
       });
     },
     pcC(ctx, c) { const s = ctx.s, pos = place(s), p = s.pc.find(x => x.loc === c && s.cup !== c) || s.pc[0]; return p && pos[p.id] ? P2S(ctx, pos[p.id].x, pos[p.id].y) : null; },
-    cC(ctx, c, dy = 0) { const [cx, cy, R] = GEO[ctx.s.side][c]; return P2S(ctx, cx + R * 0.6, cy + R * 0.6 + dy); },
+    cC(ctx, c, dy = 0) { const [cx, cy, R] = CIRC(ctx.s)[c]; return P2S(ctx, cx + R * 0.6, cy + R * 0.6 + dy); },
     help: [
       { demo: 'drag', say: 'Drag a counter from the whole into a part. Or tap it.', show: ctx => ({ pts: [def.pcC(ctx, 0), def.cC(ctx, 1)] }) },
       { demo: 'tap', say: 'Tap a part, then use − and + under the mat, or hide it under a cup.', show: ctx => ({ tap: true, pts: [def.cC(ctx, 2)] }) },
@@ -210,7 +245,7 @@
       '+ − Facts (in the gear) writes 5 + 1 = 6, 1 + 5 = 6, 6 − 1 = 5 and 6 − 5 = 1 from the mat; tap a fact to light the circles.'],
     coach: [
       { at: ctx => { const p = def.pcC(ctx, 0); return p ? { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 } : null; }, say: 'Tap or drag a counter into a part.', side: 'below' },
-      { at: ctx => { const [cx, cy, R] = GEO[ctx.s.side][2]; return R2S(ctx, cx - R, cy - R, 2 * R, 2 * R); }, say: 'Tap a part: its − and + go under the mat.', side: 'left' },
+      { at: ctx => { const [cx, cy, R] = CIRC(ctx.s)[2]; return R2S(ctx, cx - R, cy - R, 2 * R, 2 * R); }, say: 'Tap a part: its − and + go under the mat.', side: 'left' },
       HELPBTN],
     place, sumAt,
   };

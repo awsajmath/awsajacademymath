@@ -20,7 +20,7 @@
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2, P1 = window.AwsajP1; if (!TK || !W1 || !W2 || !P1) return;
   const { esc, clamp, int, T, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
-  const S = 106, P = 126, M = 26, BADGE = 52;
+  const S = 106, P = 118, M = 16, BADGE = 50;
   const LAYS = ['line', 'array', 'ring', 'scatter'];
   // a small seeded random (Mix gives a new seed)
   const rnd = seed => () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
@@ -50,9 +50,12 @@
     const pile = onPile(s), L = slots(pile.length, s.lay, s.seed, s._per);
     const hasSide = s.target != null || s.done, sideW = 3 * P + 2 * M;
     const sideH = hasSide ? Math.max(2, Math.ceil(Math.max(side(s).length, s.target || 0) / 3)) * (P + BADGE) + 2 * M : 0;
-    const matW = Math.max(L.w + 2 * M, 3 * P + 2 * M), matH = Math.max(L.h + 2 * M, P + BADGE + 2 * M, sideH);
-    const sideX = matW + 24, trackY = matH + 16, trackH = s.track ? 90 : 0;
-    const W = hasSide ? matW + sideW + 24 + 8 : matW + 8, H = matH + (trackH ? trackH + 16 : 0) + 8;
+    let matW = Math.max(L.w + 2 * M, 3 * P + 2 * M), matH = Math.max(L.h + 2 * M, P + BADGE + 2 * M, sideH);
+    const trackH = s.track ? 90 : 0, ex = (hasSide ? sideW + 24 : 0) + 8, ey = (trackH ? trackH + 16 : 0) + 8, ra = s._ra || 0;
+    // the mat takes the room's shape (Tim, 4 Dec: the picture fills the tool area), the objects centered on it
+    if (ra > 0) { if ((matW + ex) / (matH + ey) < ra) matW = (matH + ey) * ra - ex; else matH = (matW + ex) / ra - ey; }
+    const sideX = matW + 24, trackY = matH + 16;
+    const W = matW + ex, H = matH + ey;
     const sideAt = i => [sideX + M + (i % 3) * P + P / 2, M + Math.floor(i / 3) * (P + BADGE) + P / 2 + BADGE];
     return { L, matW, matH, hasSide, sideW, sideX, sideH, trackY, trackH, W, H, sideAt, ox: (matW - L.w) / 2, oy: (matH - L.h) / 2 };
   }
@@ -122,11 +125,13 @@
     fit(ctx) {
       const s = ctx.s, rm = ctx.room(), n = onPile(s).length, set = p => Object.defineProperty(s, '_per', { value: p, writable: true, configurable: true, enumerable: false });
       let best = Math.max(1, Math.min(n, 10)); set(best);
-      if (s.lay !== 'line' || !(rm.w > 0 && rm.h > 0) || n < 2) return;
+      Object.defineProperty(s, '_ra', { value: 0, writable: true, configurable: true, enumerable: false });
+      if (s.lay !== 'line' || !(rm.w > 0 && rm.h > 0) || n < 2) return this.ra(s, rm);
       const k = p => { set(p); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); }, k0 = k(best); let kb = k0;
       [Math.ceil(n / 2), Math.ceil(n / 3), 5, 4].filter(p => p >= 2 && p < best).forEach(p => { const kp = k(p); if (kp > kb * 1.03) { best = p; kb = kp; } });
-      set(best);
+      set(best); this.ra(s, rm);
     },
+    ra(s, rm) { Object.defineProperty(s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false }); },
     draw(ctx) {
       this.fit(ctx);
       const { s, v } = ctx, G = geo(s), pos = posOf(s, G), sel = new Set(ctx.sel && ctx.sel.ids || []), wig = ctx.wig; ctx.wig = null;

@@ -16,9 +16,10 @@
   const N = s => s.f.filter(Boolean).length, NC = (s, c) => s.f.filter(x => x === c).length;
   const per = s => s.five ? 5 : 10;
   function geo(s) {
-    const z = per(s), cols = s.nf > 1 ? 2 : 1, rows = Math.ceil(s.nf / cols), fw = 5 * B, fh = (s.five ? 1 : 2) * B;
-    const W = cols * fw + (cols - 1) * GX + 40, H = rows * (fh + GY) + 4;
-    const F = fi => [20 + (fi % cols) * (fw + GX), 16 + Math.floor(fi / cols) * (fh + GY)];
+    const z = per(s), cols = s.nf > 1 ? (s._cols || 2) : 1, rows = Math.ceil(s.nf / cols), fw = 5 * B, fh = (s.five ? 1 : 2) * B;
+    // one frame has no label under it (the tab's title names it): the frame fills the picture (Tim, 4 Dec)
+    const gy = s.nf > 1 ? GY : 0, W = cols * fw + (cols - 1) * GX + 16, H = rows * (fh + gy) + (s.nf > 1 ? 4 : 0) + 16;
+    const F = fi => [8 + (fi % cols) * (fw + GX), 8 + Math.floor(fi / cols) * (fh + gy)];
     const box = i => { const fi = Math.floor(i / z), j = i % z, [x, y] = F(fi); return [x + (j % 5) * B, y + Math.floor(j / 5) * B, B, B]; };
     return { z, cols, rows, fw, fh, W, H, F, box };
   }
@@ -26,7 +27,14 @@
   const words = (n, c) => `${n} ${c === 2 ? 'yellow' : 'red'} counter${n === 1 ? '' : 's'}`;
 
   const def = {
-    key: 'tenframe', title: 'Ten frame', icon: '🔟', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-tenframe',
+    key: 'tenframe', title: 'Ten frame', icon: '🔟', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-tenframe', fluid: 'both',
+    // more frames: two to a row, or one under another when that draws them bigger in this room (kept off the saved state)
+    fitRoom(ctx) {
+      const s = ctx.s, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, set = c => Object.defineProperty(s, '_cols', { value: c, writable: true, configurable: true, enumerable: false });
+      set(2); if (s.nf < 2 || !(rm.w > 40 && rm.h > 40)) return;
+      const k = c => { set(c); const G = geo(s); return Math.min(rm.w / G.W, rm.h / G.H); }, k2 = k(2);
+      set(k(1) > k2 * 1.05 ? 1 : 2);
+    },
     winW: (ctx, AW) => Math.min(AW * 0.6, ctx.s.nf > 1 ? 1000 : 700),
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
     init(cfg) {
@@ -92,13 +100,14 @@
     },
     summary: ctx => { const s = ctx.s; return { frames: s.nf, five: s.five, count: NC(s, 1), count2: NC(s, 2), total: N(s), boxes: s.f.join(''), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      this.fitRoom(ctx);
       const { s, v } = ctx, G = geo(s), sel = new Set(ctx.sel && ctx.sel.ids || []), fsel = ctx.sel && ctx.sel.frame;
       let g = '';
       for (let fi = 0; fi < s.nf; fi++) {
         const [x, y] = G.F(fi);
         g += `<rect class="tf-frame${fsel === fi ? ' hi' : ''}" x="${x}" y="${y}" width="${G.fw}" height="${G.fh}" rx="6"/>`;
         const n = s.f.slice(fi * G.z, fi * G.z + G.z).filter(Boolean).length;
-        g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
+        if (s.nf > 1) g += `<g class="tf-fl" data-frame="${fi}"><rect x="${x}" y="${y + G.fh + 6}" width="${G.fw}" height="52" rx="12" class="fb-bar"/>` +
           `<text x="${x + G.fw / 2}" y="${y + G.fh + 33}" font-size="${Math.min(40, 28 * (ctx.z || 1))}" text-anchor="middle" dominant-baseline="middle" class="tf-lab">${s.nf > 1 ? 'Frame ' + (fi + 1) : s.five ? 'Five frame' : 'Ten frame'}${n === G.z ? ' · full' : ''}</text></g>`;
       }
       s.f.forEach((c, i) => {
@@ -107,12 +116,12 @@
       });
       for (let fi = 0; fi < s.nf; fi++) { const [x, y] = G.F(fi); if (!s.five) g += `<line class="tf-mid" x1="${x}" x2="${x + G.fw}" y1="${y + B}" y2="${y + B}"/>`; g += `<rect x="${x}" y="${y}" width="${G.fw}" height="${G.fh}" rx="6" fill="none" class="tf-mid"/>`; }
       s.f.forEach((c, i) => {
-        if (!c) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.36, cc = s.col[i];
+        if (!c) return; const [bx, by] = G.box(i), cx = bx + B / 2, cy = by + B / 2, r = B * 0.39, cc = s.col[i];
         g += `<g class="tf-ctr${sel.has(i) ? ' sel' : ''}" data-ctr="${i}"><rect class="hit" x="${bx + 4}" y="${by + 4}" width="${B - 8}" height="${B - 8}" rx="12"/>` +
           `<circle cx="${cx}" cy="${cy}" r="${r}" class="tf-c${c}"${cc ? ` style="fill:${cc}"` : ''}/><ellipse class="tf-shine" cx="${cx - r * 0.32}" cy="${cy - r * 0.38}" rx="${r * 0.34}" ry="${r * 0.2}" transform="rotate(-30 ${cx - r * 0.32} ${cy - r * 0.38})"/></g>`;
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${G.W} ${G.H}" xmlns="${NS}" role="img" aria-label="${s.five ? 'Five' : 'Ten'} frame">${g}</svg>`;
-      ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
+      if (s.nf > 1) ctx.minFs = Math.min(40, 28 * (ctx.z || 1)); size(ctx, G.W, G.H);
     },
     add(ctx, i) { const s = ctx.s; if (i == null) i = s.f.indexOf(0); if (i < 0) { if (s.nf >= 10) { ctx.toast('Every frame is full'); return false; } this.grow(s, s.f.length + 1); i = s.f.indexOf(0); } s.f[i] = s.paint; delete s.col[i]; },
     takeLast(ctx) { const s = ctx.s; for (let i = s.f.length - 1; i >= 0; i--) if (s.f[i]) { s.f[i] = 0; delete s.col[i]; return; } ctx.toast('There are no counters to take away'); return false; },

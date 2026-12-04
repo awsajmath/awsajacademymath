@@ -28,7 +28,7 @@
     return { hi, lo, H, Lo, d: Math.round((H - Lo) * 1000) / 1000 };
   }
   const def = {
-    key: 'datatable', title: 'Table', icon: '▦', place: 'tab', kit: 'Table', headH: 0, winId: 'p-datatable',
+    key: 'datatable', title: 'Table', icon: '▦', place: 'tab', kit: 'Table', headH: 0, winId: 'p-datatable', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, 860),
     init(cfg) {
       const cols = L(cfg.cols || ['A', 'B']).slice(0, 8), rows = L(cfg.rows || ['1', '2']).slice(0, 12), d0 = Array.isArray(cfg.data) ? cfg.data : [];
@@ -98,23 +98,31 @@
     },
     summary: ctx => { const s = ctx.s, m = cmp(s); return { cols: s.cols.slice(), rows: s.rows.slice(), data: s.d.map(r => r.slice()), totals: s.tot, hidden: s.hid.slice(), shownQ: Object.keys(s.rev).filter(k => s.rev[k]), compare: s.cmp, diff: m ? m.d : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // the cells as wide as their longest word allows (the table fills its room; no wide empty margins)
+    // then (s._ra, the room's shape, set in draw) the cells widen, or the rows grow taller, to the room's shape (Tim, 4 Dec)
     geo(s) {
       const nc = s.cols.length + 1 + (tr(s) ? 1 : 0), long = Math.max(3, ...s.cols.map(x => x.length), ...s.rows.map(x => x.length), ...s.d.flat().map(x => String(x).length));
-      const cw = clamp(Math.round(long * 17 + 40), 150, Math.min(260, Math.floor(1100 / nc))), y0 = TOP + (s.title ? 56 : 0);
-      return { cw, x0: 4, y0, nc, nr: s.rows.length + 1 + (tc(s) ? 1 : 0), W: nc * cw + 8 };
+      const nr = s.rows.length + 1 + (tc(s) ? 1 : 0), y0 = TOP + (s.title ? 50 : 0), ra = s._ra || 0;
+      let cw = clamp(Math.round(long * 17 + 40), 150, Math.min(260, Math.floor(1100 / nc))), rh = RH;
+      const H = () => y0 + nr * rh + 6, W = () => nc * cw + 8;
+      if (ra > 0 && W() / H() < ra) cw = Math.min(cw * 1.8, (H() * ra - 8) / nc);
+      else if (ra > 0) rh = Math.min(RH * 1.5, (W() / ra - y0 - 6) / nr);
+      const ox = ra > 0 ? Math.max(0, (H() * ra - W()) / 2) : 0;
+      return { cw, rh, x0: 4 + ox, y0, nc, nr, W: W() + 2 * ox, H: H() };
     },
     draw(ctx) {
-      const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {}, H = G.y0 + G.nr * RH + 6, W = G.W, tz = ctx.z || 1;
-      const T = (x, y, t, cls, fs = 34) => `<text class="${cls}" x="${x}" y="${y + 1}" font-size="${Math.min(fs * Math.min(tz, 1.3), (G.cw - 14) / Math.max(1, String(t).length) * 1.7)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text>`;
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
+      const { s, v } = ctx, G = this.geo(s), sel = ctx.sel || {}, H = G.H, W = G.W, tz = ctx.z || 1, RH = G.rh;
+      const T = (x, y, t, cls, fs = 40) => `<text class="${cls}" x="${x}" y="${y + 1}" font-size="${Math.min(fs * Math.min(tz, 1.3) * RH / 76, RH * 0.62, (G.cw - 14) / Math.max(1, String(t).length) * 1.7)}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text>`;
       const box = (x, y, cls, extra = '') => `<rect class="dt-c ${cls}" x="${x}" y="${y}" width="${G.cw}" height="${RH}"${extra}/>`;
-      let g = s.title ? `<text class="dt-title" x="${W / 2}" y="${TOP + 26}" font-size="${Math.min(34 * tz, 44)}" text-anchor="middle" dominant-baseline="middle">${esc(s.title)}</text>` : '';
+      let g = s.title ? `<text class="dt-title" x="${W / 2}" y="${TOP + 24}" font-size="${Math.min(36 * tz, 44)}" text-anchor="middle" dominant-baseline="middle">${esc(s.title)}</text>` : '';
       const hx = c => G.x0 + (c + 1) * G.cw, hy = r => G.y0 + (r + 1) * RH;
-      g += box(G.x0, G.y0, 'hd') + T(G.x0 + G.cw / 2, G.y0 + RH / 2, s.corner, 'dt-h', 30);
-      s.cols.forEach((c, j) => { g += box(hx(j), G.y0, 'hd') + T(hx(j) + G.cw / 2, G.y0 + RH / 2, c, 'dt-h', 30); });
-      if (tr(s)) g += box(hx(s.cols.length), G.y0, 'hd tot') + T(hx(s.cols.length) + G.cw / 2, G.y0 + RH / 2, 'Total', 'dt-h', 30);
+      g += box(G.x0, G.y0, 'hd') + T(G.x0 + G.cw / 2, G.y0 + RH / 2, s.corner, 'dt-h', 35);
+      s.cols.forEach((c, j) => { g += box(hx(j), G.y0, 'hd') + T(hx(j) + G.cw / 2, G.y0 + RH / 2, c, 'dt-h', 35); });
+      if (tr(s)) g += box(hx(s.cols.length), G.y0, 'hd tot') + T(hx(s.cols.length) + G.cw / 2, G.y0 + RH / 2, 'Total', 'dt-h', 35);
       s.rows.forEach((rw, r) => {
         const c0 = s.col['r' + r];
-        g += box(G.x0, hy(r), 'hd', c0 ? ` style="fill:${c0}"` : '') + T(G.x0 + G.cw / 2, hy(r) + RH / 2, rw, 'dt-h', 30);
+        g += box(G.x0, hy(r), 'hd', c0 ? ` style="fill:${c0}"` : '') + T(G.x0 + G.cw / 2, hy(r) + RH / 2, rw, 'dt-h', 35);
         s.cols.forEach((_, c) => {
           const id = r + '_' + c, q = isQc(s, id), on = q ? ctx.shown('c' + id) : true, val = txtAt(s, r, c);
           const fill = s.col['c' + id] || c0, cls = (q && !on ? 'q' : '') + (s.hl.includes(id) ? ' hl' : '') + ((s.cmp || []).some(p => p[0] === r && p[1] === c) || (s.pick && s.pick[0] === r && s.pick[1] === c) ? ' pk' : '') + (sel.cell === id ? ' hi' : '');
@@ -123,7 +131,7 @@
         if (tr(s)) { const k = 'tr' + r, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(s.cols.length), hy(r), 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, hy(r) + RH / 2, on ? W3.nice(sumR(s, r)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
       });
       if (tc(s)) {
-        const y = hy(s.rows.length); g += box(G.x0, y, 'hd tot') + T(G.x0 + G.cw / 2, y + RH / 2, 'Total', 'dt-h', 30);
+        const y = hy(s.rows.length); g += box(G.x0, y, 'hd tot') + T(G.x0 + G.cw / 2, y + RH / 2, 'Total', 'dt-h', 35);
         s.cols.forEach((_, c) => { const k = 'tc' + c, on = !s.hideTot || ctx.shown(k); g += `<g${on ? '' : ` data-q="${k}"`}>${box(hx(c), y, 'tot' + (on ? '' : ' q'))}${T(hx(c) + G.cw / 2, y + RH / 2, on ? W3.nice(sumC(s, c)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; });
         if (tr(s)) { const on = !s.hideTot || ctx.shown('all'); g += `<g${on ? '' : ' data-q="all"'}>${box(hx(s.cols.length), y, 'tot' + (on ? '' : ' q'))}${T(hx(s.cols.length) + G.cw / 2, y + RH / 2, on ? W3.nice(sumAll(s)) : '?', on ? 'dt-v' : 'dt-q')}</g>`; }
       }
@@ -155,7 +163,7 @@
       ctx.sel = ctx.sel && ctx.sel.cell === id ? null : { cell: id }; ctx.draw();
     },
     mount(ctx) { W3.live(ctx, { grab: () => null, move: () => { } }); },
-    cellC(ctx, r, c) { const s = ctx.s, G = this.geo(s); return P2S(ctx, G.x0 + (c + 1.5) * G.cw, G.y0 + (r + 1.5) * RH); },
+    cellC(ctx, r, c) { const s = ctx.s, G = this.geo(s); return P2S(ctx, G.x0 + (c + 1.5) * G.cw, G.y0 + (r + 1.5) * G.rh); },
     help: [
       { demo: 'tap', say: 'Tap a ? in the table to show the number.', show: ctx => { const s = ctx.s; let p = null; s.d.forEach((row, r) => row.forEach((v, c) => { if (!p && v === '?') p = [r, c]; })); return { tap: true, pts: [def.cellC(ctx, ...(p || [0, 0]))] }; } },
       { demo: 'tap', say: 'Tap a cell, then Hide (?) under the table to make it a missing number.', show: ctx => ({ tap: true, pts: [def.cellC(ctx, 0, 0)] }) },

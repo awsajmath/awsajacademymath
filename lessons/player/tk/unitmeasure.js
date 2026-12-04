@@ -11,11 +11,25 @@
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { esc, clamp, num, NS, P2S, HELPBTN, elC, size } = TK.util;
-  const W = 900, X0 = 176, BASE = 450;
+  const W = 900, X0 = 160, TOPY = 10;
   const COLS = ['red', 'blue', 'yellow', 'green'];
-  // the unit: as big as the room allows (the picture fills the tool)
-  const U = s => s.h ? Math.min(60, 400 / Math.max(...s.it.map(x => x.len), 6)) : Math.min(96, (W - X0 - 40) / (Math.max(...s.it.map(x => x.len), 6) + 0.6));
-  const RH = s => 74 + (s.units ? U(s) : 0) + 22, TOPY = 14;
+  /* the layout for the room's shape (s._ra, set in draw; Tim, 4 Dec: the picture fills the tool area, large and centered):
+     the unit as big as the width allows; lengths: the bars grow taller (B: a bar's band) and the rows are centered in a
+     taller room; heights: the towers' cubes grow with a taller room (the floor at base) */
+  function lay(s) {
+    const mx = Math.max(...s.it.map(x => x.len), 6), ra = s._ra || 0, n = s.it.length;
+    if (s.h) {
+      const gap = 840 / n, u0 = Math.min(60, 400 / mx), Ht = ra > 0 ? W / ra : 0;
+      const u = Ht > 576 ? Math.max(u0, Math.min(gap * 0.42, 84, (Ht - 126 - 56) / mx)) : u0;
+      const H = Math.max(576, Ht);
+      return { u, base: H - 126, H, B: 68, ty: TOPY };
+    }
+    const u = Math.min(110, (W - X0 - 26) / (mx + 0.4)), row = B => B + 6 + (s.units ? u : 0) + 22, H0 = TOPY + n * row(68), Ht = ra > 0 ? W / ra : 0;
+    const B = Ht > H0 ? 68 + Math.min(32, (Ht - H0) / n) : 68, H1 = TOPY + n * row(B), H = Math.max(H1, Ht);
+    return { u, B, H, ty: TOPY + (H - H1) / 2, base: 450 };
+  }
+  const U = s => lay(s).u;
+  const RH = s => { const L = lay(s); return L.B + 6 + (s.units ? L.u : 0) + 22; };
   const uw = (s, n) => s.unit === 'clips' ? W3.plural(n, 'paperclip') : W3.plural(n, 'cube');
   const fmtL = v => W3.nice(Math.round(v * 10) / 10);
   function which(s) {
@@ -26,7 +40,7 @@
     return `The ${s.it[L.indexOf(mx)].name} is ${w}${by}`;
   }
   const def = {
-    key: 'unitmeasure', title: 'Measure with units', icon: '📐', place: 'band', kit: 'Line', ctrlAt: ctx => (ctx.s && ctx.s.h ? 'side' : 'under'), headH: 0, winId: 'p-unitmeasure',
+    key: 'unitmeasure', title: 'Measure with units', icon: '📐', place: 'band', kit: 'Line', ctrlAt: ctx => (ctx.s && ctx.s.h ? 'side' : 'under'), headH: 0, winId: 'p-unitmeasure', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, 860),
     init(cfg) {
       const h = cfg.mode === 'height' || /tall|height|tower/i.test(cfg.label || '');
@@ -73,25 +87,27 @@
       if (s.unit === 'clips') return `<rect class="um-clip" x="${x + 2}" y="${y + u * 0.3}" width="${u - 4}" height="${u * 0.4}" rx="${u * 0.2}"/><rect class="um-clip" x="${x + 8}" y="${y + u * 0.38}" width="${u - 20}" height="${u * 0.24}" rx="${u * 0.12}"/>`;
       return `<rect class="um-cube${k % 2 ? ' b' : ''}" x="${x}" y="${y}" width="${u}" height="${u}"/>`;
     },
-    rowY: (s, i) => TOPY + i * RH(s),
+    rowY: (s, i) => lay(s).ty + i * RH(s),
     draw(ctx) {
-      const { s, v } = ctx, u = U(s), sel = ctx.sel || {}, tz = ctx.z || 1, pi = this.pickI(ctx);
+      const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
+      Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
+      const { s, v } = ctx, L = lay(s), u = L.u, B = L.B, BASE = L.base, sel = ctx.sel || {}, tz = ctx.z || 1, pi = this.pickI(ctx);
       let g = '', H;
       // the count by each name: "8 cubes" or a "?" (tap to show), only while the units are out
       const cnt = (x, y, w, i, o) => s.units ? W3.qbox(x, y, w, 52, 'u' + i, ctx.shown('u' + i), uw(s, fmtL(o.len)), Math.min(30 * Math.min(tz, 1.2), w / 6.5 * 1.7)) : '';
       if (!s.h) {
-        const rh = RH(s); H = TOPY + s.it.length * rh;
+        H = L.H;
         g += `<line class="um-start" x1="${X0}" y1="4" x2="${X0}" y2="${H - 4}"/>`;
         s.it.forEach((o, i) => {
           const y = this.rowY(s, i), x = X0 + s.off[i], w = o.len * u, c = s.col['i' + i] || o.c;
-          g += `<text class="w3-ink" x="${X0 - 14}" y="${y + 34}" font-size="${Math.min(32 * Math.min(tz, 1.3), 155 / Math.max(4, o.name.length) * 1.7)}" text-anchor="end" dominant-baseline="middle" font-weight="700">${esc(o.name)}</text>`;
-          g += cnt(X0 / 2 - 4, y + 74 + u / 2, X0 - 20, i, o);
-          g += `<g data-it="${i}"><rect class="w3-hit${pi === i ? ' sel' : ''}" x="${x - 6}" y="${y}" width="${w + 12}" height="68" rx="10"/><rect class="um-bar" x="${x}" y="${y + 8}" width="${w}" height="52" rx="10" style="fill:${c}"/></g>`;
-          g += `<g data-end="${i}"><circle class="w3-hit" cx="${x + w}" cy="${y + 34}" r="32"/><circle class="w3-grip${sel.end === i ? ' hi' : ''}" cx="${x + w}" cy="${y + 34}" r="18"/></g>`;
-          if (s.units) for (let k = 0; k < Math.ceil(o.len - 1e-9); k++) g += this.unitSVG(s, x + k * u, y + 74, u, k);
+          g += `<text class="w3-ink" x="${X0 - 12}" y="${y + B / 2}" font-size="${Math.min(34 * Math.min(tz, 1.3), (X0 - 18) / Math.max(4, o.name.length) * 1.8)}" text-anchor="end" dominant-baseline="middle" font-weight="700">${esc(o.name)}</text>`;
+          g += cnt(X0 / 2 - 2, y + B + 6 + u / 2, X0 - 16, i, o);
+          g += `<g data-it="${i}"><rect class="w3-hit${pi === i ? ' sel' : ''}" x="${x - 6}" y="${y}" width="${w + 12}" height="${B}" rx="10"/><rect class="um-bar" x="${x}" y="${y + 8}" width="${w}" height="${B - 16}" rx="10" style="fill:${c}"/></g>`;
+          g += `<g data-end="${i}"><circle class="w3-hit" cx="${x + w}" cy="${y + B / 2}" r="32"/><circle class="w3-grip${sel.end === i ? ' hi' : ''}" cx="${x + w}" cy="${y + B / 2}" r="18"/></g>`;
+          if (s.units) for (let k = 0; k < Math.ceil(o.len - 1e-9); k++) g += this.unitSVG(s, x + k * u, y + B + 6, u, k);
         });
       } else {
-        H = BASE + 126; const gap = 840 / s.it.length;
+        H = L.H; const gap = 840 / s.it.length;
         g += `<line class="um-floor" x1="30" y1="${BASE}" x2="870" y2="${BASE}"/>`;
         s.it.forEach((o, i) => {
           const cx = 30 + gap * (i + 0.5), yb = BASE - s.off[i], n = Math.round(o.len), c = s.col['i' + i] || o.c, top = yb - n * u;
@@ -125,15 +141,15 @@
       W3.live(ctx, {
         grab: (el, p) => { const e = el.closest && el.closest('[data-end]'); if (e) return { e: +e.dataset.end }; const g = el.closest && el.closest('[data-it]'); return g ? { i: +g.dataset.it, p, o: ctx.s.off[+g.dataset.it] } : null; },
         move: (ref, p) => {
-          const s = ctx.s, u = U(s);
+          const s = ctx.s, u = U(s), BASE = lay(s).base;
           if (ref.e != null) { const o = s.it[ref.e]; o.len = s.h ? clamp(Math.round((BASE - s.off[ref.e] - p[1]) / u), 1, 15) : clamp(Math.round((p[0] - X0 - s.off[ref.e]) / u * 2) / 2, 1, 15); ctx.sel = { end: ref.e }; }
           else s.off[ref.i] = s.h ? clamp(Math.round(ref.o - (p[1] - ref.p[1])), 0, 120) : clamp(Math.round(ref.o + p[0] - ref.p[0]), -100, 300);
         },
         end: ref => { const s = ctx.s; if (ref.i != null && Math.abs(s.off[ref.i]) < 14) s.off[ref.i] = 0; ctx.sel = ref.e != null ? { it: ref.e } : null; },
       });
     },
-    itC(ctx, i) { const s = ctx.s, u = U(s), o = s.it[i]; if (!s.h) return P2S(ctx, X0 + s.off[i] + o.len * u / 2, this.rowY(s, i) + 34); const gap = 840 / s.it.length; return P2S(ctx, 30 + gap * (i + 0.5), BASE - s.off[i] - o.len * u / 2); },
-    endC(ctx, i) { const s = ctx.s, u = U(s), o = s.it[i]; if (!s.h) return P2S(ctx, X0 + s.off[i] + o.len * u, this.rowY(s, i) + 34); const gap = 840 / s.it.length; return P2S(ctx, 30 + gap * (i + 0.5), BASE - s.off[i] - Math.round(o.len) * u - 22); },
+    itC(ctx, i) { const s = ctx.s, u = U(s), o = s.it[i], BASE = lay(s).base; if (!s.h) return P2S(ctx, X0 + s.off[i] + o.len * u / 2, this.rowY(s, i) + lay(s).B / 2); const gap = 840 / s.it.length; return P2S(ctx, 30 + gap * (i + 0.5), BASE - s.off[i] - o.len * u / 2); },
+    endC(ctx, i) { const s = ctx.s, u = U(s), o = s.it[i], BASE = lay(s).base; if (!s.h) return P2S(ctx, X0 + s.off[i] + o.len * u, this.rowY(s, i) + lay(s).B / 2); const gap = 840 / s.it.length; return P2S(ctx, 30 + gap * (i + 0.5), BASE - s.off[i] - Math.round(o.len) * u - 22); },
     help: [
       { demo: 'drag', say: 'Drag the white circle to make it longer or shorter.', show: ctx => { const a = def.endC(ctx, 0); return { pts: [a, ctx.s.h ? [a[0], a[1] - 50] : [a[0] + 60, a[1]]] }; } },
       { demo: 'drag', say: 'Drag a thing to move it. Line up the ends to compare.', show: ctx => { const a = def.itC(ctx, 0); return { pts: [a, ctx.s.h ? [a[0], a[1] - 40] : [a[0] + 70, a[1]], a] }; } },
