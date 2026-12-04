@@ -19,7 +19,7 @@ Main is the source of truth. Merge rule: merge a branch only after its tests pas
 | picture-fixes | session_013pHDnMiwiQbcm1jsfV6TfC | G1 merged; G2 next. Left: ~60 hold-up boards need nopencil.js fix; 31 small paper clocks. |
 | paper-pilot | session_013pHDnLusWSzzEaBohieenV | Joined digit boxes on warm-up slides: G2 done, G1 next, then G3-G5; K/PK4 after cpv lands. |
 | cpv-lesson-fixes | session_013pHDnMav1wtUnoFcyYNhhK | Merge main, re-render K/PK4, revert strand-measurement, guide3 0. |
-| simplify-home | session_013pHDnPaMqEQHnXneJhkxDC | Lesson-specific no-writing-access cards; then 3 Stations mockups (Lesson / Small group instruction / Independent practice, each with script and routine). |
+| cards-complete (simplify-home) | session_013pHDnPaMqEQHnXneJhkxDC | Lesson-specific no-writing-access cards done (cf1936a6b) but conflicts with main on ~160 cards files; sent back to merge main + rebuild_cards.py. Then 3 Stations mockups (Lesson / Small group instruction / Independent practice, each with script and routine). |
 | assessment-player | session_013pHDnNJfVYoTFtb2frRKa2 | Merged. Grid slides hook (render_html.py) waits for Tim to say "you may edit render_html.py and re-render the 12 grid lessons" IN that session. |
 | warmups-all | Tim's own session | Grade by grade warm-ups/homework; merge when tests pass. warmups-fitloop-2 is based on it. |
 
