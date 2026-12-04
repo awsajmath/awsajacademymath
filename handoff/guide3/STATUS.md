@@ -136,8 +136,8 @@ Still to do (34 lessons):
 - g4-use-known-facts-to-add-and-subtract-decimals-within-1
 
 ## G5
-Lessons done: 117 / 135. Slides written: 2327. Checker (`--grade g5`): 0 failures.
-Still to do (18): g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words.
+Lessons done: 121 / 135. Slides written: 2410. Checker (`--grade g5`): 0 failures.
+Still to do (14): g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words.
 - Multi-problem slides (Warm-up, Check, You Do lists and answers, 2-card exits) list every badge answer exactly as the slide gives it.
 - Extra Practice slides that repeat a We Do problem reuse that We Do slide's lines word for word (found by matching the slide HTML).
 - Slides that say "Test ..." (e.g. g5-rules-of-divisibility) get "check" in the lines.
