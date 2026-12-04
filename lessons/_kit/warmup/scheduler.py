@@ -140,18 +140,22 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     cards = cards[:3]
     if pc: cards.append(pc)
     W = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
-    for _ in range(4):                       # one page: swap the neediest review card (never the Check) if needed
-        avail, need = FIT.warm_rows(W)
-        if FIT.fits(avail, need): break
+    # one page (the paper player's print layout, fit.paper_fit): swap a review card (never the Check) while the paper
+    # has under FIT.LEAN mm to spare, the neediest card first; a swap is kept only when the whole paper needs less
+    fr = _Fit('warm-up', W)
+    cm = lambda c: _card_mm(c, 'warm-up', g)
+    for _ in range(4):
+        if fr.t <= -FIT.LEAN: break
         rv = [i for i, c in enumerate(W['cards']) if c['part'] in ('before', 'earlier') and c['source_step'] is None]
-        if not rv: break
-        i = max(rv, key=lambda i: FIT.card_need(W['cards'][i], 88, g))
-        alt = _swap_review(W['cards'][i], g, level, rng('fit'), {c.get('domain') for c in W['cards']}, 88, FIT.card_need(W['cards'][i], 88, g) - .1, False)
-        if not alt: break
-        alt['part'] = W['cards'][i]['part']; W['cards'][i] = alt
-    avail, need = FIT.warm_rows(W)
-    W['over_mm'] = round(max(0, sum(need) - avail), 1)
-    W['rows_mm'] = FIT.share(avail, need) if FIT.fits(avail, need) else need
+        done = False
+        for i in sorted(rv, key=lambda i: -cm(W['cards'][i])):
+            alts = _swap_review(W['cards'][i], g, level, rng('fit'), {c.get('domain') for c in W['cards']}, cm(W['cards'][i]) - .1, cm)
+            for alt in alts:
+                alt['part'] = W['cards'][i]['part']
+                if fr.trial(W['cards'], i, alt): done = True; break
+            if done: break
+        if not done: break
+    _finish(W, fr, FIT.warm_rows)
     return W
 
 
@@ -187,79 +191,110 @@ def homework(slug, level, week=None):
     return fit_home(H, rng("fit"))
 
 
-def _swap_review(it, g, level, rng, avoid, card_mm, need_below, home=True):
-    """Another review card (another domain, or the same domain drawn again) that needs less than need_below mm."""
+def _swap_review(it, g, level, rng, avoid, need_below, need, k=4):
+    """Other review cards (another domain, or the same domain drawn again) that need less than need_below mm (need(c):
+    the card's height), the k smallest first."""
     gg = it.get('source_grade') or g
-    best = None
+    out = []
     for b, d in B.review_domains(gg) + B.review_domains(g):
         if d in avoid: continue
-        for k in range(3):
-            c = B.review_item(b, d, gg, level, random.Random(f'{rng.random()}|{b}|{d}|{k}'))
-            n = FIT.card_need(c, card_mm, g, home)
-            if n < need_below and (not best or n < best[0]):
-                name = B.domain_name(b, d)
-                best = (n, _tag(c, 'before', None, f'{name} ({gg})', gg, f'{gg} {name.lower()} lessons'))
-        if best and best[0] < need_below - 8: break
-    return best[1] if best else None
+        for j in range(3):
+            c = B.review_item(b, d, gg, level, random.Random(f'{rng.random()}|{b}|{d}|{j}'))
+            name = B.domain_name(b, d)
+            c = _tag(c, 'before', None, f'{name} ({gg})', gg, f'{gg} {name.lower()} lessons')
+            n = need(c)
+            if n < need_below: out.append((n, len(out), c))
+    return [c for _, _, c in sorted(out)[:k]]
+
+
+def _card_mm(c, kind, g, W=95):
+    """A scheduler card's height (mm) in the paper player, W mm wide, its drawings at their minimum size."""
+    from . import render as R          # render imports this module
+    return FIT.card_mm(R._item(0, c, c.get('source_step') or 'x', kind), g, W)
+
+
+class _Fit:
+    """The whole paper's fit (fit.tightness: mm over the room, negative = to spare), kept up to date through trials."""
+
+    def __init__(self, kind, X):
+        self.kind, self.X = kind, X
+        self.t = self.measure()
+
+    def measure(self):
+        from . import render as R
+        return FIT.tightness(R.paper_json(self.kind, self.X, self.X['slug']))
+
+    def trial(self, lst, i, new, by=.5):
+        """Put new at lst[i]; keep it when the paper then needs at least `by` mm less, else put the old one back."""
+        old = lst[i]; lst[i] = new
+        t = self.measure()
+        if t < self.t - by: self.t = t; return True
+        lst[i] = old
+        return False
+
+
+def _finish(X, fr, rows):
+    """over_mm from the paper player's layout; rows_mm (the pilot HTML's card rows) from the older fixed-width model."""
+    from . import render as R
+    X['over_mm'] = FIT.over_mm(R.paper_json(fr.kind, X, X['slug']))
+    avail, need = rows(X)
+    X['rows_mm'] = FIT.share(avail, need) if FIT.fits(avail, need) else need
 
 
 def fit_home(H, rng):
-    """One page (Tim, 4 Dec): while the cards' needs do not fit, swap the neediest Before card for a smaller review
-    card, then the recent-lesson card for another earlier lesson. H['over_mm'] records what is still over (0 = fits)."""
-    g, level = H['grade'], H['level']
-    bf_w = 58 if len(H['before']) == 3 else 88
+    """One page (Tim, 4 Dec): while the paper (fit.paper_fit, the paper player's print layout) has under FIT.LEAN mm to
+    spare, swap a Before card for a smaller review card, the recent-lesson card for another earlier lesson, today's
+    question for another variant, the Check question for another, or a mental fact for a shorter one. A swap is kept
+    only when the whole paper needs less. H['over_mm'] records what is still over (0 = fits)."""
+    g, level, kind = H['grade'], H['level'], 'homework'
+    fr = _Fit(kind, H)
+    cm = lambda c, W=95: _card_mm(c, kind, g, W)
     for _ in range(14):
-        avail, need = FIT.home_rows(H)
-        if FIT.fits(avail, need): break
-        over = sum(need) - avail
-        cands = sorted(range(len(H['before'])), key=lambda i: -FIT.card_need(H['before'][i], bf_w, g, True))
+        if fr.t <= -FIT.LEAN: break
         done = False
-        for i in cands[:1]:
-            cur = FIT.card_need(H['before'][i], bf_w, g, True)
-            alt = _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, bf_w, cur - .5)
-            if alt: H['before'][i] = alt; done = True
+        for i in sorted(range(len(H['before'])), key=lambda i: -cm(H['before'][i])):
+            for alt in _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, cm(H['before'][i]) - .5, cm):
+                if fr.trial(H['before'], i, alt): done = True; break
+            if done: break
         if done: continue
-        rec = [i for i, c in enumerate(H['this_year']) if c['part'] in ('recent', 'earlier')]
-        if rec:
-            i = rec[0]; cur = FIT.card_need(H['this_year'][i], 58, g, True)
+        for i, c0 in enumerate(H['this_year']):                 # the recent-lesson card: another earlier lesson
+            if c0['part'] not in ('recent', 'earlier'): continue
+            cur = cm(c0, 62)
             for s_ in C.before(H['slug'])[:12]:
-                c = step_item(s_, level, random.Random(f'{H["slug"]}|fit|{s_}'), H['this_year'][i]['part'])
-                if c and FIT.card_need(c, 58, g, True) < cur - .1: H['this_year'][i] = c; done = True; break
+                c = step_item(s_, level, random.Random(f'{H["slug"]}|fit|{s_}'), c0['part'])
+                if c and cm(c, 62) < cur - .1 and fr.trial(H['this_year'], i, c): done = True; break
+            break
         if not done:                                            # today's question drawn again (another variant)
             for i, c0 in enumerate(H['this_year']):
                 if c0['part'] != 'today': continue
-                cur = FIT.card_need(c0, 58, g, True)
-                best = min((step_item(H['slug'], level, random.Random(f'{H["slug"]}|today|{level}|{k}'), 'today') for k in range(12)),
-                           key=lambda c: FIT.card_need(c, 58, g, True))
-                if FIT.card_need(best, 58, g, True) < cur - .5: H['this_year'][i] = best; done = True
+                cur = cm(c0, 62)
+                vs = [step_item(H['slug'], level, random.Random(f'{H["slug"]}|today|{level}|{k}'), 'today') for k in range(12)]
+                for c in sorted([v for v in vs if cm(v, 62) < cur - .5], key=lambda v: cm(v, 62))[:4]:
+                    if fr.trial(H['this_year'], i, c): done = True; break
         if not done:                                            # the lesson's other Check questions
-            pc = [i for i, c in enumerate(H['this_year']) if c['part'] == 'prereq']
-            for i in pc:
-                cur = FIT.card_need(H['this_year'][i], 58, g, True)
+            for i in [i for i, c in enumerate(H['this_year']) if c['part'] == 'prereq']:
+                cur = cm(H['this_year'][i], 62)
                 for j in range(3):
                     c = check_card(H['slug'], level, j, rng)
-                    if c and c['prompt'] != H['this_year'][i]['prompt'] and FIT.card_need(c, 58, g, True) < cur - .5 and \
-                            all(c['prompt'] != x['prompt'] for x in H['this_year']):
-                        H['this_year'][i] = c; done = True; break
-        if not done:                                            # a shorter variant of the tallest mental fact
+                    if c and c['prompt'] != H['this_year'][i]['prompt'] and cm(c, 62) < cur - .5 and \
+                            all(c['prompt'] != x['prompt'] for x in H['this_year']) and fr.trial(H['this_year'], i, c):
+                        done = True; break
+        if not done:                                            # a shorter variant of a mental fact, the longest first
             from . import mental as M
-            sup = level == 'Support'; cols = FIT.home_cols(g, len(H['facts'])); cm = (188 - (cols - 1) * 2.5) / cols
-            fn = lambda f: FIT.fact_need(f, cm, g, sup, FIT.home_box(g))
-            ms = sorted([i for i, f in enumerate(H['facts']) if f.get('form') == 'mental'], key=lambda i: -fn(H['facts'][i]))
-            for i in ms[:1]:
+            sup = level == 'Support'
+            ms = sorted([i for i, f in enumerate(H['facts']) if f.get('form') == 'mental'], key=lambda i: -len(str(H['facts'][i]['expr'])))
+            for i in ms:
                 f0 = H['facts'][i]
                 alts = [M.make(f0['skill'], g, random.Random(f'{H["slug"]}|short|{k}'), sup) for k in range(20)]
                 alts = [a_ for a_ in alts if a_['expr'] not in [x['expr'] for x in H['facts']]]
-                if alts:
-                    b_ = min(alts, key=fn)
-                    if fn(b_) < fn(f0) - .5:
-                        if not sup: b_['pic'] = None
-                        for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'): b_[k_] = f0[k_]
-                        b_['key'] = ('m', b_['expr']); H['facts'][i] = b_; done = True
+                for b_ in sorted(alts, key=lambda a_: len(str(a_['expr'])))[:6]:
+                    if not sup: b_['pic'] = None
+                    for k_ in ('stage', 'stage_name', 'src', 'strand', 'role'): b_[k_] = f0[k_]
+                    b_['key'] = ('m', b_['expr'])
+                    if fr.trial(H['facts'], i, b_): done = True; break
+                if done: break
         if not done: break
-    avail, need = FIT.home_rows(H)
-    H['over_mm'] = round(max(0, sum(need) - avail), 1)
-    H['rows_mm'] = FIT.share(avail, need) if FIT.fits(avail, need) else need
+    _finish(H, fr, FIT.home_rows)
     return H
 
 
