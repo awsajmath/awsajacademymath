@@ -101,11 +101,12 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
                 continue
             x1, x2 = x(e) + cw / 2, x(e + k) + cw / 2
             ya, yb = y1 + rh + 6, y2 - 6
-            body += f'<line x1="{x1:.1f}" y1="{ya}" x2="{x2:.1f}" y2="{yb - 4}" stroke="{ORANGE}" stroke-width="3"/>'
             import math
             a = math.atan2(yb - ya, x2 - x1)
-            p1 = (x2 - 13 * math.cos(a - 0.42), yb - 13 * math.sin(a - 0.42))
-            p2 = (x2 - 13 * math.cos(a + 0.42), yb - 13 * math.sin(a + 0.42))
+            # the line runs into the head along the arrow (it used to stop straight above the tip, so the heads looked bent)
+            body += f'<line x1="{x1:.1f}" y1="{ya}" x2="{x2 - 10 * math.cos(a):.1f}" y2="{yb - 10 * math.sin(a):.1f}" stroke="{ORANGE}" stroke-width="3"/>'
+            p1 = (x2 - 16 * math.cos(a - 0.45), yb - 16 * math.sin(a - 0.45))
+            p2 = (x2 - 16 * math.cos(a + 0.45), yb - 16 * math.sin(a + 0.45))
             body += f'<polygon points="{x2:.1f},{yb} {p1[0]:.1f},{p1[1]:.1f} {p2[0]:.1f},{p2[1]:.1f}" fill="{ORANGE}"/>'
     if op:
         body += _t(lw / 2 + 2, y1 + rh + band / 2 + 10, op, 28, fill=ORANGE)
