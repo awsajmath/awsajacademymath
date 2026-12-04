@@ -34,7 +34,7 @@
     const sh = q ? 0 : Math.max(0, Math.round(W1.num(c.shaded)) || 0), need = Math.max(sh, tgt || 0);
     const nb = clamp(Math.round(W1.num(c.bars)) || Math.max(1, Math.ceil(need / d)), 1, MAXW);
     const a = new Array(nb * d).fill(0); for (let i = 0; i < Math.min(sh, a.length); i++) a[i] = 1;
-    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : null };
+    return { d, nb, on: a.join(''), tgt, name: c.name != null ? String(c.name) : c.label != null ? String(c.label) : null };
   }
   const isHid = (ctx, b) => ctx.s.m[b].tgt != null && !ctx.shown('f' + b);
 
@@ -91,7 +91,7 @@
       }
       Object.keys(s.col).forEach(id => { if (!id.startsWith(b + ':')) oc[id] = s.col[id]; });
       if (m.tgt != null) m.tgt = Math.round(m.tgt * d2 / d);
-      m.d = d2; m.on = out.join(''); s.col = oc;
+      m.d = d2; m.on = out.join(''); s.col = oc; m.name = null;   // its name ("1/2") becomes what it shows now ("5/10")
       if (c0 && Math.abs(cnt(m) / d2 - c0 / d) > 1e-9) setTimeout(() => ctx.toast('Rounded: those parts do not line up exactly'), 0);
     },
     answer(ctx, show) {
@@ -111,7 +111,7 @@
     step(ctx, s, st) {
       const b = clamp(st.bar != null ? +st.bar : s.b, 0, s.m.length - 1), m = s.m[b]; s.b = b;
       if (st.cut) this.recut({ s, toast: () => { } }, b, clamp(+st.cut, 1, 100));
-      if (st.shade != null) { this.setN({ s }, b, +st.shade); s.col = Object.assign({}, s.col); arr(m).forEach((x, i) => { if (x) s.col[b + ':' + i] = '#FB8C00'; }); }
+      if (st.shade != null) { this.setN({ s }, b, +st.shade); s.col = Object.assign({}, s.col); arr(m).forEach((x, i) => { if (x) s.col[b + ':' + i] = '#FB8C00'; }); s.rev['f' + b] = true; }
       if (st.show) s.rev['f' + b] = true;
     },
     // its own steps: shade the answer bar one part at a time (up to 10 steps)
@@ -125,7 +125,9 @@
     draw(ctx) {
       const { s, v } = ctx, G = geo(s), tz = ctx.z || 1;
       let g = '';
-      if (s.cap) g += W1.textSVG((X + BW) / 2 + X / 2, Y0 + 26, s.cap, 40 * tz, 't-ink');
+      // the caption's "?"s are the bars' fractions in order, each one shown once its bar is shown
+      if (s.cap) { let q = 0; const cap = s.cap.replace(/\?/g, () => { const b = q++, m = s.m[b]; return m && m.tgt != null && !isHid(ctx, b) ? String(cnt(m)) : '?'; });
+        g += W1.textSVG((X + BW) / 2 + X / 2, Y0 + 26, cap, 40 * tz, 't-ink'); }
       s.m.forEach((m, b) => {
         const a = arr(m), y0 = G.tops[b], hid = isHid(ctx, b), c = cnt(m), cur = s.b === b && s.m.length > 1;
         // the bar's fraction at its left: its name ("1/2"), or what is shaded now; a "?" while it is the question
