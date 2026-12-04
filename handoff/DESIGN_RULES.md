@@ -11,7 +11,7 @@
 - View one with `git show old-github/claude/keen-feynman-ve68yu:<path> > file.png`
 
 ## 1. Answer boxes
-- **One box per digit**, like the slides. Commas and decimal points are printed between the boxes.
+- **One box per digit for every number answer, everywhere** (lessons, sheets, assessments, quizzes, preskills, keys), like the slides. **Never one wide box for a number** (Tim, 4 Dec: "way too small"). The only exception is a number so long that digit boxes can't fit on one line even at the smallest allowed shrink; then say why in a code comment. Commas and decimal points are printed between the boxes.
 - **Sizes:** PK4 and K 2.0 cm; G1 and G2 1.5 cm; G3 to G5 1.2 cm. Shrink only as needed to stay on one line; **never wrap**.
 - **Slides and paper match:** the same boxes (count and order) on the slide and the paper, drawn in paper style.
 - **Keys** use the same boxes as the student paper, with the answer digits in **red**.
@@ -67,7 +67,7 @@
 ## Checks before you push
 Run these on every page you changed, where they apply:
 1. Render the page and **look at it** (screenshot each problem).
-2. **Answer boxes:** one per digit, the right size for the grade, the same count as the slide, red digits on keys.
+2. **Answer boxes:** one per digit (no wide box for a number answer), the right size for the grade, the same count as the slide, red digits on keys.
 3. **Choices:** lettered A, B, C as a list at the bottom (option 5), with work room above.
 4. **No dead space, nothing clipped or overlapping;** arrow ends meet their heads.
 5. **Picture counts** match the numbers; every described picture is present; no decoration.
