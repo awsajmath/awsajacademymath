@@ -6,6 +6,7 @@ Anything else is left alone. PDFs are not touched.
 
   python3 lessons/_kit/unembed_fonts.py --check        list the pages that still embed a font, and the MB to save (no writes)
   python3 lessons/_kit/unembed_fonts.py [--only DIR..]  rewrite (git-tracked .html under lessons/, or only under DIR)
+  --skip LIST   (before --only) a text file of paths to leave alone: a file path, or a folder (every page under it)
 
 Writes keep each file's own line endings (no CRLF noise). Run between merges: every sheet and assessment folder changes."""
 import base64, os, re, subprocess, sys
@@ -34,9 +35,13 @@ def pages(only):
 def main(argv):
     check = '--check' in argv
     only = argv[argv.index('--only') + 1:] if '--only' in argv else []
+    skip = [l.strip().rstrip('/') for l in open(argv[argv.index('--skip') + 1], encoding='utf-8') if l.strip()] if '--skip' in argv else []
+    skip_f = set(skip); skip_d = tuple(x + '/' for x in skip)
     F = site_fonts()
     n_pages = n_fonts = saved = left = 0
+    skipped = 0
     for f in pages(only):
+        if f in skip_f or f.startswith(skip_d): skipped += 1; continue
         p = os.path.join(ROOT, f)
         b = open(p, 'rb').read()
         if b'data:font/' not in b: continue
@@ -54,7 +59,7 @@ def main(argv):
         if check: print('embeds a font:', f)
         else: open(p, 'wb').write(nb)
     print(f'{"to change" if check else "changed"}: {n_pages} pages, {n_fonts} fonts, {saved / 1e6:.1f} MB; '
-          f'{left} embedded fonts with no site copy (left as they are)')
+          f'{left} embedded fonts with no site copy (left as they are); {skipped} pages skipped (--skip)')
     return 1 if check and n_pages else 0
 
 
