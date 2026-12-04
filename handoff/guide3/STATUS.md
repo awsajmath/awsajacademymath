@@ -26,7 +26,7 @@ Notes:
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
 
 ## G4
-10 / 150 lessons done, 209 slides. Checker: 0 failures (--grade g4).
+20 / 150 lessons done, 408 slides. Checker: 0 failures (--grade g4).
 Method: lines written per slide from each lesson's slides, answers and notes (lessons/<slug>/index.html); multi-problem slides (Warm-up, Check, You Do, Exit) list every answer.
 
 ## G5
