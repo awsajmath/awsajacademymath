@@ -3,13 +3,18 @@
    Every shape name the lessons use: circle, oval (ellipse), semicircle, triangle, right (angled) triangle, equilateral,
    isosceles and scalene triangles, square, rectangle (oblong), rhombus (diamond), parallelogram, trapezoid (trapezium),
    kite, quadrilateral, pentagon, hexagon, octagon (regular ...), star, house. Up to 8 shapes.
-   Gestures: drag a shape to move it; drag its round handle to turn it; tap a shape, a side or a corner -> bubble;
-   draw a ring round shapes to act on them together. Header: the tapped shape's sides, corners (vertices), lines of
-   symmetry and name ("?" until shown; the name is a choice list). Recolour a shape, a side or a corner. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a shape = pick it (its name turns blue, its readings and
+   round handle show; tap it again = let go); tap a side or a corner = count it (a numbered badge; tap again = uncount); tap
+   the round handle = turn the shape 45°; tap a name "?" = show or hide it. Drag a shape to move it; drag its round handle
+   to turn it. Under the picture, for the picked shape: Count (every side and corner), Symmetry (its lines of symmetry),
+   Turn 45°; readings: Sides, Corners (and Lines of symmetry, Right angles), "?" until tapped. Behind the gear: Shape − / +
+   (change the picked shape), Regular | Not regular (triangle, pentagon, hexagon, octagon), Show the angles, Mark equal
+   sides, Line them up again, Clear the marks. Show steps: each shape's sides and corners (and lines of symmetry).
+   Recolor a shape, a side or a corner with the magic pen. */
 (function () {
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
-  const { esc, clamp, num, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size, svgPt, T } = TK.util;
+  const { esc, clamp, num, NS, P2S, R2S, elC, HELPBTN, pt, size, svgPt, T } = TK.util;
   if (!document.getElementById('tk-css-shapes2d')) {
     const st = document.createElement('style'); st.id = 'tk-css-shapes2d';
     st.textContent = `.wyt .sh-body { stroke: none; cursor: grab; }
@@ -27,11 +32,7 @@
 .wyt .sh-handle { fill: var(--accent); stroke: var(--win); stroke-width: 3; cursor: grab; }
 .wyt .sh-hline { stroke: var(--accent); stroke-width: 3; stroke-dasharray: 5 5; pointer-events: none; }
 .wyt .sh-harr { fill: none; stroke: var(--accent-ink); stroke-width: 2.6; stroke-linecap: round; pointer-events: none; }
-.wyt .sh-bg { fill: transparent; }
-/* a long choice list (the shape names) in 3 columns, so it fits a 768 px screen */
-.wy-kp.choice:has(.kp-keys > button:nth-child(9)) { width: 640px; }
-.wy-kp.choice .kp-keys:has(> button:nth-child(9)) { grid-template-columns: repeat(3, 1fr); }
-.wy-kp.choice .kp-keys:has(> button:nth-child(9)) > button { font-size: 16px; line-height: 1.1; padding: 0 10px; }`;
+.wyt .sh-bg { fill: transparent; }`;
     document.head.appendChild(st);
   }
   const D2R = Math.PI / 180, W = 900;
@@ -139,7 +140,7 @@
         return sh;
       }).filter(Boolean).slice(0, 8);
       if (!shapes.length) shapes = ['square', 'triangle', 'circle'].map(k => ({ n: k, reg: true, rot: 0, sm: [], vm: [], sym: opt.sym, ang: [], eq: [] }));
-      const s = { shapes, cur: 0, opt, hideNames: !!cfg.hideNames, rev: {} };
+      const s = { shapes, cur: clamp(Math.round(num(cfg.cur, 0)) || 0, 0, shapes.length - 1), opt, hideNames: !!cfg.hideNames, rev: {} };
       if (!s.hideNames) shapes.forEach((_, i) => { s.rev['n' + i] = true; });
       place(s);
       return s;
@@ -148,27 +149,80 @@
     fix(ctx) { const s = ctx.s; s.shapes.forEach(sh => { sh.sm = sh.sm || []; sh.vm = sh.vm || []; sh.ang = sh.ang || []; sh.eq = sh.eq || []; }); if (!s.R) place(s); s.cur = clamp(s.cur || 0, 0, s.shapes.length - 1); },
     read(ctx) {
       const s = ctx.s, i = s.cur, sh = s.shapes[i]; if (!sh) return [];
+      // the shape's name is on the picture (a "?" under it with hideNames): the readings are its counts, "?" until tapped
       const G = geom(sh.n, sh.reg), out = [
         { k: 's' + i, label: G.curve ? 'Sides (curved)' : 'Sides', val: G.info.sides },
         { k: 'v' + i, label: 'Corners', val: G.info.verts }];
-      if (s.opt.sym || sh.sym) out.push({ k: 'y' + i, label: 'Lines of symmetry', val: G.info.sym, small: true });
-      if (s.opt.ang && !G.curve) out.push({ k: 'a' + i, label: 'Right angles', val: String(G.info.right), small: true });
-      out.push({ k: 'n' + i, label: s.shapes.length > 1 ? `Shape ${i + 1}` : 'Shape', val: nameOf(sh), big: true });
+      if (s.opt.sym || sh.sym) out.push({ k: 'y' + i, label: 'Lines of symmetry', val: G.info.sym });
+      if (s.opt.ang && !G.curve) out.push({ k: 'a' + i, label: 'Right angles', val: String(G.info.right) });
       return out;
     },
-    edit: new Proxy({}, { get: (o, k) => typeof k === 'string' && /^n\d+$/.test(k) ? ctx => ({ title: 'Change this shape', value: ctx.s.shapes[+k.slice(1)].n, choice: KEYS.map(x => [x, nice(x)]),
-      ok: v => { const sh = ctx.s.shapes[+k.slice(1)]; if (!KEYS.includes(v)) return false; sh.n = v; delete sh.label; sh.sm = []; sh.vm = []; sh.ang = []; sh.eq = []; def.clearCols(ctx.s, +k.slice(1)); } }) : undefined }),
+    // what the model shows (tools_touch_test): the counted sides and corners (their badges), the readings on show
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      s.shapes.forEach(sh => { if (sh.sm.length) out.push(String(sh.sm.length)); if (sh.vm.length) out.push(String(sh.vm.length)); });
+      def.read(ctx).forEach(r => { if (ctx.shown(r.k)) out.push(r.val); });
+      return out;
+    },
+    // a count that is the problem's answer: the sides / corners are not counted on Load, and that shape is the picked one
+    hideAnswer(cfg, A) {
+      const list = cfg.shapes != null ? listOf(cfg.shapes) : cfg.shape != null ? [cfg.shape] : cfg.name != null ? [cfg.name] : [];
+      let hit = -1, n = 0, dS = false, dV = false;
+      list.forEach(x => {
+        const o = x && typeof x === 'object' ? x : { name: x }, k = keyOf(o.name || o.shape); if (!k || n >= 8) return;
+        const reg = o.regular != null ? o.regular !== false : cfg.regular != null ? cfg.regular !== false : true, f = geom(k, reg).info;
+        if (A.hit(+f.sides)) { dS = true; hit = n; } if (A.hit(+f.verts)) { dV = true; hit = n; } if (A.hit(+f.sym) || A.hit(+f.right)) hit = n;
+        n++;
+      });
+      if (dS || dV) cfg.show = listOf(cfg.show).filter(x => { const y = String(x).toLowerCase().trim(); return !(dS && y === 'sides') && !(dV && /^(vertices|vertex|corners)$/.test(y)); });
+      if (hit >= 0) cfg.cur = hit;
+      return cfg;
+    },
+    // Show steps: count the sides, then the corners (one shape), or each shape in turn (the picked one last)
+    steps(ctx) {
+      const s = ctx.s, all = G => [G.sides.map((_, j) => j), G.verts.map((_, j) => j)], pl = (n, w) => `${n} ${w}${n === '1' ? '' : 's'}`;
+      const nm = i => s.hideNames && !ctx.shown('n' + i) ? `Shape ${i + 1}` : nameOf(s.shapes[i]).replace(/^./, c => c.toUpperCase());
+      if (s.shapes.length === 1) {
+        const sh = s.shapes[0], G = geom(sh.n, sh.reg), f = G.info, [sm, vm] = all(G), list = n => Array.from({ length: Math.min(+n, 12) }, (_, k) => k + 1).join(', ');
+        const out = [
+          { say: G.curve === 'circle' || G.curve === 'oval' ? `A ${nameOf(sh)} has 1 curved side` : `Count the sides: ${list(f.sides)}${G.curve ? ' (1 is curved)' : ''}`, run: S => { S.shapes[0].sm = sm.slice(); S.rev.s0 = true; } },
+          { say: +f.verts ? `Count the corners: ${list(f.verts)}` : 'A curve has no corners: 0 corners', run: S => { S.shapes[0].vm = vm.slice(); S.rev.v0 = true; } }];
+        if (s.opt.sym || sh.sym) out.push({ say: f.sym === 'many' ? 'Fold on any line through the middle: it has many lines of symmetry' : `Fold on each dashed line: ${pl(f.sym, 'line')} of symmetry`, run: S => { S.shapes[0].sym = true; S.rev.y0 = true; } });
+        if (s.opt.ang && !G.curve) out.push({ say: `${pl(String(f.right), 'right angle')}`, run: S => { S.shapes[0].ang = vm.slice(); S.rev.a0 = true; } });
+        return out;
+      }
+      const order = s.shapes.map((_, i) => i).filter(i => i !== s.cur).concat([s.cur]);
+      return order.slice(-8).map(i => {
+        const sh = s.shapes[i], G = geom(sh.n, sh.reg), f = G.info, [sm, vm] = all(G), sy = s.opt.sym || sh.sym;
+        return { say: `${nm(i)}: ${pl(f.sides, G.curve === 'circle' || G.curve === 'oval' ? 'curved side' : 'side')} and ${pl(f.verts, 'corner')}${sy ? `, ${f.sym === 'many' ? 'many' : f.sym} line${f.sym === '1' ? '' : 's'} of symmetry` : ''}`,
+          run: S => { const T = S.shapes[i]; S.cur = i; T.sm = sm.slice(); T.vm = vm.slice(); S.rev['s' + i] = true; S.rev['v' + i] = true; if (sy) { T.sym = true; S.rev['y' + i] = true; } } };
+      });
+    },
+    counted(sh) { const G = geom(sh.n, sh.reg); return sh.sm.length === G.sides.length && sh.vm.length === G.verts.length; },
+    controls(ctx) {
+      const s = ctx.s, i = s.cur, sh = s.shapes[i]; if (!sh) return [];
+      const G = geom(sh.n, sh.reg), on = this.counted(sh), hidN = s.hideNames && !ctx.shown('n' + i), ki = KEYS.indexOf(sh.n);
+      const allAng = !G.curve && sh.ang.length === G.verts.length, marks = s.shapes.some(x => x.sm.length || x.vm.length || x.ang.length || x.eq.length || x.sym);
+      const keep = () => { ctx.sel = { s: i }; };
+      return [
+        { t: 'btn', k: 'count', label: on ? 'Hide the counting' : 'Count sides and corners', html: 'Count', ic: 'tap', on, run: () => { keep(); this.countAll(sh); } },
+        { t: 'btn', k: 'sym', label: sh.sym ? 'Hide the lines of symmetry' : 'Show lines of symmetry', html: 'Symmetry', ic: 'split', on: !!sh.sym, run: () => { keep(); sh.sym = !sh.sym; } },
+        { t: 'btn', k: 'turn', label: 'Turn the shape 45°', html: 'Turn', ic: 'turn', run: () => { keep(); this.turn(sh, 45); ctx.toast(`Turned to ${sh.rot}°: it is still a ${hidN ? 'shape' : nameOf(sh)}`); } },
+        { t: 'step', k: 'shape', label: 'Shape', val: ki, html: hidN ? '?' : esc(nice(sh.n)), min: 0, max: KEYS.length - 1, opt: true,
+          inc: () => { keep(); this.setShape(s, i, KEYS[ki + 1]); }, dec: () => { keep(); this.setShape(s, i, KEYS[ki - 1]); } },
+        REGULAR.includes(sh.n) ? { t: 'seg', k: 'reg', label: 'Regular: equal sides and equal angles', val: sh.reg !== false ? 1 : 0, opt: true, opts: [[1, 'Regular'], [0, 'Not regular']],
+          pick: v => { keep(); sh.reg = !!+v; sh.sm = []; sh.vm = []; sh.ang = []; sh.eq = []; def.clearCols(s, i); } } : null,
+        G.curve ? null : { t: 'btn', k: 'ang', label: allAng ? 'Hide the angles' : 'Show the angles', ic: 'mark', opt: true, on: allAng,
+          run: () => { keep(); sh.ang = allAng ? [] : G.verts.map((_, j) => j); if (!allAng) ctx.toast(G.info.right ? `${G.info.right} right angle${G.info.right === 1 ? '' : 's'}: the small squares` : 'No right angles'); } },
+        G.curve ? null : { t: 'btn', k: 'eq', label: sh.eq.length ? 'Take the equal side marks off' : 'Mark equal sides', ic: 'mark', opt: true, on: !!sh.eq.length,
+          run: () => { keep(); if (sh.eq.length) { sh.eq = []; return; } const grp = []; G.lens.forEach((L, j) => { if (L > 0 && !grp.some(k => Math.abs(G.lens[k] - L) < 1e-3) && G.lens.filter(l => Math.abs(l - L) < 1e-3).length > 1) grp.push(j); });
+            if (!grp.length) { ctx.toast('No two sides are the same length'); return false; } sh.eq = grp; } },
+        { t: 'btn', k: 'line', label: 'Line them up again', ic: 'join', opt: true, run: () => { place(s); s.shapes.forEach(x => { x.rot = 0; }); } },
+        { t: 'btn', k: 'clear', label: 'Clear the marks', ic: 'reset', opt: true, dis: !marks, why: 'There are no marks yet', run: () => s.shapes.forEach(x => { x.sm = []; x.vm = []; x.ang = []; x.eq = []; x.sym = false; }) },
+      ];
+    },
+    setShape(s, i, k) { const sh = s.shapes[i]; if (!KEYS.includes(k)) return false; sh.n = k; delete sh.label; sh.sm = []; sh.vm = []; sh.ang = []; sh.eq = []; def.clearCols(s, i); },
     clearCols(s, i) { Object.keys(s.col).forEach(id => { if (id === 'f' + i || id.startsWith('s' + i + '_') || id.startsWith('v' + i + '_')) delete s.col[id]; }); },
-    extras(ctx) {
-      const s = ctx.s, sh = s.shapes[s.cur]; if (!sh || !REGULAR.includes(sh.n)) return '';
-      return `<div class="wy-seg" role="group" aria-label="Regular or not"><button type="button" data-reg="1" aria-pressed="${sh.reg !== false}" title="Regular: equal sides and equal angles" aria-label="Regular"><span class="lg">Regular</span><span class="sh">Reg.</span></button>` +
-        `<button type="button" data-reg="0" aria-pressed="${sh.reg === false}" title="Not regular" aria-label="Not regular"><span class="lg">Not regular</span><span class="sh">Not</span></button></div>`;
-    },
-    headClick(ctx, b) {
-      if (b.dataset.reg == null) return; const sh = ctx.s.shapes[ctx.s.cur], r = b.dataset.reg === '1'; if (sh.reg === r) return;
-      ctx.act(() => { sh.reg = r; sh.sm = []; sh.vm = []; sh.ang = []; sh.eq = []; def.clearCols(ctx.s, ctx.s.cur); });
-    },
-    note(ctx) { const s = ctx.s; return s.shapes.length > 1 ? `Shape ${s.cur + 1} of ${s.shapes.length}: tap a shape to read it.` : ''; },
     summary: ctx => ({ shapes: ctx.s.shapes.map(sh => ({ name: nameOf(sh), rot: sh.rot, sides: sh.sm.length, corners: sh.vm.length, sym: sh.sym })), current: ctx.s.cur, coloured: Object.keys(ctx.s.col).length, ink: ctx.s.ink.length }),
     draw(ctx) {
       const { s, v } = ctx, R = s.R, sel = ctx.sel || {}, H = Math.max(s.H, ...s.shapes.map(sh => sh.y + R * 1.7));
@@ -232,63 +286,24 @@
     },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    colAct(s, id, hint, label) { return { id: 'col', ic: 'palette', label: label || 'Color', hint, colour: { get: () => s.col[id] || null, set: x => { if (x) s.col[id] = x; else delete s.col[id]; } } }; },
     countAll(sh) { const G = geom(sh.n, sh.reg), on = sh.sm.length === G.sides.length && sh.vm.length === G.verts.length; sh.sm = on ? [] : G.sides.map((_, j) => j); sh.vm = on ? [] : G.verts.map((_, j) => j); return !on; },
     turn(sh, d) { sh.rot = ((sh.rot + d) % 360 + 360) % 360; },
-    shapeActs(ctx, i) {
-      const s = ctx.s, sh = s.shapes[i]; if (!sh) return null; ctx.sel = { s: i };
-      const G = geom(sh.n, sh.reg), counted = sh.sm.length === G.sides.length && sh.vm.length === G.verts.length;
-      return { title: s.hideNames && !ctx.shown('n' + i) ? `Shape ${i + 1}` : nameOf(sh), acts: [
-        { id: 'count', ic: 'tap', label: counted ? 'Hide the counting' : 'Count sides and corners', hint: 'Or tap each side and corner', pri: true, run: () => { this.countAll(sh); } },
-        { id: 'sym', ic: 'split', label: sh.sym ? 'Hide the lines of symmetry' : 'Show lines of symmetry', hint: 'Fold on a line: both halves match', run: () => { sh.sym = !sh.sym; } },
-        { id: 'turn', ic: 'reset', label: 'Turn 45°', hint: 'Or drag the round handle', run: () => this.turn(sh, 45) },
-        this.colAct(s, 'f' + i, 'Color the shape')] };
-    },
-    sideActs(ctx, i, j) {
-      const s = ctx.s, sh = s.shapes[i]; if (!sh) return null; ctx.sel = { s: i };
-      const G = geom(sh.n, sh.reg), on = sh.sm.includes(j), L0 = G.lens[j], grp = sh.eq.findIndex(k => Math.abs(G.lens[k] - L0) < 1e-3), same = G.lens.filter(l => Math.abs(l - L0) < 1e-3).length;
-      return { title: `Side ${j + 1}`, acts: [
-        { id: 'count', ic: 'tap', label: on ? 'Uncount this side' : 'Count this side', hint: 'Tap each side to count them', pri: true, run: () => toggle(sh.sm, j) },
-        { id: 'eq', ic: 'mark', label: grp >= 0 ? 'Take the marks off' : 'Mark equal sides', hint: G.curve ? 'Only straight sides have a length' : same > 1 ? `${same} sides are this long` : 'No other side is this long', dis: !!G.curve && L0 < 0, why: 'A curved side cannot be matched', run: () => { if (grp >= 0) sh.eq.splice(grp, 1); else sh.eq.push(j); if (grp < 0) ctx.toast(same > 1 ? `${same} sides are the same length` : 'No other side is this long'); } },
-        this.colAct(s, 's' + i + '_' + j, 'Color this side')] };
-    },
-    vertActs(ctx, i, j) {
-      const s = ctx.s, sh = s.shapes[i]; if (!sh) return null; ctx.sel = { s: i };
-      const G = geom(sh.n, sh.reg), on = sh.vm.includes(j), a = G.angs[j], shownA = sh.ang.includes(j);
-      const what = a == null ? '' : Math.abs(a - 90) < 1 ? 'This is a right angle' : a < 90 ? 'Smaller than a right angle' : 'Bigger than a right angle';
-      return { title: `Corner ${j + 1}`, acts: [
-        { id: 'count', ic: 'tap', label: on ? 'Uncount this corner' : 'Count this corner', hint: 'Tap each corner to count them', pri: true, run: () => toggle(sh.vm, j) },
-        { id: 'ang', ic: 'mark', label: shownA ? 'Hide the angle' : 'Show the angle', hint: 'Is it a right angle?', dis: a == null, why: 'A curve meets a line here: there is no angle to show', run: () => { toggle(sh.ang, j); if (!shownA) ctx.toast(what); } },
-        this.colAct(s, 'v' + i + '_' + j, 'Color this corner')] };
-    },
-    groupActs(ctx, ref) {
-      const s = ctx.s, sel = ref.ids.filter(i => i < s.shapes.length); if (!sel.length) return null; ctx.sel = { many: sel };
-      const cs = sel.map(i => s.col['f' + i] || null), same = cs.every(x => x && x === cs[0]) ? cs[0] : null;
-      return { title: `${sel.length} shape${sel.length === 1 ? '' : 's'} circled`, acts: [
-        { id: 'col', ic: 'palette', label: 'Color them', hint: 'Show a group in one color', pri: true, colour: { get: () => same, set: x => sel.forEach(i => { if (x) s.col['f' + i] = x; else delete s.col['f' + i]; }) } },
-        { id: 'count', ic: 'tap', label: 'Count sides and corners', hint: 'For every circled shape', run: () => { const on = !sel.every(i => { const sh = s.shapes[i], G = geom(sh.n, sh.reg); return sh.sm.length === G.sides.length && sh.vm.length === G.verts.length; }); sel.forEach(i => { const sh = s.shapes[i], G = geom(sh.n, sh.reg); sh.sm = on ? G.sides.map((_, j) => j) : []; sh.vm = on ? G.verts.map((_, j) => j) : []; }); } },
-        { id: 'turn', ic: 'reset', label: 'Turn them 45°', hint: 'Each turns round its middle', run: () => sel.forEach(i => this.turn(s.shapes[i], 45)) }] };
-    },
-    bgActs(ctx) {
-      const s = ctx.s; ctx.sel = null;
-      const marks = s.shapes.some(sh => sh.sm.length || sh.vm.length || sh.ang.length || sh.eq.length || sh.sym);
-      return { title: 'The shapes', acts: [
-        { id: 'line', ic: 'join', label: 'Line them up again', hint: 'Back to their places, not turned', pri: true, run: () => { place(s); s.shapes.forEach(sh => { sh.rot = 0; }); } },
-        { id: 'clear', ic: 'reset', label: 'Clear the marks', hint: 'Counting, angles, ticks and lines', dis: !marks, why: 'There are no marks yet', run: () => s.shapes.forEach(sh => { sh.sm = []; sh.vm = []; sh.ang = []; sh.eq = []; sh.sym = false; }) }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a "?" shows (or hides); a shape is picked; a side or a corner is counted (or uncounted);
+    // the round handle turns the shape 45°
+    tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
-      const q = el.closest && el.closest('[data-q]'); if (q) { const k = q.dataset.q; ctx.act(() => { s.rev[k] = true; }); return; }
+      const q = el.closest && el.closest('[data-q]'); if (q) { const k = q.dataset.q, on = ctx.shown(k); ctx.act(() => { s.rev[k] = !on; if (on) s.all = false; }); return; }
       const g = el.closest && el.closest('[data-s]');
-      if (!g) { if (el.closest && el.closest('[data-bg]')) ctx.bubble(at, () => this.bgActs(ctx)); return; }
-      const i = +g.dataset.s; if (s.cur !== i) s.cur = i;
-      if (el.dataset && el.dataset.v != null) { const j = +el.dataset.v; ctx.sel = { s: i }; ctx.draw(); return ctx.bubble(at, () => this.vertActs(ctx, i, j)); }
-      if (el.dataset && el.dataset.side != null) { const j = +el.dataset.side; ctx.sel = { s: i }; ctx.draw(); return ctx.bubble(at, () => this.sideActs(ctx, i, j)); }
-      if (el.closest('[data-turn]')) { ctx.draw(); return ctx.bubble(at, () => this.shapeActs(ctx, i)); }
-      ctx.sel = { s: i }; ctx.draw(); ctx.bubble(at, () => this.shapeActs(ctx, i));
+      if (!g) { if (ctx.sel) { ctx.sel = null; ctx.draw(); } return; }
+      const i = +g.dataset.s, sh = s.shapes[i]; if (!sh) return;
+      if (el.closest('[data-turn]')) { ctx.act(() => { s.cur = i; this.turn(sh, 45); }); ctx.sel = { s: i }; ctx.draw(); return ctx.toast(`Turned to ${sh.rot}°`); }
+      if (el.dataset && el.dataset.v != null) { const j = +el.dataset.v; ctx.sel = { s: i }; return ctx.act(() => { s.cur = i; toggle(sh.vm, j); }); }
+      if (el.dataset && el.dataset.side != null) { const j = +el.dataset.side; ctx.sel = { s: i }; return ctx.act(() => { s.cur = i; toggle(sh.sm, j); }); }
+      if (s.cur === i && ctx.sel && ctx.sel.s === i) ctx.sel = null; else { s.cur = i; ctx.sel = { s: i }; }
+      ctx.draw();
     },
     mount(ctx) {
-      const { v } = ctx; let g = null, lasso = null;
+      const { v } = ctx; let g = null;
       v.box.addEventListener('pointerdown', e => {
         if (e.button || !ctx.svg()) return; const sg = e.target.closest('[data-s]'), turn = e.target.closest('[data-turn]');
         const p = svgPt(ctx.svg(), e), i = sg ? +sg.dataset.s : -1, sh = i >= 0 ? ctx.s.shapes[i] : null;
@@ -299,24 +314,18 @@
         if (!g) return; const s = ctx.s;
         if (!g.mode) {
           if (Math.hypot(e.clientX - g.x, e.clientY - g.y) < 12) return;
-          TK.closePops(); g.mode = g.turn ? 'turn' : g.i >= 0 ? 'move' : 'lasso';
-          if (g.mode === 'lasso') { lasso = document.createElementNS(NS, 'rect'); lasso.setAttribute('class', 'wy-lasso'); lasso.setAttribute('rx', 16); ctx.svg().appendChild(lasso); }
-          else { ctx.save(); s.cur = g.i; }
+          TK.closePops(); g.mode = g.turn ? 'turn' : g.i >= 0 ? 'move' : 'none';
+          if (g.mode !== 'none') { ctx.save(); s.cur = g.i; }
         }
+        if (g.mode === 'none') return;
         const p = svgPt(ctx.svg(), e);
         if (g.mode === 'move') { const sh = s.shapes[g.i]; sh.x = clamp(g.x0 + p[0] - g.p[0], 20, W - 20); sh.y = clamp(g.y0 + p[1] - g.p[1], 20, s.H + s.R); ctx.sel = { s: g.i }; ctx.draw(); }
         else if (g.mode === 'turn') { const sh = s.shapes[g.i], a = Math.atan2(p[0] - sh.x, -(p[1] - sh.y)) / D2R; sh.rot = ((Math.round(a / 15) * 15) % 360 + 360) % 360; ctx.draw(); }
-        else {
-          const x = Math.min(p[0], g.p[0]), y = Math.min(p[1], g.p[1]), w = Math.abs(p[0] - g.p[0]), h = Math.abs(p[1] - g.p[1]);
-          Object.entries({ x, y, width: w, height: h }).forEach(([a, b]) => lasso.setAttribute(a, b));
-          g.ids = s.shapes.map((sh, i) => sh.x > x && sh.x < x + w && sh.y > y && sh.y < y + h ? i : -1).filter(i => i >= 0);
-        }
       });
       const end = e => {
-        if (!g) return; const G0 = g; g = null; if (lasso) { lasso.remove(); lasso = null; }
+        if (!g) return; const G0 = g; g = null;
         if (!G0.mode) return e.type === 'pointerup' && this.tap(ctx, G0.el, pt(e));
         if (G0.mode === 'turn') ctx.toast(`Turned to ${ctx.s.shapes[G0.i].rot}°`);
-        if (G0.mode === 'lasso') { if (G0.ids && G0.ids.length) { const ref = { ids: G0.ids }; ctx.sel = { many: G0.ids }; ctx.draw(); return ctx.bubble(pt(e), () => this.groupActs(ctx, ref)); } ctx.draw(); }
       };
       v.box.addEventListener('pointerup', end); v.box.addEventListener('pointercancel', end);
     },
@@ -326,23 +335,23 @@
     centre: (ctx, i) => { const sh = ctx.s.shapes[i]; return [sh.x, sh.y]; },
     handle: (ctx, i) => handleAt(ctx.s, ctx.s.shapes[i]),
     help: [
-      { demo: 'tap', say: 'Tap a shape. A bubble counts its sides and corners, or turns it.', show: ctx => ({ tap: true, pts: [P2S(ctx, ...def.centre(ctx, 0))] }) },
-      { demo: 'tap', say: 'Tap each side to count it. Tap Mark equal sides to compare them.', show: ctx => ({ tap: true, pts: [P2S(ctx, ...def.sideMid(ctx, 0, 0))] }) },
+      { demo: 'tap', say: 'Tap a shape to pick it. Count, Symmetry and Turn under the picture work on it.', show: ctx => ({ tap: true, pts: [P2S(ctx, ...def.centre(ctx, 0))] }) },
+      { demo: 'tap', say: 'Tap each side to count it. Tap each corner to count it too.', show: ctx => ({ tap: true, pts: [P2S(ctx, ...def.sideMid(ctx, 0, 0))] }) },
       { demo: 'drag', say: 'Drag the round handle to turn the shape. It is still the same shape.', show: ctx => { const i = ctx.s.cur, sh = ctx.s.shapes[i], [hx, hy] = def.handle(ctx, i), d = Math.hypot(hx - sh.x, hy - sh.y); return { pts: [P2S(ctx, hx, hy), P2S(ctx, sh.x + d * 0.7, sh.y - d * 0.7), P2S(ctx, sh.x + d, sh.y)] }; } },
-      { demo: 'tap', say: 'Tap Show lines of symmetry: fold on a line and both halves match.', show: ctx => ({ tap: true, pts: [P2S(ctx, ...def.centre(ctx, ctx.s.shapes.length > 1 ? 1 : 0))] }) },
-      { demo: 'field', say: 'Tap a ? to see the count. Tap the shape name to change the shape.', show: ctx => ({ tap: true, pts: [elC(ctx, `.wy-f [data-k="n${ctx.s.cur}"]`)] }) },
+      { demo: 'tap', say: 'Tap Symmetry: fold on a dashed line and both halves match.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="sym"]')] }) },
+      { demo: 'field', say: 'Tap a ? to see how many sides or corners.', show: ctx => ({ tap: true, pts: [elC(ctx, `.wy-f [data-k="s${ctx.s.cur}"]`)] }) },
     ],
     tips: ['Turn a square 45°: it is still a square. Students often call it a diamond.',
       'Count sides by tapping each one: the numbers stop double counting.',
-      'Mark equal sides on an isosceles triangle, a kite and a rhombus to compare them.',
+      'Mark equal sides (in the gear) on an isosceles triangle, a kite and a rhombus to compare them.',
       'hideNames: true shows ? under each shape; students name it, then tap to check.',
-      'Show the angle on each corner of a right triangle: only one is a right angle.'],
+      'Show the angles (in the gear) on a right triangle: only one is a right angle.',
+      'Shape − and + in the gear change the picked shape; Regular | Not regular is there too.'],
     coach: [
-      { at: ctx => { const s = ctx.s, sh = s.shapes[0]; return R2S(ctx, sh.x - s.R, sh.y - s.R, 2 * s.R, 2 * s.R); }, say: 'Tap a shape to count its sides and corners.', side: 'right' },
+      { at: ctx => { const s = ctx.s, sh = s.shapes[0]; return R2S(ctx, sh.x - s.R, sh.y - s.R, 2 * s.R, 2 * s.R); }, say: 'Tap a side or a corner to count it.', side: 'right' },
       { at: ctx => { const [x, y] = def.handle(ctx, ctx.s.cur); return R2S(ctx, x - 22, y - 22, 44, 44); }, say: 'Drag this handle to turn the shape.', side: 'right' },
       HELPBTN],
     geom, keyOf, KEYS, layout,
   };
-  void ellipse;
   TK.define(def);
 })();

@@ -6,19 +6,24 @@
    bars drawn to size, no numbers) in G1-G2 (TOOL_SPECS 3.5 "Bars placed for younger students"). target values may be numbers,
    "?", decimals, fractions ("2/5", written stacked) or money; target.k and target.label are ignored here. `parts` and `tiny`
    are not used (the tray always offers bar, brace and "?").
-   The story sits under the header with its names and numbers as buttons: tap a name = a bar with that name; tap a part, then a
-   number = the number goes in the part. The workspace: bars line up at the left; the tray under them holds a new bar, a brace
-   (the total) and a "?". Gestures: drag from the tray onto the workspace or a bar; drag a bar's right end = stretch it; tap a
-   part -> bubble (type the number, ?, split into equal parts, colour); tap a bar's name -> bubble (name it, brace, the
-   difference, take it away). Check ticks what matches the problem's model and asks one question about the first difference;
-   Show model builds the problem's model step by step under the students' one (theirs is kept); 👁 shows it all, the answer and
-   the equation. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. The story sits under the picture with its names and
+   numbers as buttons: tap a name = a bar with that name (a picked name: that bar's name); tap a part, then a number = the
+   number goes in the part. Taps on the picture: a part, the difference, the total or a bar's name = pick it (tap again to
+   let go); the tray: New bar = a new bar at the bottom, Total = a brace under the picked bar (again: take it away), ? = a
+   "?" on the picked part (again: take it away; nothing picked: the last blank part); Next step (in the problem's model).
+   Drags: a tray item onto the bars; a bar's right end = stretch it (equal parts stay equal).
+   Under the picture: for a picked part its number − / + (hold to go faster) and Parts − / + (split into equal parts or
+   join); for a picked name the names to choose; Check (ticks what matches the problem's model and asks one question about
+   the first difference). Behind the gear: Show the problem's model (built under the students' one, step by step), Add a
+   bar, Add a bar the same size, Add / take away the brace or the difference of the picked bar, Clear this part, Take this
+   bar away, Clear all bars. Show steps builds the problem's model one step at a time; Show answer shows it all, the
+   answer and the equation. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, PA = window.AwsajPA; if (!TK || !W1 || !PA) return;
   const { esc, clamp, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   const { num, isQ, fin, round, nfmt } = PA;
-  const W = 1100, LW = 190, BX = 210, AW = 850, BH = 84, MAXB = 5, MAXS = 12;
+  const W = 900, LW = 160, BX = 172, AW = 698, BH = 84, MAXB = 5, MAXS = 12, Y0 = 16;
   const clone = o => JSON.parse(JSON.stringify(o));
   const STOP = new Set('The A An And Find How What Which Write Is Are Each There Use Draw Circle Then If It He She They We I Explain Show Complete Share Double Half Round Subtract Add Link Start Undo Who When Where Why Do Does Did In On At Of For To Some All One Two Three Four Five Six Seven Eight Nine Ten Total Altogether Mark Fill Work Look Say Tell Try Give Put Make Count Estimate Convert Compare Order Multiply Divide Step Part Whole Choose Copy Next Now Not No Yes Both This That These Those His Her Their Its Our Your My So But Or As By From With Into Than'.split(' '));
   const decode = h => { const t = document.createElement('textarea'); t.innerHTML = String(h || '').replace(/<[^>]*>/g, ' '); return t.value.replace(/\s+/g, ' ').trim(); };
@@ -199,28 +204,89 @@
     }).join('') + '</span>';
   }
   const STEPS = 4;
+  // the picked thing (ctx.sel.k): 'b<id>s<i>' a part, 'b<id>g' the difference, 'b<id>r' the total (brace), 'b<id>l' the name
+  function picked(ctx) {
+    const k = ctx.sel && ctx.sel.k, m = k && String(k).match(/^b(\d+)([sgrl])(\d*)$/); if (!m) return null;
+    const b = ctx.s.bars.find(x => x.id === +m[1]); if (!b) return null;
+    const kind = { s: 'seg', g: 'gap', r: 'brace', l: 'lab' }[m[2]], i = +m[3] || 0;
+    const o = kind === 'seg' ? b.segs[i] : kind === 'gap' ? b.gap : kind === 'brace' ? b.brace : b;
+    return o ? { k, b, kind, i, o } : null;
+  }
+  // the problem's model as drawn: all of it (Show answer) has the answer in place of its "?"
+  function modelBars(s) {
+    if (!s.all) return s.T.bars;
+    const a = s.T.ans, fill = x => isQ(x) ? (a != null ? (fin(num(a)) ? num(a) : String(a)) : x) : x;
+    return s.T.bars.map(b => { const c = clone(b); c.segs.forEach(sg => { sg.v = fill(sg.v); }); if (c.gap) c.gap.v = fill(c.gap.v); if (c.brace) c.brace.v = fill(c.brace.v); return c; });
+  }
   const def = {
-    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', headH: 0, winId: 'p-barbuilder',
+    key: 'barbuilder', title: 'Bar model builder', icon: '▭', place: 'tab', kit: 'Bar', ctrlAt: 'under', headH: 0, winId: 'p-barbuilder',
+    noSide: true,       // the story (under the picture) needs the full width: the controls never go in a column beside it
     winW: (ctx, AW) => Math.min(AW, 1280),
     init,
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; s.bars = Array.isArray(s.bars) ? s.bars : []; },
-    read(ctx) {
-      const s = ctx.s, T = s.T; if (!T || T.ans == null) return [];
-      const a = typeof T.ans === 'number' ? vtxt(s, T.ans) : String(T.ans), u = W1.unitWord(s.unit);
-      return [{ k: 'ans', label: 'Answer', val: a + (u && typeof T.ans === 'number' ? ' ' + u : ''), html: PA.fhtml(a + (u && typeof T.ans === 'number' ? ' ' + u : '')), big: true }];
+    // no readings under the picture (the room is the picture's): the answer shows in the problem's model and its equation
+    hasAnswer: ctx => !!(ctx.s.T && ctx.s.T.ans != null),
+    ansTxt(s) { const T = s.T, u = W1.unitWord(s.unit); return (typeof T.ans === 'number' ? vtxt(s, T.ans) : String(T.ans)) + (u && typeof T.ans === 'number' ? ' ' + u : ''); },
+    // what the model shows (tools_touch_test): the story's numbers, the students' bars, the problem's model on show, the answer
+    shows(ctx) {
+      const s = ctx.s, out = (s.story.match(/\d[\d,]*(?:\.\d+)?(?:\s+\d+\/\d+)?|\d+\/\d+/g) || []).slice();
+      const add = bs => bs.forEach(b => { if (b.label && b.label !== '?') out.push(b.label); b.segs.forEach(sg => { if (sg.v !== '' && !isQ(sg.v)) out.push(vtxt(s, sg.v)); }); [b.gap, b.brace].forEach(x => { if (x && x.v !== '' && !isQ(x.v)) out.push(vtxt(s, x.v)); }); });
+      add(s.bars);
+      if (s.T && (s.all || s.show >= 2)) add(modelBars(s));
+      if (s.T && s.T.ans != null && s.all) out.push(def.ansTxt(s));
+      return out;
     },
-    edit: {},
-    settings: { _pa: ctx => PA.edit(ctx) },
-    extras(ctx) {
-      const s = ctx.s; if (!s.T) return '';
-      return `<div class="wy-seg" role="group" aria-label="Check"><button type="button" data-bb="chk" aria-pressed="${!!s.chk}" title="Check my model against the problem">${TK.util.icon('check')}<span>Check</span></button>` +
-        `<button type="button" data-bb="show" aria-pressed="${s.show > 0}" title="Build the problem's model step by step under yours">${s.show > 0 ? 'Hide model' : 'Show model'}</button></div>`;
+    // a target value that is the problem's answer (and not one it gives) becomes the "?" (when the target has none)
+    hideAnswer(cfg, A) {
+      const t = cfg && cfg.target; if (!t || typeof t !== 'object') return cfg;
+      if (JSON.stringify(t).includes('"?"')) return cfg;
+      const c = clone(t); let hit = null;
+      const mark = v => { if (v != null && !isQ(v) && fin(num(v)) && A.hit(num(v)) && hit == null) { hit = num(v); return '?'; } return v; };
+      ['whole', 'diff', 'total', 'groups', 'each'].forEach(k => { if (c[k] != null) c[k] = mark(c[k]); });
+      if (Array.isArray(c.parts)) c.parts = c.parts.map(mark);
+      if (Array.isArray(c.bars)) c.bars = c.bars.map(b => b && typeof b === 'object' ? Object.assign({}, b, { value: mark(b.value) }) : mark(b));
+      if (hit == null) return cfg;
+      if (c.answer == null && cfg.answer == null) c.answer = hit;
+      return Object.assign({}, cfg, { target: c });
     },
-    headClick(ctx, b) {
-      const s = ctx.s;
-      if (b.dataset.bb === 'chk') ctx.act(() => { s.chk = !s.chk; });
-      if (b.dataset.bb === 'show') ctx.act(() => { s.show = s.show > 0 ? 0 : 1; });
+    controls(ctx) {
+      const s = ctx.s, P = picked(ctx), keep = () => { if (P) ctx.sel = { k: P.k }; }, out = [];
+      if (P && P.kind !== 'lab') {
+        const v = P.o.v, n = num(v), has = v !== '' && !isQ(v) && fin(n);
+        out.push({ t: 'step', k: 'val', label: P.kind === 'gap' ? 'Difference' : P.kind === 'brace' ? 'Total' : P.b.segs.length > 1 ? 'Part ' + (P.i + 1) : P.b.label && P.b.label !== '?' && P.b.label.length <= 8 ? P.b.label : 'Bar', val: has ? n : 0, html: has ? PA.fhtml(vtxt(s, v)) : isQ(v) ? '?' : '–', min: 0, max: 99999999,
+          inc: () => { keep(); def.setVal(s, P.b, P.kind, P.i, has ? round(n + 1, 6) : 1); },
+          dec: () => { keep(); if (!has) return false; def.setVal(s, P.b, P.kind, P.i, n - 1 > 1e-9 ? round(n - 1, 6) : ''); } });
+      }
+      if (P && P.kind === 'seg' && s.split) out.push({ t: 'step', k: 'parts', label: 'Parts', val: P.b.segs.length, min: 1, max: MAXS,
+        inc: () => { const r = def.resplit(s, P.b, P.i, 1); ctx.sel = { k: 'b' + P.b.id + 's' + Math.min(P.i, P.b.segs.length - 1) }; if (r === false) ctx.toast('Up to 12 parts'); return r; },
+        dec: () => { const r = def.resplit(s, P.b, P.i, -1); ctx.sel = { k: 'b' + P.b.id + 's' + Math.min(P.i, P.b.segs.length - 1) }; return r; } });
+      if (P && P.kind === 'lab') {
+        const opts = nameList(s).concat(['A', 'B']).concat(s.T && s.T.mode !== 'compare' && s.T.mode !== 'partwhole' ? ['?'] : []).filter((x, i, a) => a.indexOf(x) === i).slice(0, 7);
+        if (P.b.label && !opts.includes(P.b.label)) opts.push(P.b.label);
+        out.push({ t: 'seg', k: 'name', label: 'Name', val: P.b.label, opts: opts.map(x => [x, x === '?' ? '? parts' : esc(x)]), pick: v => { keep(); P.b.label = v; } });
+      }
+      // behind the gear
+      const B = P ? P.b : null, mx = Math.max(0, ...s.bars.map(total));
+      if (s.T) out.push({ t: 'btn', k: 'show', label: "Show the problem's model", ic: 'eye', on: s.show > 0, opt: true, run: () => { keep(); s.show = s.show > 0 ? 0 : 1; } });
+      out.push({ t: 'btn', k: 'add', label: 'Add a bar', ic: 'plus', opt: true, dis: s.bars.length >= MAXB, why: 'Up to 5 bars', run: () => { const b = def.newBar(s); ctx.sel = { k: 'b' + b.id + 'l' }; } });
+      out.push({ t: 'btn', k: 'same', label: 'Add a bar the same size', ic: 'plus', opt: true, dis: !s.bars.length || s.bars.length >= MAXB, why: s.bars.length ? 'Up to 5 bars' : 'Add a first bar', run: () => { const l = B || s.bars[s.bars.length - 1], b = def.newBar(s); b.segs[0].w = total(l); def.fitGaps(s); ctx.sel = { k: 'b' + b.id + 'l' }; } });
+      out.push({ t: 'btn', k: 'brace', label: B && B.brace ? 'Take the brace away' : 'Add a brace for the total', ic: B && B.brace ? 'trash' : 'plus', opt: true, dis: !B, why: 'Tap a bar first', run: () => { def.brace(s, B); ctx.sel = B.brace ? { k: 'b' + B.id + 'r' } : { k: 'b' + B.id + 'l' }; } });
+      out.push({ t: 'btn', k: 'gap', label: B && B.gap ? 'Take the difference away' : 'Add the difference', ic: B && B.gap ? 'trash' : 'plus', opt: true, dis: !B || (!B.gap && total(B) >= mx - 1e-9), why: B ? 'This bar is the longest' : 'Tap a bar first',
+        run: () => { if (B.gap) { B.gap = null; delete s.col['b' + B.id + 'g']; ctx.sel = { k: 'b' + B.id + 'l' }; } else { B.gap = { v: '', w: mx - total(B) }; ctx.sel = { k: 'b' + B.id + 'g' }; } } });
+      out.push({ t: 'btn', k: 'blank', label: 'Clear this part', ic: 'none', opt: true, dis: !P || P.kind === 'lab' || P.o.v === '', why: 'Tap a part with a number or ? first', run: () => { keep(); P.o.v = ''; } });
+      out.push({ t: 'btn', k: 'del', label: 'Take this bar away', ic: 'trash', opt: true, dis: !B, why: 'Tap a bar first', run: () => { def.delBar(s, B); ctx.sel = null; } });
+      out.push({ t: 'btn', k: 'clear', label: 'Clear all bars', ic: 'trash', opt: true, dis: !s.bars.length, why: 'There are no bars', run: () => { s.bars = []; s.col = {}; s.chk = false; ctx.sel = null; } });
+      return out;
+    },
+    // Show steps: the problem's model, one step at a time (the bars, the numbers, the ?, the equation); the last is the answer
+    steps(ctx) {
+      const s = ctx.s, T = s.T; if (!T) return [];
+      const e = equation(s, false), n = T.bars[0].segs.length;
+      const say1 = T.mode === 'compare' ? `Draw ${T.bars.length} bars. The bigger number has the longer bar` : T.mode === 'partwhole' ? `Draw one bar for the whole, in ${n} parts` : T.bars[0].label === '?' ? 'Draw one bar in equal parts' : `Draw one bar in ${n} equal parts`;
+      return [{ say: say1, run: S => { S.show = 1; } }, { say: 'Write the numbers the story gives', run: S => { S.show = 2; } },
+        { say: 'Put the ? on what we want to find', run: S => { S.show = 3; } },
+        { say: e ? 'Work it out: ' + e.map(t => typeof t === 'object' ? '?' : t).join(' ') : 'Work out the ?', run: S => { S.show = 4; } }];
     },
     note(ctx) {
       const s = ctx.s; let h = storyHTML(s);
@@ -234,27 +300,29 @@
     summary: ctx => { const s = ctx.s, c = s.T ? check(s) : null; return { bars: s.bars.map(b => ({ label: b.label, parts: b.segs.map(sg => sg.v), gap: b.gap ? b.gap.v : null, brace: b.brace ? b.brace.v : null })), check: c, show: s.show, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
       const { s, v } = ctx, sel = ctx.sel || {};
-      const L = layout(s.bars, 24);
+      const L = layout(s.bars, Y0);
       let g = bars2svg(s, L, { sel, col: s.col, lit: ctx.lit || null });
-      let y = L.end + (s.bars.length ? 6 : 0);
-      if (!s.bars.length) { g += `<text x="${W / 2}" y="${y + 60}" font-size="26" text-anchor="middle" class="pa-empty" pointer-events="none">Drag a bar from the tray${s.story ? ', or tap a name in the story' : ''}</text>`; y += 110; }
-      // the tray
-      const ty = y + 10;
-      g += `<rect class="pa-trayb" x="10" y="${ty}" width="${W - 20}" height="112" rx="16"/>`;
-      g += `<g data-tray="bar"><rect class="pa-ti" x="40" y="${ty + 18}" width="330" height="76" rx="10"/>` + PA.label(205, ty + 56, '＋ New bar', 30, 'pa-tt') + '</g>';
-      g += `<g data-tray="brace"><rect class="pa-ti" x="410" y="${ty + 18}" width="300" height="76" rx="10"/><path class="pa-brace" d="M440 ${ty + 36} v8 Q440 ${ty + 52} 452 ${ty + 52} H510 Q522 ${ty + 52} 522 ${ty + 64} Q522 ${ty + 52} 534 ${ty + 52} H592 Q604 ${ty + 52} 604 ${ty + 44} v-8"/>` + PA.label(655, ty + 56, 'Total', 28, 'pa-tt') + '</g>';
-      g += `<g data-tray="q"><rect class="qbox" x="750" y="${ty + 18}" width="140" height="76" rx="12"/>` + PA.label(820, ty + 56, '?', 44, 'qtxt') + '</g>';
-      g += `<text x="${W - 40}" y="${ty + 62}" font-size="22" text-anchor="end" class="pa-empty" pointer-events="none">drag onto a bar</text>`;
-      y = ty + 112 + 16;
-      // the problem's model, step by step (or all of it with 👁)
+      let y = L.end + (s.bars.length ? 4 : 0);
+      // no bars yet: the empty workspace (a tap = a new bar)
+      if (!s.bars.length) { const h0 = s.story ? 180 : 280; g += `<g data-tray="bar"><rect class="pa-ti" x="6" y="${y}" width="${W - 12}" height="${h0}" rx="18" style="stroke:var(--line)"/><text x="${W / 2}" y="${y + h0 / 2}" font-size="32" text-anchor="middle" dominant-baseline="middle" class="pa-empty" pointer-events="none">Tap New bar${s.story ? ', or a name in the story' : ''}</text></g>`; y += h0 + 4; }
+      // the tray: a tap acts (a new bar, a brace for the picked bar, a ? on the picked part); a drag puts it where it drops
+      const ty = y + 6, TH = 88;
+      g += `<rect class="pa-trayb" x="6" y="${ty}" width="${W - 12}" height="${TH}" rx="16"/>`;
+      const qx = 512, qw = s.T ? 120 : W - 532;
+      g += `<g data-tray="bar"><rect class="pa-ti" x="20" y="${ty + 10}" width="230" height="${TH - 20}" rx="12"/>` + PA.label(135, ty + TH / 2, '＋ New bar', 34, 'pa-tt', 210) + '</g>';
+      g += `<g data-tray="brace"><rect class="pa-ti" x="266" y="${ty + 10}" width="230" height="${TH - 20}" rx="12"/><path class="pa-brace" d="M284 ${ty + 32} v8 Q284 ${ty + 46} 294 ${ty + 46} H322 Q332 ${ty + 46} 332 ${ty + 58} Q332 ${ty + 46} 342 ${ty + 46} H370 Q380 ${ty + 46} 380 ${ty + 40} v-8"/>` + PA.label(436, ty + TH / 2, 'Total', 34, 'pa-tt') + '</g>';
+      g += `<g data-tray="q"><rect class="qbox" x="${qx}" y="${ty + 10}" width="${qw}" height="${TH - 20}" rx="12"/>` + PA.label(qx + qw / 2, ty + TH / 2, '?', 50, 'qtxt') + '</g>';
+      if (s.T) g += `<g data-tray="chk"><rect class="pa-ti${s.chk ? ' on' : ''}" x="648" y="${ty + 10}" width="${W - 668}" height="${TH - 20}" rx="12"/>` + PA.label(648 + (W - 668) / 2, ty + TH / 2, '✓ Check', 34, 'pa-tt', W - 690) + '</g>';
+      y = ty + TH + 10;
+      // the problem's model, step by step (or all of it with Show answer)
       const step = s.all ? 9 : s.show;
       if (s.T && step > 0) {
-        const M = layout(s.T.bars, y + 54);
-        g += `<rect class="pa-modelbox" x="10" y="${y}" width="${W - 20}" height="${M.end - y + 14}" rx="16"/><text x="30" y="${y + 34}" font-size="24" font-weight="700" class="t-muted">The problem's model${s.all ? '' : ` (step ${Math.min(step, STEPS)} of ${STEPS})`}</text>`;
-        const sT = Object.assign({}, s, { unit: s.unit }), Tb = s.all ? s.T.bars.map(b => { const c = clone(b); const fill = x => isQ(x) ? (s.T.ans != null ? (fin(num(s.T.ans)) ? num(s.T.ans) : String(s.T.ans)) : x) : x; c.segs.forEach(sg => { sg.v = fill(sg.v); }); if (c.gap) c.gap.v = fill(c.gap.v); if (c.brace) c.brace.v = fill(c.brace.v); return c; }) : s.T.bars;
-        g += bars2svg(sT, Object.assign({}, M, { rows: M.rows.map((r, i) => Object.assign({}, r, { b: Tb[i] })) }), { pre: 'm', step });
-        if (!s.all && step < STEPS) g += `<g data-next="1"><rect class="pa-next" x="${W - 230}" y="${y + 6}" width="200" height="56" rx="14"/>` + PA.label(W - 130, y + 34, 'Next step ▸', 26, 'pa-nextt') + '</g>';
-        y = M.end + 30;
+        const M = layout(s.T.bars, y + 50);
+        g += `<rect class="pa-modelbox" x="6" y="${y}" width="${W - 12}" height="${M.end - y + 10}" rx="16"/><text x="26" y="${y + 34}" font-size="26" font-weight="700" class="t-muted">The problem's model${s.all ? '' : ` (step ${Math.min(step, STEPS)} of ${STEPS})`}</text>`;
+        const Tb = modelBars(s);
+        g += bars2svg(s, Object.assign({}, M, { rows: M.rows.map((r, i) => Object.assign({}, r, { b: Tb[i] })) }), { pre: 'm', step });
+        if (!s.all && step < STEPS) g += `<g data-next="1"><rect class="pa-next" x="${W - 240}" y="${y + 6}" width="220" height="60" rx="14"/>` + PA.label(W - 130, y + 36, 'Next step ▸', 28, 'pa-nextt') + '</g>';
+        y = M.end + 16;
       }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${y}" xmlns="${NS}" role="img" aria-label="Bar model builder">${g}</svg>`;
       size(ctx, W, y);
@@ -267,7 +335,7 @@
     },
     partLabel(ctx, el) {
       const d = el.dataset, s = ctx.s;
-      if (d.tray) return { bar: 'New bar: drag it up', brace: 'Brace for the total: drag it onto a bar', q: 'Question mark: drag it onto a part' }[d.tray];
+      if (d.tray) return { bar: 'New bar', brace: 'Brace for the total of the picked bar', q: 'Question mark for the picked part', chk: 'Check my model' }[d.tray];
       if (d.next) return 'Next step of the model';
       const b = s.bars.find(x => x.id === +(d.seg || d.gap || d.brace || d.blab || '').split('_')[0]);
       const nm = b && b.label ? b.label : 'Bar';
@@ -276,7 +344,7 @@
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
     bar: (s, id) => s.bars.find(b => b.id === id),
-    // the size a typed number gives a part; with no number the part keeps its size
+    // the size a number gives a part; with no number the part keeps its size
     setVal(s, b, kind, i, v) {
       const n = num(v);
       if (kind === 'seg') {
@@ -298,23 +366,8 @@
       const mx = Math.max(0, ...s.bars.map(total)), w = mx ? mx * 0.6 : 10, b = { id: s.nid++, label: label || '', segs: [{ v: '', w }], gap: null, brace: null };
       s.bars.splice(at == null ? s.bars.length : clamp(at, 0, s.bars.length), 0, b); return b;
     },
-    askVal(ctx, b, kind, i, what) {
-      const s = ctx.s;
-      PA.ask(ctx, { title: `Type ${what}`, value: '', dot: true, ok: n => { if (!(n >= 0 && n < 1e8)) return 'Up to 99,999,999'; def.setVal(s, b, kind, i, round(n, 6)); } });
-    },
-    segBub(ctx, bid, i) {
-      const s = ctx.s, b = def.bar(s, bid); if (!b) return null; const sg = b.segs[i], k = 'b' + bid + 's' + i, q = isQ(sg.v);
-      ctx.last = { bid, kind: 'seg', i, t: Date.now() };
-      return { title: (b.label ? b.label + ': ' : '') + (b.segs.length > 1 ? 'part ' + (i + 1) : 'the bar') + (sg.v !== '' ? ' = ' + vtxt(s, sg.v) : ''), acts: [
-        { id: 'type', ic: 'pencil', label: 'Type the number', hint: 'Or tap a number in the story', pri: true, close: true, run: () => { setTimeout(() => def.askVal(ctx, b, 'seg', i, 'the number in this part'), 0); return false; } },
-        q ? { id: 'unq', ic: 'none', label: 'Take the ? away', hint: 'The part is blank again', run: () => { sg.v = ''; } } : { id: 'q', ic: 'eye', label: 'Put ? here', hint: 'Or drag the ? from the tray', run: () => { sg.v = '?'; } },
-        { id: 'split', ic: 'split', label: 'Split into equal parts', hint: 'Pick 2 to 10 parts', dis: !s.split || b.segs.length >= MAXS, why: s.split ? 'Up to 12 parts' : 'Splitting is off for this problem', close: true, run: () => { setTimeout(() => def.splitMenu(ctx, b, i), 0); return false; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), b.eq ? 'Color this part' : 'Color this part')] };
-    },
-    splitMenu(ctx, b, i) {
-      const el = ctx.v.box.querySelector(`[data-seg="${b.id}_${i}"]`) || ctx.v.box;
-      PA.choose(ctx, el, 'Split into how many equal parts?', '', [2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => [n, n]), v => ctx.act(() => def.split(ctx.s, b, i, +v)));
-    },
+    delBar(s, b) { const bid = b.id; s.bars = s.bars.filter(x => x !== b); Object.keys(s.col).forEach(k => { if (k.startsWith('b' + bid + 's') || k === 'b' + bid + 'g' || k === 'b' + bid + 'r') delete s.col[k]; }); },
+    brace(s, b) { if (b.brace) { b.brace = null; delete s.col['b' + b.id + 'r']; } else b.brace = { v: '' }; },
     split(s, b, i, n) {
       n = Math.min(n, MAXS - b.segs.length + 1); if (n < 2) return false;
       const sg = b.segs[i], each = sg.w / n, nv = fin(num(sg.v)) ? round(num(sg.v) / n, 6) : '';
@@ -324,88 +377,86 @@
       b.segs.splice(i, 1, ...Array.from({ length: n }, () => ({ v: nv, w: each })));
       if (b.segs.length === n) b.eq = true;
     },
-    gapBub(ctx, bid) {
-      const s = ctx.s, b = def.bar(s, bid); if (!b || !b.gap) return null; const k = 'b' + bid + 'g', q = isQ(b.gap.v);
-      ctx.last = { bid, kind: 'gap', i: 0, t: Date.now() };
-      return { title: 'The difference' + (b.gap.v !== '' ? ' = ' + vtxt(s, b.gap.v) : ''), acts: [
-        { id: 'type', ic: 'pencil', label: 'Type the difference', hint: 'Or tap a number in the story', pri: true, close: true, run: () => { setTimeout(() => def.askVal(ctx, b, 'gap', 0, 'the difference'), 0); return false; } },
-        q ? { id: 'unq', ic: 'none', label: 'Take the ? away', hint: 'It is blank again', run: () => { b.gap.v = ''; } } : { id: 'q', ic: 'eye', label: 'Put ? here', hint: 'Or drag the ? from the tray', run: () => { b.gap.v = '?'; } },
-        { id: 'del', ic: 'trash', label: 'Take the difference away', hint: 'The bar stays', close: true, run: () => { b.gap = null; delete s.col[k]; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Color the difference')] };
-    },
-    braceBub(ctx, bid) {
-      const s = ctx.s, b = def.bar(s, bid); if (!b || !b.brace) return null; const k = 'b' + bid + 'r', q = isQ(b.brace.v);
-      ctx.last = { bid, kind: 'brace', i: 0, t: Date.now() };
-      return { title: 'The total' + (b.brace.v !== '' ? ' = ' + vtxt(s, b.brace.v) : ''), acts: [
-        { id: 'type', ic: 'pencil', label: 'Type the total', hint: 'Or tap a number in the story', pri: true, close: true, run: () => { setTimeout(() => def.askVal(ctx, b, 'brace', 0, 'the total'), 0); return false; } },
-        q ? { id: 'unq', ic: 'none', label: 'Take the ? away', hint: 'It is blank again', run: () => { b.brace.v = ''; } } : { id: 'q', ic: 'eye', label: 'Put ? here', hint: 'Or drag the ? from the tray', run: () => { b.brace.v = '?'; } },
-        { id: 'del', ic: 'trash', label: 'Take the brace away', hint: 'The bar stays', close: true, run: () => { b.brace = null; delete s.col[k]; } },
-        PA.colAct(() => s.col[k] || null, c => def.setCol(ctx, k, c), 'Color the brace')] };
-    },
-    labBub(ctx, bid) {
-      const s = ctx.s, b = def.bar(s, bid); if (!b) return null; const mx = Math.max(...s.bars.map(total));
-      return { title: b.label ? 'Bar: ' + b.label : 'This bar', acts: [
-        { id: 'name', ic: 'pencil', label: 'Name the bar', hint: 'Or tap a name in the story', pri: !b.label, close: true, run: () => { setTimeout(() => def.nameMenu(ctx, b), 0); return false; } },
-        { id: 'brace', ic: 'plus', label: 'Add a brace for the total', hint: 'Or drag the brace from the tray', dis: !!b.brace, why: 'It has a brace already', run: () => { b.brace = { v: '' }; } },
-        { id: 'gap', ic: 'plus', label: 'Add the difference', hint: 'A dashed part up to the longest bar', dis: !!b.gap || total(b) >= mx - 1e-9, why: b.gap ? 'It has one already' : 'This bar is the longest', run: () => { b.gap = { v: '', w: mx - total(b) }; } },
-        { id: 'del', ic: 'trash', label: 'Take this bar away', hint: 'Undo brings it back', close: true, run: () => { s.bars = s.bars.filter(x => x !== b); Object.keys(s.col).forEach(k => { if (k.startsWith('b' + bid + 's') || k === 'b' + bid + 'g' || k === 'b' + bid + 'r') delete s.col[k]; }); } }] };
-    },
-    nameMenu(ctx, b) {
-      const el = ctx.v.box.querySelector(`[data-blab="${b.id}"]`) || ctx.v.box, opts = nameList(ctx.s).concat(['A', 'B', 'Part', '?']).filter((x, i, a) => a.indexOf(x) === i).slice(0, 10);
-      PA.choose(ctx, el, 'Name the bar', b.label, opts.map(x => [x, x === '?' ? '? (how many parts)' : x]), v => ctx.act(() => { b.label = v; }));
-    },
-    trayBub(ctx, kind) {
-      const s = ctx.s;
-      if (kind === 'bar') return { title: 'A new bar', acts: [
-        { id: 'add', ic: 'plus', label: 'Add a bar', hint: 'Or drag it up to the bars', pri: true, dis: s.bars.length >= MAXB, why: 'Up to 5 bars', run: () => { def.newBar(s); } },
-        { id: 'same', ic: 'plus', label: 'Add a bar the same size', hint: 'As the last bar', dis: !s.bars.length || s.bars.length >= MAXB, why: s.bars.length ? 'Up to 5 bars' : 'Add a first bar', run: () => { const l = s.bars[s.bars.length - 1], b = def.newBar(s); b.segs[0].w = total(l); } }] };
-      if (kind === 'brace') return { title: 'Brace for the total', acts: [
-        { id: 'last', ic: 'plus', label: 'Put it under the last bar', hint: 'Or drag it onto any bar', pri: true, dis: !s.bars.length || !!s.bars[s.bars.length - 1].brace, why: s.bars.length ? 'It has a brace already' : 'Add a bar first', run: () => { s.bars[s.bars.length - 1].brace = { v: '' }; } },
-        { id: 'help', ic: 'eye', label: 'What is a brace?', hint: 'It shows the total of a bar', run: () => { setTimeout(() => ctx.toast('A brace joins the parts: the number under it is the total.'), 0); return false; } }] };
-      return { title: 'The ?', acts: [
-        { id: 'help', ic: 'eye', label: 'Drag it onto a part', hint: 'The ? is what we want to find', pri: true, run: () => { setTimeout(() => ctx.toast('Drag the ? onto the part we want to find.'), 0); return false; } },
-        { id: 'last', ic: 'plus', label: 'Put it in the last blank part', hint: 'Or drag it', dis: !def.blank(s), why: 'There is no blank part', run: () => { const x = def.blank(s); if (x) x.o.v = '?'; } }] };
+    // Parts + / −: a bar in one piece or in equal parts gets one equal part more / less (equal numbers stay: 4 groups of 25
+    // -> 5 groups of 25); a bar in unequal parts splits the picked part in 2, or joins it with the next one
+    resplit(s, b, i, d) {
+      const n = b.segs.length, pre = 'b' + b.id + 's';
+      if (d > 0 && n >= MAXS) return false;
+      if (d < 0 && n <= 1) return false;
+      if (d > 0 && n === 1) return def.split(s, b, 0, 2);
+      if (d > 0 && !b.eq) return def.split(s, b, i, 2);
+      if (b.eq) {
+        // the numbers in it all the same (4 groups of 25): each part keeps its size and number, the bar grows or shrinks;
+        // else the bar keeps its length and its parts lose their numbers (a "?" stays)
+        const m = n + d, vs = b.segs.map(sg => sg.v), ns = vs.filter(x => x !== '' && !isQ(x) && fin(num(x))), same = ns.length && ns.every(x => key(x) === key(ns[0]));
+        const T = total(b), w0 = b.segs[0].w;
+        b.segs = Array.from({ length: m }, (_, k) => { const x = k < n ? vs[k] : ''; return same ? { v: x, w: w0 } : { v: isQ(x) ? '?' : '', w: T / m }; });
+        b.eq = m > 1; Object.keys(s.col).forEach(k => { if (k.startsWith(pre)) delete s.col[k]; }); def.fitGaps(s); return;
+      }
+      const j = i < n - 1 ? i : i - 1, a = b.segs[j], c = b.segs[j + 1], ok = x => x !== '' && !isQ(x) && fin(num(x));
+      b.segs.splice(j, 2, { v: ok(a.v) && ok(c.v) ? round(num(a.v) + num(c.v), 6) : '', w: a.w + c.w });
+      const col = {}; Object.keys(s.col).forEach(k => { const m = k.startsWith(pre) && k.slice(pre.length).match(/^(\d+)$/); if (!m) { col[k] = s.col[k]; return; } const x = +m[1]; if (x <= j) col[k] = s.col[k]; else if (x > j + 1) col[pre + (x - 1)] = s.col[k]; }); s.col = col;
     },
     blank(s) { for (let j = s.bars.length - 1; j >= 0; j--) { const b = s.bars[j]; if (b.brace && b.brace.v === '') return { o: b.brace }; if (b.gap && b.gap.v === '') return { o: b.gap }; for (let i = b.segs.length - 1; i >= 0; i--) if (b.segs[i].v === '') return { o: b.segs[i] }; } return null; },
-    tap(ctx, el, at) {
+    // a tap on the tray acts at once
+    trayTap(ctx, kind) {
+      const s = ctx.s, P = picked(ctx);
+      if (kind === 'bar') {
+        if (s.bars.length >= MAXB) return ctx.toast('Up to 5 bars');
+        ctx.act(() => { const b = def.newBar(s); ctx.sel = { k: 'b' + b.id + 'l' }; });
+        return ctx.toast(s.story ? 'A new bar: tap a name for it' : 'A new bar');
+      }
+      if (kind === 'chk') return ctx.act(() => { s.chk = !s.chk; if (P) ctx.sel = { k: P.k }; });
+      if (kind === 'brace') {
+        let B = P ? P.b : null; if (!B) for (let j = s.bars.length - 1; j >= 0 && !B; j--) if (!s.bars[j].brace) B = s.bars[j];
+        if (!B) return ctx.toast(s.bars.length ? 'Tap a bar first' : 'Add a bar first');
+        return ctx.act(() => { def.brace(s, B); ctx.sel = { k: 'b' + B.id + (B.brace ? 'r' : 'l') }; });
+      }
+      if (P && P.kind !== 'lab') return ctx.act(() => { P.o.v = isQ(P.o.v) ? '' : '?'; ctx.sel = { k: P.k }; });
+      const x = def.blank(s); if (!x) return ctx.toast(s.bars.length ? 'Tap a part first' : 'Add a bar first');
+      ctx.act(() => { x.o.v = '?'; });
+    },
+    // a tap acts at once (no pop-up): the tray adds; a part, the difference, the total or a name is picked (its controls
+    // under the picture); a picked thing tapped again is let go
+    tap(ctx, el) {
       TK.closePops();
       const s = ctx.s, d = el.closest && el.closest('[data-seg], [data-gap], [data-brace], [data-blab], [data-tray], [data-next]'); if (!d) return;
       const ds = d.dataset;
       if (ds.next) return ctx.act(() => { s.show = Math.min(STEPS, s.show + 1); });
-      if (ds.tray) return ctx.bubble(at, () => def.trayBub(ctx, ds.tray));
-      if (ds.seg) { const [b, i] = ds.seg.split('_').map(Number); ctx.sel = { k: 'b' + b + 's' + i }; ctx.draw(); return ctx.bubble(at, () => def.segBub(ctx, b, i)); }
-      if (ds.gap) { const b = +ds.gap; ctx.sel = { k: 'b' + b + 'g' }; ctx.draw(); return ctx.bubble(at, () => def.gapBub(ctx, b)); }
-      if (ds.brace) { const b = +ds.brace; ctx.sel = { k: 'b' + b + 'r' }; ctx.draw(); return ctx.bubble(at, () => def.braceBub(ctx, b)); }
-      if (ds.blab) { const b = +ds.blab; ctx.sel = { k: 'b' + b + 'l' }; ctx.draw(); return ctx.bubble(at, () => def.labBub(ctx, b)); }
+      if (ds.tray) return def.trayTap(ctx, ds.tray);
+      const k = ds.seg ? 'b' + ds.seg.replace('_', 's') : ds.gap ? 'b' + ds.gap + 'g' : ds.brace ? 'b' + ds.brace + 'r' : 'b' + ds.blab + 'l';
+      ctx.sel = ctx.sel && ctx.sel.k === k ? null : { k }; ctx.draw();
     },
     // what is under a drawing point: { bar, kind, i } (a row: the bar)
     hit(s, p) {
-      const L = layout(s.bars, 24), inR = (r, m = 0) => r && p[0] >= r[0] - m && p[0] <= r[0] + r[2] + m && p[1] >= r[1] - m && p[1] <= r[1] + r[3] + m;
+      const L = layout(s.bars, Y0), inR = (r, m = 0) => r && p[0] >= r[0] - m && p[0] <= r[0] + r[2] + m && p[1] >= r[1] - m && p[1] <= r[1] + r[3] + m;
       for (const r of L.rows) {
         for (let i = 0; i < r.segs.length; i++) if (inR(r.segs[i])) return { b: r.b, kind: 'seg', i };
         if (inR(r.gap)) return { b: r.b, kind: 'gap', i: 0 };
         if (r.brace && inR([r.brace[0], r.brace[1], r.brace[2], r.brace[3]])) return { b: r.b, kind: 'brace', i: 0 };
         if (p[1] >= r.y - 10 && p[1] <= r.y + r.h) return { b: r.b, kind: 'row', i: 0, at: L.rows.indexOf(r) };
       }
-      return { b: null, kind: 'space', at: p[1] < 24 ? 0 : L.rows.length, inWork: p[1] < L.end + 20 };
+      return { b: null, kind: 'space', at: p[1] < Y0 ? 0 : L.rows.length, inWork: p[1] < L.end + 20 };
     },
     mount(ctx) {
       const s0 = () => ctx.s;
-      // the story: a name makes (or finds) its bar; a number goes into the part tapped last
+      // the story: a name makes (or finds, or names the picked) bar; a number goes into the picked part
       ctx.v.note.addEventListener('click', e => {
         const s = s0(), b = e.target.closest('button'); if (!b) return;
+        const P = picked(ctx);
         if (b.dataset.name) {
-          const nm = b.dataset.name, f = s.bars.find(x => x.label === nm);
+          const nm = b.dataset.name;
+          if (P && P.kind === 'lab') { ctx.act(() => { P.b.label = nm; ctx.sel = { k: P.k }; }); return ctx.toast(`The bar is ${nm}`); }
+          const f = s.bars.find(x => x.label === nm);
           if (f) { ctx.sel = { k: 'b' + f.id + 'l' }; ctx.draw(); return ctx.toast(`${nm} has a bar`); }
           const free = s.bars.find(x => !x.label);
-          ctx.act(() => { if (free) free.label = nm; else if (!def.newBar(s, nm)) return false; });
+          if (!free && s.bars.length >= MAXB) return ctx.toast('Up to 5 bars');
+          ctx.act(() => { const x = free || def.newBar(s, nm); x.label = nm; ctx.sel = null; });
           return ctx.toast(free ? `The bar is ${nm}` : `A bar for ${nm}`);
         }
         if (b.dataset.sn) {
-          const v = round(num(b.dataset.sn), 6), L = ctx.last, bb = L && Date.now() - L.t < 20000 ? def.bar(s, L.bid) : null;
-          if (bb && (L.kind !== 'seg' || bb.segs[L.i]) && (L.kind !== 'gap' || bb.gap) && (L.kind !== 'brace' || bb.brace)) {
-            ctx.act(() => def.setVal(s, bb, L.kind, L.i, v)); ctx.last = null; return ctx.toast(`${b.dataset.sn} is in the model`);
-          }
+          const v = round(num(b.dataset.sn), 6);
+          if (P && P.kind !== 'lab') { ctx.act(() => { def.setVal(s, P.b, P.kind, P.i, v); ctx.sel = { k: P.k }; }); return ctx.toast(`${b.dataset.sn} is in the model`); }
           const lit = new Set(); s.bars.forEach(x => { x.segs.forEach((sg, i) => { if (key(sg.v) === key(v)) lit.add('b' + x.id + 's' + i); }); if (x.gap && key(x.gap.v) === key(v)) lit.add('b' + x.id + 'g'); });
           ctx.lit = lit; ctx.draw(); setTimeout(() => { ctx.lit = null; ctx.draw(); }, 1600);
           return ctx.toast(lit.size ? `${b.dataset.sn} is lit up in the model` : `Tap a part, then tap ${b.dataset.sn} to put it in`);
@@ -413,7 +464,7 @@
       });
       // stretch a bar by its right end (equal parts stay equal)
       PA.drag(ctx, '[data-end]', {
-        start: el => { const s = s0(), b = def.bar(s, +el.dataset.end); if (!b) return null; const L = layout(s.bars, 24); return { b, u: L.u, x0: L.rows.find(r => r.b === b).end, t0: total(b), saved: false }; },
+        start: el => { const s = s0(), b = def.bar(s, +el.dataset.end); if (!b) return null; const L = layout(s.bars, Y0); return { b, u: L.u, x0: L.rows.find(r => r.b === b).end, t0: total(b), saved: false }; },
         move: (st, p) => {
           const s = s0(), b = def.bar(s, st.b.id); if (!b) return;
           let t = Math.max(st.t0 * 0.08, st.t0 + (p[0] - st.x0) / st.u);
@@ -428,7 +479,7 @@
       // drag from the tray: a new bar, a brace onto a bar, a "?" onto a part
       W1.gestures(ctx, {
         noRing: () => true,
-        grab: el => { const t = el.closest && el.closest('[data-tray]'); return t ? t.dataset.tray : null; },
+        grab: el => { const t = el.closest && el.closest('[data-tray]:not([data-tray="chk"])'); return t ? t.dataset.tray : null; },
         over: (ref, p) => {
           const h = def.hit(s0(), p);
           if (ref === 'bar') return { text: s0().bars.length >= MAXB ? 'Up to 5 bars' : 'A new bar', go: s0().bars.length < MAXB && (h.kind !== 'space' || h.inWork) };
@@ -444,23 +495,23 @@
       });
     },
     trayC(ctx, k) { return elC(ctx, `[data-tray="${k}"]`); },
-    segC(ctx, j, i) { const s = ctx.s, L = layout(s.bars, 24), r = L.rows[clamp(j, 0, L.rows.length - 1)]; if (!r) return null; const q = r.segs[clamp(i, 0, r.segs.length - 1)]; return P2S(ctx, q[0] + q[2] / 2, q[1] + q[3] / 2); },
-    endC(ctx, j) { const s = ctx.s, L = layout(s.bars, 24), r = L.rows[clamp(j, 0, L.rows.length - 1)]; return r ? P2S(ctx, r.end, r.y + BH / 2) : null; },
+    segC(ctx, j, i) { const s = ctx.s, L = layout(s.bars, Y0), r = L.rows[clamp(j, 0, L.rows.length - 1)]; if (!r) return null; const q = r.segs[clamp(i, 0, r.segs.length - 1)]; return P2S(ctx, q[0] + q[2] / 2, q[1] + q[3] / 2); },
+    endC(ctx, j) { const s = ctx.s, L = layout(s.bars, Y0), r = L.rows[clamp(j, 0, L.rows.length - 1)]; return r ? P2S(ctx, r.end, r.y + BH / 2) : null; },
     help: [
-      { demo: 'drag', say: 'Drag a new bar from the tray up to the bars. Or tap a name in the story.', show: ctx => { const a = def.trayC(ctx, 'bar'); return { pts: a ? [a, [a[0] + 20, a[1] - 60], [a[0] + 40, a[1] - 130]] : [elC(ctx, '.wy-f button')] }; } },
+      { demo: 'tap', say: 'Tap New bar in the tray, or drag it up. Or tap a name in the story.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'bar') || elC(ctx, '.wy-f button')] }) },
       { demo: 'drag', say: 'Drag the right end of a bar to make it longer or shorter.', show: ctx => { const a = def.endC(ctx, 0) || def.trayC(ctx, 'bar'); return { pts: [a, [a[0] + 60, a[1]], [a[0] + 110, a[1]]] }; } },
-      { demo: 'tap', say: 'Tap a part, then tap a number in the story to put it in.', show: ctx => ({ tap: true, pts: [def.segC(ctx, 0, 0) || def.trayC(ctx, 'bar')] }) },
-      { demo: 'split', say: 'Tap a part, then Split into equal parts.', show: ctx => ({ tap: true, pts: [def.segC(ctx, 0, 0) || def.trayC(ctx, 'bar')] }) },
-      { demo: 'drag', say: 'Drag the ? onto the part we want to find. Drag the brace under a bar for its total.', show: ctx => { const a = def.trayC(ctx, 'q'), b = def.segC(ctx, 0, 0) || [a[0], a[1] - 120]; return { pts: [a, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], b] }; } },
-      { demo: 'tap', say: 'Tap Check. It ticks what matches and asks you one question.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-bb="chk"]') || def.trayC(ctx, 'bar')] }) },
+      { demo: 'tap', say: 'Tap a part, then tap a number in the story to put it in. Or use − and + under the picture.', show: ctx => ({ tap: true, pts: [def.segC(ctx, 0, 0) || def.trayC(ctx, 'bar')] }) },
+      { demo: 'split', say: 'Tap a part, then Parts + to split the bar into equal parts.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="parts"][data-cd="1"]') || def.segC(ctx, 0, 0) || def.trayC(ctx, 'bar')] }) },
+      { demo: 'tap', say: 'Tap a part, then tap the ? in the tray to show what we want to find. Total puts a brace under the bar.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'q')] }) },
+      { demo: 'tap', say: 'Tap Check in the tray. It ticks what matches and asks you one question.', show: ctx => ({ tap: true, pts: [def.trayC(ctx, 'chk') || def.trayC(ctx, 'bar')] }) },
     ],
     tips: ['Read the story twice: "Who is in it? Who has more?" Tap the names to make the bars, then size them before any numbers.',
       'Keyword traps: "more" does not always mean add. The longer bar shows who has more.',
-      'Use Check, not a red cross: it asks one question about the first difference. Show model builds the right model under the class\'s one.',
+      'Use Check, not a red cross: it asks one question about the first difference. The gear shows the problem\'s model under the class\'s one.',
       'Two-step problems: build the first step, check it, then add a bar for the second step.'],
     coach: [
-      { at: ctx => { const r = (ctx.win || ctx.root).querySelector('[data-tray="bar"] rect'); return r ? r.getBoundingClientRect() : null; }, say: 'Drag a new bar up, or tap a name in the story.', side: 'above' },
-      { at: ctx => { const r = (ctx.win || ctx.root).querySelector('[data-tray="q"] rect'); return r ? r.getBoundingClientRect() : null; }, say: 'Drag the ? onto the part we want to find.', side: 'above' },
+      { at: ctx => { const r = (ctx.win || ctx.root).querySelector('[data-tray="bar"] rect'); return r ? r.getBoundingClientRect() : null; }, say: 'Tap New bar, or tap a name in the story.', side: 'above' },
+      { at: ctx => { const r = (ctx.win || ctx.root).querySelector('[data-tray="q"] rect'); return r ? r.getBoundingClientRect() : null; }, say: 'Tap a part, then tap the ? to put it there.', side: 'above' },
       HELPBTN],
     check, equation, target, layout, init,
   };

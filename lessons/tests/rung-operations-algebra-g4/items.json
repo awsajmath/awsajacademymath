@@ -1,0 +1,456 @@
+{
+ "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "unit": "RUNG.operations-algebra.G4",
+ "name": "Operations and Algebra",
+ "grade": "G4",
+ "strand": "Operations and Algebra",
+ "slug": "rung-operations-algebra-g4",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention pathway rung",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+     "title": "Follow a given rule to extend a number pattern",
+     "week": "W32",
+     "codes": [
+      "4.OA.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Divide_and_interpret_the_remainder",
+     "title": "Multi-step word problems: divide and interpret the remainder",
+     "week": "W32",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 8,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Follow_a_given_rule_to_extend_a_number_pattern as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.operations-algebra.G4 Rung post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "rung-operations-algebra-g4/rung-pre.pdf",
+     "key": "rung-operations-algebra-g4/rung-pre-key.pdf",
+     "pages": 2,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Start at 9. Add 6 each time.",
+       "form_prompt": "Start at 9. Add 6 each time.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "15, 21, 27, 33",
+       "accept": [
+        "15, 21, 27, 33"
+       ],
+       "paper_answer": "15, 21, 27, 33",
+       "answer_full": "15, 21, 27, 33",
+       "points": 1,
+       "help": "Say: \"Start at 9. Add 6 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 9. Add 6 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "week": "W32",
+        "problem": "Exit ticket 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Find the rule. Write the next number.",
+       "form_prompt": "Find the rule. Write the next number. The rule is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "Subtract 4",
+       "answer_full": "Subtract 4. 34",
+       "points": 1,
+       "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The rule is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "week": "W32",
+        "problem": "Exit ticket 2",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "22 eggs. A box holds 6. How many full boxes?",
+       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22 ÷ 6 = 3 r 4",
+       "accept": [
+        "22 ÷ 6 = 3 r 4"
+       ],
+       "paper_answer": "22 ÷ 6 = 3 r 4",
+       "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
+       "points": 1,
+       "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "week": "W32",
+        "problem": "You Do 1",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "17 children. A tent sleeps 3. How many tents are needed?",
+       "form_prompt": "17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "17 ÷ 3 = 5 r 2",
+       "accept": [
+        "17 ÷ 3 = 5 r 2"
+       ],
+       "paper_answer": "17 ÷ 3 = 5 r 2",
+       "answer_full": "17 ÷ 3 = 5 r 2. Round up: 6 tents.",
+       "points": 1,
+       "help": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "17 ÷ 3 = ___ Round up Drop it The answer Share it Answer: ___ tents",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "rung-operations-algebra-g4/rung-post.pdf",
+     "key": "rung-operations-algebra-g4/rung-post-key.pdf",
+     "pages": 1,
+     "minutes": 4,
+     "items": [
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Start at 5. Add 5 each time.",
+       "form_prompt": "Start at 5. Add 5 each time.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "15, 20, 25",
+       "accept": [
+        "15, 20, 25"
+       ],
+       "paper_answer": "15, 20, 25",
+       "answer_full": "15, 20, 25",
+       "points": 1,
+       "help": "Say: \"Start at 5. Add 5 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 5. Add 5 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-1.png",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "week": "W32",
+        "problem": "You Do 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.C.5",
+       "prompt": "Start at 12. Add 2 each time.",
+       "form_prompt": "Start at 12. Add 2 each time.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "14, 16, 18, 20",
+       "accept": [
+        "14, 16, 18, 20"
+       ],
+       "paper_answer": "14, 16, 18, 20",
+       "answer_full": "14, 16, 18, 20",
+       "points": 1,
+       "help": "Say: \"Start at 12. Add 2 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Start at 12. Add 2 each time.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-2.png",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "week": "W32",
+        "problem": "You Do 3",
+        "helper": "P"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "4 children share 25 pencils. How many are left over?",
+       "form_prompt": "4 children share 25 pencils. How many are left over? 25 ÷ 4 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ left over Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "25 ÷ 4 = 6 r 1",
+       "accept": [
+        "25 ÷ 4 = 6 r 1"
+       ],
+       "paper_answer": "25 ÷ 4 = 6 r 1",
+       "answer_full": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil.",
+       "points": 1,
+       "help": "Say: \"4 children share 25 pencils. How many are left over?\" Point to the picture. Read the answer line: \"25 ÷ 4 = blank Round up Drop it The answer Share it Answer: blank left over\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4 children share 25 pencils. How many are left over?\" Point to the picture. Read the answer line: \"25 ÷ 4 = blank Round up Drop it The answer Share it Answer: blank left over\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "25 ÷ 4 = ___ Round up Drop it The answer Share it Answer: ___ left over",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-3.png",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "week": "W32",
+        "problem": "You Do 3",
+        "helper": "groups"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "RUNG_operations-algebra_G4-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "51 people come to a party. A table seats 6. How many tables are needed?",
+       "form_prompt": "51 people come to a party. A table seats 6. How many tables are needed? 51 ÷ 6 = (a) ___ Answer: (b) ___ tables Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "51 ÷ 6 = 8 r 3",
+       "accept": [
+        "51 ÷ 6 = 8 r 3"
+       ],
+       "paper_answer": "51 ÷ 6 = 8 r 3",
+       "answer_full": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
+       "points": 1,
+       "help": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\" Read the answer line: \"51 ÷ 6 = blank Answer: blank tables\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"51 people come to a party. A table seats 6. How many tables are needed?\" Read the answer line: \"51 ÷ 6 = blank Answer: blank tables\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "51 ÷ 6 = ___ Answer: ___ tables",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/rung-operations-algebra-g4/paper/RUNG_operations-algebra_G4-rung-post-4.png",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "week": "W32",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "operations-algebra",
+ "rung": "G4",
+ "critical_steps": [
+  {
+   "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+   "title": "Follow a given rule to extend a number pattern",
+   "ccss": "4.OA.C.5",
+   "critical": false,
+   "connection": true,
+   "lessons": [
+    "G4_Follow_a_given_rule_to_extend_a_number_pattern"
+   ]
+  },
+  {
+   "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+   "title": "Multi-step word problems: divide and interpret the remainder",
+   "ccss": "4.OA.A.3",
+   "critical": true,
+   "connection": false,
+   "lessons": [
+    "G4_Divide_and_interpret_the_remainder"
+   ]
+  }
+ ],
+ "left_out": []
+}

@@ -3,8 +3,8 @@
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items
    (handoff/assessment-player/PAPER_ITEM_FORMAT.md), writes the slides and window.LESSON in the lesson format, then
    loads the lesson player (player.js, nav.js; A+ is the default layout as in every lesson).
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre.pdf        the paper (items.json in the same folder)
-     lessons/paper/?pdf=lessons/tests/g5-algebra/standard-pre-key.pdf    its key (the key view)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre.pdf        the paper (items.json in the same folder)
+     lessons/paper/?pdf=lessons/tests/g5-operations-and-algebra/standard-pre-key.pdf    its key (the key view)
      lessons/paper/?src=<file.json>&form=standard/pre[&view=key]
    Student view: no answer is ever written into the page or window.LESSON (only fields the format marks for all are
    copied). Key view: the Answer button shows the answer one step at a time (Show answer), then hides it.
@@ -66,6 +66,51 @@
     const sub = [d.kind === 'rung' ? 'Intervention rung' : d.unit, words(F.version || ''), F.minutes ? F.minutes + ' minutes' : ''].filter(Boolean).join(' · ');
     return { kind, title, sub, grade: d.grade || '', minutes: F.minutes, teacher: {} };
   }
+
+  /* the fluency level switch (Tim, 4 Dec, "Fluency level switch"): Easier, Same, Harder for a warm-up's or homework's
+     fluency row only. Each press moves one more level on the grade's ladder (paper.fluency = {ladder, level}; ladder:
+     awsaj-fluency/1, levels[].items); Same goes back to the lesson's own level. Remembered on this device for the grade
+     and class (&class=, else "my class"). The row's items are swapped for as many from that level, in a fixed order for
+     this paper; nothing else on the page changes, and the page is fitted again. */
+  const FKEY = g => 'awsajFluency:' + g + ':' + (Q.get('class') || 'my class');
+  const fOffset = g => { try { return parseInt(localStorage.getItem(FKEY(g)) || '0', 10) || 0; } catch (e) { return 0; } };
+  // the grade's ladder: paper.fluency.ladder, else lessons/papers/fluency/<grade>.json (warmups-all, awsaj-fluency/1) for a
+  // warm-up or homework with a fluency row
+  function ladderUrl(F) {
+    const g = F.generic; if (!g || !F.items.some(it => it.fluency)) return '';
+    if (g.fluency && g.fluency.ladder) return g.fluency.ladder;
+    return /^(PK|K|G[1-5])$/i.test(g.grade || '') && /warm|home/i.test(g.kind || g.title || '') ? 'lessons/papers/fluency/' + String(g.grade).toUpperCase() + '.json' : '';
+  }
+  function applyFluency(F, ladder) {
+    const P = F.generic || {}; if (!ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
+    const max = ladder.levels.length, slug = (String(P.lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1];
+    // the lesson's own level: paper.fluency.level, else the ladder's lessons map, else from the paper's fluency week
+    const own = (P.fluency && +P.fluency.level) || (ladder.lessons && slug && +ladder.lessons[slug]) || (P.fluency_week && Math.ceil(P.fluency_week / 2)) || 0;
+    if (!own) return null;
+    const g = String(ladder.grade || P.grade || ''), base = Math.max(1, Math.min(max, own));
+    const lv = Math.max(1, Math.min(max, base + fOffset(g))), L = ladder.levels[lv - 1] || {};
+    const info = { grade: g, base, level: lv, max, name: L.name || '' };
+    const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
+    // Support keeps the Support pool (its pictures and number ranges)
+    const src = /support/i.test(P.level || '') && (L.items_support || []).length ? L.items_support : L.items || [];
+    if (lv === base || !row.length || !src.length) return info;
+    // a fixed order for this paper (a small seeded shuffle), then as many as the row has
+    let seed = [...String(F.generic.title || '') + String(F.generic.subtitle || '') + lv].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+    const pool = src.slice(); for (let i = pool.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) >>> 0; const j = seed % (i + 1); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    row.forEach((ix, k) => { const old = F.items[ix], nw = pool[k % pool.length];
+      F.items[ix] = Object.assign({}, nw, { n: old.n, id: (old.id || 'f') + '-L' + lv, _sec: old._sec, _col: old._col, fluency: nw.fluency || { stage: L.stages && L.stages[0] } }); });
+    return info;
+  }
+  const fluencyBar = (info, print, small) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}${small ? ' pp-flu-s' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
+    `<span>${small ? `Level ${info.level}` : `<b>Fluency row</b> level ${info.level} of ${info.max}`}${small ? '' : info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
+    `<button type="button" data-flu="-1"${info.level <= 1 ? ' disabled' : ''}>Easier</button><button type="button" data-flu="0"${info.level === info.base ? ' disabled' : ''}>Same</button>` +
+    `<button type="button" data-flu="1"${info.level >= info.max ? ' disabled' : ''}>Harder</button></div>`;
+  // a press: one more level (from where it is now), or back to the lesson's level; then the page is built and fitted again
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-flu]'); if (!b) return;
+    const bar = b.closest('.pp-flu'), g = bar.dataset.grade, step = +b.dataset.flu, base = +bar.dataset.base, max = +bar.dataset.max;
+    const now = +bar.dataset.level, next = step ? Math.max(1, Math.min(max, now + step)) : base;
+    try { localStorage.setItem(FKEY(g), String(next - base)); } catch (x) { }
+    e.preventDefault(); e.stopPropagation(); location.reload(); }, true);
 
   /* ---------------------------------------------------------------- 1b. the paper's own question, laid out for the slide
      The cut-outs are portrait cards, small on a 16:9 slide. When the paper has its HTML twin (standard-pre.html, A.html,
@@ -446,7 +491,7 @@
       return { key: pt.key, name: pt.name, slides: pt.slides, level: cur || lv[0], levels: L, url: L[cur || lv[0]], current: !!cur };
     }));
   }
-  function build(d, F, isKey, srcPath, cells, nav) {
+  function build(d, F, isKey, srcPath, cells, nav, flu) {
     const A = about(d, F, isKey), K = kindOf(A.kind), col = K.col;
     const T = Object.assign({}, K, A.teacher || {});
     curGrade = String(A.grade || d.grade || (d.grades && d.grades.length === 1 ? d.grades[0] : '')).toUpperCase();
@@ -459,7 +504,7 @@
     stage.push(`<section data-sec="Title"><div class="titlebox long" style="background:${col}">${esc(A.title)}</div>` +
       `<div class="ican">${esc(items.length + ' questions' + (A.minutes ? ' · about ' + A.minutes + ' minutes' : ''))}</div>` +
       `<div class="pp-view ${isKey ? 'pp-vkey' : ''}">${isKey ? 'Key: for the teacher' : 'Student view: no answers'}</div>` +
-      `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div></section>`);
+      `<div class="meta">${esc([gname(grade), A.sub].filter(Boolean).join(' · '))}</div>${fluencyBar(flu)}</section>`);
     const launch = `<h4>Introduce</h4><p>${esc('This ' + K.name + ' has ' + items.length + ' questions.')}</p><h4>Teacher words</h4>${ul(T.launch)}<h4>The routine</h4>${ul(T.routine)}` +
       `<h4>No writing access</h4><p>${esc(T.access)}</p>` + (isKey ? `<h4>Going over the answers</h4><p>${esc(T.going_over)}</p><h4>What to do next</h4>${ul(T.next)}` : '');
     notes.push(list(T.launch).concat(list(T.routine)).map(esc).join('<br>'));
@@ -472,7 +517,7 @@
       // a cut-out loads from GitHub (RAW_BASE); on a copy where it is not on main yet, the site's own file
       const cs = cutSrc(o.image), img = o.image ? `<img src="${esc(cs)}"${cs !== site(o.image) ? ` data-raw="${esc(cs)}" data-local="${esc(site(o.image))}" onerror="if(this.dataset.local){this.src=this.dataset.local;this.removeAttribute('data-local')}"` : ''} alt="${esc('Question ' + o.n + ': ' + o.prompt)}">` : '';
       const vis = o.parts || !o.image ? card(o) : `<div class="pp-pic vis">${img}</div>`;
-      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small></div>` +
+      stage.push(`<section data-sec="Question" data-q="${k}" data-id="${esc(o.id)}" class="pp-q${isKey ? ' pp-haskey' : ''}"><div class="bar" style="background:${c}"><span>${esc(lab)}</span><small>${esc(A.title)} · ${i + 1} of ${items.length}</small>${F.items[i].fluency ? fluencyBar(flu, false, true) : ''}</div>` +
         `<div class="pp-body">${vis}${isKey ? keyBlock(o) : ''}</div></section>`);
       const g = guideFor(o, T, isKey, lab);
       GS.push(g); GI.push(''); GP[k] = { label: lab, sec: 'Question', html: g, intro: o.prompt };
@@ -519,6 +564,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .ptools{font:16px Lexend,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;padding:10px}
+.ptools .pp-flu{display:flex;align-items:center;gap:8px;margin-left:12px}.ptools .pp-flu button{background:#fff;color:#0F7C7A}.ptools .pp-flu button:disabled{opacity:.4;cursor:default}
 .ptools button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #0F7C7A;background:#0F7C7A;color:#fff;cursor:pointer}
 .page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 9mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
 @media print{html,body{background:#fff}.ptools{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}}
@@ -581,7 +627,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .pans div{transform:rotate(180deg);text-align:center;line-height:1.45}.pans b{margin-right:1.5mm}.pans span{white-space:nowrap}
 .pkey .pp-choices li.pp-right b{background:#C62828;border-color:#C62828;color:#fff}`;
 
-  function printPage(d, F, isKey) {
+  function printPage(d, F, isKey, flu) {
     const A = about(d, F, isKey), G = F.generic || {};
     const g = String(A.grade || d.grade || '').toUpperCase(), dw = DIGIT_MM[g] || 12, young = /^(PK|K)$/.test(g);
     curGrade = g;
@@ -616,7 +662,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
     document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '');
-    document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span></div>` +
+    document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span>${fluencyBar(flu, true)}</div>` +
       `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div></div>`;
     fitPrint();
     window.addEventListener('load', fitPrint);
@@ -842,7 +888,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     catch (e) { return fail('The paper\'s questions were not found (' + src + ').'); }
     const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
     if (!F || !F.items.length) return fail('This paper has no questions yet.');
-    printPage(d, F, isKey);
+    let flu = null;
+    if (ladderUrl(F)) { try { const x = new XMLHttpRequest(); x.open('GET', site(ladderUrl(F)), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
+    printPage(d, F, isKey, flu);
     return;
   }
   (async function main() {
@@ -864,7 +912,9 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     if (!F.items.length) return fail('This paper has no questions yet.');
     const cells = F.generic ? null : await paperCells(F, F.items.length, isKey);
     const nav = F.generic ? await partsNav(d, src, isKey) : null;
-    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav);
+    let flu = null;
+    if (ladderUrl(F)) { try { flu = applyFluency(F, await getJSON(site(ladderUrl(F)))); } catch (e) { flu = null; } }
+    const html = build(d, F, isKey, src.replace(/^\/+/, ''), cells, nav, flu);
     document.open(); document.write(html); document.close();
   })();
 })();

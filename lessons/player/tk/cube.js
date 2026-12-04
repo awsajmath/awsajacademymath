@@ -1,55 +1,99 @@
 /* Kit tool: cube (Unit cubes / cube towers) and its preset cubes. Keys and set-up keys as before:
    { k: 'cube', towers: [6, 4] } or { k: 'cube', n | count: 5 } (one tower), { k: 'cubes', towers: [5, 3] }. A tower of 0 keeps its
-   place. With no set-up: one cube. The old tool put the cubes on the slide as pieces; here they snap into towers on a mat.
-   Each tower starts in its own colour and a cube keeps its colour when it moves.
-   Gestures: drag a cube (it takes the cubes above it) onto another tower, onto the dashed place (a new tower) or off the mat
-   (take away); tap a cube -> bubble (break the tower here, add a cube on top, colour, take it away); tap a tower's count ->
-   bubble (add / take a cube, colour the tower, take the tower away); ring cubes -> group bubble (join into one tower, colour, take away). */
+   place; a tower "?" (with answer) is that many cubes, its count hidden. With no set-up: one cube. The cubes snap into towers
+   on a mat. Each tower starts in its own color and a cube keeps its color when it moves.
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a cube = pick it (its tower's − / + and Break here show
+   under the picture; tap it again = let go); tap a tower's count = show it or hide it ("?"); tap the dashed place = a new
+   tower of 1 cube. Drag a cube (it takes the cubes above it) onto another tower, onto the dashed place (a new tower) or off
+   the mat (take away); draw a ring round cubes = join them into 1 tower. Under the picture: the picked tower's cubes − / +
+   (one tower: Cubes − / +, always there), Break here (a cube picked). Readings: Difference (2 towers) and Total, "?" until
+   tapped. Behind the gear: Towers − / +, Join every tower into 1, Take the empty towers away. Show steps: count each tower, add them, the difference. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W2 = window.AwsajW2; if (!TK || !W1 || !W2) return;
-  const { clamp, int, NS, P2S, R2S, elC, ellipse, HELPBTN, pt, size } = TK.util;
+  const { clamp, int, num, NS, P2S, R2S, elC, ellipse, HELPBTN, size } = TK.util;
   const Q = 56, GAP = 46, X0 = 24, TOP = 24, LAB = 70, MAXH = 30;
   const TCOL = ['#3b7dd8', '#e5484d', '#2fb36b', '#f5c518', '#f28c28', '#9b59b6', '#ec7fb0', '#9c6b3f'];
   const cnt = s => s.tw.reduce((a, t) => a + t.length, 0);
+  const isQ = v => typeof v === 'string' && v.trim() === '?';
   function geo(s) {
-    const T = s.tw.length, hi = Math.max(5, ...s.tw.map(t => t.length)) + 1, W = X0 * 2 + (T + 1) * (Q + GAP), H = TOP + hi * Q + LAB;
+    const T = s.tw.length, hi = Math.max(4, ...s.tw.map(t => t.length)) + 1, W = X0 * 2 + (T + 1) * (Q + GAP), H = TOP + hi * Q + LAB;
     const base = TOP + hi * Q, tx = i => X0 + i * (Q + GAP) + GAP / 2;
     return { T, W: Math.max(W, 520), H, base, tx, at: (i, j) => [tx(i), base - (j + 1) * Q] };
   }
   const where = (ctx, p) => { const s = ctx.s, G = geo(s); if (p[0] < 0 || p[1] < 0 || p[0] > G.W || p[1] > G.H) return -2; for (let i = 0; i <= G.T; i++) { const x = G.tx(i); if (p[0] >= x - GAP / 2 && p[0] < x + Q + GAP / 2) return i; } return -2; };
+  // the key of a tower's count: one tower = the "How many?" (n), else t0, t1 ...
+  const tk = (s, i) => s.tw.length === 1 ? 'n' : 't' + i;
   const def = {
     key: 'cube', aliases: ['cubes'], title: 'Cubes', icon: '🧊', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-cube',
     titleFor: k => k === 'cubes' ? 'Cube towers' : 'Cubes',
     winW: (ctx, AW) => Math.min(AW * 0.55, Math.max(640, geo(ctx.s).W * 0.85 + 60)),
     init(cfg) {
-      let tw = W2.list(cfg.towers).map(x => clamp(int(x, 0), 0, MAXH));
+      const raw = W2.list(cfg.towers), ans = num(cfg.answer, NaN), hide = new Set((Array.isArray(cfg.hide) ? cfg.hide : []).map(Number));
+      let tw = raw.map((x, i) => { if (isQ(x)) { hide.add(i); return Number.isFinite(ans) ? clamp(Math.round(ans), 0, MAXH) : 0; } return clamp(int(x, 0), 0, MAXH); });
       if (!tw.length) { const n = int(cfg.n != null ? cfg.n : cfg.count, 0); tw = [n > 0 ? clamp(n, 1, MAXH) : 1]; }
       tw = tw.slice(0, 10); let id = 0;
       const s = { tw: tw.map((h, i) => Array.from({ length: h }, () => ({ id: id++, b: i % TCOL.length }))), nid: id };
-      s.rev = Object.assign({ T: true }, Object.fromEntries(Array.from({ length: 10 }, (x, i) => ['t' + i, true])));   // the towers' own counts show; the total (and a single tower's count) is ?
+      // the towers' own counts show (not a hidden one); the total, the difference and a single tower's count are "?"
+      s.rev = Object.fromEntries(Array.from({ length: 10 }, (x, i) => ['t' + i, !hide.has(i)]));
       return s;
     },
     fix(ctx) { const s = ctx.s; if (!Array.isArray(s.tw) || !s.tw.length) s.tw = [[]]; s.nid = Math.max(s.nid || 0, ...s.tw.flat().map(c => c.id + 1), 0); },
+    // the towers' counts are on the picture and the Towers stepper: only the difference and the total are readings
     read(ctx) {
       const s = ctx.s, T = s.tw.length, out = [];
-      if (T === 1) return [{ k: 'n', label: 'How many cubes?', val: String(cnt(s)), big: true }];
-      if (T <= 3) s.tw.forEach((t, i) => out.push({ k: 't' + i, label: 'Tower ' + (i + 1), val: String(t.length) }));
-      else out.push({ k: 'T', label: 'Towers', val: String(T), small: true });
-      if (T === 2) out.push({ k: 'd', label: 'Difference', val: String(Math.abs(s.tw[0].length - s.tw[1].length)), small: true });
+      if (T === 1) return out;
+      if (T === 2) out.push({ k: 'd', label: 'Difference', val: String(Math.abs(s.tw[0].length - s.tw[1].length)) });
       out.push({ k: 'n', label: 'Total', val: String(cnt(s)), big: true });
       return out;
     },
-    edit: Object.assign({ n: ctx => ctx.s.tw.length === 1 ? def.towerEd(ctx, 0) : null },
-      ...[0, 1, 2].map(i => ({ ['t' + i]: ctx => def.towerEd(ctx, i) }))),
-    towerEd: (ctx, i) => ({ title: `How many cubes in tower ${i + 1}? (0 to ${MAXH})`, value: ctx.s.tw[i].length, ok: v => Number.isInteger(v) && v >= 0 && v <= MAXH ? def.setH(ctx.s, i, v) : false }),
-    setH(s, i, v) { const t = s.tw[i]; while (t.length < v) t.push({ id: s.nid++, b: i % TCOL.length }); while (t.length > v) delete s.col[t.pop().id]; },
+    // what the model shows (tools_touch_test): each tower's count on show, the total and difference on show
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      s.tw.forEach((t, i) => { if (ctx.shown(tk(s, i))) out.push(String(t.length)); });
+      if (s.tw.length > 1 && ctx.shown('n')) out.push(String(cnt(s)));
+      if (s.tw.length === 2 && ctx.shown('d')) out.push(String(Math.abs(s.tw[0].length - s.tw[1].length)));
+      return out;
+    },
+    // a tower whose count is the problem's answer (not a number it gives) shows "?" over it
+    hideAnswer(cfg, A) {
+      const tw = W2.list(cfg.towers); if (tw.length < 2) return cfg;
+      const h = tw.map((x, i) => !isQ(x) && A.hit(int(x, -1)) ? i : -1).filter(i => i >= 0);
+      if (h.length) cfg.hide = h;
+      return cfg;
+    },
+    // Show steps: count each tower, then the total (and the difference of 2 towers)
+    steps(ctx) {
+      const s = ctx.s, h = s.tw.map(t => t.length), T = h.length, out = [];
+      if (T === 1) { const l = []; for (let k = 1; k <= Math.min(h[0], 10); k++) l.push(k); return [{ say: h[0] ? `Count the cubes: ${l.join(', ')}${h[0] > 10 ? ' …' : ''}` : 'There are no cubes', run: S => { S.rev.n = true; } }]; }
+      out.push({ say: `Count each tower: ${h.slice(0, -1).join(', ')} and ${h[T - 1]}`, run: S => { S.tw.forEach((t, i) => { S.rev['t' + i] = true; }); } });
+      out.push({ say: `${h.join(' + ')} = ${cnt(s)} cubes in all`, run: S => { S.rev.n = true; } });
+      if (T === 2) { const [a, b] = h; out.push({ say: a === b ? 'The towers are the same height: the difference is 0' : `${Math.max(a, b)} − ${Math.min(a, b)} = ${Math.abs(a - b)}: tower ${a > b ? 1 : 2} has ${Math.abs(a - b)} more`, run: S => { S.rev.d = true; } }); }
+      return out;
+    },
+    // the picked tower (ctx.sel.tower), or the only tower
+    pick(ctx) { const s = ctx.s, i = ctx.sel && ctx.sel.tower; return i != null && i < s.tw.length ? i : s.tw.length === 1 ? 0 : -1; },
+    controls(ctx) {
+      const s = ctx.s, T = s.tw.length, i = this.pick(ctx), keep = () => { ctx.sel = Object.assign({}, ctx.sel, { tower: i }); };
+      const id = ctx.sel && ctx.sel.ids && ctx.sel.ids[0], f = id != null ? this.find(s, id) : null;
+      return [
+        { t: 'step', k: 'T', label: 'Towers', val: T, min: 1, max: 10, opt: true, inc: () => this.addTower(ctx), dec: () => this.dropTower(ctx) },
+        i >= 0 ? { t: 'step', k: 'h', label: T === 1 ? 'Cubes' : `Tower ${i + 1}`, val: s.tw[i].length, html: ctx.shown(tk(s, i)) ? String(s.tw[i].length) : '?', min: 0, max: MAXH,
+          inc: () => { keep(); return this.addTop(ctx, i); }, dec: () => { keep(); if (!s.tw[i].length) return false; delete s.col[s.tw[i].pop().id]; ctx.sel = { tower: i }; } } : null,
+        f ? { t: 'btn', k: 'brk', label: 'Break the tower here', html: 'Break here', ic: 'brk', dis: f[1] === 0, why: 'This is the bottom cube: pick a cube higher up',
+          run: () => { if (this.moveUp(ctx, id, s.tw.length) === false) return false; s.rev['t' + (s.tw.length - 1)] = true; if (s.tw.length === 2) s.rev.t0 = s.rev.t0 !== false; ctx.sel = { tower: s.tw.length - 1 }; } } : null,
+        { t: 'btn', k: 'join', label: 'Join every tower into 1', ic: 'join', opt: true, dis: T < 2, why: 'There is only 1 tower', run: () => { const all = s.tw.flat(); if (all.length > MAXH) { ctx.toast(`Up to ${MAXH} cubes in a tower`); return false; } s.tw = [all]; ctx.sel = null; } },
+        { t: 'btn', k: 'tidy', label: 'Take the empty towers away', ic: 'trash', opt: true, dis: T < 2 || !s.tw.some(t => !t.length), why: 'No tower is empty', run: () => { s.tw = s.tw.filter(t => t.length); if (!s.tw.length) s.tw = [[]]; ctx.sel = null; } },
+      ];
+    },
+    setH(s, i, v) { const t = s.tw[i]; while (t.length < v) t.push({ id: s.nid++, b: t.length ? t[t.length - 1].b : i % TCOL.length }); while (t.length > v) delete s.col[t.pop().id]; },
+    addTower(ctx) { const s = ctx.s; if (s.tw.length >= 10) { ctx.toast('Up to 10 towers'); return false; } s.tw.push([{ id: s.nid++, b: s.tw.length % TCOL.length }]); s.rev['t' + (s.tw.length - 1)] = true; if (s.tw.length === 2) s.rev.t0 = s.rev.t0 !== false; ctx.sel = { tower: s.tw.length - 1 }; },
+    dropTower(ctx) { const s = ctx.s; if (s.tw.length < 2) { ctx.toast('Keep at least 1 tower'); return false; } s.tw.pop().forEach(c => delete s.col[c.id]); ctx.sel = null; },
     summary: ctx => { const s = ctx.s; return { towers: s.tw.map(t => t.length), total: cnt(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    note(ctx) { const s = ctx.s; if (s.tw.length !== 2 || !ctx.shown('d')) return ''; const [a, b] = s.tw.map(t => t.length); return a === b ? '<span class="w2-big">The towers are the same height</span>' : `<span class="w2-big">Tower ${a > b ? 1 : 2} has ${Math.abs(a - b)} more</span>`; },
     colOf: (s, c) => s.col[c.id] || TCOL[c.b % TCOL.length],
     draw(ctx) {
       const { s, v } = ctx, G = geo(s), sel = new Set(ctx.sel && ctx.sel.ids || []), ts = ctx.sel && ctx.sel.tower;
-      let g = `<rect class="w2-mat" x="4" y="4" width="${G.W - 8}" height="${G.H - 8}" rx="18"/>`;
+      let g = `<rect class="w2-mat" data-mat="1" x="4" y="4" width="${G.W - 8}" height="${G.H - 8}" rx="18"/>`;
       s.tw.forEach((t, i) => {
         const x = G.tx(i);
         g += `<line class="cu-base" x1="${x - 10}" x2="${x + Q + 10}" y1="${G.base + 3}" y2="${G.base + 3}"/>`;
@@ -58,7 +102,7 @@
           g += `<g class="cu-it${sel.has(c.id) ? ' sel' : ''}" data-cube="${c.id}"><rect class="w2-hit" x="${cx - 6}" y="${cy - 1}" width="${Q + 12}" height="${Q + 2}" rx="8"/>` +
             `<rect class="cu-c" x="${cx}" y="${cy}" width="${Q}" height="${Q}" rx="5" style="fill:${this.colOf(s, c)}"/><rect class="cu-top" x="${cx + 5}" y="${cy + 5}" width="${Q - 10}" height="9" rx="3"/><rect class="cu-side" x="${cx + Q - 11}" y="${cy + 5}" width="6" height="${Q - 10}" rx="3"/></g>`;
         });
-        const n = t.length, lab = s.tw.length > 1 ? ctx.shown('t' + i) : ctx.shown('n');
+        const n = t.length, lab = ctx.shown(tk(s, i));
         g += `<g data-tower="${i}" class="w2-q${lab ? ' on' : ''}"><rect x="${x - 6}" y="${G.base + 14}" width="${Q + 12}" height="48" rx="12"${ts === i ? ' style="stroke:var(--accent);stroke-width:5"' : ''}/>` +
           `<text x="${x + Q / 2}" y="${G.base + 39}" font-size="28" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="${lab ? 'w2-ink' : 'hs-q'}">${lab ? n : '?'}</text></g>`;
       });
@@ -81,42 +125,18 @@
     part(ctx, el) { const c = el.closest && el.closest('.wyt [data-cube]'); return c ? 'c' + c.dataset.cube : null; },
     getCol: (ctx, id) => ctx.s.col[+id.slice(1)] || null,
     setCol(ctx, id, c) { const i = +id.slice(1); if (!def.find(ctx.s, i)) return; if (c) ctx.s.col[i] = c; else delete ctx.s.col[i]; },
-    cubeActs(ctx, ref) {
-      const s = ctx.s, f = this.find(s, ref.id); if (!f) return null; const [i, j] = f; ctx.sel = { ids: [ref.id] };
-      return { title: `Cube ${j + 1} of tower ${i + 1}`, acts: [
-        { id: 'brk', ic: 'brk', label: 'Break the tower here', hint: 'Or drag this cube to the dashed place', pri: true, dis: j === 0, why: 'This is the bottom cube', run: () => this.moveUp(ctx, ref.id, s.tw.length) },
-        { id: 'add', ic: 'plus', label: 'Add a cube on top', hint: 'The tower grows by 1', run: () => this.addTop(ctx, i) },
-        W2.colAct(() => s.col[ref.id] || null, c => this.setCol(ctx, 'c' + ref.id, c), 'Color this cube'),
-        { id: 'take', ic: 'minus', label: 'Take it away', hint: 'Or drag it off the mat', close: true, run: () => this.take(ctx, [ref.id]) }] };
-    },
-    towerActs(ctx, i) {
-      const s = ctx.s; if (i >= s.tw.length) return null; const t = s.tw[i]; ctx.sel = { tower: i };
-      return { title: `Tower ${i + 1}: ${W2.plural(t.length, 'cube')}`, acts: [
-        { id: 'add', ic: 'plus', label: 'Add a cube', hint: 'On top of this tower', pri: true, dis: t.length >= MAXH, why: `Up to ${MAXH} cubes in a tower`, run: () => this.addTop(ctx, i) },
-        { id: 'sub', ic: 'minus', label: 'Take a cube', hint: 'From the top of this tower', dis: !t.length, why: 'This tower has no cubes', run: () => { delete s.col[t.pop().id]; } },
-        W2.colAct(() => t.length ? s.col[t[0].id] || null : null, c => t.forEach(x => this.setCol(ctx, 'c' + x.id, c)), 'Color every cube in this tower', 'Color the tower'),
-        { id: 'del', ic: 'trash', label: 'Take the tower away', hint: 'Takes away the tower and its cubes', dis: s.tw.length < 2, why: 'Keep at least 1 tower', close: true, run: () => { t.forEach(c => delete s.col[c.id]); s.tw.splice(i, 1); } }] };
-    },
-    groupActs(ctx, ref) {
-      const s = ctx.s; if (ref.gone) return null; ref.ids = ref.ids.filter(i => this.find(s, i)); if (!ref.ids.length) return null; ctx.sel = { ids: ref.ids };
-      return { title: `${W2.plural(ref.ids.length, 'cube')} circled`, acts: [
-        { id: 'join', ic: 'join', label: 'Join them into 1 tower', hint: 'Count them in one tower', pri: true, dis: ref.ids.length < 2, why: 'Circle 2 or more cubes', run: () => {
-          const ord = s.tw.flat().filter(c => ref.ids.includes(c.id)), to = this.find(s, ord[0].id)[0];
-          if (s.tw[to].filter(c => !ref.ids.includes(c.id)).length + ord.length > MAXH) { ctx.toast(`Up to ${MAXH} cubes in a tower`); return false; }
-          s.tw = s.tw.map(t => t.filter(c => !ref.ids.includes(c.id))); s.tw[to].push(...ord); } },
-        W2.colAct(() => s.col[ref.ids[0]] || null, c => ref.ids.forEach(i => this.setCol(ctx, 'c' + i, c)), 'Show these cubes in one color', 'Color them'),
-        { id: 'take', ic: 'minus', label: 'Take them away', hint: 'Takes away the circled cubes', close: true, run: () => { this.take(ctx, ref.ids); ref.gone = true; } }] };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a cube is picked (its tower's − / + and Break here), a count shows or hides, the dashed
+    // place makes a new tower
+    tap(ctx, el) {
       TK.closePops(); const s = ctx.s;
       const c = el.closest && el.closest('[data-cube]'), t = el.closest && el.closest('[data-tower]'), nw = el.closest && el.closest('[data-new]');
-      if (c) { const ref = { id: +c.dataset.cube }; ctx.sel = { ids: [ref.id] }; ctx.draw(); return ctx.bubble(at, () => this.cubeActs(ctx, ref)); }
-      if (t) {
-        const i = +t.dataset.tower, k = s.tw.length === 1 ? 'n' : 't' + i;
-        if (!ctx.shown(k)) { ctx.act(() => { s.rev[k] = true; }); return; }
-        ctx.sel = { tower: i }; ctx.draw(); return ctx.bubble(at, () => this.towerActs(ctx, i));
+      if (c) {
+        const id = +c.dataset.cube, f = this.find(s, id); if (!f) return;
+        ctx.sel = ctx.sel && ctx.sel.ids && ctx.sel.ids[0] === id ? null : { ids: [id], tower: f[0] }; return ctx.draw();
       }
-      if (nw) ctx.act(() => { if (s.tw.length >= 10) { ctx.toast('Up to 10 towers'); return false; } s.tw.push([{ id: s.nid++, b: s.tw.length % TCOL.length }]); s.rev['t' + (s.tw.length - 1)] = true; });
+      if (t) { const i = +t.dataset.tower, k = tk(s, i), on = ctx.shown(k); ctx.act(() => { s.rev[k] = !on; if (on) s.all = false; }); return; }
+      if (nw) return ctx.act(() => this.addTower(ctx));
+      if (ctx.sel) { ctx.sel = null; ctx.draw(); }
     },
     mount(ctx) {
       const { v } = ctx;
@@ -127,9 +147,16 @@
           v.box.querySelector('.cu-slot').classList.toggle('hi', w === s.tw.length);
           return w === -2 ? { text: n > 1 ? `Take ${n} cubes away` : 'Take it away' } : w === f[0] ? null : w === s.tw.length ? { text: 'Make a new tower', go: true } : { text: `Put ${W2.plural(n, 'cube')} on tower ${w + 1}`, go: true }; },
         drop: (ref, p) => { const s = ctx.s, f = this.find(s, ref.id), w = where(ctx, p); if (!f || w === f[0]) return ctx.draw();
+          ctx.sel = null;
           if (w === -2) return ctx.act(() => this.take(ctx, s.tw[f[0]].slice(f[1]).map(c => c.id)));
-          ctx.act(() => this.moveUp(ctx, ref.id, w)); },
-        ring: (ids, r, e) => { const ref = { ids }; ctx.sel = { ids }; ctx.draw(); ctx.bubble(pt(e), () => this.groupActs(ctx, ref)); },
+          const nw = w === s.tw.length; ctx.act(() => { if (this.moveUp(ctx, ref.id, w) === false) return false; if (nw) s.rev['t' + w] = true; }); },
+        // a ring round cubes joins them into 1 tower at once (where the first of them is)
+        ring: ids => { const s = ctx.s; ctx.sel = null; if (ids.length < 2) { ctx.toast('Draw a ring round 2 or more cubes to join them'); return ctx.draw(); }
+          ctx.act(() => {
+            const ord = s.tw.flat().filter(c => ids.includes(c.id)), to = this.find(s, ord[0].id)[0];
+            if (s.tw[to].filter(c => !ids.includes(c.id)).length + ord.length > MAXH) { ctx.toast(`Up to ${MAXH} cubes in a tower`); return false; }
+            s.tw = s.tw.map(t => t.filter(c => !ids.includes(c.id))); s.tw[to].push(...ord); ctx.toast(`${ord.length} cubes in 1 tower`);
+          }); },
         inside: r => { const s = ctx.s, G = geo(s), ids = []; s.tw.forEach((t, i) => t.forEach((c, j) => { const [x, y] = G.at(i, j), inn = W1.inRect(r, x + Q / 2, y + Q / 2); const el = v.box.querySelector(`[data-cube="${c.id}"]`); if (el) el.classList.toggle('sel', inn); if (inn) ids.push(c.id); })); return ids; },
         good: ids => ids.length > 1,
       });
@@ -138,16 +165,18 @@
     newC(ctx) { const G = geo(ctx.s); return P2S(ctx, G.tx(G.T) + Q / 2, G.base - Q * 1.5); },
     help: [
       { demo: 'drag', say: 'Drag a cube onto another tower. The cubes above it come too.', show: ctx => { const s = ctx.s, j = Math.max(0, s.tw[0].length - 1); return { pts: [def.cubeC(ctx, 0, j), s.tw.length > 1 ? def.cubeC(ctx, 1, s.tw[1].length) : def.newC(ctx)] }; } },
-      { demo: 'tap', say: 'Tap a cube to break the tower there, or color it.', show: ctx => ({ tap: true, pts: [def.cubeC(ctx, 0, Math.max(0, ctx.s.tw[0].length - 1))] }) },
+      { demo: 'tap', say: 'Tap a cube to pick it. Then use − and + under the picture, or Break here.', show: ctx => ({ tap: true, pts: [def.cubeC(ctx, 0, Math.max(0, ctx.s.tw[0].length - 1))] }) },
+      { demo: 'tap', say: 'Tap the dashed place to make a new tower.', show: ctx => ({ tap: true, pts: [def.newC(ctx)] }) },
       { demo: 'circle', say: 'Draw a ring around cubes to join them into 1 tower.', show: ctx => { const G = geo(ctx.s); return { pts: ellipse(ctx, G.tx(0) + Q * 1.2, G.base - Q * 1.5, Q * 2.2, Q * 1.8) }; } },
-      { demo: 'field', say: 'Tap a ? to see how many cubes.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]')] }) },
+      { demo: 'field', say: 'Tap a ? to see how many cubes.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="n"]') || elC(ctx, '[data-tower="0"]')] }) },
     ],
     tips: ['Ask "Which tower is taller? How many more?" Line the towers up at the bottom, then look at the difference.',
-      'Break a tower of 10 into 6 and 4 (tap a cube) to show a number bond; join them again with a ring.',
+      'Break a tower of 10 into 6 and 4 (tap a cube, then Break here) to show a number bond; join them again with a ring.',
       'Each tower starts in its own color, so a moved cube shows where it came from.',
-      'The dashed place on the right makes a new tower: drag cubes there.'],
+      'Tap the dashed place on the right for a new tower, or drag cubes there.',
+      'The gear has Towers − and +, Join every tower into 1 and Take the empty towers away.'],
     coach: [
-      { at: ctx => { const G = geo(ctx.s), j = Math.max(0, ctx.s.tw[0].length - 1), [x, y] = G.at(0, j); return R2S(ctx, x, y, Q, Q); }, say: 'Tap a cube to see what you can do.', side: 'right' },
+      { at: ctx => { const G = geo(ctx.s), j = Math.max(0, ctx.s.tw[0].length - 1), [x, y] = G.at(0, j); return R2S(ctx, x, y, Q, Q); }, say: 'Tap a cube to pick it, then use − and + under the picture.', side: 'right' },
       { at: ctx => { const G = geo(ctx.s); return R2S(ctx, G.tx(G.T), G.base - Q * 3, Q, Q * 3); }, say: 'Drag cubes here to make a new tower.', side: 'right' },
       HELPBTN],
     geo, cnt, TCOL,

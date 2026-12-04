@@ -44,7 +44,8 @@ html[data-tk-theme="dark"] .wy { --pb-edge: #c8d6e6; --pb-mat: #16201a; --pb-zon
 .wyt .pm-ln { stroke: var(--pb-edge); stroke-width: 5; pointer-events: none; }
 .wyt .pm-cup { fill: var(--pb-cup); stroke: #1d2a3a; stroke-width: 3; cursor: pointer; }
 .wyt .pm-cup-t { fill: #fff; font-weight: 700; pointer-events: none; }
-.wyt .pm-rod { fill: #9ecbe8; stroke: #1f5fa8; stroke-width: 2; }
+.wyt .pm-rod { fill: var(--b10-ten); stroke: var(--b10-ten-edge); stroke-width: 2; }
+.wyt .pm-rod.one { fill: var(--b10-one); stroke: var(--b10-one-edge); }   /* base-ten colors (Tim, 4 Dec, style A) */
 .wyt .pm-fact { fill: var(--ink); font-weight: 700; cursor: pointer; }
 .wyt .pm-fact.sel { fill: var(--accent); }
 .wy .pb-words { font-size: calc(20px * var(--z, 1)); font-weight: 700; }

@@ -27,12 +27,12 @@
    "name": "Standard pacing",
    "lessons_per_week": 4,
    "forms": {
-    "w11": {
-     "name": "Weekly quiz W11",
-     "week": 11,
-     "paper": "quiz-cpv-g3-place-value/standard-w11.json",
-     "key": "quiz-cpv-g3-place-value/standard-w11.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w11.json",
+    "w10": {
+     "name": "Weekly quiz W10",
+     "week": 10,
+     "paper": "quiz-cpv-g3-place-value/standard-w10.json",
+     "key": "quiz-cpv-g3-place-value/standard-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w10.json",
      "minutes": 10,
      "lessons": [
       {
@@ -44,6 +44,371 @@
       "fail": 0,
       "warn": 7,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W10 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "417",
+       "accept": [
+        "417"
+       ],
+       "paper_answer": "417",
+       "answer_full": "417",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "You Do 5",
+        "helper": "pv_counters"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.",
+       "form_prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "306",
+       "accept": [
+        "306"
+       ],
+       "paper_answer": "306",
+       "answer_full": "306",
+       "points": 1,
+       "help": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+       "form_prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 hundreds, 2 tens, 1 one",
+       "accept": [
+        "3 hundreds, 2 tens, 1 one"
+       ],
+       "paper_answer": "3 hundreds, 2 tens, 1 one",
+       "answer_full": "3 hundreds, 2 tens, 1 one",
+       "points": 1,
+       "help": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "310",
+       "accept": [
+        "310"
+       ],
+       "paper_answer": "3 hundreds, 1 ten, 0 ones",
+       "answer_full": "3 hundreds, 1 ten, 0 ones. 310.",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "You Do 6",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": "prior",
+        "lesson": "G2_Estimate_on_a_number_line_to_1000",
+        "from": "grade",
+        "grade": "G2"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Is 934 closer to 900 or 1,000?",
+       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "900",
+       "answer_full": "900 (halfway is 950; 934 is less than halfway)",
+       "points": 1,
+       "help": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "934 is closer to 900 / 1,000",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": "prior",
+        "lesson": "G2_Number_line_to_1000",
+        "from": "grade",
+        "grade": "G2"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "100",
+       "answer_full": "100",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Each interval is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w10-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": "prior",
+        "lesson": "G2_Number_line_to_100",
+        "from": "grade",
+        "grade": "G2"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+       "form_prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
+       "points": 1,
+       "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "Each interval is worth ___ It counts up in ___ s.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w11": {
+     "name": "Weekly quiz W11",
+     "week": 11,
+     "paper": "quiz-cpv-g3-place-value/standard-w11.json",
+     "key": "quiz-cpv-g3-place-value/standard-w11.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w11.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G3_Partition_numbers_to_1000",
+       "title": "Partition numbers to 1,000"
+      },
+      {
+       "id": "G3_Number_line_to_1000",
+       "title": "Number line to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-g3-place-value standard W11",
+        "rule": "review",
+        "msg": "only 1 review question(s)"
+       },
        {
         "level": "WARN",
         "where": "quiz-cpv-g3-place-value standard W11 1",
@@ -98,371 +463,6 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown. The number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "417",
-       "accept": [
-        "417"
-       ],
-       "paper_answer": "417",
-       "answer_full": "417",
-       "points": 1,
-       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The number is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g3-represent-numbers-to-1000/",
-        "problem": "You Do 5",
-        "helper": "pv_counters"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w11-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.",
-       "form_prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number. The number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "306",
-       "accept": [
-        "306"
-       ],
-       "paper_answer": "306",
-       "answer_full": "306",
-       "points": 1,
-       "help": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The number is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g3-represent-numbers-to-1000/",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w11-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
-       "form_prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "3 hundreds, 2 tens, 1 one",
-       "accept": [
-        "3 hundreds, 2 tens, 1 one"
-       ],
-       "paper_answer": "3 hundreds, 2 tens, 1 one",
-       "answer_full": "3 hundreds, 2 tens, 1 one",
-       "points": 1,
-       "help": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g3-represent-numbers-to-1000/",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w11-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "prompt": "Write the number shown.",
-       "form_prompt": "Write the number shown. The number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "310",
-       "accept": [
-        "310"
-       ],
-       "paper_answer": "3 hundreds, 1 ten, 0 ones",
-       "answer_full": "3 hundreds, 1 ten, 0 ones. 310.",
-       "points": 1,
-       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The number is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g3-represent-numbers-to-1000/",
-        "problem": "You Do 6",
-        "helper": "base10_hto"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w11-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 13,
-        "gap": "prior",
-        "lesson": "G2_Estimate_on_a_number_line_to_1000",
-        "from": "grade",
-        "grade": "G2"
-       },
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "prompt": "Is 934 closer to 900 or 1,000?",
-       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "900",
-       "answer_full": "900 (halfway is 950; 934 is less than halfway)",
-       "points": 1,
-       "help": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "934 is closer to 900 / 1,000",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G2_Estimate_on_a_number_line_to_1000",
-        "title": "Estimate on a number line to 1,000",
-        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w11-6",
-       "n": 6,
-       "section": "review",
-       "review_of": {
-        "week": 13,
-        "gap": "prior",
-        "lesson": "G2_Number_line_to_1000",
-        "from": "grade",
-        "grade": "G2"
-       },
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. Each interval is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "100",
-       "accept": [
-        "100"
-       ],
-       "paper_answer": "100",
-       "answer_full": "100",
-       "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Each interval is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G2_Number_line_to_1000",
-        "title": "Number line to 1,000",
-        "url": "/lessons/g2-number-line-to-1000/",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w11-7",
-       "n": 7,
-       "section": "review",
-       "review_of": {
-        "week": 13,
-        "gap": "prior",
-        "lesson": "G2_Number_line_to_100",
-        "from": "grade",
-        "grade": "G2"
-       },
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
-       "form_prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
-       "points": 1,
-       "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Point to each box as you read: \"Each interval is worth … It counts up in … s.\" Do not read out numbers that are only in the picture.",
-       "model_boxes": true,
-       "answer_line": "Each interval is worth ___ It counts up in ___ s.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G2_Number_line_to_100",
-        "title": "Number line to 100",
-        "url": "/lessons/g2-number-line-to-100/",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as an assessment question, as the lesson has it",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "w12": {
-     "name": "Weekly quiz W12",
-     "week": 12,
-     "paper": "quiz-cpv-g3-place-value/standard-w12.json",
-     "key": "quiz-cpv-g3-place-value/standard-w12.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w12.json",
-     "minutes": 10,
-     "lessons": [
-      {
-       "id": "G3_Partition_numbers_to_1000",
-       "title": "Partition numbers to 1,000"
-      },
-      {
-       "id": "G3_Number_line_to_1000",
-       "title": "Number line to 1,000"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 8,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12",
-        "rule": "review",
-        "msg": "only 1 review question(s)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W12 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ]
-     },
-     "items": [
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w12-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
        "prompt": "Write the number shown. Partition it.",
        "form_prompt": "Write the number shown. Partition it.",
        "form": "as on paper",
@@ -494,7 +494,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w12-2",
+       "id": "quiz-cpv-g3-place-value-standard-w11-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -533,7 +533,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w12-3",
+       "id": "quiz-cpv-g3-place-value-standard-w11-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -572,7 +572,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w12-4",
+       "id": "quiz-cpv-g3-place-value-standard-w11-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -611,7 +611,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w12-5",
+       "id": "quiz-cpv-g3-place-value-standard-w11-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -650,7 +650,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w12-6",
+       "id": "quiz-cpv-g3-place-value-standard-w11-6",
        "n": 6,
        "section": "week",
        "review_of": null,
@@ -689,11 +689,11 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w12-7",
+       "id": "quiz-cpv-g3-place-value-standard-w11-7",
        "n": 7,
        "section": "review",
        "review_of": {
-        "week": 11,
+        "week": 10,
         "gap": 1,
         "lesson": "G3_Represent_numbers_to_1000"
        },
@@ -733,12 +733,12 @@
       }
      ]
     },
-    "w14": {
-     "name": "Weekly quiz W14",
-     "week": 14,
-     "paper": "quiz-cpv-g3-place-value/standard-w14.json",
-     "key": "quiz-cpv-g3-place-value/standard-w14.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w14.json",
+    "w13": {
+     "name": "Weekly quiz W13",
+     "week": 13,
+     "paper": "quiz-cpv-g3-place-value/standard-w13.json",
+     "key": "quiz-cpv-g3-place-value/standard-w13.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/standard-w13.json",
      "minutes": 10,
      "lessons": [
       {
@@ -760,13 +760,13 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W14 6",
+        "where": "quiz-cpv-g3-place-value standard W13 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value standard W14 7",
+        "where": "quiz-cpv-g3-place-value standard W13 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -774,7 +774,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g3-place-value-standard-w14-1",
+       "id": "quiz-cpv-g3-place-value-standard-w13-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -820,7 +820,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w14-2",
+       "id": "quiz-cpv-g3-place-value-standard-w13-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -866,7 +866,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w14-3",
+       "id": "quiz-cpv-g3-place-value-standard-w13-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -907,7 +907,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w14-4",
+       "id": "quiz-cpv-g3-place-value-standard-w13-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -950,7 +950,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w14-5",
+       "id": "quiz-cpv-g3-place-value-standard-w13-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -993,54 +993,11 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-standard-w14-6",
+       "id": "quiz-cpv-g3-place-value-standard-w13-6",
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 2,
-        "lesson": "G3_Number_line_to_1000"
-       },
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "prompt": "Each interval is 250. Find B.",
-       "form_prompt": "Each interval is 250. Find B. B = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "250",
-       "accept": [
-        "250"
-       ],
-       "paper_answer": "B = 250",
-       "answer_full": "B = 250 (the midpoint of 0 and 500)",
-       "points": 1,
-       "help": "Say: \"Each interval is 250. Find B.\" Point to the picture. Point to each box as you read: \"B = …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each interval is 250. Find B.\" Point to the picture. Point to each box as you read: \"B = …\" Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "B = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Number_line_to_1000",
-        "title": "Number line to 1,000",
-        "url": "/lessons/g3-number-line-to-1000/",
-        "problem": "You Do 5",
-        "helper": "nline"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-standard-w14-7",
-       "n": 7,
-       "section": "review",
-       "review_of": {
-        "week": 12,
+        "week": 11,
         "gap": 2,
         "lesson": "G3_Partition_numbers_to_1000"
        },
@@ -1077,6 +1034,49 @@
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
        "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-standard-w13-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 11,
+        "gap": 2,
+        "lesson": "G3_Number_line_to_1000"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Each interval is 250. Find B.",
+       "form_prompt": "Each interval is 250. Find B. B = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "250",
+       "accept": [
+        "250"
+       ],
+       "paper_answer": "B = 250",
+       "answer_full": "B = 250 (the midpoint of 0 and 500)",
+       "points": 1,
+       "help": "Say: \"Each interval is 250. Find B.\" Point to the picture. Point to each box as you read: \"B = …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each interval is 250. Find B.\" Point to the picture. Point to each box as you read: \"B = …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "B = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "problem": "You Do 5",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
       }
      ]
     }
@@ -1086,12 +1086,12 @@
    "name": "Priority pacing",
    "lessons_per_week": 3,
    "forms": {
-    "w11": {
-     "name": "Weekly quiz W11",
-     "week": 11,
-     "paper": "quiz-cpv-g3-place-value/priority-w11.json",
-     "key": "quiz-cpv-g3-place-value/priority-w11.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w11.json",
+    "w10": {
+     "name": "Weekly quiz W10",
+     "week": 10,
+     "paper": "quiz-cpv-g3-place-value/priority-w10.json",
+     "key": "quiz-cpv-g3-place-value/priority-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w10.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1113,43 +1113,43 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 1",
+        "where": "quiz-cpv-g3-place-value priority W10 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 2",
+        "where": "quiz-cpv-g3-place-value priority W10 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 3",
+        "where": "quiz-cpv-g3-place-value priority W10 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 4",
+        "where": "quiz-cpv-g3-place-value priority W10 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 5",
+        "where": "quiz-cpv-g3-place-value priority W10 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 6",
+        "where": "quiz-cpv-g3-place-value priority W10 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W11 7",
+        "where": "quiz-cpv-g3-place-value priority W10 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1157,7 +1157,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-1",
+       "id": "quiz-cpv-g3-place-value-priority-w10-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -1196,7 +1196,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-2",
+       "id": "quiz-cpv-g3-place-value-priority-w10-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -1235,7 +1235,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-3",
+       "id": "quiz-cpv-g3-place-value-priority-w10-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -1274,7 +1274,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-4",
+       "id": "quiz-cpv-g3-place-value-priority-w10-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -1313,7 +1313,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-5",
+       "id": "quiz-cpv-g3-place-value-priority-w10-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -1352,11 +1352,11 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-6",
+       "id": "quiz-cpv-g3-place-value-priority-w10-6",
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G2_Estimate_on_a_number_line_to_1000",
         "from": "grade",
@@ -1397,11 +1397,11 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w11-7",
+       "id": "quiz-cpv-g3-place-value-priority-w10-7",
        "n": 7,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G2_Number_line_to_1000",
         "from": "grade",
@@ -1443,12 +1443,12 @@
       }
      ]
     },
-    "w13": {
-     "name": "Weekly quiz W13",
-     "week": 13,
-     "paper": "quiz-cpv-g3-place-value/priority-w13.json",
-     "key": "quiz-cpv-g3-place-value/priority-w13.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w13.json",
+    "w12": {
+     "name": "Weekly quiz W12",
+     "week": 12,
+     "paper": "quiz-cpv-g3-place-value/priority-w12.json",
+     "key": "quiz-cpv-g3-place-value/priority-w12.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w12.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1466,19 +1466,19 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W13 5",
+        "where": "quiz-cpv-g3-place-value priority W12 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W13 6",
+        "where": "quiz-cpv-g3-place-value priority W12 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W13 7",
+        "where": "quiz-cpv-g3-place-value priority W12 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1486,7 +1486,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g3-place-value-priority-w13-1",
+       "id": "quiz-cpv-g3-place-value-priority-w12-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -1532,7 +1532,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w13-2",
+       "id": "quiz-cpv-g3-place-value-priority-w12-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -1578,7 +1578,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w13-3",
+       "id": "quiz-cpv-g3-place-value-priority-w12-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -1619,7 +1619,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w13-4",
+       "id": "quiz-cpv-g3-place-value-priority-w12-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -1662,54 +1662,11 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w13-5",
+       "id": "quiz-cpv-g3-place-value-priority-w12-5",
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 11,
-        "gap": 2,
-        "lesson": "G3_Number_line_to_1000"
-       },
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "prompt": "Write the numbers the arrows point to.",
-       "form_prompt": "Write the numbers the arrows point to.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "600",
-       "accept": [
-        "600"
-       ],
-       "paper_answer": "600",
-       "answer_full": "600 · 900 (each interval is 100)",
-       "points": 1,
-       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Number_line_to_1000",
-        "title": "Number line to 1,000",
-        "url": "/lessons/g3-number-line-to-1000/",
-        "problem": "You Do 2",
-        "helper": "nline"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-priority-w13-6",
-       "n": 6,
-       "section": "review",
-       "review_of": {
-        "week": 11,
+        "week": 10,
         "gap": 2,
         "lesson": "G3_Partition_numbers_to_1000"
        },
@@ -1748,11 +1705,11 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w13-7",
-       "n": 7,
+       "id": "quiz-cpv-g3-place-value-priority-w12-6",
+       "n": 6,
        "section": "review",
        "review_of": {
-        "week": 11,
+        "week": 10,
         "gap": 2,
         "lesson": "G3_Represent_numbers_to_1000"
        },
@@ -1789,15 +1746,58 @@
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
        "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-priority-w12-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 2,
+        "lesson": "G3_Number_line_to_1000"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the numbers the arrows point to.",
+       "form_prompt": "Write the numbers the arrows point to.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600",
+       "answer_full": "600 · 900 (each interval is 100)",
+       "points": 1,
+       "help": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numbers the arrows point to.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "problem": "You Do 2",
+        "helper": "nline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
       }
      ]
     },
-    "w14": {
-     "name": "Weekly quiz W14",
-     "week": 14,
-     "paper": "quiz-cpv-g3-place-value/priority-w14.json",
-     "key": "quiz-cpv-g3-place-value/priority-w14.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w14.json",
+    "w13": {
+     "name": "Weekly quiz W13",
+     "week": 13,
+     "paper": "quiz-cpv-g3-place-value/priority-w13.json",
+     "key": "quiz-cpv-g3-place-value/priority-w13.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/priority-w13.json",
      "minutes": 10,
      "lessons": [
       {
@@ -1811,19 +1811,19 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W14 5",
+        "where": "quiz-cpv-g3-place-value priority W13 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W14 6",
+        "where": "quiz-cpv-g3-place-value priority W13 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value priority W14 7",
+        "where": "quiz-cpv-g3-place-value priority W13 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1831,7 +1831,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g3-place-value-priority-w14-1",
+       "id": "quiz-cpv-g3-place-value-priority-w13-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -1874,7 +1874,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w14-2",
+       "id": "quiz-cpv-g3-place-value-priority-w13-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -1917,7 +1917,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w14-3",
+       "id": "quiz-cpv-g3-place-value-priority-w13-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -1959,7 +1959,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w14-4",
+       "id": "quiz-cpv-g3-place-value-priority-w13-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -2002,96 +2002,53 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w14-5",
+       "id": "quiz-cpv-g3-place-value-priority-w13-5",
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": 1,
-        "lesson": "G3_Round_to_the_nearest_100"
+        "lesson": "G3_Round_to_the_nearest_10"
        },
        "ccss": [
         "3.NBT.A.1"
        ],
-       "prompt": "Round 230 to the nearest 100.",
-       "form_prompt": "Round 230 to the nearest 100. 230 rounds to ___",
+       "prompt": "Round 27 to the nearest 10.",
+       "form_prompt": "Round 27 to the nearest 10. 27 rounds to ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "200",
+       "answer": "30",
        "accept": [
-        "200"
+        "30"
        ],
-       "paper_answer": "200",
-       "answer_full": "200",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Say: \"Round 230 to the nearest 100.\" Point to the picture. Point to each box as you read: \"230 rounds to …\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Round 230 to the nearest 100.\" Point to the picture. Point to each box as you read: \"230 rounds to …\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Round 27 to the nearest 10.\" Point to the picture. Point to each box as you read: \"27 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 27 to the nearest 10.\" Point to the picture. Point to each box as you read: \"27 rounds to …\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "230 rounds to ___",
+       "answer_line": "27 rounds to ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "source_lesson": {
-        "id": "G3_Round_to_the_nearest_100",
-        "title": "Round to the nearest 100",
-        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
         "problem": "You Do 1",
-        "helper": "half"
+        "helper": "rline"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-priority-w14-6",
+       "id": "quiz-cpv-g3-place-value-priority-w13-6",
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 11,
-        "gap": 3,
-        "lesson": "G3_Partition_numbers_to_1000"
-       },
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "prompt": "Write the number shown. Partition it.",
-       "form_prompt": "Write the number shown. Partition it.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "507 = 500 + 7",
-       "accept": [
-        "507 = 500 + 7"
-       ],
-       "paper_answer": "507 = 500 + 7",
-       "answer_full": "507 = 500 + 7",
-       "points": 1,
-       "help": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Partition_numbers_to_1000",
-        "title": "Partition numbers to 1,000",
-        "url": "/lessons/g3-partition-numbers-to-1000/",
-        "problem": "You Do 7",
-        "helper": "pv_chart"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-priority-w14-7",
-       "n": 7,
-       "section": "review",
-       "review_of": {
-        "week": 11,
+        "week": 10,
         "gap": 3,
         "lesson": "G3_Represent_numbers_to_1000"
        },
@@ -2128,6 +2085,49 @@
        "how": "as in the lesson, no number to change",
        "reuse": "new: a lesson problem no assessment uses",
        "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-priority-w13-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 3,
+        "lesson": "G3_Number_line_to_1000"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Find the midpoint of 800 and 900.",
+       "form_prompt": "Find the midpoint of 800 and 900. The midpoint is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "850",
+       "accept": [
+        "850"
+       ],
+       "paper_answer": "850",
+       "answer_full": "850 (900 − 800 = 100, 100 ÷ 2 = 50, 800 + 50 = 850)",
+       "points": 1,
+       "help": "Say: \"Find the midpoint of 800 and 900.\" Point to each box as you read: \"The midpoint is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the midpoint of 800 and 900.\" Point to each box as you read: \"The midpoint is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The midpoint is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g3-number-line-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
       }
      ]
     }
@@ -2137,12 +2137,12 @@
    "name": "Essential pacing",
    "lessons_per_week": 2,
    "forms": {
-    "w11": {
-     "name": "Weekly quiz W11",
-     "week": 11,
-     "paper": "quiz-cpv-g3-place-value/essential-w11.json",
-     "key": "quiz-cpv-g3-place-value/essential-w11.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w11.json",
+    "w10": {
+     "name": "Weekly quiz W10",
+     "week": 10,
+     "paper": "quiz-cpv-g3-place-value/essential-w10.json",
+     "key": "quiz-cpv-g3-place-value/essential-w10.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w10.json",
      "minutes": 10,
      "lessons": [
       {
@@ -2160,37 +2160,37 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W11 1",
+        "where": "quiz-cpv-g3-place-value essential W10 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W11 2",
+        "where": "quiz-cpv-g3-place-value essential W10 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W11 3",
+        "where": "quiz-cpv-g3-place-value essential W10 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W11 4",
+        "where": "quiz-cpv-g3-place-value essential W10 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W11 5",
+        "where": "quiz-cpv-g3-place-value essential W10 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W11 6",
+        "where": "quiz-cpv-g3-place-value essential W10 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -2198,7 +2198,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-1",
+       "id": "quiz-cpv-g3-place-value-essential-w10-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -2237,7 +2237,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-2",
+       "id": "quiz-cpv-g3-place-value-essential-w10-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -2276,7 +2276,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-3",
+       "id": "quiz-cpv-g3-place-value-essential-w10-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -2315,7 +2315,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-4",
+       "id": "quiz-cpv-g3-place-value-essential-w10-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -2354,11 +2354,11 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-5",
+       "id": "quiz-cpv-g3-place-value-essential-w10-5",
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G2_Estimate_on_a_number_line_to_1000",
         "from": "grade",
@@ -2399,11 +2399,11 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-6",
+       "id": "quiz-cpv-g3-place-value-essential-w10-6",
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 13,
+        "week": 12,
         "gap": "prior",
         "lesson": "G2_Number_line_to_1000",
         "from": "grade",
@@ -2444,7 +2444,7 @@
        "numbers_changed": {}
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w11-7",
+       "id": "quiz-cpv-g3-place-value-essential-w10-7",
        "n": 7,
        "section": "review",
        "review_of": {
@@ -2492,12 +2492,12 @@
       }
      ]
     },
-    "w13": {
-     "name": "Weekly quiz W13",
-     "week": 13,
-     "paper": "quiz-cpv-g3-place-value/essential-w13.json",
-     "key": "quiz-cpv-g3-place-value/essential-w13.json",
-     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w13.json",
+    "w12": {
+     "name": "Weekly quiz W12",
+     "week": 12,
+     "paper": "quiz-cpv-g3-place-value/essential-w12.json",
+     "key": "quiz-cpv-g3-place-value/essential-w12.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-g3-place-value/essential-w12.json",
      "minutes": 10,
      "lessons": [
       {
@@ -2519,13 +2519,13 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W13 6",
+        "where": "quiz-cpv-g3-place-value essential W12 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-cpv-g3-place-value essential W13 7",
+        "where": "quiz-cpv-g3-place-value essential W12 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -2533,7 +2533,7 @@
      },
      "items": [
       {
-       "id": "quiz-cpv-g3-place-value-essential-w13-1",
+       "id": "quiz-cpv-g3-place-value-essential-w12-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -2579,7 +2579,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w13-2",
+       "id": "quiz-cpv-g3-place-value-essential-w12-2",
        "n": 2,
        "section": "week",
        "review_of": null,
@@ -2625,7 +2625,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w13-3",
+       "id": "quiz-cpv-g3-place-value-essential-w12-3",
        "n": 3,
        "section": "week",
        "review_of": null,
@@ -2666,7 +2666,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w13-4",
+       "id": "quiz-cpv-g3-place-value-essential-w12-4",
        "n": 4,
        "section": "week",
        "review_of": null,
@@ -2709,7 +2709,7 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w13-5",
+       "id": "quiz-cpv-g3-place-value-essential-w12-5",
        "n": 5,
        "section": "week",
        "review_of": null,
@@ -2752,54 +2752,11 @@
        }
       },
       {
-       "id": "quiz-cpv-g3-place-value-essential-w13-6",
+       "id": "quiz-cpv-g3-place-value-essential-w12-6",
        "n": 6,
        "section": "review",
        "review_of": {
-        "week": 11,
-        "gap": 2,
-        "lesson": "G3_Represent_numbers_to_1000"
-       },
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
-       "form_prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "3 hundreds, 2 tens, 1 one",
-       "accept": [
-        "3 hundreds, 2 tens, 1 one"
-       ],
-       "paper_answer": "3 hundreds, 2 tens, 1 one",
-       "answer_full": "3 hundreds, 2 tens, 1 one",
-       "points": 1,
-       "help": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "source_lesson": {
-        "id": "G3_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g3-represent-numbers-to-1000/",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
-      },
-      {
-       "id": "quiz-cpv-g3-place-value-essential-w13-7",
-       "n": 7,
-       "section": "review",
-       "review_of": {
-        "week": 11,
+        "week": 10,
         "gap": 2,
         "lesson": "G3_Partition_numbers_to_1000"
        },
@@ -2830,6 +2787,49 @@
         "id": "G3_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
         "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-g3-place-value-essential-w12-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 2,
+        "lesson": "G3_Represent_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+       "form_prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 hundreds, 2 tens, 1 one",
+       "accept": [
+        "3 hundreds, 2 tens, 1 one"
+       ],
+       "paper_answer": "3 hundreds, 2 tens, 1 one",
+       "answer_full": "3 hundreds, 2 tens, 1 one",
+       "points": 1,
+       "help": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
         "problem": "Exit ticket 2",
         "helper": ""
        },
