@@ -1,0 +1,14 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-equivalent-fractions-on-a-number-line",
+ "parts": [
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g5-equivalent-fractions-on-a-number-line/exit.json"
+   }
+  }
+ ]
+}
