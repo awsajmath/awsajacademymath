@@ -84,8 +84,8 @@ L = dict(
         dict(stars=2, prompt="Circle the multiples of 10.", work=choices([40, 73, 90, 55, 100, 19]), a="40, 90, 100"),
         dict(stars=3, prompt="Tiny says there are 9 straws. Is Tiny right?", svg=bundles(8, loose=1, s=0.9, per=8), work=yes_no() + fr("There are {B} straws."),
              a="No. 8 tens and 1 one: 81 straws."),
-        dict(stars=3, prompt="Ron throws 9 darts. They all land in the middle. Each scores 10. What is Ron's score?", svg=dartboard(9, r=74),
-             work=fr("Ron scores {B}."), a="90"),
+        dict(stars=3, prompt="Rami throws 9 darts. They all land in the middle. Each dart scores 10. What is Rami's score?", svg=dartboard(9, r=74),
+             work=fr("Rami scores {B}."), a="90"),
     ],
     exit=[
         dict(wide=True, prompt="7 full ten frames. How many tens? What number?", svg=nowrite(tfn(70, cell=26, per=4)), work=fr(STEM), a="7 tens. 70."),
@@ -103,18 +103,18 @@ L["guide"] = {
 <h4>Avoid</h4><p>Tens and ones columns: that is the next step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Read every question aloud. Rotate: 1 more and 1 less, compare, shape, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in 10s to 50.</li><li>A full ten frame is 10.</li><li>1 ten is equal to 10 ones.</li></ul>
-<div class="dnm"><b>Gate:</b> if students do not see 1 ten = 10 ones, stay here. Run the TA pre-teach: 1 ten rod next to 10 cubes, then build to 5 tens = 50.</div>""",
+<div class="dnm"><b>Gate:</b> if students do not see 1 ten = 10 ones, stay here. Run the instructional assistant pre-teach: 1 ten rod next to 10 cubes, then build to 5 tens = 50.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>ten</b> = a group of 10 ones</li><li><b>equal to</b> = the same amount</li><li><b>multiple of 10</b> = only whole tens, no ones left</li></ul>
 <h4>Teacher words</h4><ul><li>“Which is easier to count: loose or in tens?”</li><li>“How many ones make one ten?”</li><li>“Is this a multiple of 10? How do you know?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Choral count 10 to 100.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Try loose straws: hard to count.</li><li>Bundle in tens and count “10, 20, 30”.</li><li>Show 1 ten = 10 ones.</li><li>Is it a multiple of 10? (73 is not.)</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Try loose straws: hard to count.</li><li>Bundle in tens and count “10, 20, 30”.</li><li>Show 1 ten = 10 ones.</li><li>Is it a multiple of 10? (73 is not.)</li><li>We Do 1, partly worked: “6 groups of 10” is written; students write 60 straws.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts bundles 1, 2, 3:</b> “Each bundle is 10. 10, 20, 30.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A touches each ten, B says the ten and the sentence. Swap.</p>
 <h4>Watch for</h4><ul><li><b>5 tens and 5 is 10:</b> “Each full frame is 10. 50 and 5 more is 55.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: ___ tens = ___ for 5 to 10 tens. Leave Tiny and the darts until counting in tens is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 full frames: 7 tens = 70. Shows: counts in tens.</li><li>1 ten = 10 ones: True. Shows: sees 10 ones as 1 ten.</li></ul>
-<h4>Show call</h4><p>Show 5 bundles and 1 loose straw. “Is this 5 groups of ten and 1 extra one? How many altogether?” (True: 50 and 1 more is 51.)</p>""",
+<h4>Show call</h4><p>Show 5 bundles and 1 loose straw. “Is this 5 groups of ten and 1 extra one? How many in all?” (True: 50 and 1 more is 51.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ tens. This is equal to ___.” “1 ten is equal to 10 ones.”</p><h4>Support</h4><p>Base 10, ten frames and bundles of straws on the tables.</p>""",
 }
@@ -125,7 +125,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="A full ten frame is 10.", say="“Is it full? How many?”", ell="Frame: “It is full. It is 10.”", tier2="Touch each counter once.",
         watch="Counting a counter twice. Response: “Touch and slide.”"),
     _gd(point="1 ten is equal to 10 ones.", say="“How many ones make one ten?”", ell="Teach “equal to”: hands level, “the same”.", tier2="Lay 10 real cubes next to a ten rod.",
-        watch="Saying 1. Response: “Count the cubes. Same length as the rod.”", stuck="Gate: if 1 ten = 10 ones is not seen, run the TA pre-teach first."),
+        watch="Saying 1. Response: “Count the cubes. Same length as the rod.”", stuck="Gate: if 1 ten = 10 ones is not seen, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(point="A bundle or full frame is 1 ten; count tens in 10s.", ell="Pre-teach 3 words: ten, equal to, multiple of 10. Hold up a bundle: “1 ten.”",
                        student="“There are ___ tens. This is equal to ___.” Rehearse: choral, partner, on your own.",
@@ -188,7 +188,7 @@ finish(L, "In this lesson we will count in tens to 100. We will say how many ten
                   "In this problem we count 10 tens to 100."],
             youdo=["In this problem we count trays of 10 apples.", "In this problem we count tens rods.", "In this problem we count full ten frames.",
                    "In this problem we write tens and numbers.", "In this problem we count bags of 10 sweets.", "In this problem we find the multiples of 10.",
-                   "In this problem we check Tiny's count of the straws.", "In this problem we find Ron's score in tens."],
+                   "In this problem we check Tiny's count of the straws.", "In this problem we find Rami's score in tens."],
             exit=["In this problem we count 7 full ten frames.", "In this problem we decide true or false: 1 ten is 10 ones."]),
        dict(prereq=[[{"k": "hundred", "end": 100, "multiples": 10, "hide": [50]}], [{"k": "tenframe", "count": 10}], [{"k": "bundles", "tens": 1, "ones": 0}]],
             ido=[[{"k": "bundles", "tens": 4, "ones": 0}], [{"k": "bundles", "tens": 7, "ones": 3}, {"k": "hundred", "end": 100, "multiples": 10, "shade": [73]}]],
@@ -383,3 +383,38 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True', tool={'k': 'bundles', 'tens': 1, 'ones': 0}),
     ],
 })
+
+# ---------- CPV pilot (Tim, 4 Dec; handoff/cpv-lesson-fixes/RECIPE.md) ----------
+from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
+# decision 7: a partly worked We Do 1 (the I Do 1 type): the bundles are counted (6 groups of 10); students write how many straws
+add_problem(L, "wedo", dict(wide=True, prompt="Count the straws. Use the bundles.", svg=bundles(6, s=1.0), work=fr("6 groups of 10") + fr("{B} straws"), a="60 straws",
+                            notes="Partly worked: the bundles are counted: 6 groups of 10. Students count in tens and write 60."),
+            dict(intro="In this problem we finish the last step.", point="6 bundles are 6 groups of 10. Count in tens: 10, 20, 30, 40, 50, 60. There are 60 straws.",
+                 steps=["Read the first line: 6 groups of 10.", "Touch each bundle: 10, 20, 30, 40, 50, 60.", "Students write 60."],
+                 say="“6 groups of 10 is done. Count the bundles in tens. How many straws?”", student="“There are 6 tens. This is equal to 60.”",
+                 ell="Choral count in tens; stretch “six-TY”.", tier2="Count real bundles of 10 straws.", watch="Writing 6. Response: “Each bundle is 10. Count in tens.”",
+                 stuck="Reteach the prerequisite: count in 10s to 100. Point to each bundle and chant 10, 20, 30.", tools=[BU(6)]),
+            TENS(6, "“Each bundle is 10. 6 tens is equal to 60.”"), best=T(6), tools=(BU(6), NJ(6)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card for how many straws.', choices=[59, 60, 61], answer=60,
+                          correct_when='Shows the 60 card: 60 straws', tool={'k': 'bundles', 'tens': 6, 'ones': 0}), at=0)
+# decision 7: 3 ★ problems of one type in a row (how many tens? what number?): 5 rods, 4 full ten frames and a new 6 rods. The trays of apples follow.
+move(L, "youdo", 0, 2)
+add_problem(L, "youdo", dict(stars=1, prompt="How many tens? What number?", svg=rods(6, s=18, gap=6), work=fr(STEM), a="6 tens. 60."),
+            dict(intro="In this problem we count tens rods.", point="★ 6 rods are 6 tens: 60.", steps="1. Count the rods: 6. 2. Count in tens: 10 ... 60. 3. Write 6 and 60.",
+                 tell="“First box: tens. Second box: the number.”", ell="Point to a rod: “1 ten.”", tier2="Lay real rods on the picture.",
+                 watch="Writing 6 in both. Response: “6 tens is equal to?”", stuck="Reteach the prerequisite: count in 10s to 100. Touch each rod: 10, 20, 30.", tools=[BU(6)]),
+            TENS(6, "“6 tens is equal to 60.”", thing="ten rods"), best=T(6), tools=({"k": "rod", "n": 6}, NJ(6)),
+            nopencil=dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[59, 60, 61], answer=60,
+                          correct_when='Shows the 60 card: 6 tens. 60.', tool={'k': 'bundles', 'tens': 6, 'ones': 0}), at=2)
+_10 = "Reteach the prerequisite: count in 10s to 100. Point to each ten and chant 10, 20, 30."
+_1 = "Reteach the prerequisite: 1 ten is 10 ones. Lay 10 loose cubes next to a ten rod."
+_M = "Reteach the prerequisite: whole tens. Build the number with rods: are there loose cubes?"
+fill_teacher(L, {
+    "prereq": [(None, _10), (None, "Reteach the prerequisite: count to 10. Touch each counter in the ten frame."), (None, None)],
+    "ido": [(None, _1), (None, _M)],
+    "wedo": [(None, None), (None, "Reteach the prerequisite: count on from a ten. Say 50, then count the loose counters: 51, 52."), (None, _10), (None, _10)],
+    "youdo": [(None, _10), (None, _1), (None, None), (None, _10), (None, _M), (None, _10), (None, _10),
+              (None, "Reteach the prerequisite: tens and ones. Count the bundles in tens, then the loose straw in ones."), (None, _10)],
+    "exit": [("“Read it yourself. Count the frames in tens.”", _10), ("“Read it yourself. Count the cubes.”", _1)],
+})
+for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many tens? What number?" problems
