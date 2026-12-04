@@ -16,7 +16,7 @@ Branch `audit-reports-4dec`, 4 Dec 2026. Report only: no lesson files were chang
 |---|---|---|
 | No partly worked step in We Do (straight from fully worked I Do to blank We Do and You Do) | **927** | 934 |
 | Too little practice of one type before switching | **481** | 934 |
-| I Do 1 type not practised in the ★ You Do problems | **516** | 934 |
+| I Do 1 type not practiced in the ★ You Do problems | **516** | 934 |
 | Two new ideas: strong candidates (score 2 or more) | **38** | 934 |
 | Two new ideas: weaker candidates (score 1: "compare and order", "read and write") | **21** | 934 |
 
