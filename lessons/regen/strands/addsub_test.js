@@ -109,7 +109,7 @@ module.exports = {
       }
       const big = Math.max(L[0], L[2], R[0], R[2]);
       const shared = L[1] === R[1] && L[0] === R[0] || L[1] === '+' && R[1] === '+' && [L[0], L[2]].some((v) => v === R[0] || v === R[2]);
-      return { answer: [lv > rv ? '>' : lv < rv ? '<' : '='], score: [big <= 10 ? 0 : big <= 19 ? 1 : nd(big), shared ? 1 : 0] };
+      return { answer: [lv > rv ? '>' : lv < rv ? '<' : '='], score: [big <= 5 ? 0 : big <= 10 ? 1 : big <= 19 ? 2 : nd(big) + 1, shared ? 1 : 0] };
     },
     addsub_three(p) {
       const nums = p.frame.replace(' = []', '').split(' + ').map(Number);
@@ -131,7 +131,7 @@ module.exports = {
     addsub_bond: [{}, { tier: 5, grades: ['G2'] }],
     addsub_missing: [{}, { tier: 9, grades: ['G4'] }],
     addsub_three: [{}, { tier: 4, grades: ['G2'] }],
-    addsub_compare: [{}, { tier: 0, grades: ['G1'] }],
+    addsub_compare: [{}, { tier: 1, grades: ['G1'] }],
     addsub_tens: [{ op: '+', unit: 1 }, { op: '−', unit: 1 }, { op: '+', unit: 10 }, { op: '−', unit: 10 }, { op: '+', unit: 100, grades: ['G2'] }, { op: '−', unit: 100, grades: ['G2'] }],
     addsub_column: [{ op: '+' }, { op: '−' }, { op: '−', tier: 10, grades: ['G4'] }, { op: '+', tier: 3, grades: ['G3'] }]
   },

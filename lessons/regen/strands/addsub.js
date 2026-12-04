@@ -412,19 +412,21 @@
   });
 
   // ------------------------------------------------------------ 7. compare number sentences with < > =
-  var CMP_TIERS = [{ D: 0, simple: 1 }, { D: 1, simple: 1 }, { D: 2, same: true }, { D: 3, same: false, simple: 1 }, { D: 3, same: true }, { D: 4, same: false, simple: 1 }, { D: 4, same: true }, { D: 5, same: true }];
+  // D -1: within 5 with cube trains (the Easier step below the G1 lesson tier); D 0: within 10 with cube trains
+  var CMP_TIERS = [{ D: -1, simple: 1 }, { D: 0, simple: 1 }, { D: 1, simple: 1 }, { D: 2, same: true }, { D: 3, same: false, simple: 1 }, { D: 3, same: true }, { D: 4, same: false, simple: 1 }, { D: 4, same: true }, { D: 5, same: true }];
   Regen.register('addsub_compare', {
     label: 'Compare number sentences with < > =', grades: ['G1', 'G2', 'G4'],
-    defaults: { G1: 1, G2: 2, G4: 6 },
+    defaults: { G1: 2, G2: 3, G4: 7 },
     tiers: function () { return CMP_TIERS; },
     pick: function (r, t) {
       for (var tries = 0; tries < 800; tries++) {
         var op = r() < 0.5 ? '+' : '−', L, R;
         if (t.D <= 1) {
-          var mx = t.D === 0 ? 10 : 20, a1 = ri(r, 1, mx - 1), b1 = ri(r, 1, op === '+' ? mx - a1 : a1 - 1), a2 = ri(r, 1, mx - 1), b2 = ri(r, 1, op === '+' ? mx - a2 : a2 - 1);
+          var mx = t.D === -1 ? 5 : t.D === 0 ? 10 : 20, a1 = ri(r, 1, mx - 1), b1 = ri(r, 1, op === '+' ? mx - a1 : a1 - 1), a2 = ri(r, 1, mx - 1), b2 = ri(r, 1, op === '+' ? mx - a2 : a2 - 1);
           if (b1 < 1 || b2 < 1 || a1 === a2 && b1 === b2) continue;
           if (t.D === 1 && Math.max(a1, a2) <= 10) continue;
-          if (t.D === 0 && op === '−' && (b1 >= a1 || b2 >= a2)) continue;
+          if (t.D === 0 && Math.max(a1, a2, b1, b2) <= 5) continue;
+          if (t.D <= 0 && op === '−' && (b1 >= a1 || b2 >= a2)) continue;
           L = [a1, op, b1]; R = [a2, op, b2];
         } else if (t.same) {
           var A = K.randD(r, t.D), x = K.randD(r, Math.max(1, t.D - 1)), y = x + pick(r, [-1, 1, -2, 2, -10, 10]);
@@ -439,7 +441,7 @@
         var lv = calc(L[0], L[1], L[2]), rv = calc(R[0], R[1], R[2]);
         if (lv < 0 || rv < 0) continue;
         if (lv === rv && r() < 0.6) continue;
-        return { L: L, R: R, pic: t.D === 0 };
+        return { L: L, R: R, pic: t.D <= 0 };
       }
       throw new Error('addsub_compare');
     },
@@ -462,7 +464,7 @@
       };
     },
     demo: [
-      { label: 'G1, 3 + 6 and 7 + 1', params: { grade: 'G1', tier: 0 }, values: { L: [3, '+', 6], R: [7, '+', 1], pic: true }, src: 'Grade 1 · Compare number sentences · I Do: "Compare. Use the bar models." 3 + 6 and 7 + 1 (exact; cube trains)' },
+      { label: 'G1, 3 + 6 and 7 + 1', params: { grade: 'G1', tier: 1 }, values: { L: [3, '+', 6], R: [7, '+', 1], pic: true }, src: 'Grade 1 · Compare number sentences · I Do: "Compare. Use the bar models." 3 + 6 and 7 + 1 (exact; cube trains)' },
       { label: 'G2, 65 + 17 and 65 + 16', params: { grade: 'G2' }, values: { L: [65, '+', 17], R: [65, '+', 16], pic: false }, src: 'Grade 1 · Compare number sentences · You Do: 65 + 17 and 65 + 16 (exact)' }]
   });
 
