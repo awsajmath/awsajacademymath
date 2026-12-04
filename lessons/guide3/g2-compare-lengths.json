@@ -33,7 +33,7 @@
    "say": "Show me what you already know.",
    "ask": "How many cm are in 1 m?",
    "look_for": {
-    "right": "A: 100 · B: 10 · C: B",
+    "right": "5: 100 · 6: 10 · 7: B",
     "mistake": "Writing 10 for 1 m."
    }
   },
@@ -42,7 +42,7 @@
    "say": "Let's check A, B and C.",
    "ask": "Which bar is longer?",
    "look_for": {
-    "right": "A: 100 · B: 10 · C: B",
+    "right": "5: 100 · 6: 10 · 7: B",
     "mistake": "Circling the bar on top."
    }
   },
@@ -123,21 +123,39 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "Which is longer, 5 m or 50 cm?",
    "look_for": {
-    "right": "1: 5 m (500 cm) · 2: = · 3: > · 4: 1 m, 1 m 5 cm, 130 cm · 5: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
+    "right": "5 m (500 cm)",
     "mistake": "1: circles 50 cm: thinks 50 is more than 5 without changing units."
    }
   },
   {
    "n": 15,
-   "say": "Let's check your You Do answers.",
-   "ask": "Who is right, is 9 cm longer than 85 mm?",
+   "say": "All in cm first.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1: 5 m (500 cm) · 2: = · 3: > · 4: 1 m, 1 m 5 cm, 130 cm · 5: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
-    "mistake": "4: puts 1 m 5 cm last: reads it as 150 cm."
+    "right": "1 m, 1 m 5 cm, 130 cm",
+    "mistake": "Putting 1 m 5 cm first."
    }
   },
   {
    "n": 16,
+   "say": "Explain with the same unit.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "9 cm is longer: 9 cm = 90 mm and 90 > 85",
+    "mistake": "Agreeing because 85 &gt; 9."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Let's check your You Do answers.",
+   "ask": "Who is right, is 9 cm longer than 85 mm?",
+   "look_for": {
+    "right": "1: 5 m (500 cm) · 2: 1 m, 1 m 5 cm, 130 cm · 3: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
+    "mistake": "4: puts 1 m 5 cm last: reads it as 150 cm."
+   }
+  },
+  {
+   "n": 18,
    "say": "Work alone, then tick how you feel.",
    "ask": "Which is longer, 170 cm or 2 m?",
    "look_for": {
@@ -146,7 +164,25 @@
    }
   },
   {
-   "n": 17,
+   "n": 19,
+   "say": "Change one length.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "=",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The open side faces the longer one.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": ">",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 21,
    "say": "Change 390 mm into cm, then compare with 1 m.",
    "ask": "Is 390 mm longer than 1 m?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Measure in cm, then take the width from the length.",
    "ask": "What is the difference?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "2 m is 200 cm, so take 145 from 200.",
    "ask": "How many cm longer is the red ribbon?",
    "look_for": {

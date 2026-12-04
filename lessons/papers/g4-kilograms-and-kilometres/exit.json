@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Kilograms and kilometers",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Kilograms_and_kilometres-exit-1",
+   "n": 1,
+   "prompt": "Convert.",
+   "kind": "number",
+   "answer_line": "5 kg = ___ g",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Kilograms and kilometers",
+    "url": "lessons/g4-kilograms-and-kilometres/",
+    "problem": "Exit 1"
+   },
+   "answer": "5,000 g",
+   "answer_full": "5,000 g",
+   "work": "<p class=\"frame\">5 kg = <span class=\"box\"></span> g</p>",
+   "boxes": 4,
+   "teacher": {
+    "introduce": "In this problem we convert kg to g.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Kilograms_and_kilometres-exit-2",
+   "n": 2,
+   "prompt": "Convert.",
+   "kind": "number",
+   "answer_line": "3,000 m = ___ km",
+   "read_aloud": "Say: \"Convert.\"",
+   "ccss": "4.MD.A.1",
+   "source_lesson": {
+    "title": "Kilograms and kilometers",
+    "url": "lessons/g4-kilograms-and-kilometres/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 km",
+   "answer_full": "3 km",
+   "work": "<p class=\"frame\">3,000 m = <span class=\"box\"></span> km</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we convert m to km.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

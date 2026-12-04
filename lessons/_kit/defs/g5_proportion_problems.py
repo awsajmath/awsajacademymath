@@ -14,7 +14,9 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 
 def D(top, bot, ut, ub, w=None):
-    return dnl2(top, bot, ut, ub, step=92 if len(top) > 3 else 112, fs=42, gap=66)
+    # the step fits the longest label ("1.00" at size 42 needs about 115), so labels never run together (G5 read, slide 6)
+    longest = max(len(str(x)) for x in list(top) + list(bot) if x is not None)
+    return dnl2(top, bot, ut, ub, step=max(92 if len(top) > 3 else 112, int(longest * .6 * 42) + 14), fs=42, gap=66)
 
 
 WARM4 = [

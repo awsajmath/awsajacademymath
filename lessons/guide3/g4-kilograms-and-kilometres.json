@@ -123,12 +123,39 @@
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
-    "right": "1: 6,000 g · 2: 4 km · 3: False, True, True · 4: 2,000 g; 1,250 g",
+    "right": "6,000 g",
     "mistake": "Circles True for 2 kg = 200 g in problem 3: multiplies by 100, not 1,000."
    }
   },
   {
    "n": 15,
+   "say": "m to km: divide by 1,000.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "4 km",
+    "mistake": "Answers without counting or checking."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Check each line.",
+   "ask": "What is your answer?",
+   "look_for": {
+    "right": "False, True, True",
+    "mistake": "Agreeing 2 kg = 200 g."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change to grams.",
+   "ask": "How many grams are left?",
+   "look_for": {
+    "right": "2,000 g; 1,250 g",
+    "mistake": "Writing 2 − 750."
+   }
+  },
+  {
+   "n": 18,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many grams are in 5 kg?",
    "look_for": {
@@ -146,7 +173,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 20,
    "say": "Check that there are more meters than km.",
    "ask": "How many meters is 15 km?",
    "look_for": {
@@ -155,7 +182,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "Think about lifting a bag of rice.",
    "ask": "What is the best estimate?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Find the whole kg first.",
    "ask": "What is 4,750 g in kg and g?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Let's check Tiny's work with 1 kg = 1,000 g.",
    "ask": "Why is Tiny wrong?",
    "look_for": {

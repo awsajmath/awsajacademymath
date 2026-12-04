@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Order decimals",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_Order_decimals-exit-1",
+   "n": 1,
+   "prompt": "Order in ascending order: 3.65, 6.53, 3.56, 5.63",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___ , ___",
+   "read_aloud": "Say: \"Order in ascending order: 3.65, 6.53, 3.56, 5.63\"",
+   "ccss": "4.NF.C.7",
+   "source_lesson": {
+    "title": "Order decimals",
+    "url": "lessons/g3-order-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "3.56, 3.65, 5.63, 6.53",
+   "answer_full": "3.56, 3.65, 5.63, 6.53",
+   "work": "<p class=\"big\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order smallest first.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  },
+  {
+   "id": "G3_Order_decimals-exit-2",
+   "n": 2,
+   "prompt": "Order in descending order: 0.82, 0.28, 0.8",
+   "kind": "text",
+   "answer_line": "___ , ___ , ___",
+   "read_aloud": "Say: \"Order in descending order: 0.82, 0.28, 0.8\"",
+   "ccss": "4.NF.C.7",
+   "source_lesson": {
+    "title": "Order decimals",
+    "url": "lessons/g3-order-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.82, 0.8, 0.28",
+   "answer_full": "0.82, 0.8, 0.28",
+   "work": "<p class=\"big\"><span class=\"box\"></span>, <span class=\"box\"></span>, <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we order greatest first.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a chart."
+   }
+  }
+ ]
+}
