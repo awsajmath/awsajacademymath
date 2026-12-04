@@ -90,6 +90,11 @@ def digits(html, grade=None, key=False):
     def one(m):
         an, kan = m.group(1) or m.group(2), m.group(3)
         if not R2.is_strip(an): return m.group(0)
+        # a box with a number right after it holds <, > or = or a sign; a box inside a number holds one digit of it
+        # (render_sheet2.annotate_answers has the same rule; older pages stored a number on such boxes)
+        after = re.sub(r'<[^>]+>', '', body[m.end():m.end() + 300]).replace('&nbsp;', ' ')
+        before = re.sub(r'<[^>]+>', '', body[max(0, m.start() - 300):m.start()]).replace('&nbsp;', ' ')
+        if re.match(r'\s*[\u2212-]?\d', after) or re.search(r'[\d,]$', before): return m.group(0)
         k = 1
         # inside a sentence line ("It turns [ ]°."), the page was laid out for the old box: the digit boxes shrink only as
         # much as needed (to 80% at most, DESIGN_RULES 1) to take no more room than the old box
@@ -99,6 +104,13 @@ def digits(html, grade=None, key=False):
         return R2.digit_strip(an, grade, key=bool(kan) or key, k=k)
     body = re.sub(r'<span (?:data-an="([^"]*)" )?class="box(?! dstrip)[^"]*"(?: data-an="([^"]*)")?[^>]*>(?:<span class="kan">([^<]*)</span>)?</span>',
                   lambda m: one(m) if (m.group(1) or m.group(2)) else m.group(0), body)
+    def symbol(m):                            # a digit strip where a <, > or = box belongs (older renders): a plain box
+        after = re.sub(r'<[^>]+>', '', body[m.end():m.end() + 300]).replace('&nbsp;', ' ')
+        before = re.sub(r'<[^>]+>', '', body[max(0, m.start() - 300):m.start()]).replace('&nbsp;', ' ')
+        if not (re.match(r'\s*[\u2212-]?\d', after) or re.search(r'[\d,]$', before)): return m.group(0)
+        hgt = float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
+        return f'<span class="box" style="width:{1.6 * hgt:.1f}mm;height:{hgt:.1f}mm"></span>'
+    body = re.sub(r'<span class="box dstrip"[^>]*>(?:<span class="d(?:c|sep)"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>', symbol, body)
     if key:                                   # a key's digit strip printed without its digits: the digits in red
         def red(m):
             an, dsq = m.group(1), float(re.search(r'--dsq:([0-9.]+)mm', m.group(0)).group(1))
@@ -158,7 +170,17 @@ def fill_answers(html, ans):
     i = html.find('<body'); head, body = html[:i], html[i:]
     out, pos = [], 0
     for q, a, b in _cells(body):
-        if q not in ans or len(PLAIN_BOX.findall(body[a:b])) != len(ans[q]): continue
+        if q not in ans: continue
+        c = body[a:b]
+        if len(PLAIN_BOX.findall(c)) != len(ans[q]):
+            # some boxes of the cell are digit boxes already: the answers go to the plain ones, by their place among all
+            allb = list(re.finditer(r'<span class="box dstrip"[^>]*>(?:<span class="d(?:c|sep)"[^>]*>(?:<span class="kd">[^<]*</span>|[^<]*)</span>)*</span>|' + PLAIN_BOX.pattern, c))
+            if len(allb) != len(ans[q]): continue
+            pa = [x for m, x in zip(allb, ans[q]) if 'dstrip' not in m.group(0)]
+            it = iter(pa)
+            out.append(body[pos:a]); pos = b
+            out.append(PLAIN_BOX.sub(lambda m: (lambda an: m.group(0).replace('<span class="box', '<span data-an="%s" class="box' % an, 1) if an else m.group(0))(next(it)), c))
+            continue
         it = iter(ans[q])
         out.append(body[pos:a]); pos = b
         out.append(PLAIN_BOX.sub(lambda m: (lambda an: m.group(0).replace('<span class="box', '<span data-an="%s" class="box' % an, 1) if an else m.group(0))(next(it)), body[a:b]))

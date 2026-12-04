@@ -181,7 +181,7 @@ if __name__ == '__main__':
     it = mp.Pool(j, maxtasksperchild=4).imap_unordered(one, want) if j > 1 else map(one, want)
     for sl, rep in it:
         res[sl] = rep; print(sl, json.dumps(rep, ensure_ascii=False), flush=True)
-    out = os.path.join(os.environ.get('ROLLOUT_TMP', tempfile.gettempdir()), 'rollout_' + '_'.join(a).strip('-') + '.json')
+    out = os.path.join(os.environ.get('ROLLOUT_TMP', tempfile.gettempdir()), 'rollout_' + '_'.join(a).strip('-')[:80] + '.json')
     json.dump(res, open(out, 'w'), indent=1, ensure_ascii=False)
     print(len(res), 'lessons;', sum(r.get('sheet') == 're-printed' for r in res.values()), 'sheets re-printed;',
           sum(r.get('sheet') == 'converted in place' for r in res.values()), 'converted in place;',

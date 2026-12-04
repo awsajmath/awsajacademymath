@@ -1446,7 +1446,9 @@ def annotate_answers(p):
         if not boxes or len(boxes) != len(BOXRE_ALL.findall(w)): continue
         # a box between two numbers ("47 [ ] 91", "81 [ ] 18") is for <, > or =, never a number: leave the line alone
         flat = _text(re.sub(r'<svg\b.*?</svg>', ' ', re.sub(r'<span class="box( sm| dgt)?"></span>', '\x00', w), flags=re.S)).replace('&nbsp;', ' ')
-        if re.search(r'\d\s*\x00\s*\d', flat): continue
+        # a box with a number right after it ("35% [ ] 3/5", "3² [ ] 2³", "The rule is [ ] 4") holds <, > or = or a sign;
+        # a box inside a number ("14,[ ]00", "43[ ],500") holds one digit of it: neither is a number answer of its own
+        if re.search(r'\x00\s*[\u2212-]?\d|[\d,]\x00', flat): continue
         # a box that is a fraction's numerator or denominator is not a number answer; a box after a fraction sum is
         if re.search(r'class="f[nd]">\s*<span class="box', w) or 'frac' in w and 'fbox' in w: continue
         seen = _an_tokens(' '.join(str(p.get(k) or '') for k in ('prompt', 'q', 'work')))
