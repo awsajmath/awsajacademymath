@@ -39,8 +39,20 @@ Main has 13 known "tool feedback" fails in `pl1_player_test.js` (12 FAIL lines o
 | K (38) | 75 "tool feedback" | the same 75 | 0 |
 | PK4 (49) | 97 "tool feedback" | the same 97 | 0 |
 | G3 + G5 (13) | 25 "tool feedback" | the same 25 | 0 |
-| G1 + G4 (32) | running at the time of this commit | | |
+| G1 + G4 (32) | 63 "tool feedback" | the same 63 | 0 |
 `menus_test.js`: 110 passed, 0 failed (after each grade and at the end).
+
+## Slide content bugs (Tim, 4 Dec; `SPED_ELL_DECISIONS.md` "Slide fill on everywhere; slide content bugs"): pilot on G2 Compare numbers to 1,000
+All six are fixed in the generator (`lessons/_kit/render_html.py`). **Only the pilot lesson is re-rendered; the rollout waits for Tim's OK.**
+1. **You Do rows show the problem:** each row (You Do and You Do answers) shows the instruction and the problem itself: its work line ("757 ☐ 747") or a small copy of its picture.
+2. **Inline choices are separate boxes to circle, no letters,** kept side by side on one line (also with slide fill on).
+3. **Every "Which ...?" has a way to answer:** "Which is greater: 46 or 64?" becomes "Which is greater? Circle." (over the picture, or over the 2 numbers in boxes when there is no picture); other "Which ...?" lines get "Circle it." or a box.
+4. **No stray "A B":** the A and B beside the options in the picture get the choice box, and the separate letter line goes (slides only; the sheet keeps its boxes).
+5. **No "&amp;lt;" as text** (already fixed in step 1).
+6. **"38 ☐ 83: write < or >"** becomes the instruction "Write < or >." over the problem "38 ☐ 83" (Check and Warm-up slides).
+Before (main) and after, with slide fill on (`#fill=1`, player.js from `slide-size-audit`), 1366 x 768: `g2-compare-numbers-to-1000/content-fix/<slide>-{before,after}.png` for check, learn, ido-ab, wedo-words, youdo, youdo-answers, greatest.
+Tests: `menus_test` 110 passed, 0 failed; `pl1_player_test` on the lesson: the 2 known "tool feedback" fails, as before.
+Note for the slide-size audit script: it still counts items 2, 3 and 4 on this lesson because it looks only for `.sbox` (the new boxes are `.spick` and `.sch`) and flags every You Do row whatever the row shows (the problem is now in `.yw` or `.ymini`).
 
 ## Before/after screenshots (We Do 1 slide, 1366 x 768)
 In this folder, `<lesson>/before-wedo1.png` and `after-wedo1.png`:
