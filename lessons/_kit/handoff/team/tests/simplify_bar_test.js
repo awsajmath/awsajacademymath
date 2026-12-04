@@ -32,6 +32,11 @@ async function lesson(b, slug, layout) {
   ok(geo.bs.every((x, i) => i === 0 || x.l >= geo.bs[i - 1].r - 0.5), `${tag}: no two buttons overlap`);
   ok(geo.oldVis === 'hidden', `${tag}: the old bar is hidden (${geo.oldVis})`);
   ok(geo.sw <= geo.cw, `${tag}: nothing cut off`);
+  // A+ top bar: Back, the title and Print only (the rest is in More)
+  if (layout === 'aplus') {
+    const hdr = await p.evaluate(() => [...document.querySelectorAll('#aphdr button:not(#coachChip)')].filter(b => b.offsetParent && getComputedStyle(b).display !== 'none').map(b => b.id));
+    ok(hdr.join() === 'apBack,apHdrPrint', `${tag}: top bar is Back, title, Print (${hdr})`);
+  }
   // Next / Back move (the count changes and comes back)
   const cnt = () => p.$eval('#sbCount', e => e.textContent.trim());
   const c0 = await cnt(); await p.click('#sbar [data-sb=next]'); await p.waitForTimeout(250); const c1 = await cnt();
@@ -80,7 +85,7 @@ async function lesson(b, slug, layout) {
   ok(menu.groups.join() === 'Writing,Lesson,Other', `${tag}: groups Writing, Lesson, Other (${menu.groups})`);
   ok(menu.inView, `${tag}: the More menu fits the screen`);
   ok(menu.items.length >= 14, `${tag}: at least 14 More items ready (${menu.items.length})`);
-  const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big']);   // these open dialogs or change the view: checked by click only
+  const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems']);   // these open dialogs or change the view: checked by click only
   for (const id of menu.items) {
     if (SKIP.has(id)) continue;
     await p.evaluate(() => window.__hit.clear());

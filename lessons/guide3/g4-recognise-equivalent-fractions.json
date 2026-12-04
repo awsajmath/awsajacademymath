@@ -1,0 +1,158 @@
+{
+ "slug": "g4-recognise-equivalent-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find out if two fractions are equivalent.",
+   "ask": "When are two fractions equivalent?",
+   "look_for": {
+    "right": "When the top and bottom are × or ÷ by the same number.",
+    "mistake": "Adds the same number to the top and bottom."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "Which is greater: 1/3 or 1/5?",
+   "look_for": {
+    "right": "1: 63 · 2: 1/3 · 3: 7,000 · 4: 8",
+    "mistake": "Circles 1/5 in box 2: thinks a bigger denominator means a bigger fraction."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "Which is greater: 1/3 or 1/5?",
+   "look_for": {
+    "right": "1: 63 · 2: 1/3 · 3: 7,000 · 4: 8",
+    "mistake": "Circles 1/5 in box 2: thinks a bigger denominator means a bigger fraction."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What number makes 1/2 = 3/6?",
+   "look_for": {
+    "right": "A: 3 · B: 1, 2, 4 · C: Yes. 1/2 = 2/4",
+    "mistake": "Writes 5 in box A: adds 4 like 2 + 4 = 6."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What number makes 1/2 = 3/6?",
+   "look_for": {
+    "right": "A: 3 · B: 1, 2, 4 · C: Yes. 1/2 = 2/4",
+    "mistake": "Writes 5 in box A: adds 4 like 2 + 4 = 6."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "Why is 3/4 equivalent to 6/8?",
+   "look_for": {
+    "right": "Both numbers are × 2.",
+    "mistake": "Says 3/4 and 6/8 are different because the numbers are different."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count only the shaded eighths under 3/4.",
+   "ask": "What fraction is equivalent to 3/4?",
+   "look_for": {
+    "right": "6/8",
+    "mistake": "Counts the unshaded parts: writes 2/8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Check both arrows: top and bottom.",
+   "ask": "Is 3/5 equivalent to 12/20?",
+   "look_for": {
+    "right": "Yes. Both are × 4.",
+    "mistake": "Checks only the top arrow."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Check both arrows, top and bottom.",
+   "ask": "Is 2/3 equivalent to 8/15?",
+   "look_for": {
+    "right": "No. The top is × 4 but the bottom is × 5.",
+    "mistake": "Says Yes: checks only the top."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Run your finger to the end of the shaded part only.",
+   "ask": "What are the equivalent fractions?",
+   "look_for": {
+    "right": "2/3 = 4/6 = 8/12",
+    "mistake": "Reads the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 11,
+   "say": "We × or ÷, never +.",
+   "ask": "What goes on the arrows?",
+   "look_for": {
+    "right": "× 4 and × 4. Yes, equivalent.",
+    "mistake": "Adds: 1 + 3 = 4 and 3 + 9 = 12."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find a common factor of 8 and 12.",
+   "ask": "Is 8/12 equivalent to 2/3?",
+   "look_for": {
+    "right": "Yes. ÷ 4 and ÷ 4.",
+    "mistake": "Only knows how to multiply, not divide."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Check if 2 × 5 is equal to 12.",
+   "ask": "Is 2/5 equivalent to 12/25?",
+   "look_for": {
+    "right": "No. The top is × 6, the bottom is × 5.",
+    "mistake": "Says Yes because both numbers got bigger."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32, 100/800, 5/40 · 7: Both are equivalent to 4/5. · 8: 18/24, 81/108, 3/4",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What are the equivalent fractions in problem 1?",
+   "look_for": {
+    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32, 100/800, 5/40 · 7: Both are equivalent to 4/5. · 8: 18/24, 81/108, 3/4",
+    "mistake": "Counts the whole row, not the shaded part."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "Is 3/4 equivalent to 12/16?",
+   "look_for": {
+    "right": "Yes. Both are × 4.",
+    "mistake": "Writes × 4 on the top only, or adds 8."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Check both arrows for each fraction.",
+   "ask": "Which fractions are equivalent to 5/7?",
+   "look_for": {
+    "right": "10/14 and 50/70",
+    "mistake": "Circles 6/8: adds 1 to the top and bottom."
+   }
+  }
+ ]
+}

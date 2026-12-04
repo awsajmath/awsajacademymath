@@ -1,0 +1,212 @@
+{
+ "slug": "g5-percentage-of-an-amount-multi-step",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find harder percentages in more than one step.",
+   "ask": "How can we find 30%?",
+   "look_for": {
+    "right": "Find 10%, then multiply by 3.",
+    "mistake": "Dividing by 30."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 6 × 45?",
+   "look_for": {
+    "right": "1: 270 · 2: 0.3 · 3: 15 · 4: a) 3.6",
+    "mistake": "Writing 240 by forgetting to carry."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "Which is larger, 3.6 or 3.06?",
+   "look_for": {
+    "right": "1: 270 · 2: 0.3 · 3: 15 · 4: a) 3.6",
+    "mistake": "Choosing 3.06 because it has more digits."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 10% of 620?",
+   "look_for": {
+    "right": "A: 310 · B: 62 · C: 100",
+    "mistake": "Writing 6.2."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "If 10% of 500 is 50, what is 20%?",
+   "look_for": {
+    "right": "A: 310 · B: 62 · C: 100",
+    "mistake": "Writing 25 by halving."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Find a percent you know, then multiply, add or subtract.",
+   "ask": "What is 30% of 500?",
+   "look_for": {
+    "right": "150",
+    "mistake": "Writing 15 by using 1%."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Find 10%, then multiply by 3.",
+   "ask": "What is 30% of 500?",
+   "look_for": {
+    "right": "50; 150",
+    "mistake": "Writing 15 by using 1%."
+   }
+  },
+  {
+   "n": 8,
+   "say": "15% is 10% plus 5%.",
+   "ask": "What is 15% of 80?",
+   "look_for": {
+    "right": "10% = 8, 5% = 4, 15% = 12",
+    "mistake": "Writing 8 and forgetting the 5%."
+   }
+  },
+  {
+   "n": 9,
+   "say": "99% is 100% take away 1%.",
+   "ask": "What is 99% of 8,000?",
+   "look_for": {
+    "right": "80; 8,000 − 80 = 7,920",
+    "mistake": "Writing 7,200 by taking away 10%."
+   }
+  },
+  {
+   "n": 10,
+   "say": "75% is 3 lots of 25%.",
+   "ask": "What is 75% of 340?",
+   "look_for": {
+    "right": "85; 255",
+    "mistake": "Stopping at 85."
+   }
+  },
+  {
+   "n": 11,
+   "say": "45% is 50% take away 5%.",
+   "ask": "What is 45% of QR 500?",
+   "look_for": {
+    "right": "QR 250; QR 25; QR 225",
+    "mistake": "Adding: QR 275."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Work out both sides.",
+   "ask": "Is 60% of 80 equal to 80% of 60?",
+   "look_for": {
+    "right": "True: both are 48.",
+    "mistake": "Saying false because the numbers are swapped."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Each way must add up to 90%.",
+   "ask": "Which ways find 90% of 400?",
+   "look_for": {
+    "right": "100% − 10%, 9 × 10%, 50% + 40% (all give 360)",
+    "mistake": "Circling 90 × 400."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is 15% of 300?",
+   "look_for": {
+    "right": "1: 100; 350 · 2: 30; 15; 45 · 3: QR 720; QR 180; QR 300",
+    "mistake": "Writing 30 and forgetting the 5%."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much is left to pay?",
+   "look_for": {
+    "right": "1: 100; 350 · 2: 30; 15; 45 · 3: QR 720; QR 180; QR 300",
+    "mistake": "Stopping at QR 900, the amount paid."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 99% of 6,000?",
+   "look_for": {
+    "right": "1: 180; 240 · 2: 60; 5,940",
+    "mistake": "Writing 5,400 by taking away 10%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Work out both sides.",
+   "ask": "Is 60% of 80 equal to 80% of 60?",
+   "look_for": {
+    "right": "True: both are 48.",
+    "mistake": "Saying false because the numbers are swapped."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Each way must add up to 90%.",
+   "ask": "Which ways find 90% of 400?",
+   "look_for": {
+    "right": "100% − 10%, 9 × 10%, 50% + 40% (all give 360)",
+    "mistake": "Circling 90 × 400."
+   }
+  },
+  {
+   "n": 19,
+   "say": "5% is half of 10%.",
+   "ask": "What is 5% of 400?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writing 80 by dividing by 5."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Find 10%, then multiply by 3.",
+   "ask": "What is 30% of 90?",
+   "look_for": {
+    "right": "9; 27",
+    "mistake": "Writing 3 by dividing by 30."
+   }
+  },
+  {
+   "n": 21,
+   "say": "55% is 50% plus 5%.",
+   "ask": "What is 55% of 1,000?",
+   "look_for": {
+    "right": "b) 550",
+    "mistake": "Choosing 55."
+   }
+  },
+  {
+   "n": 22,
+   "say": "2 lots of 5% make 10%.",
+   "ask": "Why is Dora right?",
+   "look_for": {
+    "right": "5% is half of 10%: 2 lots of 5% make 10%.",
+    "mistake": "Thinking 5% is double 10%."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Work out both sides.",
+   "ask": "Is 20% of 10 equal to 10% of 20?",
+   "look_for": {
+    "right": "True. Both are 2. 20% of 10 is 2 lots of 1; 10% of 20 is 2.",
+    "mistake": "Saying false because the numbers are swapped."
+   }
+  }
+ ]
+}

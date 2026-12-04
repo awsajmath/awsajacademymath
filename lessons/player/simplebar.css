@@ -56,3 +56,7 @@ html.aplus #sbar{--sb-bg:var(--c-panel,#fff);--sb-fg:var(--c-ink,#1b1b1f);--sb-b
 #sbMore .sb-reset{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:10px;border:1px solid #c9ccd3;background:#fff;font:600 15px 'Segoe UI',system-ui,sans-serif;cursor:pointer;color:#1b1b1f}
 #sbMore .sb-reset .lu{width:18px;height:18px}
 @media (prefers-reduced-motion:no-preference){#sbMore{animation:sbIn .12s ease-out}@keyframes sbIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+/* A+ top bar (coordinator, 4 Dec): Back, the lesson title, Print. Answer, Extra, Full screen, No writing access, Lesson and
+   Settings are all in More (No writing access comes back up here when a teacher pins it) */
+html.sb.aplus #aphdr #apHdrAns, html.sb.aplus #aphdr #apHdrXp, html.sb.aplus #aphdr #apHdrFs, html.sb.aplus #aphdr #apLesson, html.sb.aplus #aphdr #apSetB{display:none!important}
+html.sb.aplus:not(.sb-pin-np) #aphdr #apNp{display:none!important}

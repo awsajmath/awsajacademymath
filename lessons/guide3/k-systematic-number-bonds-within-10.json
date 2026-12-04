@@ -1,0 +1,21 @@
+{"slug": "k-systematic-number-bonds-within-10",
+ "slides": [
+  {"n": 1, "say": "Today we will find all the bonds to a number.", "ask": "What will we learn today?", "look_for": {"right": "I can find all the bonds to a number, in order.", "mistake": "Writes 3 + 2 and 2 + 3 as one."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 9 · 2: the square (on the right) · 3: 5 · 4: 6", "mistake": "Writes 10."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the smaller number: 8, 5?", "look_for": {"right": "1: 9 · 2: the square (on the right) · 3: 5 · 4: 6", "mistake": "Circles 8."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What is the whole?", "look_for": {"right": "A: 9 · B: 7 · C: 2", "mistake": "Writes 3 (the difference)."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "What goes in the boxes?", "look_for": {"right": "A: 9 · B: 7 · C: 2", "mistake": "Writes 7 in the box."}},
+  {"n": 6, "say": "Let's learn 3 words: bond, in order, all.", "ask": "What does “bond” mean?", "look_for": {"right": "Bond means 2 parts that make a number.", "mistake": "Writes 3 + 2 and 2 + 3 as one."}},
+  {"n": 7, "say": "Let's find all the bonds to 4, in order.", "ask": "How many bonds to 4 are there?", "look_for": {"right": "5 bonds: 4 + 0, 3 + 1, 2 + 2, 1 + 3, 0 + 4", "mistake": "Skips 4 + 0 at the start."}},
+  {"n": 8, "say": "Let's find the next bond to 5.", "ask": "What is the next bond to 5?", "look_for": {"right": "3 + 2 = 5", "mistake": "Jumps to a random bond."}},
+  {"n": 9, "say": "Let's finish the bonds to 8.", "ask": "What are the last 2 bonds to 8?", "look_for": {"right": "1 + 7 = 8 and 0 + 8 = 8", "mistake": "Loses the order."}},
+  {"n": 10, "say": "Let's find the missing bond to 7.", "ask": "What is the missing bond to 7?", "look_for": {"right": "4 + 3 = 7", "mistake": "Writes 3 + 4 again."}},
+  {"n": 11, "say": "Let's check Tiny's bonds to 3.", "ask": "Has Tiny found them all?", "look_for": {"right": "No. Missing 3 + 0 = 3 and 0 + 3 = 3", "mistake": "Thinks 0 is not a bond."}},
+  {"n": 12, "say": "Turn to your page and start at 1 star.", "ask": "What is the bond?", "look_for": {"right": "1: 0 + 7 = 7 · 2: 4 + 5 = 9", "mistake": "Writes 7 + 7."}},
+  {"n": 13, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 0 + 7 = 7 · 2: 4 + 5 = 9", "mistake": "Writes 7 + 7."}},
+  {"n": 14, "say": "Show me what you learned today.", "ask": "What are the last 2 bonds to 5?", "look_for": {"right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 4 + 0 and 0 + 4", "mistake": "Leaves out 5 + 0 or 0 + 5."}},
+  {"n": 15, "say": "Let's check Tiny's bonds to 3.", "ask": "Has Tiny found them all?", "look_for": {"right": "No. Missing 3 + 0 = 3 and 0 + 3 = 3", "mistake": "Thinks 0 is not a bond."}},
+  {"n": 16, "say": "Let's complete the bonds to 2.", "ask": "What are the bonds to 2?", "look_for": {"right": "2 + 0, 1 + 1, 0 + 2", "mistake": "Stops before 0 + 2."}},
+  {"n": 17, "say": "Let's finish the bonds to 6, in order.", "ask": "What are the last 2 bonds to 6?", "look_for": {"right": "1 + 5 = 6 and 0 + 6 = 6", "mistake": "Writes 2 + 4 again."}},
+  {"n": 18, "say": "Let's find the bond Eva missed.", "ask": "What is the missing bond?", "look_for": {"right": "2 + 3 = 5", "mistake": "Picks a bond Eva already has."}}
+ ]}

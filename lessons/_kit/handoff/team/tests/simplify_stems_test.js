@@ -23,8 +23,9 @@ const GEO = `() => {
   const lay = document.querySelector('#stemLayer');
   return { list: !!(sec && sec.classList.contains('filllist')), sec: sec && sec.dataset.sec, grid: !!(sec && sec.querySelector('.wcell, .acell, .ccell, .ecell')), area: r(area), ink, layer: lay && !lay.hidden,
     ican: r(document.querySelector('#stemLayer .st-ican')), say: r(document.querySelector('#stemLayer .st-say')),
-    icanT: (document.querySelector('#stemLayer .st-ican span') || {}).textContent || '', sayT: (document.querySelector('#stemLayer .st-say') || {}).textContent || '',
-    titleIcan: ((document.querySelector('#stage section[data-sec=Title] .ican') || {}).textContent || '').replace(/^\\s*I can\\s*/i, '').trim(),
+    icanT: (document.querySelector('#stemLayer .st-ican span') || {}).textContent || '', qT: (inn && inn.textContent) || '', sayT: (document.querySelector('#stemLayer .st-say') || {}).textContent || '',
+    titleIcan: (() => { const m = String(window.LESSON.studentIntro || '').trim().split(/(?<=[.!?])\\s/)[0].match(/^\\W*in this lesson,? we (?:will|are going to) (.+?)[.!]?\\W*$/i);
+      return m ? m[1].trim() : ((document.querySelector('#stage section[data-sec=Title] .ican') || {}).textContent || '').replace(/^\\s*I can\\s*/i, '').trim(); })(),
     bar: r(sec && sec.querySelector(':scope > .bar')) };
 }`;
 const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
@@ -48,7 +49,7 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
       if (!g.area) continue;
       checked++;
       ok(g.layer && g.ican && g.say, `${tag} s${s}: I can and Say it shown`);
-      ok(g.icanT === g.titleIcan && g.icanT.length > 3, `${tag} s${s}: the lesson's own I can (${g.icanT})`);
+      ok(g.icanT === g.titleIcan && g.icanT.length > 3, `${tag} s${s}: the lesson's objective as I can (${g.icanT})`);
       ok(/I know\s*because\s*\./.test(g.sayT.replace(/\s+/g, ' ')), `${tag} s${s}: general stem (${g.sayT})`);
       ok(!g.bar || g.ican.y >= g.bar.y + g.bar.h - 1, `${tag} s${s}: I can under the title bar`);
       ok(g.say.y + g.say.h <= 900 && g.ican.y >= 0, `${tag} s${s}: inside the slide`);
@@ -59,6 +60,9 @@ const meets = (a, b) => a && b && a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.
         ok(g.list || Math.abs(cx - ax) < g.area.w * 0.12, `${tag} s${s}: the problem is centered (${Math.round(cx)} vs ${Math.round(ax)})`);
         ok(g.ink.w >= g.area.w * 0.5 || g.ink.h >= g.area.h * 0.5, `${tag} s${s}: the problem fills the area (${Math.round(g.ink.w)}x${Math.round(g.ink.h)} of ${Math.round(g.area.w)}x${Math.round(g.area.h)})`);
       }
+      { const W = t => new Set(t.toLowerCase().match(/[a-z]+/g) || []), ic = W(g.icanT), q = W(g.qT);
+        const bad = [['heavier', 'lighter'], ['more', 'fewer'], ['longer', 'shorter'], ['taller', 'shorter']].some(([a, b2]) => (ic.has(a) && !ic.has(b2) && q.has(b2) && !q.has(a)) || (ic.has(b2) && !ic.has(a) && q.has(a) && !q.has(b2)));
+        ok(!bad, `${tag} s${s}: I can does not contradict the question (${g.icanT} / ${g.qT.slice(0, 60)})`); }
       if (ell) ok(g.sayT.includes(ell), `${tag} s${s}: this problem's ELL frame (${g.sayT})`);
       if (!n && checked >= 8) break;
     }

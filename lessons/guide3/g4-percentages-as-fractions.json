@@ -1,0 +1,194 @@
+{
+ "slug": "g4-percentages-as-fractions",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to write a percent as a fraction out of 100.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to write a percent as a fraction out of 100.",
+    "mistake": "Writes % after the top number of any fraction: says 3/10 is 3%."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 1 fourth of 20?",
+   "look_for": {
+    "right": "1: 56 · 2: 37% · 3: 5 · 4: 368",
+    "mistake": "Writes 80: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 1 fourth of 20?",
+   "look_for": {
+    "right": "1: 56 · 2: 37% · 3: 5 · 4: 368",
+    "mistake": "Writes 80: multiplies instead of dividing."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "How many hundredths are 3 tenths?",
+   "look_for": {
+    "right": "A: 21 hundredths · B: 30 · C: 56%",
+    "mistake": "Writes 3: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "How many hundredths are 3 tenths?",
+   "look_for": {
+    "right": "A: 21 hundredths · B: 30 · C: 56%",
+    "mistake": "Writes 3: mixes up tenths and hundredths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is 35% as a fraction?",
+   "look_for": {
+    "right": "35/100, because percent means out of 100.",
+    "mistake": "Writes 35/10 or 3/5."
+   }
+  },
+  {
+   "n": 7,
+   "say": "Count the shaded squares out of 100.",
+   "ask": "What is the shaded part as a fraction and a percent?",
+   "look_for": {
+    "right": "50/100 = 50%. 50/100 = 1/2.",
+    "mistake": "Writes 5/10 = 5%."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Make tenths into hundredths first.",
+   "ask": "What is 3/10 as a percent?",
+   "look_for": {
+    "right": "3/10 = 30/100 = 30%.",
+    "mistake": "Writes 3%: writes % after the top number."
+   }
+  },
+  {
+   "n": 9,
+   "say": "41% is 41 out of 100.",
+   "ask": "Which sign goes between 41% and 41/100?",
+   "look_for": {
+    "right": "41/100. 41% = 41/100 (=).",
+    "mistake": "Writes <: thinks the fraction is bigger."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Make tenths into hundredths first.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "No. 3/10 = 30/100 = 30%.",
+    "mistake": "Agrees with Tiny: writes 3%."
+   }
+  },
+  {
+   "n": 11,
+   "say": "5 fifths make 100%, so 1 fifth is 20%.",
+   "ask": "What is 1/5 as a percent?",
+   "look_for": {
+    "right": "1/5 = 20/100 = 20%.",
+    "mistake": "Writes 1% or 5%."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Change each one to a percent first.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "35%, 4/10 (40%), 42/100 (42%), 43%.",
+    "mistake": "Puts 4/10 first: thinks 4 is the smallest."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 24/100 · 2: 50% > 5/100, 25% < 50/100, 40/100 = 40% · 3: Dora spends more: 1/5 = 20%, and 30% > 20%.",
+    "mistake": "Writes % after the top number when the denominator is not 100."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 24/100 · 2: 50% > 5/100, 25% < 50/100, 40/100 = 40% · 3: Dora spends more: 1/5 = 20%, and 30% > 20%.",
+    "mistake": "Writes % after the top number when the denominator is not 100."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 24% as a fraction?",
+   "look_for": {
+    "right": "1: 24/100 · 2: Yes. 3/10 = 30/100 = 30%.",
+    "mistake": "Writes 24/10: uses the wrong denominator."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Change each one to a percent first.",
+   "ask": "What is the order from smallest?",
+   "look_for": {
+    "right": "35%, 4/10 (40%), 42/100 (42%), 43%.",
+    "mistake": "Puts 4/10 first: thinks 4 is the smallest."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Count in tens down the columns.",
+   "ask": "What is the shaded part as a fraction and a percent?",
+   "look_for": {
+    "right": "70/100 = 70%",
+    "mistake": "Writes 7/100 = 7%: counts columns as squares."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Make the denominator 100 first.",
+   "ask": "What is 9/10 as a percent?",
+   "look_for": {
+    "right": "9/10 = 90/100 = 90%",
+    "mistake": "Writes 9%: writes % after the top number."
+   }
+  },
+  {
+   "n": 19,
+   "say": "4 parts make 100%, so 1 part is 25%.",
+   "ask": "Which percent is equal to 1 fourth?",
+   "look_for": {
+    "right": "c) 25% (1/4 = 25/100)",
+    "mistake": "Picks a) 4%: copies the denominator."
+   }
+  },
+  {
+   "n": 20,
+   "say": "There is more than 1 answer.",
+   "ask": "Which fractions are equal to 50%?",
+   "look_for": {
+    "right": "A, C and D (50/100, 1/2, 5/10). Not B (5/100 = 5%).",
+    "mistake": "Circles B: thinks 5/100 is 50%."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Check the rule with tenths.",
+   "ask": "Is Huan always right?",
+   "look_for": {
+    "right": "No. It works only when the denominator is 100 (37/100 = 37%). 3/10 is 30%, not 3%.",
+    "mistake": "Agrees with Huan: thinks 3/10 is 3%."
+   }
+  }
+ ]
+}

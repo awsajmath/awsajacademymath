@@ -1,0 +1,20 @@
+{"slug": "g1-draw-pictograms-2-5-and-10",
+ "slides": [
+  {"n": 1, "say": "Today we draw pictograms where 1 symbol is 2, 5 or 10.", "ask": "If 1 circle is 5, how many circles show 10?", "look_for": {"right": "2 circles. 5, 10.", "mistake": "Draws 10 circles, one for each."}},
+  {"n": 2, "say": "Do all 4 boxes on your own, then we check.", "ask": "What is 6 + 7?", "look_for": {"right": "1: 13 · 2: cup · 3: 3 o’clock · 4: 43", "mistake": "Box 4: writes 34 for 4 tens 3 ones."}},
+  {"n": 3, "say": "Let's check each box together.", "ask": "What is 1 hour after 2 o'clock?", "look_for": {"right": "1: 13 · 2: cup · 3: 3 o’clock · 4: 43", "mistake": "Box 2: picks the bigger thing as lighter."}},
+  {"n": 4, "say": "Show me what you already know about counting.", "ask": "What comes after 20 in 5s?", "look_for": {"right": "A: 40 · B: 25 · C: 2", "mistake": "A: writes 31 after 30, counting in 1s."}},
+  {"n": 5, "say": "Tick each answer that matches.", "ask": "What is half of 4?", "look_for": {"right": "A: 40 · B: 25 · C: 2", "mistake": "B: writes 21 after 20."}},
+  {"n": 6, "say": "Read the key and skip count to find the circles.", "ask": "If 1 circle is 10, what does half a circle show?", "look_for": {"right": "5. Half a circle is half of the key.", "mistake": "Thinks half a circle always shows 1."}},
+  {"n": 7, "say": "Ask what 1 circle stands for.", "ask": "How many circles show 15 votes?", "look_for": {"right": "tennis 1, rugby 3, football 4 circles", "mistake": "Draws 15 circles, one for each vote."}},
+  {"n": 8, "say": "1 circle is 2 children.", "ask": "What does half a circle show?", "look_for": {"right": "apple 3, banana 1 and a half, pear 2 circles", "mistake": "Draws 3 circles for 3 bananas."}},
+  {"n": 9, "say": "Count in 2s to 10.", "ask": "How many 2s make 10?", "look_for": {"right": "5 circles (2, 4, 6, 8, 10)", "mistake": "Draws 10 circles."}},
+  {"n": 10, "say": "Count in 10s to 30.", "ask": "How many 10s make 30?", "look_for": {"right": "3 circles", "mistake": "Draws 30 circles."}},
+  {"n": 11, "say": "Half a circle is 5 votes.", "ask": "How many circles show 20 votes?", "look_for": {"right": "red 2, blue 4, green half a circle", "mistake": "Draws 5 circles for green."}},
+  {"n": 12, "say": "A good key makes fewer circles to draw.", "ask": "How many circles show 20 votes with 1 circle = 5?", "look_for": {"right": "1 circle = 5 votes (fewer circles to draw)", "mistake": "Picks 1 circle = 1 vote because it is easy to count."}},
+  {"n": 13, "say": "Start at 1 star and go as far as you can.", "ask": "How many 5s make 15?", "look_for": {"right": "1: 3 circles · 2: 4 circles · 3: 2 circles · 4: dog 2, cat 3 and a half, fish 1 circle · 5: 2 circles and a half circle · 6: sun 3, cloud 2, rain 1 circle", "mistake": "Draws 25 circles for 25."}},
+  {"n": 14, "say": "Mark your own work with a colored pen.", "ask": "How many circles show 25 with 1 circle = 10?", "look_for": {"right": "1: 3 circles · 2: 4 circles · 3: 2 circles · 4: dog 2, cat 3 and a half, fish 1 circle · 5: 2 circles and a half circle · 6: sun 3, cloud 2, rain 1 circle", "mistake": "Draws 3 circles for 25."}},
+  {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How many 2s make 12?", "look_for": {"right": "1: tennis 2, football 5 circles · 2: 6 circles", "mistake": "Draws 12 circles."}},
+  {"n": 16, "say": "A good key makes few symbols.", "ask": "How many circles show 40 with 1 circle = 10?", "look_for": {"right": "No. 40 circles is too many. 1 circle = 10 votes: 4 circles.", "mistake": "Says Yes because 1 circle = 1 is easy."}},
+  {"n": 17, "say": "Read the key.", "ask": "What does half a circle show?", "look_for": {"right": "3 and a half circles", "mistake": "Circles 35 circles."}}
+ ]}

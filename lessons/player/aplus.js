@@ -65,7 +65,8 @@
     set(k, v) { try { if (v == null) localStorage.removeItem('awsajPlayer:aplus:' + k); else localStorage.setItem('awsajPlayer:aplus:' + k, JSON.stringify(v)); } catch (e) { } }
   };
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches, DUR = RM ? 0 : 220;
-  const HDR = 64, BAR = 92, RAIL = 76, CAMW = 80, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
+  // HDR and BAR: the top and bottom bars' heights; the Coach layout (coach.js) changes them with A.frame()
+  let HDR = 64, BAR = 92; const RAIL = 76, CAMW = 80, ZONE = 150, MAX_TOOLS = 5, PENOFF = 84, THRESH = 8;
   const PINNED = ['guide', 'support', 'contents'];
   const SLIDE_W = 1600, SLIDE_H = 900;
 
@@ -1485,6 +1486,8 @@
     [document.documentElement, body, wrap].forEach(el => el.addEventListener('scroll', () => { if (el.scrollTop || el.scrollLeft) { el.scrollTop = 0; el.scrollLeft = 0; } }));
 
     /* ================================================================ start */
+    // the Coach layout (coach.js): a taller top (the part bar row) and a bottom bar that folds away
+    A.frame = (hdr, bar) => { HDR = hdr; BAR = bar; root.style.setProperty('--ap-hdr', hdr + 'px'); root.style.setProperty('--ap-bar', bar + 'px'); schedule(false); };
     A.ready = true;
     A.state = () => ({ view, tabs: S.tabs.map(t => t.id), active: S.active, collapsed: folded(), autoFold, deckW: deck.getBoundingClientRect().width, stage: S.stage,
       tools: Object.values(W).map(w => ({ id: w.id, k: w.k, where: w.where, tucked: !!w.tucked, upd: !!w.upd })), released, pick: P.pick(), slide: N.cur(),

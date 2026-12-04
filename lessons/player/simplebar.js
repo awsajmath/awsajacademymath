@@ -38,6 +38,8 @@
   // shown in its own bar: hidden by its own state (hidden attribute or display:none on it or a group), not by our hiding
   function shown(el) {
     if (!el) return false;
+    // the A+ top bar's buttons are hidden by simplebar.css: there only their own state counts (hidden, inline display)
+    if (el.closest('#aphdr')) return !el.hidden && el.style.display !== 'none';
     for (let x = el; x && x !== document.body; x = x.parentElement) {
       if (x.id === 'bar' || x.id === 'apbar' || x.id === 'aphdr') return true;
       if (x.hidden || getComputedStyle(x).display === 'none') return false;
@@ -123,7 +125,9 @@
     }
     let h = '<div class="sb-in">';
     CORE.forEach(it => { h += it.id === 'count' ? '<span class="sb-count" id="sbCount"></span>' : btnHtml(it); if (it.id === 'next') h += '<span class="sb-gap"></span>'; });
-    pins.map(byId).filter(Boolean).forEach(it => { h += btnHtml(it, ' pinned'); });
+    // A+: a pinned No writing access goes up to the top bar, next to Print (its own button there)
+    root.classList.toggle('sb-pin-np', pins.includes('np'));
+    pins.map(byId).filter(it => it && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
     h += `<button type="button" class="sb-b sb-more" id="sbMoreBtn" aria-haspopup="menu" aria-expanded="false" title="More buttons">${icon('ellipsis')}<span class="sb-w">More</span></button></div>`;
     bar.innerHTML = h;
     let m = '';

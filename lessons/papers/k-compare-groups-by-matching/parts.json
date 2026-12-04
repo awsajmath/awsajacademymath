@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-groups-by-matching",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-groups-by-matching/warmup-core.json",
+    "support": "lessons/papers/k-compare-groups-by-matching/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-compare-groups-by-matching/homework-core.json",
+    "support": "lessons/papers/k-compare-groups-by-matching/homework-support.json"
+   }
+  }
+ ]
+}
