@@ -33,7 +33,23 @@ function readBlocks(svg) {
   const flats = countFill(svg, /<rect[^>]*fill="#8cc63f"/g), rods = countFill(svg, /<rect[^>]*fill="#f2c300"/g), cubes = countFill(svg, /<rect[^>]*fill="#d62828"/g);
   return flats * 100 + rods * 10 + cubes;
 }
+// lesson objects (pictures/objects.js): each one is a <g data-obj="kind" transform="translate(x y) scale(k)">body</g>
+const OBJ = require('./pictures/objects.js');
+function lessonObjs(svg) {
+  const out = [], re = /<g data-obj="([a-z]+)" transform="translate\(([-\d.]+) ([-\d.]+)\) scale\(([\d.]+)\)">/g;
+  let m;
+  while ((m = re.exec(svg))) {
+    const o = OBJ[m[1]], start = m.index + m[0].length;
+    const body = o ? svg.substr(start, o.body.length) : '';
+    const k = +m[4], b = o ? o.box : [0, 0, 0, 0];
+    out.push({ kind: m[1], real: !!o && body === o.body && svg.substr(start + o.body.length, 4) === '</g>',
+      x: +m[2] + b[0] * k, y: +m[3] + b[1] * k, w: b[2] * k, h: b[3] * k });
+  }
+  return out;
+}
 function countObjects(svg) {
+  const lo = lessonObjs(svg);
+  if (lo.length) return lo.length;
   return countFill(svg, /<circle[^>]*fill="#e04a3a"/g) + countFill(svg, /<rect[^>]*fill="#2f6fbd"/g) +
     countFill(svg, /<polygon[^>]*fill="#f2b705"/g) + countFill(svg, /<circle[^>]*fill="#3f9b3a"/g);
 }
@@ -66,7 +82,23 @@ function shift(str, p) {
 // Each returns { answer: [strings], score: [difficulty tuple] }
 const solve = {
   count(p) {
-    const n = countObjects(p.picture);
+    const n = countObjects(p.picture), lo = lessonObjs(p.picture);
+    if (lo.length) {
+      const kinds = new Set(lo.map((o) => o.kind)), kind = lo[0].kind;
+      ok(lo.every((o) => o.real), 'count: every object is the checked lesson drawing');
+      ok(kinds.size === 1, 'count: one kind of object in a picture');
+      ok(p.prompt === 'How many ' + OBJ[kind].many + '?', 'count: the question names the object drawn');
+      ok(lo.every((o) => Math.max(o.w, o.h) >= 24), 'count: each object is big enough to see');
+      const vb = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p.picture), W = +vb[1], H = +vb[2];
+      ok(lo.every((o) => o.x >= -0.5 && o.y >= -0.5 && o.x + o.w <= W + 0.5 && o.y + o.h <= H + 0.5), 'count: no object is cut off');
+      let overlap = false;
+      for (let i = 0; i < lo.length; i++) for (let j = i + 1; j < lo.length; j++) {
+        const a = lo[i], b = lo[j];
+        if (a.x + a.w > b.x + 0.5 && b.x + b.w > a.x + 0.5 && a.y + a.h > b.y + 0.5 && b.y + b.h > a.y + 0.5) overlap = true;
+      }
+      ok(!overlap, 'count: objects never overlap (each one can be touched and counted)');
+      ok(!/<text/.test(p.picture), 'count: no numbers drawn in the picture');
+    }
     const scatter = /aria-label="objects"/.test(p.picture) ? 1 : 0;
     const bucket = [3, 5, 10, 20, 50, 99].findIndex((x) => n <= x);
     return { answer: [String(n)], score: [bucket, scatter] };
@@ -224,6 +256,34 @@ for (const type of Object.keys(R.TYPES)) {
       const ex = R.example(type, P, 7);
       ok(ex.example && ex.steps.length >= 2 && ex.type === type, what + ': example twin');
       checkProblem(ex, what + ' example');
+    }
+  }
+}
+
+// Easier is hidden on the easiest kind (Tim, 4 Dec): canEasier
+for (const type of Object.keys(R.TYPES)) {
+  for (const grade of R.TYPES[type].grades) {
+    for (const params of PARAMS[type] || [{}]) {
+      const P = Object.assign({ grade }, params), what = 'canEasier ' + type + ' ' + grade + ' ' + JSON.stringify(params);
+      const n = R.tiers(type, P).length;
+      ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
+      ok(R.canEasier(type, Object.assign({}, P, { tier: 0 })) === false, what + ': the lowest tier hides Easier');
+      for (const tier of [0, 1, n - 1]) {
+        const Q = Object.assign({}, P, { tier }), s = R.generate(type, Q, 'same', tier + 3), e = R.generate(type, Q, 'easier', tier + 3);
+        ok(s.canEasier === (tier > 0) && R.canEasier(s) === (tier > 0), what + ': a problem knows if it can go easier');
+        if (tier > 0) ok(e.tier < s.tier, what + ': Easier really steps down when it is shown');
+        ok(R.canEasier(e) === (e.tier > 0), what + ': the easier problem knows too');
+        // stepping down from the problem on screen ends at the lowest tier, where Easier is hidden
+        let cur = s, guard = 0;
+        while (R.canEasier(cur) && guard++ < 40) {
+          const next = R.generate(type, Object.assign({}, P, { tier: cur.tier }), 'easier', guard);
+          if (!ok(next.tier < cur.tier, what + ': each Easier press goes lower')) break;
+          cur = next;
+        }
+        ok(cur.tier === 0 && !R.canEasier(cur), what + ': Easier presses end on the easiest kind');
+      }
+      const o = R.build(type, Object.assign({}, P, { tier: 0 }), R.generate(type, Object.assign({}, P, { tier: 0 }), 'same', 9).values);
+      ok(R.canEasier(o) === false, what + ': Original on the lowest tier hides Easier');
     }
   }
 }

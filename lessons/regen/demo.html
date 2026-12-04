@@ -111,14 +111,15 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
   </div>
 </header>
 <main id="main"></main>
+<script src="pictures/objects.js"></script>
 <script src="regen.js"></script>
 <script>
 'use strict';
 // The lesson's own problems (Original), drawn by the same engine from their numbers.
 // "exact" = the lesson problem's numbers; "modeled" = the same kind of problem, picture style from the engine.
 const DEMO = [
-  { type: 'count', opts: [{ label: 'K, count objects', params: { grade: 'K' }, values: { n: 7, obj: 'counters', show: 'frame', layout: 3 }, src: 'KG · Count objects (modeled on its We Do: counters in a ten frame)' },
-                          { label: 'PK, count to 5', params: { grade: 'PK' }, values: { n: 3, obj: 'balls', show: 'frame', layout: 1 }, src: 'PK4 · Find 1, 2 and 3 · Check 2: "Touch and count the balls." (exact number)' }] },
+  { type: 'count', opts: [{ label: 'K, count objects', params: { grade: 'K' }, values: { n: 7, obj: 'counter', show: 'frame', layout: 3 }, src: 'KG · Count objects (modeled on its We Do: counters in a ten frame)' },
+                          { label: 'PK, count to 5', params: { grade: 'PK' }, values: { n: 3, obj: 'ball', show: 'frame', layout: 1 }, src: 'PK4 · Find 1, 2 and 3 · Check 2: "Touch and count the balls." (exact number)' }] },
   { type: 'moreless', opts: [{ label: 'G2, 10 more', params: { grade: 'G2', delta: 10, dir: 'more', tier: 3 }, values: { n: 461, m: 471, pic: true }, src: 'Grade 2 · Find 1, 10 or 100 more or less · We Do 1: "Find 10 more than 461." (exact)' },
                              { label: 'G2, 10 less (exchange)', params: { grade: 'G2', delta: 10, dir: 'less', tier: 3 }, values: { n: 208, m: 198, pic: false }, src: 'Grade 2 · Find 1, 10 or 100 more or less · We Do 3: "Find 10 less than 208." (exact; picture left out at this level)' },
                              { label: 'K, 1 more', params: { grade: 'K', delta: 1, dir: 'more' }, values: { n: 6, m: 7, pic: true }, src: 'KG · 1 more (modeled)' },
@@ -201,7 +202,9 @@ function current() { const d = DEMO.find((x) => x.type === st.type); return d.op
 
 function renderTypes() {
   const o = current(), orig = Regen.build(st.type, o.params, o.values);
-  const cards = [['original', orig]].concat(['same', 'easier', 'harder'].map((lv) => [lv, Regen.generate(st.type, o.params, lv, st.code)]));
+  // Easier is hidden (not grayed out) when the lesson problem is already the easiest kind (Tim, 4 Dec)
+  const levels = Regen.canEasier(st.type, o.params) ? ['same', 'easier', 'harder'] : ['same', 'harder'];
+  const cards = [['original', orig]].concat(levels.map((lv) => [lv, Regen.generate(st.type, o.params, lv, st.code)]));
   $('#main').innerHTML = '<div class="row4">' + cards.map(([lv, p]) => {
     return '<div class="card"><div class="bar ' + (lv === 'original' ? 'orig' : lv) + '"><span>' + LEVEL_NAME[lv] + ' <small>' + esc(p.gradeLabel) + '</small></span>' +
       (lv === 'original' ? '<small>lesson problem</small>' : '<span class="code">' + esc(p.code) + '</span>') + '</div>' +

@@ -191,6 +191,34 @@
         '<path d="M' + (x - R) + ' ' + y + ' Q' + x + ' ' + (y - R * 0.6) + ' ' + (x + R) + ' ' + y + '" fill="none" stroke="#fff" stroke-width="1.6"/>';
     }
   };
+  // Counting objects drawn with the lessons' own picture code (Tim, 4 Dec): lessons/regen/pictures/objects.js,
+  // built by lessons/regen/pictures/build_pictures.js and checked by eye (handoff/regen-engine/pictures-sheet.png).
+  // In the browser, load pictures/objects.js before regen.js. The list order is fixed (the seed picks from it).
+  var LESSON_OBJECTS = ['apple', 'orange', 'banana', 'strawberry', 'date', 'cookie', 'sweet', 'fish', 'frog', 'duck', 'chick', 'bird',
+    'camel', 'sheep', 'cow', 'shell', 'car', 'ball', 'balloon', 'star', 'flower', 'pencil', 'crayon', 'beanbag', 'cube', 'counter'];
+  var LO = null;
+  function lessonObjects() {
+    if (LO) return LO;
+    LO = root && root.RegenObjects;
+    if (!LO && typeof require === 'function') { try { LO = require('./pictures/objects.js'); } catch (e) { LO = null; } }
+    if (!LO) throw new Error('Load lessons/regen/pictures/objects.js before regen.js');
+    return LO;
+  }
+  // the noun for a kind: objNoun('fish', 2) = 'fish', objNoun('apple', 1) = 'apple'
+  function objNoun(kind, n) {
+    if (OBJECTS[kind]) return n === 1 ? kind.replace(/s$/, '') : kind;
+    var o = lessonObjects()[kind];
+    return n === 1 ? o.one : o.many;
+  }
+  // one object centered at (x, y), about 0.86 s across; lesson objects carry data-obj="kind" (counted by the checker).
+  // room: how tall a thin object (pencil, crayon) may be, as a share of s, where the layout has space (scatter, rows).
+  function drawObj(kind, x, y, s, room) {
+    if (OBJECTS[kind]) return OBJECTS[kind](x, y, s);
+    var o = lessonObjects()[kind];
+    if (!o) throw new Error('No picture for ' + kind);
+    var b = o.box, thin = b[3] > 2 * b[2], k = s * (thin && room ? room : 0.86) / Math.max(b[2], b[3]), cx = b[0] + b[2] / 2, cy = b[1] + b[3] / 2;
+    return '<g data-obj="' + kind + '" transform="translate(' + (x - cx * k).toFixed(2) + ' ' + (y - cy * k).toFixed(2) + ') scale(' + k.toFixed(4) + ')">' + o.body + '</g>';
+  }
   function tenFrames(n, obj, s) {
     s = s || 40; var frames = Math.max(1, Math.ceil(n / 10)), body = '', fw = 5 * s, gap = 16;
     for (var f = 0; f < frames; f++) {
@@ -198,14 +226,14 @@
       for (var i = 0; i < 10; i++) {
         var cx = (i % 5) * s, cy = y0 + Math.floor(i / 5) * s;
         body += '<rect x="' + cx + '" y="' + cy + '" width="' + s + '" height="' + s + '" fill="#fff" stroke="#333" stroke-width="2"/>';
-        if (f * 10 + i < n) body += OBJECTS[obj](cx + s / 2, cy + s / 2, s);
+        if (f * 10 + i < n) body += drawObj(obj, cx + s / 2, cy + s / 2, s);
       }
     }
     return svgWrap(fw + 4, frames * 2 * s + (frames - 1) * gap + 4, '<g transform="translate(2,2)">' + body + '</g>', 'ten frame');
   }
   function rowsOf(n, obj, per, s) {
     s = s || 34; var body = '', rows = Math.ceil(n / per);
-    for (var i = 0; i < n; i++) body += OBJECTS[obj]((i % per) * s + s / 2 + Math.floor((i % per) / 5) * 10, Math.floor(i / per) * (s + 6) + s / 2, s);
+    for (var i = 0; i < n; i++) body += drawObj(obj, (i % per) * s + s / 2 + Math.floor((i % per) / 5) * 10, Math.floor(i / per) * (s + 6) + s / 2, s, 1);
     return svgWrap(per * s + (per > 5 ? 10 * Math.floor((per - 1) / 5) : 0) + 2, rows * (s + 6), body, 'objects in rows');
   }
   function scatter(r, n, obj, s) {
@@ -216,7 +244,7 @@
     cells.forEach(function (c) {
       var x = (c % cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
       var y = Math.floor(c / cols) * (s + pad * 2) + s / 2 + pad + (r() - 0.5) * pad * 1.6;
-      body += OBJECTS[obj](x, y, s);
+      body += drawObj(obj, x, y, s, 1.05);
     });
     return svgWrap(cols * (s + pad * 2), rows * (s + pad * 2), body, 'objects');
   }
@@ -307,7 +335,7 @@
         { lo: 6, hi: 10, show: 'scatter' }, { lo: 11, hi: 20, show: 'frame', simple: 1 }, { lo: 11, hi: 20, show: 'scatter' },
         { lo: 21, hi: 50, show: 'rows', simple: 1 }, { lo: 51, hi: 99, show: 'rows' }];
     },
-    pick: function (r, t) { return { n: ri(r, t.lo, t.hi), obj: pick(r, Object.keys(OBJECTS)), show: t.show, layout: Math.floor(r() * 1e9) }; },
+    pick: function (r, t) { return { n: ri(r, t.lo, t.hi), obj: pick(r, LESSON_OBJECTS), show: t.show, layout: Math.floor(r() * 1e9) }; },
     build: function (v, P) {
       var r = mulberry(v.layout || 1), pic;
       if (v.show === 'frame') pic = tenFrames(v.n, v.obj);
@@ -321,15 +349,15 @@
         steps.push({ text: 'Count in tens.', change: seq.join(', '), say: 'Count in tens with me: ' + seq.join(', ') + '.' });
         steps.push({ text: 'Count on the ones.', change: ones ? ones + ' more' : 'no more', say: ones ? 'Now count on the ones from ' + tens * 10 + '.' : 'There are no more.' });
       } else {
-        steps.push({ text: 'Touch each one. Say one number.', change: '1, 2, 3, ...', say: 'Touch and count. One number for each ' + v.obj.replace(/s$/, '') + '.' });
+        steps.push({ text: 'Touch each one. Say one number.', change: '1, 2, 3, ...', say: 'Touch and count. One number for each ' + objNoun(v.obj, 1) + '.' });
         if (v.show === 'frame') steps.push({ text: v.n > 5 ? 'A full row is 5.' : 'Look at the ten frame.', change: v.n > 5 ? '5 and ' + (v.n - 5 > 5 ? '5 and ' + (v.n - 10) : v.n - 5) : v.n + ' in the row', say: v.n > 5 ? 'A full row is 5. Count on.' : 'Count the row.' });
         else steps.push({ text: 'Count each one once.', change: 'no skips', say: 'Move each one as you count it.' });
       }
-      steps.push({ text: 'The last number tells how many.', change: String(v.n), say: 'There are ' + v.n + ' ' + v.obj + '.' });
+      steps.push({ text: 'The last number tells how many.', change: String(v.n), say: (v.n === 1 ? 'There is 1 ' : 'There are ' + v.n + ' ') + objNoun(v.obj, v.n) + '.' });
       return {
-        prompt: 'How many ' + v.obj + '?', picture: pic, ans: [String(v.n)],
-        story: P.story ? storyName(r) + ' has some ' + v.obj + '.' : '',
-        steps: steps, mistake: 'Counting one twice gives ' + (v.n + 1) + '.', meta: { n: v.n, show: v.show, max: v.n }
+        prompt: 'How many ' + objNoun(v.obj, 2) + '?', picture: pic, ans: [String(v.n)],
+        story: P.story ? storyName(r) + ' has some ' + objNoun(v.obj, 2) + '.' : '',
+        steps: steps, mistake: 'Counting one twice gives ' + (v.n + 1) + '.', meta: { n: v.n, show: v.show, max: v.n, obj: v.obj }
       };
     }
   };
@@ -760,12 +788,18 @@
   function fmtDec(s) { s = String(s); var p = s.split('.'); return fmt(Number(p[0])) + (p[1] ? '.' + p[1] : ''); }
 
   // ---- 11. count on / back in steps (number track)
+  var SEQ_OK = {};
   T.sequence = {
     label: 'Count in steps: complete the number track', grades: ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'],
     defaults: { PK: 1, K: 1, G1: 1, G2: 1, G3: 1, G4: 1, G5: 1 },
-    tiers: function () {
-      return [{ from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
+    tiers: function (P) {
+      var all = [{ from0: true, back: false, simple: 1 }, { back: false, simple: 1 }, { back: true }, { back: false, cross: true }, { back: true, cross: true },
         { back: false, cross: true, offset: true }, { back: true, cross: true, offset: true }];
+      // only the tiers that can be made for this step and grade (an offset needs a step of 10 or more,
+      // crossing needs room under the grade's top number), so Harder never asks for an impossible problem
+      var key = P.grade + '|' + (P.step || 1);
+      if (!SEQ_OK[key]) SEQ_OK[key] = all.map(function (t) { try { T.sequence.pick(mulberry(7), t, P); return true; } catch (e) { return false; } });
+      return all.filter(function (t, i) { return SEQ_OK[key][i]; });
     },
     pick: function (r, t, P) {
       var s = P.step || 1, cap = Math.max(s * 12, [10, 20, 120, 1000, 1000, 100000, 1000000][gi(P.grade)]), len = 6;
@@ -855,6 +889,14 @@
     }
     return { list: list, index: t, same: s };
   }
+  // Tim, 4 Dec: hide Easier on a problem that is already the easiest kind (no gray-out, no same-level problem).
+  // canEasier(problem): false when the problem shown sits on the lowest tier.
+  // canEasier(type, params): false when the lesson problem's own Same tier is the lowest one.
+  // To step down from a problem on screen, pass its tier: generate(type, Object.assign({}, params, {tier: p.tier}), 'easier').
+  function canEasier(a, params) {
+    if (a && typeof a === 'object') return a.tier != null ? a.tier > 0 : !!a.canEasier;
+    return levelTier(a, norm(params), 'same').same > 0;
+  }
   function studentText(p) {
     var pic = (p.picture || '').replace(/<[^>]+>/g, ' ');
     return [p.story, p.prompt, (p.frame || '').replace(/\[\]/g, ' '), pic].join(' ');
@@ -894,6 +936,7 @@
     for (var tries = 0; tries < 60; tries++) {
       var v = T[type].pick(r, t, P), core = T[type].build(v, P);
       var p = finish(type, P, level, lt.index, code, core);
+      p.canEasier = lt.index > 0;
       if (P.avoid && P.avoid.indexOf(sig(p)) >= 0) continue;
       if (!leaks(p)) { p.values = v; return p; }
     }
@@ -903,7 +946,7 @@
   function build(type, params, values) {
     var P = norm(params); P.story = false;
     var core = T[type].build(values, P), p = finish(type, P, 'original', P.tier != null ? P.tier : null, 'original', core);
-    p.values = values;
+    p.values = values; p.canEasier = canEasier(type, P);
     return p;
   }
   function example(type, params, seed) {
@@ -940,11 +983,11 @@
   }
 
   var Regen = {
-    version: '0.1', TYPES: T, GRADES: GRADES, GRADE_LABEL: GRADE_LABEL,
+    version: '0.2', TYPES: T, LESSON_OBJECTS: LESSON_OBJECTS, objNoun: objNoun, drawObj: drawObj, GRADES: GRADES, GRADE_LABEL: GRADE_LABEL,
     list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
     tiers: function (type, params) { return tiersFor(type, norm(params)); },
     levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
-    generate: generate, build: build, example: example, practicePage: practicePage,
+    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier,
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };
