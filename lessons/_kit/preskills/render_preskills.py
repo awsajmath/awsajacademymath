@@ -44,6 +44,12 @@ CSS = """
 .pch .pbox svg { display: block; max-height: 22mm; max-width: 100%; width: auto; }
 .dboxes .db { border-radius: 1.2mm; }
 .dboxes .pu { align-self: flex-end; }
+.core { position: relative; border: 1.2px solid #1f4e8c; padding: 0; margin: 0 0 2mm; break-inside: avoid; }
+.core img { display: block; width: 100%; }
+.core .nb { position: absolute; left: 1.2%; top: 0; width: 6.5mm; height: 6.5mm; margin-top: 2.6%; border-radius: 50%; background: #1f4e8c;
+  color: #fff; font: 700 10.5pt Lexend, sans-serif; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 1.6mm #fff; }
+.core .kline { font: 10pt Andika, sans-serif; color: #c62828; padding: 1mm 3mm; border-top: 1px dashed #c62828; }
+.bar.sec-core { background: #1f5fa8; border-color: #1f5fa8; color: #fff; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
 
@@ -108,12 +114,12 @@ def build(t, L, d, key=False):
     R2.GRADE = G_; R2.MSTEP_COMPACT = False
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', RT.RS.css(R2.STYLE), flags=re.S)
     kind = 'Unit pre-assessment' if t['kind'] == 'unit' else 'Intervention rung pre-assessment'
-    title = f'{H.escape(t["name"])}: Preskills'
+    title = f'{H.escape(t["name"])}: Preskills' + (' and unit questions' if t.get('core') else '')
     chip = f'<span class="gchip" style="background:{RT.GRADE_COLOR[g]}">{SCALE[g]}</span>'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:{TEAL}">{chip}{title}{" · ANSWER KEY" if key else ""}'
-            f'<small>{kind} · Part 1: Preskills · {t["target"]} · Awsaj Academy</small></div>')
+            f'<small>{kind} · Part 1: Preskills{', Part 2: unit questions · about 10 minutes' if t.get('core') else ''} · {t["target"]} · Awsaj Academy</small></div>')
     foot = f'<span>{kind} · {H.escape(t["name"])} · Preskills (pilot) · Awsaj Academy</span>'
     blocks = []
 
@@ -122,7 +128,8 @@ def build(t, L, d, key=False):
         inner = RH.stack_fracs(R2.flatten_svgs(R2.flexcells(inner)))
         inner = ST._cap_minh(inner)
         blocks.append(f'<div class="blk{" grow" if grow else ""}">{inner}</div>')
-    sc = ''.join(f'<span class="sc"><b>{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
+    sc = ''.join(f'<span class="sc"><b>P{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
+    if t.get('core'): sc += f'<span class="sc"><b>Unit</b> <span class="sbox"></span>/ {len(t["core"])}</span>'
     blk(f'<div class="scorestrip">{sc}<span class="ra">Read every question aloud. Point, say or write.</span></div>')
     allits, n = [], 0
     for i, row in enumerate(t['preskills']):
@@ -141,11 +148,27 @@ def build(t, L, d, key=False):
         bar = f'<div class="bar sec-pre">Preskill {i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
         dec = ''
         if key:
-            dec = (f'<div class="decide">Missed 1 or 2: teach review lesson <b>{H.escape(p["title"])}</b> '
-                   f'({p["review_lesson"]}) before the unit. Needed for: '
-                   f'{H.escape(", ".join(x["title"] for x in row["needed_by"]) or "(chosen by hand, see the report)")}.</div>')
+            G = d['miss_guidance']
+            dec = (f'<div class="decide"><b>Review lesson: {H.escape(p["title"])}</b> ({p["review_lesson"]}). The teacher decides. '
+                   f'<b>2 right:</b> {G["0"]} <b>1 wrong:</b> {G["1"]} <b>2 wrong:</b> {G["2"]} {G["class"]}<br>'
+                   f'Needed for: {H.escape(", ".join(x["title"] for x in row["needed_by"]) or "(chosen by hand, see the report)")}.</div>')
         blk(bar + dec + rs[0])            # no grow: no big empty gaps (Tim, 4 Dec)
         for x in rs[1:]: blk(x)
+    core = t.get('core') or []
+    if core:
+        bar = (f'<div class="bar sec-core">Part 2: {len(core)} unit questions<span class="hint">'
+               f'{"one per key idea" if key else "Try your best. It is OK not to know yet."}</span></div>')
+        dec = ''
+        if key:
+            L3 = d['core_rule']['lines']
+            dec = ('<div class="decide">Count the right answers in Part 2. ' + ' '.join(f'<b>{k} of 3:</b> {H.escape(v)}' for k, v in L3.items() if k != '0') +
+                   '</div>')
+        for j, c in enumerate(core):
+            n += 1
+            kl = (f'<div class="kline">Answer: <b>{H.escape(c["answer"])}</b> · key idea: {H.escape(c["key_idea"])} · from {H.escape(c["id"])}</div>'
+                  if key else '')
+            cell = f'<div class="core"><img src="{c["image"]}" alt=""><span class="nb">{n}</span>{kl}</div>'
+            blk((bar + dec if j == 0 else '') + cell)
     style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + ST.CSS4 + CSS
     return (f'<!doctype html><html><head><meta charset="utf-8"><title>{title}</title><style>{style}</style></head>'
             f'<body class="{R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'

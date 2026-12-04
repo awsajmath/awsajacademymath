@@ -26,8 +26,12 @@ STRAND = 'counting-place-value'
 sys.path.insert(0, HERE)
 from review_lessons import REVIEW  # noqa: E402
 
-MISS_RULE = dict(review_if_wrong_at_least=1, of=2,
-                 note='Ask Tim: 1 miss (any miss) or 2 misses. Change review_if_wrong_at_least to 2 for "both wrong".')
+MISS_RULE = {"1": "suggest", "2": "recommend"}      # Tim, 4 Dec: the teacher decides; the key gives this guidance
+MISS_GUIDANCE = {'0': 'No review needed.',
+                 '1': 'Weak. Best to do the review lesson.',
+                 '2': 'Do the review lesson before the unit.',
+                 'class': 'Most of the class misses it: teach the review lesson to the whole class.',
+                 'note': 'The teacher decides. 1 wrong = suggest (a strong suggestion, not required); 2 wrong = recommend.'}
 
 # ------------------------------------------------------------------ new questions (picture = the lesson's own helper)
 # key -> dict(prompt, answer, accept, kind, choices, read_aloud, picture, render{svg, work, incircle}, def_module,
@@ -304,6 +308,57 @@ def make_item(pid, k, n, strand_items, steps):
     return it
 
 
+CORE_RULE = dict(n=3, key_line='{right} of 3: may already know this unit; check with the post-assessment and consider faster pacing.',
+                 lines={'3': 'may already know this unit: check with the post-assessment and consider faster pacing (or going deeper).',
+                        '2': 'knows part of the unit: a starting point for growth (IEP goals); teach the unit.',
+                        '1': 'teach the unit; record as the starting point for growth.',
+                        '0': 'teach the unit; record as the starting point for growth.'},
+                 note='Tim, 4 Dec: the pre-assessment is short (about 10 minutes): Preskills + 3 core unit questions, one per '
+                      'key idea. The full assessment is the post-assessment only.')
+CORE_PICK = {'G2.NBT.1': ['G2_NBT_1-standard-pre-4', 'G2_NBT_1-standard-pre-3', 'G2_NBT_1-standard-pre-6']}   # by hand: hundreds, partition, compare
+
+
+def us(x):
+    """US spelling for titles copied from existing lessons (the site titles still have a few UK spellings)."""
+    for a, b in (('subitis', 'subitiz'), ('Subitis', 'Subitiz'), ('ecognis', 'ecogniz'), ('ractis', 'ractic')):
+        x = x.replace(a, b)
+    return x
+
+
+def core_questions(t, kind, tsteps, steps, assess):
+    """3 core unit questions, one per key idea: the target's critical-path steps split into 3 parts in pathway order;
+    for each part the first existing pre-assessment item (standard pacing for a unit, the rung pre for a rung) whose
+    source lesson teaches a step in that part. Read-only: the items stay in their own items.json."""
+    if not assess: return [], 'no pre-assessment yet'
+    p = os.path.join(ROOT, assess, 'items.json')
+    if not os.path.isfile(p): return [], 'no items.json'
+    d = json.load(open(p, encoding='utf-8'))
+    v = d['versions'].get('standard') or d['versions'].get('rung') or next(iter(d['versions'].values()))
+    items = v['forms']['pre']['items']
+    lesson_step = {l: s for s in steps for l in (steps[s].get('lessons') or [])}
+    parts = [tsteps[i * len(tsteps) // 3:(i + 1) * len(tsteps) // 3] for i in range(3)] if len(tsteps) >= 3 else [[x] for x in tsteps]
+    pick, used = [], set()
+    if t in CORE_PICK:
+        byid = {it['id']: it for it in items}
+        chosen = [byid[i] for i in CORE_PICK[t]]; how = 'chosen by hand'
+    else:
+        chosen = []
+        for part in parts:
+            it = next((x for x in items if x['id'] not in used and lesson_step.get(x['source_lesson']['id']) in part), None)
+            if it: chosen.append(it); used.add(it['id'])
+        for x in items:                     # fewer than 3 matched: fill from the rest, spread out
+            if len(chosen) >= 3: break
+            if x['id'] not in used: chosen.append(x); used.add(x['id'])
+        how = 'auto-picked (one per third of the critical path); check by eye'
+    for it in chosen[:3]:
+        st = lesson_step.get(it['source_lesson']['id'])
+        pick.append(dict(id=it['id'], section='core', from_items=os.path.relpath(p, ROOT), prompt=it['prompt'], answer=it['answer'],
+                         accept=it.get('accept'), kind=it['kind'], read_aloud=it.get('read_aloud'), image=it.get('image'),
+                         key_idea=us(steps[st]['title'] if st else it['source_lesson'].get('title', '')),
+                         source_lesson=dict(it['source_lesson'], title=us(it['source_lesson'].get('title', '')))))
+    return pick, how
+
+
 def build():
     steps, order = load_pathway()
     uorder, umeta = unit_order()
@@ -333,17 +388,17 @@ def build():
         if kind == 'unit':
             u = umeta[t]
             name, grade = u['name'], u['grade']
-            folder = None
             idx = _j('lessons/tests/index.json')['unit_tests']['units']
             hit = next((x for x in idx if x['unit'] == t), None)
-            if hit and hit.get('files'):
-                f = hit['files']; folder = next(iter(f.values())).split('/')[0] if isinstance(next(iter(f.values())), str) else None
+            folder = hit['items'].split('/')[0] if hit and hit.get('items') else None
             assess = f'lessons/tests/{folder}/' if folder else None
         else:
             name, grade = f'Counting and Place Value, {GNAME[t]} rung', t
             assess = f'lessons/tests/rung-{STRAND}-{t.lower()}/'
+        core, how = core_questions(t, kind, tsteps, steps, assess)
         targets.append(dict(target=t if kind == 'unit' else f'RUNG.{STRAND}.{t}', kind=kind, name=name, grade=grade,
-                            pre_assessment=assess, questions=2 * len(pids), preskills=rows, flags=flags))
+                            pre_assessment=assess, questions=2 * len(pids), preskills=rows, core=core, core_how=how,
+                            short_pre_questions=2 * len(pids) + len(core), flags=flags))
     rl = []
     for p in lib:
         r = dict(REVIEW[p['id']]); r['preskill'] = p['id']; r['preskill_title'] = p['title']
@@ -356,8 +411,8 @@ def build():
               'order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one '
               'short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys '
               'only: no student data.',
-        strand=STRAND, miss_rule=MISS_RULE,
-        key_line='Missed {missed} of 2: teach review lesson "{title}" before the unit.',
+        strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
+        key_line='Per preskill: 0 wrong: no review needed. 1 wrong: weak, best to do the review lesson "{title}". 2 wrong: do the review lesson "{title}" before the unit. Most of the class misses it: teach it to the whole class.',
         choice_rule='Critical path first (critical = power standard, or connection) in lessons/intervention/pathways.json; '
                     'earlier grades (PK4: earlier units); ordered earliest needed to latest.',
         preskills=lib, targets=targets, review_lessons=rl)
