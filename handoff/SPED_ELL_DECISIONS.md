@@ -196,7 +196,7 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - 3. Toolbar: 7 big labeled buttons (Back, Next, Pen, Eraser, Show answer, Tools, More). A teacher can pin any extra button from More onto the bar; remembered.
 - 4. Print: "Print today's pack" as one PDF; the parts in it are set once and can be changed right there. "Print this week's pack" uses the same setting.
 - 5. Assessments: a "This week" list by day (only the types the teacher included), plus a full-year assessment calendar page.
-- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim asked for 3 mockups of how it could look (pending).
+- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim chose option B (handoff/simplify/06-part-bar-B-chosen.png): a LESSON track with the 5 parts and a dot per slide ("slide 2 of 4" on the current part), plus separate pills for Homework, Practice and Assessment ("Today", with slide counts) that open their own decks. Slide stays full size.
 - 7. One problem per slide, large and centered, except fluency sets (quick facts) stay together on one slide, each big, in a grid.
 - 8. One look per manipulative everywhere (slides, sheets, assessments, tools): base-ten style A, counters, ten frames, place value counters, number lines, fraction bars. A shared style guide is made first.
 - 9. "I can" under the title and a "Say it" stem strip on every slide, same place and style in every grade; a teacher can hide it from More.
