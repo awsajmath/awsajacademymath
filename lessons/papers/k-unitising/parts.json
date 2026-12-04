@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-unitising",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-unitising/warmup-core.json",
+    "support": "lessons/papers/k-unitising/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-unitising/homework-core.json",
+    "support": "lessons/papers/k-unitising/homework-support.json"
+   }
+  }
+ ]
+}

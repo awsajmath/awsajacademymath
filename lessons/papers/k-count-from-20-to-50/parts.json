@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/k-count-from-20-to-50/homework-core.json",
     "support": "lessons/papers/k-count-from-20-to-50/homework-support.json"

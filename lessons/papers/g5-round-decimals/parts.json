@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-round-decimals",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-round-decimals/warmup-core.json",
+    "support": "lessons/papers/g5-round-decimals/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-round-decimals/homework-core.json",
+    "support": "lessons/papers/g5-round-decimals/homework-support.json"
+   }
+  }
+ ]
+}

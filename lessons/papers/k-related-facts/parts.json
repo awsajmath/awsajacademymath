@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-related-facts",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-related-facts/warmup-core.json",
+    "support": "lessons/papers/k-related-facts/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-related-facts/homework-core.json",
+    "support": "lessons/papers/k-related-facts/homework-support.json"
+   }
+  }
+ ]
+}

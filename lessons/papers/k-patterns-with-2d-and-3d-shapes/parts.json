@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-patterns-with-2d-and-3d-shapes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-patterns-with-2d-and-3d-shapes/warmup-core.json",
+    "support": "lessons/papers/k-patterns-with-2d-and-3d-shapes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-patterns-with-2d-and-3d-shapes/homework-core.json",
+    "support": "lessons/papers/k-patterns-with-2d-and-3d-shapes/homework-support.json"
+   }
+  }
+ ]
+}

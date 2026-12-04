@@ -510,7 +510,7 @@ def sources(kind, P):
 def _fact_item(n, f, slug, kind):
     e, form = f['expr'], f.get('form', '')
     if form.startswith('div'):
-        a, b = e; prompt = f'{a} ÷ {b} ='
+        a, b = e; prompt = f'{a:,} ÷ {b:,} ='
         display = {'div-sign': 'sign', 'div-bar': 'fraction-bar', 'div-bracket': 'long-division-bracket'}[form]
     elif form == 'count':
         prompt, display = 'How many?', 'picture'
@@ -520,7 +520,7 @@ def _fact_item(n, f, slug, kind):
         # sentence twice (the prompt and its answer line). No blank ("100 more than 971"): the box after it.
         line = e.replace('□', '___').strip()
         if line.endswith('= ___') and line.count('___') == 1: prompt, display = line[:-4].rstrip(), 'sign'
-        elif '___' in line: prompt, display = 'Fill in the box.', 'sentence'
+        elif '___' in line: prompt, display = ('Write <, > or =.' if str(f['answer']) in ('<', '>', '=') else 'Fill in the box.'), 'sentence'
         else: prompt, display = line, 'sign'
     else:
         prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'

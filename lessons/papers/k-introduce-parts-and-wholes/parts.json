@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-introduce-parts-and-wholes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-introduce-parts-and-wholes/warmup-core.json",
+    "support": "lessons/papers/k-introduce-parts-and-wholes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-introduce-parts-and-wholes/homework-core.json",
+    "support": "lessons/papers/k-introduce-parts-and-wholes/homework-support.json"
+   }
+  }
+ ]
+}

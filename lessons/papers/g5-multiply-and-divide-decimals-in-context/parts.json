@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-multiply-and-divide-decimals-in-context",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-multiply-and-divide-decimals-in-context/warmup-core.json",
+    "support": "lessons/papers/g5-multiply-and-divide-decimals-in-context/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-multiply-and-divide-decimals-in-context/homework-core.json",
+    "support": "lessons/papers/g5-multiply-and-divide-decimals-in-context/homework-support.json"
+   }
+  }
+ ]
+}

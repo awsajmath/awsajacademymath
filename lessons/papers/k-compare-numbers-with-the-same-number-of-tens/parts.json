@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-numbers-with-the-same-number-of-tens",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/warmup-core.json",
+    "support": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/homework-core.json",
+    "support": "lessons/papers/k-compare-numbers-with-the-same-number-of-tens/homework-support.json"
+   }
+  }
+ ]
+}

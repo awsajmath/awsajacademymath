@@ -320,6 +320,13 @@ class Card:
                 elif k.tag == 'svg':
                     f = _svg_info(self._ser(k)) or {'ar': 1}; items.append(('isvg', f['ar']))
                 elif k.tag == 'p': items.append(('p', k.textc()))
+                elif 'sfrac' in c:                            # a lesson-data fraction (paper.js .sfrac, 5 Dec): top over bottom
+                    parts = []
+                    for part in [z for z in k.kids if z.tag is not None]:
+                        bs = [int(b.attrs.get('data-n') or 0) for b in part.find(lambda z: 'box' in z.cls())]
+                        cells += sum(max(n, 1) for n in bs)
+                        parts.append(('box', bs[0]) if bs else ('t', part.textc().strip()))
+                    items.append(('sfrac', parts))
                 else:
                     sub = [b for b in k.find(lambda z: 'box' in z.cls())]
                     if sub:                                   # boxes inside a span (sfrac): the print CSS does not stack them, so they sit side by side
@@ -369,6 +376,13 @@ class Card:
             elif k == 'vboxes':
                 bs = [self.box(n, dw, gf) for n in v]
                 out.append((sum(b[0] for b in bs) + 2 * PX * (len(bs) - 1), max(b[1] for b in bs) + .5, None, None, None))
+            elif k == 'sfrac':                         # stacked: each part a box or a line at line-height 1.05, a .5 mm bar
+                ws, hs = [], []
+                for pk, pv in v:
+                    if pk == 'box': w, h = self.box(pv, dw, gf)
+                    else: w, h = tw(pv, 'andika-400', 17), 17 * 1.05 * PT
+                    ws.append(w + .24 * 17 * PT); hs.append(h)
+                out.append((max(ws or [0]) + .16 * 17 * PT, sum(hs) + .5, None, None, None))
             elif k == 'p':
                 t = _text_item(v)
                 out.append((10 ** 6, (t[1] if t else 0) + 2 * 17 * PT, None, None, None))

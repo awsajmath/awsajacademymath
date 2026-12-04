@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 10,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/pk-composition-of-1-2-and-3/homework-core.json",
     "support": "lessons/papers/pk-composition-of-1-2-and-3/homework-support.json"

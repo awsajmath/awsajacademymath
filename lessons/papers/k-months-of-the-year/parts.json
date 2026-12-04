@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-months-of-the-year",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-months-of-the-year/warmup-core.json",
+    "support": "lessons/papers/k-months-of-the-year/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-months-of-the-year/homework-core.json",
+    "support": "lessons/papers/k-months-of-the-year/homework-support.json"
+   }
+  }
+ ]
+}

@@ -155,6 +155,7 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
                 alt['part'] = W['cards'][i]['part']
                 if fr.trial(W['cards'], i, alt): return True
         return False
+    _order_facts(W, fr)                       # the tightest facts grid, even on a paper with room to spare
     _fit_loop(fr, [lambda: _order_facts(W, fr), review, lambda: _swap_steps(W, 'cards', fr, cm, 95), lambda: _swap_check(W, 'cards', fr, cm, 95, (0, 3, 4, 5)),
                    lambda: _swap_mental(W, fr)])
     _finish(W, fr, FIT.warm_rows)
@@ -364,6 +365,7 @@ def fit_home(H, rng):
             for alt in _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, cm(H['before'][i]) - .5, cm):
                 if fr.trial(H['before'], i, alt): return True
         return False
+    _order_facts(H, fr)
     _fit_loop(fr, [lambda: _order_facts(H, fr), review, lambda: _order_before(H, fr), lambda: _swap_steps(H, 'this_year', fr, cm, 62),
                    lambda: _swap_today(H, fr, cm, 62), lambda: _swap_check(H, 'this_year', fr, cm, 62, (2, 3, 4, 5, 0)),
                    lambda: _swap_mental(H, fr)], rounds=20)

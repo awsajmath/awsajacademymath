@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/k-understand-10/homework-core.json",
     "support": "lessons/papers/k-understand-10/homework-support.json"

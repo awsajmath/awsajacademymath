@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-addition-add-together",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-addition-add-together/warmup-core.json",
+    "support": "lessons/papers/k-addition-add-together/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-addition-add-together/homework-core.json",
+    "support": "lessons/papers/k-addition-add-together/homework-support.json"
+   }
+  }
+ ]
+}

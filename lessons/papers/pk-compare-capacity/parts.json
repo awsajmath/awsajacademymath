@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-compare-capacity",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-compare-capacity/warmup-core.json",
+    "support": "lessons/papers/pk-compare-capacity/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-compare-capacity/homework-core.json",
+    "support": "lessons/papers/pk-compare-capacity/homework-support.json"
+   }
+  }
+ ]
+}

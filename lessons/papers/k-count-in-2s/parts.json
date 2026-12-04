@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-count-in-2s",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-count-in-2s/warmup-core.json",
+    "support": "lessons/papers/k-count-in-2s/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-count-in-2s/homework-core.json",
+    "support": "lessons/papers/k-count-in-2s/homework-support.json"
+   }
+  }
+ ]
+}

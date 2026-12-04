@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-subtraction-take-away-cross-out-how-many-left",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-take-away-cross-out-how-many-left/warmup-core.json",
+    "support": "lessons/papers/k-subtraction-take-away-cross-out-how-many-left/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-take-away-cross-out-how-many-left/homework-core.json",
+    "support": "lessons/papers/k-subtraction-take-away-cross-out-how-many-left/homework-support.json"
+   }
+  }
+ ]
+}

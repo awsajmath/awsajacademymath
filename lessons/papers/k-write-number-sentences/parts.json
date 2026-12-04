@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-write-number-sentences",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-write-number-sentences/warmup-core.json",
+    "support": "lessons/papers/k-write-number-sentences/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-write-number-sentences/homework-core.json",
+    "support": "lessons/papers/k-write-number-sentences/homework-support.json"
+   }
+  }
+ ]
+}

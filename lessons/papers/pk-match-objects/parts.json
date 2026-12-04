@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 8,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-match-objects/warmup-core.json",
     "support": "lessons/papers/pk-match-objects/warmup-support.json"
@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 9,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/pk-match-objects/homework-core.json",
     "support": "lessons/papers/pk-match-objects/homework-support.json"

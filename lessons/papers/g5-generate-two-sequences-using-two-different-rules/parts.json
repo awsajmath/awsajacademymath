@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-generate-two-sequences-using-two-different-rules",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-generate-two-sequences-using-two-different-rules/warmup-core.json",
+    "support": "lessons/papers/g5-generate-two-sequences-using-two-different-rules/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-generate-two-sequences-using-two-different-rules/homework-core.json",
+    "support": "lessons/papers/g5-generate-two-sequences-using-two-different-rules/homework-support.json"
+   }
+  }
+ ]
+}

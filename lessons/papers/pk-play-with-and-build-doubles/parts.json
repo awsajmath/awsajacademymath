@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-play-with-and-build-doubles",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-play-with-and-build-doubles/warmup-core.json",
+    "support": "lessons/papers/pk-play-with-and-build-doubles/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-play-with-and-build-doubles/homework-core.json",
+    "support": "lessons/papers/pk-play-with-and-build-doubles/homework-support.json"
+   }
+  }
+ ]
+}

@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 10,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-verbal-counting-patterns/warmup-core.json",
     "support": "lessons/papers/pk-verbal-counting-patterns/warmup-support.json"
@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/pk-verbal-counting-patterns/homework-core.json",
     "support": "lessons/papers/pk-verbal-counting-patterns/homework-support.json"

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-missing-number-problems",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-missing-number-problems/warmup-core.json",
+    "support": "lessons/papers/k-missing-number-problems/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-missing-number-problems/homework-core.json",
+    "support": "lessons/papers/k-missing-number-problems/homework-support.json"
+   }
+  }
+ ]
+}

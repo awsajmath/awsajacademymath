@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-compose-shapes",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-compose-shapes/warmup-core.json",
+    "support": "lessons/papers/pk-compose-shapes/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-compose-shapes/homework-core.json",
+    "support": "lessons/papers/pk-compose-shapes/homework-support.json"
+   }
+  }
+ ]
+}

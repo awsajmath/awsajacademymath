@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-use-3-d-shapes-for-tasks",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-use-3-d-shapes-for-tasks/warmup-core.json",
+    "support": "lessons/papers/pk-use-3-d-shapes-for-tasks/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-use-3-d-shapes-for-tasks/homework-core.json",
+    "support": "lessons/papers/pk-use-3-d-shapes-for-tasks/homework-support.json"
+   }
+  }
+ ]
+}

@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 10,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-represent-6-7-and-8/warmup-core.json",
     "support": "lessons/papers/pk-represent-6-7-and-8/warmup-support.json"
@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/pk-represent-6-7-and-8/homework-core.json",
     "support": "lessons/papers/pk-represent-6-7-and-8/homework-support.json"

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-fraction-of-an-amount",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-fraction-of-an-amount/warmup-core.json",
+    "support": "lessons/papers/g5-fraction-of-an-amount/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-fraction-of-an-amount/homework-core.json",
+    "support": "lessons/papers/g5-fraction-of-an-amount/homework-support.json"
+   }
+  }
+ ]
+}

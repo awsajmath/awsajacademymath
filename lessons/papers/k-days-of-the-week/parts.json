@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-days-of-the-week",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-days-of-the-week/warmup-core.json",
+    "support": "lessons/papers/k-days-of-the-week/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-days-of-the-week/homework-core.json",
+    "support": "lessons/papers/k-days-of-the-week/homework-support.json"
+   }
+  }
+ ]
+}

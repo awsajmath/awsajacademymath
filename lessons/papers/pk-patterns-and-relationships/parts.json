@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-patterns-and-relationships",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-patterns-and-relationships/warmup-core.json",
+    "support": "lessons/papers/pk-patterns-and-relationships/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-patterns-and-relationships/homework-core.json",
+    "support": "lessons/papers/pk-patterns-and-relationships/homework-support.json"
+   }
+  }
+ ]
+}

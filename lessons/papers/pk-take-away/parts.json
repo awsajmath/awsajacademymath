@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-take-away",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-take-away/warmup-core.json",
+    "support": "lessons/papers/pk-take-away/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-take-away/homework-core.json",
+    "support": "lessons/papers/pk-take-away/homework-support.json"
+   }
+  }
+ ]
+}

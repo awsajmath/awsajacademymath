@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/warmup-core.json",
+    "support": "lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/homework-core.json",
+    "support": "lessons/papers/g5-classify-two-dimensional-figures-in-a-hierarchy/homework-support.json"
+   }
+  }
+ ]
+}

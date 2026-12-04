@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-measure-length-using-objects",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-measure-length-using-objects/warmup-core.json",
+    "support": "lessons/papers/k-measure-length-using-objects/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-measure-length-using-objects/homework-core.json",
+    "support": "lessons/papers/k-measure-length-using-objects/homework-support.json"
+   }
+  }
+ ]
+}

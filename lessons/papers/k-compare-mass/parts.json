@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-compare-mass",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-compare-mass/warmup-core.json",
+    "support": "lessons/papers/k-compare-mass/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-compare-mass/homework-core.json",
+    "support": "lessons/papers/k-compare-mass/homework-support.json"
+   }
+  }
+ ]
+}

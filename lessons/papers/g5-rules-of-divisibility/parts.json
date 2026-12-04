@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-rules-of-divisibility",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-rules-of-divisibility/warmup-core.json",
+    "support": "lessons/papers/g5-rules-of-divisibility/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-rules-of-divisibility/homework-core.json",
+    "support": "lessons/papers/g5-rules-of-divisibility/homework-support.json"
+   }
+  }
+ ]
+}

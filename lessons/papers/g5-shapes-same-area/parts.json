@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-shapes-same-area",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-shapes-same-area/warmup-core.json",
+    "support": "lessons/papers/g5-shapes-same-area/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-shapes-same-area/homework-core.json",
+    "support": "lessons/papers/g5-shapes-same-area/homework-support.json"
+   }
+  }
+ ]
+}

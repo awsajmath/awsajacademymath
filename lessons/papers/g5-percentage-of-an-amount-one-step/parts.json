@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-percentage-of-an-amount-one-step",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-percentage-of-an-amount-one-step/warmup-core.json",
+    "support": "lessons/papers/g5-percentage-of-an-amount-one-step/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-percentage-of-an-amount-one-step/homework-core.json",
+    "support": "lessons/papers/g5-percentage-of-an-amount-one-step/homework-support.json"
+   }
+  }
+ ]
+}

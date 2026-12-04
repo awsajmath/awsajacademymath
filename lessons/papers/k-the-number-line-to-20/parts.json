@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/k-the-number-line-to-20/homework-core.json",
     "support": "lessons/papers/k-the-number-line-to-20/homework-support.json"

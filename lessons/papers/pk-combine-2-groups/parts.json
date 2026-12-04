@@ -5,7 +5,7 @@
   {
    "key": "warmup",
    "name": "Warm-up",
-   "slides": 10,
+   "slides": 11,
    "levels": {
     "core": "lessons/papers/pk-combine-2-groups/warmup-core.json",
     "support": "lessons/papers/pk-combine-2-groups/warmup-support.json"
@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/pk-combine-2-groups/homework-core.json",
     "support": "lessons/papers/pk-combine-2-groups/homework-support.json"

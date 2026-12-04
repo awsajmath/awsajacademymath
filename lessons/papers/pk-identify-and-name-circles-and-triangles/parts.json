@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-identify-and-name-circles-and-triangles",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-identify-and-name-circles-and-triangles/warmup-core.json",
+    "support": "lessons/papers/pk-identify-and-name-circles-and-triangles/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-identify-and-name-circles-and-triangles/homework-core.json",
+    "support": "lessons/papers/pk-identify-and-name-circles-and-triangles/homework-support.json"
+   }
+  }
+ ]
+}

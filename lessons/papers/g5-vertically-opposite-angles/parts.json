@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-vertically-opposite-angles",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-vertically-opposite-angles/warmup-core.json",
+    "support": "lessons/papers/g5-vertically-opposite-angles/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-vertically-opposite-angles/homework-core.json",
+    "support": "lessons/papers/g5-vertically-opposite-angles/homework-support.json"
+   }
+  }
+ ]
+}

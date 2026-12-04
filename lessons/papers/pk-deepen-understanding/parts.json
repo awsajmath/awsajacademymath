@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-deepen-understanding",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-deepen-understanding/warmup-core.json",
+    "support": "lessons/papers/pk-deepen-understanding/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-deepen-understanding/homework-core.json",
+    "support": "lessons/papers/pk-deepen-understanding/homework-support.json"
+   }
+  }
+ ]
+}

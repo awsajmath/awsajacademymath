@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-scale-drawing",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-scale-drawing/warmup-core.json",
+    "support": "lessons/papers/g5-scale-drawing/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-scale-drawing/homework-core.json",
+    "support": "lessons/papers/g5-scale-drawing/homework-support.json"
+   }
+  }
+ ]
+}

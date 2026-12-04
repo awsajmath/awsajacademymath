@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-ordinal-numbers",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-ordinal-numbers/warmup-core.json",
+    "support": "lessons/papers/k-ordinal-numbers/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-ordinal-numbers/homework-core.json",
+    "support": "lessons/papers/k-ordinal-numbers/homework-support.json"
+   }
+  }
+ ]
+}

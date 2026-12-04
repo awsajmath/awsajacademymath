@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-subtraction-counting-back",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-counting-back/warmup-core.json",
+    "support": "lessons/papers/k-subtraction-counting-back/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-subtraction-counting-back/homework-core.json",
+    "support": "lessons/papers/k-subtraction-counting-back/homework-support.json"
+   }
+  }
+ ]
+}

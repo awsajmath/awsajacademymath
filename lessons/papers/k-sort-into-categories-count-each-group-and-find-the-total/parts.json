@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-sort-into-categories-count-each-group-and-find-the-total",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/warmup-core.json",
+    "support": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/homework-core.json",
+    "support": "lessons/papers/k-sort-into-categories-count-each-group-and-find-the-total/homework-support.json"
+   }
+  }
+ ]
+}

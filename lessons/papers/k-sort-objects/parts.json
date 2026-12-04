@@ -14,7 +14,7 @@
   {
    "key": "homework",
    "name": "Homework",
-   "slides": 11,
+   "slides": 13,
    "levels": {
     "core": "lessons/papers/k-sort-objects/homework-core.json",
     "support": "lessons/papers/k-sort-objects/homework-support.json"

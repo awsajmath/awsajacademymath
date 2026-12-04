@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-give-instructions-to-build",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-give-instructions-to-build/warmup-core.json",
+    "support": "lessons/papers/pk-give-instructions-to-build/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-give-instructions-to-build/homework-core.json",
+    "support": "lessons/papers/pk-give-instructions-to-build/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-fact-families-addition-facts",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-fact-families-addition-facts/warmup-core.json",
+    "support": "lessons/papers/k-fact-families-addition-facts/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-fact-families-addition-facts/homework-core.json",
+    "support": "lessons/papers/k-fact-families-addition-facts/homework-support.json"
+   }
+  }
+ ]
+}

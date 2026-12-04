@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/warmup-core.json",
+    "support": "lessons/papers/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/homework-core.json",
+    "support": "lessons/papers/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/homework-support.json"
+   }
+  }
+ ]
+}

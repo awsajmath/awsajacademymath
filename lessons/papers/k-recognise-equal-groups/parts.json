@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-recognise-equal-groups",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-recognise-equal-groups/warmup-core.json",
+    "support": "lessons/papers/k-recognise-equal-groups/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/k-recognise-equal-groups/homework-core.json",
+    "support": "lessons/papers/k-recognise-equal-groups/homework-support.json"
+   }
+  }
+ ]
+}

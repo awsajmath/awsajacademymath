@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-copy-and-continue-patterns",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-copy-and-continue-patterns/warmup-core.json",
+    "support": "lessons/papers/pk-copy-and-continue-patterns/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 13,
+   "levels": {
+    "core": "lessons/papers/pk-copy-and-continue-patterns/homework-core.json",
+    "support": "lessons/papers/pk-copy-and-continue-patterns/homework-support.json"
+   }
+  }
+ ]
+}
