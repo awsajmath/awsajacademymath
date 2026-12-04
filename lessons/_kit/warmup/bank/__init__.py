@@ -35,6 +35,11 @@ Print sizes (Tim, 4 Dec): every paper fits ONE page at the minimum sizes (answer
   big and swaps the lowest-priority card when a page would not fit. Clocks: ONLY lessons/_kit/clock.py clock_svg(h, m,
   key=...) (hour hand blue and short, minute hand red and long); key=True only on PK4 to G2 Support papers.
 
+PER-GRADE MODULES (4 Dec, so grades can be written in parallel): bank/<bank>_grade_<g>.py, g one of pk, k, g1 ... g5
+(e.g. fdp_grade_g4.py) owns ALL of that bank's lessons of that grade: skill_of, make and solve go to it for that grade,
+and it may define REVIEW/DOMAIN_NAME/review for content of its grade. It may import and reuse the base module
+(from . import fdp as base) for skills the base already makes. Items it makes are tagged item['gmod'] so solve finds it.
+
 A bank that has not been written yet falls back to the pilot's generic generators (items.other), marked
 item['fallback'] = True; verify.py counts these.
 """
