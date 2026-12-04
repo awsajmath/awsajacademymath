@@ -3,11 +3,47 @@
 Rules, slide order and the checker: `handoff/guide3/README.md`. Run `PYTHONDONTWRITEBYTECODE=1 python3 lessons/guide3/check_guide3.py` (must show 0 failures) before every push.
 One section per grade; each grade's agent edits only its own section.
 
+## Pilot summary (PK4 + G3; for Tim and the coordinator)
+
+**PK4 and G3 pilot lines are ready.** The simplify-player session can read `lessons/guide3/<slug>.json` first and fall back to its own derivation when a lesson has no file (format and slide numbering: `handoff/guide3/README.md`; slide n = the n-th `<section>` of `lessons/<slug>/index.html`, the player's `#slide=n`).
+
+- Checker: `PYTHONDONTWRITEBYTECODE=1 python3 lessons/guide3/check_guide3.py` checks slide coverage and order, LOOK FOR answers against each slide's own answer, one-sentence SAY, one-question ASK, word limits per grade, US spelling, no em dashes, no "test"/"TA". Result over every file on the branch at the pilot's end: **0 failures** (see the grade sections for counts).
+- Screenshots (1366 x 768, the real player slide on the left, the 3 lines on the right): `handoff/guide3/shots/<slug>-sNN.png`, 4 slides per pilot lesson (Warm-up, first I Do, a We Do, Exit), 40 in all. Made with `lessons/guide3/preview.html?slug=<slug>&n=<slide>` (a new page, not linked from the site; arrow keys step through the slides). Checked by eye: lines match the slide, nothing clipped.
+- Tests: `menus_test.js` 110 passed, 0 failed.
+
+### Full job size (all 935 lessons with slides: 19,372 slides)
+
+| grade | lessons | slides | slides per lesson |
+|---|---|---|---|
+| PK4 | 110 | 1,961 | 17.8 |
+| K | 119 | 2,808 | 23.6 |
+| G1 | 128 | 2,794 | 21.8 |
+| G2 | 149 | 3,153 | 21.2 |
+| G3 | 144 | 2,946 | 20.5 |
+| G4 | 150 | 3,031 | 20.2 |
+| G5 | 135 | 2,679 | 19.8 |
+
+Split (as the coordinator started it): one agent per grade, each writing only `lessons/guide3/<its grade prefix>-*.json` and its own section below, running `--grade <g>` before every push (commit, `git pull --rebase origin guide3`, push). About 2,700 to 3,200 slides per agent. A pace of about 20 lessons per agent session (one lesson is one careful read of the slides plus its lines) means 6 to 8 sessions per grade. Batches of 10 lessons per commit keep each push small. A grade agent never edits the checker; checker changes come from the PK4/G3 owner (here) so every grade is checked the same way.
+
+### Questions for Tim (each with a recommendation)
+
+1. **Slides with several problems** (Warm-up, Check, the You Do list, a 2-card Exit): LOOK FOR lists every answer with its number ("1: 28 · 2: 69 · 3: < · 4: 324"), and the question slide and its answers slide share these answers (the ASK differs). *Recommendation: keep; the teacher sees every answer on the slide where students work.*
+2. **Mistake line on multi-problem slides**: one mistake only (the most common across the boxes). *Recommendation: keep one; More help still has the per-problem "Watch for".*
+3. **Names on the slides**: some lessons use names that are not Qatar names (Teddy, Annie in G3 Related facts and What is area). The lines follow the slide, so the teacher's words match what students see. *Recommendation: rename in the lesson generators (a separate job); the guide3 lines then get a one-line find-and-replace.*
+4. **"dice" for one die** on PK4 slides (Find 4 and 5): the lines avoid the word ("the dots"). *Recommendation: say "dot cube" on the slides too, in the next wording pass.*
+5. **Title and Learn slides** have no answer: LOOK FOR "right" is a good answer to the ASK, and "mistake" is the lesson's main misconception. *Recommendation: keep.*
+6. **Extra Practice slides that repeat a We Do problem** (for example G3 Round to the nearest 10, slides 12 and 18): new SAY/ASK wording, the same answer. *Recommendation: either is fine; G2 reuses the We Do lines word for word. Tim to pick one for all grades (I suggest reuse: less to read, the same answer).*
+
 ## PK4 (pilot)
-In progress.
+Pilot done: 5 lessons, 91 slides, checker 0 failures (`--grade pk`).
+- `pk-find-4-and-5` (counting, 20 slides), `pk-combine-2-groups` (addition, 20), `pk-compare-mass` (measurement, 17), `pk-compare-circles-and-triangles` (shape, 17), `pk-copy-and-continue-simple-patterns` (patterns, 17).
+- Words: SAY at most 10 words, ASK at most 8; "in all", never "altogether".
+- Left: 105 PK4 lessons (after Tim checks the pilot).
 
 ## G3 (pilot)
-In progress.
+Pilot done: 5 lessons, 112 slides, checker 0 failures (`--grade g3`).
+- `g3-represent-numbers-to-1000` (place value, 24 slides), `g3-round-to-the-nearest-10` (place value, 25), `g3-related-facts-multiplication-and-division` (multiplication and division, 19), `g3-subtract-two-fractions` (fractions, 22), `g3-what-is-area` (measurement, 22).
+- Left: 139 G3 lessons (after Tim checks the pilot).
 
 ## K
 
