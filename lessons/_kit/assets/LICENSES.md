@@ -8,7 +8,7 @@ clearly in black and white.
 
 Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`),
 `catbody.svg` (Fluent `Cat`, used for the kind `catbody`, a whole cat), `child_light.svg`, `child_medium.svg`,
-`child_dark.svg` (Fluent `Child`, Light / Medium / Dark skin tones, kinds `childlight`, `childmedium`, `childdark`).
+`child_dark.svg` (Fluent `Child`, Light / Medium / Dark skin tones, kinds `childlight`, `childmedium`, `childdark`), `old_woman.svg` (from `assets/Old woman/Default/Flat/`, used for the kind `grandma`).
 
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 

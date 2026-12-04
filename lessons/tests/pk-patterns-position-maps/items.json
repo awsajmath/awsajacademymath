@@ -430,20 +430,20 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form_prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the road on the map.",
+       "form_prompt": "Circle the road on the map. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "names a place",
+       "answer": "1",
        "accept": [
-        "names a place"
+        "1"
        ],
-       "paper_answer": "names a place",
-       "answer_full": "names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”",
+       "paper_answer": "the road",
+       "answer_full": "the road (the dark gray strip below the parking lot)",
        "points": 1,
-       "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
+       "read_aloud": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -504,8 +504,8 @@
         "K.G.A.1",
         "K.G.B.5"
        ],
-       "prompt": "Find the end of the map path.",
-       "form_prompt": "Find the end of the map path. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "The girl starts at the school. Circle the end of the path.",
+       "form_prompt": "The girl starts at the school. Circle the end of the path. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -513,11 +513,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "to the park. “I followed the map",
-       "answer_full": "to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”",
+       "paper_answer": "the park",
+       "answer_full": "the park (the swing and the slide)",
        "points": 1,
-       "help": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the end of the map path.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The girl starts at the school. Circle the end of the path.\" Point to the picture. The child traces with a finger, then circles. Record what they show. Then, not scored: \"What is next to the path?\" (the shop)",
+       "read_aloud": "Say: \"The girl starts at the school. Circle the end of the path.\" Point to the picture. The child traces with a finger, then circles. Record what they show. Then, not scored: \"What is next to the path?\" (the shop)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -669,7 +669,7 @@
         "1"
        ],
        "paper_answer": "the playground",
-       "answer_full": "the playground (the orange place with the slide), below the road",
+       "answer_full": "the playground (the swing and the slide), below the road",
        "points": 1,
        "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -742,8 +742,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a line traced along the path to Grandma's house",
-       "answer_full": "a line traced along the path to Grandma's house",
+       "paper_answer": "a line drawn along the path to Grandma's house",
+       "answer_full": "a line drawn along the path from the girl to Grandma's house (bottom left)",
        "points": 1,
        "help": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Draw the way to Grandma's house.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1088,20 +1088,20 @@
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form_prompt": "1. Find 1 thing on the map. 2. Find the road.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle the road on the map.",
+       "form_prompt": "Circle the road on the map. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "names a place",
+       "answer": "1",
        "accept": [
-        "names a place"
+        "1"
        ],
-       "paper_answer": "names a place",
-       "answer_full": "names a place (school, playground, parking lot, road, soccer field, garden); points to the road: “The road is below the parking lot.”",
+       "paper_answer": "the road",
+       "answer_full": "the road (the dark gray strip below the parking lot)",
        "points": 1,
-       "help": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Find 1 thing on the map. 2. Find the road.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
+       "read_aloud": "Say: \"Circle the road on the map.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find 1 thing on the map. What is it?\" (the parking lot, a car, the garden, the crossing)",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1289,7 +1289,7 @@
         "1"
        ],
        "paper_answer": "the playground",
-       "answer_full": "the playground (the orange place with the slide), below the road",
+       "answer_full": "the playground (the swing and the slide), below the road",
        "points": 1,
        "help": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the playground.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
