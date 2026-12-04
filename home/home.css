@@ -151,3 +151,20 @@
 .hm-coming{display:grid;place-items:center;min-height:52px;font-size:15px;color:var(--ink-2);border:1px dashed var(--line-2);border-radius:12px}
 .hm-coming.wide{grid-column:2 / 5}
 @media (max-width:700px){.hm-plist li{grid-template-columns:repeat(3,1fr)}.hm-pn{grid-column:1 / 4}.hm-coming.wide{grid-column:1 / 4}.hm-chipw{flex-wrap:wrap}}
+/* the teacher's place: on track / behind / ahead, catch-up, Mark taught, due assessments (Tim, 4 Dec, "When a class falls behind") */
+.hm-track{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;font-size:15.5px;font-weight:600;color:var(--ink-2)}
+.hm-track.behind{min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #B0500A;background:#FFF1E4;color:#6B3207;font:inherit;font-size:15.5px;font-weight:700;cursor:pointer}
+.hm-catch{border:1px solid var(--line-2);border-radius:14px;padding:10px 14px;margin:0 0 12px;background:var(--bg);display:grid;gap:10px}
+.hm-catch .hm-k{margin:0}
+.hm-csec{display:grid;gap:4px;justify-items:start}
+.hm-csec b{font-size:16.5px}
+.hm-csec .hm-sub2{margin:0}
+.hm-csec ul{margin:0;padding-left:20px;font-size:16px}
+.hm-csec small{color:var(--ink-2);font-size:14px}
+.hm-taught{min-height:50px;font-size:16px;margin-top:4px}
+.hm-tag.cal{background:var(--paper);border:1px solid var(--ink-2);color:var(--ink)}
+.hm-due{display:inline-block;font-size:12.5px;font-weight:800;background:#B3261E;color:#fff;border-radius:999px;padding:1px 7px;margin-right:6px;vertical-align:middle}
+.hm-arow.due .hm-aname span{color:#B3261E}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-arow.due .hm-aname span{color:#F28B82}}
+.hm-arow{grid-template-columns:auto 1fr auto}
+.hm-aday{min-width:48px}

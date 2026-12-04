@@ -24,8 +24,17 @@
   // ---------- the setup: read, clean, save
   function blank() {
     return { grade: "", pace: paceOf(get(PACE_KEY, "Standard")), iv: { strand: "", rung: "", pace: "Standard", start: "" },
-      assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [] };
+      assess: { strand: true, unit: true, intervention: true, quiz: true, ccss: true }, groups: [], taught: { grade: null, iv: null } };
   }
+  // the last lesson this teacher taught on a pathway (Tim, 4 Dec, "When a class falls behind"): its week, its place in the
+  // week's list (j of n) and its lesson folder; the next lesson in the class's pathway and pacing is Today
+  function cleanT(t) {
+    if (!t || !wk(t.wk)) return null;
+    var j = parseInt(t.j, 10), n = parseInt(t.n, 10), path = /^lessons\/[a-z0-9-]+\/$/.test(t.path || "") ? t.path : "";
+    return j >= 0 && n > j && n < 30 ? { wk: t.wk, j: j, n: n, path: path } : null;
+  }
+  function tStr(t) { return t ? [t.wk, t.j, t.n, t.path.replace(/^lessons\/|\/$/g, "")].join(".") : ""; }
+  function tParse(v) { var a = String(v || "").split("."); return a.length >= 3 ? cleanT({ wk: a[0], j: a[1], n: a[2], path: a[3] ? "lessons/" + a[3] + "/" : "" }) : null; }
   function clean(x) {
     var c = blank(); x = x || {};
     if (GRADE_IDS.indexOf(x.grade) >= 0) c.grade = x.grade;
@@ -36,6 +45,7 @@
     c.iv.pace = paceOf(iv.pace); c.iv.start = wk(iv.start);
     if (Array.isArray(x.groups)) c.groups = GROUPS.map(function (g) { return g[0]; }).filter(function (g) { return x.groups.indexOf(g) >= 0; });
     if (x.assess) ASSESS.forEach(function (a) { if (a[0] in x.assess) c.assess[a[0]] = !!x.assess[a[0]]; });
+    if (x.taught) { c.taught.grade = cleanT(x.taught.grade); c.taught.iv = cleanT(x.taught.iv); }
     return c;
   }
   function load() { try { var v = JSON.parse(get(KEY, "null")); return v && v.grade ? clean(v) : null; } catch (e) { return null; } }
@@ -51,6 +61,8 @@
     var q = ["grade=" + c.grade, "pace=" + c.pace];
     if (c.iv.strand) q.push("strand=" + c.iv.strand, "level=" + c.iv.rung, "ivpace=" + c.iv.pace, "start=" + c.iv.start);
     q.push("groups=" + c.groups.join(","));
+    if (c.taught.grade) q.push("tg=" + tStr(c.taught.grade));
+    if (c.taught.iv) q.push("ti=" + tStr(c.taught.iv));
     q.push("assess=" + ASSESS.filter(function (a) { return c.assess[a[0]]; }).map(function (a) { return a[0]; }).join(","));
     return "#setup&" + q.join("&");
   }
@@ -61,7 +73,7 @@
     var on = String(p.assess || "").split(",");
     var as = {}; ASSESS.forEach(function (a) { as[a[0]] = p.assess == null ? true : on.indexOf(a[0]) >= 0; });
     var groups = String(p.groups || "").split(",").filter(Boolean);
-    return clean({ grade: p.grade, pace: p.pace, groups: groups, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
+    return clean({ grade: p.grade, pace: p.pace, groups: groups, taught: { grade: tParse(p.tg), iv: tParse(p.ti) }, iv: { strand: p.strand, rung: p.level || p.rung, pace: p.ivpace, start: p.start }, assess: as });
   }
   function link(c) { return location.href.split("#")[0] + toHash(c); }
   // a setup link opened on this device: used at once when there is no setup yet, otherwise the home page asks first
@@ -258,6 +270,46 @@
     });
     return { n: n, of: Math.ceil(steps.length / RUNG_PER_WEEK), list: list, strand: S.name, rung: gradeOf(R.grade).name };
   }
+  // ---------- the teacher's place (Tim, 4 Dec, "When a class falls behind"): each pathway's lessons for the year in order,
+  // the last lesson taught (My class, taught), and where the calendar is today
+  var SEQ = {};
+  function gradeSeq(c, as, pace) {
+    pace = pace || c.pace; var k = "g|" + c.grade + "|" + pace + "|" + (as && as.IU ? 1 : 0);
+    if (!SEQ[k]) { var cc = Object.assign({}, c, { pace: pace }), out = [];
+      weeks().forEach(function (w) { var l = gradeWeek(cc, { wk: w }, as); l.forEach(function (x, j) { x.j = j; x.n = l.length; out.push(x); }); });
+      SEQ[k] = out; }
+    return SEQ[k];
+  }
+  function ivSeq(c, pw, ix, pace) {
+    pace = pace || c.iv.pace; var k = "i|" + c.iv.strand + "|" + c.iv.rung + "|" + pace + "|" + c.iv.start;
+    if (!SEQ[k]) { var cc = Object.assign({}, c, { iv: Object.assign({}, c.iv, { pace: pace }) }), out = [], wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek()));
+      for (var i = i0; i < wks.length; i++) { var r = rungWeek(cc, { wk: wks[i] }, pw, ix), l = r.list; if (!l.length) break;
+        l.forEach(function (x, j) { x.j = j; x.n = l.length; x.ivWeek = r.n; x.ivOf = r.of; out.push(x); }); }
+      SEQ[k] = out; }
+    return SEQ[k];
+  }
+  // the index of the last taught lesson in seq (-1: none); a mark from another pacing maps to the same place in its week
+  function taughtAt(seq, t) {
+    if (!t) return -1;
+    var k = seq.findIndex(function (e) { return e.wk === t.wk && e.path && e.path === t.path; }); if (k >= 0) return k;
+    var ix = []; seq.forEach(function (e, i) { if (e.wk === t.wk) ix.push(i); });
+    if (ix.length) return ix[Math.max(0, Math.min(ix.length, Math.ceil((t.j + 1) * ix.length / (t.n || ix.length))) - 1)];
+    k = -1; seq.forEach(function (e, i) { if (e.wk < t.wk) k = i; }); return k;
+  }
+  // the calendar's lesson today (the week's lessons spread over its school days)
+  function calAt(seq, w) {
+    var ix = []; seq.forEach(function (e, i) { if (e.wk === w.wk) ix.push(i); });
+    if (ix.length) return ix[dayLesson(ix.length, w)];
+    var k = seq.findIndex(function (e) { return e.wk > w.wk; }); return k < 0 ? seq.length : k;
+  }
+  // where the teacher is: next (Today), cal (the calendar's lesson), lag (> 0 behind, < 0 ahead)
+  function place(seq, t, w) {
+    var cal = calAt(seq, w), last = taughtAt(seq, t), next = t ? last + 1 : cal;
+    return { seq: seq, next: next, cal: cal, lag: cal - next, marked: !!t };
+  }
+  function tOf(e) { return e ? { wk: e.wk, j: e.j, n: e.n, path: e.path || "" } : null; }
+  function setTaught(key, t) { var c = load(); if (!c) return; c.taught[key] = t; save(c); ["grade", "intervention"].forEach(function (id) { put("awsaj_today_" + id, null); }); }
+
   var IX = null;
   function useLessonIndex() {
     var s = React.useState(null);
@@ -273,12 +325,13 @@
     return [s[0], function (i) { s[1](i); put(k, i == null ? null : JSON.stringify({ d: today, i: i })); }];
   }
   function TodayCard(props) {
-    var list = props.list, w = props.w, pk = usePick(props.id, w.today), auto = dayLesson(list.length, w);
+    var list = props.list, w = props.w, pk = usePick(props.id, w.today), auto = props.idx != null ? props.idx : dayLesson(list.length, w);
     var i = pk[0] != null && pk[0] < list.length ? pk[0] : auto, L = list[i];
     return h("article", { className: "hm-today", "data-today": props.id, "data-week": w.wk },
       h("div", { className: "hm-big", style: { background: props.color, color: props.tone } }, h("span", null, props.big), h("small", null, props.bigSub)),
       h("div", { className: "hm-main" },
         h("p", { className: "hm-k" }, props.kicker),
+        props.track || null,
         h("div", { className: "hm-pills" }, props.pills.map(function (x, j) { return h("span", { key: j, className: "hm-pill" + (/pacing$/.test(x) ? " pace" : /^Intervention week/.test(x) ? " now" : "") }, x); }),
           L ? h("span", { className: "hm-pill now" }, "Week " + parseInt(w.wk.slice(1), 10) + " · lesson " + (i + 1) + " of " + list.length) : null),
         L ? h(React.Fragment, null,
@@ -286,7 +339,8 @@
           h("p", { className: "hm-sub2" }, L.sub.map(function (x, j) { return h(React.Fragment, { key: j }, j ? " · " : "", j === 0 && /^Unit: /.test(x) ? h("b", null, x) : x); })),
           h("div", { className: "hm-acts" },
             h("div", { className: "hm-teachcol" },
-              h("div", { className: "hm-tp" }, h(TeachParts, { L: L, big: true })),
+              h("div", { className: "hm-tp" }, h(TeachParts, { L: L, big: true, onTeach: props.onTeach })),
+              props.onTaught ? h("button", { type: "button", className: "hm-btn hm-taught", "data-act": "taught", onClick: function () { pk[1](null); props.onTaught(L); }, title: "Mark this lesson taught: Today moves to the next lesson" }, Ic("check", 20), "Mark taught") : null,
               h("button", { type: "button", className: "hm-link-btn", "data-act": "choose", onClick: props.onChoose }, "Choose another lesson")),
             props.extra ? props.extra(L, list) : null),
           props.year ? (function () { var d = posDay(i, list.length, w.days), A = props.year.filter(function (e) { return e.wk === w.wk && e.day === d && e.path === props.id; });
@@ -298,7 +352,9 @@
           h("div", { className: "hm-chips" }, list.map(function (x, j) {
             return h("div", { key: j, className: "hm-chipw" + (j === i ? " on" : "") },
               h("button", { type: "button", className: "hm-chip", "aria-pressed": j === i, "data-week-lesson": j, title: x.title, onClick: function () { pk[1](j === auto ? null : j); } },
-                h("b", null, "Lesson " + (j + 1)), " · " + x.title + (x.why ? " (" + x.why.toLowerCase() + ")" : ""), j === auto && w.inWeek ? h("span", { className: "hm-tag" }, "today") : null),
+                h("b", null, "Lesson " + (j + 1)), " · " + x.title + (x.why ? " (" + x.why.toLowerCase() + ")" : ""),
+                j === auto ? h("span", { className: "hm-tag" }, props.marked ? "next" : "today") : null,
+                props.calJ === j && j !== auto ? h("span", { className: "hm-tag cal" }, "calendar") : null),
               h("span", { className: "hm-chipacts" }, h(TeachParts, { L: x })));
           }))) : null,
         props.after || null));
@@ -333,10 +389,58 @@
       week.length > 1 ? h("button", { type: "button", className: "hm-link-btn", "data-act": "printweek", disabled: !n || !!busy, onClick: function () { go("week", week); } },
         busy === "week" ? "Making the week's PDF…" : "Print this week's pack (" + week.length + " lessons)") : null);
   }
+  // the gentle line under the kicker: on track, N behind (opens catch-up), or N ahead
+  function Track(props) {
+    var P = props.P, o = React.useState(false), open = o[0], setOpen = o[1], n = Math.abs(P.lag), L = function (k) { return k + (k === 1 ? " lesson" : " lessons"); };
+    if (P.lag <= 0) return h("p", { className: "hm-track", "data-track": P.lag < 0 ? "ahead" : "ontrack" }, P.lag < 0 ? L(n) + " ahead of the calendar" : "On track with the calendar");
+    var pace = props.pace, lighter = pace === "Standard" ? "Priority" : pace === "Priority" ? "Essential" : "";
+    var back = P.seq.slice(P.next, P.cal), lite = lighter ? props.seqFor(lighter) : [], liteSet = {};
+    lite.forEach(function (e) { liteSet[(props.anyWeek ? "" : e.wk) + "|" + e.path + "|" + e.title] = 1; });
+    var skip = lighter ? back.filter(function (e) { return !liteSet[(props.anyWeek ? "" : e.wk) + "|" + e.path + "|" + e.title]; }) : [];
+    var calL = P.seq[P.cal];
+    return h("div", { className: "hm-trackw" },
+      h("button", { type: "button", className: "hm-track behind", "data-track": "behind", "data-lag": n, "aria-expanded": open, onClick: function () { setOpen(!open); } }, L(n) + " behind the calendar", Ic(open ? "down" : "right", 18)),
+      open ? h("div", { className: "hm-catch", "data-catchup": props.id },
+        h("p", { className: "hm-k" }, "Ways to catch up"),
+        h("div", { className: "hm-csec", "data-catch": "skip" }, h("b", null, "Safe to combine or skip"),
+          lighter ? (skip.length ? h("ul", null, skip.map(function (e, k) { return h("li", { key: k, "data-skip": e.path || e.title }, e.title, h("small", null, " · Week " + parseInt(e.wk.slice(1), 10) + " · " + lighter + " pacing leaves this out")); }))
+            : h("p", { className: "hm-sub2" }, "None: " + lighter + " pacing teaches every one of these " + L(back.length) + "."))
+            : h("p", { className: "hm-sub2" }, "Essential is the shortest pacing: every lesson on it is needed.")),
+        lighter ? h("div", { className: "hm-csec" }, h("b", null, "Switch to " + lighter + " pacing"), h("p", { className: "hm-sub2" }, "A shorter path for this class. All pacings finish each domain together."),
+          h("button", { type: "button", className: "hm-btn", "data-act": "switchpace", "data-pace-to": lighter, onClick: function () { props.onPace(lighter); setOpen(false); } }, "Switch to " + lighter)) : null,
+        calL ? h("div", { className: "hm-csec" }, h("b", null, "Jump to the calendar lesson"), h("p", { className: "hm-sub2" }, calL.title + " · Week " + parseInt(calL.wk.slice(1), 10)),
+          h("button", { type: "button", className: "hm-btn", "data-act": "jump", onClick: function () { props.onJump(); setOpen(false); } }, "Jump to " + calL.title)) : null) : null);
+  }
+  // Teach pressed on the Today card: when the teacher comes back and the lesson reached its Exit part (the player keeps each
+  // lesson's slide in localStorage "lesson:<id>:pos"), the lesson is marked taught
+  function noteTeach(key, L) { put("awsaj_teaching", JSON.stringify({ key: key, wk: L.wk, j: L.j, n: L.n, path: L.path, d: iso(new Date()) })); }
+  function checkTaught(ix, seqs) {
+    var t; try { t = JSON.parse(get("awsaj_teaching", "null")); } catch (e) { t = null; } if (!t || !t.path || !ix) return;
+    var id = Object.keys(ix).find(function (k) { return ix[k].path === t.path; }); if (!id) return;
+    var pos; try { pos = JSON.parse(localStorage.getItem("lesson:" + id + ":pos")); } catch (e) { pos = null; } if (pos == null) return;
+    sections(t.path).then(function (sec) {
+      if (!sec || !sec.Exit || pos + 1 < sec.Exit) return;
+      put("awsaj_teaching", null);
+      var c = load(), seq = seqs[t.key]; if (!c || !seq) return;
+      var at = taughtAt(seq, cleanT(t)), cur = taughtAt(seq, c.taught[t.key]);
+      if (at > cur) setTaught(t.key, cleanT(t));     // never moves the mark back
+    });
+  }
   function Today(props) {
     var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex(), year = useYear(c);
     var g = gradeOf(c.grade), hr = new Date().getHours();
-    var gl = as ? gradeWeek(c, w, as) : null, iv = c.iv.strand && pw && ix ? rungWeek(c, w, pw, ix) : null;
+    var gS = as ? gradeSeq(c, as) : null, iS = c.iv.strand && pw && ix ? ivSeq(c, pw, ix) : null;
+    var gP = gS ? place(gS, c.taught.grade, w) : null, iP = iS ? place(iS, c.taught.iv, w) : null;
+    React.useEffect(function () { if (ix && gS) checkTaught(ix, { grade: gS, iv: iS }); }, [!!ix, !!gS, !!iS]);
+    // the teacher's week on a pathway: the lessons of the week of Today's lesson
+    var wkOf = function (P) { var e = P.seq[Math.min(P.next, P.seq.length - 1)]; if (!e) return null; var W = weekInfo(e.wk);
+      return { wk: e.wk, days: W.days, day: posDay(e.j, e.n, W.days), today: w.today, inWeek: w.inWeek && e.wk === w.wk, list: P.seq.filter(function (x) { return x.wk === e.wk; }), idx: P.next < P.seq.length ? e.j : null,
+        calJ: P.seq[P.cal] && P.seq[P.cal].wk === e.wk ? P.seq[P.cal].j : null }; };
+    var gW = gP ? wkOf(gP) : null, iW = iP ? wkOf(iP) : null;
+    var gl = gW ? gW.list : gS ? [] : null, iv = iS ? (iW ? { list: iW.list, n: iW.list[0] ? iW.list[0].ivWeek : 0, of: iW.list[0] ? iW.list[0].ivOf : 0 } : { list: [], n: 0, of: 0 }) : null;
+    if (iv && pw) { var S0 = (pw.strands || []).find(function (s) { return s.id === c.iv.strand; }); iv.strand = S0 ? S0.name : ""; iv.rung = gradeOf(c.iv.rung).name; }
+    var setPace = function (key, v) { var x = load(); if (!x) return; if (key === "grade") x.pace = v; else x.iv.pace = v; save(x); };
+    var jump = function (key, P) { setTaught(key, P.cal > 0 ? tOf(P.seq[P.cal - 1]) : null); };
     var choose = function (gid) { if (typeof maOpenGrade === "function" && props.onGo) maOpenGrade(props.onGo, gid); };
     var chooseIv = function () { put("awsaj_pathway", "intervention"); put("awsaj_strand", c.iv.strand); window.dispatchEvent(new Event("awsaj-pathway"));
       setTimeout(function () { var e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
@@ -346,14 +450,18 @@
         h("p", { className: "hm-classline" }, h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
       gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
-        : h(TodayCard, { id: "grade", w: w, year: year, list: gl, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
+        : h(TodayCard, { id: "grade", w: gW || w, marked: !!(gP && gP.marked), idx: gW ? gW.idx : null, calJ: gW ? gW.calJ : null, year: year, list: gl,
+          track: gP ? h(Track, { id: "grade", P: gP, pace: c.pace, seqFor: function (p) { return gradeSeq(c, as, p); }, onPace: function (v) { setPace("grade", v); }, onJump: function () { jump("grade", gP); } }) : null,
+          onTaught: function (L) { setTaught("grade", tOf(L)); }, onTeach: function (L) { noteTeach("grade", L); }, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
           onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: function (L, list) { return h(PrintPack, { id: "grade", L: L, list: list }); }, after: props.after && props.after.grade }),
       c.iv.strand ? (iv == null ? h("p", { className: "hm-sub2" }, "Loading the intervention lesson…")
-        : h(TodayCard, { id: "intervention", w: w, year: year, list: iv.list, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
+        : h(TodayCard, { id: "intervention", w: iW || w, marked: !!(iP && iP.marked), idx: iW ? iW.idx : null, calJ: iW ? iW.calJ : null, year: year, list: iv.list,
+          track: iP ? h(Track, { id: "intervention", P: iP, pace: c.iv.pace, anyWeek: true, seqFor: function (p) { return ivSeq(c, pw, ix, p); }, onPace: function (v) { setPace("iv", v); }, onJump: function () { jump("iv", iP); } }) : null,
+          onTaught: function (L) { setTaught("iv", tOf(L)); }, onTeach: function (L) { noteTeach("iv", L); }, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
           pills: [(iv.rung || "") + " Intervention", c.iv.pace + " pacing", "Intervention week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
           empty: iv.of && iv.n > iv.of ? "This level's lessons are done. Give the post-assessment, then choose the next Grade Intervention level in My class." : "No lessons at this level yet.",
           extra: function (L, list) { return h(PrintPack, { id: "intervention", L: L, list: list }); }, after: props.after && props.after.intervention })) : null,
-      h(WeekAssessments, { c: c, w: w }));
+      h(WeekAssessments, { c: c, w: w, gW: gW, iW: iW, gP: gP, iP: iP }));
   }
 
   // ---------- Assessments (Tim, 4 Dec, Simplify 5; mockup handoff/simplify/05-assessment-week.png): by day, only the types
@@ -432,8 +540,8 @@
   }
   function AssessRow(props) {
     var e = props.e, D = dayOf(e.wk, e.day);
-    return h("li", { className: "hm-arow", "data-assess-row": e.path + ":" + e.type, "data-day": D.label },
-      h("b", { className: "hm-aday" }, D.label),
+    return h("li", { className: "hm-arow" + (e.due ? " due" : ""), "data-assess-row": e.path + ":" + e.type, "data-day": D.label, "data-due": e.due ? 1 : undefined },
+      h("b", { className: "hm-aday" }, e.due ? h("span", { className: "hm-due" }, "due") : null, e.due && e.wk !== props.wk ? "W" + parseInt(e.wk.slice(1), 10) + " " : "", D.label),
       h("span", { className: "hm-aname" }, h("small", null, (e.path === "intervention" ? "Intervention · " : "") + e.type), h("span", null, e.name)),
       h("span", { className: "hm-alinks" }, e.links.length ? e.links.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-alink": l.label }, l.label); })
         : h("small", null, "not built yet")));
@@ -447,12 +555,21 @@
   function WeekAssessments(props) {
     var c = props.c, w = props.w, all = useYear(c);
     if (!all) return h("p", { className: "hm-sub2" }, "Loading this week's assessments…");
-    var list = all.filter(function (e) { return e.wk === w.wk; });
-    var on = ASSESS.filter(function (a) { return c.assess[a[0]]; });
+    // each pathway's own week (where the teacher is); behind the calendar, what the calendar has reached shows as due
+    var at = { grade: props.gW, intervention: props.iW }, P = { grade: props.gP, intervention: props.iP };
+    var key = function (wk, d) { return wk + ":" + d; };
+    var list = all.filter(function (e) { var W = at[e.path]; return W ? e.wk === W.wk : e.wk === w.wk; }).map(function (e) { return Object.assign({}, e); });
+    all.forEach(function (e) {
+      var W = at[e.path], p = P[e.path]; if (!W || !p || p.lag <= 0) return;
+      var mine = key(W.wk, W.day), cal = key(w.wk, w.inWeek ? w.day : 0), here = key(e.wk, e.day);
+      if (here > mine && here <= cal && e.wk !== W.wk) list.push(Object.assign({}, e, { due: true }));
+      else if (e.wk === W.wk && here > mine && here <= cal) { var x = list.find(function (y) { return y.wk === e.wk && y.day === e.day && y.type === e.type && y.name === e.name; }); if (x) x.due = true; }
+    });
+    var on = ASSESS.filter(function (a) { return c.assess[a[0]]; }), hw = props.gW ? props.gW.wk : w.wk;
     return h("section", { className: "hm-assess", id: "maWeekAssess", "data-week": w.wk },
-      h("div", { className: "hm-ahead" }, h("p", { className: "hm-k" }, "This week · Week " + parseInt(w.wk.slice(1), 10)), h("span", { className: "hm-sub2" }, "assessments for this class"),
+      h("div", { className: "hm-ahead" }, h("p", { className: "hm-k" }, "This week · Week " + parseInt(hw.slice(1), 10)), h("span", { className: "hm-sub2" }, "assessments for this class" + (hw !== w.wk ? " (calendar: Week " + parseInt(w.wk.slice(1), 10) + ")" : "")),
         h("button", { type: "button", className: "hm-link-btn", "data-act": "calendar", onClick: openCalendar }, "Assessment calendar")),
-      list.length ? h("ul", null, list.map(function (e, i) { return h(AssessRow, { key: i, e: e }); }))
+      list.length ? h("ul", null, list.sort(function (a, b) { return a.wk < b.wk ? -1 : a.wk > b.wk ? 1 : a.day - b.day || (a.order || 0) - (b.order || 0); }).map(function (e, i) { return h(AssessRow, { key: i, e: e, wk: hw }); }))
         : h("p", { className: "hm-sub2", "data-assess-none": 1 }, on.length ? "No assessments this week." : "No assessment types are switched on in My class."));
   }
   function Calendar(props) {
@@ -581,9 +698,9 @@
     var L = props.L, big = props.big;
     if (!L.path) return h("span", { className: big ? "hm-none" : "ll-none" }, "Not built yet");
     return h(React.Fragment, null,
-      h("a", { className: big ? "hm-teach" : "ll-b pri", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach", title: "Teach: the lesson slides, with pens, tools and teacher notes" }, Ic("play", big ? 26 : 18), "Teach"),
+      h("a", { className: big ? "hm-teach" : "ll-b pri", href: L.path + "#slides", target: "_blank", rel: "noreferrer", "data-open-lesson": L.path, "data-act": "teach", onClick: props.onTeach ? function () { props.onTeach(L); } : undefined, title: "Teach: the lesson slides, with pens, tools and teacher notes" }, Ic("play", big ? 26 : 18), "Teach"),
       h("button", { type: "button", className: big ? "hm-btn hm-partsbig" : "ll-b", "data-parts": L.path, "aria-haspopup": "dialog", title: "Parts: warm-up, lesson, exit ticket, homework, practice, assessment", onClick: function () { openParts(L); } }, Ic("sheet", big ? 22 : 18), "Parts"));
   }
 
-  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, TeachParts: TeachParts, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  window.AwsajHome = { load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

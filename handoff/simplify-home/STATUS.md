@@ -16,7 +16,7 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 ## Tests (all 4 steps, main merged in)
 - menus_test 110 passed, 0 failed.
 - lessonlist_test 2879 passed, 0 failed (it now sets the pacing through the chip and My class, and checks rows have Teach / Parts / Group).
-- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 106 passed, 0 failed.
+- home_test (new, `lessons/_kit/handoff/team/tests/home_test.js`) 126 passed, 0 failed.
 
 ## Screenshots (1366 x 768)
 - `handoff/simplify-home/1-home-no-setup.png`
@@ -50,6 +50,14 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
   - The Today card also shows the day's assessments with Print and Key or Slides.
   - Screenshots: `5-today-teach-parts.png`, `5-parts-today.png` (pop-up on the Today card), `5-today-day-assessment.png`, `5-lesson-rows-teach-parts.png`, `5-parts-lesson-row.png` (pop-up on a lesson row).
 6. When a lesson has a warm-up paper, the pack and Parts use it in place of the sheet's warm-up page, so that page's "Check: what do I already know?" is not printed. Recommendation: fine, the warm-up paper replaces that page.
+
+## The teacher's place (Tim, 4 Dec, "When a class falls behind")
+- Each pathway keeps the last lesson this teacher taught on this device: `awsaj_class.taught.grade` and `.iv` = `{wk, j, n, path}` (its week, its place j of n in the week's list, its folder); in the setup link as `&tg=W14.2.5.g3-round-to-the-nearest-100` and `&ti=...`. No mark yet: Today follows the calendar.
+- A lesson is marked taught by "Mark taught" on the Today card, or by pressing Teach there and reaching the Exit part (the player keeps each lesson's slide as `lesson:<id>:pos`; when the teacher comes back, a slide at or past the Exit section marks it). A mark never moves back by itself.
+- Today = the next lesson in the class's pathway and pacing (the year's lessons in order, as the lesson list has them). The card says "On track with the calendar", "N lessons ahead of the calendar" (nothing more), or a button "N lessons behind the calendar" that opens Ways to catch up: (a) Safe to combine or skip: the lessons behind that the next shorter pacing leaves out; (b) Switch to Priority (from Standard; to Essential from Priority); (c) Jump to the calendar lesson.
+- This week (chips, print pack) is the week of Today's lesson; the chips tag it "next" and the calendar's lesson "calendar". The assessments list follows each pathway's week; behind the calendar, assessments the calendar has reached show "due".
+- Switching pacing keeps the mark (the same lesson, or the same place in its week). It does not always shrink the gap at once: in G3 Week 14, 2 behind on Standard is still 2 behind on Priority, because Priority's Weeks 13 and 14 hold the same lessons; Priority gains over the next weeks.
+- Screenshots: `6-on-track.png`, `6-two-behind-suggestions.png`, `6-after-switch-priority.png`.
 
 ## Left
 - Nothing from the brief. When the warm-up and homework papers are published as `lessons/<slug>/warmup.pdf` and `homework.pdf`, the pack uses them with no code change. When weekly quizzes for other strands are built, add their list to `QUIZ_LISTS` in `home/home.js`.

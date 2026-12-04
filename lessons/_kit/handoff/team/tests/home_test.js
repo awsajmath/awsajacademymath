@@ -280,8 +280,79 @@ async function teachParts(b) {
   await noErr(p, 'parts rows'); await sideways(p, 'parts rows'); await ctx.close();
 }
 
+// the teacher's place (Tim, 4 Dec, "When a class falls behind"): Today follows the last lesson taught, per pathway
+async function catchUp(b) {
+  const SHOT = process.env.HOME_SHOTS;     // set to a folder to save the screenshots
+  const DAY = '2026-12-15T08:00:00';      // Tuesday 15 December: Week 14, the third school day
+  let { ctx, p } = await withClass(b, CLASS, DAY);
+  await home(p); await p.waitForSelector('#maToday [data-today=intervention] [data-track]', { timeout: 20000 }); await p.waitForTimeout(400);
+  const seq = () => p.evaluate(() => new Promise(r => AwsajAssess.load('').then(as => { const c = AwsajHome.load(), S = AwsajHome.gradeSeq(c, as), P = AwsajHome.place(S, c.taught.grade, AwsajHome.when()); r({ S: S.map(e => ({ wk: e.wk, j: e.j, n: e.n, path: e.path, title: e.title })), next: P.next, cal: P.cal, lag: P.lag }); })));
+  const card = () => p.evaluate(() => { const e = document.querySelector('#maToday [data-today=grade]'); return { title: e.querySelector('[data-today-title]').textContent, week: e.dataset.week, track: (e.querySelector('[data-track]') || {}).dataset || {}, trackText: (e.querySelector('[data-track]') || {}).textContent || '' }; });
+  // on track: no mark yet, Today is the calendar lesson
+  let s = await seq(), C = await card();
+  ok(C.track.track === 'ontrack' && /On track with the calendar/.test(C.trackText) && C.title === s.S[s.cal].title && s.lag === 0, 'no mark: on track, Today is the calendar lesson ' + C.title);
+  if (SHOT) await p.screenshot({ path: SHOT + '/6-on-track.png' });
+  // Mark taught: Today moves to the next lesson; saved in My class and in the setup link
+  await p.click('#maToday [data-today=grade] [data-act=taught]'); await p.waitForTimeout(300);
+  C = await card(); let c = await store(p);
+  ok(C.title === s.S[s.cal + 1].title && c.taught.grade && c.taught.grade.path === s.S[s.cal].path, 'Mark taught: Today is the next lesson ' + C.title);
+  ok(C.track.track === 'ahead' && /1 lesson ahead of the calendar/.test(C.trackText), 'one lesson past the calendar: "1 lesson ahead" (no nagging) ' + C.trackText);
+  ok(await p.evaluate(() => /&tg=W\d\d\.\d+\.\d+\.[a-z0-9-]+/.test(AwsajHome.toHash(AwsajHome.load()))), 'the mark is in the setup link (tg=)');
+  ok(await p.evaluate(() => { const c = AwsajHome.load(), x = AwsajHome.fromHash(AwsajHome.toHash(c)); return JSON.stringify(x.taught) === JSON.stringify(c.taught); }), 'the setup link restores the mark');
+  // 2 behind: the last lesson taught is two before the calendar's
+  await p.evaluate(t => { const c = AwsajHome.load(); c.taught.grade = t; AwsajHome.save(c); }, (({ wk, j, n, path }) => ({ wk, j, n, path }))(s.S[s.cal - 3]));
+  await p.waitForTimeout(300); C = await card(); s = await seq();
+  ok(s.lag === 2 && C.track.track === 'behind' && /2 lessons behind the calendar/.test(C.trackText) && C.title === s.S[s.cal - 2].title, '2 behind: "2 lessons behind the calendar", Today is the next lesson to teach ' + C.title);
+  const wkA = await p.evaluate(() => { const e = document.querySelector('#maWeekAssess'); return { wk: e.dataset.week, rows: [...e.querySelectorAll('[data-assess-row]')].map(r => ({ k: r.dataset.assessRow, due: !!r.dataset.due, text: r.innerText })) }; });
+  ok(wkA.rows.some(r => r.due && /Unit post-assessment/.test(r.k) && /due/.test(r.text)), "the calendar's assessment shows as due " + JSON.stringify(wkA.rows.map(r => [r.k, r.due])));
+  await p.click('#maToday [data-today=grade] [data-track=behind]'); await p.waitForSelector('[data-catchup=grade]'); await p.waitForTimeout(200);
+  const K = await p.evaluate(() => { const e = document.querySelector('[data-catchup=grade]'); return { text: e.innerText, skip: [...e.querySelectorAll('[data-skip]')].map(x => x.textContent), sw: (e.querySelector('[data-act=switchpace]') || {}).dataset, jump: !!e.querySelector('[data-act=jump]') }; });
+  const lite = await p.evaluate(back => new Promise(r => AwsajAssess.load('').then(as => { const c = AwsajHome.load(), L = AwsajHome.gradeSeq(c, as, 'Priority'); r(back.map(e => L.some(x => x.wk === e.wk && x.path === e.path && x.title === e.title))); })), s.S.slice(s.next, s.cal));
+  ok(/Safe to combine or skip/.test(K.text) && K.skip.length === lite.filter(x => !x).length, `catch-up (a): the lessons Priority pacing leaves out (${K.skip.length}) ` + JSON.stringify(K.skip));
+  ok(K.sw && K.sw.paceTo === 'Priority' && K.jump, 'catch-up (b) switch to Priority and (c) jump to the calendar lesson');
+  ok(!/\btest\b|—|\brung\b/i.test(K.text), 'catch-up wording');
+  if (SHOT) { await p.evaluate(() => scrollTo(0, document.querySelector('[data-today=grade]').getBoundingClientRect().top + scrollY - 120)); await p.waitForTimeout(150); await p.screenshot({ path: SHOT + '/6-two-behind-suggestions.png' }); }
+  // (b) switch to Priority: the pacing changes for the class, the mark stays in place
+  await p.click('[data-catchup=grade] [data-act=switchpace]'); await p.waitForTimeout(400);
+  c = await store(p); s = await seq(); C = await card();
+  ok(c.pace === 'Priority' && c.taught.grade && /Priority pacing/.test(await p.evaluate(() => document.querySelector('#maToday [data-today=grade]').innerText)), 'switched to Priority pacing; the mark kept');
+  ok(s.lag >= 0 && s.lag <= 2, 'after the switch: ' + (s.lag ? s.lag + ' behind' : 'on track') + ' (' + C.trackText + ')');
+  if (SHOT) { await p.evaluate(() => scrollTo(0, document.querySelector('[data-today=grade]').getBoundingClientRect().top + scrollY - 120)); await p.waitForTimeout(150); await p.screenshot({ path: SHOT + '/6-after-switch-priority.png' }); }
+  // (c) jump to the calendar lesson
+  await p.evaluate(t => { const c = AwsajHome.load(); c.pace = 'Standard'; c.taught.grade = t; AwsajHome.save(c); }, (({ wk, j, n, path }) => ({ wk, j, n, path }))((await seq()).S[0]));
+  await p.waitForTimeout(300); s = await seq();
+  await p.click('#maToday [data-today=grade] [data-track=behind]'); await p.click('[data-catchup=grade] [data-act=jump]'); await p.waitForTimeout(300);
+  s = await seq(); C = await card();
+  ok(s.lag === 0 && C.track.track === 'ontrack' && C.title === s.S[s.cal].title, 'Jump to the calendar lesson: on track again');
+  // the intervention pathway keeps its own place
+  const iv0 = await p.evaluate(() => document.querySelector('#maToday [data-today=intervention] [data-today-title]').textContent);
+  await p.click('#maToday [data-today=intervention] [data-act=taught]'); await p.waitForTimeout(300);
+  c = await store(p);
+  ok(c.taught.iv && await p.evaluate(t => document.querySelector('#maToday [data-today=intervention] [data-today-title]').textContent !== t, iv0) && C.title === (await card()).title, 'intervention: its own mark; the grade level card does not move');
+  await noErr(p, 'catch-up'); await sideways(p, 'catch-up'); await ctx.close();
+  // Teach, then the lesson reaches its Exit part: marked taught when the teacher comes back
+  ({ ctx, p } = await withClass(b, CLASS, DAY));
+  await home(p); await p.waitForSelector('#maToday [data-today=grade] [data-act=teach]', { timeout: 20000 }); await p.waitForTimeout(300);
+  const L0 = await p.evaluate(() => document.querySelector('#maToday [data-today=grade] [data-today-title]').textContent);
+  await Promise.all([p.waitForURL(/\/lessons\/[^/]+\/(index\.html)?#slides/, { timeout: 20000 }), p.click('#maToday [data-today=grade] [data-act=teach]')]);
+  await p.waitForTimeout(800);
+  ok(/\/lessons\//.test(p.url()), 'Teach opens the lesson ' + p.url().replace(/^.*\/lessons/, 'lessons'));
+  await p.goto(BASE + 'index.html'); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]', { timeout: 20000 });
+  const exitAt = await p.evaluate(() => new Promise(r => { const t = JSON.parse(localStorage.getItem('awsaj_teaching')); Promise.all([fetch('lessons/index.json').then(x => x.json()), fetch(t.path + 'index.html').then(x => x.text())]).then(([ix, html]) => {
+    const id = ix.lessons.find(l => l.path === t.path).id; const secs = [...html.matchAll(/data-sec="([^"]+)"/g)].map(m => m[1]); r({ id, exit: secs.indexOf('Exit') }); }); }));
+  await p.evaluate(x => localStorage.setItem('lesson:' + x.id + ':pos', String(x.exit - 1)), exitAt);
+  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
+  ok(!((await store(p)).taught || {}).grade && (await card()).title === L0, 'before the Exit part: not marked');
+  await p.evaluate(x => localStorage.setItem('lesson:' + x.id + ':pos', String(x.exit)), exitAt);
+  await p.reload(); await p.waitForSelector('#maToday [data-today=grade] [data-today-title]'); await p.waitForTimeout(800);
+  c = await store(p); C = await card();
+  ok(c.taught.grade && C.title !== L0, 'Teach and reaching the Exit part marks it taught; Today moves on (' + C.title + ')');
+  await noErr(p, 'exit mark'); await ctx.close();
+}
+
 (async () => {
   const b = await chromium.launch(); const t0 = Date.now();
+  try { await catchUp(b); } catch (e) { ok(false, 'catch-up crashed: ' + e.message); }
   try { await teachParts(b); } catch (e) { ok(false, 'teach and parts crashed: ' + e.message); }
   try { await setup(b); } catch (e) { ok(false, 'crashed: ' + e.message); }
   try { await today(b); } catch (e) { ok(false, 'today crashed: ' + e.message); }
