@@ -34,7 +34,7 @@
    "ask": "What is 74 ÷ 2?",
    "look_for": {
     "right": "5: 308 · 6: 37 · 7: 10",
-    "mistake": "Writes 32 for B: halves 70 as 30 instead of 35."
+    "mistake": "Writes 32 for 6: halves 70 as 30 instead of 35."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How far did Eva run?",
    "look_for": {
     "right": "5: 308 · 6: 37 · 7: 10",
-    "mistake": "Writing 7 km by adding."
+    "mistake": "Writes 7 km for 7: adds 2 + 5 instead of multiplying."
    }
   },
   {
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Max halved instead of doubling.",
+   "say": "Check Max's diameter with 2 × the radius.",
    "ask": "Is Max right?",
    "look_for": {
     "right": "False. 2 × 12 = 24 cm.",
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "The big radius is 5 cm + 2 cm.",
+   "say": "Look at both parts of the big radius.",
    "ask": "What is the big radius?",
    "look_for": {
     "right": "7 cm; 14 cm",
-    "mistake": "Using only 5 cm."
+    "mistake": "Writes 5 cm and 10 cm: uses only the small circle's radius."
    }
   }
  ]
