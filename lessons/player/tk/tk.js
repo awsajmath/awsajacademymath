@@ -685,7 +685,9 @@
     let list = [];
     const data = ctx.ldSteps && ctx.ldSteps.length ? ctx.ldSteps : null;
     if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
-    else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } if (list.length && gs.length === list.length) list = list.map((x, i) => Object.assign({}, x, { say: gs[i] })); }
+    // the tool's own words: they name the part each step lights and its running result (Tim, 4 Dec), so the guide's
+    // "How to do it" lines no longer replace them
+    else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } }
     if (!list.length) list = [{ say: gs.length ? gs[gs.length - 1] : 'The answer', run: null }];
     return { base, list, i: 0, play: false, looped: false, t: 0 };
   }
