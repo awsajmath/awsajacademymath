@@ -1,0 +1,176 @@
+{
+ "slug": "g2-compare-lengths",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we compare lengths, and we change them to the same unit first.",
+   "ask": "Which is longer, 1 m or 90 cm?",
+   "look_for": {
+    "right": "1 m, because 1 m is 100 cm.",
+    "mistake": "Comparing the bare numbers: 90 is bigger than 1."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "How many mm is 6 cm?",
+   "look_for": {
+    "right": "1: 45 · 2: 60 · 3: 405 &lt; 450 · 4: 22",
+    "mistake": "Writing 6 or 600 for 6 cm."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "Which sign goes between 405 and 450?",
+   "look_for": {
+    "right": "1: 45 · 2: 60 · 3: 405 &lt; 450 · 4: 22",
+    "mistake": "Saying 405 is more because of the 5 ones."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "A: 100 · B: 10 · C: B",
+    "mistake": "Writing 10 for 1 m."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "Which bar is longer?",
+   "look_for": {
+    "right": "A: 100 · B: 10 · C: B",
+    "mistake": "Circling the bar on top."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Change both lengths to the same unit, then compare.",
+   "ask": "How many cm are in 2 m?",
+   "look_for": {
+    "right": "200 cm",
+    "mistake": "Comparing the bare numbers."
+   }
+  },
+  {
+   "n": 7,
+   "say": "2 m is 200 cm, and 120 is less than 200.",
+   "ask": "Which is longer, 120 cm or 2 m?",
+   "look_for": {
+    "right": "200 cm · 120 cm < 2 m",
+    "mistake": "Saying 120 cm is longer."
+   }
+  },
+  {
+   "n": 8,
+   "say": "100 mm is 10 cm, and 1 m is 100 cm.",
+   "ask": "Which sign goes between 100 mm and 1 m?",
+   "look_for": {
+    "right": "10 cm · 100 mm < 1 m",
+    "mistake": "Writing > because 100 is more than 1."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Change all the heights to cm first.",
+   "ask": "Who is the shortest?",
+   "look_for": {
+    "right": "Sara 98 cm, Omar 109 cm, Ali 112 cm",
+    "mistake": "Putting Ali first because 1 is small."
+   }
+  },
+  {
+   "n": 10,
+   "say": "250 mm is 25 cm.",
+   "ask": "Which is longer, 250 mm or 20 cm?",
+   "look_for": {
+    "right": "250 mm (25 cm)",
+    "mistake": "Circling 20 cm without converting."
+   }
+  },
+  {
+   "n": 11,
+   "say": "3 m is 300 cm.",
+   "ask": "Which sign goes between 3 m and 300 cm?",
+   "look_for": {
+    "right": "=",
+    "mistake": "Writing < because 3 is less than 300."
+   }
+  },
+  {
+   "n": 12,
+   "say": "1 m is 100 cm, so look for more than 100 cm.",
+   "ask": "Which lengths are longer than 1 m?",
+   "look_for": {
+    "right": "1 m 10 cm and 150 cm",
+    "mistake": "Circling 99 cm."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Start the ruler at 0 and measure both sides.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "Answers vary. Example: length 28 cm, width 21 cm, difference 7 cm",
+    "mistake": "Starting the ruler at 1."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "Which is longer, 5 m or 50 cm?",
+   "look_for": {
+    "right": "1: 5 m (500 cm) · 2: = · 3: > · 4: 1 m, 1 m 5 cm, 130 cm · 5: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
+    "mistake": "Circling 50 cm."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "Who is right, is 9 cm longer than 85 mm?",
+   "look_for": {
+    "right": "1: 5 m (500 cm) · 2: = · 3: > · 4: 1 m, 1 m 5 cm, 130 cm · 5: 9 cm is longer: 9 cm = 90 mm and 90 > 85",
+    "mistake": "Putting 1 m 5 cm first."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "Which is longer, 170 cm or 2 m?",
+   "look_for": {
+    "right": "1: < (2 m = 200 cm) · 2: 8 cm, 7 cm, 60 mm",
+    "mistake": "Writing > because 170 is more than 2."
+   }
+  },
+  {
+   "n": 17,
+   "say": "390 mm is 39 cm.",
+   "ask": "Is 390 mm longer than 1 m?",
+   "look_for": {
+    "right": "False. 390 mm = 39 cm, less than 100 cm",
+    "mistake": "Circling True because 390 is big."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Measure in cm, then take the width from the length.",
+   "ask": "What is the difference?",
+   "look_for": {
+    "right": "Answers vary: length − width",
+    "mistake": "Adding the length and width."
+   }
+  },
+  {
+   "n": 19,
+   "say": "2 m is 200 cm, so take 145 from 200.",
+   "ask": "How many cm longer is the red ribbon?",
+   "look_for": {
+    "right": "2 m = 200 cm · 200 − 145 = 55 cm",
+    "mistake": "Trying to work out 2 − 145."
+   }
+  }
+ ]
+}

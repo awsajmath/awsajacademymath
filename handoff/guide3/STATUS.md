@@ -20,7 +20,7 @@ In progress.
 
 ## G2
 
-Lessons done: 22 / 149. Slides written: 461. Checker (`--grade g2`): 0 failures.
+Lessons done: 31 / 149. Slides written: 650. Checker (`--grade g2`): 0 failures.
 Notes:
 - Slides with several problems (Warm-up, Check, You Do list, 2-card Exit) list every answer with its badge, taken from the slide's own answers slide.
 - Extra Practice slides that repeat a We Do problem word for word reuse that We Do slide's lines.
