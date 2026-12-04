@@ -11,10 +11,10 @@
   {"n": 9, "say": "Tiny says 48 ÷ 100 = 40.08.", "ask": "Did Tiny move every digit?", "look_for": {"right": "No, every digit moves 2 places: 0.48", "mistake": "Says yes: moves only the 8."}},
   {"n": 10, "say": "Move the 9 two places to the right.", "ask": "Where do the 9 tens go?", "look_for": {"right": "0.9 (0.90)", "mistake": "Writes 9: divides by 10, not 100."}},
   {"n": 11, "say": "Now divide by 100 on page 4.", "ask": "What is 5 ÷ 100?", "look_for": {"right": "1: 0.05 · 2: 50 and 29 · 3: 40 ÷ 100, 4 ÷ 10 and 0.40", "mistake": "Writes 0.5 for 5 ÷ 100: moves only 1 place."}},
-  {"n": 12, "say": "Let's check your answers.", "ask": "Why is 4 ÷ 100 not 0.4?", "look_for": {"right": "1: 0.05 · 2: 50 and 29 · 3: 40 ÷ 100, 4 ÷ 10 and 0.40", "mistake": "Writes 5 for ? ÷ 100 = 0.5 in box 2."}},
+  {"n": 12, "say": "Let's check your answers.", "ask": "Why is 4 ÷ 100 not 0.4?", "look_for": {"right": "1: 0.05 · 2: 50 and 29 · 3: 40 ÷ 100, 4 ÷ 10 and 0.40", "mistake": "Writes 5 for ___ ÷ 100 = 0.5: moves the digit only 1 place."}},
   {"n": 13, "say": "Do the exit ticket on your own.", "ask": "What number divided by 100 is 0.5?", "look_for": {"right": "1: 0.45 · 2: 50", "mistake": "Writes 4.5 for 45 ÷ 100: moves only 1 place."}},
   {"n": 14, "say": "Move every digit of 64 two places right.", "ask": "Where does the 6 go?", "look_for": {"right": "0.64", "mistake": "Writes 6.4: moves only 1 place."}},
   {"n": 15, "say": "Divide 86 by 100, then find the match.", "ask": "How many places do the digits move?", "look_for": {"right": "b) 0.86", "mistake": "Circles a) 8.6: divides by 10."}},
-  {"n": 16, "say": "Check each number sentence.", "ask": "How many places did the 4 and 5 move?", "look_for": {"right": "True, False (45 ÷ 100 = 0.45), True", "mistake": "Circles True for 45 ÷ 100 = 4.5."}},
+  {"n": 16, "say": "Check each number sentence.", "ask": "How many places did the 4 and 5 move?", "look_for": {"right": "True, False (45 ÷ 100 = 0.45), True", "mistake": "Circles True for 45 ÷ 100 = 4.5: moves the digits only 1 place."}},
   {"n": 17, "say": "Add the dirhams, then divide by 100 for riyals.", "ask": "How many dirhams make QR 1?", "look_for": {"right": "23 + 35 = 58 dh; 58 ÷ 100 = 0.58, so QR 0.58", "mistake": "Writes QR 58: does not divide by 100."}}
  ]}
