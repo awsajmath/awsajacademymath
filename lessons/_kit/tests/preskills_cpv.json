@@ -1,5 +1,6 @@
 {
  "about": "Preskills pilot, Counting and Place Value (handoff/PRESKILLS_PLAN.md). Built by lessons/_kit/preskills/build_preskills_cpv.py: do not hand-edit. preskills = the library (2 questions each, section \"preskills\"); targets = every Counting and Place Value unit and Intervention rung with its 2 to 4 preskills, in pathway order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys only: no student data.",
+ "ps_rule": "2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.",
  "teacher": {
   "launch": [
    "Say: \"This is a short check. It helps me plan. Try your best. It is OK not to know yet.\"",
@@ -1393,104 +1394,6 @@
    ]
   },
   {
-   "id": "teens",
-   "title": "Teen numbers: 10 and some more",
-   "grade": "K",
-   "unit": "K.CC.2",
-   "steps": [
-    {
-     "step": "k-understand-14-15-and-16",
-     "title": "Understand 14, 15 and 16",
-     "unit": "K.CC.2",
-     "critical": true,
-     "connection": false
-    }
-   ],
-   "pathway_position": 80,
-   "why": "Seeing 15 as 1 ten and 5 ones is the first place value idea.",
-   "review_lesson": "review-cpv-teen-numbers",
-   "questions": [
-    {
-     "id": "PS-CPV-teens-1",
-     "preskill": "teens",
-     "preskill_title": "Teen numbers: 10 and some more",
-     "review_lesson": "review-cpv-teen-numbers",
-     "section": "preskills",
-     "n": 1,
-     "prompt": "Write the number.",
-     "form_prompt": "Write the number.",
-     "help": "One ten frame is full. That is 10. The other has 5. Write the number.",
-     "read_aloud": "One ten frame is full. That is 10. The other has 5. Write the number.",
-     "kind": "number",
-     "choices": [],
-     "answer": "15",
-     "accept": [
-      "15",
-      "fifteen"
-     ],
-     "ccss": [
-      "K.NBT.A.1"
-     ],
-     "picture": "Two ten frames side by side: the first full of 10 red counters, the second with 5 yellow counters",
-     "render": {
-      "svg": "teen(15, cell=56)"
-     },
-     "def_module": "k_understand_14_15_and_16",
-     "source_lesson": {
-      "id": "K_Understand_14_15_and_16",
-      "title": "Understand 14, 15 and 16",
-      "url": "/lessons/k-understand-14-15-and-16/",
-      "problem": "You Do 1"
-     },
-     "how": "reused: strand item CPV-K-A2 (the same question as the strand assessment, Form A)",
-     "reuse_of": "CPV-K-A2",
-     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-A2.png",
-     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Teen numbers: 10 and some more\" (review lesson review-cpv-teen-numbers).",
-     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
-     "points": 1
-    },
-    {
-     "id": "PS-CPV-teens-2",
-     "preskill": "teens",
-     "preskill_title": "Teen numbers: 10 and some more",
-     "review_lesson": "review-cpv-teen-numbers",
-     "section": "preskills",
-     "n": 2,
-     "prompt": "Write the number.",
-     "form_prompt": "Write the number.",
-     "help": "One ten frame is full. That is 10. The other has 3. Write the number.",
-     "read_aloud": "One ten frame is full. That is 10. The other has 3. Write the number.",
-     "kind": "number",
-     "choices": [],
-     "answer": "13",
-     "accept": [
-      "13",
-      "thirteen"
-     ],
-     "ccss": [
-      "K.NBT.A.1"
-     ],
-     "picture": "Two ten frames side by side: the first full of 10 red counters, the second with 3 yellow counters",
-     "render": {
-      "svg": "teen(13, cell=56)"
-     },
-     "def_module": "k_understand_14_15_and_16",
-     "source_lesson": {
-      "id": "K_Understand_14_15_and_16",
-      "title": "Understand 14, 15 and 16",
-      "url": "/lessons/k-understand-14-15-and-16/",
-      "problem": "You Do 1"
-     },
-     "how": "reused: strand item CPV-K-B2 (the same question as the strand assessment, Form B)",
-     "reuse_of": "CPV-K-B2",
-     "image": "/lessons/tests/strand-counting-place-value/paper/CPV-K-B2.png",
-     "if_stuck": "Read it again and point to the picture. Do not teach now. Still stuck: record it. The prerequisite is \"Teen numbers: 10 and some more\" (review lesson review-cpv-teen-numbers).",
-     "no_writing": "Say the number, or show it with number cards or fingers; the adult writes it.",
-     "points": 1
-    }
-   ]
-  },
-  {
    "id": "tens-ones",
    "title": "Tens and ones",
    "grade": "K",
@@ -1632,9 +1535,9 @@
       "1.NBT.B.2",
       "2.NBT.A.1"
      ],
-     "picture": "4 ten rods and 7 cubes; a part-whole model: whole 47, parts 40 and an empty circle",
+     "picture": "A part-whole model: whole 47, parts 40 and an empty circle",
      "render": {
-      "svg": "tpw(4, 7, 47, [40, None])"
+      "svg": "PW(47, [40, None], r=50)"
      },
      "def_module": "g1_flexibly_partition_numbers_to_100",
      "source_lesson": {
@@ -4327,29 +4230,6 @@
    ],
    "core": [
     {
-     "id": "G4_NBT_1-standard-pre-1",
-     "section": "core",
-     "from_items": "lessons/tests/g4-place-value/items.json",
-     "prompt": "Find 1,266 − 100. Circle the place that changes.",
-     "answer": "1,166",
-     "accept": [
-      "1,166",
-      "1166"
-     ],
-     "kind": "number",
-     "read_aloud": "Say: \"Find 1,266 − 100. Circle the place that changes.\" Read the answer line: \"1,266 − 100 = blank thousands hundreds tens ones\". Do not read out numbers that are only in the picture.",
-     "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-1.png",
-     "key_idea": "Numbers to 10,000",
-     "source_lesson": {
-      "id": "G4_Numbers_to_10000",
-      "title": "Numbers to 10,000",
-      "url": "/lessons/g4-numbers-to-10000/",
-      "week": "W01",
-      "problem": "Exit ticket 2",
-      "helper": ""
-     }
-    },
-    {
      "id": "G4_NBT_1-standard-pre-2",
      "section": "core",
      "from_items": "lessons/tests/g4-place-value/items.json",
@@ -4374,29 +4254,53 @@
      }
     },
     {
-     "id": "G4_NBT_1-standard-pre-6",
+     "id": "G4_NBT_1-standard-pre-3",
      "section": "core",
      "from_items": "lessons/tests/g4-place-value/items.json",
-     "prompt": "Round 54 to the nearest 10.",
-     "answer": "50",
+     "prompt": "Write the number at the arrow.",
+     "answer": "52,000",
      "accept": [
-      "50"
+      "52,000",
+      "52000"
      ],
      "kind": "number",
-     "read_aloud": "Say: \"Round 54 to the nearest 10.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-     "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-6.png",
-     "key_idea": "Round to the nearest 10, 100 or 1,000",
+     "read_aloud": "Say: \"Write the number at the arrow.\" Point to the picture. Read the answer line: \"The arrow points to blank .\". Do not read out numbers that are only in the picture.",
+     "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-3.png",
+     "key_idea": "Number line to 1,000,000",
      "source_lesson": {
-      "id": "G4_Round_to_nearest_10_100_or_1000",
-      "title": "Round to the nearest 10, 100 or 1,000",
-      "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+      "id": "G4_Number_line_to_1000000",
+      "title": "Number line to 1,000,000",
+      "url": "/lessons/g4-number-line-to-1000000/",
+      "week": "W02",
+      "problem": "Exit ticket 2",
+      "helper": "nl"
+     }
+    },
+    {
+     "id": "G4_NBT_1-standard-pre-7",
+     "section": "core",
+     "from_items": "lessons/tests/g4-place-value/items.json",
+     "prompt": "Round 565,210 to the nearest 1,000.",
+     "answer": "565,000",
+     "accept": [
+      "565,000",
+      "565000"
+     ],
+     "kind": "number",
+     "read_aloud": "Say: \"Round 565,210 to the nearest 1,000.\" Read the answer line: \"565,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+     "image": "/lessons/tests/g4-place-value/paper/G4_NBT_1-standard-pre-7.png",
+     "key_idea": "Round within 1,000,000",
+     "source_lesson": {
+      "id": "G4_Round_within_1000000",
+      "title": "Round within 1,000,000",
+      "url": "/lessons/g4-round-within-1000000/",
       "week": "W03",
-      "problem": "You Do 1",
-      "helper": "rline"
+      "problem": "Exit ticket 2",
+      "helper": ""
      }
     }
    ],
-   "core_how": "auto-picked (one per third of the critical path); check by eye",
+   "core_how": "chosen by hand",
    "short_pre_questions": 9,
    "flags": []
   },
@@ -5951,42 +5855,6 @@
     "G1.NBT.1",
     "RUNG.counting-place-value.G1"
    ]
-  },
-  {
-   "slug": "review-cpv-teen-numbers",
-   "title": "Teen numbers: 10 and some more",
-   "minutes": 15,
-   "goal": "I can show a teen number as 10 and some more.",
-   "words": [
-    "ten",
-    "ones",
-    "teen"
-   ],
-   "objects": [
-    "20 counters",
-    "2 ten frames",
-    "number cards 11 to 19"
-   ],
-   "picture_only": "The 2 ten frames picture page.",
-   "concrete": [
-    "Fill a ten frame: \"10.\" Put 5 more: \"10 and 5 is 15.\"",
-    "Child builds 13 and 17."
-   ],
-   "pictures": [
-    "Ten frame pictures: child says \"10 and ___ is ___.\""
-   ],
-   "numbers": [
-    "Child writes the number: 1 ten and 6 ones is 16. Write the 1 first."
-   ],
-   "check": [
-    "Write the number: 10 and 2",
-    "Write the number: 10 and 8"
-   ],
-   "still_stuck": "Say \"10 and 5 more\" before the teen name. Watch for 51 instead of 15.",
-   "built": false,
-   "preskill": "teens",
-   "preskill_title": "Teen numbers: 10 and some more",
-   "used_by": []
   },
   {
    "slug": "review-cpv-tens-and-ones",

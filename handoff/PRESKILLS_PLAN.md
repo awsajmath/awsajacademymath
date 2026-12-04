@@ -25,3 +25,26 @@ Do this for every Counting and Place Value grade level unit and every rung on it
 - Each preskill question appears on paper, on the key and in its Form, with the right cut-out picture.
 - Each preskill links to a review lesson that exists.
 - The menus test, the lesson list test (units never overlap, every lesson appears once) and the assessment gates pass.
+
+## Pre-assessment length (Tim, 4 Dec): short pre, full post
+Most students haven't learned the unit yet, so a full pre-assessment mostly measures what we already know. So:
+- **Unit and rung pre-assessments are short, about 10 minutes:**
+  - the **Preskills** section (4 to 8 questions, 2 per preskill);
+  - **3 core unit questions**, one per key idea of the unit. They spot students who already know the unit (for faster pacing or going deeper) and give a starting point for growth (IEP goals).
+- **The full assessment is given only as the post-assessment.**
+- Weekly quizzes show progress between the pre- and post-assessments.
+- In the key, the 3 core questions say what to do: "3 of 3: may already know this unit; check with the post-assessment and consider faster pacing."
+
+## Review lesson rule (Tim, 4 Dec): the teacher decides, with guidance
+The pre-assessment's Preskills section guides the choice; it never forces it. For each preskill (2 questions):
+- **2 right:** no review lesson needed.
+- **1 wrong:** **"Weak. Best to do the review lesson."** A strong suggestion, not a requirement; the teacher decides.
+- **2 wrong:** **"Do the review lesson before the unit."**
+- **If most of the class misses the same preskill:** teach that review lesson to the whole class.
+
+The key and the record show this guidance per student. In preskills_cpv.json, set `miss_rule` to `{ "1": "suggest", "2": "recommend" }`, with the teacher deciding.
+
+## PS naming and the "For the teacher" box (Tim, 4 Dec)
+- **Name the preskills PS1, PS2, PS3 (PS4)** for Preskill 1, 2, 3: in the score strip ("PS1 __ / 2") and in the section bars ("PS1: Tens and ones"), on the paper and on the key.
+- **"For the teacher" box** under the score strip on page 1 of the pre-assessment: small on the student paper, the same text larger on the key. Word for word: "2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review lesson before the unit. Most of the class misses it: teach the review lesson to the whole class." Then the review lesson's title for each PS, so the teacher knows which one to use. The Unit score line says: "Unit questions show what is still to learn. No action needed."
+- Pilot: `lessons/_kit/preskills/render_preskills.py` (the rule text is `ps_rule` in `lessons/_kit/tests/preskills_cpv.json`).

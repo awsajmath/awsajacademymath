@@ -183,7 +183,7 @@ Unit questions (Part 2): G3_NBT_1-standard-pre-1 (Represent numbers to 1,000); G
 
 ## Unit G4.NBT.1: Place Value
 
-Short pre-assessment: 6 Preskills questions + 3 unit questions = 9. Unit questions: auto-picked (one per third of the critical path); check by eye.
+Short pre-assessment: 6 Preskills questions + 3 unit questions = 9. Unit questions: chosen by hand.
 
 | # | Preskill | From | Critical-path step | Needed for | Review lesson |
 |---|---|---|---|---|---|
@@ -191,7 +191,7 @@ Short pre-assessment: 6 Preskills questions + 3 unit questions = 9. Unit questio
 | 2 | Read 3-digit numbers | Grade 3 | Represent numbers to 1,000 (connection, G3.NBT.1) | Numbers to 10,000, Numbers to 100,000, Numbers to 1,000,000 | `review-cpv-read-3-digit` |
 | 3 | Round to the nearest 100 | Grade 3 | Round to the nearest 100 (critical, G3.NBT.1) | Round to the nearest 10, 100 or 1,000, Round within 100,000, Round within 1,000,000 | `review-cpv-round-to-100` |
 
-Unit questions (Part 2): G4_NBT_1-standard-pre-1 (Numbers to 10,000); G4_NBT_1-standard-pre-2 (10 / 100 / 1,000 / 10,000 / 100,000 more or less); G4_NBT_1-standard-pre-6 (Round to the nearest 10, 100 or 1,000)
+Unit questions (Part 2): G4_NBT_1-standard-pre-1 (Numbers to 10,000); G4_NBT_1-standard-pre-3 (Number line to 1,000,000); G4_NBT_1-standard-pre-7 (Round within 1,000,000)
 
 ## Unit G4.NBT.5: Negative Numbers
 

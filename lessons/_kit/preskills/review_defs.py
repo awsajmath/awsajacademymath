@@ -21,6 +21,8 @@ from defs._pk_b5 import tenframe                                  # noqa: E402
 from defs._yb37 import Wm, vis, choices                          # noqa: E402
 from review_lessons import REVIEW                                 # noqa: E402
 
+# Answer boxes: one box per digit ({B}{B}). The joined box (Option 2, Tim 4 Dec) needs the shared box component in the
+# lesson engine (render_sheet2 / the player strip inline styles), so these use the engine's separate digit boxes for now.
 NOOBJ = '<p class="frame" style="font-size:.8em;color:#555">No objects? Use the picture.</p>'
 
 
@@ -93,7 +95,7 @@ def count_to_20():
               dict(wide=True, prompt='With pictures: how many counters?', svg=frames(18, s=34), work=TF, a='10 and 8 more is 18.')],
         youdo=[dict(stars=1, wide=True, prompt='With numbers: write the missing number.', svg=ntrack(11, 15, s=70, hide=(13,)), work=fr('{B}{B}'), a='13'),
                dict(stars=2, wide=True, prompt='With numbers: write the missing number.', svg=ntrack(15, 20, s=70, hide=(18,)), work=fr('{B}{B}'), a='18'),
-               dict(stars=3, wide=True, prompt='With numbers: count back. Write the missing number.', svg=ntrack(16, 20, s=70, hide=(17,)), work=fr('{B}{B}'),
+               dict(stars=3, wide=True, prompt='With numbers: write the missing number.', svg=ntrack(16, 20, s=70, hide=(17,)), work=fr('{B}{B}'),
                     a='17')],
         exit=[dict(prompt='How many counters?', svg=frames(13, s=36), work=fr('{B}{B}'), a='13'),
               dict(wide=True, prompt='Write the missing number.', svg=ntrack(11, 15, s=70, hide=(14,)), work=fr('{B}{B}'), a='14')],
@@ -248,7 +250,7 @@ def teach_count_to_20(L):
     for p, (n, intro) in zip(L['ido'] + L['wedo'], [(14, 'With objects: we make 14.'), (16, 'With objects: the student makes 16.'),
                                                    (12, 'With pictures: we count 12.'), (18, 'With pictures: we count 18.')]):
         p['guide'] = tf(n, intro)
-    for p, (a, b, h, back) in zip(L['youdo'], [(11, 15, 13, False), (15, 20, 18, False), (16, 20, 17, True)]):
+    for p, (a, b, h, back) in zip(L['youdo'], [(11, 15, 13, False), (15, 20, 18, False), (16, 20, 17, False)]):
         p['guide'] = trk_(a, b, h, f'With numbers: find the missing number {h}.', back)
     L['exit'][0]['guide'] = tf(13, 'Exit: the student counts 13 alone.')
     L['exit'][1]['guide'] = trk_(11, 15, 14, 'Exit: the student finds 14 alone.')

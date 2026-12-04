@@ -14,7 +14,7 @@ Step 6 (the Week 1 weekly quiz) is a marked placeholder. The quiz screenshots we
 
 | What | Where |
 |---|---|
-| Data (one source): 24 preskills, 48 questions, 24 units and rungs, 24 review lesson specs, guidance rules | `lessons/_kit/tests/preskills_cpv.json` |
+| Data (one source): 23 preskills, 46 questions, 24 units and rungs, 23 review lesson specs, guidance rules | `lessons/_kit/tests/preskills_cpv.json` |
 | Builder and checker for the data | `lessons/_kit/preskills/build_preskills_cpv.py` |
 | Review lesson specs (source) | `lessons/_kit/preskills/review_lessons.py` |
 | Review lesson specs, readable | `handoff/preskills-pilot/review-lesson-specs.md` (generated) |
@@ -41,9 +41,9 @@ python3 lessons/_kit/preskills/make_specs.py
 4. **"Needed for" is computed, not typed.** It lists the unit's or rung's critical steps whose prerequisite chain (`requires`) reaches the preskill step. The key prints it.
 5. **Questions come from before the unit.** The checker fails if a question's source lesson is inside the unit or rung it serves. Because of this, the G1 and G2 strand questions that sit inside G1.NBT.1 or G2.NBT.1 were not used there; new questions from the earlier lesson were written instead.
 
-**Question sources (48 in all).**
-- **26 reused strand questions.** These are the Form A and Form B items, with the same picture helper and read-aloud.
-- **22 new questions.** Each one is modeled on a problem in its source lesson and drawn with that lesson's own picture helper, with new numbers.
+**Question sources (46 in all).**
+- **22 reused strand questions.** These are the Form A and Form B items, with the same picture helper and read-aloud.
+- **24 new questions.** Each one is modeled on a problem in its source lesson and drawn with that lesson's own picture helper, with new numbers.
 - **Every question carries:** `preskill`, `review_lesson`, `section: "preskills"`, `read_aloud`, `answer`/`accept` (letters accepted for choices), `ccss`, `source_lesson` and `how`. Choice items also name the mistake behind each wrong choice in `mistakes`.
 
 ## Preskill list per unit and rung
@@ -81,10 +81,12 @@ Full table with the critical-path step and "needed for": `handoff/preskills-pilo
 - **Part 2:** 3 unit questions, one per key idea. They are taken read-only from the current unit or rung pre-assessment, by id.
 
 How the 3 unit questions were picked:
-- **G2.NBT.1:** chosen by hand (hundreds, partition, compare).
+- **G2.NBT.1 and G4.NBT.1:** chosen by hand (G2: read and write to 1,000, compare, partition; G4: 1,000 and 10 less, number line, round to 1,000).
 - **The rest:** picked automatically, one per third of the unit's critical path. Check them by eye.
 
 The full assessment stays as the post-assessment.
+
+**PS naming and the "For the teacher" box** (Tim, 4 Dec). The preskills are PS1, PS2, PS3 in the score strip and section bars. Under the score strip on page 1 a small "For the teacher" box (larger on the key) gives Tim's rule word for word (`ps_rule`), the review lesson title for each PS, and "Unit questions show what is still to learn. No action needed." Also added to `handoff/PRESKILLS_PLAN.md` (main's latest version plus a new section).
 
 **Key guidance** (`miss_rule` = `{"1": "suggest", "2": "recommend"}`). The teacher decides; the key gives this guidance for each preskill:
 
@@ -95,7 +97,7 @@ The full assessment stays as the post-assessment.
 | 2 wrong | Do the review lesson before the unit. |
 | Most of the class misses it | Teach it to the whole class. |
 
-Unit questions: "3 of 3: may already know this unit; check with the post-assessment and consider faster pacing." The key also has lines for 2, 1 and 0 of 3.
+Unit questions: the box says "Unit questions show what is still to learn. No action needed." The key's Part 2 note keeps the plan's "3 of 3: may already know this unit; check with the post-assessment and consider faster pacing." (Tim: keep both, or only the box line?)
 
 ## Screenshots (`handoff/preskills-pilot/`)
 
@@ -146,7 +148,7 @@ Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
    - The paper cut-out must find each question by its printed number across sections. Never number from 1 inside a section: the strand cut-out bug (252 wrong pictures) came from exactly that.
    - After rendering, check 3 cut-outs from different sections.
 5. **Keys.**
-   - For each preskill, print the guidance line and "needed for": copy `decide` from `render_preskills.py`.
+   - Print the "For the teacher" box under the score strip (paper small, key larger) from `ps_rule`, with PS1, PS2 ... and each review lesson title: copy it from `render_preskills.py`.
    - For the core questions, print the `core_rule` lines.
    - Add a class record column for each preskill (right out of 2) and the review lessons chosen.
    - The miss rule is one field (`miss_rule`). If Tim changes it, change the data, not the renderer.
@@ -160,27 +162,28 @@ Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
    - Build them with `build_review_lessons.py`. They stay out of `defs/`: a file there joins `LESSONS` for every builder and the lesson list.
    - List them under the unit as "Before the unit: review lessons", in the unit's color, in `index.html` and `lessons/tests/assess.js`.
    - Give them a `review_lesson: true` flag in the index entry. Make `lessonlist_test` skip them in unit counts: never count them as unit lessons.
-9. **The other 22 review lessons.** Build each one from its spec in `review_lessons.py` with the same pattern as `review_defs.py`. Each takes about 30 to 60 minutes.
+9. **The other 21 review lessons.** Build each one from its spec in `review_lessons.py` with the same pattern as `review_defs.py`. Each takes about 30 to 60 minutes.
 10. **Tests.**
     - `menus_test`, then `git checkout -- lessons/_kit/handoff/team/qa`.
     - `lessonlist_test`.
     - The unit and rung assessment gates.
     - `build_preskills_cpv.py --check`.
 
-## Checks before push (DESIGN_RULES.md), on what this branch adds
+## Checks before push (DESIGN_RULES.md on main, read again at a34524ee5), on what this branch adds
 
 | Check | Result |
 |---|---|
-| 1 Render and look | Done for the 3 sections and keys, both lessons, Group view and walkthrough. Screenshots are in `handoff/preskills-pilot/`. |
-| 2 Answer boxes | Every number answer on the short pre-assessments (Preskills and Part 2) and keys: one box per digit at the grade size (G2 1.5 cm, K 2.0 cm, G4 1.2 cm), commas between, red digits on keys, never one wide box. Not yet on the review lesson sheets and slides (see "Not done"). |
-| 3 Choices | Option 5: blue letter circles, bare numbers, one per line at the bottom, work room above. PK picture choices have a letter beside each picture box. Strand questions drawn with their choices inside the picture (number tracks, number cards) keep them there. |
-| 4 No dead space, clipping, arrows | No clipping found. Arrows meet their heads. G2 and G4 samples fill 2 pages; the K rung's last page is part full (see "Not done"). Headings use Lexend (no serif fallback). |
-| 5 Picture counts | Checked by eye on every sample question. One warm-up bug was found in the Count to 20 lesson (a helper that always draws a full ten) and fixed. |
-| 6 Wording scan | PASS on every new page and on the data (the checker scans every visible field). |
+| 1 Render and look | Done for the 3 sections and keys, both review lessons (slides, sheets, Group view) and the walkthrough. Screenshots in `handoff/preskills-pilot/`. |
+| 2 Answer boxes | Short pre-assessments and keys: every number answer is one joined box (Option 2: thick border, light gray dashed dividers), one space per digit, commas on the dividers, red digits on keys, no wide box (checked: no `class="box"` left). Measured with getBoundingClientRect: G2 1.50 cm, G4 1.20 cm, K rung 2.00 cm. Review lessons: one box per digit, but the engine's separate boxes and size (see "Not done"). |
+| 3 Choices | A, B, C list at the bottom (option 5) where the choices are answers to work out. "Circle the bigger / smaller / row" questions: the numbers big, centered, on one line, circled in place, no letters. Picture rows to compare: boxed rows, no letters, kept one above the other so the one-to-one lining up shows. |
+| 3b Focus picture | The pictures are centered and fill the card width or height (the packer grows them). PS2 counters on the G4 page and some strand pictures stay smaller than the card. |
+| 4 No dead space, clipping, arrows | G2.NBT.1 and G4.NBT.1 papers are 2 full pages; the unit questions share page 2 evenly. Keys add a teacher wording page. The K rung paper is 4 pages (11 questions on K-size full-width cards) and its last page is part full. No clipping. Arrows meet their heads. Headings use Lexend. |
+| 5 Picture counts | Checked by eye on every sample question. Q3 (G2) now shows one picture (the part-whole model), not two. |
+| 6 Wording scan | PASS on all rendered pages and on the data (the checker now also scans `ps_rule`, `teacher`, `if_stuck`, `no_writing`). |
 | 7 Speaker icons | None. |
-| 8 Paper cut-outs | Not run. No real assessment was re-rendered, by design: that happens at merge, step 7. |
-| 9 Tests | `menus_test` 110 passed, 0 failed; `lessonlist_test` 2,480 passed, 0 failed. |
-| 10 Data | No 11-digit numbers; `lessons/index.json` not changed. SAMPLE-0001 only. |
+| 8 Paper cut-outs | Not run: no real assessment was re-rendered (merge step 7). |
+| 9 Tests | `menus_test` 110 passed, 0 failed; `lessonlist_test` 2,480 passed, 0 failed (run before the last changes, which touch only new files). |
+| 10 Data | No 11-digit numbers; `lessons/index.json` not changed; SAMPLE-0001 only. |
 
 ## Teacher wording and supports (Tim, 4 Dec)
 - **Short pre-assessment:** the key's last page is the teacher wording: launch lines, routine, point/say/write, recording, and for every question the read-aloud, the No-writing way, "if stuck, say or show" (naming the prerequisite and its review lesson) and what counts as right; then going over answers and what to do next. The data is in `teacher` and in each question's `if_stuck` and `no_writing`.
@@ -189,7 +192,7 @@ Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
 - **Assessment questions in the player:** the short pre-assessment is paper and Form, like the other assessments, so it has no slide player; its supports are in the key. Giving assessment questions the player's support buttons would be a new feature for all assessments (Tim to decide).
 
 ## Not done, or partly done
-- **Review lesson sheets and slides** have one box per digit (each answer box repeated per digit), drawn with the lesson engine's own box style and size; the shared digit-box component (`PICTURE_AUDIT_PLAN.md`, phase 1) does not exist yet, so the size is the engine's, not 1.5 cm. On the Grade 1 sheet the line "tens ones = " wraps before the "=" (the 2 digit boxes stay together). Warm-up and Check numbering is still the engine's (Check is lettered A).
+- **Review lesson sheets and slides** have one box per digit (each answer box repeated per digit), but as the engine's separate boxes at the engine's size, not the joined Option 2 box: the engine and the player drop inline styles, so the joined box needs the shared box component in `render_sheet2` and the player (DESIGN_RULES audit, phase 1); the shared digit-box component (`PICTURE_AUDIT_PLAN.md`, phase 1) does not exist yet, so the size is the engine's, not 1.5 cm. On the Grade 1 sheet the line "tens ones = " wraps before the "=" (the 2 digit boxes stay together). Warm-up and Check numbering is still the engine's (Check is lettered A).
 - **Part 2 unit questions** are drawn again from their lesson problems with `render_unit_test` / `render_rung_test` (same ids and numbers as the current pre-assessments, read-only), with one box per digit. Where the answer is drawn inside the lesson picture (the circle in "Write <, > or =" with Hundreds | Tens | Ones tables), the key gives the answer in a red note under the picture, not inside the circle.
   - Some of the auto-picked core questions ask 2 things (PK "1. ... 2. ..."), which breaks "one question per problem".
 - **Page fill:** the pages use the lesson sheet packer, set to try tighter card sizes whenever that saves a page; a card grows only into room left at the end of its page (work room). G2.NBT.1 and G4.NBT.1 are 2 pages each (paper and key). The K rung (11 questions, K-size full-width cards) is 4 pages, and its last page is not full.
@@ -198,11 +201,15 @@ Do this after `audit-assessments` is merged: it owns `items.json` and the keys.
 - **Weekly quiz step** in the walkthrough is a placeholder.
 - **The existing strand page** in walkthrough step 1 still says "Strand test" in its title. It is not edited here; `audit-assessments` owns it.
 
+- **Count to 20 sheet:** 5 pages plus 1 Extra Practice page; the second exit problem moved to Extra Practice (the lesson engine's page cap for Kindergarten).
+- **"Teen numbers"** was dropped from the library: after the choices were re-aligned to the critical path, no unit or rung used it (the checker now fails on an unused preskill).
+
 ## What Tim must decide
 1. **PK.CC.1 and the PK rung** have nothing before them. Is a pre with no Preskills section OK (3 unit questions only)?
 2. **PK4 units:** the pathway data has no prerequisite links between PK4 units, so their preskills were chosen by hand from earlier PK4 units. OK?
 3. **G4.NBT.5 Negative Numbers** has no Intervention steps and no unit assessment. Its preskills were chosen by hand. Build it, or leave it out of the pilot?
-4. **Reused strand questions** repeat the exact questions the student saw at placement (26 of 48). Should the numbers be changed?
+4. **Reused strand questions** repeat the exact questions the student saw at placement (22 of 46). Should the numbers be changed?
 5. **Rungs G1 to G5** have the same preskills as their grade's unit (one Counting and Place Value unit per grade). OK?
-6. **The 3 unit questions** were picked automatically (G2.NBT.1 by hand). Check them, and drop any that ask 2 things.
-7. **Review lesson slides** keep the usual I Do, We Do and You Do names, with "With objects / With pictures / With numbers" in each prompt. Is that enough, or should the step names change for review lessons?
+6. **The 3 unit questions** were picked automatically (G2.NBT.1 and G4.NBT.1 by hand). Check them, and drop any that ask 2 things (G4 Q7 has 2 blanks; several PK ones say "1. ... 2. ...").
+7. **Supports on assessment questions.** You asked for the same options as lesson problems (Additional supports, ELL, Tier 2-3, Concrete / visual, No-writing, Show steps, Show answer). The review lessons have them all except Show steps (it is on the tools-frame branch, not main). The short pre-assessment is paper and Form with no player, so its key has only the read-aloud, the No-writing way and "if stuck" per question. Should assessments get a player view with these buttons (a new feature for every assessment)?
+8. **Review lesson slides** keep the usual I Do, We Do and You Do names, with "With objects / With pictures / With numbers" in each prompt. Is that enough, or should the step names change for review lessons?

@@ -106,8 +106,8 @@ NEW = {
     'partition-100-1': dict(def_module='g1_flexibly_partition_numbers_to_100', source_problem='You Do 1',
                             prompt='Find the missing part.', kind='number', choices=[], answer='7',
                             accept=['7', 'seven'], read_aloud='47 is the whole. 40 is one part. What is the other part? Write it.',
-                            picture='4 ten rods and 7 cubes; a part-whole model: whole 47, parts 40 and an empty circle',
-                            render=dict(svg='tpw(4, 7, 47, [40, None])')),
+                            picture='A part-whole model: whole 47, parts 40 and an empty circle',
+                            render=dict(svg='PW(47, [40, None], r=50)')),
     'partition-100-2': dict(def_module='g1_flexibly_partition_numbers_to_100', source_problem='Exit ticket 1',
                             prompt='Find the missing part.', kind='number', choices=[], answer='5',
                             accept=['5', 'five'], read_aloud='65 is the whole. 60 is one part. What is the other part? Write it.',
@@ -174,8 +174,6 @@ PRESKILLS = {
                       'Counting keeps the same pattern past 20 (21, 22 ... 29, 30).'),
     '1-less':        ('1 less (to 10)', ['pk-1-less', 'k-1-less', 'k-count-backwards-within-10'], ['CPV-K-A1', 'CPV-K-B1'],
                       'Counting back by 1 is needed to find 1 less and to count below a number.'),
-    'teens':         ('Teen numbers: 10 and some more', ['k-understand-14-15-and-16'], ['CPV-K-A2', 'CPV-K-B2'],
-                      'Seeing 15 as 1 ten and 5 ones is the first place value idea.'),
     'compare-20':    ('Compare numbers to 20', ['k-compare-numbers-to-20'], ['CPV-K-A3', 'CPV-K-B3'],
                       'Comparing teen numbers by their ones comes before comparing tens and ones.'),
     'tens-ones':     ('Tens and ones', ['k-groups-of-tens-and-ones'], ['tens-ones-1', 'tens-ones-2'],
@@ -319,7 +317,8 @@ CORE_RULE = dict(n=3, key_line='{right} of 3: may already know this unit; check 
                         '0': 'teach the unit; record as the starting point for growth.'},
                  note='Tim, 4 Dec: the pre-assessment is short (about 10 minutes): Preskills + 3 core unit questions, one per '
                       'key idea. The full assessment is the post-assessment only.')
-CORE_PICK = {'G2.NBT.1': ['G2_NBT_1-standard-pre-4', 'G2_NBT_1-standard-pre-6', 'G2_NBT_1-standard-pre-3']}   # by hand: read and write, compare, partition (the wide one last: fewer pages)
+CORE_PICK = {'G4.NBT.1': ['G4_NBT_1-standard-pre-2', 'G4_NBT_1-standard-pre-3', 'G4_NBT_1-standard-pre-7'],   # by hand: 1,000 more (one idea), number line, round
+             'G2.NBT.1': ['G2_NBT_1-standard-pre-4', 'G2_NBT_1-standard-pre-6', 'G2_NBT_1-standard-pre-3']}   # by hand: read and write, compare, partition (the wide one last: fewer pages)
 
 
 def us(x):
@@ -361,6 +360,10 @@ def core_questions(t, kind, tsteps, steps, assess):
                          key_idea=us(steps[st]['title'] if st else it['source_lesson'].get('title', '')),
                          source_lesson=dict(it['source_lesson'], title=us(it['source_lesson'].get('title', '')))))
     return pick, how
+
+
+PS_RULE = ('2 right: ready, no review needed. 1 wrong: weak, best to do the review lesson (not required). 2 wrong: do the review '
+           'lesson before the unit. Most of the class misses it: teach the review lesson to the whole class.')   # Tim, 4 Dec, word for word
 
 
 # Teacher wording for the short pre-assessment (Tim, 4 Dec: the same parts as the lesson teacher guide).
@@ -433,7 +436,7 @@ def build():
               'order (earliest needed first), each with the critical-path step(s) that need it; review_lessons = one '
               'short review lesson per preskill. New file only: no existing assessment is changed. Blank items and keys '
               'only: no student data.',
-        teacher=TEACHER, strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
+        ps_rule=PS_RULE, teacher=TEACHER, strand=STRAND, miss_rule=MISS_RULE, miss_guidance=MISS_GUIDANCE, core_rule=CORE_RULE,
         key_line='Per preskill: 0 wrong: no review needed. 1 wrong: weak, best to do the review lesson "{title}". 2 wrong: do the review lesson "{title}" before the unit. Most of the class misses it: teach it to the whole class.',
         choice_rule='Critical path first (critical = power standard, or connection) in lessons/intervention/pathways.json; '
                     'earlier grades (PK4: earlier units); ordered earliest needed to latest.',
@@ -442,7 +445,7 @@ def build():
 
 BANNED = [(r'\btests?\b', 'say "assessment"'), (r'\bTA\b', 'say "instructional assistant"'), ('—', 'no em dashes'),
           (r'subitis|recognis|practis|colour|centre|behaviour|organis', 'US spelling')]
-VISIBLE = ('title', 'preskill_title', 'prompt', 'form_prompt', 'help', 'read_aloud', 'why', 'name', 'goal', 'words', 'objects',
+VISIBLE = ('ps_rule', 'if_stuck', 'no_writing', 'launch', 'routine', 'access', 'recording', 'going_over', 'next', 'title', 'preskill_title', 'prompt', 'form_prompt', 'help', 'read_aloud', 'why', 'name', 'goal', 'words', 'objects',
            'picture_only', 'concrete', 'pictures', 'numbers', 'check', 'still_stuck', 'say', 'key_line', 'flags')
 
 
@@ -501,6 +504,8 @@ def check(d):
                 m = re.search(pat, o)
                 if m: bad.append(f'wording ({why}): "{m.group(0)}" in {key}: {o[:70]}')
     walk(d)
+    for r in d['review_lessons']:
+        if not r['used_by']: bad.append(f'preskill {r["preskill"]} is used by no unit or rung')
     return bad
 
 

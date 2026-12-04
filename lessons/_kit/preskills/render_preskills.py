@@ -28,10 +28,13 @@ CSS = """
 .bar.sec-pre .hint { color: #e6f4f3; }
 .title small { display: block; }
 .decide { font-size: 8.5pt !important; line-height: 1.3; color: #c62828; border: 1px dashed #c62828; border-radius: 2mm; padding: .6mm 2.5mm; margin: .6mm 0 1.2mm; }
-.dboxes { display: flex; flex-wrap: nowrap; justify-content: center; align-items: flex-end; gap: 1.2mm; margin: 2mm 0 1mm; white-space: nowrap; }
-.dboxes .db { display: inline-flex; align-items: center; justify-content: center; border: 1.4px solid #222; background: #fff;
+.dboxes { display: flex; width: max-content; margin: 2mm auto 1mm; flex-wrap: nowrap; align-items: stretch; gap: 0; white-space: nowrap;
+  border: 2.5px solid #222; border-radius: 1.6mm; background: #fff; }   /* one joined box per number (Option 2, Tim 4 Dec) */
+.dboxes .db { display: inline-flex; align-items: center; justify-content: center; border: 0; border-left: 2px dashed #888; background: transparent;
   font: 700 calc(var(--bx) * .62) Andika, sans-serif; color: #c62828; width: var(--bx); height: var(--bx); box-sizing: border-box; }
-.dboxes .pu { font: 700 calc(var(--bx) * .6) Andika, sans-serif; line-height: 1; padding-bottom: .5mm; }
+.dboxes .db:first-child { border-left: 0; }
+.dboxes .pu { width: 0; position: relative; overflow: visible; align-self: flex-end; font: 700 calc(var(--bx) * .5) Andika, sans-serif;
+  line-height: 1; transform: translate(-0.14em, 0.42em); z-index: 1; }
 .lch { display: flex; flex-direction: column; align-items: flex-start; gap: 2.5mm; margin: 8mm 0 1mm 2mm; }
 .lch .o { display: inline-flex; align-items: center; gap: 4mm; font: 400 20pt Andika, sans-serif; color: #111; white-space: nowrap; padding: 0 3mm 0 0; }
 .L { display: inline-flex; align-items: center; justify-content: center; width: 9mm; height: 9mm; border-radius: 50%; flex: none;
@@ -42,8 +45,7 @@ CSS = """
 .pch .o .L { width: 12mm; height: 12mm; font-size: 14pt; border-color: #222; color: #555; }
 .pch .pbox { border: 1.6px solid #777; border-radius: 4mm; padding: 2mm 4mm; }
 .pch .pbox svg { display: block; max-height: 22mm; max-width: 100%; width: auto; }
-.dboxes .db { border-radius: 1.2mm; }
-.dboxes.in { display: inline-flex; margin: 0 1mm; vertical-align: middle; }
+.dboxes.in { display: inline-flex; margin: 0 1.5mm; vertical-align: middle; }
 .title small, .bar .hint, .bar, .decide, .knote, .kline { font-family: Lexend, Andika, sans-serif; }
 .bar .hint { font-size: 9pt; font-weight: 400; margin-left: 3mm; }
 .dboxes .pu { align-self: flex-end; }
@@ -58,6 +60,11 @@ CSS = """
 .tw ul { margin: .5mm 0 1.5mm 5mm; padding: 0; } .tw p { margin: 1mm 0; }
 .twt { border-collapse: collapse; width: 100%; font-size: 8.5pt; } .twt th, .twt td { border: 0.7px solid #9aa3ad; padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
 .twt th { background: #e6f2f1; }
+.forteacher { font: 8pt Lexend, Andika, sans-serif; color: #333; border: 1px solid #0F7C7A; background: #f1f8f7; border-radius: 2mm; padding: .8mm 2.5mm; margin: .8mm 0 1.2mm; line-height: 1.35; }
+.forteacher.big { font-size: 10pt; color: #8a1c14; border-color: #c62828; background: #fff6f5; }
+.inpl { display: flex; justify-content: center; align-items: center; gap: 22mm; margin: 6mm 0 4mm; }
+.inpl .ip { font: 700 30pt Andika, sans-serif; color: #111; padding: 1mm 5mm; }
+.inpl .ip.right { outline: 0.9mm solid #c62828; outline-offset: 0; border-radius: 50%; color: #c62828; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
 
@@ -96,7 +103,7 @@ def digits_html(ans, grade, key, inline=False):
     return f'<{tag} class="dboxes{" in" if inline else ""}" style="--bx:{bx:.2f}cm">{out}</{tag}>'
 
 
-BOX = re.compile(r'<span class="box[^"]*">\s*</span>')
+BOX = re.compile(r'<span class="box\b[^"]*"[^>]*>\s*</span>')
 
 
 def boxes_in_work(work, parts, grade, key):
@@ -113,9 +120,9 @@ def core_items(tid):
         g = tid.split('.')[-1]
         P = RR.pathways(); s_ = next(x for x in P['strands'] if x['id'] == 'counting-place-value')
         r = next(x for x in s_['rungs'] if x['grade'] == g)
-        rid, steps, ls, left = RR.rung_unit(s_, r); RU.SALT = f'rung|{rid}|'
+        rid, steps, ls, left = RR.rung_unit(s_, r); salt0 = RU.SALT; RU.SALT = f'rung|{rid}|'
         forms, _ = RU.build_items(rid, 'rung', {'rung': ls}, {'rung': 99})
-        RU.SALT = ''
+        RU.SALT = salt0
         return {it['id']: it for it in forms['pre']}
     plans, why = RU.plan_unit(tid)
     return {it['id']: it for it in plans['standard']['forms']['pre']} if plans else {}
@@ -135,13 +142,24 @@ def picchoices_html(q, key):
     """PK picture choices: a letter circle beside each picture box, one per line (option 5)."""
     import svg as _svg
     M = sys.modules['defs.' + q['def_module']]; ns = dict(vars(M)); ns.setdefault('svg', _svg)
-    o = ''.join(f'<div class="o{" right" if key and c == q["answer"] else ""}"><span class="L">{"ABCDE"[i]}</span>'
+    o = ''.join(f'<div class="o{" right" if key and c == q["answer"] else ""}">'
                 f'<div class="pbox">{eval(e, ns)}</div></div>' for i, (c, e) in enumerate(zip(q['choices'], q['render']['picchoices'])))
     return f'<div class="pch">{o}</div>'
 
 
+INPLACE = re.compile(r'^Circle the (bigger|smaller|greater|row|set|number)\b')
+
+
+def inplace_html(q, key):
+    """the choices ARE the question (Tim, 4 Dec): big, centered, side by side on one line, circled in place, no letters."""
+    o = ''.join(f'<span class="ip{" right" if key and c == q["answer"] else ""}">{H.escape(c)}</span>' for c in q['choices'])
+    return f'<div class="inpl">{o}</div>'
+
+
 def work_for(q, grade, key):
     r = q.get('render') or {}
+    if q['kind'] == 'choice' and not r.get('picchoices') and not r.get('incircle') and not r.get('work') and INPLACE.match(q['prompt']):
+        return inplace_html(q, key)
     if r.get('picchoices'):
         return picchoices_html(q, key)
     if r.get('incircle'):
@@ -172,15 +190,15 @@ def build(t, L, d, key=False):
         inner = RH.stack_fracs(R2.flatten_svgs(R2.flexcells(inner)))
         inner = ST._cap_minh(inner)
         blocks.append(f'<div class="blk{" grow" if grow else ""}">{inner}</div>')
-    sc = ''.join(f'<span class="sc"><b>P{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
+    sc = ''.join(f'<span class="sc"><b>PS{i + 1}</b> <span class="sbox"></span>/ 2</span>' for i in range(len(t['preskills'])))
     if t.get('core'): sc += f'<span class="sc"><b>Unit</b> <span class="sbox"></span>/ {len(t["core"])}</span>'
     blk(f'<div class="scorestrip">{sc}<span class="ra">Read every question aloud. Point, say or write.</span></div>')
-    if key:
-        G = d['miss_guidance']
-        blk(f'<div class="decide"><b>Preskills: the teacher decides.</b> For each preskill: <b>2 right:</b> {G["0"]} <b>1 wrong:</b> {G["1"]} '
-            f'<b>2 wrong:</b> {G["2"]} {G["class"]}<br>' + ' '.join(
-                f'<b>P{i + 1}</b> ({H.escape(L[r["preskill"]]["review_lesson"])}) is needed for: {H.escape(", ".join(x["title"] for x in r["needed_by"]) or "chosen by hand")}.'
-                for i, r in enumerate(t['preskills'])) + '</div>')
+    # "For the teacher" box (Tim, 4 Dec): on the paper (small) and the key (larger), his decision rules word for word,
+    # with the review lesson named for each PS
+    if t['preskills']:
+        names = ' '.join(f'<b>PS{i + 1}:</b> review lesson "{H.escape(L[r["preskill"]]["title"])}".' for i, r in enumerate(t['preskills']))
+        unit = ' <b>Unit:</b> Unit questions show what is still to learn. No action needed.' if t.get('core') else ''
+        blk(f'<div class="forteacher{" big" if key else ""}"><b>For the teacher.</b> For each PS: {H.escape(d["ps_rule"])}<br>{names}{unit}</div>')
     allits, n = [], 0
     for i, row in enumerate(t['preskills']):
         p = L[row['preskill']]
@@ -196,7 +214,7 @@ def build(t, L, d, key=False):
         rs = RT.rows_of(cells, G_)
         if key and not all(x.get('_own') for x in allits): rs = [RT.fill_block(x, allits) for x in rs]
         hint = f'from {SCALE[p["grade"]]} · review lesson: {H.escape(p["title"])}' if key else '2 questions'
-        bar = f'<div class="bar sec-pre">Preskill {i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
+        bar = f'<div class="bar sec-pre">PS{i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
         dec = ''
         if key:
             dec = ''
@@ -219,6 +237,10 @@ def build(t, L, d, key=False):
             ti = dict(prompt=it['prompt'], svg=it.get('svg'), work=it.get('work') or '', wide=it.get('wide'), calc=it.get('calc'), h=it.get('h'))
             parts = [x.strip() for x in str(c['answer']).split(';')]
             w = ti['work']
+            nb = len(BOX.findall(w))
+            if nb and len(parts) != nb and len(re.split(r',\s+', str(c['answer']))) == nb:
+                parts = [x.strip() for x in re.split(r',\s+', str(c['answer']))]
+            assert not nb or len(parts) == nb, (c['id'], nb, parts)   # every answer box gets its own answer part
             if BOX.search(w):
                 ti['work'] = boxes_in_work(w, parts, g, key)
             elif it.get('choices') and '<span class="ch' in w:
@@ -229,8 +251,8 @@ def build(t, L, d, key=False):
                 ti['work'] += (f'<div class="knote">Answer: {H.escape(it.get("answer_full") or c["answer"])} · key idea: {H.escape(c["key_idea"])}</div>')
             cells.append(RT.item_cell(ti, n + 1, n, False, ' · '.join(it.get('ccss') or []) if key else '')); n += 1
         rs = RT.rows_of(cells, G_)
-        blk(bar + dec + rs[0])
-        for x in rs[1:]: blk(x)
+        blk(bar + dec + rs[0], grow=True)     # the unit questions share the room left on the page evenly
+        for x in rs[1:]: blk(x, grow=True)
     if key:
         T_ = d['teacher']
         li = lambda xs: ''.join(f'<li>{H.escape(x)}</li>' for x in xs)
