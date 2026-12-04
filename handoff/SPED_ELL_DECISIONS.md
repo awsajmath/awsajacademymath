@@ -47,4 +47,8 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 - **Weekly quizzes: each pacing gets its own quiz.** Standard, Priority and Essential each get a quiz built from the lessons that pacing taught that week. The 2 or 3 spaced review questions can be shared across pacings. They appear in the assessment strip for each week of each pacing tab.
 - **Warm-up and homework go with each lesson:** every lesson gets a **Warm-up** button and a **Homework** button (lesson page and lesson row). It is the same paper whatever the pacing, because a slower pacing just reaches the lesson later.
 - **Two levels per paper:** **Support** (more pictures, smaller numbers, fewer words) and **Core**. The teacher chooses per student. Keys for both.
+- **Every homework page covers three parts** (Tim, 4 Dec):
+  1. **Fluency:** facts and quick skills from the fluency curriculum;
+  2. **Long-term recall from various domains:** earlier years and earlier units, across different domains;
+  3. **Shorter-term learning from this year:** the prerequisites for the current lessons, and the recent lessons themselves.
 - Content: a mix of recent learning, earlier this year, and the year or years before (see the warm-up audit, branch warmup-audit).
