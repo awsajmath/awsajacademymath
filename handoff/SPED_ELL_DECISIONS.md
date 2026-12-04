@@ -279,3 +279,10 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 - The grid is big: labels at least as big as the answer-box digits, a big point, thick axes.
 - The **x axis is blue, the y axis red** (as in the Grid map tool), and the answer boxes match: blue box for x, red box for y, with "x across" and "y up" under them.
 - Applies to every coordinate grid, graph and chart on warm-ups, homework, slides and papers: no small picture in a big card.
+- **Picked (Tim, 4 Dec): B2**, the one plain line plus 6 small day dots (today ringed, the assessment day red). Mockup: branch simplify-home, `handoff/simplify-home/intervention-tracker/simple/B2-line-and-dots.png`. Build it, with the paperclip on Today's lesson.
+
+## Practice engine (regen-strands round 3 questions, Tim, 4 Dec)
+1. G5 factor pairs: keep the fixed rows with "Some rows may be empty." (no "write 0").
+2. PK "First 4 ducks. Now 1." change problems: regenerate them with counters (`addsub_change`).
+3. Two-part problems ("Find 10 less and 10 more than 32"): **C, one card with one number line**, the start number in the middle, a -10 hop and a +10 hop, the answer boxes where each hop lands (mockup `handoff/mockups/coord-grid/two-part-problems.png`). Use the same idea for other two-part problems where one picture shows both parts.
+4. Long number sentences on small cards: an addition or subtraction with big numbers (like 4,527 + 1,386) is **written as column addition or subtraction** (in grades that have learned the column method); other long lines **wrap** onto a second line, only between boxes, never splitting a number.

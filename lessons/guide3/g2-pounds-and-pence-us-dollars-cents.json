@@ -7,7 +7,7 @@
    "ask": "How many dirhams are in 1 riyal?",
    "look_for": {
     "right": "100 dirhams",
-    "mistake": "Reading the number and not the unit."
+    "mistake": "Says 10 dirhams: mixes up 100 and 10."
    }
   },
   {
@@ -31,7 +31,7 @@
   {
    "n": 4,
    "say": "Show me what you already know.",
-   "ask": "How much money is there?",
+   "ask": "How much money is in B?",
    "look_for": {
     "right": "A: 25 dirhams · B: 35 dirhams · C: 50 dh",
     "mistake": "Writing 4: the number of coins."
@@ -52,7 +52,7 @@
    "ask": "Which is worth more, 1 riyal or 50 dirhams?",
    "look_for": {
     "right": "1 riyal",
-    "mistake": "Reading the number and not the unit."
+    "mistake": "Says 50 dirhams: thinks 50 is more because 50 is bigger than 1."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "How many dirhams are there?",
    "look_for": {
     "right": "91 dirhams",
-    "mistake": "Counting from 1 and losing track."
+    "mistake": "Writes 5: counts the coins, not their value."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "2 riyals and 66 dirhams",
-    "mistake": "Writing 68."
+    "mistake": "Writes 68: adds the 2 riyals to the dirhams."
    }
   },
   {
@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "50 and 25 make 75.",
+   "say": "Find 2 coins that add to 75 dirhams.",
    "ask": "Which 2 coins make 75 dirhams?",
    "look_for": {
     "right": "50 dh and 25 dh",
@@ -142,7 +142,7 @@
    "ask": "How much money is there?",
    "look_for": {
     "right": "7 riyals and 65 dirhams",
-    "mistake": "Writing 72."
+    "mistake": "Writes 72: adds the riyals and the dirhams together."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "Which shows 2 riyals and 35 dirhams?",
    "look_for": {
     "right": "A",
-    "mistake": "Circling C."
+    "mistake": "Circles C: sees 2 riyals and does not count the dirhams."
    }
   },
   {
@@ -160,12 +160,12 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. 6 coins is 6 dirhams. 3 coins is 75 dirhams.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says yes: counts the coins, not their value."
    }
   },
   {
    "n": 19,
-   "say": "4 coins of 25 dh make 100 dh.",
+   "say": "Add the values of the 4 coins.",
    "ask": "Can you make 1 riyal with coins?",
    "look_for": {
     "right": "True. 25 + 25 + 25 + 25 = 100 dirhams = 1 riyal.",

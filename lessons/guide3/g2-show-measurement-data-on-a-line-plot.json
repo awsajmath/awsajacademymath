@@ -7,7 +7,7 @@
    "ask": "What does each X stand for?",
    "look_for": {
     "right": "One object.",
-    "mistake": "Putting Xs side by side, not stacked."
+    "mistake": "Says each X is 1 inch, not 1 object."
    }
   },
   {
@@ -16,7 +16,7 @@
    "ask": "What is 63 + 29?",
    "look_for": {
     "right": "1: 40 dirhams · 2: 66 · 3: 18 · 4: 92",
-    "mistake": "Writing 812 or 82."
+    "mistake": "Writes 82: forgets the ten from 3 + 9."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How many Xs go above 6?",
    "look_for": {
     "right": "6: 2 Xs · 8: 1 X",
-    "mistake": "Drawing an X above 7 too."
+    "mistake": "Draws only 1 X above 6: misses that Omar and Ali are both 6."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many more pencils are 7 inches than 5 inches?",
    "look_for": {
     "right": "1: 3 crayons · 2: 1 X at 2, 2 Xs at 3, 1 X at 4 · 3: 2 sticks · 4: 2 Xs at 6, 1 X at 7, 3 Xs at 8 · 5: 4 inches · 6: 2 more",
-    "mistake": "Missing a length."
+    "mistake": "Writes 3 for problem 6: gives the 7s, not how many more."
    }
   },
   {
