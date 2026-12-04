@@ -3,8 +3,10 @@
 Module `lessons/player/probsteps.js` (+ css), hooked from `simplebar.js`, with its own test. Keep green: menus,
 lessonlist, paper_player, papers_land, home, guide_tabs, check_guide3 (+ simplify_*, player_requests).
 Mockup Tim picked: `handoff/mockups/step-by-step/C.png` (hops on a number line). No sound: notes only.
-Decisions: `handoff/SPED_ELL_DECISIONS.md` "Step by step". Multi-part look pending Tim's pick:
-`handoff/mockups/multistep/A|B|C` (coordinator recommends B).
+Decisions: `handoff/SPED_ELL_DECISIONS.md` "Step by step".
+Multi-part look (Tim picked, 5 Dec; `handoff/mockups/multistep/` on main): B's double number line (one line per part,
+the result carried down to the next line) plus A's part tabs across the top showing where you are ("✓ Part 1: get
+more", the current part filled in its part color, then "Check").
 
 ## Scope
 - A Steps button on every problem card, on slides and on the PDF (sheet) view. "Every problem": lessons, warm-ups,
