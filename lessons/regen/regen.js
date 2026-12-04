@@ -948,6 +948,21 @@
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };
+  // Plug-in hook for other strands (lessons/regen/strands/*.js): register a type with
+  // { label, grades, defaults, tiers(P), pick(r, tier, P), build(values, P), defaultTier? }.
+  // build() returns { prompt, story?, frame?, picture?, focus?, ans: [strings], join?, leak?, steps, mistake, meta }.
+  Regen.register = function (type, def) {
+    if (T[type]) throw new Error('Type already registered: ' + type);
+    T[type] = def; return Regen;
+  };
+  Regen.kit = {
+    ri: ri, pick: pick, shuffle: shuffle, mulberry: mulberry, fnv: fnv, fmt: fmt, fmtDec: fmtDec, words: words,
+    nd: nd, digitAt: digitAt, randD: randD, gi: gi, PLACE: PLACE, PLACE1: PLACE1, PLACE_SHORT: PLACE_SHORT, PV_COLOR: PV_COLOR,
+    unitWord: unitWord, storyName: storyName, NAMES: NAMES, OBJECTS: OBJECTS, answerFrom: answerFrom, numBox: numBox,
+    svgWrap: svgWrap, blocks: blocks, counters: counters, numPicture: numPicture, tenFrames: tenFrames, rowsOf: rowsOf,
+    scatter: scatter, numberLine: numberLine, hopsChart: hopsChart, placeDigits: placeDigits, pvChart: pvChart,
+    track: track, sideBySide: sideBySide, decStr: decStr
+  };
   if (typeof module !== 'undefined' && module.exports) module.exports = Regen;
   else root.Regen = Regen;
 })(typeof window !== 'undefined' ? window : this);
