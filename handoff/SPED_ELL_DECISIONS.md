@@ -149,3 +149,9 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Tool window placement (Tim, 4 Dec)
 - Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
+
+## Answer-box pilot (Tim, 4 Dec)
+- Fix two things before rollout: multi-box lines stay on one line on the sheet (G4 item 3 "7,000 − [ ] = [ ]"), and the slide boxes get bigger with nothing cut off at 1366 x 768. New screenshots, then roll out one grade at a time, Grade 4 first.
+
+## Slide size fix (Tim, 4 Dec)
+- The player scales each problem UP to fill the usable area (cap about 2x) and centers it, mirroring today's shrink-to-fit. Slides that need working out get a marked, labeled work box. Pilot on one lesson per grade first, with screenshots, before turning it on everywhere.
