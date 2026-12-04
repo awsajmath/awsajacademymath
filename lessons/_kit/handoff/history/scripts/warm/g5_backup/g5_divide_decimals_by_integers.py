@@ -1,0 +1,224 @@
+"""G5 · Divide decimals by integers.
+Sources: WRM Y6 Spring Block 3 (Decimals) Step 8 teaching slides, worksheet, TA pre-teach, true or false and its
+Guide D teaching guide (Curriculum Hub). Pictures are redrawn: place value charts (ones, tenths, hundredths)
+with counters shared into equal groups, and short division on squared paper with the decimal point lined up."""
+from lessons import BOX, SBOX, choices, yes_no, lines, _gd
+from defs._g4_problems import S
+from defs._g5_w09 import dpv, bus
+
+OT = ("Ones", "Tenths")
+
+L = dict(
+    id="G5_Divide_decimals_by_integers", warm_h=30, check_h=44,
+    tools=["pvchart", "counters", "grid", "numberline"],
+    grade="Grade 5",
+    title="Divide decimals by integers",
+    ican="I can divide a decimal by a whole number by sharing each place value column, exchanging when I need to.",
+    ccss="5.NBT.B.7",
+    wrm="WRM Year 6 · Spring Block 3 · Step 8",
+    warm_domains=["Times", "Divide", "Decimals", "× 10, × 100"],
+    warm=[
+        dict(low=dict(q=f'<p class="big">9 × 6 = {BOX}</p>', a="54", slide="9 × 6 = ___"),
+             high=dict(q=f'<p class="big">8 × 12 = {BOX}</p>', a="96", slide="8 × 12 = ___")),
+        dict(low=dict(q=f'<p class="big">84 ÷ 4 = {BOX}</p>', a="21", slide="84 ÷ 4 = ___"),
+             high=dict(q=f'<p class="big">645 ÷ 5 = {BOX}</p>', a="129", slide="645 ÷ 5 = ___")),
+        dict(low=dict(q=f'<p class="frame">The value of the 3 in 4.37 is {SBOX}</p>', a="0.3 (3 tenths)", slide="The value of the 3 in 4.37 is ___"),
+             high=dict(q=f'<p class="frame">The value of the 7 in 12.07 is {SBOX}</p>', a="0.07 (7 hundredths)", slide="The value of the 7 in 12.07 is ___")),
+        dict(low=dict(q=f'<p class="big">3.6 × 10 = {BOX}</p>', a="36", slide="3.6 × 10 = ___"),
+             high=dict(q=f'<p class="big">0.45 × 100 = {BOX}</p>', a="45", slide="0.45 × 100 = ___")),
+    ],
+    prereq=[
+        dict(q=f'<p class="big">24 ÷ 2 = {BOX}</p>', a="12", slide="24 ÷ 2 = ___"),
+        dict(q=f'<p class="frame">1 one = {SBOX} tenths</p>', a="10", slide="1 one = ___ tenths"),
+        dict(q=f'Use short division.{bus("96", 3, cell=40, fs=26)}', a="32", slide="96 ÷ 3 = ___ (short division)"),
+    ],
+    intro=dict(
+        vocab=[("tenth", "0.1: one whole split into 10"), ("hundredth", "0.01: one whole split into 100"),
+               ("exchange", "swap 1 one for 10 tenths")],
+        svg=dpv([0, 1, 2], groups=2, labels="0.24 ÷ 2 = 0.12"),
+        rule="Share each column into equal groups, starting with the biggest. Exchange what is left over. Keep the decimal point in line.",
+        stem="___ shared into ___ equal groups is ___ each.",
+    ),
+    ido=[
+        dict(prompt="24 ÷ 2 = 12. What is 2.4 ÷ 2? What is 0.24 ÷ 2?",
+             svg=dpv([1, 2], cols=OT, groups=2, labels="2.4 ÷ 2"),
+             work=S("2.4 ÷ 2 = □", "0.24 ÷ 2 = □"), a="1.2 and 0.12",
+             notes="DO: Make 2.4 with 2 ones and 4 tenths. Share into 2 rows: 1 one and 2 tenths each. SAY: “2.4 ÷ 2 = 1.2.” “The number is 10 times smaller than 24, so the answer is 10 times smaller.” Then 0.24 ÷ 2 = 0.12."),
+        dict(prompt="A plank is 3.96 m long. It is cut into 3 equal pieces. How long is each piece?",
+             svg=dpv([1, 3, 2], groups=3),
+             work=S("3.96 ÷ 3 = □ m"), a="1.32 m",
+             notes="THINK ALOUD: “3 ones into 3 groups: 1 each. 9 tenths: 3 each. 6 hundredths: 2 each.” Point to one row: “1 one, 3 tenths, 2 hundredths: 1.32 m.”"),
+        dict(prompt="Work out 5.28 ÷ 4. Exchange what is left over.",
+             svg=bus("5.28", 4, "1.32", carries={2: "1"}),
+             work=S("5.28 ÷ 4 = □"), a="1.32",
+             notes="SAY: “5 ones ÷ 4 = 1, with 1 one left. Exchange it for 10 tenths: now 12 tenths. 12 ÷ 4 = 3. 8 hundredths ÷ 4 = 2.” “The point goes straight up into the answer.”"),
+    ],
+    wedo=[
+        dict(prompt="Work out 4.08 ÷ 4.",
+             svg=dpv([1, 0, 2], groups=4, gap=34, r=15),
+             work=S("4.08 ÷ 4 = □"), a="1.02",
+             notes="ASK: “How many tenths in each group?” None. “Write 0 to hold the place: 1.02, not 1.2.”"),
+        dict(prompt="Work out 6.45 ÷ 3 with short division.",
+             svg=bus("6.45", 3),
+             work=S("6.45 ÷ 3 = □"), a="2.15",
+             notes="Partners: “6 ÷ 3 = 2. Point up. 4 ÷ 3 = 1 r 1: exchange. 15 ÷ 3 = 5.” 2.15."),
+        dict(prompt="Work out 4.2 ÷ 4. Add a zero to keep going.",
+             svg=bus("4.20", 4),
+             work=S("4.2 ÷ 4 = □"), a="1.05",
+             notes="ASK: “2 tenths ÷ 4?” 0, with 2 left. “Exchange for 20 hundredths: 4.2 = 4.20.” 20 ÷ 4 = 5. Answer 1.05."),
+        dict(prompt="36 ÷ 6 = 6. Use this to complete.",
+             work=S("3.6 ÷ 6 = □", "0.36 ÷ 6 = □"), a="0.6 and 0.06",
+             notes="ASK: “3.6 is 10 times smaller than 36. So the answer is?” 0.6. “0.36 is 100 times smaller.” 0.06."),
+    ],
+    youdo=[
+        dict(stars=1, prompt="Share the counters into 3 equal groups. 3.9 ÷ 3 = ?",
+             svg=dpv([3, 9], cols=OT),
+             work=S("3.9 ÷ 3 = □"), a="1.3"),
+        dict(stars=1, prompt="Complete the divisions.",
+             work=S("54 ÷ 6 = □ &nbsp;&nbsp; 5.4 ÷ 6 = □", "72 ÷ 9 = □ &nbsp;&nbsp; 0.72 ÷ 9 = □"), a="9, 0.9. 8, 0.08."),
+        dict(stars=1, prompt="Share the counters into 4 equal groups. 8.4 ÷ 4 = ?",
+             svg=dpv([8, 4], cols=OT, per_row=4, gap=32, r=14),
+             work=S("8.4 ÷ 4 = □"), a="2.1"),
+        dict(stars=2, prompt="Use short division: 13.2 ÷ 6",
+             svg=bus("13.2", 6), work=S("13.2 ÷ 6 = □"), a="2.2"),
+        dict(stars=2, prompt="Use short division: 25.6 ÷ 8",
+             svg=bus("25.6", 8), work=S("25.6 ÷ 8 = □"), a="3.2"),
+        dict(stars=2, prompt="Use short division: 18.48 ÷ 6",
+             svg=bus("18.48", 6), work=S("18.48 ÷ 6 = □"), a="3.08"),
+        dict(stars=3, prompt="Jo says: “4.12 ÷ 2 = 2.6.” Is Jo correct? Explain.",
+             work=yes_no() + lines(2), a="No. 4.12 ÷ 2 = 2.06. 1 tenth ÷ 2 = 0 tenths with 1 left, so a 0 holds the tenths place."),
+        dict(stars=3, prompt="5 friends share $9.75 equally. How much does each friend get?",
+             svg=bus("9.75", 5), work=S("Each friend gets $□"), a="$1.95"),
+    ],
+    exit=[
+        dict(wide=True, prompt="Work out 7.32 ÷ 3 using short division.",
+             svg=bus("7.32", 3), work=S("7.32 ÷ 3 = □"), a="2.44"),
+        dict(wide=True, prompt="8.24 ÷ 4 = 2.06. What is 82.4 ÷ 4? How do you know?",
+             work=S("82.4 ÷ 4 = □") + lines(1), a="20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger."),
+    ],
+)
+
+# ---------- Guide D (Y6 Spr B3 Step 8), keyed to problem types ----------
+L["guide_src"] = "Guide D · WRM Y6 · Spring · Block 3 · Step 8 · Divide decimals by integers"
+L["guide_url"] = "https://drive.google.com/file/d/11cAw9SjFX29fFX3Zy4Ju8Mk335LX1yO7/view"
+L["guide"] = {
+    "Title": """<h4>Lesson in one sentence</h4><p>Divide a decimal by a whole number by sharing each column (ones, tenths, hundredths) into equal groups, exchanging what is left over, with the decimal point lined up. “___ shared into ___ equal groups is ___ each.”</p>
+<div class="dnm"><b>Do not miss:</b> an empty column needs a 0 to hold the place (4.08 ÷ 4 = 1.02, not 1.2). The point goes straight up.</div>
+<h4>Key model</h4><p>Place value counters shared into rows → short division on squared paper.</p>
+<h4>Avoid</h4><p>Short division before the counters make sense. Moving the point.</p>""",
+    "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: times, divide, decimal place value, × 10 and × 100.</p>""",
+    "Check": """<h4>Prerequisite check</h4><ul><li>24 ÷ 2 = 12.</li><li>1 one = 10 tenths.</li><li>96 ÷ 3 = 32 by short division.</li></ul>
+<div class="dnm"><b>Gate:</b> students must know 1 one = 10 tenths and use short division with whole numbers. If not, run the TA Pre-teach with counters first.</div>""",
+    "Learn": """<h4>Teach 3 words only</h4><ul><li><b>tenth</b> = 0.1</li><li><b>hundredth</b> = 0.01</li><li><b>exchange</b> = swap 1 one for 10 tenths (or 1 tenth for 10 hundredths)</li></ul>
+<h4>Routine</h4><p>Make it with counters → share the biggest column → exchange leftovers → next column → read one group.</p>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>24 ÷ 2 → 2.4 ÷ 2 → 0.24 ÷ 2: 10 times smaller.</li><li>3.96 ÷ 3: share each column, no exchange.</li><li>5.28 ÷ 4: exchange 1 one for 10 tenths.</li></ol>
+<h4>Watch for</h4><ul><li><b>Leftover ignored:</b> “1 one is left. Exchange it for 10 tenths.”</li><li><b>Point moved:</b> “Drop the point straight up into the answer.”</li></ul>""",
+    "We Do": """<h4>Partner talk</h4><p>Partner A says the column and shares. Partner B says what is left and exchanges. Swap.</p>
+<h4>Watch for</h4><ul><li><b>1.2 for 4.08 ÷ 4:</b> “No tenths in each group: write 0.”</li><li><b>Stops at a remainder:</b> “Add a 0 and exchange into hundredths.”</li></ul>
+<h4>If stuck</h4><p>Back to counters: “Make 4.2. Share into 4 rows.”</p>""",
+    "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and squared paper on every desk.</p>
+<h4>Skip if overloaded</h4><p>Protect: sharing with counters and short division without exchange. Leave ★★★ until exchange is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7.32 ÷ 3 = 2.44. Shows: exchange with the point lined up.</li><li>82.4 ÷ 4 = 20.6. Shows: scales the answer by 10.</li></ul>
+<h4>Show call</h4><p>Jo's 4.12 ÷ 2 = 2.6: “Where did the 0 go?”</p>""",
+    "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
+<h4>Sentence stems</h4><p>“___ shared into ___ equal groups is ___ each.” “I exchange 1 ___ for 10 ___.”</p><h4>Support</h4><p>Place value counters, a place value chart, squared paper.</p>""",
+}
+L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.",
+                      tier2="Read the ★ questions aloud. Allow a place value chart.")
+for p, g in zip(L["prereq"], [
+    _gd(point="Divide a 2-digit number.", say="“Share 2 tens and 4 ones into 2 groups.”",
+        ell="Frame: “24 shared into 2 groups is 12.”", tier2="Base 10 blocks into 2 rows.",
+        watch="Writing 14. “Share the tens: 1 each. The ones: 2 each.”",
+        stuck="Gate: if sharing is weak, run the TA Pre-teach with counters first."),
+    _gd(point="1 one = 10 tenths.", say="“How many tenths make 1 whole?”",
+        ell="Teach “tenth”: 1 whole cut into 10.", tier2="Show a 1 counter swapped for ten 0.1 counters.",
+        watch="Writing 100. “Tenths: 10. Hundredths: 100.”"),
+    _gd(point="Short division with whole numbers.", say="“9 tens ÷ 3? 6 ones ÷ 3?”",
+        ell="Frame: “9 divided by 3 is 3.”", tier2="Place value counters for 96.",
+        watch="Writing the answer under the line. “The answer goes on top.”"),
+]): p["guide"] = g
+L["learn_guide"] = _gd(point="Share each column into equal groups. Exchange leftovers. Keep the point in line.",
+                       ell="Pre-teach 3 words: tenth, hundredth, exchange. Act out exchange: give 1, get 10.",
+                       student="“___ shared into ___ equal groups is ___ each.” Choral, partner, alone.",
+                       tier2="Counters and a place value chart on the desk. One column at a time.")
+for p, g in zip(L["ido"], [
+    _gd(point="10 times smaller number, 10 times smaller answer.", say="“2.4 is 10 times smaller than 24.”",
+        student="“2.4 shared into 2 groups is 1.2 each.”",
+        steps="1. 24 ÷ 2 = 12. 2. 2.4 is 10 times smaller. 3. So 1.2. 4. Then 0.12.",
+        ell="Point to each column as you say “ones”, “tenths”.", tier2="Counters: share 2 ones and 4 tenths.",
+        watch="Writing 12 for 2.4 ÷ 2. “Is 12 bigger than 2.4? Check the place value.”"),
+    _gd(point="Share each column: 1.32 m.", say="“Ones first, then tenths, then hundredths.”",
+        student="“3.96 shared into 3 equal groups is 1.32 each.”",
+        steps="1. 3 ones ÷ 3 = 1. 2. 9 tenths ÷ 3 = 3. 3. 6 hundredths ÷ 3 = 2.",
+        ell="Teach “equal pieces”. Gesture cutting.", tier2="Counters on the chart, 3 rows.",
+        watch="Writing 1.3 or 132. “Read one row: 1 one, 3 tenths, 2 hundredths.”"),
+    _gd(point="Exchange the leftover one for 10 tenths.", say="“1 one left: exchange for 10 tenths.”",
+        student="“I exchange 1 one for 10 tenths.”",
+        steps="1. 5 ÷ 4 = 1 r 1. 2. Exchange: 12 tenths. 3. 12 ÷ 4 = 3. 4. 8 ÷ 4 = 2.",
+        ell="Act it out: hand over 1, take back 10.", tier2="Counters: really swap the 1 for ten 0.1s.",
+        watch="Ignoring the leftover (1.22). “What happened to the 1 left over?”"),
+]): p["guide"] = g
+for p, g in zip(L["wedo"], [
+    _gd(point="0 holds the tenths place: 1.02.", say="“How many tenths in each group?”",
+        ell="Frame: “There are no tenths, so I write 0.”", tier2="Counters: show the empty tenths column.",
+        watch="Writing 1.2. “Where are the 2 hundredths? Hold the tenths with 0.”"),
+    _gd(point="Short division with one exchange: 2.15.", say="“4 ÷ 3 = 1, 1 left. Exchange.”",
+        ell="Partners say each step aloud.", tier2="Counters alongside the written method.",
+        watch="Point in the wrong place. “Point straight up.”"),
+    _gd(point="Add a 0 to keep dividing: 1.05.", say="“4.2 is the same as 4.20.”",
+        ell="Teach “the same as”.", tier2="Swap 2 tenths for 20 hundredths with counters.",
+        watch="Stopping at 1.0 r 2. “Exchange the 2 tenths into hundredths.”"),
+    _gd(point="Use a known fact, then scale.", say="“10 times smaller, so the answer is?”",
+        ell="Frame: “3.6 is 10 times smaller than 36.”", tier2="Place value chart: slide 36 one place right.",
+        watch="Writing 6 again. “3.6 is not 36.”"),
+]): p["guide"] = g
+for p, g in zip(L["youdo"], [
+    _gd(point="Share ones, then tenths, into 3 groups.",
+        steps="1. 3 ones into 3 groups: 1 each. 2. 9 tenths into 3: 3 each. 3. Read one group: 1.3.",
+        tell="“Share the ones first. Then the tenths.”",
+        ell="Frame: “3.9 shared into 3 groups is 1.3.”", tier2="Real counters on the chart.",
+        watch="Writing 13. “Is the 3 ones or tenths?”"),
+    _gd(point="Known fact, then 10 or 100 times smaller.",
+        steps="1. Do the whole-number fact. 2. How many times smaller? 3. Move the digits.",
+        tell="“Look out: 0.72 is 100 times smaller than 72.”",
+        ell="Frame: “5.4 is 10 times smaller, so ___.”", tier2="Place value chart for each answer.",
+        watch="0.8 for 0.72 ÷ 9. “100 times smaller: 0.08.”"),
+    _gd(point="Share 8 ones and 4 tenths into 4 groups.",
+        steps="1. 8 ones ÷ 4 = 2. 2. 4 tenths ÷ 4 = 1. 3. 2.1.",
+        tell="“Each group gets the same from each column.”",
+        ell="Frame: “8.4 shared into 4 groups is ___.”", tier2="Counters into 4 rows.",
+        watch="Writing 2.4 or 21. “Read one row.”"),
+    _gd(point="★★ Exchange: 13 ÷ 6 = 2 r 1.",
+        steps="1. 13 ones ÷ 6 = 2 r 1. 2. Exchange: 12 tenths. 3. 12 ÷ 6 = 2. 4. 2.2.",
+        tell="“Look at the first two digits: 13. Point straight up.”",
+        ell="Say each step: “13 divided by 6 is 2, 1 left.”", tier2="Give the answer grid with the point placed.",
+        watch="Writing 0.2 for the tenths. “1 left: exchange to 12 tenths.”"),
+    _gd(point="★★ Exchange: 25 ÷ 8 = 3 r 1.",
+        steps="1. 25 ÷ 8 = 3 r 1. 2. Exchange: 16 tenths. 3. 16 ÷ 8 = 2. 4. 3.2.",
+        tell="“Use the 8 times table. Look out for the leftover.”",
+        ell="Frame: “I exchange 1 one for 10 tenths.”", tier2="Times table square: the 8 row.",
+        watch="Writing 3.6 or 3 r 1. “Did you exchange the 1 left over?”"),
+    _gd(point="★★ 0 placeholder: 3.08.",
+        steps="1. 18 ÷ 6 = 3. 2. 4 tenths ÷ 6 = 0 r 4. 3. Exchange: 48 hundredths. 4. 48 ÷ 6 = 8.",
+        tell="“If a column does not share, write 0 and exchange.”",
+        ell="Frame: “There are 0 tenths, so I write 0.”", tier2="Counters for the tenths and hundredths.",
+        watch="Writing 3.8. “How many tenths in each group? 0.”"),
+    _gd(point="★★★ Spot the missing 0: 2.06.",
+        steps="1. 4 ÷ 2 = 2. 2. 1 tenth ÷ 2 = 0 r 1. 3. 12 hundredths ÷ 2 = 6. 4. 2.06.",
+        tell="“Check every column. Is a 0 needed?”",
+        ell="Frame: “Jo is not correct because ___.”", tier2="Counters: share 4.12 into 2 rows.",
+        watch="Agreeing with Jo. “2.6 × 2 = 5.2, not 4.12.”", reveals="Understands placeholders. Skip if overloaded."),
+    _gd(point="★★★ Share money: $1.95.",
+        steps="1. 9 ÷ 5 = 1 r 4. 2. 47 dimes ÷ 5 = 9 r 2. 3. 25 cents ÷ 5 = 5.",
+        tell="“Money has 2 decimal places. Keep the point in line.”",
+        ell="Teach “share equally” and “dollars, dimes, cents”.", tier2="Play money: $1 bills, dimes, pennies.",
+        watch="Writing $1.9. “Money needs 2 places: $1.95.”", reveals="Divides money with exchange. Skip if overloaded."),
+]): p["guide"] = g
+for p, g in zip(L["exit"], [
+    _gd(point="7.32 ÷ 3 = 2.44 with two exchanges.", reveals="Divides with exchange, point aligned.",
+        ell="Read it aloud. Point to the grid.", tier2="Counters allowed. No other help.",
+        watch="2.4 or 24.4. Note it: re-teach exchange with counters."),
+    _gd(point="82.4 is 10 times 8.24, so 20.6.", reveals="Scales the answer by 10.",
+        ell="Read it aloud. Teach “how do you know?” = explain.", tier2="Allow a place value chart.",
+        watch="Writing 2.06 again. Note it: re-teach 10 times bigger."),
+]): p["guide"] = g

@@ -1,0 +1,10 @@
+K | W23 | none | - | Compare mass | wrm B8 S3 | ccss K.MD.A.2 | kind standard
+K | W23 | none | - | Compare volume | wrm B8 S5 | ccss K.MD.A.2 | kind standard
+K | W23 | none | - | Full and empty | wrm B8 S4 | ccss K.MD.A.1 | kind standard
+G1 | W23 | none | - | Draw pictograms (1-1) | wrm B10 S4 | ccss  | kind support_block
+G1 | W23 | none | - | Interpret pictograms (1-1) | wrm B10 S5 | ccss  | kind support_block
+G1 | W23 | none | - | Draw pictograms (2, 5 and 10) | wrm B10 S6 | ccss  | kind support_block
+G1 | W23 | none | - | Interpret pictograms (2, 5 and 10) | wrm B10 S7 | ccss  | kind support_block
+G2 | W23 | none | - | Draw pictograms | wrm B12 S2 | ccss 2.MD.D.10 | kind standard
+G2 | W23 | none | - | Interpret pictograms | wrm B12 S1 | ccss 2.MD.D.10 | kind standard
+G2 | W23 | none | - | Measure and draw accurately | wrm B11 S4 | ccss 2.MD.A.1,3.MD.B.4 | kind standard

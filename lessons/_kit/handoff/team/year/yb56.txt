@@ -1,0 +1,10 @@
+G3 | W25 | none | - | Convert between analogue and digital times | wrm B11 S3 | ccss 3.MD.A.1 | kind standard
+G3 | W25 | none | - | Convert from the 24 hour clock | wrm B11 S5 | ccss 3.MD.A.1 | kind standard
+G3 | W25 | none | - | Convert to the 24 hour clock | wrm B11 S4 | ccss 3.MD.A.1 | kind standard
+G3 | W25 | none | - | Hours, minutes and seconds | wrm B11 S2 | ccss 3.MD.A.1 | kind standard
+G4 | W25 | none | - | Lines of symmetry | wrm B11 S5 | ccss 4.G.A.3 | kind standard
+G4 | W25 | none | - | Reflection in horizontal and vertical lines | wrm B11 S6 | ccss 4.G.A.1,5.G.A.1 | kind standard
+G4 | W25 | none | - | Translation with coordinates | wrm B11 S4 | ccss 4.G.A.1,5.G.A.1 | kind standard
+G4 | W25 | none | - | Estimate volume | wrm B15 S3 | ccss  | kind support_block
+G5 | W25 | none | - | Dual bar charts | wrm B11 S2 | ccss 3.MD.B.3 | kind standard
+G5 | W25 | none | - | Measure and classify angles | wrm B12 S1 | ccss 4.MD.C.5,4.MD.C.6 | kind standard

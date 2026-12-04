@@ -1,0 +1,10 @@
+G2 | W18 | none | - | Non-unit fractions of a set of objects | wrm B8 S5 | ccss  | kind support_block
+G2 | W18 | none | - | Reasoning with fractions of an amount | wrm B8 S6 | ccss  | kind support_block
+G3 | W18 | none | - | Divide a 2-digit number by a 1-digit number (2) | wrm B5 S12 | ccss 3.OA.B.5,4.NBT.B.6 | kind standard
+G3 | W18 | none | - | Multiply a 2-digit number by a 1-digit number | wrm B5 S9 | ccss 3.NBT.A.3,4.NBT.B.5 | kind standard
+G4 | W18 | none | - | Equivalent fractions and decimals | wrm B7 S4 | ccss 4.NF.C.6 | kind standard
+G4 | W18 | none | - | Equivalent fractions and decimals (hundredths) | wrm B7 S3 | ccss 4.NF.C.6 | kind standard
+G4 | W18 | none | - | Thousandths as fractions | wrm B7 S5 | ccss 4.NF.C.6,5.NBT.A.3 | kind standard
+G5 | W18 | none | - | Add or multiply? | wrm B6 S1 | ccss 5.NF.B.5,4.OA.A.2 | kind standard
+G5 | W18 | none | - | Fraction of an amount | wrm B4 S6 | ccss 5.NF.B.4 | kind standard
+G5 | W18 | none | - | Fraction of an amount - find the whole | wrm B4 S7 | ccss 5.NF.B.4 | kind standard

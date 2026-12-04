@@ -1,0 +1,10 @@
+G1 | W19 | none | - | Describe movement and turns | wrm B11 S4 | ccss K.G.A.1 | kind standard
+G1 | W19 | none | - | Describe turns | wrm B11 S3 | ccss K.G.A.1 | kind standard
+G1 | W19 | none | - | Count money - pence (US: dollars & cents) | wrm B4 S1 | ccss 2.MD.C.8 | kind standard
+G1 | W19 | none | - | Count money - pounds (notes and coins) (US: dollars & cents) | wrm B4 S2 | ccss  | kind support_block
+G1 | W19 | none | - | Count money - pounds and pence | wrm B4 S3 | ccss  | kind support_block
+G1 | W19 | none | - | Make the same amount (US: dollars & cents) | wrm B4 S5 | ccss  | kind support_block
+G1 | W19 | none | - | Find change (US: dollars & cents) | wrm B4 S9 | ccss  | kind support_block
+G1 | W19 | none | - | Make a pound | wrm B4 S8 | ccss  | kind support_block
+G2 | W19 | none | - | Convert pounds and pence (US: dollars & cents) | wrm B9 S2 | ccss 2.MD.C.8 | kind standard
+G3 | W19 | none | - | Count squares | wrm B3 S2 | ccss 3.MD.C.6,2.G.A.2 | kind standard
