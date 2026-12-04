@@ -105,13 +105,60 @@ def fitwrap(body):
     return body
 
 
+def map_blanks(t, a):
+    """the number for each "___" in the text t, read from the answer a by the words around each blank (Tim, 4 Dec:
+    "78 is between ___ and ___. 78 rounds to ___" with "78 is between 70 and 80. ... 78 rounds to 80." gives 70, 80, 80).
+    None if a blank cannot be matched to a number."""
+    parts = re.split(r"_{3,}", t or ""); a = H.unescape(a or ""); pos = 0; out = []
+    words = lambda s: re.sub(r"[^\w]+", " ", s.lower()).split()
+    num = r"(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
+    for i in range(len(parts) - 1):
+        found = None
+        b = words(parts[i])[-3:]
+        if b:
+            m = re.compile(r"\b" + r"\W+".join(map(re.escape, b)) + r"\W+" + num, re.I).search(a, pos)
+            if m: found, pos = m.group(1), m.end()
+        if found is None:
+            f = words(parts[i + 1])[:3]
+            if f:
+                m = re.compile(num + r"\W+" + r"\W+".join(map(re.escape, f)) + r"\b", re.I).search(a, pos)
+                if m: found, pos = m.group(1), m.end(1)
+        if found is None: return _blank_fallback(parts, a)
+        out.append(found)
+    return out
+
+
+def _blank_fallback(parts, a):
+    """one blank: the answer's own number ("33,000 (look at the hundreds)"); more: the answer's numbers that are not in
+    the sentence itself, in order, when there is exactly one per blank ("35,000 · 30,000")."""
+    n = len(parts) - 1
+    if n == 1 and num_of(a): return [num_of(a)]
+    num = r"(?<![\w.,])(\d{1,3}(?:,\d{3})+|\d+)(?![\w,]\d)"
+    have = set(re.findall(num, " ".join(parts)))
+    ns = [x for x in re.findall(num, a) if x not in have]
+    return ns if len(ns) == n else None
+
+
 def annotated(p):
-    """p with data-an on its answer boxes (render_sheet2.annotate_answers), or p unchanged."""
+    """p with data-an on its answer boxes (render_sheet2.annotate_answers), or p unchanged. Boxes it leaves without a
+    number get one from the answer's words when every blank can be matched (map_blanks)."""
     try:
         import render_sheet2 as R2
-        return R2.annotate_answers(p)
+        p = R2.annotate_answers(p)
     except Exception:
-        return p
+        pass
+    w = p.get("work") if isinstance(p.get("work"), str) else ""
+    bx = list(re.finditer(r'<span class="box[^"]*"(?![^>]*data-an)[^>]*></span>', w))
+    if bx and 'data-an' not in w:
+        t = plain(strip_svgs(w))
+        if t.count("___") == len(bx):
+            ns = map_blanks(t, p.get("a"))
+            if ns and all(is_num_answer(n) for n in ns):
+                it = iter(ns)
+                w = re.sub(r'<span class="box[^"]*"(?![^>]*data-an)[^>]*></span>',
+                           lambda m: m.group(0)[:-len("></span>")] + f' data-an="{next(it)}"></span>', w)
+                p = dict(p, work=w)
+    return p
 
 
 def slide_box_below(text, p, key=False):
@@ -133,7 +180,7 @@ def fill_blanks(text, p, key=False):
     q = annotated(dict(p))
     ans = re.findall(r'data-an="([^"]*)"', "".join(v for v in (q.get("q"), q.get("work")) if isinstance(v, str)))
     if len(ans) != n:
-        ans = [str(p.get("a", "")).strip()] if n == 1 else []
+        ans = [str(p.get("a", "")).strip()] if n == 1 else (map_blanks(text, p.get("a")) or [])
     if len(ans) != n: return text
     it = iter(ans)
     k = "!" if key else ""
@@ -224,7 +271,7 @@ def slide_text(t, has_pic):
 
 def which_prompt(prompt, has_pic, has_work):
     """an I Do / We Do / exit prompt "Which ...?" with a picture and nothing to write: add "Circle." (Tim, 4 Dec)."""
-    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and prompt.rstrip().endswith("?"):
+    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and "?" in prompt:
         return prompt + " Circle."
     return prompt
 
@@ -444,9 +491,56 @@ CHOICE_CSS = (".spick{display:inline-block;border:3px solid #9aa3ad;border-radiu
               ".sch{display:inline-block;border:3px solid #9aa3ad;border-radius:14px;padding:.02em .3em;margin:.1em .22em;"
               "line-height:1.25;background:#fff;white-space:nowrap}"
               ".frame:has(.sch),.frame:has(.spick){white-space:nowrap}")   # the choices stay on one line, side by side
+def num_of(answer):
+    """the number of an answer ("268", "1,000", "268 (2 hundreds)"), or None (two numbers, a fraction, a sum...)."""
+    m = re.match(r"\s*(\d{1,3}(?:,\d{3})+|\d+)\b(?!\s*[/.:]\d|,\s*\d|\s+(?:and|or)\b|\s*[-+×÷=<>])", H.unescape(answer or ""))
+    return m.group(1) if m else None
+
+
+def exit_paper(L, slug):
+    """The lesson's Exit ticket as an awsaj-paper/1 file (handoff/assessment-player/PAPER_ITEM_FORMAT.md), so the part bar
+    can open it as a paper deck (coordinator, 4 Dec). Key-only fields: answer, paper_answer, answer_full."""
+    items = []
+    for n, p in enumerate(L.get("exit", []), 1):
+        w = _wk(p); g = guide_parts(p.get("guide", ""))
+        pic = p.get("svg") or outer_svg(w) or ""
+        work = strip_svgs(w) if p.get("svg") or outer_svg(w) else w
+        one = len(re.findall(r'class="box|_{3,}|\{B\}', work)) == 1 and not re.search(r'class="(pick|ch)"', work)
+        num = num_of(p.get("a")) if one else None; prompt = plain(p["prompt"])
+        it = {"id": f'{L["id"]}-exit-{n}', "n": n, "prompt": prompt, "kind": "number" if num else "text",
+              "answer_line": plain(work), "read_aloud": f'Say: "{prompt}"' + (" Point to the picture." if pic else ""),
+              "ccss": L.get("ccss", ""), "source_lesson": {"title": L.get("title", ""), "url": f"lessons/{slug}/", "problem": f"Exit {n}"},
+              "answer": H.unescape(p.get("a", "")), "answer_full": H.unescape(p.get("a", ""))}
+        if pic: it["svg"] = pic
+        if work.strip(): it["work"] = work
+        if num: it["boxes"] = sum(c.isdigit() for c in num)
+        if p.get("img"): it["image"] = f'lessons/{slug}/img/{p["img"]}'
+        t = {k2: g[k1] for k1, k2 in (("Introduce", "introduce"), ("Teacher words", "say"), ("ELL access", "ell"),
+                                      ("Tier 2-3 access", "tier2"), ("If stuck", "if_stuck")) if g.get(k1)}
+        if t: it["teacher"] = t
+        items.append(it)
+    gid = {"PK4": "PK", "Kindergarten": "K"}.get(L.get("grade"), "G" + "".join(c for c in str(L.get("grade", "")) if c.isdigit()))
+    return {"format": "awsaj-paper/1",
+            "paper": {"kind": "exit-ticket", "title": "Exit ticket", "subtitle": L.get("title", ""), "grade": gid, "minutes": 4,
+                      "teacher": {"launch": ["Say: \"Show me what you learned today. Work alone.\""],
+                                  "access": "Point, say or write: every answer counts.",
+                                  "going_over": "Go over each answer with Show answer.",
+                                  "next": ["A student misses a problem: use its If stuck reteach tomorrow."]}},
+            "items": items}
+
+
 # You Do rows show the problem itself, not only the instruction: its work line, or a small copy of its picture
 YD_CSS = ("<style>.ylist .yw{margin-left:.7em;color:#222;white-space:nowrap;font-size:1.45em}.ylist .ymini{display:inline-flex;align-items:center;margin-left:.7em;vertical-align:middle}"
-          ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}</style>")
+          ".ylist .ymini svg,.ylist .ymini img{height:3.2em;width:auto;max-width:16em}.ylist .yw .sbox{height:.9em}"
+          # a row with a picture (coordinator, 4 Dec): the prompt, then the picture (with its number choices) centered under it,
+          # as tall as the row allows; the row is a size container, so the picture takes the row's height (cqh) less the prompt
+          ".ylist li.ypic{container-type:size}.ylist li.ypic .q{flex:1;align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}"
+          ".ylist li.ypic .ymini{margin:.1em 0 0;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%}"
+          ".ylist li.ypic .ymini svg,.ylist li.ypic .ymini img{height:calc(100cqh - 2.1em);max-height:none;width:auto;max-width:100%}"
+          # a wide picture (wider than 3 x its height) stays beside the prompt and takes the row's height
+          ".ylist li.ypicw{container-type:size}.ylist li.ypicw .q{flex:1;align-self:stretch;display:flex;align-items:center;min-width:0}"
+          ".ylist li.ypicw .ymini{flex:1;min-width:0;height:100%;display:flex;align-items:center;justify-content:center}"
+          ".ylist li.ypicw .ymini svg,.ylist li.ypicw .ymini img{height:calc(100cqh - .4em);width:auto;max-width:100%}</style>")
 
 
 def slide(sec, inner, notes="", answer=""):
@@ -462,6 +556,8 @@ def slide(sec, inner, notes="", answer=""):
     dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", "", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner
+    if 'class="jbox"' in inner or 'class="sbox"' in inner:     # a line with answer boxes never wraps (fill shrinks it to fit)
+        inner = "<style>.frame:has(.jbox),.frame:has(.sbox),.ctxt:has(.jbox),.wtxt:has(.jbox){white-space:nowrap}</style>" + inner
     try:                                      # given decimals: a bold point (Tim, 4 Dec), the chart point bigger
         import answer_boxes as _AB
         inner = _AB.given_points(inner)
@@ -565,11 +661,17 @@ def build(L, youdo=None, extra=None, exits=None):
         if lt:
             bv = box_letters(v, lt)
             if bv: v, work = bv, ""
+        if "\u27e6" in work or "___" in work:   # a sentence with answer boxes: one clause per line (Tim, 4 Dec)
+            work = re.sub(r"(\u27e7|_{3,})[ \t\u00a0]+([.,?!])", r"\1\2", work)
+            work = re.sub(r"([.?!])[ \t\u00a0]+(?=[A-Z0-9\u27e6_])", r"\1\n", work)
+        if work.strip() == "___" and num_of(p.get("a")):
+            work = "\x05"                       # replaced by the joined box below (after escaping)
         if p.get("big"):
             return f'<div class="bignum">{esc(p["big"])}</div>'
+        jb = lambda t: t.replace("\x05", f"\u27e6{num_of(p.get('a'))}\u27e7")   # drawn by slide() (MARK_RE) as the joined box
         if v:
-            return v + (f'<div class="frame">{lines_html(work)}</div>' if work else "")
-        return f'<div class="frame huge">{lines_html(work)}</div>' if work else ""
+            return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
+        return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
     def prob(sec, n, p, stars=0):
         p = annotated(p)                      # number answers print as joined digit boxes, like the paper
         st = "★" * stars + " " if stars else ""
@@ -586,14 +688,25 @@ def build(L, youdo=None, extra=None, exits=None):
         v = visual(p, "ymini") if (p.get("img") or p.get("svg")) else ""
         if not v and outer_svg(_wk(p)): v = f'<div class="ymini">{outer_svg(_wk(p))}</div>'
         return v.replace('<div class="ymini">', '<span class="ymini">').replace("</div>", "</span>") if v.endswith("</div>") else v
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{yrow(p)}</span></li>' for i, p in enumerate(ys))
+    def _yc(r):                             # a picture row: tall pictures go under the prompt, wide ones beside it
+        if 'class="ymini"' not in r: return ""
+        m = re.search(r'viewBox="[-0-9.]+ [-0-9.]+ ([0-9.]+) ([0-9.]+)"', r)
+        wide = m and float(m.group(1)) > 3 * float(m.group(2))
+        return ' class="ypicw"' if wide else ' class="ypic"'
+    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     # one big copy of each You Do problem, for the player's pop-up (click a problem on the presentation)
     ys = [annotated(p) for p in ys]           # the pop-ups show the joined boxes too
     pops = "".join(f'<template class="ypop"><b class="badge pb">{i+1}</b><div class="prompt"><span class="st">{"★"*p["stars"]}</span> {plain(p["prompt"])}</div>{pbody(p)}</template>'
                    for i, p in enumerate(ys))
-    S.append(slide("You Do", bar("You Do", T, "You Do") + YD_CSS + f'<div class="lead">Turn to page 3. Start at ★. Go as far as you can.</div><ol class="ylist">{items}</ol>' + pops,
-                   notes_text("Now you try. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.")))
-    items = "".join(f'<li><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{yrow(p)}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys))
+    # one You Do problem per slide, large and centered with its picture (Tim, 4 Dec, Simplify item 7); the first one's notes
+    # carry the start line ("Turn to page 3 ..."; render_site writes the real page)
+    for i, p in enumerate(ys):
+        st = "★" * p.get("stars", 0) + " " if p.get("stars") else ""
+        pr = which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))
+        nt = teacher_notes(p)
+        if i == 0: nt = notes_text("Now you try. Turn to page 3. Start at ★. Go as far as you can.", do="Check every student's first ★ problem within 2 minutes.") + "\n" + nt
+        S.append(slide("You Do", bar("You Do", T, "You Do") + f'<b class="badge pb">{i + 1}</b><div class="prompt">{esc(st)}{pr}</div>{pbody(p)}', nt, p["a"]))
+    items = "".join(f'<li{_yc(r)}><b class="badge">{i+1}</b><span class="st">{"★"*p["stars"]}</span><span class="q">{plain(p["prompt"])}{r}</span><span class="a">{esc(p["a"])}</span></li>' for i, p in enumerate(ys) for r in [yrow(p)])
     S.append(slide("You Do", bar("You Do answers", T, "You Do") + YD_CSS + f'<ol class="ylist ans">{items}</ol>', notes_text(do="Students mark their own work with a colored pen.")))
     def exit_body(p):                       # the exit slide shows the picture (img, svg, or a picture in the work) and the lines
         p = annotated(p)
