@@ -267,3 +267,8 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 ## Intervention tracker look (Tim, 4 Dec)
 - Tim likes **B (the slim strip under Today)** best, but found all three mockups (A, B, C on branch simplify-home, handoff/simplify-home/intervention-tracker/) confusing.
 - Next: make B much simpler before building. One plain line, for example "Grade 2 Intervention: day 4 of 6. Assessment Tue 15 Dec. Back with the class Wed 16 Dec." The levels, prerequisites and over-run choices go behind a tap, and only show when the group is behind. Show Tim 3 simple versions of B first; build nothing until he picks.
+
+## Keep the paperclips on the pacing guides (Tim, 4 Dec)
+- Every lesson on the pacing guides (Weekly Pacing, lesson lists) keeps its paperclip: the hover panel with the original White Rose papers and the other resources (Twinkl, IXL, MW4K, prerequisites). New pages (Today, This week, Parts) must not replace it.
+- Any change that moves lessons (the Operations and Algebra move, review lessons going last in the week) must keep each lesson's own paperclip: it follows the lesson, not the slot.
+- Checked on main 4 Dec: G3 Weekly Pacing shows the clips. Each branch that touches the pacing guides adds a test: every lesson row on Weekly Pacing has its clip, and a moved lesson's clip still opens its own files.
