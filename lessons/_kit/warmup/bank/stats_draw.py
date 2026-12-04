@@ -28,7 +28,7 @@ def _t(x, y, s, fs=22, anchor='middle', bold=False, cls='', extra=''):
 
 
 # ---------------------------------------------------------------- bar chart (vertical)
-def bar_chart(cats, vals, step, top, missing=None, W=480, H=320):
+def bar_chart(cats, vals, step, top, missing=None, W=430, H=320):
     """Vertical bar chart. The scale runs 0 to `top` in `step`s (top/step <= 10), every step labeled and gridded.
     missing: a scale index whose label is an empty box with '?' (the "what number goes in the box" question)."""
     L, R, T, B = 62, 10, 16, 46

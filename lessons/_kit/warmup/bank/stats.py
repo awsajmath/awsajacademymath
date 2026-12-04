@@ -53,9 +53,10 @@ CTX = {
                   value='How many chose {a}?', more='How many more chose {a} than {b}?',
                   total='How many voted in all?', most='Which sport did the most children choose?'),
     'books': dict(head='Name', cats=['Ahmed', 'Noor', 'Fatima', 'Khalid', 'Mariam', 'Hamad', 'Aisha', 'Omar', 'Salma'], unit='books', low=False,
-                  value='How many books did {a} read?', more='How many more books did {a} read than {b}?',
-                  total='How many books did they read in all?', most='Who read the most books?'),
+                  value='How many books did {a} read?', more='How many more did {a} read than {b}?',
+                  total='How many books in all?', most='Who read the most books?'),
 }
+ONE = {'children': 'child', 'books': 'book'}
 LP_OBJ = ['pencils', 'crayons', 'ribbons', 'leaves', 'sticks', 'straws']
 TW = [(['Boys', 'Girls'], ['Swim', 'Run']), (['Boys', 'Girls'], ['Football', 'Tennis']), (['Class A', 'Class B'], ['Bus', 'Walk']),
       (['Class 1', 'Class 2'], ['Apple', 'Mango']), (['Boys', 'Girls'], ['Cat', 'Fish'])]
@@ -76,7 +77,20 @@ def _it(skill, grade, level, prompt, answer, picture, mistakes, say, stuck, ell,
     it = I.item(skill, grade, level, prompt, answer, picture, focus, read, mistakes, say, stuck, calc)
     it['teacher'].update(ell=ell, tier2=tier2)
     it['steps'] = steps
+    it['min_h_mm'] = _min_h(skill, picture, answer)
     return it
+
+
+# the smallest printed height (mm) at which the chart's labels (20 to 24 units in the SVG) are still about 2.6 mm tall
+MIN_FS = {'tally': 22, 'readpicto': 22, 'readbar': 20, 'scale': 20, 'lineplot': 20, 'twoway': 22}
+
+
+def _min_h(skill, picture, answer):
+    if skill == 'drawpicto': return 30                     # 3 rows of circles, stacked
+    if skill == 'sort': return 25                          # objects, no labels
+    import re
+    m = re.search(r'viewBox="0 0 [0-9.]+ ([0-9.]+)"', picture or '')
+    return max(18, round(float(m.group(1)) * 2.6 / MIN_FS.get(skill, 20))) if m else 0
 
 
 def _gi(grade): return G.index(grade) - 1          # K 0, G1 1, G2 2 ... (PK -1)
@@ -212,7 +226,7 @@ def _picto_data(gi, sup, rng, n):
 def readpicto(grade, level, rng):
     sup, gi = level == 'Support', _gi(grade)
     n = 3 if sup else 4
-    k, c, cats = _ctx(rng, n)
+    k, c, cats = _ctx(rng, n, names_ok=not sup)          # Support: the short "How many chose ...?" prompts
     key, syms = _picto_data(gi, sup, rng, n)
     vals = [int(s * key) for s in syms]
     kind = _ask_kind(rng, sup, gi, allow_total=sum(vals) <= 100)
@@ -228,7 +242,7 @@ def readpicto(grade, level, rng):
         sy = syms[cats.index(q['a'])]
         mis.insert(0, (int(sy) if sy % 1 == 0 else None, f'counted the circles, not {key} each'))
     steps.insert(0, S(f'Read the key: 1 circle = {key}.', f'{key}'))
-    pic = D.pictogram(cats, syms, key, c['unit'], (c['head'], c['unit'].capitalize()), slots=max(5, math.ceil(max(syms))))
+    pic = D.pictogram(cats, syms, key, ONE.get(c['unit'], c['unit']) if key == 1 else c['unit'], (c['head'], c['unit'].capitalize()), slots=max(5, math.ceil(max(syms))))
     return _it('readpicto', grade, level, p, ans, pic,
                _mis(ans['value'], mis) + (f' Counted the circles as 1 each, not {key}.' if key > 1 and kind != 'value' else '') + (' Read a half circle as a whole one.' if any(s % 1 for s in syms) else ''),
                f'Read the key first: 1 circle = {key}. Count in {key}s along the row.',
@@ -287,7 +301,7 @@ def _bar_data(gi, sup, rng, n):
 def readbar(grade, level, rng):
     sup, gi = level == 'Support', _gi(grade)
     n = 3 if sup else 4
-    k, c, cats = _ctx(rng, n)
+    k, c, cats = _ctx(rng, n, names_ok=not sup)          # Support: the short "How many chose ...?" prompts
     step, top, vals = _bar_data(gi, sup, rng, n)
     kind = _ask_kind(rng, sup, gi, allow_total=sum(vals) <= (100 if gi <= 2 else 1000))
 
@@ -310,7 +324,7 @@ def readbar(grade, level, rng):
 def scale(grade, level, rng):
     sup, gi = level == 'Support', _gi(grade)
     n = 3
-    k, c, cats = _ctx(rng, n)
+    k, c, cats = _ctx(rng, n, names_ok=not sup)          # Support: the short "How many chose ...?" prompts
     if sup: step = rng.choice([1, 2]); kk = rng.choice([5, 6]) if step == 2 else rng.choice([6, 8])
     else: step = rng.choice([2, 5, 10]); kk = rng.choice([5, 6, 8])
     top = step * kk
@@ -350,7 +364,7 @@ def lineplot(grade, level, rng):
     unit = 'inches'
     if kind == 'value':
         v = rng.choice(lens)
-        p = f'How many {obj} are {v} inches long?'
+        p = f'How many {obj} are {v} inches?'
         ans = _digits(cnt[v])
         q = dict(q='value', a=v)
         steps = [S(f'Find {v} on the line.', f'{v}'), S(f'Count the Xs above {v}.', ', '.join(str(i) for i in range(1, cnt[v] + 1))),
@@ -367,14 +381,14 @@ def lineplot(grade, level, rng):
     elif kind == 'more':
         a, b = rng.choice([(x, y) for x in lens for y in lens if cnt[x] > cnt[y]])
         d = cnt[a] - cnt[b]
-        p = f'How many more {obj} are {a} inches than {b} inches?'
+        p = f'How many more are {a} inches than {b} inches?'
         ans = _digits(d)
         q = dict(q='more', a=a, b=b)
         steps = [S(f'Count the Xs above {a}.', f'{cnt[a]}'), S(f'Count the Xs above {b}.', f'{cnt[b]}'),
                  S('Subtract to find how many more.', f'{cnt[a]} − {cnt[b]} = {d}'), S(f'{d} more.', str(d))]
         mis = _mis(d, [(a - b, 'subtracted the lengths'), (cnt[a], 'counted one column only'), (cnt[a] + cnt[b], 'added'), (cnt[a], 'counted one column only')])
     else:
-        p = f'How many {obj} are there in all?'
+        p = f'How many {obj} in all?'
         ans = _digits(total)
         q = dict(q='total')
         steps = [S('Each X is one.', ''), S('Count every X.', ', '.join(f'{cnt[v]}' for v in lens) if len(lens) > 1 else ''),
