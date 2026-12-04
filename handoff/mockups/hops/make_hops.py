@@ -103,6 +103,7 @@ def pv_shift(num, k, op=None, show=True, arrows=True, span=None, cw=66, fs=34, r
 
 
 # ---------------------------------------------------------------- hops
+GAP = 7                   # variant 1b: px each hop is pulled in from the column center at both ends
 HEAD_L, HEAD_W = 13, 7.5   # arrowhead length along the curve, half-width
 
 
@@ -135,7 +136,7 @@ def hop(x1, x2, yb, ry, color=ORANGE, sw=3):
             f'<polygon points="{pts}" fill="{color}"/>')
 
 
-def chart(num, k, op, mode, cw=66, fs=34, rh=60):
+def chart(num, k, op, mode, cw=66, fs=34, rh=60, gap=0):
     """mode: 'one' (variant 1), 'single' (variant 2), 'stack' (variant 3), 'point' (variant 4)."""
     ds = _digits(num)
     real = _real(ds)
@@ -203,7 +204,9 @@ def chart(num, k, op, mode, cw=66, fs=34, rh=60):
         d0 = dict(ds)[e0]
         for i in range(n):
             a, b = cxe(e0 + i * step), cxe(e0 + (i + 1) * step)
-            body += hop(a, b, yb, r)
+            # gap > 0 (variant 1b): every hop is pulled in by gap px at both ends, so a hop's arrowhead tip
+            # and the next hop's start are 2 * gap apart at the baseline and never touch
+            body += hop(a + step * -gap, b + step * gap, yb, r - gap)
             body += _th((a + b) / 2, yb - r - 8, unit, 17)
         mid = (cxe(e0) + cxe(e0 + k)) / 2
         body += _th(x(hi) + 2, lab_y, f"{op}: {n} places {word}", 24, anchor="start")
@@ -291,6 +294,9 @@ if __name__ == "__main__":
     page("current.html", "Current: pv_shift (straight arrows)",
          "The existing chart, drawn with the same code as pv_shift (answer row filled in).",
          [pv_shift(n, k, op=o) for n, k, o in PROBLEMS])
+    page("variant-1b.html", "Variant 1b: one digit hops, with gaps",
+         "Variant 1 with a clear gap between consecutive hops: each hop starts just past one column center and lands just before the next.",
+         [chart(n, k, o, "one", gap=GAP) for n, k, o in PROBLEMS])
     page("variant-1.html", "Variant 1: one digit hops",
          "Only the leading digit (ringed) hops, one hop per place, each hop labeled × 10 or ÷ 10. A note says every digit moves. The answer row stays below.",
          [chart(n, k, o, "one") for n, k, o in PROBLEMS])
