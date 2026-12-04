@@ -60,7 +60,7 @@ CAL = dict(
     text=1.0,                                   # text widths x this (kerning, rounding)
     margin=-3.0,                                # added to every paper's need (the 1,684 measured G1 to G3 papers: -3)
     stretch=1, minc=1,                          # grid rows stretch (paper.js measures a card at its row's height); widest-line spans
-    dense=0,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
+    dense=0, young_font=1,                                    # the facts grid's flow: sparse from 5 Dec (1: dense, as measured at e2cc3a63a)
     pcx_rest=0.0, gf_add=0.0, card_add=0.0, fig_add=0.0, circ_lh=1.0, ol_add=0.0, frac_add=0.0, strip_add=0.0, fact1_add=0.0,
 )
 
@@ -231,6 +231,8 @@ class Card:
     def __init__(self, it, grade):
         self.g = grade
         self.dw = DIGIT_MM.get(grade, 12)
+        young = grade in ('PK', 'K') and CAL['young_font']   # paper.js --pf and --lf: 17 and 19 pt for PK4 and K, else 15 and 17
+        self.pf, self.lf = (17, 19) if young else (15, 17)
         self.prompt = plain(it.get('prompt'))
         self.figs = []            # [fig]
         self.ans = []             # answer blocks: ('aline', [items...]) ('frac', fb) ('ol', [texts]) ('circle', [faces]) ('pcx', info) ('clk', n) ('wl',)
@@ -367,10 +369,10 @@ class Card:
                 else: w, h = 3 * dw + 5 * PX, dw * (1.05 if gf else 1.12) + 5 * PX
                 out.append((w, h, None, None, None))
             elif k == 't':
-                t = _text_item(v)
+                t = _text_item(v, pt=self.lf)
                 if t: out.append(t)
             elif k == 'pick':
-                out.append((tw(v, 'andika-700', 17) + 5.2 + 3 * PX + 1.6, 17 * 1.5 * PT + 3 * PX, None, None, None))
+                out.append((tw(v, 'andika-700', self.lf) + 5.2 + 3 * PX + 1.6, self.lf * 1.5 * PT + 3 * PX, None, None, None))
             elif k == 'isvg':
                 out.append((12 * v, 12, None, None, None))
             elif k == 'vboxes':
@@ -380,12 +382,12 @@ class Card:
                 ws, hs = [], []
                 for pk, pv in v:
                     if pk == 'box': w, h = self.box(pv, dw, gf)
-                    else: w, h = tw(pv, 'andika-400', 17), 17 * 1.05 * PT
-                    ws.append(w + .24 * 17 * PT); hs.append(h)
-                out.append((max(ws or [0]) + .16 * 17 * PT, sum(hs) + .5, None, None, None))
+                    else: w, h = tw(pv, 'andika-400', self.lf), self.lf * 1.05 * PT
+                    ws.append(w + .24 * self.lf * PT); hs.append(h)
+                out.append((max(ws or [0]) + .16 * self.lf * PT, sum(hs) + .5, None, None, None))
             elif k == 'p':
-                t = _text_item(v)
-                out.append((10 ** 6, (t[1] if t else 0) + 2 * 17 * PT, None, None, None))
+                t = _text_item(v, pt=self.lf)
+                out.append((10 ** 6, (t[1] if t else 0) + 2 * self.lf * PT, None, None, None))
         return out
 
     def ans_h(self, a, inner, dw, gf=False, cw=None):
@@ -401,16 +403,16 @@ class Card:
             if fb[0]: h = max(h, self.box(fb[0], dw, gf)[1])
             return h + CAL['frac_add'], []
         if k == 'ol':
-            lhh = lh('andika-400', 17)
+            lhh = lh('andika-400', self.lf)
             tot = 0
             for c in a[1]:
                 if is_svg(c):
                     f = _svg_info(c) or {'ar': 1}; tot += max(7, min(30, min(30, inner - 10) / f['ar']))
-                elif 'data-fr' in str(c): tot += max(7, 2 * 17 * 1.05 * PT + .5)
-                else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', 17) * lhh)
+                elif 'data-fr' in str(c): tot += max(7, 2 * self.lf * 1.05 * PT + .5)
+                else: tot += max(7, nlines(plain(c), inner - 10, 'andika-400', self.lf) * lhh)
             return tot + .8 * (len(a[1]) + 1) + CAL['ol_add'] * len(a[1]), []
         if k in ('circle', 'chs'):
-            pt = 17 * 1.6; its = []
+            pt = self.lf * 1.6; its = []
             for c in a[1]:
                 if 'data-fr' in str(c):
                     m = re.search(r'data-fr="(?:(\d+) )?(\d+)/(\d+)"', str(c))
@@ -446,8 +448,8 @@ class Card:
         dw = self.dw
         if self.fact == 1:
             return self._fact1(inner, dw, False, 3, 1.2) + 5 + CAL['fact1_add'], [], False
-        L = nlines(self.prompt, inner - 10.5, 'andika-700', 15) if self.prompt else 1
-        ch = max(8, L * 15 * 1.2 * PT + .5)
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
+        ch = max(8, L * self.pf * 1.2 * PT + .5)
         rest, figs, narrow = 5 + ch + CAL['card_add'], [], False
         for f in self.figs:
             m, w, nw = fig_min(f, cw); rest += 1.2; figs.append((m + CAL['fig_add'], w + CAL['fig_add'])); narrow = narrow or nw
@@ -457,7 +459,7 @@ class Card:
         return rest, figs, narrow
 
     def _fact1(self, inner, dw, gf, cgap, rgap):
-        chw = 8 + 2.5 + tw(self.prompt)
+        chw = 8 + 2.5 + tw(self.prompt, 'andika-700', self.pf)
         its = []
         for a in self.ans:
             if a[0] == 'aline': its += self.aline_items(a[1], dw, gf)
@@ -471,8 +473,8 @@ class Card:
             rem = inner - chw - cgap
             ah = flow([(min(w, rem) if t is None else w, h, t, f, p) for w, h, t, f, p in its], rem, 2, .5 if gf else 1) if its else 0
             return max(8, ah)
-        L = nlines(self.prompt, inner - 10.5)
-        ch = max(8, L * 15 * 1.2 * PT + .5)
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf)
+        ch = max(8, L * self.pf * 1.2 * PT + .5)
         ah = flow([(min(w, inner) if t is None else w, h, t, f, p) for w, h, t, f, p in its], inner, 2, .5 if gf else 1) if its else 0
         return ch + rgap + ah
 
@@ -482,7 +484,7 @@ class Card:
         gives a card at least this width (2 quick-fact columns, or the full row)."""
         dw = (20 if young else 12) if gf else self.dw
         pad = 5 if gf else 4 if any(a[0] == 'clk' for a in self.ans) else 7
-        w = 8 + 2.5 + max([tw(x) for x in words(self.prompt)] or [0])
+        w = 8 + 2.5 + max([tw(x, 'andika-700', self.pf) for x in words(self.prompt)] or [0])
         for a in self.ans:
             if a[0] == 'aline':
                 for iw, _, t, f, p in self.aline_items(a[1], dw, gf):
@@ -492,10 +494,10 @@ class Card:
                 w = max(w, bw + (self.box(fb[0], dw, gf)[0] + 2 if fb[0] else 0))
             elif a[0] == 'ol':
                 for c in a[1]:
-                    if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', 17) for x in words(plain(c))] or [0]))
+                    if not is_svg(c): w = max(w, 10 + max([tw(x, 'andika-400', self.lf) for x in words(plain(c))] or [0]))
             elif a[0] in ('circle', 'chs'):
                 for c in a[1]:
-                    if 'data-fr' not in str(c) and not is_svg(c): w = max(w, max([tw(x, 'andika-400', 17 * 1.6) for x in words(plain(c))] or [0]) + 4)
+                    if 'data-fr' not in str(c) and not is_svg(c): w = max(w, max([tw(x, 'andika-400', self.lf * 1.6) for x in words(plain(c))] or [0]) + 4)
         return w + pad
 
     def _fact_h(self, W, young):
@@ -503,8 +505,8 @@ class Card:
         dw = 20 if young else 12
         if self.fact == 1:
             return self._fact1(inner, dw, True, 2, .8) + 3.4 + CAL['gf_add']
-        L = nlines(self.prompt, inner - 10.5) if self.prompt else 1
-        ch = max(8, L * 15 * 1.2 * PT + .5)
+        L = nlines(self.prompt, inner - 10.5, 'andika-700', self.pf) if self.prompt else 1
+        ch = max(8, L * self.pf * 1.2 * PT + .5)
         ah = 0
         for a in self.ans:
             ah += self.ans_h(a, inner, dw, gf=True)[0]
