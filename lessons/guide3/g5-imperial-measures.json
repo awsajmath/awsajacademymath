@@ -34,7 +34,7 @@
    "ask": "What is 16 × 3?",
    "look_for": {
     "right": "A: 60 · B: 48 · C: centimeter",
-    "mistake": "Writing 38 or 19."
+    "mistake": "Writes 38 for B: writes the 8 from 6 × 3 = 18 but drops the 1 ten."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which unit is metric?",
    "look_for": {
     "right": "A: 60 · B: 48 · C: centimeter",
-    "mistake": "Choosing foot."
+    "mistake": "Circles foot for C: mixes up metric units (10s and 100s) with imperial ones."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "Which units are imperial?",
    "look_for": {
     "right": "pound, ounce, inch",
-    "mistake": "Circling gram or liter."
+    "mistake": "Circles liter: mixes it up with pints and gallons, but a liter is metric."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "1 inch is about 2.5 cm, not exactly.",
+   "say": "Let's check 1 inch against 2.5 cm on a ruler.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False: 1 inch ≈ 2.5 cm (approximately)",
-    "mistake": "Saying true."
+    "mistake": "Says true: misses that 1 inch is only about 2.5 cm, not exactly."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 7 × 12?",
    "look_for": {
     "right": "1: 84 · 2: 10",
-    "mistake": "Writing 74 or 19."
+    "mistake": "Writes 19 for 1: adds 12 + 7 instead of multiplying."
    }
   },
   {

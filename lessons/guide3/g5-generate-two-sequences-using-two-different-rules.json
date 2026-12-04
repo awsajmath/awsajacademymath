@@ -43,7 +43,7 @@
    "ask": "What times 4 makes 12?",
    "look_for": {
     "right": "A: 16 · B: Add 5 · C: 3",
-    "mistake": "Writing 8."
+    "mistake": "Writes 8 for C: does 12 − 4 instead of finding 4 × ? = 12."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is each B term double or half the A term?",
    "look_for": {
     "right": "2 times. Each Add 2 term is half the Add 4 term.",
-    "mistake": "Choosing double."
+    "mistake": "Circles double: mixes up which row is bigger; B is the smaller one."
    }
   },
   {

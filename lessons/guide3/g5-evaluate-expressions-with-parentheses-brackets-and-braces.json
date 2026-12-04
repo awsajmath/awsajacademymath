@@ -16,7 +16,7 @@
    "ask": "Which is a common multiple of 4 and 6?",
    "look_for": {
     "right": "1: 72 · 2: 24 · 3: 2,456 · 4: 250,000",
-    "mistake": "Choosing 16 or 18."
+    "mistake": "Circles 18 for 2: 18 is in the 6 list but not the 4 list."
    }
   },
   {

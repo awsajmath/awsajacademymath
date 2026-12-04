@@ -16,7 +16,7 @@
    "ask": "What is 3/4 of 24?",
    "look_for": {
     "right": "1: 56 · 2: 3,500 · 3: 18 · 4: 2,400",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6 for 3: finds 1/4 of 24 and stops, not taking 3 parts."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "In (4, 8), which is the y-coordinate?",
    "look_for": {
     "right": "A: (2, 6) · B: 9 · C: 8",
-    "mistake": "Saying 4."
+    "mistake": "Says 4 for C: mixes up x and y; the first number is x."
    }
   },
   {

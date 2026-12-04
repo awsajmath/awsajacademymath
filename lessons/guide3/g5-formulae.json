@@ -16,7 +16,7 @@
    "ask": "What is 3 quarters of 12?",
    "look_for": {
     "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
-    "mistake": "Writing 3 or 4."
+    "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What is the other angle on a straight line with 130°?",
    "look_for": {
     "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
-    "mistake": "Writing 230° or 40°."
+    "mistake": "Writes 230° for 3: takes 130 from 360, not from 180."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 8 × 5?",
    "look_for": {
     "right": "40",
-    "mistake": "Writing 85."
+    "mistake": "Writes 85: puts the 8 and the 5 side by side, not 8 × 5."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 4 × 6?",
    "look_for": {
     "right": "24 cm",
-    "mistake": "Writing 46 or 10."
+    "mistake": "Writes 10: adds 4 + 6 instead of 4 × 6."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is l when s = 3?",
    "look_for": {
     "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
-    "mistake": "Writing 83."
+    "mistake": "Writes 83 for 1: puts the 8 and the 3 side by side, not 8 × 3."
    }
   },
   {
