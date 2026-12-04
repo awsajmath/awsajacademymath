@@ -119,4 +119,25 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
   2. The student page **PDF also opens in a new browser tab** (from the same click, so browsers allow it), so the teacher can save or print it and keep it after leaving the player.
   3. **Recent practice pages** are saved in that browser on that computer (last 10 per lesson), listed under the Practice part with date and version code. A new page is added to the list; it does not delete older ones.
   4. The **version code** (e.g. v7) remakes the same page and key on any computer. The saved list does not follow the teacher to other computers (that would need teacher accounts).
-  Mockup still to make: the part switch with Practice selected, and the Recent practice pages list.
+  **Mockup approved** (Tim, 4 Dec): `handoff/mockups/practice-part/` (green "5 Practice v7" after Homework; its menu has Open PDF, Print + key, Close Practice, Recent practice pages, Open by code). Build it in the Regenerate pilot.
+- **File limit (19,000 files on Cloudflare): build papers in the player, skip cut-outs in the deploy** (Tim, 4 Dec). Keep one small JSON per paper (awsaj-paper/1); the player builds the slides and the printable page (Print or Save as PDF) on demand, instead of committing every HTML and PDF. Google Form cut-out pictures stay on GitHub but are left out of the deploy. Do this before merging `warmup-audit` and `weekly-quiz-pilot`.
+- **Answer-choice fix answers** (Tim, 4 Dec, from `handoff/fix-answer-choices/STATUS.md`):
+  1. The helper's own mistake notes are accepted; list them all in the report.
+  2. G1 "Circle the odd one out" is split into two questions: circle the odd one out (choice), then "It is the only one with a ___" (choice of words).
+  3. G2 bowls and plates stays as 3 questions (30 ÷ 6, 30 ÷ 5, then bowl or plate).
+  4. Lettered-list choices and joined digit boxes go on every assessment in the same pass as "every number answer in a joined box", after Tim approves the pilot pages; Form pictures are re-cut once.
+- **Weekly quiz answers** (Tim, 4 Dec, from `handoff/WEEKLY_QUIZ_PILOT_REPORT.md`):
+  1. Rung pace: 2 lessons a week, core steps only.
+  2. The first week of a grade's strand reviews last year's same strand (2 or 3 questions).
+  3. Use the lessons' own problems now; swap them for Regenerate twins at the same level once the Regenerate pilot works.
+  4. One Google Form per quiz.
+- **Paper player answers** (Tim, 4 Dec, from `handoff/assessment-player/STATUS.md`):
+  1. Keep two pills: "Slides" (student view) and "Key slides".
+  2. **No read-aloud play button for now**, not even with a natural voice or a recording. Remove it from the player.
+  3. The four-part lesson mockups 1 to 3 (`handoff/assessment-player/mockup-parts-*.png`) are approved. Build after `warmup-audit` is merged. Practice joins as a 5th part when open.
+  4. The Exit ticket is its own short paper (half page, key, opens in the player, can feed a Form), built from the lesson's exit items.
+  5. Questions with no HTML twin: the renderers add the structured version for every question (fits the file-limit plan); cut-outs then only feed the Forms.
+- **Tool bar: Option 1** (Tim, 4 Dec), `handoff/mockups/toolbar/option-1-*.png`: a slim strip at the top right (3 best tools, All tools, Hide) and the teacher wording in a side panel with its own Hide. **Tool window placement is open:** Tim does not want a tool to cover the problem if at all possible. The `tools-frame` session makes 3 placement mockups (`handoff/tools-frame/tool-window-*.png`) for him to choose from.
+- **Measurement strand assessment wording** (Tim, 4 Dec): plain wording with the math word kept, and "Circle" to match the paper, e.g. "Circle the container that holds more (greater capacity)." Apply the same pattern to the other 29 Nov changes, then re-render (`render_strand_test.py measurement`) and re-cut (`paper_cutouts.py <port> strand-measurement`).
+- **Preskills pilot answers** (Tim, 4 Dec): the 9 PK4 links in `lessons/_kit/strands/cpv_preskills_links.json` are approved (they go into `prereq.json`); G4.NBT.5's 2 steps, their prerequisites and PS1 to PS3 are approved; for 3 of 3 unit questions keep both the page-1 box line and the key's faster-pacing note.
+- **CPV lesson-fix recipe approved for rollout** (Tim, 4 Dec), from `cpv-lesson-fixes` (G2 Compare numbers to 1,000): partly worked We Do 1, 3 ★ of one type in You Do, harder problems to Extra Practice, plain-English word problems. In the same pass fix: "&gt;"/"&lt;" shown as text in Let's learn; loose "A B" under I Do pictures (use choice boxes like the sheet); "is less than is greater than" run together on slides (two word boxes to circle); numbers with no gaps in "Which is the greatest?" lists. Send Tim 2 or 3 before/after pairs per grade.

@@ -119,7 +119,9 @@ You are taking over work on the **Awsaj Academy K to 5 math site** for Tim, the 
 - 238 mixed-answer cards say "fingers or number cards";
 - moved lessons don't move in My Teaching or the tracker.
 
-## 7. The first account's work (all stopped 4 Dec; you own these branches now)
+## 7. The first account's work
+> Step-by-step continuation for these 9 branches: `handoff/CONTINUE_HELPERS_PROMPT.md`.
+ (all stopped 4 Dec; you own these branches now)
 The first account (main session "Awsaj Math Website") ran helpers on the branches below. **All of them are stopped.** Each has a `handoff/<branch>/STATUS.md` (or a REPORT) saying what's done and what's left. Review and test each, then merge per section 4. Tim's decisions for all of this are in `SPED_ELL_DECISIONS.md`, `PRESKILLS_PLAN.md`, `REGENERATE_SPEC.md` and `DESIGN_RULES.md`. Follow them exactly.
 
 **Finished, waiting for Tim's OK to merge:**
