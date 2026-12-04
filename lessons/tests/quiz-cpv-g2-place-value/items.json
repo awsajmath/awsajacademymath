@@ -1389,15 +1389,10 @@
         "2.NBT.A.4"
        ],
        "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "412",
-        "718",
-        "429",
-        "405"
-       ],
+       "form_prompt": "Order from smallest to greatest. 412, 718, 429, 405. Type them in order, with a comma between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
        "answer": "405, 412, 429, 718",
        "accept": [
         "405, 412, 429, 718"

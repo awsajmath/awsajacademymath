@@ -203,7 +203,9 @@
   // Key view only (o.answer is there): the right choice and the box digits are written in, shown at the last step.
   function card(o) {
     const key = o.answer != null, ri = key ? rightIx(o) : -2;
-    const right = (c, j) => key && (j === ri || (j == null && plain(c).toLowerCase() === String(o.answer).toLowerCase())) ? ' class="pp-right"' : '';
+    // "Circle 2 numbers": an answer "550,000 and 1,500,000" rings each of them
+    const both = key ? String(o.answer).split(/\s+and\s+/).map(x => x.trim().toLowerCase()) : [];
+    const right = (c, j) => key && (j === ri || (j == null && (plain(c).toLowerCase() === String(o.answer).toLowerCase() || (both.length > 1 && both.indexOf(plain(c).toLowerCase()) >= 0)))) ? ' class="pp-right"' : '';
     const kd = key && isDigits(o.paper_answer || o.answer) ? String(o.paper_answer || o.answer) : null;
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order

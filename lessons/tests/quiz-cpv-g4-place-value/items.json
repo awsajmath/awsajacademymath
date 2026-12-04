@@ -2585,15 +2585,10 @@
         "4.NBT.A.2"
        ],
        "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "972",
-        "90,000",
-        "9,000",
-        "908"
-       ],
+       "form_prompt": "Order from smallest to greatest. 972, 90,000, 9,000, 908. Type them in order, with a comma between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
        "answer": "908, 972, 9,000, 90,000",
        "accept": [
         "908, 972, 9,000, 90,000",

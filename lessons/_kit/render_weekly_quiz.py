@@ -585,6 +585,19 @@ def items_json(S, built):
                                               how=it['how'], reuse=it['reuse'], numbers_changed=it['mapping'])
                                          for it in its])
         out['versions'][tr] = v
+    for v in out['versions'].values():             # a "choice" whose answer is several of its choices (order them, pick 2)
+        for f in v['forms'].values():
+            for x in f['items']:
+                if x['kind'] != 'choice': continue
+                n = lambda t: re.sub(r'\s+', ' ', str(t)).strip().lower()
+                if any(n(a) in [n(c) for c in x['choices']] for a in x['accept']): continue
+                parts = [p for p in re.split(r',\s+(?=\d)|\s+and\s+|;\s*', str(x['answer'])) if p.strip()]
+                if len(parts) >= 2 and all(n(p) in [n(c) for c in x['choices']] for p in parts):
+                    if ' and ' in str(x['answer']) and len(parts) < len(x['choices']):
+                        x.update(multi=True, accept=parts, form_prompt=x['form_prompt'] + ' Tick every right answer.')
+                    else:                          # put them in order: the student types the list
+                        x.update(kind='text', choices=[], form='rephrased',
+                                 form_prompt=x['prompt'] + ' ' + ', '.join(x['choices']) + '. Type them in order, with a comma between them.')
     return out
 
 

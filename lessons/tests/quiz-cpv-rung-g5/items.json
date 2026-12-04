@@ -1344,7 +1344,7 @@
         "5.NBT.A.1"
        ],
        "prompt": "Circle all the numbers that are greater than half a million.",
-       "form_prompt": "Circle all the numbers that are greater than half a million.",
+       "form_prompt": "Circle all the numbers that are greater than half a million. Tick every right answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1355,8 +1355,8 @@
        ],
        "answer": "550,000 and 1,500,000",
        "accept": [
-        "550,000 and 1,500,000",
-        "550000 and 1500000"
+        "550,000",
+        "1,500,000"
        ],
        "paper_answer": "550,000 and 1,500,000",
        "answer_full": "550,000 and 1,500,000",
@@ -1377,7 +1377,8 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       },
       {
        "id": "quiz-cpv-rung-g5-rung-w04-7",
@@ -1392,7 +1393,7 @@
         "5.NBT.A.1"
        ],
        "prompt": "Circle all the numbers with a 4 worth 40,000.",
-       "form_prompt": "Circle all the numbers with a 4 worth 40,000.",
+       "form_prompt": "Circle all the numbers with a 4 worth 40,000. Tick every right answer.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -1403,8 +1404,8 @@
        ],
        "answer": "142,300 and 41,230",
        "accept": [
-        "142,300 and 41,230",
-        "142300 and 41230"
+        "142,300",
+        "41,230"
        ],
        "paper_answer": "142,300 and 41,230",
        "answer_full": "142,300 and 41,230",
@@ -1425,7 +1426,8 @@
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "new: a lesson problem no assessment uses",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "multi": true
       }
      ]
     }
