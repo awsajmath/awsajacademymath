@@ -173,7 +173,7 @@ attach(L, {
         N("In this problem we find the hidden number of children.", "Omar and his 2 friends are 3 children. 63 ÷ 3: 20 + 1 = 21.",
           ["Count the children: Omar + 2 = 3.", "63 ÷ 3.", "60 ÷ 3 = 20, 3 ÷ 3 = 1.", "21."], "Frame: “There are ___ children.”",
           "Draw 3 stick people.", "Dividing by 2. Response: “Count Omar too.”", tell="“Count Omar too.”", tools=[SH(63, 3)],
-          reveals="Finds the hidden divisor (test format)."),
+          reveals="Finds the hidden divisor (assessment format)."),
         N("In this problem we compare 2 divisions.", "88 ÷ 4 = 22 and 66 ÷ 3 = 22, so they are equal.", ["Find 88 ÷ 4 = 22.", "Find 66 ÷ 3 = 22.", "Write =."],
           "Frame: “___ is equal to ___.”", "Work each one on the grid first.", "Writing > because 88 is bigger. Response: “Work out both.”",
           tell="“Work out both sides first.”", reveals="Uses division to compare."),

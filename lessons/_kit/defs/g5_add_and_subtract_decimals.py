@@ -124,7 +124,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Ones as tenths: 3.1 = 31 tenths.", say="“3 ones is 30 tenths. And 1 more tenth?”",
         ell="Frame: “3.1 is ___ tenths.”", tier2="Counters: 3 ones swapped for 30 tenths, plus 1.",
         watch="Writing 4 or 3.1. “Each one is 10 tenths. 30 + 1.”",
-        stuck="Gate: if exchange is weak, do the TA pre-teach with counters first."),
+        stuck="Gate: if exchange is weak, do the instructional assistant pre-teach with counters first."),
     _gd(point="10 hundredths make 1 tenth.", say="“10 of these make 1 of the next column.”",
         ell="Point to the columns as you say “hundredths, tenths”.", tier2="Swap 10 hundredths counters for 1 tenth counter.",
         watch="Choosing “one”. “10 hundredths is 0.10: 1 tenth.”"),

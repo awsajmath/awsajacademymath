@@ -1,0 +1,1071 @@
+{
+ "about": "Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student data. One quiz per week of the unit or rung, in each pacing. Every item has section (\"week\" or \"review\") and review_of. The paper, its key and the slides are built by the paper player from each form's JSON (paper). Built by lessons/_kit/render_weekly_quiz.py.",
+ "kind": "quiz",
+ "quiz_of": "rung",
+ "unit": "RUNG.counting-place-value.G3",
+ "name": "Counting and Place Value, Grade 3 rung",
+ "grade": "G3",
+ "strand": "Counting and Place Value",
+ "strand_slug": "counting-place-value",
+ "slug": "quiz-cpv-rung-g3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Intervention rung",
+   "lessons_per_week": 2,
+   "forms": {
+    "w01": {
+     "name": "Weekly quiz Week 1",
+     "week": 1,
+     "paper": "quiz-cpv-rung-g3/rung-w01.json",
+     "key": "quiz-cpv-rung-g3/rung-w01.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g3/rung-w01.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G3_Represent_numbers_to_1000",
+       "title": "Represent numbers to 1,000"
+      },
+      {
+       "id": "G3_Partition_numbers_to_1000",
+       "title": "Partition numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "417",
+       "accept": [
+        "417"
+       ],
+       "paper_answer": "417",
+       "answer_full": "417",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "You Do 5",
+        "helper": "pv_counters"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.",
+       "form_prompt": "3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "306",
+       "accept": [
+        "306"
+       ],
+       "paper_answer": "306",
+       "answer_full": "306",
+       "points": 1,
+       "help": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"3 hundred-counters, 0 ten-counters, 6 one-counters. Write the number.\" Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown. Partition it.",
+       "form_prompt": "Write the number shown. Partition it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "216 = 200 + 10 + 6",
+       "accept": [
+        "216 = 200 + 10 + 6"
+       ],
+       "paper_answer": "216 = 200 + 10 + 6",
+       "answer_full": "216 = 200 + 10 + 6",
+       "points": 1,
+       "help": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "You Do 5",
+        "helper": "pv_counters"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Partition 486.",
+       "form_prompt": "Partition 486.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "486 = 400 + 80 + 6",
+       "accept": [
+        "486 = 400 + 80 + 6"
+       ],
+       "paper_answer": "486 = 400 + 80 + 6",
+       "answer_full": "486 = 400 + 80 + 6",
+       "points": 1,
+       "help": "Say: \"Partition 486.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Partition 486.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": "prior",
+        "lesson": "G2_Estimate_on_a_number_line_to_1000",
+        "from": "rung",
+        "grade": "G2"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Is 934 closer to 900 or 1,000?",
+       "form_prompt": "Is 934 closer to 900 or 1,000? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "900",
+       "answer_full": "900 (halfway is 950; 934 is less than halfway)",
+       "points": 1,
+       "help": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 934 closer to 900 or 1,000?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "934 is closer to 900 / 1,000",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as an assessment question, as the lesson has it",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": "prior",
+        "lesson": "G2_Number_line_to_1000",
+        "from": "rung",
+        "grade": "G2"
+       },
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "100",
+       "answer_full": "100",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Point to each box as you read: \"Each interval is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Each interval is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w01-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": "prior",
+        "lesson": "G2_Compare_numbers_to_1000",
+        "from": "rung",
+        "grade": "G2"
+       },
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "285 < 362",
+       "accept": [
+        "285 < 362"
+       ],
+       "paper_answer": "285 < 362",
+       "answer_full": "285 < 362",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "problem": "You Do 1",
+        "helper": "pvt2"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "295": "285",
+        "372": "362"
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Weekly quiz Week 2",
+     "week": 2,
+     "paper": "quiz-cpv-rung-g3/rung-w02.json",
+     "key": "quiz-cpv-rung-g3/rung-w02.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g3/rung-w02.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G3_Round_to_the_nearest_10",
+       "title": "Round to the nearest 10"
+      },
+      {
+       "id": "G3_Round_to_the_nearest_100",
+       "title": "Round to the nearest 100"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W02 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 145 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "610; 150; 600",
+       "accept": [
+        "610; 150; 600",
+        "610, 150, 600"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610 · 150 · 600",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Point to each box as you read: \"612 rounds to … 145 rounds to … 597 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Point to each box as you read: \"612 rounds to … 145 rounds to … 597 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "612 rounds to ___ 145 rounds to ___ 597 rounds to ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "125": "145",
+        "697": "597",
+        "712": "612",
+        "130": "150",
+        "700": "600",
+        "710": "610"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round each number to the nearest 10.",
+       "form_prompt": "Round each number to the nearest 10. 612 rounds to (a) ___ 325 rounds to (b) ___ 597 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "610; 330; 600",
+       "accept": [
+        "610; 330; 600",
+        "610, 330, 600"
+       ],
+       "paper_answer": "610",
+       "answer_full": "610 · 330 · 600",
+       "points": 1,
+       "help": "Say: \"Round each number to the nearest 10.\" Point to each box as you read: \"612 rounds to … 325 rounds to … 597 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round each number to the nearest 10.\" Point to each box as you read: \"612 rounds to … 325 rounds to … 597 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "612 rounds to ___ 325 rounds to ___ 597 rounds to ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "125": "325",
+        "697": "597",
+        "712": "612",
+        "130": "330",
+        "700": "600",
+        "710": "610"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 27 to the nearest 10.",
+       "form_prompt": "Round 27 to the nearest 10. 27 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Round 27 to the nearest 10.\" Point to the picture. Point to each box as you read: \"27 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 27 to the nearest 10.\" Point to the picture. Point to each box as you read: \"27 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "27 rounds to ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "problem": "You Do 1",
+        "helper": "rline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 723 to the nearest 100.",
+       "form_prompt": "Round 723 to the nearest 100. 723 is between (a) ___ and (b) ___ . 723 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "700; 800; 700",
+       "accept": [
+        "700; 800; 700",
+        "700, 800, 700"
+       ],
+       "paper_answer": "723 is between 700 and 800",
+       "answer_full": "723 is between 700 and 800. It rounds to 700.",
+       "points": 1,
+       "help": "Say: \"Round 723 to the nearest 100.\" Point to each box as you read: \"723 is between … and … 723 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 723 to the nearest 100.\" Point to each box as you read: \"723 is between … and … 723 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "723 is between ___ and ___ . 723 rounds to ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "713": "723"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 513 to the nearest 100.",
+       "form_prompt": "Round 513 to the nearest 100. 513 is between (a) ___ and (b) ___ . 513 rounds to (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "500; 600; 500",
+       "accept": [
+        "500; 600; 500",
+        "500, 600, 500"
+       ],
+       "paper_answer": "513 is between 500 and 600",
+       "answer_full": "513 is between 500 and 600. It rounds to 500.",
+       "points": 1,
+       "help": "Say: \"Round 513 to the nearest 100.\" Point to each box as you read: \"513 is between … and … 513 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 513 to the nearest 100.\" Point to each box as you read: \"513 is between … and … 513 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "513 is between ___ and ___ . 513 rounds to ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_100",
+        "title": "Round to the nearest 100",
+        "url": "/lessons/g3-round-to-the-nearest-100/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "713": "513",
+        "700": "500",
+        "800": "600"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G3_Partition_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50"
+       ],
+       "paper_answer": "50",
+       "answer_full": "50 · 5",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w02-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 1,
+        "lesson": "G3_Represent_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+       "form_prompt": "Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 hundreds, 2 tens, 1 one",
+       "accept": [
+        "3 hundreds, 2 tens, 1 one"
+       ],
+       "paper_answer": "3 hundreds, 2 tens, 1 one",
+       "answer_full": "3 hundreds, 2 tens, 1 one",
+       "points": 1,
+       "help": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Rami wants to make 634. He has 3 hundreds, 1 ten and 3 ones. What counters are missing?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    },
+    "w03": {
+     "name": "Weekly quiz Week 3",
+     "week": 3,
+     "paper": "quiz-cpv-rung-g3/rung-w03.json",
+     "key": "quiz-cpv-rung-g3/rung-w03.json",
+     "player": "lessons/paper/?src=lessons/tests/quiz-cpv-rung-g3/rung-w03.json",
+     "minutes": 10,
+     "lessons": [
+      {
+       "id": "G3_Round_to_nearest_10_100_or_1000",
+       "title": "Round to the nearest 10, 100 or 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-cpv-rung-g3 rung W03 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ]
+     },
+     "items": [
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 1,452 to the nearest 10.",
+       "form_prompt": "Round 1,452 to the nearest 10. 1,452 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,450",
+       "accept": [
+        "1,450",
+        "1450"
+       ],
+       "paper_answer": "1,450",
+       "answer_full": "1,450",
+       "points": 1,
+       "help": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Point to each box as you read: \"1,452 → …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,452 to the nearest 10.\" Point to the picture. Point to each box as you read: \"1,452 → …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,452 → ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "3452": "1452",
+        "3450": "1450",
+        "3460": "1460"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 7,429 to the nearest 100.",
+       "form_prompt": "Round 7,429 to the nearest 100. 7,429 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7,400",
+       "accept": [
+        "7,400",
+        "7400"
+       ],
+       "paper_answer": "7,400",
+       "answer_full": "7,400",
+       "points": 1,
+       "help": "Say: \"Round 7,429 to the nearest 100.\" Point to the picture. Point to each box as you read: \"7,429 → …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 7,429 to the nearest 100.\" Point to the picture. Point to each box as you read: \"7,429 → …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7,429 → ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "problem": "You Do 2",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "7329": "7429",
+        "7300": "7400",
+        "7400": "7500"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 7,426 to the nearest 10.",
+       "form_prompt": "Round 7,426 to the nearest 10. 7,426 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7,430",
+       "accept": [
+        "7,430",
+        "7430"
+       ],
+       "paper_answer": "7,430",
+       "answer_full": "7,430",
+       "points": 1,
+       "help": "Say: \"Round 7,426 to the nearest 10.\" Point to each box as you read: \"7,426 → …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 7,426 to the nearest 10.\" Point to each box as you read: \"7,426 → …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7,426 → ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {
+        "7126": "7426",
+        "7130": "7430"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 3,352 to the nearest 10.",
+       "form_prompt": "Round 3,352 to the nearest 10. 3,352 → ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3,350",
+       "accept": [
+        "3,350",
+        "3350"
+       ],
+       "paper_answer": "3,350",
+       "answer_full": "3,350",
+       "points": 1,
+       "help": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Point to each box as you read: \"3,352 → …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 3,352 to the nearest 10.\" Point to the picture. Point to each box as you read: \"3,352 → …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,352 → ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g3-round-to-the-nearest-10-100-or-1000/",
+        "problem": "You Do 1",
+        "helper": "half"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as an assessment question, new numbers",
+       "numbers_changed": {
+        "3452": "3352",
+        "3450": "3350",
+        "3460": "3360"
+       }
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 2,
+        "gap": 1,
+        "lesson": "G3_Round_to_the_nearest_10"
+       },
+       "ccss": [
+        "3.NBT.A.1"
+       ],
+       "prompt": "Round 23 to the nearest 10.",
+       "form_prompt": "Round 23 to the nearest 10. 23 rounds to ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Say: \"Round 23 to the nearest 10.\" Point to the picture. Point to each box as you read: \"23 rounds to …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 23 to the nearest 10.\" Point to the picture. Point to each box as you read: \"23 rounds to …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "23 rounds to ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Round_to_the_nearest_10",
+        "title": "Round to the nearest 10",
+        "url": "/lessons/g3-round-to-the-nearest-10/",
+        "problem": "You Do 2",
+        "helper": "rline"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-6",
+       "n": 6,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G3_Partition_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown. Partition it.",
+       "form_prompt": "Write the number shown. Partition it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "507 = 500 + 7",
+       "accept": [
+        "507 = 500 + 7"
+       ],
+       "paper_answer": "507 = 500 + 7",
+       "answer_full": "507 = 500 + 7",
+       "points": 1,
+       "help": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown. Partition it.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g3-partition-numbers-to-1000/",
+        "problem": "You Do 7",
+        "helper": "pv_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      },
+      {
+       "id": "quiz-cpv-rung-g3-rung-w03-7",
+       "n": 7,
+       "section": "review",
+       "review_of": {
+        "week": 1,
+        "gap": 2,
+        "lesson": "G3_Represent_numbers_to_1000"
+       },
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the number shown.",
+       "form_prompt": "Write the number shown. The number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "310",
+       "accept": [
+        "310"
+       ],
+       "paper_answer": "3 hundreds, 1 ten, 0 ones",
+       "answer_full": "3 hundreds, 1 ten, 0 ones. 310.",
+       "points": 1,
+       "help": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number shown.\" Point to the picture. Point to each box as you read: \"The number is …\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g3-represent-numbers-to-1000/",
+        "problem": "You Do 6",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "new: a lesson problem no assessment uses",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  }
+ }
+}

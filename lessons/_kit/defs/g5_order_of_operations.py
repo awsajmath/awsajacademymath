@@ -116,7 +116,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read an array as a multiplication: 2 × 4 = 8.</li><li>Build 5 × 4, then add 4: 24.</li><li>Same level, left to right: 8 − 3 + 2 = 7.</li></ul>
-<div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the TA pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
+<div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the instructional assistant pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>operation</b> = a way to work something out (+ − × ÷)</li><li><b>priority</b> = do it first</li><li><b>brackets</b> = do this part first</li></ul>
 <h4>Teacher words</h4><ul><li>“Which operation has greater priority?”</li><li>“Look at the pyramid. What is highest here?”</li><li>“Number the steps under the signs.”</li><li>“Do the brackets change the answer? Prove it.”</li></ul>
 <h4>Routine</h4><p>Read it, number the steps (pyramid), work out step 1, rewrite the shorter calculation, solve, say why.</p>""",
@@ -142,7 +142,7 @@ for p, g in zip(L["prereq"], [
         ell="Pre-teach “build” and “more”. Frame: “5 × 4 is 20, and 4 more is 24.”",
         tier2="Use real counters.",
         watch="Writing 5 × 8 = 40 (adding the 4 to the 4 first). Say: “Build first. Then add.”",
-        stuck="Gate: if building arrays is not secure, run the TA pre-teach."),
+        stuck="Gate: if building arrays is not secure, run the instructional assistant pre-teach."),
     _gd(point="+ and − on the same level: left to right.", say="“Start on the left: 8 − 3.”",
         ell="Gesture: finger moves left to right along the line. Choral: “Same level, left to right.”",
         tier2="Number line: start at 8, back 3, on 2.",

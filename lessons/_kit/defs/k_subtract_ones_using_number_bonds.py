@@ -154,7 +154,7 @@ fin(L, {
         N("In this problem we do a pair of facts.", "★★ 9 − 5 = 4, so 19 − 5 = 14.", ["Do 9 − 5.", "Add the ten.", "Write 14."],
           "Frame: “I know 9 − 5 = 4, so 19 − 5 = 14.”", "Fingers, then 2 frames.", "Writing 4 twice. Response: “Where is the ten?”",
           tell="“Use the first fact.”", tools=[TFT(19)]),
-        N("In this problem we choose the answer.", "★★ 8 − 7 = 1, so 18 − 7 = 11 (a test format: circle 1 answer).",
+        N("In this problem we choose the answer.", "★★ 8 − 7 = 1, so 18 − 7 = 11 (an assessment format: circle 1 answer).",
           ["Read the fact: 8 − 7 = 1.", "Add the ten: 11.", "Circle b."], "Read the 3 choices aloud.", "2 real frames.",
           "Circling a (1). Response: “Did the ten go away?”", tell="“The ten stays.”", tools=[TFT(18)]),
         N("In this problem we do a pair of facts.", "★★★ 7 − 3 = 4, so 17 − 3 = 14.", ["Do 7 − 3.", "Add the ten.", "Write 14."],

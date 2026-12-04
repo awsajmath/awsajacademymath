@@ -1,0 +1,617 @@
+{
+ "_about": "WRM block (from each lesson footer \"WRM Year N · Season Block K · Step S\") to the Drive block folder under Lessons/<Year folder>/. Only the Year 3 folder names were seen on Drive (Tim, 4 Dec). Every other folder name is a guess built from the WRM block title and numbered in year order: match it to the real Drive folder before upload. Used by lessons/_kit/drive_export.py.",
+ "drive_root": "Awsaj Elementary Curriclum Hub/Math Curriculum PK-5/White Rose Maths Primary",
+ "grade_to_year": {
+  "PK": "Reception",
+  "K": "Year 1",
+  "G1": "Year 2",
+  "G2": "Year 3",
+  "G3": "Year 4",
+  "G4": "Year 5",
+  "G5": "Year 6"
+ },
+ "year3_other_folders_seen": [
+  "00 Supporting Materials",
+  "13 Taskmaster"
+ ],
+ "custom_folder": {
+  "folder": "90 Awsaj custom lessons",
+  "status": "guess",
+  "note": "New folder in each Year folder for lessons with no WRM step (Custom CCSS lesson, Custom end-of-year lesson). 90 sorts it after the WRM block folders and Taskmaster."
+ },
+ "blocks": {
+  "Reception · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Match, sort and compare",
+   "title": "Match, sort and compare",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Reception · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Talk about measure and patterns",
+   "title": "Talk about measure and patterns",
+   "lessons": 6,
+   "status": "guess",
+   "note": "Lesson sources say \"Talk about measure and pattern\"; the WRM title is plural."
+  },
+  "Reception · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - It's me 1, 2, 3!",
+   "title": "It's me 1, 2, 3!",
+   "lessons": 4,
+   "status": "guess"
+  },
+  "Reception · Autumn Block 4": {
+   "folder": "04 Autumn Block 4 - Circles and triangles",
+   "title": "Circles and triangles",
+   "lessons": 4,
+   "status": "guess",
+   "note": "Lesson sources name the WRM theme \"Light and dark\"; the folder uses the block title \"Circles and triangles\"."
+  },
+  "Reception · Autumn Block 5": {
+   "folder": "05 Autumn Block 5 - 1, 2, 3, 4, 5",
+   "title": "1, 2, 3, 4, 5",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Reception · Autumn Block 6": {
+   "folder": "06 Autumn Block 6 - Shapes with 4 sides",
+   "title": "Shapes with 4 sides",
+   "lessons": 3,
+   "status": "guess",
+   "note": "No title in the lesson sources; \"Shapes with 4 sides\" from the lesson titles."
+  },
+  "Reception · Spring Block 1": {
+   "folder": "07 Spring Block 1 - Alive in 5!",
+   "title": "Alive in 5!",
+   "lessons": 6,
+   "status": "guess",
+   "note": "No title in the lesson sources; WRM \"Alive in 5!\" from the lesson titles (Introduce zero, Find 0 to 5)."
+  },
+  "Reception · Spring Block 2": {
+   "folder": "08 Spring Block 2 - Mass and capacity",
+   "title": "Mass and capacity",
+   "lessons": 4,
+   "status": "guess"
+  },
+  "Reception · Spring Block 3": {
+   "folder": "09 Spring Block 3 - Growing 6, 7, 8",
+   "title": "Growing 6, 7, 8",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Reception · Spring Block 4": {
+   "folder": "10 Spring Block 4 - Length, height and time",
+   "title": "Length, height and time",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Reception · Spring Block 5": {
+   "folder": "11 Spring Block 5 - Building 9 and 10",
+   "title": "Building 9 and 10",
+   "lessons": 11,
+   "status": "guess"
+  },
+  "Reception · Spring Block 6": {
+   "folder": "12 Spring Block 6 - Explore 3-D shapes",
+   "title": "Explore 3-D shapes",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Reception · Summer Block 1": {
+   "folder": "13 Summer Block 1 - To 20 and beyond",
+   "title": "To 20 and beyond",
+   "lessons": 6,
+   "status": "guess",
+   "note": "No title in the lesson sources; WRM \"To 20 and beyond\" from the lesson titles."
+  },
+  "Reception · Summer Block 2": {
+   "folder": "14 Summer Block 2 - How many now",
+   "title": "How many now?",
+   "lessons": 4,
+   "status": "guess",
+   "note": "No title in the lesson sources; WRM \"How many now?\" from the lesson titles (Add more, Take away). The folder name drops the \"?\" (Drive sync clients reject it)."
+  },
+  "Reception · Summer Block 3": {
+   "folder": "15 Summer Block 3 - Manipulate, compose and decompose",
+   "title": "Manipulate, compose and decompose",
+   "lessons": 8,
+   "status": "guess",
+   "note": "No title in the lesson sources; WRM \"Manipulate, compose and decompose\" from the lesson titles."
+  },
+  "Reception · Summer Block 4": {
+   "folder": "16 Summer Block 4 - Sharing and grouping",
+   "title": "Sharing and grouping",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Reception · Summer Block 5": {
+   "folder": "17 Summer Block 5 - Visualise, build and map",
+   "title": "Visualise, build and map",
+   "lessons": 11,
+   "status": "guess"
+  },
+  "Reception · Summer Block 6": {
+   "folder": "18 Summer Block 6 - Make connections",
+   "title": "Make connections",
+   "lessons": 2,
+   "status": "guess",
+   "note": "No title in the lesson sources; WRM \"Make connections\" from the lesson titles."
+  },
+  "Year 1 · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Place value within 10",
+   "title": "Place value within 10",
+   "lessons": 15,
+   "status": "guess"
+  },
+  "Year 1 · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Addition and subtraction within 10",
+   "title": "Addition and subtraction within 10",
+   "lessons": 17,
+   "status": "guess",
+   "note": "No title in the lesson sources; WRM \"Addition and subtraction within 10\" from the lesson titles."
+  },
+  "Year 1 · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - Shape",
+   "title": "Shape",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Year 1 · Spring Block 1": {
+   "folder": "04 Spring Block 1 - Place value within 20",
+   "title": "Place value within 20",
+   "lessons": 12,
+   "status": "guess"
+  },
+  "Year 1 · Spring Block 2": {
+   "folder": "05 Spring Block 2 - Addition and subtraction within 20",
+   "title": "Addition and subtraction within 20",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 1 · Spring Block 3": {
+   "folder": "06 Spring Block 3 - Place value within 50",
+   "title": "Place value within 50",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 1 · Spring Block 4": {
+   "folder": "07 Spring Block 4 - Length and height",
+   "title": "Length and height",
+   "lessons": 3,
+   "status": "guess"
+  },
+  "Year 1 · Spring Block 5": {
+   "folder": "08 Spring Block 5 - Mass and volume",
+   "title": "Mass and volume",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Year 1 · Summer Block 1": {
+   "folder": "09 Summer Block 1 - Multiplication and division",
+   "title": "Multiplication and division",
+   "lessons": 9,
+   "status": "guess"
+  },
+  "Year 1 · Summer Block 2": {
+   "folder": "10 Summer Block 2 - Fractions",
+   "title": "Fractions",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 1 · Summer Block 3": {
+   "folder": "11 Summer Block 3 - Position and direction",
+   "title": "Position and direction",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 1 · Summer Block 4": {
+   "folder": "12 Summer Block 4 - Place value within 100",
+   "title": "Place value within 100",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 1 · Summer Block 5": {
+   "folder": "13 Summer Block 5 - Money",
+   "title": "Money",
+   "lessons": 4,
+   "status": "guess"
+  },
+  "Year 1 · Summer Block 6": {
+   "folder": "14 Summer Block 6 - Time",
+   "title": "Time",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Year 2 · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Place value",
+   "title": "Place value",
+   "lessons": 16,
+   "status": "guess"
+  },
+  "Year 2 · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Addition and subtraction",
+   "title": "Addition and subtraction",
+   "lessons": 21,
+   "status": "guess"
+  },
+  "Year 2 · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - Shape",
+   "title": "Shape",
+   "lessons": 12,
+   "status": "guess"
+  },
+  "Year 2 · Spring Block 1": {
+   "folder": "04 Spring Block 1 - Money",
+   "title": "Money",
+   "lessons": 14,
+   "status": "guess",
+   "note": "Some G1 lessons (Use arrays, the 5 and 10 times-tables) carry this footer, but their sources say Spring Block 1 (Multiplication and division); those footers may be wrong."
+  },
+  "Year 2 · Spring Block 2": {
+   "folder": "05 Spring Block 2 - Multiplication and division",
+   "title": "Multiplication and division",
+   "lessons": 15,
+   "status": "guess"
+  },
+  "Year 2 · Spring Block 3": {
+   "folder": "06 Spring Block 3 - Length and height",
+   "title": "Length and height",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 2 · Spring Block 4": {
+   "folder": "07 Spring Block 4 - Mass, capacity and temperature",
+   "title": "Mass, capacity and temperature",
+   "lessons": 9,
+   "status": "guess"
+  },
+  "Year 2 · Summer Block 1": {
+   "folder": "08 Summer Block 1 - Fractions",
+   "title": "Fractions",
+   "lessons": 15,
+   "status": "guess"
+  },
+  "Year 2 · Summer Block 2": {
+   "folder": "09 Summer Block 2 - Time",
+   "title": "Time",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Year 2 · Summer Block 3": {
+   "folder": "10 Summer Block 3 - Statistics",
+   "title": "Statistics",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Year 2 · Summer Block 4": {
+   "folder": "11 Summer Block 4 - Position and direction",
+   "title": "Position and direction",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 3 · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Place value",
+   "title": "Place value",
+   "lessons": 14,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Addition and subtraction",
+   "title": "Addition and subtraction",
+   "lessons": 22,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - Multiplication and division",
+   "title": "Multiplication and division",
+   "lessons": 15,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Spring Block 1": {
+   "folder": "04 Spring Block 1 - Multiplication and division B",
+   "title": "Multiplication and division B",
+   "lessons": 11,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Spring Block 2": {
+   "folder": "05 Spring Block 2 - Length and perimeter",
+   "title": "Length and perimeter",
+   "lessons": 12,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Spring Block 3": {
+   "folder": "06 Spring Block 3 - Fractions A",
+   "title": "Fractions A",
+   "lessons": 13,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Spring Block 4": {
+   "folder": "07 Spring Block 4 - Mass and capacity",
+   "title": "Mass and capacity",
+   "lessons": 11,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Summer Block 1": {
+   "folder": "08 Summer Block 1 - Fractions B",
+   "title": "Fractions B",
+   "lessons": 6,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Summer Block 2": {
+   "folder": "09 Summer Block 2 - Money",
+   "title": "Money",
+   "lessons": 5,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Summer Block 3": {
+   "folder": "10 Summer Block 3 - Time",
+   "title": "Time",
+   "lessons": 12,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Summer Block 4": {
+   "folder": "11 Summer Block 4 - Shape",
+   "title": "Shape",
+   "lessons": 10,
+   "status": "seen on Drive"
+  },
+  "Year 3 · Summer Block 5": {
+   "folder": "12 Summer Block 5 - Statistics",
+   "title": "Statistics",
+   "lessons": 6,
+   "status": "seen on Drive"
+  },
+  "Year 4 · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Place value",
+   "title": "Place value",
+   "lessons": 17,
+   "status": "guess"
+  },
+  "Year 4 · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Addition and subtraction",
+   "title": "Addition and subtraction",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 4 · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - Area",
+   "title": "Area",
+   "lessons": 4,
+   "status": "guess"
+  },
+  "Year 4 · Autumn Block 4": {
+   "folder": "04 Autumn Block 4 - Multiplication and division A",
+   "title": "Multiplication and division A",
+   "lessons": 13,
+   "status": "guess"
+  },
+  "Year 4 · Spring Block 1": {
+   "folder": "05 Spring Block 1 - Multiplication and division B",
+   "title": "Multiplication and division B",
+   "lessons": 15,
+   "status": "guess"
+  },
+  "Year 4 · Spring Block 2": {
+   "folder": "06 Spring Block 2 - Length and perimeter",
+   "title": "Length and perimeter",
+   "lessons": 9,
+   "status": "guess"
+  },
+  "Year 4 · Spring Block 3": {
+   "folder": "07 Spring Block 3 - Fractions",
+   "title": "Fractions",
+   "lessons": 15,
+   "status": "guess"
+  },
+  "Year 4 · Spring Block 4": {
+   "folder": "08 Spring Block 4 - Decimals A",
+   "title": "Decimals A",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 4 · Summer Block 1": {
+   "folder": "09 Summer Block 1 - Decimals B",
+   "title": "Decimals B",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 4 · Summer Block 2": {
+   "folder": "10 Summer Block 2 - Money",
+   "title": "Money",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Year 4 · Summer Block 3": {
+   "folder": "11 Summer Block 3 - Time",
+   "title": "Time",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 4 · Summer Block 4": {
+   "folder": "12 Summer Block 4 - Shape",
+   "title": "Shape",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 4 · Summer Block 5": {
+   "folder": "13 Summer Block 5 - Statistics",
+   "title": "Statistics",
+   "lessons": 4,
+   "status": "guess"
+  },
+  "Year 4 · Summer Block 6": {
+   "folder": "14 Summer Block 6 - Position and direction",
+   "title": "Position and direction",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 5 · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Place value",
+   "title": "Place value",
+   "lessons": 14,
+   "status": "guess"
+  },
+  "Year 5 · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Addition and subtraction",
+   "title": "Addition and subtraction",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 5 · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - Multiplication and division A",
+   "title": "Multiplication and division A",
+   "lessons": 11,
+   "status": "guess"
+  },
+  "Year 5 · Autumn Block 4": {
+   "folder": "04 Autumn Block 4 - Fractions A",
+   "title": "Fractions A",
+   "lessons": 17,
+   "status": "guess"
+  },
+  "Year 5 · Spring Block 1": {
+   "folder": "05 Spring Block 1 - Multiplication and division B",
+   "title": "Multiplication and division B",
+   "lessons": 11,
+   "status": "guess"
+  },
+  "Year 5 · Spring Block 2": {
+   "folder": "06 Spring Block 2 - Fractions B",
+   "title": "Fractions B",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Year 5 · Spring Block 3": {
+   "folder": "07 Spring Block 3 - Decimals and percentages",
+   "title": "Decimals and percentages",
+   "lessons": 15,
+   "status": "guess"
+  },
+  "Year 5 · Spring Block 4": {
+   "folder": "08 Spring Block 4 - Perimeter and area",
+   "title": "Perimeter and area",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Year 5 · Spring Block 5": {
+   "folder": "09 Spring Block 5 - Statistics",
+   "title": "Statistics",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 5 · Summer Block 1": {
+   "folder": "10 Summer Block 1 - Shape",
+   "title": "Shape",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 5 · Summer Block 2": {
+   "folder": "11 Summer Block 2 - Position and direction",
+   "title": "Position and direction",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Year 5 · Summer Block 3": {
+   "folder": "12 Summer Block 3 - Decimals",
+   "title": "Decimals",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 5 · Summer Block 4": {
+   "folder": "13 Summer Block 4 - Negative numbers",
+   "title": "Negative numbers",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 5 · Summer Block 5": {
+   "folder": "14 Summer Block 5 - Converting units",
+   "title": "Converting units",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Year 5 · Summer Block 6": {
+   "folder": "15 Summer Block 6 - Volume",
+   "title": "Volume",
+   "lessons": 4,
+   "status": "guess"
+  },
+  "Year 6 · Autumn Block 1": {
+   "folder": "01 Autumn Block 1 - Place value",
+   "title": "Place value",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 6 · Autumn Block 2": {
+   "folder": "02 Autumn Block 2 - Four operations",
+   "title": "Four operations",
+   "lessons": 17,
+   "status": "guess",
+   "note": "Lesson sources use both \"Four operations\" and \"Addition, subtraction, multiplication and division\"."
+  },
+  "Year 6 · Autumn Block 3": {
+   "folder": "03 Autumn Block 3 - Fractions A",
+   "title": "Fractions A",
+   "lessons": 9,
+   "status": "guess"
+  },
+  "Year 6 · Autumn Block 4": {
+   "folder": "04 Autumn Block 4 - Fractions B",
+   "title": "Fractions B",
+   "lessons": 7,
+   "status": "guess"
+  },
+  "Year 6 · Autumn Block 5": {
+   "folder": "05 Autumn Block 5 - Converting units",
+   "title": "Converting units",
+   "lessons": 5,
+   "status": "guess"
+  },
+  "Year 6 · Spring Block 1": {
+   "folder": "06 Spring Block 1 - Ratio",
+   "title": "Ratio",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 6 · Spring Block 2": {
+   "folder": "07 Spring Block 2 - Algebra",
+   "title": "Algebra",
+   "lessons": 10,
+   "status": "guess"
+  },
+  "Year 6 · Spring Block 3": {
+   "folder": "08 Spring Block 3 - Decimals",
+   "title": "Decimals",
+   "lessons": 9,
+   "status": "guess"
+  },
+  "Year 6 · Spring Block 4": {
+   "folder": "09 Spring Block 4 - Fractions, decimals and percentages",
+   "title": "Fractions, decimals and percentages",
+   "lessons": 9,
+   "status": "guess"
+  },
+  "Year 6 · Spring Block 5": {
+   "folder": "10 Spring Block 5 - Area, perimeter and volume",
+   "title": "Area, perimeter and volume",
+   "lessons": 8,
+   "status": "guess"
+  },
+  "Year 6 · Spring Block 6": {
+   "folder": "11 Spring Block 6 - Statistics",
+   "title": "Statistics",
+   "lessons": 6,
+   "status": "guess"
+  },
+  "Year 6 · Summer Block 1": {
+   "folder": "12 Summer Block 1 - Shape",
+   "title": "Shape",
+   "lessons": 11,
+   "status": "guess"
+  },
+  "Year 6 · Summer Block 2": {
+   "folder": "13 Summer Block 2 - Position and direction",
+   "title": "Position and direction",
+   "lessons": 5,
+   "status": "guess"
+  }
+ }
+}

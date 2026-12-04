@@ -90,7 +90,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>“Carry the 1”: say “exchange 10 tens for 1 hundred”. Adding the hundreds first. Forgetting an exchange in the ones while you focus on the tens.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: time, money, shapes, multiply.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Add tens: 7 tens + 6 tens = 13 tens.</li><li>13 tens = 1 hundred 3 tens.</li><li>Column addition with an exchange in the ones: 156 + 128 = 284.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student cannot do 156 + 128 (10 ones for 1 ten), stay there first. Run the TA pre-teach: make 217 + 124 on a place value chart with base 10.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot do 156 + 128 (10 ones for 1 ten), stay there first. Run the instructional assistant pre-teach: make 217 + 124 on a place value chart with base 10.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 10 tens for 1 hundred</li><li><b>hundred</b> = 10 tens</li><li><b>column</b> = the ones, tens or hundreds place</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column do we add first? Why the ones?”</li><li>“Do you have 10 or more tens? Then exchange.”</li><li>“Where does the new hundred go? Did you add it?”</li></ul>
 <h4>Routine</h4><p>Read it, build it, add a column, exchange, write the small 1, say it. Rehearse the stem: choral, partner, on your own.</p>""",
@@ -124,7 +124,7 @@ for p, g in zip(L["prereq"], [
         ell="Frame: “14 ones = 1 ten and ___ ones.”",
         tier2="Build 156 and 128 with base 10 in a chart.",
         watch="Writing 274 (new ten not added). Response: “You made a new ten. Add it.”",
-        stuck="Gate: if this is not secure, run the TA pre-teach (217 + 124 on a chart) before the lesson."),
+        stuck="Gate: if this is not secure, run the instructional assistant pre-teach (217 + 124 on a chart) before the lesson."),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
     _gd(point="11 tens: exchange 10 tens for 1 hundred.", say="“4 tens + 7 tens = 11 tens. 10 or more, so I exchange.”",

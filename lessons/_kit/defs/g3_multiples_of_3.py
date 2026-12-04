@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Proving the digit-sum rule (only notice it: 12 → 1 + 2 = 3). “Lots of”: say “groups of”.",
     strands=["add (fluency)", "subtract 3-digit numbers", "compare numbers to 1,000", "time"],
     checks=["Count in 3s: 3, 6, 9, 12, 15.", "4 × 3 = 12.", "12 ÷ 3 = 4."],
-    gate="if counting in 3s is not secure, stay here: count 0 to 36 in 3s on a number track, then build cube towers of 3 (TA pre-teach).",
+    gate="if counting in 3s is not secure, stay here: count 0 to 36 in 3s on a number track, then build cube towers of 3 (instructional assistant pre-teach).",
     vocab=[("multiple", "a number in the 3 times table: 3, 6, 9 ..."), ("equal groups", "the same number in each group"),
            ("partition", "split a number into parts: 19 = 10 + 9")],
     words=["“Count in 3s. Each jump is 1 more group of 3.”", "“How many groups of 3? Say it as ___ × 3.”",
@@ -139,7 +139,7 @@ _NOTES = {
         N("In this problem we find 12 ÷ 3.", "÷ 3 asks: how many groups of 3 make 12? Division is the inverse of × 3.",
           ["Count in 3s to 12.", "Count the jumps: 4.", "Write 4."], "Frame: “There are ___ groups of 3 in 12.”", "Group 12 counters in 3s.",
           "Writing 9 (12 − 3). Response: “How many groups of 3?”", tools=[EG(4, 12), NL(0, 12)],
-          stuck="Gate: if counting in 3s is not secure, run the TA pre-teach first."),
+          stuck="Gate: if counting in 3s is not secure, run the instructional assistant pre-teach first."),
     ],
     "ido": [
         N("In this problem we count 4 groups of 3.", "Each group is 3, so we count in 3s, not in 1s: 4 groups of 3 is 12.",

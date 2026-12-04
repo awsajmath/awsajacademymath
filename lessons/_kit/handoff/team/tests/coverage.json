@@ -704,7 +704,7 @@
     "K_Recognise_and_name_2D_shapes",
     "PK_Find_2_D_shapes_within_3_D_shapes"
    ],
-   "target_lesson": "unbuilt: Recognise and name 3D shapes (K W27, K.G.A.3)",
+   "target_lesson": "unbuilt: Recognize and name 3D shapes (K W27, K.G.A.3)",
    "where": "You Do + Exit",
    "note": "Flat faces on solids are found, but shapes are never sorted flat (2-D) vs solid (3-D).",
    "example_item": "Color the flat shapes blue. Color the solid shapes red. [triangle, cube, hexagon, prism] (answer: triangle, hexagon blue; cube, prism red)"
@@ -1760,7 +1760,7 @@
     "G1_Unit_fractions",
     "G1_Recognise_the_equivalence_of_a_half_and_two_quarters"
    ],
-   "target_lesson": "unbuilt: Recognise three quarters (G1 W18, 1.G.A.3)",
+   "target_lesson": "unbuilt: Recognize three quarters (G1 W18, 1.G.A.3)",
    "where": "You Do + Exit",
    "note": "Fractions are written as numbers (1 over 4); the test uses WORD choices (one quarter, two quarters, three quarters, one whole) and a fully shaded whole.",
    "example_item": "How much is shaded? Circle it. [rectangle in 4 parts, 4 shaded] A. one quarter B. two quarters C. three quarters D. one whole (answer: D)"
@@ -1786,7 +1786,7 @@
    "covered_by": [
     "G1_Recognise_the_equivalence_of_a_half_and_two_quarters"
    ],
-   "target_lesson": "unbuilt: Recognise a half (G1 W16, 1.G.A.3)",
+   "target_lesson": "unbuilt: Recognize a half (G1 W16, 1.G.A.3)",
    "where": "You Do",
    "note": "Same word multiple choice for a half circle.",
    "example_item": "How much is shaded? Circle it. [circle, half shaded] A. one quarter B. two quarters C. one half D. one whole (answer: C)"
@@ -2694,7 +2694,7 @@
     "G1_Draw_2D_shapes (G2 W16)",
     "G1_Count_faces_on_3D_shapes"
    ],
-   "target_lesson": "unbuilt: Recognise and describe 2D shapes (G2 W28, 2.G.A.1)",
+   "target_lesson": "unbuilt: Recognize and describe 2D shapes (G2 W28, 2.G.A.1)",
    "where": "You Do",
    "note": "Shapes are drawn and counted but never just NAMED from a picture (rectangle, pentagon, cube, square).",
    "example_item": "Write the name of each shape. [rectangle] [pentagon] [cube] [square]"
@@ -6348,7 +6348,7 @@
    "answer_format": "draw",
    "status": "not covered",
    "covered_by": [],
-   "target_lesson": "unbuilt: Cubic centimetres (G5 W23, 5.MD.C.3)",
+   "target_lesson": "unbuilt: Cubic centimeters (G5 W23, 5.MD.C.3)",
    "where": "Exit",
    "note": "Draw a solid with a given volume on isometric dots.",
    "example_item": "Draw a solid with a volume of 11 unit cubes. [isometric dot grid]"

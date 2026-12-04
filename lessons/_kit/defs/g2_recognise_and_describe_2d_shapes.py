@@ -85,7 +85,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will name 2D shapes. We count the straight sides."
 finish_warm(L, WARM4, "Make 6 groups of 2 with cubes; use a clock with hands; fold a paper strip in 2; subtract with base ten.")
 
-L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 7 · Recognise and describe 2-D shapes"
+L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 4 · Step 7 · Recognize and describe 2-D shapes"
 L["guide_url"] = "https://drive.google.com/file/d/1caFLKQ3SKxGOLQBLm_RyC05p1AbrqLNm/view"
 L["guide"] = guide(
     one="A 2D shape is named by counting its straight sides; any closed shape with that many straight sides has that name, however it looks: “This shape is a ___ because it has ___ straight sides.”",
@@ -94,7 +94,7 @@ L["guide"] = guide(
     avoid="Judging by a typical picture. Everyday names (“house”, “diamond”). Heptagon to decagon until 3 to 6 sides are secure.",
     strands=["times tables (fluency)", "time (last month)", "fractions (last week)", "subtract 2-digit numbers (last term)"],
     checks=["A triangle has 3 sides.", "A square has 4 vertices.", "Picks the closed shape."],
-    gate="if naming common shapes is not secure, run the TA pre-teach shape hunt and sort real shapes first.",
+    gate="if naming common shapes is not secure, run the instructional assistant pre-teach shape hunt and sort real shapes first.",
     vocab=[("side", "a straight edge of a 2D shape"), ("vertex", "a corner point where 2 sides meet (2 or more: vertices)"),
            ("closed", "the sides join up, no gaps")],
     words=["“How many straight sides? How many vertices?”", "“Is it a closed shape?”", "“It looks different. Count the sides. What is it?”"],
@@ -162,13 +162,13 @@ attach(L, {
         N("In this problem we name a rectangle.", "4 straight sides, 4 right angles, 2 long and 2 short: a rectangle.", ["1. Count the sides: 4.", "2. Look: 2 long, 2 short.", "3. Write rectangle."],
           "Word cards: square, rectangle.", "Compare with a square card.", "Writing square. Response: “Are all sides the same?”", tell="“Look at the side lengths.”",
           tools=[SH("rectangle")]),
-        N("In this problem we name 3 shapes.", "★★ Square (4 equal sides), pentagon (5), hexagon (6) (a test format: write the name).",
+        N("In this problem we name 3 shapes.", "★★ Square (4 equal sides), pentagon (5), hexagon (6) (an assessment format: write the name).",
           ["1. Count the sides of A.", "2. Write its name.", "3. Do B and C."], "Word bank on the board.", "Write the number of sides first.",
           "Mixing pentagon and hexagon. Response: “5 or 6 sides?”", tell="“Count, then name.”", tools=[SH("square", "pentagon", "hexagon")]),
         N("In this problem we circle all the quadrilaterals.", "★★ Every shape with 4 straight sides: square, kite, rectangle, rhombus.",
           ["1. Count the sides of each.", "2. Circle every 4."], "Frame: “A quadrilateral has 4 sides.”", "Write the count under each shape.",
           "Missing the kite. Response: “Count its sides.”", tell="“There can be more than 1 answer.”", tools=[SH("square", "rectangle")]),
-        N("In this problem we name from words.", "★★ 6 straight sides is a hexagon (a test format: circle 1 answer).", ["1. Read: 6 sides.", "2. Circle b."],
+        N("In this problem we name from words.", "★★ 6 straight sides is a hexagon (an assessment format: circle 1 answer).", ["1. Read: 6 sides.", "2. Circle b."],
           "Read the choices aloud.", "Show a hexagon card.", "Circling pentagon. Response: “Pentagon is 5.”", tell="“Read the number of sides.”", tools=[SH("hexagon")]),
         N("In this problem we explain Ron's name.", "★★★ It has 5 straight sides, so its math name is pentagon.", ["1. Count the sides: 5.", "2. Write pentagon and 5."],
           "Frame: “It is a pentagon because it has 5 straight sides.”", "Trace the sides.", "Writing house. Response: “What is its math name?”",

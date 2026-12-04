@@ -107,7 +107,7 @@ L["guide"] = guide(
     avoid="“Take off the zero”, “move the decimal point”. Tenths and decimals (later steps).",
     strands=["add and subtract", "fractions", "shapes", "measurement"],
     checks=["100 = 10 tens.", "4 × 10 = 40 (÷ 10 is the inverse).", "40 = 4 tens."],
-    gate="if “100 = 10 tens” and grouping are not secure, ÷ 10 becomes a trick. Run the TA pre-teach: group 20 counters into 10s, then share.",
+    gate="if “100 = 10 tens” and grouping are not secure, ÷ 10 becomes a trick. Run the instructional assistant pre-teach: group 20 counters into 10s, then share.",
     vocab=[("divide", "split into equal groups"), ("tens", "groups of 10"), ("place", "where a digit is: H, T, O")],
     words=["“How many groups of 10 are in this number?”", "“Exchange 1 hundred for 10 tens. How many tens now?”",
            "“Divide by 10: which way do the digits move?”", "“Move every digit one place to the right.”"],
@@ -150,7 +150,7 @@ _NOTES = {
         N("In this problem we find the tens in 40.", "40 is 4 groups of 10, so 40 = 4 tens.",
           ["Count in 10s to 40: 10, 20, 30, 40.", "Count the 10s: 4.", "Write 4."], "Frame: “40 = ___ tens.”", "Lay out rods: 10, 20, 30, 40.",
           "Writing 40. Response: “How many rods? Count the tens.”", tools=[BU(4), AR(4)],
-          stuck="Gate: if this is not secure, run the TA pre-teach first."),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach first."),
     ],
     "ido": [
         N("In this problem we divide 220 by 10 with base 10.", "We need tens. Each hundred is 10 tens, so 2 hundreds = 20 tens. 20 + 2 = 22 tens.",

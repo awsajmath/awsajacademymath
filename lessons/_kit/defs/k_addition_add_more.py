@@ -155,7 +155,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Clearing the frame and recounting from 1. Jumps that start at 0. “Add together” (2 groups) was the last lesson: today one group grows.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: counting, shape, money, tens and ones.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count on from a number: 6, 7, 8.</li><li>Add 2 groups together (last lesson): 4 + 3 = 7.</li><li>1 more than a number: 1 more than 5 is 6.</li></ul>
-<div class="dnm"><b>Gate:</b> if a child must recount a set from 1 to say how many, or cannot say 1 more, secure that first. Run the TA pre-teach: 3 red counters, then add 3 yellow.</div>""",
+<div class="dnm"><b>Gate:</b> if a child must recount a set from 1 to say how many, or cannot say 1 more, secure that first. Run the instructional assistant pre-teach: 3 red counters, then add 3 yellow.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>more</b> = a bigger amount</li><li><b>add</b> = put more with it</li><li><b>now</b> = how many at the end (in all)</li></ul>
 <h4>Teacher words</h4><ul><li>“How many were there first?”</li><li>“How many more are added?”</li><li>“Count on. Do not start again at 1.”</li><li>“How many are there now?”</li><li>“What is the addition sentence?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it (first, then, now), write it. Rehearse: choral, partner, on your own.</p>""",

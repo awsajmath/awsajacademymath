@@ -92,7 +92,7 @@ L["guide"] = guide(
     avoid="Comparing the numbers without the units. Ordering mixed units without converting. Thinking the longest time wins a race.",
     strands=["addition (fluency)", "time (last month)", "halves (last week)", "multiplication (last term)"],
     checks=["1 minute = 60 seconds.", "2 minutes = 120 seconds.", "1 hour is longer than 1 minute."],
-    gate="if the time facts (60 seconds, 60 minutes, 24 hours, 7 days) are not secure, build the ladder together and run the TA pre-teach (time 5 jumps on a stopwatch) first.",
+    gate="if the time facts (60 seconds, 60 minutes, 24 hours, 7 days) are not secure, build the ladder together and run the instructional assistant pre-teach (time 5 jumps on a stopwatch) first.",
     vocab=[("minute", "60 seconds"), ("hour", "60 minutes"), ("convert", "change to the same unit")],
     words=["“45 what? Say the unit.”", "“Which unit is sensible: seconds, minutes or hours?”",
            "“Are these in the same unit? Convert first.”", "“Who finished first? How do you know?”"],

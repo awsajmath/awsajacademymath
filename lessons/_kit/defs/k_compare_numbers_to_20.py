@@ -60,8 +60,8 @@ L = dict(
              notes="ASK: 'What number is twenty?' Write 20 under the word. SAY: 'They are the same number. Twenty is equal to 20.'"),
         dict(prompt="Write &lt; or &gt;.", work=big("19 {B} 20"), a="19 &lt; 20",
              notes="Partners: A says the sentence ('19 is less than 20'), B writes the symbol. Use the number line: 20 is further along."),
-        dict(prompt="Jar B has more sweets than jar A. Jar B has fewer sweets than jar C. How many sweets are in jar B? Write 1 number.",
-             svg=jars([12, "?", 17]), work=fr("Jar B has {B} sweets."), a="13, 14, 15 or 16 (any one)",
+        dict(prompt="Jar B has more candies than jar A. Jar B has fewer candies than jar C. How many candies are in jar B? Write 1 number.",
+             svg=jars([12, "?", 17]), work=fr("Jar B has {B} candies."), a="13, 14, 15 or 16 (any one)",
              notes="ASK: 'More than 12 and fewer than 17: what numbers are between?' Find 12 and 17 on the line. Point to 13, 14, 15, 16. Any one is right."),
     ],
     youdo=[
@@ -140,7 +140,7 @@ for p, g in zip(L["wedo"], [
         tier2="Write 20 under the word.", watch="Circling greater than because it is a long word. Response: “Twenty means 20. Same number?”"),
     _gd(point="Write &lt; or &gt; after saying the words.", say="“Say it, then write it.”", student="“19 is less than 20.”", ell="Partner A says, partner B writes.",
         tier2="Use the 0 to 20 line for each pair.", watch="Writing 19 &gt; 20 (looks at the 9). Response: “Which is further along the line?”"),
-    _gd(point="Find numbers between two numbers.", say="“More than 12 and fewer than 17. What numbers are between?”", student="“Jar B has 14 sweets.”", ell="Teach “between” with two hands and a counter in the middle.",
+    _gd(point="Find numbers between two numbers.", say="“More than 12 and fewer than 17. What numbers are between?”", student="“Jar B has 14 candies.”", ell="Teach “between” with two hands and a counter in the middle.",
         tier2="Cover 12 and 17 on the line; read the numbers in between.", watch="Writing 12 or 17. Response: “Is 17 fewer than 17?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -432,7 +432,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the greater card or the smaller card.', choices=['greater', 'smaller'], answer='greater', correct_when='Shows greater: 18 is greater than 10.', tool={'k': 'compare', 'a': 18, 'b': 10}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='Twenty is ___ 20.', correct_when='Says it: Twenty is equal to 20.', tool={'k': 'numcards', 'from': 10, 'to': 20}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='19 is ___ 20.', correct_when='Says it: 19 < 20 (19 is less than 20)', tool={'k': 'compare', 'a': 19, 'b': 20}),
-        dict(mode='say', prompt='Tell me how many sweets are in jar B.', frame='13, 14, 15 or ___', correct_when='Says it (or points while the adult says it): 13, 14, 15 or 16 (any one)', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [12, 17]}),
+        dict(mode='say', prompt='Tell me how many candies are in jar B.', frame='13, 14, 15 or ___', correct_when='Says it (or points while the adult says it): 13, 14, 15 or 16 (any one)', tool={'k': 'numberline', 'from': 0, 'to': 20, 'marks': [12, 17]}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to Ali 11, Noor 18. Noor made the greater number.', tool={'k': 'tenframe', 'count': 11, 'frames': 2}),

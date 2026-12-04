@@ -129,7 +129,7 @@ finish(L, {
         N("In this problem we find how many tenths make 1 one.", "1 one split into 10 equal parts: each part is 1 tenth, so 10 tenths = 1.",
           ["Show 1 whole.", "Split it into 10 equal parts.", "Count: 10 tenths."], "Chorus: “10 tenths make 1 one.”",
           "Shade a 10-part bar.", "Writing 1. Response: “Count the parts.”",
-          stuck="Gate: if this is not secure, run the TA pre-teach with 0.1 counters.", tools=[DG(10)]),
+          stuck="Gate: if this is not secure, run the instructional assistant pre-teach with 0.1 counters.", tools=[DG(10)]),
         N("In this problem we divide 300 by 10.", "3 hundreds become 3 tens: 30. The digits move one place right.",
           ["3 is in the hundreds.", "It moves to the tens.", "Write 0 in the ones: 30."], "Frame: “300 divided by 10 is ___.”",
           "Counters on an H | T | O chart: slide right.", "Writing 3. Response: “3 hundreds move ONE place: tens.”",

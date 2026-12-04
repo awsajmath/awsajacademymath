@@ -38,6 +38,11 @@ Students are SPED and ELL, and almost all of them are at the very **beginning** 
 - **Practice page** button: a full printable page of just that problem type. Alternatively, list every problem type in the lesson; the teacher prints them **in sections** or **mixed**.
 - **Start with problems that are easy to generate** (numbers, pictures, models). Do word problems and other complex types later, from a checked bank of 12 to 15 versions each (Tim, 29 Nov).
 - Pilot on Counting and Place Value first, the same strand as the other pilots.
+- Regenerate engine answers (Tim, 4 Dec; handoff/TIM_ANSWERS_REGEN_DRIVE.md):
+  - Hide the Easier button on a problem that is already the easiest kind (no gray-out, no same-level problem).
+  - Counting pictures use the lessons' own objects (pencils, fish, apples ...) from a checked picture set, not only counters, cubes, stars and balls.
+  - Trust the matching rules (lessons/regen/coverage.py) and turn the corner buttons on with no review pass first; run a report-first audit of the matches and fix the wrong ones from it.
+  - Not built yet: wiring the engine into the player (the corner button and the Practice part). Plan: handoff/regen-engine/REPORT.md, "Integration plan".
 
 ## Show steps for every problem (Tim, from item 14)
 - Where an answer is revealed ("Show answer", "Show solution", "Show steps"), the solution is **worked step by step**: each click shows the next step, cleanly animated, for **all** problems, on slides and in tools.
@@ -146,6 +151,12 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Drive layout (Tim, 4 Dec)
 - Fit the new resources into the existing White Rose Maths Primary folders: lessons in Lessons > Year > existing Block folder > NN Lesson; assessments in Training > Assessments 2026-27; new top-level folders Intervention pathway and Weekly quizzes. Upload when everything is finished.
+- Drive export answers (Tim, 4 Dec; handoff/TIM_ANSWERS_REGEN_DRIVE.md):
+  - Keep the existing Year folders (Reception, Year 1 to Year 6); add the US grade in brackets to folders we create, e.g. "Year 2 (Grade 1)". Existing folders cannot be renamed.
+  - Before uploading, read the real Block folder names in each Year folder on Drive (read only), fix lessons/_kit/drive_blocks.json, then re-run drive_export.py --check and the unit checks.
+  - Lessons with no White Rose footer (68) go in a new "90 Awsaj custom lessons" folder in each Year folder.
+  - Each Intervention pathway folder gets Drive shortcuts to its assessments and keys; the files stay in Training/Assessments 2026-27.
+- Rename "rung" (Tim, 4 Dec): everywhere teachers or students see it (site, pathway pages, assessments, keys, Drive folder names, reports), "rung" becomes "Grade N Intervention", and its assessment "Grade N Intervention assessment". Code and file names can follow later. One session does it, because other sessions own those files.
 
 ## Tool window placement (Tim, 4 Dec)
 - Mockup A by default (the slide shrinks left, the panel sits on the right), but the tool docks INTO the teacher wording panel as a tab: the panel gets tabs (Guide, then one per open tool) and only widens when the tool needs more room. The current problem is never covered. Mockup to confirm before converting the 79 tools.
@@ -168,3 +179,36 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Slide content fixes approved (Tim, 4 Dec)
 - The 6 content fixes on g2 Compare numbers to 1,000 are approved. Make the You Do problems and the choice boxes bigger so they fill the space, then roll out to every lesson grade by grade (cpv-lesson-fixes session).
+
+## Wording and small answers (Tim, 4 Dec)
+- The verb "test" (try or check, e.g. "Test each corner") stays. Only the noun meaning an assessment changes.
+- Lesson titles: rename to US spelling everywhere in one coordinated change (home app lookups included).
+- Run the wording pass on the lesson and assessment generators too, so a re-render keeps it.
+- G1 split question 8: number the shapes 1, 2, 3 in part 2; the choices stay A, B, C.
+- K practice sheets: allow a 5th page, as in G1 to G5.
+- PK4 and K: use "in all" everywhere (not "altogether").
+- PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
+- Tool size (Tim, 4 Dec): the size of layout B (handoff/tools-frame/base10-layout-b.png), but the tool stays a TAB beside the teacher directions in one panel (tab row: Guide, Additional supports, Contents, the tool). No collapsed icon strip. The picture (blocks, dots) fills the tool area.
+- Base-ten blocks (Tim, 4 Dec): keep the tens upright but make the rods and cubes wider and chunkier so they fill the tool. They look too plain: 3 style mockups for Tim to choose from. Each tool's layout is fitted to its model type (tall, wide or grid) and to the problem type where it matters, for the best fit.
+
+## Decimal answers and place-value shifts (Tim, 4 Dec)
+- Decimal answers in joined boxes (circles must be BIG: diameter at least 40% of the digit height; the key fills it solid red; the decimal point on place value charts about 3x today's size): a blank circle sits between every pair of digit spaces, and the student fills the one where the point goes. On the key the right circle is filled red; on slides the Answer step fills it. Decimal points in given numbers are printed big and bold. Whole-number answers keep comma marks, with no circles.
+- Every place-value shift (×/÷ 10, 100, 1,000) uses the hops (variant 1b), never the old diagonal arrows: assessments, keys, sheets and slides.
+- G5 FDP rung key faults to fix everywhere: "1 tens" must be singular; Answer notes must read clearly; readable column headings and counter labels; the footer must not touch the page number; shorter titles.
+- Base-ten style (Tim, 4 Dec): A, the slide look (handoff/tools-frame/base10-style-a.png): bright yellow tens and red ones with 3D faces, matching the slides and paper, used wherever the tools draw base-ten pieces. Layout per model type: tall models with the controls beside, wide models with the controls under, grids and arrays square.
+
+## Picture fixes (Tim, 4 Dec)
+- The picture audit is done (3,546 rows; branch picture-audit-all). Fix now, grade by grade, PK4 first. Any picture where you can't tell what the object is counts as misleading. Order: wrong, then misleading, then cosmetic. Every picture must be clearly recognizable, named in the words, and show the math (e.g. objects on a balance for heavier and lighter; no third figure between the choices). Before/after screenshots after each grade. Session: picture audits (session_013pHDnM4DJcYiH5ifWqzeCt), branch picture-fixes.
+- Commas in joined boxes (Tim, 4 Dec): as big as the decimal circles. Each comma is bold, at least 40% of the digit height, on the baseline between digit spaces, on paper, keys and slides.
+
+## Simplify (Tim, 4 Dec; mockups in handoff/simplify/)
+- 1. Today card: home opens on Today + This week, for BOTH the grade-level pathway and the intervention pathway. Pacing is saved for each. The teacher's setup also saves which assessments are included or not: strand, unit, intervention, weekly quiz, CCSS domain assessments. Today/This week then shows only the included ones.
+- 2. Guide: SAY, ASK, LOOK FOR per slide, plus a "More" button. An options menu lets each teacher pin anything else to always show (e.g. Best tools), remembered on the device.
+- 3. Toolbar: 7 big labeled buttons (Back, Next, Pen, Eraser, Show answer, Tools, More). A teacher can pin any extra button from More onto the bar; remembered.
+- 4. Print: "Print today's pack" as one PDF; the parts in it are set once and can be changed right there. "Print this week's pack" uses the same setting.
+- 5. Assessments: a "This week" list by day (only the types the teacher included), plus a full-year assessment calendar page.
+- 6. Lesson part bar: the 5 parts (Warm-up, I Do, We Do, You Do, Exit) plus Homework, Practice and, when there is one, Assessment. Tim chose option B (handoff/simplify/06-part-bar-B-chosen.png): a LESSON track with the 5 parts and a dot per slide ("slide 2 of 4" on the current part), plus separate pills for Homework, Practice and Assessment ("Today", with slide counts) that open their own decks. Slide stays full size.
+- 7. One problem per slide, large and centered, except fluency sets (quick facts) stay together on one slide, each big, in a grid.
+- 8. One look per manipulative everywhere (slides, sheets, assessments, tools): base-ten style A, counters, ten frames, place value counters, number lines, fraction bars. A shared style guide is made first.
+- 9. "I can" under the title and a "Say it" stem strip on every slide, same place and style in every grade; a teacher can hide it from More.
+- 10. Class setup (grade, pacing per pathway, assessments included) is saved on the device, with a "Copy my setup link" to restore it on another device. No logins, no student data.

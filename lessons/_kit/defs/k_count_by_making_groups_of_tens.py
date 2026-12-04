@@ -104,7 +104,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep straws, bands and ten frames on the tables.",
     skip="Protect: make groups of ten, count tens and ones, say the total. Leave Fatima and Hamad and the ★★★ problems until that is secure.",
     exits=["3, 4, 34: groups into tens and reads the total.", "False, 21: checks each group really is ten."],
-    show="Show Omar's sweets. “Count every group. Is each one really ten?” (No: one has 9. 2 groups of ten is wrong; 23 in all.)",
+    show="Show Omar's candies. “Count every group. Is each one really ten?” (No: one has 9. 2 groups of ten is wrong; 23 in all.)",
     stems="“There are ___ tens and ___ ones.” “There are ___ in all.” “Ten ones make one ten.”",
     support="Straws and bands, cubes, ten frames and a tens and ones mat on the tables.",
 )

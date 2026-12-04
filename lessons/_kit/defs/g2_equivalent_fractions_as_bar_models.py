@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>A written multiply or divide rule. Comparing bars of different lengths.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Read every box aloud. Rotate: multiply facts, money, subtract 2-digit numbers, length.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a fraction of a bar: 1/4.</li><li>Eighths in 1 whole: 8.</li><li>Equal parts: the parts are the same size.</li></ul>
-<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, fold paper strips in half and in half again before the lesson (TA pre-teach).</div>""",
+<div class="dnm"><b>Gate:</b> if “equal parts” is not secure, fold paper strips in half and in half again before the lesson (instructional assistant pre-teach).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>equivalent</b> = the same amount</li><li><b>equal parts</b> = parts that are the same size</li><li><b>whole</b> = the whole bar</li></ul>
 <h4>Teacher words</h4><ul><li>“How many equal parts? What fraction is shaded?”</li><li>“Why must the bars be the same length?”</li><li>“Is the same amount shaded? Then they are equivalent.”</li><li>“Split each part into the same number of smaller parts.”</li></ul>
 <h4>Routine</h4><p>Read it, fold or shade it, say the stem, check the end of the shading, write it.</p>""",
