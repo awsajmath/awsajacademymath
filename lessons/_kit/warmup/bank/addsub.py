@@ -84,6 +84,7 @@ def mk(skill, grade, level, prompt, answer, pic='', calc=None, mistakes='', say=
                 say=say, stuck=stuck, calc=calc or {})
     it['teacher'].update(ell=ell, tier2=tier2)
     it['steps'] = steps or []
+    if pic: it['min_h_mm'] = P.min_h_mm(pic)
     return it
 
 
@@ -387,7 +388,7 @@ def bonds(skill, grade, level, rng):
         fact, q, r = f'{w} {MINUS} {y} = {x}', f'{w * m} {MINUS} {y * m}', x * m
     pic, calc = '', dict(x=x, y=y, w=w, m=m, add=add)
     if s:
-        pic = P.blocks_sum([x * m, y * m], '+', s=11) if add else P.blocks(w * m, take=y * m, s=12)
+        pic = P.blocks_sum([x * m, y * m], '+', s=11) if add else P.rods(w, take=y, s=12)
         calc['pic'] = 'total'
     if tens_var:
         calc['tens'] = True
@@ -465,12 +466,11 @@ def estimate(skill, grade, level, rng):
             a, ra = near(rng, 2, 7, 100); b, rb = near(rng, 1, 6, 100)
         if add and ra + rb > (90 if s else 900): continue
         if not add and ra <= rb: continue
-        if s and abs(a - b) < 20: continue
         break
     r = ra + rb if add else ra - rb
     op = '+' if add else '-'
     calc = dict(a=a, b=b, op=op, unit=unit)
-    pic = P.two_arrows(0, 100, 10, [a, b]) if s else ''
+    pic = P.round_pair([a, b]) if s else ''
     if pic: calc['pic'] = 'arrows'
     steps = [S(f'Round {a} to the nearest {unit}.', f'{a} → {ra}'), S(f'Round {b} to the nearest {unit}.', f'{b} → {rb}'),
              S(f'{"Add" if add else "Subtract"} the round numbers.', f'{ra} {sgn(op)} {rb} = {r}'), S(f'The estimate is {r}.', str(r))]
@@ -560,13 +560,16 @@ def decide(skill, grade, level, rng):
         if add and a + b > (50 if s else 99): continue
         if not add and (b >= a - 5): continue
         break
-    if add:
+    if add and s:
+        story = f'{a} {th} and {b} more {th}.'
+    else:
         story = rng.choice([f'{nm} has {a} {th}. {he} gets {b} more.', f'{nm} scores {a} points, then {b} points.'])
+    if add:
         q = 'How many in all?' if 'points' not in story else 'What is the total?'
         r = a + b
         pic = P.bar('?', [(a, str(a)), (b, str(b))]) if s else ''
     else:
-        story = rng.choice([f'{nm} has {a} {th}. {he} gives away {b}.', f'There are {a} {th}. {b} are lost.'])
+        story = f'{a} {th}. {b} are lost.' if s else rng.choice([f'{nm} has {a} {th}. {he} gives away {b}.', f'There are {a} {th}. {b} are lost.'])
         q = 'How many are left?'
         r = a - b
         pic = P.bar(a, [(b, str(b)), (r, '?')]) if s else ''

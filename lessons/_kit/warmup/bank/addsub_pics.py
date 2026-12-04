@@ -65,12 +65,24 @@ def blocks_body(x, n, s=13, add=0, take=0):
         b += _rod(x, y0, s, ROD if i < t else ADD, t - tt <= i < t)
         x += s + 6
     if t + at: x += 8
-    for i in range(o + ao):                                     # cubes in columns of 5, from the bottom
-        cx = x + (i // 5) * (s + 6)
-        cy = y0 + 10 * s - (i % 5 + 1) * (s + 6) + 6
-        b += _cube(cx, cy, s, CUBE if i < o else ADD, o - to <= i < o)
-    if o + ao: x += ((o + ao + 4) // 5) * (s + 6)
+    for k, (n_, col) in enumerate(((o, CUBE), (ao, ADD))):     # cubes in columns of 5, from the bottom; added ones apart
+        if not n_: continue
+        if k and o: x += 6
+        for i in range(n_):
+            cx = x + (i // 5) * (s + 6)
+            cy = y0 + 10 * s - (i % 5 + 1) * (s + 6) + 6
+            b += _cube(cx, cy, s, col, k == 0 and o - to <= i < o)
+        x += ((n_ + 4) // 5) * (s + 6)
     return b, x
+
+
+def rods(n, take=0, s=13):
+    """n tens rods in a row (no flat, even past 10 tens: 15 tens for 150 − 60), the last `take` crossed out."""
+    b, x = '', 4
+    for i in range(n):
+        b += _rod(x, 4, s, ROD, i >= n - take)
+        x += s + 6
+    return svg(x + 2, 10 * s + 8, b)
 
 
 def blocks(n, add=0, take=0, s=13):
@@ -92,23 +104,27 @@ def blocks_sum(nums, op='+', s=12):
 
 
 # ---------------------------------------------------------------- place value counters (hundreds)
-def counters_sum(groups, op='+', take=0, r=26):
-    """Groups of 100 counters (green, labeled 100) with + between; `take` counters crossed out at the end of group 1."""
+def counters_sum(groups, op='+', take=0, r=30):
+    """Groups of 100 counters (green, labeled 100) in rows of up to 3, with + between; `take` counters crossed out at
+    the end of group 1. Compact (about 2:1) so it reads on a homework card."""
     b, x, per = '', 6, 3
     d = 2 * r + 8
+    rows = max((k + per - 1) // per for k in groups)
+    H = 6 + rows * d + 2
     for gi, k in enumerate(groups):
         if gi:
-            b += text(x + 16, 6 + per * d / 2 + 12, op, 40)
-            x += 34
+            b += text(x + 18, H / 2 + 14, op, 44)
+            x += 38
+        cols = min(k, per)
         for i in range(k):
-            cx = x + r + (i // per) * d
-            cy = 6 + r + (i % per) * d
+            cx = x + r + (i % per) * d
+            cy = 6 + r + (i // per) * d
             crossed = gi == 0 and i >= k - take
             b += (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#3f9b3a" stroke="{INK}" stroke-width="2" data-v="100"'
-                  f'{" data-x=\"1\"" if crossed else ""}/>' + text(cx, cy + 7, '100', 19, '#fff'))
+                  + (' data-x="1"' if crossed else '') + '/>' + text(cx, cy + 8, '100', 22, '#fff'))
             if crossed: b += cross(cx - r * .75, cy - r * .75, r * 1.5, r * 1.5)
-        x += ((k + per - 1) // per) * d + 4
-    return svg(x + 4, 6 + per * d + 2, b)
+        x += cols * d + 4
+    return svg(x + 4, H, b)
 
 
 def count_value(s):
@@ -135,60 +151,73 @@ def count_groups(s):
 
 
 # ---------------------------------------------------------------- number line with jumps
-def jump_line(marks, jumps, unknown=None, tick=1, w=480, fs=24, labels=True):
+def jump_line(marks, jumps, unknown=None, tick=1, w=340, fs=28, labels=True):
     """A number line from min(marks) to max(marks): ticks every `tick`, the marks labeled underneath (the unknown one
-    as a box with ?), and jumps [(from, to, label)] as orange arcs above with their labels (label '' = no label).
-    data-mark / data-jump attributes let solve() read it back."""
+    as a box with ?; a label too close to the one before drops to a second row), and jumps [(from, to, label)] as
+    orange arcs above with their labels (label '' = no label). Compact: about 1.7 wide to 1 high."""
     lo, hi = min(marks), max(marks)
-    x0, x1 = 44, w - 44
+    x0, x1 = 40, w - 40
     X = lambda v: x0 + (x1 - x0) * (v - lo) / (hi - lo)
-    hmax = 0
-    for a, c, _ in jumps: hmax = max(hmax, min(70, abs(X(c) - X(a)) * .35 + 26))
-    y = 30 + hmax + (fs + 6)
-    b = f'<line x1="{x0 - 26}" y1="{y}" x2="{x1 + 26}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
+    arc = lambda a, c: min(46, abs(X(c) - X(a)) * .3 + 18)
+    hmax = max([arc(a, c) for a, c, _ in jumps] + [0])
+    y = 12 + hmax + (fs + 4)
+    b = f'<line x1="{x0 - 26}" y1="{y}" x2="{x1 + 26}" y2="{y}" stroke="{INK}" stroke-width="3.4"/>'
     nt = (hi - lo) // tick
     for i in range(nt + 1):
         v = lo + i * tick
         big = v in marks
-        b += f'<line x1="{X(v):.1f}" y1="{y - (13 if big else 8)}" x2="{X(v):.1f}" y2="{y + (13 if big else 8)}" stroke="{INK}" stroke-width="{2.6 if big else 1.6}"/>'
-    for v in marks:
+        b += f'<line x1="{X(v):.1f}" y1="{y - (14 if big else 9)}" x2="{X(v):.1f}" y2="{y + (14 if big else 9)}" stroke="{INK}" stroke-width="{3 if big else 1.8}"/>'
+    last_x, row, bottom = -1e9, 0, y
+    for v in sorted(marks):
+        lw = fs * .62 * max(2, len(f'{v:,}')) + (16 if v == unknown else 4)
+        row = 1 if X(v) - lw / 2 < last_x + 6 and row == 0 else 0
+        ty = y + 18 + row * (fs * 1.6)
+        if row: b += f'<line x1="{X(v):.1f}" y1="{y + 14}" x2="{X(v):.1f}" y2="{ty - 2:.1f}" stroke="#888" stroke-width="1.5"/>'
         if v == unknown:
-            bw = fs * .62 * max(2, len(str(v))) + 16
-            b += (f'<rect x="{X(v) - bw / 2:.1f}" y="{y + 18}" width="{bw:.1f}" height="{fs * 1.5:.1f}" rx="5" fill="#fff" stroke="{BLUE}" stroke-width="2.4" data-mark="?"/>'
-                  + text(X(v), y + 18 + fs * 1.1, '?', fs, BLUE))
+            b += (f'<rect x="{X(v) - lw / 2:.1f}" y="{ty:.1f}" width="{lw:.1f}" height="{fs * 1.4:.1f}" rx="5" fill="#fff" stroke="{BLUE}" stroke-width="2.6" data-mark="?"/>'
+                  + text(X(v), ty + fs * 1.08, '?', fs, BLUE))
+            bottom = max(bottom, ty + fs * 1.4)
         elif labels:
-            b += text(X(v), y + 20 + fs, f'{v:,}', fs).replace('<text ', f'<text data-mark="{v}" ', 1)
+            b += text(X(v), ty + fs * .95, f'{v:,}', fs).replace('<text ', f'<text data-mark="{v}" ', 1)
+            bottom = max(bottom, ty + fs * 1.2)
+        last_x = X(v) + lw / 2
     for a, c, lab in jumps:
         xa, xc = X(a), X(c)
-        hg = min(70, abs(xc - xa) * .35 + 26)
+        hg = arc(a, c)
         mid = (xa + xc) / 2
         sg = 1 if c > a else -1
-        b += (f'<path d="M{xa:.1f},{y - 5} Q{mid:.1f},{y - hg * 1.9:.1f} {xc:.1f},{y - 5}" fill="none" stroke="{ORANGE}" stroke-width="3.4" data-jump="{a},{c}"/>'
+        b += (f'<path d="M{xa:.1f},{y - 5} Q{mid:.1f},{y - hg * 1.9:.1f} {xc:.1f},{y - 5}" fill="none" stroke="{ORANGE}" stroke-width="3.6" data-jump="{a},{c}"/>'
               f'<polygon points="{xc:.1f},{y - 3} {xc - sg * 13:.1f},{y - 14} {xc - sg * 2:.1f},{y - 18}" fill="{ORANGE}"/>')
         if lab: b += text(mid, y - hg - 6, lab, fs, ORANGE)
-    return svg(w, y + 26 + fs * 1.6, b)
+    return svg(w, bottom + 6, b)
 
 
-def two_arrows(lo, hi, step, vals, w=480, fs=20):
-    """A number line lo..hi (a tick every step, every tick labeled) with an orange arrow down to each value in vals,
-    the value written above its arrow: where each number sits, for estimating."""
-    x0, x1 = 30, w - 30
-    X = lambda v: x0 + (x1 - x0) * (v - lo) / (hi - lo)
-    y = fs + 64
-    b = f'<line x1="{x0 - 12}" y1="{y}" x2="{x1 + 12}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
-    for v in range(lo, hi + 1, step):
-        b += (f'<line x1="{X(v):.1f}" y1="{y - 10}" x2="{X(v):.1f}" y2="{y + 10}" stroke="{INK}" stroke-width="2.2"/>'
-              + text(X(v), y + 18 + fs, f'{v:,}', fs, bold=False))
-    for v in vals:
+def round_pair(vals, unit=10, w=300, fs=26):
+    """One short number line per value, from the ten (or hundred) below to the one above, an orange arrow down to the
+    value: which is it closer to? Stacked, so the drawing stays about 1.4 wide to 1 high."""
+    x0, x1 = 40, w - 40
+    rowh = fs * 2 + 52
+    b = ''
+    for k, v in enumerate(vals):
+        lo = v // unit * unit; hi = lo + unit
+        X = lambda q: x0 + (x1 - x0) * (q - lo) / unit
+        y = k * rowh + fs + 34
+        b += f'<line x1="{x0 - 14}" y1="{y}" x2="{x1 + 14}" y2="{y}" stroke="{INK}" stroke-width="3"/>'
+        for i in range(11):
+            q = lo + i * unit // 10
+            big = i in (0, 5, 10)
+            b += f'<line x1="{X(q):.1f}" y1="{y - (13 if big else 7)}" x2="{X(q):.1f}" y2="{y + (13 if big else 7)}" stroke="{INK}" stroke-width="{2.8 if i in (0, 10) else 1.6}"/>'
+        for q in (lo, hi):
+            b += text(X(q), y + 16 + fs, f'{q:,}', fs).replace('<text ', f'<text data-end="{q}" ', 1)
         xv = X(v)
-        b += (text(xv, fs + 6, f'{v:,}', fs + 4, ORANGE).replace('<text ', f'<text data-val="{v}" ', 1)
-              + f'<line x1="{xv:.1f}" y1="{fs + 14}" x2="{xv:.1f}" y2="{y - 14}" stroke="{ORANGE}" stroke-width="3"/>'
-              f'<polygon points="{xv - 7:.1f},{y - 22} {xv + 7:.1f},{y - 22} {xv:.1f},{y - 7}" fill="{ORANGE}"/>')
-    return svg(w, y + 26 + fs, b)
+        b += (text(xv, y - 30, f'{v:,}', fs, ORANGE).replace('<text ', f'<text data-val="{v}" ', 1)
+              + f'<line x1="{xv:.1f}" y1="{y - 26}" x2="{xv:.1f}" y2="{y - 14}" stroke="{ORANGE}" stroke-width="3"/>'
+              f'<polygon points="{xv - 7:.1f},{y - 16} {xv + 7:.1f},{y - 16} {xv:.1f},{y - 4}" fill="{ORANGE}"/>')
+    return svg(w, len(vals) * rowh, b)
 
 
 # ---------------------------------------------------------------- bar model
-def bar(whole, parts, w=440, h=54, fs=26):
+def bar(whole, parts, w=300, h=58, fs=28):
     """A bar model: the whole bar on top, the parts below sized by value. A part or whole given as '?' is unknown;
     parts are (value, label) pairs so an unknown part still gets its true size."""
     W = w - 12
@@ -209,20 +238,21 @@ def bar(whole, parts, w=440, h=54, fs=26):
 
 # ---------------------------------------------------------------- function machine
 def machine(inp, op, out, fs=30):
-    """[in] -> [machine: op] -> [out]; the unknown one is '?'."""
-    def box(x, v, unknown):
-        bw = 112
-        return (f'<rect x="{x}" y="34" width="{bw}" height="58" rx="8" fill="#fff" stroke="{BLUE if unknown else INK}" stroke-width="{3 if unknown else 2.4}"/>'
-                + text(x + bw / 2, 34 + 29 + fs * .36, v, fs, BLUE if unknown else INK))
-    def arrow(x1, x2):
-        return (f'<line x1="{x1}" y1="63" x2="{x2 - 12}" y2="63" stroke="{INK}" stroke-width="3.5"/>'
-                f'<polygon points="{x2},63 {x2 - 16},54 {x2 - 16},72" fill="{INK}"/>')
-    b = box(6, inp, inp == '?') + arrow(122, 168)
-    b += (f'<rect x="172" y="10" width="140" height="106" rx="14" fill="#fde08a" stroke="{INK}" stroke-width="3" data-op="{op}"/>'
-          f'<circle cx="196" cy="28" r="6" fill="{INK}"/><circle cx="288" cy="28" r="6" fill="{INK}"/>'
-          + text(242, 63 + fs * .36 + 4, op, fs + 2))
-    b += arrow(316, 362) + box(366, out, out == '?')
-    return svg(484, 126, b)
+    """in box (top left) -> machine (middle, showing op) -> out box (bottom right); the unknown one is '?'.
+    Laid out on a diagonal so it is about 1.6 wide to 1 high."""
+    def box(x, y, v, unknown):
+        return (f'<rect x="{x}" y="{y}" width="112" height="56" rx="8" fill="#fff" stroke="{BLUE if unknown else INK}" stroke-width="{3 if unknown else 2.4}"/>'
+                + text(x + 56, y + 28 + fs * .36, v, fs, BLUE if unknown else INK))
+    b = box(6, 6, inp, inp == '?')
+    b += (f'<polyline points="62,62 62,113 110,113" fill="none" stroke="{INK}" stroke-width="3.5"/>'
+          f'<polygon points="126,113 110,105 110,121" fill="{INK}"/>')
+    b += (f'<rect x="126" y="70" width="140" height="88" rx="14" fill="#fde08a" stroke="{INK}" stroke-width="3" data-op="{op}"/>'
+          f'<circle cx="144" cy="84" r="5" fill="{INK}"/><circle cx="248" cy="84" r="5" fill="{INK}"/>'
+          + text(196, 114 + fs * .36 + 4, op, fs + 2))
+    b += (f'<polyline points="266,113 306,113 306,156" fill="none" stroke="{INK}" stroke-width="3.5"/>'
+          f'<polygon points="306,172 298,156 314,156" fill="{INK}"/>')
+    b += box(250, 172, out, out == '?')
+    return svg(368, 234, b)
 
 
 # ---------------------------------------------------------------- hundred grid
@@ -244,16 +274,16 @@ def count_squares(s):
 
 # ---------------------------------------------------------------- ten frames (review: PK, K, G1)
 def frames(a, b=0, crossed=0, cell=34):
-    """One or two ten frames (two when a + b > 10): a red counters, then b yellow; the last `crossed` red ones crossed
+    """One or two ten frames (two, one under the other, when a + b > 10): a red counters, then b yellow; the last `crossed` red ones crossed
     out (take away). Each counter has data-v="1" (and data-x="1" when crossed)."""
     n = a + b
     nf = 2 if n > 10 else 1
     body = ''
     for f in range(nf):
-        x0 = 4 + f * (5 * cell + 18)
+        y0 = 4 + f * (2 * cell + 16)                          # a second frame goes under the first
         for i in range(10):
             c, r_ = i % 5, i // 5
-            x, y = x0 + c * cell, 4 + r_ * cell
+            x, y = 4 + c * cell, y0 + r_ * cell
             body += f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" fill="#fff" stroke="{INK}" stroke-width="2"/>'
             k = f * 10 + i
             if k < n:
@@ -265,9 +295,24 @@ def frames(a, b=0, crossed=0, cell=34):
                     d = cell * .3
                     body += (f'<line x1="{cx - d}" y1="{cy - d}" x2="{cx + d}" y2="{cy + d}" stroke="#111" stroke-width="3"/>'
                              f'<line x1="{cx - d}" y1="{cy + d}" x2="{cx + d}" y2="{cy - d}" stroke="#111" stroke-width="3"/>')
-    return svg(8 + nf * 5 * cell + (nf - 1) * 18, 8 + 2 * cell, body)
+    return svg(8 + 5 * cell, 8 + nf * 2 * cell + (nf - 1) * 16, body)
 
 
 def count_colors(s):
     """(red, yellow) counters in a frames() picture, crossed ones included."""
     return (len(re.findall(r'fill="#d62828"[^>]*data-v="1"', s)), len(re.findall(r'fill="#f2c300"[^>]*data-v="1"', s)))
+
+
+def min_h_mm(s):
+    """The smallest print height (mm) at which the picture still reads: labels at least 3.5 mm, base 10 cubes and
+    grid squares at least 2.5 mm, ten frame cells at least 6 mm; never under 15 mm."""
+    m = re.search(r'viewBox="[-0-9.]+ [-0-9.]+ [0-9.]+ ([0-9.]+)"', s)
+    H = float(m.group(1)) if m else 100.0
+    need = [15.0]
+    fs = [float(x) for x in re.findall(r'font-size="([0-9.]+)"', s)]
+    if fs: need.append(3.5 * H / min(fs))
+    cubes = [float(w) for w in re.findall(r'<rect\b[^>]*\swidth="([0-9.]+)"[^>]*data-v="1"', s)]
+    if cubes: need.append(2.5 * H / min(cubes))
+    sq = re.findall(r'<rect\b[^>]*\swidth="([0-9.]+)"[^>]*data-sq=', s)
+    if sq: need.append(2.5 * H / float(sq[0]))
+    return int(-(-max(need) // 1))
