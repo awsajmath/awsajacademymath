@@ -16,7 +16,7 @@
    "ask": "How many sides does a hexagon have?",
    "look_for": {
     "right": "1: 6 sides · 2: 20 · 3: 346 · 4: 73",
-    "mistake": "Counting a side twice."
+    "mistake": "Says 7 sides: counts the first side twice."
    }
   },
   {
@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "A small unit gives a big number; a big unit gives a small number.",
-   "ask": "How many inches make 1 foot?",
+   "ask": "How long is the pencil in inches and in centimeters?",
    "look_for": {
-    "right": "12 inches",
-    "mistake": "Thinking the object got longer."
+    "right": "4 inches and about 10 cm. Centimeters give the bigger number.",
+    "mistake": "Thinks the pencil is longer in cm because 10 is more than 4."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many big cubes long is the straw?",
    "look_for": {
     "right": "10 small cubes · 5 big cubes",
-    "mistake": "Counting one big cube twice."
+    "mistake": "Says 6 big cubes: counts one big cube twice."
    }
   },
   {
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "3 feet is the same as 1 yard.",
+   "say": "Change 1 yard into feet, then compare.",
    "ask": "Which length is longer?",
    "look_for": {
     "right": "the same (3 feet = 1 yard)",

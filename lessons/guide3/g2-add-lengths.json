@@ -49,10 +49,10 @@
   {
    "n": 6,
    "say": "Same unit means we add; different units means we convert first.",
-   "ask": "How many cm is 20 mm?",
+   "ask": "What is the total of 45 cm and 63 cm?",
    "look_for": {
-    "right": "2 cm",
-    "mistake": "Adding 20 mm + 10 cm to get 30."
+    "right": "108 cm. The units are the same, so I add.",
+    "mistake": "Writes 18 cm: 4 tens + 6 tens is 10 tens, but drops the hundred."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is the total length?",
    "look_for": {
     "right": "52 cm (23 + 17 = 40, 40 + 12 = 52)",
-    "mistake": "Adding left to right and making a mistake."
+    "mistake": "Writes 42 cm: gets 23 + 17 = 30, missing the exchange."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "Is 20 mm + 10 cm = 30 cm true?",
    "look_for": {
     "right": "False. True.",
-    "mistake": "Saying the first one is true."
+    "mistake": "Says the first is true: adds 20 + 10 without changing mm to cm."
    }
   },
   {

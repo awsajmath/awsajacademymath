@@ -97,7 +97,7 @@
    "ask": "How many sixths are the same as 2 thirds?",
    "look_for": {
     "right": "2/3 = 4/6",
-    "mistake": "Writing 2 sixths."
+    "mistake": "Writes 2/6: keeps the 2 and does not count the shaded sixths."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What fraction is the same as 1 fourth?",
    "look_for": {
     "right": "2/8",
-    "mistake": "Writing 1 eighth."
+    "mistake": "Writes 1/8: keeps the 1 and does not count the shaded eighths."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What fraction is shaded?",
    "look_for": {
     "right": "3/6",
-    "mistake": "Writing 2 sixths."
+    "mistake": "Writes 2/6: copies the 2 from 1/2."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What fraction is the same amount?",
    "look_for": {
     "right": "4/10",
-    "mistake": "Writing 2 tenths."
+    "mistake": "Writes 2/10: copies the 2 from 2/5."
    }
   },
   {
