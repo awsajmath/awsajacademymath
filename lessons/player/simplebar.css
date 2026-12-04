@@ -60,3 +60,17 @@ html.aplus #sbar{--sb-bg:var(--c-panel,#fff);--sb-fg:var(--c-ink,#1b1b1f);--sb-b
    Settings are all in More (No writing access comes back up here when a teacher pins it) */
 html.sb.aplus #aphdr #apHdrAns, html.sb.aplus #aphdr #apHdrXp, html.sb.aplus #aphdr #apHdrFs, html.sb.aplus #aphdr #apLesson, html.sb.aplus #aphdr #apSetB{display:none!important}
 html.sb.aplus:not(.sb-pin-np) #aphdr #apNp{display:none!important}
+/* Slides | PDF (Tim, 5 Dec): a two-way switch, always on the bar */
+#sbar .sb-seg{display:inline-flex;align-items:stretch;height:52px;border:2px solid var(--sb-line);border-radius:12px;overflow:hidden;flex:none}
+#sbar .sb-seg button{display:inline-flex;align-items:center;gap:6px;padding:0 14px;border:0;background:var(--sb-btn);color:inherit;font:inherit;cursor:pointer}
+#sbar .sb-seg button + button{border-left:2px solid var(--sb-line)}
+#sbar .sb-seg button .lu{width:22px;height:22px}
+#sbar .sb-seg button.on{background:#FFC400;color:#1b1b1f}
+#sbar .sb-seg button:disabled{opacity:.38;cursor:default}
+#sbar.tight .sb-seg button{padding:0 10px}
+#sbar.tighter .sb-b[data-sb=fs] .sb-w, #sbar.tighter .sb-seg .lu{display:none}
+/* a tab opened by Full screen: one tap goes full screen */
+#sbFsGo{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:0;background:rgba(10,20,40,.78);color:#fff;font:600 20px Lexend,'Segoe UI',sans-serif;cursor:pointer}
+#sbFsGo .lu{width:72px;height:72px}
+#sbFsGo b{font-size:40px}
+#sbFsGo small{font-size:18px;opacity:.85}

@@ -397,13 +397,27 @@
   popHead.innerHTML = `<span class="ypt"></span><span class="ypn"><button class="ypp" title="Previous problem (↑ or ←)">${LUW('chevron-left', 'Back')}</button><button class="ypf" title="Next problem (↓ or →)"><span class="luw">Next</span>${LU('chevron-right')}</button><button class="ypx" title="Close (Esc)">${LUW('x', 'Close')}</button></span>`;
   ink.before(popEl); ink.after(popHead);
   const popTpl = () => [...slides[cur].querySelectorAll('template.ypop')];
+  // what the big view shows: the You Do templates, or (Tim, 5 Dec) the problem boxes of any slide with several problems
+  // (warm-up, check, exit, answers): a tap on a box shows it big
+  const popList = () => { const ts = popTpl(); return ts.length ? ts : probs(); };
   function openPop(n) {
-    const ts = popTpl(); if (!ts.length || mode !== 'slides') return false;
+    const ts = popList(); if (!ts.length || mode !== 'slides') return false;
     pop = Math.max(0, Math.min(ts.length - 1, n));
     const body = popEl.querySelector('.ypi');
-    body.replaceChildren(ts[pop].content.cloneNode(true));
+    const it = ts[pop];
+    if (it.tagName === 'TEMPLATE') { popEl.classList.remove('ypcell'); body.replaceChildren(it.content.cloneNode(true)); }
+    else {
+      // a copy of the box inside a copy of its grid (the slide's styles are written for "grid > box"), at its own size
+      popEl.classList.add('ypcell');
+      const grid = document.createElement(it.parentElement.tagName); grid.className = it.parentElement.className; grid.classList.add('ypgrid');
+      const c = it.cloneNode(true); c.classList.remove('picked'); c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(x => x.removeAttribute('id'));
+      c.style.width = it.offsetWidth + 'px'; c.style.height = it.offsetHeight + 'px'; c.style.margin = '0';
+      grid.style.cssText = `display:block;width:${it.offsetWidth}px;margin:0;padding:0`; grid.appendChild(c);
+      body.replaceChildren(grid);
+    }
     fitSvgs(body);
-    popHead.querySelector('.ypt').textContent = `You Do ${pop + 1} of ${ts.length}`;
+    const sec = secOf(cur), name = it.tagName === 'TEMPLATE' ? 'You Do' : (sec === 'Check' ? 'Check' : sec);
+    popHead.querySelector('.ypt').textContent = `${name} ${pop + 1} of ${ts.length}`;
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); body.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', fitPop, { once: true }); });
     if (pick !== pop) setPick(pop);
@@ -417,11 +431,18 @@
   }
   function fitPop() {                       // shrink a tall problem so all of it shows
     const box = popEl.querySelector('.ypb'), body = popEl.querySelector('.ypi');
-    body.style.transform = ''; const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
+    body.style.transform = '';
+    if (popEl.classList.contains('ypcell')) {   // a box from the slide: as big as the view allows, centered
+      const g = body.firstElementChild; if (!g) return;
+      const k = Math.min(2.6, (box.clientWidth - 40) / g.offsetWidth, (box.clientHeight - 24) / g.offsetHeight);
+      body.style.transform = `translate(${Math.max(0, (box.clientWidth - g.offsetWidth * k) / 2)}px, ${Math.max(0, (box.clientHeight - g.offsetHeight * k) / 2)}px) scale(${k})`;
+      return;
+    }
+    const k = Math.min(1, (box.clientHeight - 12) / body.scrollHeight);
     if (k < 1) body.style.transform = `scale(${k})`;
   }
   // cycle through the You Do problems without closing: after the last comes the first again
-  function stepPop(d) { const n = popTpl().length; if (n) setPick((pop + d + n) % n); }
+  function stepPop(d) { const n = popList().length; if (n) setPick((pop + d + n) % n); }
   popHead.querySelector('.ypx').onclick = () => closePop();
   popHead.querySelector('.ypp').onclick = () => stepPop(-1);
   popHead.querySelector('.ypf').onclick = () => stepPop(1);
@@ -611,10 +632,10 @@
   }));
   slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', () => {
     if (tool !== 'point' || si !== cur) return;
-    setPick(k); if (el.matches('.ylist:not(.ans) > li')) openPop(k);
+    setPick(k); openPop(k);          // Tim, 5 Dec: a tap on any problem shows it big (You Do, warm-up, check, exit, answers)
   })));
   $('pkUp').onclick = () => stepProblem(-1); $('pkDn').onclick = () => stepProblem(1);
-  $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for the You Do problems. Go to the You Do slide first.'); };
+  $('pkBig').onclick = () => { if (pop >= 0) return closePop(); if (!openPop(pick >= 0 ? pick : 0)) toast('The big view is for a slide with several problems: tap a problem there.'); };
   $('ansBtn').onclick = () => {
     const a = slides[cur].querySelector('.answer'); if (!a) return;
     a.hidden = !a.hidden; $('ansBtn').innerHTML = a.hidden ? LUW('eye', 'Answer') : LUW('eye-off', 'Hide');
@@ -2108,7 +2129,7 @@
     else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
-    else if (e.key === 'Enter' && mode === 'slides' && popTpl().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
+    else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a' && mode === 'slides') $('ansBtn').click();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if (e.key === 'z' && (e.ctrlKey || e.metaKey)) $('undo').click();

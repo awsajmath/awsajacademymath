@@ -223,6 +223,8 @@ body.guideopen.sheetmode:not(.gpos-top):not(.gpos-bottom) #sheet{right:calc(min(
 #ydhead .ypn{display:flex;gap:12px}
 #ydhead .ypp,#ydhead .ypf{font:700 30px Lexend,Andika,sans-serif;background:#FFC400;color:#111;border:0;border-radius:14px;height:60px;padding:0 22px;cursor:pointer}
 #ydpop .ypi{position:relative;display:flow-root;padding-bottom:12px;transform-origin:top center}
+#ydpop.ypcell .ypi{transform-origin:0 0;padding:0;display:block}
+#ydpop.ypcell .ypgrid > *{position:relative}
 #ydpop .ypb{position:relative;margin-top:78px;height:calc(100% - 78px);overflow:hidden}
 #ydpop .badge.pb{position:absolute;left:28px;top:28px;background:#C0392B;width:70px;height:70px;font-size:36px}
 #ydpop .prompt{font-size:54px;margin:34px 110px 0}

@@ -26,8 +26,9 @@ async function lesson(b, slug, layout) {
     const old = document.querySelector(document.documentElement.classList.contains('aplus') ? '#apbar' : '#bar');
     return { bs, oldVis: old ? getComputedStyle(old).visibility : 'none', sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth };
   });
-  ok(geo.bs.length === 7, `${tag}: 7 buttons on the bar (${geo.bs.length})`);
-  ['Back', 'Next', 'Pen', 'Eraser', 'Show answer', 'Tools', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
+  ok(geo.bs.length === 8, `${tag}: 8 buttons on the bar (${geo.bs.length})`);
+  ok(await p.$$eval('#sbar #sbView [data-v]', x => x.map(b => b.textContent.trim()).join()) === 'Slides,PDF', `${tag}: the Slides | PDF switch is on the bar`);
+  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Show answer', 'Tools', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
   ok(geo.bs.every(x => x.h >= 48 && x.l >= 0 && x.r <= 1366), `${tag}: big (48 px+) and inside 1366 px`);
   ok(geo.bs.every((x, i) => i === 0 || x.l >= geo.bs[i - 1].r - 0.5), `${tag}: no two buttons overlap`);
   ok(geo.oldVis === 'hidden', `${tag}: the old bar is hidden (${geo.oldVis})`);
@@ -85,7 +86,7 @@ async function lesson(b, slug, layout) {
   ok(menu.groups.join() === 'Writing,Lesson,Other', `${tag}: groups Writing, Lesson, Other (${menu.groups})`);
   ok(menu.inView, `${tag}: the More menu fits the screen`);
   ok(menu.items.length >= 14, `${tag}: at least 14 More items ready (${menu.items.length})`);
-  const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems', 'ican', 'sayit']);   // these open dialogs or change the view: checked by click only
+  const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems', 'ican', 'sayit']);   // (Full screen, Slides and PDF are on the bar now)   // these open dialogs or change the view: checked by click only
   for (const id of menu.items) {
     if (SKIP.has(id)) continue;
     await p.evaluate(() => window.__hit.clear());
@@ -95,11 +96,34 @@ async function lesson(b, slug, layout) {
     ok(await p.$eval('#sbMore', e => e.hidden), `${tag}: More closes after ${id}`);
     await p.keyboard.press('Escape'); await p.waitForTimeout(100);
   }
-  // Student sheet and back
-  await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sheet]'); await p.waitForTimeout(1200);
-  ok(await p.evaluate(() => window.AwsajPlayer.nav.mode()) === 'sheet', `${tag}: More > Student sheet`);
-  await p.click('#sbMoreBtn'); await p.click('#sbMore [data-sb=sheet]'); await p.waitForTimeout(600);
-  ok(await p.evaluate(() => window.AwsajPlayer.nav.mode()) === 'slides', `${tag}: More > Back to slides`);
+  // a tap on a problem of a slide with several problems shows it big (Tim, 5 Dec)
+  await p.evaluate(() => { const P = window.AwsajPlayer, i = P.slides.findIndex(s => s.querySelectorAll('.wcell, .acell, .ccell, .ecell, .ylist > li').length > 1); if (i >= 0) P.nav.go(i); });
+  await p.waitForTimeout(600);
+  if (await p.evaluate(() => window.AwsajPlayer.probs().length > 1)) {
+    const box = await p.evaluate(() => { const c = window.AwsajPlayer.probs()[1].getBoundingClientRect(); return [c.left + c.width / 2, c.top + c.height / 2]; });
+    await p.mouse.click(box[0], box[1]); await p.waitForTimeout(600);
+    const big = await p.evaluate(() => { const e = document.getElementById('ydpop'); const r = e && e.getBoundingClientRect(); return { open: window.AwsajPlayer.popOpen(), w: r ? r.width : 0, title: (document.querySelector('#ydhead .ypt') || {}).textContent }; });
+    ok(big.open && big.w > 500 && /2 of/.test(big.title), `${tag}: a tap on problem 2 shows it big (${JSON.stringify(big)})`);
+    await p.keyboard.press('Escape'); await p.waitForTimeout(200);
+    ok(!(await p.evaluate(() => window.AwsajPlayer.popOpen())), `${tag}: Esc closes the big view`);
+  } else ok(false, `${tag}: a slide with several problems in the first slides`);
+  // Slides | PDF (Tim, 5 Dec): the sheet's pages in the player, no new tab; the switch shows which is on
+  const tabs0 = p.context().pages().length;
+  await p.click('#sbView [data-v=pdf]'); await p.waitForTimeout(1500);
+  ok(await p.evaluate(() => window.AwsajPlayer.nav.mode()) === 'sheet' && p.context().pages().length === tabs0, `${tag}: PDF -> the sheet in the player (no new tab)`);
+  ok(await p.$eval('#sbView [data-v=pdf]', e => e.classList.contains('on')) && await p.evaluate(() => { const s = document.getElementById('sheet'); return !!s && s.getClientRects().length > 0 && s.querySelectorAll('.spage, .page, canvas').length > 0; }), `${tag}: the PDF pages show in the stage`);
+  ok(await p.$('#sbView') !== null && await p.$eval('#sbar [data-sb=fs]', e => !!e.offsetParent), `${tag}: the switch and Full screen stay on the bar in the PDF view`);
+  await p.click('#sbView [data-v=slides]'); await p.waitForTimeout(600);
+  ok(await p.evaluate(() => window.AwsajPlayer.nav.mode()) === 'slides', `${tag}: Slides -> back to the slides`);
+  ok(!(await p.$('#sbMore [data-sb=sheet]')) && !(await p.$('#sbMore [data-sb=fs]')) && !(await p.$('#sbMore [data-sb=pdf]')), `${tag}: Full screen, Slides and PDF are not in More`);
+  // Full screen: the lesson in a NEW tab, which asks for one tap to go full screen
+  await p.evaluate(() => { window.__opened = []; window.open = (u, t) => { window.__opened.push([u, t]); return null; }; });
+  await p.click('#sbar [data-sb=fs]');
+  const op = await p.evaluate(() => window.__opened);
+  ok(op.length === 1 && op[0][1] === '_blank', `${tag}: Full screen opens a new tab (${JSON.stringify(op)})`);
+  const nt = await p.context().newPage(); await nt.goto(op[0] ? op[0][0] : 'about:blank'); await nt.waitForTimeout(2500);
+  ok(/[?&]fs=1/.test(nt.url()) && await nt.$('#sbFsGo') !== null, `${tag}: Full screen opens the lesson in a new tab (${nt.url().split('/').slice(-2).join('/')})`);
+  await nt.close();
   // Escape closes the menu
   await p.click('#sbMoreBtn'); await p.keyboard.press('Escape'); await p.waitForTimeout(150);
   ok(await p.$eval('#sbMore', e => e.hidden), `${tag}: Esc closes More`);
@@ -117,7 +141,7 @@ async function lesson(b, slug, layout) {
   await p.click('#sbar [data-sb=hl]'); await p.waitForTimeout(200);
   ok(await tool() === 'hl', `${tag}: pinned Highlight works`);
   await p.click('#sbMoreBtn'); await p.click('#sbReset'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
-  ok(await p.$$eval('#sbar .sb-b.pinned', x => x.length) === 0 && await p.$$eval('#sbar .sb-in > .sb-b', x => x.length) === 7, `${tag}: Reset -> the 7 again`);
+  ok(await p.$$eval('#sbar .sb-b.pinned', x => x.length) === 0 && await p.$$eval('#sbar .sb-in > .sb-b', x => x.length) === 8, `${tag}: Reset -> the 8 again`);
   ok(!errs.length, `${tag}: no page errors (${errs.slice(0, 2).join(' | ')})`);
   await ctx.close();
 }
