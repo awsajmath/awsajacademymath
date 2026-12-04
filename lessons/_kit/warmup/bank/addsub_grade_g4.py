@@ -84,7 +84,7 @@ def sgn(op): return '+' if op == '+' else MINUS
 
 def spoken(p):
     out = p
-    for a, b in ((f' {MINUS} ', ' minus '), (' + ', ' plus '), (' = ?', ' equals what?'), (' =', ' equals'), (MINUS, 'negative '), (NBSP, ' ')):
+    for a, b in ((NBSP, ' '), (f' {MINUS} ', ' minus '), (' + ', ' plus '), (' = ?', ' equals what?'), (' =', ' equals'), (MINUS, 'negative ')):
         out = out.replace(a, b)
     return out
 
@@ -444,7 +444,7 @@ def g_multistep(grade, level, rng):
     if v < .35:
         T = rng.randint(150, 400); a, b = rng.randint(31, 99), rng.randint(31, 99)
         while T - a - b < 10: T += 50
-        return mk('g4multistep', grade, level, f'A book has {T} pages. {nm} reads {a} pages on Monday and {b} pages on Tuesday. How many pages are left?',
+        return mk('g4multistep', grade, level, f'A book has {T} pages. {nm} reads {a} pages on Monday and {b} on Tuesday. How many are left?',
                   dg(T - a - b), '', dict(g4='left', T=T, parts=[a, b]),
                   mistakes=f'{T - a}: did only 1 step. {T + a + b}: added everything.', steps=[S('Pages read.', f'{a} + {b} = {a + b}'), S('Pages left.', f'{T} {MINUS} {a + b} = {T - a - b}')], **common)
     if v < .7:
@@ -454,7 +454,7 @@ def g_multistep(grade, level, rng):
                   dict(g4='twodiff', T=T, x=x), mistakes=f'{f(y)}: found the other number but not the difference.',
                   steps=[S('The other number.', f'{f(T)} {MINUS} {f(x)} = {f(y)}'), S('The difference.', f'{f(y)} {MINUS} {f(x)} = {f(y - x)}')], **common)
     a, b = rng.randint(25, 80), rng.randint(5, 20)
-    return mk('g4multistep', grade, level, f'{nm} runs {a} laps on Monday. On Tuesday, {nm} runs {b} more laps than on Monday. How many laps altogether?', dg(2 * a + b), '',
+    return mk('g4multistep', grade, level, f'{nm} runs {a} laps on Monday and {b} more than that on Tuesday. How many laps altogether?', dg(2 * a + b), '',
               dict(g4='more', a=a, b=b), mistakes=f'{a + b}: found only Tuesday.',
               steps=[S('Tuesday.', f'{a} + {b} = {a + b}'), S('Altogether.', f'{a} + {a + b} = {2 * a + b}')], **common)
 

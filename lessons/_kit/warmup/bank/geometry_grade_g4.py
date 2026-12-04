@@ -79,6 +79,12 @@ RULES = [('3d shape', 'solids4'), ('additive', 'angadd'), ('around a point', 'an
          ('degrees', 'degrees'), ('lines of symmetry', 'symline')]
 
 
+def an(w, cap=False):
+    """'a' or 'an' before a word (an octagon, an equilateral triangle)."""
+    a = 'an' if str(w)[:1].lower() in 'aeiou' else 'a'
+    return f'{a.capitalize() if cap else a} {w}'
+
+
 def skill_of(title, grade):
     t = title.lower()
     for k, v in RULES:
@@ -928,8 +934,8 @@ def regpoly4(grade, level, rng):
         n = rng.choice([4, 5, 6, 8])
         nm = {4: 'quadrilateral', 5: 'pentagon', 6: 'hexagon', 8: 'octagon'}[n]
         case = rng.choice(['sides', 'angles', 'both', 'none'])
-        txt = {'sides': f'A {nm} has {n} equal sides. Its angles are not all equal.', 'angles': f'A {nm} has {n} equal angles. Its sides are not all equal.',
-               'both': f'A {nm} has {n} equal sides and {n} equal angles.', 'none': f'A {nm} has no equal sides.'}[case]
+        txt = {'sides': f'{an(nm, True)} has {n} equal sides. Its angles are not all equal.', 'angles': f'{an(nm, True)} has {n} equal angles. Its sides are not all equal.',
+               'both': f'{an(nm, True)} has {n} equal sides and {n} equal angles.', 'none': f'{an(nm, True)} has no equal sides.'}[case]
         want = 'regular' if case == 'both' else 'irregular'
         opts = ['regular', 'irregular']
         return mk('regpoly4', grade, level, txt + ' Is it regular or irregular?', choice(opts, opts.index(want)),
@@ -944,13 +950,13 @@ def regpoly4(grade, level, rng):
     n = rng.choice([3, 4, 5, 6, 8])
     nm = {3: 'equilateral triangle', 4: 'square', 5: 'regular pentagon', 6: 'regular hexagon', 8: 'regular octagon'}[n]
     side = rng.randint(3, 12)
-    return mk('regpoly4', grade, level, f'A {nm} has sides of {side} cm. Find the perimeter.', digits(n * side, 'cm'),
+    return mk('regpoly4', grade, level, f'{an(nm, True)} has sides of {side} cm. Find the perimeter.', digits(n * side, 'cm'),
               mistakes=f'{side * (n - 1)} or {side * (n + 1)}: used the wrong number of sides. {n + side}: added, did not multiply.',
-              say=f'A regular polygon has all its sides equal. A {nm} has {n} sides.',
+              say=f'A regular polygon has all its sides equal. {an(nm, True)} has {n} sides.',
               stuck=f'Draw the shape. Write {side} on every side and add. Reteach: regular and irregular polygons.',
               ell='Say "perimeter: all the way round". Trace a shape with a finger.', tier2=f'Write {side} cm {n} times and add, or use {n} × {side}.',
               calc=dict(n=n, side=side),
-              steps=[S(f'A {nm} has {n} equal sides.', n), S('Multiply the side by the number of sides.', f'{n} × {side} = {n * side}'), S('The perimeter is', f'{n * side} cm')])
+              steps=[S(f'{an(nm, True)} has {n} equal sides.', n), S('Multiply the side by the number of sides.', f'{n} × {side} = {n * side}'), S('The perimeter is', f'{n * side} cm')])
 
 
 # ================================================================ translation
@@ -1052,7 +1058,7 @@ def transcoord(grade, level, rng):
     for w in wrong:
         if w not in opts and min(w) >= 0: opts.append(w)
     opts = shuffled(rng, opts[:3])
-    return mk('transcoord', grade, level, f'A point is translated {mv}. Now it is at {xy(q)}. Where did it start?', choice([xy(o) for o in opts], opts.index(p)),
+    return mk('transcoord', grade, level, f'A point is translated {mv} to {xy(q)}. Where did it start?', choice([xy(o) for o in opts], opts.index(p)),
               mistakes=f'{xy((q[0] + dx, q[1] + dy))}: moved it again. Work backward: do the opposite move.',
               say='Work backward. Undo the move: right becomes left, up becomes down.',
               stuck='Plot the end point on grid paper and move a counter back. Reteach: translation with coordinates.',
@@ -1186,7 +1192,7 @@ def shapemiss(grade, level, rng):
         s = rng.randint(3, 15)
         shp = rng.choice(['square', 'equilateral triangle', 'regular hexagon'])
         n = {'square': 4, 'equilateral triangle': 3, 'regular hexagon': 6}[shp]
-        return mk('shapemiss', grade, level, f'The perimeter of a {shp} is {n * s} cm. Find the length of 1 side.', digits(s, 'cm'),
+        return mk('shapemiss', grade, level, f'The perimeter of {an(shp)} is {n * s} cm. Find the length of 1 side.', digits(s, 'cm'),
                   mistakes=f'{n * s // 2}: halved it. A {shp} has {n} equal sides: divide by {n}.',
                   say=f'A {shp} has {n} equal sides. Share the perimeter into {n} equal parts.',
                   stuck=f'Draw the {shp}. Write ? on every side. ? × {n} = {n * s}. Reteach: lengths and angles in shapes.',

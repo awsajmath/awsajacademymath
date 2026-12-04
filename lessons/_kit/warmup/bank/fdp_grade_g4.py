@@ -409,7 +409,7 @@ def cmpgt1(skill, g, level, rng):
         if rng.random() < .5:
             d = rng.choice([3, 4, 5, 6]); x, y = rng.sample(range(d + 1, 3 * d), 2); fr = [(0, x, d), (0, y, d)]; how = 'Same denominator: compare the numerators.'
         else:
-            d = rng.choice([4, 5, 6, 8]); w1 = rng.randint(1, 3); w2 = w1 + 1
+            d = rng.choice([4, 5, 6, 8]); w1 = rng.randint(1, 2); w2 = w1 + 1
             n1, n2 = rng.randint(2, d - 1), rng.randint(1, d - 2)
             fr = [(w1, n1, d), (w2, n2, d)]; rng.shuffle(fr); how = 'Compare the wholes first.'
     else:
@@ -435,8 +435,13 @@ def cmpgt1(skill, g, level, rng):
         rng.shuffle(fr)
     vals = [V(t) for t in fr]
     right = vals.index(max(vals))
+    pic, mh = '', None
+    if sup:                       # each number as whole bars and a part, the same bars for both so they compare
+        nb = max(-(-(t[0] * t[2] + t[1]) // t[2]) for t in fr)
+        pic = P.svg.side_by_side(*[P.bars(t[2], nb, [(t[0] * t[2] + t[1], P.SHADE)], w=200, h=26, gap=6) for t in fr], gap=40)
+        mh = 26
     return mk(skill, g, level, 'Circle the greater number.', {'type': 'circle', 'options': [html(t) for t in fr], 'right': right},
-              focus=False, mis=f'{txt(fr[1 - right])}: compared the numerators only, or forgot the wholes.',
+              pic, minh=mh, focus=False, mis=f'{txt(fr[1 - right])}: compared the numerators only, or forgot the wholes.',
               say=how, stuck='Change both to the same form (both mixed numbers or both improper fractions). Reteach: compare fractions greater than 1.',
               ell='Point: "whole", "part". Students say each number aloud: "2 and 3 quarters".', t2='Use bars: draw each number as whole bars and a part.',
               calc=dict(k='cmp', vals=[list(t) for t in fr], want=want),
@@ -1154,7 +1159,7 @@ def thou(skill, g, level, rng):
     t = t or 2; h = h or 4
     num = t * 100 + h * 10 + th
     parts = [('f', num, 1000), '=', ('f', t, 10), '+', ('f', h, 100), '+', ('f', '?', 1000)]
-    return mk(skill, g, level, 'Complete.', ans(f'{th}/1000'), expr(parts, 38), read=f'{num} thousandths equals {fw(t, 10)} plus {h} hundredths plus what?',
+    return mk(skill, g, level, 'Complete.', ans(f'{th}/1000'), expr(parts, 38), read=f'{num} thousandths equals {fw(t, 10)} plus {fw(h, 100)} plus what?',
               mis=f'{h * 10 + th}/1000: kept the hundredths too.', say='Partition: tenths, hundredths, thousandths.', stuck='Write the number in a place value chart. Reteach: thousandths as fractions.',
               calc=dict(k='miss_sum', whole=[0, num, 1000], parts=[[0, t, 10], [0, h, 100]], den=1000),
               steps=[S('Partition the number.', f'{t}/10 + {h}/100 + {th}/1000'), S('The missing part.', f'{th}/1000')], **common)
@@ -1254,6 +1259,30 @@ def _rnd(x, dp):
     return Fraction(int(q + Fraction(1, 2)), 10 ** dp)
 
 
+PV2 = {1: 'Tens', 0: 'Ones', -1: 'Tenths', -2: 'Hundredths'}
+
+
+def pv2(vals, cols=(1, 0, -1, -2), cw=136, fs=32, hfs=20):
+    """A place value chart with one row of digits for each number (Fractions), the decimal point between Ones and
+    Tenths: the start number over the answer, so the places the digits move can be counted."""
+    pad, hh, rh = 6, 40, 54
+    b = ''
+    for i, e in enumerate(cols):
+        x = pad + i * cw
+        b += f'<rect x="{x}" y="{pad}" width="{cw}" height="{hh}" fill="#e8f0fa" stroke="{P.INK}" stroke-width="2.5"/>'
+        b += P.T(x + cw / 2, pad + hh / 2 + hfs * .35, PV2[e], hfs)
+    for r, v in enumerate(vals):
+        y = pad + hh + r * rh
+        nz = [e for e in cols if int(v * Fraction(10) ** -e) % 10]
+        lo, hi = min(nz + [0]), max(nz + [0])
+        for i, e in enumerate(cols):
+            x = pad + i * cw
+            b += f'<rect x="{x}" y="{y}" width="{cw}" height="{rh}" fill="#fff" stroke="{P.INK}" stroke-width="2.5"/>'
+            if lo <= e <= hi: b += P.T(x + cw / 2, y + rh / 2 + fs * .35, str(int(v * Fraction(10) ** -e) % 10), fs)
+        b += f'<circle cx="{pad + (cols.index(0) + 1) * cw}" cy="{y + rh - 10}" r="6" fill="{P.INK}"/>'
+    return P.svg._svg(2 * pad + cw * len(cols), 2 * pad + hh + rh * len(vals), b)
+
+
 def muldivmiss(skill, g, level, rng):
     sup = level == 'Support'
     p = rng.choice([10, 100]) if sup else rng.choice([10, 100, 1000])
@@ -1270,7 +1299,8 @@ def muldivmiss(skill, g, level, rng):
             prompt, opts = f'{dstr(c)} ÷ ? = {dstr(a)}', ['10', '100']
             right = opts.index(str(p))
             calc = dict(k='miss', a=dstr(c), op='÷', c=dstr(a), opts=opts)
-        return mk(skill, g, level, f'Circle the missing number. {prompt}', {'type': 'circle', 'options': opts, 'right': right}, focus=False,
+        return mk(skill, g, level, f'Circle the missing number. {prompt}', {'type': 'circle', 'options': opts, 'right': right},
+                  pv2([a, c] if mul else [c, a]), focus=False,
                   read=f'{words(prompt)}. Circle 10 or 100.',
                   mis='Counted the digits, not how many places they moved.', say='× 10: the digits move 1 place left. × 100: 2 places.',
                   stuck='Write both numbers in a place value chart and count the places the digits move. Reteach: multiply and divide by 10 and 100.',

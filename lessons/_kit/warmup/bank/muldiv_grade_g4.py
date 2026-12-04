@@ -204,7 +204,8 @@ def g_mult(grade, level, rng):
         right = m * rng.randint(2, 9 if m < 10 else 6)
         wrong = right + (rng.choice([1, 3]) if m == 2 else rng.choice([2, 3, 4]) if m == 5 else rng.choice([2, 5]))
         opts, ri = place(rng, str(right), [str(wrong)])
-        return mk('g4mult', grade, level, f'Circle the multiple of {m}.', circle_text(opts, ri), '', dict(g4='mcircle', m=m, opts=opts),
+        return mk('g4mult', grade, level, f'Circle the multiple of {m}.', circle_text(opts, ri), P.track([str(m * i) for i in range(1, 4)] + ['', '']),
+                  dict(g4='mcircle', m=m, opts=opts),
                   mistakes=f'{wrong}: not in the {m}s count.', say=f'Multiples of {m} are in the {m}s count.',
                   stuck=f'Count in {m}s out loud and stop at each number.',
                   steps=[(f'Count in {m}s.', ', '.join(str(m * i) for i in range(1, 6)) + ' …'), (f'{right} = {right // m} × {m}.', right), (f'Circle {right}.', right)])
@@ -264,7 +265,8 @@ def g_fact(grade, level, rng):
         right = rng.choice([d for d in divisors(n) if 2 <= d < n])
         wrong = rng.choice([x for x in range(3, 10) if n % x])
         opts, ri = place(rng, str(right), [str(wrong)])
-        return mk('g4fact', grade, level, f'Circle the factor of {n}.', circle_text(opts, ri), '', dict(g4='fcircle', n=n, opts=opts),
+        r = min(right, n // right)
+        return mk('g4fact', grade, level, f'Circle the factor of {n}.', circle_text(opts, ri), P.dots(r, n // r, s=26), dict(g4='fcircle', n=n, opts=opts),
                   mistakes=f'{wrong}: {n} ÷ {wrong} has a remainder.', say=f'A factor divides {n} with no remainder.',
                   stuck=f'Make {n} counters into equal rows.',
                   steps=[(f'{n} ÷ {right} = {n // right}.', f'{right} × {n // right} = {n}'), (f'Circle {right}.', right)])
@@ -387,7 +389,7 @@ def g_commult(grade, level, rng):
     a, b = rng.sample([2, 3, 4, 5, 6], 2)
     n1, n2 = rng.sample(NAMES, 2)
     L = lcm(a, b)
-    return mk('g4commult', grade, level, f'{n1} swims every {a} days. {n2} swims every {b} days. They swim today. In how many days do they swim on the same day again?',
+    return mk('g4commult', grade, level, f'{n1} swims every {a} days, {n2} every {b} days. In how many days do they swim together again?',
               dg(L), '', dict(g4='lcm', a=a, b=b),
               mistakes=f'{a + b}: added the days.' + (f' {a * b}: multiplied.' if a * b != L else ''), say=f'The first common multiple of {a} and {b}.',
               stuck=f'Write the days for each one: {a}, {2 * a}, … and {b}, {2 * b}, …',
@@ -415,7 +417,8 @@ def g_prime(grade, level, rng):
                       stuck='Count the rows and the counters in a row.', steps=[(f'{r} × {c} = {n}.', f'{r} and {c} are factors'), ('More than 2 factors: not prime.', 'No')])
         p = rng.choice([3, 5, 7, 11, 13, 17, 19]); c = rng.choice([x for x in (4, 6, 8, 9, 10, 12, 14, 15, 16, 18) if abs(x - p) <= 4])
         opts, ri = place(rng, str(p), [str(c)])
-        return mk('g4prime', grade, level, 'Circle the prime number.', circle_text(opts, ri), '', dict(g4='pcircle', opts=opts, want=True),
+        return mk('g4prime', grade, level, 'Circle the prime number.', circle_text(opts, ri),
+                  P.lists([(f'Factors of {o}', divisors(int(o))) for o in opts]), dict(g4='pcircle', opts=opts, want=True),
                   mistakes=f'{c}: it has more than 2 factors.', say='A prime has exactly 2 factors: 1 and itself.',
                   stuck='Try to split each number into equal rows.', steps=[(f'Factors of {c}.', ', '.join(map(str, divisors(c)))), (f'{p} has only 1 and {p}.', p)])
     if v < .4:
@@ -1196,7 +1199,7 @@ def g_timesas(grade, level, rng):
                   steps=[(f'{p} = {a} × {b}.', ''), (f'{p} is {a} times as many as {b}.', a)])
     if v < .7:
         m, k = rng.randint(3, 12), rng.randint(3, 6)
-        return mk('g4timesas', grade, level, f'A small bag of rice has a mass of {m} kg. A big bag is {k} times as heavy. How heavy is the big bag?',
+        return mk('g4timesas', grade, level, f'A small bag of rice is {m} kg. A big bag is {k} times as heavy. How heavy is the big bag?',
                   dg(m * k, 'kg'), '', dict(g4='mul', a=m, b=k),
                   mistakes=f'{m + k}: added.', say=f'{k} times as heavy: {m} × {k}.', stuck='Draw a bar for the small bag, and ' + str(k) + ' of them for the big bag.',
                   steps=[(f'{m} × {k}.', ''), (f'{m} × {k} = {m * k}.', f'{m * k} kg')])
@@ -1224,7 +1227,7 @@ def g_howmany(grade, level, rng):
     n1, n2 = rng.sample(NAMES, 2)
     if v < .3:
         th = rng.choice(['apples', 'cards', 'marbles', 'stickers'])
-        return mk('g4howmany', grade, level, f'{n1} has {x} {th}. {n2} has {x * k} {th}. How many times as many {th} does {n2} have?', dg(k), '', dict(g4='div', a=x * k, b=x),
+        return mk('g4howmany', grade, level, f'{n1} has {x} {th}. {n2} has {x * k} {th}. How many times as many does {n2} have?', dg(k), '', dict(g4='div', a=x * k, b=x),
                   mistakes=f'{x * k - x}: found how many more, not how many times as many.', say=f'{x * k} = ? × {x}. Divide.', stuck=f'Count in {x}s to {x * k}.',
                   steps=[(f'{x * k} = ? × {x}.', ''), (f'{x * k} ÷ {x} = {k}.', k)])
     if v < .55:
@@ -1234,7 +1237,7 @@ def g_howmany(grade, level, rng):
     if v < .8:
         right = f'{k} times'
         opts, ri = place(rng, right, [f'{x * k - x} times', f'{x * k + x} times'])
-        return mk('g4howmany', grade, level, f'A box holds {x} pencils. A crate holds {x * k} pencils. How many times as many pencils does the crate hold?',
+        return mk('g4howmany', grade, level, f'A box holds {x} pencils. A crate holds {x * k} pencils. How many times as many does the crate hold?',
                   choice(opts, ri), '', dict(g4='timeschoice', a=x * k, b=x, opts=opts),
                   mistakes=f'{x * k - x} times: subtracted. {x * k + x} times: added.', say=f'{x * k} ÷ {x}.', stuck=f'Count in {x}s to {x * k}.',
                   steps=[(f'{x * k} ÷ {x} = {k}.', k), (f'{k} times as many.', right)])
