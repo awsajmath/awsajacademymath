@@ -484,3 +484,32 @@ html.aplus[data-theme="dark"] #fbm .fbscope button.on{background:#5b9be6;color:#
 html.aplus[data-theme="dark"] #fbm .row button{background:#2a3340;color:#e9eef4;border-color:#5d6d80}
 html.aplus[data-theme="dark"] #fbm .row button.go{background:#5b9be6;color:#0d1520;border-color:#5b9be6}
 html.aplus[data-theme="dark"] #fbm .msg.err{color:#ef8a7c}html.aplus[data-theme="dark"] #fbm .fbwait{color:#f2b36b}
+/* slide fill (player.js fillSlide; ON by default, off with ?fill=0): problems grow to the usable area and are centered; rules apply under body.fill */
+body.fill .fillarea{position:absolute;bottom:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:visible}
+body.fill .fillin{flex:none;text-align:center}
+body.fill .fillin > *:first-child{margin-top:0!important}body.fill .fillin > *:last-child{margin-bottom:0!important}
+body.fill .fillin .prompt{margin:0 0 18px;min-height:0}body.fill .fillin .pvis{margin-top:14px}
+body.fill .fillin .frame{margin-top:18px}body.fill .fillin .frame.huge{margin-top:30px}body.fill .fillin .bignum{margin-top:24px}
+body.fill .fillin .lead{text-align:left}body.fill .fillin .ylist{text-align:left}
+body.fill .fillin .tick{text-align:left}
+body.fill section.fillprompt .fillarea{justify-content:flex-start}
+body.fill .fillwork{flex:1;align-self:stretch;margin-top:22px;min-height:200px}
+body.fill .fillwork.fillgrid{border:2px solid #9FB6CF;background-color:#fff;background-image:linear-gradient(#C5D5E6 2px,transparent 2px),linear-gradient(90deg,#C5D5E6 2px,transparent 2px);background-size:56px 56px;background-position:-2px -2px}
+body.fill .fillcell{position:relative}
+body.fill .fillcell > .fillarea{left:16px;right:16px;top:64px;bottom:16px}
+body.fill .fillcell .fillin .ctxt,body.fill .fillcell .fillin .ctxt.huge{margin:0;text-align:center}
+body.fill .fillcell .fillin .etxt{margin:0 0 12px}body.fill .fillcell .fillin .atxt{margin:0}
+body.fill .fillcell .fillin .wtxt{margin:0}
+body.fill .egrid .ecell{height:640px}body.fill .egrid.fillone{grid-template-columns:1fr}
+body.fill .fillin > *{box-sizing:border-box}
+body.fill section.filllist .fillarea{justify-content:flex-start}
+body.fill .filllist .fillin{display:flex;flex-direction:column}
+body.fill .filllist .fillin .lead{flex:none;font-size:46px;margin:0 0 10px}
+body.fill .filllist .fillin .ylist{flex:1;display:flex;flex-direction:column;min-height:0}
+body.fill .filllist .fillin .ylist li{flex:1 1 auto;height:auto;min-height:0;font-size:50px;line-height:1.15;gap:26px}
+body.fill .filllist .fillin .ylist .st{font-size:44px;width:140px}
+body.fill .filllist .fillin .ylist .badge{width:62px;height:62px;font-size:30px}
+body.fill .filllist .fillin .ylist.ans li{font-size:48px;margin-top:0}body.fill .filllist .fillin .ylist.ans .a{font-size:52px;width:460px}
+body.fill .fillin .chips{width:680px;gap:26px}body.fill .fillin .chip{font-size:40px}
+body.fill .fillin .chip .arw{font-size:36px}body.fill .fillin .chip .arw span{font-size:42px}body.fill .fillin .chip .arw i{font-size:30px}
+body.fill .fillcell .aval{font-size:60px}
