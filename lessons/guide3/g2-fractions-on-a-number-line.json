@@ -61,7 +61,7 @@
    "ask": "What is each interval?",
    "look_for": {
     "right": "1/4 (4 equal parts)",
-    "mistake": "Saying 5: counting the marks."
+    "mistake": "Says 1/5: counts the 5 marks, not the 4 gaps."
    }
   },
   {
@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "4 equal parts need 3 lines inside 0 and 1.",
+   "say": "Let's count the parts we need, then the lines between them.",
    "ask": "How many lines go inside?",
    "look_for": {
     "right": "3 lines",
-    "mistake": "Circling 4 lines."
+    "mistake": "Circles 4 lines: thinks 4 parts need 4 lines."
    }
   },
   {
    "n": 10,
-   "say": "Every interval is the same size, so each one is 1 third.",
+   "say": "Count the equal parts, then name each one.",
    "ask": "What fraction goes over each interval?",
    "look_for": {
     "right": "1/3 over each interval",
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "1 sixth is the first mark after 0.",
+   "say": "Count the sixths from 0, one jump at a time.",
    "ask": "Which letter shows 1 sixth?",
    "look_for": {
     "right": "A",
-    "mistake": "Choosing C, the 6th mark, which is 1."
+    "mistake": "Circles C: thinks 1/6 is near 1 because 6 is a big number."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is each interval in problem 1?",
    "look_for": {
     "right": "1: 1/6 (6 equal parts) · 2: 5 lines · 3: 5 lines at the dots. A on the 5th line from 0.",
-    "mistake": "Writing 7: counting the marks."
+    "mistake": "Writes 1/7 for 1: counts the 7 marks, not the 6 gaps."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many lines make 5 equal parts?",
    "look_for": {
     "right": "1: 1 quarter (4 equal parts) · 2: 4 lines",
-    "mistake": "Writing 5 lines."
+    "mistake": "Writes 5 lines for 2: one line for each part, not between parts."
    }
   },
   {
@@ -178,12 +178,12 @@
    "ask": "How many lines do you draw?",
    "look_for": {
     "right": "3 lines at the dots",
-    "mistake": "Drawing 4 lines."
+    "mistake": "Draws 4 lines: thinks 4 parts need 4 lines."
    }
   },
   {
    "n": 21,
-   "say": "1 fifth is the first mark after 0.",
+   "say": "Count the fifths from 0, one jump at a time.",
    "ask": "Which letter shows 1 fifth?",
    "look_for": {
     "right": "B",
@@ -196,7 +196,7 @@
    "ask": "Is Tom right?",
    "look_for": {
     "right": "No. 5 equal gaps, so 1/5. Tom counted the 6 marks.",
-    "mistake": "Agreeing with Tom."
+    "mistake": "Says Yes: counts the 6 marks, like Tom."
    }
   }
  ]

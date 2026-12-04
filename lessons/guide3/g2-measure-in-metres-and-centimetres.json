@@ -7,7 +7,7 @@
    "ask": "How many cm are in 1 m?",
    "look_for": {
     "right": "100 cm",
-    "mistake": "Starting at the end of the ruler."
+    "mistake": "Says 10 cm: mixes up cm in a meter with mm in a cm."
    }
   },
   {
@@ -52,16 +52,16 @@
    "ask": "What do we use for long things?",
    "look_for": {
     "right": "A meter stick.",
-    "mistake": "Starting at the end of the ruler."
+    "mistake": "Says a ruler: does not see that a long thing needs a meter stick."
    }
   },
   {
    "n": 7,
-   "say": "I start at 0 and read 7 at the end.",
+   "say": "I line up the start of the line with 0.",
    "ask": "How long is the green line?",
    "look_for": {
     "right": "7 cm",
-    "mistake": "Counting the marks and writing 8."
+    "mistake": "Writes 8: counts the numbers 0 to 7, not the spaces."
    }
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "1 meter, then 60 more centimeters.",
+   "say": "Find the 1 m mark, then count on in centimeters.",
    "ask": "How tall is the bookcase?",
    "look_for": {
     "right": "1 m and 60 cm",
@@ -97,16 +97,16 @@
    "ask": "How long is your line?",
    "look_for": {
     "right": "a line from 0 to 9 cm",
-    "mistake": "Starting at the end of the ruler."
+    "mistake": "Draws from 1 to 9: starts at 1, not 0, so the line is 8 cm."
    }
   },
   {
    "n": 12,
-   "say": "The eraser starts at 1, so it is 1 less.",
+   "say": "Look at where the eraser starts and where it ends.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. It starts at 1, not 0. It is 5 cm long.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says Yes: reads 6 at the end and forgets it starts at 1."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "How tall is the plant?",
    "look_for": {
     "right": "1 m and 30 cm",
-    "mistake": "Writing 1 m and 3 cm."
+    "mistake": "Writes 1 m and 3 cm: reads the 30 mark as 3."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How long is the red line?",
    "look_for": {
     "right": "1: 5 cm · 2: 8 cm · 3: 11 cm · 4: 2 m",
-    "mistake": "Writing 8: the last number."
+    "mistake": "Writes 8 cm for 1: reads the end of the ruler, not the line."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "The eraser starts at 1, so it is 1 less.",
+   "say": "Look at where the eraser starts and where it ends.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No. It starts at 1, not 0. It is 5 cm long.",
-    "mistake": "Agreeing with Tiny."
+    "mistake": "Says Yes: reads 6 at the end and forgets it starts at 1."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How tall is the plant?",
    "look_for": {
     "right": "1 m and 30 cm",
-    "mistake": "Writing 1 m and 3 cm."
+    "mistake": "Writes 1 m and 3 cm: reads the 30 mark as 3."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "How tall is the door?",
    "look_for": {
     "right": "1 m and 90 cm",
-    "mistake": "Writing 2 m."
+    "mistake": "Writes 2 m: reads the nearest meter mark, not the 90 cm mark."
    }
   },
   {
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "The straw goes from 4 to 13, so count the gaps.",
+   "say": "Find where the straw ends, then count the cm from 4.",
    "ask": "How long is the straw?",
    "look_for": {
     "right": "9 cm (from 4 to 13)",
