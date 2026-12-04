@@ -1,5 +1,7 @@
 # START HERE: latest updates from the first account (4 Dec)
 
+> **All work moved to the new session (4 Dec, end).** Start from `handoff/MASTER_PROMPT.md`.
+
 > **To run a coordinator session with sub-sessions:** use `handoff/ORCHESTRATOR_PROMPT.md` (start the session in Auto mode, never Plan).
 
 **Second account: read this first.** Then read the files it links. Everything below is on GitHub `main`, apart from the work-in-progress branches listed.
