@@ -458,3 +458,30 @@ Screenshots: `before/` and `after/`. Both hold the G2 to G5 lesson lists (OA blo
 6. **Already on main:** `build_pathways.py` orders tied steps by Python's hash seed, so the order changes from run to run (stable with `PYTHONHASHSEED=0`).
 7. **Question 8 (section 4b):** the lesson-list review order fix waits for Tim.
 8. **Other sessions** must merge main after this lands. It touches `index.html`, the strand and intervention data, and `lessons/tests/`.
+
+## Update after merging main (stopped here at the coordinator's request)
+
+**Done.**
+- Main is merged in. `index.html` was rebuilt from main's file with `patch_site_ops_algebra.py`, which now also holds the app edits (`APP`). The pacing and Units tab data are identical to before.
+- The Multiplication and Division level assessments were rebuilt on the merged code, which keeps main's PK picture fixes, and their Form pictures were cut again.
+- The weekly quizzes follow the move. The G3 place value quizzes are now W10, W11 and W13, and old week files were removed. G4's first-week review was rebuilt.
+- `clip_test.py` checks that every lesson keeps its paperclip: same grade, block, step and flag as on main, and each moved lesson keeps its own.
+
+**Checks after the merge.**
+- menus_test: 106 passed, 0 failed.
+- lessonlist_test: 3066 passed, 0 failed.
+- clip_test: 1485 passed, 0 failed.
+- **home_test (new on main): 105 passed, 10 failed.**
+  - On main it passes, 126 passed. The failures come from its fixed dates: it expects Grade 3 Standard Week 14 to be the Place Value unit's post-assessment day, with the Week 14 lessons and quizzes.
+  - Place Value moved up one week, so that day is now Week 13. Moving the fixture by one week should fix it.
+  - home_test belongs to the simplify-home session. I did not change it, because the coordinator asked me to start nothing new.
+
+**Not done.**
+- **Question 8**, the review order fix for the lesson list. Tim approved it, but the stop request arrived first.
+- The home_test fixture update described above.
+- The items in "Not done here, for others" above.
+
+**Next.**
+1. Update home_test's dates by one week for G3.
+2. Do question 8: in `LL_PLAN`, a review copy (`st.rv`) is never a unit lesson, and the patch puts each core-week review copy last in its week. Then add the before/after totals table and G3 W12 to W15 screenshots.
+3. Rerun the page tests with a real server.
