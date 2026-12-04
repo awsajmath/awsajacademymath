@@ -19,6 +19,7 @@ import sys
 from . import data as D
 from . import scheduler as S
 from . import steps as STEPS
+from . import fit as FIT
 
 ROOT = os.path.abspath(os.path.join(D.KIT, '..', '..'))
 OUT = os.environ.get('WARMUP_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '_cache', 'out')   # not committed
@@ -51,7 +52,7 @@ h1{font-family:Lexend,sans-serif;font-size:21px;text-align:center;margin:4mm 0 1
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5mm}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .card{border:1.6px solid BLUE;padding:2mm 2.5mm 2.5mm 10.5mm;position:relative;display:flex;flex-direction:column;min-width:0}
-.row .card{flex:1;align-items:center;padding:7.5mm 1mm 2mm}
+.row .card{flex:1;align-items:center;padding:6mm 1mm 2mm}
 .n{position:absolute;left:2mm;top:2mm;display:inline-flex;width:7mm;height:7mm;border-radius:50%;background:BLUE;color:#fff;font-weight:700;font-size:13.5px;align-items:center;justify-content:center}
 .row .n{width:5.6mm;height:5.6mm;font-size:11.5px;left:1.3mm;top:1.3mm}
 .q{font-size:21px;line-height:1.25;min-height:7mm}
@@ -237,10 +238,10 @@ def fact_card(i, f, size, key, card_mm, pich=46, bx=None, fs=None):
     return f'<div class="card"><span class="n">{i}</span>{body}{pic}<div class="ans">{boxes(ans, bx, key)}</div></div>'
 
 
-def facts_row(facts, grade, key, cols=None, pich=46):
+def facts_row(facts, grade, key, cols=None, pich=46, box=None):
     n = len(facts); cols = cols or n
     card_mm = (188 - (cols - 1) * 2.5) / cols - 2
-    size = BOXMM[grade]
+    size = box or BOXMM[grade]
     rows, out = [facts[i:i + cols] for i in range(0, n, cols)], ''
     k = 0
     for r in rows:
@@ -394,7 +395,8 @@ def warm_page(W, key):
     score = f'<span class="score">✓ <b>{nf if key else ""}</b> / {nf}</span>'
     body = f'<div class="band" style="background:{ORANGE}">Quick facts{score}</div>' + facts_row(W['facts'], g, key)
     cards = ''.join(card_html(nf + i + 1, c, size, key, 88, 215, 1.45) for i, c in enumerate(W['cards']))
-    body += f'<div class="grid fillg" style="margin-top:1mm">{cards}</div>'
+    rows = ' '.join(f'{h:.1f}mm' for h in W.get('rows_mm') or [])
+    body += f'<div class="grid fillg" style="margin-top:1mm;flex:none;grid-template-rows:{rows}">{cards}</div>'
     return page('Warm-up', W['title'], W['level'], body, key, f'{W["level"]}{" · key" if key else ""}')
 
 
@@ -404,15 +406,15 @@ def home_page(H, key):
     hp = 78 if g in ('PK', 'K') else (80 if H['level'] == 'Support' else 80)
     if any(f.get('form') in ('div-bar', 'div-bracket') for f in H['facts']): hp -= 14   # taller fact cards: smaller pictures below
     cols = nf if g in ('PK', 'K') else (4 if nf == 8 else 3)
-    body = (f'<div class="sec"><span class="t" style="background:{ORANGE}">1</span>Facts</div>' + facts_row(H['facts'], g, key, cols, 46 if H['level'] == 'Support' else 34))
+    body = (f'<div class="sec"><span class="t" style="background:{ORANGE}">1</span>Facts</div>' + facts_row(H['facts'], g, key, cols, 40 if H['level'] == 'Support' else 34, FIT.home_box(g)))
     n0 = nf
     ty = H['this_year']; bf = H['before']
     body += f'<div class="sec"><span class="t" style="background:{GREEN}">2</span>This year</div>'
-    body += f'<div class="grid g3 fillg">' + ''.join(card_html(n0 + i + 1, c, size, key, 58, hp, 1.15) for i, c in enumerate(ty)) + '</div>'
+    body += f'<div class="grid g3 fillg" style="flex:none;height:{H["rows_mm"][0]:.1f}mm">' + ''.join(card_html(n0 + i + 1, c, size, key, 58, hp, 1.15) for i, c in enumerate(ty)) + '</div>'
     body += f'<div class="sec"><span class="t" style="background:{PURPLE}">3</span>Before</div>'
     cls = 'g3' if len(bf) == 3 else ''
     w = 58 if len(bf) == 3 else 88
-    body += f'<div class="grid {cls} fillg">' + ''.join(card_html(n0 + len(ty) + i + 1, c, size, key, w, hp, 1.15 if w < 70 else 1.75) for i, c in enumerate(bf)) + '</div>'
+    body += f'<div class="grid {cls} fillg" style="flex:none;height:{H["rows_mm"][1]:.1f}mm">' + ''.join(card_html(n0 + len(ty) + i + 1, c, size, key, w, hp, 1.15 if w < 70 else 1.75) for i, c in enumerate(bf)) + '</div>'
     answers = [f['answer'] for f in H['facts']] + [ans_text(c) for c in ty + bf]
     fold = '  '.join(f'{i + 1}: {a}' for i, a in enumerate(answers))
     body += (f'<div class="fam">{FAMILY}<span class="fold">{esc(fold)}</span></div>')

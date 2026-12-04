@@ -204,7 +204,7 @@ def make(skill, grade, rng, support=False):
     elif skill == 'words':
         n = rng.choice([rng.randint(101, 999), rng.randint(1, 9) * 100 + rng.randint(1, 9), rng.randint(1, 9) * 100 + rng.randint(11, 19)])
         if support: n = rng.randint(21, 99)
-        f = dict(show=f'Write in figures: {W.words(n)}', answer=n, chk=f'words({n})', wrap=True,
+        f = dict(show=f'{W.words(n)} = □', answer=n, chk=f'words({n})', wrap=True,
                  steps=[S('Read each part: hundreds, then tens and ones.', W.words(n)), S(f'In figures: {n}.', str(n))])
     elif skill == 'round':
         to = rng.choice({'G3': [10, 100], 'G4': [10, 100, 1000], 'G5': [1000, 10000, 1]}[g] if not support else [10, 100])

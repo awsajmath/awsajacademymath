@@ -21,6 +21,7 @@ from . import bank as B
 from . import catalog as C
 from . import checkcard as K
 from . import data as D
+from . import fit as FIT
 from . import fluency as F
 from . import items as I
 
@@ -134,7 +135,20 @@ def warmup(slug, level, week=None, day=None, fluency_level=None):
     pc = check_card(slug, level, 0, rng('prereq'))
     cards = cards[:3]
     if pc: cards.append(pc)
-    return dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
+    W = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, cards=cards)
+    for _ in range(4):                       # one page: swap the neediest review card (never the Check) if needed
+        avail, need = FIT.warm_rows(W)
+        if FIT.fits(avail, need): break
+        rv = [i for i, c in enumerate(W['cards']) if c['part'] in ('before', 'earlier') and c['source_step'] is None]
+        if not rv: break
+        i = max(rv, key=lambda i: FIT.card_need(W['cards'][i], 88, g))
+        alt = _swap_review(W['cards'][i], g, level, rng('fit'), {c.get('domain') for c in W['cards']}, 88, FIT.card_need(W['cards'][i], 88, g) - .1)
+        if not alt: break
+        alt['part'] = W['cards'][i]['part']; W['cards'][i] = alt
+    avail, need = FIT.warm_rows(W)
+    W['over_mm'] = round(max(0, sum(need) - avail), 1)
+    W['rows_mm'] = FIT.share(avail, need) if FIT.fits(avail, need) else need
+    return W
 
 
 def homework(slug, level, week=None):
@@ -161,7 +175,53 @@ def homework(slug, level, week=None):
     before = review_items(slug, g, level, 2 if sup else 3, rng('before'), avoid=avoid)
     if len(before) < (2 if sup else 3):
         before += review_items(slug, g, level, (2 if sup else 3) - len(before), rng('before2'), avoid={c.get('domain') for c in before})
-    return dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, this_year=this_year, before=before)
+    H = dict(slug=slug, title=r['title'], grade=g, level=level, week=week, facts=facts, this_year=this_year, before=before)
+    return fit_home(H, rng("fit"))
+
+
+def _swap_review(it, g, level, rng, avoid, card_mm, need_below):
+    """Another review card (another domain, or the same domain drawn again) that needs less than need_below mm."""
+    gg = it.get('source_grade') or g
+    best = None
+    for b, d in B.review_domains(gg) + B.review_domains(g):
+        if d in avoid: continue
+        for k in range(3):
+            c = B.review_item(b, d, gg, level, random.Random(f'{rng.random()}|{b}|{d}|{k}'))
+            n = FIT.card_need(c, card_mm, g)
+            if n < need_below and (not best or n < best[0]):
+                name = B.domain_name(b, d)
+                best = (n, _tag(c, 'before', None, f'{name} ({gg})', gg, f'{gg} {name.lower()} lessons'))
+        if best and best[0] < need_below - 8: break
+    return best[1] if best else None
+
+
+def fit_home(H, rng):
+    """One page (Tim, 4 Dec): while the cards' needs do not fit, swap the neediest Before card for a smaller review
+    card, then the recent-lesson card for another earlier lesson. H['over_mm'] records what is still over (0 = fits)."""
+    g, level = H['grade'], H['level']
+    bf_w = 58 if len(H['before']) == 3 else 88
+    for _ in range(8):
+        avail, need = FIT.home_rows(H)
+        if FIT.fits(avail, need): break
+        over = sum(need) - avail
+        cands = sorted(range(len(H['before'])), key=lambda i: -FIT.card_need(H['before'][i], bf_w, g))
+        done = False
+        for i in cands[:1]:
+            cur = FIT.card_need(H['before'][i], bf_w, g)
+            alt = _swap_review(H['before'][i], g, level, rng, {c.get('domain') for c in H['before']}, bf_w, cur - min(over, cur - 1) + .1)
+            if alt: H['before'][i] = alt; done = True
+        if done: continue
+        rec = [i for i, c in enumerate(H['this_year']) if c['part'] in ('recent', 'earlier')]
+        if rec:
+            i = rec[0]; cur = FIT.card_need(H['this_year'][i], 58, g)
+            for s_ in C.before(H['slug'])[:12]:
+                c = step_item(s_, level, random.Random(f'{H["slug"]}|fit|{s_}'), H['this_year'][i]['part'])
+                if c and FIT.card_need(c, 58, g) < cur - .1: H['this_year'][i] = c; done = True; break
+        if not done: break
+    avail, need = FIT.home_rows(H)
+    H['over_mm'] = round(max(0, sum(need) - avail), 1)
+    H['rows_mm'] = FIT.share(avail, need) if FIT.fits(avail, need) else need
+    return H
 
 
 if __name__ == '__main__':
