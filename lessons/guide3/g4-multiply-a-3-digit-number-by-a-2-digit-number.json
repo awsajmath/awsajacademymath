@@ -34,7 +34,7 @@
    "ask": "What is 369 + 2,460?",
    "look_for": {
     "right": "5: 369 · 6: 480 · 7: 2,829",
-    "mistake": "Lines up the first digits, not the ones."
+    "mistake": "Writes 6,150 for 369 + 2,460: lines up the first digits, not the ones."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 369 + 2,460?",
    "look_for": {
     "right": "5: 369 · 6: 480 · 7: 2,829",
-    "mistake": "Lines up the first digits, not the ones."
+    "mistake": "Writes 6,150 for 369 + 2,460: lines up the first digits, not the ones."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The ones row plus the tens row makes the product.",
+   "say": "Think about the 2 rows in the column method.",
    "ask": "Is the sentence true?",
    "look_for": {
     "right": "True: the ones row plus the tens row.",
@@ -106,7 +106,7 @@
    "ask": "What is 112 × 23?",
    "look_for": {
     "right": "1: 2,576 · 2: 2,916 · 3: b) 4,000 · 4: QR 3,000; the parents pay QR 2,000",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 2,576 · 2: 2,916 · 3: b) 4,000 · 4: QR 3,000; the parents pay QR 2,000",
-    "mistake": "Forgets the 0 placeholder in the tens row."
+    "mistake": "Writes 560 for problem 1: forgets the 0, so adds 336 + 224."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "What is the area of the field?",
    "look_for": {
     "right": "9,344 square meters",
-    "mistake": "Adds 128 + 73."
+    "mistake": "Writes 201: adds 128 + 73 instead of multiplying."
    }
   },
   {
    "n": 18,
-   "say": "The 2 is 2 tens, so the 0 holds the ones place.",
+   "say": "Look at the value of the 2 in 23.",
    "ask": "Why do we write a 0?",
    "look_for": {
     "right": "690; 6,900. We multiply by 2 TENS, so the answer is tens: the 0 holds the ones place.",
