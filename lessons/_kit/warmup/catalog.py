@@ -45,7 +45,7 @@ def index():
 def _infer_strand(title, ccss, grade):
     t = title.lower()
     rules = [(r'square number|cube number|prime|factor|multiple', 'Multiplication, Division, Operations'),
-             (r'money|coin|notes|change|pound|pence|dollar|cent', 'Measurement'),
+             (r'money|coin|notes|\bchange\b|pound|pence|dollar|cent', 'Measurement'),
              (r'time|clock|o\'clock|minute|hour|day|month|calendar|duration', 'Measurement'),
              (r'length|height|mass|weigh|gram|kilo|capacity|volume|litre|liter|millilit|metre|meter|perimeter|area|'
               r'temperature|measure|ruler|cm\b|longer|shorter|heavier|lighter|full|empty', 'Measurement'),
@@ -67,7 +67,7 @@ def _infer_strand(title, ccss, grade):
 
 def _bank(strand, title, ccss):
     if re.search(r'percent', title, re.I) and not re.search(r'pie', title, re.I): return 'fdp'
-    if re.search(r'pie chart', title, re.I): return 'stats'
+    if re.search(r'pie chart|line plot', title, re.I): return 'stats'
     if ALGEBRA.search(title) or re.search(r'\b\d\.(EE|RP)\.', ccss or ''):
         if not re.search(r'shape|2d|3d|turn|time|decimal|square|cube|use scales|fractions and scales', title, re.I) and \
                 not (re.search('fraction', title, re.I) and not re.search('ratio', title, re.I)): return 'algebra'
