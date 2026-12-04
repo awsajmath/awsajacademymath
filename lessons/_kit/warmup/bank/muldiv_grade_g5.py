@@ -395,6 +395,7 @@ def g_addmul(grade, level, sup, rng):
         for _ in range(3): seq.append(whole(OPS[op](seq[-1], k)))
         nxt = whole(OPS[op](seq[-1], k))
         return mk('g5addmul', grade, level, ns(f'Rule: {op} {k}.') + ' ' + ', '.join(fmt(x) for x in seq) + ', ?', dig(nxt),
+                  P.machine([fmt(seq[-1]), '?'], [f'{op} {k}']) if sup else '',
                   read=f'The rule is {op} {k}. ' + ', '.join(fmt(x) for x in seq) + '. What comes next?',
                   mistakes=f'{fmt(seq[-1] + (seq[-1] - seq[-2]) if op == "×" else seq[-1] * k)}: used the other kind of step.',
                   say=f'Do {op} {k} to the last number.', stuck=f'Check the rule on the first two numbers, then use it on the last one (sequences).',
@@ -514,7 +515,8 @@ def g_order(grade, level, sup, rng):
         slips = [right + s * c for s in rng.sample([-2, -1, 1, 2], 4)] + [right + 10, right + 20]
         wrong = distinct(str(right), [str(ltr)] + [str(s) for s in slips if s > 0], 1 if sup else 2)
         opts, ri = place(rng, str(right), wrong)
-        return mk('g5order', grade, level, ns(f'{e} =') + ' Circle the answer.', choice(opts, ri), read=f'{e}. Which is the answer?',
+        return mk('g5order', grade, level, ns(f'{e} =') + ' Circle the answer.', choice(opts, ri), _ring_expr(e, first) if sup else '',
+                  read=f'{e}. Which is the answer?',
                   mistakes=f'{ltr}: worked from left to right; {"brackets" if "(" in e else "× and ÷"} come first.',
                   say=f'{"Brackets first." if "(" in e else "Multiply or divide first, then add or subtract."}',
                   stuck='Ring the part to do first, work it out, and write the new, shorter number sentence (the order of operations).',
@@ -525,6 +527,21 @@ def g_order(grade, level, sup, rng):
               say=f'{"Brackets first." if "(" in e else "Multiply or divide first, then add or subtract."}',
               stuck='Ring the part to do first and work it out, then do the rest (the order of operations).',
               steps=steps, calc=dict(v='expr', e=e), focus=False)
+
+
+def _ring_expr(e, first):
+    """the number sentence in cells, the part to do first ringed in red (brackets, or the × or ÷)."""
+    toks = re.findall(r'\d+|[()+−×÷]', e)
+    ftoks = re.findall(r'\d+|[()+−×÷]', first)
+    if '(' in e: ftoks = ['('] + ftoks + [')']
+    start = next(i for i in range(len(toks)) if toks[i:i + len(ftoks)] == ftoks)
+    ws = [18 * len(t) + 12 if t.isdigit() else 16 if t in '()' else 34 for t in toks]
+    x, b, xs = 10, '', []
+    for t, w in zip(toks, ws):
+        xs.append(x); b += P.text(x + w / 2, 47, t, 30); x += w
+    x0, x1 = xs[start] - 4, xs[start + len(ftoks) - 1] + ws[start + len(ftoks) - 1] + 4
+    b = f'<rect x="{x0}" y="10" width="{x1 - x0}" height="50" rx="22" fill="none" stroke="#c0392b" stroke-width="3"/>' + b
+    return P._svg(x + 10, 70, b)
 
 
 def _left_to_right(e):
@@ -725,7 +742,9 @@ def g_mental(grade, level, sup, rng):
         else: a, b = rng.choice([100 * rng.randint(2, 7) - rng.choice([1, 2, 3]), 10 * rng.randint(3, 9) - 1]), rng.randint(112, 456)
         near = a + (10 - a % 10) % 10 if a % 100 > 90 or a < 100 else a + (100 - a % 100)
         adj = near - a
-        return mk('g5mental', grade, level, ns(f'{a} + {b} ='), dig(a + b), read=f'{a} plus {b} equals what? Work it out in your head.',
+        return mk('g5mental', grade, level, ns(f'{a} + {b} ='), dig(a + b),
+                  P.machine([str(a), str(near), None, '?'], [f'+ {adj}', f'+ {b}', f'− {adj}']) if sup else '',
+                  read=f'{a} plus {b} equals what? Work it out in your head.',
                   mistakes=f'{near + b}: rounded {a} to {near} but did not take the {adj} away.',
                   say=f'Round {a} to {near}, add, then take away {adj}.', stuck=f'Add {near} + {b}, then subtract {adj} (round and adjust).',
                   steps=[(f'Round {a} to {near}.', f'{a} + {adj} = {near}'), (f'{near} + {b} = {near + b}.', near + b), (f'Take away {adj}.', f'{near + b} − {adj} = {a + b}')],
@@ -741,7 +760,8 @@ def g_mental(grade, level, sup, rng):
     if v < (.75 if sup else .7):
         if sup or rng.random() < .5:
             a = 2 * rng.randint(6, 24) if sup else 2 * rng.randint(13, 99)
-            return mk('g5mental', grade, level, ns(f'{a} × 5 ='), dig(a * 5), read=f'{a} times 5 equals what? Multiply by 10, then halve.',
+            return mk('g5mental', grade, level, ns(f'{a} × 5 ='), dig(a * 5), P.machine([str(a), None, '?'], ['× 10', '÷ 2']) if sup else '',
+                      read=f'{a} times 5 equals what? Multiply by 10, then halve.',
                       mistakes=f'{a * 10}: multiplied by 10 but did not halve.', say='× 5 is × 10, then halve.',
                       stuck=f'{a} × 10 = {a * 10}. Half of {a * 10} is ? (× 5 as × 10 ÷ 2).',
                       steps=[(f'{a} × 10 = {a * 10}.', a * 10), (f'Halve {a * 10}.', f'{a * 10} ÷ 2'), (f'{a} × 5 = {a * 5}.', a * 5)],
@@ -765,7 +785,8 @@ def g_mental(grade, level, sup, rng):
     else:
         wrong = [est + 100, est - 100]
     opts, ri = place(rng, fmt(est), [fmt(w) for w in wrong])
-    return mk('g5mental', grade, level, ns(f'Estimate {fmt(a)} {op} {fmt(b)}.') + ' Round to the nearest 100.', circle_text(opts, ri),
+    near_pic = P.lists([(f'{a} is near', [a // 100 * 100, a // 100 * 100 + 100]), (f'{b} is near', [b // 100 * 100, b // 100 * 100 + 100])], cw=96) if sup else ''
+    return mk('g5mental', grade, level, ns(f'Estimate {fmt(a)} {op} {fmt(b)}.') + ' Round to the nearest 100.', circle_text(opts, ri), near_pic,
               read=f'Round each number to the nearest 100. Estimate {fmt(a)} {"plus" if op == "+" else "minus"} {fmt(b)}.',
               mistakes='Rounded a number the wrong way (look at the tens digit), or worked out the exact answer.',
               say='Round each number to the nearest 100 first.', stuck='Find each number on a number line between two hundreds (rounding to estimate).',
@@ -931,6 +952,7 @@ def g_divrule(grade, level, sup, rng):
     wrong = distinct(str(right), [str(w) for w in classic[:1] + pool], 1 if sup else 2)
     opts, ri = place(rng, str(right), wrong)
     return mk('g5divrule', grade, level, f'Circle the number divisible by {d}.', circle_text(opts, ri),
+              P.lists([('Ones digit', {2: [0, 2, 4, 6, 8], 5: [0, 5], 10: [0]}[d])]) if sup else '',
               mistakes=f'Picked a number that fails the rule: {RULES[d]}.', say=f'Divisible by {d}: {RULES[d]}.',
               stuck=f'Use the rule for {d}: {RULES[d]}. Check each number (rules of divisibility).',
               ell=f'Say "divisible: no remainder". Point to the digits the rule uses.',
@@ -1284,7 +1306,7 @@ def g_known(grade, level, sup, rng):
     a, b = rng.randint(2, 9), rng.randint(3, 9)
     if sup:
         m = rng.choice([10, 100])
-        return mk('g5known', grade, level, ns(f'{a} × {b} = {a * b}. {a * m} × {b} ='), dig(a * m * b),
+        return mk('g5known', grade, level, ns(f'{a} × {b} = {a * b}. {a * m} × {b} ='), dig(a * m * b), P.machine([str(a * b), '?'], [f'× {m}']),
                   read=f'{a} times {b} is {a * b}. So {a * m} times {b} equals what?',
                   mistakes=f'{a * b}: forgot the {m} is {m} times bigger.', say=f'{a * m} is {m} times {a}, so the answer is {m} times {a * b}.',
                   stuck=f'{a} × {b} = {a * b}; {a * m} × {b} = {a * b} × {m} (known facts, × 10).',

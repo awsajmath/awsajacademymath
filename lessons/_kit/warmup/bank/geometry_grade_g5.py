@@ -79,6 +79,11 @@ RULES = [('missing angles', 'tri2step'), ('special cases', 'triiso'), ('angles i
          ('vertically opposite', 'vertopp')]
 
 
+def an(w, cap=False):
+    a = 'an' if str(w)[:1].lower() in 'aeiou' else 'a'
+    return f'{a.capitalize() if cap else a} {w}'
+
+
 def skill_of(title, grade):
     t = title.lower()
     for k, v in RULES:
@@ -430,7 +435,7 @@ def polysum(grade, level, rng):
         n = rng.choice([5, 6, 8, 9, 10, 12])
         nm = 'regular 12-sided shape' if n == 12 else f'regular {PN[n]}'
         tot = (n - 2) * 180
-        return mk('polysum', grade, level, f'A {nm} has angles that add to {tot}{DEG}. Find one angle.', dg(tot // n),
+        return mk('polysum', grade, level, f'{an(nm, True)} has angles that add to {tot}{DEG}. Find one angle.', dg(tot // n),
                   mistakes=f'{tot // (n - 2)}: divided by the triangles. Divide by the number of angles: {n}.',
                   say=f'A regular polygon has {n} equal angles. Share the sum into {n} equal parts.',
                   stuck=f'Write {tot} ÷ {n}. Use a times table or a bar model. Reteach: angles in polygons.',
@@ -439,7 +444,7 @@ def polysum(grade, level, rng):
                   steps=[S('The angles add to', f'{tot}°'), S(f'{n} equal angles.', f'{tot} ÷ {n} = {tot // n}'), S('One angle is', f'{tot // n}°')])
     if r < .8:
         n = rng.choice([5, 6, 7, 8, 10])
-        return mk('polysum', grade, level, f'Find the sum of the angles in a {PN[n]} ({n} sides).', dg((n - 2) * 180),
+        return mk('polysum', grade, level, f'Find the sum of the angles in {an(PN[n])} ({n} sides).', dg((n - 2) * 180),
                   mistakes=f'{n * 180}: used {n} triangles. A {PN[n]} splits into {n} − 2 triangles from one vertex.',
                   say='Draw lines from one vertex. The number of triangles is the number of sides − 2.',
                   stuck=f'Draw a {PN[n]}. Draw lines from one corner and count the triangles. Reteach: angles in polygons.',
@@ -667,9 +672,11 @@ def drawshape(grade, level, rng):
     while True:
         a = rng.randint(3, 8) * 10 if sup else rng.randint(30, 95)
         b = 90 if sup and rng.random() < .5 else (rng.randint(3, 8) * 10 if sup else rng.randint(30, 95))
-        if 30 <= 180 - a - b and a != b: break
+        if 30 <= 180 - a - b and a != b and (not sup or tri_pts(a, b)): break
     c = 180 - a - b
-    return mk('drawshape', grade, level, f'You draw a triangle. The angles at the base are {a}{DEG} and {b}{DEG}. What is the 3rd angle?', dg(c),
+    pic = G4.poly_pic(tri_pts(a, b), 300, 220, fill=rng.choice(D.FILLS), ra=True,
+                      angles={0: (f'{a}{DEG}', False), 1: (f'{b}{DEG}', False), 2: ('?', True)}) if sup else ''
+    return mk('drawshape', grade, level, f'You draw a triangle. The angles at the base are {a}{DEG} and {b}{DEG}. What is the 3rd angle?', dg(c), pic,
               read=f'You draw a triangle with a protractor. The 2 angles at the base are {a}° and {b}°. You measure the 3rd angle. What should it be?',
               mistakes=f'{360 - a - b}: used 360°. The angles in a triangle add to 180°.',
               say='The 3 angles of a triangle add to 180°. Use it to check your drawing.',
@@ -752,6 +759,18 @@ def _ancestors(k):
     return out
 
 
+def _named_pair(names, fill, W=210, H=150):
+    """two quadrilaterals with their marks, each in the same box with its name under it."""
+    b = ''
+    for i, k in enumerate(names):
+        s = G3.mshape(G3.QUAD[k], W, H, fill=fill, par=k in ('parallelogram', 'rhombus'))
+        inner = re.sub(r'^<svg[^>]*>|</svg>$', '', s)
+        vb = re.search(r'viewBox="([^"]+)"', s).group(1)
+        x = i * (W + 30)
+        b += f'<svg x="{x}" y="0" width="{W}" height="{H}" viewBox="{vb}">{inner}</svg>' + D.text(x + W / 2, H + 24, k, 22)
+    return D.svg(2 * W + 30, H + 34, b)
+
+
 def hier(grade, level, rng):
     sup = level == 'Support'
     r = rng.random()
@@ -764,6 +783,7 @@ def hier(grade, level, rng):
         true = y in _ancestors(x)
         opts = ['True', 'False']
         return mk('hier', grade, level, f'True or false? All {PL[x]} are {PL[y]}.', choice(opts, 0 if true else 1),
+                  _named_pair([x, y], rng.choice(D.FILLS)) if sup else '',
                   mistakes=('False: a ' + x + ' has everything a ' + y + ' must have.') if true else ('True: some ' + PL[x] + ' are ' + PL[y] + ', but not all.'),
                   say=f'Check: does every {x} have all the properties of a {y}?',
                   stuck='Use the family tree: a shape has all the properties of the shapes above it. Reteach: classify two-dimensional figures.',
@@ -893,7 +913,8 @@ def similar(grade, level, rng):
     cm = 96 / big                                          # A and the 3 rectangles: one scale
     H = round(max(max(c[1] for c in cand), h) * cm + 16 * 1.6 + 18)
     pic = rects_pic([('A', w, h, f'{w} cm', f'{h} cm')], cm, H=H, fs=16)
-    opts = [rects_pic([('', c[0], c[1], f'{c[0]} cm', f'{c[1]} cm')], cm, H=H, fs=16) for c in cand]
+    Wo = round(max(c[0] for c in cand) * cm + 16 * 3.2 + 12)   # every choice the same size, so the scale is the same too
+    opts = [rects_pic([('', c[0], c[1], f'{c[0]} cm', f'{c[1]} cm')], cm, W=Wo, H=H, fs=16) for c in cand]
     return mk('similar', grade, level, 'Which rectangle is similar to A? Circle it.', circle(opts, cand.index(good)), pic,
               mistakes='The one with the same difference added. Similar: both sides are multiplied by the same number.',
               say='Similar shapes: every side is multiplied by the same scale factor.',

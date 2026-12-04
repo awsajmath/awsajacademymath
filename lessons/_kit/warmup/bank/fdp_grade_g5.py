@@ -375,7 +375,9 @@ def m_words(g, sup, rng, lv):
             wrong = _wordform(0, n, 2 if k == 1 else 1) if n < 10 else _wordform(0, n % 10 or 1, 1) if False else f'{nwords(n // 10)} and {nwords(n % 10)} tenths'
             if wrong == right: wrong = _wordform(0, n, 3)
             opts, r = _shuffle([right, wrong], rng)
-            return item(sk, g, lv, f'Which is {x} in words?', {'type': 'choice', 'options': opts, 'right': r}, kind='dec', focus=False,
+            dg = {0: 0, -1: n // 10, -2: n % 10} if k == 2 else {0: 0, -1: n}
+            return item(sk, g, lv, f'Which is {x} in words?', {'type': 'choice', 'options': opts, 'right': r}, P.pv_chart([0, -1, -2], dg),
+                        kind='dec', focus=False,
                         mistakes='The other choice: the wrong place name. The last digit names the place.',
                         say_='Read the digits after the point as one number. The last digit says the place.', stuck='Write the number in a chart. Reteach: decimals in word form.',
                         calc=dict(mode='pick', x=x),
@@ -383,7 +385,7 @@ def m_words(g, sup, rng, lv):
         w = rng.randint(1, 9); t = rng.randint(1, 9); h = rng.randint(1, 9)
         terms = [str(w), ds(Dm(t).scaleb(-1)), ds(Dm(h).scaleb(-2))]
         v = ds(Dm(w) + Dm(t).scaleb(-1) + Dm(h).scaleb(-2))
-        return item(sk, g, lv, ' + '.join(terms) + ' =', DGs(v), kind='dec', focus=False,
+        return item(sk, g, lv, ' + '.join(terms) + ' =', DGs(v), P.pv_chart([0, -1, -2], {}), kind='dec', focus=False,
                     mistakes=f'{w + t + h}: added the digits. {w}.{h}{t}: put the digits in the wrong places.',
                     say_='Each part goes in its own column: ones, tenths, hundredths.', stuck='Put each part in a place value chart. Reteach: expanded form.',
                     calc=dict(mode='exp', terms=terms),
@@ -445,7 +447,7 @@ def m_cmpdig(g, sup, rng, lv):
     opts = [mk_num(want), mk_num(e), mk_num(other)]
     if len(set(opts + [N])) < 4: return m_cmpdig(g, sup, rng, lv)
     opts, r = _shuffle(opts, rng)
-    pr = f'Which number has a {t} worth {"10 times" if times else "1/10 of"} the {t} in {N}?'
+    pr = f'Which number has {"an" if t == 8 else "a"} {t} worth {"10 times" if times else "1/10 of"} the {t} in {N}?'
     return item(sk, g, lv, pr, {'type': 'choice', 'options': opts, 'right': r}, kind='pv', focus=False,
                 mistakes=f'The {t} in the same place: that is the same value. The {t} one place the other way: {"1/10 of" if times else "10 times"} the value.',
                 say_='Find the place of the digit. 10 times: 1 place left. 1/10 of: 1 place right.', stuck='Write all the numbers in a place value chart, points lined up. Reteach: compare digit values.',
@@ -527,7 +529,8 @@ def m_pow10(g, sup, rng, lv):
         e = rng.choice([2, 3])
         right, wrong = f'{10 ** e:,}', str(10 * e)
         opts, r = _shuffle([right, wrong], rng)
-        return item(sk, g, lv, f'10{SUP[e]} = ?', {'type': 'choice', 'options': opts, 'right': r}, kind='pv', focus=False,
+        return item(sk, g, lv, f'10{SUP[e]} = ?', {'type': 'choice', 'options': opts, 'right': r}, P.note(' × '.join(['10'] * e)),
+                    kind='pv', focus=False,
                     read=f'10 to the power of {e} equals what?',
                     mistakes=f'{wrong}: multiplied 10 by {e}. The exponent says how many 10s to multiply.',
                     say_=f'10{SUP[e]} = {" × ".join(["10"] * e)}.', stuck='Write the 10s and multiply. Count the zeros. Reteach: powers of 10.',
