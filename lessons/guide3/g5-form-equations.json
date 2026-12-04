@@ -16,7 +16,7 @@
    "ask": "What is 1/5 of 35?",
    "look_for": {
     "right": "1: 72 · 2: 4,900 · 3: 300 · 4: 7",
-    "mistake": "Writing 5 or 30."
+    "mistake": "Writes 30 for 4: takes 5 away from 35 instead of dividing by 5."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is x + x + x?",
    "look_for": {
     "right": "5: 2x + 3 · 6: 3 · 7: 23",
-    "mistake": "Writing x³."
+    "mistake": "Writes x³ for B: multiplies x 3 times instead of adding 3 lots of x."
    }
   },
   {

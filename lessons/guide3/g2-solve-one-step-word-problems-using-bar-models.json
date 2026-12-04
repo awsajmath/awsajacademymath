@@ -16,7 +16,7 @@
    "ask": "What is 3 hundreds, 6 tens and 9 ones?",
    "look_for": {
     "right": "1: 15 · 2: 369 · 3: 65 dirhams · 4: 5",
-    "mistake": "Writing 30069."
+    "mistake": "Writes 30069 for box 2: writes 300 and 69 side by side."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "How many vertices does a pentagon have?",
    "look_for": {
     "right": "1: 15 · 2: 369 · 3: 65 dirhams · 4: 5",
-    "mistake": "Writing 6."
+    "mistake": "Writes 6 for box 4: counts a vertex twice going round."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 35 + what = 55?",
    "look_for": {
     "right": "A: 4 · B: add · C: 20",
-    "mistake": "Writing 2."
+    "mistake": "Writes 2 for C: counts 2 tens but writes 2."
    }
   },
   {

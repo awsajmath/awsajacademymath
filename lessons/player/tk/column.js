@@ -2,8 +2,11 @@
    a, b, mode: 'steps' | 'manual', layout: 'long' | 'short' (÷), carry: 'below' | 'above' (+), label }.
    The worked model (rows, steps, captions, squares) is the old tool's (toolscol.js build(): the school's words, DMSB, regroup /
    exchange, the placeholder 0); this file draws it in the kit: one digit per square, place headers, the step band, carries.
-   Steps mode: Next ▶ / ◀ Back (or swipe the picture left / right); tap a digit = bubble (the step that wrote it, hide it, colour);
-   tap a heading = what the place means, colour the column. Manual mode ("Write it myself"): tap a square, type with the pad, Check. */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups, no keypad. Steps mode: Next step / Back under the picture (or
+   swipe the picture left / right), Show steps plays them; tap a digit = hide it (?) or show it; tap a heading = say what the
+   place means. Manual mode ("Write it myself"): tap a square, then a digit on the big pad under the picture, Check.
+   Behind the gear: Step by step | Write it myself, the sign, First / Second number − / +, Long | Short (÷), Regroup
+   Below | Above (+). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1; if (!TK || !W1) return;
@@ -60,34 +63,29 @@
     fix(ctx) { const s = ctx.s; s.vals = s.vals || {}; s.crossed = s.crossed || {}; s.hid = s.hid || {}; },
     read(ctx) {
       const s = ctx.s, m = model(ctx);
-      return [{ k: 'a', label: 'First', val: s.a || '?', small: true }, { k: 'o', label: 'Sign', val: SYM[s.op], small: true }, { k: 'b', label: 'Second', val: s.b || '?', small: true }, { k: 'r', label: 'Answer', val: m ? m.answer : '?', big: true }];
+      // the two numbers and the sign are in the columns: only the answer is a reading (the picture keeps its room)
+      return [{ k: 'r', label: 'Answer', val: m ? m.answer : '?', big: true }];
     },
     rebuild(s) { Object.assign(s, { k: 0, vals: {}, marks: null, crossed: {}, showAns: false, sel: null, hdr: null, typed: 0, note: '', hid: {} }); },
-    edit: {
-      a: ctx => ({ title: 'The first number', value: ctx.s.a, dot: true, text: true, ok: v => { if (!/^\d+(\.\d+)?$/.test(v)) return false; ctx.s.a = v; def.rebuild(ctx.s); }, bad: 'Type a number like 345 or 12.5' }),
-      b: ctx => ({ title: 'The second number', value: ctx.s.b, dot: true, text: true, ok: v => { if (!/^\d+(\.\d+)?$/.test(v)) return false; ctx.s.b = v; def.rebuild(ctx.s); }, bad: 'Type a number like 278 or 3.4' }),
-      o: ctx => ({ title: 'The sign', value: ctx.s.op, choice: [['+', '+ add'], ['-', '− subtract'], ['x', '× multiply'], ['÷', '÷ divide']], ok: v => { ctx.s.op = normOp(v); def.rebuild(ctx.s); } }),
+    controls(ctx) {
+      const s = ctx.s, m = model(ctx), N = m ? m.steps.length : 0, int = v => Math.round(+v || 0);
+      const nb = k => ({ t: 'step', k, label: k === 'a' ? 'First number' : 'Second number', val: int(s[k]), html: esc(s[k] || '?'), min: 0, max: 99999, opt: true,
+        dis: /\./.test(s[k]), inc: () => { s[k] = String(int(s[k]) + 1); def.rebuild(s); }, dec: () => { if (int(s[k]) <= 0) return false; s[k] = String(int(s[k]) - 1); def.rebuild(s); } });
+      return [
+        m && s.mode === 'steps' ? { t: 'btn', k: 'back', label: 'Back', ic: 'back', dis: s.k === 0, why: 'This is the first step', run: () => { s.k--; } } : null,
+        m && s.mode === 'steps' ? { t: 'btn', k: 'next', label: 'Next step', ic: 'next', pri: true, dis: s.k >= N - 1, why: 'This is the last step', run: () => { s.k++; } } : null,
+        m && s.mode === 'manual' ? { t: 'btn', k: 'check', label: 'Check', ic: 'check', pri: true, run: () => { const r = def.check(ctx); ctx.toast(r.bad ? `${r.ok} right, ${r.bad} to fix (red)` : 'All right! Well done.'); } } : null,
+        { t: 'seg', k: 'mode', label: 'How to work', val: s.mode, opt: true, opts: [['steps', 'Step by step'], ['manual', 'Write it myself']], pick: v => { s.mode = v; def.rebuild(s); } },
+        { t: 'seg', k: 'op', label: 'Sign', val: s.op, opt: true, opts: [['+', '+'], ['-', '−'], ['x', '×'], ['÷', '÷']], pick: v => { s.op = normOp(v); def.rebuild(s); } },
+        nb('a'), nb('b'),
+        s.op === '÷' ? { t: 'seg', k: 'lay', label: 'Division', val: s.layout, opt: true, opts: [['long', 'Long'], ['short', 'Short']], pick: v => { s.layout = v; def.rebuild(s); } } : null,
+        s.op === '+' ? { t: 'seg', k: 'cy', label: 'Regroup', val: s.carry, opt: true, opts: [['below', 'Below the line'], ['above', 'Above the numbers']], pick: v => { s.carry = v; def.rebuild(s); } } : null,
+      ];
     },
-    settings: {
-      cy: ctx => ({ title: 'Addition: regroup where?', value: ctx.s.carry, choice: [['below', 'Below the answer line'], ['above', 'Above the numbers']], ok: v => { ctx.s.carry = v; def.rebuild(ctx.s); } }),
-    },
-    extras(ctx) {
-      const s = ctx.s, m = model(ctx), N = m ? m.steps.length : 0, B = (a, ic, l, dis, cls = 'wy-tb') => `<button type="button" class="${cls}" data-cm="${a}" title="${l}" aria-label="${l}"${dis ? ' disabled' : ''}>${ic ? icon(ic) : ''}<span>${l}</span></button>`;
-      let h = `<div class="wy-seg" role="group" aria-label="How to work">` + [['steps', 'Step by step', 'Steps'], ['manual', 'Write it myself', 'Write']].map(([mm, l, sh]) => `<button type="button" data-mode="${mm}" aria-pressed="${s.mode === mm}" title="${l}" aria-label="${l}"><span class="lg">${l}</span><span class="sh">${sh}</span></button>`).join('') + '</div>';
-      if (s.op === '÷') h += `<div class="wy-seg" role="group" aria-label="Division">` + [['long', 'Long'], ['short', 'Short']].map(([l, t]) => `<button type="button" data-lay="${l}" aria-pressed="${s.layout === l}" title="${t} division" aria-label="${t} division">${t}</button>`).join('') + '</div>';
-      if (s.op === '+') h += `<span class="wy-set small">Regroup <button type="button" data-f="cy" title="Where to write the regrouped digits" aria-label="Where to write the regrouped digits: ${s.carry}">${s.carry}</button></span>`;
-      if (m && s.mode === 'steps') h += B('back', 'back', 'Back', s.k === 0) + B('next', 'next', 'Next step', s.k >= N - 1, 'wy-tb pri');
-      if (m && s.mode === 'manual') h += B('check', 'check', 'Check', false, 'wy-tb pri');
-      return h;
-    },
-    headClick(ctx, b) {
-      const s = ctx.s, m = model(ctx), N = m ? m.steps.length : 0, a = b.dataset.cm;
-      if (b.dataset.mode && b.dataset.mode !== s.mode) return ctx.act(() => { s.mode = b.dataset.mode; def.rebuild(s); });
-      if (b.dataset.lay && b.dataset.lay !== s.layout) return ctx.act(() => { s.layout = b.dataset.lay; def.rebuild(s); });
-      if (a === 'next') ctx.act(() => { if (s.k >= N - 1) return false; s.k++; });
-      if (a === 'back') ctx.act(() => { if (s.k <= 0) return false; s.k--; });
-      if (a === 'check') ctx.act(() => { const r = def.check(ctx); ctx.toast(r.bad ? `${r.ok} right, ${r.bad} to fix (red)` : 'All right! Well done.'); });
-    },
+    // what the model shows (tools_touch_test): the two numbers (in the columns) and, at the last step, the answer
+    shows(ctx) { const s = ctx.s, m = model(ctx), out = [s.a, s.b].filter(Boolean); if (m && ((s.mode === 'steps' && s.k >= m.steps.length - 1) || ctx.shown('r'))) out.push(String(m.answer)); return out; },
+    // Show steps: the method's own steps, in the school's words
+    steps(ctx) { const s = ctx.s, m = model(ctx); if (!m || s.mode !== 'steps') return []; return m.steps.slice(1).map((st, i) => ({ say: st.cap, run: S => { S.k = i + 1; } })); },
     note(ctx) {
       const s = ctx.s, m = model(ctx); if (!m) return `<span class="cm-err">${esc(ctx._err)}</span>`;
       let o = '';
@@ -194,29 +192,14 @@
     part(ctx, el) { const d = el.closest && el.closest('.wyt [data-it], .wyt [data-h]'); return d ? (d.dataset.it != null ? 'i' + d.dataset.it : 'c' + d.dataset.h) : null; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    digActs(ctx, i) {
-      const s = ctx.s, m = model(ctx); if (!m || !m.items[i]) return null; const it = m.items[i]; ctx.sel = { i };
-      const hid = !!s.hid[i];
-      const acts = [];
-      if (s.mode === 'steps') acts.push({ id: 'step', ic: 'next', label: it.s === s.k ? 'This step' : 'Go to the step that wrote it', hint: 'Or Next / Back at the top', pri: true, dis: it.s === s.k, why: 'This digit was written in this step', run: () => { s.k = it.s; } });
-      acts.push(hid ? { id: 'show', ic: 'eye', label: 'Show this digit', hint: 'It was hidden with ?', pri: s.mode !== 'steps', run: () => { delete s.hid[i]; } }
-        : { id: 'hide', ic: 'eyeoff', label: 'Hide this digit (?)', hint: 'Ask: what goes here?', run: () => { s.hid[i] = true; s.all = false; } });
-      acts.push({ id: 'col', ic: 'palette', label: 'Color', hint: 'Color this digit', colour: { get: () => s.col['i' + i] || null, set: x => def.setCol(ctx, 'i' + i, x) } });
-      if (s.mode === 'steps') acts.push({ id: 'next', ic: 'fwd', label: 'Next step', hint: 'Or swipe the picture left', dis: s.k >= m.steps.length - 1, why: 'This is the last step', run: () => { s.k++; } });
-      return { title: `Digit ${it.t}`, acts };
-    },
-    headActs(ctx, c) {
-      const s = ctx.s, m = model(ctx); if (!m) return null; const p = PV[m.pv[c]]; ctx.sel = null;
-      return { title: `${p[0]}: ${p[1]}`, acts: [
-        { id: 'say', ic: 'tap', label: s.hdr === c ? 'Hide what it means' : 'Say what it means', hint: `${p[0]} means ${p[1]}`, pri: true, run: () => { s.hdr = s.hdr === c ? null : c; } },
-        { id: 'col', ic: 'palette', label: 'Color this column', hint: 'Link it to the same place in bundles', colour: { get: () => s.col['c' + c] || null, set: x => def.setCol(ctx, 'c' + c, x) } }] };
-    },
     tap(ctx, el, at) {
       TK.closePops();
       const s = ctx.s, d = el.closest && el.closest('[data-it]'), h = el.closest && el.closest('[data-h]'), sl = el.closest && el.closest('[data-slot]');
       if (sl && s.mode === 'manual') { s.sel = sl.dataset.slot; s.typed = 0; ctx.draw(); return; }       // a square: select it (nothing changes)
-      if (d) { const i = +d.dataset.it; ctx.sel = { i }; ctx.draw(); return ctx.bubble(at, () => this.digActs(ctx, i)); }
-      if (h) return ctx.bubble(at, () => this.headActs(ctx, +h.dataset.h));
+      // a tap acts at once (no pop-up): a digit hides (?) or shows; a heading says what the place means
+      if (d) { const i = +d.dataset.it; return ctx.act(() => { if (s.hid[i]) delete s.hid[i]; else { s.hid[i] = true; s.all = false; } }); }
+      if (h) { const c = +h.dataset.h; return ctx.act(() => { s.hdr = s.hdr === c ? null : c; }); }
+      void at;
     },
     mount(ctx) {
       const { v } = ctx;
@@ -241,19 +224,19 @@
     },
     itC(ctx, pred) { const m = model(ctx); if (!m) return null; const g = geom(m), i = m.items.findIndex(pred); if (i < 0) return null; const b = boxOf(m.items[i], g); return P2S(ctx, b[0] + b[2] / 2, b[1] + b[3] / 2); },
     help: [
-      { demo: 'tap', say: 'Tap Next step to see the next move and what it means.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cm="next"]') || elC(ctx, '[data-mode="steps"]')] }) },
+      { demo: 'tap', say: 'Tap Next step to see the next move and what it means.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="next"]')] }) },
       { demo: 'drag', say: 'Or swipe the picture left for the next step, right to go back.', show: ctx => { const r = TK.util.elR(ctx, '.wy-svg svg'); return { pts: r ? [[r.right - 40, r.top + r.height / 2], [r.left + r.width / 2, r.top + r.height / 2], [r.left + 40, r.top + r.height / 2]] : [null] }; } },
-      { demo: 'tap', say: 'Tap a digit to hide it, color it, or see the step that wrote it.', show: ctx => ({ tap: true, pts: [def.itC(ctx, it => it.k === 'given') || elC(ctx, '.wy-svg svg')] }) },
+      { demo: 'tap', say: 'Tap a digit to hide it (?). Tap it again to show it.', show: ctx => ({ tap: true, pts: [def.itC(ctx, it => it.k === 'given') || elC(ctx, '.wy-svg svg')] }) },
       { demo: 'tap', say: 'Tap a heading (H, T, O) to hear what the place means.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-h]') || elC(ctx, '.wy-svg svg')] }) },
-      { demo: 'field', say: 'Write it myself: tap a square, then a digit. Check marks your work.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-mode="manual"]')] }) },
+      { demo: 'field', say: 'Write it myself (in the gear): tap a square, then a digit. Check marks your work.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
     tips: ['Step by step reads the school words (regroup, exchange, DMSB); pause on a step and ask what comes next.',
       'Hide a digit (tap it) to make a "what goes here?" question from any step.',
       'Write it myself turns the same problem into practice with Check (red squares to fix).',
-      'Color a place column to link it to the same column in bundles or the place value chart.'],
+      'Color a place column with the pen\'s Color parts to link it to bundles or the place value chart.'],
     coach: [
-      { at: ctx => TK.util.elR(ctx, '[data-cm="next"]'), say: 'Tap Next step to work the problem one step at a time.', side: 'below' },
-      { at: ctx => { const r = TK.util.elR(ctx, '.wy-svg svg'); return r && r.width ? r : null; }, say: 'Tap a digit or a heading to see what you can do.', side: 'right' },
+      { at: ctx => TK.util.elR(ctx, '[data-cc="next"]'), say: 'Tap Next step to work the problem one step at a time.', side: 'below' },
+      { at: ctx => { const r = TK.util.elR(ctx, '.wy-svg svg'); return r && r.width ? r : null; }, say: 'Tap a digit to hide it, or a heading to hear what the place means.', side: 'right' },
       HELPBTN],
     model, normOp,
   };

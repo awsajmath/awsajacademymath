@@ -43,7 +43,7 @@
    "ask": "What is 4 + 4 + 4 as 3 × something?",
    "look_for": {
     "right": "5: 17 · 6: 13 · 7: 4",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12 for C: gives the total, not the size of each group."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is Rosie's new height?",
    "look_for": {
     "right": "h + 3",
-    "mistake": "Writing 3h."
+    "mistake": "Writes 3h: multiplies by 3 instead of adding 3 cm."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is the expression?",
    "look_for": {
     "right": "2 cubes and 3 ones. 2x + 3",
-    "mistake": "Writing 5x."
+    "mistake": "Writes 5x: counts the 3 ones as x too."
    }
   },
   {
@@ -79,16 +79,16 @@
    "ask": "What is the expression?",
    "look_for": {
     "right": "f + 2",
-    "mistake": "Writing 2f."
+    "mistake": "Writes 2f: multiplies by 2 instead of adding 2 frogs."
    }
   },
   {
    "n": 10,
-   "say": "Count 3 cubes and 3 ones.",
+   "say": "Count the cubes, then the ones.",
    "ask": "What is the expression?",
    "look_for": {
     "right": "3 cubes and 3 ones. 3x + 3",
-    "mistake": "Writing 6x."
+    "mistake": "Writes 6x: counts the 3 ones as x too."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "Is n + 3 the same as 3n?",
    "look_for": {
     "right": "No. n + 3 is 1 cube and 3 ones. 3n is 3 cubes.",
-    "mistake": "Saying yes."
+    "mistake": "Says yes: sees a 3 and an n in both, so thinks they match."
    }
   },
   {

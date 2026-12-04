@@ -61,7 +61,7 @@
    "ask": "What decimal is on the chart?",
    "look_for": {
     "right": "0.434",
-    "mistake": "Writes 0.4034 or 434."
+    "mistake": "Writes 434: forgets the 0 and the decimal point."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "3 hundredths is 0.03; 7 thousandths is 0.007.",
+   "say": "Let's read each column of the chart.",
    "ask": "What are the missing parts?",
    "look_for": {
     "right": "0.03 + 0.007",
-    "mistake": "Writes 0.3 and 0.7."
+    "mistake": "Writes 0.3 and 0.7: puts each digit in the tenths place."
    }
   },
   {

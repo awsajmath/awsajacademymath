@@ -1,0 +1,69 @@
+# Lesson errors found by the guide3 agents (for the lesson-errors session)
+
+These are errors or odd wording **on the lesson slides themselves** (lessons/<slug>/index.html and their defs in lessons/_kit/defs/), found while writing and reading the 3-line Guide. No lesson was changed by guide3; the Guide lines follow the correct math. Slide n = the n-th `<section>` of the built page (the player's `#slide=n`). Some may already be fixed on main; check the built page first.
+
+## Wrong or confusing answers and pictures
+| lesson | slide(s) | problem |
+|---|---|---|
+| g4-decimals-up-to-2-decimal-places | 12 | Key said b) 5.3; right is c) 0.53. (Fixed on main: the checker now passes.) |
+| g1-find-three-quarters | 12 and its Extra copy | Choices lettered A to D, answer says "b) 6". |
+| g1-recognise-tens-and-ones | Extra 7 | "Tiny says the number is 14" but the answer is 86. |
+| g2-fractions-and-scales | 14 | Problem 3 answer ends with a stray "Choose liter." |
+| g2-number-line-to-100 | 22 | Says 27 is "a little before halfway" between 20 and 30; it is past halfway. |
+| g2-read-time-on-a-digital-clock | 3 (box 2) | Answer is just "20" for "What time does the clock show?" |
+| g2-tell-the-time-to-the-minute | 3 (box 2) | Same: answer "20" for a time. |
+| g2-use-arrays | 21 | Answer says "2 rows of 5 is 10, 3 rows of 5 is 15"; for 5 equal rows it should be "5 rows of 2", "5 rows of 3". |
+| g2-understand-the-numerators-of-non-unit-fractions | 12, 21 | "Complete the sentence." but the sentence frame is missing (only the bar). |
+| g3-understand-the-numerators-of-non-unit-fractions | 8, 12, 16 (Exit card 2) | Same missing sentence frame. |
+| g2-units-of-time (also g2-compare-angles, g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange, g2-metres-centimetres-and-millimetres) | units-of-time 8, 11, 14, 15, 18 | "Compare. Write or =." with "<, >" missing (sign symbols dropped from the text). |
+| g3-translate-on-a-grid | 13, 22 | Answer text ends with a stray "3" (the fill for the "move __ squares" blank). |
+| g3-hours-minutes-and-seconds | 18 | Guide teaching point cut after "and 240": the "<" in "240 < 250" eats the rest. |
+| g3-patterns-on-the-multiplication-table | 12, 19 | Charts are cut short (rows 1 to 4 / 3 to 6, columns 1 to 8), so "circle every 12/24" finds 3, not 4. Answers are right for the chart shown; check the intent. |
+| g4-powers-of-10 | 12 | Asks "one-tenth the size of 430" but the grid shows only 2 to 5, 20 to 50, 200 to 500, 2,000 to 5,000. |
+| k-measure-length-in-centimetres | 12, 22, 24 | Answers name lengths not among the choices ("8 or 9 cm" with choices 6, 8, 11; "6, 7 or 8 cm" with choices 4, 7, 10). |
+| k-understand-11-12-and-13 | first We Do | Built page shows 12 (answer 2); the def has 13. Rebuild, then recheck the guide lines. |
+| k-the-number-line-to-50 | 9 | 37 and 40 already filled in; only 43 is blank, but the answer lists all three. |
+| pk-sharing | 14 | Answer 2 says "2 buttons on each plate", but the problem shares between 4 teddies. |
+| pk-talk-about-time | 1, 9, 15 | Slide 1 says "in one minute"; slides 9 and 15 say "in 30 seconds". |
+| pk-manipulate-shapes | 10, 15 | The triangle already fits as drawn, but the answer says "turn it to fit". |
+| pk-represent-1-2-and-3 | 15 (You Do answers) | Item 1 (apples) shows almost nothing: no apples, no number cards. |
+| pk-create-own-maps-from-familiar-places | 12 | The shop's dashed box is above the road by the school; "next to the park" (below the road) is loose. |
+| g5-similar-shapes | 18 | Key is just "Yes. same". |
+
+## House-rule wording on slides
+| lesson | slide(s) | problem |
+|---|---|---|
+| g5-rules-of-divisibility | 8, 9, 14 to 16 | "Test 513 ..." on the slide ("check"). |
+| g4-measure-angles-up-to-180 | 13 (notes) | "(test question)". |
+| g4-subtract-two-mixed-numbers | 21 (Watch for) | "(test: ...)". |
+| g5-formulae | We Do 3 | "Test it with 1 spider." |
+| pk-explore-grouping | 6, 7, 9, 10, 11, 15 | "altogether" (PK4/K rule: "in all"). |
+| pk-sharing | 6 to 9, 12, 15 | "altogether". |
+| pk-verbal-counting-beyond-20 | 6 | "altogether". |
+| k-fact-families-the-eight-facts | 4 (Check) | "How many altogether?" |
+| k-make-arrays | 6 to 19 | "altogether". |
+| k-find-a-part | Check B | "altogether". |
+| k-count-in-5s | Learn | "altogether". |
+| k-add-equal-groups | Learn, 21, 22 | "altogether"; the def already says "in all", so the built page is stale. |
+| k-make-doubles | Learn | "altogether"; def already says "in all" (stale page). |
+| k-heavier-and-lighter | 1, 7 | "sweet" (UK); the def notes say "candies". |
+| k-addition-add-together | 11 | "1 green sweet". |
+| k-sort-3-d-shapes | 21 | "Draw a ring round all the spheres" (UK; "Circle all the spheres"). |
+| g3-halves-and-quarters-as-decimals | 2, 3, 14 | "36 100ths", "25 100ths" (say "hundredths"). |
+| g3-hundredths-as-fractions | 14, 19 | "7 100ths", "30 100ths". |
+| pk-find-1-2-and-3, pk-find-6-7-and-8, pk-play-with-and-build-doubles, pk-find-4-and-5 | various | "dice" for one die (say "dot cube"). |
+| g5-solve-1-step-equations, g5-square-and-cube-numbers, k-recognise-coins | You Do | "Turn to page 3" where most lessons say page 4 (check). |
+
+## Titles, slugs and files
+- k-add-by-counting-on-within-20 is titled "within 10".
+- k-subtraction-take-away-how-many-left title has a stray space: "(How many left )".
+- Slugs say us-dollars-cents, pounds or pence, but the slides use QR and dh (g1, g2-pounds-and-pence-us-dollars-cents, g3-estimate-with-money-us-dollars-cents, g3-pounds-tens-ones-and-pence-us-dollars-cents, k-recognise-notes-us-dollars-cents). g1-measure-in-centimetres measures with cubes.
+- g3-add-two-4-digit-numbers-* and g3-subtract-two-4-digit-numbers-one-exchange / -more-than-one-exchange are taught as 3-digit.
+- Two defs for one lesson: lessons/_kit/defs/k_sort_3_d_shapes.py and k_sort_3d_shapes.py.
+- k-find-a-half-of-an-object-or-a-shape: answers give coordinates ("the corner at (6.5, 6)"), not K wording.
+- Some exit tickets show only 1 card (g5-number-line-to-10000000, g5-ratio-and-fractions, g5-primes-to-100, g5-read-and-interpret-pie-charts; several K lessons show card 2 later as Extra Practice).
+- Many slides use names that are not Qatar names (Jack, Max, Ron, Teddy, Annie, Rosie, Kim, Sam, Eva, Dora, Whitney, Dexter, Huan, ...). Tim: Qatar names. The guide lines use the slide's names, so rename both together.
+- lessons/index.json slide counts are stale for 55 K lessons and some G5 lessons.
+
+## Checker note (guide3, not a lesson error)
+- An answer written as `<span class="sfrac">` HTML (g3-two-step-word-problems-with-the-four-operations slide 3, box 3) is read as raw HTML by check_guide3.py.

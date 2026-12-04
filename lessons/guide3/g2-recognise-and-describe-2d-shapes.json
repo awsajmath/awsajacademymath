@@ -25,7 +25,7 @@
    "ask": "Is 1 half shaded?",
    "look_for": {
     "right": "1: 12 · 2: 4:15 · 3: Yes · 4: 35",
-    "mistake": "Circling No."
+    "mistake": "Circles No for box 3: thinks a half must be cut down the middle."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many vertices does a square have?",
    "look_for": {
     "right": "A: 3 · B: 4 · C: b) B",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3 for B: misses a vertex while counting round."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which shape is closed?",
    "look_for": {
     "right": "A: 3 · B: 4 · C: b) B",
-    "mistake": "Circling A."
+    "mistake": "Circles A for C: thinks a shape with a gap is closed."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Count the straight sides: 5 sides is a pentagon.",
+   "say": "Let's count the straight sides, then name the shape.",
    "ask": "What is the shape?",
    "look_for": {
     "right": "5 straight sides. It is a pentagon.",
@@ -84,20 +84,20 @@
   },
   {
    "n": 10,
-   "say": "4 straight sides make a quadrilateral.",
+   "say": "Count the straight sides, then name the shape.",
    "ask": "What is the shape?",
    "look_for": {
     "right": "quadrilateral (4 straight sides)",
-    "mistake": "Writing square."
+    "mistake": "Writes square: thinks every 4-sided shape is a square."
    }
   },
   {
    "n": 11,
-   "say": "Count the sides: each shape has 6.",
+   "say": "Count the sides of each shape.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. A, B and C all have 6 straight sides. They are all hexagons.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: thinks only the neat, even shape is a hexagon."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is the math name for the house?",
    "look_for": {
     "right": "1: triangle · 2: 5 sides, 5 vertices · 3: rectangle · 4: A square, B pentagon, C hexagon · 5: A, B, D and F · 6: pentagon, 5",
-    "mistake": "Writing square."
+    "mistake": "Writes house for 6: gives the picture name, not the math name."
    }
   },
   {
@@ -133,16 +133,16 @@
    "ask": "What is the shape?",
    "look_for": {
     "right": "hexagon, 6",
-    "mistake": "Writing pentagon."
+    "mistake": "Writes pentagon: misses the side inside the L corner."
    }
   },
   {
    "n": 16,
-   "say": "6 straight sides make a hexagon.",
+   "say": "Match each shape name to its number of sides.",
    "ask": "What shape has 6 straight sides?",
    "look_for": {
     "right": "b) hexagon",
-    "mistake": "Circling pentagon."
+    "mistake": "Circles pentagon: mixes up pentagon (5 sides) and hexagon (6 sides)."
    }
   },
   {

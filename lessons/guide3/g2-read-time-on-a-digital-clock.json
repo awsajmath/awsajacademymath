@@ -16,7 +16,7 @@
    "ask": "What is 45 + what = 60?",
    "look_for": {
     "right": "1: 30 · 2: 20 · 3: 15 · 4: 75",
-    "mistake": "Writing 25."
+    "mistake": "Writes 25 for box 3: counts on from 45 to 70, not 60."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many minutes are in 1 hour?",
    "look_for": {
     "right": "A: quarter past 9 · B: 60 · C: 55",
-    "mistake": "Writing 100."
+    "mistake": "Writes 100 for B: thinks an hour has 100 minutes."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is 60 − 5?",
    "look_for": {
     "right": "A: quarter past 9 · B: 60 · C: 55",
-    "mistake": "Writing 65."
+    "mistake": "Writes 65 for C: adds 5, not taking it away."
    }
   },
   {
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "50 minutes past 10 is 10:50.",
+   "say": "Find the hour first, then count the minutes past.",
    "ask": "What is the time?",
    "look_for": {
     "right": "10:50",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "5 minutes to 6 is 55 minutes past 5.",
+   "say": "Look at whether the hour hand has reached 6.",
    "ask": "What is 5 minutes to 6?",
    "look_for": {
     "right": "55; 5:55",

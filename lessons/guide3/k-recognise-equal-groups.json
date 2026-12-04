@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we will find equal groups.", "ask": "What will we learn today?", "look_for": {"right": "I can tell if groups are equal.", "mistake": "Says groups are equal by looks, without counting."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "What number is missing?", "look_for": {"right": "1: 20 · 2: 8 · 3: the circle (in the middle) · 4: 12", "mistake": "Box 1: writes 16: counts in 1s, not 5s."}},
-  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the circle?", "look_for": {"right": "1: 20 · 2: 8 · 3: the circle (in the middle) · 4: 12", "mistake": "Circles the square."}},
+  {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which one is the circle?", "look_for": {"right": "1: 20 · 2: 8 · 3: the circle (in the middle) · 4: 12", "mistake": "Circles the square: mixes up the names circle and square."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "How many counters on the plate?", "look_for": {"right": "A: 4 · B: A · C: Yes", "mistake": "A: says 5: counts one counter twice."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "Is 3 the same as 3?", "look_for": {"right": "A: 4 · B: A · C: Yes", "mistake": "B: says B: does not count each plate."}},
   {"n": 6, "say": "Let's learn 3 words: equal groups, unequal and group.", "ask": "What does “equal groups” mean?", "look_for": {"right": "Equal groups means groups with the same number in each.", "mistake": "Says groups are equal because they look the same."}},

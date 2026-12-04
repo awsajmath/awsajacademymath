@@ -34,7 +34,7 @@
    "ask": "How many is 7 tens?",
    "look_for": {
     "right": "A: 70 · B: 30, 50 · C: 10",
-    "mistake": "Writing 7."
+    "mistake": "Writes 7 for A: counts the tens but not their value."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many ones are in 1 ten?",
    "look_for": {
     "right": "A: 70 · B: 30, 50 · C: 10",
-    "mistake": "Writing 1."
+    "mistake": "Writes 1 for C: thinks 1 ten is 1 one."
    }
   },
   {
@@ -106,7 +106,7 @@
    "ask": "What is 18 × 10?",
    "look_for": {
     "right": "100 · 80 · 180",
-    "mistake": "Writing 80."
+    "mistake": "Writes 80: forgets to add the 10 tens."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 27 × 10?",
    "look_for": {
     "right": "1: 220, 240, 250 · 2: 100 · 100 · 70 · 270 · 3: 23 · 58",
-    "mistake": "Writing 70 or 207."
+    "mistake": "Writes 207 for 2: puts the 0 between the digits, not at the end."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 24 × 10?",
    "look_for": {
     "right": "240 · 24 tens is 240",
-    "mistake": "Writing 48 or 204."
+    "mistake": "Writes 48: adds 24 + 24, not 24 tens."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which numbers are multiples of 10?",
    "look_for": {
     "right": "50, 700, 120, 510",
-    "mistake": "Circling 302 or 91."
+    "mistake": "Circles 302: sees a 0 but not at the end."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "What is 42 × 10?",
    "look_for": {
     "right": "420 · 350 · 280",
-    "mistake": "Writing 4210 or 402."
+    "mistake": "Writes 402 for 42 × 10: puts the 0 in the middle."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Which numbers are multiples of 10?",
    "look_for": {
     "right": "70 and 300. They end in 0 (they are made of only tens)",
-    "mistake": "Circling 806."
+    "mistake": "Circles 806: sees a 0 but not at the end."
    }
   },
   {
@@ -214,7 +214,7 @@
    "ask": "What is 18 × 10?",
    "look_for": {
     "right": "100 · 80 · 180",
-    "mistake": "Writing 80."
+    "mistake": "Writes 80: forgets to add the 10 tens."
    }
   }
  ]

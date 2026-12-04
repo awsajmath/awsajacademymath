@@ -12,12 +12,12 @@
   {"n": 10, "say": "Show 9 on the bead string.", "ask": "How many beads stay back?", "look_for": {"right": "9 beads across: 5 red and 4 blue.", "mistake": "Pushes all 10 beads."}},
   {"n": 11, "say": "Show 10 on the bead string.", "ask": "How many red and how many blue?", "look_for": {"right": "10 beads: 5 red and 5 blue.", "mistake": "Counts every bead from 1."}},
   {"n": 12, "say": "Count the cubes and find the number card.", "ask": "Which card is it?", "look_for": {"right": "9: 5 and 4. Find the card 9.", "mistake": "Picks the 10 card."}},
-  {"n": 13, "say": "Say the number cards in order.", "ask": "Which number card is missing?", "look_for": {"right": "9", "mistake": "Says 11."}},
+  {"n": 13, "say": "Say the number cards in order.", "ask": "Which number card is missing?", "look_for": {"right": "9", "mistake": "Says 11: says the number after 10, not before."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "How many counters?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 10 for 9 counters."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "How many fingers?", "look_for": {"right": "1: 9 · 2: 10 · 3: 9", "mistake": "Circles 9 fingers: misses one."}},
   {"n": 16, "say": "Show 10 on the ten frame, then make 9.", "ask": "How do you make 9?", "look_for": {"right": "Fills the ten frame, then takes 1 off: 9.", "mistake": "Leaves gaps in the frame."}},
   {"n": 17, "say": "Draw 9 counters on the ten frame.", "ask": "How many boxes are empty?", "look_for": {"right": "9 counters drawn, one box empty.", "mistake": "Fills all 10 boxes."}},
   {"n": 18, "say": "Count each picture, then match.", "ask": "How many fingers?", "look_for": {"right": "Ten frame to 10; fingers to 9.", "mistake": "Joins both pictures to the same number."}},
   {"n": 19, "say": "Look at the beads on each string.", "ask": "Which string shows 9?", "look_for": {"right": "The bottom bead string: 9 across, 1 left.", "mistake": "Circles the top string with 10."}},
-  {"n": 20, "say": "Draw 10 things.", "ask": "How do you know there are 10?", "look_for": {"right": "10 things drawn, like 2 rows of 5.", "mistake": "Draws 9 or 11."}}
+  {"n": 20, "say": "Draw 10 things.", "ask": "How do you know there are 10?", "look_for": {"right": "10 things drawn, like 2 rows of 5.", "mistake": "Draws 11: does not stop counting at 10."}}
  ]}

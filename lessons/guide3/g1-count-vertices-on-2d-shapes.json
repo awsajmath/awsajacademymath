@@ -17,7 +17,7 @@
   {"n": 15, "say": "Show me what you learned today on your own.", "ask": "How many vertices does a hexagon have?", "look_for": {"right": "A pentagon has 5 vertices. A hexagon has 6 vertices.", "mistake": "Counts a vertex twice and says 7."}},
   {"n": 16, "say": "Mark every point where two sides meet.", "ask": "Did Tiny count the inside vertices?", "look_for": {"right": "No. Tiny missed the inside vertices. It has 10 vertices.", "mistake": "Agrees with Tiny and counts only the outside points."}},
   {"n": 17, "say": "Write the name and the number.", "ask": "How many vertices does a square have?", "look_for": {"right": "A square has 4 vertices.", "mistake": "Writes the number but not the name."}},
-  {"n": 18, "say": "Think about which shape has 6 vertices.", "ask": "What is the name of a shape with 6 vertices?", "look_for": {"right": "A hexagon has 6 vertices.", "mistake": "Calls it a pentagon."}},
+  {"n": 18, "say": "Count each vertex, then name the shape.", "ask": "What is the name of a shape with 6 vertices?", "look_for": {"right": "A hexagon has 6 vertices.", "mistake": "Calls it a pentagon."}},
   {"n": 19, "say": "Some shapes look like triangles but have 4 vertices.", "ask": "How many vertices does shape C have?", "look_for": {"right": "B, C and E", "mistake": "Circles only the squares."}},
   {"n": 20, "say": "Check the inside vertices too.", "ask": "How many vertices does shape D have?", "look_for": {"right": "A, C and D", "mistake": "Circles only the regular hexagon."}},
   {"n": 21, "say": "A square has 4 and a triangle has 3, so add them.", "ask": "What is 4 + 3 + 4 + 3?", "look_for": {"right": "4, 7, 11. Term 4 (square, triangle, square, triangle) has 14 vertices.", "mistake": "Writes 15, adding one shape too many."}},

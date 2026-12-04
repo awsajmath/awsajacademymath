@@ -9,7 +9,7 @@
   {"n": 7, "say": "16 has 6 ones, and 6 and 4 make 10.", "ask": "What is 16 + 4?", "look_for": {"right": "10 · 20", "mistake": "Writes 10 for 16 + 4, forgetting the 1 ten."}},
   {"n": 8, "say": "43 has 3 ones, and the bond for 3 is 7.", "ask": "What goes with 3 to make 10?", "look_for": {"right": "The bond to 10 for 3 is 7. 43 + 7 = 50.", "mistake": "Writes 17 or 47, adding to make 50 from 3."}},
   {"n": 9, "say": "7 needs 3 to make 10.", "ask": "What goes with 57 to make 60?", "look_for": {"right": "3", "mistake": "Writes 13, thinking of the bond for 7 to 20."}},
-  {"n": 10, "say": "The bond for 4 is 6.", "ask": "How many ones are in 84?", "look_for": {"right": "6", "mistake": "Writes 16, finding the jump to 100."}},
+  {"n": 10, "say": "Look at the ones in 84 first.", "ask": "How many ones are in 84?", "look_for": {"right": "6", "mistake": "Writes 16, finding the jump to 100."}},
   {"n": 11, "say": "37 has 3 tens, so the next ten is 4 tens.", "ask": "What is the next 10 after 37?", "look_for": {"right": "40 · 37 + 3 = 40", "mistake": "Writes 30, the 10 before."}},
   {"n": 12, "say": "Look at the ones digit of 72.", "ask": "What goes with 2 to make 10?", "look_for": {"right": "Yes. 72 has 2 ones. 2 + 8 = 10, so 72 + 8 = 80.", "mistake": "Says No because 8 seems small."}},
   {"n": 13, "say": "The box is first, but it still asks the same thing.", "ask": "What goes with 26 to make 30?", "look_for": {"right": "4", "mistake": "Writes 56, adding 26 and 30."}},

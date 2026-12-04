@@ -15,7 +15,7 @@
   {"n": 13, "say": "Look at the cars.", "ask": "Which one does not match?", "look_for": {"right": "The blue car (third). It is different.", "mistake": "Points to a red car."}},
   {"n": 14, "say": "Do the problems on page 2.", "ask": "Which one matches the car?", "look_for": {"right": "1: the car (left) · 2: the ball (middle) · 3: the fish (right)", "mistake": "Circles a different picture: does not look at the top one."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "Which one matches the fish?", "look_for": {"right": "1: the car (left) · 2: the ball (middle) · 3: the fish (right)", "mistake": "Circles a different picture: does not look at the top one."}},
-  {"n": 16, "say": "Find the match and say it.", "ask": "What matches the pencil?", "look_for": {"right": "The pencil (middle). The pencil matches the pencil.", "mistake": "Points to the teddy."}},
+  {"n": 16, "say": "Find the match and say it.", "ask": "What matches the pencil?", "look_for": {"right": "The pencil (middle). The pencil matches the pencil.", "mistake": "Points to the teddy: does not look for the same object."}},
   {"n": 17, "say": "Here is a duck.", "ask": "Which one is the same?", "look_for": {"right": "The duck (middle).", "mistake": "Circles the fish because it is an animal too."}},
   {"n": 18, "say": "Match the same pictures with a line.", "ask": "Where is the other ball?", "look_for": {"right": "Ball to ball, cat to cat, apple to apple.", "mistake": "Joins straight across, not the same picture."}},
   {"n": 19, "say": "Here is a red apple.", "ask": "Which apple is the same?", "look_for": {"right": "The red apple (middle).", "mistake": "Circles the green apple: same shape, not same color."}},

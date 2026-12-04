@@ -34,7 +34,7 @@
    "ask": "What is 3 × 30?",
    "look_for": {
     "right": "A: 90 · B: 20 and 4 · C: 8",
-    "mistake": "Writing 9."
+    "mistake": "Writes 9 for A: does 3 × 3 and forgets the tens."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What are the tens and ones of 24?",
    "look_for": {
     "right": "A: 90 · B: 20 and 4 · C: 8",
-    "mistake": "Writing 2 and 4."
+    "mistake": "Writes 2 and 4 for B: gives the digits, not 20 and 4."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 3 × 30?",
    "look_for": {
     "right": "90",
-    "mistake": "Writing 9."
+    "mistake": "Writes 9: does 3 × 3 and forgets the tens."
    }
   },
   {
@@ -75,16 +75,16 @@
   },
   {
    "n": 9,
-   "say": "3 × 1 is 3, and 3 × 30 is 90.",
+   "say": "Multiply the ones, then the tens, then add.",
    "ask": "What is 31 × 3?",
    "look_for": {
     "right": "3; 90; 93",
-    "mistake": "Writing 33."
+    "mistake": "Writes 33: multiplies only the ones and keeps the 3 tens."
    }
   },
   {
    "n": 10,
-   "say": "4 × 2 is 8, and 4 × 20 is 80.",
+   "say": "Multiply the ones, then the tens, then add.",
    "ask": "What is 22 × 4?",
    "look_for": {
     "right": "8; 80; 88",
@@ -142,7 +142,7 @@
    "ask": "What is 43 × 2?",
    "look_for": {
     "right": "86; 48",
-    "mistake": "Writing 46 or 16."
+    "mistake": "Writes 46 for 43 × 2: doubles only the ones."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "20 × 3 is 60, so the ones must make 9.",
+   "say": "Start with 20 × 3, then find what the ones must make.",
    "ask": "What is the missing digit?",
    "look_for": {
     "right": "3. 20 × 3 = 60, so the ones give 9: 3 × 3 = 9.",
-    "mistake": "Writing 9."
+    "mistake": "Writes 9: puts the 9 from 69 in the box, not 9 ÷ 3."
    }
   }
  ]

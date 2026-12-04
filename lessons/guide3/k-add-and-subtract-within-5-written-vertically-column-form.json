@@ -1,10 +1,10 @@
 {"slug": "k-add-and-subtract-within-5-written-vertically-column-form",
  "slides": [
   {"n": 1, "say": "Today we will add and take away in a column.", "ask": "What will we learn today?", "look_for": {"right": "Add and take away within 5 when the numbers go down.", "mistake": "Adds when the sign is −."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (3rd shape) · 2: 7 · 3: 8 · 4: 50", "mistake": "Circles the square."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "Which one is the triangle?", "look_for": {"right": "1: the triangle (3rd shape) · 2: 7 · 3: 8 · 4: 50", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "How many dots?", "look_for": {"right": "1: the triangle (3rd shape) · 2: 7 · 3: 8 · 4: 50", "mistake": "3: says 7: skips a dot when counting."}},
   {"n": 4, "say": "Let's see what we already know.", "ask": "What is 2 + 1?", "look_for": {"right": "A: 3 · B: 3 · C: −", "mistake": "A: writes 2: counts only the 2 apples."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which is the take away sign: +, − or =?", "look_for": {"right": "A: 3 · B: 3 · C: −", "mistake": "Circles =."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which is the take away sign: +, − or =?", "look_for": {"right": "A: 3 · B: 3 · C: −", "mistake": "Circles +: mixes up the add and take away signs."}},
   {"n": 6, "say": "Let's learn 3 words: add, take away and column.", "ask": "What does “add +” mean?", "look_for": {"right": "Add + means put together.", "mistake": "Adds when the sign is −."}},
   {"n": 7, "say": "Let's add 2 apples and 1 apple.", "ask": "What is 2 + 1?", "look_for": {"right": "3", "mistake": "Writes 21 (copies the digits)."}},
   {"n": 8, "say": "Let's take away 1 ball from 4 balls.", "ask": "What is 4 − 1?", "look_for": {"right": "3", "mistake": "Adds (writes 5)."}},

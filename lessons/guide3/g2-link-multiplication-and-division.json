@@ -97,7 +97,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3.",
-    "mistake": "Circling True."
+    "mistake": "Circles True: adds a zero to 3 because both numbers end in 0."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "What is 90 ÷ 3?",
    "look_for": {
     "right": "30",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: uses the fact but forgets 90 is 9 tens."
    }
   },
   {

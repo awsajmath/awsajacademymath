@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Subtract 0.3 twice.",
+   "say": "Find the rule, then use it twice.",
    "ask": "What are the next 2 terms?",
    "look_for": {
     "right": "subtract 0.3; 7.0, 6.7",

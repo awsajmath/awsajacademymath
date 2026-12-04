@@ -25,7 +25,7 @@
    "ask": "What is 50 more than 150?",
    "look_for": {
     "right": "1: 75 · 2: 15 · 3: 200 · 4: 56",
-    "mistake": "Writing 155."
+    "mistake": "Writes 155 for box 3: adds 5 ones, not 5 tens."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "Which sign goes between 38 and 83?",
    "look_for": {
     "right": "A: 64 · B: 305 · C: <",
-    "mistake": "Writing >."
+    "mistake": "Writes > for C: compares the ones, 8 and 3, not the tens."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "Which numbers are greater than 350?",
    "look_for": {
     "right": "700, 396 and 400",
-    "mistake": "Circling 342."
+    "mistake": "Circles 342: sees 3 hundreds but does not compare the tens, 4 and 5."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "The hundreds are the same, so the tens must be less than 2.",
+   "say": "The hundreds are the same, so compare the tens.",
    "ask": "What digit makes it true?",
    "look_for": {
     "right": "0 or 1 (the tens must be less than 2)",
-    "mistake": "Writing 3."
+    "mistake": "Writes 3: makes 634, which is more than 621."
    }
   }
  ]

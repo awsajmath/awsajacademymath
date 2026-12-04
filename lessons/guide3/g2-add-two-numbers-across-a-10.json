@@ -151,7 +151,7 @@
    "ask": "What is the total?",
    "look_for": {
     "right": "392",
-    "mistake": "Writing 3812."
+    "mistake": "Writes 3812: writes 12 ones in one box without exchanging a ten."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Is Tiny correct?",
    "look_for": {
     "right": "No. Tiny did not add the exchanged ten. 348 + 127 = 475",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: does not see that 8 + 7 = 15 needs an exchange."
    }
   },
   {

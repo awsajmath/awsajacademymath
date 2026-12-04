@@ -70,7 +70,7 @@
    "ask": "How many ice creams were sold on Thursday?",
    "look_for": {
     "right": "15 ice creams",
-    "mistake": "Writing 11."
+    "mistake": "Writes 11: counts half a star as 1, not 5."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many were sold on Friday?",
    "look_for": {
     "right": "25 ice creams",
-    "mistake": "Writing 21 or 30."
+    "mistake": "Writes 21: counts half a star as 1, not 5."
    }
   },
   {

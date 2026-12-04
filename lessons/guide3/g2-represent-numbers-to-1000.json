@@ -34,7 +34,7 @@
    "ask": "How many is 4 hundreds?",
    "look_for": {
     "right": "A: 60 · B: 400 · C: 100",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4 for B: counts the flats, not their value."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many is 10 tens?",
    "look_for": {
     "right": "A: 60 · B: 400 · C: 100",
-    "mistake": "Writing 10."
+    "mistake": "Writes 10 for C: copies the number of tens, not their value."
    }
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "5 flats, 4 rods and 8 cubes.",
+   "say": "Let's count the flats, the rods, then the cubes.",
    "ask": "What number is shown?",
    "look_for": {
     "right": "5 hundreds 4 tens 8 ones. The number is 548",
@@ -84,16 +84,16 @@
   },
   {
    "n": 10,
-   "say": "6 boxes of 100, no tens and 5 single dates.",
+   "say": "Count the boxes of 100, then the single dates.",
    "ask": "How many dates are there?",
    "look_for": {
     "right": "605 dates (6 hundreds, 0 tens, 5 ones)",
-    "mistake": "Writing 65."
+    "mistake": "Writes 65: leaves out the 0 that holds the tens place."
    }
   },
   {
    "n": 11,
-   "say": "342 is 3 hundreds, 4 tens and 2 ones.",
+   "say": "Use each digit of 342 to pick the boxes.",
    "ask": "What do you circle?",
    "look_for": {
     "right": "Circle 3 boxes of 100, 4 boxes of 10 and 2 single crayons",
@@ -115,7 +115,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "275",
-    "mistake": "Writing 2075."
+    "mistake": "Writes 2075: writes 200 and 75 side by side."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "How many dates are there in problem 3?",
    "look_for": {
     "right": "1: 431 · 2: 529 · 3: 270 dates",
-    "mistake": "Writing 27."
+    "mistake": "Writes 27 for 3: counts the boxes and bags, not their value."
    }
   },
   {
@@ -151,12 +151,12 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "527",
-    "mistake": "Writing 50027."
+    "mistake": "Writes 50027: writes 500 and 27 side by side."
    }
   },
   {
    "n": 18,
-   "say": "540 has 0 ones.",
+   "say": "Look at each digit of 540 before you draw.",
    "ask": "What do you draw for 540?",
    "look_for": {
     "right": "5 hundreds, 4 tens, 0 ones",
@@ -187,7 +187,7 @@
    "ask": "What is the missing part?",
    "look_for": {
     "right": "40",
-    "mistake": "Writing 4."
+    "mistake": "Writes 4: gives the digit, not 4 tens."
    }
   },
   {
@@ -205,7 +205,7 @@
    "ask": "What is the whole?",
    "look_for": {
     "right": "275",
-    "mistake": "Writing 2075."
+    "mistake": "Writes 2075: writes 200 and 75 side by side."
    }
   },
   {

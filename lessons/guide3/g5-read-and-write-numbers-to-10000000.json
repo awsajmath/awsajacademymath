@@ -16,7 +16,7 @@
    "ask": "Which are factors of 12?",
    "look_for": {
     "right": "1: 24 · 2: 1, 2, 6, 12 · 3: 2,000 · 4: 0.5",
-    "mistake": "Circling 5 or 8."
+    "mistake": "Circles 8: 8 is in the 4 times table, but 12 ÷ 8 is not exact."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "What is the name of the first group in 1,250,341?",
    "look_for": {
     "right": "Millions.",
-    "mistake": "Saying thousands."
+    "mistake": "Says thousands: thinks the first comma always means thousands."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "The thousands part is 326,000.",
+   "say": "Split the number into parts at the commas.",
    "ask": "What is 4,326,509 in words?",
    "look_for": {
     "right": "326,000; four million, three hundred twenty-six thousand, five hundred nine",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Half a million is 500,000.",
+   "say": "Think about half of 1,000,000 first.",
    "ask": "What is three and a half million?",
    "look_for": {
     "right": "500,000; 3,500,000",

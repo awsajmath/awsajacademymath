@@ -25,7 +25,7 @@
    "ask": "How many sides does a hexagon have?",
    "look_for": {
     "right": "1: 20 · 2: 16 · 3: 6 · 4: 83",
-    "mistake": "Writing 5 or 7."
+    "mistake": "Writes 5 for box 3: misses a side while counting round."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "Which shape is 3D?",
    "look_for": {
     "right": "A: b) B (the cube) · B: square · C: 4",
-    "mistake": "Circling the square."
+    "mistake": "Circles the square for A: thinks a flat square is solid."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "How many sides does a rectangle have?",
    "look_for": {
     "right": "A: b) B (the cube) · B: square · C: 4",
-    "mistake": "Writing 2."
+    "mistake": "Writes 2 for C: counts only the 2 long sides."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is the shape in problem 1?",
    "look_for": {
     "right": "1: sphere · 2: 5 faces, 9 edges, 6 vertices · 3: False. 3D. Squares.",
-    "mistake": "Writing circle."
+    "mistake": "Writes circle for 1: gives the flat shape, not the solid."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which shape is the cylinder?",
    "look_for": {
     "right": "b) B",
-    "mistake": "Circling the cone."
+    "mistake": "Circles the cone: sees a circle face but misses the second one."
    }
   },
   {
@@ -178,7 +178,7 @@
    "ask": "Which shapes have only flat faces?",
    "look_for": {
     "right": "A, C and E",
-    "mistake": "Circling the cone."
+    "mistake": "Circles the cone: sees its flat circle face and misses the curved surface."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What shape am I?",
    "look_for": {
     "right": "a) cube",
-    "mistake": "Circling pyramid."
+    "mistake": "Circles pyramid: does not count the faces; a pyramid has 5."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "What is the shape?",
    "look_for": {
     "right": "cone",
-    "mistake": "Writing triangle."
+    "mistake": "Writes triangle: names the side view, not the solid."
    }
   }
  ]

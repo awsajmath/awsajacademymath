@@ -5,19 +5,22 @@
    open at the start (1 = only the first line; 2 = the first line and its zoom on the part holding n; up to 3). With no levels
    and no from / to, the tool opens as many lines as n needs to sit on a tick (7.45 -> 7 to 8 and 7.4 to 7.5).
    A line is split into up to 10 parts (its step is a power of ten); tapping a part zooms it into a new line of 10 parts with a
-   funnel from the small part to the new line; ◀ zooms out. Rounding: the two neighbours (multiples of round) are boxed green, the
-   halfway point is a dashed orange tick (shown at the start with showHalf), and "Rounds to" in the header is the answer
+   funnel from the small part to the new line; ◀ zooms out. Rounding: the two neighbors (multiples of round) are boxed green, the
+   halfway point is a dashed orange tick (shown at the start with showHalf), and "Rounds to" under the picture is the answer
    (halfway rounds up). Grade rule (TOOL_SPECS 4.11): in G1-G3 the zoom stops at whole numbers unless the problem itself has
    decimals (n, from, to or round), so G3 decimal lessons still zoom into tenths.
-   Gestures: tap a part = zoom in; drag the red marker = move the number (snaps to the step of that line); tap a number on a
-   line -> bubble (move the marker here, zoom in after it, hide, colour); tap the marker -> bubble (change, hide, halfway,
-   colour). Header: Number, Round to (choice), Halfway (?), Rounds to (?). */
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a part = zoom in (tap the zoomed part again, or ◀, = zoom
+   back out); tap a number on a line = the marker moves there; drag the red marker = move the number (snaps to the step of
+   that line); tap a hidden number (?) = it shows. Under the picture: Number − / + (one step of the deepest line), Round to
+   − / + and, when rounding, "Halfway" and "Rounds to" (each a ? until shown). Behind the gear: Hide the number (?), Zoom out
+   to one line. Set-up key hideN: true starts with the number as a "?". Show steps: the two neighbors, halfway, then which
+   way it rounds (or the step of the zoomed line, then the number). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, PA = window.AwsajPA; if (!TK || !W1 || !PA) return;
   const { esc, clamp, NS, P2S, R2S, elC, HELPBTN, size } = TK.util;
   const { num, fin, round, nfmt, places } = PA;
-  const W = 1100, X0 = 110, X1 = 1030, Y0 = 136, GAP = 250, MAXL = 3;
+  const W = 1100, X0 = 110, X1 = 1030, Y0 = 112, GAP = 196, MAXL = 3;
   const ROUNDS = [1000000, 100000, 10000, 1000, 100, 10, 1, 0.1, 0.01];
   const p10 = e => round(10 ** e, 9);
   // a power-of-ten step that cuts a..b into 2 to 10 parts
@@ -56,7 +59,7 @@
       a = round(Math.floor(v / R + 1e-9) * R, 9); b = round(a + R, 9);
     }
     const dec = G >= 4 || [c.n, c.from, c.to].some(x => fin(num(x)) && !Number.isInteger(round(num(x), 9))) || (r != null && r < 1);
-    const s = { n, r, lines: [mkLine(a, b)], dec, minSt: dec ? 0.001 : 1, hideN: false, hideT: {}, zi: [] };
+    const s = { n, r, lines: [mkLine(a, b)], dec, minSt: dec ? 0.001 : 1, hideN: !!c.hideN && fin(n), hideT: {}, zi: [] };
     if (!dec && s.lines[0].st < 1) s.lines[0].st = 1;
     const lv = +c.levels;
     if (lv >= 1) { const want = clamp(Math.round(lv), 1, MAXL); while (s.lines.length < want && fin(n)) { const L = s.lines[s.lines.length - 1]; if (L.st / 10 < s.minSt - 1e-12) break; s.lines.push(zoomOf(L, partOf(L, n))); } }
@@ -66,21 +69,49 @@
   }
   const ytop = k => Y0 + k * GAP;
   const def = {
-    key: 'zoomline', title: 'Zoom number line', icon: '🔍', place: 'tab', kit: 'Line', headH: 0, winId: 'p-zoomline',
+    key: 'zoomline', title: 'Zoom number line', icon: '🔍', place: 'tab', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-zoomline',
     winW: (ctx, AW) => Math.min(AW, 1240),
     init,
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; s.hideT = s.hideT || {}; if (!Array.isArray(s.lines) || !s.lines.length) s.lines = [mkLine(0, 10)]; },
-    read(ctx) {
-      const s = ctx.s, R = rounding(s), out = [{ k: 'n', label: 'Number', val: fin(s.n) ? nfmt(s.n) : 'none', big: !R }, { k: 'r', label: 'Round to', val: s.r ? 'nearest ' + nfmt(s.r) : 'no rounding', small: !!R }];
-      if (R) out.push({ k: 'half', label: 'Halfway', val: nfmt(R.mid) }, { k: 'ans', label: 'Rounds to', val: nfmt(R.to), big: true });
+    // the number is on the picture and Round to is a stepper: the readings are only the "?"s, Halfway and Rounds to
+    read(ctx) { const R = rounding(ctx.s); return R ? [{ k: 'half', label: 'Halfway', val: nfmt(R.mid) }, { k: 'ans', label: 'Rounds to', val: nfmt(R.to), big: true }] : []; },
+    rList(s) { return [0].concat(ROUNDS.filter(r => r >= (s.dec ? 0.01 : 1) && r <= Math.max(10, (s.lines[0].b - s.lines[0].a) * 10)).reverse()); },
+    deep(s) { let k = 0; s.lines.forEach((L, j) => { if (fin(s.n) && s.n >= L.a - 1e-9 && s.n <= L.b + 1e-9) k = j; }); return s.lines[k]; },
+    controls(ctx) {
+      const s = ctx.s, hid = s.hideN && !ctx.shown('nmark'), RL = this.rList(s), ri = Math.max(0, RL.findIndex(r => Math.abs(r - (s.r || 0)) < 1e-12));
+      const setR = i => { s.r = RL[i] || null; s.all = false; s.rev.ans = false; s.rev.half = false; };
+      const st = fin(s.n) ? this.deep(s).st : 1;
+      return [
+        fin(s.n) && !hid ? { t: 'step', k: 'n', label: 'Number', val: s.n, html: esc(nfmt(s.n)), min: 0, max: 9999999,
+          inc: () => { def.setN(s, round(s.n + st, 6)); }, dec: () => { if (s.n - st < -1e-9) return false; def.setN(s, round(Math.max(0, s.n - st), 6)); } } : null,
+        { t: 'step', k: 'r', label: 'Round to', val: ri, html: s.r ? nfmt(s.r) : 'none', min: 0, max: RL.length - 1, inc: () => setR(ri + 1), dec: () => setR(ri - 1) },
+        fin(s.n) ? (s.hideN ? { t: 'btn', k: 'hn', label: 'Show the number', ic: 'eye', opt: true, run: () => { s.hideN = false; s.rev.nmark = true; } }
+          : { t: 'btn', k: 'hn', label: 'Hide the number (?)', ic: 'eyeoff', opt: true, run: () => { s.hideN = true; s.rev.nmark = false; s.all = false; } }) : null,
+        { t: 'btn', k: 'out', label: 'Zoom out to one line', ic: 'back', opt: true, dis: s.lines.length < 2, why: 'There is one line', run: () => { s.lines = s.lines.slice(0, 1); } },
+      ];
+    },
+    // what the model shows (tools_touch_test): the number (unless hidden), Round to, the first line's ends, the readings once shown
+    shows(ctx) {
+      const s = ctx.s, R = rounding(s), L = s.lines[0], out = [nfmt(L.a), nfmt(L.b)];
+      if (fin(s.n) && !(s.hideN && !ctx.shown('nmark'))) out.push(nfmt(s.n));
+      if (s.r) out.push(nfmt(s.r));
+      if (R && ctx.shown('half')) out.push(nfmt(R.mid)); if (R && ctx.shown('ans')) out.push(nfmt(R.to));
       return out;
     },
-    edit: {
-      n: ctx => { const s = ctx.s; return { title: `Type the number${s.dec ? '' : ' (whole numbers)'}`, value: fin(s.n) ? s.n : '', dot: s.dec, bad: s.dec ? 'Up to 3 decimal places, below 10,000,000' : 'Use a whole number here',
-        ok: v => { if (!(v >= 0 && v < 1e7) || places(v) > 3 || (!s.dec && !Number.isInteger(v))) return false; def.setN(s, v); } }; },
-      r: ctx => { const s = ctx.s, opts = [['0', 'No rounding']].concat(ROUNDS.filter(r => r >= (s.dec ? 0.01 : 1) && r <= Math.max(10, (s.lines[0].b - s.lines[0].a) * 10)).map(r => [String(r), 'Nearest ' + nfmt(r)]));
-        return { title: 'Round to the nearest', value: String(s.r || 0), choice: opts, ok: v => { s.r = +v > 0 ? +v : null; s.all = false; s.rev.ans = false; } }; },
+    // the number itself is the answer (not one the problem gives): it starts as a "?"
+    hideAnswer(cfg, A) { if (cfg.n != null && A.hit(num(cfg.n))) cfg.hideN = true; return cfg; },
+    // Show steps: rounding = the neighbors, halfway, which way; a hidden number = the step of the zoomed line, then the number
+    steps(ctx) {
+      const s = ctx.s, R = rounding(s), n = fin(s.n) ? nfmt(s.n) : '';
+      if (R) return [
+        { say: `${n} is between ${nfmt(R.lo)} and ${nfmt(R.hi)}`, run: X => { openTo(X, MAXL); } },
+        { say: `Halfway is ${nfmt(R.mid)}`, run: X => { X.rev.half = true; } },
+        { say: R.half ? `${n} is halfway: it rounds up to ${nfmt(R.hi)}` : `${n} is ${R.to === R.hi ? 'after' : 'before'} halfway: it rounds to ${nfmt(R.to)}`, run: X => { X.rev.ans = true; X.rev.nmark = true; } }];
+      if (s.hideN && fin(s.n)) { const L = this.deep(s); return [
+        { say: `Each step on this line is ${nfmt(L.st)}`, run: X => { void X; } },
+        { say: `Count on from ${nfmt(L.a)}: the number is ${n}`, run: X => { X.rev.nmark = true; } }]; }
+      return [];
     },
     // a new number: keep the first line if it holds n, else make a line around it; then keep the open zooms on n
     setN(s, v) {
@@ -99,12 +130,13 @@
     answer(ctx, on) { const s = ctx.s; if (on) { s.eyeLines = JSON.stringify(s.lines); openTo(s, MAXL); } else if (s.eyeLines) { s.lines = JSON.parse(s.eyeLines); delete s.eyeLines; } },
     summary: ctx => { const s = ctx.s, R = rounding(s); return { n: s.n, round: s.r, lines: s.lines.map(L => [L.a, L.b, L.st]), roundsTo: R ? R.to : null, halfway: R ? R.mid : null, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     note(ctx) {
+      if (ctx.stp) return '';   // the steps say it
       const s = ctx.s, R = rounding(s); if (!R || !ctx.shown('ans')) return '';
       const n = nfmt(s.n), t = R.half ? `${n} is halfway: it rounds up to ${nfmt(R.hi)}.` : `${n} is nearer ${nfmt(R.to)} than ${nfmt(R.to === R.lo ? R.hi : R.lo)}. ${n} rounds to ${nfmt(R.to)}.`;
       return `<span class="pa-eqs"><b>${esc(t)}</b></span>`;
     },
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {}, R = rounding(s), nL = s.lines.length, H = ytop(nL - 1) + 130;
+      const { s, v } = ctx, sel = ctx.sel || {}, R = rounding(s), nL = s.lines.length, H = ytop(nL - 1) + (!s.r && nL === 1 ? 136 : 100);
       let g = '<defs></defs>';
       // the funnels first (under the lines)
       for (let k = 0; k + 1 < nL; k++) {
@@ -172,47 +204,27 @@
     },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol: (ctx, id, c) => { if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    ivBub(ctx, k, i) {
-      const s = ctx.s, L = s.lines[k], a = round(L.a + i * L.st, 9), id = 'i' + nfmt(a) + '_' + nfmt(L.st), zd = k + 1 < s.lines.length && Math.abs(s.lines[k + 1].a - a) < 1e-9;
-      return { title: `${nfmt(a)} to ${nfmt(round(a + L.st, 9))}`, acts: [
-        zd ? { id: 'out', ic: 'back', label: 'Zoom out', hint: 'Or tap ◀ on the line below', pri: true, close: true, run: () => { s.lines = s.lines.slice(0, k + 1); } }
-          : { id: 'zoom', ic: 'plus', label: 'Zoom in', hint: 'Or tap this part of the line', pri: true, dis: !def.canZoom(s, k), why: def.whyNot(s), close: true, run: () => def.zoom(s, k, i) },
-        { id: 'here', ic: 'fwd', label: 'Put the number in the middle', hint: 'Or drag the red marker', close: true, run: () => def.setN(s, round(a + L.st / 2, 6)) },
-        PA.colAct(() => s.col[id] || null, c => def.setCol(ctx, id, c), 'Color this part')] };
-    },
-    tickBub(ctx, k, i) {
-      const s = ctx.s, L = s.lines[k], t = round(L.a + i * L.st, 9), tk = 't' + nfmt(t), hid = s.hideT[tk];
-      return { title: nfmt(t), acts: [
-        { id: 'here', ic: 'fwd', label: 'Move the number here', hint: 'Or drag the red marker', pri: true, close: true, run: () => def.setN(s, t) },
-        { id: 'zoom', ic: 'plus', label: 'Zoom in after it', hint: `Opens ${nfmt(t)} to ${nfmt(round(t + L.st, 9))}`, dis: i >= cnt(L) || !def.canZoom(s, k), why: i >= cnt(L) ? 'This is the end of the line' : def.whyNot(s), close: true, run: () => def.zoom(s, k, i) },
-        hid ? { id: 'showt', ic: 'eye', label: 'Show this number', hint: 'It is hidden now', run: () => { delete s.hideT[tk]; } }
-          : { id: 'hidet', ic: 'eyeoff', label: 'Hide this number', hint: 'Ask the class what it is', run: () => { s.hideT[tk] = true; } },
-        PA.colAct(() => s.col[tk] || null, c => def.setCol(ctx, tk, c), 'Color this number')] };
-    },
-    pinBub(ctx) {
-      const s = ctx.s, R = rounding(s), hid = s.hideN && !ctx.shown('nmark');
-      const acts = [
-        { id: 'chg', ic: 'pencil', label: 'Change the number', hint: 'Or drag the red marker', pri: true, close: true, run: () => { setTimeout(() => { const b = ctx.v.vals.querySelector('[data-k="n"]'); if (b) b.click(); }, 0); return false; } },
-        hid ? { id: 'shown', ic: 'eye', label: 'Show the number', hint: 'It shows ? now', run: () => { s.rev.nmark = true; } }
-          : { id: 'hiden', ic: 'eyeoff', label: 'Hide the number (?)', hint: 'Ask: what number is it?', run: () => { s.hideN = true; s.rev.nmark = false; s.all = false; } }];
-      if (R) acts.push(ctx.shown('half') ? { id: 'half', ic: 'eyeoff', label: 'Hide halfway', hint: 'The dashed orange mark', run: () => { s.rev.half = false; s.all = false; } }
-        : { id: 'half', ic: 'eye', label: 'Show halfway', hint: 'Is the number before it or after it?', run: () => { s.rev.half = true; } });
-      acts.push(PA.colAct(() => s.col.n || null, c => def.setCol(ctx, 'n', c), 'Color the marker'));
-      return { title: hid ? 'The number (?)' : 'The number ' + nfmt(s.n), acts };
-    },
-    tap(ctx, el, at) {
+    // a tap acts at once (no pop-up): a part zooms in (the zoomed part zooms back out); a number on a line = the marker
+    // moves there; a hidden number (?) shows
+    tap(ctx, el) {
       TK.closePops();
       const s = ctx.s, o = el.closest && el.closest('[data-out]');
       if (o) return ctx.act(() => { s.lines = s.lines.slice(0, +o.dataset.out); });
       const iv = el.closest && el.closest('[data-iv]');
       if (iv) {
         const [k, i] = iv.dataset.iv.split('_').map(Number);
-        if (iv.dataset.z !== '1' && def.canZoom(s, k) && !at.kb) return ctx.act(() => def.zoom(s, k, i));      // a tap zooms (nothing is lost: ◀ goes back)
-        ctx.sel = { k: def.part(ctx, iv) }; ctx.draw(); return ctx.bubble(at, () => def.ivBub(ctx, k, i));
+        if (iv.dataset.z === '1') return ctx.act(() => { s.lines = s.lines.slice(0, k + 1); });
+        if (!def.canZoom(s, k)) return ctx.toast(def.whyNot(s));
+        return ctx.act(() => def.zoom(s, k, i));
       }
-      const t = el.closest && el.closest('[data-tick]'); if (t) { const [k, i] = t.dataset.tick.split('_').map(Number); ctx.sel = { k: def.part(ctx, t) }; ctx.draw(); return ctx.bubble(at, () => def.tickBub(ctx, k, i)); }
+      const t = el.closest && el.closest('[data-tick]');
+      if (t) { const [k, i] = t.dataset.tick.split('_').map(Number), L = s.lines[k]; if (!L) return; const v = round(L.a + i * L.st, 9), tk = 't' + nfmt(v);
+        if (s.hideT[tk]) return ctx.act(() => { delete s.hideT[tk]; });
+        if (s.hideN && !ctx.shown('nmark')) return ctx.toast('Tap the ? to see the number first');
+        if (fin(s.n) && Math.abs(v - s.n) < 1e-9) return;
+        return ctx.act(() => def.setN(s, v)); }
       const p = el.closest && el.closest('[data-pin]');
-      if (p) { if (s.hideN && !ctx.shown('nmark')) return ctx.act(() => { s.rev.nmark = true; }); ctx.sel = { k: 'n' }; ctx.draw(); return ctx.bubble(at, () => def.pinBub(ctx)); }
+      if (p) { if (s.hideN && !ctx.shown('nmark')) return ctx.act(() => { s.rev.nmark = true; }); ctx.sel = { k: 'n' }; ctx.draw(); }
     },
     mount(ctx) {
       PA.drag(ctx, '[data-pin]', {
@@ -233,19 +245,15 @@
     pinC(ctx) { const s = ctx.s; let k = 0; s.lines.forEach((L, j) => { if (fin(s.n) && s.n >= L.a && s.n <= L.b) k = j; }); const L = s.lines[k]; return P2S(ctx, fin(s.n) ? X(L, s.n) : X0, ytop(k) + 24); },
     help: [
       { demo: 'tap', say: 'Tap a part of the line. It zooms into a new line of 10 parts.', show: ctx => ({ tap: true, pts: [def.ivC(ctx, 0, 3)] }) },
-      { demo: 'drag', say: 'Drag the red marker to move the number.', show: ctx => { const a = def.pinC(ctx); return { pts: [a, [a[0] + 70, a[1]], [a[0] + 120, a[1]]] }; } },
+      { demo: 'drag', say: 'Drag the red marker to move the number, or tap a number on a line.', show: ctx => { const a = def.pinC(ctx); return { pts: [a, [a[0] + 70, a[1]], [a[0] + 120, a[1]]] }; } },
       { demo: 'tap', say: 'Tap ◀ on a line to zoom back out.', show: ctx => ({ tap: true, pts: [ctx.s.lines.length > 1 ? P2S(ctx, X0 - 64, ytop(1)) : def.ivC(ctx, 0, 0)] }) },
-      { demo: 'field', say: 'Tap Round to at the top. The two neighbors show in green.', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="r"]') || elC(ctx, '.wy-f button')] }) },
-      { demo: 'field', say: 'Tap the ? under Rounds to. Is the number before or after halfway?', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="ans"]') || elC(ctx, '.wy-f button')] }) },
+      { demo: 'step', say: 'Use Round to − and + under the line. The two neighbors show in green.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="r"][data-cd="1"]')] }) },
+      { demo: 'field', say: 'Tap the ? under Rounds to. Is the number before or after halfway?', show: ctx => ({ tap: true, pts: [elC(ctx, '.wy-f [data-k="ans"]') || elC(ctx, '[data-cc="r"][data-cd="1"]')] }) },
     ],
-    tips: ['Rounding: show halfway first and ask "is it before or after halfway?" before revealing Rounds to.',
+    tips: ['Rounding: show Halfway first and ask "is it before or after halfway?" before showing Rounds to.',
       'Zoom one step at a time and say the new step: "Now each jump is one tenth."',
-      'Hide the number (tap the marker) and ask the class to read it from the zoomed line.',
+      'Hide the number (the gear) and ask the class to read it from the zoomed line.',
       '3.47 or 3.5? Zoom 3 to 4 and point at where each sits: 3.47 is before 3.5.'],
-    coach: [
-      { at: ctx => { const L = ctx.s.lines[0]; return R2S(ctx, X(L, L.a + L.st * 2), ytop(0) - 44, (X1 - X0) / cnt(L), 88); }, say: 'Tap a part of the line to zoom in.', side: 'below' },
-      { at: ctx => { const p = def.pinC(ctx); return p ? { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 } : null; }, say: 'Drag the red marker to move the number.', side: 'below' },
-      HELPBTN],
     rounding, init,
   };
   TK.define(def);

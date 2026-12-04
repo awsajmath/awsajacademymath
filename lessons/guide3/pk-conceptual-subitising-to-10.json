@@ -2,7 +2,7 @@
  "slides": [
   {"n": 1, "say": "Today we see small groups and say how many.", "ask": "What do we look for first?", "look_for": {"right": "The small groups; then we say the whole.", "mistake": "Counts every dot from 1."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "What comes after 7, 8, 9?", "look_for": {"right": "1: 10 · 2: the triangle · 3: the picture on the right · 4: the yellow ribbon", "mistake": "Says 9 again."}},
-  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which shape has 3 sides?", "look_for": {"right": "1: 10 · 2: the triangle · 3: the picture on the right · 4: the yellow ribbon", "mistake": "Circles the square."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which shape has 3 sides?", "look_for": {"right": "1: 10 · 2: the triangle · 3: the picture on the right · 4: the yellow ribbon", "mistake": "Circles the square: does not count the 3 sides."}},
   {"n": 4, "say": "Show me what you know.", "ask": "How many dots, fast?", "look_for": {"right": "A: 4 · B: 3", "mistake": "Counts one by one."}},
   {"n": 5, "say": "Let's check our answers.", "ask": "How many red dots?", "look_for": {"right": "A: 4 · B: 3", "mistake": "Counts all the dots, not only the red."}},
   {"n": 6, "say": "See the small groups first.", "ask": "What does in all mean?", "look_for": {"right": "The whole: all of them together.", "mistake": "Says one group as the whole."}},

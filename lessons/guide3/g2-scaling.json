@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "16 is 4 groups of 4.",
+   "say": "See how many spotted ribbons fit along the plain ribbon.",
    "ask": "How many times as long is the plain ribbon?",
    "look_for": {
     "right": "4 (16 = 4 × 4)",
@@ -106,7 +106,7 @@
    "ask": "Which bar model shows 3 times as many boys?",
    "look_for": {
     "right": "B",
-    "mistake": "Circling A."
+    "mistake": "Circles A: picks the bars that show 3 more, not 3 times as many."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "Which number is 3 times as many as 4?",
    "look_for": {
     "right": "12",
-    "mistake": "Circling 7."
+    "mistake": "Circles 7: adds 3 + 4, not 3 × 4."
    }
   },
   {

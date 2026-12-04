@@ -43,7 +43,7 @@
    "ask": "What fraction is 6 out of 24?",
    "look_for": {
     "right": "5: QR 10 · 6: 15 · 7: 1/4",
-    "mistake": "Writing 6/18."
+    "mistake": "Writes 6/18 for C: puts the part over the rest, not over the whole 24."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What fraction is that?",
    "look_for": {
     "right": "1/2 (12 out of 24 is a half)",
-    "mistake": "Writing 12/12."
+    "mistake": "Writes 12/12: puts the part over the rest, not over the whole 24."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What fraction is that?",
    "look_for": {
     "right": "1/4 (6 out of 24 is a quarter)",
-    "mistake": "Writing 6/18."
+    "mistake": "Writes 6/18: puts the part over the rest, not over the whole 24."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What fraction is 5 out of 20?",
    "look_for": {
     "right": "1: 30 cm³ · 2: 1/4",
-    "mistake": "Writing 5/15."
+    "mistake": "Writes 5/15 for 2: puts the part over the rest, not over the whole 20."
    }
   },
   {

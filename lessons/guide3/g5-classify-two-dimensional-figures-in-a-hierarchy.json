@@ -43,7 +43,7 @@
    "ask": "How many equal sides does a rhombus have?",
    "look_for": {
     "right": "5: 4 · 6: B · 7: 4",
-    "mistake": "Saying 2."
+    "mistake": "Says 2 for C: counts one pair of equal sides and stops."
    }
   },
   {
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "A square has 4 right angles.",
+   "say": "Let's check what makes a shape a rectangle.",
    "ask": "Are all squares rectangles?",
    "look_for": {
     "right": "True: a square has 4 right angles, so it is a rectangle.",
@@ -97,7 +97,7 @@
    "ask": "Are all rectangles squares?",
    "look_for": {
     "right": "False: a rectangle does not always have 4 equal sides.",
-    "mistake": "Saying true."
+    "mistake": "Says true: flips the last fact, all squares are rectangles."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Are all parallelograms rectangles?",
    "look_for": {
     "right": "1: quadrilateral, parallelogram, rhombus · 2: True: a rhombus has 2 pairs of parallel sides. · 3: 4 right angles · 4: False: a parallelogram does not always have right angles. · 5: A square has 4 right angles (and 2 pairs of parallel sides), so it is a rectangle.",
-    "mistake": "Saying true."
+    "mistake": "Says true for 4: thinks any shape with 2 pairs of parallel sides is a rectangle."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "Which names fit?",
    "look_for": {
     "right": "quadrilateral, parallelogram",
-    "mistake": "Circling rectangle."
+    "mistake": "Circles rectangle: checks the parallel sides but not the right angles."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "What is the best name?",
    "look_for": {
     "right": "rhombus (a parallelogram too, but rhombus is the best name)",
-    "mistake": "Choosing square."
+    "mistake": "Circles square: reads 4 equal sides and misses the no right angles clue."
    }
   },
   {
    "n": 20,
-   "say": "A rhombus has 4 equal sides.",
+   "say": "Let's check what makes a shape a rhombus.",
    "ask": "Are all squares rhombuses?",
    "look_for": {
     "right": "True: a square has 4 equal sides.",

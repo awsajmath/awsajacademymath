@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "500 mL and 500 mL make 1,000 mL.",
+   "say": "Add 500 mL two times.",
    "ask": "What is 2 × 500 mL?",
    "look_for": {
     "right": "1,000",

@@ -159,7 +159,9 @@
     bestTop();                          // the picked problem's best tools, on top of the guide
     toolOffers();
     try { if (window.AwsajTK && window.AwsajTK.problemChanged) window.AwsajTK.problemChanged(); } catch (e) { }
+    g3();                               // SAY, ASK, LOOK FOR follow the picked problem (guide3.js)
   }
+  const g3 = () => { try { if (window.AwsajGuide3) window.AwsajGuide3.sched(); } catch (e) { } };
   // an open tool that was set up for one problem, after the teacher moves on to another: it does not silently keep the old
   // numbers; a strip under its title says which problem it shows and offers the new problem's numbers (one tap)
   function toolOffers() {
@@ -1762,6 +1764,7 @@
     applyGuidePick(false);
     try { fbGuideMarks(); } catch (e) { }                 // 💬 on each problem's heading
     $('guideSrc').innerHTML = (L.guideSrc || '') + link;
+    g3();                                 // SAY, ASK, LOOK FOR + folded More help (guide3.js)
   }
   function toggleGuide(on) {
     const g = $('guide'); const open = on === undefined ? !g.classList.contains('open') : on;
@@ -2147,7 +2150,22 @@
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };
       let t = 0; const wait = () => sheetPages.length > (m ? m.p : 0) ? done() : (++t < 150 && setTimeout(wait, 100)); wait(); } };
+  // Guide: SAY, ASK, LOOK FOR first, the rest folded under More help, pins remembered (guide3.js, guide3.css)
+  if (PLAYER_DIR && !window.AwsajGuide3) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'guide3.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'guide3.js'; document.body.appendChild(sc); }
   // ✋ No-pencil way (nopencil.js, handoff/team/NOPENCIL.md): guide strips, the board's tap-to-answer and the answer cards
   if (PLAYER_DIR && !window.AwsajNopencil) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'nopencil.js'; document.body.appendChild(sc); }
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
+  // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
+  if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
+  // "I can" under the title and the "Say it" stem strip (stems.js, Tim 4 Dec, Simplify item 9)
+  if (PLAYER_DIR && !window.AwsajStems) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'stems.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stems.js'; document.body.appendChild(sc); }
+  // the lesson part bar in the top bar (partbar.js, Tim 4 Dec, Simplify item 6, option B)
+  if (PLAYER_DIR && !window.AwsajParts) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'partbar.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'partbar.js'; document.body.appendChild(sc); }
+  // the teacher screen, layout A "Coach panel" (coach.js, Tim 4 Dec): A+ with the simple toolbar, part bar row, pacing timer
+  if (PLAYER_DIR && APLUS && !window.AwsajCoach) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'coach.css'; document.head.appendChild(l);
+    const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'coach.js'; document.body.appendChild(sc); }
 })();

@@ -6,7 +6,7 @@
   {"n": 4, "say": "Show me what you already know about 2s.", "ask": "What comes after 6 in 2s?", "look_for": {"right": "A: 8 · B: 4 · C: 3 × 2", "mistake": "C: writes 2 × 3, swapping."}},
   {"n": 5, "say": "Tick each answer that matches.", "ask": "How many groups of 2 are there?", "look_for": {"right": "A: 8 · B: 4 · C: 3 × 2", "mistake": "B: writes 8, counting all the counters."}},
   {"n": 6, "say": "Count in 2s for each group.", "ask": "What is 4 × 2?", "look_for": {"right": "8. 2, 4, 6, 8.", "mistake": "Writes 6, adding."}},
-  {"n": 7, "say": "3 groups of 2 is 6.", "ask": "What is 3 × 2?", "look_for": {"right": "3 × 2 = 6", "mistake": "Writes 5, adding."}},
+  {"n": 7, "say": "Let's count the plates, then count in 2s.", "ask": "What is 3 × 2?", "look_for": {"right": "3 × 2 = 6", "mistake": "Writes 5, adding."}},
   {"n": 8, "say": "Touch each column: 2, 4, 6, 8.", "ask": "How many columns are there?", "look_for": {"right": "4 × 2 = 8", "mistake": "Writes 6, adding."}},
   {"n": 9, "say": "One finger for each pair.", "ask": "How many pairs are there?", "look_for": {"right": "7 × 2 = 14", "mistake": "Writes 7, counting the pairs."}},
   {"n": 10, "say": "Count in 2s along the line.", "ask": "What comes after 10 in 2s?", "look_for": {"right": "6, 8, 10, 14, 16", "mistake": "Writes 11, counting in 1s."}},
@@ -20,6 +20,6 @@
   {"n": 18, "say": "Touch every column.", "ask": "What is 3 × 2?", "look_for": {"right": "6", "mistake": "Writes 5, adding."}},
   {"n": 19, "say": "Stop when 8 fingers are up.", "ask": "What is 8 × 2?", "look_for": {"right": "16", "mistake": "Writes 10, adding."}},
   {"n": 20, "say": "Count the 2s, not the last number.", "ask": "How many 2s make 8?", "look_for": {"right": "4", "mistake": "Writes 8, the last number."}},
-  {"n": 21, "say": "Even numbers end in 0, 2, 4, 6 or 8.", "ask": "Is 15 even?", "look_for": {"right": "12, 16, 20", "mistake": "Circles 7 or 15."}},
+  {"n": 21, "say": "Even numbers end in 0, 2, 4, 6 or 8.", "ask": "Is 15 even?", "look_for": {"right": "12, 16, 20", "mistake": "Circles 15: mixes up counting in 2s with counting in 5s."}},
   {"n": 22, "say": "Every answer in the 2 times-table is even.", "ask": "What is 11 × 2?", "look_for": {"right": "even · 22", "mistake": "Circles odd because 11 is odd."}}
  ]}

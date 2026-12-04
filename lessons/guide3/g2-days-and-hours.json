@@ -43,7 +43,7 @@
    "ask": "What is 24 + 24?",
    "look_for": {
     "right": "A: 7 · B: 12 · C: 48",
-    "mistake": "Writing 44."
+    "mistake": "Says 24 for B: mixes up hours in a day with numbers on the clock."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "How many hours are in 1 day?",
    "look_for": {
     "right": "24 hours",
-    "mistake": "Saying 12."
+    "mistake": "Says 12: counts the clock numbers once, not 2 times around."
    }
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "24 hours is 1 day, so 48 hours is 2 days.",
+   "say": "24 hours is 1 day, so I count in 24s up to 48.",
    "ask": "How many days are in 48 hours?",
    "look_for": {
     "right": "2 days",
-    "mistake": "Writing 48."
+    "mistake": "Writes 48: copies the hours, not the number of days."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "How many hours are in 3 days?",
    "look_for": {
     "right": "72 hours",
-    "mistake": "Writing 62."
+    "mistake": "Writes 62: makes 12 ones but forgets the new ten."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "1 day is 24 hours.",
+   "say": "Think about how many times the hour hand goes around in 1 day.",
    "ask": "Is 1 day 12 hours?",
    "look_for": {
     "right": "False (1 day is 24 hours)",
-    "mistake": "Circling True."
+    "mistake": "Circles True: counts the clock numbers once, not 2 times around."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "How many hours are in 1 day?",
    "look_for": {
     "right": "1: 24 · 2: 3 · 3: 24 hours at school; 4 full days = 96 hours; 96 − 24 = 72 more hours",
-    "mistake": "Writing 12."
+    "mistake": "Writes 12 for 1: counts the clock numbers once, not 2 times around."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "1 day is 24 hours.",
+   "say": "Think about how many times the hour hand goes around in 1 day.",
    "ask": "How many hours are in 1 day?",
    "look_for": {
     "right": "c) 24",
-    "mistake": "Circling 12."
+    "mistake": "Circles 12: counts the clock numbers once, not 2 times around."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How many hours are in 2 days?",
    "look_for": {
     "right": "48",
-    "mistake": "Writing 44."
+    "mistake": "Writes 24: finds the hours in 1 day, not 2 days."
    }
   },
   {
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "1 day is 24 hours, and 24 + 24 = 48.",
+   "say": "Find the hours in 1 day, then add them 2 times.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "Yes: 1 day = 24 hours, and 24 + 24 = 48",
-    "mistake": "Circling No."
+    "mistake": "Circles No: thinks 1 day is 12 hours, so 2 days is 24."
    }
   }
  ]

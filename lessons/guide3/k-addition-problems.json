@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's add on a number line.", "ask": "How many in total?", "look_for": {"right": "4 + 3 = 7. 7 cookies in total", "mistake": "Counts the start number as a jump (lands on 6)."}},
   {"n": 9, "say": "Let's add Ann's and Ben's cats.", "ask": "How many cats in total?", "look_for": {"right": "3 + 2 = 5. 5 cats in total", "mistake": "Says 3: counts only Ann's cats."}},
   {"n": 10, "say": "Let's add in 2 steps.", "ask": "How many in total?", "look_for": {"right": "2 + 3 = 5. Then 5 + 4 = 9. 9 candies", "mistake": "Stops at the first sum (5)."}},
-  {"n": 11, "say": "Let's use a bond to 10.", "ask": "How many pens in all?", "look_for": {"right": "7 + 3 = 10. 10 pens", "mistake": "Says 9: skips a pen when counting on from 7."}},
+  {"n": 11, "say": "Let's find how many pens Dan and Kay have.", "ask": "How many pens in all?", "look_for": {"right": "7 + 3 = 10. 10 pens", "mistake": "Says 9: skips a pen when counting on from 7."}},
   {"n": 12, "say": "Let's find how many more Kim needs.", "ask": "How many more?", "look_for": {"right": "5 + 2 = 7. 7 + 2 = 9. Kim needs 2 more stickers", "mistake": "Answers 9 (the target) or 7 (what Kim has)."}},
   {"n": 13, "say": "Turn to page 3 and start at the star.", "ask": "How many candies in total?", "look_for": {"right": "1: 6 + 4 = 10. 10 candies · 2: 6 + 1 = 7. 7 marbles · 3: Ann 4, Ben 4. 4 + 4 = 8 pets", "mistake": "Writes 64: puts the 6 and 4 side by side."}},
   {"n": 14, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 6 + 4 = 10. 10 candies · 2: 6 + 1 = 7. 7 marbles · 3: Ann 4, Ben 4. 4 + 4 = 8 pets", "mistake": "Writes 64: puts the 6 and 4 side by side."}},

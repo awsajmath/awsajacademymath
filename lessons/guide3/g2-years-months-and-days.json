@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "4 weeks is 28 days, and January has 31 days.",
+   "say": "Count the days in 4 weeks, then check January on the chart.",
    "ask": "Why is Tiny wrong?",
    "look_for": {
     "right": "28; 31",

@@ -16,7 +16,7 @@
    "ask": "What is 36 + 48?",
    "look_for": {
     "right": "1: 7 · 2: one half · 3: 150 · 4: 84",
-    "mistake": "Writing 714 or 74."
+    "mistake": "Writes 74 for box 4: forgets to regroup the 14 ones."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "What comes next: 50, 100?",
    "look_for": {
     "right": "1: 7 · 2: one half · 3: 150 · 4: 84",
-    "mistake": "Writing 101 or 110."
+    "mistake": "Writes 101 for box 3: counts on in 1s, not 50s."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "3 − 8 is not enough, so exchange a ten.",
+   "say": "Check the ones column first.",
    "ask": "Is Yousef right?",
    "look_for": {
     "right": "No",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: takes 3 from 8 in the ones, not exchanging."
    }
   },
   {

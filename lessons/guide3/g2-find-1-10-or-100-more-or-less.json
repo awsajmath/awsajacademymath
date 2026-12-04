@@ -79,7 +79,7 @@
    "ask": "What is 1 more than 239?",
    "look_for": {
     "right": "240",
-    "mistake": "Writing 2310."
+    "mistake": "Writes 2310: writes 3 tens and 10 ones without exchanging."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 10 more than 245?",
    "look_for": {
     "right": "255",
-    "mistake": "Writing 345 or 246."
+    "mistake": "Writes 345: adds 1 hundred, not 1 ten."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What is 10 less than 208?",
    "look_for": {
     "right": "198",
-    "mistake": "Writing 108."
+    "mistake": "Writes 108: takes away 1 hundred, not 1 ten."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 1 less than 400?",
    "look_for": {
     "right": "399",
-    "mistake": "Writing 499 or 390."
+    "mistake": "Writes 390: takes away 1 ten, not 1 one."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "What is 1 more than 299?",
    "look_for": {
     "right": "300",
-    "mistake": "Writing 2910."
+    "mistake": "Writes 2910: writes 9 tens and 10 ones without exchanging."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 10 less than 504?",
    "look_for": {
     "right": "494",
-    "mistake": "Writing 404."
+    "mistake": "Writes 404: takes away 1 hundred, not 1 ten."
    }
   },
   {
@@ -196,7 +196,7 @@
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "No · 460",
-    "mistake": "Circling Yes."
+    "mistake": "Circles Yes: does not see that 10 ones make a new ten."
    }
   }
  ]

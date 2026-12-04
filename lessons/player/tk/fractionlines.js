@@ -1,115 +1,194 @@
 /* Kit tool: fractionlines (Compare fraction lines). Key and set-up keys as before: { k: 'fractionlines', dens: [3, 12] (one line
    each, up to 5), to: 1 (up to 3 wholes), marks: ['2/3', '4/12'] (or { at, show: '?' }), labels: false, align: false }.
-   Each mark sits on the line with its own parts (or the first line where it falls on a tick).
-   Gestures: drag a mark along its line (it snaps to the ticks); tap a tick -> bubble (line up the others here, hide / show its
-   label, put a mark here); tap a line -> colour. Header: each mark's fraction (stacked; ? when it is the question) and the lines. */
+   Each mark sits on the line with its own parts (or the first line where it falls on a tick); its fraction shows beside it
+   (a "?" when it is the question, and its tick's label is a "?" too).
+   On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a "?" = show it; tap a mark = pick it (its − / + and
+   Hide (?) / Show go under the picture); tap a tick = line up the others here (a guide line and which fractions are the
+   same); tap a line = pick it (Hide its labels / Show its labels under the picture); drag a mark along its line (it snaps
+   to the ticks). Under the picture: Marks − / + and the picked mark or line. Behind the gear: the lines (2, 4, 8 ...),
+   Wholes − / +, Labels On | Off, Hide every label / Show every label. Show steps: find each "?" mark on its line, then
+   its fraction (or, with no "?", which mark is greater). */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
   const { clamp, num, NS, P2S, HELPBTN, elC, size, fracHTML, parseNum } = TK.util;
-  const W = 920, X0 = 160, X1 = 880, L = X1 - X0, RH = 130;
+  if (!document.getElementById('tk-css-fractionlines')) {
+    const st = document.createElement('style'); st.id = 'tk-css-fractionlines';
+    st.textContent = `.wyt[data-tool="fractionlines"] .wy-gear .wy-c[data-ck="dens"] .wy-seg { flex-wrap: wrap; }
+.wyt[data-tool="fractionlines"] .wy-gear .wy-c[data-ck="dens"] .wy-seg button { white-space: nowrap; }`;
+    document.head.appendChild(st);
+  }
+  // the drawing is 920 wide, or narrower when its room is tall (fewer lines): then the picture draws bigger (fluid)
+  const X0 = 118, RH = 130, TOP = 84;
+  const WOf = s => s._w || 920, LOf = s => WOf(s) - 30 - X0, X1Of = s => WOf(s) - 30;
   const DEN_WORD = ['', 'wholes', 'halves', 'thirds', 'fourths', 'fifths', 'sixths', 'sevenths', 'eighths', 'ninths', 'tenths', 'elevenths', 'twelfths'];
   const SETS = [[2, 4, 8], [3, 6, 12], [2, 3, 6], [2, 4], [3, 6], [4, 8], [3, 12], [5, 10], [2, 5, 10], [4, 6, 12], [2, 3, 4, 6, 12]];
   const fracOf = m => { if (m && typeof m === 'object' && m.at == null && m.num != null) return [Math.round(num(m.num)), Math.round(num(m.den)) || 1]; const t = m && typeof m === 'object' ? (m.at != null ? m.at : m.v) : m, s = String(t == null ? '' : t).trim(), x = s.match(/^(\d+)\s*\/\s*(\d+)$/); if (x) return [+x[1], +x[2]]; const y = s.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)$/); if (y) return [+y[1] * +y[3] + +y[2], +y[3]]; const v = parseNum(s); return Number.isFinite(v) ? [v, 1] : null; };
-  const px = (s, v) => X0 + v / s.to * L;
+  const px = (s, v) => X0 + v / s.to * LOf(s);
   const val = (s, m) => m.k / s.dens[m.li];
+  const LET = i => String.fromCharCode(65 + i);
+  const ftxt = (k, d) => `${k}/${d}`;
+  const onTick = (v, d) => Math.abs(v * d - Math.round(v * d)) < 1e-9;
+  const word = d => DEN_WORD[d] || d + 'ths';
   const def = {
-    key: 'fractionlines', title: 'Compare fraction lines', icon: '📏', place: 'band', kit: 'Line', headH: 0, winId: 'p-fractionlines',
+    key: 'fractionlines', title: 'Compare fraction lines', icon: '📏', place: 'band', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-fractionlines', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.62, 940),
     init(cfg) {
       let dens = (Array.isArray(cfg.dens) ? cfg.dens : typeof cfg.dens === 'string' ? cfg.dens.split(/[\s,]+/) : [2, 4, 8]).map(x => clamp(Math.round(num(x)) || 2, 1, 24)).slice(0, 5);
       if (!dens.length) dens = [2];
       const to = clamp(Math.round(num(cfg.to)) || 1, 1, 3), rev = {};
-      const marks = (Array.isArray(cfg.marks) ? cfg.marks : cfg.marks != null ? [cfg.marks] : []).map((m, i) => {
+      const marks = (Array.isArray(cfg.marks) ? cfg.marks : cfg.marks != null ? [cfg.marks] : []).map(m => {
         const fr = fracOf(m); if (!fr || !fr[1]) return null; const v = fr[0] / fr[1]; if (v < 0 || v > to) return null;
-        let li = dens.indexOf(fr[1]); if (li < 0) li = dens.findIndex(d => Math.abs(v * d - Math.round(v * d)) < 1e-9); if (li < 0) li = 0;
-        if (!(m && typeof m === 'object' && String(m.show).trim() === '?')) rev['m' + i] = true;
-        return { li, k: Math.round(v * dens[li]) };
-      }).filter(Boolean);
+        let li = dens.indexOf(fr[1]); if (li < 0) li = dens.findIndex(d => onTick(v, d)); if (li < 0) li = 0;
+        return { li, k: Math.round(v * dens[li]), q: !!(m && typeof m === 'object' && String(m.show).trim() === '?') };
+      }).filter(Boolean).slice(0, 4);
+      marks.forEach((m, i) => { if (!m.q) rev['m' + i] = true; delete m.q; });
       return { dens, to, marks, labels: cfg.labels !== false, align: cfg.align !== false, guide: null, hid: [], rev };
     },
-    read(ctx) { const s = ctx.s; return s.marks.map((m, i) => ({ k: 'm' + i, label: 'Mark ' + String.fromCharCode(65 + i), val: m.k + ' over ' + s.dens[m.li], html: fracHTML(m.k, s.dens[m.li]) })); },
-    settings: { dens: ctx => ({ title: 'The lines (parts in a whole)', value: ctx.s.dens.join(', '), choice: SETS.map(a => [a.join(', '), a.join(', ')]), ok: v => { const s = ctx.s, d = String(v).split(/,\s*/).map(Number); s.marks = s.marks.map(m => { const x = val(s, m), li = Math.max(0, d.findIndex(q => Math.abs(x * q - Math.round(x * q)) < 1e-9)); return { li, k: Math.round(x * d[li]) }; }); s.dens = d; s.hid = []; s.col = {}; } }) },
-    extras: ctx => `<span class="wy-set small">Lines <button type="button" data-f="dens" aria-label="The lines">${ctx.s.dens.join(', ')}</button></span>` + W3.seg('Labels', [['on', 'Labels']], ctx.s.labels ? 'on' : '', 'data-lab'),
-    headClick(ctx, b) { if (b.dataset.lab) ctx.act(() => { ctx.s.labels = !ctx.s.labels; }); },
+    // each mark's fraction is on the picture (a "?" until shown): no readings row, so the picture keeps its room
+    read: () => [],
+    hidM: (ctx, i) => !ctx.shown('m' + i),
+    // the tick label under a hidden mark is a "?" too (it would give the answer away)
+    qTick(ctx, li, k) { return ctx.s.marks.findIndex((m, i) => m.li === li && m.k === k && this.hidM(ctx, i)); },
+    // what the model shows (tools_touch_test): the marks on show, the tick labels on show
+    shows(ctx) {
+      const s = ctx.s, out = [];
+      s.marks.forEach((m, i) => { if (!this.hidM(ctx, i)) out.push(ftxt(m.k, s.dens[m.li])); });
+      if (s.labels) s.dens.forEach((d, li) => {
+        const n = s.to * d, every = LOf(s) / n >= 30 ? 1 : d;
+        for (let k = 0; k <= n; k += every) { const id = li + '_' + k; if (s.hid.includes(id) || this.qTick(ctx, li, k) >= 0) continue; out.push(k % d ? ftxt(k, d) : String(k / d)); }
+      });
+      return out;
+    },
+    // a mark that is the problem's answer (not a number it gives) becomes a "?"
+    hideAnswer(cfg, A) {
+      if (!Array.isArray(cfg.marks)) return cfg;
+      cfg.marks = cfg.marks.map(m => {
+        const fr = fracOf(m); if (!fr || !fr[1]) return m; const v = fr[0] / fr[1];
+        const hit = A.hit(v) || (!A.gives.some(g => Math.abs(g - v) < 1e-9) && A.hit(fr[0]));
+        if (!hit) return m;
+        return m && typeof m === 'object' ? Object.assign({}, m, { show: '?' }) : { at: ftxt(fr[0], fr[1]), show: '?' };
+      });
+      return cfg;
+    },
+    pickM(ctx) { const i = ctx.sel && ctx.sel.mark; return Number.isInteger(i) && i < ctx.s.marks.length ? i : -1; },
+    pickL(ctx) { const li = ctx.sel && ctx.sel.line; return Number.isInteger(li) && li < ctx.s.dens.length ? li : -1; },
+    lineHid(s, li) { let n = 0, h = 0; for (let k = 0; k <= s.to * s.dens[li]; k++) if (k % s.dens[li]) { n++; if (s.hid.includes(li + '_' + k)) h++; } return n && h === n; },
+    controls(ctx) {
+      const s = ctx.s, i = this.pickM(ctx), li = this.pickL(ctx), m = i >= 0 ? s.marks[i] : null;
+      const keepM = () => { ctx.sel = { mark: i }; }, keepL = () => { ctx.sel = { line: li }; };
+      const hidM = m ? this.hidM(ctx, i) : false, d = m ? s.dens[m.li] : 1;
+      const setsOf = SETS.some(a => a.join(',') === s.dens.join(',')) ? SETS : SETS.concat([s.dens.slice()]);
+      return [
+        { t: 'step', k: 'marks', label: 'Marks', val: s.marks.length, min: 0, max: 4,
+          inc: () => { const j = s.marks.length; s.marks.push({ li: 0, k: Math.min(1, s.to * s.dens[0]) }); s.rev['m' + j] = true; ctx.sel = { mark: j }; },
+          dec: () => { const j = s.marks.length - 1; s.marks.pop(); delete s.rev['m' + j]; delete s.col['m' + j]; ctx.sel = null; } },
+        m ? { t: 'step', k: 'mk', label: 'Mark ' + LET(i), val: m.k, html: hidM ? '?' : fracHTML(m.k, d), min: 0, max: s.to * d,
+          inc: () => { keepM(); m.k++; }, dec: () => { keepM(); m.k--; } } : null,
+        m ? (hidM ? { t: 'btn', k: 'show', label: 'Show mark ' + LET(i), html: 'Show', ic: 'eye', pri: true, run: () => { keepM(); s.rev['m' + i] = true; } }
+          : { t: 'btn', k: 'hide', label: 'Hide (?)', ic: 'eyeoff', run: () => { keepM(); s.rev['m' + i] = false; s.all = false; } }) : null,
+        li >= 0 && !m ? (this.lineHid(s, li) ? { t: 'btn', k: 'lab', label: 'Show its labels', ic: 'eye', run: () => { keepL(); s.hid = s.hid.filter(id => +id.split('_')[0] !== li); } }
+          : { t: 'btn', k: 'lab', label: 'Hide its labels', ic: 'eyeoff', run: () => { keepL(); this.hideLine(s, li); } }) : null,
+        { t: 'seg', k: 'dens', label: 'The lines (parts in a whole)', val: s.dens.join(','), opt: true, opts: setsOf.map(a => [a.join(','), a.join(', ')]),
+          pick: v => { const dd = String(v).split(',').map(Number); s.marks = s.marks.map(mm => { const x = val(s, mm), j = Math.max(0, dd.findIndex(q => onTick(x, q))); return { li: j, k: clamp(Math.round(x * dd[j]), 0, s.to * dd[j]) }; }); s.dens = dd; s.hid = []; s.guide = null; s.col = {}; ctx.sel = null; } },
+        { t: 'step', k: 'to', label: 'Wholes', val: s.to, min: 1, max: 3, opt: true,
+          inc: () => { s.to++; s.hid = []; }, dec: () => { if (s.marks.some(mm => val(s, mm) > s.to - 1 + 1e-9)) { ctx.toast('Move the marks back first'); return false; } s.to--; s.hid = []; if (s.guide != null && s.guide > s.to) s.guide = null; } },
+        { t: 'seg', k: 'labels', label: 'Labels', val: s.labels ? 1 : 0, opt: true, opts: [[1, 'On'], [0, 'Off']], pick: v => { s.labels = !!+v; } },
+        s.hid.length ? { t: 'btn', k: 'hideall', label: 'Show every label', ic: 'eye', opt: true, run: () => { s.hid = []; } }
+          : { t: 'btn', k: 'hideall', label: 'Hide every label', ic: 'eyeoff', opt: true, run: () => { s.dens.forEach((_, j) => this.hideLine(s, j)); } },
+      ];
+    },
+    hideLine(s, li) { for (let k = 0; k <= s.to * s.dens[li]; k++) { const id = li + '_' + k; if (k % s.dens[li] && !s.hid.includes(id)) s.hid.push(id); } },
+    // Show steps: find each "?" mark on its line (the guide line), then say its fraction; with no "?", which mark is greater
+    steps(ctx) {
+      const s = ctx.s, L2 = [];
+      s.marks.forEach((m, i) => {
+        if (!this.hidM(ctx, i)) return; const d = s.dens[m.li], v = val(s, m), o = this.others(s, v, m.li);
+        L2.push({ say: `Find mark ${LET(i)} on the ${word(d)} line`, run: S => { S.guide = v; } });
+        L2.push({ say: `Count the ${word(d)}: ${LET(i)} is ${ftxt(m.k, d)}${o.length ? ', the same as ' + o.join(' and ') : ''}`, run: S => { S.rev['m' + i] = true; } });
+      });
+      if (!L2.length && s.marks.length >= 2) {
+        const o = s.marks.map((m, i) => ({ i, v: val(s, m), t: ftxt(m.k, s.dens[m.li]) })).sort((a, b) => b.v - a.v);
+        L2.push({ say: Math.abs(o[0].v - o[1].v) < 1e-9 ? `${o[0].t} and ${o[1].t} are at the same place: they are equal` : `${o[0].t} is further right, so it is greater`, run: S => { S.guide = o[0].v; } });
+      }
+      return L2.slice(0, 10);
+    },
     summary: ctx => { const s = ctx.s; return { dens: s.dens.slice(), to: s.to, marks: s.marks.map(m => m.k + '/' + s.dens[m.li]), values: s.marks.map(m => Math.round(val(s, m) * 1e6) / 1e6), guide: s.guide, hidden: s.hid.slice(), labels: s.labels, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
-    lineY: (s, li) => 70 + li * RH,
+    lineY: (s, li) => TOP + li * RH,
     draw(ctx) {
-      const { s, v } = ctx, sel = ctx.sel || {}, H = 70 + s.dens.length * RH - 10;
+      const { s, v } = ctx, sel = ctx.sel || {}, H = this.lineY(s, s.dens.length - 1) + 70, rm = ctx.room();
+      Object.defineProperty(s, '_w', { value: rm.w > 40 && rm.h > 40 ? clamp(Math.round(H * rm.w / rm.h), 640, 920) : 920, writable: true, configurable: true, enumerable: false });
+      const W = WOf(s), L = LOf(s), X1 = X1Of(s);
       let g = '';
-      if (s.align) for (let w = 0; w <= s.to; w++) g += `<line class="fl-whole" x1="${px(s, w)}" y1="14" x2="${px(s, w)}" y2="${H - 8}"/>`;
+      if (s.align) for (let w = 0; w <= s.to; w++) g += `<line class="fl-whole" x1="${px(s, w)}" y1="${TOP - 60}" x2="${px(s, w)}" y2="${H - 8}"/>`;
       s.dens.forEach((d, li) => {
-        const y = this.lineY(s, li), n = s.to * d, sp = L / n, c = s.col['l' + li], fs = clamp(sp * 0.36, 13, 20), every = sp >= 30 ? 1 : d;
-        g += `<text class="w3-mut" x="${X0 - 18}" y="${y - 8}" font-size="20" text-anchor="end" dominant-baseline="middle">${DEN_WORD[d] || d + 'ths'}</text>`;
+        const y = this.lineY(s, li), n = s.to * d, sp = L / n, c = s.col['l' + li], fs = clamp(sp * 0.4, 15, 24), every = sp >= 30 ? 1 : d;
+        g += `<text class="w3-mut" x="${X0 - 16}" y="${y - 8}" font-size="22" text-anchor="end" dominant-baseline="middle">${word(d)}</text>`;
         g += `<g data-line="${li}">`;
-        for (let k = 0; k < n; k++) g += `<rect class="fl-seg${k % 2 ? ' b' : ''}${sel.line === li ? ' hi' : ''}" x="${px(s, k / d)}" y="${y - 18}" width="${sp}" height="18"${c ? ` style="fill:${c}"` : ''}/>`;
+        for (let k = 0; k < n; k++) g += `<rect class="fl-seg${k % 2 ? ' b' : ''}${sel.line === li ? ' hi' : ''}" x="${px(s, k / d)}" y="${y - 22}" width="${sp}" height="22"${c ? ` style="fill:${c}"` : ''}/>`;
         g += '</g>';
         for (let k = 0; k <= n; k++) {
-          const x = px(s, k / d), id = li + '_' + k, whole = k % d === 0;
-          g += `<g data-tick="${id}"><rect class="w3-hit${sel.tick === id ? ' sel' : ''}" x="${x - Math.max(14, Math.min(28, sp / 2))}" y="${y - 24}" width="${Math.max(28, Math.min(56, sp))}" height="${RH - 50}" rx="8"/><line class="fl-tick" x1="${x}" y1="${y - 24}" x2="${x}" y2="${y + 8}" stroke-width="${whole ? 4 : 2.4}"/>`;
-          if (s.labels && k % every === 0) g += s.hid.includes(id) ? `<text class="fl-q" x="${x}" y="${y + 38}" font-size="${fs * 1.3}" text-anchor="middle" dominant-baseline="middle">?</text>` : whole ? `<text class="w3-ink" x="${x}" y="${y + 38}" font-size="${fs * 1.3}" text-anchor="middle" dominant-baseline="middle" font-weight="700">${k / d}</text>` : W3.frac(x, y + 38, k, d, fs);
+          const x = px(s, k / d), id = li + '_' + k, whole = k % d === 0, q = s.hid.includes(id) || this.qTick(ctx, li, k) >= 0;
+          g += `<g data-tick="${id}"><rect class="w3-hit${sel.tick === id ? ' sel' : ''}" x="${x - Math.max(14, Math.min(28, sp / 2))}" y="${y - 28}" width="${Math.max(28, Math.min(56, sp))}" height="${RH - 50}" rx="8"/><line class="fl-tick" x1="${x}" y1="${y - 28}" x2="${x}" y2="${y + 8}" stroke-width="${whole ? 4 : 2.4}"/>`;
+          if (s.labels && k % every === 0) g += q ? `<text class="fl-q" x="${x}" y="${y + 40}" font-size="${fs * 1.4}" text-anchor="middle" dominant-baseline="middle">?</text>` : whole ? `<text class="w3-ink" x="${x}" y="${y + 40}" font-size="${fs * 1.35}" text-anchor="middle" dominant-baseline="middle" font-weight="700">${k / d}</text>` : W3.frac(x, y + 40, k, d, fs);
           g += '</g>';
         }
       });
-      if (s.guide != null) g += `<line class="fl-guide" x1="${px(s, s.guide)}" y1="12" x2="${px(s, s.guide)}" y2="${H - 6}"/>`;
+      if (s.guide != null) g += `<line class="fl-guide" x1="${px(s, s.guide)}" y1="${TOP - 64}" x2="${px(s, s.guide)}" y2="${H - 6}"/>`;
       s.marks.forEach((m, i) => {
-        const x = px(s, val(s, m)), y = this.lineY(s, m.li) - 22, c = s.col['m' + i];
-        g += `<g data-mark="${i}"><circle class="w3-hit" cx="${x}" cy="${y - 14}" r="28"/><path class="fl-mk${sel.mark === i ? ' hi' : ''}" d="M${x} ${y} l-13 -22 h26 z"${c ? ` style="fill:${c}"` : ''}/>` +
-          `<text class="fl-ml" x="${x + 18}" y="${y - 22}" font-size="20" dominant-baseline="middle">${String.fromCharCode(65 + i)}</text></g>`;
+        const x = px(s, val(s, m)), y = this.lineY(s, m.li) - 24, c = s.col['m' + i], hid = this.hidM(ctx, i), d = s.dens[m.li];
+        const lx = x + (x > X1 - 50 ? -40 : 40), ly = y - 30;
+        g += `<g data-mark="${i}" aria-label="Mark ${LET(i)}"><circle class="w3-hit" cx="${x}" cy="${y - 14}" r="28"/><rect class="w3-hit" x="${lx - 26}" y="${ly - 30}" width="52" height="60" rx="10"/><path class="fl-mk${sel.mark === i ? ' hi' : ''}" d="M${x} ${y} l-15 -26 h30 z"${c ? ` style="fill:${c}"` : ''}/>` +
+          (hid ? `<rect class="qbox" x="${lx - 22}" y="${ly - 26}" width="44" height="52" rx="10"/><text class="qtxt" x="${lx}" y="${ly + 2}" font-size="34" text-anchor="middle" dominant-baseline="middle">?</text>` : W3.frac(lx, ly, m.k, d, 22, 'fl-ml')) + '</g>';
       });
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Fraction lines">${g}</svg>`;
-      size(ctx, W, H);
+      ctx.minFs = 15; size(ctx, W, H);
     },
-    parts: '[data-line], [data-mark]',
-    partLabel: (ctx, el) => el.dataset.mark != null ? 'Mark ' + String.fromCharCode(65 + +el.dataset.mark) : 'The ' + (DEN_WORD[ctx.s.dens[+el.dataset.line]] || '') + ' line',
+    parts: '[data-line], [data-mark], [data-tick]',
+    partLabel: (ctx, el) => el.dataset.mark != null ? 'Mark ' + LET(+el.dataset.mark) : el.dataset.tick != null ? 'A tick' : 'The ' + word(ctx.s.dens[+el.dataset.line]) + ' line',
     part(ctx, el) { const g = el.closest && el.closest('.wyt [data-line], .wyt [data-mark]'); return !g ? null : g.dataset.mark != null ? 'm' + g.dataset.mark : 'l' + g.dataset.line; },
     getCol: (ctx, id) => ctx.s.col[id] || null,
     setCol(ctx, id, c) { if (!/^[lm]\d$/.test(id)) return; if (c) ctx.s.col[id] = c; else delete ctx.s.col[id]; },
-    others(s, v, li) { return s.dens.map((d, j) => j !== li && Math.abs(v * d - Math.round(v * d)) < 1e-9 ? Math.round(v * d) + ' over ' + d : null).filter(Boolean); },
-    tickActs(ctx, id) {
-      const s = ctx.s, [li, k] = id.split('_').map(Number), d = s.dens[li], v = k / d, hid = s.hid.includes(id); ctx.sel = { tick: id };
-      return { title: k % d ? `${k} over ${d}` : String(k / d), acts: [
-        { id: 'line', ic: 'tap', label: 'Line up the others here', hint: 'Which lines have a tick here too?', pri: true, run: () => { s.guide = s.guide === v ? null : v; const o = this.others(s, v, li); if (s.guide != null) ctx.toast(o.length ? 'The same as ' + o.join(' and ') : 'No other line has a tick here'); } },
-        { id: 'hide', ic: hid ? 'eye' : 'eyeoff', label: hid ? 'Show its label' : 'Hide its label', hint: hid ? 'See the fraction' : 'It shows ? until shown', run: () => { if (hid) s.hid.splice(s.hid.indexOf(id), 1); else s.hid.push(id); } },
-        { id: 'mark', ic: 'plus', label: 'Put a mark here', hint: 'Then drag it along the line', dis: s.marks.length >= 4, why: 'Up to 4 marks', run: () => { s.marks.push({ li, k }); s.rev['m' + (s.marks.length - 1)] = true; } }] };
-    },
-    markActs(ctx, i) {
-      const s = ctx.s, m = s.marks[i], n = s.to * s.dens[m.li]; ctx.sel = { mark: i };
-      return { title: 'Mark ' + String.fromCharCode(65 + i), acts: [
-        { id: 'right', ic: 'next', label: 'One part right', hint: 'Or drag the mark along the line', pri: true, dis: m.k >= n, why: 'It is at the end', run: () => { m.k++; } },
-        { id: 'left', ic: 'minus', label: 'One part left', hint: 'Or drag it back', dis: m.k <= 0, why: 'It is at 0', run: () => { m.k--; } },
-        W3.colAct(() => s.col['m' + i] || null, c => this.setCol(ctx, 'm' + i, c), 'Color this mark')] };
-    },
-    lineActs(ctx, li) {
-      const s = ctx.s; ctx.sel = { line: li };
-      return { title: 'The ' + (DEN_WORD[s.dens[li]] || '') + ' line', acts: [
-        { id: 'hideall', ic: 'eyeoff', label: 'Hide its labels', hint: 'They show ? until shown', pri: true, run: () => { for (let k = 0; k <= s.to * s.dens[li]; k++) { const id = li + '_' + k; if (k % s.dens[li] && !s.hid.includes(id)) s.hid.push(id); } } },
-        W3.colAct(() => s.col['l' + li] || null, c => this.setCol(ctx, 'l' + li, c), 'Color this line')] };
-    },
-    tap(ctx, el, at) {
+    others(s, v, li) { return s.dens.map((d, j) => j !== li && onTick(v, d) ? ftxt(Math.round(v * d), d) : null).filter(Boolean); },
+    // a tap acts at once (no pop-up): a "?" shows; a mark or a line is picked (its buttons under the picture); a tick lines
+    // up the others there
+    tap(ctx, el) {
       TK.closePops();
-      const c = q => el.closest && el.closest(q), mk = c('[data-mark]'), tk = c('[data-tick]'), ln = c('[data-line]');
-      if (mk) { const i = +mk.dataset.mark; ctx.sel = { mark: i }; ctx.draw(); return ctx.bubble(at, () => this.markActs(ctx, i)); }
-      if (tk) { const id = tk.dataset.tick; ctx.sel = { tick: id }; ctx.draw(); return ctx.bubble(at, () => this.tickActs(ctx, id)); }
-      if (ln) { const li = +ln.dataset.line; ctx.sel = { line: li }; ctx.draw(); return ctx.bubble(at, () => this.lineActs(ctx, li)); }
+      const s = ctx.s, c = q => el.closest && el.closest(q), mk = c('[data-mark]'), tk = c('[data-tick]'), ln = c('[data-line]');
+      if (mk) {
+        const i = +mk.dataset.mark;
+        if (this.hidM(ctx, i)) return ctx.act(() => { s.rev['m' + i] = true; ctx.sel = { mark: i }; });
+        ctx.sel = this.pickM(ctx) === i ? null : { mark: i }; return ctx.draw();
+      }
+      if (tk) {
+        const id = tk.dataset.tick, [li, k] = id.split('_').map(Number), d = s.dens[li], v = k / d, qi = this.qTick(ctx, li, k);
+        if (s.hid.includes(id)) return ctx.act(() => { s.hid.splice(s.hid.indexOf(id), 1); });
+        if (qi >= 0) return ctx.act(() => { s.rev['m' + qi] = true; });
+        return ctx.act(() => {
+          s.guide = s.guide != null && Math.abs(s.guide - v) < 1e-9 ? null : v; ctx.sel = { tick: id };
+          if (s.guide != null) { const o = this.others(s, v, li); ctx.toast(o.length ? `${k % d ? ftxt(k, d) : k / d} is the same as ${o.join(' and ')}` : 'No other line has a tick here'); }
+        });
+      }
+      if (ln) { const li = +ln.dataset.line; ctx.sel = this.pickL(ctx) === li ? null : { line: li }; ctx.draw(); }
     },
     mount(ctx) {
       W3.live(ctx, {
         grab: el => { const m = el.closest && el.closest('[data-mark]'); return m ? { i: +m.dataset.mark } : null; },
-        move: (ref, p) => { const s = ctx.s, m = s.marks[ref.i], d = s.dens[m.li]; m.k = clamp(Math.round((p[0] - X0) / L * s.to * d), 0, s.to * d); ctx.sel = { mark: ref.i }; },
-        end: () => { ctx.sel = null; },
+        move: (ref, p) => { const s = ctx.s, m = s.marks[ref.i], d = s.dens[m.li]; m.k = clamp(Math.round((p[0] - X0) / LOf(s) * s.to * d), 0, s.to * d); ctx.sel = { mark: ref.i }; },
+        end: ref => { ctx.sel = { mark: ref.i }; },
       });
     },
     tickC(ctx, li, k) { const s = ctx.s; return P2S(ctx, px(s, k / s.dens[li]), this.lineY(s, li) - 8); },
-    markC(ctx, i) { const s = ctx.s, m = s.marks[i]; return P2S(ctx, px(s, val(s, m)), this.lineY(s, m.li) - 36); },
+    markC(ctx, i) { const s = ctx.s, m = s.marks[i]; return P2S(ctx, px(s, val(s, m)), this.lineY(s, m.li) - 38); },
     help: [
-      { demo: 'tap', say: 'Tap a tick, then Line up the others here.', show: ctx => ({ tap: true, pts: [def.tickC(ctx, 0, 1)] }) },
-      { demo: 'drag', say: 'Drag a mark along its line. It stops on the ticks.', show: ctx => ctx.s.marks.length ? { pts: [def.markC(ctx, 0), P2S(ctx, px(ctx.s, Math.min(ctx.s.to, val(ctx.s, ctx.s.marks[0]) + 0.3)), def.lineY(ctx.s, ctx.s.marks[0].li) - 36)] } : { pts: [def.tickC(ctx, 0, 0), def.tickC(ctx, 0, 1)] } },
-      { demo: 'tap', say: 'Tap a line to hide its labels or color it.', show: ctx => ({ tap: true, pts: [P2S(ctx, X0 + L * 0.3, def.lineY(ctx.s, ctx.s.dens.length - 1) - 9)] }) },
-      { demo: 'field', say: 'Tap Lines at the top to pick other lines.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-f="dens"]')] }) },
+      { demo: 'tap', say: 'Tap a tick to line up the others there.', show: ctx => ({ tap: true, pts: [def.tickC(ctx, 0, 1)] }) },
+      { demo: 'drag', say: 'Drag a mark along its line. It stops on the ticks.', show: ctx => ctx.s.marks.length ? { pts: [def.markC(ctx, 0), P2S(ctx, px(ctx.s, Math.min(ctx.s.to, val(ctx.s, ctx.s.marks[0]) + 0.3)), def.lineY(ctx.s, ctx.s.marks[0].li) - 38)] } : { pts: [def.tickC(ctx, 0, 0), def.tickC(ctx, 0, 1)] } },
+      { demo: 'step', say: 'Use Marks − and + to add or take away a mark.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="marks"][data-cd="1"]')] }) },
+      { demo: 'tap', say: 'Tap a line, then Hide its labels. Tap a ? to see it.', show: ctx => ({ tap: true, pts: [P2S(ctx, X0 + LOf(ctx.s) * 0.3, def.lineY(ctx.s, ctx.s.dens.length - 1) - 11)] }) },
+      { demo: 'tap', say: 'The gear has other lines, Wholes and Labels.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
     ],
-    tips: ['Ask "Which fractions land on the same spot?" Line up the others at a tick to find equivalent fractions.',
-      'Hide a line\'s labels (tap the line) and ask students to name the ticks.',
+    tips: ['Ask "Which fractions land on the same spot?" Tap a tick to line up the others and find equal fractions.',
+      'Hide a line\'s labels (tap the line, then Hide its labels) and ask students to name the ticks.',
       'Compare 2 marks: the one further right is greater.'],
     coach: [{ at: ctx => { const p = def.tickC(ctx, 0, 1); return p && { left: p[0] - 28, top: p[1] - 28, right: p[0] + 28, bottom: p[1] + 28, width: 56, height: 56 }; }, say: 'Tap a tick to line up the others.', side: 'below' }, HELPBTN],
   };
