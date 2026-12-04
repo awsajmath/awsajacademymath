@@ -47,6 +47,19 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
+## Base-ten layout: 3 mockups for Tim (asked 4 Dec, not decided)
+Real lesson (slide 4, Check A picked, slide fill on), base-ten blocks with 27 + 15, 1366 × 768; made by
+`handoff/tools-frame/mockups/base10-layout.js` (mockup only: the player is not changed).
+- `handoff/tools-frame/base10-layout-a.png`: the two rows side by side (27 | + | 15), the written column under them.
+  The blocks come out about the same size as now (the tab is wide but the row is wider): little gain.
+- `handoff/tools-frame/base10-layout-b.png`: ⤢ on the tab (exists today): the tool takes the stage beside a narrower
+  slide. Blocks about 1.5 times bigger; the Guide panel folds to its icons.
+- `handoff/tools-frame/base10-layout-c.png`: the Guide panel opens to half the screen for base-ten and the tool's buttons
+  stand in a column beside the mat (the frame's A+ side column, used at normal size too). Blocks about 1.6 times bigger,
+  the mat uses the full height, the tool stays a Guide-panel tab, problem A stays fully in view.
+**Recommendation: C** (biggest blocks, keeps Tim's tab layout; the same rule would help every tall picture: the times
+chart, the hundred square, cubes).
+
 ## Tab dock and batches (Tim approved the tab layout, 4 Dec)
 - **Tab dock, built** (`lessons/player/aplus.js`, the A+ layout): every tool docks into the Guide panel as a tab (only the
   protractor and ruler stay on the problem). The panel widens to 41% of the screen (560 px at 1366) only while a tool
