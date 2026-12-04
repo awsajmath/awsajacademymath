@@ -7,7 +7,10 @@ Updated 4 Dec by the first account. Edit this file when you take or finish somet
 |---|---|---|
 | Preskills pilot, Counting and Place Value (units + rungs) | preskills-pilot | New files only; report in handoff/PRESKILLS_PILOT_REPORT.md |
 | Weekly quiz pilot, Counting and Place Value (both pathways) | weekly-quiz-pilot | New folders only; report in handoff/WEEKLY_QUIZ_PILOT_REPORT.md |
-| Report-only audits for decisions 6, 7, 8, 12 and 15 | audit-reports-4dec | Reports in handoff/audits/; no lesson files changed |
+| Report-only audits for decisions 6, 7, 8, 12 and 15 | audit-reports-4dec | Done; reports in handoff/audits/ |
+| The 24 assessment questions with no right option on the Form | fix-answer-choices | May overlap audit-assessments |
+| Counting and Place Value lesson fixes (plain English, partly worked step, practice, pictures, teacher wording) | cpv-lesson-fixes | |
+| Warm-up and homework audit and design, fluency scope and sequence, mockups | warmup-audit | |
 | Done 4 Dec: Measurement Form pictures re-cut; 1,329 missing build-kit files restored to main | main | |
 
 ## Strand rollout (new sessions Tim starts)
