@@ -344,7 +344,7 @@
   function side(ctx, aw, ah) {
     const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1;
     if (z <= 1 || ctx.def.fluid || ctx.def.noSide || !(ctx.W > 0 && ctx.H > 0)) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
-    const sw = Math.round(250 * z);
+    const sw = Math.round(220 * z);      // the column beside the picture (its bar: two rows of big buttons)
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
     if (on && (ctrlH(ctx) > r.clientHeight + 1 || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
       ctx._sideNo = z; r.classList.remove('wy-side'); return true;
@@ -395,6 +395,15 @@
         `<button type="button" data-k="${esc(it.k)}" class="${on ? 'on' : 'q'}" aria-label="${esc(it.label)}${on ? ': ' + esc(it.val) + (ed ? ', tap to change' : '') : ', hidden, tap to show'}">${on ? (it.html || esc(it.val)) : '?'}</button></label>`;
     }).join('') + '</div><div class="wy-right">' + (def.controls ? ctlHTML(ctx) : def.extras ? def.extras(ctx) : '') + '</div>';
     v.note.innerHTML = def.note ? def.note(ctx) || '' : '';
+    stackRow(ctx);
+  }
+  // the readings and the tool's buttons in as few rows as they can take: when they wrap, each stepper's label goes over
+  // it (narrower), kept only when that saves a row
+  function stackRow(ctx) {
+    const V = ctx.v.vals; if (!V.isConnected || !V.clientWidth) return;
+    const rows = () => new Set([...V.querySelectorAll('.wy-fields > *, .wy-right > *')].filter(e => e.offsetParent).map(e => Math.round(e.offsetTop / 12))).size;
+    V.classList.remove('wy-stack'); const r1 = rows(); if (r1 < 2) return;
+    V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack');
   }
   const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
   function ctlHTML(ctx, inGear) {

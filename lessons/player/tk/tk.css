@@ -443,7 +443,7 @@ html.aplus body .panel.wyp .ph button.wyfbp:hover { background: var(--accent); c
 /* a narrow bar: hidden Answer / Steps give their room back (they hold their place only where there is room) */
 @container wybar (max-width: 560px) { .wy-b.wy-steps[hidden], .wy-bar .wy-eye[hidden] { display: none; }
   /* the bar in the column beside the picture (A+): the left buttons keep one row, without icons */
-  .wyt.wy-side .wy-bl { flex-wrap: nowrap; } .wyt.wy-side .wy-b .ic { display: none; } .wyt.wy-side .wy-b.wy-gearb .ic, .wyt.wy-side .wy-bar > .wyfb .ic { display: block; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
+  .wyt.wy-side .wy-bl { flex: 1 1 100%; } .wyt.wy-side .wy-b .ic { display: none; } .wyt.wy-side .wy-b.wy-gearb .ic, .wyt.wy-side .wy-bar > .wyfb .ic { display: block; } .wy-b.wy-gearb .ic, .wy-bar > .wyfb .ic { display: block; } .wy-gearb .wl, .wy-bar > .wyfb .wyfbw { display: none; } }
 
 /* the gear's panel: over the tool, above the bar, big buttons in groups, a big Close */
 .wy-gear { position: absolute; left: 0; right: 0; top: 0; z-index: 8; display: flex; align-items: flex-end; justify-content: center; padding: 12px;
@@ -500,3 +500,6 @@ html .wyt .wy-step, html.aplus .wyt .wy-step { width: 60px; height: 60px; }
   html.aplus .wyt.narrow .wy-f button, html.aplus .wyt.narrow .wy-seg button, html.aplus .wyt.narrow .wy-tb, html.aplus .wyt.narrow .wy-set button, html.aplus .wyt.narrow .wy-eye { min-height: 52px; min-width: 52px; }
   html .wyt .wy-step, html.aplus .wyt .wy-step { width: 52px; height: 52px; }
 }
+/* a narrow tool (a Guide-panel tab): each stepper's label sits over it when that saves a row (tk.js stackRow) */
+.wy-vals.wy-stack .wy-c.wy-cs { flex-direction: column; align-items: center; gap: 2px; }
+.wy-vals.wy-stack .wy-c.wy-cs .wy-cl { font-size: calc(16px * var(--z, 1)); line-height: 1.1; }

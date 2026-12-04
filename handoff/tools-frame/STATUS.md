@@ -47,6 +47,27 @@ again stops it).
 `handoff/tools-frame/screens/`: for each tool `<tool>_normal.png`, `<tool>_aplus.png` (A+ pressed twice) and
 `<tool>_gear.png` (the gear's panel open). Tools: fractionbar, numberline, pvchart, barmodel, tenframe, base10.
 
+## Tab dock and batches (Tim approved the tab layout, 4 Dec)
+- **Tab dock, built** (`lessons/player/aplus.js`, the A+ layout): every tool docks into the Guide panel as a tab (only the
+  protractor and ruler stay on the problem). The panel widens to 41% of the screen (560 px at 1366) only while a tool
+  that needs room (the catalogue's old band / split tools) is the tab on show; the slide shrinks to match, and fills the
+  space left of the panel once slide fill (branch slide-size-audit) is on. A teacher can still drag a tool out.
+- **One Hide** (Tim's fix 2): the panel keeps its Hide (it gives the slide its room back); the top tool strip drops its
+  own (mockups `tool-window-tabs-1/2.png` redrawn). The Option 1 strip itself is not built on this branch.
+- **Base-ten blocks bigger** (Tim's fix 1): no readings row for + and − (the written column fills in the answer), the step
+  note only once a step is written, short Exchange / Break buttons: the blocks are about 1.6 times bigger in the tab. A
+  two-row mat is limited by the tab's height; ⤢ on its tab gives it the whole stage.
+- **A+ band cap (75%)**: it lives in `aplus.js` (stageBox, `0.62`), not in tools-frame files, so it is left for the
+  coordinator; with the tab dock a band only appears when a teacher drags a tool to the edge.
+- Frame changes for the tabs: steppers put their label over them when that saves a row; the "controls beside the
+  picture" A+ column is 220 px × A+ (was 250), so the times chart takes it at A+ in a tab.
+- **Batch 1** (the next 5 by use): array, column method, part-whole, equal groups, times chart: no pop-ups or keypads,
+  taps act at once, the main steppers under the picture, options behind the gear, each with Show steps and `shows`.
+  Tests after batch 1: tools_touch_test 717 / 0, tools_aplus_test 256 / 0, toolfb_test 247 / 0, menus_test 110 / 0.
+  Screenshots: `screens/array_normal.png`, `screens/multchart_normal.png`, `screens/base10_normal.png` (and the rest of
+  `screens/`).
+- Next batches (by use, `tools-audit/inventory.csv`): 5 or 6 tools each, tests and push after each.
+
 ## Tool window: Tim's choice (4 Dec), mockup for his approval
 Layout A, but the tool docks INTO the teacher wording (Guide) panel as a tab: a tab row (Guide, then one tab per open
 tool); a tab swaps the panel's content; the panel widens only for a tool that needs more room (364 px for the Guide,
@@ -75,6 +96,7 @@ In all three the base-ten picture is small for the room; that is the tool's own 
 - `LESSON.best` (the per-problem best tools data) is not in any lesson yet; the test puts the sample configs there.
 
 ## Files outside `lessons/player/tk/`
+- `lessons/player/aplus.js`: the tab dock (catPlace, wideOf, needW, openW). Needed for Tim's tab layout.
 - `lessons/player/vendor/lucide.js`: 3 icons added by the earlier WIP (download, list-ordered, pause). Nothing else in the
   player was touched (the assessment-player branch also edits lessons/player/).
 

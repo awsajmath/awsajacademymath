@@ -62,6 +62,8 @@ document.getElementById('mlabel').textContent = LBL[V];
 document.getElementById('best').innerHTML = M.tools.map((t, i) => `<button class="ti best${i ? '' : ' on'}" title="${t[1]}"><span class="kbd">${i + 1}</span>${I(t[0])}${t[2]}</button>`).join('');
 document.getElementById('all').innerHTML = I('toolbox') + 'All tools';
 document.getElementById('hideTb').innerHTML = I('chevron-up') + ' Hide';
+// Tim, 4 Dec: one Hide only. The panel keeps its Hide (it gives the slide its room back); the tool strip loses its own
+if (TAB) { document.getElementById('hideTb').remove(); document.querySelectorAll('#tb .sep')[1].remove(); }
 document.getElementById('twh').innerHTML = I('notebook-text') + ' Teacher wording <span class="tag">CHECK A</span><span class="sp"></span><button class="ctl">' + I('chevron-right') + ' Hide</button>';
 document.getElementById('twBody').innerHTML = M.say + M.point + M.steps + M.watch + M.ell + M.tier + M.stuck;
 document.getElementById('twClosed').innerHTML = I('notebook-text') + ' Teacher wording ' + I('chevron-left');

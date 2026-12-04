@@ -272,9 +272,9 @@
       if (!two(s)) return [{ k: 'n', label: 'What number?', val: fmtU(s, rowU(s, 0)), big: true }];
       if (s.op === 'show') { const A = rowU(s, 0), B = rowU(s, 1), c = A > B ? '>' : A < B ? '<' : '=';
         return [{ k: 'a', label: 'Top number', val: fmtU(s, A) }, { k: 'b', label: 'Bottom number', val: fmtU(s, B) }, { k: 'cmp', label: 'Compare', val: `${fmtU(s, A)} ${c} ${fmtU(s, B)}`, big: true }]; }
-      const an = ansU(s);
-      return [{ k: 'a', label: 'First number', val: fmtU(s, s.aU) }, { k: 'b', label: s.op === '+' ? 'Add' : 'Take away', val: fmtU(s, s.bU) },
-        { k: 'ans', label: 'Answer', val: s.ans != null ? String(s.ans).replace('-', '−') : fmtU(s, an), big: true }];
+      // + and −: no readings row (Tim, 4 Dec: the blocks much bigger). The two numbers are on the mat and in the written
+      // column, and the written column fills in the answer as the steps go (Show answer plays them all)
+      return [];
     },
     // what the model shows (tools_touch_test): each row's number (its blocks), and the readings on show
     shows(ctx) { const s = ctx.s, out = [fmtU(s, rowU(s, 0))]; if (two(s)) out.push(fmtU(s, rowU(s, 1))); def.read(ctx).forEach(it => { if (ctx.shown(it.k)) out.push(it.val); }); return out; },
@@ -284,8 +284,8 @@
       const s = ctx.s, { r, e } = this.pick(ctx), n = N(s, r, e), row = two(s) ? (r ? ' (bottom)' : ' (top)') : '', keep = () => { ctx.sel = { cell: { r, e }, e }; };
       return [
         { t: 'step', k: 'cnt', label: PL[e][0] + row, val: n, min: 0, max: LIM, inc: () => { keep(); return addB(s, r, e); }, dec: () => { keep(); return takeB(s, r, e); } },
-        e < 3 - s.off ? { t: 'btn', k: 'make', label: `Exchange 10 for 1 ${PL[e + 1][1]}`, ic: 'make', pri: n >= 10, dis: !!why.make(s, r, e), why: why.make(s, r, e), run: () => { keep(); make(s, r, e); ctx.toast(`10 ${PL[e][2]} make 1 ${PL[e + 1][1]}`); } } : null,
-        e > s.lo ? { t: 'btn', k: 'brk', label: `Break 1 into 10 ${PL[e - 1][2]}`, ic: 'brk', dis: !!why.brk(s, r, e), why: why.brk(s, r, e), run: () => { keep(); brk(s, r, e); } } : null,
+        e < 3 - s.off ? { t: 'btn', k: 'make', label: `Exchange 10 for 1 ${PL[e + 1][1]}`, html: 'Exchange', ic: 'make', pri: n >= 10, dis: !!why.make(s, r, e), why: why.make(s, r, e), run: () => { keep(); make(s, r, e); ctx.toast(`10 ${PL[e][2]} make 1 ${PL[e + 1][1]}`); } } : null,
+        e > s.lo ? { t: 'btn', k: 'brk', label: `Break 1 into 10 ${PL[e - 1][2]}`, html: 'Break', ic: 'brk', dis: !!why.brk(s, r, e), why: why.brk(s, r, e), run: () => { keep(); brk(s, r, e); } } : null,
         r === 1 && N(s, 1, e) && s.op !== 'show' ? { t: 'btn', k: 'join', label: s.op === '+' ? 'Put them together' : 'Take them away', ic: 'join', run: () => { keep(); return this.join(ctx, e); } } : null,
         { t: 'btn', k: 'words', label: s.words ? 'Hide the number in words' : 'Say the number in words', ic: 'mark', opt: true, on: !!s.words, dis: s.lo < 0 || two(s), why: 'Words are for one whole number', run: () => { s.words = !s.words; s.rev.n = true; } },
         { t: 'btn', k: 'empty', label: 'Clear the mat', ic: 'trash', opt: true, run: () => { s.r = [{}, {}]; s.log = []; s.carry = {}; s.wk = {}; s.col = {}; } },
@@ -316,7 +316,7 @@
       if (s.words && ctx.shown('n') && !s.lo) h += `<b>${esc(P1.words(rowU(s, 0)))}</b>`;
       if (s.op !== 'show') {
         const L = s.log.length;
-        h += L ? `<span class="b10-log">Step ${L}: <b>${esc(s.log[L - 1])}</b></span>` : `<span class="b10-log">Tap <b>Show steps</b> (ones first), or move the blocks yourself.</span>`;
+        if (L) h += `<span class="b10-log">Step ${L}: <b>${esc(s.log[L - 1])}</b></span>`;
       }
       return h;
     },

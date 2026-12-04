@@ -23,7 +23,16 @@ const argv = process.argv.slice(2);
 const PORT = +(argv.find(a => /^\d+$/.test(a)) || 8991);
 const BASE = `http://127.0.0.1:${PORT}/`;
 const LESSON = 'lessons/g3-6-times-table-and-division-facts/index.html';
-const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', 'base10'];
+// in usage order; each batch adds the tools it converts (handoff/tools-frame/STATUS.md)
+const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', 'base10',
+  'array', 'column', 'partwhole', 'equalgroups', 'multchart'];
+// a problem for each tool (Show steps, screenshots)
+const PROB = {
+  fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
+  pvchart: { k: 'pvchart', digits: 245 }, barmodel: { k: 'barmodel', mode: 'partwhole', whole: 10, parts: [6, '?'], answer: 4 }, tenframe: { k: 'tenframe', count: 7 },
+  base10: { k: 'base10', a: 27, b: 15, op: '+' }, array: { k: 'array', rows: 3, cols: 7, split: 5 }, column: { k: 'column', a: 347, b: 285, op: '+' },
+  partwhole: { k: 'partwhole', whole: '?', parts: [6, 4], answer: 10 }, equalgroups: { k: 'equalgroups', groups: 3, each: 4 }, multchart: { k: 'multchart', row: 6, col: 7 },
+};
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
 const KEYS = TOOLS.filter(k => !ONLY || ONLY.includes(k));
 const SHOTS = process.env.SHOTS || null;
@@ -205,8 +214,7 @@ async function load(b) {
 // ---------------------------------------------------------------- 6: Show steps
 async function steps(b) {
   console.log('6. Show steps (one a tap, then a loop with Pause / Play; reduced motion: no loop)');
-  const probs = { fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
-    pvchart: { k: 'pvchart', digits: 245 }, barmodel: { k: 'barmodel', mode: 'partwhole', whole: 10, parts: [6, '?'], answer: 4 }, tenframe: { k: 'tenframe', count: 7 }, base10: { k: 'base10', a: 27, b: 15, op: '+' } };
+  const probs = PROB;
   for (const rm of [false, true]) {
     for (const k of KEYS) {
       const { ctx, p } = await open(b, { rm }); await tool(p, k);
@@ -249,6 +257,7 @@ async function shots(b) {
   const probs = { fractionbar: { k: 'fractionbar', models: [{ den: 2, shaded: 1, name: '1/2' }, { den: 10, shaded: '?', answer: 5 }], align: 'stack', caption: '1/2 = ?/10' },
     numberline: { k: 'numberline', from: 78, to: 84, jumps: [[78, 80, '+2'], [80, 84, '?']], answer: '+4' }, pvchart: { k: 'pvchart', cols: ['Th', 'H', 'T', 'O'], digits: 6175 },
     barmodel: { k: 'barmodel', mode: 'partwhole', whole: 72, parts: [35, '?'], unit: 'marbles', answer: 37 }, tenframe: { k: 'tenframe', count: 8, count2: 7 }, base10: { k: 'base10', a: 27, b: 15, op: '+' } };
+  Object.keys(PROB).forEach(k => { if (!probs[k]) probs[k] = PROB[k]; });
   for (const k of KEYS) for (const z of [0, 2]) {
     const { ctx, p } = await open(b); await tool(p, k);
     await p.evaluate(async ([k, C, cfg]) => { const c = eval(C)(k); const pk = (window.AwsajPlayer.currentProblem && (window.AwsajPlayer.currentProblem() || {}).key) || 'none';
