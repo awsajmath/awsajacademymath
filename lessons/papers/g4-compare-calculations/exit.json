@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Compare calculations",
+  "grade": "G4",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G4_Compare_calculations-exit-1",
+   "n": 1,
+   "prompt": "Write <, > or =.",
+   "kind": "text",
+   "answer_line": "4,560 − 917 ___ 4,560 − 1,380",
+   "read_aloud": "Say: \"Write <, > or =.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Compare calculations",
+    "url": "lessons/g4-compare-calculations/",
+    "problem": "Exit 1"
+   },
+   "answer": ">",
+   "answer_full": ">",
+   "work": "<p class=\"frame\">4,560 − 917 <span class=\"box\"></span> 4,560 − 1,380</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 subtractions.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G4_Compare_calculations-exit-2",
+   "n": 2,
+   "prompt": "Which answer is greater? Circle.",
+   "kind": "text",
+   "answer_line": "872 + 316 872 + 416",
+   "read_aloud": "Say: \"Which answer is greater? Circle.\"",
+   "ccss": "",
+   "source_lesson": {
+    "title": "Compare calculations",
+    "url": "lessons/g4-compare-calculations/",
+    "problem": "Exit 2"
+   },
+   "answer": "872 + 416",
+   "answer_full": "872 + 416",
+   "work": "<p class=\"choices\"><span class=\"ch\">872 + 316</span><span class=\"ch\">872 + 416</span></p>",
+   "teacher": {
+    "introduce": "In this problem we compare 2 additions.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Make arrays",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Make_arrays-exit-1",
+   "n": 1,
+   "prompt": "Complete the sentences.",
+   "kind": "text",
+   "answer_line": "There are ___ rows of ___ .\nThere are ___ in all.",
+   "read_aloud": "Say: \"Complete the sentences.\" Point to the picture.",
+   "ccss": "K.CC.B.5, 2.OA.C.4",
+   "source_lesson": {
+    "title": "Make arrays",
+    "url": "lessons/k-make-arrays/",
+    "problem": "Exit 1"
+   },
+   "answer": "2 rows of 4. 8 in all.",
+   "answer_full": "2 rows of 4. 8 in all.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 92\" width=\"180\" height=\"92\"><circle cx=\"24\" cy=\"24\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"68\" cy=\"24\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"112\" cy=\"24\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"156\" cy=\"24\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"24\" cy=\"68\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"68\" cy=\"68\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"112\" cy=\"68\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"156\" cy=\"68\" r=\"16\" fill=\"#e04848\" stroke=\"#222\" stroke-width=\"1.4\"/></svg>",
+   "work": "<p class=\"frame\">There are <span class=\"box\"></span> rows of <span class=\"box\"></span>.</p><p class=\"frame\">There are <span class=\"box\"></span> in all.</p>",
+   "teacher": {
+    "introduce": "In this problem we read an array in rows.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; allow counters."
+   }
+  }
+ ]
+}

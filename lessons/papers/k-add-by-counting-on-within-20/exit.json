@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add by counting on within 10",
+  "grade": "K",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "K_Add_by_counting_on_within_20-exit-1",
+   "n": 1,
+   "prompt": "Count on from 7. Find 7 + 3.",
+   "kind": "number",
+   "answer_line": "7 + 3 = ___",
+   "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture.",
+   "ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2",
+   "source_lesson": {
+    "title": "Add by counting on within 10",
+    "url": "lessons/k-add-by-counting-on-within-20/",
+    "problem": "Exit 1"
+   },
+   "answer": "10",
+   "answer_full": "10",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 169\" width=\"352\" height=\"169\"><line x1=\"12\" y1=\"86\" x2=\"340\" y2=\"86\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"24\" y1=\"75\" x2=\"24\" y2=\"97\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"24\" y=\"136\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">6</text><line x1=\"100\" y1=\"79\" x2=\"100\" y2=\"93\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"100\" y=\"136\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">7</text><circle cx=\"100\" cy=\"123.03999999999999\" r=\"28.080000000000002\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><line x1=\"176\" y1=\"75\" x2=\"176\" y2=\"97\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"176\" y=\"136\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">8</text><line x1=\"252\" y1=\"79\" x2=\"252\" y2=\"93\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"252\" y=\"136\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">9</text><line x1=\"328\" y1=\"75\" x2=\"328\" y2=\"97\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"328\" y=\"136\" font-family=\"Andika, sans-serif\" font-size=\"36\" text-anchor=\"middle\">10</text><path d=\"M103,73 Q138.0,24 173,73\" fill=\"none\" stroke=\"#d1495b\" stroke-width=\"3\"/><polygon points=\"173.0,73.0 159.7,66.5 171.1,58.4\" fill=\"#d1495b\" stroke=\"#d1495b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"138.0\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"31\" font-weight=\"700\" fill=\"#d1495b\" text-anchor=\"middle\">+1</text><path d=\"M179,73 Q214.0,24 249,73\" fill=\"none\" stroke=\"#d1495b\" stroke-width=\"3\"/><polygon points=\"249.0,73.0 235.7,66.5 247.1,58.4\" fill=\"#d1495b\" stroke=\"#d1495b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"214.0\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"31\" font-weight=\"700\" fill=\"#d1495b\" text-anchor=\"middle\">+1</text><path d=\"M255,73 Q290.0,24 325,73\" fill=\"none\" stroke=\"#d1495b\" stroke-width=\"3\"/><polygon points=\"325.0,73.0 311.7,66.5 323.1,58.4\" fill=\"#d1495b\" stroke=\"#d1495b\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"290.0\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"31\" font-weight=\"700\" fill=\"#d1495b\" text-anchor=\"middle\">+1</text></svg>",
+   "work": "<p class=\"big\">7 + 3 = <span class=\"box sm\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count on from 7.",
+    "ell": "Read it aloud once.",
+    "tier2": "No prompting."
+   }
+  },
+  {
+   "id": "K_Add_by_counting_on_within_20-exit-2",
+   "n": 2,
+   "prompt": "First 2 birds. Then 6 more come. Circle the number you count on from. How many now?",
+   "kind": "text",
+   "answer_line": "2 6\n2 + 6 = ___",
+   "read_aloud": "Say: \"First 2 birds. Then 6 more come. Circle the number you count on from. How many now?\"",
+   "ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2",
+   "source_lesson": {
+    "title": "Add by counting on within 10",
+    "url": "lessons/k-add-by-counting-on-within-20/",
+    "problem": "Exit 2"
+   },
+   "answer": "6. 2 + 6 = 8.",
+   "answer_full": "6. 2 + 6 = 8.",
+   "work": "<p class=\"frame\"><span class=\"pick\">2</span> <span class=\"pick\">6</span></p><p class=\"big\">2 + 6 = <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem birds come to a tree.",
+    "ell": "Read it aloud once.",
+    "tier2": "No prompting."
+   }
+  }
+ ]
+}

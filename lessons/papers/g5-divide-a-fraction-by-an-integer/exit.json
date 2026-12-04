@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide a fraction by an integer",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Divide_a_fraction_by_an_integer-exit-1",
+   "n": 1,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "6/7 ÷ 3 = ___ ___",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "5.NF.B.7",
+   "source_lesson": {
+    "title": "Divide a fraction by an integer",
+    "url": "lessons/g5-divide-a-fraction-by-an-integer/",
+    "problem": "Exit 1"
+   },
+   "answer": "2/7",
+   "answer_full": "2/7",
+   "work": "<p class=\"frame\">6/7 ÷ 3 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 6 sevenths by 3.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow fraction strips."
+   }
+  },
+  {
+   "id": "G5_Divide_a_fraction_by_an_integer-exit-2",
+   "n": 2,
+   "prompt": "Find the answer.",
+   "kind": "text",
+   "answer_line": "1/9 ÷ 3 = ___ ___",
+   "read_aloud": "Say: \"Find the answer.\"",
+   "ccss": "5.NF.B.7",
+   "source_lesson": {
+    "title": "Divide a fraction by an integer",
+    "url": "lessons/g5-divide-a-fraction-by-an-integer/",
+    "problem": "Exit 2"
+   },
+   "answer": "1/27",
+   "answer_full": "1/27",
+   "work": "<p class=\"frame\">1/9 ÷ 3 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 1 ninth by 3.",
+    "ell": "Read it aloud. Point to the box.",
+    "tier2": "Allow fraction strips."
+   }
+  }
+ ]
+}
