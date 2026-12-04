@@ -57,7 +57,7 @@ def rung_unit(s, r):
     for st in steps:
         for c in re.split(r'[,;]\s*', st.get('ccss') or ''):
             if c and c not in codes: codes.append(c)
-    RU.EXTRA_UNITS[rid] = dict(unit=rid, grade=g, strand=s['name'], strand_slug=s['id'], kind='rung', kind_title='Rung test',
+    RU.EXTRA_UNITS[rid] = dict(unit=rid, grade=g, strand=s['name'], strand_slug=s['id'], kind='rung', kind_title='Rung assessment',
                                name=f'{s["name"]}, {RU.GNAME[g]}', code=f'{s["name"]} rung {g}', slug=f'rung-{s["id"]}-{g.lower()}',
                                ccss=codes, weeks='')
     ls, left = [], []

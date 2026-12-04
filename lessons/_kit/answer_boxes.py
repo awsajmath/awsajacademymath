@@ -16,6 +16,10 @@ whole pixels) leaves it at 2.5 px.
     python3 answer_boxes.py [files...]   restyles already published pages in place (no re-render): inserts
                                          JOINED_CSS right after the FRAC_SHEET_CSS text, where a re-render puts it.
                                          With no files: every lessons/**/*.html with a digit strip. Safe to run twice.
+    python3 answer_boxes.py --digits files...  turns every remaining single box that holds a NUMBER answer (data-an)
+                                         into the joined digit box at the grade size (DESIGN_RULES 1), keys with the
+                                         digits in red, and fixes the visible "Pre-test", "Unit test", ... wording
+                                         (assessment); no re-render, nothing else changes. Re-print with --pdf after.
     python3 answer_boxes.py --pdf files...  re-prints each page's PDF (x.html -> x.pdf) from the saved HTML with the
                                          sheet builder's own WeasyPrint set-up (render_sheet_weasy._patched), which
                                          gives the published PDF pixel for pixel. A key whose HTML carries the teacher
@@ -43,6 +47,38 @@ def restyle(html):
     if 'class="box dstrip"' not in html or MARK in html: return html
     if html.count(ANCHOR) == 1: return html.replace(ANCHOR, ANCHOR + JOINED_CSS, 1)
     return html.replace('</head>', f'<style>{JOINED_CSS}</style></head>', 1)
+
+
+GRADE_OF = {'pk': 'PK4', 'k': 'Kindergarten', 'g1': 'Grade 1', 'g2': 'Grade 2', 'g3': 'Grade 3', 'g4': 'Grade 4', 'g5': 'Grade 5'}
+# visible wording (Tim: "assessment", never "test"); file names, ids and classes are left alone (text between tags only)
+WORDING = [(r'\bPre-test\b', 'Pre-assessment'), (r'\bPost-test\b', 'Post-assessment'), (r'\bUnit test\b', 'Unit assessment'),
+           (r'\bStrand test\b', 'Strand assessment'), (r'\bRung test\b', 'Rung assessment')]
+
+
+def wording(html):
+    def txt(m):
+        t = m.group(1)
+        for a, b in WORDING: t = re.sub(a, b, t)
+        return '>' + t + '<'
+    return re.sub(r'>([^<>]*)<', txt, html)
+
+
+def digits(html, grade=None):
+    """html with each single box holding a number answer (data-an) drawn as the joined digit box (a key's answer, in a
+    span.kan inside the box, goes into the digit spaces in red), and the visible wording fixed."""
+    import render_sheet2 as R2
+    if grade is None:
+        m = re.search(r'<body class="[^"]*\b(pk|k|g[1-5])\b', html)
+        grade = GRADE_OF.get(m.group(1)) if m else None
+    i = html.find('<body')
+    head, body = html[:i], html[i:]
+    def one(m):
+        an, kan = m.group(1), m.group(2)
+        if not R2.is_strip(an): return m.group(0)
+        return R2.digit_strip(an, grade, key=bool(kan))
+    body = re.sub(r'<span class="box(?! dstrip)[^"]*" data-an="([^"]*)"[^>]*>(?:<span class="kan">([^<]*)</span>)?</span>', one, body)
+    # a digit strip printed before keys had red digits: none here (render_test already fills span.kd)
+    return wording(restyle(head + body))
 
 
 NOTES_AT = '<style>@media screen { .knotes'                    # render_test.append_notes_to_html adds the notes here
@@ -88,7 +124,12 @@ def main(files):
 
 
 if __name__ == '__main__':
-    if sys.argv[1:2] == ['--pdf']:
+    if sys.argv[1:2] == ['--digits']:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        for f in sys.argv[2:]:
+            h = open(f, encoding='utf-8', newline='').read(); h2 = digits(h)
+            if h2 != h: open(f, 'w', encoding='utf-8', newline='').write(h2); print(f)
+    elif sys.argv[1:2] == ['--pdf']:
         from weasyprint.text.fonts import FontConfiguration
         fc = FontConfiguration()
         for f in sys.argv[2:]:

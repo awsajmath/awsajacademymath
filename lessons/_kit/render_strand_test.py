@@ -106,12 +106,12 @@ def build_html(slug, strand, form, ladder, key=False):
     G_ = SCALE
     R2.GRADE = G_; R2.MSTEP_COMPACT = False
     css = re.sub(r'@page\s*\{.*?\}\s*\}', '', RT.RS.css(R2.STYLE), flags=re.S)
-    title = f'Strand test: {H.escape(strand)}'
+    title = f'Strand assessment: {H.escape(strand)}'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:#1f4e8c">{title}{" · ANSWER KEY" if key else ""}'
             f'<small>{FORM_NAME[form]} · PK4 to Grade 5 · Awsaj Academy</small></div>')
-    foot = f'<span>Strand test · {H.escape(strand)} · {FORM_NAME[form]} · Awsaj Academy</span>'
+    foot = f'<span>Strand assessment · {H.escape(strand)} · {FORM_NAME[form]} · Awsaj Academy</span>'
     blocks = []
     def blk(inner, grow=False):
         inner = R2._num_space(inner, G_, 1, 180)
@@ -163,10 +163,10 @@ def notes_html(strand, form, ladder):
             f'no calculator. About 12 minutes.</p>')
     cols = ''.join(f'<th>{g}<br>/ 3</th>' for g in SL.GRADES)
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(SL.GRADES) + 2)}</tr>' for _ in range(20))
-    rec = (f'<div class="pg"><h1>Strand test: {H.escape(strand)} · {FORM_NAME[form]}: class record<small>Right out of 3 '
+    rec = (f'<div class="pg"><h1>Strand assessment: {H.escape(strand)} · {FORM_NAME[form]}: class record<small>Right out of 3 '
            f'per grade; stop after a grade with 0 or 1 right. Use student numbers or first names only.</small></h1>'
            f'<table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}<th>Secure at</th><th>Start at</th></tr>{body}</table></div>')
-    return (f'<h1>Strand test: {H.escape(strand)} · {FORM_NAME[form]} · Key<small>answers, every accepted form, CCSS, '
+    return (f'<h1>Strand assessment: {H.escape(strand)} · {FORM_NAME[form]} · Key<small>answers, every accepted form, CCSS, '
             f'source lessons and the read-aloud script</small></h1>{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 

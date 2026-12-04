@@ -53,7 +53,7 @@ VNAME = {'standard': 'Standard pacing', 'priority': 'Priority pacing', 'essentia
 VSHORT = {'standard': 'Standard', 'priority': 'Priority', 'essential': 'Essential', 'rung': 'Rung'}
 VPACE = {'standard': 4, 'priority': 3, 'essential': 2, 'rung': 2}
 VCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 'rung': '#6a3d9a'}
-FORMS = (('pre', 'Pre-test', 'Before the unit'), ('post', 'Post-test', 'After the unit'))
+FORMS = (('pre', 'Pre-assessment', 'Before the unit'), ('post', 'Post-assessment', 'After the unit'))   # visible: never "test"
 CAP = {'PK': 6, 'K': 8, 'G1': 8, 'G2': 8, 'G3': 8, 'G4': 8, 'G5': 8}       # about 8 minutes
 MIN_PER_ITEM = {'PK': 1.2, 'K': 1.0, 'G1': 1.0, 'G2': 1.0, 'G3': 1.0, 'G4': 1.0, 'G5': 1.0}
 PAGE_CAP = {'PK': 5, 'K': 5, 'G1': 5, 'G2': 5, 'G3': 4, 'G4': 4, 'G5': 4}
@@ -597,12 +597,12 @@ def build_html(uid, tr, form, its, key=False):
     fname = dict((f, n) for f, n, _ in FORMS)[form]
     chip = f'<span class="gchip" style="background:{RT.GRADE_COLOR[g]}">{G_}</span>'
     trk = f'<span class="trk" style="background:{VCOLOR[tr]}">{VNAME[tr]}</span><span class="frm">{fname}</span>'
-    title = f'{u.get("kind_title", "Unit test")}: {H.escape(u["name"])}'
+    title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])}'
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:{RT.GRADE_COLOR[g]}">{chip}{title}{" · ANSWER KEY" if key else ""}{trk}'
             f'<small>{G_} · {H.escape(u.get("code", uid))} · Awsaj Academy</small></div>')
-    foot = f'<span>{G_} · {H.escape(u.get("code", uid))} {H.escape(u["name"])} · {u.get("kind_title", "Unit test")} · {VNAME[tr]} · {fname} · Awsaj Academy</span>'
+    foot = f'<span>{G_} · {H.escape(u.get("code", uid))} {H.escape(u["name"])} · {u.get("kind_title", "Unit assessment")} · {VNAME[tr]} · {fname} · Awsaj Academy</span>'
     blocks = []
     def blk(inner, grow=False):
         inner = R2._num_space(inner, G_, 1, 180)
@@ -662,7 +662,7 @@ def notes_html(uid, tr, form, its, by, tw, untested):
                 f'else.{samp} About {len(its) * MIN_PER_ITEM[g]:.0f} minutes. '
                 f'{"Give it before the rung lessons start." if form == "pre" else "Give it after the last rung lesson."} No timer, no calculator.</p>'
                 + lead[lead.index('<ul class="rules">'):])
-    title = f'{u.get("kind_title", "Unit test")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
+    title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
     cols = ''.join(f'<th>{n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
     rec = (f'<div class="pg"><h1>{title}: class record<small>1 point per question. Secure 80% or more, Developing 50% or more, '

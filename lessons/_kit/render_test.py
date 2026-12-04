@@ -895,7 +895,7 @@ def build_unit(U, units, out_dir, fc, report):
     for which, label, form in (('pre', 'Before the unit', 'A'), ('post', 'After the unit', 'B')):
         its = U[which]
         title = f'{label}: {um["name"]}'
-        sub = f'{GRADE_NAME[g]} · {"Pre-test" if which == "pre" else "Post-test"} · Form {form} · Awsaj Academy'
+        sub = f'{GRADE_NAME[g]} · {"Pre-assessment" if which == "pre" else "Post-assessment"} · Form {form} · Awsaj Academy'
         foot = f'{GRADE_NAME[g]} · {U["unit"]} {um["name"]} · {"Pre" if which == "pre" else "Post"}-test Form {form} · Awsaj Academy'
         sh = build_html(U, its, title, sub, foot, units=units)
         kh = build_html(U, its, title, sub, foot, key=True, units=units)
