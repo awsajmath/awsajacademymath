@@ -386,6 +386,8 @@ def scene(kind, s=150):
         n = int(kind[-1])
         q = s * 0.16
         b = _tower_body(n, [RED, BLU, GRN][n // 2], c - q / 2, s * 0.94, q)
+    elif kind == "bread_white":       # not toasted (picture fixes, 4 Dec): white, so it is not read as light toast
+        b = _slice(c, c + s * 0.04, s * 0.74, fill="#fffdf6")
     elif kind == "toast":
         b = _slice(c, c + s * 0.04, s * 0.74, fill="#d9a05b")
     elif kind == "toast_burnt":
@@ -553,11 +555,35 @@ def hand2(n, s=150, skin="#f2c9a0", flip=False):
     return svg._svg(W + 8 * u, H + 2, g)
 
 
-def hands(n, s=140):
-    """fingers for n: up to 5 on one hand; 6 to 10 as a full hand of 5 (left) and n - 5 (right)."""
+_AHAND = {}
+_AHAND_N = [0]
+_TONES = ("light", "brown", "dark")
+
+
+def ahand(n, s=140, tone="light", hand_side="R"):
+    """one counting hand from the approved set (handoff/mockups/hands/hands.js, files in assets/hands/), s tall:
+    1 index; 2 adds middle; 3 adds ring; 4 adds little (thumb folded); 5 open hand; 0 a fist (picture fixes, 4 Dec).
+    Each copy gets its own clip-path ids, so many hands can sit on one page."""
+    import os
+    key = (n, tone, hand_side)
+    if key not in _AHAND:
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "hands", f"hand_{n}_{tone}_{hand_side}.svg")
+        _AHAND[key] = open(p, encoding="utf-8").read().strip()
+    _AHAND_N[0] += 1
+    m = re.sub(r'\bhd(\d+)', lambda g: f'ah{_AHAND_N[0]}x{g.group(1)}', _AHAND[key])
+    w = s * 120 / 160
+    m = m.replace('<svg xmlns="http://www.w3.org/2000/svg" ', f'<svg xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="{w:.1f}" height="{s:.1f}" ', 1)
+    return svg._svg(w, s, m)
+
+
+def hands(n, s=140, tone=None):
+    """fingers for n with the approved hands (Tim's finger order, picture fixes 4 Dec; was hand2, which counted the
+    thumb first): up to 5 on one hand; 6 to 10 as an open left hand (5) and n - 5 on the right hand. The skin tone
+    changes with n, so a page shows light, brown and dark brown hands."""
+    t = tone or _TONES[n % 3]
     if n <= 5:
-        return hand2(n, s)
-    return side(hand2(5, s, flip=True), hand2(n - 5, s), gap=14)
+        return ahand(n, s * 1.15, t, "R")
+    return side(ahand(5, s * 1.15, t, "L"), ahand(n - 5, s * 1.15, t, "R"), gap=10)
 
 
 def plates2(a, b, kind="strawberry", s=200, ps=46):
