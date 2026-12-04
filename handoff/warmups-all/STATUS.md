@@ -33,6 +33,10 @@ strip reads a stacked fraction choice as 1/2 (it read 12). Lesson data noted, no
 Check is about minutes past, and its if_stuck names Order lengths and heights (from prereq.json). One page is still the
 open item, as for G3: fit.py is being matched to the player, then G1 to G3 are re-rendered and measured again.
 
+Re-measure after the page-fit model was matched to the player (commit e2cc3a63a, G1 to G3 re-rendered and re-landed):
+G1 92 of 512 over one page (was 155), G2 104 of 596, G3 50 of 576 (was 202). About half are over by 10 mm or less.
+Lists: over-one-page-g1.txt, -g2.txt, -g3.txt; every paper in pagecount-g1-all.txt, -g2-all.txt, -g3-all.txt.
+
 ## Done
 - **Shared generator** (`lessons/_kit/warmup/`):
   - `catalog.py`: all 935 lessons. The 689 calendar lessons take their strand from prereq.json. The 246 enrichment lessons get a strand from their title and standards, and a week from their White Rose block. Each lesson is assigned to a bank, and the catalog gives its school day.
