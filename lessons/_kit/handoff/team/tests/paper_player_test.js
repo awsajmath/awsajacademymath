@@ -128,6 +128,51 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
     await p.context().close();
   }
+  // weekly quizzes (Tim, 4 Dec, "File limit"): one awsaj-paper/1 JSON each, no HTML/PDF/PNG; slides, key and print from it
+  { const dir = path.join(ROOT, 'lessons/tests');
+    const qd = fs.readdirSync(dir).filter(x => /^quiz-cpv-/.test(x) && x !== 'quiz-cpv-list');
+    const left = qd.flatMap(x => { const f = []; const walk = d => fs.readdirSync(d).forEach(n => { const q = path.join(d, n);
+      if (fs.statSync(q).isDirectory()) walk(q); else if (/\.(html|pdf|png)$/i.test(n)) f.push(q); }); walk(path.join(dir, x)); return f; });
+    ok(qd.length > 10 && !left.length, `weekly quizzes: no HTML, PDF or PNG in ${qd.length} quiz folders ${JSON.stringify(left.slice(0, 3))}`);
+    const js = qd.flatMap(x => fs.readdirSync(path.join(dir, x)).filter(n => /-w\d+\.json$/.test(n)).map(n => `lessons/tests/${x}/${n}`));
+    ok(js.length >= 200 && js.every(f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')).format === 'awsaj-paper/1'), `weekly quizzes: ${js.length} awsaj-paper/1 files`);
+    const list = fs.readFileSync(path.join(dir, 'quiz-cpv-list/index.html'), 'utf8');
+    ok(/href="\.\.\/\.\.\/paper\/\?src=lessons\/tests\/quiz-cpv-[^"]+\.json"/.test(list) && !/\.pdf"/.test(list), 'weekly quiz list: opens the paper player, no PDF links');
+    const Q = 'lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w01.json';
+    const Nq = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/tests/quiz-cpv-g2-place-value/standard-w01.json'), 'utf8')).sections.reduce((a, s) => a + s.items.length, 0);
+    for (const key of [false, true]) {
+      const L = `weekly quiz ${key ? 'key' : 'student'} slides`;
+      const p = await open(b, Q + (key ? '&view=key' : '') + '&layout=aplus');
+      const r = await p.evaluate(() => ({ q: document.querySelectorAll('#stage section[data-sec="Question"]').length, boxes: document.querySelectorAll('#stage .pp-box i').length,
+        kd: [...document.querySelectorAll('#stage .pp-kd')].map(x => x.textContent).join(''), figs: document.querySelectorAll('#stage .pp-fig svg').length,
+        sheet: LESSON.sheetHtml || '', lesson: JSON.stringify(LESSON) }));
+      ok(r.q === Nq && r.boxes > 5 && r.figs >= Nq - 1, `${L}: ${Nq} questions with their drawings and joined boxes ${JSON.stringify({ q: r.q, b: r.boxes, f: r.figs })}`);
+      ok(key ? /^3+7+/.test(r.kd.replace(/[^\d]/g, '')) || r.kd.length > 5 : r.kd === '' && !/box_answers|"answer"/.test(r.lesson), `${L}: answers only in the key view`);
+      ok(/print=sheet\.html$/.test(r.sheet) && (/view=key/.test(r.sheet) === key), `${L}: the Sheet view is the printable ${key ? 'key' : 'paper'} built here`);
+      if (key) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(300);
+        for (let i = 0; i < 6; i++) await p.click('#stage section.on [data-step="next"]', { timeout: 800 }).catch(() => { });
+        ok(await p.evaluate(() => { const S = document.querySelector('#stage section.on'); return S.classList.contains('pp-done') && getComputedStyle(S.querySelector('.pp-kd')).visibility === 'visible'; }), `${L}: the last step fills the boxes`); }
+      ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
+      await p.context().close();
+    }
+    for (const key of [false, true]) {
+      const L = `weekly quiz print ${key ? 'key' : 'paper'}`;
+      const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }); const p = await ctx.newPage(); const errs = [];
+      p.on('pageerror', e => errs.push(String(e))); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+      await p.goto(BASE + Q + (key ? '&view=key' : '') + '&print=sheet.html'); await p.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
+      const r = await p.evaluate(() => { const pg = [...document.querySelectorAll('.page')];
+        return { pages: pg.length, cards: document.querySelectorAll('.page .pp-card').length, red: [...document.querySelectorAll('.pp-kd')].filter(x => getComputedStyle(x).visibility === 'visible' && x.textContent).length,
+          notes: document.querySelectorAll('.knote').length, over: pg.some(x => { const b = x.querySelector('.pbody'); return b.scrollHeight > b.clientHeight + 2; }),
+          size: pg.every(x => Math.abs(x.getBoundingClientRect().width - 210 * 96 / 25.4) < 2 && Math.abs(x.getBoundingClientRect().height - 279 * 96 / 25.4) < 2),
+          joined: [...document.querySelectorAll('.pp-box')].every(bx => /flex/.test(getComputedStyle(bx).display) && bx.querySelectorAll('i').length >= 1), css: /@page/.test([...document.querySelectorAll('style')].map(s => s.textContent).join('')) }; });
+      ok(r.pages >= 1 && r.pages <= 2 && r.cards === Nq && !r.over && r.size, `${L}: ${Nq} questions on ${r.pages} page(s) of 210 x 279 mm (A4 and Letter), nothing cut off ${JSON.stringify(r)}`);
+      ok(r.joined && r.css, `${L}: joined digit boxes and print CSS`);
+      ok(key ? r.red > 5 && r.notes === Nq : r.red === 0 && r.notes === 0, `${L}: ${key ? 'red answers on the key' : 'no answers on the paper'} ${JSON.stringify(r)}`);
+      ok(!/\btests?\b/i.test(await p.evaluate(() => document.body.innerText)), `${L}: no "test" in the shown text`);
+      ok(!errs.length, `${L}: no console errors ${JSON.stringify(errs.slice(0, 5))}`);
+      await ctx.close();
+    }
+  }
   { // a paper with no question list says so (no blank player)
     const p = await open(b, 'lessons/paper/?pdf=lessons/tests/g1-place-value/pre.pdf');
     ok(await p.evaluate(() => !!document.querySelector('.pp-fail')), 'a paper with no question list: a clear message');

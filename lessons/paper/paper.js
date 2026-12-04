@@ -86,11 +86,7 @@
       c.querySelectorAll('.vis, .ans, .choices').forEach(el => {
         if (el.parentElement.closest('.vis, .ans, .choices')) return;
         if (el.matches('.vis')) [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg')).forEach(sv => {
-          const vb = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
-          sv.removeAttribute('style'); sv.querySelectorAll('[data-an]').forEach(x => x.removeAttribute('data-an'));
-          if (vb.length === 4 && vb[2] > 0) { sv.setAttribute('width', vb[2]); sv.setAttribute('height', vb[3]); }
-          else { const w = +sv.getAttribute('width'), hh = +sv.getAttribute('height'); if (!(w > 0 && hh > 0)) return; sv.setAttribute('viewBox', `0 0 ${w} ${hh}`); }
-          parts.push({ t: 'fig', h: sv.outerHTML });
+          const f = fitSvg(sv); if (f) parts.push(f);
         });
         else if (el.matches('.ans')) {
           const cl = el.cloneNode(true);
@@ -108,6 +104,39 @@
     });
   }
 
+  // a drawing, ready to scale: no inline size, a viewBox, its own size as width/height (the aspect for the layout)
+  function fitSvg(sv) {
+    const vb = (sv.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+    sv.removeAttribute('style'); sv.querySelectorAll('[data-an]').forEach(x => x.removeAttribute('data-an'));
+    if (vb.length === 4 && vb[2] > 0) { sv.setAttribute('width', vb[2]); sv.setAttribute('height', vb[3]); }
+    else { const w = +sv.getAttribute('width'), hh = +sv.getAttribute('height'); if (!(w > 0 && hh > 0)) return null; sv.setAttribute('viewBox', `0 0 ${w} ${hh}`); }
+    return { t: 'fig', h: sv.outerHTML, ar: (+sv.getAttribute('width')) / (+sv.getAttribute('height') || 1) };
+  }
+  /* a generic item's answer area as the paper prints it (item.work, PAPER_ITEM_FORMAT.md): answer lines with joined
+     digit boxes (data-n digit spaces; 0 = a box for a word or sign), words to circle in place (.pick), choices to circle
+     (.choices .ch), write lines (.wline) and drawings (.vis svg), in the paper's order, after the focus drawing (svg).
+     Key view only: box_answers fill the boxes (red, shown at the last step), pick_answers mark the right words. */
+  function workParts(o, isKey) {
+    const parts = [], BA = (isKey && o.box_answers) || [], PA = (isKey && o.pick_answers) || [];
+    const doc = new DOMParser().parseFromString(`<div id="w">${o.svg ? `<div class="vis">${o.svg}</div>` : ''}${o.work || ''}</div>`, 'text/html');
+    let bi = 0, pi = 0;
+    [...doc.getElementById('w').children].forEach(el => {
+      if (el.matches('.vis') || el.matches('svg')) { (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg'))).forEach(sv => { const f = fitSvg(sv); if (f) parts.push(f); }); return; }
+      if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) }); return; }
+      if (el.matches('.wline')) { parts.push({ t: 'wl' }); return; }
+      const cl = el.cloneNode(true);
+      cl.querySelectorAll('.box').forEach(b => {
+        const n = +b.getAttribute('data-n') || 0, an = isKey ? String(BA[bi] || '') : null; bi++;
+        const t = doc.createElement('span'); t.innerHTML = n ? digitBox(n, an || null, true) : wideBox(an || null);
+        b.replaceWith(...t.childNodes);
+      });
+      cl.querySelectorAll('.pick').forEach(x => { x.className = 'pp-pick' + (PA.indexOf(pi) >= 0 ? ' pp-right' : ''); pi++; });
+      cl.querySelectorAll('svg').forEach(sv => { const f = fitSvg(sv); if (f) { const t = doc.createElement('span'); t.className = 'pp-isvg'; t.innerHTML = f.h; sv.replaceWith(t); } });
+      parts.push({ t: 'ans', h: cl.innerHTML });
+    });
+    return parts;
+  }
+
   /* ---------------------------------------------------------------- 2. one item -> the fields a view may show */
   // student view: ONLY the fields the format marks "all" (never answer, paper_answer, answer_full, steps, mistakes,
   // accept, picture_alt); key view adds them
@@ -116,12 +145,14 @@
     const o = { id: it.id, n: it.n, prompt: plain(it.prompt), image: it.image || '', svg: it.svg || '', kind: it.kind || '',
       choices: Array.isArray(it.choices) ? it.choices.slice() : [], boxes: it.boxes || 0, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
-      teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '' };
+      teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
+      work: typeof it.work === 'string' ? it.work : null };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
     if (!isKey && o.svg) o.svg = o.svg.replace(/<[a-z]+\b[^>]*\bclass="[^"]*\bpp-add\b[^"]*"[^>]*?(\/>|>[^<]*<\/[a-z]+>)/gi, '');
     if (isKey) Object.assign(o, { answer: it.answer, paper_answer: it.paper_answer, answer_full: it.answer_full, steps: it.steps, mistakes: it.mistakes,
-      picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : '') });
+      picture_alt: it.picture_alt || (typeof it.picture === 'string' ? it.picture : ''), box_answers: it.box_answers, pick_answers: it.pick_answers });
+    if (o.work != null) o.parts = workParts(o, isKey);
     return o;
   }
   // a choice may be words, marked-up words or a drawing (the warm-up builder writes <span> and <svg> choices)
@@ -177,10 +208,13 @@
     let ans = '', cls = '';
     if (o.parts) {                                      // the paper's own question: drawings, answer lines, choices, in order
       const body = o.parts.map(pt => pt.t === 'fig' ? `<div class="pp-fig vis">${pt.h}</div>` : pt.t === 'ans' ? `<div class="pp-aline">${pt.h}</div>`
+        : pt.t === 'wl' ? '<div class="pp-wline"></div>'
         : `<div class="pp-circle pp-chs">${pt.list.map(c => `<span${right(c)}>${esc(c)}</span>`).join('')}</div>`).join('');
-      const figs = o.parts.filter(pt => pt.t === 'fig').length;
-      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${o.parts.some(pt => pt.t !== 'fig') ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
-        body + (!o.parts.some(pt => pt.t !== 'fig') && kd ? `<div class="pp-aline pp-konly">${digitBox(0, kd, true)}</div>` : '') + '</div>';
+      const figs = o.parts.filter(pt => pt.t === 'fig').length, hasAns = o.parts.some(pt => pt.t !== 'fig');
+      // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
+      const ka = key && !hasAns ? (kd ? digitBox(0, kd, true) : wideBox(String(o.paper_answer || o.answer || ''))) : '';
+      return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}</span></div>` +
+        body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
     }
     if (o.kind === 'circle') { ans = `<div class="pp-circle">${o.choices.map((c, j) => `<span${right(c, j)}>${chFace(c)}</span>`).join('')}</div>`; cls = ' pp-hascircle'; }
     else if (o.choices.length) { ans = `<ol class="pp-choices">${o.choices.map((c, j) => `<li${right(c, j)}><b>${String.fromCharCode(65 + j)}</b>${chFace(c)}</li>`).join('')}</ol>`; cls = ' pp-haschoices'; }
@@ -311,7 +345,11 @@
       parts: [['Question', 'Questions', 'q']], onePerSlide: ['q'], paper: { kind: A.kind, key: isKey },
       studentIntro: ''
     };
-    const sh = site(isKey ? F.key || F.paper : F.paper); if (sh) L.sheet = sh;
+    // the Sheet view and Print: the paper's PDF when it has one; otherwise the printable paper (or key) this player builds
+    // from the same file (print view below; the URL ends in sheet.html so the player treats it as an HTML sheet)
+    const pf = isKey ? F.key || F.paper : F.paper;
+    if (/\.pdf$/i.test(pf || '')) L.sheet = site(pf);
+    else L.sheet = L.sheetHtml = printUrl(srcPath, F, isKey);
     // the page, written the way a lesson page is: the slides, window.LESSON, then the player's scripts in order (tools.js
     // adds its own scripts with document.write, so they must be parsed, not inserted)
     const P = f => esc(PLAYER + f);
@@ -322,6 +360,142 @@
       `<script>window.LESSON = ${JSON.stringify(L).replace(/</g, '\\u003c')};<\/script>` +
       ['vendor/pdf.min.js', 'tools.js', 'tools3d.js', 'toolscol.js', 'player.js', 'nav.js'].map(f => `<script src="${P(f)}"><\/script>`).join('') +
       `<script src="${esc(DIR + 'paper.js')}" data-after="1"><\/script></body></html>`;
+  }
+
+  /* ---------------------------------------------------------------- 6. print view: the paper or key, built from the file
+     lessons/paper/?src=<file.json>[&form=<id>][&view=key]&print=sheet.html
+     One page where it fits (A4 and Letter: the page is 210 x 279 mm, the size both share; @page margin 0), else two.
+     Joined digit boxes at the grade's size (DESIGN_RULES 1), choices and words circled in place, the key's answers in
+     red. The drawings share the room left by the words and answer lines. Print or Save as PDF: no PDF is committed. */
+  const printUrl = (src, F, isKey) => DIR + '?src=' + encodeURIComponent(src) + (F.id ? '&form=' + encodeURIComponent(F.id) : '') + (isKey ? '&view=key' : '') + '&print=sheet.html';
+  const DIGIT_MM = { PK: 20, K: 20, G1: 15, G2: 15, G3: 12, G4: 12, G5: 12 };
+  const PRINT_CSS = f => `@font-face{font-family:Andika;src:url(${f}andika-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Andika;src:url(${f}andika-700.woff) format('woff');font-weight:700}
+@font-face{font-family:Lexend;src:url(${f}lexend-400.woff) format('woff');font-weight:400}
+@font-face{font-family:Lexend;src:url(${f}lexend-700.woff) format('woff');font-weight:700}
+@page{margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ptools{font:16px Lexend,sans-serif;display:flex;gap:12px;align-items:center;justify-content:center;padding:10px}
+.ptools button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #0F7C7A;background:#0F7C7A;color:#fff;cursor:pointer}
+.page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 11mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
+@media print{html,body{background:#fff}.ptools{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}}
+.hdr{display:flex;gap:6mm;font:400 11pt Lexend,sans-serif;margin-bottom:2.5mm}.hdr span{display:inline-block;border-bottom:0.4mm solid #111;margin-left:1.5mm}
+.ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.5mm}
+.chip{font:700 9pt Lexend,sans-serif;color:#fff;border-radius:3mm;padding:.4mm 2.5mm}.ttl small{flex-basis:100%;font:400 9pt Lexend,sans-serif;color:#555}
+.keyc{color:#C62828}
+.score{display:flex;justify-content:space-between;align-items:center;font:400 10pt Lexend,sans-serif;margin:2mm 0 1mm}.score b{margin-right:2mm}
+.sbox{display:inline-block;width:12mm;height:8mm;border:0.5mm solid #111;border-radius:1mm;vertical-align:middle;margin-right:1.5mm}
+.pbody{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly}
+.sbar{font:700 11pt Lexend,sans-serif;color:#fff;background:var(--sc);border-radius:1.5mm;padding:1mm 3mm;margin:1.5mm 0}.sbar span{font-weight:400;margin-left:3mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm}
+.pfoot{display:flex;justify-content:space-between;font:400 8pt Lexend,sans-serif;color:#555;border-top:0.3mm solid #bbb;padding-top:1mm;margin-top:1.5mm}
+.pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2.5mm 3.5mm;display:flex;flex-direction:column;gap:1.5mm;break-inside:avoid;min-width:0}
+.pp-card.full{grid-column:1 / -1}
+.pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
+.pp-n{flex:none;width:8mm;height:8mm;border-radius:50%;background:#1F4E8C;color:#fff;font:700 12pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
+.pp-pr{font:700 var(--pf) Andika,sans-serif;line-height:1.2;padding-top:.5mm}
+.knote{font:700 10pt Lexend,sans-serif;color:#C62828}
+.pp-fig{flex:1 0 var(--fh,0);min-height:var(--fh,0);height:var(--fh,0);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pp-fig svg{width:100%;height:100%;display:block}
+.pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
+.pp-box{display:inline-flex;flex:none;border:2.5px solid #111;border-radius:1.6mm;background:#fff;vertical-align:middle}
+.pp-box i{font-style:normal;width:var(--dw);height:calc(var(--dw) * 1.12);display:flex;align-items:center;justify-content:center;font:700 calc(var(--dw) * .72) Andika,sans-serif;color:#C62828}
+.pp-box i+i{border-left:2px dashed #888}
+.pp-wbox i{width:auto;min-width:calc(var(--dw) * 3);padding:0 2mm;font-size:calc(var(--dw) * .55)}
+.pp-kd{visibility:hidden}.pkey .pp-kd{visibility:visible}
+.pp-konly{display:none}.pkey .pp-konly{display:flex}.pkey .pp-konly .pp-box{border-style:dashed}
+.pp-choices{list-style:none;margin:0;padding:0;font:400 var(--lf) Andika,sans-serif}
+.pp-choices li{display:flex;align-items:center;gap:3mm;margin:.8mm 0}
+.pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
+.pp-circle{display:flex;align-items:center;justify-content:space-evenly;font:400 calc(var(--lf) * 1.6) Andika,sans-serif}
+.pp-circle span{padding:0 4mm}
+.pp-chsvg{display:inline-flex}.pp-chsvg svg{width:30mm;height:auto;max-height:30mm}
+.pp-pick{display:inline-block;border:1.5px solid #8a939d;border-radius:3mm;padding:0 2.6mm;margin:0 .8mm;line-height:1.5;font-weight:700}
+.pp-isvg svg{height:12mm;width:auto;vertical-align:middle}
+.pp-wline{height:10mm;border-bottom:0.4mm solid #333;margin:0 4mm}
+.pp-pic img{max-width:100%;max-height:var(--fh,60mm);display:block;margin:0 auto}
+.pkey .pp-right{color:#C62828;font-weight:700}
+.pkey .pp-circle span.pp-right,.pkey .pp-pick.pp-right{outline:0.6mm solid #C62828;outline-offset:.6mm;border-radius:50%}
+.pkey .pp-pick.pp-right{border-color:#C62828;border-radius:3mm}
+.pkey .pp-choices li.pp-right b{background:#C62828;border-color:#C62828;color:#fff}`;
+
+  function printPage(d, F, isKey) {
+    const A = about(d, F, isKey), G = F.generic || {};
+    const g = String(A.grade || d.grade || '').toUpperCase(), dw = DIGIT_MM[g] || 12, young = /^(PK|K)$/.test(g);
+    const items = F.items.map(it => pickItem(it, isKey));
+    const pc = G.color || '#0F7C7A';
+    const cellOf = o => {
+      const vis = o.parts || !o.image ? card(o) : `<div class="pp-card"><div class="pp-pic">${o.image ? `<img src="${esc(cutSrc(o.image))}" alt="">` : ''}</div></div>`;
+      const kn = isKey ? `<div class="knote">Answer: ${esc(o.answer_full || o.paper_answer || o.answer || '')}</div>` : '';
+      return vis.replace(/(<\/span><\/div>)/, '$1' + kn).replace('<div class="pp-card', `<div data-q="q-${esc(o.n)}" class="pp-card`);
+    };
+    const secs = [];
+    items.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); });
+    const head = `<div class="hdr"><div>Name:<span style="width:70mm">&nbsp;</span></div><div>Class:<span style="width:22mm">&nbsp;</span></div><div>Date:<span style="width:30mm">&nbsp;</span></div></div>` +
+      `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(A.title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
+      `<small>${esc([A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '))}</small></div>` +
+      `<div class="score"><span><b>Score</b><span class="sbox"></span>/ ${items.length}</span><span>${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</span></div>`;
+    const HINT = { 'This week': 'Show what you learned.', Review: 'Do you remember?' };
+    const body = secs.map((S, i) => (S.t ? `<div class="sbar" style="--sc:${esc(S.col || pc)}">${esc(S.t)}${HINT[S.t] ? `<span>${HINT[S.t]}</span>` : ''}</div>` : '') +
+      `<div class="grid">${S.items.map(cellOf).join('')}</div>`).join('');
+    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pn"></span>`;
+    document.title = A.title + (isKey ? ' (key)' : '');
+    document.querySelectorAll('link[rel="stylesheet"]').forEach(x => x.remove());      // the slide styles (paper.css) are not for paper
+    const st = document.createElement('style');
+    st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
+    document.head.appendChild(st);
+    document.body.className = 'pprint' + (isKey ? ' pkey' : '');
+    document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span></div>` +
+      `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}</div><div class="pfoot">${foot}</div></div></div>`;
+    fitPrint();
+    window.addEventListener('load', fitPrint);
+    (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(() => { fitPrint(); window.__report = { pages: document.querySelectorAll('.page').length }; window.__done = true; });
+  }
+  // the drawings share the room left on the page; too little room (or overflow): the questions go onto two pages
+  let printOrig = null;
+  function fitPrint() {
+    const PX = 96 / 25.4, pagesEl = document.getElementById('pages'); if (!pagesEl) return;
+    if (printOrig == null) printOrig = pagesEl.innerHTML; else pagesEl.innerHTML = printOrig;     // start again from one page
+    const first = pagesEl.querySelector('.page'), cards = [...first.querySelectorAll('.pp-card')];
+    // a wide drawing, a long answer line or a long choice list takes the full width
+    cards.forEach(c => { const f = c.querySelector('.pp-fig svg'), ar = f ? (+f.getAttribute('width')) / (+f.getAttribute('height') || 1) : 0;
+      const line = [...c.querySelectorAll('.pp-aline')].reduce((m, x) => Math.max(m, x.textContent.length + 4 * x.querySelectorAll('.pp-box i').length), 0);
+      c.classList.toggle('full', ar > 2.6 || line > 34 || c.querySelectorAll('.pp-choices li').length > 3); });
+    const want = c => [...c.querySelectorAll('.pp-fig svg, .pp-pic img')].reduce((h, f) => {
+      const ar = f.tagName === 'IMG' ? (f.naturalWidth / (f.naturalHeight || 1)) || 0.8 : (+f.getAttribute('width')) / (+f.getAttribute('height') || 1);
+      return h + Math.min((c.clientWidth - 8 * PX) / (ar || 1), 75 * PX); }, 0);
+    const fill = pg => {
+      const pb = pg.querySelector('.pbody'), cs = [...pg.querySelectorAll('.pp-card')];
+      cs.forEach(c => c.style.setProperty('--fh', '0px'));
+      // a half-width card left alone on its row takes the full width (no empty half row)
+      pg.querySelectorAll('.grid').forEach(g => { let run = 0; [...g.children].forEach((c, i, a) => { if (c.classList.contains('full') && !c.dataset.alone) { if (run % 2) a[i - 1].classList.add('full'), a[i - 1].dataset.alone = 1; run = 0; } else run++; });
+        const a = [...g.children]; if (run % 2) { a[a.length - 1].classList.add('full'); a[a.length - 1].dataset.alone = 1; } });
+      const used = [...pb.children].reduce((h, x) => h + x.getBoundingClientRect().height, 0) + 3 * PX * pb.children.length;
+      const rows = {};                                  // the cards that share a top edge make a row
+      cs.forEach(c => { const t = Math.round(c.getBoundingClientRect().top); (rows[t] = rows[t] || []).push(c); });
+      const tot = Object.values(rows).reduce((a, r) => a + Math.max(...r.map(want)), 0);
+      const k = tot ? Math.min(1, Math.max(0, pb.clientHeight - used) / tot) : 1;
+      cs.forEach(c => { const n = c.querySelectorAll('.pp-fig, .pp-pic').length || 1; c.style.setProperty('--fh', (want(c) * k / n) + 'px'); });
+      return pb.scrollHeight > pb.clientHeight + 2 || cs.some(c => want(c) > 0 && want(c) * k < 22 * PX);
+    };
+    if (fill(first) && cards.length > 2) {
+      // two pages: the second half of the questions (in order), under the title line; a section that goes on repeats its bar
+      const half = Math.ceil(cards.length / 2), pg2 = first.cloneNode(false);
+      pg2.innerHTML = `<div class="phead">${first.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${first.querySelector('.pfoot').outerHTML}`;
+      const pb2 = pg2.querySelector('.pbody');
+      [...first.querySelectorAll('.pbody > .grid')].forEach(g => {
+        const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
+        const move = [...g.children].filter(c => cards.indexOf(c) >= half); if (!move.length) return;
+        if (bar) pb2.appendChild(move.length === g.children.length ? bar : bar.cloneNode(true));
+        const g2 = document.createElement('div'); g2.className = 'grid'; move.forEach(c => g2.appendChild(c)); pb2.appendChild(g2);
+        if (!g.children.length) g.remove();
+      });
+      pagesEl.appendChild(pg2);
+      fill(first); fill(pg2);
+    }
+    const all = pagesEl.querySelectorAll('.page');
+    all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */
@@ -362,6 +536,16 @@
     const L = window.LESSON || {};
     window.AwsajPaper = { key: !!(L.paper && L.paper.key), items: (L.guideSlides || []).length - 1 };
     if (L.paper && L.paper.key) keyView();
+    return;
+  }
+  if (Q.get('print')) {
+    const src = Q.get('src') || '', isKey = Q.get('view') === 'key';
+    if (!src || /^(https?:)?\/\//i.test(src) || /\.\./.test(src)) return fail('Only papers on this website can be printed.');
+    let d; try { const x = new XMLHttpRequest(); x.open('GET', site(src), false); x.send(); if (x.status !== 200) throw new Error('not found'); d = JSON.parse(x.responseText); }
+    catch (e) { return fail('The paper\'s questions were not found (' + src + ').'); }
+    const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
+    if (!F || !F.items.length) return fail('This paper has no questions yet.');
+    printPage(d, F, isKey);
     return;
   }
   (async function main() {
