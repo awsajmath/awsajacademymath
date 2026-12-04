@@ -131,7 +131,7 @@ Where it comes from:
 8. **Language spots:** some boxes are 2-sentence word problems of 17 to 20 words (`G3_Round_to_the_nearest_100`, `G5_Substitution`).
 9. **The logic differs by grade:** PK has 1 or 2 hand rows; G1 and G4 still have the old ★/★★ warm-up in `lessons.py`.
 10. **No homework exists.** HANDOFF_STREAMS: homework "is not guaranteed, so nothing core may depend on it".
-11. **WRM slides overlap.** The lessons don't embed WRM warm-up slides, but the home page tells teachers to "open every review with Flashback 4". A class may do Flashback 4 *and* our warm-up: about 8 unplanned review questions.
+11. **WRM slides overlap.** The lessons don't embed WRM warm-up slides, but the home page says "Every lesson opens with Flashback 4" and "every review opens with Flashback 4". A class may do Flashback 4 *and* our warm-up: about 8 unplanned review questions.
 
 ---
 
@@ -246,10 +246,12 @@ The layout was inferred from the PDF text.
 
 | Part | What | Core | Support |
 |---|---|---|---|
-| **Fluency row** (top, one row) | quick fact cards with digit boxes, from the fluency scope and sequence (C3) | 5 cards in G2 (1.5 cm boxes, shrunk to 1.35 cm to stay on one line); 6 to 8 in G3 to G5 (1.2 cm boxes) | 4 cards with a small picture (rods, ten frame) |
-| **Review cards** (underneath, 2 × 2) | 1. **recent lesson** (1 to 3 lessons back in this unit); 2. **earlier this year** (a unit at least 4 weeks back); 3. **earlier years, another domain**; 4. **today's prerequisite** (from `prereq.json`) | numbers at grade level, option 5 choices with common-mistake distractors | the same skills with smaller numbers, picture models, picture choices (option 4), 2 choices instead of 3 |
+| **Quick facts row** (top, one row, labeled "Quick facts" with a ✓ __ / n self-score box) | small fact cards with joined digit boxes, from the fluency scope and sequence (C3) | 6 cards in G2. The digit spaces are shrunk from 1.5 cm to 1.2 cm so 6 cards fit on one line (DESIGN_RULES 1: shrink only to stay on one line). **Decision for Tim:** 6 cards at 1.2 cm, or 5 at 1.35 cm. 6 to 8 in G3 to G5 at 1.2 cm. | 4 cards at full 1.5 cm, each with a picture that shows the numbers (rods and cubes, two-color ten frame) |
+| **Review cards** (underneath, 2 × 2, each sized to its content) | 1. **recent lesson** (1 to 3 lessons back in this unit); 2. **earlier this year** (a unit at least 4 weeks back); 3. **earlier years, another domain**; 4. **today's prerequisite** (from `prereq.json`) | numbers at grade level. The focus picture is centered and the largest thing on the card (a clock at least half the card width). An A, B, C list only for worked-out answers (a time). When the choices *are* the question ("Circle the greater number"), they are big, centered and side by side, to circle in place with no letters (DESIGN_RULES, 4 Dec). | the same skills with smaller numbers and bigger pictures; things to circle in place (two clocks, two base-10 pictures) |
 
-- **Numbering** runs straight through: facts 1 to 5, cards 6 to 9 (rule 2).
+- **Numbering** runs straight through: facts 1 to 6, cards 7 to 10 (rule 2).
+- **Answer boxes:** Tim's joined box (DESIGN_RULES 1, Option 2): the digit spaces of one number touch inside one box with a thick border and gray dashed dividers. Keys use the same box with red digits.
+- **No title band.** The orange bar is the "Quick facts" label, not a second "Warm-up" title.
 - **No strand tags or sources on the student paper.** They are on the key and the teacher page.
 - **The Check is merged into card 4** (today's prerequisite). This saves 2 to 3 problems in the 5-minute launch and removes the "two warm-ups" look.
   - **Decision for Tim:** merge the Check, or keep it.
@@ -282,20 +284,20 @@ We use the **Fluency Bee calendars** for K to G3 as they are, and propose PK4, G
 
 | Weeks | PK4 (proposed: WRM Reception style) | K (Bee Year 1) | G1 (Bee Year 2) | G2 (Bee Year 3) |
 |---|---|---|---|---|
-| W01 to W04 | subitize 1, 2, 3; count to 5 | perceptual and conceptual subitizing; composition to 5 | 6 and 7; 8 and 9 | how many (tens and ones); 100 |
-| W05 to W08 | 1 more and 1 less within 5; fingers to 5 | comparison to 5; 1 more and 1 less within 5 | 10; comparison to 10; addition and subtraction | 100; comparison to 100; ± 1s |
-| W09 to W14 | composition of 4 and 5; count to 10 | composition of 6 to 10 | 10 and a bit; comparison to 20; 1 more and 1 less within 20 | ± 10s; add and subtract through 10s; bonds to 100 |
-| W15 to W20 | subitize to 5 on dice and frames; 1 more within 10 | comparison to 10; + and −; 1 more within 10 | make connections; odd and even; doubles to 20; near doubles; +2 | complements and doubles to 100; ×2; ×10 |
-| W21 to W27 | doubles to 10 (with pictures); 10 in a frame | 1 less; ±0; odd and even; doubles to 10; +2 | −2; add through 10 (make 10); subtract through 10 | ×5; 2s, 5s and 10s; ×3; ×4 |
-| W28 to W33 | bonds to 5 and to 10 | −2; final facts; 10 and a bit (11 to 20) | bonds to 20; how many (to 100); comparison to 100; intro × and ÷ | ×4; ×8; 3s, 4s and 8s |
-| W34 to W39 | revisit | comparison to 20; count in 10s, 5s, 2s; revisit | ×2, ×10, ×5; revisit | **revisit circuit** (from W33) |
+| W01 to W04 | subitize 1, 2, 3; count to 5 | perceptual and conceptual subitizing; composition to 5 | 6 and 7; 8 and 9; 10; comparison to 10 | how many; 100; comparison to 100 (W04) |
+| W05 to W08 | 1 more and 1 less within 5; fingers to 5 | comparison to 5; 1 more and 1 less within 5; composition of 6 and 7 (W08) | addition and subtraction; 10 and a bit | comparison to 100; ± 1s; ± 10s; add through 10s (W08) |
+| W09 to W14 | composition of 4 and 5; count to 10 | composition of 6 and 7, 8 and 9, and 10 | comparison to 20; 1 more and 1 less within 20; make connections; odd and even; doubles to 20 (W14) | add and subtract through 10s; bonds to 100; complements to 100; doubles to 100 |
+| W15 to W20 | subitize to 5 on dice and frames; 1 more within 10 | comparison to 10; intro + and −; 1 more and 1 less within 10 | near doubles; add 2; subtract 2; add through 10 (make 10, W19 to W20) | ×2; ×10; ×5 (W19 to W20) |
+| W21 to W27 | doubles to 10 (with pictures); 10 in a frame | 1 less; ±0; odd and even; doubles to 10; add 2 | subtract through 10; bonds to 20; how many (to 100); comparison to 100 | ×5; 2s, 5s and 10s; ×3; ×4 |
+| W28 to W33 | bonds to 5 and to 10 | subtract 2; final facts; 10 and a bit (11 to 20) | intro × and ÷; ×2; ×10 | ×4; ×8; 3s, 4s and 8s; revisit circuit from W33 |
+| W34 to W39 | revisit | comparison to 20; count in 10s, 5s, 2s; revisit circuit from W37 | ×10; ×5; revisit circuit from W37 | **revisit circuit** |
 
 | Weeks | G3 (Bee Year 4) | G4 (proposed) | G5 (proposed) |
 |---|---|---|---|
-| W01 to W06 | ×5, ×10; ×2, ×4, ×8; 2s to 8s games | **G3 tables, consolidated:** all tables mixed (the Bee Year 4 "Consolidate facts" and games) | **tables maintenance:** all ×/÷ facts mixed; square numbers |
+| W01 to W06 | ×5 and ×10; ×2, ×4 and ×8; 2s, 5s, 10s, 4s and 8s games | **G3 tables, consolidated:** all tables mixed (the Bee Year 4 "Consolidate facts" and games) | **tables maintenance:** all ×/÷ facts mixed; square numbers |
 | W07 to W13 | ×3; ×6; ×9 | ×/÷ by 10 and 100; related facts (3 × 4 → 30 × 4, 300 × 4) | ×/÷ by 10, 100 and 1,000, including decimals |
-| W14 to W20 | 2s to 9s games; ×7; ×11; ×12 | ± multiples of 10, 100 and 1,000 (to support 4.NBT.B.4); bonds to 100 and to 1,000 | decimal bonds to 1 and to 10 (0.3 + 0.7; 6.4 + 3.6) |
-| W21 to W27 | all tables games; 1 and 0; make links (÷ from ×); consolidate | factor pairs; multiples; ×/÷ facts to 12 × 12 with ÷ | fraction, decimal and percent benchmarks (½ = 0.5, ¼ = 0.25); equivalent fractions |
+| W14 to W20 | games for all tables so far; ×7; ×11; ×12 | ± multiples of 10, 100 and 1,000 (to support 4.NBT.B.4); bonds to 100 and to 1,000 | decimal bonds to 1 and to 10 (0.3 + 0.7; 6.4 + 3.6) |
+| W21 to W27 | ×12; all-tables games; 1 and 0; make links; consolidate facts | factor pairs; multiples; ×/÷ facts to 12 × 12 with ÷ | fraction, decimal and percent benchmarks (½ = 0.5, ¼ = 0.25); equivalent fractions |
 | W28 to W33 | **revisit circuit** | fraction benchmarks (½, ¼, equal to 1); rounding to estimate | mental ×: 2-digit × 1-digit by partitioning; doubling and halving (to support 5.NBT.B.5) |
 | W34 to W39 | revisit circuit | revisit circuit | revisit circuit |
 
@@ -311,9 +313,11 @@ For a fluency week W (the class's current week) and the class's level:
 | about a quarter | **the last 1 to 2 weeks' steps** | interleaved, not blocked |
 | about a quarter | **spaced older steps**: 2, 4 and 8 weeks back, plus last year's year-end target facts | expanding gaps: each block comes back at about 2, 4 and 8 weeks |
 
-- **Core G2:** 5 facts: 3 current step, 1 last week, 1 spaced. **Core G3 to G5:** 6 to 8 facts in the same proportions.
-- **Support:** 4 facts: 2 current step (smaller numbers, with a picture), 1 last week, 1 known spaced fact.
-- **New facts per row:** never more than 3 (Core) or 2 (Support), following incremental rehearsal.
+- **Core G2:** 6 facts: 3 current step, 3 spaced (last year's facts to 20). **Core G3 to G5:** 6 to 8 facts in the same proportions.
+- **Support:** 4 facts: 2 current step (smaller numbers, with a picture), 2 known spaced facts.
+- **New facts per row:** never more than 3 (Core) or 2 (Support).
+- **The tension with incremental rehearsal:** IR works with about 90% known items. Tim's "mostly the current step" puts about 50% current-step facts in the row. These are facts the Bee has *already taught* that week, not unknown ones, so the row is mostly known facts. But for a SPED student who has not yet got the current step, 3 of 6 could be unknown. **Recommendation:** Support keeps 2 current facts in 4, and the teacher can move a student to Support until the current step is secure. Decision for Tim.
+- **Mockup caveat:** the G2 week-3 current step is Bee Year 3 S1·B2 "100" (W02 to W04). I could not open the step decks, so its items (tens and ones to 100: 40 + 7, 80 + 3) are an assumption to check against the deck before the build.
 - **Revisit-circuit weeks:** all review, weighted toward the steps the teacher marked "tricky" (one tick box on the site, no student data).
 - **Generated:** facts are generated (not hand-written) from each step's fact family, so homework can use different facts of the same steps. The same input always gives the same row.
 
@@ -356,8 +360,8 @@ How the questions are chosen:
 Homework is optional; nothing core depends on it (HANDOFF_STREAMS).
 
 ### C5. Levels, pacings and Intervention
-- **Two levels per paper (Tim): Support and Core.** The teacher picks per student. Both have keys. They test the **same skills**; Support has more pictures, smaller numbers, fewer words, fewer choices and fewer items.
-- **Pacing is not a level.** The paper belongs to the lesson, so every pacing gets the same paper when it reaches that lesson. To make "recent" and "earlier this year" true for every pacing, items are taken from lessons that come before this one **on Essential pacing** (the slowest). Every class that reaches this lesson has done them.
+- **Two levels per paper (Tim): Support and Core.** The teacher picks per student. Both have keys. They practice the **same skills**; Support has more pictures, smaller numbers, fewer words, fewer choices and fewer items.
+- **Pacing is not a level.** The paper belongs to the lesson, so every pacing gets the same paper when it reaches that lesson. To make "recent" and "earlier this year" true for every pacing, items are taken only from lessons that come **before this lesson in all three pacings**. I checked `pacing.json`: Priority and Essential are subsets of Standard (G2: 125 and 85 of 158 steps), but **not in the same order** (G2: 19 and 5 order changes). So "before on Essential" alone is not enough; the rule is "before in every pacing that has this lesson". Lessons that are not on Essential use Standard and Priority only.
 - **Intervention rungs:** a rung lesson is a lesson, so it uses **its own** Warm-up and Homework buttons (the mockup is the K lesson *Compare numbers to 20* in the K rung of G2.NBT.1).
   - The paper prints **no grade**, only the lesson title and the level.
   - The fluency row follows the group's fluency level.
@@ -401,13 +405,20 @@ On the site, every warm-up and homework problem shows the **same buttons as less
 - Show steps;
 - Show answer.
 
-These come from the **existing lesson code**: `lessons/player/player.js` and `nopencil.js`, the guide fields `intro, steps, tools, point, ell, tier2, watch, support(concrete, visual, say)` built by `_gd(...)`, and the tool frames. No new versions.
+These come from the **existing lesson code**:
+- `lessons/player/player.js`, `nav.js` and `aplus.js` hold "Additional supports", "ELL access", "Tier 2-3 access" and "Concrete / visual access";
+- `nopencil.js` holds "No writing access" (spelled that way in the code);
+- "Show answer" is in the tool files;
+- **"Show steps" is not in the player on main yet.** It is on the tools-frame branch (SPED_ELL_DECISIONS, item 14), and the papers will use it once it lands;
+- the guide fields `intro, steps, tools, point, ell, tier2, watch, support(concrete, visual, say)` are built by `_gd(...)`.
+
+No new versions.
 - Items taken from lesson problems keep their guides.
 - New bank items get guides written in the same `_gd` format.
 - Fluency facts share one guide per Bee step (strategy, tool, "say").
 
 ### C8. Teacher wording
-In the lessons' format: labeled lines **STUDENTS / SAY / DO / WATCH FOR / ELL / TIER 2**, short sentences. Each mockup has a teacher page (`*-5.png`) and a "Sources and mistakes" page (`*-6.png`):
+In the lessons' format: labeled lines **STUDENTS / SAY / DO / WATCH FOR / ELL / TIER 2** (the same labels as the lesson notes, for example in `g2-compare-numbers-to-1000/index.html`), with short sentences. There is also a per-problem table: SAY, then "WATCH FOR: if stuck, say or show … (reteach)". Each mockup has a teacher page (`*-5.png`) and a "Sources and mistakes" page (`*-6.png`):
 - **Launch:** "Warm-up time. Pencils ready." / "Top row: fast facts. Then the big boxes."
 - **Fluency routine:**
   - "Ready, go!", 2 minutes, "Pencils down";
@@ -430,7 +441,7 @@ In the lessons' format: labeled lines **STUDENTS / SAY / DO / WATCH FOR / ELL / 
 - The prerequisite card often hits a unit's **Preskills**. In the 2 weeks before a unit, the "earlier years" card rotates through the coming unit's preskills, which warms them up before the pre-assessment.
 - **Quiz day:** the fluency row still runs; the review cards are skipped, because the quiz has its own spaced items.
   - **Decision for Tim:** skip the whole warm-up, or keep the fluency row.
-- **Flashback 4** becomes optional: the home page should stop saying "open every review with Flashback 4" (decision for Tim).
+- **Flashback 4** becomes optional: the home page should stop saying "every review opens with Flashback 4" and "Every lesson opens with Flashback 4" (its exact wording) (decision for Tim).
 
 ### C10. Answer keys
 - The same paper with red digits in the same boxes. The right letter circle is red.
@@ -498,20 +509,24 @@ Lesson *Compare numbers to 1,000*, G2 week 3. The full table is on page 6 of eac
 
 | # (Core) | Part | Question | Source |
 |---|---|---|---|
-| 1, 2, 4 | fluency, current step | 60 + 30, 100 − 40, 90 − 50 | Fluency Bee Year 3 S1·B2 "100" (this week), our fluency curriculum |
-| 3 | fluency, last week | 50 + 7 | Bee Year 3 S1·B1 "How many" |
-| 5 | fluency, spaced | 8 + 7 | Bee Year 2 "Add through 10" (last year) |
-| 6 | recent lesson | Find 10 more than 352 (base 10) | our lesson bank (*Find 1, 10 or 100 more or less*), new numbers |
-| 7 | earlier this year | How many? (base-10 picture of 243) | our bank; WRM Flashback 4 "What number is shown?" type |
-| 8 | earlier years, another domain | What time is it? (7:30; A 7:30, B 8:30, C 7:00) | adapted from Corbett Ruby "What time does the clock show?"; G1 Time |
-| 9 | today's prerequisite | Circle the greater number (A 58, B 85) | Corbett Ruby "Circle the largest number" type; G1 *Compare numbers* (`prereq.json`) |
+| 1 to 3 | quick facts, current step | 40 + 7, 80 + 3, 60 + 5 | Fluency Bee Year 3 S1·B2 "100" (W02 to W04); the item type is assumed, check against the deck |
+| 4 to 6 | quick facts, spaced | 8 + 7, 9 + 9, 14 − 6 | Bee Year 2 (G1): add through 10, doubles to 20, subtract through 10 |
+| 7 | recent lesson | Find 10 more than 352 (base 10) | our lesson bank (*Find 1, 10 or 100 more or less*), new numbers |
+| 8 | earlier this year | How many? (base-10 picture of 243) | our bank; WRM Flashback 4 "What number is shown?" type |
+| 9 | earlier years, another domain | What time is it? (a big clock at 7:30; A 7:30, B 8:30, C 7:00) | adapted from Corbett Ruby "What time does the clock show?"; G1 Time |
+| 10 | today's prerequisite | Circle the greater number: 58 and 85, big, circled in place | Corbett Ruby "Circle the largest number" type; G1 *Compare numbers* (`prereq.json`) |
 
-**Support** uses the same parts with smaller numbers and pictures: 30 + 20 with rods, 10 − 4 with crossed-out counters, 10 more than 35, 124 in base 10, clocks as picture choices, and 26 against 62 with pictures.
+**Support** (8 problems) has the same parts:
+- facts with pictures: 30 + 4 and 20 + 5 with rods and cubes, 6 + 4 and 4 + 4 with two-color ten frames;
+- 10 more than 35;
+- 124 in base 10;
+- two clocks to circle (3:00);
+- 26 and 62 with base-10 pictures, to circle.
 
 ### Homework sources (page 6 of `g2-homework.html`)
 - **Part 1:** Bee Year 3 S1·B1 to S1·B2, plus Year 2 facts to 20, spaced.
 - **Part 2:**
-  - today's lesson (532 ◯ 523, choose <, > or =);
+  - today's lesson (532 ◯ 523: write <, > or = in the circle);
   - the recent lesson (100 more than 417);
   - the prerequisite (*Hundreds, tens and ones*: write 306 from a chart).
 - **Part 3:**
@@ -522,11 +537,11 @@ Lesson *Compare numbers to 1,000*, G2 week 3. The full table is on page 6 of eac
 ---
 
 ## 8. Research sources
-- Fuchs, L. S., et al. (2021). *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (WWC 2021006). IES, What Works Clearinghouse. https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf. Summary, including Recommendation 6 (timed activities) and Recommendation 1 (systematic instruction, cumulative review): https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-PraxGuide-Elementary-Math-Summary-508c.pdf
-- Baroody, A. J. (2006). "Why children have difficulties mastering the basic number combinations and how to help them." *Teaching Children Mathematics* 13(1): the three phases (counting, reasoning strategies, mastery). Summarized in Manitoba Education, *Numeracy Counts*: https://www.edu.gov.mb.ca/k12/cur/math/numeracy_counts/pdf/may16.pdf, and in the Everyday Mathematics facts-strand review: https://www.mheducation.com/unitas/school/explore/research/em-review-literature-for-facts-strand.pdf
-- Van de Walle, J. A., Karp, K. S., and Bay-Williams, J. M. *Elementary and Middle School Mathematics: Teaching Developmentally*, the chapter on basic fact fluency (reasoning strategies: one more and one less, doubles, near doubles, make 10, derived facts).
-- Boaler, J. (2015). *Fluency Without Fear*. youcubed, Stanford: https://www.youcubed.org/evidence/fluency-without-fear/
-- Incremental rehearsal for math facts: Burns, M. K. (2005), and later studies (the 2019 comparison with traditional drill, PubMed 31045406: https://pubmed.ncbi.nlm.nih.gov/31045406/); Tucker and Burns, *Incremental Rehearsal*: https://nj.dyslexiaida.org/wp-content/uploads/sites/18/2025/10/Tucker-and-Burns-CQ_44_6.pdf
+- IES What Works Clearinghouse (2021). *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (WWC 2021006); panel chaired by Lynn Fuchs (authorship from memory, not checked). **Read:** the summary PDF, Recommendation 6 (quoted in C3a) and Recommendation 1 ("systematic review of content by including a mix of previously and newly learned material within and across lessons"). https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf. Summary, including Recommendation 6 (timed activities) and Recommendation 1 (systematic instruction, cumulative review): https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC-PraxGuide-Elementary-Math-Summary-508c.pdf
+- Baroody, A. J., Bajwa, N. P., and Eiland, M. (2009). "Why can't Johnny remember the basic facts?" *Developmental Disabilities Research Reviews* 15(1), 69 to 79 (cited in the IES guide's references; not opened). The three phases (counting, reasoning strategies, mastery) are summarized in Manitoba Education, *Numeracy Counts*: https://www.edu.gov.mb.ca/k12/cur/math/numeracy_counts/pdf/may16.pdf, and in the Everyday Mathematics facts-strand review: https://www.mheducation.com/unitas/school/explore/research/em-review-literature-for-facts-strand.pdf
+- Van de Walle, J. A., Karp, K. S., and Bay-Williams, J. M. *Elementary and Middle School Mathematics: Teaching Developmentally*, the chapter on basic fact fluency (from memory; the strategy order in C3a is Tim's list, which matches the Bee).
+- Boaler, J. (2015). *Fluency Without Fear*. youcubed, Stanford: https://www.youcubed.org/evidence/fluency-without-fear/ (URL not opened).
+- Incremental rehearsal for math facts: Burns, M. K. (2005), and later studies (a 2019 comparison with traditional drill found in a search, PubMed 31045406: https://pubmed.ncbi.nlm.nih.gov/31045406/; abstract not opened); Tucker and Burns, *Incremental Rehearsal*: https://nj.dyslexiaida.org/wp-content/uploads/sites/18/2025/10/Tucker-and-Burns-CQ_44_6.pdf
 - Common Core State Standards, fluency: K.OA.A.5, 1.OA.C.6, 2.OA.B.2, 2.NBT.B.5, 3.OA.C.7, 3.NBT.A.2, 4.NBT.B.4, 5.NBT.B.5.
 
 ## 9. Drive locations used (read-only)
@@ -538,12 +553,15 @@ Lesson *Compare numbers to 1,000*, G2 week 3. The full table is on page 6 of eac
 - **Fluency Bee Calendar & Tracker** PDFs: folder `1WbKKIWXVWir9g29u11TSQKV_IeiKk2Ss` (KG `1B3vIcMp6UQa3N5yTf3OXagSg-5aIgycO`, G1 `1DXWVRX5PHzGyP5A8NH5uLcqXpwHDp4LE`, G2 `1nreq4gI_o9vsYcUSGBS_oEr4xf141wjw`, G3 `1m0mQ5v8MsoUIgX4leHJeAR8Pa3OCD2k7`).
 
 ## 10. Decisions for Tim
-1. **Fluency row by school week** (the same for all pacings, matching the Bee), with a "fluency level" setting per class or group. The alternative is by the lesson's Standard week.
-2. **The PK4, G4 and G5 fluency sequences** proposed in C3b.
-3. **Merge the Check** ("what do I already know?") into the warm-up's prerequisite card.
-4. **Quiz day:** skip the whole warm-up, or keep the fluency row only.
-5. **Skip the Bee's 5-minute worksheet** on warm-up days (the fluency row does that retrieval).
-6. **Homework counts:** Core 8 + 3 + 3, Support 6 + 3 + 2. Answers upside down at the bottom; an Arabic family line or not.
-7. **Rung papers:** no grade printed (recommended); box size for older students.
-8. **Flashback 4:** optional; stop telling teachers to open every review with it.
-9. **Pilot order:** G2.NBT.1 and its rungs first.
+1. **Quick facts row: 6 cards at 1.2 cm, or 5 at 1.35 cm (G2 Core).**
+2. **Fluency row by school week** (the same for all pacings, matching the Bee), with a "fluency level" setting per class or group. The alternative is by the lesson's Standard week.
+3. **The PK4, G4 and G5 fluency sequences** proposed in C3b.
+4. **Merge the Check** ("what do I already know?") into the warm-up's prerequisite card.
+5. **Quiz day:** skip the whole warm-up, or keep the fluency row only.
+6. **Skip the Bee's 5-minute worksheet** on warm-up days (the fluency row does that retrieval).
+7. **Homework counts:** Core 8 + 3 + 3, Support 6 + 3 + 2. Answers upside down at the bottom; an Arabic family line or not.
+8. **Rung papers:** no grade printed (recommended); box size for older students.
+9. **Flashback 4:** optional; stop telling teachers to open every review with it.
+10. **Pilot order:** G2.NBT.1 and its rungs first.
+11. **Answer-box style:** the mockups use the joined box (Option 2) from DESIGN_RULES 1.
+12. **Rule check:** "Which is longer?" with pencils side by side (DESIGN_RULES 2, circle in place). For lengths, pencils one above the other with their ends lined up compare better. The rung mockup follows the rule as written; Tim may want an exception for length.
