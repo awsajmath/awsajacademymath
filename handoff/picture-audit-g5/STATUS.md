@@ -6,41 +6,41 @@ Report: `handoff/picture-audit/G5.md`. Branch: `picture-audit-g5`. Report only: 
 
 Assessments and keys: done (section 1 of the report).
 
-Lessons: 30 of 135 checked by eye (all slides with answers shown, every sheet and Extra Practice page).
+Lessons: 40 of 135 checked by eye (all slides with answers shown, every sheet and Extra Practice page).
 
 ## Left
 
-105 lessons: g5-convert-metric-measures, g5-decimal-and-fraction-equivalents, g5-divide-a-fraction-by-an-integer, g5-divide-a-whole-number-by-a-unit-fraction, g5-divide-any-fraction-by-an-integer, g5-divide-by-10-100-and-1000, g5-divide-by-a-decimal, g5-divide-decimals-by-integers, g5-division-using-factors, g5-draw-pie-charts, g5-draw-shapes-accurately, g5-dual-bar-charts, g5-end-of-year-investigation-projects, g5-equivalent-fractions-and-simplifying, g5-equivalent-fractions-decimals-and-percentages, g5-equivalent-fractions-on-a-number-line, g5-evaluate-expressions-with-parentheses-brackets-and-braces, g5-factors, g5-find-pairs-of-values, g5-find-the-area-of-a-rectangle-with-fractional-side-lengths, g5-form-equations, g5-form-expressions, g5-form-ordered-pairs-from-corresponding-terms, g5-formulae, g5-fraction-line-plots, g5-fraction-of-an-amount, g5-fraction-of-an-amount-find-the-whole, g5-fractions-as-division, g5-fractions-to-percentages, g5-generate-two-sequences-using-two-different-rules, g5-imperial-measures, g5-introduction-to-long-division, g5-introduction-to-the-ratio-symbol, g5-line-graphs, g5-long-division-with-remainders, g5-measure-and-classify-angles, g5-mental-calculations-and-estimation, g5-metric-measures, g5-miles-and-kilometres, g5-mixed-questions-with-fractions, g5-multi-step-problems, g5-multiplication-as-scaling, g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern, g5-multiply-and-divide-decimals-in-context, g5-multiply-by-10-100-and-1000, g5-multiply-decimals-by-decimals, g5-multiply-decimals-by-integers, g5-multiply-fractions-by-fractions, g5-multiply-fractions-by-integers, g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number, g5-negative-numbers, g5-nets-of-3d-shapes, g5-number-line-to-10000000, g5-numbers-to-1000000, g5-numbers-to-10000000, g5-order-fractions-decimals-and-percentages, g5-order-of-operations, g5-percentage-of-an-amount-multi-step, g5-percentage-of-an-amount-one-step, g5-percentages-missing-values, g5-pie-charts-with-percentages, g5-place-value-integers-and-decimals, g5-place-value-within-1, g5-powers-of-10, g5-primes-to-100, g5-problem-solving-across-strands, g5-proportion-problems, g5-ratio-and-fractions, g5-ratio-problems, g5-read-and-interpret-pie-charts, g5-read-and-plot-points-in-four-quadrants, g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form, g5-read-and-write-numbers-to-10000000, g5-reason-from-known-facts, g5-reasoning-tasks, g5-recipes, g5-reflections, g5-round-any-integer, g5-round-decimals, g5-rules-of-divisibility, g5-scale-drawing, g5-shapes-same-area, g5-short-division, g5-similar-shapes, g5-solve-1-step-equations, g5-solve-2-step-equations, g5-solve-multi-step-problems, g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words
+95 lessons: g5-draw-shapes-accurately, g5-dual-bar-charts, g5-end-of-year-investigation-projects, g5-equivalent-fractions-and-simplifying, g5-equivalent-fractions-decimals-and-percentages, g5-equivalent-fractions-on-a-number-line, g5-evaluate-expressions-with-parentheses-brackets-and-braces, g5-factors, g5-find-pairs-of-values, g5-find-the-area-of-a-rectangle-with-fractional-side-lengths, g5-form-equations, g5-form-expressions, g5-form-ordered-pairs-from-corresponding-terms, g5-formulae, g5-fraction-line-plots, g5-fraction-of-an-amount, g5-fraction-of-an-amount-find-the-whole, g5-fractions-as-division, g5-fractions-to-percentages, g5-generate-two-sequences-using-two-different-rules, g5-imperial-measures, g5-introduction-to-long-division, g5-introduction-to-the-ratio-symbol, g5-line-graphs, g5-long-division-with-remainders, g5-measure-and-classify-angles, g5-mental-calculations-and-estimation, g5-metric-measures, g5-miles-and-kilometres, g5-mixed-questions-with-fractions, g5-multi-step-problems, g5-multiplication-as-scaling, g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern, g5-multiply-and-divide-decimals-in-context, g5-multiply-by-10-100-and-1000, g5-multiply-decimals-by-decimals, g5-multiply-decimals-by-integers, g5-multiply-fractions-by-fractions, g5-multiply-fractions-by-integers, g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number, g5-negative-numbers, g5-nets-of-3d-shapes, g5-number-line-to-10000000, g5-numbers-to-1000000, g5-numbers-to-10000000, g5-order-fractions-decimals-and-percentages, g5-order-of-operations, g5-percentage-of-an-amount-multi-step, g5-percentage-of-an-amount-one-step, g5-percentages-missing-values, g5-pie-charts-with-percentages, g5-place-value-integers-and-decimals, g5-place-value-within-1, g5-powers-of-10, g5-primes-to-100, g5-problem-solving-across-strands, g5-proportion-problems, g5-ratio-and-fractions, g5-ratio-problems, g5-read-and-interpret-pie-charts, g5-read-and-plot-points-in-four-quadrants, g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form, g5-read-and-write-numbers-to-10000000, g5-reason-from-known-facts, g5-reasoning-tasks, g5-recipes, g5-reflections, g5-round-any-integer, g5-round-decimals, g5-rules-of-divisibility, g5-scale-drawing, g5-shapes-same-area, g5-short-division, g5-similar-shapes, g5-solve-1-step-equations, g5-solve-2-step-equations, g5-solve-multi-step-problems, g5-solve-problems-with-coordinates, g5-solve-problems-with-division, g5-solve-problems-with-multiplication, g5-solve-problems-with-two-unknowns, g5-square-and-cube-numbers, g5-substitution, g5-subtract-mixed-numbers, g5-the-first-quadrant, g5-the-mean, g5-translations, g5-understand-percentages, g5-use-ratio-language, g5-use-scale-factors, g5-vertically-opposite-angles, g5-volume-counting-cubes, g5-volume-of-a-cuboid, g5-volume-of-composite-solids, g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words
 
 ## Counts (whole grade)
 
 | Severity | Assessments | Lessons | Total |
 |---|---|---|---|
-| wrong | 1 | 2 | 3 |
-| misleading | 14 | 56 | 70 |
-| cosmetic | 28 | 45 | 73 |
-| all | 43 | 103 | 146 |
+| wrong | 1 | 4 | 5 |
+| misleading | 14 | 66 | 80 |
+| cosmetic | 28 | 61 | 89 |
+| all | 43 | 131 | 174 |
 
 | Fault type | Assessments | Lessons | Total |
 |---|---|---|---|
-| Overlap | 12 | 12 | 24 |
-| Too small | 8 | 14 | 22 |
-| Cut off | 0 | 20 | 20 |
-| Layout (choices) | 0 | 15 | 15 |
-| Answer box missing | 2 | 10 | 12 |
-| Picture not matching words | 2 | 9 | 11 |
-| Box not matching answer | 5 | 6 | 11 |
+| Cut off | 0 | 28 | 28 |
+| Overlap | 12 | 13 | 25 |
+| Too small | 8 | 16 | 24 |
+| Picture not matching words | 2 | 14 | 16 |
+| Answer box missing | 2 | 14 | 16 |
+| Layout (choices) | 0 | 16 | 16 |
+| Box not matching answer | 5 | 10 | 15 |
 | Stacked choices | 5 | 1 | 6 |
 | Label unclear | 1 | 5 | 6 |
-| Layout | 0 | 4 | 4 |
+| Layout | 0 | 6 | 6 |
 | Arrows wrong | 1 | 2 | 3 |
 | Answer box too small | 1 | 2 | 3 |
 | Wrong or unclear count | 2 | 1 | 3 |
+| Answer wrong | 0 | 2 | 2 |
 | Picture unfinished or broken | 1 | 0 | 1 |
 | Wrap | 1 | 0 | 1 |
 | Value between gridlines | 1 | 0 | 1 |
 | Key format | 1 | 0 | 1 |
-| Answer wrong | 0 | 1 | 1 |
 | Not to scale | 0 | 1 | 1 |
 
 ## Screenshots and examples
