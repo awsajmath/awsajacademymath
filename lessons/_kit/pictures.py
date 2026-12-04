@@ -21,6 +21,7 @@ INK = '#222'
 KINDS = {
     'cow': 'cow', 'sheep': 'sheep', 'camel': 'camel', 'ant': 'ant', 'banana': 'banana', 'giraffe': 'giraffe',
     'wolf': 'wolf', 'cakeslice': 'shortcake', 'date': 'date', 'sandwich': 'sandwich',
+    'automobile': 'automobile',                       # G1 parts and whole: the car is the whole
 }
 
 _cache = {}

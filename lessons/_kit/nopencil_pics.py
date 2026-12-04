@@ -81,6 +81,10 @@ def pic(word):
     if m and m.group(2) in DEN:
         n = 1 if m.group(1) in ('a', 'an', 'one') else int(m.group(1)); d = DEN[m.group(2)]
         if 0 <= n <= d: return bar(n, d)
+    if lw in ('cube', 'cubes'):                                              # a 3D cube, not a flat square (picture audit G1)
+        return _svg('<path d="M22 36 L50 22 L78 36 L50 50 Z" fill="#f28c8c" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>'
+                    '<path d="M22 36 L50 50 L50 84 L22 70 Z" fill="#d62828" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>'
+                    '<path d="M50 50 L78 36 L78 70 L50 84 Z" fill="#a61e1e" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>')
     if lw in ('half circle', 'half circles', 'semicircle'):                 # not a whole circle (picture audit G1)
         return _svg('<path d="M8 66 A42 42 0 0 1 92 66 Z" fill="#f08a24" stroke="#111" stroke-width="4"/>')
     if lw in ('quarter circle', 'quarter circles'):

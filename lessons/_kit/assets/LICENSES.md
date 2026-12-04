@@ -8,6 +8,8 @@ clearly in black and white.
 
 Files: `cow.svg`, `camel.svg`, `ant.svg`, `banana.svg`, `giraffe.svg`, `wolf.svg`, `shortcake.svg` (used for the kind `cakeslice`).
 
+Added for the Grade 1 picture fixes (Dec 2026): `automobile.svg` (kind `automobile`, a car).
+
 Source: https://github.com/microsoft/fluentui-emoji (`assets/<Name>/Flat/<name>_flat.svg`, main branch, fetched Nov 2026). Unchanged.
 
 ```

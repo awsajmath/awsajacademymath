@@ -109,6 +109,20 @@ def frames(a, add=0, cell=56, gap=36, c1=RED, c2=BLU, full=0, cross1=(), cross2=
     return nc(svg._svg(round(x - gap + 4), 8 + 2 * cell, b))
 
 
+def frames_start(a, add, cell=56, gap=36, c1=RED, c2=BLU):
+    """the START of "fill the ten frame first": `a` counters (c1) in the first frame, the second frame empty, and the
+    `add` counters (c2) loose in a row under the frames, so the child moves them (picture audit G1: the frames were
+    already filled, which drew the split for the child)."""
+    fw = 5 * cell
+    b = _frame(4, 4, cell, ([c1] * a + [None] * 10)[:10], ()) + _frame(4 + fw + gap, 4, cell, [None] * 10, ())
+    r = cell * 0.36
+    y = 4 + 2 * cell + 22 + r
+    x0 = 4 + (2 * fw + gap) / 2 - (add - 1) * (2 * r + 10) / 2
+    for i in range(add):
+        b += f'<circle cx="{x0 + i * (2 * r + 10):.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c2}" stroke="{INK}" stroke-width="2"/>'
+    return nc(svg._svg(round(2 * fw + gap + 8), round(y + r + 6), b))
+
+
 # ---------------------------------------------------------------- base 10 and counting pictures
 def rods(t, o, s=30, gap=10, add=0, c_add=BLU):
     """t tens rods (10 cubes standing up) then o ones cubes in a column of 5s; `add` more cubes in c_add."""

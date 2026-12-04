@@ -63,15 +63,15 @@ L = dict(
              notes="Deal 7 counters onto 2 plates: 3 and 4. ASK: “Equal groups?” (No, 1 is left over.)"),
         dict(prompt="Color half of the rectangle.", svg=rect_parts([1, 1], w=260, h=120, write=True), a="Color 1 of the 2 equal parts.",
              notes="ASK: “How many equal parts?” (2.) “Half is 1 of the 2 equal parts.” Color 1 part."),
-        dict(prompt="How much is shaded? Circle.", svg=pie(2, 1, r=62), work=mc("one quarter", "two quarters", "one half", "one whole"),
+        dict(prompt="How much is shaded? Circle.", svg=pie(2, 1, r=62), work=mc("one quarter", "one third", "one half", "one whole"),
              a="C. one half", notes="Test format: read all 4 choices aloud. ASK: “How many equal parts? How many shaded?” (2 and 1: one half.)"),
     ],
     youdo=[
-        dict(stars=1, prompt="Find half of 6.", svg=plates([3, 3], ring=(0,), r=15), work=big(f"{H} of 6 = {{B}}"), a="3"),
-        dict(stars=1, prompt="Find half of 10.", svg=cbar(2, fill=[5, 5], r=13), work=big(f"{H} of 10 = {{B}}"), a="5"),
+        dict(stars=1, prompt="Find half of 6.", svg=svg.stack(loose(6, per=6, r=15), plates([0, 0], empty=True), gap=16), work=big(f"{H} of 6 = {{B}}"), a="3"),
+        dict(stars=1, prompt="Find half of 10.", svg=svg.stack(loose(10, per=10, r=13), W(cbar(2, r=13, bw=150)), gap=16), work=big(f"{H} of 10 = {{B}}"), a="5"),
         dict(stars=1, prompt="How much is shaded? Circle.", svg=bar_parts(2, 1, w=260, h=90), work=mc("one whole", "one half", "one quarter"),
              a="B. one half"),
-        dict(stars=2, prompt="Find half of 16.", svg=array(2, 8, split="v", r=13, gap=8), work=big(f"{H} of 16 = {{B}}"), a="8"),
+        dict(stars=2, prompt="Find half of 16.", svg=W(array(2, 8, r=13, gap=8)), work=big(f"{H} of 16 = {{B}}"), a="8"),
         dict(stars=2, prompt="Find half of 20. Write the number in each part.", svg=W(numbar(2, whole=20, w=320)), work=big(f"{H} of 20 = {{B}}"),
              a="10 (10 in each part)"),
         dict(stars=2, prompt="Circle all the shapes with half shaded.", wide=True,
@@ -381,7 +381,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is a half shaded?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: yes', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
-        dict(mode='build', prompt='Put 6 counters on 2 plates, then make the groups equal.', correct_when='Builds it: 3 on each plate', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'item': 'counters'}),
+        dict(mode='build', prompt='Put 6 counters on 2 plates, then make the groups equal.', correct_when='Builds it: 3 on each plate', tool={'k': 'equalgroups', 'groups': 2, 'each': '?', 'total': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are the groups equal?', choices=['yes', 'no'], answer='no', correct_when='Shows no: no (3 and 4)', tool={'k': 'counters', 'n': 7}),
     ],
     "ido": [
@@ -392,8 +392,8 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'equalgroups', 'groups': 2, 'each': 6, 'item': 'counters'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: can 7 be shared into 2 equal groups?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 and 4: 1 is left over.', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'item': 'counters'}),
-        dict(mode='build', prompt='Use fraction strips to show half of the rectangle.', correct_when='Builds it: Color 1 of the 2 equal parts.', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
-        dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '2 quarters', '1 half', '1 whole'], answer='1 half', correct_when='Points to or taps 1 half: C. one half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
+        dict(mode='build', prompt='Use fraction strips to show half of the rectangle.', correct_when='Builds it: Color 1 of the 2 equal parts.', tool={'k': 'fractionbar', 'den': 2, 'shaded': 0}),
+        dict(mode='tap', card='picture', prompt='Point to the fraction that is shaded.', choices=['1 quarter', '1 third', '1 half', '1 whole'], answer='1 half', correct_when='Points to or taps 1 half: C. one half', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'item': 'counters'}),
