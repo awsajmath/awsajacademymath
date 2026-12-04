@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we find the big one and the small one.", "ask": "How do we find the big one?", "look_for": {"right": "Put them side by side and look.", "mistake": "Mixes up big and tall."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers?", "look_for": {"right": "1: 2 · 2: the star · 3: the 4 stars · 4: the car", "mistake": "Says 3: counts a finger twice."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which set has more?", "look_for": {"right": "1: 2 · 2: the star · 3: the 4 stars · 4: the car", "mistake": "Circles the 1 star."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "Are the balls the same or different?", "look_for": {"right": "5: the same · 6: the big ball (right)", "mistake": "Says different: thinks 2 balls in 2 places are different."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which ball is big?", "look_for": {"right": "5: the same · 6: the big ball (right)", "mistake": "Touches the small ball."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Are the balls the same or different?", "look_for": {"right": "A: the same · B: the big ball (right)", "mistake": "Says different: thinks 2 balls in 2 places are different."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which ball is big?", "look_for": {"right": "A: the same · B: the big ball (right)", "mistake": "Touches the small ball."}},
   {"n": 6, "say": "Put them side by side and look.", "ask": "What does small mean?", "look_for": {"right": "Small is little; it takes not much space.", "mistake": "Mixes up big and tall."}},
   {"n": 7, "say": "This bear is small; this bear is big.", "ask": "Which bear is big?", "look_for": {"right": "The left bear is small; the right bear is big.", "mistake": "Calls the big bear only tall."}},
   {"n": 8, "say": "The bears have a picnic.", "ask": "Which plate is for the big bear?", "look_for": {"right": "The big plate.", "mistake": "Circles the small plate: matches it to the small bear."}},
@@ -12,10 +12,8 @@
   {"n": 10, "say": "Look at the 2 spoons.", "ask": "Which spoon is for the big bear?", "look_for": {"right": "The big spoon (right).", "mistake": "Circles the small spoon: matches it to the small bear."}},
   {"n": 11, "say": "Look at the 2 towers.", "ask": "Which tower is taller?", "look_for": {"right": "The red tower is taller; the blue tower is shorter.", "mistake": "Says bigger, not taller."}},
   {"n": 12, "say": "Look at the 2 ribbons.", "ask": "Which ribbon is longer?", "look_for": {"right": "The red ribbon is longer.", "mistake": "Circles the blue ribbon: mixes up long and short."}},
-  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the big ball (right)", "mistake": "Guesses without looking at the picture."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the small camel (right)", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the big bear to the big cup", "mistake": "Guesses without looking at the picture."}},
-  {"n": 16, "say": "Let's check our answers.", "ask": "Which cup is for the small bear?", "look_for": {"right": "1: the big ball · 2: the small camel · 3: big bear to big cup; small bear to small cup", "mistake": "Crosses the lines: big bear to small cup."}},
-  {"n": 17, "say": "Show the bigger one and the smaller one.", "ask": "Which apple is bigger?", "look_for": {"right": "The left apple is bigger; the right apple is smaller.", "mistake": "Mixes up bigger and smaller."}},
-  {"n": 18, "say": "Look at the 3 towers.", "ask": "Which tower is the tallest?", "look_for": {"right": "The yellow tower (middle).", "mistake": "Circles the middle-sized red tower."}}
+  {"n": 13, "say": "Turn to page 2 and start at the star.", "ask": "Which ball is big?", "look_for": {"right": "1: the big ball · 2: the small camel · 3: big bear to big cup; small bear to small cup", "mistake": "Circles the small ball."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which cup is for the small bear?", "look_for": {"right": "1: the big ball · 2: the small camel · 3: big bear to big cup; small bear to small cup", "mistake": "Crosses the lines: big bear to small cup."}},
+  {"n": 15, "say": "Show the bigger one and the smaller one.", "ask": "Which apple is bigger?", "look_for": {"right": "The left apple is bigger; the right apple is smaller.", "mistake": "Mixes up bigger and smaller."}},
+  {"n": 16, "say": "Look at the 3 towers.", "ask": "Which tower is the tallest?", "look_for": {"right": "The yellow tower (middle).", "mistake": "Circles the middle-sized red tower."}}
  ]}

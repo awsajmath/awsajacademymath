@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we will count from 20 to 50.", "ask": "What will we learn today?", "look_for": {"right": "I can count from 20 to 50, forwards and backwards.", "mistake": "Says 20 after 29: starts the tens again."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many apples are there?", "look_for": {"right": "1: 9 · 2: the 1st tower (6 cubes) · 3: the bottom row (4) · 4: 11", "mistake": "Counts an apple twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which row has fewer counters?", "look_for": {"right": "1: 9 · 2: the 1st tower (6 cubes) · 3: the bottom row (4) · 4: 11", "mistake": "Circles the longer row: looks at length, not count."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "5: 18 · 6: 20 · 7: 14", "mistake": "Box C: circles 41: hears four and writes 4 first."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which number is fourteen: 41 or 14?", "look_for": {"right": "5: 18 · 6: 20 · 7: 14", "mistake": "Box C: circles 41: hears four and writes 4 first."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "What number is missing?", "look_for": {"right": "A: 18 · B: 20 · C: 14", "mistake": "Box C: circles 41: hears four and writes 4 first."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which number is fourteen: 41 or 14?", "look_for": {"right": "A: 18 · B: 20 · C: 14", "mistake": "Box C: circles 41: hears four and writes 4 first."}},
   {"n": 6, "say": "Let's learn after, before, forwards and backwards.", "ask": "What does “after” mean?", "look_for": {"right": "After means the next number: 1 more.", "mistake": "Says 20 after 29: starts the tens again."}},
   {"n": 7, "say": "Let's count forwards past 20.", "ask": "What numbers do you say?", "look_for": {"right": "21, 22, 23. The number after 20 is 21.", "mistake": "Writes 30 after 20: jumps a ten."}},
   {"n": 8, "say": "Let's count backwards past 30.", "ask": "What numbers do you say?", "look_for": {"right": "30, 29, 28, 27. The number before 30 is 29.", "mistake": "Writes 31: counts up, not back."}},
@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's find forty-one.", "ask": "Which number is forty-one?", "look_for": {"right": "41", "mistake": "Circles 14: mixes up forty-one and fourteen."}},
   {"n": 12, "say": "Let's start from the numbers we know.", "ask": "What numbers are missing?", "look_for": {"right": "15, 16, 17, 18 · 22, 23, 24", "mistake": "Starts at 1 and counts up."}},
   {"n": 13, "say": "Rami counts back from 43.", "ask": "What mistake does Rami make?", "look_for": {"right": "Rami turns around at 40 and counts forwards", "mistake": "Says 41 after 40: counts forwards too."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "What number comes next?", "look_for": {"right": "28, 29, 30, 31", "mistake": "Guesses without looking at the picture."}},
+  {"n": 14, "say": "Turn to your page and start at 1 star.", "ask": "What numbers do you say?", "look_for": {"right": "1: 28, 29, 30, 31", "mistake": "Writes 210 after 29: says twenty-ten."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 28, 29, 30, 31", "mistake": "Writes 210 after 29: says twenty-ten."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "What numbers do you say?", "look_for": {"right": "40, 41", "mistake": "Writes 310 after 39: says thirty-ten."}},
   {"n": 17, "say": "Let's count forwards to 50.", "ask": "What numbers do you say?", "look_for": {"right": "47, 48, 49", "mistake": "Writes 50 after 46: skips numbers."}},
@@ -25,5 +25,7 @@
   {"n": 23, "say": "A backwards track has both ends missing.", "ask": "What numbers are missing?", "look_for": {"right": "27, 26, 25 · 22, 21, 20", "mistake": "Writes 21, 22, 23 on the left."}},
   {"n": 24, "say": "Let's say the number before and after.", "ask": "What is the number before 44?", "look_for": {"right": "43 · 33", "mistake": "Swaps before and after (45, 31)."}},
   {"n": 25, "say": "Rami counts back from 43.", "ask": "What mistake does Rami make?", "look_for": {"right": "Rami turns around at 40 and counts forwards", "mistake": "Says 41 after 40: counts forwards too."}},
-  {"n": 26, "say": "Mariam and Yousef count different ways.", "ask": "Do they both say 29?", "look_for": {"right": "Yes and yes", "mistake": "Says Yousef does not say 29."}}
+  {"n": 26, "say": "Let's start from the numbers we know.", "ask": "What numbers are missing?", "look_for": {"right": "15, 16, 17, 18 · 22, 23, 24", "mistake": "Starts at 1 and counts up."}},
+  {"n": 27, "say": "Let's find forty-one.", "ask": "Which number is forty-one?", "look_for": {"right": "41", "mistake": "Circles 14: mixes up forty-one and fourteen."}},
+  {"n": 28, "say": "Mariam and Yousef count different ways.", "ask": "Do they both say 29?", "look_for": {"right": "Yes and yes", "mistake": "Says Yousef does not say 29."}}
  ]}

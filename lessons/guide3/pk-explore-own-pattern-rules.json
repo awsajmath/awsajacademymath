@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we copy a pattern and say its rule.", "ask": "What is a rule?", "look_for": {"right": "The part we copy again and again.", "mistake": "Thinks the rule is the whole long line."}},
   {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many fingers are up?", "look_for": {"right": "1: 4 · 2: the middle cup · 3: 3 groups · 4: the second picture (the moon and stars)", "mistake": "Counts the thumb that is down and says 5."}},
   {"n": 3, "say": "Let's check the 4 boxes.", "ask": "How many groups of 2?", "look_for": {"right": "1: 4 · 2: the middle cup · 3: 3 groups · 4: the second picture (the moon and stars)", "mistake": "Says 6: counts the apples, not the groups."}},
-  {"n": 4, "say": "Show me what you know.", "ask": "What comes after the fish?", "look_for": {"right": "5: the duck · 6: the flower, flower, leaf card", "mistake": "Circles the fish again."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "How many flowers come before the leaf?", "look_for": {"right": "5: the duck · 6: the flower, flower, leaf card", "mistake": "Circles flower, leaf: misses the second flower."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "What comes after the fish?", "look_for": {"right": "A: the duck · B: the flower, flower, leaf card", "mistake": "Circles the fish again."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "How many flowers come before the leaf?", "look_for": {"right": "A: the duck · B: the flower, flower, leaf card", "mistake": "Circles flower, leaf: misses the second flower."}},
   {"n": 6, "say": "To copy a pattern, copy the rule again and again.", "ask": "What do we copy?", "look_for": {"right": "We copy the rule again and again.", "mistake": "Copies the things in a new order."}},
   {"n": 7, "say": "Look at the pattern in the sand.", "ask": "What comes after the stone?", "look_for": {"right": "This is a stone, shell pattern. The rule is stone, shell.", "mistake": "Says stone, stone: does not touch each one."}},
   {"n": 8, "say": "Let's copy the pattern and find the gap.", "ask": "What do we need next?", "look_for": {"right": "A shell, then stone, shell.", "mistake": "Puts a stone: does not look up at the rule."}},
@@ -12,10 +12,9 @@
   {"n": 10, "say": "Show the same rule with cubes.", "ask": "How many reds come first?", "look_for": {"right": "Red, red, blue: same, same, different.", "mistake": "Makes red, blue, red: one of each."}},
   {"n": 11, "say": "Copy the plate pattern around the outside.", "ask": "What comes after yellow?", "look_for": {"right": "Red, yellow, red, yellow, red, yellow, red, yellow.", "mistake": "Stops after 4 counters, before the outside is full."}},
   {"n": 12, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line is a pattern; the bottom line is not.", "mistake": "Picks the bottom line: does not check for a repeat."}},
-  {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "shell, stone, shell, stone", "mistake": "Guesses without looking at the picture."}},
-  {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "purple, red, green", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Let's check our answers.", "ask": "What color is first in the rule?", "look_for": {"right": "1: shell, stone, shell, stone · 2: purple, red, green", "mistake": "Colors red, purple, green: changes the order."}},
-  {"n": 16, "say": "Copy the pattern and say the rule.", "ask": "What is the rule?", "look_for": {"right": "Stone, shell, shell; stone, shell, shell. The rule is stone, shell, shell.", "mistake": "Copies stone, shell: misses the second shell."}},
-  {"n": 17, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line: cup, spoon, again and again.", "mistake": "Circles the bottom line: does not check for a repeat."}},
-  {"n": 18, "say": "Color the cubes with the same rule.", "ask": "How many colors do you need?", "look_for": {"right": "2 colors: same, same, different, like red, red, blue.", "mistake": "Uses 3 colors: one for each cube."}}
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "What comes after the shell?", "look_for": {"right": "1: shell, stone, shell, stone · 2: purple, red, green", "mistake": "Draws shell, shell: does not look up at the rule."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "What color is first in the rule?", "look_for": {"right": "1: shell, stone, shell, stone · 2: purple, red, green", "mistake": "Colors red, purple, green: changes the order."}},
+  {"n": 15, "say": "Copy the pattern and say the rule.", "ask": "What is the rule?", "look_for": {"right": "Stone, shell, shell; stone, shell, shell. The rule is stone, shell, shell.", "mistake": "Copies stone, shell: misses the second shell."}},
+  {"n": 16, "say": "Read each line with me.", "ask": "Which line is a pattern?", "look_for": {"right": "The top line: cup, spoon, again and again.", "mistake": "Circles the bottom line: does not check for a repeat."}},
+  {"n": 17, "say": "Color the cubes with the same rule.", "ask": "How many colors do you need?", "look_for": {"right": "2 colors: same, same, different, like red, red, blue.", "mistake": "Uses 3 colors: one for each cube."}}
  ]}

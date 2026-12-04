@@ -3,8 +3,8 @@
   {"n": 1, "say": "Today we will start at any number and count on.", "ask": "What will we learn today?", "look_for": {"right": "I can start at any number and count on to 10.", "mistake": "Goes back to 1 instead of starting at the number."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many counters are there?", "look_for": {"right": "1: 5 · 2: the circle (on the right) · 3: 4 · 4: five", "mistake": "1: writes 10: counts the empty boxes too."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the smaller number: 9 or 4?", "look_for": {"right": "1: 5 · 2: the circle (on the right) · 3: 4 · 4: five", "mistake": "3: circles 9: picks the bigger number."}},
-  {"n": 4, "say": "Let's see what we already know.", "ask": "How many counters are there?", "look_for": {"right": "5: 3 · 6: 4 · 7: 7", "mistake": "Counts a counter twice."}},
-  {"n": 5, "say": "Let's check our answers.", "ask": "Which one is the number 7?", "look_for": {"right": "5: 3 · 6: 4 · 7: 7", "mistake": "Circles 1 (looks like 7)."}},
+  {"n": 4, "say": "Let's see what we already know.", "ask": "How many counters are there?", "look_for": {"right": "A: 3 · B: 4 · C: 7", "mistake": "Counts a counter twice."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Which one is the number 7?", "look_for": {"right": "A: 3 · B: 4 · C: 7", "mistake": "Circles 1 (looks like 7)."}},
   {"n": 6, "say": "Let's learn 3 words: count on, start, the number after.", "ask": "What does “count on” mean?", "look_for": {"right": "Count on means keep counting in ones: 4, 5, 6.", "mistake": "Goes back to 0 and counts from the start."}},
   {"n": 7, "say": "Let's count on with counters.", "ask": "What numbers do you say?", "look_for": {"right": "6, 7", "mistake": "Says 1, 2: counts from 1, not on from 5."}},
   {"n": 8, "say": "Let's count on to 10.", "ask": "What numbers come after 5?", "look_for": {"right": "6, 7, 8, 9, 10", "mistake": "Writes 4, 3, 2: counts back, not on."}},
@@ -14,7 +14,7 @@
   {"n": 12, "say": "Let's fill the gaps.", "ask": "What numbers are missing?", "look_for": {"right": "4, 5, 6, 8, 9", "mistake": "Writes 3, 4, 5 in the gaps: starts at 3, not 4."}},
   {"n": 13, "say": "Let's start at 6 and count on 3.", "ask": "Where do you end?", "look_for": {"right": "9", "mistake": "Ends at 8: counts 6 as the first hop."}},
   {"n": 14, "say": "Let's check Khalid.", "ask": "Is it true or false?", "look_for": {"right": "False. Khalid skips 5.", "mistake": "Circles True: does not notice that 5 is missing."}},
-  {"n": 15, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "7, 8, 9, 10", "mistake": "Guesses without looking at the picture."}},
+  {"n": 15, "say": "Turn to page 4 and start at 1 star.", "ask": "What numbers are missing?", "look_for": {"right": "1: 7, 8, 9, 10", "mistake": "1: writes 5, 4, 3: counts back from 6."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 7, 8, 9, 10", "mistake": "1: writes 5, 4, 3: counts back from 6."}},
   {"n": 17, "say": "Show me what you learned today.", "ask": "What numbers are missing?", "look_for": {"right": "3, 4, 5, 6", "mistake": "Writes 1, 2, 3, 4: goes back to 1."}},
   {"n": 18, "say": "Let's complete a track from 7.", "ask": "What numbers are missing?", "look_for": {"right": "8, 9, 10", "mistake": "Writes 9, 10, 11: skips 8."}},
@@ -25,8 +25,6 @@
   {"n": 23, "say": "Let's count on from a word.", "ask": "What numbers come after three?", "look_for": {"right": "4, 5, 6", "mistake": "Writes 1, 2, 3: cannot read three, so starts at 1."}},
   {"n": 24, "say": "Let's count on 3.", "ask": "Where do you end?", "look_for": {"right": "7", "mistake": "Ends at 6: counts 4 as the first hop."}},
   {"n": 25, "say": "Let's check Khalid.", "ask": "Is it true or false?", "look_for": {"right": "False. Khalid skips 5.", "mistake": "Circles True: does not notice that 5 is missing."}},
-  {"n": 26, "say": "Now try this one on your own.", "ask": "Where do you end?", "look_for": {"right": "Answers with the picture.", "mistake": "Guesses without looking at the picture."}},
-  {"n": 27, "say": "Now try this one on your own.", "ask": "What numbers are missing?", "look_for": {"right": "4, 5, 6, 8, 9", "mistake": "Guesses without looking at the picture."}},
-  {"n": 28, "say": "Let's count on 3 with no track.", "ask": "Where do you end?", "look_for": {"right": "10", "mistake": "Ends at 9: says 7 as the first count."}},
-  {"n": 29, "say": "Let's circle the number after 8.", "ask": "What comes after 8?", "look_for": {"right": "9", "mistake": "Circles 7: picks the number before 8, not after."}}
+  {"n": 26, "say": "Let's count on 3 with no track.", "ask": "Where do you end?", "look_for": {"right": "10", "mistake": "Ends at 9: says 7 as the first count."}},
+  {"n": 27, "say": "Let's circle the number after 8.", "ask": "What comes after 8?", "look_for": {"right": "9", "mistake": "Circles 7: picks the number before 8, not after."}}
  ]}
