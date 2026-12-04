@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "k-less-than-greater-than-equal-to",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/k-less-than-greater-than-equal-to/warmup-core.json",
+    "support": "lessons/papers/k-less-than-greater-than-equal-to/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 12,
+   "levels": {
+    "core": "lessons/papers/k-less-than-greater-than-equal-to/homework-core.json",
+    "support": "lessons/papers/k-less-than-greater-than-equal-to/homework-support.json"
+   }
+  }
+ ]
+}

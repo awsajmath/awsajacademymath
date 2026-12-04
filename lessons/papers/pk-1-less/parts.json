@@ -1,0 +1,24 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "pk-1-less",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/pk-1-less/warmup-core.json",
+    "support": "lessons/papers/pk-1-less/warmup-support.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 10,
+   "levels": {
+    "core": "lessons/papers/pk-1-less/homework-core.json",
+    "support": "lessons/papers/pk-1-less/homework-support.json"
+   }
+  }
+ ]
+}
