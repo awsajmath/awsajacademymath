@@ -161,3 +161,28 @@ def cells4():
 g, p = cells4()
 (OUT / 'option-4.html').write_text(page('Choices option 4', 'Option 4: lettered bubbles to fill in<small>Like the bubbles on a state assessment: one line per choice, a lettered bubble, then the answer. No box around the numbers.</small>', css4, g, p, hint='<span class="hint">Fill in one bubble for each.</span>', pkhint='Fill in the bubble.'))
 print('ok')
+
+# ---------- option 5 (Tim's pick): option 3's letter circles, bare numbers, choices at the bottom; PK = option 4 ----------
+css5 = css4 + r'''
+.mrow:not(.pkrow) .opts { flex: none; margin-top: auto; flex-direction: column; gap: 2.4mm; padding: 0 0 1.5mm 1mm; }
+.crow { display: flex; align-items: center; gap: 4mm; }
+.crow .L { flex: none; width: 8.5mm; height: 8.5mm; border-radius: 50%; border: 1.6px solid #1f4e8c; color: #1f4e8c;
+  display: flex; align-items: center; justify-content: center; font-size: 11.5pt; }
+.crow .v { font-size: 20pt; line-height: 1; white-space: nowrap; }
+.mrow.extra > .cell { width: calc((100% - 6mm) / 3); }
+'''
+def c5(i, q, ch, n=None):
+    return (f'<div class="cell"><span class="num">{n or i + 1}</span><div class="qtxt">{q}</div><div class="opts">'
+            + ''.join(f'<div class="crow"><span class="L">{AB[k]}</span><span class="v">{c}</span></div>' for k, c in enumerate(ch))
+            + '</div></div>')
+g = ''.join(c5(i, q, ch) for i, (q, ch, _) in enumerate(G5))
+_, p = cells4()
+extra = (c5(0, 'Which is equal to 3.6&nbsp;×&nbsp;100? Circle it.', ['36', '360', '3.600', '3,600'], 'Y')
+         + c5(1, 'Work out 0.629 × 1,000. Do the digits change? Circle.', ['Yes', 'No'], 'E'))
+html = page('Choices option 5', 'Option 5: lettered circles, bare numbers, choices at the bottom of the card<small>The middle of each card stays empty for working out. The PK Warm-up uses the option 4 bubbles.</small>',
+            css5, g, p, pkhint='Fill in the bubble.')
+html = html.replace('<p class="cap" style="margin-top:6mm">Same layout on a PK4',
+    '<p class="cap" style="margin-top:6mm">Same rule with 4 choices and with 2 choices (You Do and Exit problems from the same lesson)</p>'
+    f'<div class="mrow extra">{extra}</div>'
+    '<p class="cap" style="margin-top:6mm">Same layout on a PK4')
+(OUT / 'option-5.html').write_text(html)
