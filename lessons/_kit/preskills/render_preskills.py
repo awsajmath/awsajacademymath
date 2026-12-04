@@ -28,6 +28,15 @@ CSS = """
 .bar.sec-pre .hint { color: #e6f4f3; }
 .title small { display: block; }
 .decide { font: 10pt Andika, sans-serif; color: #c62828; border: 1.2px dashed #c62828; border-radius: 2mm; padding: 1mm 3mm; margin: 1mm 0 2mm; }
+.dboxes { display: flex; flex-wrap: nowrap; justify-content: center; align-items: flex-end; gap: 1.2mm; margin: 2mm 0 1mm; white-space: nowrap; }
+.dboxes .db { display: inline-flex; align-items: center; justify-content: center; border: 1.4px solid #222; background: #fff;
+  font: 700 calc(var(--bx) * .62) Andika, sans-serif; color: #c62828; width: var(--bx); height: var(--bx); box-sizing: border-box; }
+.dboxes .pu { font: 700 calc(var(--bx) * .6) Andika, sans-serif; line-height: 1; padding-bottom: .5mm; }
+.lch { display: flex; flex-wrap: nowrap; justify-content: center; gap: 9mm; margin: 4mm 0 1mm; }
+.lch .o { display: inline-flex; align-items: center; gap: 2mm; font: 700 16pt Andika, sans-serif; color: #111; white-space: nowrap; }
+.lch .o .L { display: inline-flex; align-items: center; justify-content: center; width: 8mm; height: 8mm; border-radius: 50%;
+  background: #1f5fa8; color: #fff; font: 700 11pt Lexend, sans-serif; }
+.lch .o.right { outline: 0.9mm solid #c62828; outline-offset: 1.2mm; border-radius: 5mm; }
 .psintro { font: 10.5pt Andika, sans-serif; color: #333; border: 1.2px solid #9aa3ad; border-radius: 2mm; padding: 1.2mm 3mm; }
 """
 
@@ -39,6 +48,38 @@ def slug_of(t):
 def load():
     d = json.load(open(DATA, encoding='utf-8'))
     return d, {p['id']: p for p in d['preskills']}, {t['target']: t for t in d['targets']}
+
+
+BOX_CM = {'PK': 2.0, 'K': 2.0, 'G1': 1.5, 'G2': 1.5, 'G3': 1.2, 'G4': 1.2, 'G5': 1.2}   # Tim, 4 Dec: one box per digit
+
+
+def digits_html(ans, grade, key):
+    """one box per digit (commas printed between), the grade's box size, shrunk only to stay on one line (half cell)."""
+    a = ans.replace(',', '')
+    if a.isdigit() and len(a) > 3: a = f'{int(a):,}'
+    nd = sum(ch.isdigit() for ch in a)
+    bx = BOX_CM[grade]
+    bx = min(bx, 7.6 / max(1, nd + 0.35 * (len(a) - nd)))
+    out = ''.join(f'<span class="db">{ch if key else ""}</span>' if ch.isdigit() else f'<span class="pu">{ch}</span>' for ch in a)
+    return f'<div class="dboxes" style="--bx:{bx:.2f}cm">{out}</div>'
+
+
+def choices_html(q, key):
+    """blue letter circles A, B, C, no box around the choice, in a row at the bottom of the card."""
+    o = ''.join(f'<span class="o{" right" if key and c == q["answer"] else ""}"><span class="L">{"ABCDE"[i]}</span>{H.escape(c)}</span>'
+                for i, c in enumerate(q['choices']))
+    return f'<div class="lch">{o}</div>'
+
+
+def work_for(q, grade, key):
+    r = q.get('render') or {}
+    if r.get('incircle'):
+        return f'<div class="knote">Answer: {H.escape(q["answer"])} (circled in the picture)</div>' if key else ''
+    if q['kind'] == 'choice':
+        return choices_html(q, key)
+    if r.get('work'):                     # a sentence frame from the strand item (e.g. 63 □ 36): keep it
+        return None
+    return digits_html(q['answer'], grade, key)
 
 
 def build(t, L, d, key=False):
@@ -69,9 +110,11 @@ def build(t, L, d, key=False):
         for q in p['questions']:
             it = dict(q, grade=p['grade'])
             ti = ST.to_test_item(it, n)
+            w = work_for(q, g, key)
+            if w is not None: ti['work'] = w; ti['_own'] = True
             cells.append(RT.item_cell(ti, n + 1, n, key, ' · '.join(q['ccss']) if key else '')); allits.append(ti); n += 1
         rs = RT.rows_of(cells, G_)
-        if key: rs = [RT.fill_block(x, allits) for x in rs]
+        if key and not all(x.get('_own') for x in allits): rs = [RT.fill_block(x, allits) for x in rs]
         hint = f'from {SCALE[p["grade"]]}' if key else '2 questions'
         bar = f'<div class="bar sec-pre">Preskill {i + 1}: {H.escape(p["title"])}<span class="hint">{hint}</span></div>'
         dec = ''
@@ -79,11 +122,11 @@ def build(t, L, d, key=False):
             dec = (f'<div class="decide">Missed 1 or 2: teach review lesson <b>{H.escape(p["title"])}</b> '
                    f'({p["review_lesson"]}) before the unit. Needed for: '
                    f'{H.escape(", ".join(x["title"] for x in row["needed_by"]) or "(chosen by hand, see the report)")}.</div>')
-        blk(bar + dec + rs[0], grow=True)
-        for x in rs[1:]: blk(x, grow=True)
+        blk(bar + dec + rs[0])            # no grow: no big empty gaps (Tim, 4 Dec)
+        for x in rs[1:]: blk(x)
     style = css + R2.LAYOUT_CSS + R2.GRADE_CSS + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + ST.CSS4 + CSS
     return (f'<!doctype html><html><head><meta charset="utf-8"><title>{title}</title><style>{style}</style></head>'
-            f'<body class="fillg {R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
+            f'<body class="{R2.GRADE_SCALE[G_]}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(blocks)}</div><script>{R2.PAGINATE_JS}</script></body></html>')
 
 
