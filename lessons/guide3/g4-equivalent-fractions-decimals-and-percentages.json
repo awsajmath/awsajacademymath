@@ -1,0 +1,176 @@
+{
+ "slug": "g4-equivalent-fractions-decimals-and-percentages",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we learn to write the same amount as a fraction, a decimal and a percentage.",
+   "ask": "What will we learn today?",
+   "look_for": {
+    "right": "We learn to write the same amount as a fraction, a decimal and a percentage.",
+    "mistake": "Copies the digits: writes 1/4 = 0.4 = 4%."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 452 − 178?",
+   "look_for": {
+    "right": "1: 56 · 2: 20 cm · 3: 0.37 · 4: 274",
+    "mistake": "Writes 326: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 452 − 178?",
+   "look_for": {
+    "right": "1: 56 · 2: 20 cm · 3: 0.37 · 4: 274",
+    "mistake": "Writes 326: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 30% as a decimal?",
+   "look_for": {
+    "right": "A: 0.3 · B: 20/100 · C: 30%",
+    "mistake": "Writes 0.03: puts the 3 in the hundredths."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "What is 30% as a decimal?",
+   "look_for": {
+    "right": "A: 0.3 · B: 20/100 · C: 30%",
+    "mistake": "Writes 0.03: puts the 3 in the hundredths."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What is 1/4 as a percentage?",
+   "look_for": {
+    "right": "25%, because 1/4 = 25/100.",
+    "mistake": "Writes 4%: copies the denominator."
+   }
+  },
+  {
+   "n": 7,
+   "say": "The square has 100 parts, so the percentage is the shaded number.",
+   "ask": "How do you write the shaded part 3 ways?",
+   "look_for": {
+    "right": "16/100 = 0.16 = 16%.",
+    "mistake": "Writes 1.6: puts the point in the wrong place."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The denominator is times 20, so the numerator is times 20 too.",
+   "ask": "What is 3/5 as a percentage?",
+   "look_for": {
+    "right": "60/100 = 0.6 = 60%.",
+    "mistake": "Writes 35%: copies the digits."
+   }
+  },
+  {
+   "n": 9,
+   "say": "4 times 25 makes 100.",
+   "ask": "What is 3/4 as a percentage?",
+   "look_for": {
+    "right": "75/100 = 0.75 = 75%.",
+    "mistake": "Writes 34%: copies the digits."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Change both to the same form before you compare.",
+   "ask": "Which is larger, 1/5 or 25%?",
+   "look_for": {
+    "right": "1/5 = 20%. 25% is larger, because 25% is more than 20%.",
+    "mistake": "Compares 5 and 25 only, without changing the form."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "What did you get for problem 1?",
+   "look_for": {
+    "right": "1: 45/100 = 0.45 = 45% · 2: c) 0.8 · 3: 10% come by car",
+    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What did you get for each problem?",
+   "look_for": {
+    "right": "1: 45/100 = 0.45 = 45% · 2: c) 0.8 · 3: 10% come by car",
+    "mistake": "Copies the digits: writes 4/5 = 0.45 or 45%."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "What is 1/4 as a decimal and a percentage?",
+   "look_for": {
+    "right": "0.25 = 25%. 0.9 = 90%.",
+    "mistake": "Writes 0.4 and 4%: copies the denominator."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Percent means out of 100.",
+   "ask": "What are 1/2 and 7/10 as percentages?",
+   "look_for": {
+    "right": "50%. 70%. 9/100.",
+    "mistake": "Writes 2% or 12%: copies the digits."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Each fraction has one decimal and one percentage.",
+   "ask": "Which cards are equal?",
+   "look_for": {
+    "right": "1/4 = 0.25 = 25%. 1/2 = 0.5 = 50%. 2/5 = 0.4 = 40%.",
+    "mistake": "Matches 1/4 with 0.4 or 40%."
+   }
+  },
+  {
+   "n": 16,
+   "say": "More than one card is right, so check every card.",
+   "ask": "Which cards are equal to 3/4?",
+   "look_for": {
+    "right": "0.75, 75% and 75/100.",
+    "mistake": "Circles 34%: copies the digits."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Change both sides to out of 100.",
+   "ask": "Is 1/5 equal to 0.15?",
+   "look_for": {
+    "right": "False (1/5 = 0.2). True. True.",
+    "mistake": "Says True: copies the digits."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Make it out of 100 first.",
+   "ask": "What is 1/4 as a decimal?",
+   "look_for": {
+    "right": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5.",
+    "mistake": "Agrees with Tiny: writes 0.4."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Change both to percentages, then compare.",
+   "ask": "Which is larger, 3/10 or 25%?",
+   "look_for": {
+    "right": "3/10 = 30%. 3/10 is larger, because 30% is more than 25%.",
+    "mistake": "Picks 25% because 25 is bigger than 3 or 10."
+   }
+  }
+ ]
+}

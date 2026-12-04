@@ -1,0 +1,185 @@
+{
+ "slug": "g5-angles-in-a-triangle-special-cases",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find angles in isosceles and equilateral triangles.",
+   "ask": "What do we know about an isosceles triangle?",
+   "look_for": {
+    "right": "It has 2 equal sides and 2 equal angles.",
+    "mistake": "Thinking all 3 angles are equal."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "How many grams are in 4 kg?",
+   "look_for": {
+    "right": "1: 96 · 2: 4,000 · 3: 6 · 4: 2,726",
+    "mistake": "Writing 400 g."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake.",
+   "ask": "What is 4,306 − 1,580?",
+   "look_for": {
+    "right": "1: 96 · 2: 4,000 · 3: 6 · 4: 2,726",
+    "mistake": "Taking the smaller digit from the bigger: 3,326."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "What is 140 ÷ 2?",
+   "look_for": {
+    "right": "A: 180 · B: 140 · C: 70",
+    "mistake": "Writing 60 or 80."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Check your answers and tick the ones you got right.",
+   "ask": "What do the angles in a triangle add to?",
+   "look_for": {
+    "right": "A: 180 · B: 140 · C: 70",
+    "mistake": "Saying 360."
+   }
+  },
+  {
+   "n": 6,
+   "say": "The dashes show equal sides, and equal sides face equal angles.",
+   "ask": "What is each angle in an equilateral triangle?",
+   "look_for": {
+    "right": "60°, because 180° ÷ 3 = 60°.",
+    "mistake": "Saying 90°."
+   }
+  },
+  {
+   "n": 7,
+   "say": "All 3 angles are equal.",
+   "ask": "What is 180 ÷ 3?",
+   "look_for": {
+    "right": "60",
+    "mistake": "Writing 90°."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Take 40 from 180, then halve it.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "140; 140, 70",
+    "mistake": "Forgetting to halve: 140°."
+   }
+  },
+  {
+   "n": 9,
+   "say": "The two base angles are both 65°.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "50",
+    "mistake": "Taking only one 65 away: 115°."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Take 100 from 180, then halve.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "40",
+    "mistake": "Writing 80°, forgetting to halve."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The two base angles are equal.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writing 52.5° by halving 105 when 75° is the top angle."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Tiny took away only one base angle.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. Both base angles are 50°. a = 180 − 100 = 80°.",
+    "mistake": "Agreeing with 130°."
+   }
+  },
+  {
+   "n": 13,
+   "say": "The right angle is 90°, and the other 2 are equal.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Writing 90° for a."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Turn to page 4, start at ★, and go as far as you can.",
+   "ask": "What is each angle in an equilateral triangle?",
+   "look_for": {
+    "right": "1: b) 60° · 2: 80 · 3: 62 · 4: 80° is the top angle: 50° and 50°. Or 80° is a base angle: 80° and 20°.",
+    "mistake": "Finding only one answer for the 80° triangle."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What are the 2 ways for the 80° angle?",
+   "look_for": {
+    "right": "1: b) 60° · 2: 80 · 3: 62 · 4: 80° is the top angle: 50° and 50°. Or 80° is a base angle: 80° and 20°.",
+    "mistake": "Finding only 50° and 50°."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "1: 65 · 2: 60",
+    "mistake": "Forgetting to halve: 130°."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Both base angles are 35°.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "110",
+    "mistake": "Taking only one 35 away: 145°."
+   }
+  },
+  {
+   "n": 18,
+   "say": "a matches 72°, then find b.",
+   "ask": "What is b?",
+   "look_for": {
+    "right": "72; 36",
+    "mistake": "Halving 108 and writing b = 54°."
+   }
+  },
+  {
+   "n": 19,
+   "say": "The two equal angles share 90°.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Writing 90°."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Add the 3 angles Mo gives.",
+   "ask": "What is 70 + 70 + 50?",
+   "look_for": {
+    "right": "190; 180",
+    "mistake": "Thinking any 2 equal angles make an isosceles triangle."
+   }
+  }
+ ]
+}

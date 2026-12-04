@@ -1,0 +1,194 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we split a number in a new way to divide it.",
+   "ask": "Why split 42 into 30 and 12 to divide by 3?",
+   "look_for": {
+    "right": "Both 30 and 12 are multiples of 3.",
+    "mistake": "Splitting into tens and ones every time."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.",
+   "ask": "What is half of 18?",
+   "look_for": {
+    "right": "1: 20 · 2: 9 · 3: 59 · 4: 26",
+    "mistake": "Writing 8: taking 10 away."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check each warm-up box together.",
+   "ask": "What is 86 − ___ = 60?",
+   "look_for": {
+    "right": "1: 20 · 2: 9 · 3: 59 · 4: 26",
+    "mistake": "Writing 146: adding."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Show me what you already know.",
+   "ask": "Which numbers are multiples of 3?",
+   "look_for": {
+    "right": "A: 12, 18 and 30 · B: 4 · C: 21",
+    "mistake": "Circling 20."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Let's check A, B and C.",
+   "ask": "What is 63 ÷ 3?",
+   "look_for": {
+    "right": "A: 12, 18 and 30 · B: 4 · C: 21",
+    "mistake": "Writing 20 for 63 ÷ 3."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Split the number into parts that are both multiples of 3.",
+   "ask": "Why not split 42 into 40 and 2?",
+   "look_for": {
+    "right": "40 and 2 are not multiples of 3.",
+    "mistake": "Splitting into tens and ones every time."
+   }
+  },
+  {
+   "n": 7,
+   "say": "30 ÷ 3 = 10 and 12 ÷ 3 = 4, so 10 + 4 = 14.",
+   "ask": "What is 42 ÷ 3?",
+   "look_for": {
+    "right": "10 + 4 = 14",
+    "mistake": "Writing 13: trying 40 ÷ 3."
+   }
+  },
+  {
+   "n": 8,
+   "say": "30 ÷ 3 = 10 and 21 ÷ 3 = 7.",
+   "ask": "What is 51 ÷ 3?",
+   "look_for": {
+    "right": "10 + 7 = 17",
+    "mistake": "Writing 17 for 21 ÷ 3."
+   }
+  },
+  {
+   "n": 9,
+   "say": "80 ÷ 4 = 20 and 16 ÷ 4 = 4.",
+   "ask": "What is 96 ÷ 4?",
+   "look_for": {
+    "right": "20 + 4 = 24",
+    "mistake": "Writing 2 for 80 ÷ 4."
+   }
+  },
+  {
+   "n": 10,
+   "say": "30 ÷ 3 = 10 and 18 ÷ 3 = 6.",
+   "ask": "What is 48 ÷ 3?",
+   "look_for": {
+    "right": "10 + 6 = 16",
+    "mistake": "Writing only 6."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Split 72 into 40 and 32, which are multiples of 4.",
+   "ask": "What is 72 ÷ 4?",
+   "look_for": {
+    "right": "32; 10 + 8 = 18",
+    "mistake": "Splitting into 70 and 2."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Both parts must be multiples of 3.",
+   "ask": "Which partition helps you find 54 ÷ 3?",
+   "look_for": {
+    "right": "b) 30 and 24 (both multiples of 3: 10 + 8 = 18)",
+    "mistake": "Circling 50 and 4."
+   }
+  },
+  {
+   "n": 13,
+   "say": "70 and 8 are not multiples of 3.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 70 and 8 are not multiples of 3. 60 and 18: 20 + 6 = 26.",
+    "mistake": "Circling True."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "What is 45 ÷ 3?",
+   "look_for": {
+    "right": "1: 10 + 5 = 15 · 2: 10 + 4 = 14 · 3: b) 40 and 24 and c) 32 and 32 (64 ÷ 4 = 16) · 4: 23 (4 girls: 80 ÷ 4 = 20, 12 ÷ 4 = 3)",
+    "mistake": "Writing 5: dividing only the 15."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Let's check your You Do answers.",
+   "ask": "How many beads does each girl get?",
+   "look_for": {
+    "right": "1: 10 + 5 = 15 · 2: 10 + 4 = 14 · 3: b) 40 and 24 and c) 32 and 32 (64 ÷ 4 = 16) · 4: 23 (4 girls: 80 ÷ 4 = 20, 12 ÷ 4 = 3)",
+    "mistake": "Dividing by 3, not 4: Huda is a girl too."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone, then tick how you feel.",
+   "ask": "What is 81 ÷ 3?",
+   "look_for": {
+    "right": "60 and 21; 20 + 7 = 27",
+    "mistake": "Using 80 and 1."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Split 38 into 20 and 18.",
+   "ask": "What is 38 ÷ 2?",
+   "look_for": {
+    "right": "18; 10 + 9 = 19",
+    "mistake": "Writing 8."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Split 57 into 30 and 27.",
+   "ask": "What is 57 ÷ 3?",
+   "look_for": {
+    "right": "19 (30 ÷ 3 = 10, 27 ÷ 3 = 9)",
+    "mistake": "Using 50 and 7."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Split 75 into 50 and 25.",
+   "ask": "How many crayons are in each box?",
+   "look_for": {
+    "right": "15 (50 ÷ 5 = 10, 25 ÷ 5 = 5)",
+    "mistake": "Writing 70."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Split 75 into 60 and 15, which are multiples of 3.",
+   "ask": "What is 75 ÷ 3?",
+   "look_for": {
+    "right": "60 and 15 (both multiples of 3); 20 + 5 = 25",
+    "mistake": "Keeping 70 and 5."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Both parts must be multiples of 3.",
+   "ask": "Why split 87 into 60 and 27?",
+   "look_for": {
+    "right": "a) both are multiples of 3",
+    "mistake": "Circling that they are even."
+   }
+  }
+ ]
+}

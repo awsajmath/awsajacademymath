@@ -1,0 +1,20 @@
+{"slug": "pk-explore-height",
+ "slides": [
+  {"n": 1, "say": "Today we find tall and short.", "ask": "What does tall mean?", "look_for": {"right": "Tall reaches up high.", "mistake": "Says the wide one is tall because it is big."}},
+  {"n": 2, "say": "Do the 4 boxes on your page.", "ask": "How many dots are there?", "look_for": {"right": "1: 5 · 2: the brick · 3: 7 · 4: the middle domino", "mistake": "Counts the middle dot twice and says 6."}},
+  {"n": 3, "say": "Let's check the 4 boxes.", "ask": "Which domino is a double?", "look_for": {"right": "1: 5 · 2: the brick · 3: 7 · 4: the middle domino", "mistake": "Circles a domino with 2 different sides."}},
+  {"n": 4, "say": "Show me what you know.", "ask": "Which pencil is short?", "look_for": {"right": "A: the red pencil (bottom) · B: the top cube", "mistake": "Circles the long pencil."}},
+  {"n": 5, "say": "Let's check our answers.", "ask": "Where is the top of the tower?", "look_for": {"right": "A: the red pencil (bottom) · B: the top cube", "mistake": "Circles the bottom cube."}},
+  {"n": 6, "say": "Look from the bottom to the top.", "ask": "What is height?", "look_for": {"right": "Height is how tall something is.", "mistake": "Looks only at the top and not where it starts."}},
+  {"n": 7, "say": "I look from the bottom to the top.", "ask": "Which flower reaches up high?", "look_for": {"right": "The yellow flower is tall.", "mistake": "Picks the flower with the big petals."}},
+  {"n": 8, "say": "I find the tower that is low.", "ask": "Which tower is short?", "look_for": {"right": "The purple tower is short.", "mistake": "Points to the tall tower."}},
+  {"n": 9, "say": "Point to the top of each tower.", "ask": "Which tower is tall?", "look_for": {"right": "The yellow tower is tall.", "mistake": "Picks the wider tower."}},
+  {"n": 10, "say": "Ali and Mariam built towers.", "ask": "Whose tower reaches up higher?", "look_for": {"right": "Ali's tower is taller than Mariam's tower.", "mistake": "Mixes up taller and shorter."}},
+  {"n": 11, "say": "Look at the tops of the 2 towers.", "ask": "Is one tower taller?", "look_for": {"right": "Both towers are the same height.", "mistake": "Says one is taller because it is a different color."}},
+  {"n": 12, "say": "My tower has 3 cubes; build a taller one.", "ask": "Does your tower reach up higher?", "look_for": {"right": "Any tower of 4 or more cubes.", "mistake": "Builds 3 cubes, the same height."}},
+  {"n": 13, "say": "Do the problems on page 2.", "ask": "Which tree reaches up high?", "look_for": {"right": "1: the big tree · 2: the red tower and the yellow tower", "mistake": "Circles the short tree."}},
+  {"n": 14, "say": "Let's check our answers.", "ask": "Which 2 towers are the same height?", "look_for": {"right": "1: the big tree · 2: the red tower and the yellow tower", "mistake": "Circles 2 towers with tops that are not level."}},
+  {"n": 15, "say": "Show me the tall tower and the short tower.", "ask": "Which tower is tall?", "look_for": {"right": "Tall: the green tower; short: the yellow tower.", "mistake": "Swaps tall and short."}},
+  {"n": 16, "say": "Short does not reach up high.", "ask": "Which bottle is short?", "look_for": {"right": "The blue bottle (left).", "mistake": "Circles the tall bottle."}},
+  {"n": 17, "say": "Start on the ground and go higher.", "ask": "Is your tower taller?", "look_for": {"right": "A tower drawn that reaches higher than the purple tower.", "mistake": "Starts the tower in the air, not on the ground."}}
+ ]}

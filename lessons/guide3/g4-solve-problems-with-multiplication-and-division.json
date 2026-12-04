@@ -1,0 +1,212 @@
+{
+ "slug": "g4-solve-problems-with-multiplication-and-division",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we choose × or ÷ to solve word problems.",
+   "ask": "When do we multiply, and when do we divide?",
+   "look_for": {
+    "right": "Multiply to find the total of equal groups; divide to share or group a total.",
+    "mistake": "Picks the operation from one word, not from the story."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do all 4 boxes on your own: 1 and 2 first, then 3 and 4.",
+   "ask": "What is 6 × 9?",
+   "look_for": {
+    "right": "1: 54 · 2: 35 · 3: 3,500 · 4: 138",
+    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Check each box and fix any mistake in that box.",
+   "ask": "What is 6 × 9?",
+   "look_for": {
+    "right": "1: 54 · 2: 35 · 3: 3,500 · 4: 138",
+    "mistake": "Writes 56 or 45 in box 1: uses the wrong fact."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Answer the 3 checks on your own.",
+   "ask": "Is box A × or ÷?",
+   "look_for": {
+    "right": "A: × (4 × 6 = 24 candies) · B: 21 · C: 6 r 2",
+    "mistake": "Circles ÷ in box A because there are bags."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Tick each answer you got right.",
+   "ask": "Is box A × or ÷?",
+   "look_for": {
+    "right": "A: × (4 × 6 = 24 candies) · B: 21 · C: 6 r 2",
+    "mistake": "Circles ÷ in box A because there are bags."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Say each new word with me, then we read the rule.",
+   "ask": "What do we do to find the total of 4 groups of 6?",
+   "look_for": {
+    "right": "Multiply: 4 × 6 = 24.",
+    "mistake": "Divides because there are groups."
+   }
+  },
+  {
+   "n": 7,
+   "say": "32 teams of 15 players means ×.",
+   "ask": "How many players are there in all?",
+   "look_for": {
+    "right": "480 players",
+    "mistake": "Adds 15 + 32."
+   }
+  },
+  {
+   "n": 8,
+   "say": "The unknown is a part of the bar, so we subtract.",
+   "ask": "How many players scored 0 points?",
+   "look_for": {
+    "right": "102 players",
+    "mistake": "Adds 480 + 378."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Only full bags count.",
+   "ask": "How many bags can Ron fill?",
+   "look_for": {
+    "right": "153 bags",
+    "mistake": "Writes 154 bags or 153 r 3."
+   }
+  },
+  {
+   "n": 10,
+   "say": "The quotient is the boxes; the remainder is left over.",
+   "ask": "How many full boxes, and how many left over?",
+   "look_for": {
+    "right": "122 full boxes, 3 pencils left over",
+    "mistake": "Swaps them: 3 boxes and 122 left over."
+   }
+  },
+  {
+   "n": 11,
+   "say": "The last 6 people need a table too.",
+   "ask": "How many tables are needed?",
+   "look_for": {
+    "right": "19 tables",
+    "mistake": "Writes 18 tables: drops the remainder."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Find the bottles in one box first.",
+   "ask": "How many bottles are there?",
+   "look_for": {
+    "right": "432 bottles",
+    "mistake": "Multiplies 6 × 24 and stops."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Find the crayons first, then share them into pots.",
+   "ask": "How many pots does Mrs Rose need?",
+   "look_for": {
+    "right": "9 pots",
+    "mistake": "Writes 8 pots or 8 r 1: the last crayon needs a pot."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Start at one star and go as far as you can.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "1: 168 eggs · 2: 24 stickers · 3: 8 cars · 4: 15 cards each: 4 people share, not 3.",
+    "mistake": "Adds 24 + 7."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Mark your own work with a colored pen.",
+   "ask": "How many eggs are in 7 boxes of 24?",
+   "look_for": {
+    "right": "1: 168 eggs · 2: 24 stickers · 3: 8 cars · 4: 15 cards each: 4 people share, not 3.",
+    "mistake": "Adds 24 + 7."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Work alone and show me what you learned today.",
+   "ask": "How many tables are needed?",
+   "look_for": {
+    "right": "33 tables, 5 empty seats",
+    "mistake": "Writes 32 tables, or 3 empty seats."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Find the bottles in one box first.",
+   "ask": "How many bottles are there?",
+   "look_for": {
+    "right": "432 bottles",
+    "mistake": "Multiplies 6 × 24 and stops."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Only full bags count.",
+   "ask": "How many full bags?",
+   "look_for": {
+    "right": "9 full bags",
+    "mistake": "Writes 10 bags: the 10th bag is not full."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Find the total pens first, then subtract.",
+   "ask": "How many pens are left?",
+   "look_for": {
+    "right": "136 pens",
+    "mistake": "Stops at 200: does not subtract."
+   }
+  },
+  {
+   "n": 20,
+   "say": "The last 3 notebooks need a pack too.",
+   "ask": "How many packs are needed?",
+   "look_for": {
+    "right": "49 packs",
+    "mistake": "Writes 48 packs: drops the remainder."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Find the boxes first, then the cost.",
+   "ask": "How much does Sara pay?",
+   "look_for": {
+    "right": "QR 28 (7 boxes)",
+    "mistake": "Uses 6 boxes: QR 24 is not enough cakes."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find the total stickers first, then share.",
+   "ask": "How many stickers does each person get?",
+   "look_for": {
+    "right": "48 stickers each",
+    "mistake": "Stops at 144, or finds 24 ÷ 3."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find the crayons first, then share them into pots.",
+   "ask": "How many pots does Mrs Rose need?",
+   "look_for": {
+    "right": "9 pots",
+    "mistake": "Writes 8 pots or 8 r 1: the last crayon needs a pot."
+   }
+  }
+ ]
+}
