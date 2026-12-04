@@ -60,7 +60,7 @@ drawings (coordinate with the tools-frame session). Send the sheet for Tim BEFOR
 | G3 | worktree-agent-af4f09a5150776660 | 65a1598f | about 77 of 255 (all wrong); clock helpers use clock_svg | 76 lessons to re-render (check Exit 2 fits); pairs; tests |
 | G4 | worktree-agent-a144b352413d1e275 | 7238dc9b | wrong rows, protractors, about 25 misleading, pairs | clocks uncommitted; about 26 misleading rows; tests |
 | G5 | worktree-agent-a854b595383a6088e | dd2acb61 | about 60 rows (all wrong), 6 assessments, pairs | 3 re-renders; 2 rung assessments |
-Note: these branches live only in this container's worktrees. To keep them, a later session should push them (with Tim's OK).
+Pushed (Tim, 4 Dec) as picture-fixes-k, picture-fixes-g1 ... picture-fixes-g5; not merged.
 
 ## Questions for Tim
 (none yet)
