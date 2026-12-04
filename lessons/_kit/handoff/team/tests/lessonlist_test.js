@@ -46,6 +46,8 @@ async function grade(p, g) {
 }
 const blocksOf = p => p.evaluate(() => [...document.querySelectorAll('#maUnits [data-unit]')].map(e => e.dataset.unit));
 async function pick(p, sel) { await p.click(sel); await p.waitForTimeout(60); }
+// the pacing tabs are gone (Simplify 10): the class's pacing is set in My class, opened from the pacing chip
+async function setPace(p, pace) { await pick(p, '#maLessonList [data-pace-change]'); await p.waitForSelector('#maSetup'); await pick(p, `#maSetup [data-gl-pace="${pace}"]`); await pick(p, '#maSetup [data-close]'); }
 
 // everything the checks need from the block on screen
 const read = p => p.evaluate(() => {
@@ -94,7 +96,7 @@ async function desktop(b) {
     for (const pace of PACES) {
       seen[pace] = new Map(); nRows[pace] = 0;
       // the pacing is set on a domain and kept for every block (the enrichment lessons follow it too)
-      await pick(p, `#maUnits [data-unit="${blocks[0]}"]`); await pick(p, `#maLessonList [data-pace-btn="${pace}"]`);
+      await pick(p, `#maUnits [data-unit="${blocks[0]}"]`); await setPace(p, pace);
       for (const blk of blocks) {
         await pick(p, `#maUnits [data-unit="${blk}"]`);
         const R = await read(p), L = `${g} ${blk} ${pace}`;
@@ -114,7 +116,7 @@ async function desktop(b) {
         const cards = R.seq.filter(s => s.startsWith('card:')).map(s => s.slice(5)), units = [...new Set(R.rows.filter(r => r.u).map(r => r.u))];
         ok(cards.length === units.length && units.every(u => cards.includes(u)), `${L}: one card per unit (${cards.length} cards, ${units.length} units)`);
         // counts: the tab says what is listed; no exams listed
-        if (!R.enrich) ok(R.counts[pace] === R.rows.length, `${L}: tab count ${R.counts[pace]} = ${R.rows.length} lessons listed`);
+        if (!R.enrich) ok(R.counts[pace] === R.rows.length, `${L}: pacing chip count ${R.counts[pace]} = ${R.rows.length} lessons listed`);
         ok(!R.rows.some(r => /domain exam|^MAP\b/i.test(r.title)), `${L}: no domain exam or MAP rows`);
         // links
         const badL = R.rows.flatMap(r => r.hrefs).filter(h => !fileOk(h));
@@ -157,7 +159,7 @@ async function phone(b) {  // (the Group planner below the list is its own compo
     await grade(p, g);
     for (const blk of await blocksOf(p)) {
       await pick(p, `#maUnits [data-unit="${blk}"]`);
-      if (await p.$('#maLessonList [data-pace-btn]')) await pick(p, '#maLessonList [data-pace-btn="Standard"]');
+      if (await p.$('#maLessonList [data-pace-change]')) await setPace(p, 'Standard');
       const r = await p.evaluate(() => {
         const d = document.documentElement.scrollWidth - innerWidth;
         const over = [...document.querySelectorAll('#maUnits *')].filter(e => { const r = e.getBoundingClientRect(); if (!r.width || !r.height) return false;

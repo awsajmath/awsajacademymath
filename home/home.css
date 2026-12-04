@@ -1,0 +1,50 @@
+/* home/home.js: My class, Today and This week. Site colors only (var(--paper), var(--ink) ...), so the dark theme follows. */
+.hm-wrap{padding:18px 40px 0;background:var(--paper)}
+.hm-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;font-size:17px;font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap}
+.hm-btn.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hm-btn:disabled{opacity:.55;cursor:default}
+.hm-link-btn{font:inherit;font-size:16px;font-weight:600;background:none;border:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:50px;min-width:56px;padding:0 6px}
+.hm-setupcard{display:flex;align-items:center;gap:18px;flex-wrap:wrap;border:2px solid var(--ink);border-radius:18px;padding:16px 20px;background:var(--bg)}
+.hm-setupcard>div{flex:1 1 380px}
+.hm-setupcard h2{font-size:28px;margin:0 0 4px}
+.hm-setupcard p{font-size:17px;margin:0;color:var(--ink-2)}
+.hm-classline{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--ink-2)}
+.hm-classline b{color:var(--ink)}
+.hm-banner{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px;padding:10px 14px;border-radius:12px;background:#FFF4DC;color:#5A3D00;border:1px solid #E8D2A8;font-size:17px}
+.hm-banner>span{flex:1 1 300px}
+.hm-banner .hm-btn{min-height:44px;font-size:16px}
+/* the pacing chip that replaced the pacing tabs */
+.hm-pacechip{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;border:2px solid #0F7C7A;border-radius:999px;padding:2px 6px 2px 16px;font-size:16px;color:var(--ink);background:var(--paper)}
+.hm-pacechip button{font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:none;border:0;border-left:1px solid var(--line-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:50px;min-width:64px;padding:0 12px}
+/* the My class panel */
+.hm-scrim{position:fixed;inset:0;z-index:9994;background:rgba(20,16,12,.35)}
+.hm-panel{position:fixed;right:0;top:0;bottom:0;width:min(560px,100vw);z-index:9995;background:var(--paper);color:var(--ink);border-left:1px solid var(--line);box-shadow:-16px 0 40px rgba(20,16,12,.18);display:flex;flex-direction:column}
+.hm-ph{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.hm-ph>b{font-size:22px;flex:1}
+.hm-x{display:inline-grid;place-items:center;width:52px;height:50px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);cursor:pointer}
+.hm-pb{padding:4px 22px 12px;overflow:auto;flex:1}
+.hm-pf{padding:12px 22px;border-top:1px solid var(--line);display:flex;justify-content:flex-end}
+.hm-sec{padding:12px 0 16px;border-bottom:1px solid var(--line)}
+.hm-sec h3{font-size:18px;margin:0 0 4px}
+.hm-sub{font-size:15px;color:var(--ink-2);margin:0 0 10px}
+.hm-grades{display:flex;gap:8px;flex-wrap:wrap}
+.hm-grades button{min-width:56px;height:56px;border-radius:12px;border:1px solid rgba(26,22,20,.3);font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+.hm-grades button[aria-pressed="true"]{outline:4px solid var(--ink);outline-offset:2px}
+.hm-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.hm-seg button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:60px;padding:8px 12px;border-radius:12px;border:2px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;text-align:left}
+.hm-seg button b{font-size:17px}
+.hm-seg button small{font-size:14px;color:var(--ink-2)}
+.hm-seg button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.hm-seg button[aria-pressed="true"] small{color:var(--paper)}
+.hm-iv{display:grid;gap:8px;margin-bottom:10px}
+.hm-iv label{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:10px;font-size:16px;font-weight:600}
+.hm-iv select{min-height:48px;font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);padding:0 10px}
+.hm-checks{display:grid;gap:6px}
+.hm-checks button{display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.hm-checks button i{flex:none;width:30px;height:30px;border-radius:8px;border:2px solid var(--ink);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:18px}
+.hm-checks button[aria-checked="true"] i{background:var(--ink);color:var(--paper)}
+.hm-checks button span{display:flex;flex-direction:column}
+.hm-checks button b{font-size:16px}
+.hm-checks button small{font-size:14px;color:var(--ink-2)}
+.hm-link{display:block;width:100%;margin-top:8px;min-height:44px;font:inherit;font-size:14px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg);color:var(--ink);padding:0 10px;box-sizing:border-box}
+@media (max-width:700px){.hm-wrap{padding:14px 16px 0}.hm-seg{grid-template-columns:1fr}}
