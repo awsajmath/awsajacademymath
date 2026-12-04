@@ -791,6 +791,19 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
       for (const c of combos) { const x = lay(pg, c); if (!r || (x.ok && (!r.ok || x.t > r.t + 0.02))) { r = x; c0 = c; } }
       return Object.assign(lay(pg, c0), { cols: Array.isArray(c0) ? c0.join('') : c0 }); };
     const first = pagesEl.querySelector('.page');
+    /* a last step before a second page (Tim, 4 Dec: "we can make the text slightly smaller to fit if needed"): the
+       question text, answer lines and quick fact cards in small steps down to 85% of their size, never under 11 pt (fact
+       boxes never under 1 cm); the answer digit boxes keep the grade's size. The first size that fits on one page wins. */
+    let tk = 1; const sh = document.getElementById('pshrink'); if (sh) sh.remove();
+    if (!best(first).ok) {
+      const cs0 = getComputedStyle(first), pf = parseFloat(cs0.getPropertyValue('--pf')) || 15, lf = parseFloat(cs0.getPropertyValue('--lf')) || 17, fdw = parseFloat(cs0.getPropertyValue('--fdw')) || 12;
+      const st = document.createElement('style'); st.id = 'pshrink'; document.head.appendChild(st);
+      for (const k of [0.97, 0.94, 0.91, 0.88, 0.85]) {
+        st.textContent = `.page{--pf:${Math.max(11, pf * k).toFixed(2)}pt;--lf:${Math.max(11, lf * k).toFixed(2)}pt;--fdw:${Math.max(10, fdw * k).toFixed(2)}mm}`;
+        if (best(first).ok) { tk = k; break; }
+      }
+      if (tk === 1) st.remove();
+    }
     if (!best(first).ok) {
       // more pages: split by height (each card's height at its minimum drawing size), in order; a section that goes on
       // repeats its bar; every later page has the title line and the footer
@@ -836,7 +849,7 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
     const dmm = parseFloat(getComputedStyle(pagesEl.querySelector('.page')).getPropertyValue('--dw')) || 12;
     pagesEl.querySelectorAll('.pp-side .pp-fig svg').forEach(sv => sizeAxisLabels(sv, 0.72 * dmm * PX));
     const all = pagesEl.querySelectorAll('.page');
-    window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room) }; });
+    window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
     all.forEach((pg, i) => { const pn = pg.querySelector('.pn'); if (pn) pn.textContent = `Page ${i + 1} of ${all.length}`; });
   }
 
