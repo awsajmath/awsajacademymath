@@ -13,8 +13,8 @@ In progress.
 
 ## G1
 
-- Lessons done: 23 / 128. Slides written: 514.
-- Checker (`--grade g1`): 23 lessons, 514 slides checked: 2 failures
+- Lessons done: 27 / 128. Slides written: 603.
+- Checker (`--grade g1`): 27 lessons, 603 slides checked: 0 failures
 - Odd things found so far (lessons not changed; for Tim):
   - Some slides use non-Qatar names (Max, Rosie, Sam, Jack, Kim, Alex). The lines use the slide's own names.
 
