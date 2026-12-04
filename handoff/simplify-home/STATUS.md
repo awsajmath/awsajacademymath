@@ -24,7 +24,7 @@ Brief: `handoff/subsessions/simplify-home.md`. Tim's decisions: `handoff/SPED_EL
 - `handoff/simplify-home/1-home-with-setup.png`
 - `handoff/simplify-home/1-lesson-list-pacing-chip.png`
 - `handoff/simplify-home/1-link-restored.png`
-- `handoff/simplify-home/2-today.png`, `2-today-intervention.png` (Tuesday 8 December, Week 13)
+- `handoff/simplify-home/2-today.png`, `2-today-intervention.png` (Tuesday 15 December, Week 14)
 - `handoff/simplify-home/3-this-week-assessments.png`, `3-assessment-calendar.png` (Tuesday 15 December, Week 14)
 - `handoff/simplify-home/4-print-pack.png`, `4-today-pack-pdf-pages.png` (the 5 pages of today's pack PDF)
 
