@@ -25,7 +25,7 @@
    "ask": "How many tenths are in 0.7?",
    "look_for": {
     "right": "1: 144 · 2: 3 fifths · 3: 90 · 4: 7",
-    "mistake": "Saying 70."
+    "mistake": "Says 70: counts hundredths (70 hundredths), not tenths."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the value of the 3 in 42,305?",
    "look_for": {
     "right": "A: 31,043 · B: 2,000 · C: 300",
-    "mistake": "Saying 3."
+    "mistake": "Says 3: gives the digit, not its value in the hundreds place."
    }
   },
   {
@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "900,000 + 100,000 = 1,000,000.",
+   "say": "Count on from 900,000 to 1,000,000 in hundred thousands.",
    "ask": "What is the missing part?",
    "look_for": {
     "right": "100,000",

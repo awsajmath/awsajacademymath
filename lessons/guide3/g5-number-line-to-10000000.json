@@ -16,7 +16,7 @@
    "ask": "How many minutes are in 5 hours?",
    "look_for": {
     "right": "1: 64 · 2: 300 · 3: 2,449 · 4: 120°",
-    "mistake": "Writing 500."
+    "mistake": "Writes 500: thinks an hour has 100 minutes, not 60."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "Is the arrow at 7,500,000?",
    "look_for": {
     "right": "b) No, 8,000,000",
-    "mistake": "Choosing yes."
+    "mistake": "Chooses a): guesses 7,500,000 and does not find that each part is 2,000,000."
    }
   },
   {
@@ -232,7 +232,7 @@
    "ask": "Is the arrow at 7,500,000?",
    "look_for": {
     "right": "b) No, 8,000,000",
-    "mistake": "Choosing yes."
+    "mistake": "Chooses a): guesses 7,500,000 and does not find that each part is 2,000,000."
    }
   },
   {

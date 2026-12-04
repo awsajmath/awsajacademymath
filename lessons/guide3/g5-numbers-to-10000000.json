@@ -43,7 +43,7 @@
    "ask": "What place is left of the hundred thousands?",
    "look_for": {
     "right": "A: 400,000 · B: millions · C: the ten thousands",
-    "mistake": "Saying thousands."
+    "mistake": "Says ten thousands: looks to the right of the hundred thousands, not the left."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What are the missing parts?",
    "look_for": {
     "right": "6,000,000 and 300",
-    "mistake": "Writing 6 and 3."
+    "mistake": "Writes 6 and 3: writes the digits, not their values 6,000,000 and 300."
    }
   },
   {

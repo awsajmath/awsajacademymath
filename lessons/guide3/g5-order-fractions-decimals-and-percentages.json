@@ -16,7 +16,7 @@
    "ask": "What is 0.35 as a percent?",
    "look_for": {
     "right": "1: 60 · 2: 35% · 3: 36 · 4: 7,524",
-    "mistake": "Writing 3.5% or 0.35%."
+    "mistake": "Writes 3.5%: moves the digits only 1 place, not 2."
    }
   },
   {
@@ -25,7 +25,7 @@
    "ask": "If d ÷ 4 = 9, what is d?",
    "look_for": {
     "right": "1: 60 · 2: 35% · 3: 36 · 4: 7,524",
-    "mistake": "Writing 13 or 5."
+    "mistake": "Writes 13: adds 9 + 4 instead of multiplying 9 × 4."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "What is 3 fifths as a percent?",
    "look_for": {
     "right": "A: 60% · B: < · C: 0.5 = 50%",
-    "mistake": "Writing 35%."
+    "mistake": "Writes 35%: puts the 3 and the 5 together instead of making it out of 100."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Which is greater, 4/5 or 85%?",
    "look_for": {
     "right": "1: < (4 fifths = 80%) · 2: 13/100 , 21%, 7/10 , 0.9",
-    "mistake": "Choosing 4/5."
+    "mistake": "Chooses 4/5: thinks 4/5 looks big and does not change it to 80%."
    }
   },
   {

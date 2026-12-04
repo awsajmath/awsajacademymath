@@ -16,7 +16,7 @@
    "ask": "What is 1/4 of 80?",
    "look_for": {
     "right": "1: 8 · 2: 20 · 3: 23 · 4: 6",
-    "mistake": "Writing 4 or 320."
+    "mistake": "Writes 320: multiplies 80 by 4 instead of sharing 80 into 4 parts."
    }
   },
   {
@@ -34,7 +34,7 @@
    "ask": "How many faces does a cube have?",
    "look_for": {
     "right": "A: 6 · B: triangular prism · C: square",
-    "mistake": "Saying 4 or 8."
+    "mistake": "Says 8: counts the corners (vertices), not the faces."
    }
   },
   {
@@ -115,7 +115,7 @@
    "ask": "What shape does it make?",
    "look_for": {
     "right": "b) cuboid",
-    "mistake": "Choosing cube."
+    "mistake": "Chooses cube: sees the 2 squares and forgets a cube has only squares."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "How many squares are in the net of a cube?",
    "look_for": {
     "right": "1: 6 · 2: b) cuboid",
-    "mistake": "Saying 4."
+    "mistake": "Says 4: counts the squares around the sides and forgets the top and bottom."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What shape does it make?",
    "look_for": {
     "right": "b) cuboid",
-    "mistake": "Choosing cube."
+    "mistake": "Chooses cube: sees the 2 squares and forgets a cube has only squares."
    }
   },
   {
@@ -169,12 +169,12 @@
    "ask": "What shape does this net make?",
    "look_for": {
     "right": "b) cuboid",
-    "mistake": "Choosing cube."
+    "mistake": "Chooses cube: does not see that 4 faces are long rectangles, not squares."
    }
   },
   {
    "n": 20,
-   "say": "The 2 triangles are the ends.",
+   "say": "Picture a triangular prism and count each kind of face.",
    "ask": "How many rectangles and triangles?",
    "look_for": {
     "right": "3 rectangles and 2 triangles",

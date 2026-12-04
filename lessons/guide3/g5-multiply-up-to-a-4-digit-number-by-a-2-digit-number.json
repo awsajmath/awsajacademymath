@@ -43,7 +43,7 @@
    "ask": "What is 12 × 60?",
    "look_for": {
     "right": "A: 882 · B: 720 · C: 43,452",
-    "mistake": "Writing 72."
+    "mistake": "Writes 72: does 12 × 6 and forgets 12 × 60 is 10 times as much."
    }
   },
   {
@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "1,000 × 10 = 10,000.",
+   "say": "Try the smallest 4-digit and 2-digit numbers.",
    "ask": "Is Dexter right?",
    "look_for": {
     "right": "False; 10,000",
-    "mistake": "Saying true."
+    "mistake": "Says true: tries one big example and does not check 1,000 × 10."
    }
   }
  ]

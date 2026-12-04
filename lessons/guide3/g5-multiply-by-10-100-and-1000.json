@@ -34,7 +34,7 @@
    "ask": "What is 32 × 100?",
    "look_for": {
     "right": "A: 3,200 · B: 0.4 (4 tenths) · C: 10",
-    "mistake": "Writing 320."
+    "mistake": "Writes 320: moves the digits 1 place, but × 100 is 2 places."
    }
   },
   {
@@ -43,7 +43,7 @@
    "ask": "What is the 4 worth in 2.41?",
    "look_for": {
     "right": "A: 3,200 · B: 0.4 (4 tenths) · C: 10",
-    "mistake": "Saying 4 or 40."
+    "mistake": "Says 4: reads the digit, not its value in the tenths place."
    }
   },
   {
@@ -61,7 +61,7 @@
    "ask": "What is 0.5 × 100?",
    "look_for": {
     "right": "3 and 50",
-    "mistake": "Writing 5."
+    "mistake": "Writes 5: jumps up only 1 row on the chart, which is × 10."
    }
   },
   {
@@ -70,7 +70,7 @@
    "ask": "What is 3.12 × 100?",
    "look_for": {
     "right": "312",
-    "mistake": "Writing 3.1200."
+    "mistake": "Writes 3.1200: adds two zeros on the end instead of moving the digits."
    }
   },
   {
@@ -88,7 +88,7 @@
    "ask": "What is 2.3 × 100?",
    "look_for": {
     "right": "230",
-    "mistake": "Writing 23 or 2.300."
+    "mistake": "Writes 23: moves the digits only 1 place, not 2."
    }
   },
   {
@@ -97,7 +97,7 @@
    "ask": "What is 4.4 × 1,000?",
    "look_for": {
     "right": "4.4, 44, 440, 4,400",
-    "mistake": "Writing 4.4000."
+    "mistake": "Writes 4.4000: adds zeros on the end instead of moving the digits 3 places."
    }
   },
   {
@@ -124,7 +124,7 @@
    "ask": "What is 5.7 × 10?",
    "look_for": {
     "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
-    "mistake": "Writing 5.70."
+    "mistake": "Writes 5.70: adds a zero on the end instead of moving the digits."
    }
   },
   {
@@ -133,7 +133,7 @@
    "ask": "Is 28.600 right for 14.3 × 200?",
    "look_for": {
     "right": "1: 57 · 2: b) 360 · 3: 86 · 4: 265.3, 607, 382 · 5: 1,000. 103. 3.044. · 6: No. 14.3 × 2 = 28.6, then × 100 = 2,860.",
-    "mistake": "Saying yes."
+    "mistake": "Says yes: thinks adding 2 zeros after the point multiplies by 100."
    }
   },
   {
@@ -142,7 +142,7 @@
    "ask": "What is 4.7 × 100?",
    "look_for": {
     "right": "1: 470. 2 places. · 2: 629. No: the same digits move 3 places to the left.",
-    "mistake": "Writing 4.700."
+    "mistake": "Writes 4.700: adds zeros after the point instead of moving the digits 2 places."
    }
   },
   {
@@ -151,7 +151,7 @@
    "ask": "What is 6.058 × 1,000?",
    "look_for": {
     "right": "60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000).",
-    "mistake": "Writing 6.058000."
+    "mistake": "Writes 6.058000: adds 3 zeros on the end instead of moving the digits 3 places."
    }
   },
   {

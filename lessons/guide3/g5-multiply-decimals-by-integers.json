@@ -52,7 +52,7 @@
    "ask": "What is 0.4 × 3?",
    "look_for": {
     "right": "1.2",
-    "mistake": "Writing 0.12."
+    "mistake": "Writes 0.12: thinks 4 tenths × 3 gives hundredths, not 12 tenths."
    }
   },
   {
