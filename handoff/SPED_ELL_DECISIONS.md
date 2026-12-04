@@ -165,3 +165,15 @@ Every lesson has four parts, always in this order: **Warm-up, Lesson, Exit ticke
 
 ## Tool tabs approved (Tim, 4 Dec)
 - The tool-as-a-tab layout (handoff/tools-frame/tool-window-tabs-1/2.png) is approved, with three fixes: draw the base-ten blocks bigger, keep only one Hide button, and let slide fill use the space left of the panel. Then convert the other 79 tools.
+
+## Slide content fixes approved (Tim, 4 Dec)
+- The 6 content fixes on g2 Compare numbers to 1,000 are approved. Make the You Do problems and the choice boxes bigger so they fill the space, then roll out to every lesson grade by grade (cpv-lesson-fixes session).
+
+## Wording and small answers (Tim, 4 Dec)
+- The verb "test" (try or check, e.g. "Test each corner") stays. Only the noun meaning an assessment changes.
+- Lesson titles: rename to US spelling everywhere in one coordinated change (home app lookups included).
+- Run the wording pass on the lesson and assessment generators too, so a re-render keeps it.
+- G1 split question 8: number the shapes 1, 2, 3 in part 2; the choices stay A, B, C.
+- K practice sheets: allow a 5th page, as in G1 to G5.
+- PK4 and K: use "in all" everywhere (not "altogether").
+- PK4 sheets: put the pictures back to full size; the 3rd star goes to Extra Practice.
