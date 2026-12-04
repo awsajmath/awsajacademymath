@@ -183,9 +183,9 @@ def _nf3_mistakes(ch, it):
 FIXES = {
     ('G1_Sort_3D_shapes', 'Exit ticket 1'): dict(
         right=['C'], mistakes={'A': 'looked at color or size, not at the faces (a cube has only flat faces)',
-                               'B': 'looked at color or size, not at the faces (a cuboid has only flat faces)'}),
+                               'B': 'looked at color or size, not at the faces (a rectangular prism has only flat faces)'}),
     ('G1_Sort_3D_shapes', 'Exit ticket 2'): dict(
-        right=['B'], mistakes={'A': 'a cuboid has only flat faces: it slides, it does not roll',
+        right=['B'], mistakes={'A': 'a rectangular prism has only flat faces: it slides, it does not roll',
                                'C': 'a pyramid has flat faces and a point: it does not roll'}),
     ('G1_Count_vertices_on_3D_shapes', 'Exit ticket 2'): dict(
         right=['fewer'], mistakes={'more': 'counted the curved edges as corners'}),

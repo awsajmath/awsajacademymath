@@ -33,9 +33,24 @@ Code is protected: in JS, JSON and `<script>` only prose string literals change 
 - **Lesson titles** with UK spelling (384 places, e.g. "Recognise a half", "Conceptual subitising"): they are White Rose step names and the home app looks lessons up by title ("G1|recognise a half"), so changing them needs a coordinated rename in the generator and `lessons/index.json`.
 - The lesson generators (`lessons/_kit/defs`, `render_*.py`) still hold the old words, so a re-render of a lesson page brings them back.
 
+3. **Wording pass applied** (commit ca59b8b6): the counts above, plus 6 noun uses fixed by hand ("OPEN THE ASSESSMENT", "lesson assessments for this unit", "strand assessment on Day 1", "Two kinds of assessment", "Three ways to take an assessment"). The vendored pdf.js was left alone. The home app's code still compiles (`node --check`).
+4. **Screenshots** (1366 x 768, before = main, after = this branch), in `handoff/audit-assessments/shots/`:
+   - `g1-compare-q6-before.png` / `-after.png`: the answer line now matches the blocks (2 tens 3 ones [ ] 1 ten 7 ones).
+   - `g3-fractions-key-q2-before.png` / `-after.png`: "Circle all": option 5 letter circles, the key rings A and C, the answer box no longer overlaps the choices.
+   - `g5-shape-key-q8-before.png` / `-after.png`: "every name for this rhombus": option 5 list, key rings quadrilateral, parallelogram, rhombus (a checkbox question on the Form).
+
+## Tests (port 8984)
+- `menus_test.js`: 110 passed, 0 failed.
+- `lessonlist_test.js` 2879 / 0 failed; `toolfb_test.js` 247 / 0; `tools_aplus_test.js` 256 / 0; `guide_tabs_test.js` 828 / 0.
+- `checker_test.py` 2078 / 0 failed (after putting back "rectangular prism" in g1-shape key notes, which the re-render had turned into "cuboid"; also fixed in choice_fixes.py); `cards_test.py` 26303 / 0 failed.
+- `check_choice_agree.py`: 314 choice items, 0 failures. Unit render gate: 13 units, 0 FAIL.
+
 ## Left
-- Step 3 apply, step 4 screenshots, tests (see below once done).
+- Inside lessons/tests the papers still say "Unit test", "Pre-test", "Post-test" (from `render_unit_test.py` / `render_rung_test.py`); step 3 was outside lessons/tests only. Changing it needs the generators and a re-render of every assessment.
+- Number answers on the assessments outside the 24 fixed items still use one wide box (DESIGN_RULES 1); a global job (fix-answer-choices question 4).
 - Not in this brief: F (No-writing card answers, lesson pages), G cosmetic cut-outs, D grade codes (196 items with only below-grade codes need a teacher's choice of on-grade code).
+- The fix-answer-choices questions for Tim (its STATUS.md, questions 1 to 4) are still open.
+- `handoff/fix-answer-choices/scripts/drift.py` and `tidy.py` now compare with `origin/main` (was `old-github/main`, which this repo does not have).
 
 ## Questions for Tim
 1. Verb "test" ("Test each corner"): leave it (recommended), or change to "check"?

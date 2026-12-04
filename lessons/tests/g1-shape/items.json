@@ -513,7 +513,7 @@
         "C"
        ],
        "paper_answer": "C",
-       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a cuboid has only flat faces))",
+       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a rectangular prism has only flat faces))",
        "points": 1,
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -534,7 +534,7 @@
        "numbers_changed": {},
        "mistakes": {
         "A": "looked at color or size, not at the faces (a cube has only flat faces)",
-        "B": "looked at color or size, not at the faces (a cuboid has only flat faces)"
+        "B": "looked at color or size, not at the faces (a rectangular prism has only flat faces)"
        }
       },
       {
@@ -853,7 +853,7 @@
         "B"
        ],
        "paper_answer": "B",
-       "answer_full": "B (A = a cuboid has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
+       "answer_full": "B (A = a rectangular prism has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
        "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -873,7 +873,7 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "mistakes": {
-        "A": "a cuboid has only flat faces: it slides, it does not roll",
+        "A": "a rectangular prism has only flat faces: it slides, it does not roll",
         "C": "a pyramid has flat faces and a point: it does not roll"
        }
       },
@@ -1275,7 +1275,7 @@
         "C"
        ],
        "paper_answer": "C",
-       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a cuboid has only flat faces))",
+       "answer_full": "C (A = looked at color or size, not at the faces (a cube has only flat faces); B = looked at color or size, not at the faces (a rectangular prism has only flat faces))",
        "points": 1,
        "help": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the odd one out.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -1296,7 +1296,7 @@
        "numbers_changed": {},
        "mistakes": {
         "A": "looked at color or size, not at the faces (a cube has only flat faces)",
-        "B": "looked at color or size, not at the faces (a cuboid has only flat faces)"
+        "B": "looked at color or size, not at the faces (a rectangular prism has only flat faces)"
        }
       },
       {
@@ -1534,7 +1534,7 @@
         "B"
        ],
        "paper_answer": "B",
-       "answer_full": "B (A = a cuboid has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
+       "answer_full": "B (A = a rectangular prism has only flat faces: it slides, it does not roll; C = a pyramid has flat faces and a point: it does not roll)",
        "points": 1,
        "help": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Circle the shape that rolls.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
@@ -1554,7 +1554,7 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "mistakes": {
-        "A": "a cuboid has only flat faces: it slides, it does not roll",
+        "A": "a rectangular prism has only flat faces: it slides, it does not roll",
         "C": "a pyramid has flat faces and a point: it does not roll"
        }
       },
