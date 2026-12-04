@@ -30,3 +30,7 @@ Tim (4 Dec): each lesson's "No writing access cards" file (`lessons/<slug>/cards
 ## Merge with main (4 Dec, later)
 - origin/main merged; 161 cards files conflicted (G1 and K re-renders on main). Took main's side for those, then ran `rebuild_cards.py` on the merged defs: all 506 lessons rebuilt, 0 overflow, 0 skipped (`g1_the_5_and_10_times_tables` loads on main now).
 - Tests after the merge: check_guide3 935 lessons, 19637 slides, 0 failures; cards_test 27056 passed, 32 failed (the known PK fails); menus_test 110 passed, 0 failed; cards_complete_check the same 3 known flags (see above). 0 cards files mention the master set.
+
+## Merge with main again (after lesson-errors-4 and player-requests)
+- origin/main merged; 20 cards files conflicted, took main's side, then `rebuild_cards.py` again: 506 lessons, 0 overflow, 0 skipped.
+- check_guide3 935 lessons, 19808 slides, 0 failures; cards_test 27053 passed, 32 failed (the known PK fails); menus_test 110 passed, 0 failed; cards_complete_check the same 3 known flags.
