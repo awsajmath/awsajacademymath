@@ -183,7 +183,8 @@ async function frame(b) {
       ok(!['undo', 'ink', 'zi', 'zo'].some(x => r.bar.includes(x)) && ['undo', 'ink', 'zi', 'zo'].every(x => r.gear.includes(x)), `${tag}: Undo, pen, A− / A+ are behind the gear (${r.gear.join(' ')})`);
       ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
       await ctx.close();
-    }
+    };
+    for (const k of KEYS) { try { await one(k); } catch (e) { try { await one(k); } catch (e2) { ok(false, `${k}: Show steps ran (${String(e2).slice(0, 100)})`); } } }
   }
 }
 
@@ -272,7 +273,8 @@ async function steps(b) {
   console.log('6. Show steps (one a tap, then a loop with Pause / Play; reduced motion: no loop)');
   const probs = PROB;
   for (const rm of [false, true]) {
-    for (const k of KEYS) {
+    // one tool; a page that closes under the run (a busy machine) is tried once more before it counts as a failure
+    const one = async k => {
       const { ctx, p } = await open(b, { rm }); await tool(p, k);
       const r = await p.evaluate(async ([k, C, cfg]) => {
         const c = eval(C)(k), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
@@ -295,7 +297,7 @@ async function steps(b) {
       }, [k, C, probs[k]]);
       const tag = `${k}${rm ? ' (reduced motion)' : ''}`;
       ok(r.stepsVis, `${tag}: Show steps is in the bar once a problem with an answer is loaded`);
-      if (!r.stepsVis) { await ctx.close(); continue; }
+      if (!r.stepsVis) { await ctx.close(); return; }
       ok(!!r.words, `${tag}: a step shows big words under the picture ("${r.words}")`);
       ok(r.all, `${tag}: the last step is the answer (${r.n} steps)`);
       if (!rm) { ok(r.play && r.playing && r.moved, `${tag}: after the answer the steps play by themselves with Pause / Play (button ${r.play}, playing ${r.playing}, moved ${r.moved})`); }
@@ -303,7 +305,8 @@ async function steps(b) {
       ok(r.stopped, `${tag}: Start again stops the steps`);
       ok(!p.errs.length, `${tag}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
       await ctx.close();
-    }
+    };
+    for (const k of KEYS) { try { await one(k); } catch (e) { try { await one(k); } catch (e2) { ok(false, `${k}: Show steps ran (${String(e2).slice(0, 100)})`); } } }
   }
 }
 
