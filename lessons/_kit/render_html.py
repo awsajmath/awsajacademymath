@@ -130,7 +130,7 @@ def slide_text(t, has_pic):
 
 def which_prompt(prompt, has_pic, has_work):
     """an I Do / We Do / exit prompt "Which ...?" with a picture and nothing to write: add "Circle." (Tim, 4 Dec)."""
-    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and prompt.rstrip().endswith("?"):
+    if has_pic and not has_work and re.match(r"which\b", prompt, re.I) and not _HOW.search(prompt) and "?" in prompt:
         return prompt + " Circle."
     return prompt
 
